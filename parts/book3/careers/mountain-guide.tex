@@ -1,0 +1,215 @@
+% Profile: mountain guide (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/mountain-guide.md; shared rows from
+% study-travel-pay.md, tour-guide.md, study-hospitality-pay.md, hotel-receptionist.md, study-minimum-wage.md, study-us-bls.md.
+% Codes (not printed): ISCO-08 3423 Fitness and recreation instructors / 5113 Travel guides; O*NET-SOC 39-7012.00 Travel Guides.
+\chapter{Mountain guide}\label{ch:mountain-guide}
+\omimg{book3/ai/mountain-guide-rope-ridge.jpg}{0.82\linewidth}{A mountain guide leads two climbers along a snowy ridge.}
+
+\begin{ataglance}
+\glance{The job}{Leads people on rock, snow, ice and ski in the high mountains, chooses the route, manages the danger, teaches the techniques.}% ledger: mtg:what, mtg:licence, mtg:fr-law
+\glance{Route in}{Years of climbing and skiing first, then a selection test and three to five years of training.}% ledger: mtg:uk-scheme, mtg:fr-path, mtg:train
+\glance{Licence}{State diploma compulsory in France; elsewhere the international guides' licence is the reference; a park may add its own card.}% ledger: mtg:fr-law, mtg:licence, mtg:id-sop
+\glance{Pay}{Entry from \usd{2336} a year (Indonesia, a legal minimum) to \usd{43829} (United Kingdom, a public outdoor centre); at 10 years
+\usd{2728} (Indonesia) to \usd{63750} (United States, day rates of one firm).}% ledger: mtg:id-est, mtg:uk-benmore, mtg:us-est
+\glance{Hours}{By the season and the weather; a second job for part of the year is common.}% ledger: mtg:fr-money, mtg:us-img, mtg:fr-path
+\glance{Status}{Mostly self-employed, often in a guides' office; also employed by schools, outdoor centres and expedition firms.}% ledger: mtg:fr-money, mtg:us-rmi, mtg:in-instr, mtg:uk-benmore
+\end{ataglance}
+
+\section{The job}
+The guide prepares the client and the goal before the outing, leads in technical terrain, manages the risk, and
+coaches the client. Falling stones, avalanches, crevasses and steep slopes are the dangers named by the French job
+sheet. % ledger: mtg:what, mtg:fr-risk
+\begin{itemize}[nosep]
+\item \textbf{Preparing:} fix a goal that fits the client, choose the route, check the equipment. % ledger: mtg:what
+\item \textbf{Leading:} climb first, belay, find the way on rock, snow, ice and mixed ground, on foot or on ski. % ledger: mtg:fr-law, mtg:licence
+\item \textbf{Managing danger:} falling stones, avalanches, crevasses, weather, tiredness. % ledger: mtg:fr-risk, mtg:train
+\item \textbf{Teaching:} techniques of climbing, of ski touring, of safety; coaching for competitions. % ledger: mtg:fr-law
+\item \textbf{Rescuing:} first aid, crevasse rescue, navigation. % ledger: mtg:train, mtg:in-courses
+\item \textbf{Explaining:} rocks, plants, animals, and how to leave the place clean. % ledger: mtg:what, mtg:id-sop
+\end{itemize}
+
+\paragraph{Four disciplines.} The international licence covers mountaineering, ski mountaineering, rock climbing and ice climbing. Courses in canyoning and in work on ropes
+come on top. Many guides also work in rescue, in avalanche safety, or beside scientists. % ledger: mtg:licence
+
+\paragraph{Where the work is.} The international federation has member associations in the Alpine countries, Spain, the UK, the US, Nepal, Japan and the Andes. None is listed
+for the Netherlands, Portugal, Brazil, India, Indonesia or Saudi Arabia. There the word means something else: a Dutch leader of
+trekking groups, an instructor of a Himalayan institute, a guide of a volcano on Lombok. % ledger: mtg:members, trav:nl-guide-job, mtg:in-instr, mtg:id-sop
+
+\paragraph{A volcano with rules.} The park of Mount Rinjani, in Indonesia, shows how a crowded mountain is run. The guide must be certified and
+registered, may lead at most four climbers since January 2026, carries no more than 15 kilograms, a radio, first aid, a survival kit and
+ten metres of strap, and brings the waste back down. A serious breach costs the card and three months of the season. % ledger: mtg:id-sop
+
+\input{parts/book3/people/mountain-guide} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{The day before.} Support begins before the outing. The guide settles with the clients a goal that fits their level, prepares them for it, and checks the equipment. % ledger: mtg:what
+
+\paragraph{On the mountain.} The guide leads, ropes the party, explains a step, looks after the slowest and keeps reading the ground above and below. Decisions are taken quickly and the plan
+changes with the conditions. % ledger: mtg:what, mtg:fr-risk, mtg:train
+
+\paragraph{Back in the valley.} The outing is discussed: what the client can improve, in technique or in fitness, and which goal comes next. A self-employed guide also runs a small business, alone or
+through a guides' office. % ledger: mtg:what, mtg:fr-money
+
+\paragraph{The year.} In France summer is the high season, and the seasonal rhythm pushes guides to a second activity, often as ski teachers or ski patrollers.
+In Washington State the season of the big firms runs through the summer, from paid training in spring; Alaska and the expeditions abroad are open after the first season.
+In Britain some outdoor centres hire from February to November. % ledger: mtg:fr-money, mtg:us-img, mtg:us-rmi, mtg:uk-ncs
+
+\section{Routes in}
+Nobody starts from zero. Every scheme first asks for a personal record of climbs, then trains on terrain for years. The common minimum
+of the international federation is 94 days, 84 of them practical. % ledger: mtg:train, mtg:uk-scheme
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (own) at (0,0) {Own climbs\\ and ski tours};
+\node[box] (tes) at (3.15,0) {Selection\\ test};
+\node[box] (asp) at (6.3,0) {Trainee or\\ aspirant guide};
+\node[box] (gui) at (9.45,0) {Mountain guide,\\ all disciplines};
+\node[box] (out) at (3.15,-1.8) {Instructor at an\\ outdoor centre};
+\node[box] (sin) at (6.3,-1.8) {Certificate in\\ one discipline};
+\draw[->, omCard] (own) -- (tes); \draw[->, omCard] (tes) -- (asp); \draw[->, omCard] (asp) -- (gui);
+\draw[->, omCard] (own) |- (out); \draw[->, omCard] (out) -- (sin); \draw[->, omCard] (sin) -| (gui);
+\end{tikzpicture}% ledger: mtg:fr-path, mtg:uk-scheme, mtg:us-amga, mtg:uk-ncs
+\par\smallskip{\small Above, the European way; below, step by step through teaching, as in the United States and in outdoor centres.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{diplôme d'État d'alpinisme --- guide de haute montagne} (state diploma) & 3--5 & compulsory; refresher course every 6 years \\% ledger: mtg:fr-law, mtg:fr-path
+Netherlands & none for the leader of trekking groups & -- & no Dutch association in the international federation \\% ledger: trav:nl-guide-job, mtg:members
+Spain & \loc{Técnico Deportivo Superior en Alta Montaña} (higher sports technician), 1,175 hours & 1--2 & specific entry test; the title does not regulate the job \\% ledger: mtg:es-title, mtg:es-rule
+Portugal & \loc{Desportos de Montanha} (mountain sports), course at Guarda & -- & no national association in the federation \\% ledger: mtg:pt-guarda, mtg:members
+Brazil & \loc{Técnico em Guia de Turismo} (technician, tourism guide), 800 hours & 1--2 & register \loc{Cadastur} for guides; national standard on climbing leaders \\% ledger: tourg:br-cad, tourg:br-ifsc, mtg:br-norm
+India & basic and advance mountaineering courses with grade A, instruction course & under 1 & asked by the Himalayan institutes \\% ledger: mtg:in-instr, mtg:in-courses
+Indonesia & certificate of guide & -- & Rinjani: certified and registered with the park \\% ledger: mtg:id-sop
+Saudi Arabia & courses or tests set by the Ministry of Tourism & -- & guide's licence by region or speciality; Saudi, 18 or over \\% ledger: tourg:sa-rule
+United States & American Mountain Guide: alpine, rock and ski streams & 3 or more & no state diploma; firms ask for remote first aid and avalanche courses \\% ledger: mtg:us-amga, mtg:us-rmi, mtg:us-img
+United Kingdom & British Mountain Guide, carnet of the international federation & 3--5 & the only British qualification valid abroad on glaciers \\% ledger: mtg:uk-scheme, mtg:uk-carnet
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Free movement of guides between its member countries is one of the main aims of the federation. The American association counts more than 20 of them that recognise its full certificate. For those trained elsewhere the road is long. A rock or
+trekking certificate does not open the glaciers. % ledger: mtg:licence, mtg:train, mtg:uk-carnet
+
+\section{How selective it is, and where to study}
+The first selection is a personal record of climbs. The international minimum before training is a list of 55 varied routes, and candidates need years to build it. % ledger: mtg:train, mtg:uk-scheme
+
+\paragraph{France.} One school, at Chamonix. The official career sheet, of 2014, asks for 55 climbs over at least three years, then five days of tests: rock at grade 6a in climbing shoes, snow or ice,
+mixed ground, and skiing on any snow. Courses of two weeks follow, then two years as an aspirant guide, a second list of 50 climbs, and a last course of four weeks. The sheet puts the cost at
+about \eur{5000}. % ledger: mtg:fr-path
+
+\paragraph{United Kingdom.} The British scheme wants a high standard on rock, serious Alpine routes, solid skiing and the ability to look after oneself in the
+Scottish winter. Rock is tested one day in September, skiing one day in the Alps. Then come at least three years of courses and
+an apprenticeship of two years beside experienced guides. % ledger: mtg:uk-scheme, mtg:uk-carnet
+
+\paragraph{Spain.} The higher title counts 1,175 hours. The entry test covers high mountain, ice climbing and ski mountaineering, and stays valid for 18
+months. % ledger: mtg:es-title
+
+\paragraph{United States.} The association divides the profession into three streams. The first alpine course asks for 20 snow or glacier climbs in the last five
+years, half of them long, a first-aid certificate for remote places and an avalanche course. On Mount Rainier the firm RMI takes beginners from 18 years old, after a group
+interview online, and pays their training before the season. % ledger: mtg:us-alp, mtg:us-rmi, mtg:us-amga
+
+\paragraph{What employers look for.} RMI puts people before peaks: a guide must enjoy talking with clients, communicate well and be exceptionally patient, then have solid mountain skills and be in
+top condition. The firm offers no unpaid apprenticeship. % ledger: mtg:us-rmi
+
+\paragraph{India.} The basic course at Darjeeling lasts 28 days, with a camp at 14,600 feet in Sikkim. Grade A opens the advance course, 21 days on the mountain, where trainees plan
+their own expedition. Rescue on rock, snow and ice, first aid and
+map reading are part of the training. For one post of instructor in 2025 the institute asked for a degree, both courses with grade A, the instruction course, and an age of 18 to 28; an expedition above 6,500 metres was preferred.
+Written, physical and practical tests and an interview decided.
+% ledger: mtg:in-courses, mtg:in-instr
+
+\Needspace*{0.15\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Most mountain guides live from daily fees, given in the text below. The table shows employees, and only two of its rows are published for people who teach mountaineering or outdoor sports: the
+instructor of the Himalayan institute at Darjeeling and the instructor of an outdoor centre of the city of Edinburgh. The French row is the national sports agreement, with a level chosen by this book. The
+Dutch row is the tour leader of the travel trade, the Spanish one a qualified technician of sports facilities and then the national group of sports instructors, the Portuguese one the sports instructor of a hotel, the
+Brazilian one the tourism guides of a city. The US row turns the day rates of one guiding firm into a year of 150 paid days, a number chosen by this book. Indonesia starts from a legal minimum, Saudi Arabia from the pay at which a citizen counts fully in the employment quota. Figures marked \textsf{E} are estimates.
+% ledger: mtg:in-instr, mtg:uk-benmore, mtg:fr-est, trav:nl-guide-est, mtg:es-est, mtg:pt-est, tourg:br-est, mtg:us-est, mtg:id-est, hrec:sa-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/mountain-guide_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{mountain-guide}{Base pay of an employed mountain guide or instructor at entry and after 2--3, 5 and 10 years, thousands of international
+dollars a year at purchasing-power parity.}
+
+\paragraph{Fees by the day.} The French sheet of 2014 gave \eur{200} to \eur{300} a day for a beginner, by season; self-employed guides set their own fees.
+Days without clients, insurance, equipment and travel are paid out of them. % ledger: mtg:fr-money, mtg:what
+
+\paragraph{From a day to a year.} In the summer of 2026 a day with a guide cost the client \eur{420} at Châtel and at least \eur{500} at Morzine. With 150 such days, about seven months of full weeks, the cheaper price
+brings in \eur{63000}. That is the takings of a small business, not a wage: the share of the office, insurance, contributions and equipment come off first. % ledger: mtg:fr-day, mtg:fr-turn, mtg:fr-money
+
+\paragraph{Wages by the day.} Three American firms publish theirs. RMI starts at \usd{275}. Alpine Ascents starts at \usd{242}, or \usd{267} on Rainier, and goes above \usd{400}. IMG pays \usd{270} to \usd{425},
+by level and certificates. Two of them lodge their guides in the summer. Tips come on top: at RMI on average a tenth of the
+price that the client paid. % ledger: mtg:us-rmi, mtg:us-aai, mtg:us-img
+
+\paragraph{What makes pay grow.} Certificates beyond the minimum and the level of guide raise the daily rate at IMG and RMI. A guide with the ski discipline can also work in winter, and
+clients who come back with a new goal bring work of their own. % ledger: mtg:us-img, mtg:us-rmi, mtg:licence, mtg:what
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Real danger.} Stones, avalanches, crevasses and steep slopes are part of the workplace; training reduces the risk and does not remove it. % ledger: mtg:fr-risk, mtg:what
+\item \textbf{Other people's lives.} In the wider US group of travel guides half call the result of an error serious. % ledger: mtg:us-onet
+\item \textbf{Freedom.} 78\,\% of the same group have a lot of freedom to decide. % ledger: mtg:us-onet
+\item \textbf{A short season.} The French sheet says plainly that the season forces guides to have another trade: ski teacher, ski patroller, shop, farm, hotel. % ledger: mtg:fr-money
+\item \textbf{Always a student.} One day of further training a year for the federation; a full refresher course every six years in France. % ledger: mtg:train, mtg:fr-law
+\item \textbf{Away from home.} Two of the Rainier firms lodge their guides in staff housing for the summer; Alaska and other countries come after the first season. % ledger: mtg:us-img, mtg:us-rmi
+\end{itemize}
+
+\paragraph{The body.} The work asks for physical fitness and technical skill for as long as it lasts. Some employers set an age: at Darjeeling instructors are hired up to 28 and
+retire at 48. % ledger: mtg:fr-risk, mtg:in-instr
+
+\paragraph{The first season.} At IMG a beginner is an apprentice first and is expected to become assistant guide in about a month. The work is on Rainier, Baker and other peaks of the north-west. In Europe the aspirant works two years in the company of
+others before the licence. % ledger: mtg:us-img, mtg:fr-path, mtg:uk-scheme
+
+\paragraph{What changes with experience.} Years on the mountain help a guide to think quickly and to decide in a changing environment. Many clients come back for years with new goals, and some climb with the same guide for life. % ledger: mtg:what
+
+\section{Where it leads}
+Higher, or down to the valley with the same knowledge. % ledger: mtg:licence, mtg:fr-law
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (asp) at (0,0) {Aspirant or\\ assistant guide};
+\node[role] (gui) at (4.0,0) {Mountain guide};
+\node[role] (exp) at (8.0,0) {Expedition\\ leader};
+\node[role] (tra) at (12.0,0) {Trainer\\ of guides};
+\node[lat] (ski) at (0,-2.8) {Ski teacher\\ or patroller};
+\node[lat] (res) at (4.0,-2.8) {Mountain\\ rescue};
+\node[lat] (ava) at (8.0,-2.8) {Avalanche safety,\\ work on ropes};
+\node[lat] (sch) at (12.0,-2.8) {Manager of a\\ mountain school};
+\draw[->, omCard] (asp) -- (gui); \draw[->, omCard] (gui) -- (exp); \draw[->, omCard] (exp) -- (tra);
+\draw[omCard, dashed] (gui.south) -- (4.0,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12.0,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (ski.north);
+\draw[->, omCard, dashed] (4.0,-1.6) -- (res.north);
+\draw[->, omCard, dashed] (8.0,-1.6) -- (ava.north);
+\draw[->, omCard, dashed] (12.0,-1.6) -- (sch.north);
+\end{tikzpicture}% ledger: mtg:licence, mtg:fr-law, mtg:fr-money, mtg:es-title, mtg:us-img
+\par\smallskip{\small The usual moves of a mountain guide; dashed: a second activity or a second career.}
+\end{omfigure}
+
+\paragraph{Training and schools.} After several years a French guide may become a trainer or a teacher. The Spanish title names the same jobs, and adds manager
+of a mountain school and technical director. % ledger: mtg:fr-money, mtg:es-title
+
+\paragraph{Public service.} In France competitions for sports teacher and for sports adviser of a local authority are open with the diploma; rescue is named among
+the guide's fields. A council's outdoor centre in Scotland pays \gbp{33287} to \gbp{39129} a year for work with classes and youth groups. % ledger: mtg:fr-law, mtg:uk-benmore
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Tour guide} (\cref{ch:tour-guide}): the group and the story, on flat ground.
+\item \textbf{Ski instructor} (\cref{ch:ski-instructor}): the other half of many guides' year.
+\item \textbf{Holiday representative} (\cref{ch:holiday-representative}): looks after groups in a resort.
+\end{itemize}% ledger: mtg:fr-money
+\label{ch:mountain-guide:end}

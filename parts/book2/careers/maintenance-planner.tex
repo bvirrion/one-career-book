@@ -1,0 +1,262 @@
+% ============================================================================
+% Profile: maintenance planner (slug maintenance-planner), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3119/4322; UK SOC 2020 3116; US SOC 43-5061, GS 1152; PCS-ESE 477B; CNO-11 3129; ROME I1102/I1304.
+% Scope: prepares and schedules the maintenance of machines. The mechanics and technicians who carry it out have their own chapters.
+% Pay: the basis of every row is in data/pay/maintenance-planner.csv and in the measure box.
+\chapter{Maintenance planner}\label{ch:maintenance-planner}
+
+\omimg{book2/ai/maintenance-planner-main.jpg}{0.76\linewidth}{One worn bearing, and the whole week is planned again.}
+
+\begin{ataglance}
+\glance{The job}{Decides which machine is repaired when, by whom, and with which parts and tools.} % ledger: mplan:us-def, mplan:us-func, mplan:es-mec
+\glance{Route in}{Some years as a mechanic or technician, or a two- or three-year course in maintenance.} % ledger: mplan:nl-so, mplan:us-wy, mplan:fr-maint2
+\glance{Licence}{None found.} % ledger: mplan:us-me-skill, mplan:es-mec
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{4173} (Indonesia, estimate) to \usd{47820} (the United States, estimate); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{75000} (the United States, estimate).} % ledger: indpay:id-est-0, mplan:us-est-0, indpay:id-est-10, mplan:us-est-10
+\glance{Hours}{Day work: 7 am to 4.30 pm, Monday to Friday, in one US repair shop.} % ledger: mplan:us-wy
+\glance{Status}{Employee of a factory, a shipyard, a power company or the army.} % ledger: mplan:fr-maint2, mplan:us-same, mplan:us-wy
+\end{ataglance}
+
+\section{The job}
+
+A machine has to stop for repair. Every hour costs production. So nobody may arrive and find that the seal is missing or the crane is in use. The maintenance planner sees to that before the machine stops. The work includes: % ledger: mplan:us-func, mplan:us-me
+
+\begin{itemize}[nosep]
+\item listing the jobs to be done; % ledger: mplan:us-func, mplan:us-me
+\item estimating the hours and the trades needed; % ledger: mplan:us-func
+\item ordering spare parts, tools and materials; % ledger: mplan:us-func, mplan:us-tasks
+\item fixing the dates and the order; % ledger: mplan:us-func, mplan:es-mec
+\item following the work and its costs. % ledger: mplan:us-func
+\end{itemize}
+
+\paragraph{Two kinds of maintenance.} Preventive maintenance comes before a fault: checks, grease, a worn part changed in time. Corrective maintenance comes after it. % ledger: mplan:fr-maint
+
+\paragraph{What comes first?} Not everything can be done at once. The planner ranks them by urgency, by due date and by the room and people available. % ledger: mplan:us-func, mplan:us-me
+
+\paragraph{The memory of the machines.} Every repair is recorded in the maintenance software. The planner uses the records to plan the next one. % ledger: mplan:fr-maint, mplan:us-me
+
+\paragraph{No two repairs alike.} Two machines of the same type wear in different ways. So the list of jobs is different each time, and a change on the way is normal. % ledger: mplan:us-same
+
+\paragraph{One path decides.} In a large repair some jobs can run side by side and others must wait. The longest chain sets the date. Spanish students learn to find this critical path. % ledger: mplan:es-mec
+
+\paragraph{Planning and doing are two jobs.} The mechanic repairs. The planner makes sure that the mechanic is not kept waiting. % ledger: mplan:us-func, mplan:br-nuc
+
+\paragraph{Near and far.} A good plan looks at next week and at next year: the work load, the space in the shop, the training of the staff, the stock of parts. % ledger: mplan:us-me
+
+\paragraph{Pushing things along.} In English the last part of the work is called expediting. A job that is stuck gets moving again, by whatever means are suitable. % ledger: mplan:us-def, mplan:us-func
+
+\paragraph{Where they work.} Food, cars, aircraft, medicines, energy, water, transport: every industry with machines needs maintenance. % ledger: mplan:fr-maint2
+
+\input{parts/book2/people/maintenance-planner} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The night.} The planner reads what has come in. One pump has failed and an inspection is overdue. % ledger: mplan:us-me, mplan:us-tasks
+
+\paragraph{The morning meeting.} Production, mechanics and electricians talk about the day. Which machine can stop, and when? % ledger: mplan:us-tasks, mplan:fr-maint, mplan:us-ctx
+
+\paragraph{The plan changes.} The pump goes first, so another job has to wait. Such changes are made on the spot. % ledger: mplan:us-me
+
+\paragraph{Work orders.} Each job gets a sheet: what is to be done, with which parts, in how many hours. % ledger: mplan:us-func, mplan:us-me-skill
+
+\paragraph{On the phone.} A bearing is out of stock. The planner calls the supplier, then a second one, and puts the job on another day. % ledger: mplan:us-tasks, mplan:us-me
+
+\paragraph{At the machine.} How will the heavy motor come out? The planner looks at the place and talks with the mechanic who has done it before. % ledger: mplan:us-func, mplan:us-me
+
+\paragraph{The big stop.} In the afternoon the talk is about the yearly overhaul. The hours of each trade are added up, week by week. % ledger: mplan:us-func, mplan:us-me
+
+\paragraph{The money.} The budget for spare parts is limited. The planner looks at what was used in the past months and decides what should lie on the shelf. % ledger: mplan:us-me
+
+\paragraph{Closing the day.} Finished orders are entered, with the hours, the parts and the cost. % ledger: mplan:us-me, mplan:us-func
+
+\paragraph{Pressure.} 67\,\% of US planners work against the clock every day. % ledger: mplan:us-ctx
+
+\paragraph{The week.} It has more than 40 hours for 71\,\% of them. % ledger: mplan:us-ctx
+
+\section{Routes in}
+
+The planner has to know what a mechanic needs. Dutch maintenance technicians grow into the job. The US army asks for experience in a workshop. % ledger: mplan:nl-so, mplan:us-wy
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Mechanic or\\electrician};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Years in\\maintenance};
+\node[box] (sch) at (4.6,1.1) {Course in maintenance\\or mechatronics};
+\node[box] (op) at (9.2,0) {Maintenance\\planner};
+\node[box] (al) at (13.5,1.1) {Head of\\maintenance};
+\node[box] (sv) at (13.5,-1.1) {Project\\coordinator};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Experience with machines comes first, then the plan.}
+\end{omfigure}
+% ledger: mplan:nl-so, mplan:es-mec, mplan:br-nuc
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{BTS} or vocational bachelor in maintenance & 2--3 y & baccalaureate \\ % ledger: mplan:fr-maint2, mplan:fr-cnam
+Netherlands & \loc{Technicus service en onderhoud werktuigbouw} (mbo level 4), then practice & 4 y & lower secondary diploma (vmbo) \\ % ledger: mplan:nl-so, indrt:nl-te-y
+Spain & \loc{Técnico Superior en Mecatrónica Industrial} & \num{2000} h & none found \\ % ledger: mplan:es-mec
+Portugal & \loc{cursos profissionais} (level 4) & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & \loc{Técnico em Mecânica}, then practice & \num{1200} h & nine years of practice for the post at Nuclep \\ % ledger: mplan:br-senai, mplan:br-nuc
+India & polytechnic diploma in mechanical engineering, then practice & 3 y & class 10, entrance test \\ % ledger: stitdip:in-diploma, mplan:in-csl
+Indonesia & diploma (D3) in machine maintenance & 3 y & upper secondary, test; at most 21 years old \\ % ledger: mplan:id-polman, indrt:id-smk-3y
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & practice in a workshop and with work orders & --- & two years of it for grade 9; high-school diploma 37\,\% \\ % ledger: mplan:us-me-skill, mplan:us-edu
+United Kingdom & apprenticeship in maintenance (level 3), then practice & 36 months & 3 GCSEs, or experience \\ % ledger: mplan:uk-moet, mplan:uk-std
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Spain: a diploma for it.} The course in industrial mechatronics names the planning and scheduling of maintenance as the first job for its graduates. % ledger: mplan:es-mec
+
+\paragraph{The Netherlands: a step up.} The technician for service and maintenance often has a coordinating role. From there the way leads to work planner. % ledger: mplan:nl-so
+
+\paragraph{France: study beside work.} The Cnam, which teaches adults, has courses for this very job: preventive maintenance, corrective maintenance and how to manage them. % ledger: mplan:fr-cnam
+
+\paragraph{The US army: from the workbench.} For the higher grade a candidate shows experience at the level of a skilled worker, and two years of preparing orders and schedules. % ledger: mplan:us-wy, mplan:us-me-skill
+
+\paragraph{India: diploma and practice.} Cochin Shipyard asked for four years of work on cranes, pumps, compressors, piping and similar systems, on top of the three-year diploma. It had 36 posts. % ledger: mplan:in-csl
+
+\paragraph{England: a technician first.} The apprentice installs, tests, services and repairs equipment in power stations, refineries and medicine plants, by a plan and after breakdowns. % ledger: mplan:uk-moet, mplan:uk-std
+
+\paragraph{Brazil: the long way.} At Nuclep the planning of maintenance belongs to categories I and J of a scale that begins at A. % ledger: mplan:br-nuc
+
+\paragraph{Moving between countries.} No licence was found. A planner speaks and writes all day, so the language of the country counts. % ledger: mplan:us-me-skill, mplan:us-ctx
+
+\section{How selective it is, and where to study}
+
+The Spanish course names this job first. Elsewhere practice counts: Cochin Shipyard wants four years of it, and a US army office two years of preparing work orders and schedules. % ledger: mplan:es-mec, mplan:in-csl, mplan:us-me-skill
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées}, universities, Cnam & none found \\ % ledger: mplan:fr-maint2, mplan:fr-cnam
+Netherlands & mbo colleges & right to a place for those registered by 1 April \\ % ledger: elec:nl-toelating
+Spain & vocational training centres & none found \\ % ledger: mplan:es-mec
+Portugal & vocational schools & diploma of the 9th year \\ % ledger: elec:pt-cp
+Brazil & SENAI schools; the firm & internal steps by experience \\ % ledger: mplan:br-senai, mplan:br-nuc
+India & polytechnics; the firm & 60\,\% of the marks and 4 years of practice at Cochin Shipyard \\ % ledger: stitdip:in-diploma, mplan:in-csl
+Indonesia & Politeknik Manufaktur Bandung & national test score or own test \\ % ledger: mplan:id-polman
+Saudi Arabia & technical colleges & secondary-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & the employer & employer's own hiring \\ % ledger: mplan:us-wy
+United Kingdom & the firm, with a training provider & employer's choice of the apprentice \\ % ledger: mplan:uk-moet, mplan:uk-std
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+Here the years count from the first post as a planner, not from the first job. The US figures are percentiles of all production, planning and expediting clerks, a wide group with simpler clerical posts in it; none was found for this planner alone. As planners come from the workshop, the American and the British surveys are read one step higher than in most chapters, from the first quartile at entry to the third at ten years, which makes the last step large (\textsf{E}). A technician after ten years may well earn more than the first figure (\cref{ch:industrial-maintenance-technician}). In Brazil the scale of Nuclep names the planning of maintenance (\textsf{S}). The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry; none names this planner, so this book assumes the class (\textsf{A}). France is the median pay band, by age, of technicians for logistics, planning and scheduling in 2023 (\textsf{E}); the post is taken to begin at 27 to 30, after years as a technician, and its tenth year is read at 39 to 42. India is a junior technical assistant of a public shipyard, who stands for the planner; later years are estimates (\textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). % ledger: mplan:us-oes, mplan:us-tasks, indmaint:us-oes, mplan:br-nuc, indpay:br-nuc, indpay:nl-mt-g, mplan:nl-place, indpay:es-met-g4, mplan:es-place, indpay:pt-aim, mfgt:pt-post, mplan:pt-place, mplan:in-csl, mplan:in-place, indpay:sa-d, indpay:sa-def, mfgt:uk-ashe, mplan:fr-bts, mplan:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/maintenance-planner_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{maintenance-planner}{Gross pay of maintenance planners by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: two federal grades.} An army repair shop in Wyoming offered \usd{50460} to \usd{80243} in 2026. An office in Maine offered \usd{69905} to \usd{90882} for the higher grade alone, with the supplement for the area. % ledger: mplan:us-wy, mplan:us-me
+
+\paragraph{One grade below.} A shop in Connecticut wanted a planner to help a more experienced one. The post was offered at \usd{56934} to \usd{74016}. % ledger: mplan:us-ct
+
+\paragraph{The wider US group.} One in ten of the planners and expediters of all kinds earned more than \usd{86000} in 2025. % ledger: mplan:us-oes
+
+\paragraph{Brazil: well above the workshop.} Categories I and J at Nuclep start at \brl{9499} and \brl{11517} a month. A category for work without experience starts at \brl{2033}. % ledger: indpay:br-nuc, mplan:br-nuc, indpay:br-nuc-exp
+
+\paragraph{Portugal.} The metal agreement has a technician for planning and production. This book uses its three grades here as well. % ledger: mfgt:pt-post, mplan:pt-place
+
+\paragraph{France: agreement and survey.} The metal agreement would place a planner in classes 6 to 8, with minimum rates of \eur{25780} to \eur{28700} a year. The survey, with its older planners, shows far more. % ledger: indpay:fr-met-5, mplan:fr-place, mplan:fr-bts
+
+\paragraph{India.} Cochin Shipyard pays \inr{42773} a month with allowances for a diploma and four years of practice. % ledger: mplan:in-csl
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Mostly at the desk.} 47\,\% sit for more than half of the day and 36\,\% almost all day. % ledger: mplan:us-ctx
+\item \textbf{But close to the machines.} 73\,\% wear safety equipment every day, and 42\,\% have distracting noise. % ledger: mplan:us-ctx
+\item \textbf{Always talking.} 65\,\% are in constant contact with others. % ledger: mplan:us-ctx
+\item \textbf{When production runs in shifts.} The maintenance staff may follow them. % ledger: mplan:fr-maint2
+\end{itemize}
+
+\paragraph{What is hard.} Unplanned work comes in, parts are short, and the priorities change on the spot. % ledger: mplan:us-me
+
+\paragraph{When the plan breaks.} A repair somewhere else can take away the people and the crane. Then the whole plan is made again. % ledger: mplan:us-same
+
+\paragraph{Errors.} 38\,\% call the result of a mistake extremely serious. % ledger: mplan:us-ctx
+
+\paragraph{Without a model to follow.} Some machines exist only once. For them there are few guidelines and no earlier plan, and special tools may be needed. % ledger: mplan:us-bid
+
+\paragraph{Rarely in the rain.} 57\,\% of the US group are never outdoors in bad weather. % ledger: mplan:us-ctx
+
+\paragraph{What it takes.} A US notice asks for initiative, quick decisions against delays, and clear speech and writing. % ledger: mplan:us-me-skill
+
+\paragraph{Jobs.} The wide US group had \num{392100} people in 2025. % ledger: mplan:us-emp
+
+\section{Where it leads}
+
+\paragraph{Bigger repairs.} In the US federal service the grades go up to 12, for ships, aircraft and other large systems. Learning to plan these takes several years. % ledger: mplan:us-level, mplan:us-same
+
+\paragraph{Offers.} More and more US controllers work out the price of new repair work, in competition with private firms. % ledger: mplan:us-bid
+
+\paragraph{Project coordinator.} Dutch technicians can also move into the coordination of projects. % ledger: mplan:nl-so
+
+\paragraph{Leading.} At Nuclep the same categories plan and supervise mechanical and electrical maintenance and guide the others. % ledger: mplan:br-nuc
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Maintenance\\technician};
+\node[role] (op) at (4.7,0) {Maintenance\\planner};
+\node[role] (st) at (9.4,0) {Head of\\maintenance};
+\node[role] (sv) at (13.6,0) {Plant\\manager};
+\node[lat] (sm) at (0,-1.6) {Manufacturing\\technician};
+\node[role] (qc) at (4.7,-1.6) {Project\\coordinator};
+\node[lat] (sa) at (9.4,-1.6) {Production\\supervisor};
+\node[lat] (ow) at (13.6,-1.6) {Spare-parts\\buyer};
+\draw[->, omCard, thick] (g) -- node[yrs] {5--9 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5--10 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {3 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where maintenance planners come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: mplan:nl-so, mplan:br-nuc
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Manufacturing technician (\cref{ch:manufacturing-technician}): plans how parts are made, where the maintenance planner plans repairs.
+\item Production supervisor (\cref{ch:production-supervisor}): agrees with the planner when a machine can stop.
+\item Quality technician (\cref{ch:quality-technician}): asks whether a worn machine is the cause of bad parts.
+\item Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): carries out the work that is planned here.
+\end{itemize}
+\label{ch:maintenance-planner:end}

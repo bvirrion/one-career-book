@@ -1,0 +1,235 @@
+% Profile: industrial pharmacist (Book 5, written 2026-12-19, stint 18). Facts: sources/ledger/industrial-pharmacist.md;
+% shared rows from study-pharmacy.md (stpharm), community-pharmacist.md (cphar), study-medicine.md (stmed).
+% Codes (not printed): O*NET-SOC 29-1051.00 Pharmacists; ISCO-08 2262 Pharmacists; SOC 2020 2251; PCS-ESE 344D.
+\chapter{Industrial pharmacist}\label{ch:industrial-pharmacist}
+\omimg{book5/ai/industrial-pharmacist-tablet-line.jpg}{0.72\linewidth}{On a tablet production line: a pharmacist
+in a cleanroom suit checks a batch record beside the press before the batch moves on.}
+
+\begin{ataglance}
+\glance{The job}{Works in the making of medicines: production, quality control and quality assurance, the release
+of each batch, development of new products; one pharmacist of each firm carries the legal responsibility for its
+medicines.}% ledger: indph:es-dt, indph:fr-b, indph:pt-apifarma
+\glance{Route in}{The pharmacy degree, with an industry track in its last year in France; in Spain two years' practice
+in manufacturing (one after a five-year degree) before the post of technical director.}% ledger: stpharm:fr-r3c, indph:es-dt
+\glance{Licence}{Registration as a pharmacist; the technical director of a Spanish manufacturer may also be a
+doctor, vet, chemist or biologist.}% ledger: indph:es-dt, stpharm:uk-hc, stpharm:br-reg
+\glance{Pay}{At entry from \usd{2115} a year (Indonesia, a civil-service pharmacist as a stand-in) to \usd{99290}
+(an estimate for the US); at 10 years from \usd{2469} (Indonesia) to \usd{140910} (the US median of all
+pharmacists).}% ledger: stmed:id-3b, cphar:us-est-0, indph:us-est-10
+\glance{Hours}{Day work in quality and development; production plants run shifts: Spain's chemical-industry
+agreement sets 1,744 hours a year from 2026, and Portugal's industry agreement a week of at most 40 hours.}% ledger: indph:es-hours, indph:pt-time
+\glance{Status}{Employees of manufacturers; in France 4,126 pharmacists work in industry, the youngest section of
+the profession, up 15.1~\% in ten years.}% ledger: indph:fr-b
+\end{ataglance}
+
+\section{The job}
+The industrial pharmacist works where medicines are made rather than where they are handed out. The law gives the
+pharmacist a place in every firm that makes medicines: in Spain each manufacturer has a technical director who
+certifies that every batch meets its requirements before it is released, with a deputy who holds the same
+qualifications. In France the pharmacists of industry form a section of their own in the register of the Ordre,
+4,126 pharmacists in metropolitan France in 2025. Counted by the function held, the section lists 452 responsible
+pharmacists, who carry the firm's legal responsibility for its medicines, 850 interim responsible pharmacists, 306
+delegated pharmacists and 3,253 assistant pharmacists: these function counts add up to more than the number of
+pharmacists. % ledger: indph:es-dt, indph:fr-b
+
+\paragraph{Production.} The pharmacist supervises a manufacturing process or a unit of it, keeps the records of each
+batch and answers for the conditions of manufacture. Spain's chemical-industry agreement, which covers pharmaceutical
+manufacturing, lists the supervision of a manufacturing process and the technical responsibility for a laboratory among
+the graduate posts. % ledger: indph:es-scope, indph:es-groups
+
+\paragraph{Quality.} Quality control tests the raw materials and the finished product; quality assurance checks the
+whole system; the release of each batch is the act that the technical director signs in Spain. Two years' practice in
+quality-control analysis or manufacturing in an authorised firm is the experience the Spanish rules ask of a technical
+director. % ledger: indph:es-dt
+
+\paragraph{Development and beyond the plant.} Pharmacists also work in research and development, in clinical
+trials and in medical information: Portugal's industry agreement has posts of clinical-trial monitor, product manager
+and medical information representative beside the specialist technician. % ledger: indph:pt-apifarma, indph:pt-tec
+
+\input{parts/book5/people/industrial-pharmacist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Day work.} Quality assurance, development and batch release are day work, in the office and the
+laboratory as much as on the production floor. Portugal's industry agreement sets a normal week of at most 40 hours;
+a time bank may add up to two hours a day, to at most 50 hours in a week and 200 hours in a year. Spain's
+chemical-industry agreement sets a maximum of 1,744 hours of work a year from 2026. % ledger: indph:pt-time, indph:es-hours
+
+\paragraph{Shifts and on-call.} Production plants often run in shifts. In Portugal shift work needs the worker's
+agreement and rotates, with shifts of five to eight hours; night work, from 20:00 to 7:00, is paid 25~\% more. A
+pharmacist on call there must be able to reach the plant within an hour and receives \eur{600} a year for it. In Spain
+the guaranteed minimum is higher under shift systems: \eur{39648.00} instead of \eur{34935.76} for a graduate post. % ledger: indph:pt-time, indph:es-smg
+
+\paragraph{Precision.} 89~\% of US pharmacists, in all settings, call exactness extremely important and 71~\% call
+the consequence of an error extremely serious. % ledger: cphar:us-ctx
+
+\section{Routes in}
+The pharmacy degree is the usual route; the industry asks for experience on top before the posts that carry legal
+responsibility. France's six-year pharmacy studies end, from 2026, with a specialty diploma in two tracks, one of them
+industry and research with a six-month placement; a placement of three months in industry is already possible in the
+fifth year. Spain's rules for the technical director accept a four-year degree in pharmacy, medicine, veterinary
+medicine, chemistry, pharmaceutical chemistry and technology or biology, with two years' practice in an authorised
+manufacturer, one year less after a five-year degree and a year and a half less after a six-year one. % ledger: stpharm:fr-r3c, stpharm:fr-route, indph:es-dt
+
+\paragraph{Moving between countries.} The pharmacist's basic qualification is recognised automatically between EU
+countries; registration in the new country is still needed. % ledger: stpharm:all-eu
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (deg) at (0,0) {Pharmacy degree\\ (or chemistry,\\ biology)};
+\node[box] (job) at (3.9,0) {Production,\\ quality control,\\ development};
+\node[box] (exp) at (7.8,0) {1--2 years in an\\ authorised firm};
+\node[box] (rp) at (11.7,0) {Technical director,\\ responsible pharmacist};
+\draw[->, omCard] (deg) -- (job);
+\draw[->, omCard] (job) -- (exp);
+\draw[->, omCard, dashed] (exp) -- (rp);
+\end{tikzpicture}% ledger: indph:es-dt, indph:fr-b, stpharm:fr-r3c
+\par\smallskip{\small The route into the industry and to the posts that carry legal responsibility; in Spain a
+doctor, vet, chemist or biologist may also become technical director. Dashed: later in the career.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & PASS or L.AS, then pharmacy studies, sixth year in the industry and research track & 6 years & first-year ranking \\% ledger: stpharm:fr-route, stpharm:fr-r3c, stmed:fr-pass
+Netherlands & Bachelor's and master's in \loc{Farmacie} (\loc{basisapotheker}) & 3 + 3 years & selection \\% ledger: stpharm:nl-uu, stpharm:nl-master
+Spain & \loc{Grado en Farmacia}; 1 year in manufacturing for the technical director & 5 + 1 years & university entry mark \\% ledger: stpharm:es-plan, indph:es-dt
+Portugal & \loc{Mestrado integrado em Ciências Farmacêuticas}, industry path & 5 years & national access contest \\% ledger: stpharm:pt-ul
+Brazil & \loc{Graduação em Farmácia}, then the regional council & 5 years or more & university entrance exam \\% ledger: stpharm:br-unesp, stpharm:br-reg
+India & B.Pharm, often an M.Pharm & 4 + 2 years & \nodata \\% ledger: stpharm:in-uips
+Indonesia & \loc{Sarjana Farmasi}, then the professional programme to \loc{apoteker} & bachelor's + 1 year & national test or school record \\% ledger: stpharm:id-ugm, stpharm:id-apt
+Saudi Arabia & PharmD with an internship year, then the licensure exam & 6 years & \nodata \\% ledger: stpharm:sa-ksu, stpharm:sa-sple
+United States & PharmD and the state licence & 2 + 4 years & school applications \\% ledger: stpharm:us-route
+United Kingdom & MPharm, the foundation year, registration & 4 + 1 years & UCAS, A levels, interview \\% ledger: stpharm:uk-hc, stpharm:uk-man
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+
+\section{How selective it is, and where to study}
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Industry training & Selection \\
+\midrule
+France & Industry and research track of the sixth year & six-month placement \\% ledger: stpharm:fr-r3c
+Netherlands & Master's placements in research & \nodata \\% ledger: stpharm:nl-master
+Spain & Practice in an authorised manufacturer & 1 year after a five-year degree \\% ledger: indph:es-dt
+Portugal & Integrated master's industry path & last placed 149.5 out of 200 (2026) \\% ledger: stpharm:pt-ul
+Brazil & \nodata & \nodata \\% ledger: stpharm:br-reg
+India & M.Pharm in six disciplines (Panjab University) & 140 students \\% ledger: stpharm:in-uips
+Indonesia & Professional programme, 1,200 hours of placements & \nodata \\% ledger: stpharm:id-apt
+Saudi Arabia & Internship year inside the PharmD & \nodata \\% ledger: stpharm:sa-ksu
+United States & \nodata & \nodata \\% ledger: stpharm:us-route
+United Kingdom & Foundation year; industry among the settings & \nodata \\% ledger: stpharm:uk-hc
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The degree.} The pharmacy degree is the first selection; its schools and their admission figures are in
+\cref{ch:community-pharmacist}. At the Universidade de Lisboa the integrated master's lists the industries and
+regulatory affairs among its paths; the last student placed in 2026 had 149.5 out of 200 in the first phase. % ledger: stpharm:pt-ul
+
+\paragraph{Industry tracks.} France gives the industry its own track in the last year of pharmacy studies, with a
+six-month placement in industry or research. In India the Panjab University institute of pharmaceutical sciences,
+second for pharmacy in the national ranking as it states, teaches the M.Pharm in six disciplines to 140 students
+beside 227 B.Pharm students. % ledger: stpharm:fr-r3c, stpharm:in-uips
+
+\paragraph{Where employers recruit.} The posts with legal responsibility ask for experience in an authorised firm
+rather than another exam: the Spanish technical director's years of practice in manufacturing or quality control are
+the condition, after the degree. % ledger: indph:es-dt
+
+\FloatBarrier
+\section{Pay by experience}
+\begin{measure}
+Base pay from the first post as a qualified pharmacist. Industry pay is published only as agreement minima: Spain's
+chemical-industry agreement (graduate group 6, then group 7 at 10 years, assumed) and Portugal's pharmaceutical-industry
+agreement (trainee specialist technician, specialist technician, head of department at 10 years, assumed). Every
+other country prints a stand-in: France and the UK the national statistics of salaried pharmacists in all settings,
+mapped to experience by age or percentile; the Netherlands the CBS group of salaried doctors, dentists, vets and
+pharmacists, which includes doctors and is likely too high; the US all pharmacists' 10th percentile at entry and
+median at 10 years; Brazil, India, Indonesia and Saudi Arabia a public pharmacist's scale (federal hospitals, AIIMS,
+civil-service grade III/b, health jobs scale), basic pay without allowances. Twenty-eight cells (\textsf{E}) are
+estimates, the method of each in the ledger.
+% ledger: indph:es-smg, indph:es-groups, indph:es-est-10, indph:pt-apifarma, indph:pt-est-2-3, indph:pt-est-5, indph:pt-est-10, cphar:fr-insee, cphar:fr-est-0, cphar:fr-est-2-3, cphar:fr-est-5, cphar:fr-est-10, cphar:uk-ashe, cphar:uk-est-0, cphar:uk-est-2-3, cphar:uk-est-5, cphar:uk-est-10, dent:nl-cbs, dent:nl-brc, indph:nl-est-0, indph:nl-est-2-3, indph:nl-est-5, indph:nl-est-10, cphar:us-est-0, indph:us-est-2-3, indph:us-est-5, indph:us-est-10, cphar:br-ebserh, cphar:br-est-2-3, cphar:br-est-5, cphar:br-est-10, phtech:in-post, bmls:in-cells, cphar:in-est-2-3, cphar:in-est-5, cphar:in-est-10, stmed:id-grade, stmed:id-3b, cphar:sa-scale, cphar:sa-est-5, cphar:sa-est-10
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/industrial-pharmacist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{industrial-pharmacist}{Pay of an industrial pharmacist at entry and after 2--3, 5 and 10 years,
+thousands of international dollars a year at purchasing-power parity (agreement minima in Spain and Portugal,
+stand-ins elsewhere).}
+
+\paragraph{The agreements' ladders.} Spain's chemical industry guarantees \eur{34935.76} a year in 2026 to group 6,
+\eur{42450.95} to group 7 and \eur{53825.35} to group 8, the group of postgraduates and doctors of science; the
+2026 revision raised the wage bill by 3~\%. In Portugal the industry's minimum runs from \eur{1120.00} a month for a
+trainee specialist technician to \eur{2376.00} for a director, 14 times a year; seniority payments were abolished
+in 2024. % ledger: indph:es-smg, indph:es-groups, indph:pt-apifarma, elec:pt-14
+
+\paragraph{Minima, not market pay.} These are floors: firms pay above them, and no official source publishes what
+they pay. In the US the BLS gives medians for pharmacists in five industries, none of them manufacturing; the median
+of all pharmacists, \usd{140910}, stands in at 10 years. % ledger: stpharm:us-bls, indph:us-est-10
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Shifts and nights.} Rotating shifts in production; in Portugal night work, from 20:00 to 7:00, is paid
+25~\% more, and on-call duty means reaching the plant within an hour. % ledger: indph:pt-time
+\item \textbf{Responsibility.} The technical director signs for every batch released; a deputy with the same
+qualifications stands in. % ledger: indph:es-dt
+\item \textbf{Precision.} 89~\% of US pharmacists call exactness extremely important. % ledger: cphar:us-ctx
+\item \textbf{A growing, young workforce.} France's industry pharmacists rose 15.1~\% in ten years; their average age,
+42, is the lowest of the profession's sections, and 66.2~\% are women. % ledger: indph:fr-b
+\end{itemize}
+
+\section{Where it leads}
+The industrial pharmacist moves from a unit to the responsibility for a site or a firm, or to the other functions
+of the industry. % ledger: indph:fr-b, indph:es-dt, indph:es-groups
+
+\paragraph{Up.} In France an assistant pharmacist of industry may become delegated, interim responsible or
+responsible pharmacist: 452 held the last post in 2025. In Spain the technical director's post needs one or two
+years' practice; the agreement's group 8 is that of postgraduates and doctors with high autonomy. % ledger: indph:fr-b, indph:es-dt, indph:es-groups
+
+\paragraph{Across.} The regulatory affairs specialist (\cref{ch:regulatory-affairs-specialist}) prepares the files that a medicine needs to
+reach the market; the pharmaceutical physician (\cref{ch:pharmaceutical-physician}) is the doctor of the same
+industry; clinical-trial monitor and product manager are posts of Portugal's industry agreement. % ledger: indph:pt-apifarma
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (en) at (0,0) {Industrial\\ pharmacist};
+\node[role] (tl) at (5.2,0) {Head of a unit,\\ quality or production};
+\node[role] (rp) at (10.4,0) {Technical director,\\ responsible pharmacist};
+\node[lat] (ra) at (0,-2.6) {Regulatory\\ affairs};
+\node[lat] (ct) at (5.2,-2.6) {Clinical trials,\\ medical information};
+\node[lat] (pm) at (10.4,-2.6) {Product\\ management};
+\draw[->, omCard] (en.east) -- node[yrs, above] {years} (tl.west);
+\draw[->, omCard] (tl.east) -- node[yrs, above] {1--2 years} (rp.west);
+\draw[omCard, dashed] (en.south) -- (0,-1.7) -- (10.4,-1.7);
+\draw[->, omCard, dashed] (0,-1.7) -- (ra.north);
+\draw[->, omCard, dashed] (5.2,-1.7) -- (ct.north);
+\draw[->, omCard, dashed] (10.4,-1.7) -- (pm.north);
+\end{tikzpicture}% ledger: indph:es-dt, indph:fr-b, indph:pt-apifarma
+\par\smallskip{\small The usual moves in the industry; dashed: a move to another function.}
+\end{omfigure}
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Regulatory affairs specialist} (\cref{ch:regulatory-affairs-specialist}): the files and the dialogue with the medicines agencies.
+\item \textbf{Pharmaceutical physician} (\cref{ch:pharmaceutical-physician}): the doctor of the medicines industry.
+\item \textbf{Hospital pharmacist} (\cref{ch:hospital-pharmacist}): production and quality control on a hospital's
+scale.
+\item \textbf{Community pharmacist} (\cref{ch:community-pharmacist}): the same degree, at the counter.
+\item \textbf{Chemists and laboratory scientists} (Book~8): the other graduates of quality control and development.
+\end{itemize}
+\label{ch:industrial-pharmacist:end}

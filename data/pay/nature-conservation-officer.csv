@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2399,2399,month,12,2026,S,base,natco:fr-ofbpay,"Contract post of the national biodiversity office for protected areas at sea, lowest and highest pay by experience; the pay in between is not published.",
+fr,2-3,2399,2399,month,12,2026,E,base,natco:fr-est-2-3 natco:fr-ofbpay,,lowest pay assumed
+fr,5,2399,3134,month,12,2026,E,base,natco:fr-est-5 natco:fr-ofbpay,,whole range assumed
+fr,10,3134,3134,month,12,2026,S,base,natco:fr-ofbpay,,
+nl,0,3560.55,3560.55,month,12,2026,E,base,natco:nl-est-0 natco:nl-calc natco:nl-cao,"Agreement of the provinces, scale 9; the individual budget of 22 per cent is left out.",scale 9 of the provinces assumed
+nl,2-3,3861.07,4011.33,month,12,2026,E,base,natco:nl-est-2-3 natco:nl-calc natco:nl-cao,,scale 9 of the provinces assumed
+nl,5,4311.85,4311.85,month,12,2026,E,base,natco:nl-est-5 natco:nl-calc natco:nl-cao,,scale 9 of the provinces assumed
+nl,10,5008.58,5008.58,month,12,2026,E,base,natco:nl-est-10 natco:nl-calc natco:nl-cao,,scale 9 of the provinces assumed
+es,0,28642.24,28642.24,year,,2026,S,base,wildb:es-fb natco:es-pay,"State biodiversity foundation: technician, then first-class technician with three years of experience.",
+es,2-3,33373.05,33373.05,year,,2026,S,base,cnsb:es-fb1 natco:es-pay,,
+es,5,33373.05,33373.05,year,,2026,E,base,natco:es-est-5 cnsb:es-fb1,,first-class technician assumed
+es,10,33373.05,33373.05,year,,2026,E,base,natco:es-est-10 cnsb:es-fb1,,"first-class technician assumed, no seniority"
+pt,0,1499.15,1499.15,month,14,2026,E,base,natco:pt-est-0  scipay:pt-ts occth:pt-14,"Scale of graduates in the public service, on which the nature institute hires; 14 payments.","degree career, first position assumed"
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,natco:pt-est-2-3  scipay:pt-ts occth:pt-14,,"degree career, first position assumed"
+pt,5,1499.15,1499.15,month,14,2026,E,base,natco:pt-est-5  scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,natco:pt-est-10  scipay:pt-ts occth:pt-14,,second position assumed
+br,0,9011,9736,month,13,2026,S,base,scipay:br-ambns occth:br-13,"Environment analyst of the federal nature agencies, with the bonus at 80 and at 100 points.",
+br,2-3,9686.6,10851,month,13,2026,S,base,scipay:br-ambns occth:br-13,,
+br,5,10514,11360,month,13,2026,S,base,scipay:br-ambns occth:br-13,,
+br,10,12288.4,13277,month,13,2026,S,base,scipay:br-ambns occth:br-13,,
+in,0,35600,35600,month,12,2026,S,base,natco:in-range prang:in-ladder,"Range officer in Ladakh, pay level 6B; allowances left out.",
+in,2-3,36700,37800,month,12,2026,E,base,natco:in-est-2-3 natco:in-range prang:in-ladder,,one step of 3 per cent a year
+in,5,40100,41300,month,12,2026,E,base,natco:in-est-5 natco:in-range prang:in-ladder,,one step of 3 per cent a year
+in,10,46600,48000,month,12,2026,E,base,natco:in-est-10 natco:in-range prang:in-ladder,,one step of 3 per cent a year
+id,0,2785700,2785700,month,12,2024,S,base,scipay:id-pns3 natco:id-klhk,"Basic pay of a civil servant of grade III, the entry grade of the posts for graduates in the nature agencies; allowances left out.",
+id,2-3,2873500,2873500,month,12,2024,S,base,scipay:id-pns3 natco:id-klhk,,
+id,5,2964000,3089300,month,12,2024,S,base,scipay:id-pns3 natco:id-klhk,,
+id,10,3390500,3533900,month,12,2024,S,base,scipay:id-pns3 natco:id-klhk,,
+sa,0,7010,7010,month,12,2024,E,base,natco:sa-est-0 scipay:sa-g7,"No published pay found: general civil-service scale, grade 7, basic pay.",grade 7 of the general scale assumed
+sa,2-3,7740,8105,month,12,2024,E,base,natco:sa-est-2-3 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,5,8835,8835,month,12,2024,E,base,natco:sa-est-5 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,10,10660,10660,month,12,2024,E,base,natco:sa-est-10 scipay:sa-g7,,grade 7 of the general scale assumed
+us,0,56262,56262,year,,2026,S,base,natco:us-lak,"Federal biologists for fish and wildlife near Denver: grades GS-7, GS-9 and GS-11, one a year when the work is good.",
+us,2-3,68819,83265,year,,2026,S,base,natco:us-lak,,
+us,5,83265,83265,year,,2026,E,base,natco:us-est-5 natco:us-lak,,first step of the full grade assumed
+us,10,94370,97146,year,,2026,E,base,natco:us-est-10 natco:us-lak-step,,steps 5 and 6 of the full grade assumed
+uk,0,24780,24780,year,,2026,E,base,natco:uk-est-0 natco:uk-pay indpay:uk-floor,"Careers service at the start, then three council posts in Scotland; the last one leads a team.","starting pay of the careers service, raised to the legal minimum of 2026"
+uk,2-3,34424,37784,year,,2026,S,base,natco:uk-perth,,
+uk,5,41423,44899,year,,2026,S,base,natco:uk-high,,
+uk,10,48958,54418,year,,2026,S,base,natco:uk-nlan,,

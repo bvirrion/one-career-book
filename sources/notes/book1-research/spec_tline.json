@@ -1,0 +1,11 @@
+{"slug": "telecom-line-technician", "p": "tline",
+ "uk": {"soc": "5242", "title": "Telecoms and related network installers and repairers", "grp": "52"},
+ "es": {"sub": "75"},
+ "fr": {"pcs": "621D"},
+ "us": {"p10": 50157, "p50": 74330, "ids": ["tline:us-p10-est", "tline:us-pay"], "src": "ONET-TLI"},
+ "proxy": {"slug": "electrician", "name": "electrician", "ratio": 1.0127, "ratio_id": "tline:all-ratio", "src": "BOOK1-ELEC", "how": "British ratio of telecoms network installers' median to electricians'", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","18.95","18.95","hour","2080","2026","A","base","ststfi:nl-bi-a tline:nl-func tline:nl-place ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026, which covers cable laying and jointing: cable worker (group A) at entry, cable jointer II (group B) at 2--3 and 5 years, cable jointer I (group C) at 10 years, placing assumed; times 2,080 hours (40 a week).","group A, cable worker"],
+        ["2-3","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b tline:nl-func tline:nl-place","","group B, cable jointer II, assumed"],
+        ["5","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b tline:nl-func tline:nl-place","","group B, cable jointer II"],
+        ["10","21.24","21.24","hour","2080","2026","A","base","ststfi:nl-bi-c tline:nl-func tline:nl-place","","group C, cable jointer I, assumed"]]}}

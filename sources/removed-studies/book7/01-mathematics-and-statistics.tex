@@ -1,0 +1,511 @@
+% Study chapter 1 of Book 7: mathematics and statistics (CONTRIBUTING ruling 13). Facts: sources/ledger/
+% study-mathematics-and-statistics.md (prefix stmaths), and the sample ledgers quant.md and software-developer.md,
+% whose rows are cited by id (the general school lists moved here from the quant profile, ruling 14).
+\chapter{Mathematics and statistics}\label{ch:study:mathematics-and-statistics}
+
+A degree in mathematics or statistics teaches proof, calculation and modelling, and little else at first: there is
+no trade in it, and its graduates scatter into finance, insurance, computing, teaching and research. This chapter
+describes the course, what it is called in the ten countries, how hard it is to get in, and where its graduates go.
+Econometrics, actuarial science and the applied-mathematics routes of the engineering schools are counted here, as
+they teach the same core.
+
+\section{What you learn}
+
+The first two years are the same almost everywhere: analysis (calculus done with proofs, then integration, series and
+differential equations), linear algebra and geometry, and an introduction to proof itself through sets, numbers and
+discrete mathematics. Probability, statistics and numerical methods follow in the second and third years; the last
+year is mostly options and a final project. The Universidad Autónoma de Madrid's four-year degree is a typical case:
+of its 240 credits, 78 are basic training, 78 compulsory, 72 options and 12 the final project, and an intermediate
+level of English is required to graduate. Grouped by area, a fifth of the whole degree goes to analysis and equations
+and a quarter to algebra, geometry and topology; probability and statistics take only 5\,\% of the compulsory part,
+and numerical methods and computing 7.5\,\%. The options carry the applied side: operations research, coding theory and
+cryptography, statistics, mathematical finance, mathematics for machine learning, and up to two external
+internships.% ledger: stmaths:es-uam-plan, stmaths:es-uam-areas, stmaths:es-uam-options
+
+\begin{omfigure}
+\begin{tikzpicture}[x=3.75cm, y=0.088cm, font=\scriptsize,
+  blk/.style={draw=white, line width=0.6pt, text width=3.4cm, inner sep=1.5pt, align=center, anchor=north west}]
+\foreach \n in {1,2,3,4} \node[font=\small\bfseries] at (\n-0.5,4) {Year \n};
+% year 1 (60 ECTS): calculus 18, algebra/sets/geometry 27, discrete 9, laboratory 6
+\node[blk, fill=omCard, text=white, minimum height=15.84mm] at (0.05,0) {Calculus I--II\\18};
+\node[blk, fill=omGlance, text=white, minimum height=23.76mm] at (0.05,-18) {Linear algebra 9,\\sets and numbers 9,\\linear geometry 9};
+\node[blk, fill=omProp!70, minimum height=7.92mm] at (0.05,-45) {Discrete maths 9};
+\node[blk, fill=omMeth!55, minimum height=5.28mm] at (0.05,-54) {Laboratory 6};
+% year 2: analysis 9 + ODE 6, algebra I--II 12, topology 9, curves 6, probability 6, numerical 6, physics 6
+\node[blk, fill=omCard, text=white, minimum height=13.2mm] at (1.05,0) {Analysis 9,\\ordinary diff.\ eq.\ 6};
+\node[blk, fill=omGlance, text=white, minimum height=23.76mm] at (1.05,-15) {Algebra I--II 12,\\topology 9,\\curves and surfaces 6};
+\node[blk, fill=omThm!55, minimum height=5.28mm] at (1.05,-42) {Probability I 6};
+\node[blk, fill=omMeth!55, minimum height=5.28mm] at (1.05,-48) {Numerical I 6};
+\node[blk, fill=black!18, minimum height=5.28mm] at (1.05,-54) {Models of physics 6};
+% year 3: options 24, differential geometry 6, integral 6, numerical II 6, statistics 6, complex 6, PDE 6
+\node[blk, fill=black!8, minimum height=21.12mm] at (2.05,0) {Options 24};
+\node[blk, fill=omCard, text=white, minimum height=15.84mm] at (2.05,-24) {Integration 6, complex\\variable 6, partial\\differential equations 6};
+\node[blk, fill=omGlance, text=white, minimum height=5.28mm] at (2.05,-42) {Diff.\ geometry 6};
+\node[blk, fill=omMeth!55, minimum height=5.28mm] at (2.05,-48) {Numerical II 6};
+\node[blk, fill=omThm!55, minimum height=5.28mm] at (2.05,-54) {Statistics I 6};
+% year 4: options 48, final project 12
+\node[blk, fill=black!8, minimum height=42.24mm] at (3.05,0) {Options 48\\(operations research,\\cryptography, statistics,\\finance, machine learning,\\internships)};
+\node[blk, fill=omDated!45, minimum height=10.56mm] at (3.05,-48) {Final project 12};
+\end{tikzpicture}
+\par\smallskip{\small One four-year mathematics degree, year by year (Universidad Autónoma de Madrid, 2025/26). Each year
+is 60 credits; block heights are proportional to credits. Dark blue: analysis; blue: algebra, geometry and
+topology; orange: discrete mathematics; red: probability and statistics; green: numerical methods and computing;
+grey: physics; light grey: options.}
+\end{omfigure}% ledger: stmaths:es-uam-plan, stmaths:es-uam-areas
+
+\paragraph{Statistics degrees.} A degree in statistics keeps the same first-year analysis and algebra but moves
+probability, inference and data analysis to the front, and adds computing. The Indian Statistical Institute's three-year
+Bachelor of Statistics, for instance, teaches the theory, methods and application of statistics together with several
+areas of mathematics and basic computer science, and names statisticians in research institutes, government and
+industry as its outlet.% ledger: stmaths:in-isi-bstat
+
+\paragraph{After the first degree.} The master's (one or two years) is where the subject splits: pure mathematics,
+applied mathematics and modelling, probability and statistics, data science, actuarial science, and financial
+mathematics, the route of the quantitative analyst (\cref{ch:quant}). The doctorate takes three or four years more in
+France and at least three in Saudi Arabia; it is the entry to research and university teaching.% ledger: quant:fr-master, quant:fr-doct, quant:sa-doct
+
+\section{Names and lengths in ten countries}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{1.9cm}@{}}
+\toprule
+Country & First degree (local name, gloss); then & ISCED & Years & Entry & Public cost a year \\
+\midrule
+France & \loc{licence de mathématiques} (bachelor); \loc{master}; or two years of \loc{classe préparatoire} then an engineering school & 6; 7 & 3; +2; 2+3 & \loc{baccalauréat} & \eur{178}; master \eur{255} \\% ledger: quant:fr-master, quant:fr-ing, stmaths:fr-fees
+Netherlands & bachelor \loc{Wiskunde} or \loc{Econometrie} (university, WO); master & 6; 7 & 3; 1--2 & \loc{vwo} with \loc{wiskunde B} & \eur{2694} \\% ledger: quant:nl-bachelor, quant:nl-master, quant:nl-eur-eor, stmaths:nl-fee
+Spain & \loc{grado en Matemáticas} or \loc{Estadística}; \loc{máster universitario} & 6; 7 & 4; 1--2 & \loc{bachillerato} and entrance exam & about \eur{1015} (Madrid) \\% ledger: quant:es-grado, quant:es-master, stmaths:es-fee
+Portugal & \loc{licenciatura em Matemática} or \loc{Estatística}; \loc{mestrado} & 6; 7 & 3--4; 1.5--2 & exam in \loc{Matemática A} & \eur{697} (Lisbon) \\% ledger: quant:pt-lic, quant:pt-mestrado, dev:pt-sel-ist, stmaths:pt-fee
+Brazil & \loc{bacharelado em Matemática} or \loc{Estatística}; \loc{mestrado} & 6; 7 & \nodata; 1+ & ENEM or a university \loc{vestibular} & \nodata \\% ledger: quant:br-mestrado, dev:br-sel-ufmg
+India & B.Sc.\ (Hons) in mathematics or B.Stat; M.Sc.\ or M.Stat & 6; 7 & 3--4; 1--2 & class 12 with mathematics & ISI: no fee, a stipend \\% ledger: quant:in-ug, stmaths:in-isi-bstat, stmaths:in-isi-stipend
+Indonesia & \loc{sarjana} (S1) \loc{Matematika} or \loc{Statistika}; \loc{magister} (S2) & 6; 7 & 4; \nodata & SNBP, SNBT or own test & \nodata \\% ledger: dev:id-s1, dev:id-sel-split
+Saudi Arabia & bachelor's in mathematics, statistics or actuarial science; master's & 6; 7 & 3--4; 2+ & secondary certificate, Qudurat, Tahsili & \nodata \\% ledger: quant:sa-bachelor, quant:sa-master, dev:sa-sel-tests
+United States & bachelor's in mathematics or statistics; master's & 6; 7 & 4; 1--2 & high-school diploma & \usd{9800} in-state public \\% ledger: quant:us-bachelor, quant:us-master, stmaths:us-fee
+United Kingdom & BSc in mathematics (or MMath, integrated master's); MSc & 6; 7 & 3; 4; +1 & A levels with mathematics & \gbp{9790} (England) \\% ledger: quant:uk-bachelor, quant:uk-intmaster, stmaths:uk-fee
+\bottomrule
+\end{tabularx}\par\smallskip
+Years: first degree, then the master's. Scotland: four years for a bachelor's, five for an integrated master's. US
+average for in-state students at public four-year institutions, 2022--23 (private nonprofit: \usd{40700}).\par}% ledger: quant:uk-bachelor, quant:uk-intmaster, stmaths:us-fee
+\end{dated}
+
+\paragraph{Lengths and cost.} The first degree takes three years in France, the Netherlands, India (for the
+three-year B.Sc.) and England, and four in Spain, Indonesia and the United States. Fees range from nothing at the
+Indian Statistical Institute, which also pays its students a stipend of 5,000 rupees a month in the B.Stat and 8,000
+in the M.Stat, to \gbp{9790} a year in England in 2026/27.% ledger: quant:in-ug, stmaths:in-isi-stipend, stmaths:uk-fee
+
+\paragraph{Grants and loans.} Beside the fees in the table, most countries add grants or loans for living costs,
+means-tested in most of them. The figures below are for 2026--27 unless stated.
+
+\paragraph{France.} At a public university the registration fee is \eur{255} a year in a master's and \eur{398} in a
+doctorate (\eur{167} and \eur{265} at the reduced rate), \eur{2620} a year in a ministry engineering school, plus a
+student life contribution of \eur{105}. Means-tested grants on social criteria run from \eur{1454} a year at the lowest
+level to \eur{6335} at the highest, paid in ten monthly instalments.% ledger: stmaths:fr-droits, stmaths:fr-bourse
+
+\paragraph{Netherlands.} The state lends the statutory fee (\eur{2694} a year). A student living away from home
+receives a basic grant of \eur{3894} a year, and a supplementary grant of up to \eur{5893} depending on the parents'
+income; an interest-bearing loan adds up to \eur{3782} a year (figures for September to December 2026, as yearly
+amounts).% ledger: stmaths:nl-fee, stmaths:nl-duo, stmaths:nl-duo-year
+
+\paragraph{Spain.} The state's general grants pay the first-enrolment credits of a student who qualifies, plus
+\eur{1700} a year linked to income, \eur{2700} linked to living away from home, a variable amount from \eur{60} and an
+excellence amount of \eur{50} to \eur{125}.% ledger: stmaths:es-becas
+
+\paragraph{India.} At IIT Bombay the tuition fee for Indian students admitted in 2026 is \inr{200000} a year
+(\inr{100000} a semester; the first semester's academic fees total \inr{134150}); students of the scheduled castes and
+tribes and students with a disability pay no tuition. IIT Mandi's rules remit the whole fee when the family earns less
+than \inr{100000} a year, and two-thirds between \inr{100000} and \inr{500000}.% ledger: stmaths:in-iitb, stmaths:in-iitb-year, stmaths:in-iitmandi
+
+\paragraph{Saudi Arabia.} Public universities pay Saudi students a monthly stipend: at King Saud University
+\sar{12000} a year in the sciences and \sar{10200} in social studies and the humanities, stopped for a student on
+academic warning.% ledger: stmaths:sa-ksu, stmaths:sa-ksu-year
+
+\paragraph{United States.} Published tuition and fees average \usd{12290} a year at a public four-year university for
+in-state students, \usd{32730} for students from another state and \usd{46350} at a private nonprofit university; the
+price many students pay is lower after grants.% ledger: stmaths:us-cb-2026
+
+\paragraph{United Kingdom.} In England a tuition fee loan covers the fee (up to \gbp{9790}), and a maintenance loan for
+living costs reaches \gbp{9118} for a student living with the parents, \gbp{10830} away from home outside London and
+\gbp{14135} in London, the full amounts depending on household income. Both are repaid from earnings after the
+degree.% ledger: stmaths:uk-sf, stmaths:uk-fee
+
+\paragraph{Elsewhere.} Brazil's constitution makes public education in official institutions free, so its federal
+and state universities charge no tuition. No official 2026--27 grant amounts were found for Portugal, Brazil and
+Indonesia.% ledger: stnurs:br-free
+
+\section{How selective it is}
+
+A mathematics degree is open in most countries at an ordinary university; the selective doors are elsewhere: the
+French \loc{classes préparatoires} and the schools after them, the top British and American universities, India's
+institutes, and the specialised master's in financial mathematics. The paragraphs below name the schools and give
+their figures; the list follows the sources, not a ranking.
+
+\paragraph{France.} The university route is open: the mathematics \loc{licence} at the Université de Tours had 1,397
+candidates for 70 places in 2025, ranked them all and could offer a place to every one; 81 accepted. The selective
+route runs through a \loc{classe préparatoire} in mathematics (MPSI or MP2I, then MP) and the national
+\loc{concours}. The classes that send most students to the top schools take few: Louis-le-Grand's MP2I had 3,584
+applicants for 48 places in 2025, Henri-IV's MPSI 8,117 for 96, Saint-Louis's MPSI 10,025 for 192, judged on school
+results, above all in mathematics and physics-chemistry in the last two years of school. At the 2026 \loc{concours},
+École polytechnique's two MP tracks took 89 students from 754 registered and 77 from 892; the École normale supérieure
+(Ulm) took 38 from 2,416; the Mines-Ponts \loc{concours} took 571 from 5,737, ENSAE, the school of statistics and
+economics, 52 of them; CentraleSupélec took 210. After a school or a strong \loc{licence}, the master's in probability,
+statistics and financial mathematics follow: Probabilités et Finance (Sorbonne Université with École polytechnique),
+MASEF at Paris Dauphine-PSL (35 places, chosen on application file) and M2MO at Université Paris Cité.
+Entry to every master's now goes through one national platform, Mon Master, and is selective: in 2026, 61\,\% of its
+candidates received at least one offer (68\,\% the year before) and 49\,\% accepted one; among students in the
+third year of a general \loc{licence}, 77\,\% received an offer. The masters in the fundamental and applied sciences,
+mathematics among them, offered the most places of any field, 38,200, and had 30,900 acceptances in the main
+phase. \emph{Verdict: open at the university, very selective in the \loc{prépa} and the schools: 89 admitted of 754 in one
+École polytechnique track.}% ledger: stmaths:fr-tours, quant:fr-ps-llg, quant:fr-ps-h4, quant:fr-ps-sl, quant:fr-x, quant:fr-ens, quant:fr-ccmp, quant:fr-cs, quant:fr-pf, quant:fr-masef, quant:fr-m2mo, stmaths:fr-monmaster, stmaths:fr-monmaster-sfa
+
+\paragraph{Netherlands.} Mathematics and econometrics are taught at the research universities on the \loc{vwo}
+diploma with \loc{wiskunde B}. Erasmus University Rotterdam's econometrics bachelor writes that a grade of 8 or more
+in \loc{wiskunde B} gives ``a good chance of success'' and has no numerus fixus for its English programme; its master's
+in quantitative finance does not select beyond its entry requirements. \emph{Verdict: selective by level rather than
+by quota; the first year of the degree is the filter.}% ledger: quant:nl-eur-eor, quant:nl-eur-qf
+
+\paragraph{Spain.} Places in a \loc{grado} go by the admission mark out of 14, and mathematics is among the most
+demanded degrees. In Madrid in 2025/26 the cut-offs for mathematics ranged from 11.937 (Universidad Autónoma) to 12.250
+(Complutense), with 12.625 for mathematical engineering at the Complutense and 12.024 for applied mathematics at the
+Carlos III; the Complutense double degree in mathematics and physics asked 13.698, the highest in the region; the
+Universidad de Málaga's double degree in computing and mathematics asked 13.360. \emph{Verdict: selective; school
+marks near the top of the scale.}% ledger: quant:es-nc, dev:es-sel-uma
+
+\paragraph{Portugal.} Public places go through the national competition on a mark out of 200, with the national exam
+in \loc{Matemática A}. ISEG, the Lisbon school of economics and management, had 300 candidates for 30 places in applied
+mathematics for economics and management in 2025; the last student admitted in the general quota had 185.1.
+\emph{Verdict: selective at the top courses.}% ledger: quant:pt-iseg-maeg
+
+\paragraph{Brazil.} Public universities select on the national ENEM exam or their own
+\loc{vestibular}. The Fundação Getulio Vargas school of applied mathematics in Rio de Janeiro (EMAp), a private
+school, had 3.17 candidates per place in 2025. At the public Unicamp, the single integral-time entry to mathematics,
+applied mathematics and the physics degrees had 973 applicants for 121 places for 2027 (8.0 per place), statistics
+312 for 49 (6.4), and the evening degree for mathematics teachers 182 for 49 (3.7). \emph{Verdict: moderately
+selective at the top public universities.}% ledger: quant:br-emap, dev:br-sel-ufmg, stphysics:br-unicamp, stphysics:br-unicamp-stat
+
+\paragraph{India.} The Indian Statistical Institute selects its B.Stat students by two written tests in school
+mathematics, for 63 gender-neutral seats (plus 16 for women and up to 5 for olympiad medallists), and 38 M.Stat
+seats; the Chennai Mathematical Institute admits about 50 B.Sc.\ and 70 M.Sc.\ students a year. The Indian
+Institutes of Technology, whose mathematics and computing degrees are among the most sought, admit by rank in JEE
+(Advanced): 179,694 sat it in 2026 and 56,880 qualified. After a first degree, the IITs' two-year M.Sc.\ programmes admit
+through one national test, JAM: in 2025, 12,079 candidates sat its mathematics paper and 4,142 qualified (34\,\%), and
+2,880 sat mathematical statistics, of whom 786 qualified; qualifying is the first step, and the seats then go by
+rank. \emph{Verdict: extremely selective at ISI, CMI and the IITs; open at ordinary colleges.}% ledger: stmaths:in-isi-bstat, quant:in-isi, quant:in-cmi, quant:in-jee, stmaths:in-jam25
+
+\paragraph{Indonesia.} State universities admit on school records (SNBP), a national test (SNBT) or their own
+selection; in 2025, 253,421 were admitted of 860,976 who sat the SNBT. At Universitas Indonesia the test route
+admitted 24 of 416 applicants in mathematics, 24 of 488 in statistics and 25 of 537 in actuarial science. Universitas
+Gadjah Mada in Yogyakarta drew more than 89,000 test applicants in 2025 and admitted 2,812 by that route, out of an
+intake of 9,236.
+\emph{Verdict: very selective at the top state universities.}% ledger: quant:id-snbt, quant:id-ui, stcomp:id-ugm-snbt
+
+\paragraph{Saudi Arabia.} Universities rank applicants on school marks and the two national tests, Qudurat and
+Tahsili. King Saud University admits directly into the programme from 2026/27: its science college ranks applicants on
+30\,\% school grades, 30\,\% Qudurat and 40\,\% Tahsili for mathematics, statistics, actuarial and financial
+mathematics and operations research, among others. King Fahd University of Petroleum and Minerals offers a bachelor's in actuarial science and financial
+mathematics and weighs the aptitude test 50\,\%, the achievement test 40\,\% and school grades 10\,\%; it calls
+admission ``competitive'' but publishes no rate. \emph{Verdict: score-gated; no admission rates published.}% ledger: dev:sa-sel-tests, quant:sa-kfupm, stmaths:sa-ksu-adm
+
+\paragraph{United States.} Most universities teach mathematics and statistics, so a place on some course is not the
+problem; the top is narrow: MIT admitted 4.6\,\% of 29,281 applicants for the class of 2029. The master's in
+financial engineering and quantitative finance are small: Carnegie Mellon's admitted a class of 102 from 886
+applicants, Baruch's 25 of 561, Princeton's about 40 a year from around 1,000. Applicants need calculus, linear
+algebra, probability and programming. \emph{Verdict: open widely, extreme at the top.}% ledger: dev:us-sel-mit, quant:us-cmu, quant:us-baruch, quant:us-prin
+
+\paragraph{United Kingdom.} The top courses ask the highest grades and a mathematics admission test. Cambridge asks
+typically for A*A*A and grade 1 in two STEP papers and had 8 applications per place; Oxford made 208 offers from
+2,052 applications in mathematics, and 97\,\% of its A-level applicants took Further Mathematics; Imperial asks for A* in
+Mathematics and Further Mathematics; for 2025--26 entry its mathematics department received 4,174 applications, 2,629
+of them from outside the United Kingdom, and admitted 243, about 17 for each place. The one-year master's in financial mathematics are
+narrower still: LSE's had 540 applications for 24 places. \emph{Verdict: very selective at the top; top grades in
+mathematics and further mathematics.}% ledger: quant:uk-cam-ug, quant:uk-ox-ug, quant:uk-imp-ug, stmaths:uk-imp-ug, quant:uk-lse-fm
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+Country & Selective schools and programmes (examples) & One figure \\
+\midrule
+France & \loc{prépas} MPSI/MP2I; École polytechnique, ENS, Mines-Ponts, ENSAE, CentraleSupélec; masters Probabilités et Finance, MASEF, M2MO & 89 admitted of 754 in one École polytechnique track \\% ledger: quant:fr-x
+Netherlands & econometrics and mathematics (Erasmus Rotterdam and the other research universities) & no quota for the English econometrics bachelor \\% ledger: quant:nl-eur-eor
+Spain & mathematics and double degrees (Complutense, Autónoma, Carlos III, Málaga) & cut-offs 11.9--13.7 out of 14 \\% ledger: quant:es-nc
+Portugal & ISEG and the Lisbon and Porto universities & last admitted 185.1 out of 200 at ISEG \\% ledger: quant:pt-iseg-maeg
+Brazil & FGV EMAp; Unicamp and the public universities through ENEM or their own exam & 8.0 applicants per place at Unicamp \\% ledger: quant:br-emap, stphysics:br-unicamp
+India & ISI (B.Stat, M.Stat), CMI, IITs & 63 general B.Stat seats at ISI \\% ledger: quant:in-isi
+Indonesia & Universitas Indonesia (mathematics, statistics, actuarial science) & 24 of 488 admitted in statistics \\% ledger: quant:id-ui
+Saudi Arabia & King Saud University, KFUPM (actuarial science and financial mathematics) & 30/30/40 weights; no rates published \\% ledger: quant:sa-kfupm, stmaths:sa-ksu-adm
+United States & MIT and the top universities; financial-engineering master's (CMU, Baruch, Princeton) & 25 admitted of 561 at Baruch \\% ledger: quant:us-baruch
+United Kingdom & Cambridge, Oxford, Imperial, LSE & 8 applications per place at Cambridge \\% ledger: quant:uk-cam-ug
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+
+\paragraph{Applicants per place.} The figures above can be set side by side as applicants for each place. The
+chart does so for the programmes that publish both numbers.% ledger: stmaths:ratios
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=0.42cm, font=\scriptsize]
+\node[anchor=east] at (-0.15,0) {Henri-IV, MPSI (France)};
+\fill[omCard] (0,-0.36) rectangle (7.709,0.36);
+\node[anchor=west] at (7.789,0) {84.6};
+\node[anchor=east] at (-0.15,-1) {Louis-le-Grand, MP2I (France)};
+\fill[omCard] (0,-1.36) rectangle (7.493,-0.64);
+\node[anchor=west] at (7.573,-1) {74.7};
+\node[anchor=east] at (-0.15,-2) {ENS Ulm, MP entrance (France)};
+\fill[omCard] (0,-2.36) rectangle (7.214,-1.64);
+\node[anchor=west] at (7.294,-2) {63.6};
+\node[anchor=east] at (-0.15,-3) {Saint-Louis, MPSI (France)};
+\fill[omCard] (0,-3.36) rectangle (6.871,-2.64);
+\node[anchor=west] at (6.951,-3) {52.2};
+\node[anchor=east] at (-0.15,-4) {LSE, MSc financial mathematics (UK)};
+\fill[omGlance] (0,-4.36) rectangle (5.409,-3.64);
+\node[anchor=west] at (5.489,-4) {22.5};
+\node[anchor=east] at (-0.15,-5) {Baruch, financial engineering (US)};
+\fill[omGlance] (0,-5.36) rectangle (5.401,-4.64);
+\node[anchor=west] at (5.481,-5) {22.4};
+\node[anchor=east] at (-0.15,-6) {MIT, all subjects (US)};
+\fill[omMeth] (0,-6.36) rectangle (5.346,-5.64);
+\node[anchor=west] at (5.426,-6) {21.7};
+\node[anchor=east] at (-0.15,-7) {Universitas Indonesia, actuarial science};
+\fill[omMeth] (0,-7.36) rectangle (5.330,-6.64);
+\node[anchor=west] at (5.410,-7) {21.5};
+\node[anchor=east] at (-0.15,-8) {Universitas Indonesia, statistics};
+\fill[omMeth] (0,-8.36) rectangle (5.230,-7.64);
+\node[anchor=west] at (5.310,-8) {20.3};
+\node[anchor=east] at (-0.15,-9) {Universitas Indonesia, mathematics};
+\fill[omMeth] (0,-9.36) rectangle (4.952,-8.64);
+\node[anchor=west] at (5.032,-9) {17.3};
+\node[anchor=east] at (-0.15,-10) {Imperial, mathematics (UK)};
+\fill[omMeth] (0,-10.36) rectangle (4.942,-9.64);
+\node[anchor=west] at (5.022,-10) {17.2};
+\node[anchor=east] at (-0.15,-11) {Mines-Ponts entrance (France)};
+\fill[omCard] (0,-11.36) rectangle (4.000,-10.64);
+\node[anchor=west] at (4.080,-11) {10};
+\node[anchor=east] at (-0.15,-12) {ISEG, applied mathematics (Portugal)};
+\fill[omMeth] (0,-12.36) rectangle (4.000,-11.64);
+\node[anchor=west] at (4.080,-12) {10};
+\node[anchor=east] at (-0.15,-13) {Oxford, mathematics (UK)};
+\fill[omMeth] (0,-13.36) rectangle (3.983,-12.64);
+\node[anchor=west] at (4.063,-13) {9.9};
+\node[anchor=east] at (-0.15,-14) {Carnegie Mellon, financial engineering (US)};
+\fill[omGlance] (0,-14.36) rectangle (3.758,-13.64);
+\node[anchor=west] at (3.838,-14) {8.7};
+\node[anchor=east] at (-0.15,-15) {École polytechnique, one MP track (France)};
+\fill[omCard] (0,-15.36) rectangle (3.718,-14.64);
+\node[anchor=west] at (3.798,-15) {8.5};
+\node[anchor=east] at (-0.15,-16) {Cambridge, mathematics (UK)};
+\fill[omMeth] (0,-16.36) rectangle (3.612,-15.64);
+\node[anchor=west] at (3.692,-16) {8};
+\node[anchor=east] at (-0.15,-17) {Unicamp, mathematics and physics (Brazil)};
+\fill[omMeth] (0,-17.36) rectangle (3.612,-16.64);
+\node[anchor=west] at (3.692,-17) {8};
+\node[anchor=east] at (-0.15,-18) {Unicamp, statistics (Brazil)};
+\fill[omMeth] (0,-18.36) rectangle (3.225,-17.64);
+\node[anchor=west] at (3.305,-18) {6.4};
+\node[anchor=east] at (-0.15,-19) {FGV EMAp, applied mathematics (Brazil)};
+\fill[omMeth] (0,-19.36) rectangle (2.004,-18.64);
+\node[anchor=west] at (2.084,-19) {3.2};
+\draw[black!40] (0.000,-19.60) -- (0.000,-19.75); \node[text=black!60] at (0.000,-20.20) {1};
+\draw[black!40] (1.204,-19.60) -- (1.204,-19.75); \node[text=black!60] at (1.204,-20.20) {2};
+\draw[black!40] (2.796,-19.60) -- (2.796,-19.75); \node[text=black!60] at (2.796,-20.20) {5};
+\draw[black!40] (4.000,-19.60) -- (4.000,-19.75); \node[text=black!60] at (4.000,-20.20) {10};
+\draw[black!40] (5.204,-19.60) -- (5.204,-19.75); \node[text=black!60] at (5.204,-20.20) {20};
+\draw[black!40] (6.796,-19.60) -- (6.796,-19.75); \node[text=black!60] at (6.796,-20.20) {50};
+\draw[black!40] (8.000,-19.60) -- (8.000,-19.75); \node[text=black!60] at (8.000,-20.20) {100};
+\draw[black!40] (0,0.6) -- (0,-19.60);
+\end{tikzpicture}
+\par\smallskip{\small Applicants for each place at some of the named programmes, latest year, on a logarithmic scale. Dark blue: French preparatory classes and entrance exams; green: first degrees; light blue: master's. The sources count differently (places, admissions, offers or entrants), so the bars show orders of magnitude, not a ranking.}
+\end{omfigure}% ledger: stmaths:ratios
+
+\paragraph{Entry to a master's.} The master's has its own selection, often harder than the first degree's, and the
+specialised programmes publish their figures. The table gathers them.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{5.6cm}@{}}
+\toprule
+Country & Route into the master's & Figure \\
+\midrule
+France & national platform Mon Master (all subjects); MASEF at Dauphine-PSL & 61\,\% of candidates received an offer in 2026; MASEF 35 places \\% ledger: stmaths:fr-monmaster, quant:fr-masef
+Netherlands & Erasmus Rotterdam, quantitative finance & no selection beyond the entry requirements \\% ledger: quant:nl-eur-qf
+India & JAM for the IITs' M.Sc.; ISI M.Stat & 4,142 of 12,079 qualified in mathematics (2025); 38 M.Stat seats \\% ledger: stmaths:in-jam25, quant:in-isi
+United States & financial engineering at Carnegie Mellon and Baruch & 102 of 886 entered at Carnegie Mellon; 25 of 561 admitted at Baruch \\% ledger: quant:us-cmu, quant:us-baruch
+United Kingdom & Imperial (all mathematics master's); LSE financial mathematics & 3,782 applications for 361 admissions at Imperial; 540 for 24 at LSE \\% ledger: stmaths:uk-imp-pg, quant:uk-lse-fm
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+
+\section{Where graduates go}
+
+\paragraph{United Kingdom.} The national Graduate Outcomes survey asks graduates what they do fifteen months after the
+degree. Of the 2,900 mathematics graduates of 2022/23 who answered, 55.0\,\% worked full time, 7.3\,\% part time,
+12.6\,\% worked and studied, 11.1\,\% were in further study only and 7.5\,\% were unemployed; across all subjects,
+56.4\,\% worked full time and 6.2\,\% were unemployed. Those in further study were mostly on a master's (35.7\,\%), a
+professional qualification such as the actuarial or accounting exams (29.1\,\%) or a doctorate (19.3\,\%). Of those in
+work, 40.8\,\% were business, HR and finance professionals, 17.0\,\% IT professionals and 12.4\,\% teachers or other
+education professionals, and 81.1\,\% held graduate-level jobs; the commonest professional job titles were, in order,
+actuaries, economists and statisticians; programmers and software developers; accountants; secondary teachers;
+finance and investment analysts; and data analysts. Without further study, men earned on average \gbp{35373}
+(\usd{46600}) and women \gbp{34049} (\usd{44800}).% ledger: stmaths:uk-maths-out, stmaths:uk-all-out, stmaths:uk-maths-fs, stmaths:uk-maths-work, stmaths:uk-maths-pay, stmaths:uk-maths-pay-usd, fx:uk-2025
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.115cm, y=0.62cm, font=\scriptsize]
+% mathematics row (from the survey's six shares)
+\node[anchor=east, font=\small] at (-1,0) {Mathematics};
+\fill[omCard] (0,-0.35) rectangle (55.0,0.35); \node[text=white] at (27.5,0) {full-time work 55.0\,\%};
+\fill[omGlance!70] (55.0,-0.35) rectangle (62.3,0.35); \node at (58.65,0) {7.3};
+\fill[omMeth!55] (62.3,-0.35) rectangle (74.9,0.35); \node at (68.6,0) {12.6};
+\fill[omProp!60] (74.9,-0.35) rectangle (86.0,0.35); \node at (80.45,0) {11.1};
+\fill[omThm!45] (86.0,-0.35) rectangle (93.5,0.35); \node at (89.75,0) {7.5};
+\fill[black!15] (93.5,-0.35) rectangle (100,0.35); \node at (96.75,0) {6.5};
+\foreach \t in {0,25,50,75,100} {\draw[black!40] (\t,-0.5) -- (\t,-0.6); \node[text=black!60] at (\t,-0.9) {\t\,\%};}
+% legend
+\fill[omGlance!70] (0,-1.6) rectangle (2,-1.3); \node[anchor=west] at (2.5,-1.45) {part-time work};
+\fill[omMeth!55] (25,-1.6) rectangle (27,-1.3); \node[anchor=west] at (27.5,-1.45) {work and study};
+\fill[omProp!60] (50,-1.6) rectangle (52,-1.3); \node[anchor=west] at (52.5,-1.45) {further study};
+\fill[omThm!45] (72,-1.6) rectangle (74,-1.3); \node[anchor=west] at (74.5,-1.45) {unemployed};
+\fill[black!15] (92,-1.6) rectangle (94,-1.3); \node[anchor=west] at (94.5,-1.45) {other};
+\end{tikzpicture}
+\par\smallskip{\small What UK mathematics graduates of 2022/23 were doing fifteen months after the degree (2,900
+answers). Across all subjects 56.4\,\% worked full time and 6.2\,\% were unemployed.}
+\end{omfigure}% ledger: stmaths:uk-maths-out, stmaths:uk-all-out
+
+\paragraph{United Kingdom, five years on.} Tax records follow graduates further. In England, the median earnings of
+those who graduated in 2016--17 were \gbp{31400} five years later, in the 2022--23 tax year. Scotland publishes the
+same measure by subject: its mathematical-sciences graduates earned a median of \gbp{40200} five years after the degree,
+the same for women and men, above physics and astronomy (\gbp{38000}), engineering (\gbp{39400}) and computing
+(\gbp{35800}), against \gbp{33600} for all subjects.% ledger: stmaths:uk-leo-eng, stmaths:uk-scot-leo
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.27cm, y=0.6cm, font=\scriptsize]
+\foreach \lab/\v/\y/\c in {{Mathematical sciences}/40.2/0/omCard, {Engineering}/39.4/-1/black!35,
+  {Physics and astronomy}/38.0/-2/omGlance, {Computing}/35.8/-3/omMeth, {All subjects}/33.6/-4/black!20} {
+  \node[anchor=east] at (-0.5,\y) {\lab};
+  \fill[\c] (0,\y-0.32) rectangle (\v,\y+0.32);
+  \node[anchor=west] at (\v+0.3,\y) {\pounds\v k};
+}
+\foreach \t in {0,10,20,30,40} {\draw[black!40] (\t,-4.5) -- (\t,-4.6); \node[text=black!60] at (\t,-4.9) {\pounds\t k};}
+\draw[black!40] (0,0.45) -- (0,-4.5);
+\end{tikzpicture}
+\par\smallskip{\small Median yearly earnings five years after a first degree, graduates of Scottish universities, 2022--23
+tax year, by subject (in thousands of pounds).}
+\end{omfigure}% ledger: stmaths:uk-scot-leo
+
+\paragraph{France.} Of those who left a university master's in the sciences, technology and health in 2024 (teaching
+degrees excepted), 70.7\,\% were in salaried work in France eighteen months later, against 69.3\,\% across all
+subjects; the national survey does not publish mathematics on its own.% ledger: stmaths:fr-insersup
+
+\paragraph{France, after a doctorate.} Of those who earned a doctorate in 2020 in the exact sciences and their
+applications, the group that includes mathematics and physics, 94.5\,\% of those on the labour market were in work three
+years later, 79.8\,\% in a stable job and 97.6\,\% full time. Of those in work, 40.0\,\% were in the academic
+sector and 40.5\,\% in private research and development, against 47.8\,\% and 26.2\,\% across all
+fields.% ledger: stmaths:fr-ipdoc
+
+\paragraph{Master's programmes.} The specialised master's publish their own placements. In the United States, all 98
+job seekers of Carnegie Mellon's financial-engineering class of 2026 had a job within three months, at a median base
+salary of \usd{145000}, 45\,\% of them in quantitative research; MIT's Master of Finance reported 97.1\,\% of job
+seekers with an offer within six months and a median base of \usd{125000}. In India, the Indian Statistical
+Institute's M.Stat batch of 42 had a median salary of 21 lakh rupees (\usd{24100}) in 2024--25. In the Netherlands,
+most graduates of Erasmus Rotterdam's master's in quantitative finance found a job within a month; in Spain, 92\,\% of
+the Barcelona School of Economics' financial-economics class were placed within six months; in Portugal, ISEG reports
+all graduates of its master's in mathematical finance placed soon after the degree.% ledger: quant:us-cmu-emp, quant:us-mit, quant:in-isi-plac, quant:nl-eur-qf, quant:es-bse, quant:pt-iseg-mf
+
+\paragraph{Netherlands.} The national alumni survey, read 1.5 years after the degree, gives the master's in
+mathematical sciences an estimated starting salary of \eur{40212} a year (\eur{37800} for all university masters); its
+graduates took five months to find a substantial job, 86\,\% work in the field and 77\,\% at the level of the
+degree. The master's in econometrics does better on pay: an estimated starting salary of \eur{47220} a year, three
+months to a substantial job, 70\,\% on a permanent contract.% ledger: stmaths:nl-sk123, stmaths:nl-sk123-year, stmaths:nl-sk123-eor
+
+\paragraph{United States.} US universities conferred 26,212 bachelor's degrees in mathematics and statistics in
+2021--22, out of 2,015,035 in all fields. At the doctorate, the national survey of new doctors asks about plans at
+graduation. Of the 1,833 who earned a research doctorate in mathematics or statistics in 2024, a third had a
+postdoctoral post lined up (33.5\,\%), 38.3\,\% a job and 26.4\,\% were still looking. The two halves of the
+field differ: 40.7\,\% of new doctors in mathematics took a postdoc, and those with a job went mostly to universities
+(61.7\,\%); in statistics 53.1\,\% had a job, more often in industry (57.1\,\%).% ledger: stmaths:us-nces-322, stmaths:us-sed24
+
+\paragraph{Spain (Catalonia).} Spain follows its graduates through the Social Security register, but publishes the
+figures by degree only in interactive tables. Catalonia's quality agency surveys its own: of the 25,971 bachelor's
+graduates of 2021--22 and 2022--23 who answered in 2026, 90.4\,\% were working and 6.4\,\% unemployed, and 69.8\,\% of
+those in work had a stable contract. Of its graduates in physics and mathematics, counted together, 78.7\,\% would choose the same degree
+again, against 76.8\,\% in computing.% ledger: stmaths:es-aqu26
+
+\paragraph{Indonesia.} Universities publish tracer studies of their own graduates. At the Institut Teknologi Sepuluh
+Nopember in Surabaya, of the 2023 class surveyed in 2024 (99.5\,\% answered), the median wait for a first job was three
+months in mathematics, four in statistics and two in actuarial science, against a mean of 2.4 months for the whole
+institute.% ledger: stcomp:id-its-wait, stcomp:id-its-ts
+
+\paragraph{Elsewhere.} No national destination figures for mathematics or statistics graduates were found for Portugal,
+Brazil or Saudi Arabia: \nodata.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{6cm}@{}}
+\toprule
+Country & Graduates and survey & What graduates do \\
+\midrule
+United Kingdom & mathematics, first degree (Graduate Outcomes, class of 2022/23) & 55.0\,\% full-time work, 11.1\,\% further study after 15 months \\% ledger: stmaths:uk-maths-out
+United Kingdom & mathematical sciences, Scottish universities (tax records) & median \gbp{40200} five years on \\% ledger: stmaths:uk-scot-leo
+France & master's in the sciences, technology and health, 2024 & 70.7\,\% in salaried work after 18 months \\% ledger: stmaths:fr-insersup
+Netherlands & mathematics and econometrics master's (alumni survey) & \eur{40212} and \eur{47220} a year estimated start \\% ledger: stmaths:nl-sk123-year, stmaths:nl-sk123-eor
+United States & mathematics and statistics doctorates of 2024 & 33.5\,\% to a postdoc, 38.3\,\% to a job \\% ledger: stmaths:us-sed24
+Indonesia & ITS mathematics, statistics, actuarial science, class of 2023 & median wait of three, four and two months \\% ledger: stcomp:id-its-wait
+Spain & Catalonia, physics and mathematics graduates of 2021--23 & 78.7\,\% would choose the degree again \\% ledger: stmaths:es-aqu26
+Other three & --- & \nodata \\
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+
+\section{The careers it leads to}
+\label{sec:study:mathematics-and-statistics:careers}
+
+\paragraph{After the first degree.} A mathematics or statistics degree leads to the data analyst
+(\cref{ch:data-analyst}), the operations research analyst (\cref{ch:operations-research-analyst}), the data scientist
+(\cref{ch:data-scientist}) and the machine-learning engineer (\cref{ch:machine-learning-engineer}); to the actuary
+(\cref{ch:actuary}), with years of professional exams taken while working; to the statistician
+(\cref{ch:statistician}), where some countries recruit public statisticians by competitive examination; and, with
+programming, to the software developer, the game programmer and the data engineer (\cref{ch:software-developer},
+\cref{ch:game-programmer}, \cref{ch:data-engineer}). Some US government mathematician posts are open with a bachelor's
+(\cref{ch:mathematician}).% ledger: danal:uk-quals, ora:us-edu, dsci:us-edu, mle:uk-routes, act:us-edu, stat:us-edu, stat:fr-route, gamep:uk-routes, deng:uk-summary, math:us-edu
+
+\paragraph{After a master's.} The master's is the typical entry for the US statistician, a recognised master's is the
+French route to the actuary, and the usual level for the quant (\cref{ch:quant}); data scientists and operations
+research analysts often hold one too.% ledger: stat:us-edu, act:fr-route, quant:us-onet-edu, dsci:us-edu, ora:us-edu
+
+\paragraph{After a doctorate.} The doctorate leads to research and university posts as a mathematician
+(\cref{ch:mathematician}), to the AI research scientist (\cref{ch:ai-research-scientist}) and to some quant posts.% ledger: math:us-edu, airs:us-edu, quant:us-onet-edu
+
+\paragraph{What the careers pay.} Pay is given country by country in each career's chapter. The United States is the one country where a single official survey covers all of them; the chart shows its medians for the occupations closest to the careers above.% ledger: airs:us-pay, dev:us-pay-p50, act:us-pay, math:us-pay, dsci:us-pay, stat:us-pay, ora:us-pay
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=0.42cm, font=\scriptsize]
+\node[anchor=east] at (-0.15,0) {Computer and information research scientists (\cref{ch:ai-research-scientist})};
+\fill[omCard] (0,-0.34) rectangle (5.456,0.34);
+\node[anchor=west] at (5.536,0) {\usd{140300}};
+\node[anchor=east] at (-0.15,-1) {Software developers (\cref{ch:software-developer})};
+\fill[omCard] (0,-1.34) rectangle (5.288,-0.66);
+\node[anchor=west] at (5.368,-1) {\usd{135980}};
+\node[anchor=east] at (-0.15,-2) {Actuaries (\cref{ch:actuary})};
+\fill[omCard] (0,-2.34) rectangle (5.056,-1.66);
+\node[anchor=west] at (5.136,-2) {\usd{130000}};
+\node[anchor=east] at (-0.15,-3) {Mathematicians (\cref{ch:mathematician})};
+\fill[omCard] (0,-3.34) rectangle (4.928,-2.66);
+\node[anchor=west] at (5.008,-3) {\usd{126710}};
+\node[anchor=east] at (-0.15,-4) {Data scientists (\cref{ch:data-scientist})};
+\fill[omCard] (0,-4.34) rectangle (4.676,-3.66);
+\node[anchor=west] at (4.756,-4) {\usd{120230}};
+\node[anchor=east] at (-0.15,-5) {Statisticians (\cref{ch:statistician})};
+\fill[omCard] (0,-5.34) rectangle (4.109,-4.66);
+\node[anchor=west] at (4.189,-5) {\usd{105650}};
+\node[anchor=east] at (-0.15,-6) {Operations research analysts (\cref{ch:operations-research-analyst})};
+\fill[omCard] (0,-6.34) rectangle (3.459,-5.66);
+\node[anchor=west] at (3.539,-6) {\usd{88940}};
+\draw[black!40] (0.000,-6.60) -- (0.000,-6.75); \node[text=black!60] at (0.000,-7.20) {\$0k};
+\draw[black!40] (1.944,-6.60) -- (1.944,-6.75); \node[text=black!60] at (1.944,-7.20) {\$50k};
+\draw[black!40] (3.889,-6.60) -- (3.889,-6.75); \node[text=black!60] at (3.889,-7.20) {\$100k};
+\draw[black!40] (5.833,-6.60) -- (5.833,-6.75); \node[text=black!60] at (5.833,-7.20) {\$150k};
+\draw[black!40] (0,0.6) -- (0,-6.60);
+\end{tikzpicture}
+\par\smallskip{\small United States, May 2025: median annual wage of the occupation in the official wage survey closest to each career (chapter in brackets). Each career's chapter gives the pay in all ten countries.}
+\end{omfigure}% ledger: airs:us-pay, dev:us-pay-p50, act:us-pay, math:us-pay, dsci:us-pay, stat:us-pay, ora:us-pay
+
+\paragraph{In other books.} Mathematics teachers in schools are in the education book of the series (Book 11,
+Humanities); economists and financial analysts in Book 9, Business.% ledger: math:us-edu

@@ -1,0 +1,270 @@
+% ============================================================================
+% Profile: Production supervisor (slug production-supervisor), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3122; UK SOC 2020 8160; US SOC 51-1011; PCS-ESE 484A; CNO-11 32; BRC 0722.
+% Scope: the first-line leader of a crew or a shift in a factory, whatever it makes. The production manager and the
+% industrial engineer are other careers. Years = years as a supervisor.
+% Pay: the basis of every row is in data/pay/production-supervisor.csv and in the measure box.
+\chapter{Production supervisor}\label{ch:production-supervisor}
+
+\omimg{book2/ai/production-supervisor-main.jpg}{0.76\linewidth}{A supervisor gives the crew the plan of the day at the start of the
+shift.}
+
+\begin{ataglance}
+\glance{The job}{Leads a crew or a shift in a factory: shares out the work, and answers for safety, quality, quantity, time and cost.} % ledger: prsup:fr-resp
+\glance{Route in}{Promotion from the machines, or hire after a technical diploma; short courses in leading a team in several countries.} % ledger: prsup:fr-resp-in, prsup:in-s1, prsup:nl-lta, prsup:us-mch
+\glance{Licence}{None found in the texts read. A French sheet notes that a client's site may ask for its own authorisations.} % ledger: prsup:fr-auth
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: on starting as a supervisor from \usd{4173} (Indonesia, estimate) to \usd{47130} (the United States, estimate); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{74450} (the United States, estimate).} % ledger: indpay:id-est-0, indpay:id-est-10, prsup:us-oes
+\glance{Hours}{Those of the crew, nights included where the plant runs at night; 83\,\% of US supervisors work more than 40 hours a week.} % ledger: prsup:us-week, prsup:in-duty, prsup:nl-shift
+\glance{Status}{Employee of a manufacturer; above the operators, below the production manager.} % ledger: prsup:fr-anim, prsup:nl-i
+\end{ataglance}
+
+\section{The job}
+
+A plan says what a factory must make this week. A supervisor turns it into names, machines and hours, and then makes it hold
+when somebody is ill or a machine stops. The British safety authority calls the supervisor the final link between planning a job and doing
+it. The supervisor: % ledger: prsup:uk-link, prsup:fr-resp, prsup:us-tasks
+\begin{itemize}[nosep]
+\item reads the production schedule and plans the shift;
+\item puts each person at a post that fits their skills;
+\item sees that safety rules are kept;
+\item inspects products and equipment;
+\item trains newcomers, or names someone to do it;
+\item settles complaints, and recommends people for hiring or promotion;
+\item keeps the records of attendance and output.
+\end{itemize}
+% ledger: prsup:us-tasks, prsup:fr-resp
+
+\paragraph{Two steps on the ladder.} French industry certifies them apart. The \loc{animateur d'équipe} (level 4) orders the work of one sector
+and links the operators to the manager. The \loc{responsable d'équipe} (level 5) also answers for the results and the costs, evaluates people and runs plans
+of improvement. % ledger: prsup:fr-anim, prsup:fr-resp
+
+\paragraph{Leading and working.} In the Netherlands the usual team leader works at the job too: the official
+description speaks of a leader who joins in. The number of people led differs from post to post. % ledger: prsup:nl-lta, prsup:nl-tl
+
+\paragraph{Factories without a supervisor.} Some plants give the task to the crew itself, which shares it out. The British authority accepts this,
+on condition that every duty of supervision still has an owner. It counts the plain removal of supervisors among the causes of
+trouble. % ledger: prsup:uk-hse-team, prsup:uk-hse, prsup:uk-hse-own
+
+\input{parts/book2/people/production-supervisor} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The handover.} The day begins with the crew that is leaving: what was made, what broke, what is
+missing. The supervisor confers with colleagues of other shifts and departments. % ledger: prsup:us-tasks
+
+\paragraph{The gaps.} Two people are absent, one may not lift for medical reasons, a part has not arrived. The French sheet lists just such
+cases as daily business: absence, medical restrictions, empty stock, breakdowns. The posts are filled again, with those who know more than one
+of them. % ledger: prsup:fr-resp
+
+\paragraph{The meeting.} The crew hears yesterday's figures for safety, quality, cost and time, and the plan for today. In the French
+certificate this meeting is one of the tasks assessed. % ledger: prsup:fr-meet
+
+\paragraph{On the floor.} Most of the shift is spent among people: 90\,\% of US supervisors are in constant contact with others. Gauges are
+read, a product is checked, a newcomer is shown the right gesture. % ledger: prsup:us-people, prsup:us-tasks
+
+\paragraph{The hard conversation.} Someone is late for the third time, or two operators no longer speak. 29\,\% of US supervisors deal with unpleasant or angry
+people every day, and another 35\,\% every week. % ledger: prsup:us-people
+
+\paragraph{The office hour.} Records close the shift. At India's banknote presses the supervisors keep the accounts of their
+section in the company's software and plan the next day's target. % ledger: prsup:in-duty
+
+\section{Routes in}
+
+There are two doors. One opens from inside: a skilled operator or craftsperson takes the lead of the crew, often with a course beside
+the job. The other is for holders of a technical diploma, hired straight into the post. India's public printer of
+banknotes recruits that way. % ledger: plineop:us-ooh-qual, prsup:fr-resp-in, prsup:in-s1
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (op) at (0,1.6) {Operator or\\craftsperson};
+\node[box] (sec) at (0,0) {End of upper\\secondary};
+\node[box] (up) at (0,-1.6) {Class 10 or 12\\(India)};
+\node[box] (tl) at (4.6,1.6) {Team leader,\\short certificate};
+\node[box] (dip) at (4.6,0) {Higher diploma\\(2--3 y)};
+\node[box] (poly) at (4.6,-1.6) {Engineering\\diploma, then test};
+\node[box] (sv) at (9.2,0) {Production\\supervisor};
+\node[box] (al) at (13.5,0) {Production\\manager};
+\draw[->, omCard, thick] (op.east) -- (tl.west);
+\draw[->, omCard, thick] (sec.east) -- (dip.west);
+\draw[->, omCard, thick] (up.east) -- (poly.west);
+\draw[->, omCard, thick] (tl.east) -- (sv.north west);
+\draw[->, omCard, thick] (dip.east) -- (sv.west);
+\draw[->, omCard, thick] (poly.east) -- (sv.south west);
+\draw[->, omCard, thick] (sv.east) -- (al.west);
+\end{tikzpicture}
+\par\smallskip{\small Three ways to lead a crew. The lowest row is the rule of India's public security printer.}
+\end{omfigure}
+% ledger: plineop:us-ooh-qual, prsup:fr-anim, prsup:es-ts, prsup:id-polban, prsup:in-s1, prsup:in-test
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & experience, then \loc{CQP Responsable d'équipe} (level 5) & --- & a certificate one level lower, or work experience \\ % ledger: prsup:fr-resp, prsup:fr-resp-in
+Netherlands & mbo level 4 \loc{Technisch leidinggevende} or \loc{Leidinggevende team/afdeling/project} & --- & registration by 1 April gives a right to a place \\ % ledger: prsup:nl-tl, prsup:nl-lta, elec:nl-toelating
+Spain & \loc{Técnico Superior en Programación de la Producción en Fabricación Mecánica}; or promotion & \num{2000} h & the firm chooses freely whom it promotes to command \\ % ledger: prsup:es-ts, prsup:es-free
+Portugal & promotion to \loc{chefia de nível III}, then II and I (chemicals) & --- & none found \\ % ledger: prsup:pt-chef
+Brazil & promotion; or \loc{Tecnologia em Gestão da Produção Industrial} & \num{2400} h & upper-secondary diploma for the degree \\ % ledger: prsup:br-unespar, prsup:br-entry
+India & engineering diploma, then a recruitment test & 3 y & first class in the diploma; age 18 to 30 \\ % ledger: prsup:in-s1, prsup:in-test, plasmo:in-cipet
+Indonesia & diploma (D3) in mechanical engineering, or promotion & 3 y & school results or a national test \\ % ledger: prsup:id-polban, chemt:id-polban-in, indrt:id-smk-3y
+Saudi Arabia & diploma of a TVTC industrial institute & 3 y & after intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & promotion; college certificate in supervision & 24 credits & high-school diploma asked by a third of those surveyed \\ % ledger: prsup:us-edu, prsup:us-mch
+United Kingdom & promotion; apprenticeship \loc{Process leader} (level 4) & 24 m & a job with an employer who gives the training \\ % ledger: plineop:uk-prog, prsup:uk-pl
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{What firms look for.} The British authority gives a short list: skill in planning and talking to people, a thorough
+understanding of the dangers of the place, and enough experience to be respected. % ledger: prsup:uk-hse-sel
+
+\paragraph{How much schooling.} US answers are spread wide. 33\,\% of those asked say that a new supervisor needs a high-school diploma,
+15\,\% some college, 14\,\% less than high school.  % ledger: prsup:us-edu
+
+\paragraph{Moving between countries.} The duties read alike in the French, British, American and Indian texts. The labour law does not travel: the British apprenticeship has employment law and industrial relations on its programme. % ledger: prsup:fr-resp, prsup:uk-pl, prsup:us-tasks, prsup:in-duty, prsup:uk-law
+
+\section{How selective it is, and where to study}
+
+The Spanish chemical agreement leaves
+posts of command to the free choice of the firm, while other promotions must follow an objective system. % ledger: prsup:es-free
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & the firm and centres approved for the certificate & a check of skills first, then assessment at work \\ % ledger: prsup:fr-resp-in
+Netherlands & vocational colleges, mbo level 4 & right to a place in time, with the diploma required \\ % ledger: prsup:nl-tl, elec:nl-toelating
+Spain & vocational schools with the higher diploma & none found \\ % ledger: prsup:es-ts
+Portugal & the firm & none found \\ % ledger: prsup:pt-chef
+Brazil & Universidade Estadual do Paraná (Loanda), among others & 40 evening places a year \\ % ledger: prsup:br-unespar
+India & polytechnics; then public or private employers & 150 questions in 120 minutes at SPMCIL, 105 of them on the trade \\ % ledger: prsup:in-test
+Indonesia & Politeknik Negeri Bandung, among others & \num{1419} places in all its three-year diplomas together, 2026/2027 \\ % ledger: prsup:id-polban, chemt:id-polban
+Saudi Arabia & TVTC industrial institutes; the firm & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & McHenry County College (Illinois), among others & no selection mark found; \usd{4004} for residents of the district \\ % ledger: prsup:us-mch
+United Kingdom & an employer with a training provider & hire by the employer; up to \gbp{11000} of public funding for each apprentice \\ % ledger: prsup:uk-pl
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{France: certified at work.} The certificate of the \loc{responsable d'équipe} is awarded on real work. The candidate is observed on the job or
+reports on it to a panel, and the firm gives its opinion. The way in is a first check of skills, and experience counts as much as a diploma. % ledger: prsup:fr-resp-in
+
+\paragraph{Brazil: a degree after the shift.} The course at Loanda, in Paraná, takes \num{2400} hours and is taught in the evening. Its
+graduates plan and supervise production, control quality and coordinate teams. % ledger: prsup:br-unespar
+
+\paragraph{India: a test of the trade.} The presses that print India's banknotes and passports advertised for supervisors in 2026. The test for the mechanical
+post gave 105 of 150 questions to the knowledge of the trade. For the printing post the syllabus also named manpower, shifts and
+discipline. % ledger: prsup:in-test, prsup:in-syll
+
+\section{Pay by experience}
+
+\begin{measure}
+The years are years as a supervisor, not years in the factory. Three countries have a published rate for the post itself. In the Netherlands it is the
+shift chief of the plastics agreement; in Portugal the three levels of head in the chemical agreement; in Brazil the floors of the foreman and of the supervisor in
+two furniture agreements (\textsf{A}), with estimated later steps (\textsf{E}). Spain is the group of the chemical agreement that takes in the
+head of a shift (\textsf{A}). India is the supervisor of a public printer (\textsf{S}), with later steps estimated (\textsf{E}). Saudi Arabia
+is the highest class of a public scale for Saudi wage earners (\textsf{S}); the class is assumed. Indonesia is only the legal minimum of Jakarta with
+steps of service (\textsf{E}), and says little about supervisors. The US and Britain take the percentiles of the occupation (\textsf{E}). France takes the median pay bands, by age, of supervisors in food, chemicals and plastics in 2023 (\textsf{E}): the post is taken to begin at 27 to 30, after about nine years in the factory, and ten years as a supervisor are read at 39 to 42. % ledger: prsup:nl-h, indpay:nl-krli-posts, prsup:pt-chef, prsup:pt-place, indpay:br-pr-mov, indpay:br-sc-mov, indpay:br-imb-step, prsup:es-g5, prsup:es-g6, indpay:es-qui-5, prsup:in-s1, prsup:in-s1-y, indpay:sa-d, indpay:sa-def, indpay:id-est-0, prsup:fr-bts, prsup:us-oes, prsup:uk-ashe
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/production-supervisor_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{production-supervisor}{Gross pay of production supervisors by years as a supervisor, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a range is shown. The table above gives local currency and US
+dollars at market exchange rates.}
+
+\paragraph{What the step up is worth.} In the Netherlands the median production leader earned \eur{31.40} an hour in 2025, the median
+machine operator or assembler \eur{21.90}. In the Dutch plastics agreement the setter of the machines starts at \eur{2913}
+a month and the shift chief at \eur{3143}. % ledger: plineop:nl-sup, plineop:nl-cbs, indpay:nl-krli-f, prsup:nl-h, indpay:nl-krli-posts
+
+\paragraph{Portugal: three levels.} The larger chemical firms owe at least \eur{999} a month to a head of level III, \eur{1090} at level II and
+\eur{1163} at level I. A skilled post without command in the same table, such as the first-class mechanic, stands at
+\eur{955}. % ledger: prsup:pt-chef, indpay:pt-qui-high, prsup:pt-mech
+
+\paragraph{The American spread.} The median US supervisor earned \usd{74450} in 2025. A tenth earned less than \usd{47130}, and a tenth more than
+\usd{108750}. % ledger: prsup:us-oes
+
+\paragraph{Shifts.} In the Dutch agreement, work in two crews adds 13\,\% to the pay and work in five crews, day and night all week, 28\,\%. % ledger: prsup:nl-shift
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Long weeks.} 83\,\% of US supervisors work more than 40 hours. % ledger: prsup:us-week
+\item \textbf{Clock.} 69\,\% are under time pressure every day. % ledger: prsup:us-time
+\item \textbf{Noise and machines.} 72\,\% meet a disturbing noise every day, 59\,\% dangerous equipment. % ledger: prsup:us-noise
+\item \textbf{On their feet.} 70\,\% stand for more than half of their time. % ledger: prsup:us-stand
+\item \textbf{Other people's safety.} 51\,\% carry a very high responsibility for it. % ledger: prsup:us-resp
+\end{itemize}
+
+\paragraph{When something goes wrong.} Many supervisors have a vital role in an emergency. The British authority finds that they are often poorly trained
+for it, and names weak supervision among the causes of several major accidents. % ledger: prsup:uk-hse-emerg, prsup:uk-major
+
+\paragraph{Nights.} Accidents and injuries are more frequent on night shifts, and sleep by day is often lighter. The authority adds that keeping
+to the legal working time is not enough to prevent fatigue. Supervisors influence staffing, workload and shift work, and so the fatigue of the crew. % ledger: prsup:uk-night, prsup:uk-local
+
+\paragraph{What is hard.} Unclear duties, a heavy workload and too few means are the problems that the British authority names. It adds a fourth, the removal of supervisors from a plant. % ledger: prsup:uk-hse
+
+\paragraph{Accidents in figures.} In British manufacturing \num{2240} workers in \num{100000} report an injury each year. US manufacturing
+recorded 2.7 injuries and illnesses for 100 full-time workers in 2024. Neither source gives a figure for supervisors
+alone. % ledger: indrt:uk-inj-manuf, indrt:us-inj-manuf
+
+\paragraph{Jobs.} The US had \num{679900} production supervisors in 2025. % ledger: prsup:us-jobs
+
+\section{Where it leads}
+
+\paragraph{A larger unit.} The Dutch agreement places the shift chief of injection moulding in group H, and the head of production one group
+higher. In Portugal the three levels of head make a ladder of their own. % ledger: prsup:nl-h, prsup:nl-i, prsup:pt-chef
+
+\paragraph{Planning and quality.} The Spanish higher diploma names the production planner beside the person in charge of operators. The French certificate makes the head of a team answer for quality as well as for quantity, time and cost. % ledger: prsup:es-ts, prsup:fr-resp
+
+\paragraph{Another kind of plant.} The British apprenticeship says that its skills transfer from one kind of manufacturing to another, from food to
+metal or medicines. % ledger: prsup:uk-broad
+
+\needspace{19\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (op) at (0,0) {Operator or\\setter};
+\node[role] (tl) at (4.7,0) {Team leader};
+\node[role] (sv) at (9.4,0) {Production\\supervisor};
+\node[role] (pm) at (13.6,0) {Production\\manager};
+\node[lat] (wh) at (0,-1.6) {Warehouse\\team leader};
+\node[role] (qc) at (4.7,-1.6) {Quality or safety\\officer};
+\node[role] (pl) at (9.4,-1.6) {Production\\planner};
+\node[role] (tr) at (13.6,-1.6) {Trainer};
+\draw[->, omCard, thick] (op) -- node[yrs] {3--6 y} (tl);
+\draw[->, omCard, thick] (tl) -- node[yrs] {2--5 y} (sv);
+\draw[->, omCard, thick] (sv) -- node[yrs] {5--10 y} (pm);
+\draw[->, omCard, thick] (tl.south west) -- node[yrs] {1 y} (wh.north east);
+\draw[->, omCard, thick] (sv.south west) -- node[yrs] {2--4 y} (qc.north east);
+\draw[->, omCard, thick] (sv) -- node[yrs] {2--4 y} (pl);
+\draw[->, omCard, thick] (sv.south east) -- node[yrs] {3--6 y} (tr.north west);
+\end{tikzpicture}
+\par\smallskip{\small Where production supervisors come from and go. The years are this book's orders of magnitude,
+without a source; the dashed box is a sideways move.}
+\end{omfigure}
+% ledger: plineop:us-ooh-qual, prsup:fr-anim, prsup:es-ts, prsup:nl-i
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Production line operator (\cref{ch:production-line-operator}): the work that the crew does.
+\item Machine operator (\cref{ch:machine-operator}): runs and sets the machines, and may move up to lead.
+\item Plastics moulding technician (\cref{ch:plastics-moulding-technician}): the setter, a step below the shift chief in the Dutch agreement.
+\item Quality inspector (\cref{ch:quality-inspector}): checks the products without leading the crew.
+\item Site manager (Book~1): leads crews too, on a building site.
+\end{itemize}
+\label{ch:production-supervisor:end}

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2240,2240,month,12,2026,A,base,envc:fr-syntec,"Minimum of the agreement of consultancies: positions 1.2, 2.1, 2.2, 2.3 to 3.1.",
+fr,2-3,2315,2530,month,12,2026,A,base,envc:fr-syntec,,
+fr,5,2850,2850,month,12,2026,E,base,susc:fr-est-5 envc:fr-syntec,,position 2.2 assumed
+fr,10,3275,3650,month,12,2026,E,base,susc:fr-est-10 envc:fr-syntec,,positions 2.3 to 3.1 assumed
+nl,0,3110,3110,month,12,2026,E,base,susc:nl-est-0 envc:nl-sweco,Scales of one engineering consultancy.,lowest pay of scale 8 assumed
+nl,2-3,3729,3729,month,12,2026,E,base,susc:nl-est-2-3 envc:nl-sweco,,normal pay of scale 8 assumed
+nl,5,4575,4575,month,12,2026,E,base,susc:nl-est-5 envc:nl-sweco,,normal pay of scale 10 assumed
+nl,10,5381,5381,month,12,2026,E,base,susc:nl-est-10 envc:nl-sweco,,top of scale 10 assumed
+es,0,19396.14,19396.14,year,,2026,A,base,susc:es-imm,"Minimum pay of two agreements: property agencies, then engineering consultancies (tables of 2024).",
+es,2-3,22224.26,22224.26,year,,2026,A,base,ecolo:es-ing,,
+es,5,28664.12,28664.12,year,,2026,E,base,susc:es-est-5 ecolo:es-ing,,level 1 of the engineering agreement assumed
+es,10,28664.12,28664.12,year,,2026,E,base,susc:es-est-10 ecolo:es-ing,,"the same level assumed, no raise found"
+pt,0,1499.15,1499.15,month,14,2026,E,base,susc:pt-est-0  scipay:pt-ts occth:pt-14,No published pay of a consultancy found: graduate scale of the state; 14 payments.,"degree career, first position assumed"
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,susc:pt-est-2-3  scipay:pt-ts occth:pt-14,,"degree career, first position assumed"
+pt,5,1499.15,1499.15,month,14,2026,E,base,susc:pt-est-5  scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,susc:pt-est-10  scipay:pt-ts occth:pt-14,,second position assumed
+br,0,8372.39,8372.39,month,13,2025,A,base,envc:br-sin occth:br-13,Minimum of registered engineers in the consultancies of São Paulo; people with other degrees are not covered.,
+br,2-3,11293.7,11293.7,month,13,2025,A,base,envc:br-sin occth:br-13,,
+br,5,11293.7,11293.7,month,13,2025,E,base,susc:br-est-5 envc:br-sin occth:br-13,,the same minimum assumed
+br,10,11293.7,11293.7,month,13,2025,E,base,susc:br-est-10 envc:br-sin occth:br-13,,the same minimum assumed
+in,0,44900,44900,month,12,2026,E,base,susc:in-est-0 scipay:in-l7,"State scale first, then a consultant for the national climate reports, all allowances included.",state pay level 7 assumed
+in,2-3,47600,49000,month,12,2026,E,base,susc:in-est-2-3 scipay:in-l7,,the same level assumed
+in,5,90000,90000,month,12,2026,S,base,envc:in-natcom,,
+in,10,90000,90000,month,12,2026,E,base,susc:in-est-10 envc:in-natcom,,the same pay assumed
+id,0,2785700,2785700,month,12,2024,E,base,susc:id-est-0 scipay:id-pns3,"No pay of a consultancy found: basic pay of a graduate in the civil service, grade III.",civil-service scale assumed
+id,2-3,2873500,2873500,month,12,2024,E,base,susc:id-est-2-3 scipay:id-pns3,,civil-service scale assumed
+id,5,2964000,3089300,month,12,2024,E,base,susc:id-est-5 scipay:id-pns3,,civil-service scale assumed
+id,10,3390500,3533900,month,12,2024,E,base,susc:id-est-10 scipay:id-pns3,,civil-service scale assumed
+sa,0,7010,7010,month,12,2024,E,base,susc:sa-est-0 scipay:sa-g7,"No published pay found: general civil-service scale, grade 7, basic pay.",grade 7 of the general scale assumed
+sa,2-3,7740,8105,month,12,2024,E,base,susc:sa-est-2-3 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,5,8835,8835,month,12,2024,E,base,susc:sa-est-5 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,10,10660,10660,month,12,2024,E,base,susc:sa-est-10 scipay:sa-g7,,grade 7 of the general scale assumed
+us,0,47880,47880,year,,2026,E,base,susc:us-est-0 scipay:us-131199x05,City posts in New York and Colorado; entry from the national survey.,tenth percentile of the occupation
+us,2-3,66330,76279,year,,2026,S,base,susc:us-nyc,,
+us,5,80385,90000,year,,2026,S,base,susc:us-dur,,
+us,10,112538,112538,year,,2026,E,base,susc:us-est-10 susc:us-dur,,top of the range assumed
+uk,0,25000,33000,year,,2026,G,base,susc:uk-pay,Pay guide of the graduate careers service.,
+uk,2-3,33000,48000,year,,2026,G,base,susc:uk-pay,,
+uk,5,48000,65000,year,,2026,G,base,susc:uk-pay,,
+uk,10,48000,65000,year,,2026,G,base,susc:uk-pay,,

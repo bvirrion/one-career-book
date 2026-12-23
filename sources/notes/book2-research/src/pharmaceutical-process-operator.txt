@@ -1,0 +1,109 @@
+@title Pharmaceutical process operator
+@note Codes (not printed): ISCO-08 8131/3133; UK SOC 2020 8113; US SOC 51-9023, 51-9111; CNO-11 8131; ROME H2301.
+@note Scope: making and packing medicines in a factory. Pharmacists, pharmacy technicians and biotechnologists are other careers.
+@note Pay: FR E INSEE 625C; NL A Delpharm; ES A groups 2-4; PT E chemical agreement; BR E chemical floor; IN S/E HLL; ID S/E Central Java sector; SA S class C; US E 51-9023; UK E 8113 lower half.
+@img 0.76 | In the weighing room: every gram of the powder is recorded.
+@g The job | Makes and packs medicines by a fixed procedure, batch after batch. | phaop:uk-job, phaop:fr-line
+@g Route in | A technical school of two to three years, or hire and training on the job. | indrt:id-smk-3y, biot:fr-tech-route, phaop:us-edu, cheop:uk-route
+@g Licence | None for the person; the factory and its procedures are inspected. | phaop:uk-cond, phaop:fr-line
+@g Pay | PAYLINE | auto
+@g Hours | Day work or two to four shifts; 40 a week for 70\,\% in the US. | phaop:nl-shift, phaop:us-ctx, phaop:uk-cond
+@g Status | Employee of a medicine maker or of a firm that produces for others. | phaop:fr-emp, phaop:nl-post, phaop:in-hll
+@sec The job
+T A tablet, a syringe or a cream is made in many small steps, and each of them is written down in advance. The operator carries them out, checks them and signs for them. The work includes: | phaop:uk-job, phaop:fr-line
+* reading the order and preparing the room; | phaop:us-tasks, phaop:fr-line
+* weighing the ingredients; | phaop:us-tasks
+* mixing, and watching time and quality; | phaop:us-tasks
+* running the packing line; | phaop:fr-line
+* cleaning and changing the tools; | phaop:fr-line
+* recording each operation. | phaop:fr-line, phaop:uk-job
+
+P Not one crumb of yesterday. | Between two products everything that touched the first is taken apart, cleaned and checked. No trace of one medicine may reach the next, and so cleaning is real work here, not an afterthought. | phaop:fr-line, biot:fr-tech
+P Making and packing. | Some people make the powder, the tablets or the liquid. Others run the lines that put them into blisters, bottles and boxes. In France the packing line has an industry certificate of its own. | phaop:fr-line, phaop:es-tit
+P The next step waits. | A room makes one batch at a time. The mixture goes on only when the quality asked for is reached, and the next machine waits for it. | phaop:us-tasks, phaop:uk-job
+P Small repairs. | The operator of a line clears a jam, changes a worn part and sets the machine for another size of box. For anything larger the mechanic comes. | phaop:fr-line, phaop:nl-post
+P Living factories. | In bioproduction cells or bacteria make the active substance in a steel tank. The operator prepares their food and sets warmth, air and movement, and someone watches the tank by day and by night. | biot:fr-tech
+P Paper is half of the product. | If the record of a batch has a gap, the batch cannot be traced. Good manufacturing practice, the common rule book of the trade, asks for every weight, time and name. | phaop:fr-line, phaop:uk-job
+P No inventing. | Someone who has a better idea does not try it out. The idea goes to the people who write the procedures, and when they agree the procedure changes for all. | phaop:uk-job, biot:fr-tech
+@people
+@sec A working day
+T This is a possible morning shift in the room where the powder for tablets is mixed. | phaop:us-tasks, phaop:fr-line
+P The lock. | Street clothes stay outside. The operator washes, puts on overalls, a hood and shoe covers, and passes through two doors that never open together. | phaop:uk-cond, biot:fr-tech
+P The clear room. | Before anything starts, two people check that the room is empty and clean, and that no label of the last batch lies about. Both sign. | phaop:fr-line
+P Weighing. | Five ingredients are weighed one after another. The scale prints a slip for each, and a colleague reads the number too. | phaop:us-tasks, phaop:uk-job
+P Mixing. | The drum turns for exactly the time in the order. The operator notes the temperature, listens to the motor, and takes a sample at the end. | phaop:us-tasks
+P A deviation. | The mixture is two degrees warmer than allowed. The machine is stopped and the shift leader called. The event goes into the record, and the quality department decides what becomes of the batch. | phaop:uk-job, biot:fr-tech
+P Cleaning. | The sieve and the drum are taken apart and washed. One wrong seal, and the room stays closed until the right one is there. | phaop:fr-line
+P Handing over. | The next team gets the record with all the pages filled in. | phaop:uk-job, phaop:fr-line
+@sec Routes in
+T School routes exist in most countries, and factories also train people from other trades. | phaop:es-tit, indrt:id-smk-3y, cheop:uk-route, phaop:in-iti
+@route Hire without\\a course | Secondary\\school | Packing or\\warehouse work | Technical course in\\pharmacy or processes | Pharmaceutical\\process operator | All-round\\operator | Team\\leader | One way goes through a technical course, the other through the warehouse of the same factory. | phaop:es-tit, phaop:nl-post, cheop:uk-route
+@rt
+France & \loc{Bac pro Production en industries pharmaceutiques, alimentaires et cosmétiques}; industry certificate for line operators & 3 y & lower secondary school | refop:fr-route, phaop:fr-line
+Netherlands & \loc{Procesoperator B} (mbo level 3) & 3 y & vmbo or mbo level 2 diploma | plineop:nl-pb
+Spain & \loc{Técnico Superior en Fabricación de productos farmacéuticos, biotecnológicos y afines} & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses | phaop:es-tit, ltec:es-lacc
+Portugal & courses for young people, or hire & \nodata & from age 15 for the courses | indrt:pt-cef
+Brazil & \loc{Operador de Processos Químicos Industriais}, a short federal course & 200 h & \nodata | indrt:br-fic-quim
+India & diploma in pharmacy or science degree; trade certificate for machine posts & 2 y for the trade certificate & tenth class for the trade certificate | phaop:in-hll, phaop:in-iti, elec:in-iti
+Indonesia & vocational secondary school (SMK), industrial pharmacy & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical diploma & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & hire and training on the job & \nodata & high-school diploma asked by 80\,\% | phaop:us-edu
+United Kingdom & process operative apprenticeship (level 2) or technician (level 3) & 2--3 y & some GCSEs; five for level 3 | cheop:uk-route
+
+P Spain: the long course. | The higher course covers medicines, products of living cells and cosmetics together. It leads to operating posts and, with some years of practice, to the lead of an area. | phaop:es-tit
+P France: a certificate for the line. | The certificate of the medicine industry can be earned at work. It covers the start of a line, its settings, simple repairs and the records. | phaop:fr-line
+P India: experience counts. | One state maker asks for three years in a medicine plant from people with a diploma in pharmacy, and for five years in a factory from fitters and electricians. | phaop:in-hll, phaop:in-iti
+P Indonesia: a school of its own. | Industrial pharmacy is one of the three-year programmes of the vocational secondary schools. Pharmacy for hospitals and shops is another one. | indrt:id-smk-3y, phaop:id-smk
+P The Netherlands: learning at the machine. | Factories hire people with a process diploma, and also people without one for the packing hall. The agreement of Meppel lets newcomers with little experience start below the scale. | phaop:nl-start, plineop:nl-pb
+P Britain: one apprenticeship, many factories. | The same level 2 standard prepares for drugs, solvents, plastics and even battery cells. The rules for hazardous substances and for records are the same in all of them. | phaop:uk-job
+P From food to medicine. | People from dairies, bakeries or cosmetics know clean rooms and packing lines already. What is new is the number of signatures. | refop:fr-route, phaop:uk-job
+@sec How selective it is, and where to study
+T The courses are open to most who have the school level asked. The factories look for care, and test it. | phaop:es-tit, phaop:us-ctx
+@st
+France & vocational schools; the medicine companies & hire comes first for the industry certificate | phaop:fr-line, refop:fr-route
+Netherlands & mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain & vocational training centres & \loc{Bachillerato} or a middle-grade title | phaop:es-tit, ltec:es-lacc
+Portugal & vocational training centres & \nodata | indrt:pt-cef
+Brazil & federal institutes & \nodata | indrt:br-fic-quim
+India & pharmacy colleges, industrial training institutes & 2 places in one notice of 2026, in applications on paper | phaop:in-hll
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges & high-school certificate | elec:sa-tvtc-col
+United States & employers & high-school diploma | phaop:us-edu
+United Kingdom & employers with a training provider & GCSEs, then the choice of the firm | cheop:uk-route
+
+@sec Pay by experience
+M The Netherlands is the agreement of one tablet factory in Meppel, and this book assumed how fast people rise in the scale (\textsf{A}). Spain is the lowest pay of the chemical agreement. In Portugal and Brazil the pay of the chemical industry stands in for that of medicines, which was not found (\textsf{E}). India is one notice of a state maker for people with three years behind them, and the other years are estimated from it. Indonesia is the legal minimum for makers of medicines in Central Java. Saudi Arabia is a public scale (\textsf{S}). France, the United States and Britain are estimates from surveys of wider groups. | phaop:nl-tab, phaop:nl-post, phaop:es-place, indpay:es-qui-1, phaop:pt-place, indpay:pt-qui-low, cheop:br-floor, phaop:in-hll, phaop:id-jt, indpay:sa-c, phaop:fr-bts, phaop:us-oes, phaop:uk-ashe
+@pay pharmaceutical process operators
+P The Netherlands: grades on the floor. | At the reference level a production operator in Meppel has \eur{3740} a month and an all-round operator \eur{4147}. The leader of a production group has \eur{5042}. | phaop:nl-tab, phaop:nl-post
+P What shifts add. | In the same factory two shifts bring 13.5\,\% more, three bring 21.5\,\% and four 28\,\%. | phaop:nl-shift
+P India: pharmacy or machines. | The state maker offered 19,770 rupees a month to production assistants with a pharmacy background, and 17,793 to those with a trade certificate. | phaop:in-hll, phaop:in-iti
+P Spain: a floor under every firm. | The chemical agreement also holds in medicine factories that have no agreement of their own. Group 2 had at least \eur{21733} a year in 2026, and group 4 \eur{26202}. | indpay:es-qui-1, indpay:es-qui-3
+P France: a wide group. | The survey puts operators of medicines, chemicals and plastics together, so a single trade cannot be seen in it. | phaop:fr-bts
+P The United States: people who mix. | The survey counts all who mix and blend, from paint to medicines. Half of them earned more than \usd{48990} in 2025. | phaop:us-oes, phaop:us-tasks
+@sec Working conditions
+* \textbf{Protective clothing.} All of the US mixing operators asked wear it every day. | phaop:us-ctx
+* \textbf{Standing.} 77\,\% stand nearly all the time. | phaop:us-ctx
+* \textbf{Time pressure.} 85\,\% feel it every day. | phaop:us-ctx
+* \textbf{Contaminants.} 84\,\% are exposed to dust or substances every day. | phaop:us-ctx
+* \textbf{Exactness.} 68\,\% call it extremely important. | phaop:us-ctx
+
+P Behind the lock. | Many rooms are kept sterile or nearly so. Once inside, people stay for hours in overalls, hood and gloves, and nothing comes in that is not needed. | biot:fr-tech, phaop:uk-cond
+P Breathing and skin. | British rules on hazardous substances apply here as in a chemical plant. Among US mixing operators 45\,\% wear breathing protection or other special gear every day. | phaop:uk-cond, phaop:us-mask
+P Shifts. | British sites often run all day and all year. Other factories work two shifts and rest at night. | phaop:uk-cond, phaop:nl-shift
+P The body. | 63\,\% of US operators use their hands without a pause. Drums, sacks and long standing tire the back and the legs, although machines lift the heavy loads. | phaop:us-ctx, phaop:uk-cond
+P What is hard. | The hundredth batch asks for the same care as the first. Those who are bored by repetition do not stay long. | phaop:us-ctx, phaop:uk-job
+P The noise of small things. | 61\,\% of US operators work in noise every day. Thousands of tablets on steel, or bottles that touch on a belt, are louder than they look. | phaop:us-ctx
+P Rules from outside. | Inspectors visit the factory and read the records. On such days everyone may be asked what a certain line of the procedure means. | phaop:uk-cond, phaop:fr-line
+P Jobs. | The number of US mixing operators should fall a little by 2035, in all industries together. About \num{7900} places still open each year. | phaop:us-emp
+P What it takes. | Cleanliness, patience, clear handwriting or typing, and the courage to report one's own mistake at once. | phaop:uk-job, phaop:fr-line
+@sec Where it leads
+P All-round operator. | People learn a second and a third machine and then stand in wherever they are needed. | phaop:nl-post
+P Team or area leader. | Dutch and Spanish factories give the lead of a group or an area to experienced operators and to holders of the higher diploma. | phaop:nl-post, phaop:es-tit
+P Quality and mechanics. | Some change to the control laboratory, others to the workshop that sets up the machines. | biot:fr-tech-route, phaop:nl-post
+P Bioproduction. | A further course opens the rooms with living cells. | biot:fr-tech-route
+@map Packing\\operator | Pharmaceutical\\operator | All-round\\operator | Group leader,\\production | ~Chemical plant\\operator | ~Quality control\\analyst | ~Bioproduction\\technician | ~Pharma\\mechanic | 1 y | 4 y | 5 y | 1 y | 2 y | 2 y | 3 y | pharmaceutical process operators | phaop:nl-post, biot:fr-tech-route
+@sec Related careers
+R Chemical plant operator (\cref{ch:chemical-plant-operator}): larger plants, more pipes, fewer signatures.
+R Packaging technician (\cref{ch:packaging-technician}): sets up and repairs the lines that fill and close the packs.
+R Quality inspector (\cref{ch:quality-inspector}): checks finished goods of every kind against the drawing or the sample.
+R Biotechnologist: develops the living processes that bioproduction runs, and has a chapter in the book of sciences.

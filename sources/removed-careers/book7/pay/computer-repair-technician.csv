@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,24000,25999,year,,2023,E,base,comprep:fr-est-bts comprep:fr-bts,,"BTS 2023 PCS 478C, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,comprep:fr-est-bts comprep:fr-bts,,"BTS 2023 PCS 478C, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,comprep:fr-est-bts comprep:fr-bts,,"BTS 2023 PCS 478C, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,comprep:fr-est-bts comprep:fr-bts,,"BTS 2023 PCS 478C, ages 27-30"
+nl,0,2680,3220,month,12,2026,E,base,comprep:nl-est-0,"Entry to 5 years: the IT support technician's Dutch figures moved by the US ratio of repair to support pay; at 10 years the official median hourly pay of electricians and electronics fitters, all ages (40-hour week, without holiday allowance).",IT support technician cell x US repair/support ratio
+nl,2-3,2900,3510,month,12,2026,E,base,comprep:nl-est-2-3,,IT support technician cell x US repair/support ratio (an estimate built on an estimate)
+nl,5,3150,3860,month,12,2026,E,base,comprep:nl-est-5,,IT support technician cell x US repair/support ratio
+nl,10,25.1,25.1,hour,2080,2025,E,base,comprep:nl-est-cbs comprep:nl-cbs,,"CBS 86355 0761 median, all ages, for 10 years"
+es,0,19450,19450,year,,2022,E,base,comprep:es-est-ees comprep:es-ees comprep:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 20"
+es,2-3,19630,19630,year,,2022,E,base,comprep:es-est-ees comprep:es-ees comprep:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 22.5"
+es,5,20510,20510,year,,2022,E,base,comprep:es-est-ees comprep:es-ees comprep:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 25"
+es,10,22290,22290,year,,2022,E,base,comprep:es-est-ees comprep:es-ees comprep:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 30"
+pt,0,17857,17857,year,,2025,R,base,itsup:pt-r-0,"Survey averages for maintenance and support staff (the whole field, not repair alone): under 3 (entry and 2--3 years), 3 to 6, over 6 years.",
+pt,2-3,17857,17857,year,,2025,R,base,itsup:pt-r-0,,
+pt,5,23750,23750,year,,2025,R,base,itsup:pt-r-5,,
+pt,10,39808,39808,year,,2025,R,base,itsup:pt-r-10,,
+br,0,1700,1700,month,13,2026,E,base,comprep:br-est-0,"Average pay of computer maintenance technicians in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
+br,2-3,2040,2040,month,13,2026,E,base,comprep:br-est-2-3,,official average x US growth of the career from 5 years to this point
+br,5,2395.44,2395.44,month,13,2026,O,base,comprep:br-caged,,
+br,10,2750,2750,month,13,2026,E,base,comprep:br-est-10,,official average x US growth of the career from 5 years to this point
+in,0,292000,643000,year,,2025,E,base,comprep:in-est-0,No gross pay of repair technicians by experience found: the IT support technician's Indian figures (service desks in shared-service centres) moved by the US ratio of repair to support pay; likely above typical repair-shop pay.,IT support technician cell x US repair/support ratio (an estimate built on an estimate)
+in,2-3,398000,875000,year,,2025,E,base,comprep:in-est-2-3,,IT support technician cell x US repair/support ratio (an estimate built on an estimate)
+in,5,536000,1610000,year,,2025,E,base,comprep:in-est-5,,IT support technician cell x US repair/support ratio
+in,10,995000,2490000,year,,2025,E,base,comprep:in-est-10,,IT support technician cell x US repair/support ratio
+id,0,3325700,3325700,month,12,2026,S,base,itsup:id-pns itsup:id-tf,Government computer staff (Pranata Komputer) with a degree: basic pay plus the functional allowance; the agency's performance allowance is not included. Private pay is not published by experience.,
+id,2-3,3413500,3413500,month,12,2026,S,base,itsup:id-pns itsup:id-tf,,
+id,5,3504000,3629300,month,12,2026,S,base,itsup:id-pns itsup:id-tf,,
+id,10,3930500,4493900,month,12,2026,S,base,itsup:id-pns itsup:id-tf,,
+sa,0,9230,13800,month,12,2025,E,base,comprep:sa-est-0,,IT support technician cell x US repair/support ratio (an estimate built on an estimate)
+sa,2-3,9540,14300,month,12,2025,E,base,comprep:sa-est-2-3,,IT support technician cell x US repair/support ratio (an estimate built on an estimate)
+sa,5,12800,19800,month,12,2025,E,base,comprep:sa-est-5,,IT support technician cell x US repair/support ratio (an estimate built on an estimate)
+sa,10,15200,23700,month,12,2025,E,base,comprep:sa-est-10,,IT support technician cell x US repair/support ratio (an estimate built on an estimate)
+us,0,50775,50775,year,,2026,G,base,comprep:us-g-0,"Averages by level of a salary-data firm for PC maintenance technicians: 0--1, 1--3, 3--5 years; at 10 years the 3--5-year level moved by the British trades' pay growth from ages 22--29 to 30--39 (the firm's next level is a manager).",
+us,2-3,60950,60950,year,,2026,G,base,comprep:us-g-2,,
+us,5,71604,71604,year,,2026,G,base,comprep:us-g-5,,
+us,10,82200,82200,year,,2026,E,base,comprep:us-est-10,,same career at 5 years x UK trade-group growth from ages 22-29 to 30-39
+uk,0,31290,31290,year,,2025,E,base,comprep:uk-est-ashe comprep:uk-ashe comprep:uk-ashe-age,,"ASHE 2025 SOC 5244 median x group 52 age profile, age 22"
+uk,2-3,31290,31290,year,,2025,E,base,comprep:uk-est-ashe comprep:uk-ashe comprep:uk-ashe-age,,"ASHE 2025 SOC 5244 median x group 52 age profile, age 24.5"
+uk,5,31810,31810,year,,2025,E,base,comprep:uk-est-ashe comprep:uk-ashe comprep:uk-ashe-age,,"ASHE 2025 SOC 5244 median x group 52 age profile, age 27"
+uk,10,34380,34380,year,,2025,E,base,comprep:uk-est-ashe comprep:uk-ashe comprep:uk-ashe-age,,"ASHE 2025 SOC 5244 median x group 52 age profile, age 32"

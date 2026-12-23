@@ -1,0 +1,233 @@
+% ============================================================================
+% Profile: Cable jointer (slug cable-jointer), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): UK SOC 2020 5249 (map sub-units 5249/99, 5249/02, 8159/04), occupational map OCC1332,
+% apprenticeship ST1332 (level 3); US no occupation of its own (O*NET 49-9051 first hit, used as a neighbour);
+% France PCS-ESE 621D (pay), EV3 card for HTA underground accessories (outside the RNCP); Netherlands cao Bouw & Infra
+% Kabellasser II (B) / I (C); Spain ITC-LAT 03 (RD 223/2008, underground lines included).
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/cable-jointer.md).
+% Scope: joints and terminations of underground power cables, low and high voltage, and the connections of new
+% supplies. Overhead lines are the overhead line worker's chapter; telecom cable joints the telecom line technician's.
+% Pay: NL A cao Bouw & Infra B/B/C/C (placing assumed); UK E SOC 5249; US E power-line installers (neighbour); FR E PCS
+% 621D; ES E EES 75 (assumed); PT/BR/IN/ID/SA = the electrician's cells x 1.2124 (neighbour's pay).
+% ============================================================================
+\chapter{Cable jointer}\label{ch:cable-jointer}
+
+\omimg{book1/ai/cable-jointer-main.jpg}{0.7\linewidth}{A cable jointer fits a heat-shrink sleeve over a joint on an
+underground power cable, in an excavation in a town pavement.}
+
+\begin{ataglance}
+\glance{The job}{Joins, terminates and repairs the underground cables of electricity networks, low voltage and high voltage: connects new supplies, diverts and alters existing ones, finds and repairs faults.} % ledger: cjoint:uk-std
+\glance{Route in}{A level-3 apprenticeship with a network company in England; an electrical course and the network operator's jointing qualification in France; in Spain and the Netherlands, the qualifications of network installers and fitters.} % ledger: cjoint:uk-occ, cjoint:fr-ev3, ohline:es-lat-inst, ohline:nl-lsd
+\glance{Licence}{In France a qualification card for high-voltage underground joints; in Spain the high-voltage line installer's categories, which cover underground lines; electrical clearances given by the employer.} % ledger: cjoint:fr-ev3, ohline:es-lat, elec:fr-habil-law
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2230}--\usd{5273} (India, estimate) to \usd{58198} (United Kingdom, estimate); after 10 years from \usd{3194}--\usd{9445} (India, estimate) to \usd{102420} (United States, estimate).} % ledger: cjoint:in-est-0, cjoint:uk-est-ashe, cjoint:in-est-10, cjoint:us-est
+\glance{Hours}{Full time, with standby duty and shifts in England.} % ledger: cjoint:uk-cond, ohline:uk-ncs
+\glance{Status}{Employees of electricity network companies and of their contractors.} % ledger: cjoint:uk-occ, ohline:es-lat-utility
+\end{ataglance}
+
+\section{The job}
+
+In towns most electricity runs under the pavement, in cables that are cut, joined and branched wherever a building is
+connected, a street is rebuilt or a cable fails. England's standard of the occupation describes the jointer who
+connects new supplies, diverts and alters existing supplies, and locates and repairs faults on underground
+distribution networks, at low voltage and at high voltage up to \num{11000} volts, including live working at low
+voltage. % ledger: cjoint:uk-std
+
+The work runs from the trench to the test. Britain's careers service has electricity distribution workers dig
+trenches for underground cables and find and fix faults; England's standard adds live working on low-voltage cables;
+the French qualification asks the jointer to build each joint or termination from the manufacturer's kit and its
+instructions, and to have it assessed. % ledger: ohline:uk-ncs-routes, cjoint:uk-std, cjoint:fr-ev3
+
+\paragraph{High-voltage joints.} In France the distribution network operator asks a qualification card of every
+fitter who makes underground accessories (joints and terminations) on its high-voltage cables with synthetic
+insulation; the evaluation follows its specifications. % ledger: cjoint:fr-ev3
+
+\paragraph{How it is counted.} No country read counts the trade on its own. England's occupational map places it in
+the electrical and electronic trades not elsewhere classified, beside overhead line workers and cable layers. The US
+search for electrical cable splicers returns the power-line installers first; France counts jointers with
+public-works workers in electrical and telecommunication installations. % ledger: cjoint:uk-occ, cjoint:us-onet, cjoint:fr-pcs
+
+\input{parts/book1/people/cable-jointer} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The day.} A new supply to connect, a cable to divert or alter, or a fault to find and repair on the
+underground network: the jointer reaches the cable in its trench or pit, works on it dead or, at low voltage, live,
+makes the joint or termination, and tests it before the supply is restored. % ledger: cjoint:uk-std, ohline:uk-ncs-routes
+
+\paragraph{Where it happens.} Outdoors in all weathers, in trenches and pits under roads and pavements, sometimes at
+height or in confined spaces such as substations and cable chambers. % ledger: cjoint:uk-cond
+
+\paragraph{The week.} In Britain 37 to 42 hours, with evenings, weekends and bank holidays on a rota, standby duty and
+shifts. The full-time week is 35 hours in France and 40 under the Dutch construction agreement; Saudi labour law caps
+it at 48 hours. % ledger: ohline:uk-ncs, cjoint:uk-cond, elec:fr-35h, ststfi:nl-bi-week, plumb:sa-hours
+
+\section{Routes in}
+
+The trade is learned as an apprentice or on the job after an electrical course, with the network operator's
+jointing qualification on top. % ledger: cjoint:uk-occ, cjoint:fr-ev3, ohline:nl-lsd
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of lower or upper secondary};
+\node[box] (sch) at (4.4,1.0) {Electrical or network course (2--3 years)};
+\node[box] (app) at (4.4,-1.0) {Apprenticeship with a network company (up to 3 years)};
+\node[box] (q) at (8.8,0) {Cable jointer};
+\node[box] (lic) at (13.0,0) {Jointing card or clearance for high voltage};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (app.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (app.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (lic);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes. The high-voltage jointing qualification comes on top of the employer's
+electrical clearance.}
+\end{omfigure}
+% ledger: ohline:nl-lsd, elec:pt-cp, ohline:uk-ncs-routes, cjoint:fr-ev3
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & title \loc{Monteur de réseaux électriques aéro-souterrains} (level 3), by apprenticeship or adult training & \nodata & qualification card for high-voltage underground joints; the employer's clearance H1(V) or H2(V) \\ % ledger: ohline:fr-tp, cjoint:fr-ev3
+Netherlands & MBO level 2 low-voltage distribution fitter & 2 & none found \\ % ledger: ohline:nl-lsd
+Spain & high-voltage line installer: a vocational title or certificate, recognised experience or an accredited certification & \nodata & categories LAT1 (to 30\,kV) and LAT2, overhead or underground, inside a declared firm \\ % ledger: ohline:es-lat-inst, ohline:es-lat
+Portugal & no route found on an official page read & \nodata & \nodata \\
+Brazil & course in the electrical area, and the NR-10 safety course (40\,h) & \nodata & employer's authorisation under NR-10 \\ % ledger: elec:br-nr10-qual, elec:br-nr10-40h, elec:br-nr10-aut
+India & no course of the trade found & \nodata & \nodata \\
+Indonesia & no course of the trade found & \nodata & competence certificate for electricity work \\ % ledger: elec:id-skttk
+Saudi Arabia & no route found on an official page read & \nodata & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv
+United States & no route of its own found; power-line apprenticeships & 3--4 & commercial driver's licence for heavy vehicles \\ % ledger: cjoint:us-onet, ohline:us-train, ohline:us-cdl
+United Kingdom & Level 3 apprenticeship, Power industry distribution cable jointer & up to 3 & site card (CSCS) in some posts; driving licence in some \\ % ledger: cjoint:uk-occ, ohline:uk-ncs-routes, cjoint:uk-cond
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.\par} % ledger: elec:sa-pv
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} The jointing qualifications read are set by each country's network operators
+and rules, so a jointer who moves is assessed again; Spain recognises a high-voltage installer's qualification gained
+in another EU state. % ledger: cjoint:fr-ev3, ohline:es-lat-inst
+
+\section{How selective it is, and where to study}
+
+No country read selects for the trade by a competitive exam: apprenticeships are given by the network company's
+hiring, and school courses take pupils on school marks or by right. % ledger: ohline:uk-ncs-routes, elec:nl-toelating, elec:fr-affelnet
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trade is taught & How places are given, with the figures found \\
+\midrule
+France & adult and apprentice training centres for the title; network training centres for the jointing card & no entry prerequisite for the title; no figures published \\ % ledger: ohline:fr-tp, cjoint:fr-ev3
+Netherlands & mbo colleges, at school (BOL) or four days a week in a firm (BBL) & a right to a place if registered by 1 April \\ % ledger: ohline:nl-lsd, elec:nl-bbl, elec:nl-toelating
+Spain & public institutes (IES) for the electrical titles; employment-service centres for the certificates & lower-secondary marks within priority groups \\ % ledger: ohline:es-lat-inst, elec:es-cut-and25
+Portugal & \loc{cursos profissionais} in electricity, three years & open after the 9th grade \\ % ledger: elec:pt-cp
+Brazil & federal institutes; SENAI & a test only where applicants outnumber places \\ % ledger: elec:br-ifsp-noexam
+India & no course of the trade found & no figures found \\
+Indonesia & no course of the trade found & no figures found \\
+Saudi Arabia & no course of the trade found & no figures found \\
+United States & utilities and contractors & the employer's hiring \\ % ledger: ohline:us-train
+United Kingdom & network companies with a training provider & the employer's hiring; usually 4 or 5 GCSEs at grades 9 to 4 \\ % ledger: ohline:uk-ncs-routes
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{England.} The occupational map lists the distribution cable jointer as a level-3 technical occupation,
+with its apprenticeship approved for delivery; Britain's careers service names it beside the overhead linesperson and
+the substation fitter, and gives up to three years. Typical job titles: cable jointer, underground jointer, electrical
+jointer, high- or low-voltage jointer. % ledger: cjoint:uk-occ, ohline:uk-ncs-routes
+
+\paragraph{France.} The title of overhead and underground network fitter (level 3) covers underground high- and
+low-voltage networks and their connections. For high-voltage joints, the qualification card is assessed in half a day
+at an approved centre, after a written commitment by candidate and employer on aptitude, prior training and the
+ability to read manufacturers' instructions in French; the employer's clearance for high-voltage work is
+required. % ledger: ohline:fr-tp, cjoint:fr-ev3
+
+\paragraph{Netherlands.} The MBO course of low-voltage distribution fitter (level 2, two years, offered since August
+2024) teaches laying, fitting, commissioning and maintaining low-voltage distribution networks, for contracting,
+installation and network firms. % ledger: ohline:nl-lsd
+
+\paragraph{Spain.} The high-voltage line installer's categories cover underground as well as overhead lines: LAT1 up
+to 30\,kV, LAT2 without limit; the installer works inside a declared installation firm. % ledger: ohline:es-lat, ohline:es-lat-inst
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are guaranteed wages of the construction agreement (\textsf{A}, January 2026), which covers making
+joints between the cables of cable networks: this book places the jointer as cable jointer II (group B) at entry and
+2--3 years and cable jointer I (group C) from five years. All other figures are estimates (\textsf{E}): Britain's
+electrical and electronic trades not elsewhere classified, the unit that holds cable jointers (2025); French
+public-works workers in electrical and telecommunication installations (2023); Spanish workers specialised in
+electricity and electrotechnology (2022). The US has no pay of the trade: its figures are a neighbour's, the
+power-line installers' 10th percentile and median (2025). For Portugal, Brazil, India, Indonesia and Saudi Arabia they
+are the electrician's figures times 1.2124, the British ratio of the two medians. % ledger: tline:nl-func, cjoint:nl-place, ststfi:nl-bi-b, ststfi:nl-bi-c, cjoint:uk-ashe, cjoint:uk-occ, cjoint:fr-bts, cjoint:fr-pcs, cjoint:es-ees, cjoint:es-sub, cjoint:us-onet, ohline:us-p10, ohline:us-pay, cjoint:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/cable-jointer_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{cable-jointer}{Gross pay of cable jointers by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a published range is shown. The table above gives local
+currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} England's occupational map shows \gbp{46173} for the distribution cable jointer.
+Britain's careers service gives \gbp{23000} for starters to \gbp{42000} for experienced electricity distribution
+workers. % ledger: cjoint:uk-occ, ohline:uk-ncs
+
+\paragraph{What makes pay grow.} In the Dutch agreement, the move to cable jointer I, which asks special skill;
+high-voltage qualifications; standby and shift work. % ledger: tline:nl-func, cjoint:uk-cond
+
+\paragraph{How the estimates were made.} The British, French and Spanish surveys give pay by age, not by experience:
+work is taken to start at about 22 in Britain and 20 in France and Spain, and each point gets its age's pay. In the
+US, entry is the 10th percentile and five years the median. The electrician's cells used for five countries are
+traced in that chapter. % ledger: cjoint:uk-est-ashe, cjoint:fr-est-bts, cjoint:es-est-ees, cjoint:us-est, cjoint:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Electricity.} Jointers work on high-voltage cables up to \num{11000} volts and on live low-voltage
+cables. The US counts electrical cable work with power-line installers, whose fatal injury rate was 13.8 per
+\num{100000} full-time workers in 2024, against 3.3 for all workers. % ledger: cjoint:uk-std, cjoint:us-onet, ohline:us-fatal
+\item \textbf{Trenches, weather and hours.} Work in excavations, in confined spaces and sometimes at height, outdoors in
+all weathers, with standby duty and shifts. % ledger: cjoint:uk-cond
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Other network trades, engineering, supervision.} England's occupational map leads to overhead linesperson
+(level 3) and electrical power networks engineer (level 4); Britain's careers service names supervisor, inspector,
+network technician and network planner. % ledger: cjoint:uk-prog, ohline:uk-ncs-routes
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US. % ledger: solar:next-uk-5330, solar:next-uk-5330-usd, solar:next-es-32, solar:next-es-32-usd, solar:next-us-supv
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=0.95cm, inner sep=2pt}, >=Stealth]
+\node[role] (r) at (0,0) {Cable jointer\\(level 3)};
+\node[role] (o) at (4.4,0.75) {Overhead\\linesperson (level 3)};
+\node[role] (e) at (4.4,-0.75) {Power networks engineer (level 4)};
+\draw[->, omCard, thick] (r) -- (o);
+\draw[->, omCard, thick] (r) -- (e);
+\end{tikzpicture}
+\par\smallskip{\small The moves named by England's occupational map; no source read gives the usual years before
+them.}
+\end{omfigure}
+% ledger: cjoint:uk-prog
+
+\section{Related careers}
+
+Overhead line worker (\cref{ch:overhead-line-worker}); electrician (\cref{ch:electrician}); telecom line technician
+(\cref{ch:telecom-line-technician}); pipelayer (\cref{ch:pipelayer}).
+
+\label{ch:cable-jointer:end}

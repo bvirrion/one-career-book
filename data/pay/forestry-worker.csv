@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,forwk:fr-pay minw:fr-smic,"Agreement for forest contractors; at the start the legal minimum, above levels I and II.",
+fr,2-3,12.59,12.59,hour,1820,2026,E,base,forwk:fr-est-2-3 forwk:fr-pay,,"level III, first step, assumed"
+fr,5,12.87,12.87,hour,1820,2026,E,base,forwk:fr-est-5 forwk:fr-pay,,"level III, third step, assumed"
+fr,10,13.3,13.85,hour,1820,2026,E,base,forwk:fr-est-10 forwk:fr-pay,,level IV assumed
+nl,0,2583.56,2583.56,month,12,2026,A,base,forwk:nl-pay forwk:nl-def,"Forestry agreement, group II at the start, group III skilled worker afterwards; holiday allowance left out.",
+nl,2-3,3124.78,3181.22,month,12,2026,A,base,forwk:nl-pay forwk:nl-def,,
+nl,5,3304.98,3304.98,month,12,2026,A,base,forwk:nl-pay forwk:nl-def,,
+nl,10,3364.22,3364.22,month,12,2026,A,base,forwk:nl-pay forwk:nl-def,,
+es,0,17094,17094,year,,2026,S,base,minw:es-smi,"Legal minimum; the forest agreement of Catalonia read here ends in 2022, below it.",
+es,2-3,17094,17094,year,,2026,S,base,minw:es-smi,,
+es,5,19928.65,19928.65,year,,2026,E,base,forwk:es-est-5 forwk:es-cat,,"specialist in a fire crew, table of 2022"
+es,10,21392.97,21392.97,year,,2026,E,base,forwk:es-est-10 forwk:es-cat,,"foreman of a fire crew, table of 2022"
+pt,0,935,935,month,14,2026,A,base,farmp:pt-anefa forwk:pt-jobs,"Agreement of forest and farm contractors: worker, then chainsaw operator or fire crew; 14 payments, meal allowance left out.",
+pt,2-3,980,980,month,14,2026,A,base,farmp:pt-anefa forwk:pt-jobs,,
+pt,5,980,980,month,14,2026,A,base,farmp:pt-anefa forwk:pt-jobs,,
+pt,10,980,980,month,14,2026,A,base,farmp:pt-anefa forwk:pt-jobs,,
+br,0,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,"Regional minimum of Paraná, which names forestry workers.",
+br,2-3,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,,
+br,5,2443,2972,month,13,2026,E,base,forwk:br-est-5 farmp:br-cna,,from the mean of the self-employed in agribusiness to that of employees
+br,10,2972,2972,month,13,2026,E,base,forwk:br-est-10 farmp:br-cna,,mean of employees in agribusiness
+in,0,12636,13962,month,12,2026,E,base,forwk:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",unskilled class assumed
+in,2-3,12636,13962,month,12,2026,E,base,forwk:in-est-2-3 farmp:in-month minw:in-agri,,unskilled class assumed
+in,5,12896,15262,month,12,2026,E,base,forwk:in-est-5 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,10,13988,16562,month,12,2026,E,base,forwk:in-est-10 farmp:in-month minw:in-agri,,skilled class assumed
+id,0,2345695,2345695,month,12,2026,S,base,forwk:id-min,"Legal minimum of the district of Blora, first year of work.",
+id,2-3,2419584,2419584,month,12,2026,E,base,forwk:id-est-2-3 forwk:id-min,,minimum of the district times the seniority of the civil service
+id,5,2495819,2495819,month,12,2026,E,base,forwk:id-est-5 forwk:id-min,,minimum of the district times the seniority of the civil service
+id,10,2739068,2739068,month,12,2026,E,base,forwk:id-est-10 forwk:id-min,,minimum of the district times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,E,base,forwk:sa-est-0 farmp:sa-ordp farmp:sa-ord,"Pay table of government wage earners, ordinary group with farm workers; for Saudi nationals only.","class A, as farm workers, assumed"
+sa,2-3,3250,3560,month,12,2026,E,base,forwk:sa-est-2-3 farmp:sa-ordp farmp:sa-ord,,"class A after two years to class B, assumed"
+sa,5,4280,4280,month,12,2026,E,base,forwk:sa-est-5 farmp:sa-ordp farmp:sa-ord,,"class C, assumed"
+sa,10,5100,5100,month,12,2026,E,base,forwk:sa-est-10 farmp:sa-ordp farmp:sa-ord,,"class C after four years, assumed"
+us,0,33780,33780,year,,2025,E,base,forwk:us-est-0 farmp:us-w2,National wages of forest and conservation workers.,10th percentile
+us,2-3,37440,37440,year,,2025,E,base,forwk:us-est-2-3 farmp:us-w2,,25th percentile
+us,5,43680,43680,year,,2025,E,base,forwk:us-est-5 farmp:us-w2,,median
+us,10,45760,52100,year,,2025,E,base,forwk:us-est-10 farmp:us-w2,,from the 75th percentile to the median of fallers
+uk,0,25775.88,25775.88,year,,2026,S,base,minw:uk-nlw cropf:uk-basis,"Legal minimum for 39 hours a week, then a forest craftsperson of the public forest body, 37 hours.",
+uk,2-3,26959,26959,year,,2026,S,base,forwk:uk-fe,,
+uk,5,26000,32000,year,,2026,E,base,forwk:uk-est-5 forwk:uk-ncs,,from starting to experienced pay by the careers service
+uk,10,32000,32000,year,,2026,E,base,forwk:uk-est-10 forwk:uk-ncs,,"experienced, careers service"

@@ -1,0 +1,261 @@
+% ============================================================================
+% Profile: tyre technician (slug tyre-technician), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8219/7231; UK SOC 2020 8145; US SOC 49-3093; ROME I1604; CBO 9921-15.
+% Scope: tyres and wheels of cars, lorries, farm and building machines, in shops and at the roadside. The rest of the car is the car mechanic's; making tyres is factory work.
+% Pay: the basis of every row is in data/pay/tyre-technician.csv and in the measure box.
+\chapter{Tyre technician}\label{ch:tyre-technician}
+
+\omimg{book2/ai/tyre-technician-main.jpg}{0.76\linewidth}{A lorry tyre is filled from a distance, inside a steel cage.}
+
+\begin{ataglance}
+\glance{The job}{Changes, repairs, balances and checks the tyres and wheels of vehicles.} % ledger: tyret:us-tasks, tyret:nl-tasks
+\glance{Route in}{Training at work, a short course, or an apprenticeship of up to three years.} % ledger: tyret:uk-route, tyret:br-tyre, veh:in-py
+\glance{Licence}{None for the trade.} % ledger: tyret:uk-route, tyret:fr-vi
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1971} (India) to \usd{36646} (the Netherlands); after 10 years from \usd{2489} (India, estimate) to between \usd{43246} and \usd{46196} (the Netherlands).} % ledger: veh:in-py, tyret:nl-tab, tyret:in-est-10
+\glance{Hours}{42 to 44 a week in Britain, on shifts with evenings, weekends and holidays.} % ledger: tyret:uk-hours
+\glance{Status}{Employee of a tyre shop, a fast-fit centre, a garage or a fleet.} % ledger: tyret:uk-tasks, tyret:nl-heavy, veh:pt-ant
+\end{ataglance}
+
+\section{The job}
+
+Four patches of rubber are all that connects a car with the road. The tyre technician looks after them, on cars and lorries, tractors and diggers. A repair has these steps: % ledger: tyret:us-tasks, tyret:uk-big
+
+\begin{itemize}[nosep]
+\item raising the vehicle, taking off the wheel; % ledger: tyret:us-tasks
+\item parting tyre and rim on a machine; % ledger: tyret:us-tasks
+\item looking for the hole, then plugging or patching it; % ledger: tyret:us-tasks
+\item mounting the tyre, with a new valve; % ledger: tyret:us-tasks
+\item filling it to the right pressure; % ledger: tyret:us-tasks, tyret:fr-vi
+\item balancing the wheel, tightening it, checking the rest. % ledger: tyret:us-tasks, tyret:nl-tasks
+\end{itemize}
+
+\paragraph{Where is the leak?} If the eye does not find the hole, water does. The tyre goes into a bath, and a row of bubbles points to the spot. % ledger: tyret:us-tasks
+
+\paragraph{Weights of a few grams.} A machine spins the wheel and shows where it is too light. The technician hammers a small counterweight onto the rim. % ledger: tyret:us-tasks
+
+\paragraph{Aligning the wheels.} Tyres that wear on one side tell of wheels that do not run straight. Setting them right belongs to the job of the more experienced fitters in the Dutch trade. % ledger: tyret:nl-tasks, tyret:nl-grp
+
+\paragraph{Rubber with a radio.} Wheels may carry a sensor for the pressure. It has to be replaced, programmed and introduced to the car. French lorry tyres may have a chip as well, so that a fleet can follow them from a desk. % ledger: tyret:nl-tasks, tyret:fr-vi
+
+\paragraph{Lorries, tractors, diggers.} This is a branch of its own. The tyres are regrooved when the profile gets low, moved from axle to axle, and sorted at the end: use again, retread or recycle. % ledger: tyret:fr-vi, tyret:nl-heavy
+
+\paragraph{Wheels in several parts.} Some lorries and machines have rims made of rings that lock into each other. The tyre is emptied before such a wheel comes off, and the rim is searched for cracks, rust and bends. A dangerous one is taken out of use. % ledger: tyret:uk-split
+
+\paragraph{Going out to the wheel.} A lorry with a burst tyre cannot come to the shop. The fitter loads the service van, drives out, makes the place safe and works alone. % ledger: tyret:nl-heavy, tyret:fr-vi
+
+\paragraph{Advice at the counter.} How many kilometres are left, which tyre suits a van that is always full, can this hole be mended? Dutch fitters are expected to look further than the question of the customer. % ledger: tyret:nl-tasks, tyret:nl-heavy, tyret:nl-adv
+
+\paragraph{More than tyres.} Fast-fit centres also look at batteries, lights, exhausts and brakes, and sell what the check brings to light. % ledger: tyret:uk-tasks, tyret:fr-sr
+
+\input{parts/book2/people/tyre-technician} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible first Saturday of November in a tyre shop in a small town near Utrecht. % ledger: tyret:nl-load
+
+\paragraph{Eight o'clock.} Frost on the fields, and eleven cars at the gate. Everybody has thought of winter tyres on the same night. % ledger: tyret:nl-load
+
+\paragraph{Rhythm.} Lift up, five nuts off, wheel down, wheel up, five nuts on. Two fitters work on one car and hardly speak. By ten they have done nine. % ledger: tyret:us-tasks
+
+\paragraph{A surprise.} In the tread of a summer tyre sits a screw, in the next one half a key. The owner has been looking for that key since August. % ledger: tyret:us-tasks
+
+\paragraph{Soup.} Standing up, because of the queue. % ledger: tyret:us-ctx
+
+\paragraph{One o'clock, the telephone.} A lorry on the hard shoulder, rear axle, outer tyre in shreds. Compressor, jack, cones, a new tyre of nearly sixty kilos. The older fitter takes the van. % ledger: tyret:nl-heavy, tyret:nl-load
+
+\paragraph{On the roadside.} Cones first, coffee never. The lorries that pass push the air like a hand. An hour later the driver signs with cold fingers. % ledger: tyret:nl-heavy
+
+\paragraph{Six o'clock.} Four hundred wheels stand in the rack with a name on each. Hands under warm water. Nobody lifts anything until Monday. % ledger: tyret:nl-load
+
+\section{Routes in}
+
+The trade can be learnt at work. The Brazilian course asks only for primary school, and France and Britain have a certificate or an apprenticeship. % ledger: tyret:br-tyre, tyret:fr-vi, tyret:uk-route
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Helper in\\a garage};
+\node[box] (sec) at (0,1.1) {Lower\\secondary school};
+\node[box] (tr) at (4.6,-1.1) {Training\\at work};
+\node[box] (sch) at (4.6,1.1) {Short course\\or first job};
+\node[box] (op) at (9.2,0) {Tyre\\technician};
+\node[box] (al) at (13.5,1.1) {All-round\\technician};
+\node[box] (sv) at (13.5,-1.1) {Shop\\supervisor};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small The handbook of the Dutch trade has four steps, from assistant to specialist.}
+\end{omfigure}
+% ledger: tyret:nl-grp, tyret:uk-next, tyret:uk-hse
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & training at work, or vehicle \loc{CAP}; then the trade's certificate for lorry tyres & 2 y for the \loc{CAP} & \loc{CAP}: lower secondary school \\ % ledger: tyret:fr-vi, stappr:fr-pfmp-cap
+Netherlands & assistant in a tyre shop, or \loc{mbo} level 2 for vehicles & 1--2 y & \loc{vmbo} diploma for the \loc{mbo} \\ % ledger: tyret:nl-grp, veh:nl-bas
+Spain & \loc{Técnico en Electromecánica de Vehículos Automóviles} & \num{2000} h & lower secondary certificate \\ % ledger: veh:es-em, elec:es-cut-and25
+Portugal & apprentice in a tyre station, then fitter & up to 2 y & the employer's choice \\ % ledger: tyret:pt-app
+Brazil & short course for tyre repair, alignment and balancing & 160 h & primary education completed \\ % ledger: tyret:br-tyre
+India & hire as a helper, then tyreman & --- & the employer's choice \\ % ledger: veh:in-py
+Indonesia & vocational secondary school (SMK), light vehicles & 3 y & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, vehicles & 3 y & intermediate school \\ % ledger: elec:sa-tvtc-inst
+United States & hire and training on the job & --- & the employer's choice \\ % ledger: tyret:us-tasks, tyret:us-emp
+United Kingdom & apprenticeship as autocare technician (level 2), or a course in tyre fitting & up to 3 y & usually some GCSEs \\ % ledger: tyret:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Brazil: 160 hours.} The course covers cold and hot repairs, inner tubes, balancing, alignment and help at the roadside. The town of São Miguel do Araguaia asks for such a course when it hires. % ledger: tyret:br-tyre, tyret:br-req
+
+\paragraph{France: a certificate for the heavy end.} The trade has one for the tyres of lorries, farm machines and diggers, with breakdown jobs done alone. A vehicle certificate is advised first. % ledger: tyret:fr-vi
+
+\paragraph{Netherlands: four steps on paper.} The job handbook says what an assistant, a basic, an all-round and a specialist technician can do. The step decides the pay group. % ledger: tyret:nl-grp
+
+\paragraph{Britain: wide rather than deep.} The apprenticeship for autocare technicians covers tyres, exhausts, brakes and batteries. It takes up to three years. % ledger: tyret:uk-route, tyret:uk-tasks
+
+\paragraph{Portugal: named in the agreement.} The Madeira agreement lists a tyre fitter and a specialised one. In haulage a tyre fitter mounts and removes tyres and repairs punctures. % ledger: tyret:pt-mad, veh:pt-antd
+
+\paragraph{What the assistant meets.} The Dutch handbook lists balancing, cleaning hubs and rims, repairs and a last check. The assistant is in the lowest pay group, A. % ledger: tyret:nl-tasks, tyret:nl-grp
+
+\paragraph{Moving between countries.} The work is alike. For the service van a driving licence that counts in the country is needed, and in France or Britain a local vehicle certificate helps. % ledger: tyret:us-tasks, tyret:nl-heavy
+
+\section{How selective it is, and where to study}
+
+A beginner is taken on without a diploma for this trade: the Dutch job handbook starts with an assistant, and the Brazilian course with primary school. The French certificate for lorry tyres comes later, after a vehicle certificate. % ledger: tyret:nl-grp, tyret:br-tyre, tyret:fr-vi
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & tyre firms, vocational schools, apprentice centres & lower secondary school for the \loc{CAP} \\ % ledger: tyret:fr-vi, stappr:fr-app-age
+Netherlands & tyre shops and \loc{mbo} schools & \loc{vmbo} diploma for the \loc{mbo} \\ % ledger: veh:nl-bas, tyret:nl-grp
+Spain & vocational schools & lower secondary certificate \\ % ledger: veh:es-em, elec:es-cut-and25
+Portugal & tyre stations and hauliers & hired as an apprentice \\ % ledger: tyret:pt-app, veh:pt-ant
+Brazil & technical institutes & primary education completed \\ % ledger: tyret:br-tyre
+India & workshops & none found \\ % ledger: veh:in-py
+Indonesia & vocational secondary schools & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & industrial secondary institutes & intermediate school \\ % ledger: elec:sa-tvtc-inst
+United States & tyre shops and fleets & the employer's choice \\ % ledger: tyret:us-emp, tyret:us-tasks
+United Kingdom & fast-fit centres with a training provider; colleges & usually some GCSEs \\ % ledger: tyret:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands has an agreement for the tyre trade alone, and Madeira one that names the tyre fitter; the Spanish figures are the specialist's in the workshops of Navarra (\textsf{A}). Brazil is one town's own tyre repairer, India the legal minimum of a tyreman in Puducherry, Indonesia the minimum for the tyre industry near Jakarta, and Saudi Arabia a public scale (\textsf{S}). Britain and the United States are estimates from surveys (\textsf{E}). France is the survey band, by age, of all semi-skilled workers in metal and repair, after a start at the legal minimum (\textsf{E}); after two years its row says nothing more about experience. % ledger: tyret:nl-tab, tyret:pt-mad, veh:es-nav, veh:br-sma, veh:in-py, veh:id-tyre, indpay:sa-b, tyret:uk-ashe, tyret:us-oes, tyret:fr-bts, tyret:fr-pcs, minw:fr-smic
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/tyre-technician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{tyre-technician}{Gross pay of tyre technicians by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{Netherlands: heavy pays more.} The fitter for lorry tyres stands in group D, the one for car tyres in group B. At the last step D has about \eur{340} a month more. % ledger: tyret:nl-grp, tyret:nl-top
+
+\paragraph{United States: below the mechanic.} Half of the tyre repairers earned more than \usd{37710} in 2025, against \usd{50620} for car mechanics. % ledger: tyret:us-oes, carme:us-oes
+
+\paragraph{Portugal: a small step with a name.} On Madeira a specialised fitter has \eur{37} a month more than a plain one. The foreman has \eur{10} on top of that. % ledger: tyret:pt-mad
+
+\paragraph{France: specialists at step 6.} A tyre operator starts at step 3 of the trade's ladder, \eur{1936} a month. The certificate for lorry tyres leads to step 6, \eur{2005}. These are minimum rates; the survey in the table counts what was really paid. % ledger: veh:fr-rnq, veh:fr-sal, tyret:fr-vi, tyret:fr-bts
+
+\paragraph{Brazil: a thousand reais.} The town in Goiás pays its tyre repairer \num{3200} reais a month and its mechanic \num{4200}. % ledger: veh:br-sma
+
+\paragraph{India: just above the helper.} A tyreman's legal minimum in Puducherry is \num{14701} rupees a month, a helper's \num{14316}. % ledger: veh:in-py
+
+\paragraph{Britain: a flat start.} A quarter of the full-time tyre, exhaust and windscreen fitters earned less than \gbp{26879} in 2025, and a quarter more than \gbp{37246}. % ledger: tyret:uk-ashe
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+Percentages are answers of US tyre repairers. % ledger: tyret:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Unheated halls.} 95\,\% work in them every day. % ledger: tyret:us-ctx
+\item \textbf{Weather.} 65\,\% are outdoors every day. % ledger: tyret:us-ctx
+\item \textbf{Dirt and dust.} 61\,\% meet them daily. % ledger: tyret:us-ctx
+\item \textbf{Cuts and burns.} 60\,\% have them daily. % ledger: tyret:us-ctx
+\item \textbf{Awkward positions.} 56\,\% daily. % ledger: tyret:us-ctx
+\end{itemize}
+
+\paragraph{Weight, again and again.} In the season a Dutch car-tyre fitter handles 5 to 15 kilos up to sixty times a day. With lorry tyres it can be 60 kilos, some twenty times. % ledger: tyret:nl-load
+
+\paragraph{What hurts most often.} Nearly half of the reported accidents in Britain come from lifting. Another quarter come from tools, above all tyre levers. % ledger: tyret:uk-hse
+
+\paragraph{What kills.} The sidewall of a lorry tyre holds back a force of more than 34 tonnes. If it bursts, the blast flies out at an angle of up to 45 degrees. Many people have died this way. % ledger: veh:uk-tyr
+
+\paragraph{Distance and a cage.} So the hose is long, the fitter stands aside, and the wheel sits in a cage or a clamp. Air goes in gently until the edge of the tyre sits right. Nobody walks away while it fills. % ledger: veh:uk-tyr, veh:uk-whl
+
+\paragraph{Very large tyres.} Those of farms and quarries may not fit into any cage, and each job needs its own plan. % ledger: tyret:uk-big
+
+\paragraph{Protection.} 94\,\% of the US repairers wear protective equipment daily. Half of them have great heat or cold every day, and half stand almost all the time. % ledger: tyret:us-ctx
+
+\paragraph{The week.} 44\,\% work more than 40 hours. British technicians have 42 to 44, with evenings, weekends and holidays on shifts. % ledger: tyret:us-ctx, tyret:uk-hours
+
+\paragraph{Jobs.} The United States had \num{112200} tyre repairers in 2025. % ledger: tyret:us-emp
+
+\section{Where it leads}
+
+\paragraph{All-round technician.} Aligns wheels, sets sensors, advises customers and helps younger colleagues. % ledger: tyret:nl-grp, tyret:nl-tasks
+
+\paragraph{Lorry and machine tyres.} Heavier, outdoors, more independent, and better paid in the Netherlands. % ledger: tyret:nl-heavy, tyret:nl-grp
+
+\paragraph{Car mechanic.} A fitter who also learns brakes and suspension can move over to general repairs. % ledger: tyret:uk-next, tyret:uk-tasks
+
+\paragraph{Supervisor or manager of a centre.} The British careers service names both posts. In a Brazilian town the tyre repairer already keeps the stock of tyres. % ledger: tyret:uk-next, veh:br-smat
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Assistant};
+\node[role] (op) at (4.7,0) {Tyre\\technician};
+\node[role] (st) at (9.4,0) {All-round\\technician};
+\node[role] (sv) at (13.6,0) {Shop\\supervisor};
+\node[lat] (sm) at (0,-1.6) {Heavy vehicle\\tyres};
+\node[lat] (qc) at (4.7,-1.6) {Car\\mechanic};
+\node[lat] (sa) at (9.4,-1.6) {Parts\\sales};
+\node[lat] (ow) at (13.6,-1.6) {Trainer};
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {4 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {6 mo} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {2 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where tyre technicians come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: tyret:nl-grp, tyret:uk-next, tyret:uk-route
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Car mechanic (\cref{ch:car-mechanic}): starts where the wheel ends.
+\item Vehicle body repairer (\cref{ch:vehicle-body-repairer}): the same yard, after a harder knock.
+\item Warehouse operative (\cref{ch:warehouse-operative}): also lifts, stacks and counts, without the compressed air.
+\item Plastics moulding technician (\cref{ch:plastics-moulding-technician}): shapes materials like rubber in a press.
+\end{itemize}
+\label{ch:tyre-technician:end}

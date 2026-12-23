@@ -1,0 +1,231 @@
+@@slug window-cleaner
+@@title Window cleaner
+@@prefix wincl
+@@job_en a window cleaner
+@@paywho an employed window cleaner
+@@codes ISCO-08 9123 Window cleaners; RNCP41326; RNCP39398; ROME K2202; SOC 2020 9221; CBO 5143-05 and 5143-15
+@@shared `study-security-cleaning-pay.md` (`cleanpay`), `minw`, `indpay`, `hosp`, `leis`
+@@sources
+UK-NCS-CL | National Careers Service, cleaner (window cleaning included) | https://nationalcareers.service.gov.uk/job-profiles/cleaner
+UK-HSE-WIN | Health and Safety Executive, working at height whilst window cleaning | https://www.hse.gov.uk/cleaning/topics/window-cleaning.htm
+UK-HSE-ACC | Health and Safety Executive, specialist access equipment | https://www.hse.gov.uk/cleaning/topics/special-access-equip.htm
+UK-HSE-POLE | Federation of Window Cleaners and Health and Safety Executive, safety in window cleaning using water-fed pole systems, 31 March 2026 | https://www.hse.gov.uk/cleaning/assets/docs/window-cleaners-best-practice-guide.pdf
+FR-RNCP-CQP | France compétences, RNCP41326, CQP Laveur de vitres | https://www.francecompetences.fr/recherche/rncp/41326/
+FR-RNCP-CQPH | France compétences, RNCP39398, CQP Laveur de vitres spécialisé travaux en hauteur | https://www.francecompetences.fr/recherche/rncp/39398
+US-WA-CLASS | Washington State, classified job specification 678E, Window Washer | https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/882/
+US-WA-PAY | Washington State, general service salary schedule for represented employees, 1 July 2026 | https://ofm.wa.gov/wp-content/uploads/2026/06/GS_2026Jul1_Represented.pdf
+US-WA-WAC | Washington Administrative Code 296-878-11005, train workers to use window-cleaning equipment | https://app.leg.wa.gov/WAC/default.aspx?cite=296-878-11005
+US-CA-3282 | California, Title 8, section 3282, general requirements for all window cleaning operations | https://dir.ca.gov/Title8/3282.html
+BR-NR35 | Brazil, regulatory standard NR-35, work at height (text of 2023) | https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/NR35atualizada2023.pdf
+BR-FACH | Brazil, Ministry of Labour, booklet on safety in the maintenance of facades, 2018 | https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/CARTILHA_SEGURANCA_EM_MANUTENCAO_DE_FACHADAS.pdf
+SA-SUN | Ministry of Human Resources and Social Development (Saudi Arabia), ban on work under the sun, 2025 | https://www.hrsd.gov.sa/en/media-center/news/%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%86-%D8%AA%D8%AD%D8%AA-%D8%A3%D8%B4%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D9%85%D8%B3-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%85%D9%86%C2%A015-%D9%8A%D9%88%D9%86%D9%8A%D9%88%C2%A02025
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+NL-SCHCAO | FNV, cao Schoonmaak- en Glazenwassersbedrijf 1 July 2024 to 30 June 2026 | https://www.fnv.nl/getmedia/be1a3dee-1a1f-4981-890e-cfb808605853/319-schoonmaak-en-glazenwassersbedrijf-cao-01-07-2024-tm-30-06-2026-v03102025.pdf?ext=.pdf
+ES-BOPA | Boletín Oficial del Principado de Asturias, 2026-05246, agreement for the cleaning of buildings and premises 2026--2027 | https://www.asturias.es/bopa/2026/06/29/2026-05246.pdf
+@@rows
+uk-tasks | United Kingdom, tasks: windows, shop fronts and other glass; ladders, water-fed poles, mobile platforms; no set entry requirements; for tall buildings training in rope access or in operating a platform helps, not essential | text | text | UK-NCS-CL
+uk-hours | United Kingdom, cleaners: 34 to 42 hours a week; own business possible with experience | 34--42 | hours a week | UK-NCS-CL
+hse-avoid | United Kingdom: work at height must be avoided where reasonably practicable, by telescopic water-fed poles or cleaning from the inside; then a place already safe, such as a balcony; then suitable equipment; then equipment that limits a fall; also for the self-employed if others are put at risk | text | text | UK-HSE-WIN
+hse-client | United Kingdom: the work is planned with the client, who knows whether the building allows cleaning from the inside; people at height need the right skills, knowledge and experience | text | text | UK-HSE-WIN
+hse-rope | United Kingdom, tall buildings: rope access, travelling ladders, gantries, cradles; the owner of the building gives instructions, certificates, an emergency and rescue plan; site-specific training | text | text | UK-HSE-ACC
+pole-24 | United Kingdom, water-fed pole: telescopic pole with a brush and purified water, cleans up to 24 metres from the ground; the lightest pole that reaches the top of the window | 24 | metres | UK-HSE-POLE
+pole-dont | United Kingdom, not with a pole: high winds, thunder, near overhead power lines, defective pole; dangers: trailing hoses, wet or icy ground, a falling pole, overloaded vehicles, legionella in badly kept tanks | text | text | UK-HSE-POLE
+pole-lone | United Kingdom: a lone worker should have contact with somebody at least every hour; high-visibility clothing near traffic; area cordoned off as wide as the pole is high; check of the pole before use, weekly cleaning, inspection every three months | 1; 3 | hour; months | UK-HSE-POLE
+pole-body | United Kingdom: poor technique with the pole can bring disorders of muscles and joints; fitness and medical history of the operator to be considered | text | text | UK-HSE-POLE
+uk-ashe | United Kingdom, window cleaners, full-time employees, 2025: mean 29,137.2; no median published, few employees in the survey | 29137.2 | GBP a year | UK-ASHE-14
+uk-est | Estimate, United Kingdom: halfway between the legal minimum (24,784.50) and the mean; the mean times the ratio of upper quartile to median of all cleaners (27,993.9 / 24,173.8) | 26961; 33742 | GBP a year | UK-ASHE-14
+fr-cqp | France, certificate window cleaner: tells users what will happen, takes complaints, plans the round by weather, distance and time, examines glass and frames, chooses products, marks off the zone, washes, tidies, checks the result; works on the level, from a low rolling platform and with a pole; enough French to read technical papers | text | text | FR-RNCP-CQP
+fr-rate | France, the same: 57 holders in 2022, 82 in 2023, 26 in 2024; of those of 2022, 82 % in work after six months, 76 % in the trade, 78 % in it after two years | 57; 82; 26; 82; 76; 78 | persons; % | FR-RNCP-CQP
+fr-high | France, certificate for work at height: options rolling scaffold, mobile platform, suspended cradle; placed in the agreement at grade ATQS 1; 56 holders in 2022, 82 % in work after six months; replaced by the general certificate | 56; 82 | persons; % | FR-RNCP-CQPH
+fr-year | Placed by this book, France: qualified agent (AQS 1) on hiring, AQS 3 after two and three years, ATQS 1 after five, ATQS 2 after ten, columns A and B | 12.70--14.16 | EUR an hour | FR-RNCP-CQPH
+nl-train | Netherlands: basic training in window cleaning (contribution of 825 euros to the employer), further modules for rolling scaffold and suspended ladder (440), aerial platform (at most 220); hours of course and examination are paid | 825; 440; 220 | EUR | NL-SCHCAO
+nl-frost | Netherlands: no work outdoors with water after a night below -3 degrees or below -0.5 between 7 and 9 in the morning, on ice, or for work at height when wind force 6 or more is announced; pay goes on, partly through the unemployment fund | -3; -0.5; 6 | degrees; degrees; Beaufort | NL-SCHCAO
+nl-place | Placed by this book, Netherlands: window cleaner I, group 2, steps 1, 3 and 4; window cleaner II, group 3, last step, from five years | 2648; 2827; 2915; 3036 | EUR a month | NL-SCHCAO
+es-place | Placed by this book, Spain, Asturias: work with danger as specialised labourer, 43.00 x 455 days, 11.68 x 15 more after three years; from five years as specialist, 48.31 x 455, 12.98 x 15 for each three years | 19565; 19740.20; 22175.75; 22565.15 | EUR a year | ES-BOPA
+br-nr35 | Brazil, standard NR-35: work more than 2 metres up with a risk of falling; training of at least 8 hours before the first job, repeated every two years; medical fitness; an analysis of risks before each work | 2; 8; 2 | metres; hours; years | BR-NR35
+br-cord | Brazil, the same, rope access: at least two workers, one of them the supervisor; certified workers, tied to two ropes with separate anchorages; stopped at once in winds above 40 km an hour | 2; 2; 40 | workers; ropes; km an hour | BR-NR35
+br-fach | Brazil, booklet of 2018: many accidents in the maintenance of facades, most of them falls from scaffolds, then electric shocks; reasons: no plan, no training, lowest price, haste; ropes inspected before each use; suspended chair for one person | text | text | BR-FACH
+us-class | United States, Washington State, title Window Washer: washes windows and door glass inside and outside; ladders, window jacks, scaling equipment, safety belts, extension poles, hydraulic lift; removes paint and stains; moves furniture; looks after the equipment; able to work above ground on the outside of buildings; pay range 34 since 1 July 2025, before that 31 | 34; 31 | range | US-WA-CLASS
+us-pay | United States, Washington State, range 34 from 1 July 2026, steps A to M: 38,340; 39,036; 39,924; 40,836; 41,820; 42,780; 43,836; 44,856; 45,924; 47,004; 48,048; 49,296; 50,412 | 38340--50412 | USD a year | US-WA-PAY
+us-place | Placed by this book, United States: step A on hiring, C and D after two and three years, F after five, K after ten | 38340; 39924; 40836; 42780; 48048 | USD a year | US-WA-PAY
+us-train | United States, Washington State: training before the first use of the equipment: care, inspection, anchorages, safe conditions, rescue; more for belts, boatswain's chairs and rope descent, for instance the effect of wind; name, date and subjects recorded | text | text | US-WA-WAC
+us-ca | United States, California: only trained employees on scaffolds and boatswain's chairs; no passing from one sill to the next outside without a belt fixed; no standing on a slippery sill; equipment of the building inspected every 12 months; written operating procedures for some buildings of 36 feet or more | 12; 36 | months; feet | US-CA-3282
+sa-sun | Saudi Arabia: no work under the sun in private firms from 12 to 15 between 15 June and 15 September 2025 | 12--15 | hours | SA-SUN
+in-est | Estimate, India: placed at semi-skilled, later skilled level of Karnataka's minimum wages (leis:in-kar), zones 3 to 1 | 21251.30; 25714.07; 23376.43; 28285.47 | INR a month | US-WA-CLASS
+sa-est | Estimate, Saudi Arabia: placed at class B of the government's wage scale (hosp:sa-cells), where workers of the ordinary group enter with three years' experience, steps 1, 3, 4, 6 and 11 | 3560; 3890; 4055; 4385; 5210 | SAR a month | SA-SUN
+pole-leg | United Kingdom, water-fed pole: bacteria of legionnaires' disease can multiply in tanks and filters above 20 degrees; filters replaced, system disinfected, tank emptied when it stands idle for more than three days in summer | 20; 3 | degrees; days | UK-HSE-POLE
+pole-gear | United Kingdom: insulated or glass-fibre poles near railways and power stations; safety shoes; a hard hat where parts of the building may come loose; a short pole of up to 3 metres may be used from a platform | 3 | metres | UK-HSE-POLE
+pole-why | United Kingdom: window cleaners used ladders, platforms, scaffolds and ropes in the past; poles have markedly reduced falls from heights in the trade | text | text | UK-HSE-POLE
+nl-over | Netherlands: when a contract for window cleaning passes to another firm, the new firm must make an offer to two workers for 3,344 to 5,015 hours of window cleaning a year, and to one more for each further 1,672 hours | 3344; 2; 1672 | hours; workers; hours | NL-SCHCAO
+fr-sell | France, certificate: the cleaner also notices extra work that a client may need and tells the manager, who makes the offer; checks the time planned for the job and warns of differences | text | text | FR-RNCP-CQP
+pole-comp | United Kingdom, competence of a pole user: daily check before use, manual handling, ground and weather conditions, cordoning off, common hazards; training or supervision until competence is reached | text | text | UK-HSE-POLE
+@@pay
+@fr|hour|1820|2026|Agreement of cleaning firms, April 2026, qualified, then highly qualified agent, 35 hours a week, columns A and B.
+0 12.70,12.91 A fr-year cleanpay:fr-3043
+2-3 12.92,13.16 A fr-year cleanpay:fr-3043
+5 13.17,13.39 A fr-year fr-high cleanpay:fr-3043
+10 13.91,14.16 A fr-year cleanpay:fr-3043
+@nl|month|12|2026|Agreement of cleaning firms, July 2026, window cleaner I in group 2, then II in group 3, 38 hours a week.
+0 2648 A nl-place cleanpay:nl-sch cleanpay:nl-sch-jobs
+2-3 2827,2915 A nl-place cleanpay:nl-sch
+5 3036 A nl-place cleanpay:nl-sch cleanpay:nl-sch-jobs
+10 3036 A nl-place cleanpay:nl-sch
+@es|year||2026|Agreement of Asturias, specialised labourer, then specialist, 455 days' pay a year, with seniority.
+0 19565 A es-place cleanpay:es-limp
+2-3 19565,19740.20 A es-place cleanpay:es-limp-extra
+5 22175.75 A es-place cleanpay:es-limp
+10 22565.15 A es-place cleanpay:es-limp-extra
+@pt|month|14|2026|Agreement of cleaning firms, window cleaner, level V; one amount for all years.
+0 950 A cleanpay:pt-fs
+2-3 950 A cleanpay:pt-fs
+5 950 A cleanpay:pt-fs
+10 950 A cleanpay:pt-fs
+@br|month|13|2025|Agreement of service firms of Rio de Janeiro, March 2025: window cleaner to facade cleaner on ropes, without the extra for danger.
+0 1730.75 A cleanpay:br-seac
+2-3 1730.75,2205.12 A cleanpay:br-seac
+5 1730.75,2205.12 A cleanpay:br-seac
+10 1730.75,2205.12 A cleanpay:br-seac
+@in|month|12|2026|From the legal minimum in Karnataka, May 2026, semi-skilled, later skilled level, zones 3 to 1.
+0 21251.30,25714.07 E in-est leis:in-kar|the semi-skilled level
+2-3 21251.30,25714.07 E in-est leis:in-kar|the semi-skilled level
+5 23376.43,28285.47 E in-est leis:in-kar|the skilled level
+10 23376.43,28285.47 E in-est leis:in-kar|the skilled level
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Government wages scale for Saudis, class B, in which this book places the job.
+0 3560 E sa-est hosp:sa-cells|class B, step 1
+2-3 3890,4055 E sa-est hosp:sa-cells|class B, steps 3 and 4
+5 4385 E sa-est hosp:sa-cells|class B, step 6
+10 5210 E sa-est hosp:sa-cells|class B, step 11
+@us|year||2026|Window washer of Washington State, pay range 34, steps placed by this book.
+0 38340 S us-pay us-class
+2-3 39924,40836 S us-place us-pay
+5 42780 S us-place us-pay
+10 48048 S us-place us-pay
+@uk|year||2025|Legal minimum of April 2026, then the mean of full-time employed window cleaners.
+0 24784.50 S hosp:uk-nlw-year
+2-3 26961 E uk-est uk-ashe|halfway between the legal minimum and the mean
+5 29137.2 O uk-ashe
+10 33742 E uk-est uk-ashe|the mean with the spread of all cleaners
+@@people
+window cleaners
+28/70/48, 36/84/60, 26/76/51, 28/76/52, 18/62/38
+{94}{12}{98}{12}
+outdoor work, often alone and at a height; a calm temper and a sense of space count, schooling hardly.
+@@img
+window-cleaner-pole
+A window cleaner washes the upper windows of a house with a water-fed pole.
+On a quiet residential street in Leeds after rain, a window cleaner, a woman in her thirties of South Asian origin in a dark waterproof jacket, high-visibility vest and boots, stands on the pavement and guides a long telescopic brush pole with clear water running down a first-floor window; a hose leads to a plain white van with open doors, two small warning cones beside the hose.
+@@glance
+The job: Cleans windows, frames and glass facades, from the ground or from a height. {{uk-tasks, us-class}}
+Route in: No diploma for most jobs; training for ladders, platforms and ropes. {{uk-tasks, us-train, br-nr35}}
+Hours: 34 to 42 a week in the UK, 38 in the Dutch agreement. {{uk-hours, cleanpay:nl-sch}}
+Height: Poles reach 24 metres from the ground; above that come platforms, cradles and ropes. {{pole-24, hse-rope}}
+Weather: Frost, ice and strong wind stop the work. {{nl-frost, pole-dont}}
+Status: Employee of a cleaning firm or independent with a round of customers. {{uk-hours, hse-avoid}}
+@@job
+A window cleaner washes glass, frames and facades. How to reach the glass without danger is decided first, and the method of washing follows from it. {{us-class, fr-cqp, hse-avoid}}
+- Homes: a round of houses, often with pole and van. {{uk-tasks, pole-24}}
+- Shops: glass fronts at street level. {{uk-tasks}}
+- Offices: windows inside and outside, partitions, furniture moved aside. {{us-class}}
+- Towers: a cradle or ropes, with a rescue plan. {{hse-rope}}
+- Stains: paint and old dirt taken off the glass. {{us-class}}
+- Equipment: poles, belts and ladders checked before use. {{pole-lone, us-class}}
+P Water without soap. :: A water-fed pole carries a brush and purified water. It cleans windows up to 24 metres high while the cleaner stays on the ground. The rule is to take the lightest pole that reaches the top of the glass. {{pole-24}}
+P First question: must anybody go up? :: British law puts the methods in an order. First comes work from the ground or from inside; then a place that is already safe, such as a balcony; then a suitable platform; and last a belt that stops a fall. {{hse-avoid}}
+P Ropes and cradles. :: On tall buildings the owner supplies much of the equipment. The cleaners need its papers, its instructions, training on that very site and a plan for a rescue. {{hse-rope}}
+P Before the first wipe. :: The French certificate asks for a round planned by weather, distance and time, for a look at the glass and the frames, and for a zone marked off for passers-by. {{fr-cqp}}
+P After the last one. :: The cleaner checks the result, puts the material in order and passes on what the client said. {{fr-cqp}}
+P Two grades of window. :: In Spain an ordinary cleaner washes windows from the inside and shop fronts; work that brings danger stands in a higher grade. Dutch and French agreements also place window cleaners above other cleaners. {{cleanpay:es-limp-def, cleanpay:nl-sch-jobs, fr-high}}
+P Facades. :: Dutch firms have three grades of facade cleaner, who also remove graffiti. In Rio de Janeiro those who hang on ropes have a grade of their own. {{cleanpay:nl-sch-jobs, cleanpay:br-seac}}
+P Why the pole won. :: Window cleaners used to work from ladders, scaffolds and ropes. The British federation of the trade says that poles have markedly reduced falls. They bring dangers of their own: hoses to trip over, wet ground, a pole that drops. {{pole-why, pole-dont}}
+P Eyes open for the client. :: The French cleaner compares the time planned with what the glass really needs, and tells the manager about extra work that the client may want. {{fr-sell}}
+@@day
+P Seven o'clock. :: She reads the forecast: no frost, wind from noon. The tall windows of the school go to the top of the list, the shops to the end. {{fr-cqp, nl-frost}}
+P Half past seven. :: At the school she sets out cones and warning signs, looks over the pole section by section and runs the hose along the wall, away from the path. {{pole-lone, pole-dont}}
+P Nine o'clock. :: Frames first, then the glass from top to bottom, then a last rinse. She keeps her shoulders low and changes hands. {{pole-body, pole-24}}
+P Half past eleven. :: The wind rises earlier than announced. She lowers the pole, telephones the office and drives to the shops, where she works with squeegee and cloth at eye level. {{pole-dont, pole-lone}}
+P Three o'clock. :: The baker asks about the sign above the door. She takes a picture, notes the height and sends it to the manager for a price. {{fr-cqp}}
+@@routes
+Nobody asks for a school diploma. What counts is training for each way of getting up: pole, ladder, platform, cradle, rope. {{uk-tasks, us-train, nl-train}}
+@@fig
+School,/any level
+Basic training/in glass and/safe work
+Window/cleaner
+Certificate/for window/cleaning
+Platform,/cradle and/rope access
+Each new way of reaching the glass asks for a course of its own.
+nl-train, br-nr35, fr-cqp, us-train, fr-high
+@@table
+fr | CQP \loc{Laveur de vitres} (certificate of the trade), or training by the employer | \nodata | enough French to read technical papers | fr-cqp
+nl | \loc{Basisvakopleiding Glasbewassing} (basic training), then modules for scaffold and platform | within 12 months of hiring | course hours are paid | nl-train, cleanpay:nl-sch-rules
+es | none; practice for the specialised grades | none | none | cleanpay:es-limp-def
+pt | \nodata | \nodata | \nodata | cleanpay:pt-fs
+br | training for work above 2 metres | 8 hours | medical fitness; repeated every two years | br-nr35
+in | none found; placed as semi-skilled work | none | none found | in-est
+id | national standard for cleaning services, six levels | \nodata | none found | clnr:id-skkni, clnr:id-kkni
+sa | none found | none | no outdoor work at midday in summer | sa-sun
+us | training by the employer | before first use of the equipment | recorded in writing in Washington State | us-train, us-ca
+uk | none; training for ropes and platforms helps | none | competence for work at height | uk-tasks, hse-client
+@@move
+P Moving between countries. :: No country was found to ask for a personal licence. Training for heights is another matter: Brazil and the state of Washington want it before the first job, in the form that their own rules describe. In Europe the courses belong to the trade: the French certificate is made for French firms, the Dutch one for the Dutch agreement. {{br-nr35, us-train, fr-cqp, nl-train}}
+@@select
+The ability to work above the ground on the outside of a building is the one quality that Washington State names. British law wants the right skills, knowledge and experience for work at height. {{us-class, hse-client}}
+P France. :: Few people take the certificate: 57 in 2022, 82 in 2023, 26 in 2024. Of those of 2022, 82\,\% were in work after six months, and 78\,\% were in the trade after two years. {{fr-rate}}
+P Netherlands. :: The training fund of the trade pays the employer \eur{825} towards the basic training, \eur{440} for scaffold and suspended ladder and up to \eur{220} for the aerial platform. The hours of the course and the examination are paid as work. {{nl-train}}
+P Brazil. :: Anybody who works more than two metres up needs eight hours of training before the first job and again every two years, and a doctor's statement of fitness. {{br-nr35}}
+P United States. :: In Washington State the training covers inspection, anchorages and rescue. Those who hang in a chair or on a rope also learn what the wind does to them. {{us-train}}
+P United Kingdom. :: No qualification is asked for. Courses in rope access or in operating a platform help on tall buildings. {{uk-tasks}}
+P On the job. :: The British guide names what a pole user has to show: the daily check, lifting and carrying, judging the ground and the weather, closing off the area. Gaps are filled by training or by working under supervision. {{pole-comp}}
+@@measure
+Base pay of \textbf{employees}, full-time, without extras for danger or weather. Many window cleaners work for themselves; their income is not shown. France, the Netherlands, Spain, Portugal and Brazil show the agreements of cleaning firms, with grades and years placed by this book. The United States shows the window washer of Washington State. The British survey gives only a mean, from few answers. India, Indonesia and Saudi Arabia are estimates from legal minimums and the state's scale. Figures marked \textsf{E} are estimates. {{fr-year, nl-place, es-place, cleanpay:pt-fs, cleanpay:br-seac, us-place, uk-ashe, uk-est, in-est, indpay:id-est-0, sa-est, hse-avoid}}
+@@paytext
+P Danger pay. :: In Rio de Janeiro a window cleaner on a scaffold more than 2.5 metres up receives an extra for danger, and so does the facade cleaner on ropes. Asturias pays 20\,\% more for dangerous work. {{cleanpay:br-seac-x, cleanpay:br-seac, cleanpay:es-limp-extra}}
+P Above other cleaners. :: In the Netherlands a window cleaner begins at \eur{2648} a month, a general cleaner at \eur{2556}. In Portugal the difference is \eur{25}: \eur{950} against \eur{925}. {{cleanpay:nl-sch, cleanpay:nl-sch-jobs, cleanpay:pt-fs}}
+P United States. :: Washington State moved the job up three pay ranges in July 2025. The range now runs from \usd{38340} to \usd{50412} a year. {{us-class, us-pay}}
+P United Kingdom. :: Full-time employees earned \gbp{29137} on average in 2025. {{uk-ashe}}
+P Bad weather. :: Dutch window cleaners keep their pay on days of frost, ice or strong wind, partly through the unemployment fund. {{nl-frost}}
+P Rises to come. :: Dutch hourly pay goes up by 3.1\,\% on 1 January 2027. {{cleanpay:nl-sch}}
+@@cond
+- Height: From street level to a tower; work from the ground comes first. {{hse-avoid, pole-24}}
+- Weather: Frost, ice, thunder and wind stop the work. {{nl-frost, pole-dont}}
+- Body: Arms, neck and back carry the pole; poor technique can bring disorders of muscles and joints. {{pole-body}}
+- Traffic: Hoses, wet pavements and passers-by near the work. {{pole-dont}}
+P When the work stops. :: In the Netherlands nobody washes windows outdoors after a night colder than three degrees below zero. Work at height ends when the weather service announces wind of force 6. {{nl-frost}}
+P Electricity. :: A pole may never come near an overhead power line. The British guide also forbids it in thunder and in high winds. {{pole-dont}}
+P Alone with a van. :: Somebody should hear from a lone window cleaner at least once an hour. A full water tank can bring a van close to its permitted weight. {{pole-lone, pole-dont}}
+P Why accidents happen. :: The Brazilian ministry names falls from scaffolds first and electric shocks second. Behind them it sees missing plans and training, haste, and contracts given to the lowest bid. {{br-fach}}
+P Never without the belt. :: A Californian window cleaner may not step from one sill to the next on the outside unless one end of the belt is fixed at all times. A slippery sill is forbidden ground. {{us-ca}}
+P Two on the ropes. :: Brazil wants at least two workers for rope access, one of them the supervisor, and each tied to two ropes with separate anchorages. The work stops in winds above 40 kilometres an hour. Every rope is inspected before each use. {{br-cord, br-fach}}
+P Heat. :: Saudi Arabia banned work in the sun between noon and three o'clock from the middle of June to the middle of September 2025. {{sa-sun}}
+P Hours. :: British cleaners have 34 to 42 hours a week, a full week in the Dutch agreement 38. {{uk-hours, cleanpay:nl-sch}}
+P Clean water, clean tank. :: Bacteria can grow in a warm tank. The British guide wants filters changed, the system disinfected and the tank emptied when it stands idle for more than three days in summer. {{pole-leg}}
+P Dressed for it. :: Safety shoes protect against a falling pole. A hard hat is needed where something may come loose from the building, an insulated pole near railways and power stations. {{pole-gear}}
+P Who keeps the job? :: When a Dutch building changes its window-cleaning firm, the new one must make an offer to part of the old staff: two people for a contract of 3{,}344 hours a year, one more for every further 1{,}672 hours. {{nl-over}}
+P The building's papers. :: In California the owner must confirm in writing that anchors, cradles and platforms are sound, and have them inspected at least once a year. {{us-ca}}
+@@lead
+Window cleaners move up by height, by responsibility or by going independent. {{cleanpay:nl-sch-jobs, uk-hours}}
+@@map
+Window/cleaner I
+Window/cleaner II
+Working/foreman,/outdoors
+Site/manager
+Facade/cleaner
+Rope access/technician
+Platform/operator
+Own round/and van
+cleanpay:nl-sch-jobs, uk-hours, hse-rope, fr-high
+@@leadtext
+P Foreman. :: The Dutch working foreman for outdoor work stands in group 4 or 5, up to \eur{3303} a month. {{cleanpay:nl-sch-jobs, cleanpay:nl-sch}}
+P Up the rope. :: Facade cleaners in the third Dutch grade stand in group 5. In Rio de Janeiro the rope raises the floor from \brl{1731} to \brl{2205} a month. {{cleanpay:nl-sch-jobs, cleanpay:br-seac}}
+P France. :: Workers with the certificate for heights stand at the first step of the highly qualified agents, \eur{13.17} an hour or more. A team leader begins at \eur{14.43}. {{fr-high, cleanpay:fr-3043, cleanpay:fr-3043-sup}}
+P Own business. :: The British careers service names it as a next step for cleaners. Safety law follows the self-employed too, as soon as their work can hurt others. {{uk-hours, hse-avoid}}
+@@related
+Cleaner | cleaner | floors, washrooms and rooms inside the building
+Rope access technician | - | repairs and inspections on ropes; another book of this series
+Refuse collector | - | outdoor work for the same streets; another book of this series
+Facilities manager | - | orders and checks the cleaning of buildings; another book of this series
+uk-hours, cleanpay:nl-sch-jobs

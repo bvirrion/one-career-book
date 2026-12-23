@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic cleanpay:fr-coef,"Agreement of private security, coefficient 130 with the seniority bonus; the legal minimum on hiring.",
+fr,2-3,1908.54,1908.54,month,12,2026,A,base,cleanpay:fr-1351 cleanpay:fr-coef,,
+fr,5,1946.71,1946.71,month,12,2026,A,base,guard:fr-place cleanpay:fr-1351-sen,,
+fr,10,2061.22,2061.22,month,12,2026,A,base,guard:fr-place cleanpay:fr-1351-sen,,
+nl,0,2711,2711,month,12,2026,A,base,guard:nl-place cleanpay:nl-pb,"Agreement of private security, guard A, scale 3, one step a year, 36 hours a week.",
+nl,2-3,2826,2884,month,12,2026,A,base,guard:nl-place cleanpay:nl-pb,,
+nl,5,2999,2999,month,12,2026,A,base,guard:nl-place cleanpay:nl-pb,,
+nl,10,3230,3230,month,12,2026,A,base,guard:nl-place cleanpay:nl-pb,,
+es,0,20781.48,20781.48,year,,2026,A,base,cleanpay:es-seg,"State agreement of security companies, guard, with a supplement for each five years of service.",
+es,2-3,20781.48,20781.48,year,,2026,A,base,cleanpay:es-seg,,
+es,5,21469.38,21469.38,year,,2026,A,base,guard:es-sen cleanpay:es-seg-sen,,
+es,10,22157.28,22157.28,year,,2026,A,base,guard:es-sen cleanpay:es-seg-sen,,
+pt,0,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,"Agreement of security companies, guard; the head guard for ten years.",
+pt,2-3,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+pt,5,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+pt,10,1015.95,1124.51,month,14,2026,A,base,cleanpay:pt-seg,,
+br,0,2211.00,2211.00,month,13,2026,A,base,cleanpay:br-vig,"Agreement of Rio Grande do Sul, guard, 220 hours a month; the supplement for danger is not counted.",
+br,2-3,2211.00,2211.00,month,13,2026,A,base,cleanpay:br-vig,,
+br,5,2211.00,2211.00,month,13,2026,A,base,cleanpay:br-vig,,
+br,10,2211.00,2211.00,month,13,2026,A,base,cleanpay:br-vig,,
+in,0,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,"Legal minimum in the central sphere, October 2026, guards without arms, 26 days a month, areas C to A.",
+in,2-3,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,,
+in,5,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,,
+in,10,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,,
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,4000,4000,month,12,2026,E,base,guard:sa-est minw:sa-nitaqat,"Pay from which a Saudi counts fully in a firm's quota, with the growth of the government's class A.",the quota threshold
+sa,2-3,4330,4500,month,12,2026,E,base,guard:sa-est hosp:sa-cells,,the threshold with two and three steps of class A
+sa,5,4830,4830,month,12,2026,E,base,guard:sa-est hosp:sa-cells,,the threshold with five steps of class A
+sa,10,5670,5670,month,12,2026,E,base,guard:sa-est hosp:sa-cells,,the threshold with ten steps of class A
+us,0,30210,30210,year,,2025,E,base,guard:us-est bls:security-guards-guard hosp:us-years,"National wages of security guards, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,34160,34160,year,,2025,E,base,guard:us-est bls:security-guards-guard hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,38020,38020,year,,2025,O,base,guard:us-est bls:security-guards-guard hosp:us-years,,the median annual wage
+us,10,40850,40850,year,,2025,E,base,guard:us-est bls:security-guards-guard hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2025,S,base,hosp:uk-nlw-year,"Legal minimum of April 2026, then security guards, full-time, by the spread of pay.",
+uk,2-3,27827.9,27827.9,year,,2025,E,base,guard:uk-ashe,,the pay below which a quarter of the guards lie
+uk,5,33829.2,33829.2,year,,2025,O,base,guard:uk-ashe,,
+uk,10,39100.3,39100.3,year,,2025,E,base,guard:uk-ashe,,the pay above which a quarter of the guards lie

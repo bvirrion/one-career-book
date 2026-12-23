@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1944.50,1944.50,month,12,2026,S,base,schn:fr-grid schn:fr-dur nurse:fr-point,"Corps of nurses of national education and higher education (State civil service, category A), grade 1, steps 1/3/4/6 (after 0, 2.5, 4.5, 9 years), the same indices as the hospital nurse; no promotion; allowances on top.",
+fr,2-3,2200.48,2200.48,month,12,2026,S,base,schn:fr-grid schn:fr-dur nurse:fr-point,,
+fr,5,2303.86,2303.86,month,12,2026,S,base,schn:fr-grid schn:fr-dur nurse:fr-point,,
+fr,10,2550.00,2550.00,month,12,2026,S,base,schn:fr-grid schn:fr-dur nurse:fr-point,,
+nl,0,3568,3568,month,12,2026,E,base,schn:nl-est-0 schn:nl-sgo9 schn:nl-step,"Municipal-organisations agreement (cao SGO, which covers the GGD), scale 9 assumed for the hbo-trained youth nurse, 36-hour week, from 1 July 2026; individual choice budget excluded.",scale 9 assumed (no source places the youth nurse in a scale); one periodiek a year
+nl,2-3,3846,3846,month,12,2026,E,base,schn:nl-est-2-3 schn:nl-sgo9 schn:nl-step,,same scale and path
+nl,5,4262,4262,month,12,2026,E,base,schn:nl-est-5 schn:nl-sgo9 schn:nl-step,,same scale and path
+nl,10,4957,4957,month,12,2026,E,base,schn:nl-est-10 schn:nl-sgo9 schn:nl-step,,same scale and path
+es,0,34603.10,34603.10,year,,2026,S,base,nurse:es-ib-entry,"Balearic Islands health service, hospital nurse, 14 payments, 2026; regional career grades not included.",
+es,2-3,35200,35200,year,,2026,S,base,nurse:es-est-2-3,,
+es,5,35200,35200,year,,2026,S,base,nurse:es-est-5,,
+es,10,36400,36400,year,,2026,S,base,nurse:es-est-10,,
+pt,0,1657.04,1657.04,month,14,2026,S,base,nurse:pt-levels nurse:pt-tru-19 nurse:pt-14 nurse:pt-appraisal,"Public career, first position, 14 payments; later positions follow performance appraisal.",
+pt,2-3,1657.04,1657.04,month,14,2026,S,base,nurse:pt-levels occth:pt-pos1 nurse:pt-tru-19 nurse:pt-14 nurse:pt-appraisal,,
+pt,5,23200,23200,year,,2026,E,base,nurse:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,26100,26100,year,,2026,E,base,nurse:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,5215.39,5215.39,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,"Federal universities' career of technical and administrative staff (PCCTAE), nurse (\loc{enfermeiro}), class E, one pay step a year, base pay from April 2026; 13 payments. The federal hospitals' company (Ebserh) pays BRL 9,262 a month at entry.",
+br,2-3,5883.55,5883.55,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,5,6375.89,6375.89,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,10,7794.61,7794.61,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+in,0,44900,44900,month,12,2025,S,base,nurse:in-level7 nurse:in-2025 nurse:in-cells nurse:in-incr,"Central Nursing Officer, level 7, cells 1/4/6/11 (one a year), basic pay before allowances.",
+in,2-3,49000,49000,month,12,2025,S,base,nurse:in-cells nurse:in-incr,,
+in,5,52000,52000,month,12,2025,S,base,nurse:in-cells nurse:in-incr,,
+in,10,60400,60400,month,12,2025,S,base,nurse:in-cells nurse:in-incr,,
+id,0,2785700,2785700,month,12,2024,S,base,nurse:id-3a-0 nurse:id-ahli,"Civil-service basic pay, grade III/a (a \loc{Ners} graduate's first grade), by years in grade, no promotion.",
+id,2-3,2873500,2873500,month,12,2024,S,base,nurse:id-3a-3 nurse:id-ahli,,
+id,5,2964000,2964000,month,12,2024,S,base,nurse:id-3a-5 nurse:id-ahli,,
+id,10,3252900,3252900,month,12,2024,S,base,nurse:id-3a-10 nurse:id-ahli,,
+sa,0,7130,7130,month,12,2025,S,base,nurse:sa-spec-1 nurse:sa-nurse-spec nurse:sa-entry,"Health-jobs scale of 2011, still published in 2025: nursing specialist, level 1, steps 1 and 4 (the top of the level).",
+sa,2-3,8360,8360,month,12,2025,S,base,nurse:sa-spec-4 nurse:sa-incr,,
+sa,5,111000,111000,year,,2025,E,base,nurse:sa-est-5,,"along the scale, promoted to the next level at the earliest date the rules allow (one year at the top step, two ``very good'' appraisals)"
+sa,10,138000,138000,year,,2025,E,base,nurse:sa-est-10,,same path
+us,0,10533.96,10533.96,month,12,2025,A,base,nurse:us-uc-0 nurse:us-pay-p10 nurse:us-pay-p50 nurse:us-pay-p90,"One employer: a public university hospital in California, January 2025. National, all experience levels (May 2025): 10th percentile \usd{68940}, median \usd{97550}, 90th percentile \usd{137470}.",
+us,2-3,11619.72,11619.72,month,12,2025,A,base,nurse:us-uc-3,,
+us,5,12089.52,12089.52,month,12,2025,A,base,nurse:us-uc-5,,
+us,10,13347.54,13347.54,month,12,2025,A,base,nurse:us-uc-10,,
+uk,0,39959,39959,year,,2026,S,base,midw:uk-b6 schn:uk-band,"NHS England, band 6 after the specialist community public health nursing qualification, April 2026; no move to band 7.",
+uk,2-3,42170,42170,year,,2026,S,base,midw:uk-b6,,
+uk,5,48117,48117,year,,2026,S,base,midw:uk-b6,,
+uk,10,48117,48117,year,,2026,S,base,midw:uk-b6,,

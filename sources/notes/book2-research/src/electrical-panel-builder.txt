@@ -1,0 +1,114 @@
+@title Electrical panel builder
+@note Codes (not printed): ISCO-08 7412/8211; UK SOC 2020 5249; US SOC 51-2023; PCS-ESE 622C; ROME H2602.
+@note Scope: builds and wires cabinets in a workshop. Installing them in a factory is the industrial electrician; writing the control program the automation technician.
+@note Pay: FR E INSEE; NL, ES A metal; PT A electrical goods; BR A Manaus then E; IN E from BHEL; ID E Jakarta minimum; SA S class C; US E percentiles; UK E two ASHE groups.
+@img 0.76 | A cabinet for a pumping station. Four hundred wires, and each has its number.
+@g The job | Builds the cabinets that hold the switches, fuses and controls of machines and buildings. | panelb:fr-reac, panelb:us-tasks
+@g Route in | A course of some months, or an apprenticeship of about three years. | panelb:fr-afpa, panelb:uk-fit
+@g Licence | None found for the workshop. | panelb:us-edu, panelb:fr-afpa
+@g Pay | PAYLINE | auto
+@g Hours | Mostly a fixed day; often 40 hours. | panelb:us-ctx, panelb:fr-reac-cond
+@g Status | Employee of a panel workshop, a machine maker or a maker of electrical equipment. | panelb:fr-reac-cond
+@sec The job
+T Behind every lift, pump and production line stands a grey cabinet. The electrical panel builder makes what is inside it. The work includes: | panelb:fr-reac, panelb:us-tasks
+* reading circuit diagrams and layouts; | panelb:fr-reac, panelb:uk-fit
+* fixing rails, ducts and devices; | panelb:fr-reac, panelb:us-tasks
+* cutting, stripping and crimping wires; | panelb:fr-reac
+* connecting and labelling each one; | panelb:fr-reac
+* fitting lamps and buttons in the door; | panelb:fr-reac
+* checking and testing. | panelb:fr-reac, panelb:us-tasks
+
+P From a flat sheet to a cabinet. | The drawing shows lines and symbols. The builder has to see the real thing in it: which device sits where, and which way the wires go round. | panelb:fr-reac, panelb:uk-fit
+P Wires in order. | They run in plastic ducts, are cut to length, get a metal end and carry a number at both ends. Years later somebody will look for a fault in this cabinet, and will be glad of it. | panelb:fr-reac
+P The harness. | When the same wiring is needed often, it is made beforehand on a board with nails. The wires are laid round them, tied, and lifted off as one piece. | panelb:fr-reac
+P The earth. | Metal parts are joined to the earth, so that a fault does not put the door under voltage. | panelb:fr-reac, panelb:uk-test
+P Test. | First the eyes, then the screwdriver, then the meter: is every connection tight, does the current have a way, and only there? Voltage comes last. | panelb:fr-reac, panelb:fr-reac-check
+P Settings. | In many cabinets sits a small computer. The builder connects a console, loads the program that somebody else wrote, and compares the voltages with the values in the file. | panelb:fr-reac, panelb:fr-reac-check
+P Tools. | Pliers, a wire stripper, a crimping tool, screwdrivers, a file, callipers and a meter. | panelb:fr-reac, panelb:us-tasks
+P Where they work. | In panel workshops that build for many customers, and with makers of machines, trains, medical devices and energy equipment. | panelb:fr-reac-cond
+@people
+@sec A working day
+T This is a possible day in a workshop that builds control cabinets for water pumps. | panelb:fr-reac
+P The file. | A layout, a circuit diagram and a list of parts lie on the empty back plate. The panel builder compares the parts with the list. One relay is missing, and the store gets it. | panelb:fr-reac, panelb:uk-fit
+P Metal first. | Rails and ducts are measured, cut and screwed on. The edges are filed smooth, so that they do not cut a wire. | panelb:fr-reac, panelb:us-tasks
+P Devices. | Fuses, relays and the controller click onto the rails. Each gets its label from the drawing. | panelb:fr-reac
+P Wire by wire. | Cut, strip, crimp, connect, mark off on the drawing. The radio plays, and three hours are gone. | panelb:fr-reac, panelb:us-ctx
+P A question to the office. | Two wires on the drawing have the same number. The designer looks, laughs and corrects it. | panelb:fr-reac-check
+P The door. | Buttons, lamps and an emergency stop are fitted, and their wires get a flexible sleeve at the hinge. | panelb:fr-reac
+P The colleague's cabinet. | Yesterday's cabinet is tested. One screw turns a quarter further. It goes on the sheet. | panelb:fr-reac-check, panelb:us-tasks
+P The end. | Copper ends are swept up, and the next plate is laid on the bench. | panelb:fr-reac
+@sec Routes in
+T Two ways lead here: a short course for the workshop alone, or an electrical apprenticeship that also opens other trades. | panelb:fr-afpa, panelb:uk-fit
+@route Electronics\\assembler | Lower secondary\\school | Electrical\\training | Apprenticeship\\or short course | Electrical\\panel builder | Workshop\\team leader | Automation\\technician | The short course leads to the bench, and the long one further. | panelb:fr-afpa, panelb:nl-kies, panelb:uk-fit
+@rt
+France | \loc{titre professionnel Monteur câbleur intégrateur}, or a course for wirers & 450 h (course) & reading, writing, counting | panelb:fr-reac, panelb:fr-afpa
+Netherlands | \loc{eerste monteur elektrotechnische industriële installaties}, mbo 3 & 2 to 3 y & vmbo or mbo 2 | panelb:nl-kies
+Spain | \loc{Técnico en Instalaciones Eléctricas y Automáticas} & \nodata & lower secondary certificate (ESO) | elec:es-cut-and25
+Portugal | vocational course (\loc{curso profissional}) & 3 y & 9th grade | elec:pt-cp
+Brazil | SENAI, \loc{Montador de Equipamentos Elétricos} & 800 h & apprentice's contract | panelb:br-senai
+India | ITI trade \loc{Electronics Mechanic} & 2 y & class 10 with science and mathematics | eltech:in-dgt
+Indonesia | vocational school (SMK), electrical installation or industrial automation & 3 y; 4 y & school marks or a test | indrt:id-smk-3y, indrt:id-smk-4y, elec:id-smk-sel
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | training in the firm & \nodata & high-school diploma, according to 53\,\% | panelb:us-edu
+United Kingdom | apprenticeship \loc{Engineering fitter}, level 3 & 3.5 y & the employer's choice | panelb:uk-fit
+
+P France: a title of its own. | It has three parts: making harnesses, placing the devices in the cabinet, wiring and testing. Seventy hours of the short course are spent on cabinets and their drawings. | panelb:fr-reac, panelb:fr-afpa
+P The Netherlands: work and school. | On the work-based route the learner has four days in the firm and one at school, mostly with a wage. | panelb:nl-kies
+P Not everyone gets through. | 64\,\% of the students of the Dutch course passed in the last year counted. School subjects such as Dutch and arithmetic are part of it. | panelb:nl-kies
+P England: the electrical fitter. | The apprenticeship covers products that are built in small numbers, each a little different. A cabinet is one of them. | panelb:uk-fit, panelb:uk-ncs
+P Brazil: apprentices at SENAI. | The course takes 800 hours in class, and teaches how electrical equipment is assembled. | panelb:br-senai
+P The first year. | It begins with harnesses and small boxes. Then come larger cabinets, first with the drawing explained, later alone. Each check goes on a sheet that follows the cabinet, so a mistake finds its way back to the bench. | panelb:fr-reac-check, panelb:fr-reac
+P Moving between countries. | No licence was found for the workshop. To connect the cabinet at the customer's is another matter: most US states, for example, license electricians. | panelb:us-edu, elec:us-licence
+
+@sec How selective it is, and where to study
+T The entry is open, and the test is the work itself: straight, tight and complete. | panelb:fr-reac, panelb:fr-afpa
+@st
+France | Afpa and other training centres & interview; reading, writing, counting | panelb:fr-afpa
+Netherlands | regional colleges; training firms & right to a place with the diploma, by 1 April | panelb:nl-kies, elec:nl-toelating
+Spain | vocational schools & lowest marks 5.00 to 6.33 at a school in Andalusia, 2025 | elec:es-cut-and25
+Portugal | vocational schools & \nodata | elec:pt-cp
+Brazil | SENAI schools, with an employer & contract as an apprentice | panelb:br-senai
+India | industrial training institutes & 24 places in each class | eltech:in-dgt
+Indonesia | vocational schools (SMK) & marks of five half-years, or a test | elec:id-smk-sel
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | the firm & employer's own hiring | panelb:us-edu
+United Kingdom | the firm with a college & employer's own hiring | panelb:uk-fit
+
+@sec Pay by experience
+M France is the pay survey of INSEE for qualified electrical wirers, by age (\textsf{E}). The Netherlands and the Madrid region are metal agreements with the class assumed by this book, and Portugal is the agreement for electrical goods (\textsf{A}). Brazil is the convention of Manaus, from its general floor to that for solar inverters, with later years estimated (\textsf{A}, \textsf{E}). India is estimated from the semi-skilled scale of a public maker of power equipment, and Indonesia from the minimum wage of Jakarta (\textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). The United States is the pay survey for electrical assemblers. Britain is a range between two groups of the survey, because no figure for panel builders alone was found (\textsf{E}). | panelb:nl-place, indpay:nl-mt-d, panelb:es-place, indpay:pt-ani-pq, elasm:br-cct, indpay:in-bhel, indpay:sa-c, indpay:sa-def, elasm:us-oes, panelb:uk-est-0, elasm:uk-ashe, autotec:uk-ashe
+@pay electrical panel builders
+P France: pay rises early. | In the survey the wages of wirers climb quickly between the early twenties and the middle thirties. After that age they hardly move. | panelb:fr-age
+P Portugal: three steps. | Trainee, pre-skilled, skilled: \eur{960}, \eur{988} and \eur{1108} a month. With a vocational course the first step takes one year instead of two. | indpay:pt-ani-pq
+P Brazil: solar pays more. | In Manaus the makers of solar inverters have a floor of \brl{2600} a month, and the general floor is \brl{1998.16}. | elasm:br-cct
+P Britain: a wide gap. | Half of the assemblers earn less than \gbp{28612} a year. In the group of other electrical trades it is \gbp{48148}. What a panel builder earns between the two depends on the tasks and on the firm. | elasm:uk-ashe, autotec:uk-ashe, panelb:uk-fit
+P What experience changes. | A beginner wires, an experienced builder also reads the whole drawing, finds the mistake in it, tests and loads the settings. | panelb:fr-reac, panelb:fr-reac-check
+@sec Working conditions
+* \textbf{Indoors.} 99\,\% of the US group are in heated rooms every day. | panelb:us-ctx
+* \textbf{Regular.} 87\,\% have a fixed timetable. | panelb:us-ctx
+* \textbf{40 hours.} True for 72\,\%; the others work more. | panelb:us-ctx
+* \textbf{Exact.} Very or extremely important for 87\,\%. | panelb:us-ctx
+* \textbf{Own pace.} For 43\,\% the speed of a machine plays no part. | panelb:us-ctx
+
+P The danger. | A finished cabinet is tested under voltage. Above 50 volts of alternating current it is dangerous: a shock can kill, and a short circuit burns. So the test area is closed off, and the power stays off for as long as possible. | panelb:uk-test, panelb:fr-reac-check
+P The body. | Small cabinets are built on a bench. For large ones the builder stands, kneels and reaches into corners, and learns early how to spare the back. | panelb:fr-reac-cond, panelb:fr-reac-esd
+P Noise and dirt. | There is a little of both when metal is drilled. 26\,\% have noise around them every day. | panelb:us-ctx
+P Sensitive parts. | Controllers and circuit boards can be harmed by static electricity from the hand, and are touched with care. | panelb:fr-reac-esd
+P What is hard. | The hundredth wire looks like the first, and has to be just as right. More than half of the US group say that an error would have fairly serious results. Drawings may be modified while the cabinet is being built, and 35\,\% work under time pressure every day. | panelb:fr-reac-check, panelb:us-ctx, panelb:us-err
+P Team work. | It is very or extremely important for 81\,\% of the US group. The next person has to be able to go on where the first one stopped. | panelb:us-ctx
+P Alone and together. | Harnesses are made alone. Large cabinets are built in a hall with other trades around. | panelb:fr-reac-cond
+P Small shop or large maker. | A subcontractor builds for many customers, and the cabinets change with them. A maker of trains or machines needs the same few for its own products, by a fixed procedure. | panelb:fr-reac-cond, panelb:fr-reac
+P Not yet for robots. | 36\,\% of the US group say that their work is not automated at all. Another 26\,\% call it moderately automated. | panelb:us-ctx
+P Jobs. | The United States count panel builders with all assemblers of electrical goods: \num{246300} people, and about \num{25900} openings a year until 2035. | elasm:us-emp
+@sec Where it leads
+P Tester. | Who checks the cabinets of others needs more knowledge of electricity, and works with the designers. | panelb:fr-reac-check
+P Industrial electrician. | The electrical apprenticeship also opens the work at the customer's. | panelb:uk-fit, panelb:nl-kies
+P Automation technician. | The controller in the cabinet has to be programmed. A Dutch level 3 diploma gives access to level 4. | panelb:nl-kies, autotec:uk-app
+P Team leader. | Guiding other mechanics is part of the Dutch course. | panelb:nl-kies
+P Work at the customer's. | Some cabinets are finished on site. It means travel, other trades and a real machine behind the wires. | panelb:fr-reac-cond, panelb:uk-fit
+P Design office. | A few move to the drawing itself, after further study, and know what can really be built. | panelb:fr-reac-check
+@map Electronics\\assembler | Electrical\\panel builder | Workshop\\team leader | Workshop\\manager | ~Automation\\technician | ~Industrial\\electrician | ~Electrical\\designer | ~Cabinet\\tester | 2 y | 5 y | 5 y | 3 y | 2 y | 4 y | 3 y | electrical panel builders | panelb:nl-kies, panelb:uk-fit, panelb:fr-reac-check
+@sec Related careers
+R Industrial electrician (\cref{ch:industrial-electrician}): connects the cabinet in the factory and keeps it running.
+R Automation technician (\cref{ch:automation-technician}): writes and changes the program of the controller.
+R Electronics assembler (\cref{ch:electronics-assembler}): works with smaller parts and larger series.
+R Mechatronics technician (\cref{ch:mechatronics-technician}): builds the whole machine, with its mechanics.

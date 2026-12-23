@@ -1,0 +1,201 @@
+% Profile: prosthodontist (Book 5, written 2026-12-19, stint 16). Facts: sources/ledger/prosthodontist.md; shared rows
+% from study-dentistry.md (stdent), dentist.md (dent), periodontist.md (perio), oral-maxillofacial-surgeon.md (omfs)
+% and study-medicine.md (stmed).
+% Codes (not printed): O*NET-SOC 29-1024.00 Prosthodontists; ISCO-08 2261; PCS-ESE 311C; BRC 2014 1011.
+\chapter{Prosthodontist}\label{ch:prosthodontist}
+\omimg{book5/ai/prosthodontist-shade-matching.jpg}{0.72\linewidth}{Choosing the colour of a new crown: the
+prosthodontist holds a shade guide beside the patient's teeth.}
+
+\begin{ataglance}
+\glance{The job}{A dentist who replaces missing teeth and rebuilds damaged ones: crowns, bridges, dentures and teeth
+fixed on implants, for complex cases sent by other dentists.}% ledger: prsd:us-def, prsd:uk-scope
+\glance{Route in}{The dental degree, then three years of specialty training (the UK, India, the US); no recognised
+specialty in France, the Netherlands or Spain.}% ledger: prsd:uk-train, stdent:in-mds, prsd:us-ucsf, stdent:fr-route, stdent:nl-rts, stdent:es-none
+\glance{Licence}{Registration as a dentist, then the specialist list or title where one exists (the UK, Portugal,
+Brazil, India).}% ledger: stdent:uk-dst, stdent:pt-spec, prsd:br-ebserh, stdent:in-mds
+\glance{Pay}{At entry from \usd{2115} a year (Indonesia, a civil-service dentist's basic pay) to \usd{101801} (a US
+residency salary); at 10 years from \usd{2469} (Indonesia) to \usd{311180} (the US median of prosthodontists).}% ledger: stmed:id-3b, prsd:us-ucsf, stdent:us-bls
+\glance{Hours}{In the US 45~\% work 40 hours a week and 34~\% more; Brazil's federal hospitals employ prosthodontists
+for 30 hours.}% ledger: prsd:us-ctx, prsd:br-ebserh
+\glance{Status}{448 dentists on the UK prosthodontics list; 1,000 jobs in the US; 14,285 specialists in Brazil.}% ledger: stdent:uk-lists, stdent:us-jobs, stdent:br-cfo
+\end{ataglance}
+
+\section{The job}
+The prosthodontist rebuilds the mouth. The specialty replaces lost teeth and rebuilds damaged ones, with fillings,
+splints, crowns, bridges and dentures, fixed or removable, held by the remaining teeth, by the
+gums or by implants. Its patients are mostly adults, also children and young adults. % ledger: prsd:uk-scope
+
+\paragraph{The need.} Teeth are lost to decay and gum disease, to accidents, to wear, and to conditions present from
+birth. The UK curriculum estimates that about one adult in five in the UK has a set of teeth that no longer works
+well because of missing teeth, more often among poorer and older people. % ledger: prsd:uk-scope
+
+\paragraph{The work.} The US task list starts with the examination and the diagnosis, then the impressions and
+measurements of the jaws and teeth, the design of the prosthesis, its fitting and its adjustment. A Brazilian federal
+job description adds the disorders of the jaw joint and of the bite, the laboratory work and the follow-up of each
+rehabilitation. % ledger: prsd:us-def, prsd:br-ebserh
+
+\paragraph{Shared care.} The specialist takes the complex cases sent by dentists (\cref{ch:dentist}): a full-mouth reconstruction, a
+rehabilitation on implants, an inherited condition such as missing teeth from birth. The general dentist keeps the
+patient's routine care, and the patient goes back to them with advice on maintenance. % ledger: prsd:uk-scope
+
+\input{parts/book5/people/prosthodontist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Planning, then visits.} A treatment runs through examination and plan, preparation of the
+teeth, impressions, design, fitting, adjustments; the laboratory work the prostheses need is part of the job, and
+the specialist works with general dentists (\cref{ch:dentist}), other specialists and other health professionals. % ledger: prsd:us-def, prsd:br-ebserh
+
+\paragraph{Hours.} 45~\% of US prosthodontists work 40 hours a week, 34~\% more and 21~\% less. Brazil's federal
+university hospitals employ them for 30 hours a week, as for every dental post. % ledger: prsd:us-ctx, prsd:br-ebserh
+
+\paragraph{Decisions.} 95~\% of US prosthodontists say they have a lot of freedom to make decisions. % ledger: prsd:us-ctx
+
+\section{Routes in}
+The prosthodontist is first a dentist (\cref{ch:dentist}). The specialty training lasts three years in the UK, in a
+US residency such as UCSF's and for India's MDS in prosthodontics, and at least three in Saudi Arabia and for
+Portugal's title. % ledger: prsd:uk-train, prsd:us-ucsf, stdent:in-mds, stdent:sa-board, stdent:pt-title
+
+\paragraph{Where there is no specialty.} France's three dental specialty diplomas (orthodontics, oral surgery, oral
+medicine) leave crowns and dentures to general dentists. The Netherlands recognises only orthodontics and oral and
+maxillofacial surgery. Spain recognises no dental specialty; prosthodontics (\loc{prostodoncia}) is one of the six
+proposed, which the ministry had not yet created in November 2026. Portugal lists prosthodontics among the specialties
+of its dentists' order, without a college yet. % ledger: stdent:fr-route, stdent:nl-rts, stdent:es-none, stdent:es-nov, stdent:pt-spec
+
+\paragraph{Moving between countries.} The specialist title is national and needs a new registration, by automatic
+recognition within much of Europe or after a check of the training elsewhere. % ledger: stdent:nl-foreign
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (deg) at (0,0) {Dental degree};
+\node[box] (gp) at (3.6,0) {Dentist; in the UK\\ foundation and\\ core training};
+\node[box] (tr) at (7.2,0) {Prosthodontics\\ training, 3 years};
+\node[box] (pr) at (10.8,0) {Prosthodontist};
+\node[box] (re) at (10.8,1.8) {Restorative dentistry\\ consultant (UK)};
+\node[box] (gd) at (7.2,-1.8) {General dentist\\ fitting crowns};
+\draw[->, omCard] (deg) -- (gp);
+\draw[->, omCard] (gp) -- (tr);
+\draw[->, omCard] (tr) -- (pr);
+\draw[->, omCard] (gp) |- node[font=\scriptsize, pos=0.4, left, align=right] {France,\\ Netherlands,\\ Spain} (gd);
+\draw[->, omCard, dashed] (gp.north) |- node[font=\scriptsize, pos=0.75, above] {5 years or more} (re.west);
+\end{tikzpicture}% ledger: prsd:uk-train, prsd:us-ucsf, stdent:in-mds, perio:uk-rest, stdent:fr-route, stdent:nl-rts, stdent:es-none
+\par\smallskip{\small The routes: a three-year specialty training where the specialty exists; in the UK, the hospital
+consultant's route runs through restorative dentistry (dashed).}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Specialty training (local name) & Length & Entry \\
+\midrule
+France & No dental specialty of prosthodontics & \nodata & \nodata \\% ledger: stdent:fr-route
+Netherlands & No legal specialism & \nodata & \nodata \\% ledger: stdent:nl-rts
+Spain & No official specialty (\loc{prostodoncia} proposed) & \nodata & \nodata \\% ledger: stdent:es-none
+Portugal & Specialty of the dentists' order (no college yet) & 3 years or more & evaluation and exam \\% ledger: stdent:pt-spec, stdent:pt-title
+Brazil & Residency in \loc{prótese dentária} or the specialist title & \nodata & \nodata \\% ledger: prsd:br-ebserh
+India & MDS in prosthodontics & 3 years & NEET-MDS \\% ledger: stdent:in-mds
+Indonesia & Specialist programme in prosthodontics & \nodata & exams, interviews \\% ledger: stdent:id-ppdgs
+Saudi Arabia & Saudi Board in prosthodontics & 3 years or more & \nodata \\% ledger: stdent:sa-board
+United States & Residency, a certificate & 3 years & applications \\% ledger: prsd:us-ucsf
+United Kingdom & Specialty training after core training & 3 years & competitive entry \\% ledger: prsd:uk-train
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{How selective it is, and where to study}
+\paragraph{Few places.} India's Mahatma Gandhi Postgraduate Institute of Dental Sciences offers three MDS seats a year
+in prosthodontics, out of 21; UCSF admits up to four residents a year, one of them for the San Francisco veterans'
+hospital. At Universitas Gadjah Mada, prosthodontics drew 11 of the 133 applicants of the second 2026 intake of
+specialist programmes. Entry to UK training is competitive, against a national person specification.
+% ledger: stdent:in-mgpgi, prsd:us-ucsf, stdent:id-ppdgs, prsd:uk-train
+
+\paragraph{A small specialty.} The UK prosthodontics list had 448 dentists at the end of 2024 (455 in 2020); the US
+counted 1,000 prosthodontist jobs in 2025; Brazil counted 14,285 specialists in prosthodontics in 2025.
+% ledger: stdent:uk-lists, stdent:us-jobs, stdent:br-cfo
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where & Places and selectivity \\
+\midrule
+India & Mahatma Gandhi Postgraduate Institute of Dental Sciences (Puducherry) & 3 MDS seats, on NEET-MDS merit \\% ledger: stdent:in-mgpgi
+Indonesia & Universitas Gadjah Mada (Yogyakarta) & 11 applicants (second 2026 intake) \\% ledger: stdent:id-ppdgs
+United States & UCSF School of Dentistry & up to 4 residents a year, 36 months \\% ledger: prsd:us-ucsf
+United Kingdom & National selection & after foundation and core training \\% ledger: prsd:uk-train
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{Pay by experience}
+\begin{measure}
+Base pay from the first post as a qualified dentist, through the specialty training to the specialist. England:
+foundation, core and specialty training, then the consultant scale, the consultant posts of the field being in
+restorative dentistry. US: a university residency's salary in years 1 and 3, then the May 2025 median of
+prosthodontists. India: the MDS years at the medical junior resident's level (an estimate), then a dental senior
+resident. Saudi Arabia: resident during the board, then registrar. Brazil: the federal university hospitals' dentist,
+the prosthodontist's post paying the same. France, the Netherlands, Spain, Portugal and Indonesia: the dentist's
+figures (\cref{ch:dentist}). Nineteen cells (\textsf{E}) are estimates, the method of each in the ledger.
+% ledger: stdent:uk-pay, stdent:uk-dct, stmed:uk-cons, perio:uk-rest, prsd:us-ucsf, prsd:us-est-5, stdent:us-bls, omfs:in-est-0, omfs:in-sr, omfs:in-est-10, stmed:sa-res, stmed:sa-reg, prsd:br-ebserh, dent:br-est-5, dent:fr-est-0, dent:nl-est-0, dent:es-odo, dent:pt-est-0, stmed:id-3b
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/prosthodontist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{prosthodontist}{Pay of a prosthodontist at entry and after 2--3, 5 and 10 years (training posts, then the
+specialist; where there is no specialty, the dentist), thousands of international dollars a year at
+purchasing-power parity.}
+
+\paragraph{The specialist's premium.} In the US the median of prosthodontists was \usd{311180} in May 2025, 1.8 times
+the \usd{170950} of general dentists and above that of orthodontists (\usd{289140}). The federal veterans' health
+service pays its prosthodontists on the same table as its general dentists, \usd{124308} to \usd{315000} for a staff
+dentist. % ledger: stdent:us-bls, dent:us-va
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Infection and X-rays.} 72~\% of US prosthodontists are exposed to disease or infection every day and
+40~\% to radiation; 91~\% wear protective equipment every day. % ledger: prsd:us-ctx
+\item \textbf{Posture.} 48~\% sit continually or almost, and 57~\% bend or twist the body continually or almost.
+% ledger: prsd:us-ctx
+\item \textbf{Precision.} 77~\% use their hands continually or almost, and 95~\% call exactness extremely important.
+% ledger: prsd:us-ctx
+\end{itemize}
+
+\section{Where it leads}
+The prosthodontist works in or opens a specialist practice, teaches and does research, or in the UK trains further for
+a consultant post in restorative dentistry. % ledger: prsd:uk-scope, perio:uk-rest
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (pr) at (0,0) {Prosthodontist};
+\node[role] (sp) at (5.2,1.6) {Specialist practice};
+\node[role] (co) at (5.2,0) {Restorative dentistry\\ consultant (UK)};
+\node[role] (te) at (10.4,0) {Teaching and\\ research};
+\node[lat] (se) at (5.2,-1.8) {A second\\ dental specialty};
+\draw[->, omCard] (pr.east) -- node[yrs, above, sloped, pos=0.6] {any time} (sp.west);
+\draw[->, omCard] (pr.east) -- node[yrs, above, pos=0.6] {years} (co.west);
+\draw[->, omCard] (co.east) -- (te.west);
+\draw[->, omCard, dashed] (pr.east) -- node[yrs, left=3pt, pos=0.5] {3 years (India)} (se.west);
+\end{tikzpicture}% ledger: prsd:uk-scope, perio:uk-rest, stdent:in-mds
+\par\smallskip{\small The usual moves of a prosthodontist; dashed: a second specialty training.}
+\end{omfigure}
+
+\paragraph{Consultant.} UK consultants in restorative dentistry, paid from \gbp{113565}, come from a programme of at
+least five years that also treats cleft lip and palate and the mouths of patients treated for head and neck cancer.
+% ledger: perio:uk-rest, stmed:uk-cons
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Dentist} (\cref{ch:dentist}): the first degree, and the referrer who keeps the patient's routine care.
+\item \textbf{Periodontist} (\cref{ch:periodontist}): the gums and bone that hold teeth and implants.
+\item \textbf{Endodontist} (\cref{ch:endodontist}): the root canal treatment before a crown.
+\item \textbf{Oral surgeon} (\cref{ch:oral-surgeon}): the implants placed before the teeth.
+\item \textbf{Dental technician} (Book~4): the laboratory that makes the crowns and dentures.
+\end{itemize}
+\label{ch:prosthodontist:end}

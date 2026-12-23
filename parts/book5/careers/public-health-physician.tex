@@ -1,0 +1,266 @@
+% Profile: public health physician (Book 5, written 2026-12-18, stint 3). Facts: sources/ledger/public-health-physician.md;
+% shared rows from study-medicine.md (stmed), general-practitioner.md (gp), internal-medicine-physician.md (im),
+% emergency-physician.md (em) and occupational-physician.md (occp: the O*NET preventive medicine rows, the BLS pay row
+% and the CBS doctors' row). Codes (not printed): O*NET-SOC 29-1229.05 Preventive Medicine Physicians. ledger: pubh:all-codes
+\chapter{Public health physician}\label{ch:public-health-physician}
+\omimg{book5/ai/public-health-physician-outbreak-meeting.jpg}{0.72\linewidth}{A public health physician points at a
+district on a city map during an outbreak meeting with an epidemiologist and an environmental health officer.}
+
+\begin{ataglance}
+\glance{The job}{The doctor of whole populations rather than single patients: watches over the health of a region,
+investigates outbreaks, runs vaccination, screening and prevention programmes, studies the causes of disease and
+advises on health policy.}% ledger: pubh:uk-route, pubh:es-prog, occp:us-tasks
+\glance{Route in}{A medical degree, then four years of specialty training in France, the Netherlands, Spain and
+Portugal, five in the UK (also open to non-doctors), two or three in the US with a master's in public health.}% ledger: pubh:fr-des, pubh:nl-train, pubh:es-prog, pubh:pt-prog, pubh:uk-route, pubh:us-acgme
+\glance{Licence}{Registration as a doctor, then the specialist title; in the Netherlands a first registration as a
+profile doctor after two years.}% ledger: pubh:nl-train
+\glance{Pay}{At entry from \usd{2330} a year (Indonesia, the internship allowance) to \usd{95772} (a US resident); at
+10 years from \usd{2469} (Indonesia, civil-service basic pay) to \usd{265930} (the US median of the occupation that
+includes preventive medicine physicians).}% ledger: gp:id-bbh, stmed:us-res, stmed:id-3b, occp:us-pay
+\glance{Hours}{Mostly office hours, with on-call duty for health alerts and long days during an outbreak; in the US
+68\,\% of preventive medicine physicians work more than 40 hours a week.}% ledger: occp:us-ctx
+\glance{Status}{Employed by local and national health authorities and agencies, regional public health services,
+hospitals, universities and research institutes.}% ledger: pubh:uk-route, pubh:nl-train, pubh:us-acgme
+\end{ataglance}
+
+\section{The job}
+The public health physician looks after the health of a population: a town, a region, a country. The work is to
+measure how healthy that population is, find out what makes it ill, and organise what protects it, from vaccination
+to clean water. UK public health consultants are described as strategists, senior managers or senior scientists who
+work to reduce ill health and the gaps in health between groups. % ledger: pubh:uk-route
+
+\paragraph{Five fields.} Spain's programme lists the fields the specialty covers: epidemiology, health administration,
+preventive medicine, environmental and occupational health, and health promotion. % ledger: pubh:es-prog
+
+\paragraph{Watch and alert.} Public health services follow the figures of disease in the population and investigate
+when something changes; US preventive medicine physicians investigate diseases and use surveillance tools such as
+screening. French training includes health-security watch and the preparation and management of health emergencies;
+Dutch profiles include infectious disease control and tuberculosis control. % ledger: pubh:fr-des, pubh:nl-train, occp:us-tasks
+
+\paragraph{Programmes.} The physician designs, runs and evaluates prevention and screening programmes and health
+education; in the Netherlands most doctors in training follow the youth health care profile. % ledger: occp:us-tasks, pubh:nl-train
+
+\paragraph{Research and policy.} Epidemiological studies, surveys and the analysis of health data feed advice to
+health authorities and governments; US preventive medicine physicians also inform the public and the authorities about
+health hazards. % ledger: occp:us-tasks, pubh:pt-prog
+
+\paragraph{In hospitals.} Some public health physicians work inside hospitals, on the quality of care and on
+prevention: Spain's residents spend a year in hospital units. % ledger: pubh:es-prog
+
+\input{parts/book5/people/public-health-physician} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Office and meetings.} Much of the day is spent with data and people: reading surveillance figures,
+writing reports and advice, and meeting the partners of a programme, from hospital teams and family doctors to local
+councils and schools. % ledger: pubh:uk-route, occp:us-tasks
+
+\paragraph{Alerts.} Health alerts and emergencies, which the French training prepares for, can break the routine of
+office days; the on-call arrangements for them were not found for the ten countries. % ledger: pubh:fr-des
+
+\paragraph{Patients.} Contact with patients is limited and depends on the post: Dutch youth health doctors see
+children; the residents of AIIMS New Delhi's Centre for Community Medicine run an urban clinic five days a week and see
+patients each morning at two rural primary health centres. % ledger: pubh:nl-train, pubh:in-ccm
+
+\paragraph{Hours.} In the US 68\,\% of preventive medicine physicians work more than 40 hours a week and 68\,\% have a
+regular schedule; 76\,\% work indoors in a controlled environment every day. % ledger: occp:us-ctx
+
+\section{Routes in}
+The route is the medical degree, described with the general practitioner (\cref{ch:general-practitioner}), then
+specialty training in public health, which mixes a master's-level course with placements in health agencies, hospitals
+and research. In the UK the training is also open to graduates who are not doctors. % ledger: pubh:es-prog, pubh:pt-prog, pubh:uk-route
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=3.0cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (sec) at (0,0) {Upper secondary\\ school};
+\node[box] (deg) at (3.7,1.2) {Medical degree,\\ 4\textonehalf{} to 6 years};
+\node[box] (trn) at (7.4,1.2) {Public health\\ training, 2 to 5 years};
+\node[box] (job) at (11.1,1.2) {Public health\\ physician};
+\node[box] (bac) at (3.7,-1.2) {Bachelor's degree\\ (US), 4 years};
+\node[box] (oth) at (7.4,-2.6) {Other first degree,\\ master's or PhD (UK)};
+\draw[->, omCard] (sec) -- (deg); \draw[->, omCard] (deg) -- (trn); \draw[->, omCard] (trn) -- (job);
+\draw[->, omCard] (sec) -- (bac); \draw[->, omCard] (bac) -- (deg);
+\draw[->, omCard, dashed] (sec.south) |- (oth.west); \draw[->, omCard, dashed] (oth.north) -- (trn.south);
+\end{tikzpicture}% ledger: gp:in-mbbs, stmed:us-route, pubh:fr-des, pubh:es-prog, pubh:pt-prog, pubh:nl-train, pubh:uk-route, pubh:us-acgme
+\par\smallskip{\small The usual routes to public health medicine; dashed: in the UK, graduates who are not doctors
+also enter the specialty training.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual route (local name) & Training & Entry to the training \\
+\midrule
+France & Six years of medical studies, then the \loc{DES de santé publique} & 4 years & national exams and rank \\% ledger: stmed:fr-cycles, pubh:fr-des
+Netherlands & \loc{Geneeskunde} (six years), then training as \loc{arts maatschappij + gezondheid} in two phases & 2 + 2 years & with a public health employer \\% ledger: gp:nl-degree, pubh:nl-train
+Spain & \loc{Grado en Medicina}, then residency in \loc{Medicina Preventiva y Salud Pública} & 4 years & national MIR exam \\% ledger: pubh:es-prog, pubh:es-places
+Portugal & \loc{Mestrado integrado em Medicina}, the common year, then \loc{Saúde Pública} & 4 years & national map of places \\% ledger: stmed:pt-int, pubh:pt-prog, pubh:pt-places
+Brazil & \loc{Graduação em Medicina}, then residency in \loc{Medicina Preventiva e Social} (direct access) & \nodata & residency selection \\% ledger: gp:br-degree, pubh:br-res
+India & MBBS and internship, then an MD in community medicine & 3 years & NEET-PG \\% ledger: gp:in-mbbs, im:in-md, em:in-md, pubh:in-ccm
+Indonesia & Medical degree and the one-year internship (PIDI) & \nodata & \nodata \\% ledger: gp:id-int
+Saudi Arabia & Medical degree and internship year, then a residency & \nodata & \nodata \\% ledger: stmed:sa-kau
+United States & Bachelor's degree, MD or DO, then a public health and general preventive medicine residency with a master's in public health & 2 or 3 years & the Match \\% ledger: stmed:us-route, pubh:us-acgme
+United Kingdom & Medical degree and foundation programme (or another degree with a master's or PhD), then specialty training from ST1 & 5 years & national recruitment \\% ledger: gp:uk-route, pubh:uk-route
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{France.} The eight semesters begin with a placement using quantitative methods and teaching in
+epidemiology, clinical research methods, health economics and health promotion; three more public health placements
+follow in the deepening phase, which includes writing an article for a scientific or professional journal; the last
+year is a consolidation placement. An option in health administration prepares for health-security watch and crisis
+management. % ledger: pubh:fr-des
+
+\paragraph{Spain and Portugal.} Spain's four years open with a higher course in public health during nine of the
+first twelve months, then 18 months in hospital (12) and primary care (6) units, then 21 months in research centres (6)
+and public health administrations (15). Portugal's 48 months start with 12 in community health and a 12-month
+specialisation course, then placements in epidemiological investigation (5 to 6 months), public health intervention
+(10 to 11), audit (5) and an option (3). % ledger: pubh:es-prog, pubh:pt-prog
+
+\paragraph{The Netherlands.} The first two years train a profile doctor in one of seven fields, among them youth
+health care, infectious disease control and medical environmental health, with a 15-month placement in the profile, 3
+months in another profile, 3 months clinical and 3 elective; two more years lead to the specialist registration, with
+more research and cooperation. In 2023 just over 350 doctors were in training, most of them in youth health care.
+% ledger: pubh:nl-train
+
+\paragraph{The UK and the US.} UK training usually lasts five years and accepts doctors and graduates with a first
+degree of 1st or 2:1 class and a master's or PhD. US programmes last 24 months, or 36 with a first clinical year, and
+include a master's in public health; residents train in sites such as health departments, public health agencies and
+schools of public health. % ledger: pubh:uk-route, pubh:us-acgme
+
+\paragraph{India.} Community medicine is one of the MD degrees, three years after the MBBS, entered through NEET-PG.
+% ledger: im:in-md, em:in-md
+
+\paragraph{Moving between countries.} The basic medical degree is recognised automatically throughout the European
+Union; a specialist title is recognised automatically only where the specialty figures for both countries in the EU
+directive's list, which counts 56 specialist qualifications in certain countries. Outside the EU, a doctor trained
+abroad passes the host country's exams and often repeats part of the training. % ledger: gp:all-eu
+
+\section{How selective it is, and where to study}
+\paragraph{The medical degree.} Entry to medicine is selective in all ten countries; the named schools and their
+figures are given with the general practitioner (\cref{ch:general-practitioner}). In the United States 54,699 people
+applied to medical school in 2025 and 23,440 entered; in the UK 25,770 applied to medicine for 2026 entry.
+% ledger: stmed:us-aamc25, stmed:uk-ucas
+
+\paragraph{The specialty.} Training places are few, and in the UK they are among the most contested of all.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Programme or place & Places and selectivity \\
+\midrule
+France & DES de santé publique, Université de Lille and the other faculties & posts taken by national rank after the second cycle \\% ledger: pubh:fr-des, stmed:fr-cycles
+Netherlands & Training as arts maatschappij + gezondheid & just over 350 doctors in training (2023) \\% ledger: pubh:nl-train
+Spain & MIR residency in preventive medicine and public health & 126 places out of 9,276 MIR places (2026) \\% ledger: pubh:es-places
+Portugal & Internship in public health & 59 places out of 2,338 (2026) \\% ledger: pubh:pt-places
+Brazil & Universidade Estadual de Campinas (Unicamp), remaining places of 2026 & 7 candidates for 2 places \\% ledger: pubh:br-res
+India & All India Institute of Medical Sciences, New Delhi, Centre for Community Medicine & MD through NEET-PG \\% ledger: pubh:in-ccm, em:in-md
+United Kingdom & Public health ST1, 2025 & 2,710 applications for 95 posts (28.53 per post) \\% ledger: pubh:uk-ratio
+United Kingdom & General practice and public health dual training ST1, 2025 & 2,173 applications for 13 posts (167.15 per post) \\% ledger: pubh:uk-ratio
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{What the figures mean.} The UK's public health posts drew 28.53 applications each in 2025, against 4.91
+for general practice; the 13 posts that combine general practice and public health drew 167.15 each. The UK figures
+include graduates who are not doctors. Spain offers 126 residency places a year and Portugal 59.
+% ledger: pubh:uk-ratio, occp:uk-ratio, pubh:uk-route, pubh:es-places, pubh:pt-places
+
+\section{Pay by experience}
+\begin{measure}
+Base pay. Experience counts from the first paid post after the medical degree, so the early points are training
+posts: France \loc{interne} years 1 and 3; the Netherlands a graduate doctor, then a doctor in training; Spain resident
+years 1 and 3; Portugal the common year and the internship; Brazil the resident's grant; the US UC San Diego's
+residents; the UK foundation year 1 and specialty training year 1. Public health physicians' own pay could not be read
+in most countries, so public scales stand in for them: the French and Dutch hospital doctors' scales, Spain's hospital
+specialist, Brazil's Ebserh specialist, India's central government medical officer at level 10, Indonesia's
+civil-service doctor, the Saudi resident and registrar. The Dutch 10-year cell is the 2025 median of all employed
+doctors, converted at 1,872 hours a year; the US cell is the May 2025 median of ``physicians, all other'', which
+includes preventive medicine physicians, whatever their seniority. Indian, Indonesian and Saudi figures are basic pay.
+Three cells (\textsf{E}) are estimates: Spain adds two seniority supplements; Brazil and the US apply the Dutch
+academic specialist's growth over five steps.
+% ledger: stmed:fr-int-1, stmed:fr-int-3, stmed:fr-ast, stmed:fr-ph, stmed:nl-basisarts, stmed:nl-aios, occp:nl-cbs, stmed:es-res, stmed:es-fea, stmed:pt-int, stmed:pt-car, stmed:br-bolsa, stmed:br-ebserh, stmed:in-l10, gp:in-cms, stmed:id-3b, stmed:sa-res, stmed:sa-reg, stmed:us-res, occp:us-pay, stmed:uk-fy, stmed:uk-cons, pubh:es-est-10, pubh:br-est-10, pubh:us-est-5
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/public-health-physician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{public-health-physician}{Base pay of a public health physician (training posts first) at entry and after
+2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{The UK.} A doctor in public health specialty training is paid on the resident doctors' scale in England,
+from \gbp{55355} at ST1 in 2026; consultants, medical or not, are paid on the consultant scale, which runs from
+\gbp{113565} to \gbp{150569} after 14 years. % ledger: pubh:uk-route, stmed:uk-fy, stmed:uk-cons
+
+\paragraph{What makes pay grow.} During training, the move from one year to the next: in France from \eur{19406} in the
+first year of internship to \eur{28408} in the third. After training, public scales add a step every year or two.
+% ledger: stmed:fr-int-1, stmed:fr-int-3, stmed:uk-cons
+
+\paragraph{The US difference.} The occupation that includes US preventive medicine physicians had a median pay of
+\usd{265930} in May 2025, a little below the \usd{275930} of all physicians and surgeons. % ledger: occp:us-pay
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Regular hours, with alerts.} 68\,\% of US preventive medicine physicians have a regular schedule, and
+32\,\% an irregular one. % ledger: occp:us-ctx
+\item \textbf{Less infection.} Only 17\,\% of US preventive medicine physicians are exposed to disease or infection
+every day, against 100\,\% of general internists. % ledger: occp:us-ctx, im:us-ctx
+\item \textbf{Decisions that reach many.} 33\,\% rate the consequence of an error as extremely serious and 28\,\% as
+very serious: the decisions concern whole populations. % ledger: occp:us-ctx
+\item \textbf{Conflict.} Measures that restrict, close or cost can meet resistance: 16\,\% of US preventive medicine
+physicians face conflict every day and 21\,\% every week. % ledger: occp:us-ctx
+\item \textbf{Contact.} 58\,\% are in constant contact with others. % ledger: occp:us-ctx
+\end{itemize}
+
+\section{Where it leads}
+The public health physician moves to consultant and senior management posts in health authorities and agencies,
+to national health bodies, and to research and teaching. % ledger: pubh:uk-route, pubh:nl-train
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (ph) at (0,0) {Public health\\ physician};
+\node[role] (cs) at (5.2,1.6) {Consultant in\\ public health};
+\node[role] (hs) at (5.2,0) {Hospital preventive\\ medicine, quality};
+\node[role] (dr) at (10.4,1.6) {Senior manager\\ or strategist};
+\node[role] (na) at (10.4,0) {National health\\ agency};
+\node[lat] (rs) at (0,-3.0) {Research and\\ teaching};
+\node[lat] (oc) at (5.2,-3.0) {Occupational\\ physician};
+\node[lat] (gp) at (10.4,-3.0) {General practice\\ (dual training, UK)};
+\draw[->, omCard] (ph.east) -- node[yrs, above, sloped] {title} (cs.west);
+\draw[->, omCard] (ph.east) -- node[yrs, above] {years} (hs.west);
+\draw[->, omCard] (cs.east) -- node[yrs, above] {years} (dr.west);
+\draw[->, omCard] (cs.south east) -- (na.north west);
+\draw[omCard, dashed] (ph.south) -- (0,-1.9) -- (10.4,-1.9);
+\draw[->, omCard, dashed] (0,-1.9) -- (rs.north);
+\draw[->, omCard, dashed] (5.2,-1.9) -- (oc.north);
+\draw[->, omCard, dashed] (10.4,-1.9) -- (gp.north);
+\end{tikzpicture}% ledger: pubh:uk-route, pubh:es-prog, pubh:uk-ratio, pubh:us-acgme
+\par\smallskip{\small The usual moves from public health medicine; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Consultant posts.} In the UK, trained specialists become public health consultants in local
+government, the NHS, UKHSA and other agencies, paid on the consultant scale from \gbp{113565}. % ledger: pubh:uk-route, stmed:uk-cons
+
+\paragraph{Hospitals.} The year that Spanish residents spend in hospital units prepares for hospital preventive
+medicine: the quality of care, its management and health promotion in hospitals. % ledger: pubh:es-prog
+
+\paragraph{Research and teaching.} The master's-level course that every programme includes, the French journal
+article and the Portuguese placement in epidemiological investigation lead naturally to research; Spanish residents
+spend six months in research centres. % ledger: pubh:fr-des, pubh:pt-prog, pubh:es-prog, pubh:us-acgme
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Occupational physician} (\cref{ch:occupational-physician}): the prevention specialty of the workplace.
+\item \textbf{General practitioner} (\cref{ch:general-practitioner}): the UK trains some doctors in both.
+\item \textbf{Infectious disease specialist} (\cref{ch:infectious-disease-specialist}), \textbf{forensic pathologist} (\cref{ch:forensic-pathologist}): neighbouring medical specialties.
+\item \textbf{Epidemiologist} (Book~8), \textbf{biostatistician} (Book~7): the research careers of the same data.
+\item \textbf{School and public health nurse}: the nurse of the same services (Book~4).
+\end{itemize}
+\label{ch:public-health-physician:end}

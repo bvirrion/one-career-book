@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2244,2500,month,12,2026,S,base,soils:fr-inrae soils:fr-cidj,National research institute and careers service at the start; then public research engineers with their bonuses.,
+fr,2-3,38005.08,39600,year,,2026,E,base,frpub:fr-ir-2-3a frpub:fr-ir-2-3b,,index pay plus the yearly bonus one institute publishes
+fr,5,41195.04,41195.04,year,,2026,E,base,frpub:fr-ir-5,,index pay plus the yearly bonus one institute publishes
+fr,10,49465.32,49465.32,year,,2026,E,base,frpub:fr-ir-10,,index pay plus the yearly bonus one institute publishes
+nl,0,3824,3824,month,12,2026,A,base,soils:nl-twente,"Regional environment service, scale 10, from the first to the last step.",
+nl,2-3,4184,4364,month,12,2026,E,base,soils:nl-est-2-3 soils:nl-twente,,equal yearly steps assumed
+nl,5,4724,4724,month,12,2026,E,base,soils:nl-est-5 soils:nl-twente,,equal yearly steps assumed
+nl,10,5624,5624,month,12,2026,A,base,soils:nl-twente,,
+es,0,22224.26,22224.26,year,,2024,A,base,ecolo:es-ing,"Agreement of engineering and technical-study companies, minimum of a graduate, then of a post at level 1.",
+es,2-3,22224.26,22224.26,year,,2024,A,base,ecolo:es-ing,,
+es,5,28664.12,28664.12,year,,2024,E,base,soils:es-est-5 ecolo:es-ing,,level 1 of the agreement assumed
+es,10,28664.12,28664.12,year,,2024,E,base,soils:es-est-10 ecolo:es-ing,,level 1 of the agreement assumed
+pt,0,1499.15,1499.15,month,14,2026,E,base,soils:pt-est-0  scipay:pt-ts occth:pt-14,"Degree career of the public service, 14 payments; no vacancy with its pay was read.","degree career, first position assumed"
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,soils:pt-est-2-3  scipay:pt-ts occth:pt-14,,"degree career, first position assumed"
+pt,5,1499.15,1499.15,month,14,2026,E,base,soils:pt-est-5  scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,soils:pt-est-10  scipay:pt-ts occth:pt-14,,second position assumed
+br,0,12814.61,12814.61,month,13,2024,S,base,soils:br-pay occth:br-13,"Embrapa, researcher, base pay with 5 % for each five years of service; 13 payments.",
+br,2-3,12814.61,12814.61,month,13,2024,S,base,soils:br-pay occth:br-13,,
+br,5,13455.34,13455.34,month,13,2024,S,base,soils:br-pay occth:br-13,,
+br,10,14096.07,14096.07,month,13,2024,S,base,soils:br-pay occth:br-13,,
+in,0,56100,56100,month,12,2026,S,base,soils:in-slusi scipay:in-l10,"Soil and land use survey, assistant soil chemist, pay level 10, basic pay without allowances.",
+in,2-3,59500,59500,month,12,2026,S,base,soils:in-slusi scipay:in-l10,,
+in,5,65000,65000,month,12,2026,S,base,soils:in-slusi scipay:in-l10,,
+in,10,75400,75400,month,12,2026,S,base,soils:in-slusi scipay:in-l10,,
+id,0,2785700,2785700,month,12,2024,E,base,soils:id-est-0 scipay:id-pns3,"Civil service, basic pay of a graduate in grade III; allowances come on top.",civil-service scale assumed
+id,2-3,2873500,2873500,month,12,2024,E,base,soils:id-est-2-3 scipay:id-pns3,,civil-service scale assumed
+id,5,2964000,3089300,month,12,2024,E,base,soils:id-est-5 scipay:id-pns3,,civil-service scale assumed
+id,10,3390500,3533900,month,12,2024,E,base,soils:id-est-10 scipay:id-pns3,,civil-service scale assumed
+sa,0,8010,8010,month,12,2024,E,base,soils:sa-est-0 scipay:sa-g8,"No published pay found: general civil-service scale, grade 8, basic pay.",grade 8 of the general scale assumed
+sa,2-3,8840,9255,month,12,2024,E,base,soils:sa-est-2-3 scipay:sa-g8,,grade 8 of the general scale assumed
+sa,5,10085,10085,month,12,2024,E,base,soils:sa-est-5 scipay:sa-g8,,grade 8 of the general scale assumed
+sa,10,12160,12160,month,12,2024,E,base,soils:sa-est-10 scipay:sa-g8,,grade 8 of the general scale assumed
+us,0,50460,61722,year,,2026,E,base,soils:us-est-0 scipay:us-gs soils:us-train,"Federal conservation service: grades GS-7 to GS-9 at first, then GS-11 and GS-12.",grades GS-7 and GS-9 assumed
+us,2-3,74678,77168,year,,2026,S,base,soils:us-nrcs scipay:us-gs,,
+us,5,92491,92491,year,,2026,S,base,soils:us-nrcs scipay:us-gs scipay:us-wgi,,
+us,10,101443,101443,year,,2026,S,base,soils:us-nrcs scipay:us-gs scipay:us-wgi,,
+uk,0,26000,26000,year,,2026,G,base,soils:uk-pay,Careers service; after five years a senior scientist in an independent soil laboratory.,
+uk,2-3,28000,40000,year,,2026,G,base,soils:uk-pay,,
+uk,5,40000,40000,year,,2026,S,base,soils:uk-lab,,
+uk,10,45000,60000,year,,2026,G,base,soils:uk-pay,,

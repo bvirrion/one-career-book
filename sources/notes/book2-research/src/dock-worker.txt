@@ -1,0 +1,110 @@
+@title Dock worker
+@note Codes (not printed): ISCO-08 9333 and 8343; UK SOC 2020 9259; US SOC 53-7062; CNO-11 9811; ROME N3203; KldB 51322.
+@note Scope: loading and unloading ships, by hand and with machines. Crane operators on building sites are in Book 1; sailors are elsewhere.
+@note Pay: FR S+E minimum then INSEE 652B; NL A Rotterdam bulk; ES A Las Palmas; PT A OPERFOZ; BR S+E Paraná III; IN S+E New Mangalore; ID S/E Samarinda; SA S class B; US A ILA master contract; UK E+G NCS.
+@img 0.76 | Every rod is tightened before the sea gets a say.
+@g The job | Loads, unloads and secures cargo on ships and quays. | dockw:fr-cqp, dockw:uk-tasks
+@g Route in | Hired by a port firm and trained, or a certificate for port work. | dockw:uk-route, dockw:es-rdl, dockw:fr-cqp
+@g Licence | A professional certificate in Spain; elsewhere certificates for the machines. | dockw:es-rdl, dockw:uk-route
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 45 a week in Britain, in shifts that follow the ships. | dockw:uk-ncs, dockw:us-ilah
+@g Status | Employee of a port operator, or hired out to one, sometimes day by day. | dockw:nl-tab, dockw:es-rdl
+@sec The job
+T When a ship ties up, dock workers go on board and begin, whatever the hour. They work in gangs, and everybody has a post: | dockw:fr-cqp, dockw:us-ilah
+* on the deck, with rods and locks for the containers; | dockw:fr-cqpt, dockw:us-top
+* in the hold, beside the cargo; | dockw:fr-cqp, dockw:br-hold
+* on the quay, with slings and hooks; | dockw:fr-cqpt
+* at the signal post, eyes on the load; | dockw:br-sig
+* on a forklift, a shovel loader or a crane; | dockw:uk-tasks, dockw:es-lpaw
+* in the shed, sorting and storing. | dockw:fr-cqp, dockw:uk-tasks
+
+P Lashing. | Containers stand on deck in towers, held by locks at the corners and by steel rods. Before sailing the rods are set and tightened; on arrival everything is loosened again. | dockw:fr-cqpt, dockw:us-top
+P Slinging. | A coil, a beam, a boat, a crate as big as a bus. The gang chooses straps, chains or hooks, looks for worn spots, and finds the point where the load hangs level. | dockw:fr-cqpt
+P The signaller. | The crane driver often cannot see the hook. One person in a vest of another colour is the driver's eyes, with signs that every port worker knows. At night the gloves are light. | dockw:br-sig
+P In the hold. | Cargo is stowed so that it cannot roll or tip. Coils and pipes are lashed at once. The way to the ladder stays clear. | dockw:br-hold
+P Grain, coal, gravel. | Bulk cargo comes out with grabs, conveyors and pumps. What the grab cannot reach is pushed together by small loaders, and at the end by people with shovels, the trimmers. | dockw:uk-tasks, dockw:nl-grp
+P Cars and lorries. | Ferries and car carriers have ramps. Workers drive, direct and lash the vehicles, centimetres apart, and help passengers on board. | dockw:uk-tasks, dockw:fr-cqp
+P Ladders and hatches. | The way down may be a ladder of up to seven metres, fixed to the ship. In Brazil nobody works on one deck of a hold while others work on the deck above or below, on the same side. | dockw:br-lad
+P Dangerous goods. | Gas, paint and fireworks also travel by sea. They stand apart from one another, in places of their own, and have rules of their own for handling. | dockw:br-dg
+P Buoys and ropes. | In smaller British ports the same people also guide ships to the quay and place the buoys that mark the way in. | dockw:uk-buoy
+P Fences and badges. | A port is a frontier. Every zone has its gate, and some goods are dangerous. Dock workers know where they may go, and how to raise the alarm. | dockw:fr-cqpt
+@people
+@sec A working day
+T This is a possible shift on a container terminal in Le Havre. | dockw:fr-cqp
+P Quarter to one. | Wind from the west. The foreperson reads out posts: four on deck, two on the quay, one with the radio. | dockw:fr-cqpt
+P The gangway. | It moves with the tide. One hand for the rail, always. | dockw:br-hold
+P Row 14. | The rods are stiff with salt. One worker holds, one turns; the first gives, then the next. After thirty of them nobody feels the wind any longer. | dockw:fr-cqpt
+P First box. | It rises, turns a little, and is gone over the side. Under it nobody stands. That is the only rule nobody ever repeats. | dockw:br-sig
+P Soup. | The mess room has a window on the harbour. Two people argue about the name of a tug. | dockw:us-ilah
+P A bent lock. | One corner will not open. The radio calls the crane back, the gang climbs up in harness, and seven minutes later the box is free. | dockw:us-top
+P Dusk. | Light gloves on, lamps on. The next ship is already waiting outside, lit like a small town. | dockw:br-sig
+@sec Routes in
+T The way in depends on the port. Some hire people themselves, some take them from firms that supply workers, and Spain asks for a certificate. | dockw:es-rdl, dockw:nl-tab
+@route Experience of\\machines | Secondary\\school | Hired and trained\\by a port firm | Certificate or\\apprenticeship | Dock\\worker | Machine or\\crane driver | Foreperson,\\operations manager | Ports hire people who know machines, and train beginners. | dockw:uk-route, dockw:fr-cqp, dockw:uk-next
+@rt
+France & professional qualification certificate \loc{Ouvrier docker} & none found & none found | dockw:fr-cqp
+Netherlands & hired by a firm that supplies the terminals, then training on machines & none found & none found | dockw:nl-grp
+Spain & professional certificate for port operations & 530 h & none found | roadt:es-cerw, dockw:es-rdl
+Portugal & hired by a port operator & none found & none found | dockw:pt-tab
+Brazil & training under the rules for port work & none found & none found | dockw:br-sig
+India & selection by a port authority & none found & none found | roadt:in-nmp
+Indonesia & hired by a port or cargo firm & none found & none found | roadt:id-cil2
+Saudi Arabia & hired and trained in the firm & none found & none found | indpay:sa-b
+United States & hired in the ports of the master contract & none found & none found | dockw:us-ila
+United Kingdom & port operative apprenticeship, or direct hiring with experience of machines or warehouses & 1--2 y & some GCSEs for the apprenticeship | dockw:uk-route
+
+P Spain: 530 hours. | Since 2017 firms may hire whom they want for dock work, as long as the person holds the certificate for port operations. It is among the longest in the transport list. Port employment centres train workers and lend them to the firms. | dockw:es-rdl, roadt:es-cerw
+P Rotterdam: eighty shifts. | A trimmer who has driven a loader for 80 shifts within a year moves up a pay group. With the largest loaders the same rule leads to the top one. | dockw:nl-grp
+P France: a certificate made by the ports. | It covers badges and zones, protective equipment, slings, lashing, alarms and talking to the foreperson. | dockw:fr-cqpt
+P Portugal: two years, then merit. | At Figueira da Foz newcomers leave the lowest level within two years. After that they rise by merit, which is judged once a year. | dockw:pt-up
+P Las Palmas: three years. | A machine handler starts in category B, beside a colleague of category A, and becomes one after three years without any examination. | dockw:es-lpaw
+P Britain: bring something along. | Port firms like people from warehouses, building sites and plant hire. Safety training is given at the start. | dockw:uk-route
+P United States: the date of entry counts. | In the container ports of the East and Gulf coasts the years of service decide the hourly wage. | dockw:us-ila
+P Moving between countries. | Hand signs, hooks and containers are the same the world over. The certificate is not: Spain asks for its own or one that is recognised. | dockw:br-sig, dockw:es-rdl
+@sec How selective it is, and where to study
+T Places depend on ships and on trade. Ports look for people who are fit, who listen, and who turn up at night. | dockw:uk-route, dockw:us-ilah
+@st
+France & port firms and training centres & certificate with practical tests | dockw:fr-cqp
+Netherlands & firms that supply the terminals & none found | dockw:nl-tab
+Spain & port employment centres; training centres for the certificate & certificate of 530 h | dockw:es-rdl, roadt:es-cerw
+Portugal & port operators & none found | dockw:pt-tab
+Brazil & port training for signallers and other posts & none found | dockw:br-sig
+India & port authorities & none found | roadt:in-nmp
+Indonesia & port and cargo firms & none found | roadt:id-cil2
+Saudi Arabia & in the firm & none found | indpay:sa-b
+United States & ports of the master contract & none found | dockw:us-ila
+United Kingdom & port operators & some GCSEs for the apprenticeship | dockw:uk-route
+
+@sec Pay by experience
+M The Netherlands, Spain, Portugal and the United States print agreements of ports or port firms (\textsf{A}). Brazil, India, Indonesia and Saudi Arabia start from public scales or legal minimums (\textsf{S}), and three of them are raised by estimate. France jumps from the legal minimum to a survey of the few full-time dockers (\textsf{E}). Britain goes from the legal minimum to the figure of the careers service (\textsf{G}). | dockw:nl-tab, dockw:es-lpa, dockw:pt-tab, dockw:us-ila, indpay:br-pr-3, roadt:in-nmp, roadt:id-sam, indpay:sa-b, dockw:fr-bts, dockw:uk-ncs
+@pay dock workers
+P United States: 30, 36, 42, 48, 54. | These are dollars an hour, for no year of service up to four. After eight hours, and at weekends, one and a half times as much is paid. | dockw:us-ila, dockw:us-ilah
+P France: among the best-paid manual trades. | Half of the full-time dockers from 27 on earn more than \eur{50000} a year. They are few, and the survey does not count those who work only some of the days. | dockw:fr-bts
+P Portugal: seven levels before co-ordinator. | At Figueira da Foz a beginner has \eur{1259.96} a month, shift pay included, and the highest base level \eur{2545.37}. | dockw:pt-tab
+P Las Palmas: help or handle. | A machine handler of category A has \eur{25239.03} a year, a beginner of category B \eur{21685.52}. Labourers without a machine start a little lower, at \eur{21314.33}. | dockw:es-lpa
+P Rotterdam: bigger machines, bigger pay. | Trimmers start at \eur{3197.66} a month. Drivers of the largest loaders end at \eur{4233.91}, before shift supplements. | dockw:nl-tab, dockw:nl-grp
+@sec Working conditions
+T Port rules read like a list of what can happen. | dockw:br-hold, dockw:uk-hse
+* \textbf{Moving vehicles.} Lorries, loaders and trains share the quay. | dockw:uk-hse
+* \textbf{Loads in the air.} Nobody works under them. | dockw:br-sig, dockw:uk-hse
+* \textbf{Heights.} Work on top of a container needs protection against falls. | dockw:us-top
+* \textbf{Holds.} Noise, dust and exhaust gather below deck. | dockw:br-gas
+* \textbf{Water.} Life jackets belong to the equipment. | dockw:br-gas
+
+P The ship sets the hours. | Nights, Sundays and holidays are ordinary working time in a port. An American gang may be called for any night of the week. | dockw:us-ilah
+P Eating by the ship. | The American contract fixes four hours of the day for meals. When a ship arrives or is about to sail, the work goes on and the meal waits. | dockw:us-ilam
+P Two shifts at most. | As a rule, nobody in Figueira da Foz works more than two shifts in a row. | dockw:pt-shift
+P Weather. | Quay and deck have no roof. Rain and wind are part of the shift. | dockw:uk-tasks, dockw:br-gas
+P From muscle to machine. | A French docker still handles goods by hand. In Rotterdam, groups three and four are for people who drive.  | dockw:fr-cqp, dockw:nl-grp
+P How big is it? | The French survey of 2023 stands for about \num{4700} dockers with a full-time job all year. | dockw:fr-n
+P What it takes. | Trust in the colleague on the other end of the rod, and in the one with the radio. | dockw:fr-cqpt, dockw:br-sig
+@sec Where it leads
+P Machine and crane driver. | From the shovel to the loader, and from the loader to the crane. | dockw:nl-grp, dockw:uk-tasks
+P Foreperson and supervisor. | Places the gang and speaks with the ship. | dockw:uk-next
+P Superintendent, operations manager. | Decides which ship comes to which quay, and with how many cranes. | dockw:uk-next
+P Port mechanic. | Some change from driving the machines to repairing them. | dockw:uk-next
+@map Trainee\\docker | Dock\\worker | Foreperson | Operations\\manager | ~Loader or\\crane driver | ~Forklift\\operator | ~Port\\mechanic | ~Ferry\\worker | 1 y | 5 y | 6 y | 3 y | 1 y | 4 y | 1 y | dock workers | dockw:uk-next, dockw:nl-grp
+@sec Related careers
+R Forklift operator (\cref{ch:forklift-operator}): the same machine under a roof.
+R Lorry driver (\cref{ch:lorry-driver}): takes the container on from the quay.
+R Crane operator, in Book 1: the same view from above, on a building site.

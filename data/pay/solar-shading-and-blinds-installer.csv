@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2038,2038,month,12,2026,A,base,scaf:fr-idf-grid shade:fr-cqp,"Minimum of the Île-de-France building agreement, level III position 1, the grade of the CQP; 35 hours.",
+fr,2-3,2038,2164,month,12,2026,E,base,shade:fr-est scaf:fr-idf-grid,,level III positions 1-2 assumed
+fr,5,2164,2164,month,12,2026,E,base,shade:fr-est scaf:fr-idf-grid,,level III position 2 assumed
+fr,10,2164,2292,month,12,2026,E,base,shade:fr-est scaf:fr-idf-grid,,level III position 2 to IV position 1 assumed
+nl,0,2857,3002,month,12,2026,A,base,shade:nl-cao-tab shade:nl-cao-fc,"Minimum of the metalworking agreement (cao Metaalbewerkingsbedrijf), which covers sun-shading firms, March 2026, salary groups C to E (group assumed), 0 years in the job; 8 % holiday pay on top.",
+nl,2-3,2899,3154,month,12,2026,A,base,shade:nl-cao-tab shade:nl-cao-fc,,"groups C-E, 2-3 years in the job"
+nl,5,2969,3263,month,12,2026,A,base,shade:nl-cao-tab shade:nl-cao-fc,,"groups C-E, 5 years in the job"
+nl,10,3025,3411,month,12,2026,A,base,shade:nl-cao-tab shade:nl-cao-fc,,"groups C-E, top of the scale (7 years)"
+es,0,16250,16250,year,,2022,E,base,shade:es-est-ees shade:es-ees shade:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 20"
+es,2-3,16400,16400,year,,2022,E,base,shade:es-est-ees shade:es-ees shade:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 22.5"
+es,5,17140,17140,year,,2022,E,base,shade:es-est-ees shade:es-ees shade:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 25"
+es,10,18620,18620,year,,2022,E,base,shade:es-est-ees shade:es-ees shade:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 30"
+pt,0,920,1190,month,14,2026,E,base,shade:pt-est-0 carp:pt-wi-start shade:all-ratio shade:pt-floor sign:pt-rmmg,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay; low end raised to the 2026 minimum wage
+pt,2-3,920,1190,month,14,2026,E,base,shade:pt-est-2-3 carp:pt-est-2-3 shade:all-ratio shade:pt-floor sign:pt-rmmg,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay; low end raised to the 2026 minimum wage
+pt,5,920,1180,month,14,2026,E,base,shade:pt-est-5 carp:pt-wi-5y shade:all-ratio shade:pt-floor sign:pt-rmmg,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay; low end raised to the 2026 minimum wage
+pt,10,920,1270,month,14,2026,E,base,shade:pt-est-10 carp:pt-est-10 shade:all-ratio shade:pt-floor sign:pt-rmmg,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay; low end raised to the 2026 minimum wage
+br,0,1420,1970,month,13,2024,E,base,shade:br-est-0 elec:br-cct-meio shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+br,2-3,1510,2210,month,13,2024,E,base,shade:br-est-2-3 carp:br-est-2-3 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+br,5,1590,2450,month,13,2024,E,base,shade:br-est-5 carp:br-est-5 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+br,10,1710,2620,month,13,2024,E,base,shade:br-est-10 carp:br-est-10 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+in,0,11600,29700,month,12,2026,E,base,shade:in-est-0 carp:in-est-0 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+in,2-3,14100,39500,month,12,2026,E,base,shade:in-est-2-3 carp:in-est-2-3 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+in,5,16400,49100,month,12,2026,E,base,shade:in-est-5 carp:in-est-5 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+in,10,17600,52700,month,12,2026,E,base,shade:in-est-10 carp:in-est-10 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+id,0,3200000,7550000,month,12,2026,E,base,shade:id-est-0 carp:id-est-0 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+id,2-3,3310000,7520000,month,12,2026,E,base,shade:id-est-2-3 carp:id-est-2-3 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+id,5,3400000,7510000,month,12,2026,E,base,shade:id-est-5 carp:id-est-5 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+id,10,3660000,8070000,month,12,2026,E,base,shade:id-est-10 carp:id-est-10 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+sa,0,1600,2360,month,12,2025,E,base,shade:sa-est-0 carp:sa-est-0 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+sa,2-3,1670,2540,month,12,2025,E,base,shade:sa-est-2-3 carp:sa-est-2-3 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+sa,5,1720,2710,month,12,2025,E,base,shade:sa-est-5 carp:sa-est-5 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+sa,10,1850,2900,month,12,2025,E,base,shade:sa-est-10 carp:sa-est-10 shade:all-ratio,,the carpenter's pay in the same country times the US ratio of installation workers n.e.c. (where O*NET places blind installers) to carpenters' median pay
+us,0,32170,32170,year,,2025,E,base,shade:us-est shade:us-p10-est,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,40800,40800,year,,2025,E,base,shade:us-est shade:us-p10-est shade:us-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,49230,49230,year,,2025,E,base,shade:us-est shade:us-pay,,the median annual wage
+us,10,52900,52900,year,,2025,E,base,shade:us-est shade:us-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,31590,31590,year,,2025,E,base,shade:uk-est-ashe shade:uk-ashe shade:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 22"
+uk,2-3,31590,31590,year,,2025,E,base,shade:uk-est-ashe shade:uk-ashe shade:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 24.5"
+uk,5,32340,32340,year,,2025,E,base,shade:uk-est-ashe shade:uk-ashe shade:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 27"
+uk,10,36070,36070,year,,2025,E,base,shade:uk-est-ashe shade:uk-ashe shade:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 32"

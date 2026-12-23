@@ -1,0 +1,248 @@
+% ============================================================================
+% Profile: Network cabling installer (slug network-cabling-installer), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): UK SOC 2020 5242 Telecoms and related network installers and repairers, occupational map
+% OCC0485, apprenticeship ST0485 (level 3); US O*NET 49-2022.00 Telecommunications Equipment Installers and Repairers,
+% Except Line Installers (no occupation of its own); France RNCP37443 (fibre installer, ROME F1605); Spain register
+% of telecommunication installation firms, certificates ELES0108/ELES0210.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/network-cabling-installer.md).
+% Scope: structured cabling (copper and fibre) for data networks, inside buildings and between them. Overhead and
+% underground telecom lines are the telecom line technician's chapter.
+% Pay: UK E SOC 5242 (own unit); US E telecom equipment installers' median, p10 by the electricians' ratio; NL A cao
+% TI (art. 77.1a(a) low-current installations) D then E, placing assumed; ES A Madrid metal agreement 7 then 5
+% (coverage assumed); FR E PCS 633A (assumed); PT/BR/IN/ID/SA = the electrician's cells x 1.0127 (UK ratio of medians).
+% ============================================================================
+\chapter{Network cabling installer}\label{ch:network-cabling-installer}
+
+\omimg{book1/ai/network-cabling-installer-main.jpg}{0.7\linewidth}{A network cabling installer terminates data
+cables on a patch panel in an office building's communications room.}
+
+\begin{ataglance}
+\glance{The job}{Installs, terminates, tests and certifies the copper and fibre cabling of data networks, inside buildings and between them, from a single outlet to thousands of outlets or kilometres of fibre.} % ledger: netcab:uk-std
+\glance{Route in}{A level-3 apprenticeship in England; a fibre installer's title for apprentices and adults in France; a vocational title or certificate in telecommunications in Spain; in the US, a post-secondary certificate or a high school diploma, then training on the job.} % ledger: netcab:uk-st, netcab:fr-fibre, netcab:es-reg, netcab:us-zone
+\glance{Licence}{No licence of the person found; in Spain the work is done by firms on the register of telecommunication installers, with competent staff.} % ledger: netcab:uk-std, netcab:es-reg
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1872}--\usd{4406} (India, estimate) to \usd{48613} (United Kingdom, estimate); after 10 years from \usd{2657}--\usd{7889} (India, estimate) to \usd{68650} (United States, estimate).} % ledger: netcab:in-est-0, netcab:uk-est-ashe, netcab:in-est-10, netcab:us-est
+\glance{Hours}{Full time, as electricians; evening and weekend work possible.} % ledger: elec:us-hours
+\glance{Status}{Employees of cabling, electrical and telecommunication contractors; in the US the occupation group works mostly in information and construction.} % ledger: netcab:us-jobs
+\end{ataglance}
+
+\section{The job}
+
+Computers, telephones, cameras and wireless access points in a building are linked to the network by cables, and
+buildings and cities are linked to each other by fibre. England's standard of the occupation describes the installer
+who lays that cabling to national and international standards: copper to devices and servers, fibre between floors,
+buildings and cities, inside buildings (inside plant) and between them (outside plant). A project can be one outlet
+or thousands of outlets, or many kilometres of fibre. % ledger: netcab:uk-std
+
+Among the twelve duties of the English standard: % ledger: netcab:uk-duties
+\begin{itemize}[nosep]
+\item build cabinets and cable pathways from the project plans;
+\item install the cables that connect devices to the servers;
+\item install network equipment in the cabinets;
+\item test, certify and maintain the networks;
+\item care for and calibrate the specialist tools;
+\item record the work in workforce management systems, and follow cyber security principles.
+\end{itemize}
+
+\paragraph{Copper and fibre.} The US description of the neighbouring telecom equipment installers adds running
+wires between components and to outside cable systems, routing and connecting cables to switches and distribution
+frames, and noting the colours of wires and cables so that each is connected right. In France the title of the trade
+is a fibre installer's: building or modifying the transport and distribution sections of fibre networks, and making
+sure the light passes through every joint. % ledger: netcab:us-def, netcab:fr-fibre
+
+\paragraph{How it is counted.} Britain counts the trade with telecoms and related network installers and repairers
+(about \num{24000} full-time jobs in 2025). The US has no occupation of its own: a search for the trade returns telecom
+line installers first and telecom equipment installers second; this chapter uses the second. No other country read
+counts it. % ledger: netcab:uk-occ, netcab:uk-ashe, netcab:us-onet
+
+\input{parts/book1/people/network-cabling-installer} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The day.} On a new installation the installer follows the project plan: builds the cable pathways, pulls
+the cables along them, builds the cabinet, terminates each cable on its outlet and on the patch panel, and installs
+the network equipment. Every link is then tested with an instrument and certified, and the results recorded. % ledger: netcab:uk-duties, netcab:us-def
+
+\paragraph{Where it happens.} Inside buildings and outside between them, on projects from one outlet to
+thousands; US
+telecom equipment installers work in high places once a week or more in 34\,\% of answers. % ledger: netcab:uk-std, netcab:us-env
+
+\paragraph{The week.} In the US almost all electricians work full time, with evening and weekend work possible. The
+full-time week is 35 hours in France and 38 in the Dutch installation agreement; the Madrid metal agreement counts
+\num{1756} hours of work in 2026; Saudi labour law caps the week at 48 hours. % ledger: elec:us-hours, elec:fr-35h, elec:nl-38h, gaseng:es-met-hours, plumb:sa-hours
+
+\section{Routes in}
+
+The trade is learned at the level of upper-secondary vocational education, in a course of telecommunications,
+electricity or networks, or as an apprentice; in France and England as an apprentice or an adult more than at
+school. % ledger: netcab:uk-st, netcab:fr-fibre, netcab:es-reg, netcab:us-zone
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of lower or upper secondary};
+\node[box] (sch) at (4.4,1.0) {Vocational course in telecommunications or electricity};
+\node[box] (app) at (4.4,-1.0) {Apprenticeship or adult title};
+\node[box] (q) at (8.8,0) {Network cabling installer};
+\node[box] (lic) at (13.0,0) {Each network tested and certified};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (app.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (app.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (lic);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes. England's standard asks the installer to test and certify each network
+it installs.}
+\end{omfigure}
+% ledger: netcab:uk-st, netcab:fr-fibre, netcab:es-reg, netcab:uk-duties
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & title \loc{Installateur de réseaux de télécommunications en fibre optique} (level 3), by apprenticeship or adult training; at school the \loc{bac pro} CIEL & \nodata; 3 & none found \\ % ledger: netcab:fr-fibre, fsec:fr-ciel, elec:fr-bacpro-years
+Netherlands & no course of the trade found; MBO level 3 electrical installer & 3 & none found \\ % ledger: elec:nl-mbo3, elec:nl-mbo3-years
+Spain & \loc{Técnico en Instalaciones de Telecomunicaciones}, or a certificate (ELES0108, ELES0210) & \nodata & a firm on the register of telecommunication installers \\ % ledger: netcab:es-reg, netcab:es-cert
+Portugal & no route found on an official page read & \nodata & \nodata \\
+Brazil & no route found on an official page read & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv
+United States & post-secondary certificate (41\,\% of new hires) or high school diploma, then on-the-job training & 1--2 & none found \\ % ledger: netcab:us-zone
+United Kingdom & Level 3 apprenticeship, Network cable installer & \nodata & none (not a regulated occupation) \\ % ledger: netcab:uk-st, netcab:uk-std
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.\par} % ledger: elec:sa-pv
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the person, and the cabling is built to national and
+international standards, so an installer who moves needs no recognition to start; in Spain the employing firm must be
+on the register of telecommunication installers. % ledger: netcab:uk-std, netcab:es-reg
+
+\section{How selective it is, and where to study}
+
+No country read selects for the trade by a competitive exam: places in the vocational courses are given on school
+marks or by right, apprenticeships by the employer's hiring, and the French title by training bodies without a
+prerequisite. % ledger: elec:fr-affelnet, elec:nl-toelating, netcab:fr-fibre
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trade is taught & How places are given, with the figures found \\
+\midrule
+France & adult training centres and apprentice training centres (CFA) for the fibre title; \loc{lycées professionnels} for the \loc{bac pro} CIEL & no prerequisite for the title; 706 holders in 2021, 81\,\% in work six months later \\ % ledger: netcab:fr-fibre, netcab:fr-fibre-stats, fsec:fr-ciel
+Netherlands & mbo colleges, at school (BOL) or four days a week in a firm (BBL) & a right to a place if registered by 1 April \\ % ledger: elec:nl-toelating, elec:nl-bbl
+Spain & public institutes (IES) for the vocational titles; employment-service centres for the certificates & lower-secondary marks within priority groups \\ % ledger: netcab:es-reg, elec:es-cut-and25
+Portugal & \loc{cursos profissionais}, three years & open after the 9th grade \\ % ledger: elec:pt-cp
+Brazil & federal institutes; SENAI & a test only where applicants outnumber places \\ % ledger: elec:br-ifsp-noexam
+India & government and private ITIs (electrical trades) & state merit lists on class-10 marks \\ % ledger: elec:in-merit
+Indonesia & public and private vocational schools (SMK) & report marks of five semesters, achievements or a test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & no course of the trade found & no figures found \\
+United States & post-secondary schools; employers & the employer's hiring \\ % ledger: netcab:us-zone
+United Kingdom & cabling and telecommunication firms with a training provider; colleges for the T Level & the employer's hiring \\ % ledger: netcab:uk-st, netcab:uk-prog
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{England.} The apprenticeship of network cable installer (level 3, version 1.2 since August 2024) is in
+revision: a new assessment plan applies to apprentices who start from 28 January 2027. The T Level in digital support
+and security has an occupational option in network cabling, and a foundation apprenticeship in hardware, network and
+infrastructure leads to the trade. % ledger: netcab:uk-st, netcab:uk-prog
+
+\paragraph{France.} The Ministry of Labour's title of fibre telecommunication network installer (level 3), renewed in
+2023 until 2028, is taken by apprenticeship, professionalisation contract, adult training or validation of
+experience, not at school, and asks no prerequisite. Of the 706 people who earned it in 2021, 81\,\% were in work six
+months later and 69\,\% in the job it trains for; two years later 48\,\% were in that job. % ledger: netcab:fr-fibre, netcab:fr-fibre-stats
+
+\paragraph{Spain.} Firms that install or maintain telecommunication systems are on a national register, and their
+competent staff hold one of a list of qualifications: a science or engineering degree; a vocational title such as
+the intermediate title in telecommunication installations or the higher titles in telecommunication and computer
+systems or in networked computer systems; or a certificate of professionalism, among them the one for
+telecommunication infrastructure in buildings and the one, at level 3, for managing voice and data networks in
+buildings. Two recognised units of competence from work experience also qualify. % ledger: netcab:es-reg, netcab:es-cert
+
+\paragraph{United States.} O*NET places the telecom equipment installers in job zone three: of new hires, 41\,\%
+hold a post-secondary certificate, 39\,\% a high school diploma and 9\,\% an associate's degree. % ledger: netcab:us-zone
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are minimum rates of the installation agreement (\textsf{A}, March 2026), which covers low-current
+installation firms: this book places the installer in salary group D at entry and 2--3 years and group E from five
+years. The Spanish figures are minimum rates of the Madrid metal-industry agreement (\textsf{A}, 2026), which this book
+takes to cover the trade, groups 7 then 5. All other figures are estimates (\textsf{E}): Britain's telecoms network
+installers (2025); the US telecom equipment installers' median (2025), with an entry point estimated from
+electricians' spread; French building electricians (2023); and, for Portugal, Brazil, India, Indonesia and Saudi
+Arabia, the electrician's figures times 1.0127, the British ratio of the two medians. % ledger: netcab:nl-scope, netcab:nl-place, stelen:nl-ti-d0, elec:nl-pay-e0, netcab:es-place, gaseng:es-met-g7, gaseng:es-met-g5, netcab:uk-ashe, netcab:us-pay, netcab:us-p10-est, netcab:fr-bts, netcab:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/network-cabling-installer_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{network-cabling-installer}{Gross pay of network cabling installers by years of experience, at
+purchasing-power parity (PPP), thousands of international dollars a year; the midpoint of a published range is shown.
+The table above gives local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} Britain's telecoms and related network installers earn a median of \gbp{40218}
+for full-time jobs; England's occupational map shows \gbp{36689} for the network cable installer. The US telecom
+equipment installers earned a median of \usd{63890} in 2025. % ledger: netcab:uk-ashe, netcab:uk-occ, netcab:us-pay
+
+\paragraph{What makes pay grow.} In the Dutch agreement, a step a year for seven years and higher function groups;
+in the Madrid agreement, five-yearly seniority additions; a move to network engineering (below). % ledger: elec:nl-fj, gaseng:es-met-map, netcab:uk-prog
+
+\paragraph{How the estimates were made.} The British and French surveys give pay by age, not by experience: work is
+taken to start at about 22 in Britain and 20 in France, and each point gets its age's pay. In the US, entry is the
+estimated 10th percentile and five years the median. The electrician's cells used for five countries are traced in
+that chapter. % ledger: netcab:uk-est-ashe, netcab:fr-est-bts, netcab:us-est, netcab:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Height.} 34\,\% of US telecom
+equipment installers work in high places once a week or more. % ledger: netcab:us-env
+\item \textbf{Precision.} Every cable is terminated, tested and certified, and the tools are calibrated. % ledger: netcab:uk-duties
+\item \textbf{Electricity nearby.} The cabling runs beside power installations: in France work near electrical
+installations needs the employer's clearance. % ledger: elec:fr-habil-law
+\item \textbf{Accidents.} No source read gives an accident rate for the trade itself.
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Network engineer.} England's occupational map leads on to network engineer (level 4). % ledger: netcab:uk-prog
+
+\paragraph{Supervision of larger projects.} In Spain the level-3 certificate for managing and supervising
+telecommunication infrastructure and voice and data networks in buildings covers all the installation types of the
+smaller certificates. % ledger: netcab:es-cert
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US. % ledger: solar:next-uk-5330, solar:next-uk-5330-usd, solar:next-es-32, solar:next-es-32-usd, solar:next-us-supv
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=0.95cm, inner sep=2pt}, >=Stealth]
+\node[role] (r) at (0,0) {Network cabling installer};
+\node[role] (n) at (4.4,0.75) {Network engineer};
+\node[role] (s) at (4.4,-0.75) {Supervisor of network installations};
+\draw[->, omCard, thick] (r) -- (n);
+\draw[->, omCard, thick] (r) -- (s);
+\end{tikzpicture}
+\par\smallskip{\small The moves named by England's occupational map and Spain's certificates; no source read gives the
+usual years before them.}
+\end{omfigure}
+% ledger: netcab:uk-prog, netcab:es-cert
+
+\section{Related careers}
+
+Electrician (\cref{ch:electrician}); fire and security systems installer
+(\cref{ch:fire-and-security-systems-installer}); telecom line technician (\cref{ch:telecom-line-technician}); cable jointer (\cref{ch:cable-jointer}).
+
+\label{ch:network-cabling-installer:end}

@@ -1,0 +1,38 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2036.93,2036.93,month,12,2026,A,base,barten:fr-place hosp:fr-hcr-month,"Hotels, cafés and restaurants agreement, November 2026: barman, from level II, step 3, to level III, step 3.",
+fr,2-3,2061.20,2061.20,month,12,2026,A,base,barten:fr-place hosp:fr-hcr-month,,
+fr,5,2094.56,2094.56,month,12,2026,A,base,barten:fr-place hosp:fr-hcr-month,,
+fr,10,2165.85,2165.85,month,12,2026,A,base,barten:fr-place hosp:fr-hcr-month,,
+nl,0,2468.35,2468.35,month,12,2026,A,base,barten:nl-place hosp:nl-loon hosp:nl-jobs,"Horeca-cao, July 2026, 38 hours a week: barkeeper, group IV, then group V, without the 8\,\% holiday allowance.",
+nl,2-3,2562.13,2562.13,month,12,2026,E,base,barten:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 2 of group IV
+nl,5,2765.78,2765.78,month,12,2026,E,base,barten:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 5 of group V
+nl,10,3032.79,3032.79,month,12,2026,A,base,barten:nl-place hosp:nl-loon hosp:nl-jobs,,
+es,0,1364.86,1364.86,month,14,2026,A,base,barten:es-place hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: barman, with the seniority supplement, in 14 payments.",
+es,2-3,1364.86,1364.86,month,14,2026,A,base,barten:es-place hosp:es-soria,,
+es,5,1405.81,1405.81,month,14,2026,A,base,barten:es-place hosp:es-soria hosp:es-soria-sen,,
+es,10,1583.24,1583.24,month,14,2026,A,base,barten:es-place hosp:es-soria hosp:es-soria-sen,,
+pt,0,940,940,month,14,2026,A,base,barten:pt-place hosp:pt-hotel,"Hotel agreement 2026, group A: trainee, then barman of the second and first grade, in 14 payments.",
+pt,2-3,957,957,month,14,2026,A,base,barten:pt-place hosp:pt-hotel,,
+pt,5,957,957,month,14,2026,A,base,barten:pt-place hosp:pt-hotel,,
+pt,10,969,969,month,14,2026,A,base,barten:pt-place hosp:pt-hotel,,
+br,0,1890.36,1890.36,month,13,2026,A,base,barista:br-erechim barista:br-place,"Agreement of hotels, restaurants and bars of Erechim, April 2026: single floor, plus 3\,\% for each five years with the employer.",
+br,2-3,1890.36,1890.36,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+br,5,1947.07,1947.07,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+br,10,2003.78,2003.78,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+in,0,12957,12957,month,12,2024,S,base,hrec:in-pudu,"Puducherry, minimum wages in hotels and restaurants, September 2024: barman, grade II, without the price allowance; no steps.",
+in,2-3,12957,12957,month,12,2024,S,base,hrec:in-pudu,,
+in,5,12957,12957,month,12,2024,S,base,hrec:in-pudu,,
+in,10,12957,12957,month,12,2024,S,base,hrec:in-pudu,,
+id,0,3267693,3267693,month,12,2026,S,base,barten:id-bali hosp:id-bali,"Bali 2026: minimum wage of star hotels, accommodation and food service, without the yearly holiday allowance.",
+id,2-3,3370600,3370600,month,12,2026,E,base,barten:id-bali indpay:id-sen,,the Bali minimum times the seniority steps of the civil service
+id,5,3476800,3476800,month,12,2026,E,base,barten:id-bali indpay:id-sen,,same method
+id,10,3815700,3815700,month,12,2026,E,base,barten:id-bali indpay:id-sen,,same method
+sa,none,,,,,,,,barten:sa-ban,,
+us,0,20110,20110,year,,2025,E,base,barten:us-est barten:us-pay hosp:us-years,"National wages of bartenders, 2025, tips included, at full-time hours.",10th percentile of annual wages taken as entry pay
+us,2-3,27300,27300,year,,2025,E,base,barten:us-est barten:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,34340,34340,year,,2025,E,base,barten:us-est barten:us-pay hosp:us-years,,the median annual wage
+us,10,36900,36900,year,,2025,E,base,barten:us-est barten:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week, tips not included.",
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,,
+uk,5,24784.50,24784.50,year,,2026,E,base,crew:uk-est hosp:uk-nlw-year,,still the National Living Wage
+uk,10,26510,26510,year,,2026,E,base,crew:uk-est crew:uk-age hosp:uk-nlw-year,,the minimum times the pay of elementary workers aged 30--39 over 22--29

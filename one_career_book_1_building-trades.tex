@@ -1,0 +1,26 @@
+% ============================================================================
+% One Career Book 1: Building Trades
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH nice -n 19 latexmk -outdir=build/book1 one_career_book_1_building-trades.tex
+% Gates:  tools/gates.sh book1 --log
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Book 1: Building Trades}
+\title{One Career Book 1: Building Trades}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/book1-preface}
+\tableofcontents
+\mainmatter
+\input{parts/book1/book}
+
+\end{document}

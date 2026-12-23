@@ -1,0 +1,201 @@
+% Profile: model validation analyst (Book 7, 2026-12-12). Facts: sources/ledger/model-validation-analyst.md (prefix
+% modval); context rows from quant.md (quant: French guide rows, O*NET quantitative analysts, degree lengths),
+% statistician.md (stat), mathematician.md (math), software-developer.md (dev).
+% Codes (not printed): ISCO-08 2413 (financial analysts); O*NET-SOC 13-2054.00 Financial Risk Specialists;
+% UK SOC 2020 2422 (ASHE estimates); ROME C1202 (analyse de crédits et risques bancaires) / M1201.
+\chapter{Model validation analyst}\label{ch:model-validation-analyst}
+\omimg{book7/ai/model-validation-analyst-review.jpg}{0.72\linewidth}{A model validation analyst goes through a pricing
+model with the quant who built it, before her report goes to the bank's model committee.}
+
+\begin{ataglance}
+\glance{The job}{Checks, independently, the mathematical models a bank or insurer uses to price products, measure risk
+and set capital: tests them, tries to break them, and writes the report that decides whether they may be used.}% ledger: modval:uk-ss123, modval:us-frs
+\glance{Route in}{A master's in mathematics, statistics, financial engineering or a quantitative science; a doctorate
+is an option.}% ledger: quant:us-onet-edu, quant:fr-rome-access
+\glance{Licence}{None for the analyst; banks with approved internal models must have them validated independently
+under their regulators' rules.}% ledger: modval:uk-ss123, modval:us-sr2602
+\glance{Pay}{In US dollars, entry from \usd{4122}--\usd{6591} (Indonesia, estimate) to \usd{92443} (United States);
+after 10 years from \usd{16531}--\usd{32116} (Indonesia, estimate) to \usd{130250} (United States). Cells marked E
+are estimates.}% ledger: modval:id-est-0, modval:us-g-0, modval:id-est-10, modval:us-g-10
+\glance{Hours}{Full time, office hours, longer near regulatory deadlines.}% ledger: quant:us-onet-week
+\glance{Status}{Employees of banks, insurers and asset managers, and of consultancies that validate models for them.}% ledger: modval:uk-ss123, quant:all-rome-settings
+\end{ataglance}
+
+\section{The job}
+A bank runs on models: models that price a derivative, that estimate how likely a borrower is to default, that say
+how much capital the bank must hold against its losses. The model validation analyst is the bank's second pair of eyes: a quant who did not build the model, whose job is to
+check it. The UK banking regulator's principles on model risk, which apply to the banks that compute their capital
+with models of their own, list five things a bank must do: identify its models and classify their risk; govern them,
+with a senior manager responsible; develop, implement and use them properly; have them \emph{independently}
+validated; and limit the damage when a model is weak. The validator owns the fourth.% ledger: modval:uk-ss123
+
+\paragraph{What validation means.} The analyst reads the model's documentation and its code, checks the mathematics
+and the assumptions, rebuilds parts of it or builds a challenger model to compare, tests it on past data and on
+extreme scenarios, and looks at how it is used. The US occupational database lists the same tools for financial risk
+specialists: statistical analyses to quantify risk with econometric models, scenario analyses of severe market
+events, and systems that monitor whether risk assessments stay valid. The product is a report with findings, each
+ranked by severity, and a decision: the model may be used, used with limits, or must be fixed.% ledger: modval:us-frs, modval:uk-ss123
+
+\paragraph{The kinds of models.} Pricing models of derivatives in the trading room; credit-risk models of default and
+loss; market-risk models of possible losses; models of capital and of stress tests.% ledger: modval:us-frs, modval:uk-ss123
+
+\paragraph{The rules.} In the United States, the banking supervisors' guidance on model risk dates from 2011; it was
+replaced in April 2026 by a revised guidance of the Federal Reserve, the OCC and the FDIC, most relevant to banks
+with more than \usd{30} billion of assets. In the United Kingdom, the principles took effect in May 2024. No country
+counts model validators apart: the US Bureau of Labor Statistics counts them among the 66,000 financial risk
+specialists of 2025, a group projected to grow much faster than average.% ledger: modval:us-sr2602, modval:uk-ss123, modval:us-frs-pay
+
+\input{parts/book7/people/model-validation-analyst} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+No source gives the validator's day by the clock; the tasks give its parts. Long stretches go to reading model
+documentation and code, rerunning the developer's tests and writing new ones, with tools such as R, MATLAB or SAS. Then come meetings
+with the model's developers, who defend their choices, and the writing of the validation report, read by risk
+committees and, in the end, by supervisors. The year has its peaks: the annual reviews of models in use, and the
+deadlines of regulatory submissions.% ledger: modval:us-frs, modval:uk-ss123, quant:us-onet-tech
+
+\paragraph{The week.} In the closest US group with figures, the quantitative analysts, 75\,\% work more than 40 hours a
+week, but schedules are regular for 80\,\%.
+The law caps the week: 48 hours on average in the United Kingdom unless the worker opts out; in France, staff on a
+yearly count of days work at most 218 days; 44 hours in Brazil, cut by a constitutional amendment of October 2026 to
+42 and then 40; 40 in Indonesia; 48 in Saudi Arabia.% ledger: quant:us-onet-week, quant:us-onet-schedule, quant:uk-wtr, quant:fr-forfait, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Where.} At the head office of a bank or insurer, in the risk department, apart from the teams whose models
+are checked; or at a consultancy that validates models for several banks.% ledger: modval:uk-ss123, quant:all-rome-settings
+
+\paragraph{Employed or self-employed.} Almost all are employees of banks, insurers, asset managers and
+consultancies; no source counts the self-employed.% ledger: quant:all-rome-settings
+
+\section{Routes in}
+No licence is needed. The work asks for the training of a quant: a master's in mathematics, statistics, financial
+engineering or another quantitative science; in France, the national occupational directory places the work beside
+quantitative analysis, reached with a master's or an engineering or business school degree. In the United States,
+60\,\% of new quantitative analysts need a master's and most financial risk specialists a bachelor's. A doctorate,
+three or four years after the master's, is an option.% ledger: dev:all-licence, quant:fr-rome-access, quant:all-rome-mobility, quant:us-onet-edu, modval:us-frs-pay, quant:fr-doct
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (bm) at (0,0.8) {Bachelor's in\\mathematics,\\statistics or physics};
+\node[box=omGlance!12] (be) at (0,-1.0) {Engineering\\school};
+\node[box] (ms) at (4.0,0) {Master's in financial\\mathematics or\\statistics};
+\node[box] (phd) at (7.9,-1.0) {Doctorate\\(optional)};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (v) at (11.8,0) {Model validation\\analyst};
+\draw[->] (bm.east) -- (ms.west); \draw[->] (be.east) -- (ms.west);
+\draw[->] (ms.east) -- (phd.west); \draw[->] (ms.east) -- (v.west);
+\draw[->] (phd.east) -- (v.south west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a master's in financial mathematics, statistics or a neighbouring field;
+sometimes a doctorate.}
+\end{omfigure}% ledger: quant:fr-rome-access, quant:us-onet-edu
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Licence \\
+\midrule
+France & \loc{master} in financial mathematics or engineering degree & 7 & none \\% ledger: quant:fr-master, quant:fr-ing
+Netherlands & WO master in econometrics or mathematics & 7 & none \\% ledger: quant:nl-master
+Spain & \loc{grado} and \loc{máster} in quantitative finance & 6; 7 & none \\% ledger: quant:es-grado, quant:es-master
+Portugal & \loc{licenciatura} and \loc{mestrado} & 6; 7 & none \\% ledger: quant:pt-lic, quant:pt-mestrado
+Brazil & \loc{bacharelado}, then \loc{mestrado} & 6; 7 & none \\% ledger: quant:br-mestrado
+India & B.Tech or B.Stat, then M.Tech, M.Stat or MBA & 6; 7 & none \\% ledger: quant:in-ug, quant:in-mtech
+Indonesia & \loc{sarjana} (S1), then \loc{Magister} (S2) & 6; 7 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's, then master's & 6; 7 & none \\% ledger: quant:sa-bachelor, quant:sa-master
+United States & master's (60\,\% of quant hires) & 7 & none \\% ledger: quant:us-onet-edu, quant:us-master
+United Kingdom & bachelor's or integrated master's, then MSc & 6; 7 & none \\% ledger: quant:uk-bachelor, quant:uk-intmaster
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\input{parts/book7/schools/maths}% placed after the qualifications table: placed earlier it took a page of its own
+
+\paragraph{Moving between countries.} The profession is not regulated, so employers judge foreign degrees
+themselves; the models and the regulators' principles are close across countries.% ledger: quant:all-enic, modval:uk-ss123, modval:us-sr2602
+
+\section{How selective it is, and where to study}
+The route runs through mathematics, statistics or an engineering school, then a master's in financial mathematics or
+statistics: the table gives the mathematics programmes and their admission figures, from open universities to the
+most selective schools and masters, such as the financial mathematics master's of the London School of
+Economics and the master's in financial engineering of Carnegie Mellon.% ledger: quant:fr-rome-access, quant:uk-lse-fm, quant:us-cmu
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} No country publishes the pay of model validators apart. In the United
+States the median of financial risk specialists was \usd{117330} in 2025; in the United Kingdom the median of finance
+and investment analysts and advisers in full-time jobs was \gbp{50578} in 2025.% ledger: modval:us-frs-pay, modval:uk-ashe
+
+\begin{measure}[What the pay figures measure]
+\textbf{G}, salary guides: a US salary-data firm's pay of quantitative model validation by years of experience (less
+than 1, 2--4, 5--8 and over 8 years), and, in France, a recruiter's row for quantitative analysts in markets and
+financing (0--2, 2--5, 5--10, 10--15 or more years), which has no validation row of its own. \textbf{E}, estimates. In
+the United Kingdom, the official median of finance and investment analysts along the age profile of their professional
+group; elsewhere, the software developer's pay (\cref{ch:software-developer}) times the US firm's
+validation/developer ratio (1.13 at entry, 1.30 at 2--3 years, 1.26 at 5 years, and the 5-year ratio at 10 years,
+the source's figure for over 8 years being below its 5--8-year figure). All figures are gross base pay.% ledger: modval:us-g-0, modval:us-g-10, quant:fr-g0, modval:uk-est-ashe, modval:nl-est-0, modval:nl-est-10
+\end{measure}
+
+\paragraph{What makes pay grow.} Experience, the move to senior validator and team lead, and the kind of models: the
+US firm's related titles run from \usd{75836} for a model validation analyst to \usd{123162} for a senior analyst and
+\usd{132466} for a quantitative modeler. In the US figures, the average over 8 years, \usd{130250}, is below the
+5--8-year figure, \usd{162164}: a quirk of the source, kept as published. The French guide's quantitative analyst
+goes from \eur{45000}--\eur{52000} to \eur{90000}--\eur{100000} after 10 years.% ledger: modval:us-titles, modval:us-g-5, modval:us-g-10, quant:fr-g0, quant:fr-g10
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/model-validation-analyst_pay.tex}
+\end{dated}
+
+\paychart{model-validation-analyst}{Gross pay of model validation analysts by years of experience, at purchasing-power
+parity, thousands of international dollars a year (midpoint of a published range).}
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Independence.} The validator must be able to say no to colleagues, sometimes senior ones; the rules
+put validation apart from development for that reason.% ledger: modval:uk-ss123
+\item \textbf{Exactness.} 55\,\% of US quantitative analysts call being exact extremely important.% ledger: quant:us-onet-exact
+\item \textbf{Deadlines.} Regulatory submissions and the annual reviews set the busy times; 20\,\% of US quantitative
+analysts face time pressure every day.% ledger: quant:us-onet-pressure
+\item \textbf{Sitting.} 70\,\% of US quantitative analysts sit continually or almost continually.% ledger: quant:us-onet-sit
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior validator and head of model risk.} The path runs from analyst to senior analyst, team lead and head
+of model validation or model risk management, a post the UK rules tie to a senior manager's responsibility at the
+top; the US firm's model validation manager averages \usd{99605}. No source gives the years of each step.% ledger: modval:uk-ss123, modval:us-titles
+
+\paragraph{To the front office.} Validators who know a family of models well move to building them: quantitative
+analyst (\cref{ch:quant}), quantitative modeler, or risk modelling.% ledger: modval:us-titles, quant:all-rome-mobility
+
+\paragraph{Lateral moves.} To actuarial work (\cref{ch:actuary}) in insurance, to statistics (\cref{ch:statistician}),
+or to data science (\cref{ch:data-scientist}).% ledger: quant:all-rome-mobility, modval:us-frs
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role] (ms) at (0,0) {Master's in\\quantitative field};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (v) at (4.2,0) {Model validation\\analyst};
+\node[role] (sr) at (8.4,0) {Senior validator,\\team lead};
+\node[role] (head) at (12.6,0) {Head of model\\risk};
+\node[side] (q) at (2.6,-2.4) {Quantitative\\analyst};
+\node[side] (a) at (6.2,-2.4) {Actuary};
+\node[side] (ds) at (9.8,-2.4) {Data scientist};
+\draw[->, omCard, thick] (ms) -- (v);
+\draw[->, omCard, thick] (v) -- (sr);
+\draw[->, omCard, thick] (sr) -- (head);
+\draw[omCard!70, dashed] (v.south) -- (4.2,-1.3) -- (9.8,-1.3);
+\draw[omCard!70, dashed] (4.2,-1.3) -- (2.6,-1.3);
+\foreach \n/\x in {q/2.6,a/6.2,ds/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up in validation; dashed: moves to model building,
+insurance or data science. No source gives the years of each step.}
+\end{omfigure}% ledger: modval:us-titles, quant:all-rome-mobility
+
+\section{Related careers}
+Next to the model validation analyst in this book are the quantitative analyst (\cref{ch:quant}), who builds the
+models the validator checks, the actuary (\cref{ch:actuary}), the statistician (\cref{ch:statistician}) and the data
+scientist (\cref{ch:data-scientist}).% ledger: modval:us-titles, quant:all-rome-mobility
+
+\label{ch:model-validation-analyst:end}

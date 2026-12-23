@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2234.30,2234.30,month,12,2026,E,base,pinv:fr-est cleanpay:fr-1351-sup,No agreement for investigators was found; placed among the supervisors of private security.,coefficient 150 of the supervisors' grid
+fr,2-3,2357.77,2357.77,month,12,2026,E,base,pinv:fr-est cleanpay:fr-1351-sup,,coefficient 160
+fr,5,2480.93,2480.93,month,12,2026,E,base,pinv:fr-est cleanpay:fr-1351-sup,,coefficient 170
+fr,10,2666.29,2666.29,month,12,2026,E,base,pinv:fr-est cleanpay:fr-1351-sup,,coefficient 185
+nl,0,2999,2999,month,12,2026,E,base,pinv:nl-est cleanpay:nl-pb,"Agreement of private security, scale 5, placed by this book.","scale 5, first step"
+nl,2-3,3114,3172,month,12,2026,E,base,pinv:nl-est cleanpay:nl-pb,,scale 5 after two and three years
+nl,5,3287,3287,month,12,2026,E,base,pinv:nl-est cleanpay:nl-pb,,scale 5 after five years
+nl,10,3518,3518,month,12,2026,E,base,pinv:nl-est cleanpay:nl-pb,,"scale 5, last step"
+es,0,25695.72,25695.72,year,,2026,E,base,pinv:es-pay,"Agreement of security companies, employee with a bachelor's degree, placed by this book.",employee with a bachelor's degree
+es,2-3,25695.72,25695.72,year,,2026,E,base,pinv:es-pay,,employee with a bachelor's degree
+es,5,26546,26546,year,,2026,E,base,pinv:es-sen pinv:es-pay,,the same with the growth of a guard's pay
+es,10,27397,27397,year,,2026,E,base,pinv:es-sen pinv:es-pay,,the same with the growth of a guard's pay
+pt,0,1124.51,1124.51,month,14,2026,E,base,pinv:pt-est cleanpay:pt-seg,"Agreement of security companies, head guard, then supervisor, placed by this book.",head guard
+pt,2-3,1124.51,1124.51,month,14,2026,E,base,pinv:pt-est cleanpay:pt-seg,,head guard
+pt,5,1313.82,1313.82,month,14,2026,E,base,pinv:pt-est cleanpay:pt-seg,,supervisor
+pt,10,1313.82,1313.82,month,14,2026,E,base,pinv:pt-est cleanpay:pt-seg,,supervisor
+br,0,2211.00,2211.00,month,13,2026,E,base,pinv:br-est cleanpay:br-vig,"Agreement of security firms in Rio Grande do Sul, placed by this book.",guard
+br,2-3,2657.60,2657.60,month,13,2026,E,base,pinv:br-est cleanpay:br-vig,,personal guard
+br,5,2657.60,2657.60,month,13,2026,E,base,pinv:br-est cleanpay:br-vig,,personal guard
+br,10,2994.20,2994.20,month,13,2026,E,base,pinv:br-est cleanpay:br-vig,,security agent
+in,0,23376.43,28285.47,month,12,2026,E,base,pinv:in-est leis:in-kar,"Minimum wages of Karnataka, zones 3 to 1.",skilled level
+in,2-3,23376.43,28285.47,month,12,2026,E,base,pinv:in-est leis:in-kar,,skilled level
+in,5,25714.07,31114.02,month,12,2026,E,base,pinv:in-est leis:in-kar,,highly skilled level
+in,10,25714.07,31114.02,month,12,2026,E,base,pinv:in-est leis:in-kar,,highly skilled level
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,4280,4280,month,12,2026,E,base,pinv:sa-est hosp:sa-cells,Class C of the government's wage scale.,first step of class C
+sa,2-3,4690,4895,month,12,2026,E,base,pinv:sa-est hosp:sa-cells,,steps after two and three years
+sa,5,5305,5305,month,12,2026,E,base,pinv:sa-est hosp:sa-cells,,step after five years
+sa,10,6330,6330,month,12,2026,E,base,pinv:sa-est hosp:sa-cells,,step after ten years
+us,0,36740,36740,year,,2025,E,base,bls:private-detectives-and-investigators hosp:us-years,"Private detectives and investigators, by the spread of pay.",the pay below which a tenth of the investigators lie
+us,2-3,44061,44061,year,,2025,E,base,pinv:us-est hosp:us-years,,half of the way from there to the median
+us,5,51220,51220,year,,2025,O,base,bls:private-detectives-and-investigators,,
+us,10,55036,55036,year,,2025,E,base,pinv:us-est hosp:us-years,,the median with a fixed yearly growth
+uk,0,28256.2,28256.2,year,,2025,E,base,pinv:uk-ashe,"A wider group of security and protective specialists, full-time.",the pay below which a tenth of the group lie
+uk,2-3,34702.8,34702.8,year,,2025,E,base,pinv:uk-ashe,,the pay below which a quarter of the group lie
+uk,5,34702.8,43957.0,year,,2025,E,base,pinv:uk-ashe,,between the lower quarter and the median of the group
+uk,10,43957.0,43957.0,year,,2025,E,base,pinv:uk-ashe,,the median of the group

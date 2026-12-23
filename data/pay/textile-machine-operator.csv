@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,texop:fr-est-0 texop:fr-bts,,"INSEE 2023, unit 627A, median band of ages 27--30"
+fr,2-3,26000,27999,year,,2023,E,base,texop:fr-est-2-3 texop:fr-bts,,"INSEE 2023, unit 627A, median band of ages 27--30"
+fr,5,26000,27999,year,,2023,E,base,texop:fr-est-5 texop:fr-bts,,"INSEE 2023, unit 627A, median band of ages 27--30"
+fr,10,26000,27999,year,,2023,E,base,texop:fr-est-10 texop:fr-bts,,"INSEE 2023, unit 627A, median band of ages 27--30"
+nl,0,15.37,16.23,hour,1976,2026,A,base,indpay:nl-mitt indpay:nl-mitt-tex indpay:nl-mitt-hours,"Fashion, interior, carpet and textile agreement, April 2026, from group 3 (spinning operator) to group 5 (weaving mill, finishing), a step a year; 38 hours a week; 8\,\% holiday allowance and shift supplements on top.",groups 3 to 5
+nl,2-3,15.77,17.23,hour,1976,2026,A,base,indpay:nl-mitt indpay:nl-mitt-tex indpay:nl-mitt-hours,,groups 3 to 5
+nl,5,16.15,17.89,hour,1976,2026,A,base,indpay:nl-mitt indpay:nl-mitt-tex indpay:nl-mitt-hours,,groups 3 to 5
+nl,10,16.15,18.15,hour,1976,2026,A,base,indpay:nl-mitt indpay:nl-mitt-tex indpay:nl-mitt-hours,,groups 3 to 5
+es,0,17291.0,17291.0,year,,2026,A,base,indpay:es-tex-cot indpay:es-tex-rule minw:es-smi texop:es-place,"National textile agreement, cotton industry, 2026: spinning or weaving official, then weaver, with the agreement's bonuses; 14 payments.",spinning official
+es,2-3,17293.0,18505.0,year,,2026,A,base,indpay:es-tex-cot indpay:es-tex-rule minw:es-smi texop:es-place,,"weaving official, weaver"
+es,5,19060.0,19060.0,year,,2026,A,base,indpay:es-tex-cot indpay:es-tex-rule minw:es-smi texop:es-place,,weaver
+es,10,19615.0,19615.0,year,,2026,A,base,indpay:es-tex-cot indpay:es-tex-rule minw:es-smi texop:es-place,,weaver
+pt,0,927,927,month,14,2026,A,base,indpay:pt-tex indpay:pt-tex-def texop:pt-place elec:pt-14,"Textile agreement, wool industry, 2026: weaver, then weaver with three, four to eight, nine to twelve automatic looms; the years are assumed; 14 payments.",group H
+pt,2-3,931,931,month,14,2026,A,base,indpay:pt-tex indpay:pt-tex-def texop:pt-place elec:pt-14,,group F
+pt,5,956,956,month,14,2026,A,base,indpay:pt-tex indpay:pt-tex-def texop:pt-place elec:pt-14,,group E
+pt,10,986,986,month,14,2026,A,base,indpay:pt-tex indpay:pt-tex-def texop:pt-place elec:pt-14,,group D
+br,0,1936.0,2050.4,month,13,2026,A,base,indpay:br-sc-tex elec:br-13,"Convention of the textile industry in the Rodeio region, Santa Catarina: least pay on hiring and after 90 days; 13 payments.",
+br,2-3,2050.4,2050.4,month,13,2026,A,base,indpay:br-sc-tex elec:br-13,,floor after 90 days
+br,5,2111.91,2111.91,month,13,2026,E,base,texop:br-est-5 indpay:br-sc-tex elec:br-13 indpay:br-imb-step,,"the floor after 90 days raised by one grade of 3\,\%"
+br,10,2175.27,2175.27,month,13,2026,E,base,texop:br-est-10 indpay:br-sc-tex elec:br-13 indpay:br-imb-step,,"the floor after 90 days raised by two grades of 3\,\%"
+in,0,196700,196700,year,,2024,E,base,indpay:in-est-0 indpay:in-asi,"Mean wage per factory worker of the Annual Survey of Industries 2024--25, taken as the pay after five years.","the survey mean moved by 3\,\% a year of service"
+in,2-3,211800,211800,year,,2024,E,base,indpay:in-est-2-3 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,5,228000,228000,year,,2024,E,base,indpay:in-est-5 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,10,264400,264400,year,,2024,E,base,indpay:in-est-10 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+id,0,3137685,5729876,month,12,2026,S,base,indpay:id-jt-cloth minw:id-ump,"From the 2026 minimum of the textile-printing industry in Demak, Central Java, to the general minimum of Jakarta.",
+id,2-3,3237000.0,5910000.0,month,12,2026,E,base,texop:id-est-2-3 indpay:id-jt-cloth indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,3338000.0,6097000.0,month,12,2026,E,base,texop:id-est-5 indpay:id-jt-cloth indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,3664000.0,6691000.0,month,12,2026,E,base,texop:id-est-10 indpay:id-jt-cloth indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician, a group that includes workers of factories), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,29960,29960,year,,2025,E,base,texop:us-est-0 texop:us-oes,,the 10th percentile
+us,2-3,36390,36390,year,,2025,E,base,texop:us-est-2-3 texop:us-oes,,the 25th percentile
+us,5,37960,37960,year,,2025,E,base,texop:us-est-5 texop:us-oes,,half-way from the 25th percentile to the median
+us,10,39530,39530,year,,2025,E,base,texop:us-est-10 texop:us-oes,,the median
+uk,0,24780,24780,year,,2025,E,base,texop:uk-est-0 texop:uk-ashe indpay:uk-floor,,the legal minimum for a full-time year
+uk,2-3,24780,24780,year,,2025,E,base,texop:uk-est-2-3 texop:uk-ashe indpay:uk-floor,,the legal minimum for a full-time year
+uk,5,26230,26230,year,,2025,E,base,texop:uk-est-5 texop:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,27920,27920,year,,2025,E,base,texop:uk-est-10 texop:uk-ashe,,the median

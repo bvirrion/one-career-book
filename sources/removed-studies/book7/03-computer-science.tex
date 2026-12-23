@@ -1,0 +1,471 @@
+% Study chapter 3 of Book 7: computer science (CONTRIBUTING ruling 13). Facts: sources/ledger/
+% study-computer-science.md (prefix stcomp); the general school lists moved here from the software-developer profile
+% (ruling 14) keep their dev: ledger ids; fees and some rows from study-mathematics-and-statistics.md and quant.md.
+\chapter{Computer science}\label{ch:study:computer-science}
+
+Computer science is the study of computation and of the machines and programs that carry it out. The degree goes by
+several names (computer science, computing, informatics, computer or software engineering) and is taught at
+universities and engineering schools; this chapter covers the bachelor's and master's degrees. The shorter technician
+diplomas in computing, two or three years after secondary school, have a chapter of their own
+(\cref{ch:study:short-it-diplomas}).
+
+\section{What you learn}
+
+The first year teaches programming and the mathematics computing rests on (algebra, calculus, discrete mathematics and
+logic); the second and third build the machine from the bottom up (computer structure, operating systems, networks)
+and the craft of large programs (algorithms, databases, software design); the last year is options and a final
+project. The Universidad Autónoma de Madrid's computer engineering degree is a typical case: of its 240 credits, 60
+are basic training, 132 compulsory, 36 options and 12 the final project. Grouped by area, systems, networks and
+security take a fifth of the degree; programming, algorithms and theory 17.5\,\%; mathematics and physics 12.5\,\%;
+software engineering and databases 12.5\,\%; computer hardware 10\,\%; artificial intelligence one compulsory course,
+and business and society 5\,\%. Practical work is built in: four project courses, 10\,\% of the degree, in which
+students write a program in a team, besides the final project. The options include cryptography, machine learning,
+quantum computing and computer vision.% ledger: stcomp:es-uam-plan, stcomp:es-uam-areas, stcomp:es-uam-projects, stcomp:es-uam-options
+
+\begin{omfigure}
+\begin{tikzpicture}[x=3.75cm, y=0.088cm, font=\scriptsize,
+  blk/.style={draw=white, line width=0.6pt, text width=3.4cm, inner sep=1.5pt, align=center, anchor=north west}]
+\foreach \n in {1,2,3,4} \node[font=\small\bfseries] at (\n-0.5,4) {Year \n};
+% year 1: programming and theory 24, maths and physics 24, hardware 6, society 6
+\node[blk, fill=omCard, text=white, minimum height=21.12mm] at (0.05,0) {Programming fundamentals 6,\\programming project 6,\\data structures 6,\\discrete structures\\and logic 6};
+\node[blk, fill=omGlance, text=white, minimum height=21.12mm] at (0.05,-24) {Algebra 6,\\calculus I--II 12,\\physics 6};
+\node[blk, fill=omProp!70, minimum height=5.28mm, font=\tiny] at (0.05,-48) {Computer fundamentals 6};
+\node[blk, fill=black!18, minimum height=5.28mm] at (0.05,-54) {Computing and society 6};
+% year 2: algorithms 12, software engineering and databases 18, hardware 12, OS 6, probability 6, business 6
+\node[blk, fill=omCard, text=white, minimum height=10.56mm] at (1.05,0) {Analysis of algorithms 6,\\advanced algorithms 6};
+\node[blk, fill=omThm!55, minimum height=15.84mm] at (1.05,-12) {Software analysis and\\design 6, its project 6,\\databases 6};
+\node[blk, fill=omProp!70, minimum height=10.56mm, font=\tiny] at (1.05,-30) {Computer structure 6,\\microprocessor systems 6};
+\node[blk, fill=omMeth!55, minimum height=5.28mm] at (1.05,-42) {Operating systems 6};
+\node[blk, fill=omGlance, text=white, minimum height=5.28mm] at (1.05,-48) {Probability, statistics 6};
+\node[blk, fill=black!18, minimum height=5.28mm] at (1.05,-54) {Business organisation 6};
+% year 3: networks and systems 30, software engineering 12, architecture 6, automata 6, AI 6
+\node[blk, fill=omMeth!55, minimum height=26.4mm] at (2.05,0) {Networks I--II 12,\\computer systems\\I--II 12 and their\\project 6};
+\node[blk, fill=omThm!55, minimum height=10.56mm] at (2.05,-30) {Software engineering 6\\and its project 6};
+\node[blk, fill=omProp!70, minimum height=5.28mm] at (2.05,-42) {Computer architecture 6};
+\node[blk, fill=omCard, text=white, minimum height=5.28mm] at (2.05,-48) {Automata, languages 6};
+\node[blk, fill=omDef!35, minimum height=5.28mm] at (2.05,-54) {Artificial intelligence 6};
+% year 4: options 36, HPC 6, cybersecurity 6, final project 12
+\node[blk, fill=black!8, minimum height=31.68mm] at (3.05,0) {Options 36\\(cryptography,\\machine learning,\\quantum computing,\\computer vision)};
+\node[blk, fill=omMeth!55, minimum height=10.56mm] at (3.05,-36) {High-performance\\computing 6,\\cybersecurity 6};
+\node[blk, fill=omDated!45, minimum height=10.56mm] at (3.05,-48) {Final project 12};
+\end{tikzpicture}
+\par\smallskip{\small One four-year computer engineering degree, year by year (Universidad Autónoma de Madrid, 2025/26).
+Each year is 60 credits; block heights are proportional to credits. Dark blue: programming, algorithms and theory;
+blue: mathematics and physics; red: software engineering and databases; orange: hardware; green: systems, networks and
+security; light blue: artificial intelligence; grey: business and society; light grey: options.}
+\end{omfigure}% ledger: stcomp:es-uam-plan, stcomp:es-uam-areas
+
+\paragraph{The international core.} The curriculum guidelines of the computing societies (ACM, IEEE Computer Society
+and AAAI, revised as CS2023) divide computer science into 17 knowledge areas and name a core that every computer science
+degree must cover: 270 hours of teaching, against 308 in the 2013 guidelines. The chart shows where those hours go.
+Mathematics and programming take more than a third; the rest is spread thinly, since each degree adds its own depth in
+the areas it chooses.% ledger: stcomp:cs2023-core
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.16cm, y=0.36cm, font=\scriptsize]
+\foreach \lab/\v/\y in {{Mathematical and statistical foundations}/55/0, {Software development fundamentals}/43/-1,
+  {Algorithmic foundations}/32/-2, {Foundations of programming languages}/21/-3, {Society, ethics and the profession}/18/-4,
+  {Systems fundamentals}/18/-5, {Artificial intelligence}/12/-6, {Data management}/10/-7, {Architecture and organisation}/9/-8,
+  {Parallel and distributed computing}/9/-9, {Human-computer interaction}/8/-10, {Operating systems}/8/-11,
+  {Networking and communication}/7/-12, {Software engineering}/6/-13, {Security}/6/-14,
+  {Graphics and interactive techniques}/4/-15, {Specialised platform development}/4/-16} {
+  \node[anchor=east] at (-0.5,\y) {\lab};
+  \fill[omMeth] (0,\y-0.36) rectangle (\v,\y+0.36);
+  \node[anchor=west] at (\v+0.4,\y) {\v};
+}
+\foreach \t in {0,20,40,60} {\draw[black!40] (\t,-16.55) -- (\t,-16.7); \node[text=black!60] at (\t,-17.15) {\t\,h};}
+\draw[black!40] (0,0.5) -- (0,-16.55);
+\end{tikzpicture}
+\par\smallskip{\small The core hours every computer science degree must cover in the CS2023 guidelines, by knowledge
+area (270 hours in all). Some topics are shared between areas and counted once.}
+\end{omfigure}% ledger: stcomp:cs2023-core
+
+\paragraph{Neighbouring degrees.} Data science and artificial intelligence now have degrees of their own, with more
+statistics and less hardware; in Madrid they ask some of the highest admission marks of any computing degree (below).
+Software engineering, computer engineering (closer to electronics) and information systems (closer to business) are
+variants of the same course.% ledger: stcomp:es-nc-data
+
+\paragraph{After the first degree.} Most graduates go straight to work (below). The master's (one or two years, or
+the last two years of a French engineering school) specialises in artificial intelligence, security, networks,
+software engineering or data; the doctorate leads to research (\cref{ch:ai-research-scientist}).% ledger: quant:fr-ing, quant:es-master
+
+\section{Names and lengths in ten countries}
+
+The table below gives, for each country, the name of the first degree and the master's, their level and length,
+the entry route and the public cost. Most countries also help with living costs.
+
+\paragraph{Grants and loans.} Beside the fees in the table, most countries add grants or loans for living costs,
+means-tested in most of them. The figures below are for 2026--27 unless stated.
+
+\paragraph{France.} At a public university the registration fee is \eur{255} a year in a master's and \eur{398} in a
+doctorate (\eur{167} and \eur{265} at the reduced rate), \eur{2620} a year in a ministry engineering school, plus a
+student life contribution of \eur{105}. Means-tested grants on social criteria run from \eur{1454} a year at the lowest
+level to \eur{6335} at the highest, paid in ten monthly instalments.% ledger: stmaths:fr-droits, stmaths:fr-bourse
+
+\paragraph{Netherlands.} The state lends the statutory fee (\eur{2694} a year). A student living away from home
+receives a basic grant of \eur{3894} a year, and a supplementary grant of up to \eur{5893} depending on the parents'
+income; an interest-bearing loan adds up to \eur{3782} a year (figures for September to December 2026, as yearly
+amounts).% ledger: stmaths:nl-fee, stmaths:nl-duo, stmaths:nl-duo-year
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{1.9cm}@{}}
+\toprule
+Country & First degree (local name, gloss); then & ISCED & Years & Entry & Public cost a year \\
+\midrule
+France & \loc{licence d'informatique} (bachelor), \loc{master}; or a \loc{prépa} then an engineering school (\loc{diplôme d'ingénieur}) & 6; 7 & 3; +2; 5 & \loc{baccalauréat} & \eur{178}; master \eur{255} \\% ledger: dev:fr-master, dev:fr-access, quant:fr-ing, stmaths:fr-fees
+Netherlands & HBO bachelor in ICT (university of applied sciences); WO bachelor \loc{Informatica} (university); master & 6; 7 & 4 (HBO); 3 (WO); 1--2 & \loc{havo} (HBO); \loc{vwo} with \loc{wiskunde B} (WO) & \eur{2694} \\% ledger: dev:nl-hbo, quant:nl-bachelor, dev:nl-sel-fontys, dev:nl-sel-uva, stmaths:nl-fee
+Spain & \loc{grado en Ingeniería Informática}; \loc{máster universitario} & 6; 7 & 4; 1--2 & \loc{bachillerato} and entrance exam & about \eur{1166} (Madrid) \\% ledger: dev:es-grado, quant:es-master, stmaths:es-fee
+Portugal & \loc{licenciatura em Engenharia Informática}; \loc{mestrado} & 6; 7 & 3--4; 1.5--2 & exams incl.\ \loc{Matemática A} & \eur{697} (Lisbon) \\% ledger: dev:pt-lic, quant:pt-mestrado, dev:pt-sel-ist, stmaths:pt-fee
+Brazil & \loc{bacharelado em Ciência da Computação} or \loc{Engenharia de Computação}; \loc{mestrado} & 6; 7 & 3,200 h; 1+ & ENEM or a university \loc{vestibular} & \nodata \\% ledger: dev:br-bach, quant:br-mestrado, dev:br-sel-ufmg
+India & B.Tech/B.E.\ in computer science, or BCA; M.Tech, MCA & 6; 7 & 4 (BCA 3); 2 & class 12 with physics, chemistry and mathematics (B.Tech) & \nodata \\% ledger: dev:in-ug, dev:in-mca, quant:in-mtech, dev:in-sel-elig
+Indonesia & \loc{sarjana} (S1) \loc{Informatika} or \loc{Ilmu Komputer}; \loc{magister} (S2) & 6; 7 & 4; \nodata & SNBP, SNBT or own test & \nodata \\% ledger: dev:id-s1, dev:id-sel-split
+Saudi Arabia & bachelor's in computer science or software engineering; master's & 6; 7 & 3--4; 2+ & secondary certificate, Qudurat, Tahsili & \nodata \\% ledger: dev:sa-bach, quant:sa-master, dev:sa-sel-tests
+United States & bachelor's in computer science or a related field; master's & 6; 7 & 4--5; 1--2 & high-school diploma & \usd{9800} in-state public \\% ledger: dev:us-route, dev:us-bach-years, quant:us-master, stmaths:us-fee
+United Kingdom & BSc in computer science; or a degree apprenticeship (level 6) & 6; 7 & 3; +1 & A levels, often with mathematics & \gbp{9790} (England) \\% ledger: dev:uk-degree-years, dev:uk-levels, dev:uk-sel-st0119, stmaths:uk-fee
+\bottomrule
+\end{tabularx}\par\smallskip
+Brazil: minimum workload of the bachelor's, in hours. UK degree apprenticeship: the employer pays the training, and the
+apprentice is paid.\par}% ledger: dev:br-bach, dev:uk-sel-st0119
+\end{dated}
+
+\paragraph{Spain.} The state's general grants pay the first-enrolment credits of a student who qualifies, plus
+\eur{1700} a year linked to income, \eur{2700} linked to living away from home, a variable amount from \eur{60} and an
+excellence amount of \eur{50} to \eur{125}.% ledger: stmaths:es-becas
+
+\paragraph{India.} At IIT Bombay the tuition fee for Indian students admitted in 2026 is \inr{200000} a year
+(\inr{100000} a semester; the first semester's academic fees total \inr{134150}); students of the scheduled castes and
+tribes and students with a disability pay no tuition. IIT Mandi's rules remit the whole fee when the family earns less
+than \inr{100000} a year, and two-thirds between \inr{100000} and \inr{500000}.% ledger: stmaths:in-iitb, stmaths:in-iitb-year, stmaths:in-iitmandi
+
+\paragraph{Saudi Arabia.} Public universities pay Saudi students a monthly stipend: at King Saud University
+\sar{12000} a year in the sciences and \sar{10200} in social studies and the humanities, stopped for a student on
+academic warning.% ledger: stmaths:sa-ksu, stmaths:sa-ksu-year
+
+\paragraph{United States.} Published tuition and fees average \usd{12290} a year at a public four-year university for
+in-state students, \usd{32730} for students from another state and \usd{46350} at a private nonprofit university; the
+price many students pay is lower after grants.% ledger: stmaths:us-cb-2026
+
+\paragraph{United Kingdom.} In England a tuition fee loan covers the fee (up to \gbp{9790}), and a maintenance loan for
+living costs reaches \gbp{9118} for a student living with the parents, \gbp{10830} away from home outside London and
+\gbp{14135} in London, the full amounts depending on household income. Both are repaid from earnings after the
+degree.% ledger: stmaths:uk-sf, stmaths:uk-fee
+
+\paragraph{Elsewhere.} Brazil's constitution makes public education in official institutions free, so its federal
+and state universities charge no tuition. No official 2026--27 grant amounts were found for Portugal, Brazil and
+Indonesia.% ledger: stnurs:br-free
+
+\section{How selective it is}
+
+Computing is taught almost everywhere, so a place on some course is rarely the problem. What varies is the course: in
+every country of the ten there is an open route and a very selective one, and they differ by far more than in most
+subjects. The paragraphs below name the schools and give the figures; the list follows the sources, not a ranking.
+
+\paragraph{France.} The base is open: the \loc{licence Informatique} at the Université de Caen Normandie ranked all its
+895 candidates for 160 places in 2025 and made 882 offers. Popular courses are harder: the INSA engineering schools,
+which ask for mathematics in the last two years of school, had 10,206 candidates for 190 places at Blois. The top is
+narrow: the MP2I preparatory class of the Lycée Louis-le-Grand ranked only 299 of its 3,584 candidates for 48 places;
+after two years of it, the École polytechnique's computing track (MPI) had 299 registered candidates for 24 places,
+and the Mines-Ponts exam, which includes Télécom Paris, 17,493 registrations for 1,655 places. Each Parcoursup page
+gives the figures of the year before. Outside the system, the school 42 selects by a month-long trial, the
+\loc{piscine}, and states that no coding is needed to apply. The master's are reached through the national platform Mon Master, on which 61\,\% of all candidates received an offer
+in 2026; students finishing a BUT did less well than those finishing a general \loc{licence} (57\,\% against 77\,\%).
+\emph{Verdict: open at the base, very selective at the top.}% ledger: dev:fr-sel-lic, dev:fr-sel-insa, dev:fr-sel-llg, dev:fr-sel-x, dev:fr-sel-ccmp, dev:fr-sel-42, stmaths:fr-monmaster
+
+\paragraph{Netherlands.} Most routes are open. The HBO-ICT bachelor at Fontys takes any \loc{havo} profile or an MBO
+level-4 diploma, with no cap; the Universiteit van Amsterdam's \loc{Informatica} needs a \loc{vwo} diploma with
+mathematics B and uses a matching step that does not select. Two universities cap their places: TU Delft's Computer
+Science and Engineering has 590 for 2026/27 and asks for mathematics B; TU Eindhoven's has 375 for 2027--28 and ranks
+applicants mostly on tests of logical reasoning and algorithmic thinking (40\,\% each), with the school average counting
+for only 10\,\%. \emph{Verdict: mostly open; two capped universities.}% ledger: dev:nl-sel-fontys, dev:nl-sel-uva, dev:nl-sel-tud, dev:nl-sel-tud-req, dev:nl-sel-tue
+
+\paragraph{Spain.} Admission to a \loc{grado} goes by the university admission mark, out of 14. In 2025--26 the
+Universidad Politécnica de Madrid asked 10.175 for computer engineering (250 places), 10.036 for software engineering
+and 9.311 for computer hardware engineering, and 11.507 for its double degree in mathematics and computing; the Universidad Carlos III asks 11.275 at Leganés for 2026/27, the
+Complutense asked 10.761 and the Universidad de Málaga 10.874. The new data-science and AI degrees ask more: 12.775 for
+data engineering and AI at the Complutense, 11.899 and 12.139 for data science and AI at the Politécnica; the double
+degrees with mathematics more still, 13.465 at the Complutense and 13.360 at Málaga. \emph{Verdict: moderately
+selective; very selective for data science, AI and the double degrees.}% ledger: dev:es-sel-upm, dev:es-sel-uc3m, dev:es-sel-ucm, dev:es-sel-uma, stcomp:es-nc-data
+
+\paragraph{Portugal.} Public places are filled by the national competition on an application mark out of 200, and
+every course named here asks for the national exam in Matemática A. In 2025 the last student admitted in the first
+phase had 166.3 at the Instituto Superior Técnico in Lisbon (183 places, 583 candidates; 180.0 the year before), 167.3
+at the engineering faculty of Porto (FEUP, 284 places), 145.3 at Coimbra, 136.3 at Técnico's Taguspark campus and 135.5
+at Minho, where it had been 170.6 in 2024. \emph{Verdict: selective at the top.}% ledger: dev:pt-sel-ist, dev:pt-sel-ist25, dev:pt-sel-feup, dev:pt-sel-uc, dev:pt-sel-istt, dev:pt-sel-um
+
+\paragraph{Brazil.} The free public universities are the hard route. For 2027 Unicamp's computer science (evening) had
+2,296 applicants for 40 places, 57 per place; the Instituto Tecnológico de Aeronáutica (ITA) had 9,531 candidates for
+200 places, a quarter of them wanting computer engineering, with an exam in mathematics, physics, chemistry, English
+and Portuguese; and through SISU the Universidade Federal de Minas Gerais admitted to computer science no one below an
+ENEM average of 770.68, against 811.88 for medicine. Other public and private courses train far more: Brazil produced
+about 111,000 graduates of higher computing courses in 2024. \emph{Verdict: very selective in the public universities;
+open in private ones.}% ledger: dev:br-sel-unicamp, dev:br-sel-ita, dev:br-sel-ufmg, dev:br-sel-brasscom
+
+\paragraph{India.} Admission to the national engineering institutes goes by rank in national exams. In 2026, 1,538,468
+candidates sat JEE (Main), the exam for the National Institutes of Technology (NITs) and the Indian Institutes of
+Information Technology (IIITs); the best 250,000 may sit JEE (Advanced), the exam for the Indian Institutes of
+Technology (IITs), and of the 179,694 who did, 56,880 qualified. Both ask for physics, chemistry and mathematics in
+class 12. The joint allocation, JoSAA, then shares the seats of 138 institutes, among them 23 IITs, 31 NITs and 26
+IIITs, in rank order. IIT Madras, first in the national engineering ranking (NIRF 2025), has 1,003 undergraduate places a
+year. \emph{Verdict: a steep funnel to the top;
+open in private colleges.}% ledger: dev:in-sel-jeem, dev:in-sel-elig, dev:in-sel-jeea, dev:in-sel-josaa, dev:in-sel-nirf
+
+\paragraph{Indonesia.} State universities admit through a national selection on school records (SNBP), a national test
+(SNBT), or their own selection. On school records in 2026, 774,263 applicants competed for 162,116 places, and 20\,\%
+were accepted. Computing is among the hardest: in 2025 the \loc{Teknik Informatika} courses of the state polytechnics
+of Bandung and Jakarta accepted 2.08\,\% and 2.68\,\% of their school-record applicants. In 2025 the bachelor's places
+were split 142,672 on school records, 209,834 on the test and 154,345 by the universities' own selection. Universitas
+Gadjah Mada alone drew more than 89,000 test applicants and admitted 2,812 by that route.
+\emph{Verdict: selective in state universities.}% ledger: dev:id-sel-snbp26, dev:id-sel-voc, dev:id-sel-split, stcomp:id-ugm-snbt
+
+\paragraph{Saudi Arabia.} Universities rank Saudi applicants on school marks and two national tests, the General
+Aptitude Test (Qudurat) and the Achievement Test (Tahsili). King Saud University admits directly into its computing programmes from 2026/27 (computer science, information
+systems, software engineering, computer engineering and information technology), ranking applicants on 30\,\% school
+grades, 30\,\% Qudurat and 40\,\% Tahsili, and asks a weighted score of at least 90\,\% to apply to its programmes
+for academically distinguished students in computer science and software engineering (95\,\% for medicine), and a grade average
+of 4.0 out of 5 in the first year to stay. King Fahd University of Petroleum and Minerals (KFUPM) ranks applicants half
+on Qudurat and half on its own science test, or on an SAT score of at least 1350, and gives majors from the highest
+score down. Neither publishes an admission rate. Outside the universities, Tuwaiq Academy, attached to the Saudi
+Federation for Cybersecurity, Programming and Drones and launched in 2019, had more than 15,000 graduates by mid-2024.
+\emph{Verdict: score-gated; no rates published.}% ledger: dev:sa-sel-tests, dev:sa-sel-ksu, stmaths:sa-ksu-adm, dev:sa-sel-kfupm, dev:sa-sel-tuwaiq
+
+\paragraph{United States.} About 108,500 bachelor's degrees in computer and information sciences were awarded in
+2021--22. At the top, MIT admitted 4.6\,\% of 29,281 applicants for the class of 2029, and Carnegie Mellon 11\,\% of its
+applicants for all programmes, with four years of school mathematics required. State universities favour their
+residents: the University of Washington's computing school offered direct admission to 37\,\% of applicants from the
+state in 2025 and 4\,\% of those from elsewhere; the University of Illinois admitted 23.3\,\% of first-choice
+engineering applicants in 2026. \emph{Verdict: open widely, extreme at the top.}% ledger: dev:us-sel-nces, dev:us-sel-mit, dev:us-sel-cmu, dev:us-sel-uw, dev:us-sel-uiuc
+
+\paragraph{United Kingdom.} The top courses ask the highest grades: Cambridge asks A*A*A at A level with mathematics,
+plus the TMUA mathematics test, and had 14 applications per place in 2025 (128 accepted); Oxford's computer science had
+531 applications, shortlisted 144 and made 58 offers; Imperial's computing department received 3,498 applications for
+2025--26 entry and admitted 268, 13 for each place, and 5,309 applications for 364 places in its master's; Warwick asks A*A*A with an A* in mathematics. Most universities
+ask less: Sheffield Hallam's standard offer is 112 UCAS points (BBC, for example) with GCSE mathematics at grade 4. The
+degree apprenticeship in digital and technology solutions (level 6) combines a job and the degree. \emph{Verdict: open,
+very selective at the top.}% ledger: dev:uk-sel-cam, dev:uk-sel-ox, stmaths:uk-imp-ug, stmaths:uk-imp-pg, dev:uk-sel-war, dev:uk-sel-shu, dev:uk-sel-st0119
+
+\paragraph{Applicants per place.} The chart sets the figures above side by side, for the programmes that publish
+both numbers.% ledger: stcomp:ratios
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=0.42cm, font=\scriptsize]
+\node[anchor=east] at (-0.15,0) {Louis-le-Grand, MP2I preparatory class (France)};
+\fill[omCard] (0,-0.36) rectangle (7.493,0.36);
+\node[anchor=west] at (7.573,0) {74.7};
+\node[anchor=east] at (-0.15,-1) {Unicamp, computer science, evening (Brazil)};
+\fill[omMeth] (0,-1.36) rectangle (7.036,-0.64);
+\node[anchor=west] at (7.116,-1) {57.4};
+\node[anchor=east] at (-0.15,-2) {ITA, all engineering courses (Brazil)};
+\fill[omMeth] (0,-2.36) rectangle (6.714,-1.64);
+\node[anchor=west] at (6.794,-2) {47.7};
+\node[anchor=east] at (-0.15,-3) {MIT, all subjects (US)};
+\fill[omMeth] (0,-3.36) rectangle (5.346,-2.64);
+\node[anchor=west] at (5.426,-3) {21.7};
+\node[anchor=east] at (-0.15,-4) {Imperial, computing master's (UK)};
+\fill[omGlance] (0,-4.36) rectangle (4.657,-3.64);
+\node[anchor=west] at (4.737,-4) {14.6};
+\node[anchor=east] at (-0.15,-5) {Cambridge, computer science (UK)};
+\fill[omMeth] (0,-5.36) rectangle (4.585,-4.64);
+\node[anchor=west] at (4.665,-5) {14};
+\node[anchor=east] at (-0.15,-6) {Imperial, computing (UK)};
+\fill[omMeth] (0,-6.36) rectangle (4.469,-5.64);
+\node[anchor=west] at (4.549,-6) {13.1};
+\node[anchor=east] at (-0.15,-7) {École polytechnique, MPI track (France)};
+\fill[omCard] (0,-7.36) rectangle (4.388,-6.64);
+\node[anchor=west] at (4.468,-7) {12.5};
+\node[anchor=east] at (-0.15,-8) {Mines-Ponts entrance (France)};
+\fill[omCard] (0,-8.36) rectangle (4.101,-7.64);
+\node[anchor=west] at (4.181,-8) {10.6};
+\node[anchor=east] at (-0.15,-9) {Oxford, computer science, per offer (UK)};
+\fill[omMeth] (0,-9.36) rectangle (3.855,-8.64);
+\node[anchor=west] at (3.935,-9) {9.2};
+\node[anchor=east] at (-0.15,-10) {Indonesia, state universities, school records};
+\fill[omMeth] (0,-10.36) rectangle (2.725,-9.64);
+\node[anchor=west] at (2.805,-10) {4.8};
+\node[anchor=east] at (-0.15,-11) {Técnico Lisbon, computer engineering (Portugal)};
+\fill[omMeth] (0,-11.36) rectangle (2.021,-10.64);
+\node[anchor=west] at (2.101,-11) {3.2};
+\draw[black!40] (0.000,-11.60) -- (0.000,-11.75); \node[text=black!60] at (0.000,-12.20) {1};
+\draw[black!40] (1.204,-11.60) -- (1.204,-11.75); \node[text=black!60] at (1.204,-12.20) {2};
+\draw[black!40] (2.796,-11.60) -- (2.796,-11.75); \node[text=black!60] at (2.796,-12.20) {5};
+\draw[black!40] (4.000,-11.60) -- (4.000,-11.75); \node[text=black!60] at (4.000,-12.20) {10};
+\draw[black!40] (5.204,-11.60) -- (5.204,-11.75); \node[text=black!60] at (5.204,-12.20) {20};
+\draw[black!40] (6.796,-11.60) -- (6.796,-11.75); \node[text=black!60] at (6.796,-12.20) {50};
+\draw[black!40] (8.000,-11.60) -- (8.000,-11.75); \node[text=black!60] at (8.000,-12.20) {100};
+\draw[black!40] (0,0.6) -- (0,-11.60);
+\end{tikzpicture}
+\par\smallskip{\small Applicants for each place in computing at some of the named schools and programmes, latest year, on a logarithmic scale. Dark blue: French preparatory class and entrance exams; green: first degrees; light blue: master's. The sources count differently (places, admissions, offers), so the bars show orders of magnitude, not a ranking; courses that offer a place to most candidates, such as the INSA schools, are left out.}
+\end{omfigure}% ledger: stcomp:ratios
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.0cm}@{}}
+\toprule
+Country & Where to study (examples), with a figure & Verdict \\
+\midrule
+France & \loc{licence} at Caen: 882 offers for 895 candidates; MP2I at Louis-le-Grand: 48 places for 3,584 & open at the base, very selective at the top \\% ledger: dev:fr-sel-lic, dev:fr-sel-llg
+Netherlands & HBO-ICT at Fontys: any \loc{havo} profile; TU Delft capped at 590 places & mostly open; two capped universities \\% ledger: dev:nl-sel-fontys, dev:nl-sel-tud
+Spain & cut-offs of 9.3 to 11.9 out of 14 in Madrid (UPM); 12.8 for data and AI (Complutense) & moderately selective \\% ledger: dev:es-sel-upm, stcomp:es-nc-data
+Portugal & last admitted 136 to 167 out of 200 (IST, Porto, Minho, Coimbra) & selective at the top \\% ledger: dev:pt-sel-istt, dev:pt-sel-feup, dev:pt-sel-um, dev:pt-sel-uc
+Brazil & Unicamp: 57 applicants per place; UFMG: ENEM 771 & very selective in public universities \\% ledger: dev:br-sel-unicamp, dev:br-sel-ufmg
+India & 1.5 million sit JEE (Main); 56,880 qualify in JEE (Advanced) for the IITs & a steep funnel to the top \\% ledger: dev:in-sel-jeem, dev:in-sel-jeea
+Indonesia & state universities admitted 20\,\% on school records; 2--3\,\% in two polytechnic computing courses & selective in state universities \\% ledger: dev:id-sel-snbp26, dev:id-sel-voc
+Saudi Arabia & King Saud University: weighted score of 90\,\% to apply & score-gated; no rates published \\% ledger: dev:sa-sel-ksu
+United States & MIT admits 4.6\,\%; Washington's computing school 37\,\% of residents & open widely, extreme at the top \\% ledger: dev:us-sel-mit, dev:us-sel-uw
+United Kingdom & Cambridge: 14 applications per place; Sheffield Hallam: 112 UCAS points & open, very selective at the top \\% ledger: dev:uk-sel-cam, dev:uk-sel-shu
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{Where graduates go}
+
+\paragraph{United Kingdom.} Of the 8,005 computer science graduates of 2022/23 who answered the Graduate Outcomes survey
+fifteen months on, 58.5\,\% worked full time, 12.9\,\% part time and 9.3\,\% worked and studied; only 3.9\,\% were in
+further study alone, and 9.7\,\% were unemployed, against 6.2\,\% across all subjects. Of those in work, 63.4\,\% held
+IT jobs, and 9.2\,\% worked in shops, catering or bars. The commonest professional jobs were, in order, programmer and
+software developer, IT user support technician, cyber security professional, IT business analyst and systems designer,
+graphic and multimedia designer, IT operations technician, data analyst, IT tester and IT network professional. The
+market has cooled: in 2025 graduate employers received 140 applications per vacancy on average, graduate vacancies
+fell 8\,\% while apprentice vacancies rose 8\,\%, and graduate unemployment rose to around 7\,\%. The universities most
+targeted by 100 leading graduate employers in 2024--25 were Birmingham, Manchester, Nottingham, Warwick and Bristol, for
+all kinds of jobs.% ledger: stcomp:uk-cs-out, stmaths:uk-all-out, stcomp:uk-cs-work, dev:uk-sel-ise, dev:uk-sel-go, dev:uk-sel-hf
+
+\paragraph{United Kingdom, five years on.} In England, computing had the smallest share of graduates in further study
+of any subject five years after the degree. Graduates of Scottish universities in computing earned a median of
+\gbp{35800} five years on, in the 2022--23 tax year, above the \gbp{33600} of all subjects but below mathematics
+(\gbp{40200}; chart in \cref{ch:study:mathematics-and-statistics}), and with a wide gap between women
+(\gbp{31400}) and men (\gbp{36900}).% ledger: stmaths:uk-leo-eng, stmaths:uk-scot-leo
+
+\paragraph{France.} Of the engineers who left a \loc{grande école} in 2025, 82.4\,\% had a job within six months; 26.7\,\%
+worked in consulting firms and 15.8\,\% in computing services, and the average salary of all the graduates of the
+\loc{grandes écoles} was \eur{39047} (\usd{44100}). Of those who left a university master's in the sciences and
+technology in 2024, 70.7\,\% were in salaried work in France eighteen months later.% ledger: dev:fr-sel-cge, dev:fr-sel-cge-usd, fx:fr-2025, stmaths:fr-insersup
+
+\paragraph{India.} The Indian Institutes of Technology publish their placements. At IIT Madras, of the 781 graduates of
+its four-year programmes in 2024--25, 631 were placed, at a median salary of 17.78 lakh rupees (\usd{20400}), and 147
+went on to higher studies.% ledger: dev:in-sel-iitm, dev:in-sel-iitm-usd, fx:in-2025
+
+\paragraph{United States.} Large employers recruit from the big state universities: more than 120 companies hired the
+University of Washington's 2024--25 computing graduates as software engineers, one of them more than 100. At the
+doctorate, of the 2,256 new doctors in computer and information sciences of 2024, 56.5\,\% had a job lined up at
+graduation, 19.6\,\% a postdoctoral post and 22.0\,\% were still looking; of those with a job, 63.0\,\% were going
+to industry or business and 30.3\,\% to a university, and two thirds (65.5\,\%) would work mainly in research and
+development.% ledger: dev:us-sel-uw-car, stcomp:us-sed24
+
+\paragraph{Netherlands, Spain and Brazil.} The Dutch employment agency UWV reports the shortage of ICT workers falling,
+with over 5,300 of them on unemployment benefit in April 2025, and wrote in 2023 that employers often value
+up-to-date skills more than a diploma. In Spain the latest ministry figure is old: 84.6\,\% of the computing graduates of
+2013--14 were in registered work four years later. In Brazil the industry association Brasscom writes that the
+bottleneck is no longer a place or a vacancy but the first formal job, with employers preferring previous
+experience.% ledger: dev:nl-sel-uwv, dev:nl-sel-uwv23, dev:es-sel-emp, dev:br-sel-brasscom
+
+\paragraph{Netherlands, by programme.} The national alumni survey, read 1.5 years after the degree, gives the university
+master's in computing an estimated starting salary of \eur{44136} a year (\eur{37800} for all university masters),
+three months to a substantial job, 82\,\% in the field and 54\,\% at the level of the degree; the HBO bachelor in
+ICT \eur{38400} (\eur{33276} for all HBO bachelors), three months, 80\,\% and 88\,\%.% ledger: stcomp:nl-sk123-inf, stcomp:nl-sk123-ict, stcomp:nl-sk123-year, stmaths:nl-sk123-year
+
+
+\paragraph{Spain (Catalonia).} Spain follows its graduates through the Social Security register, but publishes the
+figures by degree only in interactive tables. Catalonia's quality agency surveys its own: of the 25,971 bachelor's
+graduates of 2021--22 and 2022--23 who answered in 2026, 90.4\,\% were working and 6.4\,\% unemployed, and 69.8\,\% of
+those in work had a stable contract. Its computing graduates ranked eighth of 43 subjects on the agency's index of job quality, and
+76.8\,\% would choose the same degree again.% ledger: stmaths:es-aqu26
+
+\paragraph{Portugal.} The Instituto Superior Técnico in Lisbon, whose computer engineering cut-offs are given above,
+follows its master's graduates. Of those of 2023, 96.6\,\% were working
+in 2025, 86\,\% had found a first job within six months, 70.9\,\% of the employees were on open-ended contracts, and a
+quarter (25.4\,\%) worked for an employer outside Portugal; those working in Portugal had an average gross base
+salary of \eur{1837} a month, about \eur{25700} a year over fourteen payments. The figures cover all its engineering and
+science master's.% ledger: stcomp:pt-ist-oe, stcomp:pt-ist-oe-year, elec:pt-14
+
+\paragraph{Indonesia.} The Institut Teknologi Sepuluh Nopember in Surabaya surveys every class a year after the
+degree; for the 2023 class, 99.5\,\% answered. Its computing graduates (\loc{Teknik Informatika}, 157 answers) took a
+median of two months to find a first job, among the shortest waits of the institute, and the graduates of its faculty
+of electrical engineering and intelligent informatics took home \idr{8051041} a month on average, net, about
+\idr{96600000} a year, against \idr{6947914} for all the institute's graduates in work.% ledger: stcomp:id-its-wait, stcomp:id-its-ts, stcomp:id-its-ts-year
+
+\paragraph{Elsewhere.} No national destination figures for computing graduates were found for Saudi Arabia:
+\nodata.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{6cm}@{}}
+\toprule
+Country & Graduates and survey & What graduates do \\
+\midrule
+United Kingdom & computer science, first degree (Graduate Outcomes, class of 2022/23) & 58.5\,\% full-time work, 9.7\,\% unemployed after 15 months \\% ledger: stcomp:uk-cs-out
+United Kingdom & computing, Scottish universities (tax records) & median \gbp{35800} five years on \\% ledger: stmaths:uk-scot-leo
+United States & computing doctorates of 2024 (survey of new doctors) & 56.5\,\% to a job, 63.0\,\% of them in industry \\% ledger: stcomp:us-sed24
+Portugal & Técnico master's of 2023, all fields & 96.6\,\% working; \eur{1837} a month in Portugal \\% ledger: stcomp:pt-ist-oe
+Indonesia & ITS computing, class of 2023 & median two months to a first job \\% ledger: stcomp:id-its-wait
+Spain & Catalonia, computing graduates of 2021--23 & eighth of 43 subjects on job quality \\% ledger: stmaths:es-aqu26
+Saudi Arabia & --- & \nodata \\
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+
+\section{The careers it leads to}
+\label{sec:study:computer-science:careers}
+
+\paragraph{After the first degree.} A computing degree is the usual route into most careers of this book: the
+software developer (\cref{ch:software-developer}), the web developer (\cref{ch:web-developer}), the software tester
+(\cref{ch:software-tester}), the DevOps and cloud engineer (\cref{ch:devops-engineer}), the database administrator
+(\cref{ch:database-administrator}), the cybersecurity analyst (\cref{ch:cybersecurity-analyst}), the game programmer
+(\cref{ch:game-programmer}), the embedded software developer (\cref{ch:embedded-software-developer}), the data analyst
+(\cref{ch:data-analyst}), the data engineer (\cref{ch:data-engineer}), the data scientist (\cref{ch:data-scientist}) and
+the machine-learning engineer (\cref{ch:machine-learning-engineer}). In the United States a bachelor's in computing is
+also typical for the network and systems administrator (\cref{ch:network-systems-administrator}), and the UK
+careers service lists a computing degree among the routes of the IT support technician
+(\cref{ch:it-support-technician}). A computing degree is also accepted for the operations research analyst
+(\cref{ch:operations-research-analyst}) and, among the first filters, for the quant (\cref{ch:quant}).% ledger: itsup:uk-routes, ora:us-edu, quant:fr-x, dev:all-isced, webdev:us-edu, tester:us-edu, devops:us-desc, dba:us-edu, cyber:us-edu, gamep:uk-routes, embed:us-desc, danal:uk-quals, deng:us-desc, dsci:us-edu, mle:uk-routes, netadm:us-edu
+
+\paragraph{After a master's.} A master's is the minimum for the AI research scientist
+(\cref{ch:ai-research-scientist}), and some employers of machine-learning engineers and data scientists want one.% ledger: airs:us-edu, mle:uk-routes, dsci:us-edu
+
+\paragraph{After a doctorate.} Some employers of AI research scientists prefer a doctorate.% ledger: airs:us-edu
+
+\paragraph{What the careers pay.} Pay is given country by country in each career's chapter. The United States is the one country where a single official survey covers all of them; the chart shows its medians for the occupations closest to the careers above.% ledger: airs:us-pay, deng:us-ooh-arch-pay, dev:us-pay-p50, cyber:us-pay, dsci:us-pay, dba:us-pay, tester:us-pay, netadm:us-pay, webdev:us-pay, itsup:us-pay-med
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=0.42cm, font=\scriptsize]
+\node[anchor=east] at (-0.15,0) {Computer and information research scientists (\cref{ch:ai-research-scientist})};
+\fill[omCard] (0,-0.34) rectangle (5.456,0.34);
+\node[anchor=west] at (5.536,0) {\usd{140300}};
+\node[anchor=east] at (-0.15,-1) {Database architects (\cref{ch:data-engineer})};
+\fill[omCard] (0,-1.34) rectangle (5.425,-0.66);
+\node[anchor=west] at (5.505,-1) {\usd{139500}};
+\node[anchor=east] at (-0.15,-2) {Software developers (\cref{ch:software-developer})};
+\fill[omCard] (0,-2.34) rectangle (5.288,-1.66);
+\node[anchor=west] at (5.368,-2) {\usd{135980}};
+\node[anchor=east] at (-0.15,-3) {Information security analysts (\cref{ch:cybersecurity-analyst})};
+\fill[omCard] (0,-3.34) rectangle (5.024,-2.66);
+\node[anchor=west] at (5.104,-3) {\usd{129180}};
+\node[anchor=east] at (-0.15,-4) {Data scientists (\cref{ch:data-scientist})};
+\fill[omCard] (0,-4.34) rectangle (4.676,-3.66);
+\node[anchor=west] at (4.756,-4) {\usd{120230}};
+\node[anchor=east] at (-0.15,-5) {Database administrators (\cref{ch:database-administrator})};
+\fill[omCard] (0,-5.34) rectangle (4.069,-4.66);
+\node[anchor=west] at (4.149,-5) {\usd{104620}};
+\node[anchor=east] at (-0.15,-6) {Software testers (\cref{ch:software-tester})};
+\fill[omCard] (0,-6.34) rectangle (4.056,-5.66);
+\node[anchor=west] at (4.136,-6) {\usd{104300}};
+\node[anchor=east] at (-0.15,-7) {Network and systems administrators (\cref{ch:network-systems-administrator})};
+\fill[omCard] (0,-7.34) rectangle (3.855,-6.66);
+\node[anchor=west] at (3.935,-7) {\usd{99130}};
+\node[anchor=east] at (-0.15,-8) {Web developers (\cref{ch:web-developer})};
+\fill[omCard] (0,-8.34) rectangle (3.603,-7.66);
+\node[anchor=west] at (3.683,-8) {\usd{92650}};
+\node[anchor=east] at (-0.15,-9) {Computer user support specialists (\cref{ch:it-support-technician})};
+\fill[omCard] (0,-9.34) rectangle (2.406,-8.66);
+\node[anchor=west] at (2.486,-9) {\usd{61860}};
+\draw[black!40] (0.000,-9.60) -- (0.000,-9.75); \node[text=black!60] at (0.000,-10.20) {\$0k};
+\draw[black!40] (1.944,-9.60) -- (1.944,-9.75); \node[text=black!60] at (1.944,-10.20) {\$50k};
+\draw[black!40] (3.889,-9.60) -- (3.889,-9.75); \node[text=black!60] at (3.889,-10.20) {\$100k};
+\draw[black!40] (5.833,-9.60) -- (5.833,-9.75); \node[text=black!60] at (5.833,-10.20) {\$150k};
+\draw[black!40] (0,0.6) -- (0,-9.60);
+\end{tikzpicture}
+\par\smallskip{\small United States, May 2025: median annual wage of the occupation in the official wage survey closest to each career (chapter in brackets). Each career's chapter gives the pay in all ten countries.}
+\end{omfigure}% ledger: airs:us-pay, deng:us-ooh-arch-pay, dev:us-pay-p50, cyber:us-pay, dsci:us-pay, dba:us-pay, tester:us-pay, netadm:us-pay, webdev:us-pay, itsup:us-pay-med
+
+\paragraph{In other books.} Telecommunications engineers and electronics engineers are in Book 6, Engineering; web and
+graphic designers and game artists in Book 12, Arts and Design.% ledger: dev:all-isco-related

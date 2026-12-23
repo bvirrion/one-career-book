@@ -1,0 +1,236 @@
+@@slug cctv-operator
+@@title CCTV operator
+@@prefix cctv
+@@job_en a CCTV operator
+@@paywho an operator in a control room for cameras and alarms
+@@codes ISCO-08 5414 Security guards (control-room operators within it); RNCP37737; CBO 5174-20, 9513-15; SOC 33-9031 Gambling Surveillance Officers
+@@shared `study-security-cleaning-pay.md` (`cleanpay`), `study-us-bls.md` (`bls`), `minw`, `indpay`, `hosp`; training of guards from `guard`
+@@sources
+UK-GLA-CCTV | Glasgow City Council, vacancy CCTV Operator, 2026 (myjobscotland) | https://myjobscotland.gov.uk/councils/glasgow/jobs/cctv-operator-476306
+UK-GLA-CH | Glasgow City Council, vacancy CCTV Operator/Chargehand, 2026 (myjobscotland) | https://myjobscotland.gov.uk/councils/glasgow/jobs/cctv-operatorchargehand-476334
+UK-BRA-CCTV | Bradford Council, vacancy CCTV, Security and Control Room Operative, 2026 | https://jobs.bradford.gov.uk/jobs/job/CCTV-Security-Control-Room-Operative/1983
+UK-SIA-SPEC | Security Industry Authority, specification for learning and qualifications for CCTV operators, 2021 | https://assets.publishing.service.gov.uk/media/602e41998fa8f543272b3fab/sia-cctv-specification-2021.pdf
+UK-SIA-NEED | Security Industry Authority, find out if you need an SIA licence | https://www.gov.uk/guidance/find-out-if-you-need-an-sia-licence
+UK-SIA-APPLY | Security Industry Authority, apply for an SIA licence | https://www.gov.uk/guidance/apply-for-an-sia-licence
+US-ONET-GS | O*NET OnLine, 33-9031.00 Gambling Surveillance Officers and Gambling Investigators (updated 2026) | https://www.onetonline.org/link/details/33-9031.00
+FR-RNCP-OVP | France compétences, RNCP37737, Opérateur en vidéoprotection | https://www.francecompetences.fr/recherche/rncp/37737/
+FR-1351-TS | Fiche-paie.fr, text of the amendment on jobs in alarm monitoring, private security (IDCC 1351), in force from 1 March 2026 | https://fiche-paie.fr/convention-collective/prevention-et-securite-1351/texte/kalitext000053049799
+NL-PB25 | Staatscourant 2025 nr. 14332, cao Particuliere Beveiliging 2025/2026 | https://zoek.officielebekendmakingen.nl/stcrt-2025-14332.pdf
+ES-LSP | BOE-A-2014-3649, Ley 5/2014 de Seguridad Privada, current text | https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649
+PT-LEI34 | Portugal, Lei 34/2013, private security, current text (Procuradoria-Geral Distrital de Lisboa) | https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1924&tabela=leis
+BR-L14967 | Brazil, Lei 14.967 of 9 September 2024, statute of private security (Câmara dos Deputados) | https://www2.camara.leg.br/legin/fed/lei/2024/lei-14967-9-setembro-2024-796214-publicacaooriginal-172963-pl.html
+IN-DGT-SG | Directorate General of Training (India), apprenticeship syllabus, Security Guard (General Duty) | https://dgt.gov.in/sites/default/files/2025-01/Syllabus_trade.pdf
+@@rows
+gla-job | United Kingdom, Glasgow: a team manages 420 cameras in public places with traffic management, the police, the fire service and the city's cleaning campaign | 420 | cameras | UK-GLA-CCTV
+gla-pay | United Kingdom, Glasgow 2026: core salary 25,104.57 rising to 28,875.02 in steps, plus 2,510.46 to 2,887.50 for contractual overtime and 5,518.15 for non-standard hours | 25104.57; 28875.02; 2510.46; 5518.15 | GBP a year | UK-GLA-CCTV
+gla-shift | United Kingdom, Glasgow: two shifts from 7 to 19, two from 19 to 7, then four rest days; on average 35 hours a week plus 3.5 of overtime | 4; 4; 35; 3.5 | days; days; hours; hours | UK-GLA-CCTV
+gla-req | United Kingdom, Glasgow: camera licence essential; good speaking, observing and listening, teamwork; experience of a contact centre; police vetting | text | text | UK-GLA-CCTV
+gla-leave | United Kingdom, Glasgow: leave of 182 hours a year, 203 after five years; 87.5 hours for public holidays | 182; 203; 87.5 | hours a year | UK-GLA-CCTV
+ts-dir | France, operations director of alarm monitoring: coefficient 400 | 400 | coefficient | FR-1351-TS
+nl-e | Netherlands, operator E: promoted by choice of the employer | text | text | NL-PB25
+fr-jobs | France, jobs open to holders of the certificate: operator in an urban supervision centre, video guard in a shop, qualified guard, head of a security post | text | text | FR-RNCP-OVP
+gla-ch | United Kingdom, Glasgow, operator and chargehand: supports the supervisor and replaces them when off; 27,687.08 to 32,622.40 | 27687.08; 32622.40 | GBP a year | UK-GLA-CH
+bra-job | United Kingdom, Bradford: over 1,000 cameras for community safety, traffic control, clean-air zone, bus lanes and fly-tipping; also the alarm centre, applications for lone workers, out-of-hours calls, bollards, radio, keys | 1000 | cameras | UK-BRA-CCTV
+bra-data | United Kingdom, Bradford: storage, retrieval and disposal of recorded data under set procedures; sharing with police, insurers and people who ask for their own data; reports, video evidence for use in court | text | text | UK-BRA-CCTV
+bra-req | United Kingdom, Bradford: licence, police vetting and security screening, 12-hour shifts by day and night, calm under pressure, level-2 qualification or equal ability; experience in a control room useful | 12; 2 | hours; level | UK-BRA-CCTV
+spec | United Kingdom, course for the licence, nine sessions: roles, legislation, procedures, equipment, CCTV activities, dealing with incidents, health and safety in the control room, practical operation, evidence | 9 | sessions | UK-SIA-SPEC
+spec-more | United Kingdom, the same: telling a crime from a non-crime incident; several incidents at once; an evidential image and its audit trail; checks of the equipment; stress factors for operators; rules for screen work; duties of the pilot of a drone | text | text | UK-SIA-SPEC
+uk-need | United Kingdom: the public space surveillance licence is needed to identify or watch people by camera so as to guard premises against disorder or people against assault, recorded pictures included; it also covers cameras used for security guarding | text | text | UK-SIA-NEED
+uk-lic | United Kingdom: licence from age 18, 204 pounds, valid 3 years | 18; 204; 3 | years; GBP; years | UK-SIA-APPLY
+us-tasks | United States, casinos: watch operations for cheating or theft by staff or guests; report suspicious behaviour to supervisors; keep a log; check the equipment; review footage | text | text | US-ONET-GS
+us-sit | United States: indoors every day 99 %; sitting almost all the time 91 %; using the hands on controls almost all the time 81 %; disturbing noise every day 52 % | 99; 91; 81; 52 | % | US-ONET-GS
+us-people | United States: situations of conflict every day 44 %; talks with colleagues every day 86 %; constant contact 81 %; team extremely important 74 % | 44; 86; 81; 74 | % | US-ONET-GS
+us-exact | United States: being exact extremely important 86 %; repeating the same tasks extremely important 74 %; consequences of a mistake extremely serious 39 %, serious 34 % | 86; 74; 39; 34 | % | US-ONET-GS
+us-week | United States: 40 hours a week 75 %, more 17 %; regular schedule 97 % | 75; 17; 97 | % | US-ONET-GS
+us-edu | United States, education asked of a new hire: high school diploma or equivalent 84 %, certificate after school 6 % | 84; 6 | % | US-ONET-GS
+us-out | United States: jobs expected to decline from 2025 to 2035; 1,100 openings | 1100 | openings | US-ONET-GS
+fr-ovp | France, certificate Opérateur en vidéoprotection: analyses images and alarms, spots offences and faults, reports, sends patrols, tells the authorities once doubt is removed; knows how images may be kept; handles small breakdowns | text | text | FR-RNCP-OVP
+fr-where | France, the same: public operators in urban supervision centres, schools, stadiums, museums, airports, ports; private ones for shops, warehouses, banks, public transport, casinos, hospitals | text | text | FR-RNCP-OVP
+fr-card | France, the same: professional card needed in private security; for the training, a prior authorisation, a card or a post in an urban centre with the prosecutor's approval; foreigners prove their level of French | text | text | FR-RNCP-OVP
+fr-n | France, the same: 36 holders in 2022, 80 % in the trade after six months | 36; 80 | persons; % | FR-RNCP-OVP
+ts-1 | France, alarm-monitoring operator level 1: treats alarms by the instructions, removes doubt from a distance, sends a guard if that fails, calls the emergency services, reports; must check who is speaking; card of the CNAPS for remote monitoring; no other prerequisite | text | text | FR-1351-TS
+ts-up | France: level 2 asks for 1,607 hours worked at level 1, level 3 for 1,607 at level 2; level 2 also carries out technical actions from a distance | 1607; 1607 | hours | FR-1351-TS
+ts-sup | France, room supervisor: rules and procedures kept, customer data up to date, reports, tests of generators and power supplies, part in the assessment of staff | text | text | FR-1351-TS
+ts-types | France, kinds of alarm: intrusion, verbal and physical assault, damage, technical alarms | text | text | FR-1351-TS
+nl-cent | Netherlands: guards several sites from a distance with remote cameras and communication; judges reports and sets action going; operator A holds the guard's diploma or the basic certificate for alarm centres, B adds 24 months of experience, C the trade diploma for alarm centres and 12 months, D 24 months | 24; 12; 24 | months | NL-PB25
+es-42 | Spain, law: watching by camera to prevent offences or unauthorised entry must be done by security guards; watching the state of installations, car parks and toll motorways may be done by others; no filming of public streets for private security without a permit | text | text | ES-LSP
+es-rec | Spain, law: recordings may serve no other purpose; those linked to an offence go to the police | text | text | ES-LSP
+pt-30 | Portugal, law: recordings are kept for 30 days, then destroyed within 48 hours | 30; 48 | days; hours | PT-LEI34
+pt-op | Portugal, law: the operator of an alarm centre runs reception and monitoring of alarm signals and video surveillance; a security guard may do the work | text | text | PT-LEI34
+br-op | Brazil, statute of 2024: operators and supervisors of electronic monitoring are at least 18, mentally fit, with upper secondary schooling | 18 | years | BR-L14967
+in-app | India, apprenticeship of security guards (15 months): alarm systems, detectors and the control panel among its subjects | 15 | months | IN-DGT-SG
+fr-pay | Placed by this book, France: coefficient 140; 150 to 160 after one and two years of work; 160 with the seniority bonus of 2 % (4 years) and 8 % (10 years) | 1965.78; 2039.33--2152.09; 2195.13; 2324.26 | EUR a month | FR-1351-TS
+nl-pay | Placed by this book, Netherlands (cleanpay:nl-pb): operator A step 1; operator B, scale 4, after two and three years, at step 5 and step 10 (3,287) | 2711; 2826--2884; 2999; 3287 | EUR a month | NL-PB25
+es-pay | Derived, Spain: operator's total a year with one and two supplements for five years of service (19,570.08 + 38.74 x 15; x 30) | 20151.18; 20732.28 | EUR a year | ES-LSP
+pt-pay | Derived, Portugal: guard 1,015.95 with the operator's supplement 80.36 | 1096.31 | EUR a month | PT-LEI34
+uk-pay | Derived, United Kingdom, Glasgow: one third and two thirds of the way from the first to the last step | 26361; 27618 | GBP a year | UK-GLA-CCTV
+us-pay | Derived, United States: 32,730 + 0.5056 x (43,370 - 32,730); 43,370 x 1.0745 (method hosp:us-years) | 38110; 46601 | USD a year | US-ONET-GS
+in-month | Derived, India: legal minimum for watch and ward without arms, central sphere, 26 days, areas C and A | 20644; 26624 | INR a month | IN-DGT-SG
+sa-est | Estimate, Saudi Arabia: as for guards (guard:sa-est), 4,000 riyals with the growth of the government's class A | 4000; 4330; 4500; 4830; 5670 | SAR a month | US-ONET-GS
+@@pay
+@fr|month|12|2026|Agreement of private security, operators of alarm-monitoring centres, levels 1 to 3, with the seniority bonus.
+0 1965.78 A fr-pay cleanpay:fr-1351
+2-3 2039.33,2152.09 A fr-pay ts-up
+5 2195.13 A fr-pay cleanpay:fr-1351-sen
+10 2324.26 A fr-pay cleanpay:fr-1351-sen
+@nl|month|12|2026|Agreement of private security, control-room operator A, then B with two years of experience.
+0 2711 A nl-pay cleanpay:nl-pb
+2-3 2826,2884 A nl-pay nl-cent
+5 2999 A nl-pay cleanpay:nl-pb
+10 3287 A nl-pay cleanpay:nl-pb
+@es|year||2026|State agreement of security companies, operator of an alarm centre.
+0 19570.08 A cleanpay:es-seg
+2-3 19570.08 A cleanpay:es-seg
+5 20151.18 A es-pay cleanpay:es-seg-sen
+10 20732.28 A es-pay cleanpay:es-seg-sen
+@pt|month|14|2026|Agreement of security companies, guard with the supplement of an alarm-centre operator.
+0 1096.31 A pt-pay cleanpay:pt-seg-extra
+2-3 1096.31 A pt-pay cleanpay:pt-seg-extra
+5 1096.31 A pt-pay cleanpay:pt-seg-extra
+10 1096.31 A pt-pay cleanpay:pt-seg-extra
+@br|month|13|2026|Agreement of Rio Grande do Sul, monitoring agent, 220 hours a month.
+0 2050.40 A cleanpay:br-vig
+2-3 2050.40 A cleanpay:br-vig
+5 2050.40 A cleanpay:br-vig
+10 2050.40 A cleanpay:br-vig
+@in|month|12|2026|Legal minimum of guards without arms, central sphere, 26 days a month, areas C to A.
+0 20644,26624 S in-month minw:in-watch
+2-3 20644,26624 S in-month minw:in-watch
+5 20644,26624 S in-month minw:in-watch
+10 20644,26624 S in-month minw:in-watch
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Estimated as for security guards, from the threshold of the quota for national workers.
+0 4000 E sa-est minw:sa-nitaqat|the quota threshold
+2-3 4330,4500 E sa-est hosp:sa-cells|the threshold with two and three steps of class A
+5 4830 E sa-est hosp:sa-cells|the threshold with five steps of class A
+10 5670 E sa-est hosp:sa-cells|the threshold with ten steps of class A
+@us|year||2025|Surveillance officers in casinos, by the spread of pay.
+0 32730 E bls:security-guards-gamb hosp:us-years|the pay below which a tenth of the officers lie
+2-3 38110 E us-pay hosp:us-years|about half of the way from there to the median
+5 43370 O bls:security-guards-gamb
+10 46601 E us-pay hosp:us-years|the median with a fixed yearly growth
+@uk|year||2026|City of Glasgow, core salary, without the payments for shifts and overtime.
+0 25104.57 S gla-pay
+2-3 26361 E uk-pay gla-pay|a third of the way from the first to the last step
+5 27618 E uk-pay gla-pay|two thirds of the way from the first to the last step
+10 28875.02 S gla-pay
+@@people
+CCTV operators
+42/72/48, 38/92/62, 20/72/46, 28/76/50, 26/72/46
+{98}{12}{100}{12}
+hours before screens ask for attention to detail and an even temper; the logbook asks for exact, short writing.
+@@img
+cctv-operator-control-room
+An operator follows several cameras at once in a control room.
+In a dim control room in Porto, a CCTV operator, a man in his fifties of Cape Verdean origin with short grey hair and a plain dark polo shirt, sits at a curved desk with a small joystick under one hand and a headset on, looking at a wall of screens that show empty streets, a square and a car park in slightly blurred grey-blue pictures; a younger woman colleague writes in a paper logbook beside him; no readable text on the screens.
+@@glance
+The job: Watches cameras and alarms from a control room and sends help. {{fr-ovp, gla-job}}
+Route in: A short course, often after work as a guard. {{spec, nl-cent, fr-card}}
+Licence: The guard's card or a camera licence in most of the ten countries. {{uk-need, fr-card, es-42, pt-op}}
+Hours: Shifts of twelve hours round the clock in British cities. {{gla-shift, bra-req}}
+Status: Employee of a city, a security firm, a shop, a transport company or a casino. {{fr-where, us-tasks}}
+@@job
+A CCTV operator watches a site, a street or a whole city through cameras; sees that something is wrong, decides what it is and brings in the right people. {{fr-ovp, gla-job}}
+- Watching: live pictures from streets, stations, shops or car parks. {{fr-where, gla-job}}
+- Alarms: a check from a distance whether an alarm is real. {{ts-1}}
+- Sending help: a patrol, a guard, the police, the fire service. {{fr-ovp, ts-1}}
+- Recording: a log of what was seen and done. {{us-tasks, bra-data}}
+- Evidence: pictures found, copied and handed over by fixed rules. {{bra-data, spec-more}}
+- Equipment: cameras and screens checked, small faults handled. {{us-tasks, fr-ovp}}
+P Cities. :: In Glasgow the team runs 420 cameras and works with traffic management, the police and the fire service. Bradford has more than a thousand, also for bus lanes, the clean-air zone and rubbish dumped in the street. {{gla-job, bra-job}}
+P Alarm centres. :: Other operators sit in the station of a private security firm and handle the alarms of its customers: break-ins, assaults, damage, technical faults. They follow the customer's written instructions, and check that the person on the telephone is entitled to give an order. If the doubt cannot be removed from a distance, a guard is sent. {{ts-1, ts-types}}
+P Casinos. :: The American officers in this group watch gaming tables for cheating and theft, by guests and by employees. {{us-tasks}}
+P More than screens. :: In Bradford the same desk answers calls outside office hours, looks after bollards, radios and keys, and keeps an eye on people who work alone. {{bra-job}}
+P Whose pictures? :: Spanish law forbids using recordings for any other purpose; those linked to an offence go to the police. In Portugal pictures are kept for thirty days and then destroyed within 48 hours. British operators also answer people who ask for the pictures of themselves. {{es-rec, pt-30, bra-data}}
+P Where operators work. :: The French register lists town centres run by the municipality, schools, stadiums, museums, airports and ports on the public side; shops, warehouses, banks, public transport, casinos and hospitals on the private side. Private security firms run control rooms for their customers. {{fr-where}}
+P Which licence covers which camera? :: British law looks at the purpose. Watching people by camera so as to protect them from assault, or a place from disorder, needs the camera licence, and so does going through recorded pictures for that purpose. Cameras that only guard a building against theft may be watched with a guard's licence. {{uk-need, guard:uk-cctv}}
+@@day
+P Seven in the evening. :: The operator takes the chair of the day shift and reads the log. One camera on the bridge shows only fog; a repair has been asked for. {{gla-shift, us-tasks}}
+P Nine o'clock. :: The night fills up. The operator goes from square to square in a fixed order, stays a little longer near the taxi rank and moves on. {{gla-job, spec}}
+P Half past eleven. :: Two men push each other outside a snack bar. The operator turns the camera, calls the police by radio, describes clothes and direction, and keeps both men in the picture until the patrol is there. The time of each step goes into the log. {{fr-ovp, bra-data}}
+P Two o'clock. :: An alarm from a depot. The pictures show a door swinging in the wind and nobody near it. The key holder is told. {{ts-1, bra-job}}
+P Five o'clock. :: The police ask for a copy of the pictures from the snack bar. The operator saves the passage, fills in the form that goes with it and locks the copy away. {{bra-data, spec-more}}
+@@routes
+The way in leads through the general training of a guard or through a separate course for control rooms. {{nl-cent, spec, pt-op, es-42}}
+@@fig
+Secondary/school
+Course for/guards or/control rooms
+Licence/or card
+CCTV/operator
+Supervisor,/manager of/a centre
+The British course for the camera licence has nine sessions, theory and practice.
+spec, nl-cent, ts-up, fr-card, ts-sup
+@@table
+fr | \loc{Opérateur en vidéoprotection} (camera operator's certificate) | \nodata | professional card in private firms; approval of the prosecutor in towns | fr-ovp, fr-card
+nl | \loc{Basisopleiding Centralist Alarmcentrale} (basic certificate) or guard's diploma | \nodata | certificate asked by the agreement | nl-cent
+es | guard's course, for cameras that prevent crime | 180 hours | must be a licensed guard | es-42, guard:es-req
+pt | training of a guard | \nodata | professional card of the police (PSP) | pt-op, guard:pt-card
+br | upper secondary schooling | \nodata | aged 18 or over, mentally fit | br-op
+in | apprenticeship Security Guard after 10th grade | 15 months | alarm panels are part of it | in-app
+id | \loc{Gada Pratama} (basic course for guards) | 5 weeks | age 20 to 30, least height | guard:id-gada
+sa | training by the licensed firm | \nodata | in security firms only Saudi nationals as guards | guard:sa-law
+us | high-school diploma, months on the job | several months | casinos follow state gaming rules | us-edu, bls:security-guards-gamb, us-tasks
+uk | course of nine sessions for the camera licence | \nodata | SIA licence, from 18 | spec, uk-lic
+@@move
+P Moving between countries. :: The licence of one country is not valid in the next. Language counts for more than in guarding: operators describe people and places by telephone and radio. France asks foreigners in private security to prove their level of French. {{fr-card, gla-req, spec}}
+P What the course gives. :: British operators learn a standard for pictures that can serve as evidence, a set way of recording who has handled them, and how to work with other agencies. {{spec-more, spec}}
+@@select
+British cities ask for good communication and check the past of everyone who will sit before the screens. {{gla-req, bra-req}}
+P United Kingdom. :: The course for the camera licence has nine sessions, from the laws on data and human rights to practice at the controls. Learners must tell a crime from an incident that is none, handle several events at once and obtain a picture that a court can use. The licence costs \gbp{204} for three years. {{spec, spec-more, uk-lic}}
+P Vetting. :: Glasgow and Bradford let the police check their operators before they start. Experience in a contact centre or a control room helps. {{gla-req, bra-req}}
+P France. :: Private operators need the professional card; in a town the prosecutor gives an approval. The special certificate is a small one, with 36 holders in 2022; four in five worked in the trade six months later. In alarm centres a beginner needs the card and nothing else. {{fr-card, fr-n, ts-1}}
+P Netherlands. :: An operator with the basic certificate or the guard's diploma starts as operator A. Two years of experience make operator B; a trade diploma for alarm centres opens grade C. {{nl-cent}}
+P Spain. :: Where cameras serve to prevent offences or to stop intruders, the law requires a licensed guard before the screens. Car parks, toll motorways and technical supervision are open to others. {{es-42}}
+P Brazil. :: The statute of 2024 sets the age at 18, against 21 for a guard, but asks for upper secondary schooling. {{br-op, guard:br-req}}
+P United States. :: For casinos, 84\,\% of the answers to the national survey name a high-school diploma as the usual education of a new officer. {{us-edu}}
+P India. :: The apprenticeship for security guards includes alarm systems, the kinds of detectors and the control panel. {{in-app}}
+@@measure
+Base pay of \textbf{employees}, full-time, without payments for nights and weekends. France, the Netherlands, Spain, Portugal and Brazil show the agreements of security firms for control-room staff; the levels were placed by this book on the experience that the agreements ask for. India shows the legal minimum for guards, the United States surveillance officers in casinos, the United Kingdom the City of Glasgow. Saudi Arabia is an estimate from the threshold of its quota for national workers, Indonesia from the minimum wage. Figures marked \textsf{E} are estimates. {{fr-pay, nl-pay, es-pay, pt-pay, cleanpay:br-vig, in-month, us-pay, gla-pay, sa-est, indpay:id-est-0}}
+@@paytext
+P What shifts add. :: Glasgow pays \gbp{5518} a year for hours outside the usual ones and at least \gbp{2510} for overtime laid down in the contract, on top of a core salary that begins at \gbp{25105}. Dutch operators have 35\,\% more at weekends. {{gla-pay, cleanpay:nl-pb-extra}}
+P More or less than a guard? :: It depends on the country. A French operator starts at coefficient 140, above the guard's 120 or 130, and Portugal adds \eur{80} a month. In Spain the operator of an alarm centre has about \eur{1200} a year less than a guard; in southern Brazil a monitoring agent has \brl{2050} a month against \brl{2211}. {{cleanpay:fr-ts, cleanpay:fr-coef, cleanpay:pt-seg-extra, cleanpay:es-seg, cleanpay:br-vig}}
+P Climbing by experience. :: In French alarm centres 1{,}607 hours of work, about a year, open the second level, and as many again the third. {{ts-up}}
+P United States. :: Half of the casino officers earned less than \usd{43370} in 2025; the best-paid tenth had more than \usd{61970}. {{bls:security-guards-gamb}}
+P Outlook. :: The American trade is small, with 9{,}800 jobs, and expected to shrink by 2035. {{bls:security-guards-gamb, us-out}}
+@@cond
+- Clock: Four shifts of twelve hours, two of them by night, then four days off in Glasgow. {{gla-shift}}
+- Body: 91\,\% of US casino officers sit almost all the time. {{us-sit}}
+- Place: Indoors every day for 99\,\%. {{us-sit}}
+- Noise: Disturbing sounds every day for about half. {{us-sit}}
+P Attention. :: Exact work is extremely important for 86\,\% of the American officers, repeating the same tasks for 74\,\%. Two in five say that a mistake would have extremely serious consequences. {{us-exact}}
+P Conflict through glass. :: Situations of conflict come up every day for 44\,\% of them. The British course names the factors that cause stress in control rooms and the rules for work at screens. {{us-people, spec-more}}
+P Seldom alone. :: The control room is a team: three in four call working with others extremely important, and 86\,\% talk with colleagues face to face every day. {{us-people}}
+P Rosters. :: Three American officers in four work 40 hours a week, almost all to a regular schedule. Spanish rules leave at least thirteen hours between two shifts, with exceptions. {{us-week, cleanpay:es-seg-time}}
+P Under rules. :: What may be filmed, how long pictures are kept and who may see them is laid down by law. Spain allows no filming of public streets for private security without a permit. {{es-42, pt-30, bra-data}}
+P Extra hours, extra rest. :: Glasgow gives 182 hours of leave a year, 203 after five years of service, and counts 87.5 hours for public holidays on top. Night work of operators brings \eur{0.99} an hour in the Spanish agreement. {{gla-leave, cleanpay:es-seg-extra}}
+@@lead
+French alarm centres show the steps: three levels of operator, a fourth with the rank of a supervisor, the head of the room, the head of the centre. {{cleanpay:fr-ts}}
+@@map
+Security/guard
+CCTV/operator
+Team leader,/room supervisor
+Head of a/control centre
+Emergency/call handler
+Traffic/control
+Police/staff
+Alarm/technician
+cleanpay:fr-ts, gla-ch, ts-up, bra-job, gla-job
+@@leadtext
+P Chargehand. :: In Glasgow an operator who also leads the shift when the supervisor is off has \gbp{27687} to \gbp{32622} a year. {{gla-ch}}
+P Room supervisor. :: The French room supervisor sees that rules and customers' instructions are kept, holds the customer data up to date, tests the emergency power and helps to assess the staff. Pay begins at coefficient 170, \eur{2481} a month. {{ts-sup, cleanpay:fr-ts, cleanpay:fr-1351-sup}}
+P The technical side. :: From the second level French operators also act on a customer's equipment from a distance. Technical administrators in the same centres begin at coefficient 160. {{ts-up, cleanpay:fr-1351}}
+P Out of the control room. :: The Dutch agreement uses the same letters and scales for guards and for operators, so that people can change between the two. {{cleanpay:nl-pb-jobs}}
+P Head of a centre. :: The head of an alarm-monitoring centre has the rank of a manager in the French agreement, at coefficient 300 of its scale; an operations director stands above, at 400. {{cleanpay:fr-ts, ts-dir}}
+P Fourth level. :: Operators of the fourth French level already have the rank of a supervisor. Dutch operator D has the trade diploma and two years of experience; operator E is chosen by the employer. {{cleanpay:fr-ts, nl-cent, nl-e}}
+P Coming in from guarding. :: The French jobs open to holders of the camera certificate include head of a security post beside the desk of a city's centre, so the way leads in both directions. {{fr-jobs}}
+@@related
+Security guard | security-guard | goes on rounds and stands at the entrance
+Emergency medical dispatcher | - | answers emergency calls; another book of this series
+Fire and security systems installer | - | puts in cameras and alarms; another book of this series
+Parking enforcement officer | parking-enforcement-officer | checks parked vehicles in the street
+Private investigator | private-investigator | gathers evidence for a client
+bra-job, ts-1, fr-ovp, us-tasks

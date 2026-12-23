@@ -1,0 +1,205 @@
+% Profile: security guard (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/security-guard.md and the shared rows named there.
+% Codes (not printed): ISCO-08 5414 Security guards; RNCP36648; ROME K2503; SOC 2020 9231; SOC 33-9032 Security Guards; CBO 5173-30.
+\chapter{Security guard}\label{ch:security-guard}
+\omimg{book3/ai/security-guard-reception.jpg}{0.82\linewidth}{A security guard checks a visitor at the entrance.}
+
+\begin{ataglance}
+\glance{The job}{Watches over buildings, goods and the people in them.}% ledger: guard:uk-tasks, cleanpay:es-seg-guard
+\glance{Route in}{A short course, with a police or state check.}% ledger: guard:es-req, guard:br-req, guard:fr-card
+\glance{Licence}{A personal licence or card in most of the ten countries.}% ledger: guard:uk-lic, guard:fr-card, guard:pt-card, guard:es-req
+\glance{Pay}{Entry from \usd{2842} a year (India) to \usd{36761} (Netherlands); at 10 years \usd{2842} (India) to \usd{51483} (UK, estimate).}% ledger: guard:in-month, minw:in-watch, guard:nl-place, guard:uk-ashe
+\glance{Hours}{36 a week in the Dutch agreement, up to 48 in the UK; nights and weekends.}% ledger: cleanpay:nl-pb-time, guard:uk-hours
+\glance{Status}{Employee of a security firm, posted with its clients, or of the guarded firm itself.}% ledger: guard:fr-where, guard:nl-dip
+\end{ataglance}
+
+\section{The job}
+A security guard keeps a site safe: decides who comes in, walks through it to look for anything unusual, answers alarms and is the first to help when something happens. % ledger: guard:uk-tasks, guard:us-tasks, guard:fr-tasks
+
+\begin{itemize}[nosep]
+\item \textbf{Entrance:} staff, visitors, vehicles and goods checked in and out. % ledger: guard:uk-tasks, guard:fr-report
+\item \textbf{Rounds:} doors, windows and gates locked, traces of a break-in looked for. % ledger: guard:us-tasks
+\item \textbf{Alarms:} what caused it, and whether help has to be called. % ledger: guard:us-tasks, guard:fr-report
+\item \textbf{Screens and scanners:} cameras in a building, luggage at an airport. % ledger: guard:uk-tasks
+\item \textbf{People:} first aid, directions, a firm word where needed. % ledger: guard:us-tasks, guard:uk-skills
+\item \textbf{Writing:} reports of faults and incidents, the logbook. % ledger: guard:fr-report
+\end{itemize}
+
+\paragraph{What a guard may not do.} Spanish guards may ask for identity at the door but may not keep anyone's papers. They hand a person caught in a crime to the police at once and may not question them. French guards learn the limits on the use of force and the duty of discretion. % ledger: cleanpay:es-seg-guard, guard:fr-report
+
+\paragraph{More than theft.} The Portuguese agreement names fire, floods and other faults beside robbery. Rounds are recorded at fixed checkpoints, so that it can be shown that they took place at the hours ordered. % ledger: cleanpay:pt-seg-def
+
+\paragraph{Being seen.} A visible presence is meant to deter, says the French register. The guard watches how people behave and tries to act before anything happens. % ledger: guard:fr-report
+
+\paragraph{Whose guard?} Many guards are employed by a security firm and posted with a client: an event, a factory, an office, a large shop. Others belong to the internal service of the organisation that they protect. % ledger: guard:fr-where, guard:nl-dip
+
+\paragraph{Branches of the trade.} The Dutch agreement separates guards of buildings, mobile guards, shop guards, fire guards, carriers of money and operators of alarm centres. Spain adds guards of explosives and rural guards. In Portugal airports and ports have a grade of their own, with higher pay. % ledger: cleanpay:nl-pb-jobs, cleanpay:es-seg, cleanpay:pt-seg
+
+\paragraph{Guard and watchman.} Brazilian law and agreements draw a line between the trained \loc{vigilante} and the doorman or watchman. The second carries no weapon, needs no special course and is paid less. % ledger: cleanpay:br-vig, cleanpay:br-vig-extra
+
+\paragraph{How many?} The United Kingdom has about 93{,}000 employed security guards, 72{,}000 of them full-time. % ledger: guard:uk-ashe
+
+\input{parts/book3/people/security-guard} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Ten in the evening.} The guard takes over from a colleague, reads the logbook and counts the keys. One gate has been sticking since noon; a delivery is announced for five in the morning. % ledger: guard:fr-report, guard:uk-tasks
+
+\paragraph{Eleven o'clock.} First round through the warehouse. The guard tries each door, holds a small reader to each checkpoint and closes a window that somebody forgot. % ledger: guard:us-tasks, cleanpay:pt-seg-def
+
+\paragraph{Two o'clock.} An alarm on the first floor. The guard walks there, finds no broken glass and no open door, and sees a torn banner moving in front of a detector. The alarm centre is told, and four lines go into the logbook. % ledger: guard:fr-report, guard:us-tasks
+
+\paragraph{Half past four.} The lorry comes early. The guard compares the papers with the list, opens the barrier and shows the driver the dock. % ledger: guard:uk-tasks, cleanpay:pt-seg-def
+
+\paragraph{Six o'clock.} The day guard arrives. They talk for a few minutes about the gate, the alarm and the lorry; then the keys change hands. % ledger: guard:fr-report, guard:uk-tasks
+
+\section{Routes in}
+In Brazil, Spain, Portugal, France and the United Kingdom the law sets a course, a check of the person's record, or both, before the first paid shift. % ledger: guard:br-req, guard:es-req, guard:pt-card, guard:fr-card, guard:uk-lic
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b0) at (0.0,0) {Lower or upper\\ secondary\\ school};
+\node[box] (b1) at (3.1,0) {Check of\\ criminal record,\\ fitness};
+\node[box] (b2) at (6.2,0) {Licence course\\ of weeks};
+\node[box] (b3) at (9.3,0) {Security\\ guard};
+\node[box] (b4) at (12.4,0) {Head of team,\\ dog handler,\\ bodyguard};
+\draw[->, omCard] (b0) -- (b1); \draw[->, omCard] (b1) -- (b2);
+\draw[->, omCard] (b2) -- (b3); \draw[->, omCard] (b3) -- (b4);
+\end{tikzpicture}% ledger: guard:es-req, guard:fr-card, guard:uk-lic, guard:in-appr, guard:nl-next, guard:uk-appr
+\par\smallskip{\small From school to the first post in weeks or a few months; India's apprenticeship lasts fifteen.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{Agent de prévention et de sécurité} (guard's certificate) & -- & professional card of the CNAPS; authorisation before training \\% ledger: guard:fr-card
+Netherlands & \loc{Beveiliger 2}, vocational diploma, level 2 & -- & regulated profession; trainees may work while studying \\% ledger: guard:nl-dip, cleanpay:nl-pb-jobs
+Spain & course of a security training centre & 180 hours & state tests: fitness and 100 questions; EU or EEA citizen \\% ledger: guard:es-req, guard:es-test
+Portugal & compulsory schooling, then training for the card & -- & professional card of the police (PSP) \\% ledger: guard:pt-req, guard:pt-card
+Brazil & \loc{curso de formação de vigilante} (guard's course) & 200 hours & Brazilian, aged 21 or over, no record \\% ledger: guard:br-req
+India & apprenticeship Security Guard after 10th grade & 15 months & least height for the apprenticeship \\% ledger: guard:in-appr
+Indonesia & \loc{Gada Pratama} (basic course) after upper secondary & 5 weeks & age 20 to 30, least height, police certificate \\% ledger: guard:id-gada
+Saudi Arabia & training by the licensed firm & -- & only Saudi nationals \\% ledger: guard:sa-law
+United States & high-school diploma, short training & 24 hours & registration by the state, here New York \\% ledger: guard:us-edu, guard:us-ny
+United Kingdom & licence course, or level-2 apprenticeship & 0--2 & SIA licence, from 18, for contract work \\% ledger: guard:uk-appr, guard:uk-lic
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} A guard's licence belongs to one country. Spain takes citizens of the European Union and the European Economic Area, Saudi Arabia only its own nationals, Brazil only Brazilians. France asks foreigners for a residence permit held for five years. People who have lived abroad must give the British licensing body evidence of their criminal record there. % ledger: guard:es-req, guard:sa-law, guard:br-req, guard:fr-card, guard:uk-lic
+
+\paragraph{Licence or not?} In the United Kingdom the licence goes with the contract. A guard supplied by a security firm needs one; a guard employed by the very firm that is guarded usually does not. The guard's licence does not allow watching people by camera to prevent disorder, which asks for a second one. % ledger: guard:uk-inhouse, guard:uk-cctv
+
+\section{How selective it is, and where to study}
+Courses and licensing bodies look at age, health and criminal record, and some at height. % ledger: guard:es-req, guard:br-req, guard:id-gada, guard:in-appr
+
+\paragraph{France.} Nobody may begin the course without a professional card or a prior authorisation from the CNAPS. The final examination has two simulated situations and electronic questions drawn from a pool of more than a thousand. In 2020 the main certificate went to 7{,}560 people; six months later 91\,\% were in work, 79\,\% in the trade, and after two years 65\,\% were still in it. % ledger: guard:fr-card, guard:fr-exam, guard:fr-rate
+
+\paragraph{Spain.} After a course of at least 180 hours over six weeks come two state tests. In the first, a man of up to 25 must run 400 metres in 1 minute 12 seconds, a woman in 1 minute 33; there is also a jump and a test of strength. The second has 100 questions in fifty minutes. % ledger: guard:es-req, guard:es-test, guard:es-400
+
+\paragraph{Netherlands.} The diploma \loc{Beveiliger 2} stands at the lower of two levels for guards. It covers access checks, surveillance, response to incidents and service at the desk. % ledger: guard:nl-dip, guard:nl-next
+
+\paragraph{United Kingdom.} An approved short course opens the way to a front-line licence, which costs \gbp{204} and lasts three years. An apprenticeship is the longer way. Experience in the police or the armed forces can help. % ledger: guard:uk-lic, guard:uk-appr, guard:uk-army
+
+\paragraph{Indonesia and India.} The Indonesian basic course has 232 lessons in five weeks and takes people of 20 to 30 with upper secondary schooling. India has an apprenticeship of fifteen months after the tenth grade, twelve of them on the job. % ledger: guard:id-gada, guard:in-appr
+
+\paragraph{Brazil.} The course lasts at least 200 hours. A guard may enter from the age of 21 with primary schooling; a supervising guard needs upper secondary school. % ledger: guard:br-req, guard:br-sup
+
+\paragraph{United States.} Each state has its own rules. New York asks for eight hours of training before the application and sixteen on the job within ninety days; California for 32 hours within six months. Both add eight hours every year. % ledger: guard:us-ny, guard:us-ca
+
+\Needspace*{0.25\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Base pay of \textbf{employees}, full-time, without extra pay for nights, Sundays or holidays, which many guards receive. France, the Netherlands, Spain, Portugal and Brazil show the agreements of security firms; the grades and years were placed by this book. India shows the legal minimum for guards without arms, the United States and the United Kingdom the spread of pay of all guards. Saudi Arabia is an estimate from the threshold of its quota for national workers, Indonesia from the minimum wage. Figures marked \textsf{E} are estimates.
+% ledger: guard:fr-place, guard:nl-place, guard:es-sen, cleanpay:pt-seg, cleanpay:br-vig, guard:in-month, guard:us-est, guard:uk-ashe, guard:sa-est, indpay:id-est-0
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/security-guard_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{security-guard}{Base pay of an employed security guard at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Nights and Sundays.} Dutch guards receive 35\,\% more at weekends and 20\,\% more between midnight and seven on weekdays. France pays 10\,\% more for nights and Sundays and double on public holidays. In Spain a night hour brings \eur{1.26} more. % ledger: cleanpay:nl-pb-extra, cleanpay:fr-1351-sen, cleanpay:es-seg-extra
+
+\paragraph{What raises pay.} In the Netherlands the diploma opens scale 3; scale 4 needs a second diploma, first aid and two years of experience. The French bonus for seniority grows from 2\,\% after four years to 12\,\% after fifteen. Spain adds a supplement for each five years of service. % ledger: cleanpay:nl-pb-jobs, cleanpay:fr-1351-sen, cleanpay:es-seg-sen
+
+\paragraph{The better-paid posts.} Spanish guards who drive a money transport have \eur{28163} a year, those of a building \eur{20781}. Portuguese airport guards have \eur{1138} a month, 12\,\% more than others. % ledger: cleanpay:es-seg, cleanpay:pt-seg
+
+\paragraph{United States.} The median of all guards was \usd{38020} a year in 2025; in hospitals it was \usd{44920}, in hotels and restaurants \usd{37640}. A state post is better paid: New York gives its security officers \usd{44563} on hiring and \usd{55081} at the top of the grade. % ledger: bls:security-guards-guard, guard:us-nyso
+
+\paragraph{United Kingdom.} Half of the full-time guards earned less than \gbp{33829} in 2025. A quarter had more than \gbp{39100}. % ledger: guard:uk-ashe
+
+\paragraph{Dogs.} A French dog handler receives \eur{1.41} for each hour worked with the dog, for its upkeep. % ledger: cleanpay:fr-1351-extra
+
+\paragraph{Careers service.} The British careers service names \gbp{20000} at the start and \gbp{35000} with experience. The first figure lies below a full-time year at the legal minimum of 2026. % ledger: guard:uk-guide, hosp:uk-nlw-year
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Clock.} Round the clock, seven days a week, holidays included. % ledger: guard:fr-where
+\item \textbf{Body.} 72\,\% of US guards stand about half of the time, 19\,\% almost all of it. % ledger: guard:us-body
+\item \textbf{Weather.} Some posts are outdoors in all weathers; 39\,\% of US guards are never outside. % ledger: guard:uk-hours, guard:us-body
+\item \textbf{Conflict.} Every week for 23\,\% of US guards, every month for another 18\,\%. % ledger: guard:us-conflict
+\end{itemize}
+
+\paragraph{Alone on site.} French guards may have to carry an alarm device made for people who work alone. Superiors are often elsewhere: in charge is a head of post, or somebody at the office of the security firm. % ledger: guard:fr-where
+
+\paragraph{Rosters.} A Dutch full-time post is 144 hours in four weeks, and nobody can be made to work more. After a last night shift 32 hours are free. Spanish guards work 162 hours a month, with at least thirteen hours between two shifts and as a rule one free weekend a month. % ledger: cleanpay:nl-pb-time, cleanpay:es-seg-time
+
+\paragraph{Routine and attention.} Repeating the same tasks is extremely important for 73\,\% of American guards, exactness for 70\,\%. Two in three have a lot of freedom in their decisions. % ledger: guard:us-free
+
+\paragraph{Weapons.} Spanish guards who work with a weapon have a shooting exercise every six months, in paid time. In New York State an armed guard needs a pistol permit and 47 hours of firearms training. % ledger: cleanpay:es-seg-train, guard:us-ny
+
+\paragraph{The week.} Four in five American guards work 40 hours a week and nearly all the others more; every one of them has a regular schedule. British guards work 37 to 48 hours, evenings and bank holidays among them. % ledger: guard:us-week, guard:uk-hours
+
+\section{Where it leads}
+The Dutch agreement shows the ladder in five letters: guard A with the diploma, B with a second diploma, C and D who coordinate one site or several, E who leads. % ledger: cleanpay:nl-pb-jobs
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {Trainee\\ guard};
+\node[role] (m1) at (4,0) {Security\\ guard};
+\node[role] (m2) at (8,0) {Head of post,\\ supervisor};
+\node[role] (m3) at (12,0) {Security\\ manager};
+\node[lat] (l0) at (0,-2.8) {Alarm-centre\\ operator};
+\node[lat] (l1) at (4,-2.8) {Personal\\ protection};
+\node[lat] (l2) at (8,-2.8) {Dog\\ handler};
+\node[lat] (l3) at (12,-2.8) {Money\\ transport};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (4,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (8,-1.6) -- (l2.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l3.north);
+\end{tikzpicture}% ledger: cleanpay:nl-pb-jobs, guard:uk-up, guard:nl-next, cleanpay:es-seg, cleanpay:pt-seg-def, guard:uk-appr
+\par\smallskip{\small The usual moves of a security guard; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Supervisor.} A Portuguese head guard looks after ten to fifteen sites. French heads of post begin at coefficient 150 of the supervisors' grid, \eur{2234} a month. In Indonesia the courses \loc{Gada Madya} and \loc{Gada Utama} follow the basic one. % ledger: cleanpay:pt-seg-def, cleanpay:fr-coef, cleanpay:fr-1351-sup, guard:id-up
+
+\paragraph{Manager and adviser.} British guards can become area managers for offices or shops of a whole region, advisers on a special subject such as conflict management, or founders of a recruitment agency. % ledger: guard:uk-up
+
+\paragraph{Public service.} In New York State a senior security officer has \usd{52237} to \usd{64261} a year, a chief \usd{61995} to \usd{75723}. % ledger: guard:us-nyso
+
+\paragraph{Other branches.} The Dutch diploma leads, with further courses, to personal protection, events, airports, shops and health care. In Spain a bodyguard needs sixty hours more, and in Portugal any guard may also work in an alarm centre. % ledger: guard:nl-next, guard:es-esc60, guard:pt-func
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{CCTV operator} (\cref{ch:cctv-operator}): watches cameras and alarms from a control room.
+\item \textbf{Door supervisor} (\cref{ch:door-supervisor}): controls the entrance of bars, clubs and events.
+\item \textbf{Close protection officer} (\cref{ch:close-protection-officer}): protects one person instead of a site.
+\item \textbf{Police officer}: public service with powers of arrest; Book 14 of this series.
+\item \textbf{Hospital porter} (\cref{ch:hospital-porter}): moves patients and goods in a hospital.
+\end{itemize}% ledger: guard:uk-up, guard:nl-next, guard:uk-army
+\label{ch:security-guard:end}

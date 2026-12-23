@@ -1,0 +1,109 @@
+@title Lorry driver
+@note Codes (not printed): ISCO-08 8332; UK SOC 2020 8211; US SOC 53-3032; CNO-11 8432; ROME N4101; KldB 52122.
+@note Scope: rigid and articulated lorries, at home and abroad. Tanks and dangerous goods have a chapter of their own, vans too.
+@note Pay: FR S+E minimum then INSEE 641A; NL A haulage scale D; ES A Guadalajara 2026; PT A ANTRAM with clause 61; BR A Guarulhos; IN S+E central minimum skilled A; ID S/E Cilegon; SA S class B; US E 53-3032; UK E ASHE 8211.
+@img 0.76 | Coupled, chocks away, one more tug to be sure.
+@g The job | Brings goods by lorry from factory to warehouse to shop, near or across borders. | lorry:fr-tp, lorry:nl-beer
+@g Route in | A few weeks to a year of training for the licence, or a vocational diploma. | lorry:uk-route, roadt:es-cert, lorry:fr-bp
+@g Licence | Lorry licence (C, or CE with a trailer) and, in Europe, a professional qualification. | roadt:eu-cpc, roadt:br-cat, roadt:us-grp
+@g Pay | PAYLINE | auto
+@g Hours | 38 to 52 a week in Britain; driving is limited by law and recorded. | lorry:uk-ncs, roadt:uk-hrs
+@g Status | Employee of a haulage firm or of a company with its own lorries; some are self-employed. | lorry:uk-next, bls:heavy-and-tractor-trailer-truck-drivers
+@sec The job
+T Driving is the part everybody sees. Before it and after it comes the rest of the work of a lorry driver: | lorry:fr-tp, lorry:us-tasks
+* checking lorry, trailer and papers; | lorry:fr-tp, lorry:us-tasks
+* coupling and uncoupling; | lorry:us-tasks
+* watching the loading, and lashing the load; | lorry:us-tasks, lorry:fr-tp
+* driving, by day or by night, in any weather; | lorry:fr-tp
+* reversing into the bay, unloading, getting a signature; | lorry:us-tasks
+* keeping the record of hours and deliveries. | lorry:uk-tasks
+
+P Air, light, pin. | A trailer is held by the lock of the coupling, and fed by air hoses and an electric cable. The driver connects them, winds up the landing gear and makes sure that the coupling has really closed. | lorry:us-tasks, lorry:fr-tp
+P The load is the driver's business. | Even where others load, the driver checks how it is stowed, tied and counted. Papers and load have to agree before the lorry leaves. | lorry:fr-tp, lorry:us-tasks
+P Short runs. | A Dutch driver of drinks goes back and forth between breweries, wholesalers and distribution centres, several times a day, with some 28 tonnes behind the cab. In a year that makes about \num{75000} kilometres. The waiting at the gate is part of the job. | lorry:nl-beer
+P Long runs. | The driver of a refrigerated lorry covers about \num{125000} kilometres a year. The meat hangs from the roof, so the load swings high and bends are taken slowly. The cooling is checked on the way, even at a stop. | lorry:nl-meat
+P Papers in three languages. | At the border of the European Union there are customs. At the slaughterhouse there are inspectors. Both want to see documents. | lorry:nl-lang
+P The clock in the dashboard. | In Europe a driver may drive nine hours a day, ten twice a week. After four and a half hours come 45 minutes of break. The tachograph writes it all down. In the United States the limit is eleven hours of driving within a window of fourteen. | roadt:uk-hrs, roadt:uk-rest, roadt:us-hrs
+P Choosing the road. | The driver plans the route and the order of the stops, listens to the traffic news and plans again. A jam an hour ahead is still avoidable. | lorry:uk-tasks
+P On the hard shoulder. | A bulb, a tyre, a chain in the snow: small repairs are done on the spot. | lorry:us-tasks
+@people
+@sec A working day
+T This is a possible Tuesday between Rotterdam and Lyon. | lorry:fr-bp, lorry:nl-meat
+P Five in the morning. | A lay-by south of Reims. The curtain opens, the kettle hisses. Eleven hours of rest are over at 5.12, and the lorry leaves at 5.13. | roadt:uk-rest
+P First, a walk. | Around the lorry with a torch: tyres, lights, seal, cooling. The seal is whole and the display shows two degrees. | lorry:us-tasks, lorry:nl-meat
+P Half past nine. | Four hours and seventeen minutes at the wheel. The next car park has one free space, and another driver waves the lorry in. | roadt:uk-hrs
+P The gate. | Lyon, bay 14, no, bay 9. Reversing takes one try and all the attention there is. | lorry:us-tasks
+P Waiting. | Forty minutes for the forklift. The driver sweeps the cab and learns the French word for pallet jack from the porter. | lorry:nl-lang, lorry:nl-beer
+P One crate short. | It is counted again, by two people, and written on the papers before anybody signs. | lorry:fr-tp
+P South, empty. | Fruit is waiting near Valence. The hold is washed first. | lorry:nl-meat
+P Evening. | Nine hours and twenty minutes of driving, the second long day of the week. Pasta on the gas ring, a call home, curtain shut. | roadt:uk-hrs, lorry:fr-bp
+@sec Routes in
+T Everything turns on the licence. It can come with a school diploma, a public programme, an apprenticeship, or a course of the driver's own. | lorry:uk-route, lorry:fr-bp
+@route A car\\licence | Secondary\\school | Licence course\\and tests | Vocational diploma\\with the licences | Lorry\\driver | Special loads,\\instructor | Transport\\manager | Adults usually take the course, young people the diploma. | lorry:uk-route, lorry:fr-bp, lorry:uk-next
+@rt
+France & \loc{Bac pro Conducteur routier de marchandises}, with the licences inside; or a professional title & 280 h of qualification at least & 18 years with the full qualification above 7.5 tonnes | lorry:fr-bp, lorry:fr-tp, roadt:eu-agec, roadt:eu-cpc
+Netherlands & lorry licence with code 95 & 280 h, or 140 h & 18 or 21 years by length above 7.5 tonnes | roadt:nl-c95, roadt:eu-cpc, roadt:eu-agec
+Spain & professional certificate for driving heavy lorries & 390 h & 18 or 21 years by length above 7.5 tonnes | roadt:es-cert, roadt:eu-agec
+Portugal & lorry licence and professional qualification & 280 h, or 140 h & 18 or 21 years by length above 7.5 tonnes | roadt:eu-cpc, roadt:eu-agec
+Brazil & category C, later E for articulated lorries & 1 y with the licence below & 21 years for E; negative drug test | roadt:br-cat, roadt:br-spec, roadt:br-paid
+India & licence for a transport vehicle & 1 y with a car licence before & 20 years | roadt:in-age
+Indonesia & licence SIM B I, then B II & 12 months with the licence below & 20 years, 21 for B II | roadt:id-simb
+Saudi Arabia & training with an approved provider, then the driver's licence of the transport authority & none found & licence for road transport | roadt:sa-drv
+United States & truck-driving school from the federal registry, then the class A licence & a school course & none found | bls:heavy-and-tractor-trailer-truck-drivers, roadt:us-eld, roadt:us-grp
+United Kingdom & apprenticeship for licence C+E, a Skills Bootcamp, or a course of one's own & 1 y, or up to 16 weeks & car licence | lorry:uk-route
+
+P France: school with an engine. | The pupils of the vocational baccalaureate pass three licences on the way: car, lorry, lorry with trailer. They leave with a diploma and a trade that hires them at 18. | lorry:fr-bp, roadt:eu-agec
+P Spain: 390 hours. | It is the longest of the driving certificates in the national list, twenty hours above the one for buses. | roadt:es-cert
+P Britain: sixteen weeks. | The bootcamps take adults with a car licence and end with an interview at a haulage firm near home. An apprentice needs about a year and is paid meanwhile. | lorry:uk-route
+P Brazil: step by step. | One year with a car licence opens category C. One year with C opens E, the articulated lorry, from the age of 21. | roadt:br-cat, roadt:br-spec
+P United States: the letter A. | Combinations above \num{26001} pounds, about 11.8 tonnes, need class A. The school must stand in the federal registry before the test can be taken. | roadt:us-grp, roadt:us-eld
+P India and Indonesia: age first. | An Indian driver of a transport vehicle is at least 20 and has driven cars for a year. Indonesia opens the small lorry licence at 20 and the large one at 21. | roadt:in-age, roadt:id-simb
+P Moving between countries. | Code 95 is known in the whole European Union. A driver from outside starts again with the qualification. | roadt:eu-scope, roadt:nl-c95
+@sec How selective it is, and where to study
+T The filter is the test, the eyesight and the drug screen, seldom the school report. | lorry:uk-route, roadt:br-paid
+@st
+France & vocational schools, apprentice centres, training centres for the title & file for the school; tests for the title | lorry:fr-bp, lorry:fr-tp
+Netherlands & driving schools; examinations at the CBR & examinations for code 95 | roadt:nl-c95
+Spain & training centres for the certificate & none found | roadt:es-cert
+Portugal & approved training centres & licence and qualification | roadt:eu-cpc
+Brazil & driving schools & negative drug test | roadt:br-paid
+India & driving schools & car licence for a year | roadt:in-age
+Indonesia & driving schools & the licence below for 12 months | roadt:id-simb
+Saudi Arabia & approved training providers & licence of the transport authority | roadt:sa-drv
+United States & truck-driving schools in the federal registry & class A tests | roadt:us-eld, roadt:us-grp
+United Kingdom & training firms, bootcamps, haulage firms & car licence; CPC test in 4 parts | lorry:uk-route
+
+@sec Pay by experience
+M The Netherlands, Spain, Portugal and Brazil print what haulage agreements grant (\textsf{A}). France starts from the legal minimum and goes on with a survey; the United States and Britain are surveys too (\textsf{E}). India is the legal minimum for skilled work, Indonesia the minimum of a port city for road haulage, both raised by estimate later on. Saudi Arabia is a public scale (\textsf{S}). | lorry:fr-bts, roadt:nl-d, lorry:es-gua, lorry:pt-year, roadt:br-gua, minw:in-constr, roadt:id-cil1, indpay:sa-b, lorry:us-oes, lorry:uk-ashe
+@pay lorry drivers
+P Portugal: 48\,\% for being away. | Nobody can check how long a driver on the road really works. The agreement therefore adds 48\,\% to the pay of drivers of the larger lorries and drops ordinary overtime. With nights, loading and two rest days worked, its printed example reaches \eur{2040.26} a month at home and \eur{2311.22} abroad. | lorry:pt-61, lorry:pt-ex
+P Netherlands: the load sets the scale. | Drinks on a fixed run stand in scale C, containers in D, refrigerated meat across Europe in E. | lorry:nl-beer, lorry:nl-meat, roadt:nl-chf
+P Brazil: count the axles. | The floor rises from \num{2956.92} reais a month for a rigid lorry to \num{3245.96} for an articulated one and \num{3732.81} from seven axles. | roadt:br-gua
+P United States: hauliers pay more. | The median is \usd{58640}, in haulage firms \usd{60320}, in factories \usd{56570}. | bls:heavy-and-tractor-trailer-truck-drivers
+P Britain: from 27 to 47. | The careers service gives \gbp{27000} for starters and \gbp{47000} for experienced drivers. | lorry:uk-ncs
+@sec Working conditions
+T US truck drivers describe their work like this. | lorry:us-ctx
+* \textbf{Long weeks.} 80\,\% work more than 40 hours. | lorry:us-ctx
+* \textbf{No fixed rhythm.} 61\,\% have irregular schedules. | lorry:us-ctx
+* \textbf{Outside too.} 76\,\% are out in all weather every day. | lorry:us-ctx
+* \textbf{Shaken.} 36\,\% feel the vibration of the vehicle daily. | lorry:us-ctx
+* \textbf{High stakes.} 56\,\% call a possible mistake extremely serious. | lorry:us-ctx
+
+P Away from home. | On long hauls, several days pass between two evenings at home. Weekends, holidays and nights can be working time. On fixed regional runs the lorry comes back several times a day. | lorry:fr-bp, lorry:nl-beer
+P Not only sitting. | A little more than half sit almost all the time. The others climb, push, stack and pull. A Dutch driver of hanging meat pushes with up to 35 kilos. | lorry:us-ctx, lorry:nl-meat
+P Rest is a rule. | Europe asks for eleven hours of rest a day, nine at the least on three days, and for 45 hours at the end of the week. Brazil wants 30 minutes of rest in every six hours. | roadt:uk-rest, roadt:br-rest
+P Learning goes on. | Thirty-five hours of training every five years keep the European qualification alive. | roadt:eu-per
+P How big is it? | The United States counts \num{2221200} jobs for heavy lorries; 7\,\% of the drivers are self-employed. | bls:heavy-and-tractor-trailer-truck-drivers
+P What it takes. | Patience in queues, a sense for the length of the vehicle, and being good company for oneself. | lorry:nl-beer, lorry:us-tasks
+@sec Where it leads
+P Dangerous or delicate loads. | A certificate for dangerous goods, or experience with food, opens better-paid runs. | lorry:uk-next, roadt:nl-chf
+P Instructor. | Teaches others to reverse, and learns patience a second time. | lorry:uk-next
+P Transport manager. | Moves from one lorry to the whole fleet: orders, drivers, costs and rules. | lorry:uk-next
+P Heavy vehicle technician. | Some drivers prefer the engine to the road. | lorry:uk-next
+P A lorry of one's own. | Self-employed drivers work for several firms or build up a haulage business. | lorry:uk-next
+@map Holder of a\\car licence | Lorry\\driver | Traffic\\planner | Transport\\manager | ~Tanker\\driver | ~Bus and coach\\driver | ~Driving\\instructor | ~Owner of a\\haulage firm | 1 y | 5 y | 4 y | 2 y | 1 y | 5 y | 6 y | lorry drivers | lorry:uk-next, lorry:uk-route
+@sec Related careers
+R Tanker and hazardous goods driver (\cref{ch:tanker-driver}): one more certificate, and a load that moves by itself.
+R Bus and coach driver (\cref{ch:bus-and-coach-driver}): the same rules for hours, with passengers.
+R Delivery driver (\cref{ch:delivery-driver}): home every evening.
+R Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): sees the lorry from below.

@@ -1,0 +1,14 @@
+{"slug": "fire-and-security-systems-installer", "p": "fsec",
+ "uk": {"soc": "5245", "title": "Security system installers and repairers", "grp": "52"},
+ "fr": {"pcs": "633A"},
+ "us": {"p10": 40535, "p50": 60070, "ids": ["fsec:us-p10-est", "fsec:us-pay"], "src": "ONET-SFA"},
+ "proxy": {"slug": "electrician", "name": "electrician", "ratio": 0.9611, "ratio_id": "fsec:all-ratio", "src": "BOOK1-ELEC", "how": "British ratio of security system installers' median to electricians'", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","2914","2914","month","12","2026","A","base","stelen:nl-ti-d0 fsec:nl-scope fsec:nl-place","Cao TI minimum, March 2026 (the agreement covers security installation firms): salary group D at entry and 2--3 years, group E from 5 years, placing assumed; a step a year to year 7; 8\\,\\% holiday allowance on top.","group D assumed, 0 function years"],
+        ["2-3","2973","2996","month","12","2026","A","base","stelen:nl-ti-d2 stelen:nl-ti-d3 fsec:nl-place","","group D, 2-3 function years"],
+        ["5","3002","3002","month","12","2026","A","base","elec:nl-pay-e0 fsec:nl-place","","group E assumed, 0 function years"],
+        ["10","3263","3263","month","12","2026","A","base","elec:nl-pay-e5 elec:nl-fj fsec:nl-place","","group E assumed, 5 function years"]],
+ "es": [["0","20687.47","20687.47","year","","2026","A","base","gaseng:es-met-g7 gaseng:es-met-map gaseng:es-cem-scope fsec:es-place","Minimum of the Madrid metal-industry agreement, 2026, in 14 payments: group 7 at entry, group 5 after, placing and coverage assumed; five-yearly seniority additions on top.","group 7 assumed"],
+        ["2-3","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map fsec:es-place","","group 5 assumed"],
+        ["5","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map fsec:es-place","","group 5 assumed"],
+        ["10","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map fsec:es-place","","group 5 assumed"]]}}

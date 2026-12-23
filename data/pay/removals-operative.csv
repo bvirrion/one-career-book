@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,remov:fr-est-0 remov:fr-bts,,"INSEE 2023, unit 676B, median band of all ages"
+fr,2-3,28000,29999,year,,2023,E,base,remov:fr-est-2-3 remov:fr-bts,,"INSEE 2023, unit 676B, median band of all ages"
+fr,5,28000,29999,year,,2023,E,base,remov:fr-est-5 remov:fr-bts,,"INSEE 2023, unit 676B, median band of all ages"
+fr,10,28000,29999,year,,2023,E,base,remov:fr-est-10 remov:fr-bts,,"INSEE 2023, unit 676B, median band of all ages"
+nl,0,2604.97,2604.97,month,12,2026,A,base,roadt:nl-ab remov:nl-scale,"Road haulage agreement, January 2026; the sector's reference functions put a helper in scale B, an assistant in C and a full removals worker in D; the years at each step are assumed.","scale B, step 1"
+nl,2-3,2939.55,3057.12,month,12,2026,A,base,roadt:nl-c remov:nl-scale,,"scale C, steps 3 to 4"
+nl,5,3520.4,3520.4,month,12,2026,A,base,roadt:nl-d remov:nl-scale,,"scale D, step 6"
+nl,10,3520.4,3520.4,month,12,2026,A,base,roadt:nl-d remov:nl-scale,,"scale D, step 6"
+es,0,20128.19,20128.19,year,,2026,A,base,lorry:es-gua,"Road haulage agreement of the province of Guadalajara, table of 2026: ordinary hand, then packer of removals; the change after two years is assumed.",ordinary hand
+es,2-3,20291.06,20291.06,year,,2026,A,base,lorry:es-gua,,packer of removals
+es,5,20291.06,20291.06,year,,2026,A,base,lorry:es-gua,,packer of removals
+es,10,20291.06,20291.06,year,,2026,A,base,lorry:es-gua,,packer of removals
+pt,0,937.0,937.0,month,14,2026,A,base,roadt:pt-tab roadt:pt-diu elec:pt-14,"Road haulage agreement, table of January 2026, driver's helper; 14 payments; seniority after three, six and nine years.",driver's helper
+pt,2-3,937.0,937.0,month,14,2026,A,base,roadt:pt-tab roadt:pt-diu elec:pt-14,,driver's helper
+pt,5,961.63,961.63,month,14,2026,A,base,roadt:pt-tab roadt:pt-diu elec:pt-14,,"driver's helper, with 1 seniority payment"
+pt,10,1010.89,1010.89,month,14,2026,A,base,roadt:pt-tab roadt:pt-diu elec:pt-14,,"driver's helper, with 3 seniority payments"
+br,0,2108.03,2108.03,month,13,2026,A,base,roadt:br-gua elec:br-13,"Floors of the road haulage agreement for Guarulhos and Arujá, May 2026: helper, then stower; the change is assumed; 13 payments.",helper
+br,2-3,2108.03,2108.03,month,13,2026,A,base,roadt:br-gua elec:br-13,,helper
+br,5,2490.34,2490.34,month,13,2026,A,base,roadt:br-gua elec:br-13,,stower
+br,10,2490.34,2490.34,month,13,2026,A,base,roadt:br-gua elec:br-13,,stower
+in,0,21840,21840,month,12,2026,S,base,minw:in-clean,"Legal minimum in the central government's sphere for loading and unloading in the largest cities, October 2026.","840 rupees a day, 26 days"
+in,2-3,21840,21840,month,12,2026,S,base,minw:in-clean,,the same minimum
+in,5,23170,23170,month,12,2026,E,base,remov:in-est-5 minw:in-clean indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,26861,26861,month,12,2026,E,base,remov:in-est-10 minw:in-clean indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,2773184,2773184,month,12,2026,S,base,veh:id-cil,"Minimum wage of 2026 of the district of Cilacap, a port on the south coast of Java, at entry.",
+id,2-3,2861000.0,2861000.0,month,12,2026,E,base,remov:id-est-2-3 veh:id-cil indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,2951000.0,2951000.0,month,12,2026,E,base,remov:id-est-5 veh:id-cil indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,3238000.0,3238000.0,month,12,2026,E,base,remov:id-est-10 veh:id-cil indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3000,3000,month,12,2026,S,base,indpay:sa-a indpay:sa-def,"Basic pay of a Saudi government wage earner of class A (an unskilled worker, the lowest group), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3250,3375,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+sa,5,3625,3625,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+sa,10,4250,4250,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+us,0,31270,31270,year,,2025,E,base,remov:us-est-0 remov:us-oes,"Wages of hand labourers and material movers in May 2025, the group that takes in furniture movers.",the 10th percentile
+us,2-3,36090,36090,year,,2025,E,base,remov:us-est-2-3 remov:us-oes,,the 25th percentile
+us,5,38160,38160,year,,2025,E,base,remov:us-est-5 remov:us-oes,,half-way from the 25th percentile to the median
+us,10,40240,40240,year,,2025,E,base,remov:us-est-10 remov:us-oes,,the median
+uk,0,24780,24780,year,,2025,E,base,remov:uk-est-0 remov:uk-ashe indpay:uk-floor,,the legal minimum for a full-time year
+uk,2-3,24780,24780,year,,2025,E,base,remov:uk-est-2-3 remov:uk-ashe indpay:uk-floor,,the legal minimum for a full-time year
+uk,5,26520,26520,year,,2025,E,base,remov:uk-est-5 remov:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,28470,28470,year,,2025,E,base,remov:uk-est-10 remov:uk-ashe,,the median

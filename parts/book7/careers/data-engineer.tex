@@ -1,0 +1,233 @@
+% Profile: data engineer (Book 7, 2026-12-11). Facts: sources/ledger/data-engineer.md (prefix deng); route rows from
+% software-developer.md (dev) and study-short-it-diplomas.md (stitdip).
+% Codes (not printed): no code of its own; ISCO-08 2521 Database designers and administrators or 2512 Software
+% developers; O*NET-SOC 15-1243 Database Architects (data warehousing specialists) or 15-1252; ROME M1805.
+\chapter{Data engineer}\label{ch:data-engineer}
+\omimg{book7/ai/data-engineer-pipeline.jpg}{0.72\linewidth}{A data engineer working on a pipeline that brings data
+from many sources into one store, ready for the analysts.}
+
+\begin{ataglance}
+\glance{The job}{Builds and runs the systems that collect an organisation's data, clean it, store it and deliver it to
+the analysts and data scientists who use it: the ``pipelines'' of data.}% ledger: deng:uk-summary, deng:us-desc
+\glance{Route in}{A degree in computing, mathematics or engineering, often after experience as a developer, analyst
+or database administrator; in England a level 5 occupation with its own apprenticeship.}% ledger: deng:us-desc, deng:uk-summary
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{4763}--\usd{7647} (Indonesia, estimate) to \usd{65835}--\usd{98753} (United Kingdom) a year; after 10 years from \usd{15657}--\usd{30368} (Indonesia, estimate) to \usd{118503}--\usd{164588} (United Kingdom). Cells marked E are estimates.}% ledger: deng:id-est-0, deng:uk-g-3, deng:id-est-10, deng:uk-g-10
+\glance{Hours}{Full time; the Dutch figures assume 40 hours a week.}% ledger: deng:nl-g-0
+\glance{Status}{Employees in government, health, finance, IT firms, retail and education.}% ledger: deng:uk-summary
+\end{ataglance}
+
+\section{The job}
+Before data can be analysed, it has to be gathered from the systems where it is produced (sales, websites, sensors,
+forms), checked, joined and stored where the analysts can reach it. The data engineer builds the systems that do this.
+England's occupational map describes the job as building systems that collect, manage and convert data into usable
+information for data scientists, data analysts and business intelligence analysts, so that the data is accessible and
+valid.% ledger: deng:uk-summary
+
+The duties listed there show the work: build and improve automated \textbf{pipelines} that move the data and check its
+quality on the way; manage data on single machines, on clusters of machines and in the cloud; choose the tools for data
+that arrives in streams or in batches, structured or not; build in resilience and respond to incidents; turn the
+prototypes of data scientists into working products and maintain them; and keep within the rules on data governance
+and compliance. A US salary-data firm sums it up as designing and building the systems that collect, store and process
+data, and making sure the data is accurate and compliant.% ledger: deng:uk-duties, deng:us-desc
+
+The data engineer is a software developer (\cref{ch:software-developer}) whose product is data, working upstream of
+the data analyst (\cref{ch:data-analyst}) and the data scientist (\cref{ch:data-scientist}). No official classification
+has a code for the job. In the US database, the titles reported by database architects include data engineer, data
+architect and database developer, and those of data warehousing specialists include data warehouse analyst and
+architect.% ledger: deng:uk-summary, deng:us-onet-titles, deng:us-dws
+
+\paragraph{How many.} The US counts data engineers inside database architects: 69,500 jobs in 2025, beside 75,000
+database administrators; the household survey found 148,000 database administrators and architects at work, 36.3\,\%
+of them women, with a median age of 44.1. In a worldwide developer survey, 1.7\,\% of the 43,560 respondents named data
+engineer as their job (self-reported). The Netherlands counted almost 560,000 people in an ICT occupation in 2025, and
+the European Union 10.45 million ICT specialists, 19.5\,\% of them women. Saudi Arabia had more than 389,000 people in
+digital professions in 2025, 35\,\% of the technology workforce being women.% ledger: deng:us-onet-pay, deng:us-ooh-dba, deng:us-cps, deng:us-so-share, deng:nl-count, deng:eu-ict, deng:sa-tech-women
+
+\input{parts/book7/people/data-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+Part of the day is running what exists: checking that the night's pipelines ran, that the data arrived complete and
+that the dashboards fed by it are up to date, and fixing what failed. The rest is building: a new source of data to
+bring in, a pipeline to speed up, a data scientist's prototype to turn into a product, a meeting with analysts to agree
+what they need. The work is done in code, in a database language and a programming language, on single machines
+and in cloud platforms.% ledger: deng:uk-duties
+
+\paragraph{The week.} The legal frame of the week is the general one: 35 hours as the standard week in French IT service
+firms (Syntec), at most 1,800 hours a year in Spain's IT agreement, an average of 48 hours over 17 weeks in the United
+Kingdom unless the worker opts out, 44 hours in Brazil (being cut to 40), 40 in Indonesia and 48 in Saudi Arabia; the
+Dutch recruiter's pay figures below assume 40 hours.% ledger: dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week, deng:nl-g-0
+
+\paragraph{Hours and status by country.} In the US database, 57\,\% of database architects report a 40-hour week and
+43\,\% more than 40, and 81\,\% a regular schedule; 52\,\% of data warehousing specialists report exactly 40 hours. In
+France, among the people in digital occupations, 79\,\% are private-sector employees, 10\,\% public employees and
+11\,\% self-employed or heads of a firm, and 74\,\% had teleworked in the previous four weeks (2023). In the
+Netherlands, 77\,\% of ICT workers are full time and 15\,\% self-employed. In the US, 63.0\,\% of people at work in
+computer and mathematical occupations teleworked at least part of their hours in November 2026, 36.0\,\% for all
+of them.% ledger: deng:us-wc-hours, deng:us-wc-schedule, deng:us-dws, deng:fr-num-status, deng:fr-num-tele, deng:nl-fulltime, deng:nl-selfemp, deng:us-telework
+
+\section{Routes in}
+No country licenses the job. A US salary-data firm describes a bachelor's degree as typical for the first level. The
+degrees are those of the developer and the analyst: computing, mathematics and statistics, or engineering. England treats the job as a level 5
+occupation, with an apprenticeship standard of its own; its occupational map lists data analyst, business intelligence
+analyst and data scientist among the neighbouring keywords. In the US database, 76\,\% of respondents ask new database
+architects for a bachelor's degree and 14\,\% for a master's.% ledger: deng:us-desc, deng:uk-summary, deng:us-onet-edu
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing or data & 7 & 5 & none \\% ledger: quant:fr-ing, quant:fr-master
+Netherlands & HBO bachelor in ICT; WO bachelor and master & 6; 7 & 4; 3+1 & none \\% ledger: dev:nl-hbo, quant:nl-bachelor, quant:nl-master
+Spain & \loc{grado} in computer engineering or data science & 6 & 4 & none \\% ledger: dev:es-grado, stcomp:es-nc-data
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech & 6 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's degree & 6 & 4 & none \\% ledger: deng:us-desc, dev:us-bach-years
+United Kingdom & degree; level 5 data engineer apprenticeship & 6; 5 & 3; -- & none \\% ledger: dev:uk-degree-years, deng:uk-summary
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (4.2,0) {Degree in computing,\\maths or engineering};
+\node[box] (dev) at (8.4,1.2) {Developer};
+\node[box] (an) at (8.4,0) {Data analyst};
+\node[box] (dba) at (8.4,-1.2) {Database\\administrator};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (12.6,0) {Data engineer};
+\draw[->] (sec) -- (deg);
+\draw[->] (deg.east) -- (dev.west); \draw[->] (deg.east) -- (an.west); \draw[->] (deg.east) -- (dba.west);
+\draw[->, dashed] (dev.east) -- (job.north west); \draw[->, dashed] (an.east) -- (job.west); \draw[->, dashed] (dba.east) -- (job.south west);
+\draw[->] (deg.north) -- (4.2,2.2) -| (job.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: straight after a degree, or after a first post (dashed) in development, analysis or
+database administration.}
+\end{omfigure}% ledger: deng:us-desc, deng:uk-summary
+
+\paragraph{Moving between countries.} With no licence, the employer judges the experience; the cloud platforms and
+tools are the same everywhere, but data-protection law is national.% ledger: dev:all-licence, deng:uk-duties
+
+\section{How selective it is, and where to study}
+The table gives, country by country, the computing schools and programmes, the most common route, with their admission figures.
+
+\input{parts/book7/schools/computing}
+
+What is particular to this job is that it is rarely a first post in the sources: the US salary-data firm asks for 0--2
+years of related experience at its first level, and England places the occupation at level 5, above the level 4 data
+analyst.% ledger: deng:us-desc, deng:uk-summary, danal:uk-quals
+
+\paragraph{Apprenticeships and graduate schemes.} England's data engineer apprenticeship is at level 5, and the UK
+careers service lists it among the routes to data science; Scotland names higher national certificates and diplomas,
+a modern apprenticeship in digital technology and graduate apprenticeships in data science. The UK civil service's
+Fast Stream digital scheme offered 42 places in 2025 for 6,047 first-preference applications (20,229 in all), and
+recommended 58 candidates, 1.0\,\% of first preferences. The government's capability framework sets four levels:
+data engineer, senior, lead, and head of data engineering.% ledger: deng:uk-st1386, deng:uk-ncs-appr, deng:uk-scot-routes, deng:uk-faststream-digital, deng:uk-ddat-levels
+
+\paragraph{National standards and certificates.} India's IT skills council approved in October 2025 an AI data
+engineering analyst qualification at level 5 of the national framework: 480 hours, 90 of them on the job, open after
+an undergraduate diploma, or a three-year diploma after class 10 and 18 months of experience. Indonesia's labour
+ministry set a national competency standard for data management in 2020. In the US, certificates are offered by the
+software firms and by vendor-neutral bodies.% ledger: deng:in-qp, deng:id-skkni, deng:us-ooh-cert
+
+\paragraph{Demand.} The Dutch employment service notes that shortages of network and database specialists have grown
+since 2022, unlike other ICT jobs; at the end of 2024 there were 7.7 ICT vacancies for each ICT worker unemployed for
+less than six months.% ledger: deng:nl-uwv-db
+
+\needspace{0.45\textheight}% keeps the heading with the pay table
+\section{Pay by experience}
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/data-engineer_pay.tex}
+\end{dated}
+
+\begin{measure}[What the pay figures measure]
+No statistics office of the ten countries publishes data engineers' pay by years of experience. \textbf{G}, salary
+guides of recruiters, a salary-data firm and a staffing firm; the UK figures are for London, the French ones for the
+Paris region (data engineers and data scientists together), the Indian ones for contract data scientists and
+engineers. \textbf{R}, a survey of tech workers in Portugal (data science and engineering together). \textbf{O},
+Brazil: the average pay of data engineers in the official hiring records, placed at 5 years. \textbf{E}, estimates:
+in Brazil the official average moved to the other points by the US growth of the career; in Indonesia, and in Saudi Arabia after 3 years, the developer's pay in the same country and at the same
+point (\cref{ch:software-developer}) times the ratio of data-engineer to Java-developer pay in a Spanish recruiter's
+guide (1.31 up to 3 years, 1.15 at 4--7, 1.19 after 8); in France at 10 years, where the guide gives only a floor of
+\eur{75000}, the same French guide's ratio to developers.% ledger: deng:br-caged, deng:es-g-1, deng:es-g-4, deng:es-g-8, dev:es-g-2, dev:es-g-5, dev:es-g-10, deng:fr-g-10, deng:fr-est-10
+\end{measure}
+
+\paychart{data-engineer}{Gross pay of data engineers by years of experience, at purchasing-power parity, thousands of
+international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} Data engineering pays above general development in the guides that have both: in
+Spain \eur{35000}--\eur{50000} at 1--3 years against \eur{25000}--\eur{40000} for a Java developer, and in London
+\gbp{90000}--\gbp{125000} after 5 years. In the Netherlands a recruiter's figures rise from \eur{3550}--\eur{4600} a
+month for a starter to \eur{5850}--\eur{6600} after 8 years. In France the public employment service gives
+\eur{50000}--\eur{75000} a year for a data engineer.% ledger: deng:es-g-1, dev:es-g-2, deng:uk-g-10, deng:nl-g-0, deng:nl-g-10, deng:fr-ft-range
+
+\paragraph{Official figures without years.} In the US, database architects had a median of \usd{139500} in May 2025, a
+tenth below \usd{86240} and a tenth above \usd{204000}; by industry, from \usd{130690} in consulting to \usd{148680}
+in computer systems design. In the UK, full-time IT professionals had a median of \gbp{56635} in 2025 (a quarter below
+\gbp{43039}, a quarter above \gbp{75850}); in the wider group of science and technology professionals the median rises
+from \gbp{38796} at ages 22--29 to \gbp{52176} at 30--39 and \gbp{57735} at 40--49. In Spain, IT professionals earned
+a mean of \eur{45094} in 2022 (median \eur{41846}). In the Netherlands, the median hourly pay of ICT occupations in 2025
+comes to \eur{68962} a year for a 38-hour week, and \eur{77854} for systems analysts and ICT advisers. In France, full-time
+IT study and development engineers had a median between \eur{40000} and \eur{49999} at 23--30 and of \eur{50000} or
+more from 31 (2023); a survey of private-sector managers gives \eur{54000} for the big-data family, rising from
+\eur{48000} under 35 to \eur{58000} at 35--45 and \eur{70000} over 45, and \eur{58000} in the Paris region against
+\eur{48000} elsewhere. Respondents of a developer survey who named the job reported a median of \usd{150000} in the US
+and \usd{81210} worldwide (self-reported).% ledger: deng:us-ooh-arch-pay, deng:us-ooh-arch-indpay, deng:uk-ashe-213, deng:uk-ashe-age21, deng:es-ine-27, deng:nl-cbs-08, deng:nl-cbs-08-year, deng:fr-insee, deng:fr-apec-bigdata, deng:fr-apec-bigdata-age, deng:fr-apec-bigdata-loc, deng:us-so-pay
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{At the screen.} In the US database, 81\,\% of database architects sit continually or almost
+continually; all the data warehousing specialists who answered use e-mail every day.% ledger: deng:us-wc-contact, deng:us-dws
+\item \textbf{Errors.} An error is very serious for 29\,\% of database architects, serious for 43\,\% and fairly
+serious for 14\,\%; time pressure comes every week for 52\,\% and every month for 29\,\%.% ledger: deng:us-wc-error, deng:us-wc-time
+\item \textbf{Team and people.} Teamwork is extremely important for 48\,\%, and coordinating or leading others very
+important for 62\,\%; 48\,\% are in contact with others most of the time and 48\,\% on the telephone every day;
+55\,\% of data warehousing specialists discuss face to face every day.% ledger: deng:us-wc-contact, deng:us-dws
+\item \textbf{Incidents.} When a pipeline fails, the reports and dashboards that depend on it stop; responding to
+incidents is one of the listed duties.% ledger: deng:uk-duties
+\item \textbf{Rules on data.} Data governance and compliance are part of the job.% ledger: deng:uk-duties, deng:us-desc
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and architect.} A US salary-data firm describes five levels; the fifth, with 7--10 years, averages
+\usd{157973}. In France a recruiter's guide gives data architects \eur{70000}--\eur{80000} from the first years and
+\eur{90000}--\eur{120000} at 5--10 years. The US handbook notes that experienced database administrators may become
+database architects, and India's qualification file names data architect and solutions architect as the next
+level.% ledger: deng:us-g-10, deng:fr-arch, deng:us-ooh-cert, deng:in-qp-next
+
+\paragraph{The pay of the next roles.} In the US, computer and information systems managers held 685,800 jobs in 2025,
+with a median of \usd{175140}. In France, a survey of private-sector managers gives \eur{75000} for big-data posts with
+management responsibility, against \eur{51000} without, and the public employment service gives \eur{60000}--\eur{85000}
+for an MLOps engineer and \eur{55000}--\eur{85000} for a machine-learning engineer.% ledger: deng:us-next-mgr, deng:fr-apec-bigdata-loc, deng:fr-ft-mlops
+
+\paragraph{Side moves.} The neighbouring posts are those the occupational map lists beside the job: data scientist,
+data analyst and business intelligence analyst.% ledger: deng:uk-summary
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (e) at (0,0) {Data engineer};
+\node[role] (s) at (4.2,0) {Senior data engineer\\{\scriptsize US: \usd{157973}}};
+\node[role] (a) at (8.4,0) {Data architect};
+\node[side] (ds) at (0,-2.4) {Data scientist};
+\node[side] (ml) at (4.2,-2.4) {Machine-learning\\engineer};
+\draw[->, omCard, thick] (e) -- (s); \draw[->, omCard, thick] (s) -- (a);
+\draw[->, omCard!70, dashed] (e) -- (ds); \draw[->, omCard!70, dashed] (e.south east) -- (ml.north west);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up; dashed: side moves.}
+\end{omfigure}% ledger: deng:us-g-10, deng:fr-arch, deng:uk-summary
+
+\section{Related careers}
+The neighbours in this book are the data analyst (\cref{ch:data-analyst}), the data scientist
+(\cref{ch:data-scientist}), the database administrator (\cref{ch:database-administrator}), the DevOps and cloud
+engineer (\cref{ch:devops-engineer}), who builds the same kind of automated pipelines for software, and the
+machine-learning engineer (\cref{ch:machine-learning-engineer}).% ledger: deng:uk-summary, deng:uk-duties
+
+\label{ch:data-engineer:end}

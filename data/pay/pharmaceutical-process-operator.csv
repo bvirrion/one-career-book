@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,phaop:fr-est-0 phaop:fr-bts,,"INSEE 2023, unit 625C, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,phaop:fr-est-2-3 phaop:fr-bts,,"INSEE 2023, unit 625C, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,phaop:fr-est-5 phaop:fr-bts,,"INSEE 2023, unit 625C, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,phaop:fr-est-10 phaop:fr-bts,,"INSEE 2023, unit 625C, median band of ages 27--30"
+nl,0,2618,2618,month,13,2025,A,base,phaop:nl-tab phaop:nl-post,"Company agreement of Delpharm in Meppel, July 2025: production operator, then all-round production operator; the speed of the rise is assumed; 13 payments, and 13.5 to 28\,\% on top for shifts.","scale 4 at 70\,\%"
+nl,2-3,3179,3179,month,13,2025,A,base,phaop:nl-tab phaop:nl-post,,"scale 4 at 85\,\%"
+nl,5,3740,3740,month,13,2025,A,base,phaop:nl-tab phaop:nl-post,,"scale 4 at 100\,\%"
+nl,10,4147,4147,month,13,2025,A,base,phaop:nl-tab phaop:nl-post,,"scale 5 at 100\,\%"
+es,0,21733.25,21733.25,year,,2026,A,base,indpay:es-qui-def phaop:es-place indpay:es-qui-1,"Chemical industry agreement, 2026, guaranteed yearly pay; the groups for the years are assumed; shift pay comes on top.",group 2
+es,2-3,23561.31,23561.31,year,,2026,A,base,indpay:es-qui-def phaop:es-place indpay:es-qui-3,,group 3
+es,5,23561.31,26201.81,year,,2026,A,base,indpay:es-qui-def phaop:es-place indpay:es-qui-3,,groups 3 and 4
+es,10,26201.81,26201.81,year,,2026,A,base,indpay:es-qui-def phaop:es-place indpay:es-qui-3,,group 4
+pt,0,930,935,month,14,2026,E,base,indpay:pt-qui-low indpay:pt-qui-high phaop:pt-place elec:pt-14,"Chemical industry agreement, 2026, used as an indication: the agreement of the medicine makers was not found; 14 payments.",group X
+pt,2-3,935,945,month,14,2026,E,base,indpay:pt-qui-low indpay:pt-qui-high phaop:pt-place elec:pt-14,,group IX
+pt,5,942,955,month,14,2026,E,base,indpay:pt-qui-low indpay:pt-qui-high phaop:pt-place elec:pt-14,,group VIII
+pt,10,950,999,month,14,2026,E,base,indpay:pt-qui-low indpay:pt-qui-high phaop:pt-place elec:pt-14,,group VII
+br,0,2354.98,2354.98,month,13,2025,E,base,phaop:br-est-0 cheop:br-floor elec:br-13,"Lowest pay of larger chemical firms in part of São Paulo state, 2025; no agreement for operators in medicine factories was read; 13 payments.",the chemical floor
+br,2-3,2425.63,2425.63,month,13,2025,E,base,phaop:br-est-2-3 cheop:br-floor elec:br-13 indpay:br-imb-step,,"the chemical floor raised by one grade of 3\,\%"
+br,5,2498.4,2498.4,month,13,2025,E,base,phaop:br-est-5 cheop:br-floor elec:br-13 indpay:br-imb-step,,"the chemical floor raised by two grades of 3\,\%"
+br,10,2573.29,2573.29,month,13,2025,E,base,phaop:br-est-10 cheop:br-floor elec:br-13 indpay:br-imb-step,,"the chemical floor raised by three grades of 3\,\%"
+in,0,18090.0,18090.0,month,12,2026,E,base,phaop:in-est-0 phaop:in-hll indpay:in-bhel,"State company HLL Lifecare, notice of August 2026: gross pay of a senior production assistant (pharma) with three years of experience, on a contract of two years; the other points are estimated from it.","the pay after three years lowered by 3\,\% a year for three years"
+in,2-3,19770,19770,month,12,2026,S,base,phaop:in-hll,,
+in,5,20970.0,20970.0,month,12,2026,E,base,phaop:in-est-5 phaop:in-hll indpay:in-bhel,,"the pay after three years raised by 3\,\% a year"
+in,10,24310.0,24310.0,month,12,2026,E,base,phaop:in-est-10 phaop:in-hll indpay:in-bhel,,"the pay after three years raised by 3\,\% a year"
+id,0,2327692.98,2327692.98,month,12,2026,S,base,phaop:id-jt,"Legal minimum of 2026 for makers of medicines in Central Java, medium and large firms; districts set higher ones.",
+id,2-3,2401000.0,2401000.0,month,12,2026,E,base,phaop:id-est-2-3 phaop:id-jt indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,2477000.0,2477000.0,month,12,2026,E,base,phaop:id-est-5 phaop:id-jt indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,2718000.0,2718000.0,month,12,2026,E,base,phaop:id-est-10 phaop:id-jt indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician, a group that includes factory workers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,36790,36790,year,,2025,E,base,phaop:us-est-0 phaop:us-oes,,the 10th percentile
+us,2-3,42850,42850,year,,2025,E,base,phaop:us-est-2-3 phaop:us-oes,,the 25th percentile
+us,5,45920,45920,year,,2025,E,base,phaop:us-est-5 phaop:us-oes,,half-way from the 25th percentile to the median
+us,10,48990,48990,year,,2025,E,base,phaop:us-est-10 phaop:us-oes,,the median
+uk,0,24784.5,24784.5,year,,2025,E,base,phaop:uk-est-0 phaop:uk-ashe,"Survey of 2025 for chemical and related process operatives, medicines among them; the lower half of the group is used.","the legal minimum of 2026 for a full-time year (indpay:uk-floor), just above the 10th percentile"
+uk,2-3,28203,28203,year,,2025,E,base,phaop:uk-est-2-3 phaop:uk-ashe,,the 20th percentile
+uk,5,30305,30305,year,,2025,E,base,phaop:uk-est-5 phaop:uk-ashe,,the 30th percentile
+uk,10,32417,32417,year,,2025,E,base,phaop:uk-est-10 phaop:uk-ashe,,the 40th percentile

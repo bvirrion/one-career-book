@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,refus:fr-est-0 refus:fr-bts,,"INSEE 2023, unit 684B, median band of ages 19--22"
+fr,2-3,28000,29999,year,,2023,E,base,refus:fr-est-2-3 refus:fr-bts,,"INSEE 2023, unit 684B, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,refus:fr-est-5 refus:fr-bts,,"INSEE 2023, unit 684B, median band of ages 23--26"
+fr,10,28000,29999,year,,2023,E,base,refus:fr-est-10 refus:fr-bts,,"INSEE 2023, unit 684B, median band of ages 27--30"
+nl,0,2472,2472,month,12,2026,A,base,parke:nl-tab,"Municipal agreement, scale 5, July 2026; the scale is assumed, one step a year; many towns give the work to firms.","scale 5, step 0"
+nl,2-3,2658,2760,month,12,2026,A,base,parke:nl-tab,,"scale 5, steps 2 and 3"
+nl,5,2965,2965,month,12,2026,A,base,parke:nl-tab,,"scale 5, step 5"
+nl,10,3476,3476,month,12,2026,A,base,parke:nl-tab,,"scale 5, step 10"
+es,0,24088.92,24088.92,year,,2026,A,base,refus:es-maj refus:es-ant,"Agreement for cleaning and refuse collection in Majadahonda, near Madrid, 2026, refuse worker by day; seniority of 5\,\% of base pay every two years, three times.",refuse worker
+es,2-3,24647,24647,year,,2026,A,base,refus:es-maj refus:es-ant,,with one seniority step
+es,5,25205,25205,year,,2026,A,base,refus:es-maj refus:es-ant,,with two seniority steps
+es,10,25763,25763,year,,2026,A,base,refus:es-maj refus:es-ant,,with three seniority steps
+pt,0,934.99,934.99,month,14,2026,S,base,scipay:pt-ao elec:pt-14,"Public service scale for operational assistants, 2026; the positions for the years are assumed; allowances for heavy and unhealthy work come on top; 14 payments.",position 1
+pt,2-3,934.99,983.0,month,14,2026,S,base,scipay:pt-ao elec:pt-14,,positions 1 to 2
+pt,5,1035.63,1035.63,month,14,2026,S,base,scipay:pt-ao elec:pt-14,,position 3
+pt,10,1074.56,1074.56,month,14,2026,S,base,scipay:pt-ao elec:pt-14,,position 4
+br,0,2322.26,2322.26,month,13,2026,A,base,refus:br-ter refus:br-terv elec:br-13,"Agreement for public cleaning in Teresina, 2026, refuse collector with 40\,\% for unhealthy work, one sum whatever the years; 13 payments.","refuse collector, with 40\,\%"
+br,2-3,2322.26,2322.26,month,13,2026,A,base,refus:br-ter refus:br-terv elec:br-13,,"refuse collector, with 40\,\%"
+br,5,2322.26,2322.26,month,13,2026,A,base,refus:br-ter refus:br-terv elec:br-13,,"refuse collector, with 40\,\%"
+br,10,2322.26,2322.26,month,13,2026,A,base,refus:br-ter refus:br-terv elec:br-13,,"refuse collector, with 40\,\%"
+in,0,21840,21840,month,12,2026,S,base,minw:in-clean,"Legal minimum in the central government's sphere for sweeping and cleaning in the largest cities, October 2026.","840 rupees a day, 26 days"
+in,2-3,21840,21840,month,12,2026,S,base,minw:in-clean,,the same minimum
+in,5,23170,23170,month,12,2026,E,base,refus:in-est-5 minw:in-clean indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,26861,26861,month,12,2026,E,base,refus:in-est-10 minw:in-clean indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,2570000,2570000,month,12,2026,S,base,veh:id-sol,"Minimum wage of 2026 of the city of Surakarta, Central Java, at entry.",
+id,2-3,2651000.0,2651000.0,month,12,2026,E,base,refus:id-est-2-3 veh:id-sol indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,2734000.0,2734000.0,month,12,2026,E,base,refus:id-est-5 veh:id-sol indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,3001000.0,3001000.0,month,12,2026,E,base,refus:id-est-10 veh:id-sol indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3000,3000,month,12,2026,S,base,indpay:sa-a indpay:sa-def,"Basic pay of a Saudi government wage earner of class A (an unskilled worker, the lowest group), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3250,3375,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+sa,5,3625,3625,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+sa,10,4250,4250,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+us,0,33590,33590,year,,2025,E,base,refus:us-est-0 refus:us-oes,"Survey of employed refuse collectors in the whole country, 2025, read as years; the city of New York, which prints its own scale, pays far more.",the 10th percentile
+us,2-3,39080,39080,year,,2025,E,base,refus:us-est-2-3 refus:us-oes,,the 25th percentile
+us,5,44380,44380,year,,2025,E,base,refus:us-est-5 refus:us-oes,,half-way from the 25th percentile to the median
+us,10,49690,49690,year,,2025,E,base,refus:us-est-10 refus:us-oes,,the median
+uk,0,24780,24780,year,,2025,E,base,refus:uk-est-0 refus:uk-ashe indpay:uk-floor,,the legal minimum for a full-time year
+uk,2-3,25820,25820,year,,2025,E,base,refus:uk-est-2-3 refus:uk-ashe,,the 25th percentile
+uk,5,26840,26840,year,,2025,E,base,refus:uk-est-5 refus:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,27860,27860,year,,2025,E,base,refus:uk-est-10 refus:uk-ashe,,the median

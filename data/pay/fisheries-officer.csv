@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,E,base,fisho:fr-est-0 minw:fr-smic emd:fr-grid,"Technicians of the environment ministry; second grade of category B, index pay without bonuses.",minimum wage replaces a lower step
+fr,2-3,1897.35,1897.35,month,12,2026,E,base,fisho:fr-est-2-3 minw:fr-smic emd:fr-grid,,minimum wage replaces a lower step
+fr,5,1944,1944,month,12,2026,E,base,fisho:fr-est-5 emd:fr-grid,,step 4 assumed
+fr,10,2171,2171,month,12,2026,E,base,fisho:fr-est-10 emd:fr-grid,,step 7 assumed
+nl,0,3333.81,3333.81,month,12,2026,E,base,fisho:nl-est-0 scipay:nl-rijk,"No pay of fisheries inspectors read; central government, 36 hours a week.",scale 8 assumed
+nl,2-3,3496.31,3579.02,month,12,2026,E,base,fisho:nl-est-2-3 scipay:nl-rijk,,scale 8 assumed
+nl,5,3741.48,3741.48,month,12,2026,E,base,fisho:nl-est-5 scipay:nl-rijk,,scale 8 assumed
+nl,10,4457.77,4457.77,month,12,2026,E,base,fisho:nl-est-10 scipay:nl-rijk,,scale 8 assumed
+es,0,23844.04,23844.04,year,,2026,E,base,fisho:es-est-0 fisho:es-sum metr:es-sum,"Degree posts of group A2 of the state, to which the inspectors belong; the supplement of the post is not included.",level 20 assumed
+es,2-3,24430,24430,year,,2026,E,base,fisho:es-est-2-3 fisho:es-sum metr:es-sum,,level 20 with one seniority supplement
+es,5,24430,24430,year,,2026,E,base,fisho:es-est-5 fisho:es-sum metr:es-sum,,level 20 with one seniority supplement
+es,10,25601.92,25601.92,year,,2026,E,base,fisho:es-est-10 fisho:es-sum metr:es-sum,,level 20 with three seniority supplements
+pt,0,1920.2,1920.2,month,14,2026,S,base,fisho:pt-scale,Special career of fisheries inspection; graduates begin at the third position. A supplement of at least 125 a month is extra.,
+pt,2-3,1920.2,1920.2,month,14,2026,S,base,fisho:pt-scale,,
+pt,5,1920.2,1920.2,month,14,2026,E,base,fisho:pt-est-5 fisho:pt-scale,,third position kept
+pt,10,2137.05,2137.05,month,14,2026,E,base,fisho:pt-est-10 fisho:pt-scale,,fourth position assumed
+br,0,9011,9736,month,13,2026,E,base,fisho:br-est-0 scipay:br-ambns,"Federal environment agencies, analyst with a degree, by performance points.",degree post of the environment agencies assumed
+br,2-3,9686.6,10851,month,13,2026,E,base,fisho:br-est-2-3 scipay:br-ambns,,degree post of the environment agencies assumed
+br,5,10514,11360,month,13,2026,E,base,fisho:br-est-5 scipay:br-ambns,,degree post of the environment agencies assumed
+br,10,12288.4,13277,month,13,2026,E,base,fisho:br-est-10 scipay:br-ambns,,degree post of the environment agencies assumed
+in,0,35600,35600,month,12,2025,S,base,fisho:in-post,"Fisheries Officer of Kerala, start of the scale, basic pay.",
+in,2-3,37768,38901,month,12,2025,E,base,fisho:in-est-2-3 fisho:in-yr,,3 % a year assumed
+in,5,41270,41270,month,12,2025,E,base,fisho:in-est-5 fisho:in-yr,,3 % a year assumed
+in,10,47844,47844,month,12,2025,E,base,fisho:in-est-10 fisho:in-yr,,3 % a year assumed
+id,0,2785700,2785700,month,12,2024,S,base,scipay:id-pns3 fisho:id-class,"Civil service, fisheries inspector with a degree, basic pay; allowances are extra.",
+id,2-3,2873500,2964000,month,12,2024,S,base,scipay:id-pns3 fisho:id-class,,
+id,5,3089300,3089300,month,12,2024,E,base,fisho:id-est-5 scipay:id-pns3 fisho:id-class,,grade III/b assumed
+id,10,3390500,3533900,month,12,2024,E,base,fisho:id-est-10 scipay:id-pns3 fisho:id-class,,grades III/b to III/c assumed
+sa,0,6065,6065,month,12,2024,E,base,fisho:sa-est-0 scipay:sa-g6,"No published pay found: general civil-service scale, grade 6, basic pay.",grade 6 of the general scale assumed
+sa,2-3,6675,6980,month,12,2024,E,base,fisho:sa-est-2-3 scipay:sa-g6,,grade 6 of the general scale assumed
+sa,5,7590,7590,month,12,2024,E,base,fisho:sa-est-5 scipay:sa-g6,,grade 6 of the general scale assumed
+sa,10,9115,9115,month,12,2024,E,base,fisho:sa-est-10 scipay:sa-g6,,grade 6 of the general scale assumed
+us,0,45000,46700,year,,2026,S,base,fisho:us-ms1,"Marine officers of Mississippi, 2026; then the national pay survey of fish and game wardens, May 2025.",
+us,2-3,49000,49000,year,,2026,S,base,fisho:us-ms2,,
+us,5,50990,74060,year,,2026,E,base,fisho:us-est-5 scipay:us-333031,,lowest tenth to median of wardens
+us,10,74060,74060,year,,2026,E,base,fisho:us-est-10 scipay:us-333031,,median of wardens
+uk,0,35042,35042,year,,2026,S,base,fisho:uk-pay,"Inshore fisheries authority of eastern England, with a supplement of 7.5 % for unsocial hours.",
+uk,2-3,35042,38068,year,,2026,S,base,fisho:uk-pay,,
+uk,5,38068,38068,year,,2026,E,base,fisho:uk-est-5 fisho:uk-pay,,top of the published range assumed
+uk,10,43835,48473,year,,2026,E,base,fisho:uk-est-10 fisho:uk-sen,,promotion to senior officer assumed

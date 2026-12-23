@@ -1,0 +1,106 @@
+@title Power plant operator
+@note Codes (not printed): ISCO-08 3131; UK SOC 2020 8133; US SOC 51-8013; CNO-11 3131; ROME H2701.
+@note Scope: thermal and hydroelectric plants. The reactor operator has the next chapter; the grid control room belongs to electric lineworker (Book 1) and energy engineer (Book 6).
+@note Pay: FR A IEG grid; NL A ENGIE; ES A Naturgy; PT A EEM; BR S/E Itaipu; IN S/E OPTCL; ID S/E Central Java; SA S class C; US S/E USACE, Reclamation; UK E ASHE 8133 mean.
+@img 0.76 | A large part of the shift is a walk through the plant, with eyes and ears open.
+@g The job | Starts, runs and stops the machines that make electricity. | ppop:us-tasks, ppop:in-job
+@g Route in | A vocational or technical course, then years of training in the plant. | ppop:nl-func, ppop:us-trainee, ppop:fr-edf
+@g Licence | A card for industrial boilers in Spain; elsewhere the plant's own training counts. | ppop:es-boiler, ppop:us-trainee
+@g Pay | PAYLINE | auto
+@g Hours | Day and night in turns; more than 40 a week for 78\,\% in the US. | ppop:fr-edf, ppop:us-ctx, bls:power-plant-operators-distributors-and-dispatchers
+@g Status | Employee of an energy company, a public authority or a large factory. | ppop:us-recl, ppop:es-tit, ppop:pt-tab
+@sec The job
+T Electricity is made at the moment it is used. Somebody has to run the machines that make it, at noon and at four in the morning. The operator does that, partly at the screens and partly on foot. The work includes: | ppop:fr-edf, ppop:us-tasks
+* starting and stopping boilers, turbines and generators; | ppop:in-job, ppop:us-tasks
+* reading meters at fixed times and acting on them; | ppop:us-tasks, ppop:br-work
+* walking round the plant and looking for faults; | ppop:br-work, ppop:nl-func
+* opening and closing switches and valves by the procedure; | ppop:br-work, ppop:us-hydro
+* preparing machines so that others can repair them; | ppop:in-job
+* writing down what happened, for the next shift. | ppop:fr-edf, ppop:in-job
+
+P A plant with a boiler. | Coal, gas or wood heats water, and the steam turns a turbine. The operator keeps the temperature and the pressure of the steam right while the demand goes up and down. Pumps, fans and coal mills have to follow. | ppop:in-job, ppop:es-tit
+P A plant at a dam. | Water turns the turbine here. The same person also steers the river, since every gate changes the level below the dam. In a flood that comes first. | ppop:us-hydro, ppop:fr-hyd
+P Joining the grid. | A generator may only be connected when it turns exactly in time with all the others. The operator waits for the instant when both sides agree, and closes the switch.  | ppop:in-job, ppop:us-tasks
+P Screen and field. | One operator sits in the control room. Others are in the boiler house and the turbine hall, and touch the real valves. Both see half of the plant, so they talk all day by radio. | ppop:nl-func, ppop:fr-edf, ppop:us-hydro
+P The boundary. | The operator runs the machines and does small repairs. Larger ones belong to the mechanics and electricians, who get a machine that has been stopped, emptied and locked. | ppop:nl-func, ppop:in-job
+P Many kinds of plant. | Coal, gas, diesel, wood, the heat of the sun and water all drive turbines. Some plants also sell their heat to a factory or a town. | ppop:es-tit
+@people
+@sec A working day
+T This is a possible night shift at a gas-fired plant with a control room and two people outside. | ppop:nl-func, ppop:fr-edf
+P Handing over. | The old shift tells the new one what is running, what is stopped, and which pump has been getting warm. Nobody leaves before this is done. | ppop:fr-edf
+P The first round. | A helmet, ear protection, a torch and a tablet. The field operator climbs from the pump cellar to the top of the boiler. It takes over an hour. | ppop:us-body, ppop:us-ctx, ppop:br-work
+P A sound. | A fan sounds rougher than last night. The operator holds a sensor to the bearing, compares the figure and reports it. It can wait until morning. | ppop:br-work, ppop:us-tasks
+P Less power. | At one o'clock few people need electricity. The programme asks for less, and the control room turns the plant down in small steps. | ppop:fr-edf, ppop:in-job
+P An alarm. | Three lamps light up at once. The operator looks for the first one, since the other two may only be its results. The list says what to do, and in which order. | ppop:br-work, ppop:fr-edf
+P Preparing a repair. | Two valves are closed, a switch is opened, and each gets a lock and a label. Only then may the mechanics start at seven. | ppop:in-job, ppop:us-body
+P The hard hour. | The second round falls between three and five, when the plant is quiet and it is easy to miss something. | ppop:br-work, ppop:fr-edf
+P Going up. | At half past five the towns wake. The plant climbs back to full power, and the log is closed for the next shift. | ppop:in-job, ppop:fr-edf
+@sec Routes in
+T Some countries have a school course with the name of the job. In others the plant takes electricians and mechanics and trains them itself. | ppop:es-tit, ppop:in-dgt, ppop:us-trainee, ppop:br-itaipu
+@route Electrician or\\mechanic | Secondary\\school | Apprenticeship\\in the plant | Technical\\diploma | Power plant\\operator | Control room\\operator | Head of\\the shift | School gives the theory, but every plant has to be learnt on the spot. | ppop:us-trainee, ppop:es-tit, ppop:fr-edf
+@rt
+France & \loc{CAP} to \loc{bac pro} for a dam; two or three years of higher study and experience for a control room & \nodata & the diploma of the trade | ppop:fr-hyd, ppop:fr-edf
+Netherlands & \loc{Procesoperator B} (mbo level 3) or a diploma of engineer in power plants & 3 y & vmbo or mbo level 2 diploma | plineop:nl-pb, ppop:nl-func
+Spain & \loc{Técnico Superior en Centrales Eléctricas} & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses | ppop:es-tit, ltec:es-lacc
+Portugal & \loc{curso profissional} in electricity or mechanics & 3 y & 9th grade | elec:pt-cp
+Brazil & technical course in electrotechnics, electromechanics or mechanics & 1200--1300 h & beside or after secondary school | ppop:br-itaipu, indrt:br-senai-sc
+India & apprenticeship \loc{Operator cum Mechanic Power Plant}; or ITI certificate as electrician & 2 y & class 10 | ppop:in-dgt, ppop:in-optcl
+Indonesia & vocational school (SMK), programme for power generation & 3 y & selection by school marks or a test | indrt:id-smk-3y, elec:id-smk-sel
+Saudi Arabia & diploma of a technical college & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & trainee programme of the plant's owner & 4 y & high-school diploma asked by 60\,\% | ppop:us-trainee, ppop:us-edu
+United Kingdom & apprenticeship as engineering maintenance technician & \nodata & \nodata | ppop:uk-app
+
+P The United States: one year for everybody. | At the dams of the army engineers, future operators, electricians and mechanics learn together for a year. Then they part, and three more years follow in their own craft. | ppop:us-trainee
+P India: learning beside the machine. | Six months of basic training, then a year and a half in the plant. Those with an ITI certificate need only twelve months. | ppop:in-dgt
+P Spain: with a boiler card. | The course also gives the knowledge that is asked of an operator of industrial boilers, so graduates can work in factories as well. | ppop:es-boiler
+P Britain: a course that closed. | The apprenticeship had a branch for plant operations until the end of 2025. It was replaced by a course for engineering maintenance technicians. | ppop:uk-app
+P Moving between countries. | The principles are the same everywhere. But public dams in the US take only citizens, and Itaipu asks for registration with a professional council. | ppop:us-recl, ppop:us-hydro, ppop:br-itaipu
+@sec How selective it is, and where to study
+T A plant needs few operators, so places are rare. The tests of public companies ask for real knowledge of machines. | ppop:br-test, ppop:us-emp
+@st
+France & EDF and other energy companies; \loc{lycées}, apprentice centres & the diploma, then the company's own selection | ppop:fr-edf, ppop:fr-hyd
+Netherlands & mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain & vocational training centres & \loc{Bachillerato}, a middle-grade title or a test | ltec:es-lacc
+Portugal & vocational schools & \nodata | elec:pt-cp
+Brazil & technical schools; notices of public companies & at Itaipu one post in 2023, a test of 50 questions and a fitness check | ppop:br-test, ppop:br-itaipu
+India & power stations; industrial training institutes & at the Odisha grid company at least 60\,\% in the ITI certificate | ppop:in-dgt, ppop:in-optcl
+Indonesia & vocational schools (SMK) & marks of five half-years, or a test | elec:id-smk-sel
+Saudi Arabia & technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States & Corps of Engineers, other owners of plants & citizens only; medical examination; good eyesight and colour vision | ppop:us-trainee, ppop:us-body, ppop:us-recl
+United Kingdom & employers with a training provider & 3 GCSEs with mathematics, English and a science, for the course closed in 2025 | ppop:uk-app
+
+@sec Pay by experience
+M France is computed from the grid of the electricity and gas industry: a base salary, a supplement for the place and a coefficient. The Netherlands, Spain and Portugal are company agreements, of ENGIE, Naturgy and the power company of Madeira. This book assumed the groups in all four (\textsf{A}). Brazil is the notice for a plant operator at Itaipu; the later years are estimates (\textsf{E}). India is the training stipend of a public grid company, then an estimate from the basic pay of the post. Indonesia starts at district minimum wages in Central Java. Saudi Arabia is a public scale for Saudi nationals, and the United States two federal employers at dams (\textsf{S}). Britain publishes only a mean for this group, so all four points are estimates. | ppop:fr-coef, ppop:fr-snb, ppop:fr-place, ppop:nl-place, ppop:es-place, ppop:pt-place, ppop:br-itaipu, ppop:in-optcl, indpay:id-jt-dist, indpay:sa-c, indpay:sa-def, ppop:us-trainee, ppop:us-recl, ppop:uk-ashe, ppop:uk-ratio
+@pay power plant operators
+P The United States: near six figures. | Half of all operators earned more than \usd{102040} in 2025. The lowest tenth stayed below \usd{61790}, and the highest tenth passed \usd{131940}. | ppop:us-oes
+P Three steps and then the ceiling. | At a dam in Montana an operator starts at \usd{51.66} an hour. A year later it is \usd{53.81}, and after two years \usd{55.96}. After that only the yearly adjustment moves the pay. | ppop:us-recl
+P Nights are paid. | In Madeira three shifts with changing days off add 25\,\% to the monthly pay, up to about \eur{497}. The Dutch agreement counts how heavy the roster is and pays in money and in free time. | ppop:pt-shift, ppop:nl-shift
+P France: what the employer says. | EDF itself names \eur{30000} to \eur{35000} a year for a new operator, bonuses included. | ppop:fr-edfpay
+P Spain: the first three years. | At Naturgy a newcomer rises one level each year without asking. From the fourth level on, the rise has to be earned. | ppop:es-step
+P Years of service. | The Madeira company adds \eur{14.90} a month for every year that a person has stayed. | ppop:pt-shift
+@sec Working conditions
+* \textbf{Long weeks.} 78\,\% of US operators work more than 40 hours. | ppop:us-ctx
+* \textbf{Danger.} 65\,\% meet hazardous conditions every day: steam, high voltage, turning machines. | ppop:us-ctx, ppop:us-hydro
+* \textbf{Noise.} 61\,\% have it every day. | ppop:us-ctx
+* \textbf{Heat and cold.} 57\,\% work in very hot or cold places every day. | ppop:us-ctx
+* \textbf{Heights.} 40\,\% climb to high places every day. | ppop:us-ctx
+
+P The weight of a mistake. | 70\,\% of US operators say that an error could be extremely serious. That is why so much is written down, and why the steps are read from a list even by those who know them by heart. | ppop:us-ctx, ppop:fr-edf
+P The body. | Ladders and stairs all day, large valves, narrow corners, loads of up to 20 kilograms. The American dams ask for good eyesight and for telling colours apart. | ppop:us-body
+P On two wheels. | Itaipu is so large that its operators do part of their rounds by bicycle. | ppop:br-work
+P Shifts. | Teams change every 8 or 12 hours. Christmas, birthdays and Sunday lunch fall on working days again and again, and so do free Tuesdays. | bls:power-plant-operators-distributors-and-dispatchers, ppop:fr-edf
+P The year. | At Naturgy a full year is \num{1672} hours of work. | ppop:es-hours
+P Quiet and storm. | Most hours are calm. Then something fails, and ten things have to be done in the right order within minutes. | ppop:fr-edf, ppop:br-work
+P A shrinking trade. | The US has \num{29800} operators, and their number should fall a little by 2035. Some \num{2300} places still open each year, as people retire or leave. | ppop:us-emp
+P What it takes. | Patience on quiet nights, a cool head on bad ones, respect for procedures, and a feeling for machines. | ppop:fr-edf, ppop:us-tasks
+@sec Where it leads
+P From the field to the screens. | Most start outside, as helper or field operator, and move to the control room when they know every valve. | ppop:nl-func, ppop:es-tit
+P Head of the shift. | The next step is to lead the team that runs the plant. At EDF others go on to plan the technical work, to operations engineering or to training. | ppop:fr-next
+P At a dam. | The French dams have a ladder of their own: agent, technician, senior technician, coordinator, manager. | ppop:fr-hyd
+P Elsewhere. | Whoever holds a boiler card can also run the boilers of a factory, and the course opens the way to substations. | ppop:es-tit, ppop:es-boiler
+@map Plant\\helper | Power plant\\operator | Head of\\the shift | Head of\\operations | ~Nuclear reactor\\operator | ~Maintenance\\technician | ~Refinery\\operator | ~Grid control\\operator | 2 y | 6 y | 6 y | 3 y | 2 y | 2 y | 3 y | power plant operators | ppop:fr-next, ppop:nl-func, ppop:es-tit
+@sec Related careers
+R Nuclear reactor operator (\cref{ch:nuclear-reactor-operator}): the same turbine, with a reactor instead of a boiler and a personal licence.
+R Water and wastewater treatment operator (\cref{ch:water-treatment-operator}): rounds, samples and pumps, with less heat and less noise.
+R Industrial electrician (\cref{ch:industrial-electrician}): repairs the motors and switches that the operator uses.
+R Overhead line worker: carries the electricity on from the plant, and has a chapter in the book of building trades.

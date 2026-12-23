@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,zook:fr-coef zook:fr-class zook:fr-below minw:fr-smic,"Agreement for private zoos: its lowest pay for keepers now lies under the minimum wage, which applies.",
+fr,2-3,1897.35,1897.35,month,12,2026,S,base,zook:fr-coef zook:fr-class zook:fr-below minw:fr-smic,,
+fr,5,1897.35,1897.35,month,12,2026,S,base,zook:fr-coef zook:fr-class zook:fr-below minw:fr-smic,,
+fr,10,1897.35,2049.02,month,12,2026,E,base,zook:fr-est-10 zook:fr-coef zook:fr-class zook:fr-below minw:fr-smic,,coefficients 160 to 175 by the tenth year assumed
+nl,0,2468.35,2530.28,month,12,2026,A,base,zook:nl-pay,"Zoos agreement: foot of groups III to V, then a rise of 2 % a year.",
+nl,2-3,2632.5,2685.15,month,12,2026,E,base,zook:nl-est-2-3 zook:nl-pay,,group V and 2 % a year assumed
+nl,5,2793.63,2793.63,month,12,2026,E,base,zook:nl-est-5 zook:nl-pay,,group V and 2 % a year assumed
+nl,10,3021.67,3021.67,month,12,2026,E,base,zook:nl-est-10 zook:nl-pay,,top of group V assumed
+es,0,1217.56,1217.56,month,15,2024,A,base,zook:es-pay zook:es-pay24 zook:es-steps,"Madrid zoo: assistant keeper, keeper after a year, specialist after three more; amounts of 2024, 15 payments.",
+es,2-3,1273.02,1273.02,month,15,2024,A,base,zook:es-pay zook:es-pay24 zook:es-steps,,
+es,5,1328.5,1328.5,month,15,2024,A,base,zook:es-pay zook:es-pay24 zook:es-steps,,
+es,10,1328.5,1328.5,month,15,2024,A,base,zook:es-pay zook:es-pay24 zook:es-steps,,
+pt,0,934.99,934.99,month,14,2026,S,base,zook:pt-post scipay:pt-ao occth:pt-14,"Public service, assistente operacional, as for the keeper of the veterinary faculty in Lisbon; 14 payments.",
+pt,2-3,934.99,934.99,month,14,2026,S,base,zook:pt-post scipay:pt-ao occth:pt-14,,
+pt,5,934.99,934.99,month,14,2026,E,base,zook:pt-est-5 zook:pt-post scipay:pt-ao occth:pt-14,,first position assumed
+pt,10,983.0,983.0,month,14,2026,E,base,zook:pt-est-10 zook:pt-post scipay:pt-ao occth:pt-14,,second position assumed
+br,0,2607.7,2607.7,month,13,2026,E,base,zook:br-est-0 vnur:br-pay vnur:br-post occth:br-13,"No official pay of a zoo keeper found: federal universities, auxiliary for veterinary work and animal husbandry; 13 payments.",scale of the federal animal-husbandry auxiliary assumed
+br,2-3,2607.7,2607.7,month,13,2026,E,base,zook:br-est-2-3 vnur:br-pay vnur:br-post occth:br-13,,scale of the federal animal-husbandry auxiliary assumed
+br,5,2941.77,3187.95,month,13,2026,E,base,zook:br-est-5 vnur:br-pay vnur:br-post occth:br-13,,scale of the federal animal-husbandry auxiliary assumed
+br,10,3897.31,3897.31,month,13,2026,E,base,zook:br-est-10 vnur:br-pay vnur:br-post occth:br-13,,scale of the federal animal-husbandry auxiliary assumed
+in,0,18000,18000,month,12,2026,S,base,zook:in-posts indpay:in-l1,"National Zoological Park, Delhi: pay level 1, one cell a year, without allowances.",
+in,2-3,19100,19700,month,12,2026,S,base,zook:in-posts indpay:in-l1,,
+in,5,20900,20900,month,12,2026,S,base,zook:in-posts indpay:in-l1,,
+in,10,24200,24200,month,12,2026,S,base,zook:in-posts indpay:in-l1,,
+id,0,5729876,5729876,month,12,2026,E,base,zook:id-est-0 minw:id-ump zook:es-pay,"No published pay found: minimum wage of Jakarta, raised as in the Madrid agreement.","minimum wage of Jakarta, then the growth of the Madrid grades"
+id,2-3,5729876,5729876,month,12,2026,E,base,zook:id-est-2-3 minw:id-ump zook:es-pay,,"minimum wage of Jakarta, then the growth of the Madrid grades"
+id,5,5991000,5991000,month,12,2026,E,base,zook:id-est-5 minw:id-ump zook:es-pay,,"minimum wage of Jakarta, then the growth of the Madrid grades"
+id,10,6252000,6252000,month,12,2026,E,base,zook:id-est-10 minw:id-ump zook:es-pay,,"minimum wage of Jakarta, then the growth of the Madrid grades"
+sa,0,3945,3945,month,12,2024,E,base,zook:sa-est-0 scipay:sa-g3,"No published pay found: general civil-service scale, grade 3, basic pay.",grade 3 of the general scale assumed
+sa,2-3,4325,4515,month,12,2024,E,base,zook:sa-est-2-3 scipay:sa-g3,,grade 3 of the general scale assumed
+sa,5,4895,4895,month,12,2024,E,base,zook:sa-est-5 scipay:sa-g3,,grade 3 of the general scale assumed
+sa,10,5845,5845,month,12,2024,E,base,zook:sa-est-10 scipay:sa-g3,,grade 3 of the general scale assumed
+us,0,40581,40581,year,,2026,E,base,zook:us-est-0 zook:us-abq zook:us-abq-year,"Albuquerque zoo: Zookeeper I, II and III, by years of experience asked.","class I at once assumed, schooling standing for experience"
+us,2-3,42827,44970,year,,2026,G,base,zook:us-abq zook:us-abq-year,,
+us,5,46322,48506,year,,2026,G,base,zook:us-abq zook:us-abq-year,,
+us,10,48506,48506,year,,2026,E,base,zook:us-est-10 zook:us-abq zook:us-abq-year,,top of class III assumed
+uk,0,24785,24785,year,,2026,E,base,zook:uk-est-0 zook:uk-min zook:uk-ads zook:uk-bird zook:uk-belf,"Legal minimum, then pay offered by zoos in December 2026; last the city scale of Belfast.",legal minimum for 37.5 hours assumed
+uk,2-3,26557,26735,year,,2026,S,base,zook:uk-min zook:uk-ads zook:uk-bird zook:uk-belf,,
+uk,5,28763,28763,year,,2026,E,base,zook:uk-est-5 zook:uk-min zook:uk-ads zook:uk-bird zook:uk-belf,,pay offered to an experienced bird keeper assumed
+uk,10,31525,33119,year,,2026,S,base,zook:uk-min zook:uk-ads zook:uk-bird zook:uk-belf,,

@@ -1,0 +1,201 @@
+% ============================================================================
+% Profile: Fencing installer (slug fencing-installer), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): US SOC 47-4031 Fence erectors; UK SOC 2020 5319/03 Fence erectors (in 5319 Construction and
+% building trades n.e.c.); ROME F1607 (appellation poseur de clôtures).
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/fencing-installer.md).
+% Scope: boundary, security, agricultural and highway fencing, gates and vehicle restraint systems.
+% Pay: UK E ASHE 5319; US E O*NET 47-4031 median, p10 by laborers' ratio; the eight other countries = the
+% groundworker's cells x 0.9105 (UK 5319/9121): no own figure found (no function in the Dutch or Madeira agreements).
+% ============================================================================
+\chapter{Fencing installer}\label{ch:fencing-installer}
+
+\omimg{book1/ai/fencing-installer-posts.jpg}{0.7\linewidth}{Two fencing installers set a line of steel posts for a
+mesh security fence along a field edge, checking each post with a level.}
+
+\begin{ataglance}
+\glance{The job}{Builds and repairs fences and gates on homes, farms, industrial sites and roads: lays out the line, digs the post holes, sets the posts plumb, fixes rails, panels or wire, and hangs the gates.} % ledger: fencr:us-def, fencr:us-tasks, fencr:uk-occ
+\glance{Route in}{A level-2 apprenticeship of about 18 months in England; elsewhere learned on the job, often after construction or landscaping work.} % ledger: fencr:uk-ap, fencr:uk-ncs
+\glance{Licence}{None found; in Britain a FISS/CSCS card for construction sites and highway contracts.} % ledger: fencr:uk-ncs
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1363}--\usd{3483} (India, estimate) to \usd{41595} (United Kingdom, estimate); after 10 years from \usd{2065}--\usd{6196} (India, estimate) to \usd{52883} (Netherlands, estimate).} % ledger: fencr:in-est-0, fencr:uk-est-ashe, fencr:in-est-10, fencr:nl-est-10
+\glance{Hours}{40 to 44 a week in England; 89\,\% of US fence erectors work a 40-hour week.} % ledger: fencr:uk-ncs, fencr:us-ctx
+\glance{Status}{Employees of fencing and construction firms; some self-employed, sometimes working away from home.} % ledger: fencr:us-jobs, fencr:uk-ncs
+\end{ataglance}
+
+\section{The job}
+
+A fence marks a boundary, keeps people or livestock in or out, and on roads stops vehicles that leave the carriageway.
+The fencing installer builds and repairs these fences and their gates. England's occupational map describes the work
+in domestic, agricultural, commercial, industrial, high-security and infrastructure settings such as highways, rail and
+utilities, with the purpose to ``install and repair a secure boundary fence to protect people, property and
+livestock''. % ledger: fencr:uk-occ
+The US database lists the work: choose the fence location and check for buried cables and water lines, lay out the
+line and mark the post holes, dig them with spades or power augers, set the posts plumb, attach rails or tension wire,
+and assemble and hang the gates. % ledger: fencr:us-tasks
+
+\paragraph{How many.} The US counts \num{30600} fence erectors in 2025, with faster than average growth expected to
+2035 and about \num{2500} openings over the ten years. Britain places fence erectors in its unit for construction trades
+not elsewhere classified, which has \num{37000} full-time jobs in all. % ledger: fencr:us-jobs, fencr:uk-ashe, fencr:uk-occ
+
+\paragraph{Main specialisations.} Garden and domestic fencing in timber panels; agricultural post-and-wire fencing for
+livestock; steel mesh and palisade security fencing; gates and automated gates; and on highways the vehicle restraint
+systems, parapets and noise barriers. % ledger: fencr:uk-occ, fencr:uk-ap, fencr:us-def
+
+\input{parts/book1/people/fencing-installer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} England's careers service lists the day's work: remove the old fencing and check the plans, lay out
+the fence line, dig post holes by hand or with a mechanical digger, fix wooden, concrete or metal posts to their base,
+then cut and fix the panels and apply finishes; repairs to fences and gates are part of the job. % ledger: fencr:uk-ncs
+
+\paragraph{The week.} 40 to 44 hours in England; 89\,\% of US fence erectors work 40 hours; the legal week is 35 hours in
+France; a Brazilian construction agreement sets 44; Saudi law allows up to 48 (36 in Ramadan for Muslim workers). % ledger: fencr:uk-ncs, fencr:us-ctx, elec:fr-35h, elec:br-cct-44h, plumb:sa-hours
+
+\paragraph{Employers.} Construction is the US fence erectors' top industry. England's careers service adds that
+installers may work as contractors or self-employed, and away from home. % ledger: fencr:us-jobs, fencr:uk-ncs
+
+\section{Routes in}
+
+Only England has a course of the trade among the countries read: a level-2 apprenticeship. Elsewhere installers are
+hired and trained on the job, often from construction or landscaping work. % ledger: fencr:uk-std, fencr:uk-ncs, fencr:us-edu
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of compulsory\\schooling};
+\node[box] (co) at (4.4,0.8) {Fencing\\apprenticeship (England)};
+\node[box] (lab) at (4.4,-0.8) {Construction or\\landscaping work};
+\node[box] (q) at (8.8,0) {Fencing installer};
+\node[box] (al) at (13.0,0) {Lead installer,\\foreman or own firm};
+\draw[->, omCard, thick] (sec.east) -- (co.west);
+\draw[->, omCard, thick] (sec.east) -- (lab.west);
+\draw[->, omCard, thick] (co.east) -- (q.west);
+\draw[->, omCard, thick] (lab.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes; in the US, 29\,\% of fence erectors say a new hire needs less than a high school
+diploma.}
+\end{omfigure}
+% ledger: fencr:uk-ncs, fencr:us-edu
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no current course of the trade found; a former joinery-fitting title named the gate and fence installer & 0 & none found \\ % ledger: fencr:fr-tp
+Netherlands & no course of the trade found & 0 & none found \\
+Spain & no certificate of the trade found & 0 & none found \\
+Portugal & no course of the trade found & 0 & none found \\
+Brazil & no course of the trade found & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & \nodata \\
+United States & 48\,\% of new hires need a high school diploma, 29\,\% less & 0 & none found \\ % ledger: fencr:us-edu
+United Kingdom & Fencing installer apprenticeship (level 2) & 1.5 & FISS/CSCS card on sites and highway contracts \\ % ledger: fencr:uk-std, fencr:uk-ap, fencr:uk-ncs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade; Britain asks for a FISS/CSCS card for
+construction sites and highway contracts. % ledger: fencr:uk-ncs
+
+\section{How selective it is, and where to study}
+
+The employer hires, in every country read; England's apprenticeship is the only course of the trade found. % ledger: fencr:uk-std, fencr:us-edu
+
+\paragraph{England.} The fencing installer apprenticeship (ST0366, version 1.2, level 2) typically takes 18 months on
+programme with at least 20\,\% off-the-job training; an apprentice without level-1 English and maths must reach it
+before the end-point assessment. A revised version replaces it for new starts from May 2027. The careers service gives
+up to two years and also names college courses in construction, carpentry or plant operations. % ledger: fencr:uk-ap, fencr:uk-std, fencr:uk-ncs
+
+\paragraph{France.} The Ministry of Labour's title for fitters of joinery, closures and fittings (RNCP390, now
+inactive) had a block on outdoor protection, security and landscaping elements, and named the gate and fence installer
+among its jobs. % ledger: fencr:fr-tp
+
+\paragraph{The school level asked for.} Low. Among US fence erectors, 48\,\% say a new hire needs a high school diploma
+and 29\,\% less than a diploma. England's careers service sets no entry requirement for the apprenticeship, though some
+GCSEs including English and maths may help. % ledger: fencr:us-edu, fencr:uk-ncs
+
+\section{Pay by experience}
+
+\begin{measure}
+No country publishes pay for fencing installers alone, and no collective agreement read has a fencing line. The
+British figures are estimates (\textsf{E}) for the survey unit that holds fence erectors, construction trades not
+elsewhere classified (2025); the US figures are the fence erectors' own median (2025), with a 10th percentile scaled
+from construction laborers. For the eight other countries the figures are a neighbour's: the groundworker's figures
+times 0.93, the British ratio of that unit's median pay to groundworkers'. % ledger: fencr:uk-ashe, fencr:uk-occ, fencr:us-pay, fencr:us-p10, fencr:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/fencing-installer_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{fencing-installer}{Gross pay of fencing installers by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a published range is shown. The table above gives local
+currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} England's occupational map shows a median of \gbp{33613} for fencing installers, and
+the careers service \gbp{23000} for a starter to \gbp{35000} for an experienced installer. The US median is
+\usd{47980} (\usd{23.07} an hour). % ledger: fencr:uk-occ, fencr:uk-ncs, fencr:us-pay
+
+\paragraph{How the estimates were made.} The British survey gives pay by age: work is taken to start at about 22, and
+each point gets its age's pay. In the US, entry is the 10th percentile and five years the median. The groundworker's
+cells used for eight countries are traced in that chapter (\cref{ch:groundworker}). % ledger: fencr:uk-est-ashe, fencr:us-est, fencr:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Weather.} 76\,\% of US fence erectors work outdoors in all weathers every day, and 38\,\% face very hot or
+cold temperatures every day. % ledger: fencr:us-ctx
+\item \textbf{Equipment and repetition.} 61\,\% are exposed to hazardous equipment every day, 99\,\% wear protective
+equipment every day, and 58\,\% make repetitive motions more than half the time. % ledger: fencr:us-ctx
+\item \textbf{Buried services.} Checking for electric cables and water lines comes before the post holes are dug. % ledger: fencr:us-tasks
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for construction as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Spain, 2025 (provisional): 11.32 fatal accidents per \num{100000} construction workers, against 2.81 for all
+sectors; % ledger: roof:es-con-fatal
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Lead installer and beyond.} England's careers service names the lead installer or foreperson, contract
+management, fencing sales, an own business, and a move to vehicle barrier fencing on roads and motorways. Its
+occupational map links the trade to the countryside worker and the property maintenance operative. % ledger: fencr:uk-ncs, fencr:uk-occ
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Fencing installer};
+\node[role] (sk) at (3.6,0) {Lead installer\\or foreperson};
+\node[role] (sv) at (7.2,0) {Contract manager\\or own firm};
+\node[lat, text width=3.2cm] (sp) at (11.0,0) {Highway barrier\\fencing};
+\draw[->, omCard, thick] (p) -- (sk);
+\draw[->, omCard, thick] (sk) -- (sv);
+\draw[->, omCard, thick, dashed] (p.south) -- ++(0,-0.3) -| (sp.south);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves; no source read gives the usual years before them. Dashed: a lateral move.}
+\end{omfigure}
+% ledger: fencr:uk-ncs
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US;
+French site foremen are in the band from \eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Groundworker (\cref{ch:groundworker}); paving and kerb layer (\cref{ch:paving-and-kerb-layer}); road construction
+worker (\cref{ch:road-construction-worker}); carpenter (\cref{ch:carpenter}). % ledger: fencr:uk-occ
+
+\label{ch:fencing-installer:end}

@@ -1,0 +1,16 @@
+{"slug":"quantity-surveyor","p":"qsurv",
+"uk":{"soc":"2453","title":"Quantity surveyors"},
+"es":{"sub":"24"},
+"fr":{"pcs":"472C"},
+"us":{"p10":48530,"p50":78740,"ids":["qsurv:us-p10","qsurv:us-pay"],"src":"BLS-OOH-CEST"},
+"proxy":{"slug":"building-surveyor","name":"building surveyor","ratio":1.4036,"ratio_id":"qsurv:all-ratio","src":"BOOK1-BSURV","how":"British ratio of quantity surveyors' median to building and civil engineering technicians'","ccs":["br","in","id","sa"]},
+"rows":{"nl":[
+["0","21.70","21.70","hour","2080","2026","A","base","stctec:nl-uta-4 qsurv:nl-calc qsurv:nl-place qsurv:nl-est","Cao Bouw & Infra staff table 4.9 from 1 January 2026, ladder Calculatie, levels 4 then 5 assumed; 40-hour week.","level 4 minimum (assumed)"],
+["2-3","22.57","22.57","hour","2080","2026","A","base","stctec:nl-uta-4 stctec:nl-uta-grow qsurv:nl-place qsurv:nl-est","","level 4 at 104 % (assumed)"],
+["5","24.97","24.97","hour","2080","2026","A","base","stctec:nl-uta-5 qsurv:nl-place qsurv:nl-est","","level 5 minimum (assumed)"],
+["10","28.97","28.97","hour","2080","2026","A","base","stctec:nl-uta-5 stctec:nl-uta-grow qsurv:nl-place qsurv:nl-est","","level 5 at 116 % (assumed)"]],
+"pt":[
+["0","1168.44","1168.44","month","14","2026","A","base","qsurv:pt-cct qsurv:pt-place","Madeira construction agreement 2026 minimum (regional): draughtsperson-measurer at entry, measurer-estimator after, placing assumed; 14 payments.","Desenhador e Medidor (assumed)"],
+["2-3","1467.00","1467.00","month","14","2026","A","base","qsurv:pt-cct qsurv:pt-place","","Medidor Orçamentista"],
+["5","1467.00","1467.00","month","14","2026","A","base","qsurv:pt-cct qsurv:pt-place","","Medidor Orçamentista"],
+["10","1467.00","1467.00","month","14","2026","A","base","qsurv:pt-cct qsurv:pt-place","","Medidor Orçamentista (minimum, no seniority step)"]]}}

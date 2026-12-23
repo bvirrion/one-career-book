@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,42000,50000,year,,2026,G,base,dba:fr-g-0,"Recruiter's guide, Paris region, fixed pay: 0--2, 2--5, 5--10, 10--15+ years.",
+fr,2-3,50000,60000,year,,2026,G,base,dba:fr-g-2,,
+fr,5,60000,75000,year,,2026,G,base,dba:fr-g-5,,
+fr,10,75600,94500,year,,2026,E,base,dba:fr-est-10 dba:fr-g-10,,developer pay here $\times$ the same French guide's ratio of this job to developers at 5--10 years (an estimate built on an estimate); the guide gives only a floor at 10--15 years
+nl,0,2991,3893,month,12,2026,R,base,dba:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of all ICT occupations, all ages (38-hour week, without holiday allowance).",
+nl,2-3,3220,4250,month,12,2026,E,base,dba:nl-est-2-3,,geometric mean of the entry and 5-year figures
+nl,5,3458,4647,month,12,2026,R,base,dba:nl-wi,,
+nl,10,5747,5747,month,12,2025,E,base,dba:nl-cbs,,"CBS-86355 all ICT occupations median, all ages, placed at 10 years"
+es,0,26500,37000,year,,2025,G,base,dba:es-hays,"Recruiter's guide by city: under 2 years, 2--5 years, over 5 years.",
+es,2-3,33000,42500,year,,2025,G,base,dba:es-hays,,
+es,5,33000,42500,year,,2025,G,base,dba:es-hays,,
+es,10,39000,55000,year,,2025,G,base,dba:es-hays,,
+pt,0,30700,30700,year,,2025,E,base,dba:pt-est-0,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+pt,2-3,31600,31600,year,,2025,E,base,dba:pt-est-2-3,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+pt,5,40000,40000,year,,2025,E,base,dba:pt-est-5,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+pt,10,56800,56800,year,,2025,E,base,dba:pt-est-10,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+br,0,5830,5830,month,13,2026,E,base,dba:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
+br,2-3,8450,8450,month,13,2026,E,base,dba:br-est-2-3,,official average x US growth of the career from 5 years to this point
+br,5,9464.14,9464.14,month,13,2026,O,base,dba:br-caged,,
+br,10,11100,11100,month,13,2026,E,base,dba:br-est-10,,official average x US growth of the career from 5 years to this point
+in,0,380000,836000,year,,2025,E,base,dba:in-est-0,,developer pay here $\times$ French recruiter (database administrator to developer) ratio (an estimate built on an estimate)
+in,2-3,514000,1130000,year,,2025,E,base,dba:in-est-2-3,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+in,5,1000000,2000000,year,,2025,E,base,dba:in-est-5,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+in,10,2600000,3500000,year,,2025,E,base,dba:in-est-10,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+id,0,3325700,3325700,month,12,2026,S,base,dba:id-pns dba:id-tf,Government computer staff (Pranata Komputer) with a degree: basic pay plus the functional allowance; the agency's performance allowance is not included. Private pay is not published by experience.,
+id,2-3,3413500,3413500,month,12,2026,S,base,dba:id-pns dba:id-tf,,
+id,5,3504000,3629300,month,12,2026,S,base,dba:id-pns dba:id-tf,,
+id,10,3930500,4493900,month,12,2026,S,base,dba:id-pns dba:id-tf,,
+sa,0,12000,18000,month,12,2025,E,base,dba:sa-est-0,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+sa,2-3,12300,18500,month,12,2025,E,base,dba:sa-est-2-3,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+sa,5,18000,28000,month,12,2025,E,base,dba:sa-est-5,,developer pay here $\times$ French recruiter (database administrator to developer) ratio
+sa,10,23900,37200,month,12,2025,E,base,dba:sa-est-10,,developer pay here $\times$ French recruiter (database administrator to developer) ratio (an estimate built on an estimate)
+us,0,72116,72116,year,,2026,G,base,dba:us-g-0,"Database administrators, averages by level of a salary-data firm: 0--2, 2--4, 4--7, 7+ years.",
+us,2-3,104490,104490,year,,2026,G,base,dba:us-g-2,,
+us,5,116974,116974,year,,2026,G,base,dba:us-g-5,,
+us,10,136916,136916,year,,2026,G,base,dba:us-g-10,,
+uk,0,28000,28000,year,,2026,G,base,dba:uk-pay,"Entry: the national careers service's starter salary, whole UK; then a recruiter's London bands: 0--3, 3--5, 5+ years.",
+uk,2-3,50000,60000,year,,2026,G,base,dba:uk-g-3,,
+uk,5,60000,80000,year,,2026,G,base,dba:uk-g-5,,
+uk,10,80000,105000,year,,2026,G,base,dba:uk-g-10,,

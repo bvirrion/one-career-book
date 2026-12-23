@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,susp:fr-est-bts susp:fr-bts,,"BTS 2023 PCS 632J, ages 19-22"
+fr,2-3,28000,29999,year,,2023,E,base,susp:fr-est-bts susp:fr-bts,,"BTS 2023 PCS 632J, ages 23-26"
+fr,5,28000,29999,year,,2023,E,base,susp:fr-est-bts susp:fr-bts,,"BTS 2023 PCS 632J, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,susp:fr-est-bts susp:fr-bts,,"BTS 2023 PCS 632J, ages 27-30"
+nl,0,19.7,19.7,hour,2080,2025,E,base,susp:nl-est susp:nl-cbs,,"the lower quartile of the occupation's hourly pay, taken as entry pay"
+nl,2-3,22.33,22.33,hour,2080,2025,E,base,susp:nl-est susp:nl-cbs ststfi:nl-share,,between the lower quartile and the median (Dutch scale)
+nl,5,24.9,24.9,hour,2080,2025,E,base,susp:nl-est susp:nl-cbs,,the occupation's median hourly pay
+nl,10,26.76,26.76,hour,2080,2025,E,base,susp:nl-est susp:nl-cbs ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+es,0,16250,16250,year,,2022,E,base,susp:es-est-ees susp:es-ees susp:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 20"
+es,2-3,16400,16400,year,,2022,E,base,susp:es-est-ees susp:es-ees susp:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 22.5"
+es,5,17140,17140,year,,2022,E,base,susp:es-est-ees susp:es-ees susp:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 25"
+es,10,18620,18620,year,,2022,E,base,susp:es-est-ees susp:es-ees susp:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 30"
+pt,0,969,1500,month,14,2026,E,base,susp:pt-est-0 plas:pt-wi-start susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+pt,2-3,972,1490,month,14,2026,E,base,susp:pt-est-2-3 plas:pt-est-2-3 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+pt,5,974,1480,month,14,2026,E,base,susp:pt-est-5 plas:pt-wi-5y susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+pt,10,1050,1590,month,14,2026,E,base,susp:pt-est-10 plas:pt-est-10 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+br,0,1750,2420,month,13,2024,E,base,susp:br-est-0 plas:br-est-0 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+br,2-3,1860,2620,month,13,2024,E,base,susp:br-est-2-3 plas:br-est-2-3 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+br,5,1960,2820,month,13,2024,E,base,susp:br-est-5 plas:br-est-5 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+br,10,2110,3030,month,13,2024,E,base,susp:br-est-10 plas:br-est-10 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+in,0,21200,64700,month,12,2026,E,base,susp:in-est-0 plas:in-est-0 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+in,2-3,23500,76400,month,12,2026,E,base,susp:in-est-2-3 plas:in-est-2-3 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+in,5,25800,87900,month,12,2026,E,base,susp:in-est-5 plas:in-est-5 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+in,10,27700,94500,month,12,2026,E,base,susp:in-est-10 plas:in-est-10 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+id,0,3690000,9230000,month,12,2026,E,base,susp:id-est-0 plas:id-est-0 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+id,2-3,3930000,10100000,month,12,2026,E,base,susp:id-est-2-3 plas:id-est-2-3 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+id,5,4170000,10900000,month,12,2026,E,base,susp:id-est-5 plas:id-est-5 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+id,10,4480000,11800000,month,12,2026,E,base,susp:id-est-10 plas:id-est-10 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+sa,0,1980,3700,month,12,2025,E,base,susp:sa-est-0 plas:sa-est-0 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+sa,2-3,2010,3940,month,12,2025,E,base,susp:sa-est-2-3 plas:sa-est-2-3 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+sa,5,2040,4180,month,12,2025,E,base,susp:sa-est-5 plas:sa-est-5 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+sa,10,2190,4490,month,12,2025,E,base,susp:sa-est-10 plas:sa-est-10 susp:us-ratio,,the plasterer's pay in the same country times the same US occupation group as the plasterer chapter (ratio 1)
+us,0,38460,38460,year,,2025,E,base,susp:us-est plas:us-pay-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,48810,48810,year,,2025,E,base,susp:us-est plas:us-pay-p10 plas:us-pay-p50 ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,58930,58930,year,,2025,E,base,susp:us-est plas:us-pay-p50,,the median annual wage
+us,10,63320,63320,year,,2025,E,base,susp:us-est plas:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,31590,31590,year,,2025,E,base,susp:uk-est-ashe susp:uk-ashe susp:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 22"
+uk,2-3,31590,31590,year,,2025,E,base,susp:uk-est-ashe susp:uk-ashe susp:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 24.5"
+uk,5,32340,32340,year,,2025,E,base,susp:uk-est-ashe susp:uk-ashe susp:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 27"
+uk,10,36070,36070,year,,2025,E,base,susp:uk-est-ashe susp:uk-ashe susp:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 32"

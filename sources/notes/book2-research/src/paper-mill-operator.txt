@@ -1,0 +1,103 @@
+@title Paper mill operator
+@note Codes (not printed): ISCO-08 8171; UK SOC 2020 8131; US SOC 51-9196, 51-9032; CNO-11 8145; ROME E1301.
+@note Scope: making pulp, paper and board on the machine. Printing and the folding of boxes are neighbours.
+@note Pay: FR E INSEE 626C; NL A Schut; ES A state paper agreement (posts named); PT A Navigator; BR A+E Santa Catarina floor; IN S/E SPMCIL W-1; ID S/E Siak pulp and paper sector; SA S class B; US E 51-9196; UK E 8131.
+@img 0.76 | At the dry end the finished paper runs on to the reel.
+@g The job | Runs the machines that turn fibres and water into paper and board. | papop:uk-job, papop:fr-job
+@g Route in | A course of two to three years in plant operation, or hire and training in the mill. | papop:fr-route, papop:uk-app, papop:pt-train
+@g Licence | None for the machine; Spain asks a card for industrial boilers. | cheop:uk-route, ppop:es-boiler
+@g Pay | PAYLINE | auto
+@g Hours | Three to five crews in turn; the machine runs day and night. | papop:fr-shift, papop:pt-shift
+@g Status | Employee of a paper, board or tissue mill. | papop:uk-job, papop:pt-entry
+@sec The job
+T Paper begins as a thin soup, almost all of it water. The machine spreads it on a moving screen, presses it, dries it and winds it up, and the operators keep every part of this in balance. The work includes: | papop:uk-skill, papop:fr-kinds
+* preparing wood fibres or waste paper; | papop:uk-skill
+* mixing in additives and colours; | papop:uk-skill
+* steering the machine from a control desk; | papop:fr-job
+* testing the paper while it runs; | papop:uk-skill
+* changing screens, felts and reels; | papop:uk-skill, papop:fr-kinds
+* cleaning vats and pits. | papop:uk-skill
+
+P A machine as long as a street. | Some paper machines measure 150 metres and run faster than \SI{120}{\kilo\metre\per\hour}. Nobody runs one alone: each has a wet part, a dry part and a winder, with someone at every one of them. | papop:fr-size, papop:fr-kinds, papop:pt-train
+P When the sheet breaks. | Now and then the web of paper tears at full speed. The crew clears away the broken paper, threads a new tail through the rolls and starts again, while every minute costs tonnes. | papop:us-tasks, papop:fr-size
+P Many kinds of paper. | Newsprint, tissue, packaging, banknotes and tea bags each need their own fibres and their own machine. A mill makes one or two of these kinds, not all. | papop:uk-job
+P Old paper, new paper. | Waste paper is stirred with water into a pulp, cleaned of staples and plastic, and freed from ink. That is a plant of its own beside the paper machine. | papop:uk-skill, papop:fr-kinds
+P Recipes for a sheet. | Starch makes paper stiff, other additives make it hold ink or keep out water, and dyes set the shade. The operator doses them and works out how much must flow for the speed of the day. | papop:uk-skill
+P The last cut. | At the winder the giant reel is cut into smaller ones to the wish of the customer. Each still weighs several tonnes. | papop:fr-kinds
+@people
+@sec A working day
+T This is a possible night shift at the dry part of a machine for packaging paper. | papop:fr-shift, papop:fr-kinds
+P Ten in the evening. | The crews meet at the machine. The one that leaves tells of a roll that runs hot, and of two breaks since six o'clock. | papop:fr-job, papop:fr-shift
+P The round. | The operator walks along the drying cylinders with a torch, listens, and looks for steam, oil and loose paper. Hearing protection stays on the whole time. | papop:us-ctx, papop:us-tasks
+P At the desk. | The screens show moisture and weight across the full width of the sheet. One edge is too wet. A little more steam there, and after some minutes the line is flat again. | papop:fr-job, papop:uk-skill
+P The change of reel. | A full reel leaves the machine and an empty one takes the paper over without a stop. A strip goes to the laboratory table, where thickness and strength are measured. | papop:uk-skill, papop:fr-kinds
+P The break. | At three the sheet tears. Four people clear the paper, with the rolls stopped and locked where hands have to go. Twenty minutes later the machine runs. | papop:us-tasks, papop:us-ctx
+P The report. | Tonnes, breaks, causes and one request for repair go into the system before the morning crew arrives. | papop:fr-job
+@sec Routes in
+T Few schools teach papermaking alone. Most people learn to run process plants, and learn paper in the mill. | papop:fr-route, papop:pt-train
+@route Hire without\\a course | Secondary\\school | Reel handling or\\packing in the mill | Course for plant\\operators | Paper mill\\operator | Machine operator\\in charge | Production\\manager | One way goes through a course, the other starts among the reels; most of the learning is done at the machine. | papop:fr-route, papop:es-posts, papop:fr-next
+@rt
+France & \loc{Bac pro Procédés de la chimie, de l'eau et des papiers-cartons}; also a CAP for production plants, or a certificate of the paper industry & 3 y & lower secondary school | papop:fr-route, foodop:fr-nap
+Netherlands & \loc{Procesoperator B} (mbo level 3) & 3 y & vmbo or mbo level 2 diploma | plineop:nl-pb
+Spain & \loc{Técnico en Planta Química} & \num{2000} h & lower-secondary certificate | cheop:es-tit, elec:es-title
+Portugal & hire, then training for the post in the mill & \num{672}--\num{1728} h & twelve years of school, some English | papop:pt-entry, papop:pt-train
+Brazil & \loc{Operador de Processo em Fabricação de Papel}, a short federal course & 240 h & secondary school | papop:br-fic
+India & trade certificate and national apprenticeship certificate & 2 y and 1 y & tenth class for the trade certificate | papop:in-jt, elec:in-iti
+Indonesia & vocational secondary school (SMK), industrial chemistry or industrial mechanics & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical diploma & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & hire and training on the job & some months & high-school diploma asked by 69\,\% | papop:us-edu, bls:nc-paper-machine
+United Kingdom & process technician apprenticeship (level 3); the one for papermakers is closed & 2--3 y & five GCSEs for level 3 | cheop:uk-route, papop:uk-app
+
+P Portugal: a year in one place. | The largest company sets \num{1728} hours of training for the wet part of the machine, and \num{672} for a rewinder. Most of it is practice at the post. | papop:pt-train
+P France: water, chemistry, paper. | The vocational baccalaureate joins three industries that all move liquids through pipes and tanks. Its holders can also choose a waterworks. | papop:fr-route, refop:fr-route
+P Britain: one standard less. | The apprenticeship for papermakers lasted about three years and is now closed. The general courses for process operatives and technicians remain. | papop:uk-app, cheop:uk-route
+P India: trades first. | The state mill for banknote paper takes fitters, machinists and attendants of chemical plants at the machine. A diploma in pulp and paper opens the post of supervisor. | papop:in-jt, papop:in-sup
+P The Netherlands: slow growth. | People who cannot yet do the whole job may be paid below the scale of the post for at most three years, while they learn it. After that the scale moves up one step a year. | papop:nl-start
+P Brazil: a course by name. | One federal short course is about making paper and nothing else. It asks for a finished secondary school. | papop:br-fic
+P Learning by posts. | On the great Spanish machines people begin as third assistant, move up to second and first, and may at last take charge. Each step is a post with a name in the agreement. | papop:es-posts
+@sec How selective it is, and where to study
+T Mills stand where water and wood are, often far from the large towns, and hire mostly in their own region. | papop:id-siak, papop:pt-entry
+@st
+France & vocational schools; paper mills for the industry certificate & \nodata | papop:fr-route
+Netherlands & mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain & vocational training centres & for those who finished compulsory school | elec:es-title, cheop:es-tit
+Portugal & paper mills & test of English and a medical examination | papop:pt-entry
+Brazil & federal institutes and other schools & secondary school finished | papop:br-fic
+India & industrial training institutes; then the Security Paper Mill & 7 places in 2021; age 18 to 25; online examination | papop:in-jt
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges & high-school certificate | elec:sa-tvtc-col
+United States & paper mills and makers of paper goods & high-school diploma | papop:us-edu
+United Kingdom & employers with a training provider & GCSEs, then the choice of the mill | cheop:uk-route
+
+@sec Pay by experience
+M Spain and Portugal are agreements that name the posts or set the shortest time in each level; in Spain the years were assumed. The Netherlands is the agreement of one mill whose groups go by points, so the groups were assumed too (\textsf{A}). Brazil is the floor of the paper makers of Santa Catarina, and later years are estimated. India is the scale of the state company that owns the banknote paper mill. Indonesia is the legal minimum of the pulp and paper industry in Siak, on Sumatra. Saudi Arabia is a public scale (\textsf{S}). France, the United States and Britain are estimates from surveys (\textsf{E}); the US group makes goods from paper, and the British one also works wood. | papop:es-tab, papop:es-place, papop:pt-tab, papop:pt-time, papop:nl-tab, papop:nl-place, papop:br-floor, indpay:in-spm, papop:id-siak, indpay:sa-b, papop:fr-bts, papop:us-oes, papop:uk-ashe
+@pay paper mill operators
+P Portugal: levels with a clock. | A newcomer stays at least three years in each of the first two levels and four in each of the next two. The lowest step brought \eur{1002} a month in 2026, the highest \eur{2549}. | papop:pt-tab, papop:pt-time
+P The price of the night. | A machine that never stops needs crews at all hours. The Portuguese agreement adds 25\,\% for it, the Dutch mill up to 20\,\%, and the Spanish one some \eur{17} to \eur{18} for each night. | papop:pt-shift, papop:nl-extra, papop:es-night
+P Spain: small steps. | From third assistant to the head of the machine the base pay rises by less than \eur{1900} a year. Shifts, years of service and company agreements make the larger difference. | papop:es-tab, papop:es-posts
+P Indonesia: a minimum for one industry. | Siak on Sumatra sets a wage for pulp and paper a little above that of the district. For 2027 it rises to 4,325,096 rupiah a month. | papop:id-siak, papop:id-27
+P Brazil: more than the wage. | The agreement of Santa Catarina adds a yearly bonus of at least 700 reais and a monthly food basket of 300. | papop:br-floor
+@sec Working conditions
+* \textbf{Noise.} 96\,\% of US operators of paper machines work in loud noise every day. | papop:us-ctx
+* \textbf{Protection.} 94\,\% wear safety shoes, glasses or hearing protection daily. | papop:us-ctx
+* \textbf{Heat.} 36\,\% are in very hot or cold places every day. | papop:us-ctx
+* \textbf{Safety of others.} 90\,\% carry high or very high responsibility for it. | papop:us-ctx
+* \textbf{Weeks.} 70\,\% work 40 hours, the others more. | papop:us-ctx
+
+P Rolls that pull. | The great danger is a hand between two rolls. Machines are stopped and locked before anyone reaches in, however much the clock presses. | papop:us-ctx, papop:us-tasks
+P Accidents. | US paper makers counted 2.4 recordable injuries for every 100 full-time workers in 2024. In France the wood, paper and textile trades together had 33 accidents for every 1000 employees, more than the average of 26. | indrt:us-inj-paper, indrt:fr-if-f, indrt:fr-if-all
+P Damp and warm. | The wet part is slippery and humid, the dry part hot and dusty. People change between them several times in a shift. | papop:us-ctx, papop:fr-kinds
+P Shifts for years. | Five crews share the week in many mills, Sundays and holidays included. Sleep needs a plan, and so does family life. | papop:fr-shift, papop:pt-shift
+P Jobs. | In the United States \num{96100} people made goods from paper in 2025, and their number should fall by 2035. Less is printed, but more is packed. | papop:us-emp
+P What it takes. | A sense for machines, good ears, calm when everything stops at once, and a crew that helps without being asked. | papop:uk-skill, papop:us-ctx
+@sec Where it leads
+P Operator in charge. | The head of a machine leads the assistants and answers for speed and quality. In Spain this is the highest manual group of the agreement. | papop:es-posts, papop:es-tab
+P Another part of the mill. | Pulp, power station, waste water and laboratory all need people who know the process. In Portugal each is a post with its own training. | papop:pt-train, papop:pt-areas
+P Production manager. | French mills promote operators to technical coordinator or head of production. | papop:fr-next
+P Maintenance and methods. | Those who like the machine more than the paper repair it or plan its work. | papop:fr-next
+@map Reel\\handler | Paper mill\\operator | Operator in\\charge | Production\\manager | ~Chemical plant\\operator | ~Printing press\\operator | ~Water treatment\\operator | ~Industrial\\maintenance | 1 y | 6 y | 6 y | 1 y | 1 y | 1 y | 2 y | paper mill operators | papop:fr-next, papop:pt-time, papop:es-posts
+@sec Related careers
+R Chemical plant operator (\cref{ch:chemical-plant-operator}): the same control room, with other dangers and no sheet to keep whole.
+R Printing press operator (\cref{ch:printing-press-operator}): also a web at high speed, with ink on it.
+R Packaging technician (\cref{ch:packaging-technician}): sets up the machines that fill the boxes made from the board.
+R Power plant operator (\cref{ch:power-plant-operator}): a paper mill often has a power station of its own, run by such people.

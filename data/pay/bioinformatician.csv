@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,29359,36469.08,year,,2026,E,base,frpub:fr-ie-0 frpub:fr-ir-0 binf:fr-inrae-req,"Public research bodies, study engineer (low) and research engineer (high), with the yearly bonuses of the agricultural institute.",index pay plus the yearly bonus one institute publishes
+fr,2-3,30599.56,39600,year,,2026,E,base,frpub:fr-ie-2-3a frpub:fr-ir-2-3b binf:fr-inrae-req,,index pay plus the yearly bonus one institute publishes
+fr,5,32430.76,41195.04,year,,2026,E,base,frpub:fr-ie-5 frpub:fr-ir-5 binf:fr-inrae-req,,index pay plus the yearly bonus one institute publishes
+fr,10,37806.52,49465.32,year,,2026,E,base,frpub:fr-ie-10 frpub:fr-ir-10 binf:fr-inrae-req,,index pay plus the yearly bonus one institute publishes
+nl,0,3724,3724,month,12,2026,A,base,binf:nl-umc10 binf:nl-rumc-pay,"University hospitals, scale 10, one step a year; holiday allowance and year-end payment excluded.",
+nl,2-3,4077,4285,month,12,2026,A,base,binf:nl-umc10 binf:nl-rumc-pay,,
+nl,5,4642,4642,month,12,2026,A,base,binf:nl-umc10 binf:nl-rumc-pay,,
+nl,10,5507,5507,month,12,2026,A,base,binf:nl-umc10 binf:nl-rumc-pay,,
+es,0,26234.84,33571.8,year,,2026,S,base,binf:es-vigo binf:es-madrid,"Advertised posts of public hospital research foundations, then the scale of the national research council.",
+es,2-3,26234.84,33571.8,year,,2026,E,base,binf:es-est-2-3,,entry range kept
+es,5,33571.8,37382.34,year,,2026,E,base,binf:es-est-5 scipay:es-csic,,"best paid foundation post (low), research council after three years (high)"
+es,10,38795.54,38795.54,year,,2026,E,base,binf:es-est-10 scipay:es-csic,,research council post assumed
+pt,0,1499.15,1499.15,month,14,2026,E,base,binf:pt-est-0 scipay:pt-ts occth:pt-14,"Public service, técnico superior, first then second position; 14 payments.",public graduate post assumed
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,binf:pt-est-2-3 scipay:pt-ts occth:pt-14,,first position
+pt,5,1499.15,1499.15,month,14,2026,E,base,binf:pt-est-5 scipay:pt-ts occth:pt-14,,first position
+pt,10,1762.31,1762.31,month,14,2026,E,base,binf:pt-est-10 scipay:pt-ts occth:pt-14,,second position
+br,0,12814.61,12814.61,month,13,2024,S,base,binf:br-embrapa occth:br-13,"Federal agricultural research, researcher in advanced biology, bioinformatics included, with a master's; 13 payments.",
+br,2-3,13436.71,13436.71,month,13,2024,E,base,binf:br-est-2-3 binf:br-embrapa occth:br-13,,entry pay grown as the public biomedical research scale
+br,5,14089.01,14089.01,month,13,2024,E,base,binf:br-est-5 binf:br-embrapa occth:br-13,,entry pay grown as the public biomedical research scale
+br,10,16500.83,16500.83,month,13,2024,E,base,binf:br-est-10 binf:br-embrapa occth:br-13,,entry pay grown as the public biomedical research scale
+in,0,56100,56100,month,12,2026,S,base,scipay:in-icmrb scipay:in-l10 occth:in-incr,"Medical research council, scientist B, bioinformatics among the subjects, pay level 10, basic pay without allowances.",
+in,2-3,59500,61300,month,12,2026,S,base,scipay:in-icmrb scipay:in-l10 occth:in-incr,,
+in,5,65000,65000,month,12,2026,S,base,scipay:in-icmrb scipay:in-l10 occth:in-incr,,
+in,10,75400,75400,month,12,2026,S,base,scipay:in-icmrb scipay:in-l10 occth:in-incr,,
+id,0,2785700,2785700,month,12,2024,E,base,binf:id-est-0 scipay:id-pns3,"No published pay found: civil-service basic pay of a graduate, without allowances.",graduate civil servant assumed
+id,2-3,2873500,2964000,month,12,2024,E,base,binf:id-est-2-3 scipay:id-pns3,,graduate civil servant assumed
+id,5,3089300,3089300,month,12,2024,E,base,binf:id-est-5 scipay:id-pns3,,graduate civil servant assumed
+id,10,3390500,3533900,month,12,2024,E,base,binf:id-est-10 scipay:id-pns3,,graduate civil servant assumed
+sa,0,7010,7010,month,12,2024,E,base,binf:sa-est-0,"No published pay found: general civil-service scale, grade 7, basic pay.",grade 7 of the general scale assumed for a science graduate
+sa,2-3,7740,8105,month,12,2024,E,base,binf:sa-est-2-3,,grade 7 of the general scale assumed for a science graduate
+sa,5,8835,8835,month,12,2024,E,base,binf:sa-est-5,,grade 7 of the general scale assumed for a science graduate
+sa,10,10660,10660,month,12,2024,E,base,binf:sa-est-10,,grade 7 of the general scale assumed for a science graduate
+us,0,60430,87743,year,,2026,E,base,binf:us-est-0 scipay:us-191029,Biological scientists outside the named specialities (low) and bioinformatics posts of two public health laboratories (high).,"10th percentile of the group (low), junior public post (high)"
+us,2-3,70052,98159,year,,2026,E,base,binf:us-est-2-3 scipay:us-191029,,"between the 10th percentile and the median (low), public post (high)"
+us,5,79675,112883,year,,2026,E,base,binf:us-est-5 scipay:us-191029,,"between the 10th percentile and the median (low), top of the public post (high)"
+us,10,98920,117079,year,,2026,E,base,binf:us-est-10 scipay:us-191029,,"median (low), supervisor post (high)"
+uk,0,39959,39959,year,,2026,S,base,binf:uk-pay binf:uk-stp,"Health service in England: trainee at band 6 for three years, then clinical scientist at band 7.",
+uk,2-3,39959,39959,year,,2026,S,base,binf:uk-pay binf:uk-stp,,
+uk,5,49387,49387,year,,2026,S,base,binf:uk-pay binf:uk-stp,,
+uk,10,56515,56515,year,,2026,S,base,binf:uk-pay binf:uk-stp,,

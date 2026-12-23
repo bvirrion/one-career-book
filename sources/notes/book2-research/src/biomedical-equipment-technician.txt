@@ -1,0 +1,117 @@
+@title Biomedical equipment technician
+@note Codes (not printed): ISCO-08 3211/7421; UK SOC 2020 3213; US SOC 49-9062; ROME I1305; CNO-11 3129; CBO 9153.
+@note Scope: installs, checks and repairs medical devices. Biomedical engineers, radiographers and makers' design staff are not here; series assembly is the electronics assembler.
+@note Pay: FR S hospital technician; NL A hospital agreement 45--50; ES S health service C1; PT A traders' agreement of Porto; BR E Ebserh technical level; IN E matrix level 4; ID S II/c; SA S class D; US S Veterans Affairs GS; UK S NHS bands.
+@img 0.76 | A monitor is tested in the workshop, before a patient needs it.
+@g The job | Installs, checks and repairs the equipment that hospitals use for their patients. | bioeq:us-tasks, bioeq:fr-sheet
+@g Route in | A technical diploma of two to four years, in medical devices or in electronics. | bioeq:fr-study, bioeq:nl-delt, bioeq:in-dgt
+@g Licence | A registration and a permit in Indonesia; a voluntary register in Britain. | bioeq:id-std, occth:id-str, bioeq:uk-barts
+@g Pay | PAYLINE | auto
+@g Hours | Mostly by day; 43\,\% have an irregular schedule in the US. | bioeq:us-ctx, bioeq:us-va-entry
+@g Status | Employee of a hospital, a maker or a service company. | bioeq:es-title, bioeq:nl-entry, bioeq:id-std
+@sec The job
+T A hospital is full of machines: monitors, pumps, ventilators, scanners. Doctors and nurses use them, and the biomedical equipment technician answers for their being in order. The work includes: | bioeq:us-va, bioeq:us-tasks
+* testing new devices before their first use; | bioeq:us-va, bioeq:uk-nca
+* checking and calibrating them at fixed times; | bioeq:id-std, bioeq:us-tasks
+* finding faults and replacing parts; | bioeq:us-tasks
+* keeping a record for every device; | bioeq:us-tasks, bioeq:fr-work
+* showing the staff how to use them; | bioeq:fr-work, bioeq:us-va
+* helping to choose the next ones. | bioeq:fr-work, bioeq:nl-delt
+
+P A patient made of metal. | A monitor cannot be tested on a sick person. The technician connects it to a small box that plays the patient: it sends out a heartbeat of 60, then 120, and the screen has to show the same. | bioeq:us-va, bioeq:us-tasks
+P Safe to touch. | A device that is wired to a body must not let current through. A special meter checks this each time a device has been opened. | bioeq:us-va, bioeq:in-dgt2
+P The whole life of a device. | It starts with a question: which one should the hospital buy? Then come delivery, the first test, years of checks, repairs, and one day the decision that it is too old. The technician is there each time. | bioeq:us-va, bioeq:es-title, bioeq:nl-delt
+P Devices that talk. | Monitors send their figures to the nurses' station and to the patient's file. So networks, passwords and updates have become part of the trade. | bioeq:us-va, bioeq:fr-work
+P Recalls. | When a maker finds a fault in a series, a warning goes out. The technician looks up how many of these devices the hospital has, finds them, and repairs them or takes them away. | bioeq:us-va, bioeq:uk-nca
+P Less of the simple, more of the difficult. | Beds, scales and lifts leave the hands of French hospital technicians. Imaging and computers take their place. | bioeq:fr-trend
+P Where they work. | In hospitals, with makers and dealers, in service companies and in test institutes. In Britain some look after the dialysis machines of patients at home. | bioeq:es-title, bioeq:id-std, bioeq:uk-sath
+@people
+@sec A working day
+T This is a possible day in the workshop of a hospital with five hundred beds. | bioeq:us-va, bioeq:us-tasks
+P Half past seven. | The computer shows what came in overnight: two pumps, a blood pressure meter, a monitor without a picture. | bioeq:us-va-entry, bioeq:fr-work
+P What cannot wait. | The operating theatre rings. A suction unit has no force. The technician takes a spare one up first, and only then looks for the fault: a cracked hose. | bioeq:uk-barts, bioeq:us-tasks
+P On the ward. | A monitor gives an alarm all the time. Nothing is broken. The cable was plugged into the wrong place, and the technician shows it to the new nurse without making a fuss. | bioeq:us-tasks, bioeq:fr-work
+P The yearly check. | Eight pumps stand in a row. Each one has to deliver exactly the amount that it shows. Seven pass. | bioeq:us-tasks, bioeq:id-std
+P The eighth. | It gives a little too much. Opened, cleaned, adjusted, tested again. | bioeq:us-tasks
+P A delivery. | Two new ventilators arrive. Before they go to intensive care they are unpacked, tested, numbered and entered in the list. | bioeq:us-va, bioeq:uk-nca
+P The maker on the line. | A scanner needs somebody from the maker. The technician describes the fault in English, agrees on a time, and tells the ward. | bioeq:fr-trend, bioeq:fr-sheet
+P Before going home. | What was done is written down for each device. If something happens later, this page will be read first. | bioeq:us-tasks, bioeq:uk-nca
+@sec Routes in
+T Two ways lead here: a course in medical devices, or a course in electronics followed by training in the hospital or with a maker. | bioeq:fr-study, bioeq:es-sas, bioeq:uk-nca
+@route Electronics\\technician | Secondary\\school | Training by hospital\\and makers | Course in\\medical devices | Biomedical\\equipment technician | Senior\\technician | Application\\specialist | From electronics to medicine, or both from the start. | bioeq:fr-study, bioeq:es-jobs, bioeq:uk-nca
+@rt
+France | diploma in biomedical technology or electronics (BTS, vocational bachelor, title TSIBH) & 2--3 y & \loc{baccalauréat} | bioeq:fr-study
+Netherlands | \loc{Technicus Engineering / Medisch Technicus} (mbo level 4) & 4 y & vmbo diploma, or mbo level 2 or 3 | bioeq:nl-delt, bioeq:nl-entry
+Spain | \loc{Técnico Superior en Electromedicina Clínica} & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses | bioeq:es-title, ltec:es-lacc
+Portugal | \loc{cursos profissionais} in electronics (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | \loc{Técnico em Equipamentos Biomédicos} & \num{1250} h & secondary school | bioeq:br-ifb
+India | ITI trade \loc{Technician Medical Electronics} & 2 y & class 10 with science and mathematics | bioeq:in-dgt
+Indonesia | \loc{Diploma III Teknologi Elektro-medis} & \nodata & secondary school; registration afterwards | bioeq:id-d3, bioeq:id-std, occth:id-str
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | two-year degree, or military training & 2 y (degree) & high-school diploma | bioeq:us-edu, bioeq:us-va-entry
+United Kingdom | higher national certificate in electronics, or NHS training programme & 3 y (programme) & 5 GCSEs and 2 A levels (programme) | bioeq:uk-nca, bioeq:uk-ncs
+
+P The Netherlands: the body too. | Students learn how the body works, and not only the device. Placements last ten weeks in each of the first two years and twenty in each of the last two. Three hospitals pay back the price of the special certificate, about \eur{850}, to those who stay a year. | bioeq:nl-delt, bioeq:nl-cost
+P Brazil: a course born of need. | In the 1990s a ministry estimated that 20 to 40\,\% of the country's medical equipment stood still, for want of repair, parts or somebody to install it. The state then began to pay for courses. | bioeq:br-hist
+P India: up to intensive care. | The first year is electronics. In the second come hospital wiring, dental chairs, X-ray and the devices of the intensive care unit. | bioeq:in-dgt2, bioeq:in-dgt
+P Spain: another way in. | The Andalusian health service also accepts other electronics titles with a certificate for medical devices, or three years of experience in the work. | bioeq:es-sas
+P The United States: from the forces. | The Department of Veterans Affairs accepts the military course for equipment technicians beside the college degree. | bioeq:us-va-entry
+P Britain: earn and study. | On the training programme of the health service people without a degree are employed for three years while they study for one. Technologists who already work there can apply too. | bioeq:uk-ncs
+P The first year. | Simple devices come first, such as pumps and blood pressure meters. Then makers' courses open one family of devices after another. A hospital in the north of England takes beginners at a lower grade, with a written plan to reach the next one. | bioeq:uk-nca, bioeq:uk-barts, bioeq:uk-sath
+P Moving between countries. | The devices are the same everywhere, and so is the English of the manuals. Indonesia asks for its own registration and permit, and public hospitals for a diploma they know. | bioeq:id-std, occth:id-str, bioeq:fr-trend, bioeq:es-sas
+
+@sec How selective it is, and where to study
+T Few schools teach the trade. Where one does, places can be scarce. | bioeq:br-ifb, bioeq:in-dgt
+@st
+France | \loc{lycées}, universities, schools of biomedical technology & \nodata | bioeq:fr-study
+Netherlands | mbo colleges & right to a place for those registered by 1 April; the course starts only with enough students | elec:nl-toelating, bioeq:nl-entry
+Spain | vocational training centres & \nodata | bioeq:es-title
+Portugal | vocational schools & diploma of the 9th year | elec:pt-cp
+Brazil | about six technical schools & 22.7 applicants for a place in Brasília; drawn by lot | bioeq:br-ifb
+India | industrial training institutes & 24 places in each class | bioeq:in-dgt
+Indonesia | health colleges & \nodata | bioeq:id-d3
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | community colleges, the armed forces & \nodata | bioeq:us-va-entry, bioeq:us-edu
+United Kingdom | the health service with a university; colleges & grades 9 to 4 in English, mathematics and a science | bioeq:uk-ncs
+
+@sec Pay by experience
+M Six countries are public scales on which such technicians are paid, or could be: France, Spain, Indonesia, Saudi Arabia, the United States and Britain (\textsf{S}). For France the grade is named by the ministry, for the United States and Britain by job notices; for Spain it is the table of one region, and for Saudi Arabia the class is assumed. The Netherlands is the hospital agreement, with the group assumed, and Portugal a trade agreement with grades for this very job, though not for public hospitals (\textsf{A}). Brazil and India are estimated from the pay of hospital technicians and of central government posts (\textsf{E}). | bioeq:fr-sheet, bioeq:fr-tsh, bioeq:es-place, audio:es-est-0, occth:id-2c, indpay:sa-d, indpay:sa-def, bioeq:us-va-pay, occth:uk-b5, bioeq:uk-nca, bioeq:nl-place, dopt:nl-fwg45, slt:nl-fwg50, bioeq:pt-porto, lpn:br-ebserh, bioeq:in-place, indpay:in-l4
+@pay biomedical equipment technicians
+P The United States: a wide range. | The median was \usd{61660} in 2025. One in ten earned less than \usd{38490}, and one in ten more than \usd{98280}. | bioeq:us-oes
+P Grade by grade. | The notice of the Department of Veterans Affairs shows how pay can climb: from \usd{40948} at the first grade to \usd{78487} at the fourth, and up to \usd{102039} there. | bioeq:us-va-pay
+P Britain: London pays more. | The same band began at \gbp{32073} near Manchester and at \gbp{37259} in London. | bioeq:uk-nca, bioeq:uk-barts
+P France: slow at first. | The first steps of the scale lie below the minimum wage, which is then paid. After ten years the basic pay is \eur{2170.95} a month. Hospital staff receive a supplement of \eur{183} net. | bioeq:fr-tsh, minw:fr-smic, nurse:fr-cti
+P Portugal: a scale of its own. | The agreement for traders around Porto counts the years: \eur{1030} a month at first, \eur{1145} after four. Two higher grades and the head of the workshop, with \eur{1445}, follow. | bioeq:pt-porto
+P What experience changes. | It changes the devices. A beginner checks pumps; a senior technician looks after ventilators, dialysis or imaging, and leads others. | bioeq:uk-sath, bioeq:us-va, bioeq:es-jobs
+@sec Working conditions
+* \textbf{Exact.} Extremely important for 73\,\% of the US group. | bioeq:us-ctx
+* \textbf{Among people.} 64\,\% are in contact with others almost all the time. | bioeq:us-ctx
+* \textbf{On the road.} 45\,\% are in a vehicle every day. | bioeq:us-ctx
+* \textbf{Indoors.} 88\,\% work in heated or cooled rooms every day. | bioeq:us-ctx
+* \textbf{The week.} 40 hours for 62\,\%, more for 28\,\%. | bioeq:us-ctx
+
+P What is hard. | Somebody is waiting. A device that fails in the operating theatre has to be replaced at once, and the technician has to stay calm among people who are not. 35\,\% of the US group say that a mistake could be extremely serious. | bioeq:us-ctx, bioeq:uk-barts
+P Near the patients. | Repairs on the ward happen beside a bed. That asks for clean hands, a low voice and respect. | bioeq:uk-barts
+P The dangers. | Used devices can carry germs, X-ray sets give off radiation, and power supplies hold a charge. 23\,\% of the US group meet dangerous conditions every day, and another 33\,\% every week. | bioeq:us-ctx, bioeq:fr-sheet, bioeq:in-dgt2
+P Hospital or maker? | A hospital technician knows many kinds of device and stays in one house, or in a few. A maker's technician knows one family of devices very well and travels from hospital to hospital. | bioeq:es-title, bioeq:us-ctx, bioeq:us-va-entry
+P Evenings and weekends. | A hospital never closes. Many workshops keep daytime hours, but one in London asks for work on any of the seven days. | bioeq:us-va-entry, bioeq:uk-barts
+P When something has gone wrong. | After an accident with a device it is locked away and examined. The technician's records show whether it had been checked. | bioeq:uk-nca, bioeq:us-tasks
+P Four eyes. | A Brazilian course plan argues that a hospital needs at least two technicians, so that one can check the work of the other. | bioeq:br-hist
+P Always new devices. | Makers offer courses, and hospitals send their technicians to them. In France technical English is asked for, written and spoken. | bioeq:uk-barts, bioeq:fr-trend
+P What it takes. | Interest in electronics and in people, order, and the honesty to say that a device is not safe, even when everybody needs it. | bioeq:uk-barts, bioeq:us-ctx, bioeq:us-tasks
+P Jobs. | The United States have \num{71800} medical equipment repairers. The number should grow by 7\,\% or more until 2035, much faster than the average, with \num{8200} openings a year. | bioeq:us-emp
+P Why the number grows. | Spanish planners expect more demand as people live longer, and more care at a distance. | bioeq:es-trend
+@sec Where it leads
+P Head of the workshop. | The French ministry names two moves inside the field: head of biomedical maintenance, and adviser in biomedical engineering. | bioeq:fr-next
+P One family of devices. | Imaging, dialysis or anaesthesia can become a speciality, often with a maker. | bioeq:fr-trend, bioeq:uk-sath, bioeq:es-jobs
+P Application specialist. | Makers need people who show doctors and nurses how to use a new device. | bioeq:es-jobs
+P Sales and advice. | Product specialists and technical advisers also come from the trade. | bioeq:es-jobs
+P Clinical engineer. | With a degree the way is open to development and research. In Britain experienced engineers reach \gbp{75000}. | bioeq:uk-ncs
+P Out of the hospital. | The same knowledge serves the maintenance of electrical systems and automation in other buildings. | bioeq:fr-next
+@map Electronics\\technician | Biomedical\\technician | Senior\\technician | Head of\\maintenance | ~Application\\specialist | ~Clinical\\engineer | ~Technical\\adviser | ~Automation\\maintenance | 2 y | 5 y | 5 y | 4 y | 4 y | 5 y | 3 y | biomedical equipment technicians | bioeq:fr-next, bioeq:es-jobs, bioeq:uk-ncs
+@sec Related careers
+R Electronics technician (\cref{ch:electronics-technician}): repairs the same kind of boards, far from any patient.
+R Instrumentation technician (\cref{ch:instrumentation-technician}): calibrates the instruments of a plant.
+R Mechatronics and robotics technician (\cref{ch:mechatronics-technician}): looks after machines that move.
+R Quality technician (\cref{ch:quality-technician}): works with test records in the factory of the maker.
+R Radiographer: uses the scanners, and has a chapter in another book of the series.

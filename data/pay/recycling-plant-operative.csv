@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,recyc:fr-est-0 recyc:fr-bts,,"INSEE 2023, unit 684B, median band of ages 19--22"
+fr,2-3,28000,29999,year,,2023,E,base,recyc:fr-est-2-3 recyc:fr-bts,,"INSEE 2023, unit 684B, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,recyc:fr-est-5 recyc:fr-bts,,"INSEE 2023, unit 684B, median band of ages 23--26"
+fr,10,28000,29999,year,,2023,E,base,recyc:fr-est-10 recyc:fr-bts,,"INSEE 2023, unit 684B, median band of ages 27--30"
+nl,0,2768,2768,month,12,2025,A,base,recyc:nl-geo,"Agreement for waste firms, Services part, table of April 2025, scale B, where it puts sorting workers; one step a year is assumed; the scale ends after five.","scale B, step 2"
+nl,2-3,2897,2943,month,12,2025,A,base,recyc:nl-geo,,"scale B, steps 4 and 5"
+nl,5,2943,2943,month,12,2025,A,base,recyc:nl-geo,,"scale B, last step"
+nl,10,2943,2943,month,12,2025,A,base,recyc:nl-geo,,"scale B, last step"
+es,0,17196.08,17196.08,year,,2026,A,base,recyc:es-boe,"National agreement for recovery and recycling, table of 2026: a labourer at entry, then a worker with a trade of the yard; 5\,\% on base pay after five years and 10\,\% after ten; the change of post is assumed.",labourer
+es,2-3,17317.82,17317.82,year,,2026,A,base,recyc:es-boe,,skilled worker
+es,5,18090.94,18090.94,year,,2026,A,base,recyc:es-boe recyc:es-ant,,"skilled worker, five years"
+es,10,18864.05,18864.05,year,,2026,A,base,recyc:es-boe recyc:es-ant,,"skilled worker, ten years"
+pt,0,984.9,984.9,month,14,2026,A,base,recyc:pt-arm elec:pt-14,"Agreement of the public water and waste company of Madeira, 2026, operational assistant; the levels over the years are assumed; 4.09 euros for every day of sorting come on top; 14 payments.",level 1
+pt,2-3,984.9,1014.9,month,14,2026,A,base,recyc:pt-arm elec:pt-14,,levels 1 to 2
+pt,5,1014.9,1014.9,month,14,2026,A,base,recyc:pt-arm elec:pt-14,,level 2
+pt,10,1044.9,1044.9,month,14,2026,A,base,recyc:pt-arm elec:pt-14,,level 3
+br,0,2276.57,2276.57,month,13,2026,A,base,recyc:br-ter recyc:br-terv elec:br-13,"Agreement for public cleaning in Teresina, 2026, general services at the landfill, with 40\,\% for unhealthy work, one sum whatever the years; 13 payments.","general services, with 40\,\%"
+br,2-3,2276.57,2276.57,month,13,2026,A,base,recyc:br-ter recyc:br-terv elec:br-13,,"general services, with 40\,\%"
+br,5,2276.57,2276.57,month,13,2026,A,base,recyc:br-ter recyc:br-terv elec:br-13,,"general services, with 40\,\%"
+br,10,2276.57,2276.57,month,13,2026,A,base,recyc:br-ter recyc:br-terv elec:br-13,,"general services, with 40\,\%"
+in,0,14690,14690,month,12,2026,S,base,minw:in-clean,"Legal minimum in the central government's sphere for sweeping and cleaning outside the larger cities, October 2026.","565 rupees a day, 26 days"
+in,2-3,14690,14690,month,12,2026,S,base,minw:in-clean,,the same minimum
+in,5,15585,15585,month,12,2026,E,base,recyc:in-est-5 minw:in-clean indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,18067,18067,month,12,2026,E,base,recyc:in-est-10 minw:in-clean indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,5252909,5252909,month,12,2026,S,base,roadt:id-tan2,"Sector minimum of 2026 of the district of Tangerang, near Jakarta, which names the recovery of materials, at entry.",
+id,2-3,5418000.0,5418000.0,month,12,2026,E,base,recyc:id-est-2-3 roadt:id-tan2 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,5589000.0,5589000.0,month,12,2026,E,base,recyc:id-est-5 roadt:id-tan2 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,6134000.0,6134000.0,month,12,2026,E,base,recyc:id-est-10 roadt:id-tan2 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3000,3000,month,12,2026,S,base,indpay:sa-a indpay:sa-def,"Basic pay of a Saudi government wage earner of class A (an unskilled worker, the lowest group), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3250,3375,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+sa,5,3625,3625,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+sa,10,4250,4250,month,12,2026,S,base,indpay:sa-a indpay:sa-def,,
+us,0,31270,31270,year,,2025,E,base,recyc:us-est-0 recyc:us-oes,"Wages of hand labourers and material movers in May 2025, the group that takes in recycling workers.",the 10th percentile
+us,2-3,36090,36090,year,,2025,E,base,recyc:us-est-2-3 recyc:us-oes,,the 25th percentile
+us,5,38160,38160,year,,2025,E,base,recyc:us-est-5 recyc:us-oes,,half-way from the 25th percentile to the median
+us,10,40240,40240,year,,2025,E,base,recyc:us-est-10 recyc:us-oes,,the median
+uk,0,24780.0,24780.0,year,,2026,E,base,recyc:uk-est-0 recyc:uk-ncs recyc:uk-ncs minw:uk-nlw,From the legal minimum of 2026 for 37.5 hours a week to the figure of the careers service for experienced workers; its figure for starters is below that minimum and is not used.,legal minimum of 12.71 an hour for 37.5 hours a week
+uk,2-3,26080.0,26080.0,year,,2026,E,base,recyc:uk-est-2-3 recyc:uk-ncs recyc:uk-ncs minw:uk-nlw,,a quarter of the way from the first to the last step
+uk,5,27390.0,27390.0,year,,2026,E,base,recyc:uk-est-5 recyc:uk-ncs recyc:uk-ncs minw:uk-nlw,,half-way from the first to the last step
+uk,10,30000,30000,year,,2026,G,base,recyc:uk-ncs,,"the careers service, experienced"

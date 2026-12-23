@@ -1,0 +1,112 @@
+@title Truck and bus mechanic
+@note Codes (not printed): ISCO-08 7231; UK SOC 2020 5231; US SOC 49-3031; CNO-11 7401; ROME I1604; KldB 25212.
+@note Scope: lorries, trailers, buses and coaches, in a dealer's workshop, a depot or a public fleet. Tractors and building machines have chapters of their own.
+@note Pay: FR A car trade 2026; NL A motor trade 2026; ES A Madrid metal 2026; PT A road haulage 2026; BR S+E Paraná group IV; IN S+E TGSRTC; ID S/E Surakarta; SA S class C; US E 49-3031; UK S four public bodies.
+@img 0.76 | A lorry that stands still earns nothing, and its driver knows it.
+@g The job | Keeps lorries, trailers and buses safe and on the road. | trubu:uk-tasks, trubu:uk-kind
+@g Route in | An apprenticeship of about three years, or a course of one to two years. | trubu:uk-route, trubu:in-iti, veh:fr-cap
+@g Licence | None to start; a lorry licence for some posts. | trubu:uk-kind, trubu:uk-syfr
+@g Pay | PAYLINE | auto
+@g Hours | 35 to 50 a week, with shifts, nights and on-call weeks. | trubu:uk-hours, trubu:uk-sfrw
+@g Status | Employee of a dealer, a haulier, a bus company or a public fleet. | trubu:uk-kind, veh:in-tgse
+@sec The job
+T Whatever is on a shelf or at a bus stop has come on big wheels. The mechanic keeps those wheels turning, and stops them when they are not safe. The work holds: | trubu:uk-tasks, trubu:uk-kind
+* service at fixed dates, from oil to batteries; | trubu:us-tasks, trubu:uk-tasks
+* brakes: checked, adjusted, relined; | trubu:us-tasks
+* steering, axles and wheel bearings; | trubu:us-tasks
+* engines, gearboxes and clutches taken apart; | trubu:us-tasks
+* lights, panels and wiring; | trubu:us-tasks
+* breakdowns beside the road. | trubu:uk-tasks
+
+P An inspection with a date. | British lorries and buses have more than a yearly test. Between two tests they come in for safety inspections, at intervals the operator has promised to the state. A tipping trailer with hard work may come every six weeks. So should most vehicles of twelve years and older. | trubu:uk-insp
+P Brakes every time. | Every such inspection should judge the brakes: on a roller tester, with an electronic monitor, or with a meter that measures how fast the vehicle slows down. | trubu:uk-brake
+P The nuts, twice. | After a wheel has been off, its nuts are checked a second time, half an hour later or after 40 to 80 kilometres. That second check is written down as well. | trubu:uk-nuts
+P The signature. | The report names the inspector, every defect and the person who repaired it. Then somebody signs that the vehicle is safe and roadworthy. The paper is kept for at least fifteen months. | trubu:uk-rec
+P Off the road. | A vehicle that may not drive gets a note in its file with the date and the reason. Until that note is lifted, nobody takes it out. | trubu:uk-vor
+P More than a truck. | French mechanics for commercial vehicles also look after what is mounted on them: tail lifts, concrete mixers, loading cranes. Hydraulics is part of the trade. | trubu:fr-post, trubu:uk-tasks
+P The driver's eyes. | At least once in 24 hours of service somebody walks around the vehicle and checks it. What the driver reports in the evening is on the mechanic's sheet in the morning. | trubu:uk-walk
+P Changing engines for batteries. | The French trade already counts conversion kits among the work: the combustion parts come out, and brakes and air conditioning are adapted to an electric drive. The mechanic does it with the power off. | trubu:fr-post
+P Who employs them. | Hauliers, bus companies, airports, rental firms, dealers, and the state. The Scottish fire service alone runs about 850 heavy vehicles from four workshops. | trubu:uk-kind, trubu:uk-sfrw
+@people
+@sec A working day
+T This is a possible night in the depot of a city bus company in Hyderabad. | veh:in-tgse
+P Ten in the evening. | The last buses roll in, warm and dusty. Each driver drops a sheet in the box. Most say nothing to report. One says: pulls to the left. | trubu:uk-walk
+P Over the pit. | The mechanic goes down with a lamp. Overhead hang the axle, the air lines and a strip of somebody's scarf. | trubu:us-tasks
+P To the left. | One brake is hot, the other three are cool. A lining has worn thin, and a spring behind it is broken. Both sides get new parts, so that they pull alike. | trubu:us-tasks
+P Tea. | The welder has saved a chair. Outside, a boy hoses the windows of forty buses. | veh:in-tgse
+P The one that will not start. | Batteries good, lights good. A handheld computer blames a sensor. The mechanic listens instead, hears a pump sucking air, and tightens a clip. | trubu:us-tasks
+P Round the yard. | A test drive between parked buses, straight on, and stop. This time it stops straight. | trubu:us-tasks
+P Four in the morning. | The wheel nuts once more, then a name under the report. The first driver is already adjusting the mirror. | trubu:uk-nuts, trubu:uk-rec
+@sec Routes in
+T Engines, electricity and measuring come in the course for cars too. Air brakes are added for heavy vehicles. | veh:fr-cap, trubu:in-cont, veh:nl-bas
+@route Work as a\\car mechanic | Secondary\\school | Vocational\\course | Extra training\\in the firm | Truck and bus\\mechanic | Inspector or\\specialist | Workshop\\manager | One way starts at school, the other in a garage for cars. | trubu:uk-route, trubu:uk-next, trubu:uk-irtec
+@rt
+France & \loc{CAP Maintenance des véhicules}, option road transport & 2 y & lower secondary school | veh:fr-cap, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, basic then all-round technician of vehicles & 1--2 y, then 2--3 y & \loc{vmbo} diploma for the second level | veh:nl-bas, veh:nl-all
+Spain & \loc{Técnico en Electromecánica de Vehículos Automóviles} & \num{2000} h & lower secondary certificate | veh:es-em, elec:es-cut-and25
+Portugal & car mechatronics technician, level 4, for light vehicles; then in the firm & 180 credit points & \nodata | veh:pt-tma, veh:pt-ant
+Brazil & apprenticeship for diesel vehicles, or a course for heavy road vehicles & 960--\num{1600} h, or 400 h & 18 to 24 years for the apprenticeship | veh:br-app, indrt:br-fic-pesado
+India & trade certificate Mechanic Diesel (ITI) & 1 y & tenth class with science and mathematics | trubu:in-iti
+Indonesia & vocational secondary school (SMK), heavy equipment or light vehicles & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school | elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire with a high-school diploma, then long training on the job & \nodata & high-school diploma as a rule | bls:diesel-service-technicians-and-mechanics
+United Kingdom & apprenticeship (level 3) & about 3 y & usually 5 GCSEs | trubu:uk-route
+
+P Scotland: a council that trains. | A council in the south-west took a trainee for its heavy vehicles in 2026. The notice lists hydraulics, welding, electrics, road machines and electric vehicles, with time at college, and asks for school passes and curiosity rather than for a certificate. | trubu:uk-dg, trubu:uk-dgl
+P India: one year, 24 to a class. | Trainees measure, strip and rebuild a diesel engine, and trace the parts of hydraulic and air brakes. Of the hours, 150 are spent in a real workshop. | trubu:in-iti, trubu:in-cont
+P Telangana: 589 places at once. | In 2025 the state bus company asked for 743 workshop workers, 589 of them mechanics. It wanted a trade certificate and an age of 18 to 30, a limit then raised by twelve years. | veh:in-tgse
+P France: choose the big ones. | The \loc{CAP} has an option for road transport. In the workshop the new mechanic gets vehicles ready for their periodic checks with a checklist. The specialist, three steps higher, looks for the fault as well. | veh:fr-cap, veh:fr-rnq, trubu:fr-post
+P Denver: paid by the test. | In the region's bus company a mechanic climbs the pay steps by passing certifications, six out of nine. A master mechanic needs all nine. Each one means a written test and a task done by hand. | trubu:us-rtd
+P From cars to lorries. | Some British employers take a car mechanic and teach the rest. The army and the air force train mechanics as well. | trubu:uk-route
+P Permission to inspect. | Those who sign British safety inspections are strongly advised to hold an accreditation. For vehicles with batteries or gas, training about the dangers comes first. | trubu:uk-irtec
+P Moving between countries. | The guide to inspections and its accreditation are British. Whoever moves has to learn the rules of the next country. | trubu:uk-irtec, trubu:uk-syfr
+@sec How selective it is, and where to study
+T The schools ask little at the door. Some fleets ask for more. A British fire service wanted a level 3 certificate, a lorry licence, and a place in the call-out rota. | trubu:uk-syfr, trubu:in-iti
+@st
+France & vocational schools and apprentice centres & lower secondary school | veh:fr-cap, stappr:fr-app-age
+Netherlands & \loc{mbo} schools, or four days a week in a firm & \loc{vmbo} diploma for the second level | veh:nl-all, veh:nl-bbl
+Spain & vocational schools & lower secondary certificate | veh:es-em, elec:es-cut-and25
+Portugal & training centres of the car industry & \nodata | veh:pt-tma
+Brazil & technical institutes, and firms with apprentices & 18 to 24 years for the apprenticeship | veh:br-app, indrt:br-fic-pesado
+India & industrial training institutes, 24 to a class; 589 places in one bus company & tenth class; a trade certificate for the bus company | trubu:in-iti, veh:in-tgse
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school | elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & dealers, hauliers, bus companies & high-school diploma as a rule | bls:diesel-service-technicians-and-mechanics, trubu:us-rtd
+United Kingdom & firms with a training provider; councils; the army and the air force & usually 5 GCSEs | trubu:uk-route, trubu:uk-dg
+
+@sec Pay by experience
+M France is the agreement of the car trade, which has steps for lorry mechanics; the Netherlands the same trade; Spain the metal agreement of Madrid; Portugal the workshops of the hauliers (\textsf{A}). Brazil is a regional minimum wage, India the scale of a state bus company, Indonesia the minimum wage of one city, and Saudi Arabia a public scale (\textsf{S}). Britain is what three public bodies offered for the post (\textsf{S}). The United States is estimated from a survey (\textsf{E}). | veh:fr-sal, veh:nl-tab, indpay:es-met-g4, veh:pt-ant, indpay:br-pr-4, veh:in-tgs, veh:id-sol, indpay:sa-c, trubu:uk-dg, trubu:uk-sfrs, trubu:uk-syf, trubu:us-oes
+@pay truck and bus mechanics
+P Britain: trainee to top of the grade. | A trainee in Dumfries started at \gbp{26187}. A trained mechanic of the Scottish fire service gets up to \gbp{34472}, and in South Yorkshire the grade ends at \gbp{39152}. | trubu:uk-dg, trubu:uk-sfrs, trubu:uk-syf
+P Britain: paid to be woken. | The fire service in Buckinghamshire offered up to \gbp{46880}, with guaranteed overtime and a tool allowance inside. On-call weeks came on top: \gbp{352}, one week in seven. | trubu:uk-bf
+P United States: big vehicles, bigger pay. | The median is \usd{61770}, against \usd{50620} for car mechanics. In local government, with its buses and refuse lorries, it is \usd{71460}. | bls:diesel-service-technicians-and-mechanics, bls:automotive-service-technicians-and-mechanics
+P Denver: money for spanners. | Mechanics who bring their own tools get an allowance every year, \usd{540} in the first year of the agreement. Special tools come from the company. | trubu:us-rtdt
+P India: a long scale. | The workshop scale of the Telangana bus company runs from \num{16550} to \num{45030} rupees a month, before allowances. Drivers start higher, at \num{20960}. | veh:in-tgs
+P France: twelve steps. | A maintenance mechanic for lorries enters at step 3, \eur{1936} a month. A specialist stands on step 6, a confirmed one on step 9. These are minimum rates. | veh:fr-sal, veh:fr-rnq
+@sec Working conditions
+T The figures come from US bus and truck mechanics who were asked about their work. | trubu:us-ctx
+* \textbf{Fumes and oil.} 85\,\% meet them every day. | trubu:us-ctx
+* \textbf{Noise.} 81\,\% have it daily. | trubu:us-ctx
+* \textbf{Tight places.} 67\,\% work in cramped or awkward positions every day. | trubu:us-ctx
+* \textbf{Bent backs.} 59\,\% bend or twist almost all the time. | trubu:us-ctx
+* \textbf{Small wounds.} 49\,\% have cuts or burns daily. | trubu:us-ctx
+
+P Answering for others. | 72\,\% carry very high responsibility for the safety of other people. A badly mended brake concerns everybody on board. | trubu:us-resp
+P Halls without heating. | 74\,\% work every day in a hall without heating or cooling, and half go outside daily as well. | trubu:us-ctx
+P Tyres like bombs. | The side of a normal lorry tyre holds back a force of more than 34 tonnes. It is filled from a distance, because people have died beside a tyre that burst. | veh:uk-tyr
+P Under a raised vehicle. | In British vehicle repair most deaths happen when a badly supported vehicle comes down on somebody. | veh:uk-hse
+P Nights and weekends. | British pages speak of 40 to 50 hours a week on a rota. The Scottish fire service has 35 hours in shifts, and an on-call week every six or eight weeks. | trubu:uk-hours, trubu:uk-sfrw
+P Rarely alone. | Nine in ten talk with colleagues every day. | trubu:us-resp
+P Jobs. | The United States had \num{316000} of these mechanics in 2025. Growth of 3 to 4\,\% is expected by 2035, with \num{24400} openings a year. | trubu:us-emp
+P What it takes. | Care with small print and heavy parts, a head for faults, and the courage to keep a full bus in the yard. | trubu:uk-tasks, trubu:uk-vor
+@sec Where it leads
+P Inspector. | Looks for what others have missed, and signs for it. | trubu:uk-irtec, trubu:uk-rec
+P Specialist or master mechanic. | Takes engines, gearboxes or electronics that defeat the rest of the shift. In Denver this post asks for nine certifications out of nine. | trubu:us-rtd
+P Workshop manager. | Plans the inspections of a fleet, orders the parts and answers for the files. Some later run a whole dealership. | trubu:uk-next, trubu:uk-insp
+P Other machines. | Forklifts, road machines and fire engines need the same hands. | trubu:uk-kind, trubu:uk-dgl
+@map Car mechanic\\or trainee | Truck and bus\\mechanic | Inspector or\\specialist | Workshop\\manager | ~Heavy equipment\\mechanic | ~Vehicle\\electrician | ~Lorry\\driver | ~Trainer | 2 y | 5 y | 5 y | 1 y | 1 y | 1 y | 3 y | truck and bus mechanics | trubu:uk-next, trubu:uk-route
+@sec Related careers
+R Car mechanic (\cref{ch:car-mechanic}): the same faults, on wheels that one person can lift.
+R Tyre technician (\cref{ch:tyre-technician}): meets the same lorries, often beside the motorway.
+R Lorry driver: writes the sheet that the mechanic reads.
+R Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): also keeps machines running at night, but they stay in one place.

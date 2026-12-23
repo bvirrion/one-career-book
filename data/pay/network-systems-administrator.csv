@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,35000,40000,year,,2026,G,base,netadm:fr-g-0,"Recruiter's guide, Paris region, fixed pay: 0--2, 2--5, 5--10, 10--15+ years.",
+fr,2-3,40000,45000,year,,2026,G,base,netadm:fr-g-2,,
+fr,5,45000,55000,year,,2026,G,base,netadm:fr-g-5,,
+fr,10,56000,70000,year,,2026,E,base,netadm:fr-est-10 netadm:fr-g-10,,developer pay here $\times$ the same French guide's ratio of this job to developers at 5--10 years (an estimate built on an estimate); the guide gives only a floor at 10--15 years
+nl,0,2806,3379,month,12,2026,R,base,netadm:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of the occupation, all ages (38-hour week, without holiday allowance).",
+nl,2-3,3000,3670,month,12,2026,E,base,netadm:nl-est-2-3,,geometric mean of the entry and 5-year figures
+nl,5,3211,3985,month,12,2026,R,base,netadm:nl-wi,,
+nl,10,5747,5747,month,12,2025,O,base,netadm:nl-cbs,,
+es,0,35000,40000,year,,2026,G,base,netadm:es-g-1,"Systems administrators, recruiter's guide: 1--3 (entry and 2--3 years), 4--7, 8+ years in the post.",
+es,2-3,35000,40000,year,,2026,G,base,netadm:es-g-1,,
+es,5,40000,55000,year,,2026,G,base,netadm:es-g-4,,
+es,10,55000,65000,year,,2026,G,base,netadm:es-g-8,,
+pt,0,28750,28750,year,,2025,R,base,netadm:pt-r-0,"Survey averages, sysadmin engineers: under 3 (entry and 2--3 years), 3 to 6, over 6 years.",
+pt,2-3,28750,28750,year,,2025,R,base,netadm:pt-r-0,,
+pt,5,32500,32500,year,,2025,R,base,netadm:pt-r-5,,
+pt,10,41129,41129,year,,2025,R,base,netadm:pt-r-10,,
+br,0,4250,4250,month,13,2026,E,base,netadm:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
+br,2-3,5420,5420,month,13,2026,E,base,netadm:br-est-2-3,,official average x US growth of the career from 5 years to this point
+br,5,6417.23,6417.23,month,13,2026,O,base,netadm:br-caged,,
+br,10,8760,8760,month,13,2026,E,base,netadm:br-est-10,,official average x US growth of the career from 5 years to this point
+in,0,438000,965000,year,,2025,E,base,netadm:in-est-0,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio (an estimate built on an estimate)
+in,2-3,577000,1270000,year,,2025,E,base,netadm:in-est-2-3,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio
+in,5,950000,1900000,year,,2025,E,base,netadm:in-est-5,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio
+in,10,2400000,3230000,year,,2025,E,base,netadm:in-est-10,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio
+id,0,3325700,3325700,month,12,2026,S,base,netadm:id-pns netadm:id-tf,Government computer staff (Pranata Komputer) with a degree: basic pay plus the functional allowance; the agency's performance allowance is not included. Private pay is not published by experience.,
+id,2-3,3413500,3413500,month,12,2026,S,base,netadm:id-pns netadm:id-tf,,
+id,5,3504000,3629300,month,12,2026,S,base,netadm:id-pns netadm:id-tf,,
+id,10,3930500,4493900,month,12,2026,S,base,netadm:id-pns netadm:id-tf,,
+sa,0,13800,20800,month,12,2025,E,base,netadm:sa-est-0,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio
+sa,2-3,13800,20800,month,12,2025,E,base,netadm:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio
+sa,5,17100,26600,month,12,2025,E,base,netadm:sa-est-5,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio
+sa,10,22100,34300,month,12,2025,E,base,netadm:sa-est-10,,developer pay here $\times$ Spanish recruiter (systems administrator to Java developer) ratio (an estimate built on an estimate)
+us,0,73658,73658,year,,2026,G,base,netadm:us-g-0,"Systems administrators, averages by level of a salary-data firm: 0--2, 2--4, 4--7, 7--10 years.",
+us,2-3,93831,93831,year,,2026,G,base,netadm:us-g-2,,
+us,5,111137,111137,year,,2026,G,base,netadm:us-g-5,,
+us,10,151739,151739,year,,2026,G,base,netadm:us-g-10,,
+uk,0,30000,30000,year,,2026,G,base,netadm:uk-pay,"Entry: the national careers service's starter salary for network engineers, whole UK; then a recruiter's London bands for network administrators: 0--3, 3--5, 5+ years.",
+uk,2-3,45000,50000,year,,2026,G,base,netadm:uk-g-3,,
+uk,5,50000,60000,year,,2026,G,base,netadm:uk-g-5,,
+uk,10,60000,70000,year,,2026,G,base,netadm:uk-g-10,,

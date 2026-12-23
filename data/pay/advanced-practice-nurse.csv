@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2215.25,2215.25,month,12,2026,S,base,apn:fr-grid apn:fr-dur apn:fr-steps nurse:fr-point,"Public hospitals, advanced practice nurses' first grade, steps 1/2/3/5 (after 0, 2, 4, 8 years), no promotion.",
+fr,2-3,2353.09,2353.09,month,12,2026,S,base,apn:fr-dur apn:fr-steps,,
+fr,5,2490.93,2490.93,month,12,2026,S,base,apn:fr-dur apn:fr-steps,,
+fr,10,2771.53,2771.53,month,12,2026,S,base,apn:fr-dur apn:fr-steps,,
+nl,0,4246,4246,month,12,2026,A,base,apn:nl-fwg60 apn:nl-vs nurse:nl-periodiek,"Hospital agreement, group 60 (the lower of a salary guide's groups 60--65), one step a year, August 2026.",
+nl,2-3,4824,4824,month,12,2026,A,base,apn:nl-fwg60 nurse:nl-periodiek,,
+nl,5,5211,5211,month,12,2026,A,base,apn:nl-fwg60 nurse:nl-periodiek,,
+nl,10,5958,5958,month,12,2026,A,base,apn:nl-fwg60 nurse:nl-periodiek,,
+es,0,36504.92,36504.92,year,,2026,S,base,apn:es-spec,"Balearic Islands health service, specialist nurse (A2 level 22), 14 payments, 2026.",
+es,2-3,37100,37100,year,,2026,S,base,midw:es-est-2-3,,
+es,5,37100,37100,year,,2026,S,base,midw:es-est-5,,
+es,10,38300,38300,year,,2026,S,base,midw:es-est-10,,
+pt,0,1920.20,1920.20,month,14,2026,S,base,nurse:pt-levels nurse:pt-tru-24 nurse:pt-14,"Public nursing career, specialist nurse, first position, 14 payments.",
+pt,2-3,1920.20,1920.20,month,14,2026,S,base,nurse:pt-levels occth:pt-pos1 nurse:pt-tru-24 nurse:pt-14,,
+pt,5,26900,26900,year,,2026,E,base,midw:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,29900,29900,year,,2026,E,base,midw:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,5215.39,5215.39,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,"Federal universities' career of technical and administrative staff (PCCTAE), nurse (\loc{enfermeiro}), the specialist nurse's post, class E, one pay step a year, base pay from April 2026; 13 payments. The federal hospitals' company (Ebserh) pays BRL 9,262 a month at entry.",
+br,2-3,5883.55,5883.55,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,5,6375.89,6375.89,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,10,7794.61,7794.61,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+in,0,44900,44900,month,12,2025,E,base,apn:in-est-0,,no nurse practitioner post found: the central Nursing Officer's level 7
+in,2-3,49000,49000,month,12,2025,E,base,apn:in-est-2-3,,same method
+in,5,52000,52000,month,12,2025,E,base,apn:in-est-5,,same method
+in,10,60400,60400,month,12,2025,E,base,apn:in-est-10,,same method
+id,0,2903600,2903600,month,12,2024,E,base,apn:id-est-0,,"no advanced-practice post found: a nurse with a master's or specialist degree, grade III/b"
+id,2-3,2995000,2995000,month,12,2024,E,base,apn:id-est-2-3,,same method
+id,5,3089300,3089300,month,12,2024,E,base,apn:id-est-5,,same method
+id,10,3390500,3390500,month,12,2024,E,base,apn:id-est-10,,same method
+sa,0,8770,8770,month,12,2025,S,base,apn:sa-entry apn:sa-l2,"Health-jobs scale of 2011, still published in 2025: specialist with a master's, level 2, steps 1 and 3.",
+sa,2-3,9650,9650,month,12,2025,S,base,apn:sa-l2,,
+sa,5,126000,126000,year,,2025,E,base,apn:sa-est-5,,"along the scale, promoted at the earliest date the rules allow"
+sa,10,149000,149000,year,,2025,E,base,apn:sa-est-10,,same path
+us,0,13973.94,13973.94,month,12,2025,A,base,apn:us-uc apn:us-pay,"One employer: California's public university hospitals (San Diego), Nurse Practitioner II, January 2025.",
+us,2-3,14823.06,14823.06,month,12,2025,A,base,apn:us-uc,,
+us,5,15419.88,15419.88,month,12,2025,A,base,apn:us-uc,,
+us,10,17027.64,17027.64,month,12,2025,A,base,apn:us-uc,,
+uk,0,49387,49387,year,,2026,S,base,apn:uk-b7-8a apn:uk-bands,"NHS England, April 2026: trainee on band 7, then band 8a once qualified (adverts' usual path).",
+uk,2-3,57528,57528,year,,2026,S,base,apn:uk-b7-8a apn:uk-bands,,
+uk,5,60417,60417,year,,2026,S,base,apn:uk-b7-8a,,
+uk,10,64750,64750,year,,2026,S,base,apn:uk-b7-8a,,

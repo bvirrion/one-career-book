@@ -1,0 +1,205 @@
+@@slug care-assistant
+@@title Care assistant
+@@prefix carea
+@@job_en a care assistant
+@@paywho an employed care assistant
+@@codes ISCO-08 5321 Health care assistants, 5322 Home-based personal care workers; SOC 2020 6135 Care workers and home carers; RNCP42423; SSCS0208; SOC 31-1122
+@@shared `study-care-pay.md` (`carpay`), `study-ny-state-pay.md` (`nyst`), `healthcare-assistant.md` (`hca`), `indpay`, `minw`
+@@sources
+UK-NCS-CARE | National Careers Service, care worker | https://nationalcareers.service.gov.uk/job-profiles/care-worker
+UK-NCS-SENIOR | National Careers Service, senior care worker | https://nationalcareers.service.gov.uk/job-profiles/senior-care-worker
+US-ONET-PCA | O*NET OnLine, 31-1122.00 Personal Care Aides (updated 2026) | https://www.onetonline.org/link/details/31-1122.00
+FR-RNCP-AES | France compétences, RNCP42423, state diploma of accompagnant éducatif et social | https://www.francecompetences.fr/recherche/rncp/42423/
+FR-RNCP-AES1 | France compétences, RNCP36004, the version of the diploma up to 2026 | https://www.francecompetences.fr/recherche/rncp/36004/
+ES-DEP-VIII | BOE-A-2023-13742, VIII national agreement for the care of dependent people | https://www.boe.es/boe/dias/2023/06/09/pdfs/BOE-A-2023-13742.pdf
+ES-SSCS0208 | Castilla-La Mancha, employment and training: certificate SSCS0208, sheet | https://empleoyformacion.castillalamancha.es/sites/default/files/2022-05/04Atenci%C3%B3n%20sociosanitaria%20a%20personas%20dependientes%20en%20instituciones%20sociales.pdf
+PT-CNIS-25 | Boletim do Trabalho e Emprego 30 of 15 August 2025, agreement CNIS--FNE | https://bte.dgcp.mtsss.gov.pt/completos/2025/bte30_2025.pdf
+ID-SKKNI-28 | Ministry of Manpower (Indonesia), decision 28 of 2021, competency standard for caregivers of older people | https://jdih.kemnaker.go.id/peraturan/detail/2000/keputusan-menaker-nomor-28-tahun-2021
+@@rows
+uk-tasks | United Kingdom, tasks: talk with clients and learn their background, interests and needs; help with washing, dressing, personal care; make food, help with eating, see that medication is taken; physical and social activities; routine checks of weight, temperature and blood pressure; tell senior staff of concerns; keep records and care plans | text | text | UK-NCS-CARE
+uk-hours | United Kingdom: 35 to 45 hours a week, evenings and weekends, shifts; adult care home, clients' homes, overnight stays; uniform; physically and emotionally demanding | 35--45 | hours | UK-NCS-CARE
+uk-ncs | United Kingdom, careers service: 21,000 at the start, 29,000 with experience | 21000; 29000 | GBP a year | UK-NCS-CARE
+uk-route | United Kingdom, routes: college course, apprenticeship at level 2 or 3, volunteering, direct application with training on the job; no set qualification for a first post; enhanced background checks; care given to a relative counts as experience; driving licence useful | 2; 3 | level | UK-NCS-CARE
+uk-skill | United Kingdom, qualities: understanding, calm in stressful situations, taking criticism, attention to detail, reading people's reactions; fitness for lifting and moving people | text | text | UK-NCS-CARE
+uk-up | United Kingdom: courses in dementia, autism, sign systems such as Makaton; then senior care worker, palliative care assistant, team supervision, care management | text | text | UK-NCS-CARE
+uk-senior | United Kingdom, senior care worker: writes and reviews care plans, monitors vital signs, completes medication records, supervises and trains new starters, speaks with families; 40 to 45 hours, on call; may become deputy manager, home manager, nurse or trainer | 40--45 | hours | UK-NCS-SENIOR
+us-near | United States, personal care aides: very close to others 88 %; constant contact 73 %; exposed to infections every day 71 %; walking continually 51 %; bending or twisting at least about half the time 87 % (22, 24, 41) | 88; 73; 71; 51; 87 | % | US-ONET-PCA
+us-free | United States: limited freedom in decisions 57 %; a mistake would be extremely serious 60 % | 57; 60 | % | US-ONET-PCA
+us-week | United States: fewer than 40 hours a week 71 %; regular schedule 71 %, irregular 27 % | 71; 71; 27 | % | US-ONET-PCA
+us-angry | United States: unpleasant or angry people every day 14 %, weekly 29 %; aggressive people weekly 14 % | 14; 29; 14 | % | US-ONET-PCA
+us-jobs | United States, home health and personal care aides, 2025: 4,677,100 employees; 760,500 openings a year to 2035; growth much faster than average; median 35,800 dollars a year | 4677100; 760500; 35800 | jobs; openings; USD a year | US-ONET-PCA
+us-edu | United States, education asked of a new hire: high school diploma 48 %, two-year degree 22 % | 48; 22 | % | US-ONET-PCA
+es-tasks | Spain, tasks of the gerocultor: help with the activities of daily life, hygiene, meals and help with eating, changes of position, beds and personal clothes, go along to appointments, note every change of behaviour or body in the book of incidents, silence about the care plan; may give insulin in the nurse's absence when the dose is set | text | text | ES-DEP-VIII
+es-cert | Spain, certificate SSCS0208, level 2: 450 hours, of which 80 on placement; it qualifies for direct care in institutions and at home | 450; 80 | hours | ES-SSCS0208
+pt-tasks | Portugal, tasks of the helper in direct care: receives new residents, goes with them day and night, wakes their interest by talking, meals, hygiene, creams and small dressings, medicines at the set hours, bed linen, laundry, reports what matters, drives if licensed | text | text | PT-CNIS-25
+fr-what | France: the accompagnant éducatif et social helps with the acts of daily life and with social life, in agreement with the person and in a team; works in homes, at home, in schools; first level of qualification in social work; diploma of level 3 with five blocks | 3; 5 | level; blocks | FR-RNCP-AES
+fr-exam | France, examination: a file on own practice, a case drawn by lot, an oral on a project from the placement, a written paper on passing on information; each block needs 10 of 20 | 10 | of 20 | FR-RNCP-AES1
+id-std | Indonesia: a national competency standard of 2021 for caregivers of older people covers communication and ethics, washing, oral care, help with the toilet, medicines, simple devices, first aid and guidance of families | 2021 | year | ID-SKKNI-28
+uk-est | Estimate, United Kingdom: the top of the band of carpay:uk-hants after five years and more | 26244 | GBP a year | UK-NCS-CARE
+nl-est | Estimate, Netherlands: group 25 of carpay:nl-vvt25 taken for a care assistant (the agreement's table names no function), step 1 at entry, 4 after three years, 6 after five, 9 (the top) after ten | 2599.21; 2811.51; 2981.98; 3233.35 | EUR a month | UK-NCS-CARE
+in-est | Estimate, India: the semi-skilled rate of the same table (leis:in-kar), 25,714.07, from five years on | 25714.07 | INR a month | UK-NCS-CARE
+br-est | Estimate, Brazil: the range of the first years with one and two steps of 3 % (skii:br-est); neither the national minimum nor the town's notice gives steps for experience | 1669.63--4224.90; 1719.72--4351.65 | BRL a month | UK-NCS-CARE
+es-more | Spain, further tasks of the gerocultor in the agreement: welcomes new residents with the team; hands out and collects meals in the room; helps nurses with changes of position, tubes and colostomies; helps with medicines; prevents accidents by the set rules; keeps rooms in order, takes clothes to the laundry, makes beds without folds or damp; brings families into the life of the home; may clean when needed but does not replace the cleaners | text | text | ES-DEP-VIII
+es-mod | Spain, SSCS0208, hours of the teaching units: reception 30 and organising activities 70; hygiene and food 70; health care 70; animation 30, daily activities 50, communication 50; placement 80 | 30; 70; 70; 70; 30; 50; 50; 80 | hours | ES-SSCS0208
+uk-gee | United Kingdom, a care worker of six years in the careers service's film: cooking, cleaning, health and safety checks, going out with residents; learnt Makaton and picture cards on the job; works on level 3 with level 5 as the goal; one is making a difference even on a bad day | 6; 3; 5 | years; level; level | UK-NCS-CARE
+us-body | United States: kneeling, crouching or stooping continually 35 %, about half the time 34 %; repetitive movements at least half the time 64 %; sitting less than half the time 85 %; cramped or awkward positions every day 28 % | 35; 34; 64; 85; 28 | % | US-ONET-PCA
+us-work | United States: gloves or other common protective equipment every day 42 %; very high responsibility for the health and safety of others 52 %; being exact extremely important 39 %; conflict at least every month 23 % or never 27 % | 42; 52; 39; 23; 27 | % | US-ONET-PCA
+@@pay
+@fr|month|12|2026|Public homes and hospitals, scale of the accompagnant éducatif et social, raised to the legal minimum on its first eight steps.
+0 1897.35 S carpay:fr-aes
+2-3 1897.35 S carpay:fr-aes
+5 1897.35 S carpay:fr-aes
+10 1954.34 S carpay:fr-aes
+@nl|month|12|2026|Agreement of nursing homes and home care, July 2026, group 25; the group of the function is assumed.
+0 2599.21 E carpay:nl-vvt25 nl-est|scale group 25, step 1
+2-3 2811.51 E carpay:nl-vvt25 nl-est|scale group 25, step 4
+5 2981.98 E carpay:nl-vvt25 nl-est|scale group 25, step 6
+10 3233.35 E carpay:nl-vvt25 nl-est|scale group 25, the last step
+@es|month|14|2026|Agreement of private homes for older people; its base of 2025 is below the legal minimum, which applies until seniority pay lifts it.
+0 1221 S minw:es-smi carpay:es-dep
+2-3 1221 S minw:es-smi carpay:es-dep
+5 1221 S minw:es-smi carpay:es-dep
+10 1225.80 A carpay:es-dep10 carpay:es-dep
+@pt|month|14|2026|Agreement of solidarity institutions, helper in direct care of the 3rd, 2nd and 1st class, with seniority pay.
+0 942 A carpay:pt-scale carpay:pt-levels
+2-3 942 A carpay:pt-scale carpay:pt-levels
+5 974 A carpay:pt-scale carpay:pt-career
+10 1006 A carpay:pt-scale carpay:pt-career
+@br|month|13|2026|From the national minimum wage to the pay of a carer employed by the town of Santos; the job has no national floor.
+0 1621,4101.84 S minw:br-sm carpay:br-santos
+2-3 1621,4101.84 S minw:br-sm carpay:br-santos
+5 1669.63,4224.90 E br-est|the same range and one step of 3\,\%
+10 1719.72,4351.65 E br-est|the same range and two steps of 3\,\%
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, list of unskilled work, which names the ayah; zone 3 to zone 1.
+0 19319.36,23376.43 S carpay:in-ayah
+2-3 19319.36,23376.43 S carpay:in-ayah
+5 25714.07 E in-est|the semi-skilled rate of zone 1
+10 25714.07 E in-est|the semi-skilled rate of zone 1
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Public health-jobs scale, group of health assistants.
+0 4230 S hca:sa-scale hca:sa-group
+2-3 5115 E hca:sa-est-2-3 hca:sa-scale|promotion at the earliest date
+5 5765 E hca:sa-est-5 hca:sa-scale|level 2, step 3
+10 6415 E hca:sa-est-10 hca:sa-scale|level 3, step 1
+@us|year||2026|New York State, certified nursing assistant, grade 8 of the state's schedule.
+0 42209 S nyst:scale nyst:grades
+2-3 45001,46397 S nyst:scale nyst:grades
+5 49189 S nyst:scale nyst:grades
+10 51981 S nyst:scale nyst:grades
+@uk|year||2026|Care assistants in the homes of Hampshire County Council, band of the notice.
+0 25186 S carpay:uk-hants
+2-3 25186,26244 S carpay:uk-hants
+5 26244 E carpay:uk-hants uk-est|the top of the band
+10 26244 E carpay:uk-hants uk-est|the top of the band
+@@people
+care assistants
+30/70/50, 42/80/62, 38/78/59, 58/92/77, 28/70/48
+{96}{12}{98}{12}
+warmth and patience first (agreeableness well above average), reliable with routines and records; average reasoning; close to the healthcare assistant of Book 4.
+@@img
+care-assistant-lounge
+A care assistant helps a resident to his feet, one step at a time.
+In the bright sitting room of a care home in the morning, a care assistant, a woman in her thirties of South Asian origin in a plain dark-blue tunic and trousers, stands beside an elderly man in a cardigan who is rising from an armchair and holding a walking frame; one of her hands supports his back, both smile; behind them another resident reads by a window with plants.
+@@glance
+The job: Helps older people in a care home through the day: washing, dressing, eating, moving, company. {{uk-tasks, es-tasks, pt-tasks}}
+Route in: Direct application with training on the job in the UK; elsewhere often a course of some months or a diploma. {{uk-route, es-cert, fr-what}}
+Licence: None for the title in the sources read; background checks, and in Spain a certificate for direct care. {{uk-route, es-cert}}
+Hours: 35 to 45 a week in the UK, in shifts, evenings and weekends among them. {{uk-hours}}
+Status: Employee of a home: public, private or run by a charity. {{carpay:fr-aes, carpay:pt-scale, carpay:uk-hants}}
+@@job
+A care assistant looks after people who need help with daily life: in the UK the job is described as supporting vulnerable people so that they live as independently as possible. This profile is about work in care homes for older people; care at the client's own front door is a career of its own (\cref{ch:home-care-worker}). {{uk-tasks, uk-hours}}
+- Body: washing, dressing, oral care, help with the toilet, changes of position in bed. {{uk-tasks, es-tasks, id-std}}
+- Meals: bringing food to the room, help with eating, collecting the trays. {{uk-tasks, es-tasks, es-more}}
+- Health: routine checks of weight, temperature and blood pressure, help with medicines. {{uk-tasks, es-more}}
+- Rooms: beds, order, personal clothes on their way to and from the laundry. {{es-tasks, es-more}}
+- Company: talk, activities, outings, going along to appointments. {{uk-tasks, es-tasks, pt-tasks}}
+- Records: the care plan, and every change of behaviour or body in the book of incidents. {{uk-tasks, es-tasks}}
+P Watching and reporting. :: The Spanish agreement for private homes asks the care assistant to observe residents and to write down any physical change or change of behaviour. British care workers tell senior staff when they are concerned about somebody's health or wellbeing. What the assistant learns about residents and their care plans stays confidential. {{es-tasks, uk-tasks}}
+P With the person's agreement. :: The French diploma of the \loc{accompagnant éducatif et social} describes help with the acts of daily life and with social life, given in agreement with the person and as a member of a team. Its holders also work in people's homes and in schools. {{fr-what}}
+P Where care ends and nursing begins. :: Countries draw the border differently. A Portuguese helper in direct care applies medicinal creams, makes small dressings and gives medicines at the set hours. A Spanish assistant helps nurses with tubes and changes of position; when no nurse is there, she or he may measure blood sugar and inject insulin, but only a dose fixed and followed up by medical or nursing staff. {{pt-tasks, es-tasks, es-more}}
+P Not the cleaner. :: Spanish assistants keep rooms and residents' belongings in order and make the beds, clean, dry and without folds, with attention to the parts of the body most at risk. They may clean when the service needs it, but the agreement says that they do not replace the people employed for cleaning. {{es-more}}
+P Families. :: Bringing relatives into the life of the home is listed among the tasks in Spain. In the UK a senior care worker speaks with families about how a resident is doing. {{es-more, uk-senior}}
+P How big is it? :: In the US home health and personal care aides together are counted at 4.7~million employees, and 760,500 openings a year are expected until 2035, with growth much faster than average. {{us-jobs}}
+@@day
+P Seven o'clock: handover. :: The night shift reports: who slept, who fell, who called. Then the rooms, one by one. Curtains, a good morning, slippers. Washing at the basin or in bed, a clean shirt of the resident's own choice, a look at the heels and the hips where the skin breaks first. {{uk-tasks, es-tasks}}
+P Breakfast and after. :: Some residents eat alone, others are helped. Medicines are given at the set hours. Beds are made with clean linen, dry and without folds, with special care for the parts of the body most at risk, as the Spanish agreement asks. {{uk-tasks, es-tasks, es-more, pt-tasks}}
+P Late morning: something to look forward to. :: A singing hour, a walk round the garden, gentle exercise led by a therapist. Assistants bring people there and stay with those who would get lost. One resident is taken to the eye doctor. {{es-tasks, uk-tasks}}
+P Afternoon: visits and notes. :: A daughter asks how the week went. The answer needs tact, for care plans are confidential. Then the records: drink, food, mood, a fall that almost happened. {{es-tasks, uk-tasks}}
+P Night. :: Portuguese helpers go with residents by day and by night. Changes of position continue, bells are answered, and what happened is written down for the morning shift. {{es-tasks, pt-tasks}}
+@@routes
+In the UK employers train people on the job and many take applicants without certificates if they have the right personal qualities; time spent caring for a relative counts as experience. France and Spain have a diploma or certificate for the work. {{uk-route, fr-what, es-cert}}
+@@fig
+School, or/another job
+Care diploma/or certificate
+Entry with/training on/the job
+Care assistant
+Senior care/assistant
+Two ways into a care home: with a care certificate, or directly with training on the job.
+uk-route, fr-what, es-cert, uk-senior
+@@table
+fr | \loc{Diplôme d'État d'accompagnant éducatif et social} (state diploma of care and social support), level 3 | \nodata | five blocks, each passed on its own | fr-what, fr-exam
+nl | \loc{Verzorgende IG} (individual health carer), level 3, for the fuller job | 3 | pay by function group, not by diploma | hca:nl-vig, carpay:nl-vvt25
+es | \loc{Atención sociosanitaria a personas dependientes en instituciones sociales} (care in institutions), level 2 | 450 h | certificate for direct care | es-cert
+pt | none named by the agreement for the first class; level 2 for the top one | -- | five years in each class | carpay:pt-career
+br | secondary school, for the post read in Santos | -- | competition of the town | carpay:br-santos
+in | matriculation and a certificate in hospital services, for a public attendant | \nodata | rules of each employer | hca:in-ha
+id | national competency standard for caregivers of older people | \nodata | standard of 2021 | id-std
+sa | programme of at least one year after secondary school, for health assistants | 1 | scale of the public health jobs | hca:sa-group
+us | high school diploma; approved course and state exam for nursing assistants in nursing homes | \nodata | state register | us-edu, hca:us-route
+uk | none required; apprenticeship at level 2 or 3 | 1--2 | enhanced background check | uk-route
+@@move
+P Moving between countries. :: Each country has a paper of its own. Spain's certificate qualifies for direct care in institutions and at home, France's diploma is a national one of level 3, and an American nursing assistant has to stand on the register of a state. No page read for this book says that one of them is accepted in place of another. British employers run enhanced background checks. {{es-cert, fr-what, hca:us-route, uk-route}}
+@@select
+The first post is open to beginners in the UK. Spain has a certificate of 450 hours, France a state diploma of level 3. {{uk-route, es-cert, fr-what}}
+P United Kingdom. :: Colleges teach care and health and social care, and there is a T~Level in health. Apprenticeships exist at level 2 for adult care workers and healthcare support workers and at level 3 for lead adult care workers. The foundation apprenticeship in health and social care asks for no qualification or experience and is meant for ages 16 to 21. The intermediate level usually needs some GCSEs, the advanced one five at grades 9 to 4, English and maths among them. Care homes, charities and hospices also take volunteers, which helps later applications. {{uk-route}}
+P France. :: The diploma has five blocks. The candidates are examined on a file about their own practice, a case drawn by lot, an oral about a project from the placement and a written paper on passing on information. Each block needs 10 marks out of 20. {{fr-what, fr-exam}}
+P Spain. :: The certificate \emph{Atención sociosanitaria a personas dependientes en instituciones sociales} is of level 2 and lasts 450 hours. Reception of residents takes 30 hours, the organisation of activities 70, hygiene and food 70, health care 70, animation, daily activities and communication 130 together, and a placement 80. {{es-cert, es-mod}}
+P United States. :: Of the employers asked, 48\,\% want a high school diploma and 22\,\% a two-year degree. Nursing homes need more: there nursing assistants have to follow a course approved by the state, pass its exam and stand on its register. {{us-edu, hca:us-route}}
+P Portugal. :: The agreement of the solidarity institutions has a grade for principal helpers, open with a qualification of level 2 or after ten years in the first class. {{carpay:pt-career}}
+P Indonesia. :: A national standard of 2021 lists what a caregiver of older people must be able to do: communication and ethics, washing, oral care, help with the toilet, medicines, simple devices, first aid and guidance of families. {{id-std}}
+@@measure
+Base pay of \textbf{employees}, full-time, without extra pay for nights, Sundays and holidays. France, Portugal, Spain and the Netherlands show agreements or public scales, the last with an assumed group. The US figures are those of New York State's own institutions, the UK's those of one county, Brazil's run from the national minimum wage to the pay of one rich port town. India shows a state's legal minimum. Indonesia is built on a minimum wage, Saudi Arabia on the public health scale. Figures marked \textsf{E} are estimates. {{carpay:fr-aes, carpay:pt-scale, carpay:es-dep, carpay:nl-vvt25, nyst:grades, carpay:uk-hants, carpay:br-santos, minw:br-sm, carpay:in-ayah, hca:sa-scale, indpay:id-est-0}}
+@@paytext
+P Held up by the legal minimum. :: In Spain the agreed base of 2025, \eur{1160} a month, lies under the legal minimum of 2026, so the law raises it, and after three seniority steps the assistant is five euros above that minimum. In a French public home the first eight steps of the scale are all paid at the guaranteed \eur{1897}; the ninth, reached after ten years, brings \eur{57} more. {{carpay:es-dep, carpay:es-dep10, minw:es-smi, carpay:fr-aes}}
+P Three classes in Portugal. :: The helper in direct care starts in the 3rd class with \eur{942} a month, moves to the 2nd after five years of good service and to the 1st after five more. Seniority adds \eur{22} for each five years. A principal helper has \eur{982}. {{carpay:pt-scale, carpay:pt-levels, carpay:pt-career}}
+P Nights and Sundays. :: They are paid on top. The Spanish agreement gives \eur{21.78} for a Sunday or a holiday and \eur{2.26} for each night hour. {{carpay:es-dep}}
+P The careers service's range. :: For the UK it gives \gbp{21000} at the start and \gbp{29000} with experience, for 35 to 45 hours; the lower figure is under the legal minimum for a full-time adult, so the table uses the pay of Hampshire's own homes, \gbp{25186} to \gbp{26244}. {{uk-ncs, uk-hours, carpay:uk-hants, minw:uk-nlw}}
+@@cond
+- Close to people: 88\,\% of US home health and personal care aides work very close to others. {{us-near}}
+- Infections: 71\,\% are exposed to them every day. {{us-near}}
+- On the feet: 51\,\% walk continually or almost, and 85\,\% sit for less than half of the time. {{us-near, us-body}}
+- The back: 87\,\% bend or twist for about half the time or more. {{us-near}}
+- Mistakes: 60\,\% say that an error would be extremely serious. {{us-free}}
+P Lifting and moving. :: The British careers service calls the work physically and emotionally demanding and finds a good level of fitness useful, because people have to be helped or lifted. In the US 35\,\% of aides kneel, crouch or stoop almost continually, and 28\,\% work in cramped or awkward positions every day. {{uk-hours, uk-skill, us-body}}
+P Anger and conflict. :: Unpleasant or angry people are part of every day for 14\,\% of US aides and of every week for another 29\,\%; 14\,\% meet physically aggressive people each week. Yet 27\,\% say that they never have to deal with a conflict. {{us-angry, us-work}}
+P Protection and responsibility. :: Gloves or other common protective equipment are worn every day by 42\,\%. More than half, 52\,\%, call their responsibility for the health and safety of others very high, while 57\,\% have only limited freedom in their decisions. {{us-work, us-free}}
+P Hours. :: The British week has 35 to 45 hours, in shifts that include evenings and weekends, sometimes with nights slept at the place of work. In Spain the longest working year in homes is 1,772 hours. In the US 71\,\% work fewer than 40 hours a week and 71\,\% have a regular schedule; for 27\,\% it is irregular. {{uk-hours, carpay:es-hours, us-week}}
+P What is asked of the person. :: The British list names sensitivity, patience, calm in stressful situations, attention to detail, the ability to read people's reactions, and the ability to accept criticism and to work under pressure. {{uk-skill}}
+P A care worker on the job. :: In the careers service's film a care worker of six years' experience counts cooking, cleaning, safety checks and outings among the tasks, and says that even on a bad day one is making a difference. Sign systems and picture cards were learnt on the job. {{uk-gee}}
+P Employers. :: Portugal's figures here come from charities, Spain's from private homes, France's from public ones. Hampshire runs homes of its own and offers the pension of local government with them. {{carpay:pt-scale, carpay:es-dep, carpay:fr-aes, carpay:uk-hants}}
+@@lead
+With experience a care worker can become a senior care worker or a palliative care assistant; supervision and management need further qualifications. {{uk-up, uk-senior}}
+@@map
+Care assistant,/first months
+Care assistant
+Senior care/assistant
+Deputy, then/home manager
+Nurse
+Palliative care/assistant
+Home care worker
+Trainer in/social care
+uk-up, uk-senior
+@@leadtext
+P Senior care assistant. :: The senior writes and reviews care plans, completes the medication records, monitors vital signs, speaks with families, and supervises and trains new starters. In the UK the week is longer, 40 to 45 hours, with time on call. {{uk-senior}}
+P A special field. :: Courses exist in dementia, autism, end-of-life care and communication systems such as \emph{Makaton}. {{uk-up}}
+P Management or nursing. :: From the senior post the British careers service sees ways to deputy manager and home manager, to training others, and to nursing, which needs a course of its own. {{uk-senior}}
+@@related
+Home care worker | home-care-worker | help in people's own homes
+Disability support worker | disability-support-worker | support for people with disabilities
+Hospital porter | hospital-porter | moving patients, samples and supplies in a hospital
+Massage therapist | massage-therapist | touch as a treatment
+uk-tasks, uk-up, massg:uk-job

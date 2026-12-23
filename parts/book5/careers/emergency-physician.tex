@@ -1,0 +1,279 @@
+% Profile: emergency physician (Book 5, written 2026-12-18, stint 2). Facts: sources/ledger/emergency-physician.md;
+% shared rows from study-medicine.md (prefix stmed) and general-practitioner.md (prefix gp).
+% Codes (not printed): O*NET-SOC 29-1214.00 Emergency Medicine Physicians; ISCO-08 2212 specialist medical
+% practitioners (no ledger row: not printed). ledger: em:all-codes
+\chapter{Emergency physician}\label{ch:emergency-physician}
+\omimg{book5/ai/emergency-physician-resus.jpg}{0.72\linewidth}{An emergency physician examines a patient in the
+resuscitation bay at night, a nurse and a junior doctor beside her.}
+
+\begin{ataglance}
+\glance{The job}{The hospital doctor who receives anyone who arrives without an appointment, day and night: sorts
+patients by urgency, resuscitates and stabilises the critically ill, diagnoses, treats, and decides who is admitted
+and who goes home.}% ledger: em:us-tasks
+\glance{Route in}{A medical degree, then three to six years of specialty training in emergency medicine (three in
+the Netherlands, Brazil and India; three or four in the United States; four in France, Spain and Saudi Arabia; six
+in the UK).}% ledger: em:nl-seh, em:br-res, em:in-md, em:us-acgme, em:fr-des, em:es-rd, em:sa-board, em:uk-route
+\glance{Licence}{Registration as a doctor, then the specialist title; emergency medicine is a recent specialty in
+several countries (Spain 2024, the Netherlands 2024, Portugal from 2026).}% ledger: em:es-rd, em:nl-seh, em:pt-places
+\glance{Pay}{At entry from \usd{2330} a year (Indonesia, the internship allowance) to \usd{95772} (a US resident); at
+10 years from \usd{2469} (Indonesia, civil-service basic pay) to \usd{335550} (the US median).}% ledger: gp:id-bbh, stmed:us-res, stmed:id-3b, em:us-pay
+\glance{Hours}{Shifts round the clock, nights, weekends and holidays included; in France 39 hours of clinical shifts
+a week on average, in US training at most 12 hours in a row in the department.}% ledger: em:fr-hours, em:us-acgme, em:us-ctx
+\glance{Status}{Employed by a hospital, on the public hospital doctors' scales in most of the ten countries, or by a
+pre-hospital emergency service (France's SAMU and SMUR).}% ledger: stmed:fr-ph, stmed:es-fea, stmed:br-ebserh, stmed:uk-cons, em:fr-des
+\end{ataglance}
+
+\section{The job}
+The emergency physician works in the hospital's emergency department, the door through which anyone may come at any
+hour: the heart attack and the sprained ankle, the overdose, the road accident, the child with a fever, the old
+person who has fallen. The job is to see each of them, decide how urgent the problem is, act on what threatens life
+first, find out what is wrong, and decide where the patient goes next. % ledger: em:us-tasks
+
+\paragraph{Sorting by urgency.} Patients are not seen in order of arrival: the physician assesses vital signs and
+the first results to set the order of treatment, so that the most urgent problem is treated first. % ledger: em:us-tasks
+
+\paragraph{Resuscitation.} When a patient arrives in cardiac arrest, in shock or after major trauma, the emergency
+physician leads the team in the resuscitation bay: airway and breathing (with intubation when needed), circulation,
+drugs, and the procedures that buy time, before the patient goes to the operating theatre or intensive care.
+% ledger: em:us-tasks
+
+\paragraph{Diagnosis.} Most patients are not dying, but each brings a problem to be named in a few hours: the
+physician takes the history, examines, orders and reads blood tests, electrocardiograms, X-rays and bedside
+ultrasound, and treats pain and the condition found. % ledger: em:us-tasks
+
+\paragraph{Disposition.} The last decision is where the patient goes: home with a letter to the family doctor, a
+short stay for observation, or admission under a hospital specialty, agreed with the doctors who will take over.
+The physician explains the likely course to the patient or the family. % ledger: em:us-tasks
+
+\paragraph{Outside the hospital.} In France, Spain and Portugal emergency physicians also work in mobile teams that
+go to the patient: the French SAMU and SMUR, whose placements are part of the specialty training, and Portuguese
+pre-hospital emergency, whose doctors may apply for the new specialty title. % ledger: em:fr-des, em:pt-title
+
+\input{parts/book5/people/emergency-physician} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Shifts.} There is no working day in the usual sense: the department never closes, so the work is cut into
+shifts covering the twenty-four hours, and every physician takes a share of nights, weekends and holidays. Two in three
+US emergency physicians describe their schedule as irregular. % ledger: em:us-ctx
+
+\paragraph{During a shift.} The physician takes new patients, monitors and reassesses those already under treatment,
+reads results as they come back, and consults the hospital's other doctors about admission, observation or
+discharge. % ledger: em:us-tasks
+
+\paragraph{Length of shifts.} US residents may not work more than 12 continuous scheduled hours in the department,
+nor more than 60 scheduled hours a week there (72 in all), and have one full day in seven free. In France the
+reference for emergency doctors is 39 hours of clinical shifts a week, averaged over four months, plus a contracted
+allowance of time for teaching, quality work and other non-clinical tasks. % ledger: em:us-acgme, em:fr-hours
+
+\paragraph{Weekly hours.} Half of US emergency physicians work fewer than 40 hours a week, 23\,\% exactly 40 and
+27\,\% more. % ledger: em:us-ctx
+
+\paragraph{Pressure.} 80\,\% of US emergency physicians make decisions every day, 57\,\% face strict deadlines
+every day, and 97\,\% are in constant contact with others. % ledger: em:us-ctx
+
+\section{Routes in}
+The route is the medical degree, then specialty training in emergency medicine; the degree is described with the
+general practitioner (\cref{ch:general-practitioner}). Emergency medicine became a specialty of its own late in
+several of the ten countries: Spain created the title in 2024, the Netherlands made it a legally recognised
+specialist title on 1 January 2024, and Portugal's first places were offered in 2026. % ledger: gp:nl-degree, gp:in-mbbs, em:es-rd, em:nl-seh, em:pt-places
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=3.0cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (sec) at (0,0) {Upper secondary\\ school};
+\node[box] (deg) at (3.7,1.2) {Medical degree,\\ 4\textonehalf{} to 6 years};
+\node[box] (fnd) at (7.4,1.2) {Internship or\\ foundation, 1--2 years};
+\node[box] (trn) at (11.1,1.2) {Emergency medicine\\ training, 3 to 6 years};
+\node[box] (bac) at (3.7,-1.2) {Bachelor's degree\\ (US), 4 years};
+\node[box] (gpd) at (7.4,-1.2) {Doctor in an\\ emergency department};
+\node[box] (job) at (11.1,-1.2) {Emergency\\ physician};
+\draw[->, omCard] (sec) -- (deg); \draw[->, omCard] (deg) -- (fnd); \draw[->, omCard] (fnd) -- (trn);
+\draw[->, omCard] (trn) -- (job); \draw[->, omCard] (sec) -- (bac); \draw[->, omCard] (bac) -- (deg);
+\draw[->, omCard] (fnd) -- (gpd);
+\draw[->, omCard, dashed] (gpd.south) -- ++(0,-0.35) -| node[pos=0.25, below, font=\scriptsize] {title by experience}
+    (job.south);
+\end{tikzpicture}% ledger: gp:in-mbbs, stmed:us-route, gp:uk-route, em:uk-route, em:fr-des, em:es-rd, em:pt-title, em:sa-spd
+\par\smallskip{\small The usual routes to emergency medicine; dashed: the specialist title or a registrar post
+reached through experience (Spain's transitional route, Portugal's title by consensus, the Saudi diploma, the UK
+specialist grade).}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual route (local name) & Training & Entry to the training \\
+\midrule
+France & Six years of medical studies, then the \loc{DES de médecine d'urgence}, the last year in consolidation & 4 years & national exams and rank \\% ledger: stmed:fr-cycles, em:fr-des
+Netherlands & \loc{Geneeskunde} (six years), then training as \loc{SEH-arts} & 3 years & \nodata \\% ledger: gp:nl-degree, em:nl-seh
+Spain & \loc{Grado en Medicina}, then residency in \loc{Medicina de Urgencias y Emergencias} & 4 years & national MIR exam \\% ledger: em:es-rd, em:es-places
+Portugal & \loc{Mestrado integrado em Medicina}, a general training year, then \loc{Medicina de Urgência e Emergência} & new in 2026 & national map of places \\% ledger: stmed:pt-int, em:pt-places
+Brazil & \loc{Graduação em Medicina}, then residency in \loc{Medicina de Emergência} (direct access) & 3 years & residency selection \\% ledger: gp:br-degree, em:br-res
+India & MBBS and internship, then \loc{MD (Emergency Medicine)} & 3 years & NEET-PG \\% ledger: gp:in-mbbs, em:in-md
+Indonesia & Medical degree and the one-year internship (PIDI) & \nodata & \nodata \\% ledger: gp:id-int
+Saudi Arabia & Medical degree and internship year, then an emergency medicine residency & 4 years & \nodata \\% ledger: stmed:sa-kau, em:sa-board
+United States & Bachelor's degree, MD or DO, then emergency medicine residency & 3 or 4 years & the Match \\% ledger: stmed:us-route, em:us-acgme
+United Kingdom & Medical degree, two-year foundation programme, then run-through training ST1 to ST6 & 6 years & national recruitment \\% ledger: gp:uk-route, em:uk-route, em:uk-ratio
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{The training itself.} The programmes mix the emergency department with the specialties it needs most. In
+France the eight semesters run from a core phase in an emergency department, through SAMU or SMUR, paediatrics with
+paediatric emergencies, and intensive care or anaesthesia, to a final year split between the department and the
+SAMU-SMUR. The UK's first two years, the Acute Care Common Stem, rotate through emergency medicine, acute medicine,
+anaesthetics and intensive care; the MRCEM exams must be passed before ST4 and the FRCEM during higher training. The
+Riyadh programme of King Faisal Specialist Hospital and Research Centre adds orthopaedics, obstetrics and gynaecology
+and paediatric critical care. US programmes last 36 or 48 months; the longer ones add teaching, research or global
+health. % ledger: em:fr-des, em:uk-route, em:sa-board, em:us-acgme
+
+\paragraph{India.} The MD in emergency medicine is a three-year broad-specialty degree entered through NEET-PG; the
+postgraduate students work as full-time resident doctors, spend three months in a district hospital, and receive a
+stipend at the rate of the government medical colleges of their state. % ledger: em:in-md
+
+\paragraph{Titles by experience.} Where the specialty is new, doctors who already staffed emergency departments were
+given a route to the title. In Spain it needed four years of service within the seven before the decree, or two to
+four years and a practical test; in Portugal doctors working in a large emergency department or in pre-hospital
+emergency apply to the Ordem dos Médicos, specialists until April 2029. In Saudi Arabia a general practitioner
+employed in a hospital may take the two-year Saudi Postgraduate Diploma; with two years' experience in the specialty
+it gives the right to a registrar post. % ledger: em:es-rd, em:pt-title, em:sa-spd
+
+\paragraph{Moving between countries.} The basic medical degree is recognised automatically throughout the European
+Union; a specialist title is recognised automatically only where the specialty figures for both countries in the EU
+directive's list, which counts 56 specialist qualifications in certain countries. Outside the EU, a doctor trained
+abroad passes the host country's exams and often repeats part of the training. % ledger: gp:all-eu
+
+\section{How selective it is, and where to study}
+\paragraph{The medical degree.} Entry to medicine is selective in all ten countries; the named schools and their
+figures are given with the general practitioner (\cref{ch:general-practitioner}). In the United States 54,699 people
+applied to medical school in 2025 and 23,440 entered; in the UK 25,770 applied to medicine for 2026 entry.
+% ledger: stmed:us-aamc25, stmed:uk-ucas
+
+\paragraph{The specialty.} Emergency medicine is a small share of the training posts, and its selectivity differs from
+one country to the next.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Programme or place & Places and selectivity \\
+\midrule
+France & DES de médecine d'urgence, Université Côte d'Azur (Nice) and the other faculties & posts taken by national rank after the second cycle \\% ledger: em:fr-des, stmed:fr-cycles
+Spain & MIR residency in emergency medicine & 82 places out of 9,276 MIR places (2026) \\% ledger: em:es-places
+Portugal & Internship in emergency medicine & 42 places out of 2,338: Norte 15, Lisboa e Vale do Tejo 15, Centro 5, Algarve 4, Alentejo 2, Madeira 1 \\% ledger: em:pt-places
+Brazil & Hospital de Urgências de Goiás (HUGO), state selection of Goiás & 3 places, three-year residency with direct access (2026) \\% ledger: em:br-res
+India & MD (Emergency Medicine) in medical colleges & entry by NEET-PG \\% ledger: em:in-md
+Saudi Arabia & King Faisal Specialist Hospital and Research Centre, Riyadh & four-year programme \\% ledger: em:sa-board
+United States & Emergency medicine residencies (ACGME, 2024--25) & 297 programmes, 9,752 residents in training \\% ledger: stmed:us-gme-em
+United Kingdom & ACCS emergency medicine, 2025 & 5,081 applications for 357 posts (14.23 per post); ST3 direct route 283 for 25; ST4 104 for 71 \\% ledger: em:uk-ratio
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{What the figures mean.} Entry at the start of UK training is contested: 14.23 applications a post, against 4.91 for general practice and 12.56 for anaesthetics. Later entry is easier (1.46 a post at ST4).
+In the United States 297 accredited programmes trained 9,752 emergency medicine residents in
+2024--25. Spain's and Portugal's places are few because the specialty is new: 82 of the 9,276 Spanish places, 42 of
+the 2,338 Portuguese ones. % ledger: em:uk-ratio, gp:uk-ratio, stmed:es-fse26, stmed:us-gme-em, em:es-places, em:pt-places
+
+\section{Pay by experience}
+\begin{measure}
+Base pay. Experience counts from the first paid post after the medical degree, so the early points are training
+posts: France \loc{interne} years 1 and 3; the Netherlands the university hospitals' scale for doctors in training;
+Spain resident years 1 and 3; Portugal the general training year and the specialty years; Brazil the resident's grant;
+India the junior resident; Saudi Arabia the resident; the United States UC San Diego's residents; the UK foundation
+year 1 and ACCS year 1. Later points are the hospital doctor's public scales (France \loc{assistant} then
+\loc{praticien hospitalier} step 3; Netherlands academic specialist step 4; Spain hospital specialist; Portugal
+\loc{assistente}; Brazil Ebserh's 24-hour post; India level 11; Saudi registrar; UK consultant) or, in the US, the
+May 2025 median of all emergency physicians whatever their seniority. Indian, Indonesian and Saudi figures are basic
+pay, without the allowances that make up much of the total. Shift and night payments are excluded everywhere. Four
+cells (\textsf{E}) are estimates: Spain adds two seniority supplements; India assumes a post at level 11 with five
+increments; Brazil and the US apply the Dutch academic specialist's growth over five steps. % ledger: stmed:fr-int-1, stmed:fr-int-3, stmed:fr-ast, stmed:fr-ph, stmed:nl-aios, stmed:nl-ums, stmed:es-res, stmed:es-fea, stmed:pt-int, stmed:pt-car, stmed:br-bolsa, stmed:br-ebserh, em:in-jr, stmed:in-sr, stmed:sa-res, stmed:sa-reg, stmed:us-res, em:us-pay, stmed:uk-fy, stmed:uk-cons, em:es-est-10, em:in-est-10, em:br-est-10, em:us-est-5
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/emergency-physician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{emergency-physician}{Base pay of an emergency physician (training posts first) at entry and after 2--3, 5
+and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Shifts on top.} Because the department works round the clock, much of the pay comes from night, weekend and
+holiday work paid apart. In France a night, Sunday or holiday shift (\loc{garde}) pays \eur{422.03} and a half-night
+\eur{211.01}; in the Balearic Islands residents' guard hours are paid by the hour on top of the scale. % ledger: stmed:fr-garde, stmed:es-res
+
+\paragraph{What makes pay grow.} During training, the move from one year to the next: in France from \eur{19406} in the
+first year of internship to \eur{28408} in the third; in the UK from \gbp{41226} in foundation year 1 to \gbp{67998} at
+ST4, with a premium of \gbp{3509} to \gbp{9357} a year for emergency medicine trainees from ST4. After training, the
+public scales add a step every year or two: the French hospital practitioner climbs 13 steps from \eur{55608} to
+\eur{112417}, two years a step at first; the English consultant goes from \gbp{113565} to \gbp{150569} after 14 years;
+the Dutch academic specialist from \eur{10032} to \eur{14265} a month over eight steps. % ledger: stmed:fr-int-1, stmed:fr-int-3, stmed:uk-fy, em:uk-prem, stmed:fr-ph, stmed:fr-ph-dur, stmed:uk-cons, stmed:nl-ums
+
+\paragraph{The US difference.} US emergency physicians had a median pay of \usd{335550} in May 2025, above the
+\usd{275930} of all physicians and surgeons. % ledger: em:us-pay
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Infection.} All US emergency physicians are exposed to disease or infection every day; 83\,\% wear
+protective equipment every day. % ledger: em:us-ctx
+\item \textbf{Aggression.} 43\,\% deal with violent or physically aggressive people every day and 37\,\% at least
+once a week; 80\,\% deal with angry or unpleasant people every day. % ledger: em:us-ctx
+\item \textbf{Errors are grave.} 97\,\% rate the consequence of an error as extremely serious. % ledger: em:us-ctx
+\item \textbf{Nights and weekends.} The department never closes; two in three describe an irregular schedule.
+% ledger: em:us-ctx
+\item \textbf{Limits.} The French 39-hour reference for clinical shifts and the US limits on residents' shifts (12
+hours in a row, one day in seven free) set bounds on the week. % ledger: em:fr-hours, em:us-acgme
+\end{itemize}
+
+\section{Where it leads}
+The emergency physician moves up the senior grades of the hospital scales, or into the sub-specialties next to
+emergency medicine; across, into intensive care, the mobile emergency services, or general practice after a new
+training. % ledger: em:uk-route, stmed:fr-ph, stmed:sa-cons, em:fr-des
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (em) at (0,0) {Emergency\\ physician};
+\node[role] (sr) at (5.2,1.6) {Consultant or\\ senior practitioner};
+\node[role] (sb) at (5.2,0) {Sub-specialty\\ (paediatric, pre-hospital)};
+\node[role] (sd) at (5.2,-1.6) {Specialty doctor,\\ specialist (UK)};
+\node[role] (hd) at (10.4,1.6) {Higher steps\\ of the senior scale};
+\node[lat] (ic) at (0,-3.8) {Intensive care\\ physician};
+\node[lat] (gp) at (5.2,-3.8) {General practitioner\\ (new training)};
+\node[lat] (dm) at (10.4,-3.8) {Mobile teams\\ (SAMU, SMUR)};
+\draw[->, omCard] (em.east) -- node[yrs, above, sloped] {title} (sr.west);
+\draw[->, omCard] (em.east) -- node[yrs, above] {training} (sb.west);
+\draw[->, omCard] (em.east) -- node[yrs, below, sloped] {experience} (sd.west);
+\draw[->, omCard] (sr.east) -- node[yrs, above] {years} (hd.west);
+\draw[omCard, dashed] (em.south) -- (0,-2.8) -- (10.4,-2.8);
+\draw[->, omCard, dashed] (0,-2.8) -- (ic.north);
+\draw[->, omCard, dashed] (5.2,-2.8) -- (gp.north);
+\draw[->, omCard, dashed] (10.4,-2.8) -- (dm.north);
+\end{tikzpicture}% ledger: em:uk-route, stmed:fr-ph, stmed:fr-ph-dur, stmed:sa-cons, stmed:uk-cons, em:fr-des
+\par\smallskip{\small The usual moves from emergency medicine; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Senior posts.} After the specialist title the hospital scales lead to the senior grades: the Saudi
+consultant physician's scale starts at \sar{14950} a month against \sar{11190} for the registrar, and the English
+consultant's at \gbp{113565}. Outside formal training, the UK has a specialty doctor grade, open after four
+postgraduate years with two in emergency medicine, and a specialist grade after twelve with six. % ledger: stmed:sa-cons, stmed:sa-reg, stmed:uk-cons, em:uk-route
+
+\paragraph{Sub-specialties.} UK trainees may add paediatric emergency medicine, pre-hospital emergency medicine or
+intensive care medicine in higher training, some as dual training. % ledger: em:uk-route
+
+\paragraph{Across.} The French training already includes placements in SAMU-SMUR, intensive care or anaesthesia, and
+paediatrics; the Saudi residency adds adult and paediatric critical care. % ledger: em:fr-des, em:sa-board
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{General practitioner} (\cref{ch:general-practitioner}): first-contact medicine by appointment, with
+the same breadth of problems.
+\item \textbf{Intensive care physician} (\cref{ch:intensive-care-physician}), \textbf{anaesthetist} (\cref{ch:anaesthetist}): the hospital doctors who take over the sickest
+patients.
+\item \textbf{Paediatrician} (\cref{ch:paediatrician}): children's medicine; paediatric emergency medicine is a sub-specialty of UK emergency
+training.
+\item \textbf{Paramedic}, \textbf{emergency nurse}: the rest of the emergency team (Book~4).
+\end{itemize}
+\label{ch:emergency-physician:end}

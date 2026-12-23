@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,hskp:fr-place minw:fr-smic,"Legal minimum, then hotels, cafés and restaurants agreement, November 2026: room attendant, level II; the grade runs to level III, step 3.",
+fr,2-3,1908.01,1908.01,month,12,2026,A,base,hskp:fr-place hosp:fr-hcr-month,,
+fr,5,1941.38,1941.38,month,12,2026,A,base,hskp:fr-place hosp:fr-hcr-month,,
+fr,10,2036.93,2036.93,month,12,2026,A,base,hskp:fr-place hosp:fr-hcr-month,,
+nl,0,2468.35,2468.35,month,12,2026,A,base,hskp:nl-place hosp:nl-loon hosp:nl-jobs-hotel,"Horeca-cao, July 2026, 38 hours a week: room attendant II, group III, without the 8\,\% holiday allowance.",
+nl,2-3,2554.85,2554.85,month,12,2026,E,base,hskp:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 2 of group III
+nl,5,2582.71,2582.71,month,12,2026,A,base,hskp:nl-place hosp:nl-loon hosp:nl-jobs-hotel,,
+nl,10,2582.71,2582.71,month,12,2026,A,base,hskp:nl-place hosp:nl-loon hosp:nl-jobs-hotel,,
+es,0,1298.44,1298.44,month,14,2026,A,base,hskp:es-place hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: room attendant, with the seniority supplement, in 14 payments.",
+es,2-3,1298.44,1298.44,month,14,2026,A,base,hskp:es-place hosp:es-soria,,
+es,5,1337.39,1337.39,month,14,2026,A,base,hskp:es-place hosp:es-soria hosp:es-soria-sen,,
+es,10,1506.19,1506.19,month,14,2026,A,base,hskp:es-place hosp:es-soria hosp:es-soria-sen,,
+pt,0,957,957,month,14,2026,A,base,hskp:pt-place hosp:pt-hotel,"Hotel agreement 2026, group A: room attendant, at 10 years principal room attendant, in 14 payments.",
+pt,2-3,957,957,month,14,2026,A,base,hskp:pt-place hosp:pt-hotel,,
+pt,5,957,957,month,14,2026,A,base,hskp:pt-place hosp:pt-hotel,,
+pt,10,969,969,month,14,2026,A,base,hskp:pt-place hosp:pt-hotel,,
+br,0,1890.36,1890.36,month,13,2026,A,base,barista:br-erechim barista:br-place,"Agreement of hotels, restaurants and bars of Erechim, April 2026: single floor, plus 3\,\% for each five years with the employer.",
+br,2-3,1890.36,1890.36,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+br,5,1947.07,1947.07,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+br,10,2003.78,2003.78,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+in,0,12787,12787,month,12,2024,S,base,hskp:in-place hrec:in-pudu,"Puducherry, minimum wages in hotels, September 2024: room attendant, grade V, without the price allowance; no steps.",
+in,2-3,12787,12787,month,12,2024,S,base,hskp:in-place hrec:in-pudu,,
+in,5,12787,12787,month,12,2024,S,base,hskp:in-place hrec:in-pudu,,
+in,10,12787,12787,month,12,2024,S,base,hskp:in-place hrec:in-pudu,,
+id,0,3267693,3267693,month,12,2026,S,base,hrec:id-est hosp:id-bali,"Bali 2026: minimum wage of star hotels, accommodation and food service, without the yearly holiday allowance.",
+id,2-3,3370600,3370600,month,12,2026,E,base,hrec:id-est indpay:id-sen,,the Bali minimum times the seniority steps of the civil service
+id,5,3476800,3476800,month,12,2026,E,base,hrec:id-est indpay:id-sen,,same method
+id,10,3815700,3815700,month,12,2026,E,base,hrec:id-est indpay:id-sen,,same method
+sa,0,4000,4000,month,12,2026,E,base,barista:sa-est minw:sa-nitaqat,"A Saudi employee.",pay at which a Saudi counts fully in the employer's quota
+sa,2-3,4500,4500,month,12,2026,E,base,barista:sa-est minw:sa-nitaqat hosp:sa-cells,,the same raised by the steps of class A of the government scale (cleaners and porters)
+sa,5,4833,4833,month,12,2026,E,base,barista:sa-est minw:sa-nitaqat hosp:sa-cells,,same method
+sa,10,5667,5667,month,12,2026,E,base,barista:sa-est minw:sa-nitaqat hosp:sa-cells,,same method
+us,0,27640,27640,year,,2025,E,base,hskp:us-est hskp:us-pay hosp:us-years,"National wages of maids and housekeeping cleaners, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,31620,31620,year,,2025,E,base,hskp:us-est hskp:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,35510,35510,year,,2025,E,base,hskp:us-est hskp:us-pay hosp:us-years,,the median annual wage
+us,10,38160,38160,year,,2025,E,base,hskp:us-est hskp:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; then housekeepers, 2025.",
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,,
+uk,5,25190,25190,year,,2025,E,base,hskp:uk-est hskp:uk-ashe,,median of full-time housekeepers
+uk,10,28290,28290,year,,2025,E,base,hskp:uk-est hskp:uk-ashe,,75th percentile of full-time housekeepers

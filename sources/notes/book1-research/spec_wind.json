@@ -1,0 +1,11 @@
+{"slug": "wind-turbine-technician", "p": "wind",
+ "uk": {"soc": "3113", "title": "Engineering technicians", "grp": "31"},
+ "fr": {"pcs": "477B"},
+ "es": {"sub": "75"},
+ "us": {"p10": 49230, "p50": 64120, "ids": ["wind:us-p10", "wind:us-p50"], "src": "BLS-OOH-WIND"},
+ "proxy": {"slug": "electrician", "name": "electrician", "ratio": 1.0147, "ratio_id": "wind:all-ratio", "src": "BOOK1-ELEC", "how": "US ratio of wind turbine technicians' median wage to electricians'", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","2914","2914","month","12","2026","A","base","stelen:nl-ti-d0 solar:nl-fc-38 wind:nl-place","Cao TI minimum, March 2026: the grading handbook places wind-turbine installations in family 38 (function groups 4 to 9); salary group D at entry and 2--3 years, group E from 5 years, placing assumed; a step a year to year 7; 8\\,\\% holiday allowance on top.","group D assumed, 0 function years"],
+        ["2-3","2973","2996","month","12","2026","A","base","stelen:nl-ti-d2 stelen:nl-ti-d3 wind:nl-place","","group D, 2-3 function years"],
+        ["5","3002","3002","month","12","2026","A","base","elec:nl-pay-e0 wind:nl-place","","group E assumed, 0 function years"],
+        ["10","3263","3263","month","12","2026","A","base","elec:nl-pay-e5 elec:nl-fj wind:nl-place","","group E assumed, 5 function years"]]}}

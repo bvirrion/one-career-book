@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2228.03,2228.03,month,12,2026,A,base,hosp:fr-hcr-month hosp:fr-hcr-jobs,"Hotels, cafés and restaurants agreement, November 2026: head chef from level IV, step 1.",
+fr,2-3,30000,34999,year,,2023,E,base,chef:fr-est chef:fr-insee,,"BTS 2023 PCS 488A, ages 27-30"
+fr,5,30000,34999,year,,2023,E,base,chef:fr-est chef:fr-insee,,"BTS 2023 PCS 488A, ages 31-34"
+fr,10,30000,34999,year,,2023,E,base,chef:fr-est chef:fr-insee,,"BTS 2023 PCS 488A, ages 35-38"
+nl,0,3176.01,3176.01,month,12,2026,A,base,hosp:nl-loon hosp:nl-jobs,"Horeca-cao, July 2026: group VIII, the reference group of the head chef, without the 8 % holiday allowance.",
+nl,2-3,3304.33,3304.33,month,12,2026,E,base,chef:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 2 of group VIII
+nl,5,3506.58,3506.58,month,12,2026,E,base,chef:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 5
+nl,10,3871.55,3871.55,month,12,2026,E,base,chef:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 10
+es,0,1422.04,1422.04,month,14,2026,A,base,hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: head chef, with the seniority supplement.",
+es,2-3,1422.04,1422.04,month,14,2026,A,base,hosp:es-soria,,
+es,5,1464.70,1464.70,month,14,2026,A,base,chef:es-sen hosp:es-soria hosp:es-soria-sen,,
+es,10,1649.57,1649.57,month,14,2026,A,base,chef:es-sen hosp:es-soria hosp:es-soria-sen,,
+pt,0,1364.00,1364.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs,"Restaurant agreement AHRESP--SITESE 2026: head chef, level X, no seniority steps.",
+pt,2-3,1364.00,1364.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs,,
+pt,5,1364.00,1364.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs,,
+pt,10,1364.00,1364.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs,,
+br,0,2565.42,2565.42,month,13,2025,A,base,hosp:br-serv,"Services agreement of the city of Rio de Janeiro: head cook, no seniority steps.",
+br,2-3,2565.42,2565.42,month,13,2025,A,base,hosp:br-serv,,
+br,5,2565.42,2565.42,month,13,2025,A,base,hosp:br-serv,,
+br,10,2565.42,2565.42,month,13,2025,A,base,hosp:br-serv,,
+in,0,35400,35400,month,12,2025,S,base,hosp:in-rb-kitchen occth:in-cells,"Chief Cook Grade I of the President's House (Rashtrapati Bhavan): pay level 6, cells 1/4/6/11, basic pay before allowances.",
+in,2-3,38700,38700,month,12,2025,S,base,hosp:in-rb-kitchen occth:in-cells,,
+in,5,41100,41100,month,12,2025,S,base,hosp:in-rb-kitchen occth:in-cells,,
+in,10,47600,47600,month,12,2025,S,base,hosp:in-rb-kitchen occth:in-cells,,
+id,0,8490000,8490000,month,12,2026,E,base,chef:id-est minw:id-ump hosp:br-serv,"From Jakarta's minimum wage of 2026.",the Jakarta minimum times the Brazilian ratio of a head cook's floor to a kitchen auxiliary's
+id,2-3,8840000,8840000,month,12,2026,E,base,chef:id-est minw:id-ump hosp:br-serv hosp:nl-loon,,the entry estimate raised by the Dutch growth of the head chef
+id,5,9380000,9380000,month,12,2026,E,base,chef:id-est minw:id-ump hosp:br-serv hosp:nl-loon,,same method
+id,10,10350000,10350000,month,12,2026,E,base,chef:id-est minw:id-ump hosp:br-serv hosp:nl-loon,,same method
+sa,0,5150,5150,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,"Scale of Saudi craft workers in government bodies: class D, open to cooks with nine years' experience.",
+sa,2-3,5885,5885,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+sa,5,6375,6375,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+sa,10,7600,7600,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+us,0,62477,62477,year,,2026,S,base,nyst:scale nyst:grades,"New York State, head cook, grade 15 of the state's schedule, from April 2026: a public employer, whose entry pay equals the national median given in the text.",
+us,2-3,66251,68138,year,,2026,S,base,nyst:scale nyst:grades,,
+us,5,71912,71912,year,,2026,S,base,nyst:scale nyst:grades,,
+us,10,75686,75686,year,,2026,S,base,nyst:scale nyst:grades,,
+uk,0,30180,30180,year,,2025,E,base,chef:uk-est cook:uk-ashe,"Full-time chefs of all grades in ASHE 2025; experienced pay from the National Careers Service.",ASHE 2025 median of all chefs taken as a first head chef's pay
+uk,2-3,33440,33440,year,,2025,E,base,chef:uk-est cook:uk-ashe,,halfway between entry and 5 years
+uk,5,36700,36700,year,,2025,E,base,chef:uk-est cook:uk-ashe,,ASHE 2025 75th percentile of all chefs
+uk,10,40000,40000,year,,2026,E,base,chef:uk-est cook:uk-ncs-pay,,National Careers Service pay of an experienced chef

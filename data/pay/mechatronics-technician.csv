@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,mectro:fr-est-0 mectro:fr-bts,,"INSEE 2023, unit 477B, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,mectro:fr-est-2-3 mectro:fr-bts,,"INSEE 2023, unit 477B, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,mectro:fr-est-5 mectro:fr-bts,,"INSEE 2023, unit 477B, median band of ages 23--26"
+fr,10,40000,49999,year,,2023,E,base,mectro:fr-est-10 mectro:fr-bts,,"INSEE 2023, unit 477B, median band of ages 27--30"
+nl,0,3146,3146,month,12,2026,A,base,indpay:nl-mt-f indpay:nl-mt-g mectro:nl-place,"Metal and engineering agreement, March 2026, groups assumed, a step a year; 8\,\% holiday allowance and 14\,\% for shift work on top.",group F
+nl,2-3,3280,3348,month,12,2026,A,base,indpay:nl-mt-f indpay:nl-mt-g mectro:nl-place,,group F
+nl,5,3742,3742,month,12,2026,A,base,indpay:nl-mt-f indpay:nl-mt-g mectro:nl-place,,group G
+nl,10,3889,3889,month,12,2026,A,base,indpay:nl-mt-f indpay:nl-mt-g mectro:nl-place,,"group G, top step"
+es,0,22263.68,23930.65,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map mectro:es-place,"Metal agreement of the Madrid region, tables of 2026, yearly pay; the groups for the years are assumed.",groups 5 to 4
+es,2-3,23930.65,23930.65,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map mectro:es-place,,group 4
+es,5,23930.65,26768.79,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map mectro:es-place,,groups 4 to 3
+es,10,26768.79,26768.79,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map mectro:es-place,,group 3
+pt,0,955,955,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14 mectro:pt-place,"Agreement of the metalworking industry, April 2026, by the grades of the post; the years are assumed; 14 payments.",grade 8
+pt,2-3,970,970,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14 mectro:pt-place,,grade 7
+pt,5,985,985,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14 mectro:pt-place,,grade 6
+pt,10,1020,1034,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14 mectro:pt-place,,grades 5 to 4
+br,0,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,"Basic pay of a technician in electromechanics at INB, the federal maker of nuclear fuel, notice of 2026; 13 payments.",
+br,2-3,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,,
+br,5,3555.56,3555.56,month,13,2026,E,base,mectro:br-est-5 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by one grade of 3\,\%"
+br,10,3662.23,3662.23,month,13,2026,E,base,mectro:br-est-10 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by two grades of 3\,\%"
+in,0,40502,40502,month,12,2026,S,base,mectro:in-hal-m indpay:in-hal indpay:in-ida,"Operator with a trade certificate, on tenure of at most four years at the public aircraft maker HAL: basic pay with dearness allowance and allowances.",
+in,2-3,43610.0,43610.0,month,12,2026,E,base,mectro:in-est-2-3 mectro:in-hal-m indpay:in-hal indpay:in-ida indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,5,46950.0,46950.0,month,12,2026,E,base,mectro:in-est-5 mectro:in-hal-m indpay:in-hal indpay:in-ida indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,10,54430.0,54430.0,month,12,2026,E,base,mectro:in-est-10 mectro:in-hal-m indpay:in-hal indpay:in-ida indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; industrial districts set their own.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,5150,5150,month,12,2026,S,base,indpay:sa-d indpay:sa-def,"Basic pay of a Saudi government wage earner of class D (the highest class of the scale, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,5640,5885,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,5,6375,6375,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,10,7600,7600,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+us,0,47840,47840,year,,2025,E,base,mectro:us-est-0 mectro:us-oes,,the 10th percentile
+us,2-3,59780,59780,year,,2025,E,base,mectro:us-est-2-3 mectro:us-oes,,the 25th percentile
+us,5,66840,66840,year,,2025,E,base,mectro:us-est-5 mectro:us-oes,,half-way from the 25th percentile to the median
+us,10,73900,73900,year,,2025,E,base,mectro:us-est-10 mectro:us-oes,,the median
+uk,0,27930,27930,year,,2025,E,base,mectro:uk-est-0 mectro:uk-ashe,,the 10th percentile
+uk,2-3,35150,35150,year,,2025,E,base,mectro:uk-est-2-3 mectro:uk-ashe,,the 25th percentile
+uk,5,40020,40020,year,,2025,E,base,mectro:uk-est-5 mectro:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,44890,44890,year,,2025,E,base,mectro:uk-est-10 mectro:uk-ashe,,the median

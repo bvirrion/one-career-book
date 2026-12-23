@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,trubu:fr-est-0 trubu:fr-bts,,"INSEE 2023, unit 634C, median band of ages 19--22"
+fr,2-3,28000,29999,year,,2023,E,base,trubu:fr-est-2-3 trubu:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,trubu:fr-est-5 trubu:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,trubu:fr-est-10 trubu:fr-bts,,"INSEE 2023, unit 634C, median band of ages 27--30"
+nl,0,36508,36508,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam veh:nl-ref,"Agreement of the car and two-wheeler trade, table of February 2026, 38 hours a week, with 8\,\% holiday pay; the groups for the years are assumed.","group C, start"
+nl,2-3,39671,40422,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam veh:nl-ref,,"group E, after 2 and 3 years"
+nl,5,43714,43714,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam veh:nl-ref,,"group F, after 5 years"
+nl,10,45049,45049,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam veh:nl-ref,,"group F, last step"
+es,0,26854.24,26854.24,year,,2025,A,base,veh:es-nav veh:es-hours,"Agreement of the vehicle workshops of Navarra, tables of 2025, 1,720 hours a year; the classes for the years are assumed; other provinces have agreements of their own.",third-class craftsman
+es,2-3,26854.24,26854.24,year,,2025,A,base,veh:es-nav veh:es-hours,,third-class craftsman
+es,5,27577.06,27577.06,year,,2025,A,base,veh:es-nav veh:es-hours,,second-class craftsman
+es,10,28981.68,29686.58,year,,2025,A,base,veh:es-nav veh:es-diag,,"first-class craftsman, without and with the diagnosis supplement"
+pt,0,925,939,month,14,2026,A,base,veh:pt-ant elec:pt-14,"Road haulage agreement, workshop posts, table of March 2026; the levels for the years are assumed; 14 payments.","mechanic's helper to mechanic, level 1"
+pt,2-3,939,939,month,14,2026,A,base,veh:pt-ant elec:pt-14,,"mechanic, level 1"
+pt,5,958.3,958.3,month,14,2026,A,base,veh:pt-ant elec:pt-14,,"mechanic, level 2"
+pt,10,972.95,972.95,month,14,2026,A,base,veh:pt-ant elec:pt-14,,principal craftsman
+br,0,2407.9,2407.9,month,13,2026,S,base,indpay:br-pr-4 elec:br-13,"Regional minimum wage of Paraná, 2026, group IV, for technicians, taken for mechanics of heavy vehicles; 13 payments.",
+br,2-3,2407.9,2407.9,month,13,2026,S,base,indpay:br-pr-4 elec:br-13,,
+br,5,2480.14,2480.14,month,13,2026,E,base,trubu:br-est-5 indpay:br-pr-4 elec:br-13 indpay:br-imb-step,,"the regional minimum raised by one grade of 3\,\%"
+br,10,2554.54,2554.54,month,13,2026,E,base,trubu:br-est-10 indpay:br-pr-4 elec:br-13 indpay:br-imb-step,,"the regional minimum raised by two grades of 3\,\%"
+in,0,16550,16550,month,12,2026,S,base,veh:in-tgs,"First step of the scale for workshop posts of the state bus company of Telangana, notice of 2025, before allowances.",
+in,2-3,17820.0,17820.0,month,12,2026,E,base,trubu:in-est-2-3 veh:in-tgs indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,5,19190.0,19190.0,month,12,2026,E,base,trubu:in-est-5 veh:in-tgs indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,10,22240.0,22240.0,month,12,2026,E,base,trubu:in-est-10 veh:in-tgs indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+id,0,2570000,2570000,month,12,2026,S,base,veh:id-sol,"Minimum wage of 2026 of the city of Surakarta, Central Java, at entry.",
+id,2-3,2651000.0,2651000.0,month,12,2026,E,base,trubu:id-est-2-3 veh:id-sol indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,2734000.0,2734000.0,month,12,2026,E,base,trubu:id-est-5 veh:id-sol indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,3001000.0,3001000.0,month,12,2026,E,base,trubu:id-est-10 veh:id-sol indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (a skilled worker, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,44530,44530,year,,2025,E,base,trubu:us-est-0 trubu:us-oes,,the 10th percentile
+us,2-3,50540,50540,year,,2025,E,base,trubu:us-est-2-3 trubu:us-oes,,the 25th percentile
+us,5,56160,56160,year,,2025,E,base,trubu:us-est-5 trubu:us-oes,,half-way from the 25th percentile to the median
+us,10,61770,61770,year,,2025,E,base,trubu:us-est-10 trubu:us-oes,,the median
+uk,0,26187,26637,year,,2026,S,base,trubu:uk-dg,"Pay in notices of public bodies: Dumfries and Galloway Council for a trainee, the Scottish fire service, then the South Yorkshire fire service; the years are assumed for the second and the last.","trainee, band 3"
+uk,2-3,32041,34472,year,,2026,S,base,trubu:uk-sfrs,,Scottish fire service
+uk,5,36363,36363,year,,2026,S,base,trubu:uk-syf,,"South Yorkshire, grade 7, start"
+uk,10,39152,39152,year,,2026,S,base,trubu:uk-syf,,"South Yorkshire, grade 7, top"

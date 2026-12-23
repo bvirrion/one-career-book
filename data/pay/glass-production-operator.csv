@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,glasop:fr-est-0 glasop:fr-bts,,"INSEE 2023, unit 626B, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,glasop:fr-est-2-3 glasop:fr-bts,,"INSEE 2023, unit 626B, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,glasop:fr-est-5 glasop:fr-bts,,"INSEE 2023, unit 626B, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,glasop:fr-est-10 glasop:fr-bts,,"INSEE 2023, unit 626B, median band of ages 27--30"
+nl,0,2653.79,2948.64,month,12,2026,A,base,glasop:nl-grid glasop:nl-steps glasop:nl-place,"Ardagh Glass agreement, April 2026, scale 5, a step a year; the scale is assumed; 8\,\% holiday allowance, 5\,\% year-end pay and up to 28.5\,\% for shifts on top.","scale 5, starter's rate of 90\,\% to the first step"
+nl,2-3,3039.75,3081.6,month,12,2026,A,base,glasop:nl-grid glasop:nl-steps glasop:nl-place,,scale 5
+nl,5,3175.39,3175.39,month,12,2026,A,base,glasop:nl-grid glasop:nl-steps glasop:nl-place,,scale 5
+nl,10,3269.64,3269.64,month,12,2026,A,base,glasop:nl-grid glasop:nl-steps glasop:nl-place,,"scale 5, top step"
+es,0,17598.35,17598.35,year,,2026,A,base,glasop:es-grid glasop:es-place,"State agreement for the glass and ceramics industries, table of 2026, base pay and attendance bonus, groups 2 to 4; the years are assumed.","group 2, helper"
+es,2-3,17912.3,17912.3,year,,2026,A,base,glasop:es-grid glasop:es-place,,group 3
+es,5,18904.2,18904.2,year,,2026,A,base,glasop:es-grid glasop:es-place,,"group 4, machinist"
+es,10,18904.2,20383.31,year,,2026,A,base,glasop:es-grid glasop:es-place glasop:es-seniority,,"group 4, up to three seniority supplements of 3\,\% of the base"
+pt,0,922.5,922.5,month,14,2026,A,base,glasop:pt-grid glasop:pt-posts elec:pt-14,"Normax agreement (glass flasks from tube), pay from January 2026; the years after the trainee grades are assumed; 14 payments.","trainee, first year"
+pt,2-3,927.5,935.5,month,14,2026,A,base,glasop:pt-grid glasop:pt-posts elec:pt-14,,"trainee, third and fourth years"
+pt,5,1188.5,1188.5,month,14,2026,A,base,glasop:pt-grid glasop:pt-posts elec:pt-14,,"machine operator, group 6"
+pt,10,1188.5,1271,month,14,2026,A,base,glasop:pt-grid glasop:pt-posts elec:pt-14,,"machine operator to operator-setter, groups 6 to 4"
+br,0,2049.76,2049.76,month,13,2026,S,base,glasop:br-rs glasop:br-rs elec:br-13,"Wage floor set by law in Rio Grande do Sul, May 2026, for the glass industry; 13 payments.",
+br,2-3,2049.76,2049.76,month,13,2026,S,base,glasop:br-rs glasop:br-rs indpay:br-imb-step elec:br-13,,
+br,5,2111.25,2111.25,month,13,2026,E,base,glasop:br-est-5 glasop:br-rs glasop:br-rs indpay:br-imb-step,,"the entry range raised by one grade of 3\,\%"
+br,10,2174.59,2174.59,month,13,2026,E,base,glasop:br-est-10 glasop:br-rs glasop:br-rs indpay:br-imb-step,,"the entry range raised by two grades of 3\,\%"
+in,0,12356,13690,month,12,2026,S,base,glasop:in-up glasop:in-place,"Minimum wages of Uttar Pradesh from April 2026, from the cheapest to the dearest group of districts; the skill class for each number of years is assumed.",unskilled
+in,2-3,13590,15059,month,12,2026,S,base,glasop:in-up glasop:in-place,,semi-skilled
+in,5,15224,16868,month,12,2026,S,base,glasop:in-up glasop:in-place,,skilled
+in,10,15224,16868,month,12,2026,S,base,glasop:in-up glasop:in-place,,skilled
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; industrial districts set their own.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technicians, among them workers of factories), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,34630,34630,year,,2025,E,base,glasop:us-est-0 glasop:us-oes,,the 10th percentile
+us,2-3,38360,38360,year,,2025,E,base,glasop:us-est-2-3 glasop:us-oes,,the 25th percentile
+us,5,42060,42060,year,,2025,E,base,glasop:us-est-5 glasop:us-oes,,half-way from the 25th percentile to the median
+us,10,45760,45760,year,,2025,E,base,glasop:us-est-10 glasop:us-oes,,the median
+uk,0,24780,25240,year,,2025,E,base,glasop:uk-est-0 indpay:uk-floor glasop:uk-ashe,,the legal minimum to the 20th percentile of process operatives
+uk,2-3,26070,31710,year,,2025,E,base,glasop:uk-est-2-3 glasop:uk-ashe,,the first quartile to the median of process operatives
+uk,5,31710,36040,year,,2025,E,base,glasop:uk-est-5 glasop:uk-ashe,,the median to the 70th percentile of process operatives
+uk,10,38000,40500,year,,2026,E,base,glasop:uk-est-10 glasop:uk-encirc,,the range advertised by one bottle maker for an experienced operator

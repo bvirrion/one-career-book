@@ -1,0 +1,112 @@
+@title Aircraft maintenance engineer
+@note Codes (not printed): ISCO-08 7232 / 3115; UK SOC 2020 5234; US SOC 49-3011; CNO-11 7401; ROME I1602; KldB 25222.
+@note Scope: mechanical maintenance of aircraft on the line and in the hangar, licensed and unlicensed. Avionics has its own chapter; aircraft design does not belong here.
+@note Pay: FR A metalworking classes assumed; NL A KLM ground staff 2026 groups assumed; ES A Swiftair 2025; PT A OGMA July 2025; BR S+E Paraná group IV; IN S+E HAL tenure posts; ID E Batam minimum; SA S class D; US E 49-3011; UK E ASHE 5234 percentiles.
+@img 0.76 | The signature on the logbook matters as much as the spanner.
+@g The job | Inspects, services and repairs aircraft, and certifies the work. | airme:us-tasks, airme:uk-tasks
+@g Route in | A technical course or an apprenticeship of two to four years, then experience for a licence. | airme:uk-route, airme:in-iti, airme:br-lic, airme:eu-valid
+@g Licence | Needed to sign an aircraft back into service; not to work under supervision. | airme:es-prog, airme:eu-cat, airme:uk-route
+@g Pay | PAYLINE | auto
+@g Hours | About 40 a week, with evening and weekend shifts. | airme:uk-hours
+@g Status | Employee of an airline, a repair company, an aircraft maker or the armed forces. | airme:nl-klm, airme:pt-ogma, airme:in-hal, airme:uk-route
+@sec The job
+T An aircraft may fly only when the work on it has been done, inspected and signed for. That is the job, and it holds: | airme:us-tasks, airme:eu-cat
+* regular inspections of landing gear, hydraulics and structure; | airme:us-tasks
+* cracks and corrosion, looked for with X-rays and magnets; | airme:us-tasks
+* worn parts measured, and replaced; | airme:us-tasks
+* engines taken off, repaired, refitted and tested; | airme:us-tasks
+* faults traced with the help of the manuals; | airme:us-tasks
+* logbooks and safety documents. | airme:uk-tasks
+
+P Line and base. | On the line the aircraft is between two flights, and the work is small: scheduled checks and simple faults. In the hangar it can stay for weeks. A Boeing in one British report had been there for 26 days. | airme:eu-cat, airme:uk-cper
+P Who may sign. | In Europe an A licence covers minor tasks on the line. A B1 licence covers the structure, the engines and the mechanical and electrical systems, and B2 the electronics. | airme:eu-cat
+P The book decides. | Manuals and service bulletins say whether a damaged part can be repaired or has to go. Each repair is written down in a log. | airme:us-tasks
+P Looking inside metal. | X-rays and magnets show what the eye cannot see: corrosion, distortion and cracks in the fuselage, the wings and the tail. Measuring instruments then say how much of a part has worn away. | airme:us-tasks
+P An engine on a hoist. | Engines are lifted off with hoists or fork-lift trucks, put together again after the repair and tested before the aircraft gets them back. | airme:us-tasks
+P Two panels. | After that Boeing's long check two small panels were missing on a wing. The work had been signed for by someone who was not permitted to sign it. On approach the aircraft pulled to the right, and it landed safely. | airme:uk-cper
+P One key. | In 2019 a panel on the wing of an Airbus was left in the maintenance position with its key still in place. It rose in flight, with 69 people on board. Nobody was hurt. | airme:uk-dbcd
+@people
+@sec A working day
+T This is a possible night shift at an airport in Spain. | airme:es-swift
+P Ten in the evening. | Four aircraft for the night, one with a remark from the captain: vibration, left side, during descent. | airme:us-tasks
+P On the ladder. | Lamp, mirror, gloved fingers. The landing gear is dusty and sound. A brake is close to its limit, so it goes on the list. | airme:us-tasks
+P The remark. | Two hours of looking for something that shook at eight thousand metres and now stands still. A worn bearing, in the end, no bigger than a coin. | airme:us-tasks
+P Half past two. | Tortilla in the crew room. Everybody speaks softly, nobody knows why. | airme:us-ctx
+P The count. | Every tool has its place in the drawer. One gap, and nobody goes home. The gap is a torch, and the torch is in a pocket. | airme:us-tasks
+P The signature. | Date, time, licence number, name. The pen stops for a second, as it does every night. | airme:uk-tasks
+P Seven o'clock. | The captain asks if she is ready. She is. | airme:uk-tasks
+@sec Routes in
+T First comes the trade, then the licence. In Brazil and the United States it takes at least 18 months of practice. | airme:eu-valid, airme:br-lic, airme:pt-prog
+@route Fitter or\\car mechanic | Secondary\\school | Technical\\course | Mechanic under\\supervision | Aircraft\\maintenance\\engineer | Type ratings,\\team leader | Quality or\\station manager | One way leads through an approved course, the other through practice. | airme:es-prog, airme:us-faa, airme:uk-next
+@rt
+France & \loc{CAP} or \loc{bac pro} in maintenance; the European licence later & 2--3 y & after the baccalaureate, preferred by employers | indmaint:fr-route, airme:eu-cat
+Netherlands & technical course (mbo level 3); the European licence later & 2--3 y & vmbo or mbo level 2 diploma | indmaint:nl-km, airme:eu-cat
+Spain & \loc{Técnico Superior en mantenimiento aeromecánico de aviones con motor de turbina} & \num{2540} h & \nodata | airme:es-title
+Portugal & basic training for the licence, then a repair company & \nodata & \nodata | airme:pt-prog
+Brazil & approved course, theory and practical examinations & 18 months of practice, or 30 & 18 years old, secondary school | airme:br-lic
+India & trade certificate \loc{Aeronautical Structure and Equipment Fitter} (ITI) & 2 y & tenth class with science and mathematics | airme:in-iti
+Indonesia & vocational secondary school (SMK), aviation programmes & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & approved course, or practice under a certified mechanic; then three tests & 18 or 30 months of practice & \nodata | airme:us-faa, bls:aircraft-and-avionics-equipment-mechanics-and-technicians-air
+United Kingdom & apprenticeship (level 3) & 3--4 y & 4 or 5 GCSEs with English, mathematics and science | airme:uk-route
+
+P Europe: a licence with a memory. | It is valid for five years. Whoever wants to certify also needs six months of experience within the last two years. | airme:eu-valid
+P Europe: from A to B1. | Holders of an A licence for jets can move up. They need further modules and two years of practice in the higher category. | airme:eu-valid
+P India: the marks count. | The public aircraft maker wants a trade certificate and a national apprenticeship certificate, or three years of apprenticeship, and marks of at least 60\,\%. | airme:in-hal
+P Spain: mechanic, then technician. | At one cargo airline the graduate of a course starts as a mechanic under supervision. An A licence lifts them to the third level of mechanics, and a B licence makes them technicians. | airme:es-prog
+P Spain: no promotion by birthday. | Two years are set for each of the first two levels of mechanics. For the levels of technicians it is two to five years, with an appraisal each time. | airme:es-prog
+P Brazil: three ratings. | Airframe, engines and avionics are separate. 18 months of practice are enough for one of them, 30 for more. The licence itself never expires. | airme:br-lic
+P United States: practice counts, class does not. | Civilians can learn under a mechanic with a certificate. The months have to be documented, and time spent in training is not accepted as experience. | airme:us-faa
+P India: to a quarter of a millimetre. | The first year of the trade is filing, turning, sheet metal and rivets, and the second adds carbon and glass fibre. | airme:in-iti
+P In uniform. | The British air force, navy and army train aircraft technicians as well. | airme:uk-route
+@sec How selective it is, and where to study
+T Schools ask for science and mathematics. Another filter comes later, with the examinations for the licence. | airme:in-iti, airme:uk-route, airme:br-lic
+@st
+France & \loc{lycées}, apprentice centres & \nodata | indmaint:fr-route
+Netherlands & mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain & vocational training centres & \nodata | airme:es-title
+Portugal & repair companies and their training & an appraisal for every step | airme:pt-prog
+Brazil & schools approved by the aviation authority & theory and practical examinations | airme:br-lic
+India & industrial training institutes, 20 to a class & tenth class; 60\,\% of the marks for the public aircraft maker | airme:in-iti, airme:in-hal
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States & approved schools, repair stations, flying clubs & a written, an oral and a practical test | airme:us-faa
+United Kingdom & airlines, repair companies, colleges, armed forces & 4 or 5 GCSEs with English, mathematics and science | airme:uk-route
+
+@sec Pay by experience
+M France is the metalworking agreement, the Netherlands and Spain are agreements of airlines, and Portugal that of a repair company (\textsf{A}). India is the notice of a public aircraft maker, extended by this book, Saudi Arabia a public scale (\textsf{S}), and Brazil a regional minimum wage. Indonesia is a legal minimum, and the United States and Britain are national surveys (\textsf{E}). | indpay:fr-met-1, airme:nl-klm, airme:es-swift, airme:pt-ogma, airme:in-hal, indpay:sa-d, indpay:br-pr-4, chipfab:id-btm, airme:us-oes, airme:uk-ashe
+@pay aircraft maintenance engineers
+P Spain: the licence pays. | At a cargo airline the first mechanics have \eur{22000} a year. The first technicians, with a B licence, have \eur{36000}, and the last \eur{55000}. | airme:es-swift, airme:es-prog
+P Spain: a hunt for people. | Another airline raised the pay of its licensed technicians by 5 to 23\,\% in January 2026 and gave the state of the market as the reason. | airme:es-ae
+P Portugal: six levels at once. | Trainees of a large repair company start at level 14, \eur{1150.50} a month. The licence takes them straight to level 20, \eur{1581.50}. | airme:pt-prog, airme:pt-ogma
+P Britain: half earn more. | \gbp{46052} is the median of the full-time workers of the trade. A fifth of them have less than \gbp{34205}. The careers service writes \gbp{27000} for starters and \gbp{50000} for experienced technicians. | airme:uk-ashe, airme:uk-hours
+P Netherlands: an allowance for each type. | Licensed staff of the largest airline are paid extra for each kind of aircraft they may certify, up to three kinds. | airme:nl-cert
+P United States: airlines pay most. | Half of the mechanics in air transport earned more than \usd{96170} in 2025, against \usd{82720} in aircraft factories. | bls:aircraft-and-avionics-equipment-mechanics-and-technicians-air
+P India: four years at a time. | Fitters of the public aircraft maker have a basic pay of \num{22000} rupees a month and a contract of four years. | airme:in-hal
+@sec Working conditions
+T The figures come from US aircraft mechanics who were asked about their work. | airme:us-ctx
+* \textbf{Exactness.} For 77\,\% it is extremely important. | airme:us-ctx
+* \textbf{Noise.} 76\,\% have it daily. | airme:us-ctx
+* \textbf{Hangars without heating.} 72\,\% work in them daily. | airme:us-ctx
+* \textbf{Fuel, oil and solvents.} 63\,\% meet contaminants daily. | airme:us-ctx
+* \textbf{Heights.} 40\,\% are high up at least every week. | airme:us-ctx
+
+P When it has to fly. | 39\,\% feel time pressure every day. In the case of the missing panels the investigators named weak supervision and habits that had become normal. | airme:us-ctx, airme:uk-cper
+P Tested again. | Certifying staff of the largest Dutch airline have their skills and knowledge checked every two years. Two failures in a row cost them the right to sign. | airme:nl-cert
+P Where the work is. | A hangar, the aircraft itself, a factory, an office or a laboratory: British technicians can be in any of them. The space may be cramped. | airme:uk-hours
+P The danger. | 42\,\% meet dangerous conditions daily, and 70\,\% wear protective equipment every day. | airme:us-ctx
+P Shifts. | Three shifts bring \eur{348.40} more a month at the Portuguese company. | airme:pt-ogma
+P Jobs. | The United States had \num{140000} mechanics in 2025. Growth of 5 to 6\,\% is expected by 2035, with \num{11400} openings a year. | airme:us-emp
+P What it takes. | Patience with manuals, steady hands, no fear of ladders, and the courage to say that an aircraft stays on the ground. | airme:us-tasks, airme:us-ctx
+@sec Where it leads
+P More types. | Each further kind of aircraft on the licence widens the work, and at the largest Dutch airline it adds to the pay, for up to three kinds. | airme:nl-cert
+P Team leader or supervisor. | Workshop supervisor or senior technician is the usual next step in Britain. | airme:uk-next
+P Quality or production. | Quality control and production management are fields to specialise in. | airme:uk-next
+P Aerospace engineer. | Further training opens the design office. | airme:uk-next
+P Testing or simulators. | The Spanish title also names non-destructive testing and the upkeep of flight simulators. | airme:es-title
+@map Mechanic under\\supervision | Aircraft\\maintenance\\engineer | Team leader or\\supervisor | Production\\manager | ~Non-destructive\\tester | ~Avionics\\technician | ~Simulator\\technician | ~Aerospace\\engineer | 3 y | 6 y | 5 y | 1 y | 2 y | 1 y | 4 y | aircraft maintenance engineers | airme:uk-next, airme:es-title, airme:es-prog
+@sec Related careers
+R Avionics technician (\cref{ch:avionics-technician}): the electronics of the same aircraft.
+R Non-destructive testing inspector (\cref{ch:non-destructive-testing-inspector}): finds the crack before it grows.
+R Composites technician (\cref{ch:composites-technician}): builds and repairs parts of carbon and glass fibre.
+R Rolling-stock technician (\cref{ch:rolling-stock-technician}): the same care, on rails.

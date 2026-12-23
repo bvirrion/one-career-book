@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,45000,52000,year,,2026,G,base,quant:fr-g0 quant:fr-g-method,"\loc{Analyste quantitatif}, banks and asset managers, Paris region, fixed pay; bands 0--2, 2--5, 5--10, 10--15+ years.",
+fr,2-3,50000,65000,year,,2026,G,base,quant:fr-g2 quant:fr-g-method,,
+fr,5,65000,90000,year,,2026,G,base,quant:fr-g5 quant:fr-g-method,,
+fr,10,90000,100000,year,,2026,G,base,quant:fr-g10 quant:fr-g-method,,
+nl,0,70000,110000,year,,2026,G,base,quant:nl-g0 fx:nl-2025,"Quant researchers, Amsterdam; bands 0--3 years (entry and 2--3 years) and 3--6 years; bonus on top \eur{35000}--\eur{70000} (\usd{39500}--\usd{79100}) and \eur{80000}--\eur{200000} (\usd{90400}--\usd{226000}).",
+nl,2-3,70000,110000,year,,2026,G,base,quant:nl-g0,,
+nl,5,120000,220000,year,,2026,G,base,quant:nl-g5,,
+nl,10,203000,373000,year,,2026,E,base,quant:nl-est-10,,5-year figure $\times$ London growth from 5 to 10 years
+es,0,21100,31600,year,,2026,E,base,quant:es-est-0,,developer pay here $\times$ Paris quant/developer ratio
+es,2-3,26900,43000,year,,2026,E,base,quant:es-est-2-3,,developer pay here $\times$ Paris quant/developer ratio
+es,5,45900,68900,year,,2026,E,base,quant:es-est-5,,developer pay here $\times$ Paris quant/developer ratio
+es,10,71200,83100,year,,2026,E,base,quant:es-est-10,,developer pay here $\times$ Paris quant/developer ratio
+pt,0,32400,32400,year,,2025,E,base,quant:pt-est-0,,developer pay here $\times$ Paris quant/developer ratio
+pt,2-3,33000,33000,year,,2025,E,base,quant:pt-est-2-3,,developer pay here $\times$ Paris quant/developer ratio
+pt,5,46000,46000,year,,2025,E,base,quant:pt-est-5,,developer pay here $\times$ Paris quant/developer ratio
+pt,10,67400,67400,year,,2025,E,base,quant:pt-est-10,,developer pay here $\times$ Paris quant/developer ratio
+br,0,60300,60300,year,,2023,E,base,quant:br-est-0,,developer pay here $\times$ Paris quant/developer ratio
+br,2-3,97800,97800,year,,2023,E,base,quant:br-est-2-3,,developer pay here $\times$ Paris quant/developer ratio
+br,5,142000,142000,year,,2023,E,base,quant:br-est-5,,developer pay here $\times$ Paris quant/developer ratio
+br,10,185000,185000,year,,2023,E,base,quant:br-est-10,,developer pay here $\times$ Paris quant/developer ratio
+in,0,453000,995000,year,,2025,E,base,quant:in-est-0,,next estimate $\times$ Paris quant growth
+in,2-3,537000,1180000,year,,2025,E,base,quant:in-est-2-3,,developer pay here $\times$ Paris quant/developer ratio
+in,5,1150000,2300000,year,,2025,E,base,quant:in-est-5,,developer pay here $\times$ Paris quant/developer ratio
+in,10,3090000,4160000,year,,2025,E,base,quant:in-est-10,,developer pay here $\times$ Paris quant/developer ratio
+id,0,63300000,101000000,year,,2026,E,base,quant:id-est-0,,developer pay here $\times$ Paris quant/developer ratio
+id,2-3,64500000,103000000,year,,2026,E,base,quant:id-est-2-3,,developer pay here $\times$ Paris quant/developer ratio
+id,5,138000000,248000000,year,,2026,E,base,quant:id-est-5,,developer pay here $\times$ Paris quant/developer ratio
+id,10,256000000,499000000,year,,2026,E,base,quant:id-est-10,,developer pay here $\times$ Paris quant/developer ratio
+sa,0,152000,228000,year,,2025,E,base,quant:sa-est-0,,developer pay here $\times$ Paris quant/developer ratio
+sa,2-3,155000,232000,year,,2025,E,base,quant:sa-est-2-3,,developer pay here $\times$ Paris quant/developer ratio
+sa,5,248000,386000,year,,2025,E,base,quant:sa-est-5,,developer pay here $\times$ Paris quant/developer ratio
+sa,10,304000,473000,year,,2025,E,base,quant:sa-est-10,,5-year estimate $\times$ Paris quant growth (an estimate built on an estimate)
+us,0,110000,180000,year,,2026,G,base,quant:us-g0,"Quant researchers, New York; bands 0--3 years (entry and 2--3 years) and 3--6 years; bonus on top \usd{60000}--\usd{130000} and \usd{150000}--\usd{400000}.",
+us,2-3,110000,180000,year,,2026,G,base,quant:us-g0,,
+us,5,200000,380000,year,,2026,G,base,quant:us-g5,,
+us,10,339000,644000,year,,2026,E,base,quant:us-est-10,,5-year figure $\times$ London growth from 5 to 10 years
+uk,0,80000,130000,year,,2026,G,base,quant:uk-g0 fx:uk-2025,"Quant researchers at London hedge funds; bands 0--2, 2--4, 4--8, 8+ years; with bonus \gbp{120000}--\gbp{220000} (\usd{158000}--\usd{290000}), \gbp{210000}--\gbp{420000} (\usd{277000}--\usd{553000}), \gbp{420000} (\usd{553000}) to over \gbp{1000000} (\usd{1320000}), \gbp{850000} (\usd{1120000}) to over \gbp{3000000} (\usd{3950000}).",
+uk,2-3,130000,220000,year,,2026,G,base,quant:uk-g2,,
+uk,5,220000,400000,year,,2026,G,base,quant:uk-g5,,
+uk,10,350000,700000,year,,2026,G,base,quant:uk-g10,,

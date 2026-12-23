@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,22000,34999,year,,2023,E,base,sitem:fr-est-bts sitem:fr-bts,,"BTS 2023 PCS 481A+481B, ages 19-22"
+fr,2-3,35000,39999,year,,2023,E,base,sitem:fr-est-bts sitem:fr-bts,,"BTS 2023 PCS 481A+481B, ages 23-26"
+fr,5,35000,39999,year,,2023,E,base,sitem:fr-est-bts sitem:fr-bts,,"BTS 2023 PCS 481A+481B, ages 23-26"
+fr,10,40000,49999,year,,2023,E,base,sitem:fr-est-bts sitem:fr-bts,,"BTS 2023 PCS 481A+481B, ages 27-30"
+nl,0,21.7,24.97,hour,2080,2026,A,base,stctec:nl-uta-4 stctec:nl-uta-5 stctec:nl-uta-uitv stctec:nl-uta-week,"Minimum salary of staff in the construction agreement (cao Bouw & Infra), January 2026, function levels 4 (leads a team) to 5 (leads small projects), times 2,080 hours (40 a week); 8 % holiday allowance on top.",
+nl,2-3,22.57,25.97,hour,2080,2026,A,base,stctec:nl-uta-grow stctec:nl-uta-4 stctec:nl-uta-5,,"104 % of the level's minimum, due at the latest after two years"
+nl,5,23.87,27.47,hour,2080,2026,A,base,stctec:nl-uta-grow stctec:nl-uta-4 stctec:nl-uta-5,,"110 % of the level's minimum, due after four years"
+nl,10,25.17,28.97,hour,2080,2026,A,base,stctec:nl-uta-grow stctec:nl-uta-4 stctec:nl-uta-5,,"116 % of the level's minimum, due after six years"
+es,0,17390,17390,year,,2022,E,base,sitem:es-est-ees sitem:es-ees sitem:es-ees-age,,"EES 2022 subgroup 32 median x major group 3 age profile, age 20"
+es,2-3,18030,18030,year,,2022,E,base,sitem:es-est-ees sitem:es-ees sitem:es-ees-age,,"EES 2022 subgroup 32 median x major group 3 age profile, age 22.5"
+es,5,21240,21240,year,,2022,E,base,sitem:es-est-ees sitem:es-ees sitem:es-ees-age,,"EES 2022 subgroup 32 median x major group 3 age profile, age 25"
+es,10,27650,27650,year,,2022,E,base,sitem:es-est-ees sitem:es-ees sitem:es-ees-age,,"EES 2022 subgroup 32 median x major group 3 age profile, age 30"
+pt,0,1131,1918,month,14,2026,R,base,sitem:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
+pt,2-3,1160,2040,month,14,2026,E,base,sitem:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+pt,5,1184,2169,month,14,2026,R,base,sitem:pt-wi-5y elec:pt-14,,
+pt,10,1270,2330,month,14,2026,E,base,sitem:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+br,0,3270,4530,month,13,2024,E,base,sitem:br-est-0 elec:br-cct-meio elec:br-cct-oficial elec:br-wi-start elec:br-13,,agreement floors times the WageIndicator ratio of supervisors to electricians
+br,2-3,3650,5290,month,13,2024,E,base,sitem:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+br,5,4030,6040,month,13,2024,E,base,sitem:br-est-5 sitem:br-wi-start sitem:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
+br,10,4330,6490,month,13,2024,E,base,sitem:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+in,0,31800,74400,month,12,2026,E,base,sitem:in-est-0 sitem:in-wi-start elec:in-87a,,"WageIndicator take-home pay, grossed up for income tax (new regime) above INR 12 lakh"
+in,2-3,40400,107000,month,12,2026,E,base,sitem:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+in,5,48900,138000,month,12,2026,E,base,sitem:in-est-5 sitem:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, grossed up for income tax (new regime) above INR 12 lakh"
+in,10,52600,148000,month,12,2026,E,base,sitem:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+id,0,4590000,10300000,month,12,2026,E,base,sitem:id-est-0 sitem:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,2-3,5290000,13200000,month,12,2026,E,base,sitem:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+id,5,5970000,16100000,month,12,2026,E,base,sitem:id-est-5 sitem:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,10,6410000,17300000,month,12,2026,E,base,sitem:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+sa,0,2370,4820,month,12,2025,E,base,sitem:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean sitem:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,2480,5010,month,12,2025,E,base,sitem:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean sitem:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,2570,5190,month,12,2025,E,base,sitem:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean sitem:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,2760,5580,month,12,2025,E,base,sitem:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean sitem:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,3509,7119,month,12,2026,R,base,sitem:us-wi-start,"WageIndicator survey, month times 12.",
+us,2-3,3660,7400,month,12,2026,E,base,sitem:us-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+us,5,3800,7677,month,12,2026,R,base,sitem:us-wi-5y,,
+us,10,4080,8250,month,12,2026,E,base,sitem:us-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+uk,0,40470,40470,year,,2025,E,base,sitem:uk-est-ashe sitem:uk-ashe sitem:uk-ashe-age,,"ASHE 2025 SOC 5330 median x group 53 age profile, age 22"
+uk,2-3,40470,40470,year,,2025,E,base,sitem:uk-est-ashe sitem:uk-ashe sitem:uk-ashe-age,,"ASHE 2025 SOC 5330 median x group 53 age profile, age 24.5"
+uk,5,41420,41420,year,,2025,E,base,sitem:uk-est-ashe sitem:uk-ashe sitem:uk-ashe-age,,"ASHE 2025 SOC 5330 median x group 53 age profile, age 27"
+uk,10,46200,46200,year,,2025,E,base,sitem:uk-est-ashe sitem:uk-ashe sitem:uk-ashe-age,,"ASHE 2025 SOC 5330 median x group 53 age profile, age 32"

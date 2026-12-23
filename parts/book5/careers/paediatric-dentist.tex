@@ -1,0 +1,213 @@
+% Profile: paediatric dentist (Book 5, written 2026-12-19, stint 16). Facts: sources/ledger/paediatric-dentist.md;
+% shared rows from study-dentistry.md (stdent), dentist.md (dent), oral-maxillofacial-surgeon.md (omfs) and
+% study-medicine.md (stmed).
+% Codes (not printed): O*NET-SOC 29-1029.00 Dentists, All Other Specialists; ISCO-08 2261; PCS-ESE 311C; BRC 2014 1011.
+\chapter{Paediatric dentist}\label{ch:paediatric-dentist}
+\omimg{book5/ai/paediatric-dentist-school-screening.jpg}{0.72\linewidth}{A school dental check: the paediatric dentist
+looks at a child's teeth with a mirror and a light while a parent stands behind the child, a hand on
+her shoulder.}
+
+\begin{ataglance}
+\glance{The job}{A dentist for infants, children and adolescents, including those with special health care needs:
+prevention, fillings and extractions in young mouths, treatment under sedation or general anaesthesia.}% ledger: pdnt:us-def, pdnt:br-ebserh, stdent:us-jobs
+\glance{Route in}{The dental degree, then a specialty training of two years (US) to four (Wales); no recognised
+specialty in France, the Netherlands or Spain.}% ledger: pdnt:us-cinc, pdnt:uk-heiw, stdent:fr-route, stdent:nl-rts, stdent:es-none
+\glance{Licence}{Registration as a dentist, then the specialist list or title where one exists (the UK, Portugal,
+Brazil, India).}% ledger: stdent:uk-dst, stdent:pt-spec, pdnt:br-ebserh, stdent:in-mds
+\glance{Pay}{At entry from \usd{2115} a year (Indonesia, a civil-service dentist's basic pay) to \usd{70768} (a US
+residency stipend); at 10 years from \usd{2469} (Indonesia) to \usd{224990} (the US median of dentists, all other
+specialists).}% ledger: stmed:id-3b, pdnt:us-cinc, stdent:us-bls
+\glance{Hours}{Daytime clinics and hospital lists; Brazil's federal hospitals employ paediatric dentists for 30 hours
+a week.}% ledger: pdnt:br-ebserh
+\glance{Status}{274 dentists on the UK paediatric dentistry list; 10,060 specialists in Brazil.}% ledger: stdent:uk-lists, stdent:br-cfo
+\end{ataglance}
+
+\section{The job}
+The paediatric dentist is the dentist (\cref{ch:dentist}) of children. The specialty, as the US defines it, gives primary and
+comprehensive care, preventive and therapeutic, to infants and children up to the end of adolescence, including
+those with special health care needs. % ledger: pdnt:us-def, stdent:us-jobs
+
+\paragraph{The work.} A Brazilian federal job description lists it: see and advise children and adolescents, carry
+out dental procedures, make the diagnosis and the prognosis, promote and coordinate prevention and community oral
+health, and work in teams with other professions. % ledger: pdnt:br-ebserh
+
+\paragraph{Decay in children.} Much of the work is tooth decay. In England, NHS hospitals recorded 56,143 episodes of
+tooth extraction in people aged 0 to 19 in the year to March 2025, 14~\% more than a year before; 33,976 of them were
+for decay, which caused 86.5~\% of the extractions among 5 to 9 year olds. Most of these episodes are likely under
+general anaesthetic. % ledger: pdnt:uk-ext
+
+\paragraph{Beside the general dentist.} General dentists see most children: 57.3~\% of children in England saw an NHS
+dentist in the two years to June 2025. The specialty adds the children with special health care needs, and its
+trainees learn sedation. % ledger: dent:uk-uda, pdnt:us-def, pdnt:us-cinc
+
+\input{parts/book5/people/paediatric-dentist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Clinics and lists.} The paediatric dentist works in hospital and community dental settings, the two places
+where UK trainees are taught. Children's extractions in English hospitals are most likely done under general
+anaesthetic; US residents learn sedation as part of the training. % ledger: pdnt:uk-heiw, pdnt:us-cinc, pdnt:uk-ext
+
+\paragraph{Hours.} Brazil's federal university hospitals employ paediatric dentists for 30 hours a week, as for every
+dental post. No country publishes the hours of paediatric dentists apart; many US general dentists (62~\%) work less
+than 40 hours a week. % ledger: pdnt:br-ebserh, dent:us-ctx
+
+\paragraph{Prevention outside the surgery.} The specialist also promotes and coordinates prevention and community
+oral health: in a federal hospital, it is part of the job description. % ledger: pdnt:br-ebserh
+
+\section{Routes in}
+The paediatric dentist is first a dentist (\cref{ch:dentist}). Where the specialty exists, the training lasts two years
+in a US residency, three for the Indian MDS in paediatric and preventive dentistry, and four in the Welsh programme,
+after two years of dental core training. % ledger: pdnt:us-cinc, stdent:in-mds, pdnt:uk-heiw
+
+\paragraph{Where there is no specialty.} France's three dental specialty diplomas are orthodontics, oral surgery and
+oral medicine: none is for children. The Netherlands recognises only orthodontics and oral and maxillofacial surgery.
+Spain recognises no dental specialty; paediatric dentistry (\loc{odontopediatría}) is one of the six proposed, which
+the ministry had not yet created in November 2026. % ledger: stdent:fr-route, stdent:nl-rts, stdent:es-none, stdent:es-nov
+
+\paragraph{Moving between countries.} The specialist title is national and needs a new registration; a country
+without the specialty, such as the Netherlands, turns down requests for a title it does not have.
+% ledger: stdent:nl-foreign
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (deg) at (0,0) {Dental degree};
+\node[box] (gp) at (3.6,0) {Dentist; in the UK\\ foundation and\\ core training};
+\node[box] (tr) at (7.2,0) {Paediatric dentistry\\ training, 2 to 4 years};
+\node[box] (pd) at (10.8,0) {Paediatric dentist};
+\node[box] (gd) at (7.2,-1.8) {General dentist\\ treating children};
+\draw[->, omCard] (deg) -- (gp);
+\draw[->, omCard] (gp) -- (tr);
+\draw[->, omCard] (tr) -- (pd);
+\draw[->, omCard] (gp) |- node[font=\scriptsize, pos=0.4, left, align=right] {France,\\ Netherlands,\\ Spain} (gd);
+\end{tikzpicture}% ledger: pdnt:us-cinc, pdnt:uk-heiw, stdent:in-mds, stdent:fr-route, stdent:nl-rts, stdent:es-none
+\par\smallskip{\small The routes: a specialty training of two to four years where the specialty exists; where it does
+not, children are treated by general dentists.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Specialty training (local name) & Length & Entry \\
+\midrule
+France & No dental specialty for children & \nodata & \nodata \\% ledger: stdent:fr-route
+Netherlands & No legal specialism & \nodata & \nodata \\% ledger: stdent:nl-rts
+Spain & No official specialty (\loc{odontopediatría} proposed) & \nodata & \nodata \\% ledger: stdent:es-none
+Portugal & Specialist title of the college of paediatric dentistry & 3 years or more & evaluation and exam \\% ledger: stdent:pt-spec, stdent:pt-title
+Brazil & Residency in \loc{odontopediatria} or the specialist title & \nodata & \nodata \\% ledger: pdnt:br-ebserh
+India & MDS in paediatric and preventive dentistry & 3 years & NEET-MDS \\% ledger: stdent:in-mds
+Indonesia & Specialist programme in paediatric dentistry & \nodata & exams, interviews \\% ledger: stdent:id-ppdgs
+Saudi Arabia & Saudi Board in paediatric dentistry & \nodata & \nodata \\% ledger: stdent:sa-board
+United States & Residency, a certificate & 2 years & applications \\% ledger: pdnt:us-cinc
+United Kingdom & Specialty training after core training & 4 years (Wales) & selection \\% ledger: pdnt:uk-heiw
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{How selective it is, and where to study}
+\paragraph{Few places.} India's Mahatma Gandhi Postgraduate Institute of Dental Sciences offers two MDS seats a year in
+paediatric and preventive dentistry, out of 21; Cincinnati Children's Hospital takes seven residents a year through the
+national application service. At Universitas Gadjah Mada, paediatric dentistry drew 14 of the 133 applicants of the
+second 2026 intake of specialist programmes. % ledger: stdent:in-mgpgi, pdnt:us-cinc, stdent:id-ppdgs
+
+\paragraph{A small specialty.} The UK paediatric dentistry list had 274 dentists at the end of 2024, up from 249 in
+2020, out of 46,362 registered dentists; Brazil counted 10,060 paediatric dentists in 2025, out of 149,346 specialist
+titles. % ledger: stdent:uk-lists, stdent:br-cfo
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where & Places and selectivity \\
+\midrule
+Portugal & Programmes leading to the order's title & full-time, 180 ECTS, 3,000 hours or more \\% ledger: stdent:pt-title
+India & Mahatma Gandhi Postgraduate Institute of Dental Sciences (Puducherry) & 2 MDS seats, on NEET-MDS merit \\% ledger: stdent:in-mgpgi
+Indonesia & Universitas Gadjah Mada (Yogyakarta) & 14 applicants (second 2026 intake) \\% ledger: stdent:id-ppdgs
+United States & Cincinnati Children's Hospital Medical Center & 7 positions a year, 24 months \\% ledger: pdnt:us-cinc
+United Kingdom & Programmes in Wales & 4 years, after the second core training year \\% ledger: pdnt:uk-heiw
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{Pay by experience}
+\begin{measure}
+Base pay from the first post as a qualified dentist, through the specialty training to the specialist. England:
+foundation, core and specialty training, then the consultant scale. US: a children's hospital residency's stipend in
+its two years, then the May 2025 median of the BLS line ``dentists, all other specialists'', which includes paediatric
+dentists. India: the MDS years at the medical junior resident's level (an estimate), then a dental senior resident.
+Saudi Arabia: resident during the board, then registrar. Brazil: the federal university hospitals' dentist, the
+paediatric dentist's post paying the same. France, the Netherlands, Spain, Portugal and Indonesia: the dentist's
+figures (\cref{ch:dentist}), no paediatric dentist's scale being published. Nineteen cells (\textsf{E}) are
+estimates, the method of each in the ledger.
+% ledger: stdent:uk-pay, stdent:uk-dct, stmed:uk-cons, pdnt:us-cinc, pdnt:us-est-5, stdent:us-bls, omfs:in-est-0, omfs:in-sr, omfs:in-est-10, stmed:sa-res, stmed:sa-reg, pdnt:br-ebserh, dent:br-est-5, dent:fr-est-0, dent:nl-est-0, dent:es-odo, dent:pt-est-0, stmed:id-3b
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/paediatric-dentist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{paediatric-dentist}{Pay of a paediatric dentist at entry and after 2--3, 5 and 10 years (training posts,
+then the specialist; where there is no specialty, the dentist), thousands of international dollars a year at
+purchasing-power parity.}
+
+\paragraph{The specialist's premium.} In the US the median of the specialists other than orthodontists,
+prosthodontists and oral surgeons was \usd{224990} in May 2025, 1.3 times the \usd{170950} of general dentists.
+% ledger: stdent:us-bls
+
+\paragraph{Allowances.} In Saudi Arabia a registrar in paediatric dentistry receives a scarcity allowance of 15~\% of
+pay, a consultant 20~\%, not included in the table. % ledger: omfs:sa-scarcity
+
+\paragraph{Training pay.} English dental core trainees earn \gbp{55355} in years 1 and 2, specialty trainees
+\gbp{67325} to \gbp{77348}; consultants start at \gbp{113565}. % ledger: stdent:uk-dct, stmed:uk-cons
+
+\section{Working conditions}
+No source publishes working conditions for paediatric dentists apart; the US figures below are those of general
+dentists. % ledger: dent:us-ctx
+\begin{itemize}
+\item \textbf{Infection and X-rays.} 88~\% of US general dentists are exposed to disease or infection every day and
+54~\% to radiation. % ledger: dent:us-ctx
+\item \textbf{Posture.} Half sit continually or almost, and 54~\% bend or twist the body continually or almost.
+% ledger: dent:us-ctx
+\item \textbf{Demand.} Decay-related extractions in English hospitals rose by 11~\% in a year, to a rate of 251 for
+every 100,000 people aged 0 to 19; they cost the NHS \gbp{51.2} million. % ledger: pdnt:uk-ext
+\end{itemize}
+
+\section{Where it leads}
+The paediatric dentist works in hospital or community dental services or in a practice, becomes a consultant, or
+teaches. % ledger: pdnt:uk-heiw, stdent:uk-dst
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (pd) at (0,0) {Paediatric dentist};
+\node[role] (pr) at (5.2,1.6) {Specialist practice};
+\node[role] (co) at (5.2,0) {Consultant (UK)};
+\node[role] (te) at (10.4,0) {Teaching and\\ research};
+\node[lat] (sp) at (5.2,-1.8) {A second\\ dental specialty};
+\draw[->, omCard] (pd.east) -- node[yrs, above, sloped, pos=0.6] {any time} (pr.west);
+\draw[->, omCard] (pd.east) -- node[yrs, above, pos=0.6] {years} (co.west);
+\draw[->, omCard] (co.east) -- (te.west);
+\draw[->, omCard, dashed] (pd.east) -- node[yrs, left=3pt, pos=0.5] {3 years (India)} (sp.west);
+\end{tikzpicture}% ledger: stdent:uk-dst, pdnt:uk-heiw, stdent:in-mds
+\par\smallskip{\small The usual moves of a paediatric dentist; dashed: a second specialty training.}
+\end{omfigure}
+
+\paragraph{Consultant.} In the UK specialty training often ends in a consultant post, paid from \gbp{113565}.
+% ledger: stdent:uk-dst, stmed:uk-cons
+
+\paragraph{A second specialty.} Moving to another specialty means a new training: in India the full three years of a
+second MDS. % ledger: stdent:in-mds
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Dentist} (\cref{ch:dentist}): the first degree, and the dentist of most children.
+\item \textbf{Orthodontist} (\cref{ch:orthodontist}): the other specialist of growing teeth.
+\item \textbf{Paediatrician} (\cref{ch:paediatrician}): the doctor of children, for those with medical needs.
+\item \textbf{Anaesthetist} (\cref{ch:anaesthetist}): the general anaesthesia of children treated in hospital.
+\item \textbf{Dental therapist and dental nurse} (Book~4): the team at the chair.
+\end{itemize}
+\label{ch:paediatric-dentist:end}

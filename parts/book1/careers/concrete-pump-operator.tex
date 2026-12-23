@@ -1,0 +1,222 @@
+% ============================================================================
+% Profile: Concrete pump operator (slug concrete-pump-operator), Book 1, written 2026-12-12 (stint 11).
+% Codes (not printed): no occupation of the trade anywhere read. US O*NET 47-2073 (pour concrete in its definition; used
+% for pay) and 53-7072 (sample title boom pump operator); UK CPCS categories A06, A44, A72; UK SOC 2020 8229 assumed;
+% France PCS-ESE 621C assumed; Spain CNO-11 subgroup 83 assumed; Netherlands CBS class 1215 assumed (cao Bouw & Infra
+% excludes ready-mixed concrete firms).
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/concrete-pump-operator.md).
+% Thin trade: no course, no pay and no count of its own anywhere read. Shorter profile, logged in PROGRESS.
+% Pay: the construction plant operator's sources (FR 621C, NL CBS 1215, ES 83, UK 8229, US BLS construction equipment
+% operators p10/median) and the plant operator's cells x 1 for PT/BR/IN/ID/SA.
+% ============================================================================
+\chapter{Concrete pump operator}\label{ch:concrete-pump-operator}
+
+\omimg{book1/ai/concrete-pump-operator-main.jpg}{0.7\linewidth}{A concrete pump operator steers the boom of a
+truck-mounted pump with a remote control while concrete is placed into a floor slab.}
+
+\begin{ataglance}
+\glance{The job}{Brings a concrete pump to the site, sets it up, and places fresh concrete where the builders need it, through the boom of a truck-mounted pump or through pipes and hoses; cleans and maintains the pump.} % ledger: cpump:us-occ, cpump:uk-cpcs, cpump:us-osha
+\glance{Route in}{Training on the job with a pumping firm; in Britain a plant card for truck-mounted, trailer-mounted or static concrete pumps.} % ledger: cpump:us-pump-edu, cpump:uk-cpcs
+\glance{Licence}{No licence of the trade found in the countries read; Britain's plant scheme has cards for each kind of concrete pump.} % ledger: cpump:uk-cpcs
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2685}--\usd{8220} (India, estimate) to \usd{47007} (Netherlands, estimate); after 10 years from \usd{3139}--\usd{10271} (India, estimate) to \usd{64040} (United States, estimate).} % ledger: cpump:in-est-0, cpump:nl-est, cpump:in-est-10, cpump:us-est
+\glance{Hours}{Full time; most US pump operators work more than 40 hours a week.} % ledger: cpump:us-pump-ctx
+\glance{Status}{Employees of concrete pumping firms and ready-mixed concrete suppliers.} % ledger: cpump:nl-cao, cpump:fr-bpe
+\end{ataglance}
+
+\section{The job}
+
+Fresh concrete has to reach the formwork before it starts to set, often high above the street or far from where the
+mixer truck can stand. The concrete pump operator places it there. The operator brings the pump to the site, sets it
+up on firm ground, receives the concrete from the mixer trucks into the pump's hopper and pushes it through the boom or
+the pipeline to the point where the builders spread and finish it. Britain's plant scheme names three kinds of
+machine: % ledger: cpump:uk-cpcs, cpump:us-occ
+\begin{itemize}[nosep]
+\item the truck-mounted boom pump, a lorry with a folding boom that reaches over the site;
+\item the trailer-mounted pump, towed to the site and used with pipes and hoses;
+\item the static placing boom, a boom fixed on the structure or a mast, up to 13 metres or of all sizes.
+\end{itemize}
+
+\paragraph{After the pour.} The operator cleans the pump, the boom and the pipes before the concrete sets in them and
+does the daily maintenance; US rules forbid work on a concrete pump unless every energy source that could start it has
+been locked out and tagged. % ledger: cpump:us-osha
+
+\paragraph{How it is counted.} No statistics office read counts concrete pump operators apart. The US definition of
+construction equipment operators includes the equipment that pours concrete, and the US occupation of pump operators
+lists ``boom pump operator'' among its job titles. % ledger: cpump:us-occ
+
+\input{parts/book1/people/concrete-pump-operator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The day.} The day follows the pour. The operator drives the pump to the site before the first mixer truck,
+sets the machine up, unfolds the boom or lays the pipeline, and checks it. During the pour the operator steers the
+boom and keeps the concrete flowing while the mixer trucks follow one another; then the pump and the pipes are washed out and the machine is folded for the road. % ledger: cpump:uk-cpcs, cpump:us-osha
+
+\paragraph{The week.} Most US pump operators work more than 40 hours a week (92\,\%), wear protective equipment every
+day (99\,\%), spend part of every day in an enclosed cab or equipment (92\,\%) and work outdoors in all weather every
+day (81\,\%); these figures are for the whole US occupation of pump operators, with pipeline and tank farm operators.
+The full-time week is 35 hours in France; Saudi labour law caps it at 48 hours. % ledger: cpump:us-pump-ctx, elec:fr-35h, plant:sa-hours
+
+\paragraph{Employed or self-employed.} The pumps belong to pumping firms and to ready-mixed concrete suppliers, which
+in the Netherlands are outside the building trades' agreement. No source read gives the share of
+self-employed. % ledger: cpump:nl-cao, cpump:fr-bpe
+
+\section{Routes in}
+
+The trade is learned on the job, often by plant operators or truck drivers who move to a pumping firm; US pump
+operators need a high school diploma or none, and a few days to a year of training. In Britain each kind of pump has
+its own plant card. % ledger: cpump:us-pump-edu, cpump:uk-cpcs
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {Plant operator, truck driver or labourer};
+\node[box] (sch) at (4.4,1.0) {Plant card for a kind of pump (Britain)};
+\node[box] (app) at (4.4,-1.0) {Training on the job in a pumping firm};
+\node[box] (q) at (8.8,0) {Concrete pump operator};
+\node[box] (lic) at (13.0,0) {Larger booms, or own pump};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (app.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (app.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (lic);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes; no source read gives their length.}
+\end{omfigure}
+% ledger: cpump:us-pump-edu, cpump:uk-cpcs
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no certification of the trade found (the industry certifies the batching-plant operator) & \nodata & none found \\ % ledger: cpump:fr-bpe
+Netherlands & no course of the trade found & \nodata & none found \\
+Spain & \nodata & \nodata & \nodata \\
+Portugal & \nodata; nearest: operator of earth-moving or lifting equipment (level 2) & \nodata & \nodata \\ % ledger: cpump:pt-cnq
+Brazil & an occupation of its own; a course of more than 400 hours, full skill after 1 to 2 years & 1--2 & \nodata \\ % ledger: cpump:br-cbo, cpump:br-cbo-train
+India & \nodata & \nodata & \nodata \\
+Indonesia & a national competency standard of the trade (2013) & \nodata & \nodata \\ % ledger: cpump:id-skkni
+Saudi Arabia & \nodata & \nodata & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv
+United States & high school diploma or less; a few days to a year on the job & \nodata & none found \\ % ledger: cpump:us-pump-edu
+United Kingdom & plant cards for truck-mounted, trailer-mounted and static pumps & \nodata & the plant card \\ % ledger: cpump:uk-cpcs
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.\par} % ledger: elec:sa-pv
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade, so an operator who moves needs no
+recognition of a qualification; in Britain the plant card for the kind of pump is the test of competence. % ledger: cpump:uk-cpcs
+
+\section{How selective it is, and where to study}
+
+No school course of the trade was found in any country read: the trade is taught by the firms that own the pumps, and
+places go by their hiring. Brazil's classification of occupations still expects a qualification course of more than
+400 hours before the job, and Indonesia has written a national competency standard for it. Britain's plant cards are tested away from training centres, on site, for the truck-mounted
+boom pump. % ledger: cpump:uk-cpcs, cpump:fr-bpe, cpump:us-pump-edu, cpump:br-cbo-train, cpump:id-skkni
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trade is taught & How places are given, with the figures found \\
+\midrule
+France & pumping firms and ready-mixed concrete suppliers & the employer's hiring; no figures found \\ % ledger: cpump:fr-bpe
+Netherlands & pumping firms & the employer's hiring; no figures found \\
+Spain & \nodata & no figures found \\
+Portugal & \nodata & no figures found \\ % ledger: cpump:pt-cnq
+Brazil & qualification courses of more than 400 hours; then the job & the employer's hiring; schooling from the 4th to the 7th year asked \\ % ledger: cpump:br-cbo-train
+India & \nodata & no figures found \\
+Indonesia & assessment against the national standard & the employer's hiring; no figures found \\ % ledger: cpump:id-skkni
+Saudi Arabia & \nodata & no figures found \\
+United States & employers & the employer's hiring \\ % ledger: cpump:us-pump-edu
+United Kingdom & employers, with plant card tests & the employer's hiring; card categories A06, A44, A72 \\ % ledger: cpump:uk-cpcs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Britain.} The Construction Plant Competence Scheme, run by an awarding body, has three categories of the
+trade: concrete pump, truck-mounted boom (with the trailer-mounted pump as an additional award); concrete pump,
+trailer-mounted; and static concrete placing boom, either up to 13 metres or of all sizes. % ledger: cpump:uk-cpcs
+
+\paragraph{France.} The quarrying and building-materials industry certifies the operator of a ready-mixed concrete
+plant (level 4), whose aims name the growth of pumping services, but no pump operator. % ledger: cpump:fr-bpe
+
+\section{Pay by experience}
+
+\begin{measure}
+All figures are estimates (\textsf{E}), and no country publishes pay of the trade itself: they are the construction
+plant operator's sources, the unit that holds the trade in each country by assumption. French qualified construction
+plant drivers (2023); Dutch operators of mobile machines (2025); Spanish mobile machinery operators (2022); Britain's
+mobile machine drivers and operatives not elsewhere classified (2025); US construction equipment operators' 10th
+percentile and median (2025). For Portugal, Brazil, India, Indonesia and Saudi Arabia the figures are a neighbour's
+pay, the plant operator's, unchanged. % ledger: cpump:fr-bts, cpump:fr-pcs, cpump:nl-cbs, cpump:nl-brc, cpump:es-ees, cpump:es-sub, cpump:uk-ashe, cpump:uk-soc, plant:us-pay-p10, plant:us-pay-p50, cpump:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/concrete-pump-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{concrete-pump-operator}{Gross pay of concrete pump operators by years of experience, at purchasing-power
+parity (PPP), thousands of international dollars a year; the midpoint of a published range is shown. The table above
+gives local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} US construction equipment operators earned a median of \usd{59600} in 2025. The US
+pump operators, the occupation that names the boom pump operator but counts mostly pipeline and tank farm workers,
+earned a median of \usd{61770}, with \num{9800} jobs. % ledger: plant:us-pay-p50, cpump:us-pump-pay
+
+\paragraph{What makes pay grow.} Larger machines, which in Britain need further cards, and long weeks; no source read
+gives pay by pump size or the share of overtime. % ledger: cpump:uk-cpcs, cpump:us-pump-ctx
+
+\paragraph{How the estimates were made.} The British, French and Spanish surveys give pay by age, not by experience:
+work is taken to start at about 22 in Britain and 20 in France and Spain, and each point gets its age's pay. In the
+Netherlands entry is the lower quartile and five years the median; in the US entry is the 10th percentile and five
+years the median. The plant operator's cells used for five countries are traced in that chapter. % ledger: cpump:uk-est-ashe, cpump:fr-est-bts, cpump:es-est-ees, cpump:nl-est, cpump:us-est, cpump:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Pressure.} Concrete moves under pressure in the pipes: US rules ask for pipe supports designed for twice
+their load and for fail-safe connectors on the compressed-air hoses, so that sections cannot burst apart. % ledger: cpump:us-osha
+\item \textbf{Weather and contaminants.} Outdoors in all weather every day for 81\,\% of US pump operators, and
+exposed to contaminants every day for 85\,\%. % ledger: cpump:us-pump-ctx
+\item \textbf{A dangerous sector.} Construction had 25 fatal injuries in Great Britain in 2025/26 (provisional), a rate of
+1.78 per \num{100000} workers; Spain's construction sector had 11.32 fatal accidents per \num{100000} workers in 2025
+(provisional). % ledger: plant:uk-con-fatal, plant:uk-con-rate, plant:es-con-fatal
+\item \textbf{Long weeks.} More than 40 hours for 92\,\% of US pump operators. % ledger: cpump:us-pump-ctx
+\end{itemize}
+
+\section{Where it leads}
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.4cm, align=center, minimum height=0.95cm, inner sep=2pt}, >=Stealth]
+\node[role] (r) at (0,0) {Concrete pump operator};
+\node[role] (b) at (4.6,1.0) {Operator of larger booms};
+\node[role] (c) at (4.6,-1.0) {Crane, plant or piling rig operator};
+\draw[->, omCard, thick] (r.east) -- (b.west);
+\draw[->, omCard, thick] (r.east) -- (c.west);
+\end{tikzpicture}
+\par\smallskip{\small Moves within the plant trades; no source read gives the usual years before them.}
+\end{omfigure}
+% ledger: cpump:uk-cpcs
+
+\paragraph{Larger machines.} The British categories separate trailer pumps, truck-mounted booms and static placing
+booms of up to 13 metres or of all sizes: each is a further card. % ledger: cpump:uk-cpcs
+
+\paragraph{Other plant.} The same scheme holds the cards of cranes, other plant and piling rigs, the moves to
+the crane operator, the plant operator and the piling rig operator. % ledger: cpump:uk-cpcs
+
+\section{Related careers}
+
+Construction plant operator (\cref{ch:plant-operator}); crane operator (\cref{ch:crane-operator}); concrete
+finisher (\cref{ch:concrete-finisher}); piling rig operator (\cref{ch:piling-rig-operator}).
+
+\label{ch:concrete-pump-operator:end}

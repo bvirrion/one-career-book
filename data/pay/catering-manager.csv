@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28194.79,28194.79,year,,2025,A,base,catm:fr-1266 catm:fr-class catm:fr-place,"Collective-catering agreement, March 2025, 13 months: chef-manager (level VII), then restaurant manager (level VIII) from five years, levels assumed.",
+fr,2-3,28194.79,28194.79,year,,2025,A,base,catm:fr-1266 catm:fr-class catm:fr-place,,
+fr,5,29614.39,29614.39,year,,2025,A,base,catm:fr-1266 catm:fr-class catm:fr-place,,
+fr,10,29614.39,29614.39,year,,2025,A,base,catm:fr-1266 catm:fr-class catm:fr-place,,
+nl,0,2900.50,2900.50,month,12,2026,A,base,hosp:nl-loon hosp:nl-jobs-hotel,"Horeca-cao, July 2026: group VII, a group of the bedrijfsmanager, class assumed, without the 8\,\% holiday allowance.",
+nl,2-3,3017.68,3017.68,month,12,2026,E,base,catm:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 2 of group VII
+nl,5,3202.38,3202.38,month,12,2026,E,base,catm:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 5
+nl,10,3535.69,3535.69,month,12,2026,E,base,catm:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 10
+es,0,1755.86,1755.86,month,15,2025,A,base,catm:es-tab catm:es-biz,"Collective-catering agreement, table of Bizkaia 2025: centre manager, with the seniority supplement, in 15 payments; other provinces pay less.",
+es,2-3,1755.86,1755.86,month,15,2025,A,base,catm:es-tab catm:es-biz,,
+es,5,1808.54,1808.54,month,15,2025,A,base,catm:es-sen catm:es-tab catm:es-biz,,
+es,10,2036.80,2036.80,month,15,2025,A,base,catm:es-sen catm:es-tab catm:es-biz,,
+pt,0,1138,1138,month,14,2026,A,base,catm:pt-26 catm:pt-place elec:pt-14,"Agreement of canteens and refectories, 2026: unit manager II, then unit manager I from five years, grades assumed, in 14 payments.",
+pt,2-3,1138,1138,month,14,2026,A,base,catm:pt-26 catm:pt-place elec:pt-14,,
+pt,5,1180,1180,month,14,2026,A,base,catm:pt-26 catm:pt-place elec:pt-14,,
+pt,10,1180,1180,month,14,2026,A,base,catm:pt-26 catm:pt-place elec:pt-14,,
+br,0,2241.80,2241.80,month,13,2024,A,base,hosp:br-meals catm:br-place,"Collective-meals agreement of the State of Rio de Janeiro, September 2024: restaurant head, then supervisor from five years, posts assumed.",
+br,2-3,2241.80,2241.80,month,13,2024,A,base,hosp:br-meals catm:br-place,,
+br,5,2472.80,2472.80,month,13,2024,A,base,hosp:br-meals catm:br-place,,
+br,10,2472.80,2472.80,month,13,2024,A,base,hosp:br-meals catm:br-place,,
+in,0,35400,35400,month,12,2025,S,base,scipay:in-l6 catm:in-cant,"Central government canteens: managers, pay level 6, cells 1/4/6/11, basic pay before allowances.",
+in,2-3,38700,38700,month,12,2025,S,base,scipay:in-l6 catm:in-cant,,
+in,5,41100,41100,month,12,2025,S,base,scipay:in-l6 catm:in-cant,,
+in,10,47600,47600,month,12,2025,S,base,scipay:in-l6 catm:in-cant,,
+id,0,7050000,7050000,month,12,2026,E,base,catm:id-est minw:id-ump hosp:br-meals,"From Jakarta's minimum wage of 2026.",the Jakarta minimum times the Brazilian ratio of a restaurant head's floor to an auxiliary's
+id,2-3,7340000,7340000,month,12,2026,E,base,catm:id-est minw:id-ump hosp:br-meals hosp:nl-loon,,the entry estimate raised by the Dutch growth of the unit manager
+id,5,7790000,7790000,month,12,2026,E,base,catm:id-est minw:id-ump hosp:br-meals hosp:nl-loon,,same method
+id,10,8600000,8600000,month,12,2026,E,base,catm:id-est minw:id-ump hosp:br-meals hosp:nl-loon,,same method
+sa,0,5150,5150,month,12,2025,E,base,catm:sa-est hosp:sa-cells,"Scale of Saudi workers in government bodies, class D.",the class above the experienced cook taken for the head of a canteen
+sa,2-3,5885,5885,month,12,2025,E,base,catm:sa-est hosp:sa-cells,,same method
+sa,5,6375,6375,month,12,2025,E,base,catm:sa-est hosp:sa-cells,,same method
+sa,10,7600,7600,month,12,2025,E,base,catm:sa-est hosp:sa-cells,,same method
+us,0,45960,45960,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,"National wages of food service managers, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,57810,57810,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,69390,69390,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,,the median annual wage
+us,10,74560,74560,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,26530,26530,year,,2025,E,base,catm:uk-est catm:uk-ashe,"Full-time pay of catering and bar managers in ASHE 2025, and the careers service.",25th percentile of full-time pay
+uk,2-3,28260,28260,year,,2025,E,base,catm:uk-est catm:uk-ashe,,halfway between entry and 5 years
+uk,5,30000,30000,year,,2025,E,base,catm:uk-est catm:uk-ashe,,full-time median
+uk,10,34000,34000,year,,2025,E,base,catm:uk-est catm:uk-pay,,experienced pay of the careers service

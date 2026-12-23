@@ -1,0 +1,28 @@
+% ============================================================================
+% One Career Book 2: Industrial Trades
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH nice -n 19 latexmk -outdir=build/book2 one_career_book_2_industrial-trades.tex
+% Gates:  tools/gates.sh book2 --log
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\hyphenation{Chapter Chapters}
+\setlength{\emergencystretch}{1.5em}% Book 2: lets lines with unbreakable "Chapter N" references stretch instead of overflowing
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Book 2: Industrial Trades}
+\title{One Career Book 2: Industrial Trades}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/book2-preface}
+\tableofcontents
+\mainmatter
+\input{parts/book2/book}
+
+\end{document}

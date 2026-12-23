@@ -1,0 +1,236 @@
+% Profile: postal worker who delivers mail (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/postal-worker.md and the shared rows named there.
+% Codes (not printed): ISCO-08 4412 Mail carriers and sorting clerks; O*NET 43-5052.00; SOC 2020 9211; ROME N4105; RNCP38403.
+\chapter{Postal worker}\label{ch:postal-worker}
+\omimg{book3/ai/postal-worker-street.jpg}{0.82\linewidth}{A postal worker puts letters into the boxes of a village street.}
+
+\begin{ataglance}
+\glance{The job}{Sorts letters and parcels for a round and brings them to the door.}% ledger: postw:us-tasks, postw:uk-tasks
+\glance{Route in}{No diploma or a school certificate; a test in some countries.}% ledger: postw:us-exam, postw:es-entry, postw:br-entry
+\glance{Pay}{Entry from \usd{2988} a year (India) to \usd{52510} (US); at 10 years \usd{4034} (India) to \usd{77237} (US).}% ledger: postw:in-post, indpay:in-l3, postw:us-pay, postw:us-place
+\glance{Hours}{37 to 40 in a full week; early starts in the UK, part-time common in the Netherlands.}% ledger: postw:uk-pay, postw:uk-new, postw:nl-cond
+\glance{Licence}{None to deliver the mail; a driving licence for van rounds in the UK and for the post in India.}% ledger: postw:uk-entry, postw:in-post
+\glance{Status}{Employee, mostly of the national postal operator.}% ledger: postw:br-entry, postw:in-post, postw:es-job
+\end{ataglance}
+
+\section{The job}
+A postal worker sorts letters and parcels for one round and delivers them on foot, by bicycle or by van. The day begins indoors, with the sorting, and goes on outside. % ledger: postw:us-tasks, postw:uk-tasks, postw:pt-job, postw:nl-job
+
+\begin{itemize}[nosep]
+\item \textbf{Sorting:} by street and house number, in the order of the round. % ledger: postw:us-tasks
+\item \textbf{Loading:} van, trolley, bicycle or bag. % ledger: postw:uk-tasks, postw:nl-job
+\item \textbf{Delivery:} letters in the box, parcels at the door. % ledger: postw:es-job, postw:us-tasks
+\item \textbf{Signatures:} on paper or on a hand-held computer. % ledger: postw:uk-tasks, postw:us-tasks
+\item \textbf{Notices:} for people who are not at home. % ledger: postw:us-tasks, postw:es-job
+\item \textbf{Collection:} post boxes, offices, firms. % ledger: postw:uk-tasks
+\end{itemize}
+
+\paragraph{Wrong address?} The postal worker notes who has moved, sends the mail on or returns it to the sender. % ledger: postw:us-tasks
+
+\paragraph{Every item counts.} Brazilian carriers scan, trace and account for what they are given, and report anything irregular. % ledger: postw:br-job
+
+\paragraph{Two kinds of deliverer.} In the Netherlands the mail deliverer receives letters already sorted in the order of the walk, and brings them on foot or by bicycle. Registered letters and van rounds belong to other staff. % ledger: postw:nl-job
+
+\paragraph{In the country.} The Spanish carrier of a rural round is also a small post office: people hand over their letters and parcels on the spot. In small Brazilian towns carriers serve at the counter. % ledger: postw:es-job, postw:br-job
+
+\paragraph{Money at the door.} Spanish and Portuguese carriers take payments, and the Portuguese also sell products of the firm. % ledger: postw:es-job, postw:pt-job
+
+\paragraph{New errands.} French pupils also learn to bring meals and medicine and to visit people. The post there has moved from letters to parcels and new services. % ledger: postw:fr-cap, postw:fr-fall
+
+\paragraph{A new pattern in Britain.} Under the agreement of 2026 three people share four rounds on 10{,}500 British routes. Another 3{,}500 routes are being added. % ledger: postw:uk-round
+
+\paragraph{A secret kept.} The French postal worker swears an oath not to reveal what passes through the bag. % ledger: postw:fr-train
+
+\paragraph{How many?} The United States has 316{,}400 mail carriers, and India 45{,}899 posts for postmen. % ledger: postw:us-jobs, postw:in-post
+
+\paragraph{Eyes on the street.} American carriers also hand out forms for a change of address, register and insure parcels, and report anything unusual, down to a damaged letter box. % ledger: postw:us-report
+
+\input{parts/book3/people/postal-worker} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Six o'clock.} The lorry has come. The postal worker sorts two crates of letters into the frame, one slot for each house, and puts the parcels in the van in reverse order. % ledger: postw:us-tasks
+
+\paragraph{Half past eight.} The first street. Rain. The postal worker walks with the bag on the left and the letters under the flap, and scans a parcel under a porch. % ledger: postw:uk-tasks, postw:us-out
+
+\paragraph{Ten o'clock.} Number 14 has a new dog. The postal worker rattles the gate, waits, and hands the letter over the fence. % ledger: postw:us-dogs
+
+\paragraph{Half past eleven.} Nobody opens for the registered letter. The postal worker writes the notice and notes the time. % ledger: postw:us-tasks
+
+\paragraph{One o'clock.} Back at the office the postal worker hands in the money, the undelivered items and the letters from three post boxes. % ledger: postw:uk-tasks, postw:br-job
+
+\section{Routes in}
+Postal operators train their own staff. A school certificate and a driving licence open most doors; Brazil, India and the United States add an examination. % ledger: postw:br-entry, postw:in-test, postw:us-exam, postw:es-entry
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b0) at (0.0,0) {School\\ certificate};
+\node[box] (b1) at (3.1,0) {Test and\\ medical\\ check};
+\node[box] (b2) at (6.2,0) {Temporary\\ or assistant\\ post};
+\node[box] (b3) at (9.3,0) {Postal\\ worker};
+\node[box] (b4) at (12.4,0) {Office\\ supervisor,\\ manager};
+\draw[->, omCard] (b0) -- (b1); \draw[->, omCard] (b1) -- (b2);
+\draw[->, omCard] (b2) -- (b3); \draw[->, omCard] (b3) -- (b4);
+\end{tikzpicture}% ledger: postw:uk-entry, postw:us-cca, postw:us-exam, postw:uk-up
+\par\smallskip{\small American assistants reach a career post after two years at the latest.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & professional title for postal delivery, or CAP \loc{Opérateur de service} (vocational certificate) & 7 months & from 18, driving licence, oath \\% ledger: postw:fr-train, postw:fr-cap
+Netherlands & none in the agreement & none & none found \\% ledger: postw:nl-job
+Spain & compulsory secondary certificate or equal experience & none & selection test; licences bring points \\% ledger: postw:es-entry
+Portugal & none found & -- & driving belongs to the job \\% ledger: postw:pt-job
+Brazil & upper secondary certificate & none & public examination, from 18 \\% ledger: postw:br-entry
+India & 12th class and the local language & 2 on trial & examination; licence for a two-wheeler or light vehicle \\% ledger: postw:in-post, postw:in-test
+Indonesia & national work standard for post and courier & -- & none found \\% ledger: postw:id-std
+Saudi Arabia & none found & -- & none found \\% ledger: postw:sa-est
+United States & high-school diploma as a rule & none & assessment 474, background and medical checks \\% ledger: postw:us-edu, postw:us-exam, postw:us-req
+United Kingdom & none, or level-2 apprenticeship & 0--1 & driving licence for van rounds \\% ledger: postw:uk-entry
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Each operator hires by its own rules. The American service takes citizens and permanent residents only, India asks for the local language, France for good French. The Brazilian examination is open to Brazilians and, on conditions, to Portuguese citizens. % ledger: postw:us-req, postw:in-post, postw:fr-train, postw:br-nat
+
+\section{How selective it is, and where to study}
+Brazil publishes the number of candidates for its examination, and it is very large. British postal workers apply to the operator directly. % ledger: postw:br-crowd, postw:uk-entry
+
+\paragraph{Brazil.} More than 1.5 million people registered for the letter carriers' examination of 2024. The test had 50 questions: Portuguese first, then mathematics, computing, general knowledge and the code of conduct. The whole recruitment, analysts included, offered 3{,}511 posts. % ledger: postw:br-crowd, postw:br-posts, postw:br-exam
+
+\paragraph{India.} Village postal workers with five years of service can sit an examination. It asks about the forms and rules of the post, prohibited articles, savings and insurance products, general knowledge, arithmetic and the local language, and ends with fifteen minutes of typing. % ledger: postw:in-test, postw:in-rules
+
+\paragraph{United States.} Candidates take an online assessment; whoever fails waits a year. Then come a drug test, a medical check and a look at the driving record. % ledger: postw:us-exam, postw:us-req
+
+\paragraph{Spain.} The recruitment of 2017 had one test of 90 minutes for delivery and sorting. Experience, courses and licences for a motorcycle or a car counted for two fifths of the mark. % ledger: postw:es-entry, postw:es-test
+
+\paragraph{France.} The training centre of the postal group mixes work and school for seven months. Pupils must ride a bicycle well and drive a car with manual gears. % ledger: postw:fr-train
+
+\paragraph{United Kingdom.} People apply directly, often first for temporary work. An apprenticeship lasts about a year. % ledger: postw:uk-entry
+
+\paragraph{The first weeks.} American beginners are paired with a mentor and reviewed after 30, 60 and 80 days. % ledger: postw:us-new
+
+\Needspace*{0.25\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Base pay of \textbf{employees}, full-time, without overtime or allowances. France, the Netherlands and Portugal show agreements of the postal operator; France that of 2024. Spain shows a range given by a union. India and the United States show official scales. Brazil is the starting pay of the 2024 examination with the rise of January 2025; no later steps were found. The United Kingdom shows the spread of pay of postal workers, placed on years; Indonesia and Saudi Arabia are estimates from the minimum wage and the state's scale. Figures marked \textsf{E} are estimates.
+% ledger: postw:fr-place, postw:nl-steps, postw:pt-tab, postw:es-range, postw:us-place, postw:br-place, postw:uk-ashe, postw:sa-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/postal-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{postal-worker}{Base pay of an employed postal worker at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{United States.} A career carrier begins at \usd{52510} and climbs one step every 46 weeks, up to \usd{83226} after twelve years and a half. Assistants start lower, at \usd{21.21} an hour. % ledger: postw:us-pay, postw:us-cca
+
+\paragraph{Slow steps in Portugal.} The letter carrier's first five positions all stand at \eur{925}. With one point a year and six points for a move, pay hardly stirs for decades unless the work is judged better than adequate. % ledger: postw:pt-tab
+
+\paragraph{Small extras.} The Portuguese operator pays \eur{10.46} a day for meals and \eur{2.16} for driving. Dutch deliverers who use their own bicycle receive up to \eur{11.75} a month. % ledger: postw:pt-extra, postw:nl-extra
+
+\paragraph{Outdoor pay in Brazil.} Delivery and collection bring 30\,\% of base pay on top, motorcycles an extra for danger as well. % ledger: postw:br-aadc
+
+\paragraph{Old and new staff.} At Royal Mail those hired since December 2022 earn less than their older colleagues. In 2026 they received 4.75\,\% more, the others 3\,\%. % ledger: postw:uk-new
+
+\paragraph{United Kingdom.} Half of the full-time postal workers earned less than \gbp{31682} in 2025. % ledger: postw:uk-ashe
+
+\paragraph{Young deliverers.} At 16 a Dutch deliverer receives 80\,\% of the legal minimum wage, at 17 90\,\%. % ledger: postw:nl-young
+
+\paragraph{The latest rise in Brazil.} The labour court raised the pay of all staff by 4.09\,\% from August 2026, after a strike. The table does not include it. % ledger: postw:br-rise26
+
+\paragraph{Saturdays and Sundays.} The Spanish operator pays extra for Saturdays, public holidays and nights. In Brazil, staff with a week of 44 hours that includes weekends receive 15\,\% more. % ledger: postw:es-plus, postw:br-week
+
+\paragraph{Seniority in Spain.} A supplement is added every three years, and another in six steps for those who stay in the same group. The table leaves both out. % ledger: postw:es-hours, postw:es-steps
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Weather.} Outdoors every day for 91\,\% of US carriers. % ledger: postw:us-out
+\item \textbf{Walking.} Up to six hours a day in the UK. % ledger: postw:uk-tasks
+\item \textbf{Repetition.} Almost all the time for 70\,\%. % ledger: postw:us-body
+\item \textbf{Pace.} Time pressure every day for 62\,\%. % ledger: postw:us-time
+\end{itemize}
+
+\paragraph{Dogs.} American postal staff reported more than 5{,}200 attacks in 2025. In the United Kingdom there were 2{,}019 in a year, 38 a week, and the union counts more than 30{,}000 in ten years. % ledger: postw:us-dogs, postw:uk-dogs, postw:uk-dogs10
+
+\paragraph{The bag.} In Brazil it may weigh 10 kilos for men and 8 for women when they set out. Sun cream, sunglasses and cushioned shoes come from the employer. % ledger: postw:br-cond
+
+\paragraph{Body and road.} The Dutch job description names long walking and cycling, lifting bags, slippery ground and traffic. % ledger: postw:nl-cond
+
+\paragraph{Heat and cold.} Nearly four American carriers in ten meet great heat or cold every day. % ledger: postw:us-out
+
+\paragraph{Long days.} Forty-three per cent of the Americans work more than 40 hours a week. A carrier who has not asked for overtime may go home after eleven hours and a half. % ledger: postw:us-week, postw:us-over
+
+\paragraph{Hours in Europe.} A full week has 37.5 hours in Spain, 39 in Portugal, 38 in the Netherlands and 37 for new staff in the United Kingdom. % ledger: postw:es-hours, postw:pt-extra, postw:nl-steps, postw:uk-new
+
+\paragraph{Daylight work.} Dutch deliverers normally work between nine and five, and as a rule neither on Sundays nor on public holidays. % ledger: postw:nl-day
+
+\paragraph{Mostly alone.} The Dutch job description speaks of little contact with colleagues and of low pressure, because the round is routine. In the United States customers matter more: for 80\,\% of the carriers dealing with them is very or extremely important. % ledger: postw:nl-alone, postw:us-cust
+
+\paragraph{Letter boxes.} The British union counts about a thousand workers who lost a finger, or part of one, through a letter box in ten years. % ledger: postw:uk-finger
+
+\paragraph{Robbery.} Brazilian carriers who are robbed at work are offered psychological support, and so are their families. % ledger: postw:br-care
+
+\paragraph{Clothing.} Dutch deliverers receive theirs free. Brazilian motorcycle carriers are given gloves, a leather jacket, boots and riding trousers. % ledger: postw:nl-extra, postw:br-moto
+
+\paragraph{Limits.} The Portuguese agreement allows 200 hours of overtime a year. Night staff have a medical check every year, and from the age of 55 people may ask to be freed from night work. % ledger: postw:pt-sup, postw:pt-night
+
+\paragraph{Holidays.} A Spanish postal worker has one calendar month a year. % ledger: postw:es-hol
+
+\paragraph{Little to decide.} The round is set. Only 22\,\% of the Americans say that they have a lot of freedom. % ledger: postw:us-free
+
+\paragraph{Part-time.} The 28{,}000 people hired by Royal Mail since the end of 2022 work 31 hours a week on average; the agreement of 2026 aims at 35. In the Netherlands most mail rounds are part-time as well. % ledger: postw:uk-part, postw:nl-cond
+
+\paragraph{Getting to work.} The British service warns that public transport may not suit the shift times; postal workers usually need a vehicle of their own. % ledger: postw:uk-own
+
+\section{Where it leads}
+The usual moves lead to a delivery office, to parcels or to lorry driving. % ledger: postw:uk-up
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {Assistant,\\ temporary\\ worker};
+\node[role] (m1) at (4,0) {Postal\\ worker};
+\node[role] (m2) at (8,0) {Team leader,\\ office\\ supervisor};
+\node[role] (m3) at (12,0) {Delivery office\\ manager};
+\node[lat] (l0) at (0,-2.8) {Parcel\\ driver};
+\node[lat] (l1) at (4,-2.8) {Lorry\\ driver};
+\node[lat] (l2) at (8,-2.8) {Counter\\ staff};
+\node[lat] (l3) at (12,-2.8) {Customer\\ care};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (4,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (8,-1.6) -- (l2.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l3.north);
+\end{tikzpicture}% ledger: postw:us-cca, postw:uk-up, postw:es-job
+\par\smallskip{\small The usual moves of a postal worker who delivers mail; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Delivery office.} British postal workers can become supervisor or manager of a delivery office. % ledger: postw:uk-up
+
+\paragraph{Behind the wheel.} Parcel rounds and lorry driving are the other usual moves. In Brazil the employer pays for the licence of carriers chosen for motorised rounds. % ledger: postw:uk-up, postw:br-lic
+
+\paragraph{Technician grade.} American carrier technicians receive 2.1\,\% more than city carriers. % ledger: postw:us-tech
+
+\paragraph{The same group in Spain.} Delivery, sorting and counter work belong to one professional group, so that a change of job is a transfer. % ledger: postw:es-group
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Delivery driver}: parcels only, by van; Book 2 of this series.
+\item \textbf{Logistics coordinator}: plans the flow of goods; Book 10 of this series.
+\item \textbf{Sales assistant} (\cref{ch:sales-assistant}): serves customers at a counter.
+\item \textbf{Security guard} (\cref{ch:security-guard}): also makes rounds, through one site.
+\end{itemize}% ledger: postw:uk-up, postw:es-job
+\label{ch:postal-worker:end}

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,tankd:fr-est-0 tankd:fr-bts,"Median pay band of all employed lorry drivers in a survey of 2023, by age; tanker drivers are not counted apart.","INSEE 2023, unit 641A, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,tankd:fr-est-2-3 tankd:fr-bts,,"INSEE 2023, unit 641A, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,tankd:fr-est-5 tankd:fr-bts,,"INSEE 2023, unit 641A, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,tankd:fr-est-10 tankd:fr-bts,,"INSEE 2023, unit 641A, median band of ages 27--30"
+nl,0,3034.77,3034.77,month,12,2026,A,base,roadt:nl-e roadt:nl-chf tankd:nl-petrol,"Road haulage agreement, January 2026; the sector's reference functions put drivers of petrol and chemical tankers in scale E; one step a year is assumed.","scale E, step 1"
+nl,2-3,3282.44,3413.75,month,12,2026,A,base,roadt:nl-e roadt:nl-chf tankd:nl-petrol,,"scale E, steps 3 to 4"
+nl,5,3692.32,3692.32,month,12,2026,A,base,roadt:nl-e roadt:nl-chf tankd:nl-petrol,,"scale E, step 6"
+nl,10,3840.02,3840.02,month,12,2026,A,base,roadt:nl-e roadt:nl-chf tankd:nl-petrol,,"scale E, step 7"
+es,0,23430.93,23430.93,year,,2026,A,base,tankd:es-exo,"Company agreement of Exolum, which stores fuel and supplies aircraft, 2026: skilled workers, entry level, basic level after three years, then the first development level.",entry level
+es,2-3,23430.93,27281.51,year,,2026,A,base,tankd:es-exo,,entry to basic level
+es,5,27281.51,27281.51,year,,2026,A,base,tankd:es-exo,,basic level
+es,10,29358.51,29358.51,year,,2026,A,base,tankd:es-exo,,first development level
+pt,0,24189,24189,year,,2026,A,base,tankd:pt-year roadt:pt-tab roadt:pt-diu,"Road haulage agreement of 2026, lorry driver inside Portugal with the 48\,\% for work away from the firm, the risk allowance for 220 days and the allowance for tanks, and seniority.",tanker driver
+pt,2-3,24189,24189,year,,2026,A,base,tankd:pt-year roadt:pt-tab roadt:pt-diu,,tanker driver
+pt,5,24687,24687,year,,2026,A,base,tankd:pt-year roadt:pt-tab roadt:pt-diu,,with one seniority payment
+pt,10,25684,25684,year,,2026,A,base,tankd:pt-year roadt:pt-tab roadt:pt-diu,,with three seniority payments
+br,0,3844.0,3844.0,month,13,2026,A,base,tankd:br-year roadt:br-gua tankd:br-nr16 elec:br-13,"Floors of the road haulage agreement for Guarulhos and Arujá, May 2026, with the 30\,\% that the labour ministry's rule grants for work with flammables; the larger vehicle after ten years is assumed; 13 payments.","rigid lorry, with 30\,\%"
+br,2-3,4219.75,4219.75,month,13,2026,A,base,tankd:br-year roadt:br-gua tankd:br-nr16 elec:br-13,,"articulated lorry, with 30\,\%"
+br,5,4219.75,4219.75,month,13,2026,A,base,tankd:br-year roadt:br-gua tankd:br-nr16 elec:br-13,,"articulated lorry, with 30\,\%"
+br,10,4852.65,4852.65,month,13,2026,A,base,tankd:br-year roadt:br-gua tankd:br-nr16 elec:br-13,,"7 axles or more, with 30\,\%"
+in,0,28886,28886,month,12,2026,S,base,minw:in-constr,"Legal minimum in the central government's sphere for highly skilled work in the largest cities, October 2026; the grade is assumed, no pay table for tanker drivers was found.","1111 rupees a day, 26 days"
+in,2-3,28886,28886,month,12,2026,S,base,minw:in-constr,,the same minimum
+in,5,30645,30645,month,12,2026,E,base,tankd:in-est-5 minw:in-constr indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,35527,35527,month,12,2026,E,base,tankd:in-est-10 minw:in-constr indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,5606670.54,5606670.54,month,12,2026,S,base,roadt:id-cil1,"Sector minimum of 2026 of the port city of Cilegon for special goods transport by road, at entry.",
+id,2-3,5783000.0,5783000.0,month,12,2026,E,base,tankd:id-est-2-3 roadt:id-cil1 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,5965000.0,5965000.0,month,12,2026,E,base,tankd:id-est-5 roadt:id-cil1 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,6547000.0,6547000.0,month,12,2026,E,base,tankd:id-est-10 roadt:id-cil1 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (a skilled craftsman; the class is assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,47960,47960,year,,2025,E,base,tankd:us-est-0 tankd:us-oes,,the 25th percentile
+us,2-3,53300,53300,year,,2025,E,base,tankd:us-est-2-3 tankd:us-oes,,half-way from the 25th percentile to the median
+us,5,58640,58640,year,,2025,E,base,tankd:us-est-5 tankd:us-oes,,the median
+us,10,69120,69120,year,,2025,E,base,tankd:us-est-10 tankd:us-oes,,the 75th percentile
+uk,0,33660,33660,year,,2025,E,base,tankd:uk-est-0 lorry:uk-ashe,"Survey of all lorry drivers, 2025, read one step higher than in the chapter on them; no British figure for tankers alone was found.",the first quartile of all lorry drivers
+uk,2-3,36760,36760,year,,2025,E,base,tankd:uk-est-2-3 lorry:uk-ashe,,half-way from the first quartile to the median of all lorry drivers
+uk,5,39850,39850,year,,2025,E,base,tankd:uk-est-5 lorry:uk-ashe,,the median of all lorry drivers
+uk,10,46580,46580,year,,2025,E,base,tankd:uk-est-10 lorry:uk-ashe,,the third quartile of all lorry drivers

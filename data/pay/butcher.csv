@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2192,2192,month,12,2026,A,base,foods:fr-butch foods:fr-butch-cl,"Butchery agreement, October 2026: qualified butcher with the CAP; then the median of butchers by age in 2023.",
+fr,2-3,2192,2192,month,12,2026,A,base,foods:fr-butch foods:fr-butch-cl,,
+fr,5,26304,27999,year,,2023,E,base,butch:fr-est butch:fr-insee foods:fr-butch,,"BTS 2023 PCS 636A, ages 23-26, from the 2026 minimum of a CAP holder upwards"
+fr,10,30000,34999,year,,2023,E,base,butch:fr-est butch:fr-insee,,"BTS 2023 PCS 636A, ages 27-30"
+nl,0,2521.05,2521.05,month,12,2026,A,base,foods:nl-schaal foods:nl-jobs,"Butchers' agreement, March 2026, 38 hours a week: craft butcher I, scale 4, one step a year, without the holiday allowance.",
+nl,2-3,2652.78,2652.78,month,12,2026,A,base,foods:nl-schaal foods:nl-jobs,,
+nl,5,2787.81,2787.81,month,12,2026,A,base,foods:nl-schaal foods:nl-jobs,,
+nl,10,2911.31,2911.31,month,12,2026,A,base,foods:nl-schaal foods:nl-jobs,,
+es,0,17094.00,17094.00,year,,2026,A,base,foods:es-cant foods:es-cant-cl,"Butchers' shops of Cantabria, 2026 (15 payments): assistant at entry, then dependiente.",
+es,2-3,17365.45,17365.45,year,,2026,E,base,butch:es-est foods:es-cant,,the next grade of the agreement
+es,5,17365.45,17365.45,year,,2026,E,base,butch:es-est foods:es-cant,,the next grade of the agreement
+es,10,17365.45,17365.45,year,,2026,E,base,butch:es-est foods:es-cant,,the next grade of the agreement
+pt,0,920.00,920.00,month,14,2026,S,base,minw:pt-rmmg foods:pt-accp,"Minimum wage of 2026 for the trainee, then the meat-trade agreement of Lisbon and Setúbal, 2025.",
+pt,2-3,970.00,970.00,month,14,2025,A,base,foods:pt-accp foods:pt-rule,,
+pt,5,1090.00,1090.00,month,14,2025,A,base,foods:pt-accp foods:pt-rule,,
+pt,10,1152.00,1152.00,month,14,2025,A,base,butch:pt-sen foods:pt-accp foods:pt-rule,,
+br,0,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,"Collective-meals agreement of the State of Rio de Janeiro: butcher, no seniority steps.",
+br,2-3,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+br,5,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+br,10,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+in,0,20371,20371,month,12,2025,E,base,butch:in-est hosp:in-delhi,"Delhi's legal minimum wages.",Delhi minimum wage of a semi-skilled worker
+in,2-3,22411,22411,month,12,2025,E,base,butch:in-est hosp:in-delhi,,Delhi minimum wage of a skilled worker
+in,5,22411,22411,month,12,2025,E,base,butch:in-est hosp:in-delhi,,same class
+in,10,22411,22411,month,12,2025,E,base,butch:in-est hosp:in-delhi,,same class
+id,0,6300000,6300000,month,12,2026,E,base,butch:id-est minw:id-ump hosp:br-ratio,"Around Jakarta's minimum wage of 2026.",the Jakarta minimum times the Brazilian ratio of a butcher's floor to an auxiliary's
+id,2-3,6630000,6630000,month,12,2026,E,base,butch:id-est minw:id-ump hosp:br-ratio foods:nl-schaal,,the entry estimate raised by the Dutch growth of the butcher
+id,5,6960000,6960000,month,12,2026,E,base,butch:id-est minw:id-ump hosp:br-ratio foods:nl-schaal,,same method
+id,10,7270000,7270000,month,12,2026,E,base,butch:id-est minw:id-ump hosp:br-ratio foods:nl-schaal,,same method
+sa,0,3560,3560,month,12,2025,E,base,butch:sa-est hosp:sa-cells hosp:sa-jobs,"Scale of Saudi craft workers in government bodies, in which cooks are classed.",the cooks' class B taken for a butcher
+sa,2-3,4055,4055,month,12,2025,E,base,butch:sa-est hosp:sa-cells hosp:sa-jobs,,same method
+sa,5,4385,4385,month,12,2025,E,base,butch:sa-est hosp:sa-cells hosp:sa-jobs,,same method
+sa,10,5510,5510,month,12,2025,E,base,butch:sa-est cook:sa-est hosp:sa-jobs,,class C reached after six years of experience
+us,0,29460,29460,year,,2025,E,base,butch:us-est butch:us-pay hosp:us-years,"National wages of butchers and meat cutters, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,34860,34860,year,,2025,E,base,butch:us-est butch:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,40140,40140,year,,2025,E,base,butch:us-est butch:us-pay hosp:us-years,,the median annual wage
+us,10,43130,43130,year,,2025,E,base,butch:us-est butch:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage at entry, then the full-time median of butchers in ASHE 2025.",
+uk,2-3,26490,26490,year,,2025,E,base,butch:uk-est hosp:uk-trade,,halfway between entry and 5 years
+uk,5,28190,28190,year,,2025,E,base,butch:uk-est butch:uk-ashe hosp:uk-trade,,ASHE 2025 median of butchers times the age profile of the food trades at 22-29
+uk,10,29950,29950,year,,2025,E,base,butch:uk-est butch:uk-ashe hosp:uk-trade,,the same at 30-39

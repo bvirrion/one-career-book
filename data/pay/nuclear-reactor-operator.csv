@@ -1,0 +1,38 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,nucop:fr-est-0 nucop:fr-bts,,"INSEE 2023, unit 485A, median band of ages 19--22"
+fr,2-3,40000,49999,year,,2023,E,base,nucop:fr-est-2-3 nucop:fr-bts,,"INSEE 2023, unit 485A, median band of ages 23--26"
+fr,5,40000,49999,year,,2023,E,base,nucop:fr-est-5 nucop:fr-bts,,"INSEE 2023, unit 485A, median band of ages 23--26"
+fr,10,40000,49999,year,,2023,E,base,nucop:fr-est-10 nucop:fr-bts,,"INSEE 2023, unit 485A, median band of ages 27--30"
+nl,0,2765,3092,month,12,2026,A,base,nucop:nl-scale nucop:nl-place nucop:nl-epz,"Agreement of the energy producers, to which the Borssele plant adds its own: lowest pay of the scales in January 2026; the scales are assumed, shift pay and holiday allowance come on top.",minimum of scales 7 and 8
+nl,2-3,3092,3332,month,12,2026,A,base,nucop:nl-scale nucop:nl-place nucop:nl-epz,,minimum of scales 8 and 9
+nl,5,3613,3613,month,12,2026,A,base,nucop:nl-scale nucop:nl-place nucop:nl-epz,,minimum of scale 10
+nl,10,3953,4351,month,12,2026,A,base,nucop:nl-scale nucop:nl-place nucop:nl-epz,,minimum of scales 11 and 12
+es,0,37102.2,38891.19,year,,2021,A,base,nucop:es-tab nucop:es-lic nucop:es-place,"Agreement of the Almaraz and Trillo plants, table of 2021, the latest found; the levels are assumed; shift pay comes on top.","levels 17 and 16, in training"
+es,2-3,43296.28,49576.59,year,,2021,A,base,nucop:es-tab nucop:es-lic nucop:es-place,,"level 16 with a quarter, level 15 with half of the licence supplement"
+es,5,53981.68,60352.47,year,,2021,A,base,nucop:es-tab nucop:es-lic nucop:es-place,,"level 15 with three quarters, level 14 with all of it"
+es,10,62412.91,64572.75,year,,2021,A,base,nucop:es-tab nucop:es-lic nucop:es-place,,levels 13 and 12 with the full supplement
+pt,none,,,,,,,,nucop:pt-none,,
+br,0,8082.63,8082.63,month,13,2025,S,base,nucop:br-cnen elec:br-13,"Degree-level post for the research reactor in Rio de Janeiro, notice of the nuclear energy commission, 2025, without a further title; 13 payments. No notice of the power plant at Angra was read.",on admission
+br,2-3,8203.87,8203.87,month,13,2025,E,base,nucop:br-est-2-3 nucop:br-cnen indpay:br-imb-step,,"the pay on admission raised by half a grade of 3\,\%"
+br,5,8325.11,8325.11,month,13,2025,E,base,nucop:br-est-5 nucop:br-cnen indpay:br-imb-step,,"the pay on admission raised by one grade of 3\,\%"
+br,10,8574.86,8574.86,month,13,2025,E,base,nucop:br-est-10 nucop:br-cnen indpay:br-imb-step,,"the pay on admission raised by two grades of 3\,\%"
+in,0,424452.0,424452.0,year,,2026,E,base,indpay:in-l3 indpay:in-da nucop:in-place chemt:in-barc,"Central pay matrix, level 3, with 63\,\% dearness allowance, assumed for a technician of the atomic energy service after two years of training; the notices of the power company could not be read.",basic pay x dearness allowance
+in,2-3,451836.0,465528.0,year,,2026,E,base,indpay:in-l3 indpay:in-da nucop:in-place chemt:in-barc,,basic pay x dearness allowance
+in,5,492912.0,492912.0,year,,2026,E,base,indpay:in-l3 indpay:in-da nucop:in-place chemt:in-barc,,basic pay x dearness allowance
+in,10,573108.0,573108.0,year,,2026,E,base,indpay:in-l3 indpay:in-da nucop:in-place chemt:in-barc,,basic pay x dearness allowance
+id,0,2485900,2485900,month,12,2026,S,base,occth:id-2c occth:id-grade nucop:id-job,"Civil service, grade II/c, for the three research reactors: basic pay alone, below the minimum wage of Jakarta; allowances come on top.",
+id,2-3,2564200,2564200,month,12,2026,S,base,occth:id-2c occth:id-grade nucop:id-job,,
+id,5,2645000,2645000,month,12,2026,S,base,occth:id-2c occth:id-grade nucop:id-job,,
+id,10,2902800,2902800,month,12,2026,S,base,occth:id-2c occth:id-grade nucop:id-job,,
+sa,0,5150,5150,month,12,2026,S,base,indpay:sa-d indpay:sa-def,"Basic pay of a Saudi government wage earner of class D (a skilled technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,5640,5885,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,5,6375,6375,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,10,7600,7600,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+us,0,98640,98640,year,,2025,E,base,nucop:us-est-0 nucop:us-oes,,the 10th percentile
+us,2-3,109440,109440,year,,2025,E,base,nucop:us-est-2-3 nucop:us-oes,,the 25th percentile
+us,5,116160,116160,year,,2025,E,base,nucop:us-est-5 nucop:us-oes,,half-way from the 25th percentile to the median
+us,10,122890,122890,year,,2025,E,base,nucop:us-est-10 nucop:us-oes,,the median
+uk,0,24784.5,24784.5,year,,2026,E,base,nucop:uk-est-0 nucop:uk-ncs,"Range of the National Careers Service for nuclear technicians; a control-room operator with an authorisation earns more, but no public figure was found.","the legal minimum of 2026 for a full-time year (indpay:uk-floor), above the starter's figure"
+uk,2-3,29340,29340,year,,2026,E,base,nucop:uk-est-2-3 nucop:uk-ncs,,a quarter of the way to the experienced figure
+uk,5,33890,33890,year,,2026,E,base,nucop:uk-est-5 nucop:uk-ncs,,half-way to the experienced figure
+uk,10,43000,43000,year,,2026,E,base,nucop:uk-est-10 nucop:uk-ncs,,the experienced figure

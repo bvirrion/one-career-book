@@ -1,0 +1,242 @@
+% ============================================================================
+% Profile: steel production operator (slug steel-production-operator), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3135/8121; UK SOC 2020 8115; US SOC 51-4051, 51-4023; PCS-ESE 624D/626A; CNO-11 8121.
+% Scope: the steelworks: furnace, converter, continuous casting, rolling. Casting parts in moulds is the foundry worker's.
+% Pay: the basis of every row is in data/pay/steel-production-operator.csv and in the measure box.
+\chapter{Steel production operator}\label{ch:steel-production-operator}
+
+\omimg{book2/ai/steel-production-operator-main.jpg}{0.76\linewidth}{From the cabin, two operators watch a slab of steel that is still glowing.}
+
+\begin{ataglance}
+\glance{The job}{Runs the furnaces, casting machines and rolling mills that turn metal into slabs, sheets and bars.} % ledger: steelop:us-furn, steelop:us-roll, foundw:fr-cidj
+\glance{Route in}{Hire and training in the works; in Europe often a course of two or three years as an operator first.} % ledger: steelop:us-start, steelop:nl-pupil, machop:nl-mb, steelop:us-furn-team
+\glance{Licence}{None found for the job.} % ledger: machop:nl-mb, steelop:us-furn-team
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from between \usd{3702} and \usd{6462} (India, a public company) to \usd{40599} (the Netherlands); after 10 years from \usd{4872} (Indonesia, estimate) to between \usd{53351} and \usd{55588} (the Netherlands).} % ledger: indpay:in-psu, steelop:nl-cao, indpay:id-est-10
+\glance{Hours}{Day and night, seven days a week in turns; 33.6 hours a week in five shifts at the Dutch works.} % ledger: steelop:nl-hours, steelop:nl-shift, steelop:br-usi-night
+\glance{Status}{Employee of a steel maker.} % ledger: steelop:nl-cao, steelop:us-bla
+\end{ataglance}
+
+\section{The job}
+
+A steelworks is a chain. Furnaces melt and refine the metal. It is cast into long slabs, and rolling mills press the slabs thinner and thinner. The chain is worked in shifts. At each link there is a crew. The operators: % ledger: steelop:us-furn, steelop:us-roll, foundw:fr-cidj, steelop:nl-shift
+\begin{itemize}[nosep]
+\item load the furnace and steer its heat with fuel, air or current;
+\item take samples and add what the steel still needs;
+\item watch the casting and the rolling from a cabin or beside the line;
+\item set the rolls for the next order;
+\item check the product, keep the log and help with repairs.
+\end{itemize}
+
+\paragraph{The furnace side.} Gauges show the temperature. The colour of the metal and the way it flows say the same thing to a trained eye. % ledger: steelop:us-furn
+
+\paragraph{The rolling side.} The distance between two rolls decides how thick the sheet becomes. The operator sets it, starts the mill and watches for jams. % ledger: steelop:us-roll
+
+\paragraph{How much is automatic.} About half of the US furnace operators describe their job as moderately or highly automated. % ledger: steelop:us-auto
+
+\paragraph{Five grades.} One big American steel maker sorts its production and maintenance jobs into five: utility person, service technician, operating technician, maintenance technician and senior operating technician. % ledger: steelop:us-jobs
+
+\input{parts/book2/people/steel-production-operator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{Taking over.} The log shows what was produced. The furnace is inspected for wear and defects. % ledger: steelop:us-furn
+
+\paragraph{Charging.} The materials are weighed and go into the furnace. % ledger: steelop:us-furn
+
+\paragraph{The sample.} A little metal is drawn off for analysis. From the result the operator works out what to add, and how much. % ledger: steelop:us-furn
+
+\paragraph{Holding the heat.} Fuel, air, current and cooling water are adjusted until the temperature is right. Then the furnace is emptied. % ledger: steelop:us-furn
+
+\paragraph{On the mill.} The rolling order gives the thickness. The rolls are set, the strip runs, and the first metres are measured. % ledger: steelop:us-roll
+
+\paragraph{With the mechanics.} When something jams or wears out, the senior operator speaks with maintenance, and the crew lends a hand. % ledger: steelop:us-role5, steelop:us-role3
+
+\section{Routes in}
+
+The works itself is the school. A diploma as a machine operator or in metals helps, and in the US some posts do not even ask for a high-school diploma. % ledger: steelop:us-furn-team, steelop:nl-pupil, machop:nl-mb
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {High school,\\or less};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {General work,\\service jobs\\(grades 1 and 2)};
+\node[box] (sch) at (4.6,1.1) {Operator course,\\or trainee in\\the works};
+\node[box] (op) at (9.2,0) {Operating technician\\(grade 3)};
+\node[box] (al) at (13.5,1.1) {Senior operator\\(grade 5)};
+\node[box] (sv) at (13.5,-1.1) {Maintenance\\technician\\(grade 4)};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in. The grades are those of an American steel maker.}
+\end{omfigure}
+% ledger: steelop:us-jobs, steelop:us-furn-team, steelop:nl-pupil, machop:nl-mb, steelop:us-maint
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Fonderie}, or hire & 3 y & end of lower secondary \\ % ledger: foundw:fr-cidj-study, shoe:fr-dip
+Netherlands & \loc{Mechanisch operator B} (mbo level 3), or trainee in the works & 3 y & lower secondary diploma (vmbo) \\ % ledger: machop:nl-mb, indrt:nl-cons, steelop:nl-pupil
+Spain & \loc{Técnico en Conformado por Moldeo de Metales y Polímeros} (grado medio) & \num{2000} h & lower secondary certificate \\ % ledger: foundw:es-title, elec:es-title
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & short course \loc{Operador de Forno de Fundição} & 160 h & none found \\ % ledger: indrt:br-fic-fornofund
+India & ITI trade \loc{Foundryman} & 1 y & class 10 \\ % ledger: foundw:in-cts
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & hire as an assistant technician & --- & a training certificate, or primary school and a year of experience \\ % ledger: indpay:sa-def
+United States & hire, then probation & --- & high-school diploma for some posts \\ % ledger: steelop:us-start, steelop:us-furn-team
+United Kingdom & hire and training in the works & --- & employer's choice \\ % ledger: steelop:uk-ashe
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The Netherlands: paid while learning.} The steelworks at IJmuiden has a pay scale for its own trainees. At 18 it is \eur{1381} a month, and from 21 \eur{2560}. % ledger: steelop:nl-pupil
+
+\paragraph{The United States: half a year on trial.} At Cleveland-Cliffs the first \num{1040} hours are a probation, half a year of full-time work. The reduced starting rate of 80\,\% was suspended for the whole agreement of 2022. % ledger: steelop:us-start
+
+\paragraph{India and Spain: by way of the foundry.} The Indian \loc{Foundryman} course teaches the lining of furnaces and the melt. The Spanish diploma in casting names the furnace operator among its jobs. % ledger: foundw:in-tasks, foundw:es-jobs
+
+\paragraph{From operator to mechanic.} Cleveland-Cliffs, the American steel maker, trains its own maintenance technicians. The trainee is paid at grade 3, has up to 640 hours of lessons and \num{1440} of practice, passes ten tests and moves to grade
+4. % ledger: steelop:us-maint
+
+\paragraph{Moving between countries.} No licence for the trade was found in the ten countries. The Dutch operator's profession is stated to be unregulated. % ledger: machop:nl-mb
+
+\section{How selective it is, and where to study}
+
+The courses that lead there are open to pupils from lower secondary school. No figure was found for the number of people who apply to a steelworks. % ledger: machop:nl-mb, foundw:fr-cidj-study, steelop:br-usi, steelop:nl-cao
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées}; the works & points from the marks of the last year of lower secondary \\ % ledger: foundw:fr-cidj-study, elec:fr-affelnet
+Netherlands & mbo colleges; the works & right to a place at college for those registered by 1 April \\ % ledger: machop:nl-mb, elec:nl-toelating
+Spain & vocational schools; the works & none found \\ % ledger: foundw:es-title
+Portugal & vocational schools; the works & none found \\ % ledger: elec:pt-cp
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-fornofund
+India & industrial training institutes (ITI) & 24 trainees a unit; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: foundw:in-cts, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & the works & none found \\ % ledger: indpay:sa-def
+United States & the works & employer's own hiring \\ % ledger: steelop:us-start
+United Kingdom & the works & employer's own hiring \\ % ledger: steelop:uk-ashe
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Exact at the rolls.} Half of the US operators of rolling machines call exactness extremely important for their work, and another 39~\% very important. % ledger: steelop:us-roll-ctx
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+Two countries show the agreement of a steel maker (\textsf{A}): Tata Steel at IJmuiden in the Netherlands, Usiminas at Ipatinga in Brazil, where only the floor is given and later years are estimates.
+Shift pay and bonuses come on top. The Madrid region and Portugal are the agreements of the whole metal industry (\textsf{A}). This book assumes the grades and the years. India shows two public engineering companies and Saudi
+Arabia a public scale for Saudi nationals (\textsf{S}). Britain joins the legal minimum and points of the pay distribution of metal making and treating operatives, and the US figures are percentiles of furnace operators who refine metal, read as years (\textsf{E}). Indonesia is an estimate from the minimum wage of
+Jakarta (\textsf{E}). France is the median pay band by age, in 2023, of the skilled operators who make metal, glass and building materials (\textsf{E}); the operators of large automated steelworks are counted apart, and without figures for the young. % ledger: steelop:nl-cao, steelop:nl-steps, steelop:nl-place, steelop:br-usi, steelop:br-est-5, steelop:us-oes, indpay:fr-met-1, indpay:fr-met-5, steelop:fr-place, indpay:es-met-g4, steelop:es-place, indpay:pt-aim, steelop:pt-place, indpay:in-psu, steelop:in-place, indpay:sa-def, indpay:uk-floor, steelop:uk-ashe, indpay:id-est-0, steelop:fr-bts, steelop:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/steel-production-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{steel-production-operator}{Gross pay of steel production operators by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The Netherlands: the shift adds more than a quarter.} Work in five shifts, day and night and at weekends, adds 29\,\%. Two shifts add 15\,\%. For normal work the salary rises by two steps a year at first, then by
+one. % ledger: steelop:nl-shift, steelop:nl-steps
+
+\paragraph{The United States: one firm against all.} An operating technician at Cleveland-Cliffs has had \usd{34.32} an hour since September 2025, about \usd{71400} a year. In the whole country the median furnace operator earned \usd{54430} in 2025, the median operator of a rolling machine \usd{50140}. The agreement of the firm could be ended from 1 September 2026; no newer text was found. % ledger: steelop:us-bla, steelop:us-oes, steelop:us-oes-roll, steelop:us-term
+
+\paragraph{The Netherlands: ten years on the scale.} Someone who starts in group 9 has \eur{2994} a month. If the career reaches group 11, step 14 is worth \eur{4100}. Two general rises were agreed: 3\,\% in May 2026 and 2\,\% in January
+2027. % ledger: steelop:nl-cao, steelop:nl-place, steelop:nl-raise
+
+\paragraph{Brazil: a floor and a night bonus.} No one at the Ipatinga works earns less than \brl{2285} a month. Hours after ten in the evening are paid 20\,\% more, until the shift ends at ten to seven. % ledger: steelop:br-usi, steelop:br-usi-night
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Heat.} 84\,\% of US furnace operators are in great heat or cold every day. % ledger: steelop:us-furn-ctx
+\item \textbf{Dust and fumes.} 97\,\% meet contaminants every day. % ledger: steelop:us-furn-ctx
+\item \textbf{Noise.} 88\,\% have disturbing noise every day. % ledger: steelop:us-furn-ctx
+\item \textbf{Small burns and cuts.} 92\,\% have them every day. % ledger: steelop:us-furn-ctx
+\end{itemize}
+
+\paragraph{Deaths at work.} The members of the World Steel Association reported 74 deaths in 2025. More than half of the dead, 49, worked for contractors. The main causes over ten years were falls, moving machines, gas, vehicles and
+falling objects. % ledger: steelop:ws-dead, steelop:ws-cause
+
+\paragraph{Accidents in figures.} US makers of metal recorded 3.3 injuries and illnesses for 100 full-time workers in 2024, fewer than the foundries with 5.1. % ledger: indrt:us-inj-primary, indrt:us-inj-foundry
+
+\paragraph{Shifts.} In the Dutch five-shift system the week has 33.6 hours on average, against 36 in the other systems. In the US agreement Sunday hours count one and a half times. % ledger: steelop:nl-hours, steelop:us-sunday
+
+\paragraph{The last years.} At IJmuiden an older worker can take extra days off, paid at 85\,\%: up to ten a year in the two years before the state pension, and up to five in the three years before
+that. Just before retirement there is part-time work, nine tenths and then eight tenths of the hours, with the full income. % ledger: steelop:nl-older
+
+\paragraph{Where the danger lies.} The deadly accidents happen above all outside the routine: at height, during maintenance, near vehicles and forklifts. The association asks its members to look closely at near misses. % ledger: steelop:ws-risk, steelop:ws-near
+
+\paragraph{What is hard.} A mistake can be extremely serious: 58\,\% of furnace operators say so. As many carry a very high responsibility for the safety of others. On the rolling line 72\,\% have time pressure every
+day. % ledger: steelop:us-furn-ctx, steelop:us-roll-ctx
+
+\paragraph{Protection.} All the US furnace operators asked wear protective equipment every day, and 64\,\% work more than 40 hours a week. % ledger: steelop:us-furn-ctx
+
+\paragraph{The crew.} 85\,\% of furnace operators call teamwork very or extremely important. On the rolling line 73\,\% find it extremely important. % ledger: steelop:us-furn-team, steelop:us-roll-ctx
+
+\paragraph{Jobs.} In Britain about \num{11000} full-time jobs were counted in the metal making and treating group. The Dutch and the Brazilian agreement each cover a single works. % ledger: steelop:uk-ashe-jobs, steelop:nl-cao, steelop:br-usi
+
+\section{Where it leads}
+
+\paragraph{Leading the crew.} The senior operating technician answers for a whole unit and directs the others, still at the controls. % ledger: steelop:us-role5
+
+\paragraph{To maintenance.} The step from production to the workshop is part of the American agreement, with lessons and practice. % ledger: steelop:us-maint
+
+\paragraph{Another furnace.} Foundries melt metal as well, and their pourers read gauges and colours in the same way. % ledger: foundw:us-pour, foundw:fr-cidj
+
+\needspace{20\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Utility or service\\worker};
+\node[role] (op) at (4.7,0) {Operator};
+\node[role] (st) at (9.4,0) {Senior operator};
+\node[role] (sv) at (13.6,0) {Shift manager};
+\node[lat] (sm) at (0,-1.6) {Foundry worker};
+\node[role] (qc) at (4.7,-1.6) {Crane or\\control room};
+\node[lat] (sa) at (9.4,-1.6) {Maintenance\\technician};
+\node[lat] (ow) at (13.6,-1.6) {Quality inspector};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5--10 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1--2 y} (sa);
+\draw[->, omCard, thick] (qc.south) -- ++(0,-0.4) -| node[yrs, pos=0.25] {3 y} (ow.south);
+\end{tikzpicture}
+\par\smallskip{\small Where steel operators come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: steelop:us-jobs, steelop:us-maint, steelop:us-role3
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Foundry worker (\cref{ch:foundry-worker}): pours the metal into the shape of a part.
+\item Forge worker (\cref{ch:forge-worker}): presses hot steel into parts.
+\item Surface treatment operator (\cref{ch:surface-treatment-operator}): coats the finished sheet with zinc.
+\item Production supervisor (\cref{ch:production-supervisor}): leads a shift.
+\end{itemize}
+\label{ch:steel-production-operator:end}

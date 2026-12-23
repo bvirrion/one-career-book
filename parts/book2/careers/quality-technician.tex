@@ -1,0 +1,243 @@
+% ============================================================================
+% Profile: quality technician (slug quality-technician), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3119/3122; UK SOC 2020 3115; US SOC 19-4099.01, GS-1910; PCS-ESE 479B; CNO-11 3129; ROME H1506/H1502.
+% Scope: runs the control system: plans, instructions, audits, analysis of faults. Deciding on the single part is the quality inspector's; the instruments themselves
+% are the metrology technician's. Quality engineers are in Book 6 (Engineering).
+% Pay: the basis of every row is in data/pay/quality-technician.csv and in the measure box.
+\chapter{Quality technician}\label{ch:quality-technician}
+
+\omimg{book2/ai/quality-technician-main.jpg}{0.76\linewidth}{Why again? Sorting the rejected parts is the first step to the cause.}
+
+\begin{ataglance}
+\glance{The job}{Organises the checks in a factory, looks for the causes of defects and stops them from coming back.} % ledger: qtech:fr-job, qtech:uk-nc
+\glance{Route in}{A technical course of one to three years after secondary school, or experience as an inspector.} % ledger: qtech:br-course, qtech:fr-but, qtech:fr-in
+\glance{Licence}{None found; France states that the work is not regulated.} % ledger: qtech:fr-where
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1809} (Indonesia) to \usd{42659} (the Netherlands); after 10 years from \usd{2091} (Indonesia) to \usd{62280} (the United States, estimate).} % ledger: scipay:id-pns2a, indpay:nl-mt-f, qtech:us-est-10
+\glance{Hours}{More than 40 hours a week for 64\,\% of US quality control analysts, 40 hours for the others.} % ledger: qtech:us-week
+\glance{Status}{Employee of a factory, a laboratory or a public body; some consultants.} % ledger: qtech:br-job, qtech:fr-where
+\end{ataglance}
+
+\section{The job}
+
+A single bad part can be thrown away. When the same defect comes back, somebody has to find out why. That is the work of the quality technician, and much of it is done before the first part is made. The technician: % ledger: qtech:us-def, qtech:uk-nc
+
+\begin{itemize}[nosep]
+\item writes the control plans and the instructions; % ledger: qtech:fr-tasks
+\item chooses the measuring instruments and has them calibrated; % ledger: qtech:fr-tasks, qtech:us-tasks
+\item trains operators to check their own work; % ledger: qtech:fr-tasks
+\item gathers the figures and looks for bad trends; % ledger: qtech:us-tasks
+\item carries out audits; % ledger: qtech:br-job, qtech:us-tasks
+\item finds the cause of a defect and the way to end it. % ledger: qtech:br-job, qtech:uk-nc
+\end{itemize}
+
+\paragraph{Preventing, not sorting.} The US federal standard draws the line. The inspector decides whether a product passes. In quality assurance the same measurement is a sign: it shows where the process is weak. % ledger: qtech:us-def
+
+\paragraph{Four parts.} England divides the work into planning, assurance, control and improvement. Assurance means audits, control means inspections. % ledger: qtech:uk-std
+
+\paragraph{Between the departments.} The technician works with production, engineering, purchasing, suppliers and customers. Time, volumes and cost count as well. % ledger: qtech:uk-std, qtech:fr-job
+
+\paragraph{Tools of the trade.} The Portuguese course names them: control charts, tables of possible failures and their effects, calibration, audits, and the cost of quality. % ledger: qtech:pt-course
+
+\paragraph{In every industry.} Cars, aircraft, food, medical goods and chemicals all need the job. The names change: process quality technician, quality officer, internal auditor. % ledger: qtech:fr-where, qtech:uk-titles
+
+\input{parts/book2/people/quality-technician} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The figures first.} The first look is at the results: how many parts were right the first time, and what was rejected. % ledger: qtech:uk-day, qtech:us-tasks
+
+\paragraph{The meeting.} A typical day in England includes a meeting on quality. Figures, findings of audits and complaints are on the table. % ledger: qtech:uk-day
+
+\paragraph{At the line.} A defect has come back. The technician looks at the parts, the instruction, the material and the machine, and talks with the operators. Parts that do not conform are set aside, and the departments decide together what happens to them. % ledger: qtech:us-tasks, qtech:uk-nc
+
+\paragraph{The cause.} The trace goes back through the records. Perhaps the measuring tool has drifted, perhaps the instruction is not clear. % ledger: qtech:fr-tasks
+
+\paragraph{Is the check itself right?} A gauge that has drifted rejects good parts or lets bad ones pass. The technician keeps the records of each instrument and watches the programme of calibration. % ledger: qtech:fr-tasks, qtech:us-tasks
+
+\paragraph{The remedy.} A corrective action ends this defect. A preventive action keeps it from appearing elsewhere. Both are written down. % ledger: qtech:br-job
+
+\paragraph{The audit.} On some days the technician follows a product or a process step by step and compares it with the procedure. When the customer or a certification body comes for an audit, the technician goes along. % ledger: qtech:us-tasks, qtech:br-job, qtech:uk-std
+
+\paragraph{Helping the operators.} Many checks are done by the operators themselves. The technician explains the instruction, looks after the training and supports colleagues in other departments. % ledger: qtech:fr-tasks, qtech:uk-nc
+
+\paragraph{A new product.} Before production starts, the technician names the risks and the critical features, and prepares the checks. % ledger: qtech:uk-nc, qtech:us-tasks
+
+\paragraph{The week.} Among US quality control analysts 36\,\% work 40 hours a week and 64\,\% more. % ledger: qtech:us-week
+
+\section{Routes in}
+
+Two roads meet here. One goes through a technical course in quality, mechanics or industrial organisation. The other starts at the measuring bench: an inspector or operator with experience takes a certificate. % ledger: qtech:fr-but, qtech:br-course, qtech:fr-in
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Skilled worker\\or inspector};
+\node[box] (sec) at (0,1.1) {Upper secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Experience and\\a certificate};
+\node[box] (sch) at (4.6,1.1) {Technical course\\of 1--3 years};
+\node[box] (op) at (9.2,0) {Quality\\technician};
+\node[box] (al) at (13.5,1.1) {Auditor,\\improvement\\specialist};
+\node[box] (sv) at (13.5,-1.1) {Quality\\manager};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Through school or through the workshop.}
+\end{omfigure}
+% ledger: qtech:fr-in, qtech:fr-but, qtech:br-course, qtech:pt-course
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{BUT Qualité, logistique industrielle et organisation}, or a certificate of the metal industry (level 5) & 3 y & a test of skills or experience, for the certificate \\ % ledger: qtech:fr-but, dev:fr-but-years, qtech:fr-in
+Netherlands & \loc{Technicus engineering} (mbo level 4) & 4 y & lower secondary diploma (vmbo) \\ % ledger: indrt:nl-te, indrt:nl-te-y
+Spain & \loc{Técnico Superior en Programación de la Producción en Fabricación Mecánica} & \num{2000} h & none found \\ % ledger: prsup:es-ts
+Portugal & adult course \loc{Técnico/a da Qualidade} (level 4) & \num{1200} h & 12 years of school \\ % ledger: qtech:pt-course
+Brazil & \loc{Técnico em Qualidade} & \num{1000} h, 18 months & upper secondary school \\ % ledger: qtech:br-course
+India & diploma in engineering & 3 y & class 10 with science, mathematics and English; entrance test in Delhi \\ % ledger: stitdip:in-diploma
+Indonesia & vocational school or diploma, then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & hire, then training at work, or a degree & --- & high-school diploma 38\,\%, bachelor's degree 28\,\% \\ % ledger: qtech:us-entry
+United Kingdom & apprenticeship \loc{Quality practitioner} (level 4) & 14 months & 4 or 5 GCSEs at grades 9 to 4 and A levels \\ % ledger: qtech:uk-std, qinsp:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Brazil: evening classes.} The federal institute in Rolante, in the south, teaches the trade in three terms of evening classes. It has 35 places a year. The course is open to anyone who has finished secondary school. % ledger: qtech:br-course
+
+\paragraph{Portugal: for adults, with or without a job.} The training plan covers calibration, statistics, audits, technical drawing, mechanical tests and some chemistry. The course has \num{1200} technical hours and is free. % ledger: qtech:pt-course
+
+\paragraph{France: school or workshop.} The three-year \loc{BUT} trains young people. The certificate of the metal industry is for those who already have experience. It is rare: four people passed in 2024. % ledger: qtech:fr-but, qtech:fr-in
+
+\paragraph{England: learning while working.} Apprentices prepare the final assessment for about 14 months. They work on audits, control plans and the solving of defects. % ledger: qtech:uk-std, qtech:uk-nc
+
+\paragraph{The United States: from trainee to full level.} In the federal service grade 5 is the typical trainee. The full level starts at grade 9. % ledger: qtech:us-grade
+
+\paragraph{Moving between countries.} France sets no rule for the job, and no licence was found elsewhere. The Dutch course for technicians in engineering, which includes quality checks, leads to a profession that is not regulated either. % ledger: qtech:fr-where, indrt:nl-te
+
+\section{How selective it is, and where to study}
+
+The job asks for more school than the inspector's. In the US 28\,\% of the answers want a bachelor's degree, 38\,\% a high-school diploma; for inspectors the diploma is enough in 70\,\%. % ledger: qtech:us-entry, qinsp:us-entry
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & universities for the \loc{BUT}; training centres of the metal industry & none found \\ % ledger: qtech:fr-but, qtech:fr-in
+Netherlands & mbo colleges & right to a place for those registered by 1 April \\ % ledger: elec:nl-toelating
+Spain & public and private vocational schools & none found \\ % ledger: prsup:es-ts
+Portugal & training providers of the adult programme & free, for people with 12 years of school \\ % ledger: qtech:pt-course
+Brazil & federal institutes, among them Rolante & 35 places a year in Rolante \\ % ledger: qtech:br-course
+India & polytechnics & entrance test in Delhi \\ % ledger: stitdip:in-diploma
+Indonesia & vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & technical colleges & none found \\ % ledger: elec:sa-tvtc-col
+United States & colleges; the firm & employer's own hiring \\ % ledger: qtech:us-entry
+United Kingdom & the firm, with a training provider; universities & employer's choice of the apprentice \\ % ledger: qinsp:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). Portugal names the quality technician; elsewhere this book assumes the group, and everywhere the years. The other scales are public (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment. India starts with an operator who has an engineering diploma at the aircraft maker HAL, and then adds 3\,\% a year (\textsf{E}). Indonesia is the civil servant who tests the quality of goods, basic pay and post allowance only. Saudi Arabia is a public scale for Saudi nationals, the class being assumed. The US figures are percentiles of a wide group of science technicians, laboratories included, in which the quality control analysts are counted; none was found for quality technicians alone (\textsf{E}). The British figures are percentiles of the national survey for quality assurance technicians, read as years (\textsf{E}). France is the median pay band by age, in 2023, of the technicians for production and quality control in mechanics (\textsf{E}). The metal agreement's minimum rates in the classes that suit the post are lower, \eur{24510} to \eur{30760} a year. % ledger: indpay:fr-met-5, indpay:fr-met-9, qtech:fr-place, indpay:nl-mt-f, indpay:nl-mt-g, qtech:nl-place, indpay:es-met-g4, qtech:es-place, indpay:pt-aim, qtech:pt-post, indpay:br-nuc, qtech:br-place, indpay:in-hal, qtech:in-hal-y, scipay:id-pns2a, qtech:id-pmb, indpay:sa-d, indpay:sa-def, qtech:us-oes, qtech:uk-ashe, qtech:fr-bts, qtech:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/quality-technician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{quality-technician}{Gross pay of quality technicians by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{Above the inspector.} In the Portuguese metal agreement the quality technician stands in grades 5 to 6 and the quality controller in grades 7 to 9. The step is worth \eur{15} to \eur{75} a month at the minimum rates. % ledger: qtech:pt-post, qinsp:pt-post, indpay:pt-aim
+
+\paragraph{Indonesia: an allowance that grows.} A civil servant who tests goods gets an allowance on top of the basic pay: IDR~\num{300000} a month at the first level, \num{360000} when skilled, \num{960000} as a supervisor. % ledger: qtech:id-pmb
+
+\paragraph{The United States: one employer.} The federal service starts a trainee in quality assurance at \usd{40736} a year. The first step of the full level, grade 9, is \usd{61722}. In the wide group of the table a quarter earned more than \usd{79780} in 2025. % ledger: hca:us-gs5, diet:us-gs9-1, qtech:us-grade, qtech:us-oes
+
+\paragraph{India: a diploma is worth a little more.} HAL starts an operator with an engineering diploma at a basic pay of \inr{23000} a month and one with a trade certificate at \inr{22000}. The contract lasts four years at most. % ledger: indpay:in-hal
+
+\paragraph{Britain: a long scale.} The careers service gives \gbp{25000} to \gbp{40000} for work in quality control. A quarter of the quality assurance technicians earned more than \gbp{42383} in 2025. % ledger: qinsp:uk-pay, qtech:uk-ashe
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Mostly indoors.} 77\,\% of US quality control analysts work every day in rooms with climate control. % ledger: qtech:us-ctx
+\item \textbf{But not only at a desk.} 59\,\% have disturbing noise every day and 64\,\% are near contaminants. % ledger: qtech:us-ctx
+\item \textbf{Protection.} 92\,\% wear safety equipment every day. % ledger: qtech:us-ctx
+\end{itemize}
+
+\paragraph{What is hard.} The technician asks other departments to change the way they work, while time, volumes and cost still count. The figures must be right: 85\,\% call exactness extremely important, and 42\,\% say that an error would be extremely serious. % ledger: qtech:us-exact, qtech:uk-nc, qtech:fr-job
+
+\paragraph{Where errors can come from.} In France the technician also documents the uncertainty of the measurements. No instrument is exact, and the record says by how much a result may be wrong. % ledger: qtech:fr-tasks
+
+\paragraph{Always in contact.} 61\,\% are in constant contact with others. % ledger: qtech:us-exact
+
+\paragraph{Under pressure.} A third feel time pressure every day. Complaints of customers have to be investigated, and nonconforming material has to be dealt with. % ledger: qtech:us-ctx, qtech:us-tasks
+
+\paragraph{Accidents in figures.} US manufacturing recorded 2.7 injuries and illnesses for 100 full-time workers in 2024. % ledger: indrt:us-inj-manuf
+
+\paragraph{Jobs.} The US group had \num{89500} employees in 2025. % ledger: qtech:us-emp
+
+\section{Where it leads}
+
+\paragraph{After two or three years.} In France graduates of the \loc{BUT} move up to quality manager, auditor or continuous improvement manager. % ledger: qtech:fr-but
+
+\paragraph{A wider field.} French job titles put quality, safety and environment together. After two or three years graduates also become officers for all three. % ledger: qtech:fr-but
+
+\paragraph{Teaching the trade.} The English standard asks the practitioner to guide others inside and outside the quality department. % ledger: qtech:uk-nc
+
+\paragraph{Suppliers and projects.} English job titles show two more directions: the quality of what suppliers deliver, and the quality of a single large project. % ledger: qtech:uk-titles
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Quality inspector};
+\node[role] (op) at (4.7,0) {Quality technician};
+\node[role] (st) at (9.4,0) {Auditor,\\quality engineer};
+\node[role] (sv) at (13.6,0) {Quality manager};
+\node[lat] (sm) at (0,-1.6) {Manufacturing\\technician};
+\node[role] (qc) at (4.7,-1.6) {Improvement\\specialist};
+\node[lat] (sa) at (9.4,-1.6) {Metrology\\technician};
+\node[lat] (ow) at (13.6,-1.6) {Consultant};
+\draw[->, omCard, thick] (g) -- node[yrs] {2--4 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1--2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where quality technicians come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: qtech:fr-but, qtech:br-job, qtech:uk-titles, qinsp:uk-next
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Quality inspector (\cref{ch:quality-inspector}): decides on the part, while the technician looks for the cause.
+\item Production supervisor (\cref{ch:production-supervisor}): runs the line that the technician watches.
+\item Metrology technician (\cref{ch:metrology-technician}): keeps the instruments exact.
+\item Packaging technician (\cref{ch:packaging-technician}): another technician between machine and product.
+\end{itemize}
+\label{ch:quality-technician:end}

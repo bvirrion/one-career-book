@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,chipfab:fr-est-0 chipfab:fr-bts,,"INSEE 2023, unit 473C, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,chipfab:fr-est-2-3 chipfab:fr-bts,,"INSEE 2023, unit 473C, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,chipfab:fr-est-5 chipfab:fr-bts,,"INSEE 2023, unit 473C, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,chipfab:fr-est-10 chipfab:fr-bts,,"INSEE 2023, unit 473C, median band of ages 27--30"
+nl,0,2579,2579,month,12,2026,A,base,chipfab:nl-nxp chipfab:nl-place,"Agreement of the chip maker NXP, April 2026, job group 30, positions 80, 90, 95 and 100 of its scale; group and years assumed; 8\,\% holiday allowance and up to 33.5\,\% for shifts on top.",position 80
+nl,2-3,2901,2901,month,12,2026,A,base,chipfab:nl-nxp chipfab:nl-place,,position 90
+nl,5,3062,3062,month,12,2026,A,base,chipfab:nl-nxp chipfab:nl-place,,position 95
+nl,10,3223,3223,month,12,2026,A,base,chipfab:nl-nxp chipfab:nl-place,,reference pay
+es,0,22030.78,22030.78,year,,2026,A,base,indpay:es-met-g4 chipfab:es-place,"Madrid metal agreement, 2026, yearly pay of groups 6, 5 and 4; the placing and the years are assumed.",group 6
+es,2-3,22263.68,22263.68,year,,2026,A,base,indpay:es-met-g4 chipfab:es-place,,group 5
+es,5,22263.68,23930.65,year,,2026,A,base,indpay:es-met-g4 chipfab:es-place,,groups 5 and 4
+es,10,23930.65,23930.65,year,,2026,A,base,indpay:es-met-g4 chipfab:es-place,,group 4
+pt,0,960,960,month,14,2026,A,base,indpay:pt-ani-pq elec:pt-14 chipfab:pt-place,"Electrical and electronic goods agreement, April 2026: trainee, pre-skilled, then skilled worker; 14 payments.",trainee
+pt,2-3,988,988,month,14,2026,A,base,indpay:pt-ani-pq elec:pt-14 chipfab:pt-place,,pre-skilled
+pt,5,1108,1108,month,14,2026,A,base,indpay:pt-ani-pq elec:pt-14 chipfab:pt-place,,skilled worker
+pt,10,1108,1108,month,14,2026,A,base,indpay:pt-ani-pq elec:pt-14 chipfab:pt-place,,skilled worker
+br,0,2049.76,2388.5,month,13,2026,S,base,chipfab:br-rs chipfab:br-rs elec:br-13,"Wage floors set by law in Rio Grande do Sul, May 2026: electrical industries, then technicians of middle level; 13 payments.",
+br,2-3,2049.76,2388.5,month,13,2026,S,base,chipfab:br-rs chipfab:br-rs indpay:br-imb-step elec:br-13,,
+br,5,2111.25,2460.16,month,13,2026,E,base,chipfab:br-est-5 chipfab:br-rs chipfab:br-rs indpay:br-imb-step,,"the entry range raised by one grade of 3\,\%"
+br,10,2174.59,2533.96,month,13,2026,E,base,chipfab:br-est-10 chipfab:br-rs chipfab:br-rs indpay:br-imb-step,,"the entry range raised by two grades of 3\,\%"
+in,0,424452.0,424452.0,year,,2026,S,base,indpay:in-l3 indpay:in-da chipfab:in-scl,Pay level 3 of central government with dearness allowance: Technician B at the public Semi-Conductor Laboratory.,basic pay x dearness allowance
+in,2-3,451836.0,465528.0,year,,2026,S,base,indpay:in-l3 indpay:in-da chipfab:in-scl,,basic pay x dearness allowance
+in,5,492912.0,492912.0,year,,2026,S,base,indpay:in-l3 indpay:in-da chipfab:in-scl,,basic pay x dearness allowance
+in,10,573108.0,573108.0,year,,2026,S,base,indpay:in-l3 indpay:in-da chipfab:in-scl,,basic pay x dearness allowance
+id,0,5360000.0,5360000.0,month,12,2026,E,base,chipfab:id-est-0 chipfab:id-btm,The Batam minimum wage of 2026 at entry; law makes it a floor for the first year of service only.,the Batam minimum wage times the seniority steps of the civil service
+id,2-3,5530000.0,5530000.0,month,12,2026,E,base,chipfab:id-est-2-3 chipfab:id-btm,,the Batam minimum wage times the seniority steps of the civil service
+id,5,5700000.0,5700000.0,month,12,2026,E,base,chipfab:id-est-5 chipfab:id-btm,,the Batam minimum wage times the seniority steps of the civil service
+id,10,6260000.0,6260000.0,month,12,2026,E,base,chipfab:id-est-10 chipfab:id-btm,,the Batam minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician with a training certificate), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,37690,37690,year,,2025,E,base,chipfab:us-est-0 chipfab:us-oes,,the 10th percentile
+us,2-3,45640,45640,year,,2025,E,base,chipfab:us-est-2-3 chipfab:us-oes,,the 25th percentile
+us,5,48540,48540,year,,2025,E,base,chipfab:us-est-5 chipfab:us-oes,,half-way from the 25th percentile to the median
+us,10,51430,51430,year,,2025,E,base,chipfab:us-est-10 chipfab:us-oes,,the median
+uk,0,25660,25660,year,,2025,E,base,chipfab:uk-est-0 chipfab:uk-ashe,,the 10th percentile
+uk,2-3,27870,27870,year,,2025,E,base,chipfab:uk-est-2-3 chipfab:uk-ashe,,the 25th percentile
+uk,5,31430,31430,year,,2025,E,base,chipfab:uk-est-5 chipfab:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,34980,34980,year,,2025,E,base,chipfab:uk-est-10 chipfab:uk-ashe,,the median

@@ -1,0 +1,259 @@
+% ============================================================================
+% Profile: avionics technician (slug avionics-technician), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7421 / 3115; UK SOC 2020 5234; US SOC 49-2091; CNO-11 7533; ROME I1602; KldB 26332.
+% Scope: electrical, electronic and navigation systems of aircraft, on the line, in the hangar and in the workshop. Structure and engines belong to the aircraft maintenance engineer; design does not belong here.
+% Pay: the basis of every row is in data/pay/avionics-technician.csv and in the measure box.
+\chapter{Avionics technician}\label{ch:avionics-technician}
+
+\omimg{book2/ai/avionics-technician-main.jpg}{0.76\linewidth}{A circuit tester finds faults that no eye can see.}
+
+\begin{ataglance}
+\glance{The job}{Installs, tests and repairs the electronics of aircraft.} % ledger: avion:us-tasks, avion:es-title
+\glance{Route in}{A course in electronics or avionics of two to four years, then experience for a licence.} % ledger: airme:uk-route, airme:in-hal, airme:br-lic, airme:eu-valid
+\glance{Licence}{Needed to certify work on avionics; not to work under supervision.} % ledger: avion:eu-b2, airme:es-prog, airme:br-lic
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{3932} (Indonesia) to \usd{49410} (the United States, estimate); after 10 years from \usd{4592} (Indonesia, estimate) to \usd{82280} (the United States, estimate).} % ledger: avion:id-tng, avion:us-est-0, avion:id-est-10, avion:us-est-10
+\glance{Hours}{About 40 a week, with shifts at the airports.} % ledger: airme:uk-hours, airme:pt-ogma
+\glance{Status}{Employee of an airline, a repair company, an aircraft maker or the armed forces.} % ledger: airme:nl-klm, airme:pt-ogma, airme:in-hal, airme:uk-route
+\end{ataglance}
+
+\section{The job}
+
+Radio, navigation, instruments, autopilot: the pilot sees screens, and the technician sees what lies behind them. The work covers: % ledger: avion:eu-b2, avion:us-tasks
+
+\begin{itemize}[nosep]
+\item instruments and units tested with oscilloscopes and voltmeters; % ledger: avion:us-tasks
+\item faults traced along wiring diagrams; % ledger: avion:us-tasks
+\item parts adjusted, soldered or replaced; % ledger: avion:us-tasks
+\item new systems planned, wired and connected; % ledger: avion:us-tasks
+\item ground tests of everything that must work in flight; % ledger: avion:us-tasks
+\item a record of every step. % ledger: avion:us-tasks
+\end{itemize}
+
+\paragraph{Three workplaces.} Systems are looked after on the line, in the hangar and in the workshop. The Spanish course prepares for all three. % ledger: avion:es-title
+
+\paragraph{A cable is a system.} Switches, junction boxes and controls are assembled by hand, with small tools and a soldering iron. % ledger: avion:us-tasks
+
+\paragraph{Data from the air.} After a test flight the technician reads the recorded data to find out what failed, and when. % ledger: avion:us-tasks
+
+\paragraph{Improving an old aircraft.} A change to the systems of an aircraft needs a drawing first. Technicians make it on the computer and build models of the circuits. % ledger: avion:us-tasks
+
+\paragraph{Without a pilot.} Fitting and testing the electronics of drones has joined the list of tasks. % ledger: avion:us-tasks
+
+\paragraph{Tools for the invisible.} Circuit testers, oscilloscopes and voltmeters are used to test a unit and to trace its fault. Parts that are missing for a test are made in the workshop. % ledger: avion:us-tasks
+
+\paragraph{Tests on the ground.} The technician sets up test equipment beside the aircraft and runs functional tests of its electrical and electronic systems. % ledger: avion:us-tasks
+
+\paragraph{A border in the licence.} The European B2 licence is for electronics and wiring, with simple mechanical tasks. A smaller version, B2L, is limited to the systems written on it, such as radio and navigation or the autopilot. % ledger: avion:eu-b2
+
+\input{parts/book2/people/avionics-technician} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible day in an avionics workshop in Hyderabad. % ledger: avion:in-hyd
+
+\paragraph{Eight o'clock.} A grey box on the bench, back from an air base with a note: works in the morning, fails in the afternoon. % ledger: avion:in-hyd
+
+\paragraph{Cold and patient.} At eight it works, of course. The technician connects it, writes down six voltages and lets it get warm. % ledger: avion:us-tasks
+
+\paragraph{Eleven o'clock.} The fourth voltage begins to wander. Nobody cheers, but two colleagues come over to look. % ledger: avion:us-tasks
+
+\paragraph{Lunch.} Lemon rice, and the question whether a fault that hides is worse than a fault that smokes. % ledger: avion:us-ctx
+
+\paragraph{The joint.} Under the magnifier there is a hairline in the solder, finer than an eyelash. Thirty seconds with the iron, after five hours of looking. % ledger: avion:us-tasks
+
+\paragraph{Warm again.} Another two hours on the bench, six voltages every fifteen minutes. All of them stay. % ledger: avion:us-tasks
+
+\paragraph{Half past four.} The record is longer than the repair: what was seen, measured, changed and measured again. % ledger: avion:us-tasks
+
+\section{Routes in}
+
+Two doors lead here. One is a course in the electronics of aircraft, the other a general course in electronics followed by an aircraft company. % ledger: avion:es-title, avion:in-hyd, airme:in-hal
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Electronics\\technician};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Assistant under\\supervision};
+\node[box] (sch) at (4.6,1.1) {Course in electronics\\or avionics};
+\node[box] (op) at (9.2,0) {Avionics\\technician};
+\node[box] (al) at (13.5,1.1) {Senior technician\\or supervisor};
+\node[box] (sv) at (13.5,-1.1) {Quality or\\design};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small One way starts in a course, the other in electronics outside aviation.}
+\end{omfigure}
+% ledger: avion:es-place, airme:uk-next, avion:in-hyd
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{BTS} in the field of systems and maintenance; the European licence later & 1--2 y & baccalaureate \\ % ledger: mectro:fr-study, avion:eu-b2
+Netherlands & technical course (mbo level 3); the European licence later & 2--3 y & vmbo or mbo level 2 diploma \\ % ledger: indmaint:nl-km, avion:eu-b2
+Spain & \loc{Técnico Superior en mantenimiento de sistemas electrónicos y aviónicos en aeronaves} & \num{2540} h & none found \\ % ledger: avion:es-title
+Portugal & basic training for the licence, then a repair company & --- & none found \\ % ledger: airme:pt-prog
+Brazil & approved course for the avionics rating, practice, theory and practical examinations & 18 months & 18 years old, secondary school \\ % ledger: airme:br-lic
+India & diploma in electronics, then 4 years in a post with the aircraft maker & --- & marks of at least 60\,\% \\ % ledger: airme:in-hal, avion:in-hyd
+Indonesia & vocational secondary school (SMK), aircraft or industrial electronics & 3 y & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & certificate after high school, or an associate's degree & --- & high school \\ % ledger: avion:us-edu
+United Kingdom & apprenticeship (level 3) & 3--4 y & 4 or 5 GCSEs with English, mathematics and science \\ % ledger: airme:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Spain: electronics with a wing.} The higher course lasts \num{2540} hours. Its core is electrics, electronics and avionics, and it includes line work on engines, airframe and hydraulics. % ledger: avion:es-title
+
+\paragraph{Spain: from assistant to craftsman.} In the maintenance company of a regional airline assistants spend two years in a grade, or move up with a licence. Craftsmen usually need three years for each grade. % ledger: avion:es-place
+
+\paragraph{India: a hundred questions on the subject.} The avionics division of the public aircraft maker in Hyderabad tests with 160 questions, 100 of them on the candidate's discipline. In 2024 it offered 35 posts for technicians in electronics, 14 of them at the bases of its customers. % ledger: avion:in-hyd
+
+\paragraph{Brazil: a rating of its own.} Avionics is one of the three ratings of an aircraft mechanic, beside airframe and engines. % ledger: airme:br-lic
+
+\paragraph{Moving up depends on the year.} In the Spanish company a certifying technician at the top of the third class reaches the second after three years, and only if the company made a profit the year before. % ledger: avion:es-profit
+
+\paragraph{United States: a certificate first.} Half of those asked say that a new colleague needs a certificate after high school. For 18\,\% a high-school diploma is enough, and 16\,\% name a degree of two years. % ledger: avion:us-edu
+
+\section{How selective it is, and where to study}
+
+A course asks for mathematics and science. The licence asks for more: experience in aircraft, and proof that it is recent. % ledger: airme:uk-route, airme:eu-valid
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées} with a \loc{BTS} course & baccalaureate \\ % ledger: mectro:fr-study
+Netherlands & mbo colleges & right to a place for those registered by 1 April \\ % ledger: elec:nl-toelating
+Spain & vocational training centres & none found \\ % ledger: avion:es-title
+Portugal & repair companies and their training & an appraisal for every step \\ % ledger: airme:pt-prog
+Brazil & schools approved by the aviation authority & theory and practical examinations \\ % ledger: airme:br-lic
+India & polytechnics, then the aircraft maker & marks of 60\,\% and a test of 160 questions \\ % ledger: airme:in-hal, avion:in-hyd
+Indonesia & vocational secondary schools & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & technical colleges & secondary-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & vocational schools and colleges & high school \\ % ledger: avion:us-edu
+United Kingdom & airlines, aerospace firms, colleges, armed forces & 4 or 5 GCSEs with English, mathematics and science \\ % ledger: airme:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands is the agreement of a large airline, Spain that of a regional airline's maintenance company, and Portugal that of a repair company (\textsf{A}). India and Brazil start from public companies, the Brazilian one outside aviation, and are extended by this book. Saudi Arabia is a public scale (\textsf{S}). Indonesia is a legal minimum, and the United States a national survey (\textsf{E}). France and Britain are surveys that count avionics and mechanics together, so their rows are those of \cref{ch:aircraft-maintenance-engineer} (\textsf{E}). % ledger: airme:nl-klm, avion:es-aen, airme:pt-ogma, airme:in-hal, indpay:br-inb, indpay:sa-d, avion:id-tng, avion:us-oes, avion:fr-bts, avion:fr-pcs, airme:uk-ashe
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/avionics-technician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{avionics-technician}{Gross pay of avionics technicians by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{United States: slightly above the mechanics.} Half of the avionics technicians earned more than \usd{82280} in 2025, against \usd{79870} for aircraft mechanics. At the top the mechanics are ahead. % ledger: bls:aircraft-and-avionics-equipment-mechanics-and-technicians-avi, bls:aircraft-and-avionics-equipment-mechanics-and-technicians-air
+
+\paragraph{Spain: from assistant to first class.} The table for 2025 goes from \eur{22982} a year for an assistant to \eur{56799} for a first-class craftsman, fixed allowances included. % ledger: avion:es-aen
+
+\paragraph{India: a diploma is worth a step.} Diploma technicians of the public aircraft maker have a basic pay of \num{23000} rupees a month, and those with a trade certificate \num{22000}. % ledger: airme:in-hal
+
+\paragraph{Portugal: one table for both.} The repair company makes no difference between mechanics and avionics technicians. A B2 licence is worth the same leap as a B1. % ledger: airme:pt-prog, airme:pt-ogma
+
+\paragraph{Spain: a licence for each letter.} The third class of craftsmen has three grades in the regional airline's company. Grade C, with an A licence, pays \eur{32705} a year, grade B, with a B licence, \eur{35357}, and grade A \eur{38009}. % ledger: avion:es-aen, avion:es-place
+
+\paragraph{Netherlands: scales without a leap.} From the first amount of group G to that of group K is \eur{878} a month. Within each group the pay goes on rising. % ledger: airme:nl-klm, avion:nl-place
+
+\paragraph{Britain: one figure for the family.} The careers service gives \gbp{27000} for starters and \gbp{50000} for experienced technicians, for all aerospace technicians together. The table uses the earnings survey, which starts higher and ends lower. % ledger: airme:uk-hours, airme:uk-ashe
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The figures come from US avionics technicians who were asked about their work. % ledger: avion:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Hands.} 66\,\% use them almost all the time. % ledger: avion:us-ctx
+\item \textbf{Indoors.} 62\,\% have heating or cooling daily; 40\,\% are in unheated halls every day. % ledger: avion:us-ctx
+\item \textbf{Fumes, dust and solvents.} 64\,\% meet contaminants daily. % ledger: avion:us-ctx
+\item \textbf{Noise.} 34\,\% have it daily. % ledger: avion:us-ctx
+\item \textbf{Time pressure.} 20\,\% feel it every day. % ledger: avion:us-ctx
+\end{itemize}
+
+\paragraph{Quieter than the hangar floor.} Noise and hurry are about half as common here as among the mechanics (\cref{ch:aircraft-maintenance-engineer}). % ledger: airme:us-ctx, avion:us-ctx
+
+\paragraph{Exactness.} 61\,\% call it extremely important, and for 32\,\% a mistake would be extremely serious. % ledger: avion:us-ctx
+
+\paragraph{Bent and cramped.} 20\,\% work in cramped or awkward positions every day. 30\,\% are outdoors in all weather every week, though not every day. % ledger: avion:us-ctx2
+
+\paragraph{Freedom.} 45\,\% have a lot of freedom to decide how to do the work. % ledger: avion:us-ctx
+
+\paragraph{Current.} 31\,\% face dangerous conditions daily. % ledger: avion:us-ctx
+
+\paragraph{The hours.} British technicians work 40 to 42 hours a week, with evenings and weekends on shifts. At the Spanish company the year has at most \num{1744} hours. % ledger: airme:uk-hours, avion:es-place
+
+\paragraph{With others.} 69\,\% are in contact with others all the time. The work is coordinated with engineers and mechanics. % ledger: avion:us-ctx, avion:us-team
+
+\paragraph{Jobs.} The United States had \num{19800} of these technicians in 2025, a small trade. % ledger: avion:us-emp
+
+\section{Where it leads}
+
+\paragraph{Senior technician or supervisor.} Difficult faults, and the work of others. % ledger: airme:uk-next
+
+\paragraph{Mechanics as well.} A second licence or rating covers engines and airframe. \Cref{ch:aircraft-maintenance-engineer} tells how long that takes. % ledger: airme:br-lic, airme:eu-cat
+
+\paragraph{Flight simulators.} The Spanish title leads to their upkeep, too. % ledger: avion:es-title
+
+\paragraph{Design.} Changes to a system are designed on the computer. Technicians can train further and become aerospace engineers. % ledger: airme:uk-next, avion:us-tasks
+
+\paragraph{Making parts.} The Spanish title also names the manufacture and assembly of components. % ledger: avion:es-title
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Assistant or\\trainee};
+\node[role] (op) at (4.7,0) {Avionics\\technician};
+\node[role] (st) at (9.4,0) {Senior technician\\or supervisor};
+\node[role] (sv) at (13.6,0) {Quality or\\production manager};
+\node[lat] (sm) at (0,-1.6) {Electronics\\technician};
+\node[lat] (qc) at (4.7,-1.6) {Aircraft\\mechanic};
+\node[lat] (sa) at (9.4,-1.6) {Simulator\\technician};
+\node[lat] (ow) at (13.6,-1.6) {Aerospace\\engineer};
+\draw[->, omCard, thick] (g) -- node[yrs] {3 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {6 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where avionics technicians come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: airme:uk-next, avion:es-title, airme:br-lic
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Aircraft maintenance engineer (\cref{ch:aircraft-maintenance-engineer}): the structure and the engines of the same aircraft.
+\item Electronics technician (\cref{ch:electronics-technician}): the same instruments, on the ground.
+\item Rolling-stock technician (\cref{ch:rolling-stock-technician}): fault codes and cabinets, on rails.
+\item Vehicle electrician (\cref{ch:vehicle-electrician}): wiring and control units on wheels.
+\end{itemize}
+\label{ch:avionics-technician:end}

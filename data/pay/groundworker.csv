@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,grndw:fr-est grndw:fr-bts,,"BTS 2023 PCS 671C, ages 23-26"
+fr,2-3,26000,27999,year,,2023,E,base,grndw:fr-est grndw:fr-bts,,"BTS 2023 PCS 671C, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,grndw:fr-est grndw:fr-bts,,"BTS 2023 PCS 621E, ages 27-30"
+fr,10,30000,34999,year,,2023,E,base,grndw:fr-est grndw:fr-bts,,"BTS 2023 PCS 621E, ages 31-34"
+nl,0,18.95,18.95,hour,2080,2026,A,base,ststfi:nl-bi-a grndw:nl-func-a ststfi:nl-bi-week,"Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: group A (groundworker within the construction helper), group B (road-building groundworker, two years of experience), group C (skilled ground, water and road worker), times 2,080 hours (40 a week); one wage per group, no steps; 8 % holiday allowance on top.",
+nl,2-3,20.02,20.02,hour,2080,2026,A,base,ststfi:nl-bi-b grndw:nl-func-b grndw:nl-est,,group B from two years of road-building experience
+nl,5,21.24,21.24,hour,2080,2026,E,base,grndw:nl-est ststfi:nl-bi-c grndw:nl-func-c,,group C (Vakman GWW) assumed
+nl,10,24.3,24.3,hour,2080,2025,E,base,grndw:nl-est demol:nl-cbs,,"CBS 86355 0731 median, all ages, for 10 years"
+es,0,16170,16170,year,,2022,E,base,grndw:es-est-ees grndw:es-ees grndw:es-ees-age,,"EES 2022 subgroup 96 median x major group 9 age profile, age 20"
+es,2-3,16350,16350,year,,2022,E,base,grndw:es-est-ees grndw:es-ees grndw:es-ees-age,,"EES 2022 subgroup 96 median x major group 9 age profile, age 22.5"
+es,5,17220,17220,year,,2022,E,base,grndw:es-est-ees grndw:es-ees grndw:es-ees-age,,"EES 2022 subgroup 96 median x major group 9 age profile, age 25"
+es,10,18980,18980,year,,2022,E,base,grndw:es-est-ees grndw:es-ees grndw:es-ees-age,,"EES 2022 subgroup 96 median x major group 9 age profile, age 30"
+pt,0,980,980,month,14,2026,A,base,grndw:pt-cct grndw:pt-est elec:pt-14,"Madeira construction agreement (regional), 2026: the shoring worker's learner, then the shoring worker (\\loc{entivador}), placed on the points by assumption; month times 14.",learner
+pt,2-3,1046.08,1046.08,month,14,2026,A,base,grndw:pt-cct grndw:pt-est elec:pt-14,,"entivador, placing assumed"
+pt,5,1046.08,1046.08,month,14,2026,A,base,grndw:pt-cct grndw:pt-est elec:pt-14,,entivador
+pt,10,1046.08,1046.08,month,14,2026,A,base,grndw:pt-cct grndw:pt-est elec:pt-14,,entivador
+br,0,1950,1950,month,13,2024,E,base,grndw:br-est-0 clab:br-cct grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+br,2-3,1950,1950,month,13,2024,E,base,grndw:br-est-2-3 clab:br-cct grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+br,5,1950,1950,month,13,2024,E,base,grndw:br-est-5 clab:br-cct grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+br,10,1950,1950,month,13,2024,E,base,grndw:br-est-10 clab:br-cct grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+in,0,10700,27400,month,12,2026,E,base,grndw:in-est-0 clab:in-est-0 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+in,2-3,13000,36500,month,12,2026,E,base,grndw:in-est-2-3 clab:in-est-2-3 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+in,5,15100,45300,month,12,2026,E,base,grndw:in-est-5 clab:in-est-5 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+in,10,16200,48700,month,12,2026,E,base,grndw:in-est-10 clab:in-est-10 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+id,0,2950000,6970000,month,12,2026,E,base,grndw:id-est-0 clab:id-est-0 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+id,2-3,3050000,6950000,month,12,2026,E,base,grndw:id-est-2-3 clab:id-est-2-3 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+id,5,3140000,6930000,month,12,2026,E,base,grndw:id-est-5 clab:id-est-5 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+id,10,3370000,7450000,month,12,2026,E,base,grndw:id-est-10 clab:id-est-10 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+sa,0,1310,2210,month,12,2025,E,base,grndw:sa-est-0 clab:sa-est-0 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+sa,2-3,1350,2390,month,12,2025,E,base,grndw:sa-est-2-3 clab:sa-est-2-3 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+sa,5,1400,2550,month,12,2025,E,base,grndw:sa-est-5 clab:sa-est-5 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+sa,10,1500,2750,month,12,2025,E,base,grndw:sa-est-10 clab:sa-est-10 grndw:all-ratio,,the construction labourer's pay in the same country times the British ratio of groundworkers' to elementary construction workers' median pay
+us,0,34820,34820,year,,2025,E,base,grndw:us-est scaf:us-lab-pay,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,40820,40820,year,,2025,E,base,grndw:us-est scaf:us-lab-pay scaf:us-lab-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,46680,46680,year,,2025,E,base,grndw:us-est scaf:us-lab-pay,,the median annual wage
+us,10,50160,50160,year,,2025,E,base,grndw:us-est scaf:us-lab-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,37680,37680,year,,2025,E,base,grndw:uk-est-ashe grndw:uk-ashe grndw:uk-ashe-age,,"ASHE 2025 SOC 9121 median x group 91 age profile, age 22"
+uk,2-3,37680,37680,year,,2025,E,base,grndw:uk-est-ashe grndw:uk-ashe grndw:uk-ashe-age,,"ASHE 2025 SOC 9121 median x group 91 age profile, age 24.5"
+uk,5,38040,38040,year,,2025,E,base,grndw:uk-est-ashe grndw:uk-ashe grndw:uk-ashe-age,,"ASHE 2025 SOC 9121 median x group 91 age profile, age 27"
+uk,10,39870,39870,year,,2025,E,base,grndw:uk-est-ashe grndw:uk-ashe grndw:uk-ashe-age,,"ASHE 2025 SOC 9121 median x group 91 age profile, age 32"

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2108.21,2108.21,month,12,2026,A,base,ridin:fr-scale,"Agreement of riding centres, February 2026, 35 hours a week: teacher of coefficients 130, 150 and 167.",
+fr,2-3,2108.21,2108.21,month,12,2026,E,base,ridin:fr-scale ridin:fr-est,,the first coefficient of teachers
+fr,5,2407,2407,month,12,2026,E,base,ridin:fr-scale ridin:fr-est,,the second coefficient of teachers
+fr,10,2678.49,2678.49,month,12,2026,E,base,ridin:fr-scale ridin:fr-est,,the third coefficient of teachers
+nl,0,34528,34528,year,,2025,E,base,fitn:nl-est fitn:nl-cbs,"Employed sports instructors, 2025, hourly pay times 2,080 hours; no agreement for riding schools was found.",the lower quartile taken as entry pay
+nl,2-3,37045,37045,year,,2025,E,base,fitn:nl-est fitn:nl-cbs,,about halfway to the median (Dutch scale)
+nl,5,39520,39520,year,,2025,E,base,fitn:nl-est fitn:nl-cbs,,the median
+nl,10,42474,42474,year,,2025,E,base,fitn:nl-est fitn:nl-cbs,,the median times the Dutch 5-to-10-year rise
+es,0,1221,1221,month,14,2026,S,base,minw:es-smi,"Legal minimum of 2026, then sports, legal and social associate professionals, 2022; no agreement for riding schools was found.",
+es,2-3,1221,1221,month,14,2026,S,base,minw:es-smi,,
+es,5,1255.62,1255.62,month,14,2026,E,base,ridin:es-est leis:es-ine37,,the median of the wide group
+es,10,1349.16,1349.16,month,14,2026,E,base,ridin:es-est leis:es-ine37,,the median times the Dutch 5-to-10-year rise
+pt,0,975,1078,month,14,2026,A,base,leis:pt-ahp leis:pt-ahp-jobs,"Hotel agreement, instructor of sport, riding named, from small to large hotels, in 14 payments.",
+pt,2-3,975,1078,month,14,2026,A,base,leis:pt-ahp leis:pt-ahp-jobs,,
+pt,5,975,1078,month,14,2026,A,base,leis:pt-ahp leis:pt-ahp-jobs,,
+pt,10,1014,1084,month,14,2026,E,base,fitn:pt-est leis:pt-ahp,,the grade of the sports coordinator
+br,0,1884.75,1884.75,month,13,2026,E,base,ridin:br-est skii:br-rs,"Regional minimum of Rio Grande do Sul, in 13 payments; no published pay of a riding instructor was found.",the regional minimum of tourism and leisure services
+br,2-3,1884.75,1884.75,month,13,2026,E,base,ridin:br-est skii:br-rs,,the regional minimum of tourism and leisure services
+br,5,1941.29,1941.29,month,13,2026,E,base,ridin:br-est skii:br-est,,"the regional minimum and one step of 3\,\%"
+br,10,1999.53,1999.53,month,13,2026,E,base,ridin:br-est skii:br-est,,"the regional minimum and two steps of 3\,\%"
+in,0,27000,29200,month,12,2026,S,base,ridin:in-satara ridin:in-kunj,"Horse riding instructors on contract at three Sainik schools (boarding schools), notices of 2025 and 2026, fixed pay.",
+in,2-3,29200,40000,month,12,2026,S,base,ridin:in-kunj ridin:in-bhub,,
+in,5,40000,40000,month,12,2026,E,base,ridin:in-est ridin:in-bhub,,the highest of the three notices
+in,10,40000,40000,month,12,2026,E,base,ridin:in-est ridin:in-bhub,,the highest of the three notices
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,4000,4000,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,From the pay at which a Saudi employee counts fully in the quota.,the pay that counts fully in the quota
+sa,2-3,4370,4370,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,the same raised by the steps of class B of the government scale
+sa,5,4930,4930,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,the same raised by the steps of class B of the government scale
+sa,10,5850,5850,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,the same raised by the steps of class B of the government scale
+us,0,18.27,18.27,hour,2080,2026,S,base,ridin:us-sam,"Riding stables of an air base in Texas, band of the notice; the post itself has 20 to 40 hours a week.",
+us,2-3,20.27,20.27,hour,2080,2026,E,base,ridin:us-est ridin:us-sam,,the middle of the band
+us,5,22.27,22.27,hour,2080,2026,E,base,ridin:us-est ridin:us-sam,,the top of the band
+us,10,22.27,22.27,hour,2080,2026,E,base,ridin:us-est ridin:us-sam,,the top of the band
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage, April 2026, at 37.5 hours a week; then sports coaches and instructors in the national survey.",
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,,
+uk,5,29450,29450,year,,2026,E,base,skii:uk-est skii:uk-ashe,,the full-time median times the ratio of early careers
+uk,10,31290,31290,year,,2026,E,base,skii:uk-est skii:uk-ashe,,the full-time median times the ratio of later careers

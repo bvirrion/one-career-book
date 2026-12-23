@@ -1,0 +1,113 @@
+@title Vehicle electrician
+@note Codes (not printed): ISCO-08 7412; UK SOC 2020 5231; US SOC 49-2096; CNO-11 7521; ROME I1604; KldB 25232.
+@note Scope: wiring, electronics, accessories and high-voltage systems of road vehicles. Mechanics, avionics and trains have chapters of their own.
+@note Pay: FR A car trade steps 6--11; NL A motor trade 2026; ES A Madrid metal 2026; PT A road haulage 2026; BR S+E São Miguel do Araguaia; IN S+E Puducherry workshops; ID S/E Jakarta; SA S class C; US E 49-2096; UK E/G minimum wage and careers service.
+@img 0.76 | Somewhere in these metres of cable, one contact is loose.
+@g The job | Finds and repairs faults in the wiring and electronics of vehicles. | vehel:uk-tasks, veh:br-smae
+@g Route in | A vehicle course or apprenticeship of one to three years, often after some time as a mechanic. | vehel:uk-route, vehel:in-aee
+@g Licence | None to start; training for high-voltage work and a certificate for air conditioning. | veh:uk-evs, veh:us-609
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 44 a week, by day. | vehel:uk-hours
+@g Status | Employee of a garage, a dealer, a fitting shop or a fleet. | vehel:uk-next, veh:pt-ant, vehel:us-tasks
+@sec The job
+T An electrical fault hides well: in a plug, under a carpet, inside a control unit. This trade is about following a current until it stops. The tasks: | vehel:uk-tasks, vehel:us-tasks
+* reading the control unit with a laptop; | vehel:uk-tasks
+* testing cables with a voltmeter or an oscilloscope; | vehel:us-tasks
+* mending batteries, alternators and starter motors; | veh:br-smae
+* splicing and soldering wires; | vehel:us-tasks
+* fitting alarms, trackers, radios and navigation; | veh:br-smae, vehel:us-tasks
+* high-voltage batteries and drives. | vehel:uk-tasks, vehel:in-ev
+
+P Reading a map of wires. | The maker's circuit diagram shows every plug and every fuse. With it the electrician can walk along the current from the battery to the lamp, and measure on the way. | vehel:uk-tasks, vehel:in-aee
+P First, take the car apart. | To lay one cable, seats, carpets and door linings come out. Then they all have to go back without a rattle. | vehel:us-tasks
+P The orange cables. | An electric car runs on up to 650 volts, against 12 or 24 elsewhere in the vehicle. Its thick cables are usually orange, as a warning. | veh:uk-ev
+P Dead, and proven dead. | Before anybody touches the high-voltage side, the key is locked away and the battery is disconnected and secured. Then the electrician measures, to be sure. Some parts keep a charge even after that. | veh:uk-evs
+P The key stays away. | A remote key can wake the car from across the hall, and a car that wakes can move. So the person working on it keeps the key locked up. | veh:uk-evs
+P Extras to order. | Some workshops mainly add things: sound systems, two-way radios, alarms. Here a hole in the wrong place is a hole for ever, so three quarters call exactness extremely important. | vehel:us-tasks, vehel:us-ctx
+P The battery has a health report. | Trainees in India record how full a battery is while it charges and empties. From this they can tell how much of it is left. | vehel:in-evb
+P The customer's story. | Before the meter comes out, customers are asked what exactly goes wrong. Afterwards the results are written down, so that the next person does not start from zero. | vehel:us-tasks
+@people
+@sec A working day
+T This is a possible Thursday in a workshop in Pune that looks after cars and delivery vans. | vehel:in-aee, vehel:in-ev
+P Nine o'clock. | Three vans, one complaint each. The first one drains its battery at night. Something stays awake when the driver goes to sleep. | vehel:uk-tasks
+P Pulling fuses. | The electrician clips a meter into the battery cable and takes out one fuse after another. At the ninth the needle drops. Radio circuit. | veh:br-smae
+P The culprit. | Behind the dashboard sits a cheap tracker, joined to the wrong wire with tape. The tape goes, the solder comes. | vehel:us-tasks
+P Tea. | A colleague asks for help with a car whose indicators blink on both sides at once. ``Bad earth'', says the electrician, without standing up. It is. | vehel:in-aee
+P Two o'clock, the electric van. | It will not charge. Key into the lock box, cones around the van, gloves on, battery switched off and secured. Measure: nothing. Now it is only a van. | veh:uk-evs, vehel:in-evb
+P Half past three. | The van was never broken. The charging post at the depot is. A photograph of the reading goes to the customer. | vehel:in-evb, vehel:us-tasks
+P Evening. | Seats in, linings in, one screw left over. The electrician sighs and takes the lining off again. | vehel:us-tasks
+@sec Routes in
+T Many countries teach car electrics as part of the mechanic's course. India has a trade of its own for it, and a second one for electric vehicles. | veh:es-em, vehel:in-aee, vehel:in-ev, vehel:es-uc
+@route Work as a\\car mechanic | Secondary\\school | Course in\\electric vehicles | Vehicle or\\electrics course | Vehicle\\electrician | Diagnosis\\technician | Workshop\\controller | Some come from school, others change over from the mechanics' side of the workshop. | vehel:uk-route, vehel:uk-next, vehel:in-ev
+@rt
+France & \loc{CAP Maintenance des véhicules}, then a certificate for electric drives & 2 y, then shorter & lower secondary school | veh:fr-cap, stappr:fr-pfmp-cap, vehel:fr-rs
+Netherlands & \loc{mbo}, all-round technician of vehicles & 2--3 y & \loc{vmbo} diploma or level 2 | veh:nl-all
+Spain & \loc{Técnico en Electromecánica de Vehículos Automóviles} & \num{2000} h & lower secondary certificate | veh:es-em, elec:es-cut-and25
+Portugal & car mechatronics technician, level 4 & 180 credit points & \nodata | veh:pt-tma
+Brazil & apprenticeship in vehicle maintenance & 960--\num{1600} h & 18 to 24 years | veh:br-app
+India & trade certificate in auto electrics (ITI), or in electric vehicles & 1 y, or 2 y & tenth class | vehel:in-aee, vehel:in-ev
+Indonesia & vocational secondary school (SMK), autotronics & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school | elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire and training on the job, with certificates later & \nodata & the employer's choice | veh:us-ase, veh:us-609
+United Kingdom & apprenticeship (level 3), or a vehicle course with electrics & around 3 y & usually 5 GCSEs | vehel:uk-route
+
+P India: one year or two. | The one-year trade goes from soldering to anti-lock brakes, sensors and air conditioning, with 150 hours in a workplace. The two-year trade is about electric vehicles: motor, controller, battery pack and charger. | vehel:in-aee, vehel:in-ev
+P Britain: from spanner to laptop. | An experienced car mechanic can apply directly. For others there are apprenticeships of about three years, one of them for the mechanical, electrical and trim side of accident repair. | vehel:uk-route, vehel:uk-trim
+P Spain: three units of electrics. | Charging and starting, auxiliary circuits, and safety and comfort make up one full qualification inside the vehicle title. | vehel:es-uc
+P France: batteries as a trade. | A certificate covers the batteries of electric and hybrid cars. One option is maintenance, the other takes old packs apart for recycling. | vehel:fr-bat
+P Netherlands: laptop, then meter. | A student in the all-round course reads out a tractor's stored faults and then measures the alternator by hand. | carme:nl-film
+P Indonesia: autotronics. | Vocational schools there offer a three-year course for the electronics of vehicles, next to light vehicles, motorcycles and bodywork. | indrt:id-smk-3y
+P The course in India. | Trainees begin with wiring and joints, ignition and batteries. Anti-lock brakes, engine sensors and air conditioning belong to the same year. | vehel:in-aee
+P Moving between countries. | The trade is much the same, the papers are not. The American certificate for air conditioning and the French one for electric drives count at home. | veh:us-609, vehel:fr-rs
+@sec How selective it is, and where to study
+T The Indian course takes trainees from the tenth class, twenty at a time, and lasts a year. Three quarters of the US workers in this field call exactness extremely important. | vehel:in-aee, vehel:us-ctx
+@st
+France & vocational schools and apprentice centres & lower secondary school | veh:fr-cap, vehel:fr-bat
+Netherlands & \loc{mbo} schools and training garages & \loc{vmbo} diploma or level 2 | veh:nl-all
+Spain & vocational schools & lower secondary certificate | veh:es-em, elec:es-cut-and25
+Portugal & training centres of the car industry & \nodata | veh:pt-tma
+Brazil & technical institutes, and firms with apprentices & 18 to 24 years for the apprenticeship | veh:br-app
+India & industrial training institutes, 20 or 24 to a class & tenth class, from 14 years | vehel:in-aee, vehel:in-ev
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school | elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & fitting shops, dealers and fleets & the employer's choice | vehel:us-tasks, vehel:us-emp
+United Kingdom & garages with a training provider; colleges & usually 5 GCSEs | vehel:uk-route
+
+@sec Pay by experience
+M The French and Dutch figures come from the agreements of the car trade, the Spanish ones from the metal agreement of Madrid, and the Portuguese ones from the workshops of haulage companies (\textsf{A}). Brazil is one town's own electrician, India the legal minimum for car workshops in Puducherry, and Saudi Arabia a public scale (\textsf{S}). Indonesia starts from the minimum wage of Jakarta (\textsf{E}). The United States is estimated from a survey (\textsf{E}); Britain runs from the legal minimum to the careers service's figure (\textsf{G}). | veh:fr-sal, veh:nl-tab, indpay:es-met-g4, veh:pt-ant, veh:br-sma, veh:in-py, indpay:sa-c, minw:id-ump, vehel:us-oes, vehel:uk-hours
+@pay vehicle electricians
+P United States: a small trade. | Half of the \num{8600} people who fit and mend electronics in vehicles earned more than \usd{48420} in 2025. One in ten had more than \usd{70170}. | vehel:us-oes, vehel:us-emp
+P France: no beginners' step. | The trade's list of posts has maintenance mechanics at step 3, but electricians only from step 6. A confirmed technician for electrics and electronics stands at step 9. | veh:fr-rnq, vehel:fr-rnq9
+P Portugal: same shelf. | In the workshops of haulage companies electrician, mechanic, painter and sheet-metal worker share one line of the table. Between the first and the second level lie \eur{19.30} a month. | veh:pt-ant
+P Brazil: equal hands. | A town in Goiás pays its vehicle electrician exactly what it pays its mechanic, \num{4200} reais a month. The tyre repairer has \num{1000} less. | veh:br-sma
+P India: the assistant's gap. | In Puducherry an electrician's legal minimum is \num{14970} rupees a month and an assistant's \num{14796}. The step is small; an allowance that follows the price index is added to both. | veh:in-py, veh:in-pyda
+P Netherlands: diagnosis pays. | The top of group G lies \eur{196} a month above the top of F, where a first car technician is placed. | veh:nl-tab, veh:nl-ref
+P Britain: above a car mechanic's start. | The careers service gives \gbp{23000} for beginners, \gbp{1000} more than for car mechanics, but less at the experienced end: \gbp{38000} against \gbp{42000}. | vehel:uk-hours, carme:uk-hours
+@sec Working conditions
+T The figures are those of US workers who fit and repair vehicle electronics. | vehel:us-ctx
+* \textbf{Long weeks.} 75\,\% work more than 40 hours. | vehel:us-ctx
+* \textbf{Noise.} 73\,\% have it every day. | vehel:us-ctx
+* \textbf{Hurry.} 63\,\% feel time pressure daily. | vehel:us-ctx
+* \textbf{Tight places.} 45\,\% work bent or cramped every day. | vehel:us-ctx
+* \textbf{Small wounds.} 41\,\% have cuts or burns daily. | vehel:us-ctx
+
+P Behind the lining. | Cables run where nobody should see them. Seats and door linings come out first, and much of the work is done bent or squeezed. | vehel:us-ctx, vehel:us-tasks
+P Hall and yard. | Seven out of ten work every day in rooms without heating or cooling. | vehel:us-ctx
+P A current that kills. | Contact with more than 110 volts of direct current can be fatal. This is why the high-voltage side has fixed steps, insulated tools, and a sign that keeps others away. | veh:uk-ev, veh:uk-evs
+P Batteries fear heat. | A car that goes into a heated paint booth may first have to lose its battery, or have it wrapped. | veh:uk-evp
+P After a crash. | A damaged electric car may not let its battery be switched off. The electrician then follows the maker's instructions and works in an area closed to others. | veh:uk-evc
+P Office hours, almost. | British auto electricians mostly work between eight in the morning and six in the evening, 40 to 44 hours a week. | vehel:uk-hours
+P Fumes and solder. | 58\,\% of the US workers meet contaminants daily. The work includes soldering wires and drilling openings. | vehel:us-ctx, vehel:us-tasks
+P Jobs. | In the United States the small group of electronics fitters is expected to shrink by 2035, with about 400 openings a year. Elsewhere the electrics have become part of the mechanic's own course. | vehel:us-emp, carme:uk-tasks, veh:es-em
+P What it takes. | Logic, neat fingers, patience with faults that vanish when one looks, and respect for orange cables. | vehel:uk-tasks, veh:uk-ev
+@sec Where it leads
+P Diagnosis technician. | Gets the cars nobody else can explain, and may answer questions from other workshops at a distance. | veh:fr-teav, vehel:uk-next
+P High-voltage and battery specialist. | Looks after battery packs and their management systems, or takes old packs apart for recycling. | vehel:fr-bat, vehel:in-ev
+P Workshop controller or trainer. | Plans the work of the others, or teaches it. Some open a fitting shop. | vehel:uk-next
+P Engineer in cars or motorsport. | With further study, the person who mended the loom may help to design it. | vehel:uk-next
+@map Helper | Vehicle\\electrician | Diagnosis\\technician | Workshop\\controller | ~Car\\mechanic | ~Battery\\technician | ~Electronics\\technician | ~Trainer | 1 y | 4 y | 5 y | 1 y | 1 y | 2 y | 2 y | vehicle electricians | vehel:uk-next, vehel:fr-bat, vehel:uk-route
+@sec Related careers
+R Car mechanic (\cref{ch:car-mechanic}): shares the lift, the laptop and the coffee.
+R Industrial electrician (\cref{ch:industrial-electrician}): the same current, but the machine stands still.
+R Electronics technician (\cref{ch:electronics-technician}): mends the box instead of the cable that leads to it.
+R Avionics technician (\cref{ch:avionics-technician}): the same skill, in aircraft.

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic bksel:fr-est,"Agreement of bookshops: legal minimum in the first years, then sellers E and F with the seniority bonus.",
+fr,2-3,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic bksel:fr-est,,
+fr,5,1906,1906,month,12,2026,A,base,retpay:fr-3013 bksel:fr-est,,
+fr,10,2012,2012,month,12,2026,A,base,retpay:fr-3013 bksel:fr-est,,
+nl,0,2468.35,2468.35,month,12,2026,S,base,minw:nl-hour bksel:nl-calc,"Agreement of bookshops, July 2026, group 5 of 9 chosen by this book; 38 hours a week; legal minimum at the start.",
+nl,2-3,2546.44,2590.06,month,12,2026,A,base,bksel:nl-scale bksel:nl-calc,,
+nl,5,2677.31,2677.31,month,12,2026,A,base,bksel:nl-scale bksel:nl-calc,,
+nl,10,2808.17,2808.17,month,12,2026,A,base,bksel:nl-scale bksel:nl-calc,,
+es,0,17284.12,17284.12,year,,2026,E,base,bksel:es-est retpay:es-gran,"No agreement of bookshops found; agreement of department stores, base group and professionals.",base group
+es,2-3,17802.65,17802.65,year,,2026,E,base,bksel:es-est retpay:es-gran,,professionals
+es,5,17802.65,17802.65,year,,2026,E,base,bksel:es-est retpay:es-gran,,professionals
+es,10,17802.65,17802.65,year,,2026,E,base,bksel:es-est retpay:es-gran,,professionals
+pt,0,930,930,month,14,2026,A,base,retpay:pt-apel bksel:pt-jobs,"Agreement of publishers and booksellers, bookseller, levels 1 to 6, two years in each.",
+pt,2-3,938,938,month,14,2026,A,base,retpay:pt-apel bksel:pt-time,,
+pt,5,946,946,month,14,2026,A,base,retpay:pt-apel bksel:pt-time,,
+pt,10,970,970,month,14,2026,A,base,retpay:pt-apel bksel:pt-time,,
+br,0,1702.27,2155,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai bksel:br-est,"General floors of retail, from Baturité (Ceará) to Itajaí (Santa Catarina); bookshops are not named.",
+br,2-3,1702.27,2380,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai bksel:br-est,,
+br,5,1702.27,2380,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai bksel:br-est,,
+br,10,1702.27,2380,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai bksel:br-est,,
+in,0,19319.36,23376.43,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,"Legal minimum in Karnataka, May 2026, shop assistant (unskilled), then salesman (semi-skilled); zone 3 to zone 1.",
+in,2-3,21251.30,25714.07,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,,
+in,5,21251.30,25714.07,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,,
+in,10,21251.30,25714.07,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,,
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,4000,4000,month,12,2026,E,base,hrec:sa-est retpay:sa-sales,"The pay at which a Saudi counts fully in a private firm's quota, raised by the steps of a government scale.",the threshold itself
+sa,2-3,4370,4370,month,12,2026,E,base,hrec:sa-est,,the threshold raised by the steps of class B
+sa,5,4930,4930,month,12,2026,E,base,hrec:sa-est,,the threshold raised by the steps of class B
+sa,10,5850,5850,month,12,2026,E,base,hrec:sa-est,,the threshold raised by the steps of class B
+us,0,13.08,13.08,hour,2080,2025,R,base,bls:retail-sales-workers,"All retail salespersons: lowest tenth, median and points between; no figure for bookshops.",
+us,2-3,15.06,15.06,hour,2080,2025,E,base,bksel:us-est,,midway between the lowest tenth and the median
+us,5,17.03,17.03,hour,2080,2025,R,base,bls:retail-sales-workers,,
+us,10,20.03,20.03,hour,2080,2025,E,base,bksel:us-est,,midway between the median and the highest tenth
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year,Legal minimum of April 2026 at 37.5 hours a week; average of senior booksellers at ten years.,
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year bksel:uk-est,,
+uk,5,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year bksel:uk-est,,
+uk,10,25000,25000,year,,2026,E,base,bksel:uk-est bksel:uk-pay,,average of senior booksellers in the Prospects profile

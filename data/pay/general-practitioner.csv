@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,19406.35,19406.35,year,,2023,S,base,stmed:fr-int-1 gp:fr-des,"Interne in general medicine, years 1 and 3 of the four-year specialty (grid of 1 July 2023); from 5 years a self-employed GP: the 10-year cell is the 2021 mean of all self-employed GPs, after practice expenses, whatever their seniority.",
+fr,2-3,28408.30,28408.30,year,,2023,S,base,stmed:fr-int-3,,
+fr,5,81749,81749,year,,2021,E,base,gp:fr-est-5,,"French GPs' 2021 mean income scaled by the Dutch salaried GP's growth between 5 and 10 years"
+fr,10,98300,98300,year,,2021,O,base,gp:fr-inc,,
+nl,0,4642,4642,month,12,2026,A,base,stmed:nl-aios gp:nl-train,"Doctor in training at university-hospital scale 11a (GP trainees are employed by the SBOH under their own agreement, not read); from 5 years a GP employed in a practice, scale A, steps 3 and 8; holiday and year-end payments excluded.",
+nl,2-3,4987,4987,month,12,2026,A,base,stmed:nl-aios,,
+nl,5,7562,7562,month,12,2026,A,base,gp:nl-hd,,
+nl,10,9093,9093,month,12,2026,A,base,gp:nl-hd,,
+es,0,20301.12,20301.12,year,,2026,S,base,stmed:es-res gp:es-mfyc,"Balearic health service, 14 payments: resident in family medicine (years 1 and 3), then GP of a primary-care team; guard hours, patient-list and career supplements not included.",
+es,2-3,24185.39,24185.39,year,,2026,S,base,stmed:es-res,,
+es,5,47625.10,47625.10,year,,2026,S,base,gp:es-eap,,
+es,10,49038.30,49038.30,year,,2026,E,base,gp:es-est-10,,"Primary-care GP's pay plus two three-year seniority supplements"
+pt,0,1920.20,1920.20,month,14,2026,S,base,stmed:pt-int stmed:pt-tru gp:pt-mgf,"Public medical career, 14 payments: general training year (level 24), family medicine training (level 30), then assistente position 1 (level 53); later positions follow performance appraisal.",
+pt,2-3,2245.48,2245.48,month,14,2026,S,base,stmed:pt-int stmed:pt-tru,,
+pt,5,3538.86,3538.86,month,14,2026,S,base,stmed:pt-car stmed:pt-tru,,
+pt,10,3654.25,3654.25,month,14,2026,E,base,gp:pt-est-10,,"One move to assistente position 2 after appraisal"
+br,0,4106.09,4106.09,month,12,2026,S,base,stmed:br-bolsa gp:br-mfc,"Resident's grant in family medicine (two years), then the Mais Médicos training grant (gross, no employment contract, up to 48 months).",
+br,2-3,14121.63,14121.63,month,12,2026,S,base,gp:br-pmmb,,
+br,5,14121.63,14121.63,month,12,2026,S,base,gp:br-pmmb,,
+br,10,16981,16981,month,12,2026,E,base,gp:br-est-10,,"Mais Médicos grant scaled by the Dutch salaried GP's growth between 5 and 10 years"
+in,0,56100,56100,month,12,2026,S,base,stmed:in-l10 gp:in-cms,"Central Health Service medical officer, pay matrix level 10, cells 1, 4, 6 and 11 (one a year), basic pay only: dearness and non-practising allowances excluded; promotion to level 11 not assumed.",
+in,2-3,61300,61300,month,12,2026,S,base,stmed:in-l10,,
+in,5,65000,65000,month,12,2026,S,base,stmed:in-l10,,
+in,10,75400,75400,month,12,2026,S,base,stmed:in-l10,,
+id,0,3200000,6500000,month,12,2026,S,base,gp:id-bbh,"Internship living allowance by area (year 1), then civil-service doctor, grade III/b, basic pay after 2, 4 and 10 years in grade; allowances, which make most of a civil servant's pay, excluded.",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b stmed:id-grade,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,9200,9200,month,12,2025,S,base,stmed:sa-res gp:sa-fm,"Health jobs scale, basic pay a month: resident level 1 steps 1 and 3, then registrar level 1 steps 1 and 4 after the three-year family medicine board; allowances excluded.",
+sa,2-3,10190,10190,month,12,2025,S,base,stmed:sa-res,,
+sa,5,11190,11190,month,12,2025,S,base,stmed:sa-reg,,
+sa,10,12855,12855,month,12,2025,S,base,stmed:sa-reg,,
+us,0,95772,95772,year,,2026,S,base,stmed:us-res gp:us-fm,"Resident at UC San Diego Health, years 1 and 3 of the three-year family medicine residency; at 10 years the May 2025 median of all family medicine physicians.",
+us,2-3,101887,101887,year,,2026,S,base,stmed:us-res,,
+us,5,203067,203067,year,,2025,E,base,gp:us-est-5,,"US family physicians' median scaled by the Dutch salaried GP's growth between 5 and 10 years"
+us,10,244180,244180,year,,2025,O,base,gp:us-fmpay,,
+uk,0,41226,41226,year,,2026,S,base,stmed:uk-fy gp:uk-route,"England: foundation year 1, GP specialty trainee year 1 (basic pay; the GP registrar enhancement of 11,508 not included), then the minimum of the salaried GP range.",
+uk,2-3,55355,55355,year,,2026,S,base,stmed:uk-fy,,
+uk,5,78699,78699,year,,2026,A,base,gp:uk-sal,,
+uk,10,94632,94632,year,,2026,E,base,gp:uk-est-10,,"Salaried GP minimum scaled by the Dutch salaried GP's growth between 5 and 10 years"

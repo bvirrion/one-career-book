@@ -1,0 +1,16 @@
+{"slug":"construction-inspector","p":"cinsp",
+"uk":{"soc":"3114","title":"Building and civil engineering technicians"},
+"es":{"sub":"31"},
+"fr":{"pcs":"472C"},
+"us":{"p10":47140,"p50":74690,"ids":["bsurv:us-pay-p10","bsurv:us-pay-p50"],"src":"BLS-OOH-INSP"},
+"proxy":{"slug":"building-surveyor","name":"building surveyor","ratio":1.0,"ratio_id":"cinsp:all-ratio","src":"BOOK1-BSURV","how":"ratio 1 (one US occupation holds both)","ccs":["pt","br","id","sa"]},
+"rows":{"nl":[
+["0","3246","3246","month","12","2026","A","base","cinsp:nl-cao-8 cinsp:nl-place","Cao Gemeenten from 1 July 2026, 36 h: scale 8 then 9, placing assumed; IKB on top not counted.","scale 8 step 0 (assumed)"],
+["2-3","3484","3603","month","12","2026","A","base","cinsp:nl-cao-8 cinsp:nl-place","","scale 8 steps 2-3 (assumed)"],
+["5","3568","3568","month","12","2026","A","base","bco:nl-cao-9 cinsp:nl-place cinsp:nl-amf","","scale 9 step 0 (assumed)"],
+["10","4262","4262","month","12","2026","A","base","bco:nl-cao-9 cinsp:nl-place","","scale 9 step 5 (assumed)"]],
+"in":[
+["0","55932","55932","month","12","2026","S","base","cinsp:in-est-0 cinsp:in-je cinsp:in-da","Central pay matrix Level 6 (CPWD Junior Engineer, civil) basic plus 58 % dearness allowance; housing and transport allowances not counted.","Level 6 entry cell + DA"],
+["2-3","59408","61146","month","12","2026","E","base","cinsp:in-est-2-3 cinsp:in-incr cinsp:in-da","","Level 6 after 2-3 increments of 3 % + DA"],
+["5","64938","64938","month","12","2026","E","base","cinsp:in-est-5 cinsp:in-incr cinsp:in-da","","Level 6 after 5 increments + DA"],
+["10","75208","75208","month","12","2026","E","base","cinsp:in-est-10 cinsp:in-incr cinsp:in-da","","Level 6 after 10 increments + DA, no promotion"]]}}

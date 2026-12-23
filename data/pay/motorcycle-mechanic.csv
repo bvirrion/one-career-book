@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,motom:fr-est-0 motom:fr-bts,,"INSEE 2023, unit 634C, median band of ages 19--22"
+fr,2-3,28000,29999,year,,2023,E,base,motom:fr-est-2-3 motom:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,motom:fr-est-5 motom:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,motom:fr-est-10 motom:fr-bts,,"INSEE 2023, unit 634C, median band of ages 27--30"
+nl,0,35355,35355,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,"Agreement of the car and two-wheeler trade, table of February 2026, 38 hours a week, with 8\,\% holiday pay; the groups for the years are assumed.","group B, start"
+nl,2-3,37454,37895,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group C, after 2 and 3 years"
+nl,5,39619,39619,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group D, after 5 years"
+nl,10,45049,45049,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group F, last step"
+es,0,26424.86,26424.86,year,,2025,A,base,veh:es-nav veh:es-hours,"Agreement of the vehicle workshops of Navarra, tables of 2025, 1,720 hours a year; the classes for the years are assumed; other provinces have agreements of their own.",specialist
+es,2-3,26854.24,26854.24,year,,2025,A,base,veh:es-nav veh:es-hours,,third-class craftsman
+es,5,27577.06,27577.06,year,,2025,A,base,veh:es-nav veh:es-hours,,second-class craftsman
+es,10,28981.68,28981.68,year,,2025,A,base,veh:es-nav veh:es-hours,,first-class craftsman
+pt,0,935,935,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14,"Agreement of the metalworking industry, April 2026; the grades are those of a maintenance mechanic of like skill, an assumption; no agreement for motorcycle workshops was found; 14 payments.",grade 10
+pt,2-3,945,945,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14,,grade 9
+pt,5,955,955,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14,,grade 8
+pt,10,970,970,month,14,2026,A,base,indpay:pt-aim indpay:pt-aim-posts elec:pt-14,,grade 7
+br,0,4200,4200,month,13,2026,S,base,veh:br-sma elec:br-13,"Basic pay of a vehicle mechanic for a town in Goiás, notice of 2026, 40 hours a week; 13 payments.",
+br,2-3,4200,4200,month,13,2026,S,base,veh:br-sma elec:br-13,,
+br,5,4326.0,4326.0,month,13,2026,E,base,motom:br-est-5 veh:br-sma elec:br-13 indpay:br-imb-step,,"the first pay raised by one grade of 3\,\%"
+br,10,4455.78,4455.78,month,13,2026,E,base,motom:br-est-10 veh:br-sma elec:br-13 indpay:br-imb-step,,"the first pay raised by two grades of 3\,\%"
+in,0,14796,14796,month,12,2024,S,base,veh:in-py,"Legal minimum of 2024 for the automobile workshops of Puducherry, before a cost-of-living allowance that is not counted.",assistant fitter
+in,2-3,15296,15296,month,12,2024,S,base,veh:in-py,,mechanic
+in,5,16228,16228,month,12,2024,E,base,motom:in-est-5 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,18813,18813,month,12,2024,E,base,motom:in-est-10 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,3137685,3137685,month,12,2026,S,base,veh:id-moto,"Sectoral minimum wage of 2026 for the motorcycle industry in the district of Demak, Central Java, taken for repair shops too.",
+id,2-3,3237000.0,3237000.0,month,12,2026,E,base,motom:id-est-2-3 veh:id-moto indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,3338000.0,3338000.0,month,12,2026,E,base,motom:id-est-5 veh:id-moto indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,3664000.0,3664000.0,month,12,2026,E,base,motom:id-est-10 veh:id-moto indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (a technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,34770,34770,year,,2025,E,base,motom:us-est-0 motom:us-oes,,the 10th percentile
+us,2-3,39550,39550,year,,2025,E,base,motom:us-est-2-3 motom:us-oes,,the 25th percentile
+us,5,44060,44060,year,,2025,E,base,motom:us-est-5 motom:us-oes,,half-way from the 25th percentile to the median
+us,10,48580,48580,year,,2025,E,base,motom:us-est-10 motom:us-oes,,the median
+uk,0,24780.0,24780.0,year,,2026,E,base,motom:uk-est-0 motom:uk-hours motom:uk-hours minw:uk-nlw,From the legal minimum of 2026 for 37.5 hours a week to the figure of the careers service for experienced workers; its figure for starters is below that minimum and is not used.,legal minimum of 12.71 an hour for 37.5 hours a week
+uk,2-3,28580.0,28580.0,year,,2026,E,base,motom:uk-est-2-3 motom:uk-hours motom:uk-hours minw:uk-nlw,,a quarter of the way from the first to the last step
+uk,5,32390.0,32390.0,year,,2026,E,base,motom:uk-est-5 motom:uk-hours motom:uk-hours minw:uk-nlw,,half-way from the first to the last step
+uk,10,40000,40000,year,,2026,G,base,motom:uk-hours,,"the careers service, experienced"

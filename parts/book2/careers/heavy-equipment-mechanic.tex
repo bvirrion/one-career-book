@@ -1,0 +1,261 @@
+% ============================================================================
+% Profile: heavy equipment mechanic (slug heavy-equipment-mechanic), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7233; UK SOC 2020 5223; US SOC 49-3042; CNO-11 7403; ROME I1603; KldB 25222.
+% Scope: excavators, bulldozers, cranes, dumpers and forklifts, on building sites, in mines and quarries. Farm machines and lorries have chapters of their own.
+% Pay: the basis of every row is in data/pay/heavy-equipment-mechanic.csv and in the measure box.
+\chapter{Heavy equipment mechanic}\label{ch:heavy-equipment-mechanic}
+
+\omimg{book2/ai/heavy-equipment-mechanic-main.jpg}{0.76\linewidth}{A small worn part can stop a very large machine.}
+
+\begin{ataglance}
+\glance{The job}{Keeps excavators, bulldozers, cranes and forklifts working.} % ledger: hvyeq:uk-tasks, hvyeq:us-tasks
+\glance{Route in}{An apprenticeship or a vocational course of two to three years.} % ledger: hvyeq:uk-route, hvyeq:in-iti, veh:fr-mat
+\glance{Licence}{A site card and a driving licence in Britain; no licence for the trade was found elsewhere.} % ledger: hvyeq:uk-card
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2710} (Indonesia) to \usd{46820} (the United States, estimate); after 10 years from \usd{3164} (Indonesia, estimate) to \usd{65510} (the United States, estimate).} % ledger: veh:id-semh, hvyeq:us-est-0, hvyeq:id-est-10, hvyeq:us-est-10
+\glance{Hours}{40 to 44 a week, with some nights away from home.} % ledger: hvyeq:uk-hours, hvyeq:uk-place
+\glance{Status}{Employee of a dealer, a hire firm, a builder, a mine or an army; some have their own business.} % ledger: veh:fr-mat, hvyeq:uk-next, hvyeq:us-5803
+\end{ataglance}
+
+\section{The job}
+
+Heavy machines break down where they work: on a building site, in a quarry, in a yard. The mechanic goes to them, or takes them apart in the workshop. The work holds: % ledger: hvyeq:uk-tasks
+
+\begin{itemize}[nosep]
+\item service visits, planned in advance; % ledger: hvyeq:uk-tasks, hvyeq:us-tasks
+\item breakdown calls to sites and quarries; % ledger: hvyeq:uk-tasks
+\item pumps, cylinders and hoses; % ledger: hvyeq:uk-tasks, hvyeq:us-5803
+\item gearboxes, tracks and bearings; % ledger: hvyeq:us-tasks
+\item wiring and computers; % ledger: hvyeq:us-tasks, hvyeq:uk-tasks
+\item a test, a safety check and a signature. % ledger: hvyeq:uk-tasks
+\end{itemize}
+
+\paragraph{Oil under pressure.} Hydraulic systems lift, turn and push. When one of them no longer reaches its speed, pressure or lifting power, the mechanic traces the fault through pumps, valves and cylinders. % ledger: hvyeq:us-5803, hvyeq:us-5803t
+
+\paragraph{By eye, by ear, by meter.} US rules for the trade ask for all three. The list of instruments runs from engine analysers and injector testers to calipers that measure a worn bearing. % ledger: hvyeq:us-5803, hvyeq:us-5803t
+
+\paragraph{Sitting in the cab.} To find a fault the mechanic drives the machine: digs, turns, lifts, and listens. % ledger: hvyeq:us-tasks
+
+\paragraph{How much repair is enough?} A mechanic at the full level of the US federal trade decides alone how far to take a machine apart, and usually nobody checks the work afterwards. % ledger: hvyeq:us-5803
+
+\paragraph{A family of giants.} Indian trainees learn hydraulic shovels, walking draglines, bulldozers, dumpers, graders and drills for blast holes. Conveyor belts belong to it too. % ledger: hvyeq:in-cont
+
+\paragraph{Small machines count.} Forklifts and lifting platforms have a course of their own in Britain. % ledger: hvyeq:uk-route, hvyeq:uk-tasks
+
+\paragraph{Paper.} Each machine has a book in which every service is written. The mechanic also keeps the shelf of spare parts full. % ledger: hvyeq:us-tasks, hvyeq:uk-tasks
+
+\input{parts/book2/people/heavy-equipment-mechanic} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible Monday for a field mechanic of a hire firm near Rotterdam. % ledger: hvyeq:uk-tasks
+
+\paragraph{Half past six.} The van starts, the coffee does not stay in the cup. First stop: a new school, where an excavator lifts its arm and lets it sink again. % ledger: hvyeq:uk-tasks
+
+\paragraph{Mud.} The bucket goes flat on the ground before anybody opens anything. The mechanic lets the pressure out, waits, and only then takes a spanner to the hose. % ledger: hvyeq:uk-hitch, hvyeq:uk-tasks
+
+\paragraph{A ring.} Out comes a rubber seal as thin as a bootlace, with a nick in it. The operator looks at the seal, then at the thirty tonnes behind it, and shakes her head. % ledger: hvyeq:us-tasks
+
+\paragraph{Eleven o'clock.} A forklift in a cold store will not go backwards. A pedal switch, frozen. Ten minutes. % ledger: hvyeq:uk-tasks
+
+\paragraph{Lunch in the van.} The phone rings twice. One customer wants to know when, the other wants to know why. % ledger: hvyeq:us-ctx
+
+\paragraph{The long one.} A bulldozer needs new track rollers. It takes a crane, a colleague and most of the afternoon, and both of them have to shout. % ledger: hvyeq:us-opmw
+
+\paragraph{Ten to five.} Everything is noted: hours, parts, pressure before and after. The mechanic washes to the elbows and drives home with one seal in a bag, for the trainees. % ledger: hvyeq:uk-tasks
+
+\section{Routes in}
+
+The trade takes people from schools, from lorry workshops and from armies. % ledger: hvyeq:uk-route
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Lorry or farm\\mechanic};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Training by\\a maker or dealer};
+\node[box] (sch) at (4.6,1.1) {Vocational\\course};
+\node[box] (op) at (9.2,0) {Heavy equipment\\mechanic};
+\node[box] (al) at (13.5,1.1) {Field\\technician};
+\node[box] (sv) at (13.5,-1.1) {Workshop head\\or own business};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small One way starts at school, the other with lorries, tractors or military vehicles.}
+\end{omfigure}
+% ledger: hvyeq:uk-route, hvyeq:uk-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP Maintenance des matériels}, option building and handling machines & 2 y & lower secondary school \\ % ledger: veh:fr-mat, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, basic then all-round technician of vehicles and mobile machines & 1--2 y, then 2--3 y & \loc{vmbo} diploma for the second level \\ % ledger: veh:nl-bas, veh:nl-all
+Spain & \loc{Técnico en Electromecánica de Maquinaria} & \num{2000} h & lower secondary certificate \\ % ledger: veh:es-mq, elec:es-cut-and25
+Portugal & car mechatronics technician, level 4, for light vehicles; then in the firm & 180 credit points & none found \\ % ledger: veh:pt-tma, veh:pt-con
+Brazil & apprenticeship for diesel vehicles or forklifts, or a course for heavy road vehicles & 960--\num{1600} h, or 400 h & 18 to 24 years for the apprenticeship \\ % ledger: veh:br-app, indrt:br-fic-pesado
+India & trade certificate Mechanic Mining Machinery (ITI) & 2 y & tenth class with science and mathematics \\ % ledger: hvyeq:in-iti
+Indonesia & vocational secondary school (SMK), heavy equipment & 3 y & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school \\ % ledger: elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire and training on the job & long training & high-school diploma as a rule \\ % ledger: bls:heavy-vehicle-and-mobile-equipment-service-technicians
+United Kingdom & apprenticeship (level 2 or 3) & 2--3 y & some GCSEs, or 5 for level 3 \\ % ledger: hvyeq:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: made for mines.} The course for mining machinery lasts two years. It begins with files and lathes, to a fifth of a millimetre, and ends with draglines, dumpers and surface miners. Of its hours, 300 are spent at work. % ledger: hvyeq:in-cont, hvyeq:in-iti
+
+\paragraph{Britain: three courses.} One leads to maintenance mechanic, one to maintenance technician, and one to forklifts and lifting platforms. Whoever has repaired lorries, buses, tractors or military vehicles can apply for a job directly. % ledger: hvyeq:uk-route
+
+\paragraph{A card for the gate.} Without a construction skills card, or an equal one, nobody trains or works on a British building site. A full driving licence is needed too. % ledger: hvyeq:uk-card
+
+\paragraph{France: machines that lift and dig.} The \loc{CAP} for machines has an option for building and handling equipment. Hire firms and dealers take the holders, and so do the workshops of towns. % ledger: veh:fr-mat
+
+\paragraph{Spain: quarries included.} The title names posts for building machines and for those of mines and quarries. One of them is the fitter who sets diesel injection. % ledger: veh:es-mqj
+
+\paragraph{United States: from repairer to mechanic.} In federal workshops a repairer gets help with the hard cases. Two grades higher the mechanic works alone. Tanks, locomotives and floating cranes are one grade higher again. % ledger: hvyeq:us-5803
+
+\paragraph{Brazil: forklifts by contract.} Among the apprenticeships is one for forklift mechanics. It lasts 960 to \num{1600} hours, of which 480 to 800 are theory. % ledger: veh:br-app
+
+\paragraph{Moving between countries.} The site cards are national: a British building site asks for the British one or an equal one. % ledger: hvyeq:uk-card
+
+\section{How selective it is, and where to study}
+
+The Indian course is open after the tenth class, and the first British apprenticeship asks for some GCSEs. % ledger: hvyeq:in-iti, hvyeq:uk-route
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational schools and apprentice centres & lower secondary school \\ % ledger: veh:fr-mat, stappr:fr-app-age
+Netherlands & \loc{mbo} schools, or four days a week in a firm & \loc{vmbo} diploma for the second level \\ % ledger: veh:nl-all, veh:nl-bbl
+Spain & vocational schools & lower secondary certificate \\ % ledger: veh:es-mq, elec:es-cut-and25
+Portugal & training centres of the car industry, then building firms & none found \\ % ledger: veh:pt-tma, veh:pt-con
+Brazil & technical institutes, and firms with apprentices & 18 to 24 years for the apprenticeship \\ % ledger: veh:br-app, indrt:br-fic-pesado
+India & industrial training institutes, 24 to a class & tenth class with science and mathematics \\ % ledger: hvyeq:in-iti
+Indonesia & vocational secondary schools & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school \\ % ledger: elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & dealers, builders and public workshops & high-school diploma as a rule \\ % ledger: bls:heavy-vehicle-and-mobile-equipment-service-technicians, hvyeq:us-5803
+United Kingdom & firms that service heavy machines, with a training provider & some GCSEs, or 5 for level 3; a site card \\ % ledger: hvyeq:uk-route, hvyeq:uk-card
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands is the agreement of metal and engineering firms; Spain the metal agreement of Madrid; Portugal, after the entry step, the metal trades of the construction agreement (\textsf{A}). Brazil is a town's own mechanic, India two public companies, one of which builds mining machines, Indonesia a minimum wage for firms that hire out such machines, and Saudi Arabia a public scale (\textsf{S}). France is the survey band by age of mechanics who repair equipment outside factories, and the US figures are percentiles of mechanics of mobile heavy equipment, read as years (\textsf{E}). Britain runs from the legal minimum, for 37.5 hours a week, to the careers service's figure at ten years (\textsf{G}), with a straight line between. % ledger: indpay:nl-mt-f, indpay:es-met-g4, veh:pt-con, veh:br-sma, indpay:in-psu, veh:id-semh, indpay:sa-c, hvyeq:us-oes, hvyeq:uk-hours, hvyeq:fr-bts, hvyeq:fr-pcs, indpay:uk-floor
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/heavy-equipment-mechanic_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{heavy-equipment-mechanic}{Gross pay of heavy equipment mechanics by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{United States: the federal ladder.} In the Norfolk area a repairer of grade 8 started at \usd{28.31} an hour in November 2025, and a mechanic of grade 10 reached \usd{37.41} on the last step. % ledger: indpay:us-fws-nor, hvyeq:us-5803
+
+\paragraph{United States: the wider market.} In the whole country a quarter of these mechanics earned more than \usd{79270} in 2025, and one in ten more than \usd{94460}. % ledger: hvyeq:us-oes
+
+\paragraph{Who pays most.} By branch, transport and warehousing comes first in the United States, with a median of \usd{68600}. Civil engineering follows with \usd{63770}. These figures also count mechanics of farm machines and of trains. % ledger: bls:heavy-vehicle-and-mobile-equipment-service-technicians
+
+\paragraph{Portugal: close together.} Between the third class and the first lie \eur{43} a month in the construction agreement. % ledger: veh:pt-con
+
+\paragraph{Indonesia: a minimum for the machine trade.} In Semarang firms that hire out building machines have a minimum wage of their own, \num{3721126} rupiah a month. The general one is \num{3701709}. % ledger: veh:id-semh, veh:id-sem
+
+\paragraph{India: a maker's scale.} BEML, which builds such machines, pays its contract fitters \num{16900} rupees a month, raised by 3\,\% a year, and a dearness allowance on top. A private workshop pays far less: the legal minimum of a car mechanic in Puducherry is \num{15296} rupees a month (\cref{ch:car-mechanic}). % ledger: indpay:in-beml, indpay:in-psu, veh:in-py
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The figures come from US mechanics of mobile heavy equipment who were asked about their work. % ledger: hvyeq:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Protection.} All of them wear it every day. % ledger: hvyeq:us-ctx
+\item \textbf{Dirt and fumes.} 78\,\% meet them daily. % ledger: hvyeq:us-ctx
+\item \textbf{Dangerous machines.} 71\,\% are near them daily. % ledger: hvyeq:us-ctx
+\item \textbf{Tight places.} 69\,\% work in cramped positions daily. % ledger: hvyeq:us-ctx
+\item \textbf{Heat and cold.} 60\,\% have great heat or cold daily. % ledger: hvyeq:us-ctx
+\end{itemize}
+
+\paragraph{Grease that kills.} In Britain a fitter tightened the track of a piling rig with a grease gun. The connection came off, and grease under high pressure went into the body. The fitter died. Parts that have once come off under pressure must never be used again. % ledger: hvyeq:uk-track
+
+\paragraph{Who may touch a track.} Only trained people tighten tracks, within the limits of the maker, and each time goes into the log. A track that keeps getting loose has a cause, and that cause has to be found. % ledger: hvyeq:uk-trackr
+
+\paragraph{The missing pin.} Quick hitches change the bucket of an excavator rapidly. The semi-automatic kind needs a pin. Without it the machine works on, until the power drops and the bucket falls. % ledger: hvyeq:uk-hitch
+
+\paragraph{Heavy and high.} The US standard speaks of parts of up to 18 kilograms lifted alone, of ladders and platforms, and of mud, snow and ice. % ledger: hvyeq:us-opmw
+
+\paragraph{Outdoors and in cold halls.} 55\,\% work outdoors every day, and 80\,\% in halls without heating or cooling. % ledger: hvyeq:us-ctx
+
+\paragraph{Noise and telephone.} 62\,\% have the one daily, and 62\,\% the other. % ledger: hvyeq:us-ctx
+
+\paragraph{Away from home.} British pages mention evenings, weekends and nights in another town. % ledger: hvyeq:uk-hours, hvyeq:uk-place
+
+\paragraph{Quick decisions.} 79\,\% decide something every day, and 43\,\% say that an error could be extremely serious. % ledger: hvyeq:us-resp
+
+\paragraph{Jobs.} The United States had \num{180300} of these mechanics in 2025. % ledger: hvyeq:us-emp
+
+\section{Where it leads}
+
+\paragraph{Field technician.} Visits customers for planned service and for breakdowns. % ledger: hvyeq:uk-next, hvyeq:uk-tasks
+
+\paragraph{Technical adviser of a maker.} A representative for technical services works for a maker or a dealer and helps its customers. % ledger: hvyeq:uk-next
+
+\paragraph{Workshop head.} Shares out jobs and people, and signs for the results. % ledger: hvyeq:uk-next
+
+\paragraph{Own business.} Some start a firm for service and repair. % ledger: hvyeq:uk-next
+
+\paragraph{Trainer.} Teaches apprentices, on site and in the workshop. % ledger: hvyeq:uk-next
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Trainee or\\lorry mechanic};
+\node[role] (op) at (4.7,0) {Heavy equipment\\mechanic};
+\node[role] (st) at (9.4,0) {Field\\technician};
+\node[role] (sv) at (13.6,0) {Workshop\\head};
+\node[lat] (sm) at (0,-1.6) {Farm machinery\\technician};
+\node[lat] (qc) at (4.7,-1.6) {Millwright};
+\node[lat] (sa) at (9.4,-1.6) {Technical\\adviser};
+\node[lat] (ow) at (13.6,-1.6) {Trainer};
+\draw[->, omCard, thick] (g) -- node[yrs] {2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {4 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {3 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where heavy equipment mechanics come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: hvyeq:uk-next, hvyeq:uk-route
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Agricultural machinery technician (\cref{ch:agricultural-machinery-technician}): the same hydraulics, in fields and at harvest time.
+\item Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): meets engines of the same size every day, on wheels.
+\item Quarry worker (\cref{ch:quarry-worker}): drives the machines, and calls when they stop.
+\item Marine mechanic (\cref{ch:marine-mechanic}): diesels of the same size, afloat.
+\end{itemize}
+\label{ch:heavy-equipment-mechanic:end}

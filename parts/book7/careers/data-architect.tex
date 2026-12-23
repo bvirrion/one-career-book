@@ -1,0 +1,216 @@
+% Profile: data architect (Book 7, 2026-12-12). Facts: sources/ledger/data-architect.md (prefix darch); context rows from
+% data-engineer.md (deng: the O*NET and BLS rows of database architects), business-intelligence-developer.md (bidev)
+% and software-developer.md (dev).
+% Codes (not printed): ISCO-08 2521 Database designers and administrators; O*NET-SOC 15-1243.00 Database Architects;
+% UK SOC 2020 2133 IT business analysts, architects and systems designers; ROME M1805 / M1802.
+\chapter{Data architect}\label{ch:data-architect}
+\omimg{book7/ai/data-architect-model.jpg}{0.72\linewidth}{A data architect sketching a data model on a glass wall: the
+boxes are the things the organisation records, the lines how they relate.}
+
+\begin{ataglance}
+\glance{The job}{Designs how an organisation's data are organised, stored, linked and governed: the data models, the
+architecture of the databases and platforms, and the standards that every team must follow.}% ledger: darch:us-tasks, darch:uk-gdd
+\glance{Route in}{A degree in computing or a related field, then several years as a database, data or BI developer or
+data engineer before the first architect's post.}% ledger: deng:us-onet-edu, darch:us-g-all
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{7006}--\usd{11215} (Indonesia, estimate) to \usd{98753}--\usd{111920}
+(United Kingdom, London); after 10 years from \usd{20173}--\usd{39180} (Indonesia, estimate) to
+\usd{131670}--\usd{184338} (United Kingdom, London). Cells marked E are estimates.}% ledger: darch:id-est-0, darch:uk-g-3, darch:id-est-10, darch:uk-g-10
+\glance{Hours}{Full time; 43\,\% of US database architects work more than 40 hours a week.}% ledger: deng:us-wc-hours
+\glance{Status}{Employees, in IT service and consulting firms, banks and insurers, and the IT departments of large
+organisations; some work as consultants.}% ledger: deng:us-ooh-arch-ind, darch:us-g-all
+\end{ataglance}
+
+\section{The job}
+Every system of an organisation keeps data: customers, orders, payments, products, patients, students. Left to each
+team, the same customer is recorded five ways, the same word means two things, and no one can bring the data together.
+The data architect decides how the data are organised across the whole organisation. The UK government's framework
+for digital roles puts it in one sentence: data architects shape how their organisation uses data through data design,
+so that data are managed properly and meet its needs. The US description of database architects lists the work:
+develop and document the architecture of the databases; work with the system and software architects and the analysts
+on what the business needs; design databases that scale and are secure, fast and reliable; develop the data models;
+design the ways data move between systems; and set and enforce standards.% ledger: darch:uk-gdd, darch:us-tasks
+
+\paragraph{Models, platforms, rules.} The work has three layers. The first is the model: the things the organisation
+records, their attributes and the links between them, written in an accepted notation so that developers in every team
+read it the same way. The second is the platform: which databases, warehouses or data lakes hold which data, how they
+connect and how data flow between them. The third is governance: the standards of names and structure, the
+descriptions of the data (the ``metadata''), and who may use what. The UK framework names eleven skills, among them
+data modelling, data standards, data governance, metadata management and ``turning business problems into data
+design''.% ledger: darch:us-tasks, darch:uk-gdd
+
+\paragraph{Between the business and the engineers.} A large part of the job is talk: understanding what the business
+needs and explaining a design to people who are not technical. The UK framework lists ``communicating between the
+technical and non-technical'' as a skill of the post; in the US database, coordinating or leading others is rated very
+important by 62\,\% of database architects.% ledger: darch:uk-gdd, deng:us-wc-contact
+
+\paragraph{Where the work is.} In the United States, 23\,\% of database architects work in computer systems design firms, 15\,\% in finance and insurance, 15\,\% in publishing, broadcasting and content, 9\,\% in the head offices of companies and 6\,\% in management and technical consulting.% ledger: deng:us-ooh-arch-ind
+
+\paragraph{How many.} No country counts data architects apart. The US counts 69,500 database architects in 2025, a
+group that also takes in data engineers and data warehousing specialists, with growth much faster than average to
+2035 and 3,900 openings a year.% ledger: deng:us-onet-pay, deng:us-onet-titles, bidev:us-dws-pay
+
+\input{parts/book7/people/data-architect} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+No source gives the architect's hours by the clock; the US database and the UK framework give the parts of the day.
+Much of it goes to design: drawing and revising models, reviewing the database designs of the project teams, writing
+the standards and the documentation of the schemas. Much goes to meetings: with the business teams to understand a new
+need, with the engineers to check that a design can be built, with the security and legal staff on who may see which
+data. In the US database, 48\,\% of database architects are in contact with others most of the time and 48\,\% are on
+the telephone every day; 81\,\% sit continually, and 52\,\% work under time pressure every week.% ledger: darch:us-tasks, darch:uk-gdd, deng:us-wc-contact, deng:us-wc-time
+
+\paragraph{The week.} In the US database, 57\,\% of database architects work 40 hours a week and 43\,\% more; 81\,\%
+have regular schedules. Where the employer applies the French IT sector agreement, an architect at manager level may be
+on a fixed number of days, at most 218 a year; the Spanish IT agreement caps the year at 1,800 hours. The law caps the
+week elsewhere: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil, cut by a
+constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi
+Arabia.% ledger: deng:us-wc-hours, deng:us-wc-schedule, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Employed or consultant.} Most data architects are employees: of the organisation whose data they design, or
+of an IT service or consulting firm that sends them to clients. The US salary-data firm prices a data architect
+consultant at \usd{162900}; no source counts the self-employed.% ledger: deng:us-ooh-arch-ind, darch:us-g-all
+
+\paragraph{Remote work.} Design and documentation can be done from home; workshops with the business are often in
+person. 63.0\,\% of the US computer and mathematical occupations teleworked at least part of their hours in November
+2026.% ledger: deng:us-telework
+
+\section{Routes in}
+No country licenses the job, and few start as data architects. In the US database, 76\,\% of respondents ask new
+database architects for a bachelor's degree and 14\,\% for a master's. The usual path runs through data work: database
+developer or administrator, BI developer, data engineer. The US salary-data firm's ladder has five levels, from data
+architect I to V, and India's national data engineering qualification names the data architect as the next level
+after the data engineering analyst. Certificates exist: DAMA International's Certified Data Management Professional
+starts with a 90-minute exam on data management fundamentals (\usd{311} an exam), and its higher levels add two
+specialist exams.% ledger: dev:all-licence, deng:us-onet-edu, darch:us-g-all, deng:in-qp-next, darch:all-cdmp
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss), then data work & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing or data & 7 & 5 & none \\% ledger: quant:fr-ing, quant:fr-master
+Netherlands & HBO bachelor in ICT; WO bachelor and master & 6; 7 & 4; 3+1 & none \\% ledger: dev:nl-hbo, quant:nl-bachelor, quant:nl-master
+Spain & \loc{grado} in computer engineering or data science & 6 & 4 & none \\% ledger: dev:es-grado, stcomp:es-nc-data
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science or information systems & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech, BCA or B.Sc. & 6 & 3--4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's degree; some a master's & 6; 7 & 4; 6 & none \\% ledger: deng:us-onet-edu, dev:us-bach-years
+United Kingdom & degree in computing & 6 & 3 & none \\% ledger: dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (deg) at (0,0) {Degree in computing\\or a related field};
+\node[box] (dev) at (3.9,1.0) {Database developer\\or administrator};
+\node[box] (bi) at (3.9,-1.0) {BI developer or\\data engineer};
+\node[box] (sen) at (7.8,0) {Senior data post,\\several years};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (arch) at (11.7,0) {Data architect};
+\draw[->] (deg.east) -- (dev.west); \draw[->] (deg.east) -- (bi.west);
+\draw[->] (dev.east) -- (sen.west); \draw[->] (bi.east) -- (sen.west); \draw[->] (sen.east) -- (arch.west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree, then data work as a developer, administrator or engineer before the
+first architect's post.}
+\end{omfigure}% ledger: deng:us-onet-edu, deng:in-qp-next, darch:us-g-all
+
+\paragraph{Moving between countries.} With no licence, the employer judges the designs a candidate has made and the platforms known; the CDMP exams have a version for those whose first language is not English, with 20 more minutes.% ledger: dev:all-licence, darch:all-cdmp
+
+\section{How selective it is, and where to study}
+The degrees are those of the developer and the data engineer, from open universities to very selective engineering
+schools; the table gives the computing degrees with their schools and admission figures country by country.
+
+\input{parts/book7/schools/computing}
+
+\paragraph{What is particular.} The real selection is the years of data work: in the Spanish guide the data architect's band with 1--3 years in the post (\eur{55000}--\eur{70000}) is above a Java developer's after 4--7 years (\eur{40000}--\eur{60000}), and the French guide's lowest band for the post, \eur{70000}--\eur{80000}, is about what a developer earns after 10--15 years (\eur{70000}--\eur{90000}). In
+the UK civil service the post starts at the grades SEO or G7, the senior architect at G7 or G6 and the chief data
+architect at G6.% ledger: darch:es-g-1, dev:es-g-5, darch:fr-g-0, act:fr-g-dev, darch:uk-gdd
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} No country publishes the pay of data architects apart. The US median of
+database architects was \usd{139500} in May 2025, the lowest tenth under \usd{86240} and the highest over
+\usd{204000}; it was \usd{148680} in computer systems design firms. France's public employment service gives a data architect about \eur{60000} gross a year.% ledger: deng:us-ooh-arch-pay, deng:us-ooh-arch-indpay, darch:fr-ft-year
+
+\begin{measure}[What the pay figures measure]
+The years are those of the sources: years in the post in the Spanish guide (1--3, 4--7, 8 and more), years of
+experience elsewhere. \textbf{G}, salary guides: recruiters in France (Paris region; 0--2, 2--5 and 5--10 years),
+Spain, the United Kingdom (London, permanent posts; 0--3 years for entry and 2--3 years) and India (product, internet
+and fintech firms, 3--6 and 6--10 years), and a salary-data firm's averages by years in the United States.
+\textbf{E}, estimates: the developer's pay (\cref{ch:software-developer}) times the Spanish guide's data
+architect/Java developer ratio at the same band (1.92 at 1--3 years, 1.60 at 4--7, 1.54 after 8), and in France at 10
+years, where the guide gives only a floor (over \eur{120000}), the French guide's ratio at 5--10 years (1.56). All
+figures are gross base pay; the Spanish guide adds a bonus of 10\,\%.% ledger: darch:fr-g-0, darch:es-g-1, darch:uk-g-3, darch:in-g-5, darch:us-g-0, darch:nl-est-0, darch:fr-est-10, darch:fr-g-10
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/data-architect_pay.tex}
+\end{dated}
+
+\paychart{data-architect}{Gross pay of data architects by years of experience, at purchasing-power parity, thousands of
+international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} The scope: from the data of one project to those of a whole group. In the US
+salary-data firm's ladder, a data architect I averages \usd{81146} and a data architect V \usd{162896}; a data
+science architect \usd{167761}. In India the guide pays the post 70--90 lakh rupees after 10--15 years and 90--150 lakh
+after 15. Cloud platforms pay about the same: the Spanish guide gives a cloud architect \eur{90000}--\eur{120000} after
+8 years, against \eur{90000}--\eur{110000} for the data architect.% ledger: darch:us-g-all, darch:in-g-10, darch:es-g-other, darch:es-g-8
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Consequences of error.} A bad model is built into every system that follows it; in the US database 29\,\%
+of database architects call the consequence of an error very serious and 43\,\% serious.% ledger: deng:us-wc-error
+\item \textbf{Deadlines.} 52\,\% face time pressure every week.% ledger: deng:us-wc-time
+\item \textbf{Long weeks.} 43\,\% work more than 40 hours a week.% ledger: deng:us-wc-hours
+\item \textbf{Screen and meetings.} 81\,\% sit continually; contact with others is constant or frequent.% ledger: deng:us-wc-contact
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and chief data architect.} The UK framework sets three levels: data architect, senior data architect
+and chief data architect, the last at grade G6. In the US salary-data firm's ladder the fifth level averages
+\usd{162896}.% ledger: darch:uk-gdd, darch:us-g-all
+
+\paragraph{Enterprise architect and head of data.} The architect of the data may become the architect of all the
+systems, or the head of a data department; the US database lists ``enterprise architect'' and ``data officer'' among the
+titles of the database architects' group. The chief technology officer (\cref{ch:chief-technology-officer}) has a profile in this book.% ledger: deng:us-onet-titles
+
+\paragraph{Lateral moves.} Data architects move to cloud architecture (\cref{ch:cloud-solutions-architect}), to
+consulting, or to data engineering and BI leadership; the London guide prices a business intelligence manager with 5
+years or more at \gbp{100000}--\gbp{120000}.% ledger: darch:es-g-other, darch:us-g-all, bidev:uk-g-other
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role] (eng) at (0,0) {Data engineer or\\BI developer};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (4.2,0) {Data architect};
+\node[role] (sen) at (8.4,0) {Senior or chief\\data architect};
+\node[role] (ent) at (12.6,0) {Enterprise architect\\or head of data};
+\node[side] (cloud) at (2.6,-2.4) {Cloud architect};
+\node[side] (con) at (6.2,-2.4) {Consultant};
+\node[side] (bim) at (9.8,-2.4) {BI or data\\engineering manager};
+\draw[->, omCard, thick] (eng) -- (t);
+\draw[->, omCard, thick] (t) -- (sen);
+\draw[->, omCard, thick] (sen) -- (ent);
+\draw[omCard!70, dashed] (t.south) -- (4.2,-1.3) -- (9.8,-1.3);
+\draw[omCard!70, dashed] (4.2,-1.3) -- (2.6,-1.3);
+\foreach \n/\x in {cloud/2.6,con/6.2,bim/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up in architecture; dashed: moves to cloud architecture,
+consulting or the management of a data team.}
+\end{omfigure}% ledger: darch:uk-gdd, deng:us-onet-titles, darch:us-g-all
+
+\section{Related careers}
+Next to the data architect in this book are the data engineer (\cref{ch:data-engineer}) and the BI developer
+(\cref{ch:business-intelligence-developer}), who build what the architect designs, the database administrator
+(\cref{ch:database-administrator}), who runs the databases, the software architect (\cref{ch:software-architect}) and
+the cloud and solutions architect (\cref{ch:cloud-solutions-architect}), who design the systems around the
+data.% ledger: darch:us-tasks, deng:us-onet-titles
+
+\label{ch:data-architect:end}

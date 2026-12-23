@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,45000,year,,2026,G,base,cra:fr-g,"A recruiter's guide, fixed pay: 0--2, 2--5, 5--10 and 10--15 years and more.",
+fr,2-3,45000,55000,year,,2026,G,base,cra:fr-g,,
+fr,5,55000,65000,year,,2026,G,base,cra:fr-g,,
+fr,10,65000,70000,year,,2026,G,base,cra:fr-g,,
+nl,0,3550,3550,month,12,2026,A,base,cra:nl-s8 cra:nl-post,"University hospitals, coordinator of clinical studies, scale 8, one step a year, without the year-end payment.",
+nl,2-3,3897,4077,month,12,2026,A,base,cra:nl-s8 cra:nl-post,,
+nl,5,4285,4285,month,12,2026,A,base,cra:nl-s8 cra:nl-post,,
+nl,10,4722,4722,month,12,2026,A,base,cra:nl-s8 cra:nl-post,,
+es,0,31138.32,31138.32,year,,2026,S,base,cra:es-post,"Trial monitor at a public research institute; then up to groups 6 and 7 of the chemical agreement, which covers medicines.",
+es,2-3,31138.32,34935.76,year,,2026,E,base,cra:es-est-2-3,,"public post (low), group 6 of the agreement (high)"
+es,5,31138.32,34935.76,year,,2026,E,base,cra:es-est-2-3,,"the same two posts, no move up counted"
+es,10,34935.76,42450.95,year,,2026,E,base,cra:es-est-10,,from group 6 to group 7 of the agreement
+pt,0,1120,1120,month,14,2024,A,base,indph:pt-apifarma elec:pt-14,"Pharmaceutical-industry agreement, monthly minimum: trainee specialist, then clinical-trial monitor; 14 payments.",
+pt,2-3,1120,1402,month,14,2024,E,base,cra:pt-est-2-3 elec:pt-14,,from trainee to monitor
+pt,5,1402,1402,month,14,2024,A,base,indph:pt-apifarma elec:pt-14,,
+pt,10,1402,1889,month,14,2024,E,base,cra:pt-est-10 elec:pt-14,,from monitor to head of department
+br,0,9409.08,9409.08,month,13,2026,S,base,cra:br-hcpa occth:br-13,"Clinical research assistant at a federal teaching hospital, starting pay; then the growth of the federal technical staff's scale.",
+br,2-3,10196,10196,month,13,2026,E,base,cra:br-est-2-3 occth:br-13,,starting pay raised as the federal technical scale
+br,5,11503,11503,month,13,2026,E,base,cra:br-est-5 occth:br-13,,starting pay raised as the federal technical scale
+br,10,14062,14062,month,13,2026,E,base,cra:br-est-10 occth:br-13,,starting pay raised as the federal technical scale
+in,0,56000,56000,month,12,2024,E,base,cra:in-est-0 cra:in-icmr,"Medical research council, project scientists with a postgraduate degree, grades I, II and III, without the housing allowance; temporary posts.",project research scientist's pay assumed
+in,2-3,67000,67000,month,12,2024,E,base,cra:in-est-2-3 cra:in-icmr,,project research scientist's pay assumed
+in,5,78000,78000,month,12,2024,E,base,cra:in-est-5 cra:in-icmr,,project research scientist's pay assumed
+in,10,78000,78000,month,12,2024,E,base,cra:in-est-10,,the highest grade kept
+id,0,5730000,5730000,month,12,2026,E,base,cra:id-est-0 indpay:id-est-0 minw:id-ump,"No published pay found: the Jakarta minimum wage of 2026, raised by the steps of the civil service; a graduate probably earns more.",the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,cra:id-est-2-3 indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,cra:id-est-5 indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,cra:id-est-10 indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,7130,7130,month,12,2025,E,base,cra:sa-est-0 occth:sa-spec-1,"Health-jobs scale, specialist with a bachelor's degree in a health subject, basic pay.",the health specialist's scale assumed
+sa,2-3,8360,8360,month,12,2025,E,base,cra:sa-est-2-3 occth:sa-spec-4,,the health specialist's scale assumed
+sa,5,111000,111000,year,,2025,E,base,occth:sa-est-5,,"along the scale, promoted at the earliest date the rules allow"
+sa,10,138000,138000,year,,2025,E,base,occth:sa-est-10,,same path
+us,0,48214,48214,year,,2026,E,base,cra:us-est-0 cra:us-scale cra:us-post,"A state university's scale: the grade of its clinical research monitor, which asks for five years, and the grade below.",minimum of the grade below
+us,2-3,56077,56077,year,,2026,E,base,cra:us-est-2-3 cra:us-scale cra:us-post,,first quartile of the grade below
+us,5,61672,61672,year,,2026,E,base,cra:us-est-5 cra:us-scale cra:us-post,,first quartile of the monitor's grade
+us,10,70283,70283,year,,2026,E,base,cra:us-est-10 cra:us-scale cra:us-post,,midpoint of the monitor's grade
+uk,0,32073,32073,year,,2026,S,base,cra:uk-mft cra:uk-b5,"NHS clinical trials monitors, band 5 then band 6, England, without the London supplement.",
+uk,2-3,36016,36016,year,,2026,E,base,cra:uk-est-2-3 cra:uk-mft cra:uk-b6,,between band 5 and band 6
+uk,5,39959,39959,year,,2026,E,base,cra:uk-est-5 cra:uk-b6,,"band 6, first point"
+uk,10,48117,48117,year,,2026,E,base,cra:uk-est-10 cra:uk-b6,,"band 6, last point"

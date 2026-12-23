@@ -1,0 +1,29 @@
+% ============================================================================
+% One Career Book 6: Engineering
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH nice -n 19 latexmk -outdir=build/book6 one_career_book_6_engineering.tex
+% Gates:  tools/gates.sh book6 --log
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Book 6: Engineering}
+\title{One Career Book 6: Engineering}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/book6-preface}
+% A career is the unit of lookup. Keep all section headings in the PDF bookmarks.
+\hypersetup{bookmarksdepth=1}
+\setcounter{tocdepth}{0}
+\tableofcontents
+\mainmatter
+\input{parts/book6/book}
+
+\end{document}

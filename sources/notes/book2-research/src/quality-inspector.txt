@@ -1,0 +1,103 @@
+@title Quality inspector
+@note Codes (not printed): ISCO-08 7543; UK SOC 2020 8143; US SOC 51-9061; PCS-ESE 628B; CNO-11 7615; ROME H1506.
+@note Scope: checks parts and products against a given instruction. Who writes the instructions and runs the system is the quality technician; instruments are the
+@note metrology technician's; flaws under the surface the non-destructive testing inspector's.
+@note Pay: FR, NL, ES, PT A metal agreements (PT names the post); BR S Nuclep; IN, ID E; SA S class C; US S federal schedule, Norfolk; UK E ASHE 8143 percentiles.
+@img 0.76 | Pass or not: a machined ring is measured before the batch may leave.
+@g The job | Checks materials, parts and finished goods against the drawing, and stops what does not conform. | qinsp:fr-job, qinsp:pt-post
+@g Route in | Training in the firm, a short certificate, or experience in the trade that is checked. | qinsp:us-entry, qinsp:fr-in, qinsp:us-code
+@g Licence | None found for this job; some firms give authorisations of their own. | qinsp:fr-jobs
+@g Pay | PAYLINE | auto
+@g Hours | 37 to 42 a week in Britain, with evenings, weekends or shifts; more than 40 for half of the US inspectors. | qinsp:uk-week, qinsp:us-week
+@g Status | Employee of a factory, a warehouse or a laboratory. | qinsp:fr-where
+@sec The job
+T Every product has limits: a diameter, a colour, a weight, a scratch that is still allowed. The quality inspector compares the real part with these limits and then decides. The part is accepted, repaired or thrown away. The inspector: | qinsp:fr-job, qinsp:fr-params
+* reads the instruction and the drawing; | qinsp:fr-job, qinsp:in-know
+* takes every part, or a sample of the batch; | qinsp:fr-params, qinsp:in-know
+* measures, compares or judges by eye and by touch; | qinsp:fr-params, qinsp:fr-where
+* sets aside and labels what does not conform; | qinsp:fr-nc
+* tells the supervisor that something is going wrong; | qinsp:us-tasks
+* writes down each check. | qinsp:fr-nc
+
+P Three places. | Checks are made when material arrives, during production and at the end. Some inspectors also work in a warehouse, or in a small laboratory with tests of strength and of the grade of the metal. | qinsp:fr-where, qinsp:fr-jobs
+P Accurate or precise. | Indian trainees learn the difference between the two words. A gauge that always shows the same wrong value is precise, but not accurate. | qinsp:in-know
+P Big faults and small ones. | The same trainees learn to sort the features of a part into critical, major and minor ones. They also learn how many parts of a batch have to be checked, and how to draw them at random. | qinsp:in-know
+P The trade behind the check. | In US federal workshops an inspector's job is filed under the trade that is inspected. The standard asks for a full knowledge of how the work is made: whoever checks painting must understand painting. | qinsp:us-code, qinsp:us-ex
+P Not the quality technician. | The inspector works from precise instructions. The quality technician writes them, chooses the instruments and trains the operators who check their own work. | qinsp:fr-job, qtech:fr-job
+@people
+@sec A working day
+P The instruction. | A control plan says what is checked, how, how often and with which instrument. Some checks take every part, others only samples. | qinsp:fr-params
+P The instruments. | Rulers, calipers, micrometers and gauges are cleaned and adjusted. Before measuring, the inspector makes sure that they have been calibrated. | qinsp:us-tasks, qinsp:us-bear
+P Goods in. | Material that has arrived is compared with the order. Differences are reported. | qinsp:us-tasks
+P At the bearing bench. | A bearing is a good example of the job, described in the US federal standard. The inspector looks for marks of heat, rust and cracks, feels the surface, and listens for odd noises. Then come the measurements: taper, clearance, roughness. The figures go on a control chart. | qinsp:us-bear
+P Something is wrong. | A part outside the limits gets a label and leaves the line. The rules say whom to call and who may decide. | qinsp:fr-nc
+P Close calls. | A part may lie just at the limit. In the US standard the more difficult inspection jobs are those where the inspector has to judge such cases, with instructions that do not fit completely. | qinsp:us-judge
+P Talking. | 57\,\% of US inspectors are in constant contact with other people. Supervisors have to be told about problems in production, and differences in a delivery have to be reported. | qinsp:us-exact, qinsp:us-tasks
+P The record. | Each check is entered on the follow-up sheet, so that a fault found later can be traced to its batch. The day may end with a report and a proposal to improve the work. | qinsp:fr-nc, qinsp:in-know
+P The week. | A British week has 37 to 42 hours and may include evenings, weekends and shifts. In the US 74\,\% have a regular schedule. | qinsp:uk-week, qinsp:us-week
+@sec Routes in
+T Few countries have a school course with this name. Many inspectors first learn a trade, for example machining, and move from the machine to the measuring bench. Others are trained by the firm. | qinsp:us-code, qinsp:us-entry, cncmac:nl-apv
+@route Any schooling | Lower or upper\\secondary | Production\\or assembly work | Trade course\\or certificate in\\quality control | Quality\\inspector | Quality\\technician | Senior inspector,\\supervisor | From the line or from a trade course to the inspector's post. | qinsp:us-entry, qinsp:fr-in, qinsp:in-next, qinsp:uk-route
+@rt
+France | \loc{CQP Agent de contrôle qualité dans l'industrie} (level 3) & varies & a first test of the candidate's skills | qinsp:fr-in
+Netherlands | a machining course with measuring, such as \loc{Allround precisieverspaner} (mbo level 3) & 3 y & lower secondary diploma (vmbo) | cncmac:nl-apv, cncmac:nl-apv-y
+Spain | \loc{Técnico en Mecanizado}, a machining diploma & 2 y & end of lower secondary | cncmac:es-tm
+Portugal | \loc{cursos profissionais} (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | short course \loc{Assistente de Controle de Qualidade} & 180 h & \nodata | indrt:br-fic-qual
+India | \loc{Automotive Quality Inspection Technician} & 2 y & class 10, age 18 | qinsp:in-cts
+Indonesia | vocational school (SMK), then hire & 3 y & lower secondary, on report marks | elec:id-smk-sel
+Saudi Arabia | secondary industrial institute (TVTC), then hire & 3 y & intermediate school | indrt:sa-tvtc-inst
+United States | hire, then training at work & --- & high-school diploma asked by 70\,\% | qinsp:us-entry
+United Kingdom | quality control assistant trained at work; higher apprenticeship (level 4) & 1--2 y & 4 or 5 GCSEs at grades 9 to 4 and A levels, for the apprenticeship | qinsp:uk-route
+
+P India: two years, half of them in the plant. | The course has \num{3180} hours, and \num{1740} of them are spent on the job. Trainees first assemble engines and car bodies. In the second year they check incoming material, the final line and the cars that are shipped. | qinsp:in-cts, qinsp:in-course
+P France: a certificate for people at work. | The metal industry has its own certificate at level 3. The candidate is watched at the workplace and then speaks before a panel. In 2023, 143 people passed. Six months later 71\,\% had work, 58\,\% in this very trade. | qinsp:fr-in, qinsp:fr-stat
+P Britain: start as an assistant. | A quality control assistant learns on the job and moves up. The other door is a higher apprenticeship of one to two years. | qinsp:uk-route
+P From the machine to the bench. | The Dutch machinist measures the finished part as a normal step of the work. That is why a machining diploma is a good base in the metal industry. | cncmac:nl-apv
+P Moving between countries. | No source read for this chapter asks for a licence. In France some firms give their inspectors authorisations of their own. | qinsp:fr-jobs, qinsp:us-tasks
+
+@sec How selective it is, and where to study
+T The entry is open: in the US seven answers out of ten ask for a high-school diploma, and no more. The federal workshops ask for more, a full knowledge of the trade that is checked. | qinsp:us-entry, qinsp:us-code
+@st
+France | training centres of the metal industry & a place through the employer or a training scheme; 143 people certified in 2023 | qinsp:fr-in, qinsp:fr-stat
+Netherlands | mbo colleges and their partner firms & right to a place for those registered by 1 April | elec:nl-toelating
+Spain | public and private vocational schools & \nodata | cncmac:es-tm
+Portugal | vocational schools; the firm & \nodata | elec:pt-cp
+Brazil | schools that offer the federal short courses & \nodata | indrt:br-fic-qual
+India | plants of the industrial partner, under the training ministry & 20 trainees a unit | qinsp:in-cts
+Indonesia | state and private vocational schools & report marks of five semesters, aptitude test | elec:id-smk-sel
+Saudi Arabia | secondary industrial institutes & \nodata | indrt:sa-tvtc-inst
+United States | the factory & employer's own hiring | qinsp:us-entry
+United Kingdom | the firm, with a training provider; colleges and universities & employer's choice; for a degree, 2 to 3 A levels | qinsp:uk-route
+
+@sec Pay by experience
+M France, the Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). Portugal names the quality controller; elsewhere this book assumes the group, and everywhere the years. Brazil is the public scale (\textsf{S}) of Nuclep, a federal maker of heavy equipment, where inspection starts under supervision after two years of experience. Saudi Arabia is a public scale for Saudi nationals. The US is the federal wage schedule of the Norfolk area in Virginia, with the grades of the federal standard for inspectors. The British figures are percentiles of the national survey for routine inspectors and testers, read as years (\textsf{E}). India is estimated from the mean factory wage and Indonesia from the minimum wage of Jakarta (\textsf{E}). | indpay:fr-met-1, indpay:fr-met-5, qinsp:fr-place, indpay:nl-mt-d, indpay:nl-mt-e, qinsp:nl-place, indpay:es-met-g4, qinsp:es-place, indpay:pt-aim, qinsp:pt-post, indpay:br-nuc, qinsp:br-place, indpay:sa-c, indpay:sa-def, indpay:us-fws-nor, qinsp:us-fws, qinsp:us-place, qinsp:uk-ashe, indpay:in-asi, indpay:id-est-0
+@pay quality inspectors
+P The United States: the harder the product, the higher the grade. | In the federal standard a packing inspector is worth grade 5 to 7. The bearing inspector has grade 9, the inspector of small arms grade 10, the inspector of aircraft sheet metal grade 11, and the inspector of piping systems grade 13. | qinsp:us-fws, qinsp:us-ex
+P The whole US market. | The median inspector had \usd{48570} in 2025. A tenth had less than \usd{35510} and a tenth more than \usd{77860}. | qinsp:us-oes
+P Portugal: the same grades as the machinist. | The quality controller is in grades 7 to 9 of the metal agreement, like the operator of machine tools. The minimums run from \eur{945} to \eur{970} a month, paid 14 times. | qinsp:pt-post, indpay:pt-aim-posts, indpay:pt-aim
+P Britain: survey and careers service. | The careers service gives \gbp{25000} for a starter and \gbp{40000} with experience. The median in the pay survey was \gbp{34364} in 2025. | qinsp:uk-pay, qinsp:uk-ashe
+P Brazil: under supervision at first. | At Nuclep, a federal maker of heavy equipment, inspection under supervision starts after two years of experience, at \brl{4394.76} a month. Technical work in quality control asks for four years and starts at \brl{6461.02}. | qinsp:br-place, indpay:br-nuc
+P Shifts. | In the Dutch metal industry work in shifts adds 14\,\%. | indpay:nl-mt-shift
+@sec Working conditions
+* \textbf{In the hall.} 66\,\% of US inspectors work every day in halls without climate control. | qinsp:us-ctx
+* \textbf{Noise and fumes.} 69\,\% are exposed to contaminants every day and 52\,\% to disturbing noise. | qinsp:us-ctx
+* \textbf{Protection.} 93\,\% wear safety equipment, such as shoes or glasses, every day. | qinsp:us-ctx
+* \textbf{On the feet, with loads.} 41\,\% stand almost all the time. A bearing inspector often lifts 9 to 14~kilograms, at times 23. | qinsp:us-ctx, qinsp:us-bear-phys
+
+P Or in a clean room. | Some parts are inspected in very clean rooms, in a coverall with hood, gloves and covered shoes. | qinsp:us-bear-phys
+P What is hard. | For 96\,\% of US inspectors exactness is very or extremely important. The inspector also has to say no: a rejected part means scrap or repair for the colleagues who made it. | qinsp:us-exact, qinsp:fr-nc, qinsp:fr-job
+P With others. | 86\,\% call teamwork very or extremely important. The inspector tells the supervisor about production problems. | qinsp:us-exact, qinsp:us-tasks
+P Under pressure. | 27\,\% feel time pressure every day, against 57\,\% of the machinists. | qinsp:us-ctx, cncmac:us-ctx
+P Accidents in figures. | US manufacturing recorded 2.7 injuries and illnesses for 100 full-time workers in 2024. | indrt:us-inj-manuf
+P Job security. | \num{602000} people did this work in the US in 2025. The number is expected to grow at an average pace until 2035, with \num{66700} openings a year. | qinsp:us-emp
+@sec Where it leads
+P Harder products. | The three situations of the US standard are also a ladder: simple goods, then parts with close limits, then complete systems with parts from several trades. | qinsp:us-fws
+P Into quality management. | In Britain the next steps are quality manager and consultant. Some move to health and safety or to project management. | qinsp:uk-next
+P India: supervisor or teacher. | The Indian technician can rise to senior technician, supervisor and manager, or teach in a training institute. | qinsp:in-next
+@map Production or\\assembly worker | Quality inspector | Senior or final\\inspector | Quality manager | ~Metrology\\technician | Quality\\technician | ~Non-destructive\\testing inspector | ~Health and\\safety officer | 1--2 y | 3--5 y | 5--10 y | 2 y | 2--4 y | 1--2 y | 3 y | quality inspectors | qinsp:uk-next, qinsp:in-next, qinsp:us-fws, qinsp:fr-jobs
+@sec Related careers
+R CNC machinist (\cref{ch:cnc-machinist}): makes the parts, and measures them first.
+R Production line operator (\cref{ch:production-line-operator}): the first pair of eyes on the product.
+R Semiconductor fabrication technician (\cref{ch:semiconductor-fabrication-technician}): measures thin layers in a clean room.
+R Industrial spray painter (\cref{ch:industrial-spray-painter}): the finish that the inspector judges.

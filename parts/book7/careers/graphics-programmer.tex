@@ -1,0 +1,230 @@
+% Profile: graphics programmer (Book 7, 2026-12-12). Facts: sources/ledger/graphics-programmer.md (prefix gfxprog);
+% context rows from game-programmer.md (gamep), software-developer.md (dev) and the study ledgers (stcomp).
+% Codes (not printed): ISCO-08 2512 Software developers; O*NET-SOC 15-1252.00 Software Developers; UK SOC 2020 2134;
+% ROME M1805.
+\chapter{Graphics programmer}\label{ch:graphics-programmer}
+\omimg{book7/ai/graphics-programmer-render.jpg}{0.72\linewidth}{A graphics programmer comparing two versions of a
+rendered scene: the work is judged by the eye and by the clock.}
+
+\begin{ataglance}
+\glance{The job}{Writes the software that turns a three-dimensional scene into the image on the screen: the rendering
+engine of a game, a film's renderer, the drawing code of design, medical or mapping software, and the programs
+(shaders) that run on the graphics processor.}% ledger: gamep:us-sd-games, gfxprog:all-khronos
+\glance{Route in}{A degree in computer science or mathematics, with the optional courses in graphics and linear
+algebra, and a portfolio of rendering work; in England also a game programmer apprenticeship.}% ledger: gamep:uk-routes, stcomp:cs2023-core, gamep:uk-appr
+\glance{Licence}{None in the ten countries.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{2782}--\usd{4457} (Indonesia, estimate) to \usd{62489} (United States);
+after 10 years from \usd{11798}--\usd{23013} (Indonesia, estimate) to \usd{154461} (United States). Cells marked E are
+estimates.}% ledger: gfxprog:id-est-0, gfxprog:us-g-0, gfxprog:id-est-10, gfxprog:us-g-10
+\glance{Hours}{Full time; in British game studios 74\,\% usually work 33 to 40 hours, and two-thirds had at least one
+week over 40 in the past year.}% ledger: gamep:uk-census-hours, gamep:uk-census-peak
+\glance{Status}{Mostly employees of game studios, makers of graphics processors and engines, film effects studios and
+design-software firms.}% ledger: gamep:uk-census-contract, gfxprog:all-khronos
+\end{ataglance}
+
+\section{The job}
+Every image on a screen that was not filmed was computed: a game's world, a film's dragon, a building in an
+architect's model, a scan of a heart turned in three dimensions. The graphics programmer writes the code that does it.
+A scene is a list of objects, each made of triangles, with materials, lights and a camera; the renderer works out, for
+every pixel, which surface it sees and what colour that surface returns, and in a game it must do so for a new frame
+many times a second. Much of that work runs on the graphics processor (GPU), a chip with thousands of small cores, in
+short programs called shaders. Official statistics have no category for the job: it is counted with software
+developers, whose US definition names games among the programs they write.% ledger: gamep:us-sd-games
+
+\paragraph{The specialisations.} In games, the \emph{rendering engineer} builds the engine's drawing pipeline
+(lighting, shadows, materials, post-processing) and keeps it within its time budget on every console and graphics
+card; the \emph{technical artist} stands between programmers and artists. In film and animation, the renderer may
+take minutes per frame, and the aim is physical accuracy. Other graphics programmers write the drivers and tools of
+the chip makers, the drawing code of web browsers and maps, the visualisation of medical and scientific data, the
+engines of computer-aided design, and the software of virtual and augmented reality.% ledger: gamep:uk-tasks, gfxprog:all-khronos
+
+\paragraph{The standards.} The programs talk to the graphics processor through interfaces agreed between the chip
+makers and software firms. Many of them come from the Khronos Group, a non-profit consortium that maintains 21 active
+standards, among them Vulkan and OpenGL for graphics, WebGL for the browser, OpenXR for virtual reality, glTF for
+three-dimensional files and OpenCL and SYCL for computing on the GPU, with safety-critical versions for cars and
+aircraft.% ledger: gfxprog:all-khronos
+
+\paragraph{Where the work is done.} Much of the work is in the game industry. In the Netherlands, 30\,\% of
+studios build on the Unreal engine, 10\,\% on Godot and 15\,\% on their own engine; in France, technology jobs
+(programming) are 35.0\,\% of studio staff, and studios name them as the hardest to recruit. % ledger: gamep:nl-engine, gamep:fr-tech, gamep:fr-tension
+The game programmer has a profile of
+its own in this book (\cref{ch:game-programmer}); the graphics programmer is the specialist of the image, inside and
+outside games.% ledger: gamep:us-sd-games
+
+\input{parts/book7/people/graphics-programmer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The day joins mathematics, code and the eye. In the morning the programmer may look at the overnight performance
+report: the time each frame took on a set of test machines, and which scenes grew slower since the day before. A new
+shadow technique may be under way: the programmer reads the paper that described it, writes a first version, and
+compares its image with the old one, side by side and pixel by pixel, then measures its cost on the graphics
+processor with a profiler. Part of the day goes to the artists, whose new materials or effects must look right and
+stay within the budget, and to fixing visual faults reported by testers: a flicker on one graphics card, a seam
+between two textures, an image too dark on one console.% ledger: gamep:uk-tasks
+
+\paragraph{The week.} The usual week is full time. In the British games industry census, 74\,\% of respondents usually
+worked 33 to 40 hours and 17\,\% 41 to 50; but 67\,\% had at least one week over 40 hours in the past year, 18\,\% a
+week of 51 to 60 hours and 11\,\% a week over 60. The British careers service notes additional hours near deadlines;
+the release of a game is the peak. In a 2025 survey of the British industry, 29\,\% had worked over 50 hours in at
+least one week of the past year. % ledger: gamep:uk-census-hours, gamep:uk-census-peak, gamep:uk-p-crunch, gamep:uk-survey25-home
+Where the employer applies a sector agreement, it
+sets the frame: a 35-hour standard week in France's IT agreement (Syntec), at most 1,800 hours a year in Spain's.
+The law caps the week elsewhere: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in
+Brazil, cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi
+Arabia.% ledger: dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Employed or self-employed.} In the British census of 2022, 82\,\% of games workers held a full-time
+permanent post, 6\,\% a fixed-term one, 3\,\% were freelancers and 6\,\% owners or directors; in the United States,
+28\,\% of game-industry respondents had been laid off in the past two years (33\,\% of US
+respondents).% ledger: gamep:uk-census-contract, gamep:us-gdc-layoff
+
+\paragraph{Remote work.} Code and test machines can be reached from home: 61\,\% of the British industry's 2025
+respondents worked mainly from home, against 15\,\% of the whole British workforce. Work on new hardware may require
+the studio.% ledger: gamep:uk-survey25-home
+
+\section{Routes in}
+No country of the ten licenses the job. The British careers service lists, for game developers, degrees in computer
+games design or development, computer science, interactive media or mathematics, and apprenticeships; in England, the
+Level 7 game programmer apprenticeship has a game technology programmer option, but since 1 January 2026 its public
+funding is limited to apprentices aged 16 to 21. Graphics adds mathematics: linear algebra, geometry and the physics
+of light. The international curriculum of computer science gives graphics and interactive techniques only 4 of its
+270 core hours, so graphics programmers take the optional courses, a master's in graphics, or learn from their own
+projects.% ledger: gamep:uk-routes, gamep:uk-appr, stcomp:cs2023-core, dev:all-licence
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing (image, graphics) & 7 & 5 & none \\% ledger: quant:fr-ing
+Netherlands & HBO bachelor in ICT or games; university bachelor and master & 6; 7 & 4; 3+2 & none \\% ledger: dev:nl-hbo, gamep:nl-edu
+Spain & \loc{grado} in computer engineering or video-game design & 6 & 4 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech; M.Tech or MCA & 6; 7 & 4; 2 & none \\% ledger: dev:in-ug, dev:in-mca
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science & 6 & 4 & none \\% ledger: dev:us-bach-years
+United Kingdom & degree in computer science, games or mathematics; apprenticeship & 6; 7 & 3 & none \\% ledger: dev:uk-degree-years, gamep:uk-routes, gamep:uk-appr
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school (mathematics)};
+\node[box] (deg) at (3.9,1.0) {Degree in computer\\science or mathematics};
+\node[box] (gam) at (3.9,-1.0) {Degree in games\\development};
+\node[box] (port) at (7.8,1.0) {Graphics courses,\\master's or portfolio};
+\node[box] (gp) at (7.8,-1.0) {Game or engine\\programmer};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (11.7,0) {Graphics\\programmer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (gam.west);
+\draw[->] (deg.east) -- (port.west); \draw[->] (gam.east) -- (gp.west); \draw[->] (gam.east) -- (port.west);
+\draw[->] (port.east) -- (job.west); \draw[->] (gp.east) -- (job.west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree with the graphics courses and a portfolio of rendering work, or a move
+from general game programming.}
+\end{omfigure}% ledger: gamep:uk-routes, stcomp:cs2023-core
+
+\paragraph{Moving between countries.} With no licence, the employer judges the degree and the portfolio; the game
+industry is international, and in the Netherlands and the United Kingdom many studio staff hold a foreign
+passport.% ledger: dev:all-licence, gamep:nl-intl, gamep:uk-survey25-intl
+
+\section{How selective it is, and where to study}
+The degrees are the computing degrees of the developer, which range from open to very selective; the table gives
+their schools and admission figures country by country.
+
+\input{parts/book7/schools/computing}
+
+\paragraph{What is particular.} No diploma of graphics programming exists in the ten countries; employers judge a
+portfolio: a small renderer written from scratch, a shader effect, a contribution to an open engine, a demo that runs
+at full speed. The Dutch industry counts game education programmes that teach mostly programming or game art, and
+the British careers service names the computer science and mathematics degrees beside the games ones.% ledger: gamep:nl-edu, gamep:uk-routes
+
+\needspace{0.2\textheight}% keeps the heading with the measure box
+\section{Pay by experience}
+\paragraph{What official statistics give.} Graphics programmers are counted with software developers: the US median
+was \usd{135980} in May 2025, and the UK median of programmers and software development professionals \gbp{56770}
+for full-time jobs in 2025. In the US, software developers in software publishers, the sector of game publishers,
+had a median of \usd{164550}; the lowest tenth of all developers earned under \usd{82460}.% ledger: dev:us-pay-p50, gfxprog:uk-ashe, gamep:us-sd-pct
+
+\begin{measure}[What the pay figures measure]
+Graphics programming is priced on its own only in the United States. \textbf{G}, salary guides: in the United States
+a salary-data firm's averages for graphics programmers by years; in the United Kingdom the national careers service's
+starter salary for games developers. \textbf{E}, estimates: in the United Kingdom after entry, the official median of
+software developers moved to each age; elsewhere, the software developer's pay at the same point
+(\cref{ch:software-developer}) times the US ratio of graphics programmer to software developer pay (0.76 at entry,
+0.86 at 2--3 years, 0.99 at 5, 0.90 at 10), so these cells follow the developer's. All figures are gross base
+pay.% ledger: gfxprog:us-g-0, gamep:uk-pay-st, gfxprog:uk-est-ashe, gfxprog:fr-est-0
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/graphics-programmer_pay.tex}
+\end{dated}
+
+\paychart{graphics-programmer}{Gross pay of graphics programmers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} The US averages start below the software developer's (\usd{62489} under one year)
+and climb fast after a few years: \usd{76539} at 1--2 years, \usd{92749} at 2--4, \usd{127237} at 5--8 and
+\usd{154461} after 8. Depth in rendering and in the graphics processor is rare, and the move to lead rendering
+engineer or technical director carries pay up; outside games, the chip makers and design-software firms also hire
+graphics programmers.% ledger: gfxprog:us-g-0, gfxprog:us-g-1, gfxprog:us-g-2, gfxprog:us-g-5, gfxprog:us-g-10, gamep:uk-prog
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Desk work.} Long hours at a screen, with test machines and consoles around the desk.% ledger: gamep:us-onet-vgd-2
+\item \textbf{Deadlines and long weeks.} Two-thirds of British games workers had at least one week over 40 hours
+in the past year, and 11\,\% a week over 60.% ledger: gamep:uk-census-peak
+\item \textbf{Job security.} 28\,\% of game-industry respondents had been laid off in the past two years; half said
+their employer had laid people off in the past twelve months.% ledger: gamep:us-gdc-layoff, gamep:us-gdc-employer
+\item \textbf{Keeping up.} New graphics processors and new techniques (ray tracing, neural rendering) arrive every
+few years; the UK careers service notes for software developers that career breaks can be hard because knowledge must
+be kept up to date.% ledger: dev:uk-keepup
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and lead rendering engineer.} The technical ladder runs to the senior graphics programmer and the
+lead of the rendering team, who answers for the look and the speed of a whole engine; the US averages reach
+\usd{154461} after 8 years.% ledger: gfxprog:us-g-10
+
+\paragraph{Technical director.} The British careers service names senior developer, producer and technical director as
+the steps of game developers, and freelance work for several companies.% ledger: gamep:uk-prog
+
+\paragraph{Side moves.} The same mathematics and GPU skills lead to computing on the graphics processor for science or
+machine learning (\cref{ch:machine-learning-engineer}), to computer vision and high-performance computing, which have
+their own profiles in this book, to systems software (\cref{ch:systems-software-engineer}) and to the engines and
+drivers of the chip makers.% ledger: gfxprog:all-khronos
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {Graphics\\programmer};
+\node[role] (sen) at (4.2,0) {Senior graphics\\programmer};
+\node[role] (lead) at (8.4,0) {Lead rendering\\engineer};
+\node[role] (td) at (12.6,0) {Technical\\director};
+\node[side] (gpu) at (1.0,-2.4) {GPU computing,\\machine learning};
+\node[side] (cv) at (4.6,-2.4) {Computer vision,\\HPC};
+\node[side] (sys) at (8.2,-2.4) {Systems software,\\drivers};
+\node[side] (fl) at (11.8,-2.4) {Freelance};
+\draw[->, omCard, thick] (t) -- node[below, font=\scriptsize] {2--4 y} (sen);
+\draw[->, omCard, thick] (sen) -- node[below, font=\scriptsize] {5--8 y} (lead);
+\draw[->, omCard, thick] (lead) -- (td);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (11.8,-1.3);
+\foreach \n/\x in {gpu/1.0,cv/4.6,sys/8.2,fl/11.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up, with the years of the US salary bands; dashed:
+moves to a neighbouring career or to freelance work.}
+\end{omfigure}% ledger: gfxprog:us-g-2, gfxprog:us-g-5, gamep:uk-prog
+
+\section{Related careers}
+Next to the graphics programmer in this book are the game programmer (\cref{ch:game-programmer}), the software
+developer (\cref{ch:software-developer}), the systems software engineer (\cref{ch:systems-software-engineer}) and the
+machine-learning engineer (\cref{ch:machine-learning-engineer}); the computer vision engineer and the
+high-performance computing engineer have their own profiles in this book. The artists who make the models, textures
+and effects (the visual effects artist among them) are in the arts and design book of this series.% ledger: gamep:uk-tasks
+
+\label{ch:graphics-programmer:end}

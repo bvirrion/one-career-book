@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic carsal:fr-est,"Agreement of the motor trade, 2026: legal minimum at entry, then steps 17, 20 and 23; commission above the step not counted.",
+fr,2-3,2241,2241,month,12,2026,A,base,retpay:fr-1090 carsal:fr-est,,
+fr,5,2259,2259,month,12,2026,A,base,retpay:fr-1090 carsal:fr-est,,
+fr,10,2541,2541,month,12,2026,A,base,retpay:fr-1090 carsal:fr-est,,
+nl,0,14.99,14.99,hour,1976,2025,S,base,minw:nl-hour carsal:nl-cao,The agreement gives sellers the legal minimum plus commission; then national figures for sales staff in shops; 38 hours a week.,
+nl,2-3,16.15,16.15,hour,1976,2025,E,base,carsal:nl-est,,midway between the legal minimum and the median
+nl,5,17.30,17.30,hour,1976,2025,R,base,carsal:nl-cbs,,
+nl,10,19.20,19.20,hour,1976,2025,R,base,carsal:nl-cbs,,
+es,0,1125.87,1125.87,month,16,2026,A,base,carsal:es-pay carsal:es-calc,"Agreement of the trade in cars of Seville, salesperson, with a supplement every four years; commission not counted.",
+es,2-3,1125.87,1125.87,month,16,2026,A,base,carsal:es-pay carsal:es-calc,,
+es,5,1182.16,1182.16,month,16,2026,A,base,carsal:es-pay carsal:es-calc,,
+es,10,1238.46,1238.46,month,16,2026,A,base,carsal:es-pay carsal:es-calc,,
+pt,0,960,960,month,14,2026,E,base,carsal:pt-est,Agreement of the shops of Porto; the agreement of the motor trade was not found.,level of a seller
+pt,2-3,960,960,month,14,2026,E,base,carsal:pt-est,,level of a seller
+pt,5,960,960,month,14,2026,E,base,carsal:pt-est,,level of a seller
+pt,10,1010,1010,month,14,2026,E,base,carsal:pt-est,,level of a senior shop assistant
+br,0,1702.27,2155,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai carsal:br-est,"General floors of retail, from Baturité (Ceará) to Itajaí (Santa Catarina); commission not counted.",
+br,2-3,1702.27,2380,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai carsal:br-est,,
+br,5,1702.27,2380,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai carsal:br-est,,
+br,10,1702.27,2380,month,13,2026,A,base,retpay:br-ceara retpay:br-itajai carsal:br-est,,
+in,0,21251.30,25714.07,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,"Legal minimum in Karnataka, May 2026, sales representative (semi-skilled), then sales executive (highly skilled); zone 3 to zone 1.",
+in,2-3,25714.07,31114.02,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,,
+in,5,25714.07,31114.02,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,,
+in,10,25714.07,31114.02,month,12,2026,S,base,leis:in-kar retpay:in-kar-jobs,,
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026; commission not counted.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,4000,4000,month,12,2026,E,base,hrec:sa-est retpay:sa-sales,"The pay at which a Saudi counts fully in a private firm's quota, raised by the steps of a government scale.",the threshold itself
+sa,2-3,4370,4370,month,12,2026,E,base,hrec:sa-est,,the threshold raised by the steps of class B
+sa,5,4930,4930,month,12,2026,E,base,hrec:sa-est,,the threshold raised by the steps of class B
+sa,10,5850,5850,month,12,2026,E,base,hrec:sa-est,,the threshold raised by the steps of class B
+us,0,15.23,15.23,hour,2080,2025,E,base,carsal:us-est,"National median of sales staff at vehicle dealers, commission included, at five years; the other points from the spread of all sales staff.",the median times the ratio of the lowest tenth
+us,2-3,17.53,17.53,hour,2080,2025,E,base,carsal:us-est,,midway to the median
+us,5,19.83,19.83,hour,2080,2025,R,base,bls:retail-sales-workers,,
+us,10,23.32,23.32,hour,2080,2025,E,base,carsal:us-est,,the median times the ratio above it
+uk,0,24784.50,24784.50,year,,2025,S,base,hosp:uk-nlw-year,"Vehicle and parts salespersons, full-time; at entry the legal minimum of April 2026.",
+uk,2-3,28515,28515,year,,2025,R,base,carsal:uk-ashe,,
+uk,5,32007,32007,year,,2025,R,base,carsal:uk-ashe,,
+uk,10,35256,35256,year,,2025,R,base,carsal:uk-ashe,,

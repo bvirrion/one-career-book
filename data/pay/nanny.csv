@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2256.78,2289.84,month,12,2026,E,base,carpay:fr-pe nannies:fr-est,"Agreement of private households, minimum for 174 hours a month; levels III and IV are assumed for childcare.",levels III and IV of the grid
+fr,2-3,2347.05,2381.43,month,12,2026,E,base,carpay:fr-pe nannies:fr-est,,"the same with the certificate of the branch, 4\,\% more"
+fr,5,2347.05,2381.43,month,12,2026,E,base,carpay:fr-pe nannies:fr-est,,"the same with the certificate of the branch, 4\,\% more"
+fr,10,2347.05,2381.43,month,12,2026,E,base,carpay:fr-pe nannies:fr-est,,"the same with the certificate of the branch, 4\,\% more"
+nl,0,2555,2555,month,12,2026,A,base,carpay:nl-kin nannies:nl-scale,"Agreement of childcare, September 2026, scale 5 of the employed childminder; nannies hired by families have no agreement.",
+nl,2-3,2681,2681,month,12,2026,A,base,carpay:nl-kin nannies:nl-scale,,
+nl,5,2889,2889,month,12,2026,A,base,carpay:nl-kin nannies:nl-scale,,
+nl,10,3261,3261,month,12,2026,A,base,carpay:nl-kin nannies:nl-scale,,
+es,0,1221,1221,month,14,2026,S,base,minw:es-smi carpay:es-dom,"Legal minimum, which applies to household employees; there is no scale by years.",
+es,2-3,1221,1221,month,14,2026,S,base,minw:es-smi carpay:es-dom,,
+es,5,1221,1221,month,14,2026,S,base,minw:es-smi carpay:es-dom,,
+es,10,1221,1221,month,14,2026,S,base,minw:es-smi carpay:es-dom,,
+pt,0,920,920,month,14,2026,S,base,minw:pt-rmmg minw:pt-extra,Legal minimum wage; no agreement for private households was found.,
+pt,2-3,920,920,month,14,2026,S,base,minw:pt-rmmg minw:pt-extra,,
+pt,5,920,920,month,14,2026,S,base,minw:pt-rmmg minw:pt-extra,,
+pt,10,920,920,month,14,2026,S,base,minw:pt-rmmg minw:pt-extra,,
+br,0,1621,2181.63,month,13,2026,S,base,minw:br-sm hairb:br-pr,From the national minimum wage to the regional minimum of Paraná for services.,
+br,2-3,1621,2181.63,month,13,2026,S,base,minw:br-sm hairb:br-pr,,
+br,5,1669.63,2247.08,month,13,2026,E,base,carpay:br-dom-est,,"the same range and one step of 3\,\%"
+br,10,1719.72,2314.49,month,13,2026,E,base,carpay:br-dom-est,,"the same range and two steps of 3\,\%"
+in,0,19319.36,23376.43,month,12,2026,S,base,carpay:in-ayah,"Legal minimum in Karnataka, May 2026, list of unskilled work, which names the child-minder; zone 3 to zone 1.",
+in,2-3,19319.36,23376.43,month,12,2026,S,base,carpay:in-ayah,,
+in,5,21251.30,25714.07,month,12,2026,E,base,homec:in-est,,the semi-skilled rates
+in,10,21251.30,25714.07,month,12,2026,E,base,homec:in-est,,the semi-skilled rates
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026, which private households are not known to follow.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,3000,3000,month,12,2026,E,base,carpay:sa-dom-est hosp:sa-cells,"An upper mark, class A of the government's wages scale; the law leaves household pay to the contract.","class A, step 1"
+sa,2-3,3250,3250,month,12,2026,E,base,carpay:sa-dom-est hosp:sa-cells,,"class A, step 3"
+sa,5,3625,3625,month,12,2026,E,base,carpay:sa-dom-est hosp:sa-cells,,"class A, step 6"
+sa,10,4250,4250,month,12,2026,E,base,carpay:sa-dom-est hosp:sa-cells,,"class A, step 11"
+us,0,16.00,17.00,hour,2080,2026,S,base,minw:us-states carpay:us-ny-dom,"Minimum wage of New York State, outside and inside New York City, which applies to nannies; 2,080 hours a year.",
+us,2-3,17.10,18.17,hour,2080,2026,E,base,nannies:us-est,,raised like grade 5 of the state's own scale
+us,5,18.75,19.92,hour,2080,2026,E,base,nannies:us-est,,raised like grade 5 of the state's own scale
+us,10,19.85,21.09,hour,2080,2026,E,base,nannies:us-est,,raised like grade 5 of the state's own scale
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"Legal minimum for a 37.5-hour week, then towards the pay of an experienced nursery worker.",
+uk,2-3,25750,25750,year,,2026,E,base,nannies:uk-est,,a third of the way
+uk,5,26700,26700,year,,2026,E,base,nannies:uk-est,,two thirds of the way
+uk,10,28000,28000,year,,2026,E,base,nannies:uk-est childc:uk-pay,,the pay of an experienced nursery worker

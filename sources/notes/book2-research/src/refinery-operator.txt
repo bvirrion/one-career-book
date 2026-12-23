@@ -1,0 +1,109 @@
+@title Refinery operator
+@note Codes (not printed): ISCO-08 3134; UK SOC 2020 8113; US SOC 51-8093; CNO-11 3134; ROME H2701.
+@note Scope: oil refineries, field and control room. Chemical plants (53) and offshore platforms (57) have their own chapters.
+@note Pay: FR E INSEE 625A; NL A Zeeland Refinery; ES A Moeve 2023; PT A Petrogal; BR S/E Petrobras; IN S/E BPCL basic; ID S/E Balikpapan refining sector; SA S class D; US E 51-8093; UK E 8113 upper half.
+@img 0.76 | Evening among the columns: the field operator reports to the control room by radio.
+@g The job | Keeps the units running that turn crude oil into petrol, diesel and gas. | refop:fr-job, refop:us-tasks
+@g Route in | A technical diploma, then one or two years as a learner in the refinery. | refop:fr-route, refop:br-route, refop:nl-shift
+@g Licence | None in most countries; Brazil asks for entry in the technicians' register. | refop:br-route, plineop:nl-pb
+@g Pay | PAYLINE | auto
+@g Hours | Shifts round the clock, weekends and holidays included. | refop:fr-cond, refop:nl-shift, refop:es-relief
+@g Status | Employee of an oil company, private or state-owned. | refop:nl-tab, refop:in-bpcl, refop:id-kpi
+@sec The job
+T Crude oil is a mixture. A refinery heats it, splits it by boiling point and rebuilds the parts. The operator looks after one unit of this chain, outside among the pipes or inside at the screens. The work includes: | refop:es-post, refop:us-tasks
+* opening and closing valves; | refop:fr-job, refop:us-tasks
+* reading gauges and checking pressure; | refop:fr-job, refop:us-tasks
+* starting pumps and steering the flow between tanks; | refop:us-tasks
+* taking samples and making simple tests; | refop:fr-job
+* watching over outside firms on the unit; | refop:fr-job
+* seeing that nothing escapes into air, soil or water. | refop:fr-job
+
+P Eyes, ears, nose. | A French job sheet asks for all three. A pump that is about to fail sounds different, and a leak often smells before any meter reacts. | refop:fr-cond
+P Outside and inside. | The field operator walks and climbs, and the console operator directs by radio. The second post usually comes after years in the first. | refop:fr-cond, refop:fr-next, refop:us-tasks
+P Pumps, towers, reactors. | At the Spanish refineries of Moeve the field operator runs pumps, compressors, towers and reactors, and keeps them safe during the whole shift. | refop:es-post
+P Nobody leaves the post. | The process never stops, so a Spanish operator may go home only when the next one has arrived. | refop:es-relief
+P What comes out. | Petrol and diesel are the best known. The state refineries of Indonesia also sell heavy fuel oil, coke and raw materials for the chemical industry. | refop:id-out
+P The big stop. | From time to time a unit is shut, opened and overhauled. For weeks the refinery is full of outside workers, and the operators empty, lock and hand over every pipe. | refop:fr-job, refop:us-tasks
+@people
+@sec A working day
+T This is a possible night shift in the field of a distillation unit. | refop:fr-cond, refop:us-tasks
+P Relief. | The evening team explains in ten minutes what has changed. One pump runs hot, and a tank is being filled until two o'clock. | refop:es-relief, refop:us-tasks
+P The first round. | Overalls, helmet, ear protection, gas detector, torch. The operator climbs the column, checks levels, and listens at each pump. | refop:fr-cond, refop:us-ctx
+P Changing the tank. | The console operator calls: the tank is nearly full. Two valves are opened, one is closed, and both people read the number back to each other. | refop:us-tasks
+P A smell. | Near a flange there is a hint of gas. The detector confirms it. The area is closed off, and the leak is reported and tightened by those who may do it. | refop:fr-cond, refop:fr-job
+P Samples. | At four o'clock small bottles are filled at three points and brought to the laboratory. | refop:fr-job
+P Rain. | It is pouring now. The round is walked all the same, with a hand on the rail. | refop:us-ctx
+P Morning. | A firm arrives to insulate a pipe. The operator shows where, says what is hot, and signs the permit. Then the relief comes through the gate. | refop:fr-job, refop:es-permit
+@sec Routes in
+T Refineries prefer people with a technical diploma, and then teach them their own units. | refop:br-route, refop:in-entry, refop:nl-shift
+@route Chemical plant\\operator | Secondary\\school | Learner\\operator | Technical diploma:\\chemistry, processes | Refinery\\operator | Field\\operator | Console\\operator | The diploma opens the gate; the units are learnt one by one inside it. | refop:fr-route, refop:nl-post, refop:fr-next
+@rt
+France & \loc{Bac pro Procédés de la chimie, de l'eau et des papiers-cartons}, or a BUT in energy & 3 y; 3 y after & lower secondary; baccalaureate for the BUT | refop:fr-route
+Netherlands & \loc{Procesoperator B} (mbo level 3), then learner in the refinery & 3 y + 1--2 y & vmbo or mbo level 2 diploma | plineop:nl-pb, refop:nl-shift
+Spain & \loc{Técnico en Planta Química} & \num{2000} h & end of compulsory school, as for other middle grades | cheop:es-tit, elec:es-title
+Portugal & technical course, then hire as production technician I & \nodata & \nodata | refop:pt-post
+Brazil & technical course (chemistry, oil and gas, mechanics and others), then a public competition & \nodata & register of the technicians' council | refop:br-route
+India & diploma in chemical engineering, then a year of work or apprenticeship & 1 y after the diploma & 60\,\% of marks; age 18 to 25 | refop:in-entry
+Indonesia & vocational secondary school (SMK), refining and petrochemistry & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical diploma & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & hire, then training at the refinery & \nodata & high-school diploma asked by 97\,\% | refop:us-edu
+United Kingdom & process technician apprenticeship (level 3) & 2--3 y & five GCSEs with English and mathematics | cheop:uk-route, refop:uk-app
+
+P The Netherlands: two years to prove it. | A learner gets a contract of at most two years. After the first a better grade is possible, and then come five steps of process operator. | refop:nl-shift, refop:nl-post
+P Brazil: chemistry first. | The state company takes diplomas from 26 technical courses, from aircraft maintenance to welding. The test for operation begins with acids, bases and salts. | refop:br-route, refop:br-exam
+P India: young and qualified. | One state refiner takes people from 18 to 25 with a diploma in chemical engineering and a year of practice. | refop:in-entry
+P Spain: more units, more pay. | A field operator who is certified on several units and signs simple work permits climbs to the next level. | refop:es-post, refop:es-permit
+P France: a diploma from next door. | The job has no school diploma of its own. The usual one is shared with waterworks and paper mills, and another with the makers of medicines and food. | refop:fr-route
+P Portugal: grades instead of titles. | The refiner speaks of technicians for production, in three grades. New people begin in the lowest, and its eight pay steps leave room for many years. | refop:pt-post, refop:pt-tab
+P From one plant to another. | People from chemical plants bring most of the knowledge with them. The certificates for the units have to be earned again. | cheop:es-tit, refop:es-post
+@sec How selective it is, and where to study
+T Refineries are few and hire in small groups, so there is often a test. | refop:in-test, refop:br-route, refop:es-exam
+@st
+France & vocational schools, university institutes of technology & a vocational diploma or, for the BUT, the baccalaureate | refop:fr-route
+Netherlands & mbo colleges and the refineries & right to a place in mbo for those registered by 1 April | elec:nl-toelating, refop:nl-shift
+Spain & vocational centres; the refineries & examination, also for a move up inside the firm | refop:es-exam, elec:es-title
+Portugal & the refiner itself & hire into the first of three grades | refop:pt-post
+Brazil & federal institutes and technical schools & national public competition | refop:br-route
+India & polytechnics, then the state refiners & test of 100 questions in 120 minutes, skill test, medical examination | refop:in-test
+Indonesia & vocational secondary schools; six state refineries & lower-secondary school | indrt:id-smk-3y, refop:id-kpi
+Saudi Arabia & technical colleges & high-school certificate | elec:sa-tvtc-col
+United States & the refineries themselves & high-school diploma | refop:us-edu
+United Kingdom & refineries, with a training provider & one refinery in Cheshire sought apprentices in spring 2026 | refop:uk-app
+
+@sec Pay by experience
+M Three figures come from the agreements of refineries: Zeeland in the Netherlands, Moeve in Spain, with values of 2023, and Petrogal in Portugal. This book assumed the grades for the years (\textsf{A}). Brazil is the guaranteed pay in a notice of the state company in 2023, and India is the basic pay alone of a state refiner (\textsf{S}). Indonesia is the legal minimum for oil refining in the city of Balikpapan, and Saudi Arabia is a public scale. France and the United States are estimates from pay surveys. Britain has no survey of refineries alone, so its figures are the weakest (\textsf{E}). | refop:nl-tab, refop:es-tab, refop:pt-tab, refop:br-petro, refop:in-bpcl, refop:id-bpp, refop:id-kpi, indpay:sa-d, refop:fr-bts, refop:us-oes, refop:uk-ashe
+@pay refinery operators
+P The Netherlands: step by step. | A learner starts at \eur{2589} a month. A control-room operator has \eur{3592} on the first step and \eur{4827} on the last. | refop:nl-tab, refop:nl-post
+P The price of the night. | Work round the clock adds 30\,\% at the same refinery, and the holiday pay and the thirteenth month rise with it. | refop:nl-shift
+P Spain: a slow ramp. | A field operator at level 5 had \eur{24334} in the first year and \eur{41895} from the fourth, before shift pay. | refop:es-tab
+P Portugal: eight steps. | The first grade alone runs from \eur{1199} to \eur{2106} a month. | refop:pt-tab
+P India: only a part. | A new process technician at one state refiner has a basic pay of 26,500 rupees a month. Allowances come on top, and the notice does not give their sum. | refop:in-bpcl
+P Brazil: a floor under the pay. | The state company guarantees new technicians 5,879 reais a month in all, far above the basic pay of 3,446. | refop:br-petro
+P The United States. | Half of the operators earned more than \usd{96710} in 2025. The lowest tenth stayed below \usd{57110}. | refop:us-oes
+@sec Working conditions
+* \textbf{Outdoors.} 87\,\% of US operators are out in all weathers every day. | refop:us-ctx
+* \textbf{Protective clothing.} All of those asked wear it daily. | refop:us-ctx
+* \textbf{Contaminants.} 77\,\% are exposed every day. | refop:us-ctx
+* \textbf{Heat and cold.} 76\,\% meet extremes every day. | refop:us-ctx
+* \textbf{Heights.} 56\,\% are high up every day. | refop:us-ctx
+
+P Danger under control. | Gas, heat and pressure are always there, and 51\,\% say that an error could be extremely serious. Yet US refineries recorded only 0.4 injuries and illnesses per 100 full-time workers in 2024. | refop:us-ctx, indrt:us-inj-refin
+P Shifts. | Three shifts, weekends and holidays are the rule in France. 62\,\% in the US work more than 40 hours a week. | refop:fr-cond, refop:us-ctx
+P On the feet. | Two out of three stand for about half of the shift. The rest is walking, ladders and time at the panel. | refop:us-ctx
+P Machines that steer themselves. | Half of US operators call their work highly automated. What remains is watching, and acting fast when the automatic system gives up. | refop:us-auto
+P The wrong valve. | The two people on the radio repeat every order to each other. With so many similar valves, the habit prevents mistakes. | refop:us-tasks, refop:us-ctx
+P The year in hours. | The Spanish agreement counts \num{1680} hours a year. Those on rotating shifts work nights and holidays within that number, and rest on weekdays. | refop:es-relief
+P Fewer refineries. | The number of US operators should fall a little by 2035. Some \num{2700} places still open each year among \num{32900}. | refop:us-emp
+P What it takes. | Calm, a good memory for pipes, trust in the colleague at the other end of the radio, and no fear of heights. | refop:us-ctx, refop:us-tasks
+@sec Where it leads
+P The console. | After some years outside, many move to the control room and direct the others. | refop:fr-next, refop:nl-post
+P Head operator. | In Zeeland the grade above the control room is the head operator, who earns up to \eur{5550} a month. | refop:nl-tab, refop:nl-post
+P Between field and console. | At the refinery in Zeeland five steps of process operator lie between the learner and the control room. An extra certificate opens a grade in between. | refop:nl-post
+P The next grade. | Portuguese technicians climb from production I to III, and Spanish firms hold competitions for the higher levels. | refop:pt-post, refop:es-exam
+P Out of oil. | The same skills serve in chemical plants, power plants and biofuel plants. In Indonesia a refinery is planned that makes diesel and aviation fuel from used cooking oil. | cheop:es-tit, refop:id-green
+@map Learner\\operator | Refinery\\operator | Console\\operator | Head\\operator | ~Chemical plant\\operator | ~Offshore\\operator | ~Permit and safety\\coordinator | ~Power plant\\operator | 2 y | 6 y | 5 y | 1 y | 1 y | 3 y | 1 y | refinery operators | refop:nl-post, refop:fr-next, cheop:es-tit
+@sec Related careers
+R Chemical plant operator (\cref{ch:chemical-plant-operator}): the same work with other substances, often in smaller plants.
+R Power plant operator (\cref{ch:power-plant-operator}): boilers, turbines and a control room, with electricity at the end.
+R Water treatment operator (\cref{ch:water-treatment-operator}): pumps and tanks again, with living organisms instead of fire.
+R Instrumentation technician (\cref{ch:instrumentation-technician}): keeps the meters and valves of the refinery exact.

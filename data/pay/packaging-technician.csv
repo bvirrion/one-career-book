@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,packtec:fr-est-0 packtec:fr-bts,,"INSEE 2023, unit 625F, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,packtec:fr-est-2-3 packtec:fr-bts,,"INSEE 2023, unit 625F, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,packtec:fr-est-5 packtec:fr-bts,,"INSEE 2023, unit 625F, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,packtec:fr-est-10 packtec:fr-bts,,"INSEE 2023, unit 625F, median band of ages 27--30"
+nl,0,2458,2643,month,13,2026,A,base,packtec:nl-zoet packtec:nl-place,"Confectionery-industry agreement from 1 October 2026, pay per period of four weeks (13 a year) for 36 hours a week, group 5 (packing operator B): starter step to step 0, then a step a year; holiday allowance and shift pay on top.",group 5
+nl,2-3,2914,2968,month,13,2026,A,base,packtec:nl-zoet packtec:nl-place,,"group 5, steps 2 and 3"
+nl,5,3082,3082,month,13,2026,A,base,packtec:nl-zoet packtec:nl-place,,"group 5, step 5"
+nl,10,3196,3196,month,13,2026,A,base,packtec:nl-zoet packtec:nl-place,,"group 5, top step (7)"
+es,0,21733.25,21733.25,year,,2026,A,base,indpay:es-qui-1 indpay:es-qui-def packtec:es-place,"Yearly minimum of the national chemical-industry agreement, 2026: group 2 (watching machines, packing) at entry, group 3 (setting and running machines) after, placing assumed; shift and night pay on top.",group 2
+es,2-3,23561.31,23561.31,year,,2026,A,base,indpay:es-qui-3 indpay:es-qui-def packtec:es-place,,group 3
+es,5,23561.31,23561.31,year,,2026,A,base,indpay:es-qui-3 indpay:es-qui-def packtec:es-place,,group 3
+es,10,23561.31,23561.31,year,,2026,A,base,indpay:es-qui-3 indpay:es-qui-def packtec:es-place,,group 3
+pt,0,936,936,month,14,2026,A,base,indpay:pt-lat packtec:pt-place elec:pt-14,"Dairy agreement 2026: production operator at entry, specialised production operator after two years, placing assumed, in 14 payments.",
+pt,2-3,1020,1020,month,14,2026,A,base,indpay:pt-lat packtec:pt-place elec:pt-14,,
+pt,5,1020,1020,month,14,2026,A,base,indpay:pt-lat packtec:pt-place elec:pt-14,,
+pt,10,1020,1020,month,14,2026,A,base,indpay:pt-lat packtec:pt-place elec:pt-14,,
+br,0,2096.15,2250.04,month,13,2026,S,base,indpay:br-imb-op indpay:br-pr-3 elec:br-13,"From the first pay step of an industrial production worker at the federal company IMBEL to the regional floor of the state of Paraná for industrial production workers, 2026; 13 payments; later points add IMBEL's 3\,\% every five years.",
+br,2-3,2096.15,2250.04,month,13,2026,S,base,indpay:br-imb-op indpay:br-pr-3 indpay:br-imb-step elec:br-13,,
+br,5,2159.03,2317.54,month,13,2026,E,base,packtec:br-est-5 indpay:br-imb-op indpay:br-pr-3 indpay:br-imb-step,,"the entry range raised by one grade of 3\,\%"
+br,10,2223.81,2387.07,month,13,2026,E,base,packtec:br-est-10 indpay:br-imb-op indpay:br-pr-3 indpay:br-imb-step,,"the entry range raised by two grades of 3\,\%"
+in,0,196700,322700,year,,2026,E,base,machop:in-est-0 indpay:in-est-0 indpay:in-beml indpay:in-ida,"From the mean wage per factory worker (2024--25) to the pay of a certified operator at the public company BEML, dearness allowance added.","low: the survey mean; high: BEML's basic pay with its allowance; 3\,\% a year"
+in,2-3,211800,347400,year,,2026,E,base,machop:in-est-2-3 indpay:in-est-2-3 indpay:in-beml indpay:in-ida,,"low: the survey mean; high: BEML's basic pay with its allowance; 3\,\% a year"
+in,5,228000,374000,year,,2026,E,base,machop:in-est-5 indpay:in-est-5 indpay:in-beml indpay:in-ida,,"low: the survey mean; high: BEML's basic pay with its allowance; 3\,\% a year"
+in,10,264400,433600,year,,2026,E,base,machop:in-est-10 indpay:in-est-10 indpay:in-beml indpay:in-ida,,"low: the survey mean; high: BEML's basic pay with its allowance; 3\,\% a year"
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; industrial districts set their own.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician, a group that includes factory workers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,33390,33390,year,,2025,E,base,packtec:us-est-0 packtec:us-oes,,the 10th percentile
+us,2-3,36850,36850,year,,2025,E,base,packtec:us-est-2-3 packtec:us-oes,,the 25th percentile
+us,5,40040,40040,year,,2025,E,base,packtec:us-est-5 packtec:us-oes,,half-way from the 25th percentile to the median
+us,10,43220,43220,year,,2025,E,base,packtec:us-est-10 packtec:us-oes,,the median
+uk,0,26760,26760,year,,2025,E,base,packtec:uk-est-0 packtec:uk-ashe,,the 25th percentile
+uk,2-3,26760,26760,year,,2025,E,base,packtec:uk-est-2-3 packtec:uk-ashe,,the 25th percentile
+uk,5,28010,28010,year,,2025,E,base,packtec:uk-est-5 packtec:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,29260,29260,year,,2025,E,base,packtec:uk-est-10 packtec:uk-ashe,,the median

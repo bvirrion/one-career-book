@@ -1,0 +1,53 @@
+# Ledger --- psychomotor therapist (prefix `pmt`), Book 4, written 2026-12-12
+
+Facts printed in `parts/book4/careers/psychomotor-therapist.tex`. Shared rows cited from `occupational-therapist.md`
+(the same French grid; the nearest post's pay in eight countries), `mental-health-nurse.md` (cao GGZ rules). Pages read
+on 2026-12-12; PDFs read with `pdftotext` from the fetcher's saved copy. The DGES placement lists (Portugal) refuse
+automated reading (timeout): their figures are read from the search engine's copy of the official PDFs.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| ROME-J1412 | ROME job sheet J1412 ``Rééducation en psychomotricité'' (France's occupational directory), as republished by ADEM, the Luxembourg public employment service (PDF of 6 January 2022; the access section is France's) | https://rome.adem.etat.lu/pdf/modified/J1412_ADEM.pdf |
+| FR-FHF-G1G4 | Fédération hospitalière de France, Pôle RHH, ``Note relative au reclassement statutaire des paramédicaux de catégorie A de la FPH'', 4 October 2021 (decrees 2021-1256 to 2021-1259) | https://fhf.fr/sites/default/files/documents/Note%20relative%20au%20reclassement%20statutaire%20des%20param%C3%A9dicaux%20de%20cat%C3%A9gorie%20A%20de%20la%20FPH%20.pdf |
+| FR-ARS-IDF-PSY | Agence régionale de santé Île-de-France, Pôle RHS, ``État des lieux de la démographie: Psychomotricien'', 2024 (data Adeli, sheet of 14 May 2025) | https://www.iledefrance.paps.sante.fr/media/139511/download |
+| FR-PS-TLS | Parcoursup 2026, programme sheet ``D.E Psychomotricien'', Faculté de Santé, Université de Toulouse | https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=26396 |
+| FR-PS-ORL | Parcoursup 2026, programme sheet ``D.E Psychomotricien'', Université d'Orléans | https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=33067 |
+| FR-RNCP-4861 | France Compétences, RNCP record 4861 ``DE -- de psychomotricien'' (inactive since 1 January 2025, replaced by RNCP39924) | https://www.francecompetences.fr/recherche/rncp/4861/ |
+| NL-SK123-PMT | Studiekeuze123, ``Psychomotorische Therapie en Bewegingsagogie'', Windesheim (Zwolle), hbo bachelor, full time | https://www.studiekeuze123.nl/opleidingen/1403-psychomotorische-therapie-en-bewegingsagogie-windesheim-hbo-bachelor/Voltijd |
+| NL-CAO-GGZ | Cao Geestelijke Gezondheidszorg 2025--2026 (1 January 2025 to 31 July 2026), text v02022026 as published by FNV: Bijlage VI salary tables (1 December 2025, 36 hours a week) | https://www.fnv.nl/getmedia/eaac7ec4-fdb8-425e-9f6f-da415ba034d7/1089-geestelijke-gezondheidszorg-ggz-cao-2025-2026-v02022026.pdf?ext=.pdf |
+| PT-DGES-FMH25 | DGES, Concurso Nacional de Acesso 2025, placement statistics, Universidade de Lisboa -- Faculdade de Motricidade Humana, Reabilitação Psicomotora, phases 1 and 2 (read through the search engine's copy) | https://www.dges.gov.pt/guias/pdfs/statce/col25f1/ec25_15109841.pdf |
+| PT-DGES-UEV25 | DGES, Concurso Nacional de Acesso 2025, placement statistics, Universidade de Évora, Reabilitação Psicomotora, phases 1 and 2 (read through the search engine's copy) | https://www.dges.gov.pt/guias/pdfs/statce/col25f1/ec25_06059841.pdf |
+| BR-L13794 | Presidência da República, Lei n.º 13.794, de 3 de janeiro de 2019 (regulates the profession of psicomotricista) | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13794.htm |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| pmt:all-codes | Codes: ROME J1412 Rééducation en psychomotricité; ISCO-08 2269 (health professionals not elsewhere classified); no O*NET occupation (not printed) | J1412 | code | ROME-J1412 | 2026-12-12 |
+| pmt:fr-def | France: sets up body-based therapies to restore balance and harmony with the body, for people with psychomotor or neuromotor disorders (body-schema disturbances, tics, inhibitions), on medical prescription or at the person's request; may run a practice | rule | text | ROME-J1412 | 2026-12-12 |
+| pmt:fr-acts | France, activities: assess the patient's environment and difficulties; give psychomotor tests and analyse them; draw up the therapy plan and share it with the patient and the doctor; end-of-treatment assessment and exchanges with the doctor or the teacher; medical-administrative records | list | text | ROME-J1412 | 2026-12-12 |
+| pmt:fr-media | France, therapeutic media: rhythmic activities (gymnastics, dance), art therapy, circus arts, horse-assisted therapy, martial arts (tai chi), hydrotherapy, music therapy, therapeutic relaxation; publics from infants and pregnant women to older people, psychiatric patients, people with addiction or disability, schools | list | text | ROME-J1412 | 2026-12-12 |
+| pmt:fr-access | France: the job needs the state diploma (Diplôme d'État de psychomotricien); further training may be required; vaccinations of the public health code required | rule | text | ROME-J1412 | 2026-12-12 |
+| pmt:fr-where | France: hospitals, specialised centres, associations, private practice; in contact with doctors, psychologists, physiotherapists, speech therapists, educators | list | text | ROME-J1412 | 2026-12-12 |
+| pmt:fr-g1 | French public hospitals: psychomotriciens are on grids G1 and G2 with nurses in general care, radiographers, occupational therapists, orthoptists and podiatrists; the rehabilitation corps has two grades, a classe normale of eleven steps and a classe supérieure (decree 2021-1256, art. 41 and 46) | 1; 2; 11 | grid; grid; steps | FR-FHF-G1G4 | 2026-12-12 |
+| pmt:fr-count | France, 2024 (Adeli): psychomotricians in activity; liberal or mixed; salaried only | 15621; 5205; 10416 | persons | FR-ARS-IDF-PSY | 2026-12-12 |
+| pmt:fr-share | France, 2024: share liberal or mixed; share salaried only; growth of the number 2014--2024; density per 100,000 inhabitants | 33; 67; 73; 23.6 | percent; percent; percent; per 100,000 | FR-ARS-IDF-PSY | 2026-12-12 |
+| pmt:fr-age | France, 2024: average age; share under 35; share 60 and over | 37.3; 48.0; 2.3 | years; percent; percent | FR-ARS-IDF-PSY | 2026-12-12 |
+| pmt:fr-idf | Île-de-France, 2024: psychomotricians; share of France; density per 100,000 inhabitants | 4176; 26.7; 34.7 | persons; percent; per 100,000 | FR-ARS-IDF-PSY | 2026-12-12 |
+| pmt:fr-tls | Toulouse (Faculté de Santé), D.E Psychomotricien: places 2026; confirmed wishes 2026; candidates 2025; admitted 2025; candidates ranked 2025; written file then an interview for the first 200 files (15 minutes' preparation on a short text, 15 minutes before a jury); tuition 2025/2026 a year (none for grant holders); file fee; general baccalauréat among those admitted | 50; 1417; 1396; 49; 156; 200; 1376; 80; 96 | places; wishes; candidates; admitted; ranked; files; EUR; EUR; percent | FR-PS-TLS | 2026-12-12 |
+| pmt:fr-orl | Orléans, D.E Psychomotricien: places 2026; confirmed wishes 2026; candidates 2025; admitted 2025; ranked 2025; file criteria weights: school results 20, work methods 15, interpersonal skills 10, motivation 40, engagement 15; registration fee plus CVEC; general baccalauréat among those admitted | 22; 1592; 1674; 27; 619; 178; 105; 93 | places; wishes; candidates; admitted; ranked; EUR; EUR; percent | FR-PS-ORL | 2026-12-12 |
+| pmt:nl-win | Netherlands, Windesheim (Zwolle), psychomotor therapy and movement education, hbo bachelor: 240 ECTS; numerus fixus of 120 places (applications by 15 January 2027); first-years; to the second year; diploma within 5 years; physical or medical aptitude requirement | 240; 120; 117; 87; 51 | ECTS; places; students; percent; percent | NL-SK123-PMT | 2026-12-12 |
+| pmt:nl-win-jobs | Same, graduates about 1.5 years after: months to a substantial job; permanent contract; work in the field; at the right level; estimated starting gross a month (all hbo bachelors 2,773); statutory tuition 2026/2027 | 3; 35; 100; 94; 2745; 2694 | months; percent; percent; percent; EUR; EUR | NL-SK123-PMT | 2026-12-12 |
+| pmt:nl-ggz-55 | Cao GGZ, functiegroep 55, from 1 December 2025 (36 hours a week), merged scale: steps 1, 4, 6, 11 and 12 (top) | 3883; 4412; 4579; 5047; 5140 | EUR a month | NL-CAO-GGZ | 2026-12-12 |
+| pmt:nl-est-0 | Estimate, Netherlands entry: functiegroep 55 of the cao GGZ assumed (the hospital agreement's group for hbo therapists, occth:nl-fwg55), step 1 x 1.03 (July 2026, mhn:nl-ggz-rules) = 3883 x 1.03 | 3999.49 | EUR a month | NL-CAO-GGZ | 2026-12-12 |
+| pmt:nl-est-2-3 | Estimate, Netherlands 3 years: same group, one step a year, step 4 x 1.03 = 4412 x 1.03 | 4544.36 | EUR a month | NL-CAO-GGZ | 2026-12-12 |
+| pmt:nl-est-5 | Estimate, Netherlands 5 years: step 6 x 1.03 = 4579 x 1.03 | 4716.37 | EUR a month | NL-CAO-GGZ | 2026-12-12 |
+| pmt:nl-est-10 | Estimate, Netherlands 10 years: step 11 x 1.03 = 5047 x 1.03 | 5198.41 | EUR a month | NL-CAO-GGZ | 2026-12-12 |
+| pmt:pt-fmh | Portugal, Universidade de Lisboa, Faculdade de Motricidade Humana, Reabilitação Psicomotora, national access 2025: mark of the last placed candidate, general quota, phase 1; phase 2 (out of 200) | 147.0; 143.0 | points | PT-DGES-FMH25 | 2026-12-12 |
+| pmt:pt-uev | Portugal, Universidade de Évora, Reabilitação Psicomotora, national access 2025: mark of the last placed candidate, general quota, phase 1; phase 2 (out of 200) | 127.8; 123.8 | points | PT-DGES-UEV25 | 2026-12-12 |
+| pmt:br-law | Brazil, Lei 13.794/2019: regulates the profession; the title belongs to holders of a degree in psychomotricity, of a postgraduate degree in health or education with a specialisation in psychomotricity obtained within 48 months of the law, to those who practised before the law, and to holders of a revalidated foreign diploma; the articles creating federal and regional councils were vetoed | 2019; 48 | year; months | BR-L13794 | 2026-12-12 |
+| pmt:br-acts | Brazil, same law, art. 3: education, re-education and psychomotor therapy; teaching in psychomotricity courses; research; planning and evaluating clinical work and psychomotor opinions in rehabilitation clinics or school support services; audit and consultancy | list | text | BR-L13794 | 2026-12-12 |
+| pmt:fr-de | France: Diplôme d'État de psychomotricien, three years of preparation (arrêté of 7 April 1998, as amended), RNCP level 5 in the old record (replaced by RNCP39924) | 3 | years | FR-RNCP-4861 | 2026-12-12 |
+| pmt:fr-skills | France, core knowledge listed for the job: international classification of impairments, child-awakening techniques, neurophysiology, degenerative diseases, psychiatric disorders, developmental psychology, psychopathology, relaxation techniques, body-expression techniques, teaching techniques, report writing | list | text | ROME-J1412 | 2026-12-12 |

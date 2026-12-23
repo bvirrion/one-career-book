@@ -1,0 +1,32 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic casd:fr-pay,"Casinos agreement, April 2026: croupier, from beginner to first category; the legal minimum at entry.",
+fr,2-3,1897.35,1916,month,12,2026,A,base,casd:fr-pay,,
+fr,5,1916,2031,month,12,2026,E,base,casd:fr-pay,,"second or first category, a step chosen by this book"
+fr,10,2031,2176,month,12,2026,E,base,casd:fr-pay,,"first category or deputy head of table, a step chosen by this book"
+nl,0,2876.04,2876.04,month,12,2026,A,base,casd:nl-pay,"Agreement of Holland Casino, January 2026, 36 hours: scale 6, without the 20\,\% shift allowance, holiday pay and tips.",
+nl,2-3,3148.27,3148.27,month,12,2026,E,base,casd:nl-pay,,"step 3 of the scale, one step a year"
+nl,5,3556.84,3556.84,month,12,2026,E,base,casd:nl-pay,,"step 6 of the scale"
+nl,10,4237.50,4237.50,month,12,2026,E,base,casd:nl-pay,,"step 11 of the scale"
+es,0,17450.98,17450.98,year,,2026,A,base,casd:es-pay,"Company agreement of Casino Gran Madrid, 2026: croupier of third to first class, tips not included.",
+es,2-3,17450.98,20548.13,year,,2026,A,base,casd:es-pay casd:es-steps,,
+es,5,20548.13,20548.13,year,,2026,E,base,casd:es-pay casd:es-steps,,"second class, a step chosen by this book"
+es,10,23486.99,23486.99,year,,2026,E,base,casd:es-pay casd:es-steps,,"first class, a step chosen by this book"
+pt,0,920,920,month,14,2026,S,base,minw:pt-rmmg casd:pt-est,"No current casino scale could be read: legal minimum, then the cash staff of hotels.",
+pt,2-3,975,1078,month,14,2026,E,base,casd:pt-est,,cashier in the hotels agreement
+pt,5,975,1078,month,14,2026,E,base,casd:pt-est,,same method
+pt,10,1026,1156,month,14,2026,E,base,casd:pt-est,,treasurer in the hotels agreement
+br,none,,,,,,,,casd:br-ban,,
+in,0,22411,22411,month,12,2025,E,base,tourg:in-est hosp:in-delhi,"Casinos exist in few places, such as Goa; no published figure for the job.",Delhi's legal minimum wage for skilled workers
+in,2-3,22411,22411,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,same method
+in,5,24356,24356,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,Delhi's legal minimum wage for supervisory staff and graduates
+in,10,24356,24356,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,same method
+id,none,,,,,,,,casd:id-ban,,
+sa,none,,,,,,,,casd:sa-ban,,
+us,0,24960,24960,year,,2025,E,base,casd:us-est bls:gaming-services-occupations hosp:us-years,"National wages of gambling services workers, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,31280,31280,year,,2025,E,base,casd:us-est bls:gaming-services-occupations hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,37460,37460,year,,2025,E,base,casd:us-est bls:gaming-services-occupations hosp:us-years,,the median annual wage
+us,10,40250,40250,year,,2025,E,base,casd:us-est bls:gaming-services-occupations hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; then leisure assistants in the national survey.",
+uk,2-3,25570,25570,year,,2025,E,base,casd:uk-est hosp:uk-trade,,halfway from the legal minimum to the 5-year figure
+uk,5,26350,26350,year,,2025,E,base,casd:uk-est hosp:uk-trade,,the full-time median of leisure assistants times the ratio of ages 22--29
+uk,10,27990,27990,year,,2025,E,base,casd:uk-est hosp:uk-trade,,the same with the ratio of ages 30--39

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1907.42,1907.42,month,12,2026,A,base,farri:fr-sdlm,"Agreement IDCC 1404, which names the farrier and the confirmed farrier; employees only.",
+fr,2-3,1907.42,2020.06,month,12,2026,A,base,farri:fr-sdlm,,
+fr,5,2020.06,2020.06,month,12,2026,E,base,farri:fr-est-5 farri:fr-sdlm,,lowest step of the confirmed farrier assumed
+fr,10,2297.75,2297.75,month,12,2026,E,base,farri:fr-est-10 farri:fr-sdlm,,highest step of the confirmed farrier assumed
+nl,0,2857,2857,month,12,2026,E,base,farri:nl-est-0 indpay:nl-mt-c,"Metal and engineering agreement, holiday allowance left out.","group C, start, assumed"
+nl,2-3,2973,2973,month,12,2026,E,base,farri:nl-est-2-3 indpay:nl-mt-d,,"group D, 2 years, assumed"
+nl,5,3053,3053,month,12,2026,E,base,farri:nl-est-5 indpay:nl-mt-d,,"group D, 5 years, assumed"
+nl,10,3411,3411,month,12,2026,E,base,farri:nl-est-10 indpay:nl-mt-e,,"group E, top step, assumed"
+es,0,20687.47,20687.47,year,,2026,E,base,farri:es-est-0 indpay:es-met-g4,Metal agreement of Madrid.,group 7 assumed
+es,2-3,22030.78,22030.78,year,,2026,E,base,farri:es-est-2-3 indpay:es-met-g4,,group 6 assumed
+es,5,22263.68,22263.68,year,,2026,E,base,farri:es-est-5 indpay:es-met-g4,,group 5 assumed
+es,10,23930.65,23930.65,year,,2026,E,base,farri:es-est-10 indpay:es-met-g4,,group 4 assumed
+pt,0,975,975,month,14,2026,E,base,farri:pt-est-0 stabh:pt-eq,"Farm agreement of Baixo Alentejo, posts with horses; 14 payments.",horse keeper and breaker assumed
+pt,2-3,1023,1023,month,14,2026,E,base,farri:pt-est-2-3 stabh:pt-eq,,technician in horse management assumed
+pt,5,1032.5,1032.5,month,14,2026,E,base,farri:pt-est-5 stabh:pt-eq,,the same with one supplement
+pt,10,1042,1042,month,14,2026,E,base,farri:pt-est-10 stabh:pt-eq,,the same with two supplements
+br,0,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,Regional minimum of Rio Grande do Sul for employees of riding establishments.,
+br,2-3,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,,
+br,5,2443,2972,month,13,2026,E,base,farri:br-est-5 farmp:br-cna,,from the mean of the self-employed in agribusiness to that of employees
+br,10,2972,2972,month,13,2026,E,base,farri:br-est-10 farmp:br-cna,,mean of employees in agribusiness
+in,0,12896,15262,month,12,2026,E,base,farri:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",semi-skilled class assumed
+in,2-3,12896,15262,month,12,2026,E,base,farri:in-est-2-3 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,farri:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,13988,16562,month,12,2026,E,base,farri:in-est-10 farmp:in-month minw:in-agri,,skilled class assumed
+id,0,2500000,2500000,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the district of Sukoharjo, first year of work.",
+id,2-3,2578750,2578750,month,12,2026,E,base,farri:id-est-2-3 farri:id-skh,,minimum of the district times the seniority of the civil service
+id,5,2660000,2660000,month,12,2026,E,base,farri:id-est-5 farri:id-skh,,minimum of the district times the seniority of the civil service
+id,10,2919250,2919250,month,12,2026,E,base,farri:id-est-10 farri:id-skh,,minimum of the district times the seniority of the civil service
+sa,0,4280,4280,month,12,2026,E,base,farri:sa-est-0 indpay:sa-c farmp:sa-crf,"Pay table of government wage earners, craftsmen; for Saudi nationals only.",class C assumed
+sa,2-3,4690,4690,month,12,2026,E,base,farri:sa-est-2-3 indpay:sa-c,,class C after 2 years assumed
+sa,5,5305,5305,month,12,2026,E,base,farri:sa-est-5 indpay:sa-c,,class C after 5 years assumed
+sa,10,7600,7600,month,12,2026,E,base,farri:sa-est-10 indpay:sa-d,,class D after 10 years assumed
+us,0,29820,29820,year,,2025,E,base,farri:us-est-0 farmp:us-w3,"Animal caretakers, one seasonal job order, animal trainers.",25th percentile of animal caretakers
+us,2-3,31470.4,31470.4,year,,2025,E,base,farri:us-est-2-3 farri:us-h2b,,job order asking for one year of experience
+us,5,39990,39990,year,,2025,E,base,farri:us-est-5 farmp:us-w3,,median of animal trainers
+us,10,53580,53580,year,,2025,E,base,farri:us-est-10 farmp:us-w3,,75th percentile of animal trainers
+uk,0,25775.88,25775.88,year,,2026,S,base,minw:uk-nlw cropf:uk-basis,Legal minimum for 39 hours a week at the start; then the occupational map.,
+uk,2-3,25775.88,36687,year,,2026,E,base,farri:uk-est-2-3 farri:uk-map cropf:uk-basis,,from the legal minimum to the median of the group of smiths
+uk,5,36687,36687,year,,2026,E,base,farri:uk-est-5 farri:uk-map,,median of the group of smiths
+uk,10,36687,36687,year,,2026,E,base,farri:uk-est-10 farri:uk-map,,median of the group of smiths

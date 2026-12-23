@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1944.50,1944.50,month,12,2026,S,base,optom:fr-grid occth:fr-dur occth:fr-s1 occth:fr-point,"Public hospitals, rehabilitation and medico-technical category A (orthoptists on grid G1), steps 1/3/4/6, no promotion.",
+fr,2-3,2200.48,2200.48,month,12,2026,S,base,occth:fr-dur occth:fr-s3,,
+fr,5,2303.86,2303.86,month,12,2026,S,base,occth:fr-dur occth:fr-s4,,
+fr,10,2550.00,2550.00,month,12,2026,S,base,occth:fr-dur occth:fr-s6,,
+nl,0,3903,3903,month,12,2026,E,base,orthp:nl-est-0 physio:nl-fwg55 nurse:nl-periodiek,"Hospital agreement, group 55 assumed (the physiotherapist's group; no source places the orthoptist), one step a year, August 2026; holiday and year-end payments excluded.",group 55 assumed; one step a year
+nl,2-3,4444,4444,month,12,2026,E,base,orthp:nl-est-2-3 physio:nl-fwg55,,same group and path
+nl,5,4824,4824,month,12,2026,E,base,orthp:nl-est-5 physio:nl-fwg55,,same group and path
+nl,10,5313,5313,month,12,2026,E,base,orthp:nl-est-10 physio:nl-fwg55,,same group and path
+es,0,34603.10,34603.10,year,,2026,S,base,optom:es-ib-entry,"No orthoptist profession: the Balearic Islands health service's optician-optometrist (A2), the nearest regulated post, 14 payments, 2026, with automatic three-yearly increments.",
+es,2-3,35200,35200,year,,2026,S,base,optom:es-est-2-3,,
+es,5,35200,35200,year,,2026,S,base,optom:es-est-5,,
+es,10,36400,36400,year,,2026,S,base,optom:es-est-10,,
+pt,0,1446.51,1446.51,month,14,2026,S,base,prosor:pt-tsdt occth:pt-levels occth:pt-tru-15 occth:pt-14 occth:pt-appraisal,"Public career of diagnosis and therapy technicians (orthoptists are one of its professions), first position, 14 payments; later positions follow performance appraisal.",
+pt,2-3,1446.51,1446.51,month,14,2026,S,base,occth:pt-levels occth:pt-pos1 occth:pt-tru-15 occth:pt-14,,
+pt,5,20300,20300,year,,2026,E,base,occth:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,23200,23200,year,,2026,E,base,occth:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,5215.39,5215.39,month,13,2026,S,base,occth:br-pcctae-cargos occth:br-pcctae-e occth:br-pcctae-step occth:br-13,"Federal universities' career of technical and administrative staff (PCCTAE): the orthoptist post, class E, one step a year, base pay from April 2026, 13 payments.",
+br,2-3,5883.55,5883.55,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step,,
+br,5,6375.89,6375.89,month,13,2026,S,base,occth:br-pcctae-e,,
+br,10,7794.61,7794.61,month,13,2026,S,base,occth:br-pcctae-e,,
+in,0,35400,35400,month,12,2025,S,base,orthp:in-post occth:in-cells occth:in-incr,"No orthoptist post found: the ophthalmic technician grade I of AIIMS New Delhi (B.Sc. in ophthalmic techniques), pay level 6, cells 1/4/6/11, the nearest regulated post.",
+in,2-3,38700,38700,month,12,2025,S,base,occth:in-cells occth:in-incr,,
+in,5,41100,41100,month,12,2025,S,base,occth:in-cells,,
+in,10,47600,47600,month,12,2025,S,base,occth:in-cells,,
+id,0,2485900,2485900,month,12,2024,S,base,optom:id-post occth:id-grade occth:id-2c,"No orthoptist post: the refractionist-optician's civil-service grade II/c (Diploma III), the nearest regulated eye-care post, no promotion.",
+id,2-3,2564200,2564200,month,12,2024,S,base,occth:id-2c,,
+id,5,2645000,2645000,month,12,2024,S,base,occth:id-2c,,
+id,10,2902800,2902800,month,12,2024,S,base,occth:id-2c,,
+sa,0,7130,7130,month,12,2025,S,base,occth:sa-spec-1,"No orthoptist post found: the health-jobs scale of 2011, specialist (bachelor's), level 1, steps 1 and 4, the nearest regulated post.",
+sa,2-3,8360,8360,month,12,2025,S,base,occth:sa-spec-4,,
+sa,5,111000,111000,year,,2025,E,base,occth:sa-est-5,,"along the scale, promoted at the earliest date the rules allow"
+sa,10,138000,138000,year,,2025,E,base,occth:sa-est-10,,same path
+us,0,55882,55882,year,,2026,S,base,orthp:us-opht orthp:us-gs8,"No federal orthoptist post found: the Veterans Affairs health technician (ophthalmology), full-performance GS-8, outside the high-cost areas (2026), the nearest regulated post; within-grade steps.",
+us,2-3,61469,61469,year,,2026,S,base,orthp:us-gs8,,
+us,5,63332,63332,year,,2026,S,base,orthp:us-gs8,,
+us,10,67057,67057,year,,2026,S,base,orthp:us-gs8,,
+uk,0,32073,32073,year,,2026,S,base,orthp:uk-hc occth:uk-b5,"NHS England band 5, April 2026, the usual first band of orthoptists, no move to band 6.",
+uk,2-3,34592,34592,year,,2026,S,base,occth:uk-b5,,
+uk,5,39043,39043,year,,2026,S,base,occth:uk-b5,,
+uk,10,39043,39043,year,,2026,S,base,occth:uk-b5,,

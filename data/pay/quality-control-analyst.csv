@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,25000,30000,year,,2026,G,base,qca:fr-g,"Recruiter's guide, quality control technician in life sciences, fixed gross pay.",
+fr,2-3,30000,35000,year,,2026,G,base,qca:fr-g,,
+fr,5,35000,38000,year,,2026,G,base,qca:fr-g,,
+fr,10,38000,42000,year,,2026,G,base,qca:fr-g,,
+nl,0,3781,3914.37,month,12,2026,A,base,chemt:nl-lanx chemt:nl-inv,"Laboratory analyst in two chemical companies' agreements; from 5 years, analyst (low) and senior analyst (high) in one of them.",
+nl,2-3,4111,4290.78,month,12,2026,E,base,chemt:nl-est-2-3,,a quarter of the way up the scale
+nl,5,4441,4918,month,12,2026,E,base,qca:nl-est-5,,middle of the analyst and senior analyst scales
+nl,10,5101,5680,month,12,2026,E,base,qca:nl-est-10,,"top of the two scales, assumed reached"
+es,0,26201.81,26201.81,year,,2026,A,base,ltec:es-g4 scipay:es-quim-lab,"Chemical-industry agreement, guaranteed pay: group 4 (analyses under supervision), then groups 5 and 6.",
+es,2-3,26201.81,26280.24,year,,2026,A,base,ltec:es-g4 ltec:es-g4-sen,,
+es,5,29856.97,29856.97,year,,2026,E,base,qca:es-est-5,,"group 5, a move up assumed"
+es,10,34935.76,34935.76,year,,2026,E,base,qca:es-est-10,,"group 6, a second move up assumed"
+pt,0,1120,1120,month,14,2024,A,base,indph:pt-apifarma elec:pt-14,"Pharmaceutical-industry agreement 2024, monthly minimum: chemical analyst, then specialist technician; 14 payments.",
+pt,2-3,1120,1120,month,14,2024,A,base,indph:pt-apifarma elec:pt-14,,
+pt,5,1120,1402,month,14,2024,E,base,qca:pt-est-5 elec:pt-14,,"chemical analyst (low), specialist technician (high)"
+pt,10,1402,1402,month,14,2024,E,base,qca:pt-est-10 elec:pt-14,,"specialist technician, a move up assumed"
+br,0,7710.83,8082.63,month,13,2026,E,base,scipay:br-tecbio qca:br-qa occth:br-13,"No scale of the job found: graduate staff of the federal biomedical research institutes, with the performance bonus (80 to 100 points); 13 payments.",graduate scale of a public biomedical institute assumed
+br,2-3,7958.35,8475.01,month,13,2026,E,base,scipay:br-tecbio qca:br-qa occth:br-13,,graduate scale of a public biomedical institute assumed
+br,5,8477.64,8886.44,month,13,2026,E,base,scipay:br-tecbio qca:br-qa occth:br-13,,graduate scale of a public biomedical institute assumed
+br,10,9928.86,10407.66,month,13,2026,E,base,scipay:br-tecbio qca:br-qa occth:br-13,,graduate scale of a public biomedical institute assumed
+in,0,44900,44900,month,12,2026,S,base,scipay:in-l7 qca:in-nib occth:in-incr,"Junior scientist of the national institute testing biological medicines, pay level 7, one step a year, basic pay without allowances.",
+in,2-3,47600,49000,month,12,2026,S,base,scipay:in-l7 qca:in-nib occth:in-incr,,
+in,5,52000,52000,month,12,2026,S,base,scipay:in-l7 qca:in-nib occth:in-incr,,
+in,10,60400,60400,month,12,2026,S,base,scipay:in-l7 qca:in-nib occth:in-incr,,
+id,0,5730000,5730000,month,12,2026,E,base,qca:id-est-0 indpay:id-est-0 minw:id-ump,"No published pay found: the Jakarta minimum wage of 2026, raised by the steps of the civil service; a graduate probably earns more.",the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,qca:id-est-2-3 indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,qca:id-est-5 indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,qca:id-est-10 indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,7010,7010,month,12,2024,E,base,qca:sa-est-0 scipay:sa-g7,"No published pay found: general civil-service scale, grade 7, one step a year, basic pay.",grade 7 of the general scale assumed for a science graduate
+sa,2-3,7740,8105,month,12,2024,E,base,qca:sa-est-2-3 scipay:sa-g7,,grade 7 of the general scale assumed for a science graduate
+sa,5,8835,8835,month,12,2024,E,base,qca:sa-est-5 scipay:sa-g7,,grade 7 of the general scale assumed for a science graduate
+sa,10,10660,10660,month,12,2024,E,base,qca:sa-est-10 scipay:sa-g7,,grade 7 of the general scale assumed for a science graduate
+us,0,39000,39000,year,,2025,E,base,qca:us-est-0 scipay:us-194099,"Percentiles of a wider group of science technicians, mapped to experience.",10th percentile
+us,2-3,44820,44820,year,,2025,E,base,qca:us-est-2-3 scipay:us-194099,,between the 10th percentile and the median
+us,5,50640,50640,year,,2025,E,base,qca:us-est-5 scipay:us-194099,,between the 10th percentile and the median
+us,10,62280,62280,year,,2025,E,base,qca:us-est-10 scipay:us-194099,,median
+uk,0,25000,25000,year,,2026,G,base,qca:uk-ncs,"Careers service, starter pay; then quality assurance technicians, national quartiles mapped to experience.",
+uk,2-3,31118,31118,year,,2025,E,base,qca:uk-est-2-3,,between the lower quartile and the median
+uk,5,33974,33974,year,,2025,E,base,qca:uk-est-5,,median
+uk,10,38179,38179,year,,2025,E,base,qca:uk-est-10,,between the median and the upper quartile

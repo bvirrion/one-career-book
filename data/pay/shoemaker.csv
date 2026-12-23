@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,shoe:fr-est-0 shoe:fr-bts,,"INSEE 2023, unit 635A, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,shoe:fr-est-2-3 shoe:fr-bts,,"INSEE 2023, unit 635A, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,shoe:fr-est-5 shoe:fr-bts,,"INSEE 2023, unit 635A, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,shoe:fr-est-10 shoe:fr-bts,,"INSEE 2023, unit 635A, median band of ages 27--30"
+nl,0,2527.63,2527.63,month,12,2026,A,base,shoe:nl-3 shoe:nl-place,"Shoe trade and orthopaedic shoemaking agreement, April 2026, scale 3, a step a year to the seventh; scale assumed; holiday allowance on top.",scale 3
+nl,2-3,2717.0,2768.05,month,12,2026,A,base,shoe:nl-3 shoe:nl-place,,scale 3
+nl,5,2871.79,2871.79,month,12,2026,A,base,shoe:nl-3 shoe:nl-place,,scale 3
+nl,10,2977.17,2977.17,month,12,2026,A,base,shoe:nl-3 shoe:nl-place,,"scale 3, top step"
+es,0,17685.5,17685.5,year,,2026,A,base,shoe:es-lev shoe:es-place,"National footwear agreement, 2026, yearly pay in manufacture, levels 2 to 5; the levels are assumed.",level 2
+es,2-3,17955.28,17955.28,year,,2026,A,base,shoe:es-lev shoe:es-place,,level 3
+es,5,18614.23,18614.23,year,,2026,A,base,shoe:es-lev shoe:es-place,,level 4
+es,10,19273.17,19273.17,year,,2026,A,base,shoe:es-lev shoe:es-place,,level 5
+pt,0,925,925,month,14,2026,A,base,indpay:pt-shoe elec:pt-14 shoe:pt-place,"Footwear agreement, March 2026, production pay, degrees VII, V, IV and III; the degrees are assumed; 14 payments.",degree VII
+pt,2-3,935,935,month,14,2026,A,base,indpay:pt-shoe elec:pt-14 shoe:pt-place,,degree V
+pt,5,945,945,month,14,2026,A,base,indpay:pt-shoe elec:pt-14 shoe:pt-place,,degree IV
+pt,10,1000,1000,month,14,2026,A,base,indpay:pt-shoe elec:pt-14 shoe:pt-place,,degree III
+br,0,1928.15,1928.15,month,13,2026,S,base,shoe:br-rs shoe:br-rs elec:br-13,"Wage floor set by law in Rio Grande do Sul, May 2026, for the clothing and footwear industries; 13 payments.",
+br,2-3,1928.15,1928.15,month,13,2026,S,base,shoe:br-rs shoe:br-rs indpay:br-imb-step elec:br-13,,
+br,5,1985.99,1985.99,month,13,2026,E,base,shoe:br-est-5 shoe:br-rs shoe:br-rs indpay:br-imb-step,,"the entry range raised by one grade of 3\,\%"
+br,10,2045.57,2045.57,month,13,2026,E,base,shoe:br-est-10 shoe:br-rs shoe:br-rs indpay:br-imb-step,,"the entry range raised by two grades of 3\,\%"
+in,0,196700,196700,year,,2024,E,base,indpay:in-est-0 indpay:in-asi,"Mean wage per factory worker of the Annual Survey of Industries 2024--25, taken as the pay after five years.","the survey mean moved by 3\,\% a year of service"
+in,2-3,211800,211800,year,,2024,E,base,indpay:in-est-2-3 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,5,228000,228000,year,,2024,E,base,indpay:in-est-5 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,10,264400,264400,year,,2024,E,base,indpay:in-est-10 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+id,0,3707534,3707534,month,12,2026,S,base,indpay:id-jt-shoe,"The 2026 minimum wage of the footwear industry in the city of Semarang, Central Java.",
+id,2-3,3824000.0,3824000.0,month,12,2026,E,base,shoe:id-est-2-3 indpay:id-jt-shoe indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,3945000.0,3945000.0,month,12,2026,E,base,shoe:id-est-5 indpay:id-jt-shoe indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,4329000.0,4329000.0,month,12,2026,E,base,shoe:id-est-10 indpay:id-jt-shoe indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3560,3560,month,12,2026,S,base,indpay:sa-b indpay:sa-def,"Basic pay of a Saudi government wage earner of class B (craftsmen, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3890,4055,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,5,4385,4385,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,10,5210,5210,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+us,0,26560,26560,year,,2025,E,base,shoe:us-est-0 shoe:us-oes,,the 10th percentile
+us,2-3,29090,29090,year,,2025,E,base,shoe:us-est-2-3 shoe:us-oes,,the 25th percentile
+us,5,32370,32370,year,,2025,E,base,shoe:us-est-5 shoe:us-oes,,half-way from the 25th percentile to the median
+us,10,35650,35650,year,,2025,E,base,shoe:us-est-10 shoe:us-oes,,the median
+uk,0,24780,24780,year,,2026,E,base,shoe:uk-est-0 indpay:uk-floor,,the legal minimum for a full-time year
+uk,2-3,24780,24780,year,,2026,E,base,shoe:uk-est-0 indpay:uk-floor,,the legal minimum for a full-time year
+uk,5,25340,25340,year,,2025,E,base,shoe:uk-est-5 shoe:uk-ashe,,the median
+uk,10,25340,27830,year,,2025,E,base,shoe:uk-est-10 shoe:uk-ashe,,"the median to the 60th percentile, the highest published"

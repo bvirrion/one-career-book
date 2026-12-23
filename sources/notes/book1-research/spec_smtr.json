@@ -1,0 +1,9 @@
+{"slug": "smart-meter-installer", "p": "smtr",
+ "uk": {"soc": "5241", "title": "Electricians and electrical fitters", "grp": "52", "median": 38616, "median_id": "smtr:uk-occ", "median_src": "SE-OCC0158"},
+ "us": {"p10": 50165, "p50": 74340, "ids": ["smtr:us-p10-est", "smtr:us-pay"], "src": "ONET-CVIR"},
+ "proxy": {"slug": "electrician", "name": "electrician", "ratio": 0.9724, "ratio_id": "smtr:all-ratio", "src": "BOOK1-ELEC", "how": "English ratio of the occupation's median to electricians'", "ccs": ["fr", "nl", "pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "es": [["0","20687.47","20687.47","year","","2026","A","base","gaseng:es-met-g7 gaseng:es-met-map gaseng:es-scope smtr:es-place","Minimum of the Madrid metal-industry agreement, 2026, in 14 payments (its scope names the fitting and replacement of meters): group 7 at entry, group 5 after, placing assumed; five-yearly seniority additions on top.","group 7 assumed"],
+        ["2-3","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map smtr:es-place","","group 5 assumed"],
+        ["5","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map smtr:es-place","","group 5 assumed"],
+        ["10","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map smtr:es-place","","group 5 assumed"]]}}

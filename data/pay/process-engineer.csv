@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000.0,49999.0,year,,2023,E,base,engcg:fr-est-0 engcg:fr-band0,,"Assume entry at 23, use age band if available, lower bound for open band"
+fr,2-3,40000.0,49999.0,year,,2023,E,base,engcg:fr-est-2-3 engcg:fr-band1,,"Assume entry at 23, use age band if available, lower bound for open band"
+fr,5,50000.0,50000.0,year,,2023,E,base,engcg:fr-est-5 engcg:fr-band2,,"Assume entry at 23, use age band if available, lower bound for open band"
+fr,10,50000.0,50000.0,year,,2023,E,base,engcg:fr-est-10 engcg:fr-band3,,"Assume entry at 23, use age band if available, lower bound for open band"
+nl,0,54704.0,54704.0,year,,2025,E,base,engcg:nl-est-0 engcg:nl-p25 ststfi:nl-bi-week,,"CBS 0712 p25 times 40 x 52, no holiday allowance or special payments"
+nl,2-3,63128.0,63128.0,year,,2025,E,base,engcg:nl-est-2-3 engcg:nl-p25 engcg:nl-median ststfi:nl-bi-week,,"CBS 0712 (P25 + median)/2 times 40 x 52, no holiday allowance or special payments"
+nl,5,71552.0,71552.0,year,,2025,E,base,engcg:nl-est-5 engcg:nl-median ststfi:nl-bi-week,,"CBS 0712 median times 40 x 52, no holiday allowance or special payments"
+nl,10,92144.0,92144.0,year,,2025,E,base,engcg:nl-est-10 engcg:nl-p75 ststfi:nl-bi-week,,"CBS 0712 p75 times 40 x 52, no holiday allowance or special payments"
+es,0,20259.0,20259.0,year,,2022,E,base,engcg:es-est-0 engcg:es-sub engcg:es-age1 engcg:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
+es,2-3,32876.0,32876.0,year,,2022,E,base,engcg:es-est-2-3 engcg:es-sub engcg:es-age2 engcg:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
+es,5,32876.0,32876.0,year,,2022,E,base,engcg:es-est-5 engcg:es-sub engcg:es-age2 engcg:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
+es,10,32876.0,32876.0,year,,2022,E,base,engcg:es-est-10 engcg:es-sub engcg:es-age2 engcg:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
+pt,0,15960.0,25634.0,year,,2026,E,base,engcg:pt-est-0 engcg:pt-entry elec:pt-14,,"chemical engineers, entry x 14"
+pt,2-3,17458.0,29288.0,year,,2026,E,base,engcg:pt-est-2-3 engcg:pt-entry engcg:pt-five elec:pt-14,,"chemical engineers, (entry + five-year) / 2 x 14"
+pt,5,18956.0,32942.0,year,,2026,E,base,engcg:pt-est-5 engcg:pt-five elec:pt-14,,"chemical engineers, five-year x 14"
+pt,10,25493.0,44303.0,year,,2026,E,base,engcg:pt-est-10 engcg:pt-five elec:pt-14 engcg:growth,,"chemical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14"
+br,0,99681.0,99681.0,year,,2026,E,base,engcg:br-est-0 engcg:br-mean elec:br-13 engcg:us-lo engcg:us-med engcg:us-hi engcg:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,2-3,128310.0,128310.0,year,,2026,E,base,engcg:br-est-2-3 engcg:br-mean elec:br-13 engcg:us-lo engcg:us-med engcg:us-hi engcg:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,5,156939.0,156939.0,year,,2026,E,base,engcg:br-est-5 engcg:br-mean elec:br-13 engcg:us-lo engcg:us-med engcg:us-hi engcg:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,10,193236.0,193236.0,year,,2026,E,base,engcg:br-est-10 engcg:br-mean elec:br-13 engcg:us-lo engcg:us-med engcg:us-hi engcg:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+in,0,395664.0,1020324.0,year,,2026,E,base,engcg:in-est-0 engcg:in-entry engcg:in-model,,"chemical engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax"
+in,2-3,549222.0,1354200.0,year,,2026,E,base,engcg:in-est-2-3 engcg:in-entry engcg:in-five engcg:in-model,,"chemical engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax"
+in,5,702780.0,1688076.0,year,,2026,E,base,engcg:in-est-5 engcg:in-five engcg:in-model,,"chemical engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax"
+in,10,945153.0,2270255.0,year,,2026,E,base,engcg:in-est-10 engcg:in-five engcg:in-model engcg:growth,,"chemical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax"
+id,0,60209295.0,126740635.0,year,,2026,E,base,engcg:id-est-0 engcg:id-entry elec:id-jht elec:id-jp,,"chemical engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,2-3,69662592.0,172278074.0,year,,2026,E,base,engcg:id-est-2-3 engcg:id-entry engcg:id-five elec:id-jht elec:id-jp,,"chemical engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,5,79115889.0,217815513.0,year,,2026,E,base,engcg:id-est-5 engcg:id-five elec:id-jht elec:id-jp,,"chemical engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,10,106401167.0,292935153.0,year,,2026,E,base,engcg:id-est-10 engcg:id-five elec:id-jht elec:id-jp engcg:growth,,"chemical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+sa,0,80136.0,80136.0,year,,2026,R,base,engcg:sa-pay-0 engcg:sa-band0,,
+sa,2-3,114252.0,114252.0,year,,2026,R,base,engcg:sa-pay-2-3 engcg:sa-band1,,
+sa,5,106752.0,106752.0,year,,2026,R,base,engcg:sa-pay-5 engcg:sa-band2,,
+sa,10,125160.0,125160.0,year,,2026,R,base,engcg:sa-pay-10 engcg:sa-band3,,
+us,0,88639.0,88639.0,year,,2026,G,base,engcg:us-pay-0 engcg:us-guide0,,
+us,2-3,112738.0,112738.0,year,,2026,G,base,engcg:us-pay-2-3 engcg:us-guide1,,
+us,5,137821.0,137821.0,year,,2026,G,base,engcg:us-pay-5 engcg:us-guide2,,
+us,10,120195.0,120195.0,year,,2026,G,base,engcg:us-pay-10 engcg:us-guide3,,
+uk,0,35671.0,35671.0,year,,2025,E,base,engcg:uk-est-0 engcg:uk-median engcg:uk-age22-29 engcg:uk-all,,"ASHE 2125 median times 21 ages 22-29 median / all ages median, assumed start at 22"
+uk,2-3,35671.0,35671.0,year,,2025,E,base,engcg:uk-est-2-3 engcg:uk-median engcg:uk-age22-29 engcg:uk-all,,"ASHE 2125 median times 21 ages 22-29 median / all ages median, assumed start at 22"
+uk,5,35671.0,35671.0,year,,2025,E,base,engcg:uk-est-5 engcg:uk-median engcg:uk-age22-29 engcg:uk-all,,"ASHE 2125 median times 21 ages 22-29 median / all ages median, assumed start at 22"
+uk,10,47973.0,47973.0,year,,2025,E,base,engcg:uk-est-10 engcg:uk-median engcg:uk-age30-39 engcg:uk-all,,"ASHE 2125 median times 21 ages 30-39 median / all ages median, assumed start at 22"

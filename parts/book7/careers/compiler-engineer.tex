@@ -1,0 +1,221 @@
+% Profile: compiler engineer (Book 7, 2026-12-12). Facts: sources/ledger/compiler-engineer.md (prefix compeng);
+% context rows from software-developer.md (dev), systems-software-engineer.md (syssw), embedded-software-developer.md
+% (embed) and the study ledgers (stcomp).
+% Codes (not printed): ISCO-08 2512 Software developers; O*NET-SOC 15-1252.00 Software Developers; UK SOC 2020 2134;
+% ROME M1805.
+\chapter{Compiler engineer}\label{ch:compiler-engineer}
+\omimg{book7/ai/compiler-engineer-assembly.jpg}{0.72\linewidth}{A compiler engineer explaining a change to a
+colleague: the work is checked line by line against the machine code it produces.}
+
+\begin{ataglance}
+\glance{The job}{Writes and improves the compilers that turn programs into machine code: reading the source,
+checking it, optimising it and generating fast, correct instructions for each kind of processor; also the
+interpreters and just-in-time compilers of languages, and the compilers of machine-learning chips.}% ledger: compeng:all-llvm, dev:us-tasks
+\glance{Route in}{A degree in computer science or computer engineering, with the optional courses on compilers,
+programming languages and processor architecture; often a master's, or work on an open compiler.}% ledger: dev:us-route, stcomp:cs2023-core
+\glance{Licence}{None in the ten countries.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{3678}--\usd{5877} (Indonesia, estimate) to \usd{82428} (United States);
+after 10 years from \usd{13254}--\usd{25707} (Indonesia, estimate) to \usd{172780} (United States). Cells marked E are
+estimates.}% ledger: compeng:id-est-0, compeng:us-g-0, compeng:id-est-10, compeng:us-g-10
+\glance{Hours}{Full time, about 40 hours a week, on the release calendar of the compiler.}% ledger: dev:us-week40, compeng:all-llvm
+\glance{Status}{Nearly all employees: of chip makers, software and platform firms, and firms that build their own
+languages; many work on open-source compilers.}% ledger: dev:us-selfemp, compeng:all-llvm
+\end{ataglance}
+
+\section{The job}
+A program is written in a language people can read; the processor runs only its own instructions. Between the two
+stands the compiler. It reads the source text, checks that it obeys the rules of the language, translates it into an
+intermediate form, improves that form (removing work that is never needed, moving calculations out of loops, using
+the processor's vector instructions) and at last writes the machine code. Every program that runs on a phone, a
+server or a car went through one, so a compiler must be right in every case and its code as fast as the hardware
+allows. The compiler engineer writes and maintains these programs; official statistics count the job with software
+developers, whose tasks (analyse needs, design, write, test and document software) it shares.% ledger: dev:us-tasks
+
+\paragraph{The parts of a compiler.} The \emph{front end} reads a language: its grammar, its types, its error
+messages. The \emph{middle end} holds the optimisations, each a ``pass'' over the intermediate form. The \emph{back
+end} turns that form into the instructions of one family of processors, chooses which values sit in the processor's
+registers, and orders the instructions so that the chip is kept busy. A team usually owns one part, and the back-end
+engineers of chip makers write the support for each new processor before it is sold.% ledger: dev:us-tasks
+
+\paragraph{Other kinds of compiler.} Interpreters and \emph{just-in-time} compilers translate while the program runs,
+as in the engines of JavaScript and of Java; the compilers of machine-learning chips turn a trained network into code
+for an accelerator; others translate one language into another, or the description of a circuit into
+hardware.% ledger: dev:us-tasks
+
+\paragraph{Open development.} The two main open compiler projects publish their calendars. LLVM makes a major
+release roughly every six months, branching in January and July, with a first test candidate three days later, a
+six-week round of testing and bug-fix releases every two weeks after. GCC opens each cycle with a feature stage of at
+least four months, then two months of bug fixes only, and has released one major version a year (14.1 in May 2024,
+15.1 in April 2025, 16.1 in April 2026).% ledger: compeng:all-llvm, compeng:all-gcc
+
+\paragraph{Where the work is done.} In the United States 29\,\% of software developers work in computer systems design
+firms, 11\,\% in finance and insurance, 10\,\% in software publishing and 8\,\% in manufacturing; compiler engineers
+cluster in the makers of processors and of operating systems and in the firms that build their own languages or
+machine-learning chips, but no country counts them apart. The systems software engineer
+(\cref{ch:systems-software-engineer}) works on the same layer.% ledger: dev:us-employers
+
+\input{parts/book7/people/compiler-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The day is long stretches of reading and measuring. A report may say that a program gives a wrong answer when
+optimised and the right one when not: the engineer reduces the program, often from thousands of lines to a dozen that
+still show the fault, reads the intermediate form after each pass to find the one that breaks it, and fixes the pass.
+Another day goes to speed: a set of benchmark programs runs every night, and a change that makes one of them two per
+cent slower is looked for and explained. Every change is tested on thousands of small programs, and in open projects
+it is sent for review and read by other developers before it is accepted; the engineer reviews others' changes in
+turn. Near a release, only fixes go in.% ledger: compeng:all-llvm, compeng:all-gcc, dev:us-tasks
+
+\paragraph{The week.} The usual week is full time: the US database gives software developers a typical 40-hour week on
+a regular schedule, and the UK careers service 37 to 40 hours for developers. Where the employer applies the IT sector
+agreement, it sets the frame: a 35-hour standard week in France (Syntec), at most 1,800 hours a year in Spain. The law
+caps the week elsewhere: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil,
+cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi
+Arabia.% ledger: dev:us-week40, dev:us-regular, dev:uk-hours, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Employed or self-employed.} Nearly all are employees: self-employment is rare among software developers
+(1.5\,\% in the United States).% ledger: dev:us-selfemp
+
+\paragraph{Remote work.} Code, test machines and review are reached over the network, and the open projects work
+across countries; 63.0\,\% of US workers in computer and mathematical occupations teleworked in November
+2026.% ledger: dev:us-telework, compeng:all-llvm
+
+\section{Routes in}
+No country of the ten licenses the job. The US handbook gives a bachelor's degree in computer and information
+technology or a related field, such as engineering or mathematics, as the usual entry for software developers, some
+employers preferring a master's. Compilers ask more than the common core: in the international curriculum of computer
+science, the foundations of programming languages take 21 of the 270 core hours, so compiler engineers add the
+optional courses (compilers, programming-language theory, processor architecture), a project or a master's thesis on a
+compiler, or changes accepted into an open one.% ledger: dev:us-route, stcomp:cs2023-core, dev:all-licence
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing & 7 & 5 & none \\% ledger: quant:fr-ing
+Netherlands & university bachelor and master in computer science & 6; 7 & 3+2 & none \\% ledger: dev:nl-hbo
+Spain & \loc{grado} in computer engineering & 6 & 4 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech; M.Tech & 6; 7 & 4; 2 & none \\% ledger: dev:in-ug, dev:in-mca
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science; often a master's & 6; 7 & 4; 2 & none \\% ledger: dev:us-bach-years, dev:us-route
+United Kingdom & degree in computer science & 6 & 3 & none \\% ledger: dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (3.9,0) {Degree in computer\\science or engineering};
+\node[box] (ms) at (7.8,1.0) {Compiler courses,\\master's thesis};
+\node[box] (os) at (7.8,-1.0) {Changes to an open\\compiler, internship};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (11.7,0) {Compiler\\engineer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (deg.east) -- (ms.west); \draw[->] (deg.east) -- (os.west);
+\draw[->] (ms.east) -- (job.west); \draw[->] (os.east) -- (job.west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a computing degree with the optional compiler and language courses, often a
+master's, or public work on an open compiler.}
+\end{omfigure}% ledger: dev:us-route, stcomp:cs2023-core
+
+\paragraph{Moving between countries.} With no licence, the employer judges the degree and the work; changes accepted
+into an open compiler are public and can be read by any employer.% ledger: dev:all-licence, compeng:all-llvm
+
+\section{How selective it is, and where to study}
+The degrees are the computing degrees of the developer, which range from open to very selective; the table gives their
+schools and admission figures country by country.
+
+\input{parts/book7/schools/computing}
+
+\paragraph{What is particular.} No diploma names the job. Compiler courses are optional in most computing degrees, so
+employers look for the candidates who took them, who wrote a compiler as a project, or whose changes were accepted into
+an open project: the review of each change by other developers is public.% ledger: stcomp:cs2023-core, compeng:all-llvm
+
+\needspace{0.2\textheight}% keeps the heading with the measure box
+\section{Pay by experience}
+\begin{measure}[What the pay figures measure]
+Compiler engineers are priced on their own only in the United States. \textbf{G}, salary guides: in the United States
+a salary-data firm's averages for compiler engineers by years; in Spain and the United Kingdom recruiters' bands for
+C/C++ developers (Spain; London). \textbf{E}, estimates: in France, the Netherlands,
+Portugal, Brazil, India, Indonesia and Saudi Arabia, the software developer's pay at the same point
+(\cref{ch:software-developer}) times the US ratio of compiler engineer to software developer pay (1.01 at entry, 1.21
+at 2--3 years, 1.17 at 5, 1.01 at 10). All figures are gross base pay.% ledger: compeng:us-g-0, embed:es-g-1, syssw:uk-g-3, compeng:fr-est-0
+\end{measure}
+
+\paragraph{What official statistics give.} Compiler engineers are counted with all software developers: the US median
+was \usd{135980} in May 2025, and the UK median of programmers and software development professionals for a
+37.5-hour week \gbp{54700}. The salary-data firm's US average for compiler engineers of all levels is \usd{130728},
+with a middle half from \usd{120418} to \usd{141926}.% ledger: dev:us-pay-p50, dev:uk-pay-p50, compeng:us-g-all
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/compiler-engineer_pay.tex}
+\end{dated}
+
+\paychart{compiler-engineer}{Gross pay of compiler engineers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} The US averages rise from \usd{82428} under one year to \usd{108503} at 1--2 years
+and \usd{129904} at 2--4, then to \usd{150286} at 5--8 and \usd{172780} after 8. In London the C++ bands go from
+\gbp{45000}--\gbp{80000} to \gbp{95000}--\gbp{140000}. Knowledge of a processor family or of a machine-learning
+accelerator is rare, and the engineers who maintain a whole part of a compiler are few.% ledger: compeng:us-g-0, compeng:us-g-1, compeng:us-g-2, compeng:us-g-5, compeng:us-g-10, syssw:uk-g-3, syssw:uk-g-10
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Desk work and concentration.} 95\,\% of US software developers sit continually or almost continually.% ledger: dev:us-sitting
+\item \textbf{Correctness.} A fault in a compiler is a fault in every program it builds, and some are found years
+later; changes are tested on thousands of programs before they go in.% ledger: compeng:all-llvm
+\item \textbf{Deadlines.} 13\,\% of US developers face time pressure every day and 40\,\% at least once a week; for
+compiler engineers the pressure follows the release calendar and the launch of new processors.% ledger: dev:us-pressure, compeng:all-gcc
+\item \textbf{Keeping up.} New processors, new language versions and new kinds of chips bring new work; the UK careers
+service notes that career breaks can be hard because of the need to keep technical knowledge up to date.% ledger: dev:uk-keepup
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and principal engineer.} The technical ladder runs to senior and principal engineers, who answer for
+a part of a compiler or a whole toolchain, and in open projects to the role of maintainer, who reviews and accepts the
+changes of others; the US averages pass \usd{172780} after 8 years.% ledger: compeng:us-g-10, compeng:all-llvm
+
+\paragraph{Architecture and management.} Software architect (\cref{ch:software-architect}), or the management of a
+compiler or language team; the US median of computer and information systems managers was \usd{175140} in May
+2025.% ledger: dev:us-mgr-pay
+
+\paragraph{Research.} Programming languages and compilers are a field of computer science research; a doctorate
+leads to it, in universities and in the research laboratories of large firms.% ledger: stcomp:cs2023-core
+
+\paragraph{Side moves.} The same skills lead to systems software (\cref{ch:systems-software-engineer}), to
+high-performance computing and to the design of processors, where compiler and hardware teams work side by side, and
+to the infrastructure of machine learning (\cref{ch:machine-learning-engineer}).% ledger: dev:us-tasks
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {Compiler\\engineer};
+\node[role] (sen) at (4.2,0) {Senior\\engineer};
+\node[role] (pri) at (8.4,0) {Principal engineer\\or maintainer};
+\node[role] (mgr) at (12.6,0) {Engineering\\manager};
+\node[side] (sys) at (1.0,-2.4) {Systems\\software};
+\node[side] (hpc) at (4.6,-2.4) {High-performance\\computing};
+\node[side] (ml) at (8.2,-2.4) {Machine-learning\\infrastructure};
+\node[side] (res) at (11.8,-2.4) {Research\\(doctorate)};
+\draw[->, omCard, thick] (t) -- node[below, font=\scriptsize] {2--4 y} (sen);
+\draw[->, omCard, thick] (sen) -- node[below, font=\scriptsize] {5--8 y} (pri);
+\draw[->, omCard, thick] (pri) -- (mgr);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (11.8,-1.3);
+\foreach \n/\x in {sys/1.0,hpc/4.6,ml/8.2,res/11.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up, with the years of the US salary bands; dashed:
+moves to a neighbouring career.}
+\end{omfigure}% ledger: compeng:us-g-2, compeng:us-g-5
+
+\section{Related careers}
+Next to the compiler engineer in this book are the systems software engineer (\cref{ch:systems-software-engineer}),
+the embedded software developer (\cref{ch:embedded-software-developer}), the graphics programmer
+(\cref{ch:graphics-programmer}), whose shaders are compiled for the graphics processor, and the software developer
+(\cref{ch:software-developer}); the high-performance computing engineer has a profile in this book.% ledger: dev:us-tasks
+
+\label{ch:compiler-engineer:end}

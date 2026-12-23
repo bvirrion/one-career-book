@@ -1,0 +1,113 @@
+@title Rolling-stock technician
+@note Codes (not printed): ISCO-08 7233 / 7412; UK SOC 2020 5236; US SOC 49-3043; CNO-11 7401; ROME I1310; KldB 25232.
+@note Scope: maintenance and repair of trains, metro cars, trams and wagons in depots and works. Track, signals and train driving are not covered.
+@note Pay: FR A metalworking classes assumed; NL A NS 2025-2027 scale 54 assumed; ES A Alstom Madrid 2026; PT A Metropolitano de Lisboa; BR S CBTU; IN S Gujarat metro; ID E Jakarta minimum; SA S class C; US E 49-3043; UK G+E NCS and ASHE P30.
+@img 0.76 | Regular checks on brakes and couplings are part of the job.
+@g The job | Maintains trains, metros and trams, and repairs them. | rolst:uk-tasks, rolst:us-tasks
+@g Route in | An apprenticeship or a vocational course of two to four years. | rolst:uk-route, rolst:es-title, rolst:in-gmrc
+@g Licence | A certificate for each kind of vehicle in Indonesia; medical checks in Britain and India. | rolst:id-cert, rolst:uk-med, rolst:in-gmrc
+@g Pay | PAYLINE | auto
+@g Hours | 36 to 48 a week, in shifts, nights included. | rolst:nl-ns, rolst:uk-ncs, rolst:in-work
+@g Status | Employee of a railway, a metro or a train maker. | rolst:pt-metro, rolst:es-alst, rolst:br-cbtu
+@sec The job
+T Technicians inspect the cars that come into the yard, record their condition and repair what is worn or broken. The work covers: | rolst:us-tasks
+* brakes and couplings, checked regularly; | rolst:uk-tasks
+* wheels, bearings and axles, inspected and measured; | rolst:us-tasks
+* bodywork, roofs and undercarriages; | rolst:uk-tasks, rolst:us-tasks
+* pumps, valves and compressors; | rolst:us-tasks
+* electrical controls for driving and braking; | rolst:us-tasks
+* lighting, control panels and communication in the cars. | rolst:uk-tasks
+
+P Heavy units. | Parts of locomotives and cars are taken out with hoists, jacks and torches, and tested before and after the repair. | rolst:us-tasks
+P A wheel is measured, too. | The seats of the wheels on the axle are checked with a micrometer. In Philadelphia machinists work on wheels, axles and bearings to five ten-thousandths of an inch. | rolst:us-tasks, rolst:us-septa
+P Air for the brakes. | Take apart, test, put together again: that is the rhythm for mechanical, electrical and pneumatic systems alike. | rolst:uk-tasks
+P Software. | The Spanish title names loading software and reading diagnoses among the posts it leads to, beside traction, brakes and the systems for comfort. | rolst:es-title
+P Paper that counts. | The condition of each car is recorded, and written instructions are followed step by step. | rolst:us-tasks, rolst:uk-tasks
+P Not only trains. | In the metros of Gujarat the same maintainers may be sent to lifts, escalators, track or fare gates. | rolst:in-work
+P When a car arrives. | Repairers in the United States inspect the cars that come into the yard and note what must be done before they go out again: worn bearings, damaged seals, damaged couplers. Roofs and paint are part of the work too. | rolst:us-tasks
+@people
+@sec A working day
+T This is a possible night in a metro depot in Lisbon. | rolst:pt-metro
+P Eleven in the evening. | The last trains roll in, warm and dusty, and stop with a sigh of air. Six are on the list. | rolst:us-tasks
+P The pit. | Lamp on the helmet, down three steps. Brake pads first: one is worn thin on the left, and its neighbour is fine. The number goes on the sheet. | rolst:uk-tasks
+P The door. | Passengers have complained about door four. It closes, it opens, it closes. On the twentieth time it stops halfway, and that is good news. | rolst:uk-tasks
+P Three o'clock. | Soup from a flask, and a discussion about football that has gone on since September. | rolst:us-ctx
+P Lifting. | Two colleagues bring a motor on the hoist. Nobody stands below, and one person gives the signals. | rolst:us-tasks
+P The test. | Air in, brake on, brake off, lights, voices from the loudspeaker. A second pair of eyes signs under the first. | rolst:uk-tasks
+P Half past five. | The first train leaves with a few people on it, half asleep. Nobody notices the brakes. | rolst:uk-tasks
+@sec Routes in
+T Spain has a course only for trains. In the Netherlands and Britain railways train their own people, and in Britain they also take fitters and electricians. | rolst:nl-bbl, rolst:uk-route, rolst:es-title
+@route Track worker\\or car mechanic | Secondary\\school | Mechanical or\\electrical trade | Apprenticeship\\in a depot | Rolling-stock\\technician | Team leader\\or chief | Fleet or depot\\manager | One way starts at school, the other in a neighbouring job. | rolst:uk-route, rolst:pt-metro
+@rt
+France & \loc{CAP} or \loc{bac pro} in maintenance, then training by the employer & 2--3 y & after the baccalaureate, preferred by employers | indmaint:fr-route
+Netherlands & paid training as a mechanic of trains (mbo, \loc{bbl}) at the national railway & \nodata & \nodata | rolst:nl-bbl
+Spain & \loc{Técnico en Mantenimiento de Material Rodante Ferroviario} & \num{2000} h & lower secondary certificate | rolst:es-title, elec:es-cut-and25
+Portugal & \loc{Técnico de Manutenção Industrial} (level 4), then a depot & 3 y & 9 years of school | indmaint:pt-atec
+Brazil & \loc{Técnico em Manutenção de Máquinas Industriais}, then a public test & \num{1200} h & \nodata | indmaint:br-senai
+India & ITI as fitter, electrician or electronics mechanic, then a test & 2 y & class 10; 18 to 25 years | rolst:in-gmrc
+Indonesia & basic training for maintenance staff, then a certificate & \nodata & upper secondary school, no colour blindness | rolst:id-cert
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & training on the job & moderate & high-school diploma | bls:railroad-occupations
+United Kingdom & apprenticeship (level 3 or 4) & 3--4 y & 5 GCSEs, or A levels for level 4 | rolst:uk-route
+
+P Spain: a title of its own. | It covers the mechanics, the compressed air, the electricity and the electronics of trains in \num{2000} hours. | rolst:es-title
+P Netherlands: four days in the workshop. | Trainees work in Haarlem, Amsterdam or Leidschendam and go to school on the fifth day. They are paid from the start, and the railway guarantees them a post afterwards. | rolst:nl-bbl
+P Britain: through the side door. | Fitters, electricians, vehicle and aircraft mechanics and coach builders can apply directly. Track workers can move over after more training. | rolst:uk-route
+P Britain: from the school desk. | The apprenticeship teaches what all rail technicians share, and then the special part for trains. The national network, the transport company of London and makers of trains take apprentices. | rolst:uk-emp
+P India: a hundred questions. | 40 are on technical knowledge and 20 on the Gujarati language. A medical examination follows, and candidates who have had LASIK surgery on their eyes are refused. | rolst:in-test
+P India: a promise with a price. | Those who are selected sign a surety of \num{125000} rupees, about nine months of training pay. | rolst:in-test, rolst:in-gmrc
+P Indonesia: a certificate for each kind. | Vehicles with electric drive, with another drive and without any have separate certificates. Each has two levels, and the second takes four years of work at the first, a course and a test. | rolst:id-cert
+P Eyes, ears and drugs. | Technicians in Britain work around live wires and on tracks. Their hearing and vision are examined, and tests for drugs and alcohol are regular. | rolst:uk-med
+@sec How selective it is, and where to study
+T The metro of Gujarat has a test, a medical examination and an age limit. British firms ask for a medical check and for tests for drugs and alcohol. | rolst:in-gmrc, rolst:in-test, rolst:uk-med
+@st
+France & \loc{lycées}, apprentice centres & \nodata | indmaint:fr-route
+Netherlands & workshops of the national railway & a contract as a trainee | rolst:nl-bbl
+Spain & vocational training centres & lower secondary certificate | rolst:es-title, elec:es-cut-and25
+Portugal & training centres such as ATEC & 9th year | indmaint:pt-atec
+Brazil & SENAI schools & 310 free places in Minas Gerais in 2026 for machine maintenance | indrt:br-senai-mg-mach
+India & industrial training institutes, then a metro company & a test of 100 questions, medical category B-1 | rolst:in-test, rolst:in-gmrc
+Indonesia & training for railway maintenance staff & a health certificate and a competence test | rolst:id-cert
+Saudi Arabia & technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States & railways and transport companies & high-school diploma | bls:railroad-occupations, rolst:us-septa
+United Kingdom & railways, metro and engineering firms & medical check, drug and alcohol test | rolst:uk-route, rolst:uk-med
+
+@sec Pay by experience
+M France is the metalworking agreement, the Netherlands the agreement of the national railway, Spain that of a train maker's site in Madrid, and Portugal that of the Lisbon metro (\textsf{A}). Brazil is the table of a federal urban-train company, India the notice of a metro company, and Saudi Arabia a public scale (\textsf{S}). Indonesia is a legal minimum, the United States is the national survey, and Britain combines the careers service (\textsf{G}) with a survey (\textsf{E}). | indpay:fr-met-1, rolst:nl-ns, rolst:es-alst, rolst:pt-metro, rolst:br-cbtu, rolst:in-gmrc, indpay:sa-c, indpay:id-est-0, rolst:us-oes, rolst:uk-ncs, rolst:uk-ashe
+@pay rolling-stock technicians
+P Portugal: eight steps, forty-two years. | Seven points in the yearly appraisal lead to the next step at the Lisbon metro. Without them a step lasts six years at most. The first is worth \eur{1210.38} a month and the eighth \eur{1687.77}, and allowances come on top. | rolst:pt-metro, rolst:pt-prog
+P India: a contract with a scale. | Two years of training at \num{14000} rupees a month are followed by a five-year contract on a scale that starts at \num{20000} and ends at \num{60000}, before the dearness allowance. | rolst:in-gmrc
+P United States: from city to city. | In Philadelphia a first-class machinist for rail vehicles starts at \usd{36.23} to \usd{38.41} an hour and has \usd{40.36} to \usd{42.67} after a year. Half of all repairers in the country earned more than \usd{67530} in 2025. | rolst:us-septa, rolst:us-oes
+P Britain: two pictures. | The careers service writes \gbp{45000} for experienced technicians. In the earnings survey half of the full-time workers of the group had more than \gbp{64644}, and the group also builds trains. | rolst:uk-ncs, rolst:uk-ashe
+P Netherlands: a step a year. | Scale 54 begins at \eur{2725.56} a month for a week of 36 hours and ends at \eur{3432.60}. | rolst:nl-ns
+P Spain: a maker's table. | The Madrid agreement gives \eur{28288.40} a year in its lowest group. | rolst:es-alst
+P Brazil: small steps. | The federal company's table rises by about 2\,\% from one level to the next. Level 201 is worth \num{3020.04} reais a month, and level 210 is worth \num{3630.72}. | rolst:br-cbtu
+P Britain: agency work. | Rail technicians who are employed through an agency for a short time may have a higher hourly rate. | rolst:uk-emp
+@sec Working conditions
+T The figures come from US rail car repairers who were asked about their work. | rolst:us-ctx
+* \textbf{Hands and protection.} 89\,\% use their hands almost all the time, and as many wear protective equipment daily. | rolst:us-ctx
+* \textbf{Halls without heating.} 82\,\% work in them daily. | rolst:us-ctx
+* \textbf{Dust, oil and fumes.} 72\,\% meet them daily. | rolst:us-ctx
+* \textbf{Noise and bad light.} 70\,\% have each of them daily. | rolst:us-ctx
+* \textbf{Heights.} 22\,\% work high up every day. | rolst:us-ctx
+
+P The train that starts. | In 2023 a member of staff was struck in a Bristol depot by a train leaving the shed at 16 kilometres an hour, and was seriously hurt. The route past the door was one the worker used regularly. | rolst:uk-raib
+P Others depend on it. | 44\,\% carry very high responsibility for the safety of others, and for 37\,\% a mistake would be extremely serious. | rolst:us-err
+P On foot. | 64\,\% stand almost all the time. | rolst:us-ctx
+P Pace. | 45\,\% work under time pressure every day, and 42\,\% call exactness extremely important. | rolst:us-ctx, rolst:us-err
+P Skin and knuckles. | 59\,\% have small burns or cuts daily, and as many are outdoors every day. | rolst:us-ctx
+P When trains sleep. | Shifts cover evenings, weekends and bank holidays. A driving licence helps to reach shifts outside the hours of public transport. | rolst:uk-med, rolst:uk-ncs
+P Jobs. | The United States had \num{20100} repairers in 2025. Growth of 3 to 4\,\% is expected by 2035, with \num{1600} openings a year. | rolst:us-emp
+P What it takes. | Care with every bolt, patience with written procedures, calm under pressure, and no colour blindness in Indonesia. | rolst:uk-tasks, rolst:id-cert
+@sec Where it leads
+P Specialist. | Electronics technicians start one step above the other trades at the Lisbon metro. | rolst:pt-metro
+P Chief of a workshop team. | Chiefs there start at \eur{1899.16} a month, more than the last step of a skilled worker. | rolst:pt-metro
+P Assessor. | In Indonesia people with a diploma and four years in the railways can qualify to test others. | rolst:id-ass
+P Train maker. | A Spanish maker's agreement has the same kind of workers in its lower groups, with a table that goes up to \eur{47631.49} a year. | rolst:es-alst, rolst:uk-route
+P Fleet work at the desk. | The Spanish title also leads to posts for software, diagnosis and communication networks on board. | rolst:es-title
+@map Fitter or\\trainee | Rolling-stock\\technician | Electronics\\specialist | Chief of a\\workshop | ~Aircraft\\mechanic | ~Industrial\\electrician | ~Lift\\technician | ~Assessor of\\technicians | 2 y | 5 y | 6 y | 3 y | 1 y | 2 y | 4 y | rolling-stock technicians | rolst:pt-metro, rolst:id-cert, rolst:uk-route
+@sec Related careers
+R Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): heavy vehicles, but on tyres.
+R Industrial electrician (\cref{ch:industrial-electrician}): the same currents, in a factory.
+R Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): machines that stay where they are.
+R Aircraft maintenance engineer (\cref{ch:aircraft-maintenance-engineer}): the same care, for vehicles that fly.

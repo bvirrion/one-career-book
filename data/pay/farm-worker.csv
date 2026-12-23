@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,minw:fr-smic farmp:fr-pay,"Farm agreement of July 2026, 35 hours a week; the first two of its twelve steps lie below the legal minimum, which is paid instead.",
+fr,2-3,12.57,12.84,hour,1820,2026,E,base,frmw:fr-est-2-3 farmp:fr-pay farmp:fr-steps,,steps 3 and 4 assumed
+fr,5,12.84,13.37,hour,1820,2026,E,base,frmw:fr-est-5 farmp:fr-pay farmp:fr-steps,,steps 4 and 5 assumed
+fr,10,13.37,13.99,hour,1820,2026,E,base,frmw:fr-est-10 farmp:fr-pay farmp:fr-steps,,steps 5 and 6 assumed
+nl,0,2519.17,2519.17,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,"Agreement for open cultivation: assistant worker at the start, then worker I in arable farming, one step a year; holiday allowance left out.",
+nl,2-3,2669.6,2719.19,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,,
+nl,5,2815.06,2815.06,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,,
+nl,10,2866.3,2866.3,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,,
+es,0,17094,17094,year,,2026,S,base,farmp:es-av minw:es-smi,"Farm agreement of the province of Ávila, lowest group, with 5 per cent more after each four years.",
+es,2-3,17094,17094,year,,2026,S,base,farmp:es-av minw:es-smi,,
+es,5,17948.7,17948.7,year,,2026,A,base,farmp:es-avc,,
+es,10,18803.4,18803.4,year,,2026,A,base,farmp:es-avc,,
+pt,0,920,920,month,14,2026,A,base,farmp:pt-al,"Agreement of the farmers of the Baixo Alentejo, farm worker; 14 payments, with 9.50 euros more after each five years; meal allowance left out.",
+pt,2-3,920,920,month,14,2026,A,base,farmp:pt-al,,
+pt,5,929.5,929.5,month,14,2026,A,base,farmp:pt-al,,
+pt,10,939,939,month,14,2026,A,base,farmp:pt-al,,
+br,0,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,"Regional minimum of the state of Paraná for farm, forestry and fishing workers.",
+br,2-3,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,,
+br,5,2105.34,2972,month,13,2026,E,base,frmw:br-est-5 farmp:br-pr farmp:br-cna,,between the minimum and the mean of the sector
+br,10,2972,2972,month,13,2026,E,base,frmw:br-est-10 farmp:br-cna,,mean of the employees of the sector
+in,0,12636,13962,month,12,2026,S,base,farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, unskilled, areas C to A, 26 days a month; the states set their own.",
+in,2-3,12636,13962,month,12,2026,S,base,farmp:in-month minw:in-agri,,
+in,5,12896,15262,month,12,2026,E,base,frmw:in-est-5 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,10,12896,15262,month,12,2026,E,base,frmw:in-est-10 farmp:in-month minw:in-agri,,semi-skilled class assumed
+id,0,3487636.85,3487636.85,month,12,2026,S,base,farmp:id-leb,"Legal minimum of the district of Lebak for oil-palm plantations and poultry farms, first year of work.",
+id,2-3,3597497,3597497,month,12,2026,E,base,frmw:id-est-2-3 indpay:id-sen,,minimum of Lebak times the seniority of the civil service
+id,5,3710846,3710846,month,12,2026,E,base,frmw:id-est-5 indpay:id-sen,,minimum of Lebak times the seniority of the civil service
+id,10,4072514,4072514,month,12,2026,E,base,frmw:id-est-10 indpay:id-sen,,minimum of Lebak times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,"Pay table of government wage earners, which names farm workers in its ordinary group; for Saudi nationals only, foreign workers are paid by contract.",
+sa,2-3,3250,3560,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,5,3560,3890,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,10,4280,5100,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+us,0,32900,32900,year,,2025,E,base,frmw:us-est-0 farmp:us-crop,"National wages of crop, nursery and greenhouse workers.",10th percentile taken as entry pay
+us,2-3,34320,35660,year,,2025,E,base,frmw:us-est-2-3 farmp:us-crop,,25th percentile to the median
+us,5,35660,35660,year,,2025,E,base,frmw:us-est-5 farmp:us-crop,,median
+us,10,38840,38840,year,,2025,E,base,frmw:us-est-10 farmp:us-crop,,75th percentile
+uk,0,12.71,12.71,hour,2028,2026,S,base,farmp:uk-wal frmw:uk-wcalc,"Legal farm wages of Wales, 39 hours a week: development worker or grade B at the start.",
+uk,2-3,12.71,13.48,hour,2028,2026,E,base,frmw:uk-est-2-3 farmp:uk-wal frmw:uk-wcalc,,grade B to C assumed
+uk,5,13.48,13.48,hour,2028,2026,E,base,frmw:uk-est-5 farmp:uk-wal frmw:uk-wcalc,,grade C assumed
+uk,10,14.79,14.79,hour,2028,2026,E,base,frmw:uk-est-10 farmp:uk-wal frmw:uk-wcalc,,grade D assumed

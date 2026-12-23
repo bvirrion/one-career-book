@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,23600,23600,year,,2024,A,base,carpay:fr-av33,"Agreement of private hospitals and homes, stretcher bearer, with the supplement for experience.",
+fr,2-3,23777,23777,year,,2024,A,base,carpay:fr-av33 hospp:fr-calc,,
+fr,5,24013,24013,year,,2024,A,base,carpay:fr-av33x hospp:fr-calc,,
+fr,10,24308,24308,year,,2024,A,base,carpay:fr-av33x hospp:fr-calc,,
+nl,0,2630,2630,month,12,2026,E,base,hospp:nl-20 hospp:nl-est,"Agreement of hospitals, August 2026, group 20; the group of the function is assumed.","group 20, step 0"
+nl,2-3,2630,2630,month,12,2026,E,base,hospp:nl-20 hospp:nl-est,,"group 20, step 3"
+nl,5,2750,2750,month,12,2026,E,base,hospp:nl-20 hospp:nl-est,,"group 20, step 5"
+nl,10,3140,3140,month,12,2026,E,base,hospp:nl-20 hospp:nl-est,,"group 20, step 10"
+es,0,20980.80,23170.26,year,,2026,S,base,hospp:es-pay hca:es-celador,"Public health services of Extremadura and the Balearic Islands, celador in hospitals, all payments of the year.",
+es,2-3,20980.80,23170.26,year,,2026,S,base,hospp:es-pay hca:es-celador,,
+es,5,21217.40,23406.86,year,,2026,S,base,hospp:es-calc hospp:es-pay,,
+es,10,21690.60,23880.06,year,,2026,S,base,hospp:es-calc hospp:es-pay,,
+pt,0,928,928,month,14,2026,A,base,carpay:pt-scale carpay:pt-levels,"Agreement of solidarity institutions, stretcher bearer (maqueiro), level XVI, with seniority pay.",
+pt,2-3,928,928,month,14,2026,A,base,carpay:pt-scale carpay:pt-levels,,
+pt,5,950,950,month,14,2026,A,base,hospp:pt-calc carpay:pt-career,,
+pt,10,972,972,month,14,2026,A,base,hospp:pt-calc carpay:pt-career,,
+br,0,1653,1730.75,month,13,2026,A,base,hospp:br-job hosp:br-serv,"Managed public hospitals of Ceará, 2026, to the agreement of service firms in Rio de Janeiro, 2025.",
+br,2-3,1653,1730.75,month,13,2026,A,base,hospp:br-job hosp:br-serv,,
+br,5,1702.59,1782.67,month,13,2026,E,base,hospp:br-est,,"the same range and one step of 3\,\%"
+br,10,1753.67,1836.15,month,13,2026,E,base,hospp:br-est,,"the same range and two steps of 3\,\%"
+in,0,18000,18000,month,12,2026,S,base,hca:in-l1 hca:in-ha,"Central government hospitals, hospital attendant, pay level 1, basic pay without allowances.",
+in,2-3,19700,19700,month,12,2026,S,base,hca:in-l1,,
+in,5,20900,20900,month,12,2026,S,base,hca:in-l1,,
+in,10,24200,24200,month,12,2026,S,base,hca:in-l1,,
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,3000,3000,month,12,2026,S,base,hosp:sa-cells hosp:sa-jobs,"Government wages scale for Saudis, class A, which names porters.",
+sa,2-3,3250,3250,month,12,2026,S,base,hosp:sa-cells,,
+sa,5,3625,3625,month,12,2026,S,base,hosp:sa-cells,,
+sa,10,4250,4250,month,12,2026,S,base,hosp:sa-cells,,
+us,0,35856,35856,year,,2026,S,base,nyst:scale nyst:grades,"New York State, hospital attendant, grade 5 of the state's schedule.",
+us,2-3,38320,39552,year,,2026,S,base,nyst:scale nyst:grades,,
+us,5,42016,42016,year,,2026,S,base,nyst:scale nyst:grades,,
+us,10,44480,44480,year,,2026,S,base,nyst:scale nyst:grades,,
+uk,0,25272,25272,year,,2026,S,base,hca:uk-b2 hospp:uk-uhb,"National Health Service in England, band 2, one figure for all years.",
+uk,2-3,25272,25272,year,,2026,S,base,hca:uk-b2 hospp:uk-uhb,,
+uk,5,25272,25272,year,,2026,S,base,hca:uk-b2 hospp:uk-uhb,,
+uk,10,25272,25272,year,,2026,S,base,hca:uk-b2 hospp:uk-uhb,,

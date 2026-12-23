@@ -1,0 +1,247 @@
+% ============================================================================
+% Profile: Steel erector (slug steel-erector), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): ISCO-08 7214 Structural-metal preparers and erectors; UK SOC 2020 5311 Steel erectors;
+% PCS-ESE 624D Monteurs qualifiés en structures métalliques; US O*NET 47-2221 Structural Iron and Steel Workers.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/steel-erector.md).
+% Scope: the worker who raises, aligns, bolts and welds the steel frame of buildings, bridges and plants on site,
+% fixes decking, rails and netting, and takes steelwork down. Reinforcement for concrete is the steel fixer's chapter;
+% workshop fabrication is a metalworking trade. Pay: NL the metalworking agreement, groups D-F assumed (A); FR, ES, UK
+% official tables (E); US the trade's median (E); five countries the carpenter's cells times a US ratio (E).
+% ============================================================================
+\chapter{Steel erector}\label{ch:steel-erector}
+
+\omimg{book1/ai/steel-erector-beam.jpg}{0.7\linewidth}{A steel erector in a harness guides a beam on the crane hook to
+its column; on the next platform a colleague waits to line up the bolt holes.}
+
+\begin{ataglance}
+\glance{The job}{Raises, places, aligns and joins the steel columns, beams and girders of buildings, bridges and industrial plants, bolting or welding them; fixes decking, safety rails and netting, and takes steelwork down on demolition jobs.} % ledger: sterc:us-def, sterc:uk-ncs-tasks
+\glance{Route in}{An apprenticeship as erector and rigger (England, about three years), or training on the job after a start in construction or engineering.} % ledger: sterc:uk-ncs-app, sterc:us-zone
+\glance{Licence}{None found for the trade; a construction-site card in England, and a powered-access licence helps.} % ledger: sterc:uk-ncs-app
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2038}--\usd{5204} (India, estimate) to \usd{44004} (United Kingdom, estimate); after 10 years from \usd{3098}--\usd{9266} (India, estimate) to \usd{67460} (United States, estimate).} % ledger: sterc:in-est-0, sterc:in-est-10, sterc:uk-est-ashe, sterc:us-est
+\glance{Hours}{35 to 48 hours a week by country; 38 in the Dutch metalworking agreement, 40 to 48 in England.} % ledger: elec:fr-35h, plumb:sa-hours, shade:nl-cao-week, sterc:uk-ncs-hours
+\glance{Status}{Mostly employees of steel-construction and erection firms; the US counts \num{68300} structural iron and steel workers.} % ledger: sterc:us-jobs, sterc:nl-scope
+\end{ataglance}
+
+\section{The job}
+
+The frame of an office tower, a warehouse, a stadium roof or a bridge is often of steel, made in a workshop and put
+together on site. The steel erector puts it together. The US directory defines the trade as raising, placing and
+uniting iron or steel girders, columns and other structural members; England's careers service adds decking, safety
+rails and netting, and taking steelwork down on demolition jobs. % ledger: sterc:us-def, sterc:uk-ncs-tasks
+
+The work, as the two sources list it:
+\begin{itemize}[nosep]
+\item read the plans for the positions, quantities and sizes of the members;
+\item assemble and check the hoisting gear and rigging, and signal the crane operator;
+\item guide each load as it is lifted into position, then check its vertical and horizontal alignment;
+\item bolt or weld the columns, beams and girders together;
+\item fix metal decking, safety rails and netting, working from mobile elevated platforms;
+\item dismantle steelwork on demolition jobs.
+\end{itemize}
+% ledger: sterc:us-def, sterc:uk-ncs-tasks
+
+\paragraph{Main specialisations.} England's apprenticeship joins the erector and the rigger, who prepares and slings
+the loads; the US directory includes the erection of precast concrete components, and the making of metal parts from
+drawings. % ledger: sterc:uk-ncs-app, sterc:us-def
+
+\input{parts/book1/people/steel-erector} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} A crew of erectors works with a crane: one piece after another is slung, lifted, guided, aligned
+and bolted. England's careers service describes the work as at height, physically demanding, outdoors in all
+weathers, noisy and cramped. In the US, 74\,\% of structural iron and steel workers wear protective equipment every
+day, and the most frequent answer for a harness or other special safety equipment is at least once a
+month. % ledger: sterc:uk-ncs-env, sterc:us-ppe, sterc:us-harness
+
+\paragraph{The week.} England's careers service gives 40 to 48 hours a week, occasionally in the evening or at the
+weekend; the Dutch metalworking agreement sets an average of 38. The legal week is 35 hours in France; the Madrid
+construction agreement sets 40 and a Brazilian construction agreement 44; Saudi law allows up to 48 (36 in Ramadan
+for Muslim workers); 66\,\% of US structural iron and steel workers work a 40-hour week. % ledger: sterc:uk-ncs-hours, shade:nl-cao-week, elec:fr-35h, elec:es-madrid-hours, elec:br-cct-44h, plumb:sa-hours, sterc:us-40h
+
+\paragraph{Employed or self-employed.} Steel erectors work for steel-construction and erection firms, which in the
+Netherlands fall under the metalworking agreement. No source read gives the share of
+self-employed. % ledger: sterc:nl-scope
+
+\section{Routes in}
+
+The trade is learnt in an apprenticeship where one exists, or on the job after a start in construction or
+engineering. % ledger: sterc:uk-ncs-app, sterc:us-zone
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of lower secondary\\(about age 15--16)};
+\node[box] (sch) at (4.4,1.4) {Construction or\\engineering course};
+\node[box] (col) at (4.4,0) {Erector and rigger\\apprenticeship (3 years)};
+\node[box] (job) at (4.4,-1.4) {Site worker,\\trained on the job};
+\node[box] (q) at (8.8,0) {Steel erector};
+\node[box] (al) at (13.0,0) {Safety supervisor,\\technician, site manager};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (col.west);
+\draw[->, omCard, thick] (sec.east) -- (job.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (col.east) -- (q.west);
+\draw[->, omCard, thick] (job.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes. England's apprenticeship asks for GCSEs at grades 9 to 4 in English and
+maths. No licence for the trade was found.}
+\end{omfigure}
+% ledger: sterc:uk-ncs-app, sterc:uk-ncs-prog, sterc:us-zone
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no course identified on an official page read & \nodata & \nodata \\
+Netherlands & no course identified on an official page read & \nodata & \nodata \\
+Spain & no course identified on an official page read & \nodata & \nodata \\
+Portugal & no course identified on an official page read & \nodata & \nodata \\
+Brazil & no route found on an official page read & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv
+United States & training on the job & \nodata & none found \\ % ledger: sterc:us-zone
+United Kingdom & Engineering Construction Erector Rigger apprenticeship (level 3) & about 3 & CSCS card on sites; powered-access licence an advantage \\ % ledger: sterc:uk-ncs-app
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.\par} % ledger: elec:sa-pv
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade, so a steel erector who moves needs no
+recognition to work; site cards and access licences are national. % ledger: sterc:uk-ncs-app
+
+\section{How selective it is, and where to study}
+
+No country read selects for the trade by a national competitive exam: a place is given on school marks, by right, on a
+short test, or by an employer who signs an apprenticeship contract. The table below gives, country by country, where
+the building trades are taught and how places are given. % ledger: elec:fr-affelnet, elec:nl-toelating, elec:us-jatc-rank, sterc:uk-ncs-app
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trades are taught & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées professionnels}; apprentice training centres (CFA) & year-9 marks scored through Affelnet, up to ten wishes; an apprentice needs an employer's contract \\ % ledger: elec:fr-affelnet, form:fr-cap
+Netherlands & mbo colleges, at school (BOL) or four days a week in a firm (BBL) & a right to a place if registered by 1 April; BBL needs a recognised training firm \\ % ledger: elec:nl-toelating, elec:nl-bbl
+Spain & public institutes (IES) and integrated vocational centres & lower-secondary marks within priority groups; in Andalucía, 7 of 8 centres of the construction course admitted every first-group applicant (2025) \\ % ledger: ststfi:es-cut-cons
+Portugal & \loc{cursos profissionais} of public secondary and vocational schools, three years & open after the 9th grade; no figures found \\ % ledger: elec:pt-cp
+Brazil & federal institutes; SENAI; firms that hire apprentices & a test only where applicants outnumber places; firms must take apprentices for 5--15\,\% of skilled jobs \\ % ledger: elec:br-ifsp-noexam, stappr:br-apr-quota
+India & government and private ITIs, in units of about 20 seats & state merit lists on class-10 marks (Goa: 30\,\% of seats for women) \\ % ledger: elec:in-merit, elec:in-unit
+Indonesia & public and private vocational schools (SMK) & report marks of five semesters, achievements or a test; 15\,\% of places for poor or disabled pupils \\ % ledger: elec:id-smk-sel, elec:id-smk-quota
+Saudi Arabia & TVTC institutes of industry, architecture and construction, after intermediate school & the school certificate; no figures found \\ % ledger: stappr:sa-tvtc-inst, stappr:sa-tvtc-ind
+United States & training on the job & the employer's hiring; no figures found \\ % ledger: sterc:us-zone
+United Kingdom & an employer, with a college & the employer's hiring; 58.3\,\% of construction apprentices achieved (2024/25) \\ % ledger: sterc:uk-ncs-app, stappr:uk-con-ach-rate
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The school level asked for.} Low at entry, middle for the apprenticeship. The US places the trade in its
+two lowest preparation zones; England's level-3 apprenticeship asks for GCSEs at grades 9 to 4 in English and
+maths. % ledger: sterc:us-zone, sterc:uk-ncs-app
+
+\paragraph{England.} The Engineering Construction Erector Rigger apprenticeship (level 3, around three years) mixes
+work on site and study; college courses in construction skills, skills for engineering or construction operations
+can lead to a trainee job. % ledger: sterc:uk-ncs-app
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are minimum monthly salaries (\textsf{A}) of the metalworking agreement (cao Metaal en Techniek,
+March 2026), which covers steel construction, by years in the job; the agreement does not publish the steel
+erector's group, and groups D to F are assumed: \eur{2914} to \eur{3146} a month at entry, \eur{3144} to \eur{3651}
+at the top of the scales, reached after seven years; 38 hours a week, with 8\,\% holiday pay on
+top. % ledger: sterc:nl-groups, sterc:nl-scope, shade:nl-cao-fc, shade:nl-cao-week, shade:nl-cao-hol
+The French, Spanish and British figures are estimates (\textsf{E}) from the official pay surveys, read at the age each
+point falls in: skilled structural-metal fitters in France (2023), welders, sheet-metal workers and structural-metal
+erectors in Spain (2022), steel erectors in Britain (2025, median \gbp{37211}). US structural iron and steel workers
+earned a median of \usd{62780} in 2025. Portugal, Brazil, India, Indonesia and Saudi Arabia publish no pay for the
+trade: their figures are the carpenter's of the same country times 1.04, the US ratio of structural iron and steel
+workers' to carpenters' median pay. % ledger: sterc:fr-bts, sterc:fr-est-bts, sterc:es-ees, sterc:uk-ashe, sterc:us-pay, sterc:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/steel-erector_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{steel-erector}{Gross pay of steel erectors by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a published range is shown. The table above gives local
+currency and US dollars at market exchange rates.}
+
+\paragraph{How the estimates were made.} The official surveys give pay by age, not by experience: work is taken to
+start at about 20 (22 in Britain, whose youngest age band counts apprentices), and each point gets the pay of its
+age. In the US, the trade's 10th percentile could not be read, so entry is its median times the carpenters' ratio of
+the 10th percentile to the median, and five years the median. England's careers service quotes \gbp{24000} for a
+starting and \gbp{40000} for an experienced steel erector (guide figures). % ledger: sterc:uk-est-ashe, sterc:fr-est-bts, sterc:es-est-ees, sterc:us-p10-est, sterc:us-est, sterc:uk-ncs-pay
+
+\paragraph{What makes pay grow.} Years in the job and the group. In the Dutch metalworking agreement pay rises with
+each year in the job for seven years, in all by \eur{230} a month in group D and \eur{505} in group F; a move to supervision
+adds the rest. % ledger: sterc:nl-groups, sterc:uk-ncs-prog
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Height.} England's careers service says the steel erector must cope with working at height; in the US
+the most frequent answers are climbing ladders, scaffolds or poles less than half the time (37\,\%) and wearing a
+harness or other special safety equipment at least monthly (34\,\%). % ledger: sterc:uk-ncs-env, sterc:us-climb, sterc:us-harness
+\item \textbf{Weather, noise and space.} The work is outdoors in all weathers, noisy, cramped and physically
+demanding. % ledger: sterc:uk-ncs-env
+\item \textbf{Loads.} Each piece is lifted by crane and guided by hand into place; the steel erector signals the
+crane operator and checks the rigging. % ledger: sterc:us-def, sterc:uk-ncs-tasks
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for the building sector as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths, 22 of
+them from falls from height; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Higher grades.} England's careers service names site safety supervisor, engineering construction
+technician and site manager, and related work in scaffolding, plant or crane operation, welding and
+training. % ledger: sterc:uk-ncs-prog
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Steel erector};
+\node[role] (ss) at (4.2,1.2) {Site safety\\supervisor};
+\node[role] (sm) at (8.6,1.2) {Site manager};
+\node[role] (et) at (4.2,-0.4) {Engineering\\construction technician};
+\node[lat] (cr) at (4.2,-2.0) {Scaffolder, crane\\operator, welder};
+\draw[->, omCard, thick] (p) -- (ss);
+\draw[->, omCard, thick] (ss) -- (sm);
+\draw[->, omCard, thick] (p) -- (et);
+\draw[->, omCard, thick, dashed] (p) -- (cr);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves after qualifying; no source read gives the usual years before them. Dashed:
+lateral moves.}
+\end{omfigure}
+% ledger: sterc:uk-ncs-prog
+
+\paragraph{Pay of the next role.} A usual next role in a crew is the foreman. In the official surveys, supervisors of
+building trades earn a median of \gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022
+(\usd{39383}), \eur{31.40} an hour in the Netherlands, or \eur{65312} a year at 40 hours (\usd{73801}, a group that
+also counts industrial production managers), and \usd{79920} in the US; French site foremen are in the band from
+\eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-nl-0722, plumb:next-nl-0722-y, plumb:next-nl-0722-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Steel fixer (\cref{ch:steel-fixer}); scaffolder (\cref{ch:scaffolder}); crane operator (\cref{ch:crane-operator}); welder (\cref{ch:welder}); cladding installer (\cref{ch:cladding-installer});
+construction site manager (\cref{ch:site-manager}). % ledger: sterc:uk-ncs-prog
+
+\label{ch:steel-erector:end}

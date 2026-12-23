@@ -1,0 +1,217 @@
+% Profile: mainframe developer (Book 7, 2026-12-12). Facts: sources/ledger/mainframe-developer.md (prefix mainframe);
+% context rows from software-developer.md (dev) and the study ledgers (stcomp).
+% Codes (not printed): ISCO-08 2514 Applications programmers; O*NET-SOC 15-1251.00 Computer Programmers; UK SOC 2020
+% 2134; ROME M1805.
+\chapter{Mainframe developer}\label{ch:mainframe-developer}
+\omimg{book7/ai/mainframe-developer-batch.jpg}{0.72\linewidth}{A mainframe developer checking the night's batch run
+with a younger colleague: the programs of banks, insurers and governments run on these machines, some of them for
+decades.}
+
+\begin{ataglance}
+\glance{The job}{Writes and maintains the programs that run on mainframes, the large central computers of banks,
+insurers, airlines and governments: payments, accounts, policies, tax and benefit records, mostly in COBOL, with the
+batch jobs that process them every night.}% ledger: mainframe:us-gao, mainframe:all-omp
+\glance{Route in}{A degree in computer science or a related field, or a short IT diploma, then training on the mainframe
+inside an employer; the languages are rarely taught at university.}% ledger: mainframe:us-prog-route, mainframe:all-omp
+\glance{Licence}{None in the ten countries.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{2804}--\usd{4479} (Indonesia, estimate) to \usd{80054} (United States);
+after 10 years from \usd{10050}--\usd{19590} (Indonesia, estimate) to \usd{96251}--\usd{142204} (United Kingdom,
+estimate). Cells marked E are estimates.}% ledger: mainframe:id-est-0, mainframe:us-g-0, mainframe:id-est-10, mainframe:uk-est-10
+\glance{Hours}{Full time; in many posts, on-call turns for the night's batch runs and changes made at night or at the weekend.}% ledger: mainframe:us-prog-route
+\glance{Status}{Mostly employees of banks, insurers, public bodies and the IT service firms that run their systems; in
+the United States 15\,\% of computer programmers are self-employed.}% ledger: mainframe:us-prog-employers
+\end{ataglance}
+
+\section{The job}
+A mainframe is a large central computer built to run many thousands of transactions a second without stopping, for
+years on end. Banks keep their accounts on them, insurers their policies, airlines their bookings, governments their
+tax, pension and benefit records. Many of the programs were written decades ago and are changed every year: a new tax
+rule, a new product, a new law on payments. The mainframe developer writes and maintains those programs, mostly in
+COBOL, a language built for business records, with the job control language that runs them in batches and
+the databases and transaction systems they use. Official statistics count the job with computer programmers.% ledger: mainframe:us-gao, mainframe:all-omp, mainframe:us-prog-route
+
+\paragraph{The work.} Most of it is change to existing programs: reading code that others wrote, sometimes before the
+developer was born, finding where a rule is applied, changing it and testing that nothing else moved. The batch runs
+of the night (interest, statements, payroll) must finish before the morning; when one fails, the developer on call
+finds why and restarts it. New work joins the mainframe to the rest of the firm: programs that answer the requests of
+web and mobile applications, or move data to newer systems.% ledger: mainframe:us-gao
+
+\paragraph{An ageing base.} In 2025 the US Government Accountability Office listed the eleven federal systems most in
+need of modernisation: eight used outdated languages, among them COBOL and assembly language, for which it found ``a
+dwindling number of people available with the skills needed to support them''; four ran on unsupported hardware or
+software, seven had known security weaknesses, and the systems were 23 to 60 years old. Replacing such systems is slow
+and risky, so they are maintained meanwhile, and their replacement is itself mainframe work.% ledger: mainframe:us-gao
+
+\paragraph{Where the work is done.} In the United States, 24\,\% of computer programmers work in computer systems design
+firms (IT service firms that run other organisations' systems), 15\,\% are self-employed, 10\,\% work in education and
+7\,\% in state and local government. Mainframe work sits in banks, insurers, public bodies and the service firms that
+run their systems.% ledger: mainframe:us-prog-employers
+
+\input{parts/book7/people/mainframe-developer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The day starts with the night. The developer looks at the results of the batch runs: which jobs ended, which stopped,
+and why. A stopped job is traced through its log to a program and a record: an unexpected value, a full file, a date
+that the program did not expect. Then come the changes of the current project: a business analyst has described a new
+rule, and the developer finds the programs that apply the old one, changes them, compiles them and runs them on a
+test copy of the data, comparing every output with the previous one. Changes go to production in planned windows,
+often at night or at the weekend, when the systems are least used.% ledger: mainframe:us-gao, mainframe:all-omp
+
+\paragraph{The week.} Most computer programmers work full time, in the US handbook. Mainframe teams add on-call duty for
+the night's batch and weekend windows for changes. Where the employer applies the IT sector agreement, it sets the
+frame: a 35-hour standard week in France (Syntec), at most 1,800 hours a year in Spain. The law caps the week
+elsewhere: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil, cut by a
+constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi
+Arabia.% ledger: mainframe:us-prog-route, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Employed or self-employed.} In the United States, 15\,\% of computer programmers are self-employed; in
+mainframe work, experienced developers are hired as contractors for projects such as migrations.% ledger: mainframe:us-prog-employers
+
+\paragraph{Remote work.} The machine is reached over the network, and the US handbook notes that programmers' offices
+may be in their homes; 63.0\,\% of US workers in computer and mathematical occupations teleworked in November
+2026.% ledger: mainframe:us-prog-route, dev:us-telework
+
+\section{Routes in}
+No country of the ten licenses the job. The US handbook gives a bachelor's degree in computer science or a related
+field, such as mathematics, as the usual entry for computer programmers; some employers hire graduates of other
+fields with programming experience, and certification in a language or a vendor's product is optional, required by
+some companies. The mainframe itself is learned at work: banks, insurers and service firms run their own training
+programmes for new graduates, and open courses exist, such as the Open Mainframe Project's COBOL programming course
+(four books, from getting started to testing, with labs on a real mainframe system).% ledger: mainframe:us-prog-route, mainframe:all-omp, dev:all-licence
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & \loc{BUT} or \loc{master} in computing; employer's training & 6; 7 & 3; 5 & none \\% ledger: quant:fr-ing, dev:fr-but-years
+Netherlands & HBO bachelor in ICT & 6 & 4 & none \\% ledger: dev:nl-hbo
+Spain & \loc{grado} in computer engineering; higher FP diploma & 6; 5 & 4; 2 & none \\% ledger: dev:es-grado, dev:es-fp
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech, BCA or B.Sc.; employer's training & 6 & 3--4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science & 6 & 4 & none \\% ledger: dev:us-bach-years, mainframe:us-prog-route
+United Kingdom & degree in computer science; apprenticeship & 6 & 3 & none \\% ledger: dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (3.9,1.0) {Degree in computing\\or mathematics};
+\node[box] (dip) at (3.9,-1.0) {Short IT diploma\\or other degree};
+\node[box] (tr) at (7.8,0) {Employer's mainframe\\training (COBOL, batch,\\databases)};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (11.7,0) {Mainframe\\developer};
+\node[box] (oc) at (7.8,-2.1) {Open courses\\(e.g.\ COBOL labs)};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (dip.west);
+\draw[->] (deg.east) -- (tr.west); \draw[->] (dip.east) -- (tr.west); \draw[->] (tr.east) -- (job.west);
+\draw[->] (dip.south) |- (oc.west); \draw[->] (oc.east) -| (job.south);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree or a short diploma, then the employer's training on the mainframe, or
+open courses.}
+\end{omfigure}% ledger: mainframe:us-prog-route, mainframe:all-omp
+\input{parts/book7/schools/short-it}
+
+\paragraph{Moving between countries.} With no licence, the employer judges the degree and the experience; the same
+machines and languages are used in every country, and much mainframe work is done for clients abroad by service
+firms.% ledger: dev:all-licence, mainframe:us-prog-employers
+
+\section{How selective it is, and where to study}
+The degrees are the computing degrees of the developer and the short IT diplomas, from open to very selective; the
+tables give their schools and admission figures country by country.
+
+\input{parts/book7/schools/computing}
+
+\paragraph{What is particular.} Entry is set by the employer more than by the school: the mainframe and its languages
+are rarely taught in degrees, so banks, insurers and service firms recruit graduates of computing and other fields and
+train them. The open COBOL course of the Open Mainframe Project offers the first steps to anyone.% ledger: mainframe:us-prog-route, mainframe:all-omp
+
+\FloatBarrier
+\needspace{0.2\textheight}% keeps the heading with the measure box
+\section{Pay by experience}
+\begin{measure}[What the pay figures measure]
+Mainframe developers are priced on their own only in the United States. \textbf{G}, salary guides: in the United States
+a salary-data firm's averages for mainframe programmers by years, which rise little (from \usd{80054} to \usd{86153}).
+\textbf{E}, estimates: in the nine other countries, the software developer's pay at the same point
+(\cref{ch:software-developer}) times the ratio of the same firm's median for a mainframe programmer to its median for
+a software developer, both jobs asking 2--4 years of experience (\usd{82680} over \usd{107490}, 0.769). The estimates
+keep the developer's growth with experience, which the US figures for mainframe programmers do not show. All figures
+are gross base pay.% ledger: mainframe:us-g-0, mainframe:us-g-10, mainframe:us-bm, dev:us-g-2, mainframe:fr-est-0
+\end{measure}
+
+\paragraph{What official statistics give.} Mainframe developers are counted with computer programmers: the US median
+was \usd{100390} in May 2025, the lowest tenth under \usd{57710} and the highest over \usd{160460}. The salary-data
+firm puts a senior mainframe programmer at \usd{102890}.% ledger: mainframe:us-prog-pay, mainframe:us-bm
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/mainframe-developer_pay.tex}
+\end{dated}
+
+\paychart{mainframe-developer}{Gross pay of mainframe developers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} In the US figures, experience in the same post adds little: \usd{80054} under one
+year, \usd{80293} at 1--2 years, \usd{83176} at 2--4, \usd{85954} at 5--8, \usd{86153} after 8. Pay grows instead with
+the move to a senior or lead post, to the system programmer who looks after the mainframe's own software, to
+architecture, or to contract work on migrations, where the scarcity of the skills described by the GAO
+counts.% ledger: mainframe:us-g-0, mainframe:us-g-1, mainframe:us-g-2, mainframe:us-g-5, mainframe:us-g-10, mainframe:us-bm, mainframe:us-gao
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Desk work.} 95\,\% of US software developers sit continually or almost continually; mainframe work is
+the same desk work.% ledger: dev:us-sitting
+\item \textbf{Night and weekend.} Batch failures are handled by the developer on call, and changes go in during
+planned windows at night or at the weekend.% ledger: mainframe:us-gao
+\item \textbf{Responsibility.} The systems hold money, pensions and benefits; an error reaches thousands of customers
+in one night, so every change is tested against the previous outputs.% ledger: mainframe:us-gao
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior developer and lead.} The senior mainframe programmer leads changes across a system; the salary-data
+firm puts the post at \usd{102890} in the United States.% ledger: mainframe:us-bm
+
+\paragraph{System programmer and architect.} The system programmer installs and tunes the mainframe's own software
+(operating system, databases, transaction systems); the architect designs how the mainframe and the newer systems
+work together. The software architect has a profile in this book (\cref{ch:software-architect}).% ledger: mainframe:us-gao
+
+\paragraph{Modernisation.} Migration projects need people who read the old programs and know the new platforms; they
+lead to the work of cloud architects (\cref{ch:cloud-solutions-architect}) and data engineers
+(\cref{ch:data-engineer}).% ledger: mainframe:us-gao
+
+\paragraph{Business side.} Years spent on a bank's or an insurer's rules lead to the business analyst's work; the IT
+business analyst and the IT project manager have their own profiles in this book.% ledger: mainframe:us-prog-route
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {Mainframe\\developer};
+\node[role] (sen) at (4.2,0) {Senior mainframe\\programmer};
+\node[role] (sys) at (8.4,0) {System programmer\\or architect};
+\node[role] (mgr) at (12.6,0) {Team or\\project lead};
+\node[side] (cl) at (1.0,-2.4) {Cloud or data\\(migration)};
+\node[side] (ba) at (4.6,-2.4) {IT business\\analyst};
+\node[side] (ct) at (8.2,-2.4) {Contractor};
+\node[side] (dba) at (11.8,-2.4) {Database\\administrator};
+\draw[->, omCard, thick] (t) -- (sen);
+\draw[->, omCard, thick] (sen) -- (sys);
+\draw[->, omCard, thick] (sys) -- (mgr);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (11.8,-1.3);
+\foreach \n/\x in {cl/1.0,ba/4.6,ct/8.2,dba/11.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up; dashed: moves to a neighbouring career or to
+contract work. No source gives the usual years before each step.}
+\end{omfigure}% ledger: mainframe:us-bm, mainframe:us-gao
+
+\section{Related careers}
+Next to the mainframe developer in this book are the software developer (\cref{ch:software-developer}), the database
+administrator (\cref{ch:database-administrator}), the ERP consultant (\cref{ch:erp-consultant}), who also works on a
+firm's core business software, and the data engineer (\cref{ch:data-engineer}); the IT business analyst has a profile
+in this book.% ledger: mainframe:us-prog-route
+
+\label{ch:mainframe-developer:end}

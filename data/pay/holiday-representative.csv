@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic horep:fr-pay,"Tour operators and guides agreement: escort, group B, with the seniority premium; the legal minimum at entry.",
+fr,2-3,1897.35,1926.89,month,12,2026,A,base,horep:fr-pay trav:fr-sen,,
+fr,5,1964.31,1964.31,month,12,2025,A,base,horep:fr-pay trav:fr-sen,,
+fr,10,2057.85,2057.85,month,12,2025,A,base,horep:fr-pay trav:fr-sen,,
+nl,0,2543.05,2543.05,month,12,2026,S,base,trav:nl-guide trav:nl-floor,"Travel trade agreement, September 2026: escort, group 6, without the 8\,\% holiday allowance; the legal minimum at entry.",
+nl,2-3,2622.26,2760.28,month,12,2026,A,base,trav:nl-guide trav:nl-scale,,
+nl,5,2843.92,2843.92,month,12,2026,E,base,trav:nl-guide-est trav:nl-steps,,one per cent a year above the group's minimum
+nl,10,2988.98,2988.98,month,12,2026,E,base,trav:nl-guide-est trav:nl-steps,,same method
+es,0,17094,19501.44,year,,2026,A,base,minw:es-smi trav:es-entry trav:es-scale trava:es-path,"State agreement of travel agencies, 2025, 16 payments: assistants and transfer staff, from basic training to a higher vocational diploma.",
+es,2-3,1118.19,1218.84,month,16,2025,A,base,trav:es-entry trav:es-scale trava:es-path,,
+es,5,1118.19,1328.53,month,16,2025,A,base,trav:es-entry trav:es-scale trava:es-path,,
+es,10,1328.53,1464.72,month,16,2025,A,base,trav:es-entry trav:es-scale trava:es-path,,
+pt,0,988,988,month,14,2026,E,base,horep:pt-est leis:pt-ahresp leis:pt-ahresp-jobs,"Hotel agreements 2026, in 14 payments; they name the hotel's tourist entertainer, not the operator's representative.",the tourist entertainer of a hotel of up to three stars
+pt,2-3,988,1044,month,14,2026,E,base,horep:pt-est leis:pt-ahresp leis:pt-ahresp-jobs,,"the same, up to a hotel of four or five stars"
+pt,5,1044,1044,month,14,2026,E,base,horep:pt-est leis:pt-ahresp leis:pt-ahresp-jobs,,the tourist entertainer of a hotel of four or five stars
+pt,10,1084,1084,month,14,2026,E,base,horep:pt-est leis:pt-ahp leis:pt-ahp-jobs,,the coordinator of animation and sport of a large hotel
+br,0,1837.87,1837.87,month,13,2025,E,base,horep:br-est hrec:br-place,No published figure for the job.,the floor of receptionists in the services agreement of Rio de Janeiro
+br,2-3,1837.87,1837.87,month,13,2025,E,base,horep:br-est hrec:br-place,,same method
+br,5,1893.01,1893.01,month,13,2025,E,base,horep:br-est indpay:br-imb-step,,the same with one grade of 3 per cent every five years
+br,10,1949.80,1949.80,month,13,2025,E,base,horep:br-est indpay:br-imb-step,,same method
+in,0,22411,22411,month,12,2025,E,base,tourg:in-est hosp:in-delhi,No published figure for the job.,Delhi's legal minimum wage for skilled workers
+in,2-3,22411,22411,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,same method
+in,5,24356,24356,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,Delhi's legal minimum wage for supervisory staff and graduates
+in,10,24356,24356,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,same method
+id,0,3207459,3207459,month,12,2026,S,base,tourg:id-est hosp:id-bali,"Minimum wage of Bali 2026, without the yearly holiday allowance.",
+id,2-3,3308500,3308500,month,12,2026,E,base,tourg:id-est indpay:id-sen,,the minimum of Bali times the seniority steps of the civil service
+id,5,3412700,3412700,month,12,2026,E,base,tourg:id-est indpay:id-sen,,same method
+id,10,3745300,3745300,month,12,2026,E,base,tourg:id-est indpay:id-sen,,same method
+sa,0,4000,4000,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,A Saudi employee.,the pay at which a Saudi counts fully in the employment quota
+sa,2-3,4370,4370,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,the same with the steps of the government scale
+sa,5,4930,4930,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,same method
+sa,10,5850,5850,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,same method
+us,0,27600,27600,year,,2025,E,base,horep:us-est bls:recreation-workers hosp:us-years,"National wages of recreation workers, 2025, the group nearest to the resort's activities staff.",10th percentile of annual wages taken as entry pay
+us,2-3,32130,32130,year,,2025,E,base,horep:us-est bls:recreation-workers hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,36560,36560,year,,2025,E,base,horep:us-est bls:recreation-workers hosp:us-years,,the median annual wage
+us,10,39280,39280,year,,2025,E,base,horep:us-est bls:recreation-workers hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; then leisure and travel occupations.",
+uk,2-3,25350,25350,year,,2025,E,base,tourg:uk-est trav:uk-ashe hosp:uk-trade,,halfway from the legal minimum to the 5-year figure
+uk,5,25920,25920,year,,2025,E,base,tourg:uk-est trav:uk-ashe hosp:uk-trade,,the occupation's full-time median times the ratio of ages 22--29
+uk,10,27530,27530,year,,2025,E,base,tourg:uk-est trav:uk-ashe hosp:uk-trade,,the same with the ratio of ages 30--39

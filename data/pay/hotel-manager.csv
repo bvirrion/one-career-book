@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2851.40,2851.40,month,12,2026,A,base,hman:fr-place hosp:fr-hcr-month,"Hotels, cafés and restaurants agreement, November 2026: managerial staff, level V, steps 1 to 3.",
+fr,2-3,2851.40,2851.40,month,12,2026,A,base,hman:fr-place hosp:fr-hcr-month,,
+fr,5,3370.11,3370.11,month,12,2026,A,base,hman:fr-place hosp:fr-hcr-month,,
+fr,10,4349.90,4349.90,month,12,2026,A,base,hman:fr-place hosp:fr-hcr-month,,
+nl,0,3176.01,3176.01,month,12,2026,A,base,hman:nl-place hosp:nl-loon hosp:nl-steps,"Horeca-cao, July 2026, 38 hours a week: rooms division manager, group VIII, then hotel manager, group X, without the 8\,\% holiday allowance.",
+nl,2-3,3304.33,3304.33,month,12,2026,E,base,hman:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 2 of group VIII
+nl,5,3773.21,3773.21,month,12,2026,A,base,hman:nl-place hosp:nl-loon hosp:nl-steps,,
+nl,10,4881.05,4881.05,month,12,2026,A,base,hman:nl-place hosp:nl-loon hosp:nl-steps,,
+es,0,2088.80,2088.80,month,14,2026,E,base,hman:es-est hosp:es-soria,"From the agreement of the province of Soria, 2026, in 14 payments.",the receptionist of the agreement times the Portuguese ratio of deputy director and director to receptionist
+es,2-3,2088.80,2088.80,month,14,2026,E,base,hman:es-est hosp:es-soria,,the receptionist of the agreement times the Portuguese ratio of deputy director and director to receptionist
+es,5,2308.60,2308.60,month,14,2026,E,base,hman:es-est hosp:es-soria,,the receptionist of the agreement times the Portuguese ratio of deputy director and director to receptionist
+es,10,2986.40,2986.40,month,14,2026,E,base,hman:es-est hosp:es-soria hman:nl-place,,the 5-year figure times the Dutch rise from 5 to 10 years
+pt,0,1483,1483,month,14,2026,A,base,hman:pt-place hosp:pt-hotel,"Hotel agreement 2026: deputy director in group A, then director in group B and in group A, in 14 payments.",
+pt,2-3,1483,1483,month,14,2026,A,base,hman:pt-place hosp:pt-hotel,,
+pt,5,1639,1639,month,14,2026,A,base,hman:pt-place hosp:pt-hotel,,
+pt,10,2532,2532,month,14,2026,A,base,hman:pt-place hosp:pt-hotel,,
+br,0,2893.10,2893.10,month,13,2026,E,base,hman:br-est barista:br-erechim,"From the floor of hotels in Erechim, April 2026.",the hotel floor times the Portuguese ratio of deputy director and director to receptionist
+br,2-3,2893.10,2893.10,month,13,2026,E,base,hman:br-est barista:br-erechim,,the hotel floor times the Portuguese ratio of deputy director and director to receptionist
+br,5,3197.40,3197.40,month,13,2026,E,base,hman:br-est barista:br-erechim,,the hotel floor times the Portuguese ratio of deputy director and director to receptionist
+br,10,4939.50,4939.50,month,13,2026,E,base,hman:br-est barista:br-erechim,,the hotel floor times the Portuguese ratio of deputy director and director to receptionist
+in,0,24356,24356,month,12,2025,E,base,hman:in-est hosp:in-delhi,"From Delhi's legal minimum wages.",Delhi minimum wage of supervisory staff with a degree
+in,2-3,25340,25340,month,12,2025,E,base,hman:in-est hosp:in-delhi,,the same raised by the growth of the Dutch row
+in,5,28940,28940,month,12,2025,E,base,hman:in-est hosp:in-delhi,,the same raised by the growth of the Dutch row
+in,10,37430,37430,month,12,2025,E,base,hman:in-est hosp:in-delhi,,the same raised by the growth of the Dutch row
+id,0,5001000,5001000,month,12,2026,E,base,hman:id-est hosp:id-bali,"From the 2026 minimum wage of Bali's star hotels, without the yearly holiday allowance.",the Bali minimum times the Portuguese ratio of a deputy director to a receptionist
+id,2-3,5203100,5203100,month,12,2026,E,base,hman:id-est hosp:id-bali,,the same raised by the growth of the Dutch row
+id,5,5941400,5941400,month,12,2026,E,base,hman:id-est hosp:id-bali,,the same raised by the growth of the Dutch row
+id,10,7685800,7685800,month,12,2026,E,base,hman:id-est hosp:id-bali,,the same raised by the growth of the Dutch row
+sa,0,6867,6867,month,12,2026,E,base,hman:sa-est minw:sa-nitaqat hosp:sa-cells,"A Saudi employee.",the full-quota pay raised by the ratio of class D to class A of the government scale
+sa,2-3,7144,7144,month,12,2026,E,base,hman:sa-est minw:sa-nitaqat hosp:sa-cells,,the same raised by the growth of the Dutch row
+sa,5,8158,8158,month,12,2026,E,base,hman:sa-est minw:sa-nitaqat hosp:sa-cells,,the same raised by the growth of the Dutch row
+sa,10,10554,10554,month,12,2026,E,base,hman:sa-est minw:sa-nitaqat hosp:sa-cells,,the same raised by the growth of the Dutch row
+us,0,40070,40070,year,,2025,E,base,hman:us-est hman:us-pay hosp:us-years,"National wages of lodging managers, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,54820,54820,year,,2025,E,base,hman:us-est hman:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,69250,69250,year,,2025,E,base,hman:us-est hman:us-pay hosp:us-years,,the median annual wage
+us,10,74410,74410,year,,2025,E,base,hman:us-est hman:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,27530,27530,year,,2025,E,base,hman:uk-est hman:uk-ashe,"Annual survey of earnings 2025, full-time hotel and accommodation managers.",20th percentile taken as entry pay
+uk,2-3,31000,31000,year,,2025,E,base,hman:uk-est hman:uk-ashe,,30th percentile
+uk,5,37270,37270,year,,2025,E,base,hman:uk-est hman:uk-ashe,,median
+uk,10,40040,40040,year,,2025,E,base,hman:uk-est hman:uk-ashe,,the median times the Dutch 5-to-10-year rise

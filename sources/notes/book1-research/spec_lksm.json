@@ -1,0 +1,147 @@
+{
+"slug": "locksmith",
+"p": "lksm",
+"es": {
+"sub": "73"
+},
+"fr": {
+"pcs": "634B"
+},
+"nl": {
+"brc": "074"
+},
+"us": {
+"p10": 36580,
+"p50": 51320,
+"ids": [
+"lksm:us-p10-est",
+"lksm:us-pay"
+],
+"src": "ONET-LOCK"
+},
+"proxy": {
+"slug": "electrician",
+"name": "electrician",
+"ratio": 0.8122,
+"ratio_id": "lksm:all-ratio",
+"src": "BOOK1-ELEC",
+"how": "US ratio of locksmiths' median to electricians'",
+"ccs": [
+"pt",
+"br",
+"in",
+"id",
+"sa"
+]
+},
+"rows": {
+"uk": [
+[
+"0",
+"23000",
+"23000",
+"year",
+"",
+"2026",
+"E",
+"base",
+"lksm:uk-est lksm:uk-pay",
+"",
+"National Careers Service starter (entry) and experienced (taken as 10 years) figures, read linearly between"
+],
+[
+"2-3",
+"24750",
+"24750",
+"year",
+"",
+"2026",
+"E",
+"base",
+"lksm:uk-est lksm:uk-pay",
+"",
+"National Careers Service starter (entry) and experienced (taken as 10 years) figures, read linearly between"
+],
+[
+"5",
+"26500",
+"26500",
+"year",
+"",
+"2026",
+"E",
+"base",
+"lksm:uk-est lksm:uk-pay",
+"",
+"National Careers Service starter (entry) and experienced (taken as 10 years) figures, read linearly between"
+],
+[
+"10",
+"30000",
+"30000",
+"year",
+"",
+"2026",
+"E",
+"base",
+"lksm:uk-est lksm:uk-pay",
+"",
+"National Careers Service starter (entry) and experienced (taken as 10 years) figures, read linearly between"
+]
+],
+"pt": [
+[
+"0",
+"920",
+"920",
+"month",
+"14",
+"2026",
+"E",
+"base",
+"lksm:pt-est-0 sign:pt-rmmg lksm:pt-floor",
+"",
+"the electrician's pay times the US ratio falls below the national minimum wage, which is used"
+],
+[
+"2-3",
+"920",
+"920",
+"month",
+"14",
+"2026",
+"E",
+"base",
+"lksm:pt-est-2-3 sign:pt-rmmg lksm:pt-floor",
+"",
+"the electrician's pay times the US ratio falls below the national minimum wage, which is used"
+],
+[
+"5",
+"920",
+"920",
+"month",
+"14",
+"2026",
+"E",
+"base",
+"lksm:pt-est-5 sign:pt-rmmg lksm:pt-floor",
+"",
+"the electrician's pay times the US ratio falls below the national minimum wage, which is used"
+],
+[
+"10",
+"920",
+"920",
+"month",
+"14",
+"2026",
+"E",
+"base",
+"lksm:pt-est-10 sign:pt-rmmg lksm:pt-floor",
+"",
+"the electrician's pay times the US ratio falls below the national minimum wage, which is used"
+]
+]
+}
+}

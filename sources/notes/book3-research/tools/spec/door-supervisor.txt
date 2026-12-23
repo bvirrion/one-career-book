@@ -1,0 +1,272 @@
+@@slug door-supervisor
+@@title Door supervisor
+@@prefix doors
+@@job_en a door supervisor at bars and clubs
+@@paywho an employed door supervisor
+@@codes ISCO-08 5414 Security guards; O*NET 33-9032.00; SOC 2020 9231; ROME K2503
+@@shared `cleanpay`, `guard`, `minw`, `indpay`, `hosp`, `bls`
+@@sources
+UK-NCS | National Careers Service, door supervisor | https://nationalcareers.service.gov.uk/job-profiles/door-supervisor
+UK-SPEC | Security Industry Authority, knowledge and skills specification, door supervision, 2021 | https://assets.publishing.service.gov.uk/media/6061f28d8fa8f55b6fae563f/sia-ds-specification-2021.pdf
+UK-REG | Regulated Professions Register, door supervisor | https://www.regulated-professions.service.gov.uk/professions/door-supervisor
+UK-CHG | Security Industry Authority, changes to the training needed for a licence | https://www.gov.uk/government/news/changes-to-the-training-you-need-for-an-sia-licence
+UK-SIA26 | Security Industry Authority, annual report and accounts 2025--2026 | https://assets.publishing.service.gov.uk/media/6aec53871c837137040e7d85/Security_Industry_Authority_annual_reports_and_accounts_2025_to_2026.pdf
+UK-VIOL | Health and Safety Executive, violence at work statistics 2025/26 | https://www.hse.gov.uk/statistics/assets/docs/work-related-violence-report.pdf
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+IE-NOISE | Health and Safety Authority (Ireland), The Noise of Music | https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf
+NL-SVH | SVH, final requirements for the certificate of doorkeeper in hospitality, 2016, version of 2020 | https://www.svh.nl/userfiles/Ezscict4AP4574j5/200922-Eindtermen-SVH-Horecaportier.pdf
+NL-CAO | Netherlands, collective agreement for security at events and in hospitality 2024--2027 | https://zendesk.bcs.nl/hc/nl/article_attachments/32428558812178
+ES-DEC | Community of Madrid, Decreto 163/2008 on access control at public shows | https://www.bocm.es/boletin/CM_Orden_BOCM/2009/01/05/2009-01-05_30122008_0321.pdf
+ES-ORD | Community of Madrid, order of 14 January 2009, terms of the tests for access-control staff | https://www.bocm.es/boletin/CM_Orden_BOCM/2009/01/16/2009-01-16_15012009_0036.pdf
+ES-SAL26 | Spain, pay tables 2026 of the state agreement for clubs, dance halls and leisure venues (BOE-A-2026-10862) | https://boe.es/boe/dias/2026/05/20/pdfs/BOE-A-2026-10862.pdf
+ES-SAL23 | Spain, state agreement for clubs, dance halls and leisure venues (BOE-A-2023-8673) | https://www.boe.es/boe/dias/2023/04/05/pdfs/BOE-A-2023-8673.pdf
+PT-LEI34 | Portugal, Lei 34/2013, private security, current text (Procuradoria-Geral Distrital de Lisboa) | https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1924&tabela=leis
+FR-AN | National Assembly (France), answer of the minister of the interior to written question 56380 on security staff of clubs | https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE56380.pdf
+FR-RNCP | France compétences, RNCP41762, security agent | https://www.francecompetences.fr/recherche/rncp/41762
+BR-L14967 | Brazil, Lei 14.967 of 9 September 2024, statute of private security (Câmara dos Deputados) | https://www2.camara.leg.br/legin/fed/lei/2024/lei-14967-9-setembro-2024-796214-publicacaooriginal-172963-pl.html
+US-CA | California Bureau of Security and Investigative Services, proprietary private security officer, fact sheet | https://bsis.ca.gov/forms_pubs/ppso_fact.shtml
+US-CAQ | The same bureau, questions on proprietary private security officers | https://bsis.ca.gov/consumers/faqs/ppso.shtml
+UK-PI | Security Industry Authority, knowledge and skills specification, physical intervention skills, 2021 | https://assets.publishing.service.gov.uk/media/6061f2bee90e072d9d0d4214/sia-physical-intervention-specification-2021.pdf
+@@rows
+uk-tasks | United Kingdom, tasks: manages crowds and queues, checks tickets, searches bags, screens people at the entrance, watches behaviour, answers incidents, patrols inside and outside, removes people if needed, works with police, fire and ambulance | text | text | UK-NCS
+uk-pay | United Kingdom, careers service: 25,000 at the start, 30,000 with experience; variable hours, evenings, weekends and public holidays | 25000; 30000 | GBP a year | UK-NCS
+uk-entry | United Kingdom: licence, before it a level-2 award for door supervisors and a first-aid certificate; from 18; or a level-2 apprenticeship of about a year with a security firm | 2; 18; 1 | level; age; year | UK-NCS
+uk-renew | United Kingdom: licence renewed every three years; since April 2025 only after refresher training and with valid first aid | 3 | years | UK-CHG
+uk-spec | United Kingdom, course content: law, searching, drugs, recording incidents and guarding a crime scene, licensing law, queues and crowds, equipment | 7 | sessions | UK-SPEC
+uk-search | United Kingdom, course: a search is a condition of entry and needs the person's permission | text | text | UK-SPEC
+uk-gear | United Kingdom, course: counters and clickers for the number of guests, stab vest, gloves, body camera, earpiece and radio | text | text | UK-SPEC
+uk-weak | United Kingdom, course: what to weigh before refusing or putting out a person who may be vulnerable; safe barriers and welfare in the queue; how guests leave at the end | text | text | UK-SPEC
+uk-law | United Kingdom: the licence is needed to guard licensed premises against unauthorised entry, disorder and damage; it also covers the work of a security guard | text | text | UK-REG
+uk-skill | United Kingdom, survey of licence holders: communication, customer care and conflict resolution are the skills door supervisors use most | text | text | UK-SIA26
+uk-lics | United Kingdom, all security sectors: 455,001 licence holders at the end of March 2026 | 455001 | persons | UK-SIA26
+uk-viol | England and Wales, 2025/26: 7.4 % of workers in protective services were assaulted or threatened at work, six times the average of 1.2 % | 7.4; 1.2 | % | UK-VIOL
+uk-drink | England and Wales, 2025/26: the attacker had been drinking in 34 % of assaults at work and was under drugs in 36 % | 34; 36 | % | UK-VIOL
+uk-ashe | United Kingdom, security guards and related occupations, full-time, 2025: a quarter below 27,827.9, median 33,829.2, a quarter above 39,100.3 | 27827.9; 33829.2; 39100.3 | GBP a year | UK-ASHE-14
+ie-noise | Ireland: sound on dance floors is often above 100 decibels; security staff in music and entertainment are often exposed above the legal values of a working day | 100 | dB(A) | IE-NOISE
+nl-exam | Netherlands, certificate: refusing entry and making guests leave without force; reading behaviour; bearing insults; breaking up a fight; checking clothes and running a metal detector; weapons, alcohol and drugs; fire and accidents; criminal law; reporting | text | text | NL-SVH
+nl-no | Netherlands, certificate: a set way of talking for the refusal, in line with the house rules and the law on equal treatment | text | text | NL-SVH
+nl-report | Netherlands, certificate: factual reports to the manager and the police, with descriptions of people and the seven questions beginning with W | 7 | questions | NL-SVH
+nl-need | Netherlands: certificate of doorkeeper or an equal one needed for the job; no job without diploma as guard, event officer or hospitality guard | text | text | NL-SVH, NL-CAO
+nl-steps | Netherlands, an hour from 1 July 2025: under a leader (A) 14.40 at the start, 14.62 after 1 year or 1,000 hours, 14.90 after two, 15.18 after three, 15.75 after five, 17.15 after ten; working alone or leading a small group (B1) 14.62 to 17.43; group leader (B2) 15.04 to 17.86; project leader (C) 16.45 to 19.26 | 14.40--19.26 | EUR an hour | NL-CAO
+nl-place | Placed by this book, Netherlands: the legal minimum hour of 2026 where the step lies below it, then scale A after two, three, five and ten years | 14.99; 15.18; 15.75; 17.15 | EUR an hour | NL-CAO
+nl-hours | Netherlands: at most 10 hours a shift, nights too; 45 a week on average over 16 weeks; 14 hours of rest after a night; at most 36 nights in 16 weeks | 10; 45; 14; 36 | hours; hours; hours; nights | NL-CAO
+nl-call | Netherlands: on call, at least 4 hours are paid each time | 4 | hours | NL-CAO
+nl-hol | Netherlands: 50 % more at Christmas and on King's Day, 100 % on New Year's Eve from 16:00 | 50; 100 | % | NL-CAO
+nl-gear | Netherlands: the employer provides means of communication, work clothes and hearing protection | text | text | NL-CAO
+nl-up | Netherlands: training on to guard level 2, event security officer, event supervisor, money transport, control room, airport | 2 | level | NL-CAO
+es-func | Spain, Madrid: access staff bring people in peacefully, check age and tickets, keep to the permitted number, keep drinks inside, close the door at closing time, call the guards or the police; they may never act as a security service | text | text | ES-DEC
+es-req | Spain, Madrid: adult, citizen of the EU or with a permit to live and work, no criminal record, test of knowledge and psychological test; certificate valid 5 years; badge worn in sight | 5 | years | ES-DEC
+es-test | Spain, Madrid, the test: 50 questions with four answers each, and a psychological test in the same session | 50; 4 | questions; answers | ES-ORD
+es-pay | Spain, clubs and dance halls 2026, control and security staff and admission staff, a year in 14 payments: 19,584.40; head of admission 23,936.49 | 19584.40; 23936.49 | EUR a year | ES-SAL26
+es-time | Spain, clubs: 1,620 hours a year and 36 a week since 2025; base pay already counts night and weekend work; 48 hours of rest in a row each week | 1620; 36; 48 | hours | ES-SAL23
+es-host | Spain, clubs: access and admission staff receive guests, watch the number of people inside and take complaints; security staff proper are licensed guards | text | text | ES-SAL23
+pt-func | Portugal, law: the doorkeeper-guard protects people in bars and restaurants where people dance, controls entry, presence and exit, stops forbidden objects and substances, and guides guests in an evacuation | text | text | PT-LEI34
+pt-only | Portugal, law: security staff may do only the work of the speciality on their card | text | text | PT-LEI34
+fr-club | France: a club may hire guards itself with the prefect's consent, set up an authorised internal service, or call a licensed security firm; the professional card is needed in every case | 3 | ways | FR-AN
+fr-hard | France, the certificate's own description: nights, weekends, public holidays, calls at the last minute; pay near the legal minimum; clubs among the workplaces | text | text | FR-RNCP
+br-event | Brazil, statute of 2024: guards control the flow of people and manage the public at events; large events need a security plan with the expected public, the number and place of the guards and a risk analysis | text | text | BR-L14967
+us-ca | United States, California: security staff in uniform who work for the venue itself need a state registration; from 18, with fingerprints and background checks; 8 hours of training before, on arrest and use of force, 16 within six months, 8 a year | 18; 8; 16; 6; 8 | age; hours; hours; months; hours | US-CA, US-CAQ
+us-est | Derived, United States: 30,210 + 0.5056 x (38,020 - 30,210); 38,020 x 1.0745 (method hosp:us-years) | 34159; 40852 | USD a year | US-CA
+sa-est | Estimate, Saudi Arabia: nothing found for the job; guards must be Saudis (guard:sa-law), and a Saudi counts fully in a firm's quota from 4,000 riyals; the same estimate as for security guards (guard:sa-est) | 4000; 4330; 4500; 4830; 5670 | SAR a month | UK-NCS
+uk-abroad | United Kingdom: qualifications from other countries are considered case by case | text | text | UK-REG
+uk-force | United Kingdom, course on physical intervention: force only as a last resort, its legal and professional consequences, signs that a person is in medical danger, how to escape from grabs, stop a fight and escort someone without causing pain | text | text | UK-PI
+uk-place | United Kingdom: pubs, bars, events, sports arenas, music venues; crowded, noisy, outdoors in all weathers; sometimes a uniform | text | text | UK-NCS
+uk-up | United Kingdom, next steps: team leader, area supervisor, guard in offices or shopping centres, camera surveillance, own security firm | text | text | UK-NCS
+uk-check | United Kingdom: the authority made 15 prosecutions that ended in a conviction in 2025--2026 and refused 1,710 licence applications | 15; 1710 | convictions; refusals | UK-SIA26
+uk-risk | United Kingdom, risks the authority wants door staff to know: terrorism, violence against women and girls, spiked drinks, drugs, exploitation of children and workers | text | text | UK-SIA26
+ie-limit | Ireland: from 85 decibels as an average over the day the employer must reduce the noise, and hearing protection must be worn if that is not enough | 85 | dB(A) | IE-NOISE
+nl-travel | Netherlands: travel to the venue is paid beyond the first 7 kilometres each way | 7 | km | NL-CAO
+nl-insure | Netherlands: the employer pays for insurance against accidents at work and against claims | text | text | NL-CAO
+nl-fund | Netherlands: firms pay 0.506 % of their wages into a training fund for event and hospitality security | 0.506 | % | NL-CAO
+nl-rest | Netherlands: at least 11 hours of rest between shifts; at most 7 shifts in a row when one of them is a night | 11; 7 | hours; shifts | NL-CAO
+es-owner | Spain, Madrid: the owner of the venue and the organiser answer jointly for the way entry is controlled | text | text | ES-DEC
+es-where | Spain, Madrid: the rules hold for concerts, dance halls, discotheques, shows with drinks and special bars | text | text | ES-DEC
+us-hot | United States, security guards in hotels and restaurants: median pay 37,640 (bls:security-guards-guard) | 37640 | USD a year | US-CA
+fr-room | France, the certificate: welcomes people and controls entry, makes rounds, handles alarms, writes reports, informs the public services after an incident; works alone or in a team | text | text | FR-RNCP
+nl-team | Netherlands, certificate: working with colleagues and the manager in a fight, helping a colleague, self-defence within the law | text | text | NL-SVH
+nl-prev | Netherlands, certificate: reads clothes, signs and group behaviour; recognises pickpockets, drug dealers and sexual harassment | text | text | NL-SVH
+uk-want | United Kingdom, skills: patience and calm in stressful situations, customer service, work with others, accepting criticism, attention to detail, speech, concentration; enhanced background checks | text | text | UK-NCS
+@@pay
+@fr|month|12|2026|Agreement of private security, as for a guard; a club that hires its own staff follows another agreement.
+0 1897.35 S minw:fr-smic
+2-3 1908.54 A cleanpay:fr-1351 cleanpay:fr-coef
+5 1946.71 A guard:fr-place cleanpay:fr-1351-sen
+10 2061.22 A guard:fr-place cleanpay:fr-1351-sen
+@nl|hour|1872|2026|Agreement for events and hospitality security, scale A, with the legal minimum of 2026, 36 hours a week.
+0 14.99 S nl-place minw:nl-hour
+2-3 14.99,15.18 A nl-place nl-steps
+5 15.75 A nl-place nl-steps
+10 17.15 A nl-place nl-steps
+@es|year||2026|State agreement of clubs and dance halls, control and security staff.
+0 19584.40 A es-pay
+2-3 19584.40 A es-pay
+5 19584.40 A es-pay
+10 19584.40 A es-pay
+@pt|month|14|2026|Agreement of security companies, guard.
+0 1015.95 A cleanpay:pt-seg
+2-3 1015.95 A cleanpay:pt-seg
+5 1015.95 A cleanpay:pt-seg
+10 1015.95 A cleanpay:pt-seg
+@br|month|13|2026|Agreement of Rio Grande do Sul, event guard, 220 hours a month; the supplement for danger is not included.
+0 2657.60 A cleanpay:br-vig
+2-3 2657.60 A cleanpay:br-vig
+5 2657.60 A cleanpay:br-vig
+10 2657.60 A cleanpay:br-vig
+@in|month|12|2026|Legal minimum in the central sphere, guards without arms, 26 days a month, areas C to A.
+0 20644,26624 S guard:in-month minw:in-watch
+2-3 20644,26624 S guard:in-month minw:in-watch
+5 20644,26624 S guard:in-month minw:in-watch
+10 20644,26624 S guard:in-month minw:in-watch
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Estimated as for security guards, from the threshold of the quota for national workers.
+0 4000 E sa-est minw:sa-nitaqat|the pay from which a Saudi counts fully in the quota
+2-3 4330,4500 E sa-est hosp:sa-cells|the threshold with two and three steps of class A
+5 4830 E sa-est hosp:sa-cells|the threshold with five steps of class A
+10 5670 E sa-est hosp:sa-cells|the threshold with ten steps of class A
+@us|year||2025|Security guards, by the spread of pay; no figure for clubs alone.
+0 30210 E bls:security-guards-guard hosp:us-years|the pay below which a tenth of the guards lie
+2-3 34159 E us-est hosp:us-years|about half of the way from there to the median
+5 38020 O bls:security-guards-guard
+10 40852 E us-est hosp:us-years|the median with a fixed yearly growth
+@uk|year||2025|Legal minimum of April 2026, then guards and door supervisors together, full-time, by the spread of pay.
+0 24784.50 S hosp:uk-nlw-year
+2-3 27827.9 E uk-ashe|the pay below which a quarter of the group lie
+5 33829.2 O uk-ashe
+10 39100.3 E uk-ashe|the pay above which a quarter of the group lie
+@@people
+door supervisors
+18/62/38, 40/86/64, 44/92/70, 34/84/60, 14/62/36
+{94}{12}{102}{12}
+reading a face and a crowd in seconds, and finding the words that end a quarrel before it starts.
+@@img
+door-supervisor-club
+A door supervisor speaks with guests at the entrance of a club.
+At night in front of a music club in a side street of Lisbon, a door supervisor, a woman in her late thirties of Cape Verdean origin in a plain black jacket with a small earpiece and an armband without lettering, speaks calmly with two young adult guests at a rope barrier; a colleague, a grey-haired man, holds the door open; warm light from inside, wet cobblestones; no signs, no lettering, no logos.
+@@glance
+The job: Decides who comes in, keeps the evening safe, brings people out. {{uk-tasks, pt-func}}
+Route in: A short course, a clean record and a licence or card. {{uk-entry, us-ca, es-req}}
+Hours: Evenings, nights and weekends; at most 10 a shift in the Netherlands. {{uk-pay, nl-hours}}
+Risk: Threats and assaults, often from people who have been drinking. {{uk-viol, uk-drink}}
+Status: Employee of a security firm or of the venue. {{fr-club, us-ca}}
+@@job
+A door supervisor controls the entrance of a bar, a club or an event and watches over the guests inside. Communication, customer care and calming a conflict are the skills used most; force is the last means. {{uk-tasks, uk-skill, uk-force}}
+- Queue: safe barriers, a quick look at each guest. {{uk-weak, uk-tasks}}
+- Entry: tickets, age, bags, house rules. {{uk-tasks, es-func}}
+- Count: never more people than allowed. {{es-func, uk-gear}}
+- Rounds: dance floor, toilets, street. {{uk-tasks}}
+- Conflicts: words first, then removal. {{uk-tasks, nl-exam}}
+- Report: what happened, when, who saw it. {{nl-report}}
+P Saying no. :: The Dutch examination has a chapter on selling a refusal. The candidate must turn a guest away without force, by the rules of the house and within the law on equal treatment. {{nl-exam, nl-no}}
+P Searching. :: In the United Kingdom a search is a condition of entry, and the guest must agree to it. The Dutch learn to use the metal detector and to check clothes. {{uk-search, nl-exam}}
+P Two jobs in Spain. :: In Madrid access staff receive guests, check age and count heads. They may not act as a security service; for that the venue calls licensed guards or the police. {{es-func, es-host}}
+P A speciality in Portugal. :: The law knows a guard for places where people dance. This guard watches entry, presence and exit, keeps forbidden objects out, and leads guests outside in an emergency. The card allows only this work. {{pt-func, pt-only}}
+P Equipment. :: British courses cover clickers for counting, radio and earpiece, body cameras, gloves and stab vests. {{uk-gear}}
+P Large events. :: In Brazil the security firm hands in a plan first: expected public, number and place of the guards, risks. {{br-event}}
+P Until the end. :: How the guests leave is part of the work too, as is care for those who can no longer look after themselves. {{uk-weak}}
+P Force. :: British courses teach it as the last resort: stepping out of a grab, stopping a fight, leading someone away without causing pain, and seeing when a person who is held is in medical danger. {{uk-force}}
+P Risks to know. :: The British authority wants door staff to know the signs of spiked drinks, violence against women, exploitation and terrorism. {{uk-risk}}
+P Who answers for the door? :: In Madrid the owner of the venue and the organiser are jointly responsible for how entry is controlled. The rules hold for concerts, dance halls, discotheques and special bars. {{es-owner, es-where}}
+P Reading people. :: The Dutch certificate asks for an eye for clothes, signs and groups, and for the habits of pickpockets, dealers and harassers. {{nl-prev}}
+P Together. :: In a fight the Dutch certificate expects teamwork: signals, support for a colleague, and self-defence within the law. {{nl-team}}
+@@day
+P Nine in the evening. :: Briefing at the bar: a birthday party of thirty, a man with a ban, a broken lamp at the back exit. She checks the radio and sets the counter to zero. {{uk-gear}}
+P Eleven. :: The queue reaches the corner. A boy shows his brother's card. She hands it back with a smile, and he goes. {{es-func}}
+P Half past midnight. :: Two men push each other near the bar. She steps in sideways, talks to the louder one about his jacket, and walks him to the door. {{nl-exam}}
+P Two o'clock. :: A young woman sits on the kerb without her friends. She fetches water, finds the friends and stays until the taxi comes. {{uk-weak}}
+P Half past four. :: The last guests, then the report: times, names, a torn sleeve. Her ears still ring a little. {{nl-report, ie-noise}}
+@@routes
+The training is counted in days, not years. What takes time is the check of the person: criminal record, identity, sometimes a psychological test. {{uk-entry, us-ca, es-test}}
+@@fig
+Clean record,/18 or older
+Short course,/first aid
+Licence/or card
+Door/supervisor
+Head of door,/events
+In Madrid a certificate from a public test takes the place of the course.
+uk-entry, es-req, nl-up
+@@table
+fr | the guard's certificate or professional title | \nodata | professional card; hired by the club, a security firm or an internal service | fr-club, guard:fr-card
+nl | certificate \loc{Horecaportier} (hospitality doorkeeper) or guard's diploma | \nodata | needed for the job | nl-need
+es | certificate for access control (Community of Madrid) | none | test of 50 questions, psychological test, no criminal record; five years | es-req, es-test
+pt | card of \loc{segurança-porteiro} (doorkeeper-guard) | \nodata | psychological assessment, criminal record | pt-func, guard:pt-card
+br | guard's course of at least 200 hours | 0.1 | from 21, no criminal record | guard:br-req
+in | 10th grade for the guard's apprenticeship | 1.3 for the apprenticeship | none found for doors alone | guard:in-appr
+id | basic guard training \loc{Gada Pratama} | 0.1 | police certificate of good conduct | guard:id-gada
+sa | \nodata | \nodata | guards of security firms must be Saudis | guard:sa-law
+us | none set; registration in California | 8 hours before, 16 within six months | background check, from 18 | us-ca
+uk | level-2 award for door supervisors, first aid | a few days | licence, renewed every three years | uk-entry, uk-renew
+@@move
+P Moving between countries. :: Each licence stops at the border. Britain looks at foreign qualifications case by case. Madrid asks citizens of other continents for a permit to live and work, and France asks foreigners for a residence permit of five years. {{uk-abroad, es-req, guard:fr-card}}
+@@select
+The conditions are a short course or a test, a minimum age and a clean record. Whoever meets them receives the licence or certificate. {{uk-entry, es-req}}
+P United Kingdom. :: Door supervisors learn seven subjects, from the law to queues, and must hold a first-aid certificate before they begin. {{uk-spec, uk-entry}}
+P Spain. :: In Madrid the test has 50 questions on basic rights, the right of admission, closing times and minors. A psychological test follows in the same session. {{es-test, es-req}}
+P Netherlands. :: The examination covers refusing, calming, breaking up fights, weapons, drugs, fire and criminal law. {{nl-exam}}
+P California. :: Eight hours on arrest and the use of force come before the first evening, together with fingerprints and two background checks. {{us-ca}}
+P France. :: A club has three ways to find security staff. In all three the guard needs the professional card. {{fr-club}}
+P Renewal. :: Since April 2025 a British licence is renewed only after refresher training. {{uk-renew}}
+P Refused. :: The British authority refused 1{,}710 applications in 2025--2026 and won 15 criminal cases. {{uk-check}}
+P Portugal. :: The card asks for a course, a psychological assessment and a clean criminal record, and costs \eur{20}. {{guard:pt-card}}
+P Brazil. :: From the age of 21, after a course of at least 200 hours. {{guard:br-req}}
+P India and Indonesia. :: The Indian apprenticeship for guards lasts fifteen months. The Indonesian basic course has 232 lessons in five weeks and asks for a minimum height. {{guard:in-appr, guard:id-gada}}
+P What Britain looks for. :: The careers service lists patience, calm under stress, concentration, attention to detail, and the ability to take criticism. {{uk-want}}
+@@measure
+Base pay of \textbf{employees}, full-time, without supplements for nights or danger. The Netherlands and Spain have agreements for this very work; where a Dutch step of 2025 lies below the legal minimum of 2026, the minimum is shown. In France, Portugal, India, the United States and the United Kingdom the figures are those of security guards in general; in Brazil, of event guards. Indonesia and Saudi Arabia are estimates from the minimum wage and from a threshold for national workers. Figures marked \textsf{E} are estimates. {{nl-place, es-pay, uk-ashe, us-est, sa-est}}
+@@paytext
+P Netherlands. :: Pay rises with hours worked: one step for each year or each 1{,}000 hours. Those who work alone earn a little more than those under a leader, and a project leader reaches \eur{19.26} an hour. {{nl-steps}}
+P Spain. :: The yearly \eur{19584} already pays for nights and weekends. The head of admission earns \eur{23936}. {{es-pay, es-time}}
+P Brazil. :: Event guards receive a fifth more than guards of buildings. {{cleanpay:br-vig}}
+P United Kingdom. :: The careers service gives \gbp{25000} at the start and \gbp{30000} with experience. {{uk-pay}}
+P Festive nights. :: New Year's Eve pays double in the Netherlands from four in the afternoon, Christmas half as much again. {{nl-hol}}
+P Called for one night. :: A Dutch doorkeeper on call is paid for at least four hours each time. {{nl-call}}
+P France. :: The description of the guard's certificate itself speaks of pay near the legal minimum. {{fr-hard}}
+P Getting there. :: Dutch staff pay for the first seven kilometres themselves; the rest is refunded. {{nl-travel}}
+P In a club or from a firm? :: A Spanish club pays its control staff \eur{19584} a year. A licensed guard sent by a security firm earns \eur{20781}. {{es-pay, cleanpay:es-seg}}
+P United States. :: Guards in hotels and restaurants earn about as much as guards elsewhere: half of them less than \usd{37640} a year. {{us-hot, bls:security-guards-guard}}
+P First year in France. :: A guard starts at the legal minimum and receives a seniority bonus from the fourth year. {{cleanpay:fr-coef, cleanpay:fr-1351-sen}}
+@@cond
+- Hours: Evenings, nights, weekends, public holidays. {{uk-pay, fr-hard}}
+- Position: On the feet, at the door and on rounds. {{uk-tasks}}
+- Noise: Often above 100 decibels on the dance floor. {{ie-noise}}
+- Contact: People all evening, some of them drunk. {{uk-tasks, uk-drink}}
+P Violence. :: In England and Wales 7.4\,\% of the workers in protective services were assaulted or threatened in a year, six times the average. {{uk-viol}}
+P Alcohol and drugs. :: Across all jobs the attacker had been drinking in a third of the assaults, and was under drugs in 36\,\%. {{uk-drink}}
+P Hearing. :: Irish guidance names security staff among those often exposed above the legal values. From an average of 85 decibels over the day the employer must bring the noise down, and ear protection becomes compulsory if that is not enough. Dutch employers provide it. {{ie-noise, ie-limit, nl-gear}}
+P Rest. :: Dutch rules allow at most 36 nights in sixteen weeks and give fourteen hours of rest after each. Spanish clubs count 36 hours a week and 48 hours of rest in a row. {{nl-hours, es-time}}
+P Last-minute calls. :: The description of the French guard's certificate names them, beside nights, weekends and public holidays. {{fr-hard}}
+P Insults. :: The Dutch examination asks for proof that the candidate can hear them without taking them personally. {{nl-exam}}
+P Places. :: Pubs, bars, sports arenas, music halls: crowded and loud inside, and outside in any weather. {{uk-place}}
+P Between shifts. :: Eleven hours of rest are the rule in the Netherlands, and no more than seven shifts in a row when one of them is a night. {{nl-rest}}
+P Insurance. :: Dutch employers insure their staff against accidents and against claims by guests. {{nl-insure}}
+P Conflict as routine. :: Among American guards of every kind, 23\,\% face a conflict every week and 15\,\% an unpleasant or angry person. {{guard:us-conflict}}
+P Standing. :: Nineteen per cent of the American guards stand almost all the time, and as many work every day in great heat or cold. {{guard:us-body}}
+@@lead
+The next step is responsibility for the whole door, then for events, or a move into other security work. {{nl-steps, nl-up}}
+@@map
+Steward/at events
+Door/supervisor
+Head of/the door
+Head of/admission
+Event/supervisor
+Project/leader
+Security/guard
+Control room,/airport
+nl-steps, nl-up, es-pay, uk-law
+@@leadtext
+P Leading a team. :: Dutch firms pay four levels: working under a leader, working alone, leading a group, leading a project with the client. {{nl-steps}}
+P More certificates. :: Employers offer courses for event officer and event supervisor, then money transport, control room or airport. {{nl-up}}
+P Guarding by day. :: The British door licence also covers the work of a security guard, so that a change needs no new licence. {{uk-law}}
+P A wide field. :: The United Kingdom had 455{,}001 licence holders in all security work in March 2026. {{uk-lics}}
+P Team leader. :: In the United Kingdom door supervisors become team leaders or area supervisors, move to camera surveillance, or found their own security firm. {{uk-up}}
+P Training fund. :: Dutch firms pay a small share of their wages into a common fund for courses. {{nl-fund}}
+P France. :: The same professional certificate opens offices, warehouses, transport, hospitals and night venues. {{fr-room, guard:fr-where}}
+@@related
+Security guard | security-guard | protects a site rather than an evening
+Close protection officer | close-protection-officer | protects one person
+Bartender | bartender | works behind the bar of the same venue
+Police officer | - | public order with public powers; another book of this series
+uk-law, uk-tasks

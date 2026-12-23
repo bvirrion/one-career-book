@@ -1,0 +1,360 @@
+% Study chapter 4 of Book 4 (ruling 13): paramedic and emergency care. Facts: sources/ledger/study-paramedic.md
+% (prefix stpara), paramedic.md (param) and nurse.md.
+\chapter{Paramedic and emergency care}\label{ch:study:paramedic}
+
+Emergency care before hospital is organised in very different ways. Some countries train a paramedic, a profession of
+its own with a degree and a register; others put nurses, nursing technicians or ambulance drivers in the ambulance and
+send doctors to the most serious cases. This chapter compares the courses that lead to the ambulance.
+% ledger: param:uk-route, param:nl-crew, param:br-samu, param:fr-none
+
+\section{What you learn}
+\paragraph{The common frame.} Every course teaches how to assess a patient quickly, resuscitate and stabilise, use
+the equipment and drugs of the ambulance, and work with the police and the fire service. The UK's degree includes
+placements with ambulance services; the US paramedic programmes need a prior EMT certification.
+% ledger: param:uk-route, param:us-tasks, param:us-route
+
+\paragraph{Three models.}
+\begin{itemize}[nosep]
+\item \textbf{The paramedic profession:} a degree of three or four years and a register, as in the UK; a bachelor's in
+emergency medical services in Saudi Arabia.% ledger: param:uk-route, param:sa-ems
+\item \textbf{The technician:} a vocational course or a programme in stages, as Spain's emergency technician
+(2,000 hours) and the US EMT and paramedic.% ledger: stpara:es-level, param:us-route
+\item \textbf{Nurses in the ambulance:} the Netherlands sends a nurse with a driver; Brazil's basic ambulances carry a
+nursing technician, its advanced ones a nurse and a doctor.% ledger: param:nl-crew, param:br-samu
+\end{itemize}
+
+\begin{omfigure}
+\begin{tikzpicture}[m/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize\bfseries,
+    align=center, text width=3.4cm, minimum height=0.9cm}, c/.style={font=\footnotesize, align=center,
+    text width=3.4cm}]
+\node[m] (p) at (0,0) {A paramedic profession};
+\node[m] (t) at (4.2,0) {Emergency technicians};
+\node[m] (n) at (8.4,0) {Nurses in the\\ ambulance};
+\node[c, below=3pt of p] {United Kingdom,\\ Saudi Arabia};
+\node[c, below=3pt of t] {Spain, Portugal,\\ United States};
+\node[c, below=3pt of n] {Netherlands, Brazil};
+\end{tikzpicture}% ledger: param:uk-route, param:sa-ems, stpara:es-level, param:pt-teph, param:us-route, param:nl-crew, param:br-samu
+\par\smallskip{\small Three ways of crewing an ambulance, with the countries where each is found.}
+\end{omfigure}
+
+\paragraph{The French ambulance driver's course.} France trains no paramedic, but its state diploma of
+\loc{ambulancier} is a course of its own: 801 hours in all, of which 556 hours of theory and practice in the institute
+and 245 hours, seven weeks of 35 hours, in hospitals, care homes and ambulance companies. It is built on five blocks of
+skills: caring for a patient of any age, gathering clinical data and giving the care the patient's state calls for,
+driving the patient safely, looking after the vehicle and its equipment, and working in a team.
+% ledger: stpara:fr-dea
+
+\paragraph{A British degree in detail.} At the University of Portsmouth the paramedic science degree is three years of
+120 credits each, with at least 1,500 hours on placement. Each year includes an ambulance placement, of 330 hours in
+the first year, 540 in the second and 570 in the third, worked at 37.5 hours a week of which 7.5 are study time, beside a
+clinical mentor from the ambulance service. Shorter placements add a week in the community in the first year, two to
+three weeks in hospital wards such as maternity and the emergency department in the second, and a week each in a minor
+injuries unit and a general practice in the third. At the University of Bradford the degree takes four years, one of them a
+paid year with the ambulance service.
+% ledger: stpara:uk-port-plac, stpara:uk-brad, stpara:uk-brad-paid
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.0058cm, y=0.7cm, font=\footnotesize]
+\draw[black!40] (0,-2.6) -- (1600,-2.6);
+\foreach \v/\t in {0/0,400/400,800/800,1200/1{,}200,1600/1{,}600} {\draw[black!40] (\v,-2.6) -- (\v,-2.72); \node[black!60, below] at (\v,-2.68) {\t};}
+\fill[omCard] (0,-0.3) rectangle (330,0.3); \node[white, font=\scriptsize] at (165,0) {330};
+\fill[omCard!70] (330,-0.3) rectangle (870,0.3); \node[white, font=\scriptsize] at (600,0) {540};
+\fill[omCard!45] (870,-0.3) rectangle (1440,0.3); \node[font=\scriptsize] at (1155,0) {570};
+\node[anchor=west, font=\scriptsize] at (1450,0) {1{,}440};
+\node[anchor=east] at (-10,0) {Portsmouth, ambulance};
+\fill[omGlance!70] (0,-1.3) rectangle (1500,-0.7); \node[anchor=west, font=\scriptsize] at (1510,-1) {1{,}500 or more};
+\node[anchor=east] at (-10,-1) {Portsmouth, all placements};
+\fill[black!30] (0,-2.3) rectangle (245,-1.7); \node[anchor=west, font=\scriptsize] at (255,-2) {245};
+\node[anchor=east] at (-10,-2) {France, ambulance driver};
+\end{tikzpicture}% ledger: stpara:uk-port-plac, stpara:fr-dea
+\par\smallskip{\small Hours of training in the workplace: a British paramedic degree (ambulance placements in years 1, 2
+and 3, then all placements) and the French ambulance driver's diploma.}
+\end{omfigure}
+
+\paragraph{A Dutch bachelor for emergency care.} Besides the nursing route, the Netherlands has a bachelor in
+\loc{Medische Hulpverlening} (medical assistance), taught at three universities of applied sciences: Hogeschool
+Utrecht, HAN in Nijmegen and Hogeschool Rotterdam. It prepares for emergency departments, operating theatres and the
+ambulance; a quarter of its graduates work as ambulance staff (\cref{sec:para-grads}).
+% ledger: stpara:nl-mhv, stpara:nl-mhv-jobs
+
+\paragraph{The American ladder.} In the United States the training is a ladder of certificates. EMT-Basic courses
+usually take less than a year and EMT-Intermediate courses up to two; the paramedic programme that follows, at a
+community college or a university, leads to a certificate, an associate's or a bachelor's degree, and to the National
+Registry's exam or a state exam.
+% ledger: param:us-route, param:us-train, stpara:us-nremt
+
+\begin{omfigure}
+\begin{tikzpicture}[b/.style={draw=omCard, fill=omGlance!12, rounded corners=2pt, font=\scriptsize, align=center,
+    minimum height=0.75cm, inner sep=2pt}, l/.style={font=\footnotesize\bfseries, anchor=east}, >=stealth]
+\node[l] at (-0.2,0) {United Kingdom};
+\node[b, text width=4.6cm] (a1) at (2.5,0) {paramedic science degree, about 3 years};
+\node[b, text width=2.4cm] (a2) at (6.9,0) {HCPC register};
+\draw[->, omCard] (a1) -- (a2);
+\node[l] at (-0.2,-1.1) {United States};
+\node[b, text width=2.0cm] (b1) at (1.2,-1.1) {EMT, under a year};
+\node[b, text width=2.4cm] (b2) at (4.0,-1.1) {paramedic programme};
+\node[b, text width=2.4cm] (b3) at (6.9,-1.1) {National Registry or state exam};
+\draw[->, omCard] (b1) -- (b2); \draw[->, omCard] (b2) -- (b3);
+\node[l] at (-0.2,-2.2) {France};
+\node[b, text width=2.0cm] (c1) at (1.2,-2.2) {70-hour observation placement};
+\node[b, text width=2.4cm] (c2) at (4.0,-2.2) {file and interview};
+\node[b, text width=2.4cm] (c3) at (6.9,-2.2) {801-hour course, state diploma};
+\draw[->, omCard] (c1) -- (c2); \draw[->, omCard] (c2) -- (c3);
+\node[l] at (-0.2,-3.3) {Netherlands};
+\node[b, text width=4.6cm] (d1) at (2.5,-3.3) {nursing bachelor, 4 years};
+\node[b, text width=2.4cm] (d2) at (6.9,-3.3) {ambulance nursing};
+\draw[->, omCard] (d1) -- (d2);
+\node[l] at (-0.2,-4.4) {Spain};
+\node[b, text width=4.6cm] (e1) at (2.5,-4.4) {emergency technician, 2,000 hours};
+\node[b, text width=2.4cm] (e2) at (6.9,-4.4) {ambulance crews};
+\draw[->, omCard] (e1) -- (e2);
+\end{tikzpicture}% ledger: param:uk-route, param:uk-ncs-routes, param:us-route, param:us-train, stpara:fr-dea, nurse:nl-hbo, param:nl-crew, stpara:es-level
+\par\smallskip{\small Five ways to the ambulance, step by step.}
+\end{omfigure}
+
+\section{Names and lengths in ten countries}
+The table gives the course that leads to the ambulance and, where found, its length after secondary school.
+
+\paragraph{Where a job has no course.} France, Brazil and Indonesia have no paramedic profession. In France the
+ambulance driver holds a state diploma and may give first aid; in Brazil nursing technicians crew the basic ambulances;
+Indonesia's list of civil-service health posts has none. % ledger: param:fr-none, param:br-samu, param:id-est
+
+\paragraph{Paid routes.} Two countries let students earn while they train. In the UK a student paramedic post with an
+ambulance trust pays a salary while the employer pays the fees, and the Level 6 degree apprenticeship takes about three
+years. Portugal's emergency technicians are trained inside the INEM's public career, from its first position.
+% ledger: param:uk-route, param:uk-ncs-routes, param:pt-teph
+
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+Country & Course that leads to the ambulance & Length \\
+\midrule
+France & no paramedics; the ambulance driver's state diploma (\loc{diplôme d'État d'ambulancier}) & 801 hours \\% ledger: param:fr-none, stpara:fr-dea
+Netherlands & nursing, then ambulance nursing (\cref{ch:study:nursing-midwifery}); or the bachelor in
+\loc{Medische Hulpverlening} & 4 years \\% ledger: param:nl-crew, nurse:nl-hbo, stpara:nl-mhv
+Spain & \loc{Técnico en Emergencias Sanitarias} (intermediate vocational) & 2,000 hours \\% ledger: stpara:es-level
+Portugal & the INEM's pre-hospital emergency technician career & -- \\% ledger: param:pt-teph
+Brazil & no paramedics; nursing technicians and nurses in SAMU crews & -- \\% ledger: param:br-samu
+India & \nodata & -- \\% ledger: param:in-l4
+Indonesia & no paramedic post; nurses & -- \\% ledger: param:id-est
+Saudi Arabia & Bachelor of Science in Emergency Medical Services & -- \\% ledger: param:sa-ems
+United States & EMT, then a paramedic certificate or an associate's degree & -- \\% ledger: param:us-route, param:us-train
+United Kingdom & paramedic science degree; or degree apprenticeship & 3--4 years \\% ledger: param:uk-route, param:uk-ncs-routes, stpara:uk-brad
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{What it costs.} Public tuition a year for the countries where the route is a degree, as published for
+2026--2027; vocational and in-service routes are left out. Grants and loans are not shown.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Public tuition a year \\
+\midrule
+United Kingdom & \gbp{9790} cap in England for the degree; student paramedics and apprentices are paid, and the employer
+pays the fees \\% ledger: stnurs:uk-fee, param:uk-route
+United States & \usd{11950} average for a public four-year college, in-state; most paramedics train in shorter
+certificate or associate's programmes \\% ledger: stnurs:us-fee, param:us-route, param:us-edu
+Netherlands & \eur{2694}, the statutory fee, for the nursing or medical assistance bachelor \\% ledger: stnurs:nl-fee, param:nl-crew
+Portugal & \eur{697} at the University of Lisbon for a licenciatura; emergency technicians are trained in the public
+career \\% ledger: stnurs:pt-fee, param:pt-teph
+Other countries & \nodata{} (France, Spain, Brazil, India, Indonesia, Saudi Arabia) \\
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{How selective it is}
+Admission figures were found for the Dutch bachelor, three British degrees and, as exam results, the American
+programmes; elsewhere what follows describes how entry works.
+
+\paragraph{France.} The ambulance institutes select on a file and an interview, often grouped by region. Before the
+interview the candidate spends 70 hours on an observation placement in an ambulance company or a hospital transport
+service. The interview lasts at most 20 minutes and is marked out of 20: a five-minute presentation about the placement
+(8 marks) and a fifteen-minute discussion with the jury (12 marks). A driving licence past its probation period is
+required. The institutes announce their number of places when candidates register; no national count was found.
+% ledger: stpara:fr-dea
+\emph{Verdict: selection by file and interview; no rate published.}
+
+\paragraph{Netherlands.} The bachelor in \loc{Medische Hulpverlening} has a fixed capacity at each of its three
+schools for 2027--2028: 52 places at HAN, 48 at Hogeschool Rotterdam and 52 at Hogeschool Utrecht, 152 in all, with
+three attempts allowed. Ambulance nurses come through nursing, whose selectivity is in
+\cref{ch:study:nursing-midwifery}.
+% ledger: stpara:nl-nf, param:nl-crew
+\emph{Verdict: capped at 152 places; open through nursing.}
+
+\paragraph{United Kingdom.} The paramedic science degree usually asks for two or three A levels including a science and
+five GCSEs; a student paramedic post with an ambulance trust asks for five GCSEs, physical fitness and two years of
+driving. The careers service lists three routes: an HCPC-approved degree of usually three years full time, the Level 6
+degree apprenticeship, also about three years, and a start as an ambulance care assistant or emergency medical
+technician followed by a paramedic training scheme. Universities publish their typical offers.
+% ledger: param:uk-route, param:uk-ncs-routes
+
+\begin{dated}{2027}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+University, paramedic science & Typical offer \\
+\midrule
+University of Bradford & 128 UCAS points, ABB with a science; four years with a placement year \\% ledger: stpara:uk-brad
+University of Portsmouth & 120--128 points (ABB--BBB), with 32 points from one science A level \\% ledger: stpara:uk-port
+Birmingham City University & 120 points (BBB) with a health, psychology, social science or science subject; an
+interview \\% ledger: stpara:uk-bcu
+\bottomrule
+\end{tabularx}}
+\end{dated}
+\emph{Verdict: moderately selective; typical offers from 120 to 128 UCAS points.}
+
+\paragraph{United States.} A paramedic programme needs EMT certification first; community colleges award certificates
+or associate's degrees, and some universities a bachelor's. Of the paramedics' new hires, 42\,\% hold a post-secondary
+certificate and 26\,\% an associate's degree. Programmes publish no national admission rate; the National Registry's exam results are published instead. In 2025, 73\,\% of
+paramedic graduates nationally passed the National Registry exam at the first attempt, and 63\,\% in Florida, where
+the programmes' first-attempt rates ranged from 22\,\% to 100\,\%.
+% ledger: param:us-route, param:us-edu, stpara:us-nremt, stpara:us-fl-prog
+\emph{Verdict: no national selectivity figure; results at the exam vary widely between programmes.}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.07cm, y=0.5cm, font=\footnotesize]
+\draw[black!40] (0,-13.2) -- (100,-13.2);
+\foreach \v in {0,25,50,75,100} {\draw[black!40] (\v,-13.2) -- (\v,-13.32); \node[black!60, below] at (\v,-13.28) {\v\,\%};}
+\foreach \i/\lab/\f/\t in {0/Palm Beach State College (61)/92/98, 1/First Response Training Group (96)/84/96,
+  2/Daytona State College (62)/74/85, 3/Miami Dade College (90)/71/86, 4/Broward College (74)/69/85,
+  5/Braxton College (60)/67/86, 6/Seminole State College (71)/65/82, 7/Treasure Coast institute (64)/63/77,
+  8/Valencia College (61)/62/81, 9/Emergency Education Institute (112)/58/77, 10/Hillsborough College (87)/51/75,
+  11/Camsen Career Institute (87)/44/60, 12/American Medical Academy (90)/34/51} {
+  \fill[omGlance!45] (0,-\i-0.4) rectangle (\t,-\i+0.4);
+  \fill[omCard] (0,-\i-0.22) rectangle (\f,-\i+0.22);
+  \node[anchor=west, font=\scriptsize, fill=white, inner sep=1pt] at (\t+1,-\i) {\f\ / \t};
+  \node[anchor=east, font=\scriptsize] at (-1,-\i) {\lab};
+}
+\draw[dashed, black!70] (73,0.7) -- (73,-12.7); \node[font=\scriptsize, anchor=south west] at (73.5,0.7) {US 73};
+\draw[dotted, black!70, thick] (63,0.7) -- (63,-12.7); \node[font=\scriptsize, anchor=south east] at (62.5,0.7) {Florida 63};
+\fill[omCard] (0,-14.55) rectangle (4,-14.3); \node[anchor=west, font=\scriptsize] at (5,-14.42) {first attempt};
+\fill[omGlance!45] (45,-14.55) rectangle (49,-14.3); \node[anchor=west, font=\scriptsize] at (50,-14.42) {within three attempts};
+\end{tikzpicture}% ledger: stpara:us-fl-prog, stpara:us-nremt
+\par\smallskip{\small Florida: paramedic programmes with 60 or more first-time candidates at the National Registry exam
+in 2025 (candidates in brackets): share passing at the first attempt and within three attempts.}
+\end{omfigure}
+
+\paragraph{Saudi Arabia.} King Saud University's Prince Sultan College for Emergency Medical Services is one of its
+health colleges, which rank applicants on the school mark (30\,\%), the aptitude test Qudurat (30\,\%) and the
+achievement test Tahsili (40\,\%). % ledger: stpara:sa-ksu, nurse:sa-sel-tests
+\emph{Verdict: no cut-off published.}
+
+\paragraph{Other countries.} Spain's title is an intermediate vocational course; Portugal's emergency technicians are
+recruited into a public career; in Brazil and Indonesia the ambulance is reached through nursing courses.
+% ledger: stpara:es-level, param:pt-teph, param:br-samu, param:id-est
+\emph{Verdict: no figure found.}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+Country & How entry works & Verdict \\
+\midrule
+France & file, 70-hour placement and interview; a driving licence past probation & no rate published \\% ledger: stpara:fr-dea
+Netherlands & nursing; or the capped medical assistance bachelor (152 places) & capped; open through nursing \\% ledger: param:nl-crew, stpara:nl-nf
+Spain & intermediate vocational title & no figure found \\% ledger: stpara:es-level
+Portugal & a public-service career & no figure found \\% ledger: param:pt-teph
+Brazil & through nursing technician courses & no figure found \\% ledger: param:br-samu
+India & \nodata & no figure found \\
+Indonesia & through nursing & as nursing \\% ledger: param:id-est
+Saudi Arabia & school marks plus two national tests (Qudurat, Tahsili) & no cut-off found \\% ledger: stpara:sa-ksu
+United States & EMT certification before a paramedic programme; a national exam at the end & no national figure \\% ledger: param:us-route, stpara:us-nremt
+United Kingdom & BBB to ABB with a science; or a paid student post & moderately selective \\% ledger: stpara:uk-port, stpara:uk-brad, stpara:uk-bcu
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\section{Where graduates go}\label{sec:para-grads}
+The Dutch bachelor and the Spanish vocational title have destination surveys; France counts its new diplomas, and
+the United Kingdom and the United States count the jobs.
+
+\paragraph{Netherlands.} Graduates of the bachelor in \loc{Medische Hulpverlening} find a job in three months on
+average; 57\,\% of them on a permanent contract, 84\,\% in their field and 69\,\% at the level of their bachelor's.
+They start at \eur{3684} a month for 34 hours a week. Their most frequent jobs: medical practice assistants (31\,\%),
+ambulance staff (25\,\%) and specialised nurses (13\,\%).
+% ledger: stpara:nl-mhv, stpara:nl-mhv-jobs
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.11cm, y=0.6cm, font=\footnotesize]
+\draw[black!40] (0,-3.6) -- (50,-3.6);
+\foreach \v in {0,10,20,30,40,50} {\draw[black!40] (\v,-3.6) -- (\v,-3.72); \node[black!60, below] at (\v,-3.68) {\v\,\%};}
+\foreach \i/\lab/\v in {0/Medical practice assistants/31, 1/Ambulance staff/25, 2/Specialised nurses/13, 3/Other jobs/31} {
+  \fill[omGlance!70] (0,-\i-0.3) rectangle (\v,-\i+0.3); \node[anchor=west, font=\scriptsize] at (\v+0.8,-\i) {\v\,\%};
+  \node[anchor=east] at (-0.8,-\i) {\lab};
+}
+\end{tikzpicture}% ledger: stpara:nl-mhv-jobs
+\par\smallskip{\small Netherlands: jobs of the medical assistance bachelor's graduates about a year and a half after
+the diploma.}
+\end{omfigure}
+
+\paragraph{Spain.} The national survey of vocational graduates follows them through the social security records.
+Of those who finished the emergency technician's title in 2020--2021, 53.9\,\% were registered as working a year
+later, the highest share of all intermediate courses, against 36.2\,\% for all intermediate titles; three years later
+65.5\,\%, against 59.0\,\%. The Basque ambulance agreement places the emergency technician at \eur{30744} a year in
+2026, the technician who also drives at \eur{31945} and the coordinator at \eur{36425}.
+% ledger: stpara:es-ins, param:es-ts-tables
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.07cm, y=1.1cm, font=\footnotesize]
+\draw[black!40] (0,-1.7) -- (100,-1.7);
+\foreach \v in {0,25,50,75,100} {\draw[black!40] (\v,-1.7) -- (\v,-1.79); \node[black!60, below] at (\v,-1.76) {\v\,\%};}
+\foreach \i/\lab/\e/\a in {0/1 year after/53.9/36.2, 1/3 years after/65.5/59.0} {
+  \fill[omCard] (0,-\i) rectangle (\e,-\i+0.3); \node[anchor=west, font=\scriptsize] at (\e+1,-\i+0.15) {\e\,\%};
+  \fill[black!30] (0,-\i-0.3) rectangle (\a,-\i); \node[anchor=west, font=\scriptsize] at (\a+1,-\i-0.15) {\a\,\%};
+  \node[anchor=east] at (-1,-\i) {\lab};
+}
+\fill[omCard] (0,-2.35) rectangle (3,-2.25); \node[anchor=west] at (3.5,-2.3) {emergency technicians};
+\fill[black!30] (55,-2.35) rectangle (58,-2.25); \node[anchor=west] at (58.5,-2.3) {all intermediate titles};
+\end{tikzpicture}% ledger: stpara:es-ins
+\par\smallskip{\small Spain: share of the 2020--2021 graduates registered with social security as working.}
+\end{omfigure}
+
+\paragraph{France.} In 2024 the number of new holders of the ambulance driver's diploma rose by 13\,\% on a year
+earlier. No national destination survey was found. % ledger: stpara:fr-drees
+
+\paragraph{United Kingdom.} About 32,000 paramedics held full-time jobs in 2025, at a median of \gbp{53466}; the
+Health and Care Professions Council's register held 44,334 paramedics on 2 December 2026. After two years and further
+training they can become team leaders, specialist paramedics or emergency care practitioners.
+% ledger: param:uk-ashe-2255, streh:uk-hcpc-med, param:uk-ncs-moves
+
+\paragraph{United States.} In 2025, 102,200 paramedics and 181,900 EMTs held jobs; 38\,\% of paramedics worked for
+local government and 38\,\% for ambulance services, 13\,\% for private hospitals. About 18,200 posts for EMTs and
+paramedics are expected to open each year over the decade; the paramedics' median pay was \usd{60600} in May 2025 and
+the EMTs' \usd{44470}.
+% ledger: param:us-jobs2, param:us-ind-share, param:us-openings, param:us-pay, param:us-emt-pay
+
+\paragraph{Other countries.} \nodata: no national destination figure was found for Portugal, Brazil, India, Indonesia
+and Saudi Arabia.
+
+\section{The careers it leads to}
+The courses lead to the paramedic (\cref{ch:paramedic}). Where the ambulance is crewed by nurses, the route is the
+nurse's (\cref{ch:nurse}). With experience, paramedics specialise, lead teams, work in control rooms or teach.
+% ledger: param:nl-crew, param:uk-moves
+
+\paragraph{The posts side by side.} Where the ambulance has several grades, the published scales place them as
+follows.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xr@{}}
+\toprule
+Country & Post & Pay \\
+\midrule
+United Kingdom & paramedic, full-time median 2025 & \gbp{53466} a year \\% ledger: param:uk-ashe-2255
+ & NHS band 6, under 2 years; 5 years and more & \gbp{39959}; \gbp{48117} \\% ledger: param:uk-b6
+United States & paramedic, median May 2025 & \usd{60600} a year \\% ledger: param:us-pay
+ & EMT, median May 2025 & \usd{44470} a year \\% ledger: param:us-emt-pay
+Spain (Basque Country) & emergency technician; with driving; coordinator & \eur{30744}; \eur{31945}; \eur{36425} \\% ledger: param:es-ts-tables
+Netherlands & ambulance nurse, function group 60, first step & \eur{4246} a month \\% ledger: param:nl-fb, param:nl-fwg60
+Portugal & emergency technician, positions 1 to 8 & pay levels 6 to 13 \\% ledger: param:pt-teph
+\bottomrule
+\end{tabularx}}
+\end{dated}
+\noindent Pay as published, before tax; the career chapters give each country's pay at four points of a career.

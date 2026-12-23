@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,hydsv:fr-est-bts hydsv:fr-bts,,"BTS 2023 PCS 472B, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,hydsv:fr-est-bts hydsv:fr-bts,,"BTS 2023 PCS 472B, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,hydsv:fr-est-bts hydsv:fr-bts,,"BTS 2023 PCS 472B, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,hydsv:fr-est-bts hydsv:fr-bts,,"BTS 2023 PCS 472B, ages 27-30"
+nl,0,23.7,23.7,hour,2080,2025,E,base,hydsv:nl-est hydsv:nl-cbs,,"the lower quartile of the occupation's hourly pay, taken as entry pay"
+nl,2-3,26.73,26.73,hour,2080,2025,E,base,hydsv:nl-est hydsv:nl-cbs ststfi:nl-share,,between the lower quartile and the median (Dutch scale)
+nl,5,29.7,29.7,hour,2080,2025,E,base,hydsv:nl-est hydsv:nl-cbs,,the occupation's median hourly pay
+nl,10,31.91,31.91,hour,2080,2025,E,base,hydsv:nl-est hydsv:nl-cbs ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+es,0,15420,15420,year,,2022,E,base,hydsv:es-est-ees hydsv:es-ees hydsv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 20"
+es,2-3,15990,15990,year,,2022,E,base,hydsv:es-est-ees hydsv:es-ees hydsv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 22.5"
+es,5,18830,18830,year,,2022,E,base,hydsv:es-est-ees hydsv:es-ees hydsv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 25"
+es,10,24520,24520,year,,2022,E,base,hydsv:es-est-ees hydsv:es-ees hydsv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 30"
+pt,0,1260,1920,month,14,2026,E,base,hydsv:pt-est-0 lsurv:pt-wi-start hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+pt,2-3,1350,2090,month,14,2026,E,base,hydsv:pt-est-2-3 lsurv:pt-est-2-3 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+pt,5,1420,2260,month,14,2026,E,base,hydsv:pt-est-5 lsurv:pt-wi-5y hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+pt,10,1530,2420,month,14,2026,E,base,hydsv:pt-est-10 lsurv:pt-est-10 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+br,0,2740,3780,month,13,2024,E,base,hydsv:br-est-0 lsurv:br-est-0 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+br,2-3,3320,4530,month,13,2024,E,base,hydsv:br-est-2-3 lsurv:br-est-2-3 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+br,5,3880,5290,month,13,2024,E,base,hydsv:br-est-5 lsurv:br-est-5 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+br,10,4170,5670,month,13,2024,E,base,hydsv:br-est-10 lsurv:br-est-10 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+in,0,36000,90800,month,12,2026,E,base,hydsv:in-est-0 lsurv:in-est-0 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+in,2-3,51300,126000,month,12,2026,E,base,hydsv:in-est-2-3 lsurv:in-est-2-3 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+in,5,66200,161000,month,12,2026,E,base,hydsv:in-est-5 lsurv:in-est-5 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+in,10,71100,172000,month,12,2026,E,base,hydsv:in-est-10 lsurv:in-est-10 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+id,0,5830000,11000000,month,12,2026,E,base,hydsv:id-est-0 lsurv:id-est-0 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+id,2-3,6340000,14300000,month,12,2026,E,base,hydsv:id-est-2-3 lsurv:id-est-2-3 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+id,5,6860000,17500000,month,12,2026,E,base,hydsv:id-est-5 lsurv:id-est-5 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+id,10,7370000,18800000,month,12,2026,E,base,hydsv:id-est-10 lsurv:id-est-10 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+sa,0,2950,2950,month,12,2025,E,base,hydsv:sa-est-0 lsurv:sa-est-0 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+sa,2-3,3600,3600,month,12,2025,E,base,hydsv:sa-est-2-3 lsurv:sa-est-2-3 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+sa,5,4260,4260,month,12,2025,E,base,hydsv:sa-est-5 lsurv:sa-est-5 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+sa,10,4580,4580,month,12,2025,E,base,hydsv:sa-est-10 lsurv:sa-est-10 hydsv:all-ratio,,the land surveyor's pay in the same country times the US ratio of surveyors' median to surveying and mapping technicians'
+us,0,46880,46880,year,,2025,E,base,hydsv:us-est lsurv:us-surv-pay,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,61320,61320,year,,2025,E,base,hydsv:us-est lsurv:us-surv-pay lsurv:us-surv-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,75440,75440,year,,2025,E,base,hydsv:us-est lsurv:us-surv-pay,,the median annual wage
+us,10,81060,81060,year,,2025,E,base,hydsv:us-est lsurv:us-surv-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,35570,35570,year,,2025,E,base,hydsv:uk-est-ashe hydsv:uk-ashe hydsv:uk-ashe-age,,"ASHE 2025 SOC 2454 median x group 24 age profile, age 22"
+uk,2-3,35570,35570,year,,2025,E,base,hydsv:uk-est-ashe hydsv:uk-ashe hydsv:uk-ashe-age,,"ASHE 2025 SOC 2454 median x group 24 age profile, age 24.5"
+uk,5,36920,36920,year,,2025,E,base,hydsv:uk-est-ashe hydsv:uk-ashe hydsv:uk-ashe-age,,"ASHE 2025 SOC 2454 median x group 24 age profile, age 27"
+uk,10,43670,43670,year,,2025,E,base,hydsv:uk-est-ashe hydsv:uk-ashe hydsv:uk-ashe-age,,"ASHE 2025 SOC 2454 median x group 24 age profile, age 32"

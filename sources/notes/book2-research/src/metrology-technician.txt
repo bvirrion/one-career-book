@@ -1,0 +1,109 @@
+@title Metrology technician
+@note Codes (not printed): ISCO-08 3111/3119; UK SOC 2020 3119; US SOC 17-3028, FWS 3378; PCS-ESE 477B; CNO-11 3129; ROME H1506.
+@note Scope: calibrates and looks after measuring instruments, and makes the most exact measurements. Weights-and-measures officers (legal metrology) are only mentioned.
+@note Pay: FR, NL, ES, PT A metal agreements, posts assumed; BR S INB (names the post) then E; IN S CSIR technician; ID S civil servant; SA S class D; US S federal wage schedule
+@note with the standard for calibrators; UK E careers service and ASHE 3119.
+@img 0.76 | Who checks the checker? A micrometer is compared with a gauge block.
+@g The job | Compares measuring instruments with a better standard, adjusts them, and says how far they can be trusted. | mtrol:us-def, mtrol:fr-job
+@g Route in | A technical course of two or three years in measurement, instruments or mechanics, or an apprenticeship. | mtrol:in-im, mtrol:fr-but, mtrol:uk-route
+@g Licence | None found, except that a technician at INB in Brazil needs a registration with a professional council. | mtrol:br-inb, indpay:br-inb-reg
+@g Pay | PAYLINE | auto
+@g Hours | 37 to 40 a week in Britain, between 8 am and 6 pm; day work or shifts in France. | mtrol:uk-hours, mtrol:fr-cqp-where
+@g Status | Employee of a factory, a calibration laboratory or a public institute. | mtrol:uk-job, mtrol:in-npl, mtrol:fr-cqp-where
+@sec The job
+T A torque wrench says 50. Is it really 50? Every factory relies on such figures, and somebody has to check the instruments themselves. The metrology technician compares each one with a standard that is more exact. This is called calibration. The technician: | mtrol:us-def, mtrol:us-items
+* compares the instrument with the standard; | mtrol:us-def
+* adjusts it and makes small repairs; | mtrol:us-tasks, mtrol:fr-job
+* works out the uncertainty of the result; | mtrol:us-math
+* labels it and sets the date of the next check; | mtrol:us-doc
+* writes the certificate or report; | mtrol:us-tasks, mtrol:br-exam
+* advises the people who use the instruments. | mtrol:fr-job
+
+P An unbroken chain. | The standard in the workshop has itself been compared with a better one, and so on up to the national or international standard. The word for this is traceability. | mtrol:us-def, mtrol:br-exam
+P The top of the chain. | In India it is the National Physical Laboratory, the national institute for measurement. | mtrol:in-npl
+P Length is only the beginning. | Pressure, temperature, flow, mass and electricity are measured too. Typical items on the bench are multimeters, thermometers, torque wrenches and gauge blocks. | mtrol:br-exam, mtrol:us-items
+P Measuring parts as well. | Many metrology technicians also check difficult parts. They work on a three-dimensional measuring machine, by hand or with a program. | mtrol:fr-cqp, mtrol:uk-job
+P Error and uncertainty. | An error can be corrected once it is known. Uncertainty stays: it says how far the true value may lie from the figure on the screen. Trainees learn to calculate both. | mtrol:br-exam, mtrol:us-math
+P The enemies. | Heat, humidity, vibration and an unsteady power supply all change the result. The technician keeps them away or calculates their effect. | mtrol:us-env
+@people
+@sec A working day
+P The room first. | Before any measurement, temperature and humidity are checked. | mtrol:fr-cqp-where, mtrol:us-env
+P The list. | Instruments that have reached the end of their interval come in from the workshop. The database shows what each one is and how it did last time. | mtrol:us-doc
+P Looking before measuring. | The technician looks for damage on the surface and opens the drawing or the technical order. | mtrol:us-tasks
+P The comparison. | The instrument and the standard are set up on the bench. The steps are fixed in a procedure, and nobody departs from it without approval. Some of them run automatically. | mtrol:us-items
+P Inside or outside the limits. | A good instrument gets its label and goes back. A bad one is adjusted or repaired. If it was out of tolerance, a notice goes out, since parts have been measured with it. | mtrol:us-doc, mtrol:us-tasks
+P No standard at hand. | An unusual instrument comes in and the right standard is missing. The technician looks for a substitute. If there is none, a new procedure is written and sent up for approval. | mtrol:us-new
+P The figures. | How sure is the result? The answer needs statistics and some algebra. It is part of the report. | mtrol:us-math, mtrol:us-tasks
+P A difficult part. | In the afternoon a part lies on the measuring machine. The technician chooses the method, reads the tolerances on the drawing and prints the report. If something does not conform, the part is set aside. | mtrol:fr-cqp
+P Out of the laboratory. | Some instruments cannot be moved. Then the technician takes the standards to the plant or to a customer. | mtrol:us-phys, mtrol:uk-job
+P Mostly alone. | In France the technician works alone most of the time, under an engineer. Customers abroad call for English. | mtrol:fr-alone
+P The week. | In Britain it has 37 to 40 hours, between 8 am and 6 pm. | mtrol:uk-hours
+@sec Routes in
+T A few countries have a course with the word metrology in its name. Elsewhere people come from courses in instruments, physics or mechanics. | mtrol:br-inmetro, mtrol:id-akmet, mtrol:in-im, mtrol:fr-but
+@route Skilled worker\\or inspector | Secondary\\school | Certificate in\\metrology | Course in metrology,\\instruments or physics | Metrology\\technician | Specialist for\\reference standards | Team leader,\\laboratory manager | Most come from a technical course, some from the workshop. | mtrol:fr-but, mtrol:fr-cqp, mtrol:in-im, mtrol:uk-next, mtrol:us-grade
+@rt
+France | \loc{BUT Mesures physiques}, or a certificate of the metal industry & 3 y & \nodata | mtrol:fr-but, dev:fr-but-years, mtrol:fr-cqp
+Netherlands | \loc{Technicus engineering} (mbo level 4) & 4 y & lower secondary diploma (vmbo) | indrt:nl-te, indrt:nl-te-y
+Spain | a technical diploma, then courses of the national metrology centre & 10--60 credits & people at work in laboratories and quality | mtrol:es-cem
+Portugal | \loc{cursos profissionais} (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | \loc{Técnico em Metrologia} & 2 y & second year of upper secondary, admission test | mtrol:br-inmetro
+India | \loc{Instrument Mechanic} & 2 y & class 10 with science and mathematics | mtrol:in-im
+Indonesia | diploma (D3) in metrology and instrumentation & 3 y & upper secondary, tests, interview | mtrol:id-akmet, mtrol:id-akmet-job
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | hire, then training up to the journey level & \nodata & \nodata | mtrol:us-grade
+United Kingdom | apprenticeship \loc{Metrology technician} (level 3) & 3 y & 4 or 5 GCSEs with English, mathematics and science | mtrol:uk-route, mtrol:uk-epa
+
+P Indonesia: an academy for one trade. | The Ministry of Trade runs a school of metrology. Its graduates calibrate instruments, or check the weights and measures used in trade. Scholarships are open up to age 21. | mtrol:id-akmet, mtrol:id-akmet-job
+P Brazil: next to the national institute. | The course is taught on the campus of Inmetro, near Rio de Janeiro. It takes two years of afternoons and has 25 places for 2027. Pupils can start in the second year of upper secondary school, or later. | mtrol:br-inmetro
+P India: instruments of all kinds. | Trainees calibrate meters for current, pressure, flow, level and temperature. Each year has \num{1200} hours, and 150 more in a firm. | mtrol:in-im
+P France: a certificate with good results. | In 2022, 34 people passed the certificate in dimensional metrology. Six months later 96\,\% were at work, and 70\,\% were in this trade. | mtrol:fr-cqp-n
+P Spain: later in the career. | The national centre and the distance university offer a short certificate, an expert diploma and a master's degree. There are also virtual courses at three levels. | mtrol:es-cem
+P England: tested at the bench. | At the end of about three years the apprentice plans and carries out a real measurement in front of an assessor, records it and talks about it. | mtrol:uk-epa
+P Moving between countries. | Units and standards are the same everywhere, and the chain of comparisons ends at the same place. The sources of this chapter name no licence, apart from the Brazilian registration. | mtrol:us-def, indpay:br-inb-reg
+
+@sec How selective it is, and where to study
+T The profession is small, and so are the courses. | mtrol:us-emp, mtrol:br-inmetro, mtrol:fr-cqp-n
+@st
+France | universities for the \loc{BUT}; training centres of the metal industry & 34 people certified in 2022 | mtrol:fr-but, mtrol:fr-cqp-n
+Netherlands | mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain | national metrology centre with the university UNED & open to professionals | mtrol:es-cem
+Portugal | vocational schools & \nodata | elec:pt-cp
+Brazil | campus of Inmetro, Xerém & admission test; 25 places for 2027 | mtrol:br-inmetro
+India | industrial training institutes & \nodata | mtrol:in-im
+Indonesia | academy of metrology of the Ministry of Trade & tests in mathematics and physics; three waves a year | mtrol:id-akmet
+Saudi Arabia | technical colleges & \nodata | elec:sa-tvtc-col
+United States | the employer's laboratory & employer's own hiring | mtrol:us-grade
+United Kingdom | the firm, with a training provider; colleges & employer's choice of the apprentice | mtrol:uk-route
+
+@sec Pay by experience
+M France, the Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). None of them names the metrology technician, so this book assumes the group. Brazil has a public figure for this very post, at the nuclear fuel company INB (\textsf{S}); the later years are estimated with 3\,\% for every five years (\textsf{E}). India is the technician of the national research council, Indonesia a civil servant with a three-year diploma, Saudi Arabia a public scale for Saudi nationals. The US is the federal wage schedule of the Norfolk area, with the standard for calibrators. In all of these the years are assumed. For Britain the careers service gives the first and the last figure, and the pay survey the two between (\textsf{E}). | indpay:fr-met-1, indpay:fr-met-5, mtrol:fr-place, indpay:nl-mt-e, indpay:nl-mt-f, mtrol:nl-place, indpay:es-met-g4, mtrol:es-place, indpay:pt-aim, mtrol:pt-place, indpay:br-inb, mtrol:br-inb, indpay:in-l2, scipay:in-csirtech, mtrol:in-place, occth:id-2c, indpay:sa-d, indpay:sa-def, mtrol:us-grade, mtrol:us-place, mtrol:uk-pay, addman:uk-ashe
+@pay metrology technicians
+P The United States: near the top of the workshop. | In the federal service the trained calibrator has grade 11. Reference standards and complex systems are grade 12. | mtrol:us-grade
+P The whole US market. | The median was \usd{67820} in 2025. One in ten earned more than \usd{106550}. | mtrol:us-oes
+P Britain. | The careers service gives \gbp{26000} for a starter and \gbp{45000} with experience. | mtrol:uk-pay
+P Brazil: one pay for all technicians. | INB offers \brl{3452} a month in its notice of 2026. The technician in metrology gets the same as those in mechanics, electronics or toolmaking. | indpay:br-inb, mtrol:br-inb
+P France: an old figure. | A page of the Paris youth information centre gives \eur{1600} a month for a beginner, without a date. The metal agreement of 2026 is above that at every level. | mtrol:fr-next, indpay:fr-met-1, minw:fr-smic
+P India: two years of training, level 2. | The national research council asks for class 10 with science and a trade certificate. The start is about \inr{39970} a month with all allowances. | scipay:in-csirtech
+@sec Working conditions
+* \textbf{Clean and quiet, mostly.} Calibrators work in clean, well-lit rooms, sometimes in a clean room with special clothing. | mtrol:us-phys
+* \textbf{Sometimes in the plant.} There it may be noisy, and safety clothing is needed. | mtrol:uk-job
+* \textbf{Sitting for long.} Standing, bending and reaching come in between. | mtrol:us-phys
+* \textbf{Heavier than it looks.} Instruments of up to 23 kilograms are lifted often. | mtrol:us-phys
+
+P What is hard. | The work is slow and leaves no room for haste. A small mistake at the bench goes into every measurement made with the instrument afterwards. | mtrol:us-doc, mtrol:us-def
+P Hands and eyes. | Some adjustments are tiny. They need a steady hand and good sight. | mtrol:us-phys
+P Dangers. | Electric shock, burns and cuts are possible. | mtrol:us-phys
+P Being checked. | The checker is checked too. Auditors look at the work from time to time. | mtrol:us-items
+P Job security. | It is a small group in the US: \num{17000} people in 2025. The number is expected to grow faster than average until 2035, with \num{1500} openings a year. | mtrol:us-emp
+P Keeping up. | Technical and environmental standards change, and the technician has to follow them. | mtrol:fr-alone
+P Finding work. | In France the trade is in demand in aircraft and car making, and many are hired after an internship. | mtrol:fr-next
+@sec Where it leads
+P Specialist, then expert. | French technicians move up by knowing one kind of measurement very well. | mtrol:fr-next
+P Reference standards. | In the US the step up means the most exact standards and systems of several instruments. | mtrol:us-grade
+P Leading a team. | British technicians can lead a team or register as an engineering technician, later as an engineer. | mtrol:uk-next
+@map Quality\\inspector | Metrology\\technician | Specialist for\\reference standards | Laboratory\\manager | ~Quality\\technician | Team leader | ~Instrumentation\\technician | ~Engineer in\\metrology | 2 y | 5 y | 5--10 y | 3 y | 5 y | 2 y | 3--5 y | metrology technicians | mtrol:fr-next, mtrol:us-grade, mtrol:uk-next, mtrol:fr-but
+@sec Related careers
+R Quality inspector (\cref{ch:quality-inspector}): uses the instruments that the metrology technician calibrates.
+R Quality technician (\cref{ch:quality-technician}): decides which instruments are needed.
+R CNC machinist (\cref{ch:cnc-machinist}): makes the parts with the narrow tolerances.
+R Semiconductor fabrication technician (\cref{ch:semiconductor-fabrication-technician}): works in rooms even cleaner than a laboratory.

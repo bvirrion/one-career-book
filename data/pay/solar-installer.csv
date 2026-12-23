@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,solar:fr-est-bts solar:fr-bts,,"BTS 2023 PCS 633A, ages 19-22"
+fr,2-3,28000,29999,year,,2023,E,base,solar:fr-est-bts solar:fr-bts,,"BTS 2023 PCS 633A, ages 23-26"
+fr,5,28000,29999,year,,2023,E,base,solar:fr-est-bts solar:fr-bts,,"BTS 2023 PCS 633A, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,solar:fr-est-bts solar:fr-bts,,"BTS 2023 PCS 633A, ages 27-30"
+nl,0,2857,2914,month,12,2026,A,base,stelen:nl-ti-c0 stelen:nl-ti-d0 solar:nl-fc-38 elec:nl-fc-groups elec:nl-holiday,"Cao TI minimum, March 2026, groups C to D (solar panel fitter, VMBO-TL to MBO 3 knowledge): a step a year to year 7; 8\,\% holiday allowance on top.",
+nl,2-3,2899,2996,month,12,2026,A,base,stelen:nl-ti-c2 stelen:nl-ti-d3 elec:nl-fj,,
+nl,5,2969,3053,month,12,2026,A,base,stelen:nl-ti-c5 stelen:nl-ti-d5 elec:nl-fj,,
+nl,10,3025,3144,month,12,2026,A,base,stelen:nl-ti-c7 stelen:nl-ti-d7 elec:nl-fj,,
+es,0,16250,16250,year,,2022,E,base,solar:es-est-ees solar:es-ees solar:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 20"
+es,2-3,16400,16400,year,,2022,E,base,solar:es-est-ees solar:es-ees solar:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 22.5"
+es,5,17140,17140,year,,2022,E,base,solar:es-est-ees solar:es-ees solar:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 25"
+es,10,18620,18620,year,,2022,E,base,solar:es-est-ees solar:es-ees solar:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 30"
+pt,0,960,960,month,14,2026,E,base,solar:pt-est-0 elec:pt-cct-960 elec:pt-cct-career elec:pt-cct-pq elec:pt-14,,pay of a building electrician in the same country
+pt,2-3,988,1108,month,14,2026,E,base,solar:pt-est-2-3 elec:pt-cct-988 elec:pt-cct-1108 elec:pt-cct-career elec:pt-14,,pay of a building electrician in the same country
+pt,5,1108,1108,month,14,2026,E,base,solar:pt-est-5 elec:pt-cct-1108 elec:pt-cct-career elec:pt-14,,pay of a building electrician in the same country
+pt,10,1108,1108,month,14,2026,E,base,solar:pt-est-10 elec:pt-cct-1108 elec:pt-cct-career elec:pt-14,,pay of a building electrician in the same country
+br,0,1749.00,2422.20,month,13,2024,E,base,solar:br-est-0 elec:br-cct-meio elec:br-cct-oficial elec:br-13 elec:br-cct-44h,,pay of a building electrician in the same country
+br,2-3,1820,2580,month,13,2024,E,base,solar:br-est-2-3 elec:br-est-2-3 elec:nl-share,,pay of a building electrician in the same country
+br,5,1890,2750,month,13,2024,E,base,solar:br-est-5 elec:br-est-5 elec:br-wi-start elec:br-wi-5y,,pay of a building electrician in the same country
+br,10,1980,2870,month,13,2024,E,base,solar:br-est-10 elec:br-est-10 elec:nl-r105,,pay of a building electrician in the same country
+in,0,13400,31600,month,12,2026,E,base,solar:in-est-0 elec:in-est-0 elec:in-wi-start elec:in-87a,,pay of a building electrician in the same country
+in,2-3,15800,42900,month,12,2026,E,base,solar:in-est-2-3 elec:in-est-2-3 elec:nl-share,,pay of a building electrician in the same country
+in,5,18300,54100,month,12,2026,E,base,solar:in-est-5 elec:in-est-5 elec:in-wi-5y elec:in-87a,,pay of a building electrician in the same country
+in,10,19100,56600,month,12,2026,E,base,solar:in-est-10 elec:in-est-10 elec:nl-r105,,pay of a building electrician in the same country
+id,0,3890000,7920000,month,12,2026,E,base,solar:id-est-0 elec:id-est-0 elec:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5,,pay of a building electrician in the same country
+id,2-3,4070000,8170000,month,12,2026,E,base,solar:id-est-2-3 elec:id-est-2-3 elec:nl-share,,pay of a building electrician in the same country
+id,5,4240000,8430000,month,12,2026,E,base,solar:id-est-5 elec:id-est-5 elec:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5,,pay of a building electrician in the same country
+id,10,4430000,8810000,month,12,2026,E,base,solar:id-est-10 elec:id-est-10 elec:nl-r105,,pay of a building electrician in the same country
+sa,0,2730,2730,month,12,2025,E,base,solar:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean solar:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,3070,3070,month,12,2025,E,base,solar:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean solar:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,3380,3960,month,12,2025,E,base,solar:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean solar:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,3530,4140,month,12,2025,E,base,solar:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean solar:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,48500,48500,year,,2026,E,base,solar:us-est-0 solar:us-pay-p50 elec:us-pay-p50 elec:us-sc-1,,US electrician pay times the ratio of the solar installers' median wage to the electricians'
+us,2-3,54400,54400,year,,2026,E,base,solar:us-est-2-3 solar:us-pay-p50 elec:us-pay-p50 elec:us-sc-2,,US electrician pay times the ratio of the solar installers' median wage to the electricians'
+us,5,60000,70200,year,,2026,E,base,solar:us-est-5 solar:us-pay-p50 elec:us-pay-p50 elec:us-sc-3 elec:us-sc-4,,US electrician pay times the ratio of the solar installers' median wage to the electricians'
+us,10,62700,73400,year,,2026,E,base,solar:us-est-10 solar:us-pay-p50 elec:us-pay-p50 elec:us-est-10 elec:nl-r105,,US electrician pay times the ratio of the solar installers' median wage to the electricians'
+uk,0,18.38,18.38,hour,1950,2026,E,base,solar:uk-est-0 elec:uk-jib-el elec:uk-sjib-week,,pay of a building electrician in the same country
+uk,2-3,20.08,20.08,hour,1950,2026,E,base,solar:uk-est-2-3 elec:uk-jib-ae elec:uk-sjib-ae elec:uk-sjib-week,,pay of a building electrician in the same country
+uk,5,20.08,22.7,hour,1950,2026,E,base,solar:uk-est-5 elec:uk-jib-ae elec:uk-jib-tech elec:uk-sjib-tech elec:uk-sjib-week,,pay of a building electrician in the same country
+uk,10,20.08,22.7,hour,1950,2026,E,base,solar:uk-est-10 elec:uk-jib-ae elec:uk-jib-tech elec:uk-sjib-tech elec:uk-sjib-week,,pay of a building electrician in the same country

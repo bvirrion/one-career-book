@@ -1,0 +1,212 @@
+@@slug cashier
+@@title Cashier
+@@prefix cashi
+@@job_en a cashier
+@@paywho an employed cashier
+@@codes ISCO-08 5230 Cashiers and ticket clerks; SOC 2020 7112 Retail cashiers and check-out operators; RNCP37099, RNCP34947; SOC 41-2011 Cashiers; CBO 4211-25
+@@shared `study-retail-pay.md` (`retpay`), `leis`, `indpay`, `barista`, `bls`, `minw`
+@@sources
+US-ONET-CASH | O*NET OnLine, 41-2011.00 Cashiers (updated 2026) | https://www.onetonline.org/link/details/41-2011.00
+NL-CAO-LEV | Staatscourant 2025 nr. 14579, cao Levensmiddelenbedrijf, job descriptions of the kassamedewerker and the 1e kassamedewerker | https://zoek.officielebekendmakingen.nl/stcrt-2025-14579.pdf
+NL-SBB-RM | S-BB, qualification file Retail operationeel, Retailmedewerker, level 2 | https://kwalificatie-mijn.s-bb.nl/Details/DownloadDocument/1963515
+FR-RNCP-EC | France compétences, RNCP37099, Titre professionnel Employé commercial | https://www.francecompetences.fr/recherche/rncp/37099/
+FR-RNCP-EPC | France compétences, RNCP34947, CAP Équipier polyvalent du commerce | https://www.francecompetences.fr/recherche/rncp/34947/
+ES-TODOFP | TodoFP (Ministry of Education, Spain), Título Profesional Básico en Servicios Comerciales | https://www.todofp.es/que-estudiar/familias-profesionales/comercio-marketing/servicios-comerciales.html
+PT-IEFP-EC | IEFP (Portugal), training framework Empregado/a Comercial, level 2, June 2007, copy of the town of Cascais | https://www.cascais.pt/sites/default/files/anexos/gerais/empregado_comercial.pdf
+PT-PORTO | Boletim do Trabalho e Emprego 27 of 2026, agreement of shops and services of Porto, definitions of functions | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte27_2026.pdf
+BR-PARANAGUA | Town of Paranaguá, list of vocational courses, operador de caixa | https://www.paranagua.pr.gov.br/filebank/arquivo_3484.pdf
+IN-PSSCIVE | PSSCIVE (India), textbook Cashier, class IX | https://www.psscive.ac.in/storage/uploads/textbooks/pdf/english/retail-cashier-english-class-9.pdf
+ID-KASIR | Ministry of Manpower (Indonesia), e-training, course Kasir | https://e-training.kemnaker.go.id/program/detail/288
+UK-HSE-269 | Health and Safety Executive, Managing musculoskeletal disorders in checkout work, INDG269 | https://www.hse.gov.uk/pubns/indg269.pdf
+UK-NCS-SA | National Careers Service, sales assistant | https://nationalcareers.service.gov.uk/job-profiles/sales-assistant
+BR-ITAJAI | Collective agreement of retail in Itajaí, Santa Catarina, 2026/27 | https://irp.cdn-website.com/ad3dfdf9/files/uploaded/CCT+Varejo+2026-2027+-+Registrada.pdf
+SA-GROC | Ministry of Human Resources and Social Development (Saudi Arabia), localisation of grocery shops and supermarkets, 2 October 2021 | https://www.hrsd.gov.sa/media-center/news/899711
+@@rows
+us-tasks | United States, tasks: greet; prices with scanners; take cash, cheques, cards and vouchers; give receipts, refunds and change; count the drawer at the start and reconcile totals at the end; help to find goods; returns and exchanges; weigh; bag; inform and resolve complaints; clean the checkout; stock shelves; supervise and train others | text | text | US-ONET-CASH
+us-cond | United States: constant contact with others 96 %; talks face to face every day 79 %; unpleasant or angry people every day 26 %, every week 58 %; conflicts at least every week 21 %, never 32 %; aggressive people every month 21 %, never 58 % | 96; 79; 26; 58; 21; 32; 21; 58 | % | US-ONET-CASH
+us-body | United States: standing continually 51 %, more than half the time 18 %; sitting never 49 %; same movements of hands and arms continually 23 %, more than half the time 25 %; hands on objects or controls continually 46 % | 51; 18; 49; 23; 25; 46 | % | US-ONET-CASH
+us-work | United States: repeating the same tasks extremely important 27 %, very important 26 %; exactness very important 46 %, extremely 25 %; team work extremely important 38 %; limited freedom in decisions 50 %, a lot 12 %; a mistake serious 28 %, not serious 51 %; time pressure every day 13 %, every week 24 %; distracting noise every day 27 % | 27; 26; 46; 25; 38; 50; 12; 28; 51; 13; 24; 27 | % | US-ONET-CASH
+us-week | United States: less than 40 hours a week 57 %, 40 hours 32 %, more 11 %; regular schedule 83 %, irregular 17 % | 57; 32; 11; 83; 17 | % | US-ONET-CASH
+us-edu | United States, education asked of a new hire: high school diploma 44 %, less than that 37 %, certificate 9 % | 44; 37; 9 | % | US-ONET-CASH
+us-jobs | United States 2025: 3,106,300 employees, decline to 2035, 521,300 openings a year | 3106300; 521300 | jobs; openings | US-ONET-CASH
+nl-job | Netherlands, till worker in food shops, group B: settles goods at the right price; after basic training and one year can do all tasks at the tills and the information desk; knows prices and price changes; makes the till ready, refills rolls, handles returns and deposits on bottles, orders change, skims the till, closes it with a supervisor, counts the cash and discusses differences; fills shelves, orders goods, helps with display, cleans the workplace | 1 | year | NL-CAO-LEV
+nl-load | Netherlands, the same, burdens named: lifting, one-sided posture and load on muscles at the till, draught, at times aggression or violence in the shop, a small risk of injury | text | text | NL-CAO-LEV
+nl-first | Netherlands, first till worker, group C: instructs and supports one or a few cashiers | text | text | NL-CAO-LEV
+nl-diploma | Netherlands, retail worker, vocational level 2: receives and informs customers, closes the sale and arranges payment, deals honestly with money and customers' data, handles the flow of goods and the display; no legal professional requirements | 2 | level | NL-SBB-RM
+fr-tp | France, professional title Employé commercial: stock, shelves, online orders, welcome; records goods sold and takes payment; manages the flow at self-service tills, diagnoses common faults, first-level maintenance; checks against losses; team work, noise, much walking, large changes of temperature, staggered hours, Sundays and holidays possible; examination of 2 h 50 min, a practical part of 2 h 05 min with a choice of food, clothing or home | 2.83; 2.08 | hours | FR-RNCP-EC
+fr-cap | France, CAP Équipier polyvalent du commerce: orders, stocking and display, advice to customers, common complaints, stocktaking and the fight against losses | text | text | FR-RNCP-EPC
+es-fpb | Spain, basic vocational title in commercial services: 2,000 hours; from 15 to 17 years of age, after the third (exceptionally the second) year of lower secondary school, proposed by the teachers; leads to work as cashier, shop assistant's helper, restocker, order picker; in shops, supermarkets, wholesalers | 2000; 15--17 | hours; years | ES-TODOFP
+pt-iefp | Portugal, training framework of shop worker, level 2: 840 hours, of which stocks and merchandising 225, service to customers 240, after-sales service 150, administration 225; opening and closing the till is part of the profile | 840; 225; 240; 150; 225 | hours | PT-IEFP-EC
+pt-def | Portugal, definition of the shop cashier: carries out the till operations, receives sums due for goods, checks them, issues receipts, records the operations on till sheets | text | text | PT-PORTO
+br-course | Brazil, course for till operators: 160 hours, after complete lower secondary school; records goods sold, opens, checks and closes the till, makes reversals, takes payment of bills and taxes, supports deliveries | 160 | hours | BR-PARANAGUA
+in-text | India, vocational textbook for class IX: previous experience not compulsory; in most cases high school and a course in book-keeping; communication, honesty; at the end of the day the money has to match the records; long standing and walking, lifting; procedures for goods with an age limit | text | text | IN-PSSCIVE
+in-up | India, the same: training and work experience teach the basics of retail; the cashier trains new cashiers | text | text | IN-PSSCIVE
+id-course | Indonesia, state course for cashiers: 200 hours, a month and a half, level 3, 14 units, among them till procedures, risks to the security of the shop, dissatisfied customers; from 17 years, upper secondary school, not in work | 200; 1.5; 3; 14; 17 | hours; months; level; units; years | ID-KASIR
+uk-hse | United Kingdom, safety authority: aches and pains from lifting, awkward and fixed postures and the organisation of work at the checkout; adjustable seats, footrests, a choice to stand or sit, hand-held scanners for large items, rotation of tasks, screens against draughts; training in working hours and free of charge | text | text | UK-HSE-269
+uk-size | United Kingdom: retail employs over 3 million people, about 10 % of those in work (leaflet of 2013) | 3000000; 10 | people; % | UK-HSE-269
+uk-in | United Kingdom, sales assistants in general: direct application, experience helpful but not essential; foundation apprenticeship of level 2 for ages 16 to 21; temporary work at weekends or at Christmas as a start; evenings, weekends and bank holidays on a rota | 2; 16--21 | level; years | UK-NCS-SA
+pt-calc | Derived, Portugal: third class at entry (950), second class after three years (960), first class after six (990), senior cashier after nine (1,010) (retpay:pt-porto) | 950; 960; 1010 | EUR a month | PT-PORTO
+br-calc | Derived, Brazil: floor of Itajaí on hiring and after the trial contract, each with the cash allowance of 213.00 (retpay:br-itajai): 2,368.00; 2,593.00 | 2368.00; 2593.00 | BRL a month | BR-ITAJAI
+sa-est | Estimate, Saudi Arabia: the pay at which a Saudi counts fully in a private firm's quota with the steps of class A of the government's scale (barista:sa-est); the job is kept for Saudis (retpay:sa-groc) | 4000; 4500; 4833; 5667 | SAR a month | SA-GROC
+@@pay
+@fr|month|12|2026|Food retail and wholesale, guaranteed month with paid breaks, level 2, then up to level 3; the level is placed by this book.
+0 1917.37 A retpay:fr-2216
+2-3 1931.70 A retpay:fr-2216
+5 1931.70 A retpay:fr-2216
+10 1931.70,1950.81 A retpay:fr-2216
+@nl|hour|2080|2026|Agreement of food shops, group B, which names till workers; legal minimum of July 2026 at entry; 40 hours a week.
+0 14.99 S minw:nl-hour retpay:nl-lev
+2-3 15.72,15.94 A retpay:nl-lev
+5 16.60 A retpay:nl-lev
+10 16.60 A retpay:nl-lev
+@es|year||2026|Agreement of the Lidl group, cashier and restocker, from 1 March 2026.
+0 18800 A retpay:es-lidl
+2-3 21000 A retpay:es-lidl
+5 21000 A retpay:es-lidl
+10 21000 A retpay:es-lidl
+@pt|month|14|2026|Agreement of shops of Porto, shop cashier, from third class to senior cashier, three years in each class.
+0 950 A pt-calc retpay:pt-porto
+2-3 950,960 A pt-calc retpay:pt-porto
+5 960 A pt-calc retpay:pt-porto
+10 1010 A pt-calc retpay:pt-porto
+@br|month|13|2026|Agreement of retail in Itajaí, floor and the monthly allowance of those who only work the till.
+0 2368.00 A br-calc retpay:br-itajai
+2-3 2593.00 A br-calc retpay:br-itajai
+5 2593.00 A br-calc retpay:br-itajai
+10 2593.00 A br-calc retpay:br-itajai
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, bill clerk of a shop, unskilled class; zone 3 to zone 1.
+0 19319.36,23376.43 S leis:in-kar retpay:in-kar-jobs
+2-3 19319.36,23376.43 S leis:in-kar retpay:in-kar-jobs
+5 19319.36,23376.43 S leis:in-kar retpay:in-kar-jobs
+10 19319.36,23376.43 S leis:in-kar retpay:in-kar-jobs
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|The pay at which a Saudi counts fully in a private firm's quota; the till is kept for Saudis in larger shops.
+0 4000 E sa-est retpay:sa-groc|the threshold itself
+2-3 4500 E sa-est|the threshold raised by the steps of class A
+5 4833 E sa-est|the threshold raised by the steps of class A
+10 5667 E sa-est|the threshold raised by the steps of class A
+@us|hour|2080|2026|Store associate, grade 4, in the grocery shops of the armed forces; 2,080 hours a year.
+0 17.82 S retpay:us-deca
+2-3 18.61,19.19 S retpay:us-gs4 retpay:us-wgi
+5 19.77 S retpay:us-gs4 retpay:us-wgi
+10 20.94 S retpay:us-gs4 retpay:us-wgi
+@uk|hour|1950|2026|Hourly-paid staff of the supermarket chain Sainsbury's, March 2026, outside and inside London; 1,950 hours a year.
+0 13.23,14.54 S retpay:uk-sains
+2-3 13.23,14.54 S retpay:uk-sains
+5 13.23,14.54 S retpay:uk-sains
+10 13.23,14.54 S retpay:uk-sains
+@@people
+cashiers
+22/68/45, 25/72/50, 30/80/56, 30/82/58, 28/76/50
+{94}{12}{97}{12}
+contact with people all day pulls friendliness and extraversion a little up, exact and repeated work calls for order; reckoning is done by the till.
+@@img
+cashier-supermarket-till
+A cashier passes goods over the scanner at a supermarket till.
+At a supermarket checkout, a cashier, a woman in her fifties of South Asian origin with short grey hair and a plain dark green polo shirt, sits on an adjustable seat and slides a net of oranges over the glass scanner; vegetables, bread and milk without labels wait on the black belt; a customer with a cloth bag stands at the end; shelves out of focus behind, bright even shop light.
+@@glance
+The job: Registers goods, takes payment, answers for the till. {{us-tasks, nl-job}}
+Route in: Straight from school with training on the job, or a short course. {{us-edu, uk-in, id-course}}
+Licence: None in the sources read; in larger Saudi grocery shops the job is kept for nationals. {{retpay:sa-groc, nl-diploma}}
+Hours: Part-time is common in the US; evenings, weekends and holidays. {{us-week, uk-in}}
+Status: Employee of a shop or a chain. {{retpay:es-lidl, retpay:uk-sains}}
+@@job
+A cashier registers what customers buy, takes the money and hands over the receipt and the change. At the end of the shift the till has to be right. {{us-tasks, pt-def, in-text}}
+- Goods: scanning, weighing, bagging. {{us-tasks}}
+- Payment: cash, cheques, cards, vouchers; refunds and exchanges. {{us-tasks}}
+- The till: counting the drawer at the start, ordering change, closing and reconciling. {{us-tasks, nl-job}}
+- Customers: a greeting, help to find goods, first answers to complaints. {{us-tasks}}
+- Around the till: a clean workplace, shelves filled, orders and displays. {{us-tasks, nl-job}}
+P More than the belt. :: In a Dutch food shop the same person makes the till ready, takes back bottles with a deposit, skims the cash, fills shelves and helps with displays. A Portuguese agreement keeps to the core: till operations, receipts and records. {{nl-job, pt-def}}
+P Tills without a cashier. :: The French title for shop workers includes the flow of customers at self-service tills, the diagnosis of common faults and first-level repair, and checks against losses. {{fr-tp}}
+P Prices and offers. :: The Dutch job sheet expects knowledge of prices and of changes in them. {{nl-job}}
+P Goods with an age limit. :: The Indian textbook for the job includes the procedure for products that may not be sold to everyone. {{in-text}}
+P Safety of the shop. :: The Indonesian state course has one unit on risks to the security of the shop and one on safe behaviour at work. {{id-course}}
+P How big is it? :: The US counts 3,106,300 cashiers. The number is expected to fall until 2035, and yet 521,300 jobs open each year. In the UK the whole of retail employed over 3 million people, about one worker in ten, in a leaflet of 2013. {{us-jobs, uk-size}}
+@@day
+P Before the doors open. :: The cashier counts the drawer, puts in a new roll and wipes the belt. A note on the screen lists the prices that changed overnight. {{us-tasks, nl-job}}
+P The first hour. :: Bread, milk, newspapers. A leek has no code and has to be weighed. A man pays a small sum in coins, and the queue counts with him. {{us-tasks}}
+P Noon. :: The belt is full to the end. A bottle breaks; the cashier rings for help, moves the queue to the next till and cleans up. A customer finds the discount missing on the receipt, and the cashier corrects it. {{us-tasks, fr-tp}}
+P The self-service tills. :: After the break the cashier stands by eight machines. One refuses a bag, one wants an adult's approval for a bottle of wine, one has run out of paper. {{fr-tp, in-text}}
+P Closing. :: The drawer is counted with the supervisor. It is short by the price of a coffee. They go through the roll, find a refund entered twice, and sign. {{nl-job, us-tasks}}
+@@routes
+In the US 37\,\% of employers ask for less than a high school diploma and 44\,\% for the diploma. {{us-edu}}
+@@fig
+Lower/secondary/school
+Short course/or title in/retail
+Trained on/the job
+Cashier
+First cashier,/supervisor of/the tills
+Two ways to the till: a course in retail, or training on the job.
+us-edu, id-course, es-fpb, nl-first
+@@table
+fr | \loc{Titre professionnel Employé commercial} or \loc{CAP Équipier polyvalent du commerce} | \nodata | none named | fr-tp, fr-cap
+nl | \loc{Retailmedewerker} (retail worker), vocational level 2 | \nodata | no legal requirements for the job | nl-diploma
+es | \loc{Título Profesional Básico en Servicios Comerciales} (basic title in commercial services) | 2,000 hours | none named | es-fpb
+pt | \loc{Empregado/a Comercial} (shop worker), level 2 | 840 hours | none named | pt-iefp
+br | course for \loc{operador de caixa} (till operator) | 160 hours | none named | br-course
+in | vocational subject at school from class IX | \nodata | none named | in-text
+id | state course \loc{Kasir} (cashier), level 3 | 200 hours | none named | id-course
+sa | \nodata | -- | kept for Saudis in grocery shops from 300\,m² | retpay:sa-groc
+us | high school diploma or less | -- | none named | us-edu
+uk | none required; foundation apprenticeship in retail | -- | none named | uk-in
+@@move
+P Moving between countries. :: No register or licence stands in the way in the sources read. The exception is Saudi Arabia, where the tills of larger grocery shops and supermarkets are reserved for nationals. {{retpay:sa-groc, nl-diploma}}
+@@select
+Courses exist in most of the countries, yet several sources say that the job can be learnt at work. {{uk-in, in-text, us-edu}}
+P France. :: Two qualifications cover shop work with the till in it. The professional title ends with an examination of 2 hours 50 minutes. Its practical part has a delivery to check, an online order, a difficult case at the till and a customer played by the jury, in food, clothing or home goods, as the candidate chooses. The CAP covers orders, display and advice to customers. {{fr-tp, fr-cap}}
+P Spain. :: The basic title takes 2,000 hours. It is meant for pupils of 15 to 17 whose teachers propose it, after the third year of lower secondary school or, as an exception, after the second. Cashier is one of the jobs it lists. {{es-fpb}}
+P Portugal. :: The state's framework for shop workers has 840 hours: 240 for service to customers, 225 for stocks and display, 225 for administration and 150 for after-sales service. {{pt-iefp}}
+P Indonesia. :: A course of the Ministry of Manpower lasts 200 hours, about a month and a half. It takes people from 17 with an upper secondary diploma who are not in work. {{id-course}}
+P India and Brazil. :: The Indian textbook calls the job a good entry into retail, without earlier experience; most employers want high school and some book-keeping. A Brazilian list of courses gives 160 hours after lower secondary school. {{in-text, br-course}}
+P United Kingdom. :: People apply directly, and experience is helpful but not essential. A temporary job at weekends or before Christmas is one way to begin. A foundation apprenticeship in retail is open from 16 to 21. {{uk-in}}
+P Netherlands. :: The vocational diploma of retail worker, level 2, trains people to receive and inform customers, to close a sale and arrange the payment, and to look after stock and display. It asks for honesty with money and with customers' data. The law sets no requirements for the job. {{nl-diploma}}
+@@measure
+Base pay of \textbf{employees}, full-time, without supplements for Sundays, nights and holidays. The Netherlands, Spain and Portugal show the line of the cashier in an agreement; France shows the level of the food trade's agreement in which this book places the job. Brazil adds the monthly allowance for handling cash. India shows a legal minimum, by zone. The US row is the scale of the armed forces' grocery shops, the UK row that of one supermarket chain. Indonesia and Saudi Arabia are built on minimum figures. Figures marked \textsf{E} are estimates. {{retpay:fr-2216, retpay:nl-lev, retpay:es-lidl, pt-calc, br-calc, leis:in-kar, retpay:us-deca, retpay:uk-sains, sa-est, indpay:id-est-0}}
+@@paytext
+P A short ladder. :: In the Lidl group in Spain a cashier starts at \eur{18800} a year and reaches the last step, \eur{21000}, after two years. In Dutch food shops the last step of the group comes after five years, at \eur{16.60} an hour. In Porto each of the three classes takes three years, and the senior cashier has \eur{1010} a month. {{retpay:es-lidl, retpay:nl-lev, pt-calc}}
+P Money for the risk. :: In Itajaí, in the south of Brazil, those who do nothing but work the till get \brl{213} more a month, because they answer for missing cash. The money has to be counted in the cashier's presence and in working time; if the cashier is kept away, there is no liability. An agreement in Ceará gives 10\,\% more. {{retpay:br-itajai, retpay:br-itajai-r, retpay:br-ceara}}
+P Sundays and nights. :: Dutch food shops pay 50\,\% more on Sundays and between ten at night and six in the morning, and double on public holidays. The Lidl group in Spain pays 150\,\% for a Sunday that the employee did not volunteer for. {{retpay:nl-lev-r, retpay:es-lidl-r}}
+P Close to the legal minimum. :: The French agreement guarantees \eur{1917} in the first months, with paid breaks, against a legal minimum of \eur{1897}. In the Netherlands the first step of the group lies below the legal minimum of July 2026, which applies instead. {{retpay:fr-2216, minw:fr-smic, retpay:nl-lev, minw:nl-hour}}
+P Two British chains. :: From March 2026 Sainsbury's pays its hourly staff \gbp{13.23} an hour, in London \gbp{14.54}; Tesco pays \gbp{13.28}, and \gbp{14.55} inside the M25 ring. {{retpay:uk-sains, retpay:uk-tesco}}
+P The American median. :: It was \usd{15.81} an hour in 2025, \usd{16.45} in food and drink shops, \usd{16.87} at building materials dealers and \usd{15.15} in restaurants. A tenth earned less than \usd{11.79} and a tenth more than \usd{19.43}. {{bls:cashiers}}
+@@cond
+- Contact: 96\,\% of US cashiers are in constant contact with others. {{us-cond}}
+- Standing: 51\,\% stand nearly all the time, and 49\,\% never sit. {{us-body}}
+- Angry customers: 58\,\% meet them every week, 26\,\% every day. {{us-cond}}
+- Same movements: 48\,\% repeat them for more than half of the time. {{us-body}}
+- Short weeks: 57\,\% work less than 40 hours. {{us-week}}
+P Muscles and joints. :: The British safety authority names four sources of aches and pains at the checkout: lifting, awkward postures, fixed postures and the way the work is organised. Its remedies are adjustable seats and footrests, a choice between standing and sitting, hand-held scanners for large goods, a change of tasks and screens against draughts. Training belongs to working time and is free of charge for the employee. {{uk-hse}}
+P What the Dutch job sheet lists. :: Lifting, a one-sided posture, draught at the till, now and then aggression or violence in the shop, and a small risk of injury. {{nl-load}}
+P Conflict. :: For 21\,\% of US cashiers conflicts come at least every week, for 32\,\% never. Aggressive people are met every month by 21\,\%; 58\,\% never meet them. {{us-cond}}
+P Exact and repeated. :: Being exact is very or extremely important for 71\,\%, and repeating the same tasks for 53\,\%. Half have only limited freedom in their decisions. A mistake would be serious for 28\,\% and not serious at all for 51\,\%. {{us-work}}
+P Pace. :: Time pressure is daily for 13\,\% and weekly for 24\,\%. Distracting noise is daily for 27\,\%. {{us-work}}
+P Rosters. :: Spanish staff of the Lidl group know their month seven days ahead and have two days of rest a week if they work five; they can ask for at least six free weekends a year. In French food shops the roster is posted two weeks ahead. A part-time contract there has at least 26 hours a week, with exceptions such as students, and a day may be interrupted once. In the US 83\,\% have a regular schedule. {{retpay:es-lidl-r, retpay:fr-2216-r, us-week}}
+P Seats and breaks. :: The agreement of Itajaí obliges shops to provide seats for rest during the shift. In French food shops anyone who works four hours without interruption has a paid break before the fifth. {{retpay:br-itajai-r, retpay:fr-2216-r}}
+@@lead
+Dutch food shops have a grade above the cashier's: the first cashier, who instructs and supports one or a few others. {{nl-first}}
+@@map
+Trained on/the job
+Cashier
+First cashier
+Supervisor of/the tills
+Shop assistant
+Customer/service desk
+Store manager
+Stock and/orders
+nl-first, retpay:sa-groc, nl-job, retpay:es-lidl
+@@leadtext
+P First cashier and supervisor. :: The first cashier in a Dutch food shop is paid in the next group, \eur{17.59} an hour after five years. Saudi rules name the supervisor of the tills as a job of its own, also reserved for nationals. {{nl-first, retpay:nl-lev, retpay:sa-groc}}
+P Information desk. :: After basic training and a year at work a Dutch cashier can be set to all tasks at the tills and at the information desk. {{nl-job}}
+P Sales and management. :: In the agreement of the Lidl group in Spain the ladder goes on with the shop assistant at \eur{21000} to \eur{23000} a year, the deputy manager from \eur{25000} and the store manager from \eur{29500}. {{retpay:es-lidl}}
+P Training others. :: American cashiers name supervising others and training them among their tasks, and the Indian textbook gives the cashier the training of new colleagues. {{us-tasks, in-up}}
+@@related
+Sales assistant | sales-assistant | advises customers and sells on the shop floor
+Store manager | store-manager | runs the shop, its staff and its figures
+Casino dealer | casino-dealer | handles money and customers at the gaming table
+Waiter | waiter | serves guests and settles the bill
+us-tasks, retpay:es-lidl

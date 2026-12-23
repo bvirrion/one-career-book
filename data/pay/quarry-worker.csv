@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,quarry:fr-est-0 quarry:fr-bts,,"INSEE 2023, unit 626B, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,quarry:fr-est-2-3 quarry:fr-bts,,"INSEE 2023, unit 626B, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,quarry:fr-est-5 quarry:fr-bts,,"INSEE 2023, unit 626B, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,quarry:fr-est-10 quarry:fr-bts,,"INSEE 2023, unit 626B, median band of ages 27--30"
+nl,0,36658,36658,year,,2026,A,base,quarry:nl-tab quarry:nl-extra,"Company agreement of Sibelco for its sand and limestone pits, May 2026, 40 hours a week, with 8\,\% holiday pay and 8.33\,\% at the end of the year; the step after ten years is assumed.","group C, loader driver, starting step"
+nl,2-3,40539,41474,year,,2026,A,base,quarry:nl-tab quarry:nl-extra,,group C after 2 and 3 years
+nl,5,43331,43331,year,,2026,A,base,quarry:nl-tab quarry:nl-extra,,group C after 5 years
+nl,10,44168,46416,year,,2026,A,base,quarry:nl-tab quarry:nl-extra,,last step of groups C and D
+es,0,17598.35,17598.35,year,,2026,A,base,quarry:es-place glasop:es-grid,"National agreement of the pits and quarries that serve the glass and ceramic industries, yearly pay 2026; the groups for the years are assumed; many provinces have agreements of their own.","group 2, loader and unloader"
+es,2-3,17912.3,17912.3,year,,2026,A,base,quarry:es-place glasop:es-grid,,"group 3, second-class driller"
+es,5,18904.2,18904.2,year,,2026,A,base,quarry:es-place glasop:es-grid,,"group 4, first-class driller"
+es,10,20383.31,20383.31,year,,2026,A,base,quarry:es-place glasop:es-grid glasop:es-seniority,,group 4 with three seniority supplements
+pt,0,920,920,month,14,2026,A,base,quarry:pt-tab minw:pt-rmmg elec:pt-14,"Agreement of natural stone and industrial minerals, table of 2023, the latest found; the minimum wage of 2026 where it is higher; 14 payments; the groups for the years are assumed.","group VII, raised to the minimum wage"
+pt,2-3,920,920,month,14,2026,A,base,quarry:pt-tab minw:pt-rmmg elec:pt-14,,"group VI, raised to the minimum wage"
+pt,5,950,950,month,14,2026,A,base,quarry:pt-tab minw:pt-rmmg elec:pt-14,,"group V, extraction operator I"
+pt,10,1000,1000,month,14,2026,A,base,quarry:pt-tab minw:pt-rmmg elec:pt-14,,"group IV, principal extraction operator"
+br,0,2250,2250,month,13,2026,A,base,quarry:br-cct elec:br-13,"Convention of the quarry, sand and coal workers of Santa Catarina, wage floor from May 2026; 13 payments.",wage floor
+br,2-3,2283.75,2283.75,month,13,2026,E,base,quarry:br-est-2-3 quarry:br-cct indpay:br-imb-step,,"the floor raised by half a grade of 3\,\%"
+br,5,2317.5,2317.5,month,13,2026,E,base,quarry:br-est-5 quarry:br-cct indpay:br-imb-step,,"the floor raised by one grade of 3\,\%"
+br,10,2387.03,2387.03,month,13,2026,E,base,quarry:br-est-10 quarry:br-cct indpay:br-imb-step,,"the floor raised by two grades of 3\,\%"
+in,0,14690,14690,month,12,2026,S,base,minw:in-mines,"Legal minimum of October 2026 for work above ground in mines other than coal, quarries among them, 26 days a month assumed: unskilled, semi-skilled, skilled, highly skilled; the steps for the years are assumed.","unskilled, above ground"
+in,2-3,18304,18304,month,12,2026,E,base,quarry:in-est-2-3 minw:in-mines,,the legal minimum for semi-skilled work above ground
+in,5,21840,21840,month,12,2026,E,base,quarry:in-est-5 minw:in-mines,,the legal minimum for skilled work above ground
+in,10,25454,25454,month,12,2026,E,base,quarry:in-est-10 minw:in-mines,,the legal minimum for highly skilled work above ground
+id,0,3487636.85,3487636.85,month,12,2026,S,base,quarry:id-lebak,"Legal minimum of 2026 for quarries of stone and sand in the district of Lebak, in the west of Java.",
+id,2-3,3597000.0,3597000.0,month,12,2026,E,base,quarry:id-est-2-3 quarry:id-lebak indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,3711000.0,3711000.0,month,12,2026,E,base,quarry:id-est-5 quarry:id-lebak indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,4073000.0,4073000.0,month,12,2026,E,base,quarry:id-est-10 quarry:id-lebak indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3560,3560,month,12,2026,S,base,indpay:sa-b indpay:sa-def,"Basic pay of a Saudi government wage earner of class B (a craftsman, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3890,4055,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,5,4385,4385,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,10,5210,5210,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+us,0,37340,37340,year,,2025,E,base,quarry:us-est-0 quarry:us-oes,,the 10th percentile
+us,2-3,42670,42670,year,,2025,E,base,quarry:us-est-2-3 quarry:us-oes,,the 25th percentile
+us,5,45700,45700,year,,2025,E,base,quarry:us-est-5 quarry:us-oes,,half-way from the 25th percentile to the median
+us,10,48740,48740,year,,2025,E,base,quarry:us-est-10 quarry:us-oes,,the median
+uk,0,24780,24780,year,,2026,E,base,quarry:uk-est-0 quarry:uk-pay quarry:uk-hours minw:uk-nlw,"From the legal minimum of 2026 for 44 hours a week to the figure of the careers service for experienced workers; its starting figure, \gbp{22000}, is below the legal minimum for these hours and is not used.",legal minimum of 12.71 an hour for 37.5 hours a week
+uk,2-3,27340,27340,year,,2026,E,base,quarry:uk-est-2-3 quarry:uk-pay quarry:uk-hours minw:uk-nlw,,a quarter of the way from the first to the last step
+uk,5,29890,29890,year,,2026,E,base,quarry:uk-est-5 quarry:uk-pay quarry:uk-hours minw:uk-nlw,,half-way from the first to the last step
+uk,10,35000,35000,year,,2026,G,base,quarry:uk-pay,,"the careers service, experienced"

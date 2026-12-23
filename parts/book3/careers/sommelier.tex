@@ -1,0 +1,224 @@
+% Profile: sommelier (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/sommelier.md; shared rows from
+% study-hospitality-pay.md, study-food-rules.md, waiter.md, bartender.md, study-minimum-wage.md, study-industrial-pay.md.
+% Codes (not printed): ISCO-08 5131 Waiters (wine waiter); O*NET-SOC 35-3031.00; RNCP37382; HOTR0209.
+\chapter{Sommelier}\label{ch:sommelier}
+\omimg{book3/ai/sommelier-pouring-wine.jpg}{0.6\linewidth}{A sommelier pours a red wine for a guest to taste.}
+
+\begin{ataglance}
+\glance{The job}{Chooses the wines of a restaurant, stores them, advises each table and serves the bottle.}% ledger: somm:nl-job, somm:pt-def
+\glance{Route in}{Work as a waiter, then a wine certificate; or a specialised diploma after restaurant school.}% ledger: somm:fr-cs, somm:nl-levels, somm:us-cert
+\glance{Licence}{None in the sources read.}% ledger: somm:br-veto, somm:fr-jobs
+\glance{Pay}{Entry from \usd{2415} a year (Bali, estimate) to \usd{35230} (US, estimate with tips); at 10 years \usd{3034} (Bali, estimate) to
+\usd{50620} (US, estimate).}% ledger: somm:id-est, somm:us-est
+\glance{Hours}{Those of the restaurant: lunches, evenings, weekends.}% ledger: somm:fr-jobs, waiter:uk-place
+\glance{Status}{Employed by a restaurant or a hotel; others work for wine shops, wineries and distributors.}% ledger: somm:es-jobs, somm:br-law
+\end{ataglance}
+
+\section{The job}
+The sommelier selects, serves and advises on wine, from the taste of the guest and the dish. The job has two halves:
+the table, and the stock behind it.
+% ledger: somm:nl-job, somm:es-service, somm:es-cellar
+\begin{itemize}[nosep]
+\item \textbf{Advice:} a wine for the dish, the taste and the wishes of the guest. % ledger: somm:nl-job
+\item \textbf{Service:} present, open, decant, pour; the right glass and the right corkscrew. % ledger: somm:nl-job, somm:es-service, somm:us-onet
+\item \textbf{Wine list:} propose what comes in and what goes out. % ledger: somm:nl-job
+\item \textbf{Purchase:} suppliers, orders, deliveries checked. % ledger: somm:es-cellar
+\item \textbf{Cellar:} temperature, humidity, light, rotation, inventory. % ledger: somm:es-cellar
+\item \textbf{Teaching:} tastings for the rest of the team. % ledger: somm:nl-job
+\end{itemize}
+
+\paragraph{Where the work is done.} Above all in restaurants of fine dining, says the Dutch reference job. The Brazilian law on the profession is
+wider: hotels, supermarkets, wine shops, firms that cater for events, suppliers of airlines and ships. % ledger: somm:nl-job, somm:br-law
+
+\paragraph{More than wine.} The Dutch job covers beer as well. The Spanish certificate includes spirits, bottled waters, coffees and infusions, and a module on the
+tasting of selected foods. % ledger: somm:nl-job, somm:es-cert
+
+\paragraph{A specialist among waiters.} No national number of sommeliers was found. In the US bringing, pouring and recommending wine
+is listed as a secondary task of every waiter. In Portugal the \loc{escanção} can replace the deputy head of the dining room.
+% ledger: somm:us-onet, somm:pt-def
+
+\paragraph{How the work is judged.} On the quality of the proposals and how many of them the house takes over, on the satisfaction of the guests, on correct information, and on stock records
+that are complete. A last measure is what colleagues know after instruction. % ledger: somm:nl-judge
+
+\input{parts/book3/people/sommelier} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{In the cellar.} The Portuguese \loc{escanção} first looks at the cellar of the day, the small stock near the dining room, and has it refilled. Deliveries are
+compared with the order: number, quality, state of the packing. A broken or spoiled bottle is written down, because it is a cost. % ledger: somm:pt-def, somm:es-cellar
+
+\paragraph{Before the guests.} Glasses, corkscrews, decanters and buckets are checked. The sommelier learns the menu of the day: the main ingredient, the sauce and the way of
+cooking all weigh on the choice of the wine. % ledger: somm:es-service
+
+\paragraph{At the table.} The list is presented and discussed. The bottle is shown, opened in the way its type demands, poured, sometimes decanted. A complaint about a wine is settled
+politely and on the facts. In Portugal the job includes keeping for a guest what is left in the bottle. % ledger: somm:pt-def, somm:es-service
+
+\paragraph{Around the meal.} Aperitifs and dessert drinks belong to the job too, and the sommelier helps with the dishes when the room is full.
+% ledger: somm:pt-def, somm:es-service, somm:fr-cs
+
+\paragraph{The slower hours.} Orders, inventories, news of the wine trade, a tasting for the waiters, the next version of the list. A new wine
+enters the list after approval by the management. % ledger: somm:nl-job, somm:es-cellar
+
+\paragraph{The figures behind the list.} The size of a cellar is calculated from the list and the expected sales. Each drink has a technical sheet, a minimum stock and a
+supplier. The value of the stock, the losses and the rotation go into reports. % ledger: somm:es-cellar
+
+\section{Routes in}
+Two roads meet here. One begins in the dining room and adds wine courses; the other is a diploma for people already trained in restaurant service.
+% ledger: somm:nl-levels, somm:fr-cs, somm:us-cert
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.75cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (sch) at (0,0.85) {Restaurant school};
+\node[box] (wai) at (0,-0.85) {Waiter or\\ bartender};
+\node[box] (dip) at (3.7,0.85) {Diploma in wine\\ service};
+\node[box] (cer) at (3.7,-0.85) {Wine courses and\\ examinations};
+\node[box] (ass) at (7.4,0) {Assistant\\ sommelier};
+\node[box] (som) at (11.0,0) {Sommelier};
+\draw[->, omCard] (sch) -- (dip); \draw[->, omCard] (wai) -- (cer); \draw[->, omCard] (sch) -- (wai);
+\draw[->, omCard] (dip) -- (ass); \draw[->, omCard] (cer) -- (ass); \draw[->, omCard] (ass) -- (som);
+\end{tikzpicture}% ledger: somm:fr-cs, somm:fr-jobs, somm:nl-levels, somm:us-cert
+\par\smallskip{\small The usual routes: wine is learnt on top of restaurant service.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{Certificat de spécialisation Sommellerie} (sommelier's certificate), level 4 & -- & exam at the end of a course, or after 3 years of work \\% ledger: somm:fr-cs, somm:fr-jobs
+Netherlands & diploma of wine or beer sommelier; working level of mbo 2--3 & 0--3 & some experience in hospitality \\% ledger: somm:nl-levels
+Spain & \loc{Sumillería} (sommelier's certificate), level 3, 730 hours & 0--1 & food hygiene training \\% ledger: somm:es-cert, foodop:eu-train
+Portugal & traineeship; short programmes for the \loc{escanção} (sommelier) & 0--1 & hygiene training by the employer \\% ledger: somm:pt-upt, foodop:eu-train
+Brazil & courses of public or private schools, not compulsory & -- & the law describes the job and reserves nothing \\% ledger: somm:br-law, somm:br-veto
+India & diploma or certificate in food and beverage service, then wine examinations & 0--1 & medical examination once a year \\% ledger: waiter:in-cert, foodr:in-med
+Indonesia & \loc{SMK Perhotelan} (vocational secondary school, hotel work) & 3 & health check once a year \\% ledger: foodr:id-smk-tour, foodr:id-med
+Saudi Arabia & none: alcohol is illegal & -- & prohibited \\% ledger: barten:sa-ban
+United States & none; or the examinations of the Court of Master Sommeliers, four levels & 0--3 & three years in the trade advised for the second level \\% ledger: somm:us-levels, somm:us-cert
+United Kingdom & none; private wine examinations & -- & over 18 to sell alcohol \\% ledger: barten:uk-routes, barten:uk-wset
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} The French diploma says that its holders work in France or abroad. The Spanish certificate contains 90 hours of a foreign language, the French one sells in English. The private examinations are held in
+cities across the world. In Saudi Arabia, where alcohol is illegal, the job does not exist. A work permit remains necessary outside one's own country, or group of countries.
+% ledger: somm:fr-jobs, somm:es-cert, somm:fr-cs, somm:us-cities, barten:sa-ban
+
+\FloatBarrier
+\section{How selective it is, and where to study}
+The sources read here name no licence, but the private examinations are hard. The four examinations of the Court of Master Sommeliers, Americas, show the slope. % ledger: somm:us-levels
+\begin{itemize}[nosep]
+\item \textbf{First level:} two days of course, or up to six months online; 70 questions in 45 minutes; 60\,\% to pass. % ledger: somm:us-levels
+\item \textbf{Second level:} one day; four wines to describe and identify, 45 questions, a service test. % ledger: somm:us-cert
+\item \textbf{Third level:} a three-day course, then an examination open after three years of restaurant service or sales; about 25\,\% pass. % ledger: somm:us-adv, somm:us-master
+\item \textbf{Diploma:} six wines in 25 minutes, 75\,\% needed in each part; about 10\,\% pass the theory. % ledger: somm:us-master
+\end{itemize}
+
+\paragraph{What it costs.} In late 2026 the first course and examination cost \usd{999} in person, wines included, and \usd{699} online. % ledger: somm:us-levels
+
+\paragraph{France.} The specialised certificate teaches tasting, buying, stock, the preparation of the service, sales in French and English, and how to build a drinks list. Its holders start as
+assistant sommelier or sommelier, always under the control of a superior. % ledger: somm:fr-cs, somm:fr-jobs
+
+\paragraph{Spain.} The 730 hours hold 270 of tasting. The module on wine lists shares 160 of these and adds 30 of its own. Then come 80 hours of service, 90 of a foreign language, 60 each for the cellar, the sensory analysis of foods and hygiene, and 80 in a company.
+% ledger: somm:es-cert
+
+\paragraph{Portugal.} One private university runs a programme of 108 hours in five months, open to beginners and amateurs. It ends with the silver certificate of the national association of
+sommeliers. % ledger: somm:pt-upt
+
+\paragraph{Brazil.} Congress wanted to keep the profession for holders of a certificate and for people with more than three years in it. That article was vetoed in 2011: work is free unless its exercise can
+harm society. The job stays open to all. % ledger: somm:br-law, somm:br-veto
+
+\paragraph{What the service test looks like.} The second examination of the Court imitates a dining room: candidates open still or sparkling wines, recommend a drink, discuss which wine goes with
+which dish, and are judged on salesmanship as well as knowledge. For the diploma they must also explain how spirits, liqueurs, beers and ciders are made.
+% ledger: somm:us-test
+
+\paragraph{Netherlands.} For the first level employers ask for a sommelier's diploma and some experience; for the second, wide experience as a sommelier and further
+courses. % ledger: somm:nl-levels
+
+\Needspace*{0.15\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+The French, Dutch, Spanish and Portuguese rows are minimums of agreements that name the sommelier, \textbf{without tips}. Everything else is estimated. The US row uses the upper half of the
+wages of waiters, tips included; the British one starts at the minimum wage and moves to the pay of supervisors in bars and catering; the
+Brazilian one starts from the floor of waiters in Rio de Janeiro; India takes the general minimum wages of Delhi for skilled staff, higher than Puducherry's minimum used for the bartender, and Indonesia the minimum of Bali. Saudi Arabia has no
+pay, because alcohol is illegal there. Figures marked \textsf{E} are estimates. All are for full-time work.
+% ledger: somm:fr-place, somm:nl-place, somm:es-place, somm:pt-place, somm:us-est, somm:uk-est, somm:br-est, somm:in-est, somm:id-est, barten:sa-ban
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/sommelier_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{sommelier}{Base pay of a sommelier at entry and after 2--3, 5 and 10 years, thousands of international
+dollars a year at purchasing-power parity.}
+
+\paragraph{A long French ladder.} Few jobs of the French grid stretch so far: from \eur{2036.93} a month at level II, step 3, to \eur{4349.90} at the last step of level V, the step of a restaurant
+director. The table of this chapter stays in the lower half of that range. % ledger: hosp:fr-hcr-jobs, hosp:fr-hcr-month, somm:fr-place
+
+\paragraph{Small steps elsewhere.} The Dutch agreement separates two levels: the one who advises and serves, \eur{2468.35} to \eur{2778.00} a month, and the one who also builds the list and
+trains the team, \eur{2505.05} to \eur{3032.79}. In Portuguese hotels a principal \loc{escanção} has \eur{75} a month more than an ordinary one. In Soria the sommelier is on the barman's
+line. % ledger: somm:nl-levels, somm:nl-place, hosp:nl-loon, somm:pt-place, somm:es-place
+
+\paragraph{Tips.} They follow the rules of the dining room, described with the waiter (\cref{ch:waiter}): in the UK the law gives all of them to the workers. % ledger: waiter:uk-tips
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{On the feet.} The Dutch description names walking and standing first. % ledger: somm:nl-hard
+\item \textbf{Peaks.} The same page names pressure at the busy hours, as occasional. % ledger: somm:nl-hard
+\item \textbf{Evenings and weekends.} The hours are those of restaurants. % ledger: waiter:uk-place
+\item \textbf{Cellar.} Part of the work takes place in a store kept at the temperature and humidity that suit the wine. % ledger: somm:nl-job, somm:es-cellar
+\item \textbf{Alcohol.} Tasting is a tool of the job: 270 hours of the Spanish course. % ledger: somm:fr-cs, somm:es-cert
+\item \textbf{Under a superior.} The French diploma places the sommelier under the control of the hierarchy, the Dutch one asks approval for each new wine. % ledger: somm:fr-cs, somm:nl-job
+\end{itemize}
+
+\paragraph{What the job demands of a person.} The Dutch profile lists creativity, flexibility, hospitality, commitment and a representative manner. Guests should be helped without being asked, and a
+refusal never comes without an explanation. % ledger: somm:nl-comp
+
+\paragraph{What changes with experience.} The assistant carries, opens and pours, and reports what runs low. The sommelier recommends alone. The experienced one composes the list, chooses the suppliers,
+answers for the value of the cellar and teaches the others. % ledger: somm:nl-levels, somm:es-cellar
+
+\section{Where it leads}
+The dining room and the wine trade are both open. % ledger: somm:es-jobs
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (ass) at (0,0) {Assistant\\ sommelier};
+\node[role] (som) at (4.0,0) {Sommelier};
+\node[role] (hea) at (8.0,0) {Head of the\\ wine service};
+\node[role] (roo) at (12.0,0) {Head of the\\ dining room};
+\node[lat] (sho) at (0,-2.8) {Wine shop,\\ delicatessen};
+\node[lat] (buy) at (4.0,-2.8) {Buyer of drinks};
+\node[lat] (con) at (8.0,-2.8) {Drinks\\ consultant};
+\node[lat] (tea) at (12.0,-2.8) {Teacher of\\ sommeliers};
+\draw[->, omCard] (ass) -- (som); \draw[->, omCard] (som) -- (hea); \draw[->, omCard] (hea) -- (roo);
+\draw[omCard, dashed] (som.south) -- (4.0,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12.0,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (sho.north);
+\draw[->, omCard, dashed] (4.0,-1.6) -- (buy.north);
+\draw[->, omCard, dashed] (8.0,-1.6) -- (con.north);
+\draw[->, omCard, dashed] (12.0,-1.6) -- (tea.north);
+\end{tikzpicture}% ledger: somm:es-jobs, somm:fr-jobs, somm:br-law
+\par\smallskip{\small The usual moves of a sommelier; dashed: outside the dining room.}
+\end{omfigure}
+
+\paragraph{In the restaurant.} The Spanish certificate leads to head of the wine service and to head of the dining room. The restaurant director is the French grid's next name, at the levels that a
+senior sommelier can also reach. % ledger: somm:es-jobs, hosp:fr-hcr-jobs
+
+\paragraph{In the trade.} Wine shops, distributors and wineries hire the same knowledge for sales and advice; restaurants and shops need buyers. % ledger: somm:es-jobs
+
+\paragraph{Teaching.} The Brazilian law counts the training of future sommeliers among the activities of the profession. % ledger: somm:br-law
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Waiter} (\cref{ch:waiter}): the dining room the sommelier works in.
+\item \textbf{Bartender} (\cref{ch:bartender}): beer, spirits and cocktails.
+\item \textbf{Barista} (\cref{ch:barista}): the same work of taste, on coffee.
+\item \textbf{Cheesemaker} (\cref{ch:cheesemaker}): another product that ages in a cellar.
+\end{itemize}% ledger: somm:nl-job, somm:es-cert
+\label{ch:sommelier:end}

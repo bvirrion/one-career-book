@@ -1,0 +1,382 @@
+% Study chapter 4 of Book 7: short IT diplomas (CONTRIBUTING ruling 13). Facts: sources/ledger/
+% study-short-it-diplomas.md (prefix stitdip); the route rows of the software-developer ledger keep their dev: ids.
+\chapter{Short IT diplomas}\label{ch:study:short-it-diplomas}
+
+Every one of the ten countries has a short, practical diploma in computing, taken after secondary school (or, in two
+countries, after the first years of it) and lasting two to three years. It trains technicians: people who install and
+look after computers and networks, support their users, and write or test ordinary business software. It is a
+diploma in its own right, and in most countries also a door into the second or third year of a bachelor's. This
+chapter covers the diplomas taught in school or college; the apprenticeships that lead to the same jobs are described
+with them.
+
+\section{What you learn}
+
+The French \loc{brevet de technicien supérieur} in computing services for organisations (BTS SIO) shows the usual
+shape. It takes two years and 120 European credits, and after a common start the student chooses one of two options:
+infrastructure, systems and networks (SISR), which leads to support and administration work, or software solutions and
+business applications (SLAM), which leads to programming. Its Spanish counterparts are three separate diplomas of
+2,000 hours each: network systems administration (ASIR), whose jobs include systems, network and database technician
+and IT support, and the development of web (DAW) and multiplatform (DAM) applications. The time goes on practical
+work: students configure servers and networks, write and test programs, and spend a placement in a firm, which is
+compulsory in the Indonesian \loc{diploma tiga} (at least one semester of its six).% ledger: dev:fr-bts, stitdip:fr-bts-options, dev:fr-bts-years, stitdip:es-asir, dev:es-fp, stitdip:id-d3
+
+\paragraph{What the diploma certifies.} The French BTS SIO is defined by blocks of skills rather than by subjects:
+one common block, supporting users and providing IT services, then two blocks for each option, systems and network
+administration or application design and development, each with its own block on the cybersecurity of IT services. The
+same diploma is open by six routes: as a student, as an apprentice, in continuing education, on a professionalisation
+contract, as an individual candidate, or by the validation of work experience.% ledger: stitdip:fr-bts-blocs
+
+\begin{dated}{2025}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+& Option A: infrastructure, systems and networks (SISR) & Option B: software and business applications (SLAM) \\
+\midrule
+Common block & \multicolumn{2}{l}{supporting users and providing IT services} \\
+Option block & administering systems and networks & designing and developing applications \\
+Security block & cybersecurity of IT services (infrastructure side) & cybersecurity of IT services (application side) \\
+\bottomrule
+\end{tabularx}\par}
+\end{dated}% ledger: stitdip:fr-bts-blocs
+
+\paragraph{Two years in detail.} The Spanish web-development diploma, as the national curriculum of 2010 sets it out,
+gives the hours of every module. The first year (960 hours) lays the base: programming (230 hours), computer systems
+and databases (170 each), markup languages (120), development tools (90), and a module on employment rights and job
+seeking. The second year (1,040 hours) turns to the web itself: the browser side (125 hours), the server side (160),
+interface design (125) and putting applications into service (90), then a short project, a module on starting a
+business, and a placement of 400 hours in a firm, a fifth of the whole diploma. Part of the teaching is given in
+English.% ledger: stitdip:es-daw-mod
+
+\paragraph{The British Higher Nationals.} In Britain the same level is reached by the higher national certificate
+(HNC, level 4) and diploma (HND, level 5). Pearson's Higher Nationals in Computing for England, taught from
+September 2027, show the build: the HNC is 120 credits at level 4, in eight units of 15 credits, three of them common
+to every student (fundamentals of computer science, designing a computing project, professional practice); the HND
+adds 120 credits at level 5, six units and a project of 30 credits, either a research project or an applied one. The
+student follows one of nine pathways at both levels: general computing, quality engineering, software engineering,
+data engineering, data analytics, network engineering, cybersecurity, cloud computing and applied artificial
+intelligence. All nine are designed to be approved as Higher Technical Qualifications, the government's label for
+level-4 and level-5 courses built on employers' occupational standards.% ledger: stitdip:uk-hn27, stitdip:uk-hnd
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=0.075mm, font=\scriptsize]
+\foreach \c/\t in {0/{Year 1: 960 hours}, 6.2/{Year 2: 1,040 hours}} \node[font=\small\bfseries, anchor=base] at (\c+2.8,12) {\t};
+% year 1
+\fill[omCard] (0,0) rectangle (5.6,-230); \node[text=white] at (2.8,-115) {Programming 230};
+\fill[omMeth!60] (0,-230) rectangle (5.6,-400); \node at (2.8,-315) {Computer systems 170};
+\fill[omGlance!70] (0,-400) rectangle (5.6,-570); \node at (2.8,-485) {Databases 170};
+\fill[omGlance!40] (0,-570) rectangle (5.6,-690); \node at (2.8,-630) {Markup languages 120};
+\fill[omCard!45] (0,-690) rectangle (5.6,-780); \node at (2.8,-735) {Development tools 90};
+\fill[black!15] (0,-780) rectangle (5.6,-960); \node[align=center] at (2.8,-870) {Employment and job seeking 90,\\hours taught in English 90};
+% year 2
+\fill[omCard] (6.2,0) rectangle (11.8,-125); \node[text=white] at (9,-62.5) {Web, browser side 125};
+\fill[omCard!80] (6.2,-125) rectangle (11.8,-285); \node[text=white] at (9,-205) {Web, server side 160};
+\fill[omCard!45] (6.2,-285) rectangle (11.8,-410); \node at (9,-347.5) {Interface design 125};
+\fill[omMeth!60] (6.2,-410) rectangle (11.8,-500); \node at (9,-455) {Deployment 90};
+\fill[black!15] (6.2,-500) rectangle (11.8,-640); \node[align=center] at (9,-570) {Project 40, starting a business 60,\\hours taught in English 40};
+\fill[omDated!45] (6.2,-640) rectangle (11.8,-1040); \node at (9,-840) {Placement in a firm 400};
+\draw[white, line width=0.8pt] (0,-230) -- (5.6,-230) (0,-400) -- (5.6,-400) (0,-570) -- (5.6,-570) (0,-690) -- (5.6,-690) (0,-780) -- (5.6,-780);
+\draw[white, line width=0.8pt] (6.2,-125) -- (11.8,-125) (6.2,-285) -- (11.8,-285) (6.2,-410) -- (11.8,-410) (6.2,-500) -- (11.8,-500) (6.2,-640) -- (11.8,-640);
+\end{tikzpicture}
+\par\smallskip{\small One two-year diploma, hour by hour: the Spanish higher technician diploma in web application
+development (national curriculum of 2010; 2,000 hours). Block heights are proportional to hours. Blue: programming
+and web development; green: systems and deployment; light blue: data; purple: the placement; grey: other modules.}
+\end{omfigure}% ledger: stitdip:es-daw-mod
+
+\paragraph{Going further.} Most of these diplomas lead on. The Dutch MBO level 4 gives access to the four-year HBO
+bachelor's, and so does the two-year associate degree of the universities of applied sciences, often with
+exemptions; in India a diploma holder may enter the second year of an engineering degree (``lateral entry''); in
+Saudi Arabia some technical colleges add an applied bachelor's of two and a half years to their diploma; in
+Indonesia the four-year \loc{sarjana terapan} (D4) is the longer applied version of the D3. In France the BUT is
+itself a three-year degree, so its holders reach a bachelor's level directly. In Spain, of those who finished a
+higher technician diploma in 2021--22 (all fields), 23.7\,\% had enrolled at a university within three years; in
+computing, one graduate in ten goes on to a one-year specialisation course instead (9.6\,\% of the class of 2023--24,
+against 2.1\,\% across all fields), and of the students who finish the lower, intermediate computing diploma, 81.1\,\%
+go on to a higher one within three years.% ledger: dev:nl-mbo, dev:nl-hbo, stitdip:nl-ad, stitdip:in-diploma, stitdip:sa-tvtc-dip, stitdip:id-d3, dev:fr-but-years, stitdip:es-fp-cont
+
+\section{Names and lengths in ten countries}
+
+The table in this section gives, for each country, the name of the diploma, its level and length, the entry route and
+the public cost.
+
+\paragraph{Lengths and cost.} Two years is the norm, three in France (BUT), India and Indonesia, two and a half in
+Saudi Arabia, and four in the Dutch MBO, which starts earlier. Public courses are free or cheap almost everywhere a
+figure was found: the polytechnic of Castelo Branco in Portugal charges \eur{650} a year for its CTeSP, plus a
+\eur{35} application fee; the exception is India's private colleges, whose Delhi fees of \inr{24800} to
+\inr{54900} a year are \usd{285} to \usd{630}.% ledger: stitdip:pt-ipcb, stitdip:in-diploma-fee, stitdip:in-diploma-usd, fx:in-2025
+
+\begin{omfigure}
+\begin{tikzpicture}[font=\small, node distance=7mm and 9mm,
+  box/.style={draw=omCard, fill=omCard!8, rounded corners=2pt, align=center, text width=3.5cm, inner sep=4pt},
+  arr/.style={-{Stealth[length=2.2mm]}, omCard, thick}]
+\node[box] (sec) {End of secondary\\school (class 10 in\\India; \loc{vmbo} in\\the Netherlands)};
+\node[box, right=of sec, fill=omGlance!15, draw=omGlance] (dip) {Short IT diploma,\\2--3 years (ISCED 5;\\MBO 4 is ISCED 3)};
+\node[box, right=of dip] (work) {Work as a technician:\\support, networks,\\development, testing};
+\node[box, above=of dip] (app) {Apprenticeship\\(job and training)};
+\node[box, below=of dip] (bach) {Bachelor's, often from\\its second or third year};
+\draw[arr] (sec) -- (dip);
+\draw[arr] (dip) -- (work);
+\draw[arr] (dip) -- (bach);
+\draw[arr] (sec.north) |- (app.west);
+\draw[arr] (app.east) -| (work.north);
+\draw[arr] (bach.east) -| (work.south);
+\end{tikzpicture}
+\par\smallskip{\small Where a short IT diploma sits. India's polytechnic diploma starts after class 10 and the Dutch
+MBO after the lower secondary \loc{vmbo}; the other countries' diplomas start after the end of secondary school.}
+\end{omfigure}% ledger: stitdip:in-diploma, dev:nl-mbo, dev:all-isced
+
+\begin{figure}[!t]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{1.9cm}@{}}
+\toprule
+Country & Diploma (local name, gloss) & ISCED & Years & Entry & Public cost a year \\
+\midrule
+France & \loc{BTS SIO} (two-year technician diploma), options SISR and SLAM; \loc{BUT Informatique} (three years) & 5; 6 & 2; 3 & \loc{baccalauréat} & \nodata \\% ledger: dev:fr-bts, stitdip:fr-bts-options, dev:fr-bts-years, dev:fr-but-years
+Netherlands & MBO level 4 \loc{Software developer} and other ICT qualifications, school- or work-based; \loc{associate degree} (Ad) ICT at a university of applied sciences & 3; 5 & 4; 2 & \loc{vmbo}; MBO 4, \loc{havo} or \loc{vwo} & Ad: \eur{2694} \\% ledger: dev:nl-mbo, stitdip:nl-ad, stmaths:nl-fee
+Spain & \loc{ciclo formativo de grado superior} (CFGS): ASIR, DAW, DAM; 2,000 hours each & 5 & 2 & \loc{bachillerato} or access test & \nodata \\% ledger: stitdip:es-asir, dev:es-fp
+Portugal & \loc{curso técnico superior profissional} (CTeSP), 120 ECTS, at a polytechnic & 5 & 2 & secondary school & \eur{650} (Castelo Branco) \\% ledger: dev:pt-ctesp, stitdip:pt-ipcb
+Brazil & \loc{curso superior de tecnologia} (\loc{tecnólogo}) in systems analysis and development, at least 2,000 hours & \nodata & 2,000 h & ENEM or the college's own test & \nodata \\% ledger: dev:br-tec
+India & polytechnic diploma in computer engineering & \nodata & 3 & class 10 with science, mathematics and English; entrance test & Delhi private: \inr{24800} to \inr{54900} \\% ledger: stitdip:in-diploma, stitdip:in-diploma-fee
+Indonesia & \loc{diploma tiga} (D3) \loc{Teknik Informatika} or \loc{Manajemen Informatika}, at a state or private polytechnic & 5 & 3 & SNBP, SNBT or own test & \nodata \\% ledger: stitdip:id-d3, dev:id-sel-voc
+Saudi Arabia & diploma of a TVTC technical college (network support, network systems administration, software, cybersecurity) & 5 & 2.5 & secondary certificate & \nodata \\% ledger: stitdip:sa-tvtc-dip, stitdip:sa-tvtc-spec
+United States & associate degree in computer science or information technology, at a community college & 5 & 2 & high-school diploma & \usd{4000} (public, 2022--23) \\% ledger: stitdip:us-assoc, stitdip:us-2yr-fee
+United Kingdom & higher national certificate or diploma (HNC, HND) in computing, 120 or 240 credits; apprenticeship software developer (level 4) & 4; 5 & \nodata; 2 & secondary school & \gbp{9790} (England, fee cap) \\% ledger: stitdip:uk-hnd, stitdip:uk-hn27, dev:uk-st0116, stmaths:uk-fee
+\bottomrule
+\end{tabularx}\par\smallskip
+ISCED: international level of the diploma (3 upper secondary, 5 short-cycle tertiary, 6 bachelor's). Netherlands: the
+Ad is at the Dutch qualification level 5, between MBO 4 and the bachelor's; the fee shown is the statutory fee. Brazil:
+minimum workload in hours. United Kingdom: HNC level 4, HND level 5; the apprenticeship takes about 24 months to its final
+assessment; the fee shown is the cap for higher-education courses in
+England.\par}% ledger: dev:all-isced, stitdip:nl-ad, stitdip:uk-hnd, stitdip:uk-hn27, dev:uk-st0116
+\end{datedfloat}
+\end{figure}
+
+\section{How selective it is}
+
+These diplomas are meant to be open, and most are; a few courses in demand are not. Selection, where there is any,
+goes on school marks and on the number of places, rarely on an entrance exam.
+
+\paragraph{France.} A BTS SIO in a school is often open: the Lycée Sainte Ursule in Caen had 142 candidates for 24
+places in 2025 and made 108 offers, and its intake came from all three kinds of \loc{baccalauréat} (24\,\% general,
+40\,\% technological, 36\,\% vocational). The BUT Informatique of the IUT de Toulouse is harder: 3,637 candidates for
+148 places, 1,156 offers, half of the admitted coming from the general \loc{baccalauréat} and half from the
+technological one. \emph{Verdict: open to moderately selective; the BUT in Toulouse is the harder door.}% ledger: dev:fr-sel-bts, dev:fr-sel-but
+
+\paragraph{Netherlands.} The MBO software developer qualification follows the lower secondary \loc{vmbo} and can be
+taken at school (\loc{bol}) or in a job (\loc{bbl}), and takes four years on average. The associate degree admits anyone with an MBO-4,
+\loc{havo} or \loc{vwo} diploma, and an applicant without one may sit an admission exam. No admission rates are
+published for either. \emph{Verdict: open on the diploma.}% ledger: dev:nl-mbo, stitdip:nl-ad
+
+\paragraph{Spain.} A higher technician diploma needs the \loc{bachillerato} or an access test; no national figures on
+applicants or admission were found for the computing diplomas. \emph{Verdict: open on the diploma; \nodata{} for
+admission rates.}% ledger: dev:es-fp
+
+\paragraph{Portugal.} The CTeSP are local: each polytechnic sets its places and ranks its applicants. The polytechnic
+of Castelo Branco, for example, offers for 2026/27 20 places in networks and computer systems, 25 in web development
+and multimedia, 25 in electronic systems and computers, and 50 in information-systems programming (30 in Castelo Branco
+and 20 in Fundão); it ranks applicants on their final secondary-school mark (from a course in the relevant area:
+mathematics or informatics) and keeps 5\,\% of places for applicants over 23 who pass its own tests.
+\emph{Verdict: open where places remain; ranked on school marks.}% ledger: stitdip:pt-ipcb
+
+\paragraph{Brazil.} The \loc{tecnólogo} in systems analysis and development is a higher-education course of at
+least 2,000 hours; no national admission figures were found for it. \emph{Verdict: \nodata{} for admission rates.}% ledger: dev:br-tec
+
+\paragraph{India.} Government polytechnics admit by rank in a state entrance test or on class 10 marks; Delhi's board,
+for example, sanctioned 100 places in computer engineering for 2026--27 across two institutes, filled through its
+entrance test, and admits holders of a vocational class 12 directly into the second year. \emph{Verdict:
+test-ranked; no admission rate published.}% ledger: stitdip:in-diploma, stitdip:in-diploma-seats
+
+\paragraph{Indonesia.} The state polytechnics are the hard route: on school records in 2025 the \loc{Teknik
+Informatika} courses of the state polytechnics of Bandung and Jakarta accepted 26 of 1,250 applicants (2.08\,\%) and
+27 of 1,008 (2.68\,\%), among the ten tightest vocational courses in the country. \emph{Verdict: very selective in the
+best-known state polytechnics.}% ledger: dev:id-sel-voc
+
+\paragraph{Saudi Arabia.} The Technical and Vocational Training Corporation's colleges admit holders of the secondary
+certificate; it counted 314 institutions, more than 335,000 trainees and 615 specialisations in 2024. No admission
+rates were found. \emph{Verdict: open on the certificate.}% ledger: stitdip:sa-tvtc-dip, stitdip:sa-tvtc-spec
+
+\paragraph{United States.} The associate degree is taught by community colleges, at an average of about \usd{4000} a
+year in tuition and fees at a public two-year college in 2022--23. Its computing version is shrinking: 34,758
+associate degrees in computer and information sciences were awarded in 2021--22, against 41,250 ten years earlier,
+out of about a million associate degrees in all fields. \emph{Verdict: open on the high-school diploma.}% ledger: stitdip:us-2yr-fee, stitdip:us-assoc-n
+
+\paragraph{United Kingdom.} Colleges offer the HNC and HND; for the level-4 apprenticeships the employers set the
+entry requirements (for the DevOps engineer apprenticeship, typically A levels, a level-3 apprenticeship or another
+relevant qualification). No admission figures were found for either. \emph{Verdict: \nodata{} for admission rates;
+for an apprenticeship, the employer selects.}% ledger: stitdip:uk-hnd, dev:uk-st0116, devops:uk-appr
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+Country & Where to study (examples), with a figure & Verdict \\
+\midrule
+France & BTS SIO in Caen: 108 offers for 142 candidates; BUT Informatique in Toulouse: 148 places for 3,637 & open to moderately selective \\% ledger: dev:fr-sel-bts, dev:fr-sel-but
+Netherlands & MBO software developer after the \loc{vmbo}; Ad on MBO 4, \loc{havo} or \loc{vwo} & open on the diploma \\% ledger: dev:nl-mbo, stitdip:nl-ad
+Spain & CFGS ASIR, DAW and DAM on the \loc{bachillerato} & open on the diploma; \nodata{} for rates \\% ledger: dev:es-fp
+Portugal & CTeSP at Castelo Branco: 20 to 50 places a course & ranked on school marks \\% ledger: stitdip:pt-ipcb
+Brazil & \loc{tecnólogo} in systems analysis and development & \nodata{} for rates \\% ledger: dev:br-tec
+India & Delhi: 100 places in computer engineering, entrance test & test-ranked \\% ledger: stitdip:in-diploma-seats
+Indonesia & state polytechnics of Bandung and Jakarta: 2--3\,\% accepted & very selective at the top \\% ledger: dev:id-sel-voc
+Saudi Arabia & TVTC colleges: 314 institutions, 335,000 trainees & open on the certificate \\% ledger: stitdip:sa-tvtc-spec
+United States & community colleges: 34,758 computing associate degrees a year & open \\% ledger: stitdip:us-assoc-n
+United Kingdom & HNC and HND at colleges; level-4 apprenticeship with an employer & \nodata{} for rates; the employer selects \\% ledger: stitdip:uk-hnd, devops:uk-appr
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+
+\section{Where graduates go}
+
+\paragraph{France.} Of the young people who left the last year of a BTS in a school in 2023 (all specialities), 59\,\%
+were in salaried work six months later and 70\,\% after two years; of those who took their BTS as apprentices, 69\,\%
+and 77\,\%. Of the 2024 BUT graduates who did not go on studying, 69.8\,\% were in salaried work in France eighteen
+months later, and 76.7\,\% of those in the sciences and technology; the figure for the three-year professional licence
+was 76.5\,\%, and for the general licence, which most students follow with a master's, 53.5\,\%. The computing
+specialities are not published separately.% ledger: stitdip:fr-bts-ij, stitdip:fr-bts-ij-app, stitdip:fr-but-emp
+
+\paragraph{Spain.} The ministry follows every graduate of vocational training through the Social Security register.
+Of the class that finished a higher technician diploma in 2020--21, 51.1\,\% were registered in work on an average
+day of the first year and 58.4\,\% of the second. Web application development (70.4\,\%) and multiplatform
+application development (68.8\,\%) had the highest first-year rates of all diplomas, and 78.0\,\% and 78.6\,\% by the
+third year; network systems administration rose by 10.5 points in the second year and reached 73.9\,\% in the
+third.% ledger: stitdip:es-fp-afil
+
+\paragraph{Netherlands.} The national alumni survey, read a year and a half after the diploma, gives the associate
+degrees in the exact sciences and computing an estimated starting salary of \eur{36000} a year (\eur{29844} for all
+associate degrees); half the graduates found a substantial job within two months, 79\,\% worked in their field and
+73\,\% at the level of the diploma.% ledger: stitdip:nl-ad-ict, stitdip:nl-ad-ict-year
+
+\paragraph{United States.} The Bureau of Labor Statistics compares workers by their highest diploma, in all fields. In
+2025 a full-time worker aged 25 or over with an associate degree earned a median of \usd{1135} a week (about
+\usd{59000} a year) and had an unemployment rate of 3.0\,\%, against \usd{966} and 4.3\,\% with only a high-school
+diploma and \usd{1578} and 2.8\,\% with a bachelor's.% ledger: stitdip:us-bls-edu
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.0055cm, y=0.55cm, font=\scriptsize]
+\foreach \lab/\v/\u/\y/\c in {{High-school diploma}/966/4.3/0/omMeth!60, {Some college, no degree}/1062/3.8/-1/omMeth!60,
+  {Associate degree}/1135/3.0/-2/omCard, {Bachelor's degree}/1578/2.8/-3/omMeth!60, {All workers aged 25 and over}/1268/3.4/-4/black!25} {
+  \node[anchor=east] at (-20,\y) {\lab};
+  \fill[\c] (0,\y-0.3) rectangle (\v,\y+0.3);
+  \node[anchor=west] at (\v+25,\y) {\$\v{}; \u\,\%};
+}
+\foreach \t in {0,500,1000,1500} {\draw[black!40] (\t,-4.45) -- (\t,-4.55); \node[text=black!60] at (\t,-4.85) {\$\t};}
+\draw[black!40] (0,0.4) -- (0,-4.45);
+\end{tikzpicture}
+\par\smallskip{\small United States, 2025: median weekly earnings of full-time workers aged 25 and over (bars), and, after
+the semicolon, the unemployment rate, by highest diploma, all fields.}
+\end{omfigure}% ledger: stitdip:us-bls-edu
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.085cm, y=0.62cm, font=\scriptsize]
+\foreach \lab/\v/\y/\c in {
+  {France, BTS at school (24 months)}/70/0/omCard,
+  {France, BTS as apprentice (24 months)}/77/-1/omCard,
+  {France, BUT, not studying on (18 months)}/69.8/-2/omCard,
+  {Spain, all higher diplomas (2nd year)}/58.4/-3.3/omMeth,
+  {Spain, web applications (3rd year)}/78.0/-4.3/omMeth,
+  {Spain, multiplatform applications (3rd year)}/78.6/-5.3/omMeth,
+  {Spain, network systems (3rd year)}/73.9/-6.3/omMeth} {
+  \node[anchor=east] at (-1,\y) {\lab};
+  \fill[\c!75] (0,\y-0.32) rectangle (\v,\y+0.32);
+  \node[anchor=west] at (\v+0.8,\y) {\v\,\%};
+}
+\foreach \t in {0,25,50,75,100} {\draw[black!40] (\t,-6.85) -- (\t,-6.95); \node[text=black!60] at (\t,-7.25) {\t\,\%};}
+\draw[black!40] (0,0.45) -- (0,-6.85);
+\end{tikzpicture}
+\par\smallskip{\small Share in work after a short diploma. France: share in salaried work, leavers of 2023 (BTS, all
+specialities) and graduates of 2024 who did not go on studying (BUT, all specialities); Spain: average share
+registered in work, class of 2020--21. The two measures differ and are not strictly comparable.}
+\end{omfigure}% ledger: stitdip:fr-bts-ij, stitdip:fr-bts-ij-app, stitdip:fr-but-emp, stitdip:es-fp-afil
+
+\paragraph{Indonesia.} No national figure is published, but the polytechnics run tracer studies. At the Politeknik
+Negeri Jakarta, of the 61 graduates of 2022 from the four-year applied computing degree (\loc{Teknik Informatika},
+D4) who answered, 75\,\% were working, 3\,\% self-employed and 5\,\% in further study; those in work had waited a
+month on average and earned a mean of Rp~5.5 million a month (about Rp~66 million a year over twelve months), above the
+Jakarta minimum wage of Rp~4.6 million a month. The three applied degrees of the same department did
+not fare alike.% ledger: stitdip:id-pnj, stitdip:id-pnj-year
+
+\begin{dated}{2023}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}X r r r@{}}
+\toprule
+Politeknik Negeri Jakarta, D4 programme (graduates of 2022) & Working & Mean wait & Mean pay a month \\
+\midrule
+\loc{Teknik Informatika} (applied computing) & 75\,\% & 1 month & \idr{5494731} \\
+\loc{Teknik Multimedia Digital} (digital multimedia) & 65\,\% & 4 months & \idr{5713333} \\
+\loc{Teknik Multimedia dan Jaringan} (multimedia and networks) & 71\,\% & 3 months & \idr{4678571} \\
+\bottomrule
+\end{tabularx}\par}
+\end{dated}% ledger: stitdip:id-pnj-prog
+
+\paragraph{The jobs.} The diploma names say where they lead. The Spanish ASIR lists systems administration, network,
+database and web technician and IT support among its jobs; the Saudi technical colleges teach network support,
+network systems administration, software and cybersecurity among their 615 specialisations; the French SLAM option,
+the Spanish DAW and DAM, the Dutch MBO \loc{Software developer} and the British level-4 apprenticeship lead to
+development.% ledger: stitdip:es-asir, stitdip:sa-tvtc-spec, dev:fr-bts, dev:es-fp, dev:nl-mbo, dev:uk-st0116
+
+\paragraph{Elsewhere.} No national destination figures for short IT diplomas were found for Portugal, Brazil, India,
+Saudi Arabia or the United Kingdom: \nodata.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{5.2cm}@{}}
+\toprule
+Country & Diploma and survey & What graduates do \\
+\midrule
+France & BTS (InserJeunes, leavers of 2023); BUT (InserSup, graduates of 2024) & BTS: 70\,\% in salaried work after 24 months (77\,\% for apprentices); BUT: 69.8\,\% after 18 months \\% ledger: stitdip:fr-bts-ij, stitdip:fr-bts-ij-app, stitdip:fr-but-emp
+Netherlands & associate degree, exact sciences and computing (alumni survey) & \eur{36000} a year estimated starting salary; 79\,\% in the field \\% ledger: stitdip:nl-ad-ict-year
+Spain & CFGS (Social Security register, class of 2020--21) & 78\,\% registered in work in the third year (web and multiplatform) \\% ledger: stitdip:es-fp-afil
+United States & associate degree, all fields (BLS, 2025) & median \usd{1135} a week; unemployment 3.0\,\% \\% ledger: stitdip:us-bls-edu
+Indonesia & D4 \loc{Teknik Informatika}, Politeknik Negeri Jakarta (tracer study, class of 2022) & 75\,\% working; one month's wait \\% ledger: stitdip:id-pnj
+Other five & --- & \nodata \\
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+
+\section{The careers it leads to}
+\label{sec:study:short-it-diplomas:careers}
+
+\paragraph{After the diploma or the apprenticeship.} The two- and three-year technician diplomas and the
+apprenticeships lead to the IT support technician (\cref{ch:it-support-technician}) and the network and systems
+administrator (\cref{ch:network-systems-administrator}), and they are one of the routes to the web developer
+(\cref{ch:web-developer}), the software tester (\cref{ch:software-tester}) and the software developer
+(\cref{ch:software-developer}). In England, apprenticeships also lead to the DevOps engineer (level 4), the data analyst
+(levels 3 and 4) and the database administrator (from level 5); a college course can lead to a trainee game programmer
+post (\cref{ch:devops-engineer}, \cref{ch:data-analyst}, \cref{ch:database-administrator},
+\cref{ch:game-programmer}).% ledger: itsup:us-edu, itsup:uk-routes, netadm:uk-routes, stitdip:es-asir, webdev:uk-routes, tester:uk-routes, dev:nl-mbo, dev:uk-st0116, devops:uk-appr, danal:uk-routes, dba:uk-routes, gamep:uk-routes
+
+\paragraph{With experience.} A work route from support or network jobs, with certifications, leads to the cybersecurity analyst
+(\cref{ch:cybersecurity-analyst}).% ledger: cyber:uk-routes
+
+\paragraph{What the careers pay.} Pay is given country by country in each career's chapter. The United States is the one country where a single official survey covers all of them; the chart shows its medians for the occupations closest to the careers above.% ledger: dev:us-pay-p50, tester:us-pay, netadm:us-pay, webdev:us-pay, itsup:us-pay-med
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1cm, y=0.42cm, font=\scriptsize]
+\node[anchor=east] at (-0.15,0) {Software developers (\cref{ch:software-developer})};
+\fill[omCard] (0,-0.34) rectangle (5.288,0.34);
+\node[anchor=west] at (5.368,0) {\usd{135980}};
+\node[anchor=east] at (-0.15,-1) {Software testers (\cref{ch:software-tester})};
+\fill[omCard] (0,-1.34) rectangle (4.056,-0.66);
+\node[anchor=west] at (4.136,-1) {\usd{104300}};
+\node[anchor=east] at (-0.15,-2) {Network and systems administrators (\cref{ch:network-systems-administrator})};
+\fill[omCard] (0,-2.34) rectangle (3.855,-1.66);
+\node[anchor=west] at (3.935,-2) {\usd{99130}};
+\node[anchor=east] at (-0.15,-3) {Web developers (\cref{ch:web-developer})};
+\fill[omCard] (0,-3.34) rectangle (3.603,-2.66);
+\node[anchor=west] at (3.683,-3) {\usd{92650}};
+\node[anchor=east] at (-0.15,-4) {Computer network support specialists (\cref{ch:it-support-technician})};
+\fill[omCard] (0,-4.34) rectangle (2.964,-3.66);
+\node[anchor=west] at (3.044,-4) {\usd{76220}};
+\node[anchor=east] at (-0.15,-5) {Computer user support specialists (\cref{ch:it-support-technician})};
+\fill[omCard] (0,-5.34) rectangle (2.406,-4.66);
+\node[anchor=west] at (2.486,-5) {\usd{61860}};
+\draw[black!40] (0.000,-5.60) -- (0.000,-5.75); \node[text=black!60] at (0.000,-6.20) {\$0k};
+\draw[black!40] (1.944,-5.60) -- (1.944,-5.75); \node[text=black!60] at (1.944,-6.20) {\$50k};
+\draw[black!40] (3.889,-5.60) -- (3.889,-5.75); \node[text=black!60] at (3.889,-6.20) {\$100k};
+\draw[black!40] (5.833,-5.60) -- (5.833,-5.75); \node[text=black!60] at (5.833,-6.20) {\$150k};
+\draw[black!40] (0,0.6) -- (0,-5.60);
+\end{tikzpicture}
+\par\smallskip{\small United States, May 2025: median annual wage of the occupation in the official wage survey closest to each career (chapter in brackets). Each career's chapter gives the pay in all ten countries.}
+\end{omfigure}% ledger: dev:us-pay-p50, tester:us-pay, netadm:us-pay, webdev:us-pay, itsup:us-pay-med
+
+\paragraph{In other books.} The electrician who installs the cabling is in Book 1, Building Trades.% ledger: itsup:uk-prog

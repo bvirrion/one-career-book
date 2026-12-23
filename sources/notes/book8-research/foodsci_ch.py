@@ -1,0 +1,102 @@
+from foodsci import *
+from fin import fin
+d=dict(slug=S,title='Food scientist and technologist',no=37,prefix=p,codes='O*NET-SOC 19-1012.00; ISCO-08 2145, 2131; SOC 2020 2112, 2119; US federal series 1382',art='a food scientist',plural='food scientists',
+img='food-scientist-trial',cap='A trial batch in a pilot kitchen. What works in one pot must work again in a thousand litres, with the same taste each time.',
+glance=[('The job','Develops foods and the way they are made, and sees to it that they are safe, keep well and taste the same each time.','fdsc:uk-job, fdsc:us-tasks'),
+('Route in',"Degree in food science or technology, or in a neighbouring science; also by way of the laboratory or an apprenticeship.",'fdsc:uk-route, fdsc:us-edu'),
+('Licence','None named for the posts read for this chapter.','fdsc:uk-route, fdsc:br-emb, fdsc:in-yp'),
+('Pay',"From GLANCE0; ten years on, from GLANCE10.",''),
+('Hours','About 40 a week in the United Kingdom; more for most American colleagues.','fdsc:uk-hours, fdsc:us-edu'),
+('Status','Employee of a food company, a retailer, a research institute, a university or a food authority.','fdsc:uk-job-emp, fdsc:br-emb, anac:id-bpom')],
+job=[("Someone wants a biscuit with half the fat that still snaps. Someone else has a mountain of rapeseed cake left after the oil is pressed, full of protein that nobody eats. Between the idea and the shelf stands the food scientist, who knows what heat, water, acid and time do to a food, and what microbes would like to do with it.",'fdsc:uk-job, fdsc:nl-phd, fdsc:us-tasks'),
+('New recipes.',"Products are created or changed: a version without fat, one that keeps longer, one with an ingredient that has just come on the market. The development kitchen makes a sample; the technologist turns it into a recipe that a factory can follow.",'fdsc:uk-job'),
+('From pot to plant.',"A large batch heats and cools differently from a small one. Machines and process have to be laid out so that flavour, colour and texture come out the same every time.",'fdsc:uk-job'),
+('Safety.',"Raw materials are checked for ripeness and stability, finished products for safety, quality and nutritional value. The scientist writes the standards that the plant has to meet and judges the rules on hygiene, waste and water.",'fdsc:us-tasks'),
+('Storage.',"Food changes while it waits. Which changes take place in the can, the bag and the freezer, and how fast, is a science of its own; the date on the packet depends on it.",'fdsc:us-tasks, fdsc:uk-job'),
+('Taste, measured.',"Sensory scientists study how people perceive a food, so that a new product appeals as well as nourishes.",'fdsc:us-ift-areas'),
+('Label and price.',"Every product needs a specification, a correct label and a calculation from raw materials and manufacture that shows whether it can be sold at a profit.",'fdsc:uk-job'),
+('Research.',"Brazil's national farm research company was looking in 2024 for researchers on cultivated meat, printed food, packaging and the losses between harvest and shop. In Thanjavur, in the south of India, projects ran on egg powder, products from tapioca and salt fortified with more than one nutrient.",'fdsc:br-emb, fdsc:in-yp, fdsc:in-ys'),
+('What others do.',"The food-processing operator (Book~2) runs the machines, the dietitian (Book~4) advises the person who eats. The flavourist supplies the aroma; the food scientist decides whether it survives the oven.",'foodop:uk-tasks, fdsc:us-tasks, fdsc:uk-job')],
+people='56/86/71, 48/84/67, 34/76/55, 38/78/58, 32/72/53',reason=(112,12,107,12),why='degree in an applied science; heat, water and microbe calculations; written specifications and reports',
+day=[('In the factory.',"Most food technologists in Britain work in factories, and the week has about 40 hours. Part of it goes into the controls for safety and quality, from the raw material to the finished product.",'fdsc:uk-hours, fdsc:uk-job'),
+('A complaint.',"A customer has written about a product. The technologist looks for the cause, on the line or at a supplier, and answers.",'fdsc:uk-job'),
+('Trial run.',"New work goes on beside the old. Samples of a new product are made and tasted, and the experiment is planned so that the next one can tell more.",'fdsc:uk-job, fdsc:us-tasks'),
+('Around the table.',"An ingredient separates, a pack does not close. Process engineers, operators, flavour experts, packaging and marketing people sit together until the fault is found.",'fdsc:us-tasks'),
+('On the road.',"Suppliers are audited in their own plants, at home or abroad. For a technologist of the American agriculture department the visits go to farms and processing plants, while most of the time is spent on data and reports in an office or a laboratory.",'fdsc:uk-hours, fdsc:uk-job, fdsc:us-ams'),
+('At the bench in Wageningen.',"A doctoral candidate separates protein from press cake, with and without water, compares the powders, and builds a model of the process. A second candidate works with enzymes that change the same proteins, and the two share their results.",'fdsc:nl-phd'),
+('End of the day.',"Fifty-nine per cent of American food scientists say their usual week is longer than 40 hours; nearly half wear protective equipment every day.",'fdsc:us-edu, fdsc:us-ppe')],
+routes=[("Food science is a degree of its own in many countries. Chemists, microbiologists, nutritionists and farm scientists come in from the side.",'fdsc:uk-route, fdsc:br-emb'),
+('The degree.',"Three years for a bachelor's in Wageningen, taught in English, four or five years elsewhere. In the United States 82~\\% of those asked in the trade expect a bachelor's from a new colleague.",'fdsc:nl-sk, scideg:nl-ba, scideg:es-ba, fdsc:us-edu'),
+('The master\'s.',"Not needed for a post in British industry, but useful after a different first degree. For research it is the rule: the Brazilian company asks for a master's in food science, food technology or food engineering, the Indian institute for one with a national test or two years of research.",'fdsc:uk-route, fdsc:br-emb, fdsc:in-srf'),
+('Learning at work.',"In Britain there are apprenticeships at school-leaving level and at degree level. Another way in is a post as laboratory technician or assistant, with further qualifications gained while working.",'fdsc:uk-route'),
+('Authority.',"Indonesia's food and drug authority takes graduates by public competition as supervisors of medicines and food; inspection, evaluation and testing are among their tasks.",'anac:id-bpom'),
+('Moving between countries.',"The science is the same everywhere, the food law is not, and tastes differ. Research institutes recruit across borders; in Wageningen even the bachelor's is in English.",'fdsc:nl-sk, fdsc:uk-job, fdsc:us-ift-areas')],
+fig1=routes(['Upper secondary,\\\\ sciences','Degree in food\\\\ science','Degree in chemistry,\\\\ biology, nutrition',"Master's in\\\\ food technology",'Food scientist,\\\\ technologist','Doctorate,\\\\ 3--4 years','Development or\\\\ technical manager']),
+fig1led='fdsc:uk-route, fdsc:br-emb, fdsc:nl-phd, scideg:nl-phd, fdsc:uk-pay',fig1cap="Usual routes. Industry takes graduates with a bachelor's; research asks for more.",
+rt=dict(fr=(r"\loc{BUT Génie biologique}, food option, or an engineering school",'3, or 5 years','file on the national platform','scist:fr-gb-angers, scipay:fr-385a'),
+nl=("bachelor and master Food Technology",'3 + 2 years',r"\loc{vwo} with sciences",'fdsc:nl-sk, scideg:nl-ba'),
+es=(r"\loc{Ciencia y Tecnología de los Alimentos}",'4 years',r"\loc{Bachillerato} and entrance exam",'scist:es-mad, scideg:es-ba'),
+pt=(r"\loc{Engenharia Alimentar}",'3 + 2 years','national access contest','fdsc:pt-isa, scideg:pt-phd'),
+br=(r"\loc{Engenharia de Alimentos}, then a master's for research",'4 to 5 years + 2',r"\loc{vestibular} or \loc{Enem}",'fdsc:br-emb, fdsc:br-unic, scideg:br-enem'),
+**{'in':("B.Tech in food technology, then M.Tech or M.Sc.",'4 + 2 years','class 12 and national test','fdsc:in-yp, fdsc:in-srf, scideg:in-12')},
+id=(r"\loc{Teknologi Pangan}",'4 years','school record, national test or own test','scist:id-ugm, dev:id-s1'),
+sa=("bachelor in food science or a related science",'4 years','school marks and two national tests','scideg:sa-ksu'),
+us=("bachelor's in food science",'4 years','own selection by each university','fdsc:us-edu, scist:us-calpoly-agr'),
+uk=("BSc in food science, or an apprenticeship",'3 years or more','A levels','fdsc:uk-route, scideg:uk-york')),
+sel=[('Wageningen.',"394 students follow the Dutch bachelor's in food technology, 103 of them in the first year. Women are 58~\\% of the beginners, and 83~\\% go on to the second year.",'fdsc:nl-sk'),
+('Madrid.',"Two public universities teach the subject. Their cut-off marks for 2025 were 8.560 and 8.528 out of 14, below biology and far below biochemistry.",'scist:es-mad'),
+('Angers.',"The institute of technology has 34 places in its food and biotechnology option and received 788 applications in 2026.",'scist:fr-gb-angers'),
+('Yogyakarta.',"Gadjah Mada University has 110 places in food technology, filled by school record, national test and its own test.",'scist:id-ugm'),
+('California.',"Cal Poly admitted 41.5~\\% of the applicants to its college of agriculture, food and environmental sciences in 2025.",'scist:us-calpoly-agr'),
+('Work.',"The United States counted 14,100 food scientists and technologists in 2025 and expects about 1,000 openings a year. In Britain practical experience in food manufacture is what applicants are told to look for.",'fdsc:us-jobs, fdsc:uk-exp')],
+st=dict(fr=("IUT d'Angers, food science and biotechnology",'34 places, 788 applications (2026)','scist:fr-gb-angers'),
+nl=("Wageningen University, Food Technology",'103 first-year students','fdsc:nl-sk'),
+es=(r"Universidad Complutense de Madrid, \loc{Ciencia y Tecnología de los Alimentos}",'cut-off 8.560 out of 14 (2025)','scist:es-mad'),
+pt=(r"Universidade de Lisboa, \loc{Engenharia Alimentar}",'34 places; last mark 124.5 out of 200 (2026)','fdsc:pt-isa'),
+br=(r"Unicamp, Campinas, \loc{Engenharia de Alimentos}",'60 day places, 4.6 candidates each; 24 evening places, 5.3 each (2026)','fdsc:br-unic'),
+**{'in':("NIFTEM, Kundli, M.Tech and M.Sc. in food technology",'common university entrance test, then a merit list','fdsc:in-nadm')},
+id=(r"Universitas Gadjah Mada, \loc{Teknologi Pangan dan Hasil Pertanian}",'110 places','scist:id-ugm'),
+sa=("King Saud University, bachelor's programmes",'30~\\% school marks, 70~\\% two national tests','scideg:sa-ksu'),
+us=("Cal Poly San Luis Obispo, agriculture and food",'41.5~\\% of applicants selected (2025)','scist:us-calpoly-agr'),
+uk=("degrees listed by the food science institute",'A levels in sciences','fdsc:uk-route')),
+meas="Pay before tax of a food scientist or technologist, counted from the first post after the degree or, in research, after the master's. Base pay without bonuses, except in Indonesia, where the authority publishes a range of earnings with allowances. France is a national survey of development engineers in the industries that process food and other materials; the United Kingdom gives usual pay for the job; Spain is the lowest pay allowed by the agreement of the dairy industries, which has a single amount for a graduate and no steps. The other countries are pay scales and advertised posts of institutes and authorities. NCELLS cells (\\textsf{E}) are estimates, the method of each in the ledger.",measled=meas(c),
+pay=[('Britain.',"\\gbp{28000} to \\gbp{32000} at the start, \\gbp{28000} to \\gbp{45000} with experience. More than \\gbp{50000} comes with a team, large projects or rare expertise.",'fdsc:uk-pay'),
+('United States.',"The median was \\usd{88720} in 2025; one in ten earned less than \\usd{52920}, one in ten more than \\usd{145280}. The professional body reports \\usd{76000} for graduates who enter the field, in a survey of its own.",'scipay:us-191012, fdsc:us-ift'),
+('Thanjavur.',"\\inr{25000} a month for a young professional, \\inr{42000} for a senior research fellow, \\inr{55000} for a young scientist with a doctorate or three years of experience.",'fdsc:in-yp, fdsc:in-srf, fdsc:in-ys'),
+('Brazil.',"The researcher in food science started at \\brl{12814.61} a month in the competition of 2024.",'fdsc:br-emb'),
+('Spain.',"\\eur{29697.75} a year is the least a dairy may pay a graduate technician in 2026; a department head on the office side has a lower minimum.",'fdsc:es-lac')],
+cond=[('Hygiene.',"High standards of cleanliness and strict hygiene rules are a condition of the job.",'fdsc:uk-route'),
+('Noise.',"The work is mostly done in factories. Three in ten American food scientists meet distracting or unpleasant noise every week.",'fdsc:uk-hours, fdsc:us-ppe'),
+('Hours.',"Monday to Friday in retail and public service, sometimes with extra hours. In factories shift work is usual, right up to the managers.",'fdsc:uk-hours'),
+('Pressure.',"A launch has a date, and a safety problem cannot wait until the next morning.",'fdsc:uk-job'),
+('Contracts.',"Project posts in Indian institutes last from six months to three years; the Dutch doctoral post starts with 18 months and is then extended.",'fdsc:in-yp, fdsc:in-ys, fdsc:nl-phd-c')],
+fig2=moves(['Trainee,\\\\ laboratory assistant','Food scientist,\\\\ technologist','Senior\\\\ technologist','Technical or\\\\ development manager'],['Food inspector,\\\\ authority','Quality\\\\ manager','Flavour or ingredient\\\\ supplier','Teaching,\\\\ research']),
+fig2led='fdsc:uk-route, fdsc:uk-pay, fdsc:us-ift-areas, anac:id-bpom, fdsc:us-tasks',fig2cap='Common moves. Dashed: neighbouring jobs.',
+lead=[('Technical management.',"The better paid posts carry responsibility for teams, suppliers and compliance with the law, or for the development of a whole range of products.",'fdsc:uk-pay'),
+('Federal grades.',"A food technologist of the American agriculture department needs one year of experience for each higher grade. GS-12 starts at \\usd{89508} outside the dear cities.",'fdsc:us-ams, scipay:us-gs'),
+('Doctorate.',"With one, the Indian ministry of food processing offered \\inr{58000} a month in 2026 for a year's contract on food rules and ultra-processed foods.",'fdsc:in-phd'),
+('Other sides of the table.',"Consumer research, regulation, teaching and nutrition are named by the American professional body as fields for people with this training.",'fdsc:us-ift-areas')],
+rel=[r"\textbf{Flavourist} (\cref{ch:flavourist}): composes the aroma that the food scientist builds in.",
+r"\textbf{Brewer} (\cref{ch:brewer}) and \textbf{oenologist and winemaker} (\cref{ch:winemaker}): food science for a single drink.",
+r"\textbf{Microbiologist} (\cref{ch:microbiologist}): studies the organisms that spoil food or make it.",
+r"\textbf{Quality control analyst} (\cref{ch:quality-control-analyst}): tests each batch.",
+r"\textbf{Formulation chemist} (\cref{ch:formulation-chemist}): the same craft for products that nobody eats.",
+r"\textbf{Dietitian} (Book~4): advises patients on what to eat.",
+r"\textbf{Food processing operator} and \textbf{cheesemaker} (Book~2): make the product every day."],
+prompt="""Clean stainless-steel pilot kitchen of a food laboratory: a food scientist, a woman in her thirties of Latin American appearance, hair fully covered
+by a white hair net, white coat, thin blue gloves, lowers a slim metal temperature probe into a small open steel kettle of thick orange-red vegetable
+soup from which a little steam rises. On the steel table stand five small white bowls with samples of the same soup in slightly different shades, clean
+spoons and a tray with chopped carrots and tomatoes. In the background a man of East Asian appearance in white coat and hair net closes a glass jar by
+hand. Even bright light. Landscape format, realistic photograph style, ordinary natural faces, not any real person. No readable text, no numbers, no
+screens with content, no logo or brand.""")
+c.src('PT-UL-ALIMENTAR','Universidade de Lisboa, Engenharia Alimentar (licenciatura), course page with the 2026/27 access figures','https://www.ulisboa.pt/curso/licenciatura/engenharia-alimentar')
+c.src('BR-UNICAMP-26','Unicamp, planning office, tables of the entrance examination of 2026','https://www.aeplan.unicamp.br/wp-content/uploads/sites/5/2026/06/2_vestibular_site_disponivel.pdf')
+c.src('IN-NIFTEM-ADM','NIFTEM Kundli, admissions page 2026--2027','https://niftem.ac.in/admission')
+c.row('pt-isa','Portugal, Universidade de Lisboa, Engenharia Alimentar, national access contest 2026--2027: places; mark of the last student placed in the first and second phases (out of 200)','34; 124.5; 116.0','places; mark','PT-UL-ALIMENTAR')
+c.row('br-unic','Brazil, Unicamp, Engenharia de Alimentos, entrance examination of 2026, general places: daytime 276 candidates for 60 places, 4.6 each; evening 126 for 24, 5.3 each','276; 60; 4.6; 126; 24; 5.3','candidates; places; ratio','BR-UNICAMP-26')
+c.row('in-nadm','India, NIFTEM Kundli, admissions 2026--2027: merit lists for the M.Tech and the M.Sc. in food science and technology by the score of the common university entrance test (CUET); own examination for some candidates of the M.Tech','rule','text','IN-NIFTEM-ADM')
+c.row('us-ppe','United States, food scientists and technologists: protective equipment every day 48 % of answers; distracting or uncomfortable noise once a week or more but not daily 32 %','48; 32','% of answers','US-ONET-FOOD')
+c.row('uk-job-emp','United Kingdom, same page: employers are food and drink manufacturers, universities, research associations, retailers, local authorities','list','text','UK-PROSP-FOOD')
+c.row('uk-exp','United Kingdom, same page: experience in food manufacture advantageous, as much practical experience as possible','rule','text','UK-PROSP-FOOD')
+c.row('nl-phd-c','Netherlands, same doctoral post: contract of 18 months at first, extended for the length of the project after good results','18','months','NL-AT-WURVASCO')
+u=finish(c); fin(d,c,u)

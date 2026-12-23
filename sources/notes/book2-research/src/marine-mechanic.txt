@@ -1,0 +1,112 @@
+@title Marine mechanic
+@note Codes (not printed): ISCO-08 7233; UK SOC 2020 5223; US SOC 49-3051; CNO-11 7403; ROME I1605; KldB 25232.
+@note Scope: engines, drives and technical systems of motor boats, yachts and small working craft, in a yard, a marina or a shipyard. Building hulls belongs to the boat builder; officers of the engine room are not covered.
+@note Pay: FR A boating agreement 2026; NL A HISWA 2026; ES A Madrid metal 2026; PT A AIMMAP grades assumed; BR S+E Paraná group III; IN E+S Cochin Shipyard; ID S/E Tegal ship repair; SA S class C; US E 49-3051; UK E+G NCS.
+@img 0.76 | A car that stops rolls to the side; a boat that stops drifts.
+@g The job | Services and repairs the engines and systems of boats. | marme:us-tasks, marme:uk-tasks
+@g Route in | A vocational course or an apprenticeship of one to three years. | marme:in-iti, marme:nl-mbo, marme:fr-cap
+@g Licence | None was found for repair work ashore. | marme:uk-route, marme:fr-cap
+@g Pay | PAYLINE | auto
+@g Hours | 38 to 42 a week, with some weekends. | marme:uk-hours, marme:nl-his
+@g Status | Employee of a boatyard, a dealer, a hire firm, a shipyard or a navy. | marme:fr-cap, marme:uk-route, marme:in-csl
+@sec The job
+T Boats have engines, pumps, steering and wiring, and they spend part of the year out of the water. The mechanic looks after all of it. The work holds: | marme:nl-winter, marme:us-tasks
+* oil, filters, plugs and coolant; | marme:us-tasks, marme:nl-grp
+* gears, piston rings and pumps replaced; | marme:us-tasks
+* propellers and shafts, straightened and set; | marme:us-tasks
+* steering, throttle and wiring; | marme:us-tasks
+* new engines fitted and tried on the water; | marme:us-tasks, marme:in-cont
+* boats made ready for winter, and for spring. | marme:nl-winter
+
+P An engine in a tub. | Some motors are adjusted while they run in a tank filled with water. The mechanic watches a thermometer, listens for misfiring and looks at the smoke. | marme:us-tasks
+P Then the real thing. | The motor goes back on the boat, and the boat goes out. It is tried at different speeds. | marme:us-tasks
+P The small wheel. | Among the first tasks of a Dutch assistant is changing the impeller, the wheel in the pump that brings cooling water to the engine. Checking the belt, the oil, the coolant and the battery comes with it. | marme:nl-grp
+P Before the frost. | Yards wash the hulls, preserve the engines and store the boats. The Dutch agreement counts this winter work as a trade in itself, beside antifouling and rigging. | marme:nl-winter
+P More than motors. | Bilge pumps, power tilts, navigation systems and wiring belong to the job as well. French holders of the diploma also fit deck gear. | marme:us-tasks, marme:nl-winter, marme:fr-cap
+P The big end of the trade. | In a shipyard in Kerala diesel mechanics install and repair pumps, generators, compressors and marine engines. On British warships technicians also look after weapons, radar and sonar. | marme:in-csl, marme:uk-tasks
+P The customer at the quay. | Explaining the repair to the customer is on the American list of tasks. | marme:us-tasks
+@people
+@sec A working day
+T This is a possible Friday in May in a yard near Marseille. | marme:fr-cap
+P Eight o'clock. | Eleven boats on stands, bottoms up to the light. Three owners have written during the night. | marme:nl-winter
+P The tank. | An outboard hangs in a grey tub and coughs. New plugs, new filter, and the cough becomes a hum. The needle of the thermometer stays where it should. | marme:us-tasks
+P Below deck. | Next comes a sailing boat. The engine sits under the stairs, and the mechanic lies on it like a cat, one arm down to the shoulder, looking for a clip by touch. | marme:us-ctx
+P Rubber. | The bellows of an exhaust feel hard and have fine cracks. The owner says that it still works. The mechanic changes it and hangs a small alarm on the wall of the cabin. | marme:uk-bell, marme:uk-emma
+P Bread and olives. | On an upturned dinghy, with the gulls. | marme:us-ctx
+P Into the water. | The crane lowers the motor boat. Slowly out past the breakwater, then full speed, then slowly again. A tremble in the wheel: the propeller has a dent. | marme:us-tasks
+P Six o'clock. | The dent is filed out. The owner casts off for the islands, and the yard is quiet, except for the telephone. | marme:us-tasks
+@sec Routes in
+T Some countries have a course for boats, others send car and machine mechanics to the water. British firms also take people with experience from other industries. | marme:fr-cap, marme:in-iti, veh:pt-tma, marme:uk-route
+@route Car or machine\\mechanic | Secondary\\school | Course for\\boats or engines | A season in\\a yard | Marine\\mechanic | Specialist or\\foreman | Yard manager\\or own firm | One way starts at school, the other in a garage. | marme:uk-route, marme:uk-next, marme:nl-grp
+@rt
+France & \loc{CAP Maintenance nautique} & 2 y & lower secondary school | marme:fr-cap, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, combustion engine technician (level 3) & 2--3 y & \loc{vmbo} diploma, or level 2 | marme:nl-mbo
+Spain & \loc{Técnico en Mantenimiento y Control de la Maquinaria de Buques y Embarcaciones} & \num{2000} h & lower secondary certificate | marme:es-buq, elec:es-cut-and25
+Portugal & car mechatronics technician, level 4, for light vehicles; then in a yard & 180 credit points & \nodata | veh:pt-tma
+Brazil & short course for outboard motors, or for diesel engines & 160 h & some years of primary school | marme:br-fic
+India & trade certificate Marine Engine Fitter (ITI) & 1 y & tenth class with science and mathematics | marme:in-iti
+Indonesia & vocational secondary school (SMK), ship programmes & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & partnership institute with shipbuilding and maintenance, or technical college & \nodata; 2.5 y & high school for the college | indrt:sa-tvtc-maj, elec:sa-tvtc-col
+United States & hire and training on the job & months to 3 y & \nodata | bls:small-engine-mechanics
+United Kingdom & apprenticeship (level 2 or 3), or training in a navy & \nodata & some GCSEs, or 5 for level 3 | marme:uk-route
+
+P France: a boat from the crane to the client. | The \loc{CAP} covers the whole visit of a boat: taking it in, lifting and chocking it, finding the fault, repairing, trying, giving it back. Its holders work for dealers, repair yards, makers and hire firms. | marme:fr-cap
+P Netherlands: a ladder in four steps. | The agreement for yacht building describes each step for engine work. The assistant follows exact instructions, the next one services an engine under guidance, the all-round worker needs no guide, and the specialist finds the fault that nobody understands. | marme:nl-grp
+P Netherlands: engines only. | One course is just for combustion engines, those that keep ships and factories running. It takes two to three years, four days a week at work. | marme:nl-mbo
+P Spain: to the engine room. | The title for ships' machinery leads to repair shops ashore, and also to posts in the engine room of smaller ships, which are bound to further rules. | marme:es-buq
+P India: a year, then the yard. | Trainees rebuild engines with one and more cylinders and learn to install a marine engine, 20 to a class. The state shipyard in Kerala then asks for three years of experience for a contract post and five for a permanent one. | marme:in-iti, marme:in-cont, marme:in-cslc, marme:in-csl
+P Brazil: outboard motors. | The federal guide has a course of 160 hours just for them, and another of the same length for diesel engines. | marme:br-fic
+P Britain: by apprenticeship or in uniform. | Mechanical fitter, electrical fitter and pipeworker are separate apprenticeships. The merchant navy and the Royal Navy train technicians as well. | marme:uk-route
+P The first season. | Belts, oil, batteries and impellers, with exact instructions, and a note on the work sheet at the end. | marme:nl-grp
+@sec How selective it is, and where to study
+T The French course is open after lower secondary school, the Indian one after the tenth class, and Saudi colleges want high school. The state shipyard in Kerala asks for years of experience as well. | marme:fr-cap, marme:in-iti, marme:in-csl, indrt:sa-tvtc-maj, elec:sa-tvtc-col
+@st
+France & vocational schools and apprentice centres & lower secondary school | marme:fr-cap, stappr:fr-app-age
+Netherlands & four days a week in a firm, one at school & \loc{vmbo} diploma, or level 2 | marme:nl-mbo
+Spain & schools for the sea and fishing trades & lower secondary certificate | marme:es-buq, elec:es-cut-and25
+Portugal & training centres of the car industry, then yards & \nodata | veh:pt-tma
+Brazil & technical institutes & some years of primary school | marme:br-fic
+India & industrial training institutes, 20 to a class & tenth class with science and mathematics | marme:in-iti
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & partnership institutes and technical colleges & high school for the colleges | indrt:sa-tvtc-maj, elec:sa-tvtc-col
+United States & dealers, marinas and yards & \nodata | bls:small-engine-mechanics
+United Kingdom & engineering firms, colleges, the two navies & some GCSEs, or 5 for level 3 | marme:uk-route
+
+@sec Pay by experience
+M France is the agreement of the boating trade, the Netherlands that of yacht building, Spain the metal agreement of Madrid and Portugal that of the metalworking industry (\textsf{A}). Brazil is a regional minimum wage, India the posts of a state shipyard after an estimate for the entry, Indonesia a minimum wage for ship repair, and Saudi Arabia a public scale (\textsf{S}). The United States and Britain are estimates (\textsf{E}); the last British step is the figure of the careers service (\textsf{G}). | marme:fr-naut, marme:nl-his, indpay:es-met-g4, indpay:pt-aim, indpay:br-pr-3, marme:in-csl, veh:id-ship, indpay:sa-c, marme:us-oes, marme:uk-hours
+@pay marine mechanics
+P Portugal: ashore with the tugs. | A tug company pays its mechanic ashore \eur{1825.08} a month and a deckhand on the lowest step \eur{920}. The table uses the lower rates of the metal industry, because it is one firm only. | marme:pt-rebo, indpay:pt-aim
+P Netherlands: wide steps. | Group 5, the all-round worker, begins at \eur{2516.35} a month and can reach \eur{3263.11}. A yearly appraisal decides how fast. | marme:nl-his, marme:nl-grp
+P India: contract or permanent. | The same shipyard offers \num{23300} rupees a month on contract and \num{41795} for a permanent post. | marme:in-cslc, marme:in-csl
+P United States: near the car mechanics. | Half of the motor boat mechanics earned more than \usd{57550} in 2025, against \usd{50620} for car mechanics. | marme:us-oes, bls:automotive-service-technicians-and-mechanics
+P France: close to the minimum. | The trade's own table lies just above the legal minimum for the first levels, and its first technicians have about \eur{2000} a month. | marme:fr-naut, minw:fr-smic
+P Britain: a wide span. | The careers service gives \gbp{24000} a year for starters and \gbp{43000} for experienced technicians, for 40 to 42 hours a week, with evenings, weekends and bank holidays among them. | marme:uk-hours
+@sec Working conditions
+T The figures come from US motor boat mechanics who were asked about their work. | marme:us-ctx
+* \textbf{Outdoors.} 80\,\% are out in all weathers every day. | marme:us-ctx
+* \textbf{Oil, fumes and paint.} 71\,\% meet them daily. | marme:us-ctx
+* \textbf{Halls without heating.} 69\,\% work in them daily. | marme:us-ctx
+* \textbf{Noise.} 43\,\% have it daily. | marme:us-ctx
+* \textbf{Tight places.} 42\,\% work in cramped positions daily. | marme:us-ctx
+
+P A gas without a smell. | In 2016 a man died of carbon monoxide on his motor boat in Cardiff. The rubber bellows of the exhaust leaked, and the engine had not been serviced regularly. Two of the rescuers had to be treated. | marme:uk-vasq
+P Two to three years. | That is how long such rubber should stay on an engine, the investigators wrote. An alarm in the cabin is the only effective warning. | marme:uk-bell, marme:uk-emma
+P Even a good engine. | In the exhaust of a well-serviced petrol engine at idle there can be 5\,\% of carbon monoxide. Two men died in 2022 when it blew into a covered cockpit. | marme:uk-emma
+P Open boats and dangerous machines. | 63\,\% are in an open vehicle or on an open machine every day, and 44\,\% are near dangerous equipment. | marme:us-ctx
+P With others. | 86\,\% talk with colleagues daily. 39\,\% feel time pressure every day. | marme:us-ctx
+P Freedom. | 59\,\% have a lot of freedom to decide, and 46\,\% call dealing with customers extremely important. | marme:us-free
+P Away from home. | The work can be in an office, at a shipyard, on a ship or under water, in all weathers, and it can mean nights away. Some British technicians steer underwater robots along pipes and cables. | marme:uk-place, marme:uk-tasks
+P Jobs. | The United States had \num{25000} of these mechanics in 2025, a small trade. Growth of 5 to 6\,\% is expected by 2035, with \num{2600} openings a year. | marme:us-emp
+P What it takes. | A good ear, clean work in small spaces, no fear of weather, and patience with owners in a hurry. | marme:us-tasks, marme:us-ctx
+@sec Where it leads
+P Foreman or specialist. | Finds the difficult faults, plans the week and guides the others. | marme:nl-grp
+P Project manager. | Leads projects such as the refurbishment or conversion of boats. | marme:uk-next
+P Marine engineer. | This takes further training. | marme:uk-next
+P Sales, insurance or salvage. | British pages name the sale of boats and equipment, marine insurance and salvage. | marme:uk-next
+P Offshore. | Work under water on rigs and pipelines is another special field. | marme:uk-next
+@map Car mechanic\\or trainee | Marine\\mechanic | Specialist or\\foreman | Project or\\yard manager | ~Boat\\builder | ~Offshore\\technician | ~Equipment\\sales | ~Marine\\engineer | 1 y | 5 y | 5 y | 2 y | 2 y | 2 y | 4 y | marine mechanics | marme:uk-next, marme:nl-grp
+@sec Related careers
+R Boat builder (\cref{ch:boat-builder}): makes the hull around the engine.
+R Motorcycle mechanic (\cref{ch:motorcycle-mechanic}): small, fast engines, and customers who love them.
+R Offshore technician (\cref{ch:offshore-technician}): repairs machines at sea and stays there for weeks.
+R Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): the same diesels, with brakes.

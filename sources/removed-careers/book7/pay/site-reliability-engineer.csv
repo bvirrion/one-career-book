@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,45000,50000,year,,2026,G,base,devops:fr-g-0,"Recruiter's guide, Paris region, its DevOps/SRE row, fixed pay: 0--2, 2--5, 5--10, 10--15+ years.",
+fr,2-3,50000,65000,year,,2026,G,base,devops:fr-g-2,,
+fr,5,65000,75000,year,,2026,G,base,devops:fr-g-5,,
+fr,10,65000,85000,year,,2026,G,base,devops:fr-g-10,,
+nl,0,2800,3560,month,12,2026,E,base,sre:nl-est-0,Estimates: a recruiter's DevOps pay at each point times the US ratio of site reliability to DevOps pay at the same point.,DevOps cell x US SRE/DevOps ratio
+nl,2-3,3550,4680,month,12,2026,E,base,sre:nl-est-2-3,,DevOps cell x US SRE/DevOps ratio
+nl,5,4250,5470,month,12,2026,E,base,sre:nl-est-5,,DevOps cell x US SRE/DevOps ratio
+nl,10,5290,6690,month,12,2026,E,base,sre:nl-est-10,,DevOps cell x US SRE/DevOps ratio
+es,0,42700,56900,year,,2026,E,base,sre:es-est-0,"Same estimate, from a recruiter's DevOps bands.",DevOps cell x US SRE/DevOps ratio
+es,2-3,50700,67600,year,,2026,E,base,sre:es-est-2-3,,DevOps cell x US SRE/DevOps ratio
+es,5,51200,71600,year,,2026,E,base,sre:es-est-5,,DevOps cell x US SRE/DevOps ratio
+es,10,75500,97100,year,,2026,E,base,sre:es-est-10,,DevOps cell x US SRE/DevOps ratio
+pt,0,46200,46200,year,,2025,E,base,sre:pt-est-0,"Same estimate, from survey averages for DevOps.",DevOps cell x US SRE/DevOps ratio
+pt,2-3,55000,55000,year,,2025,E,base,sre:pt-est-2-3,,DevOps cell x US SRE/DevOps ratio
+pt,5,59900,59900,year,,2025,E,base,sre:pt-est-5,,DevOps cell x US SRE/DevOps ratio
+pt,10,66400,66400,year,,2025,E,base,sre:pt-est-10,,DevOps cell x US SRE/DevOps ratio
+br,0,8630,8630,month,13,2026,E,base,sre:br-est-0,"Same estimate, from the DevOps cells (official average of software engineers and its estimates).",DevOps cell x US SRE/DevOps ratio (an estimate built on an estimate)
+br,2-3,12400,12400,month,13,2026,E,base,sre:br-est-2-3,,DevOps cell x US SRE/DevOps ratio (an estimate built on an estimate)
+br,5,15200,15200,month,13,2026,E,base,sre:br-est-5,,DevOps cell x US SRE/DevOps ratio
+br,10,17900,17900,month,13,2026,E,base,sre:br-est-10,,DevOps cell x US SRE/DevOps ratio (an estimate built on an estimate)
+in,0,569000,948000,year,,2025,E,base,sre:in-est-0,"Same estimate, from contract cloud engineers' bands.",DevOps cell x US SRE/DevOps ratio
+in,2-3,676000,1130000,year,,2025,E,base,sre:in-est-2-3,,DevOps cell x US SRE/DevOps ratio
+in,5,1020000,2250000,year,,2025,E,base,sre:in-est-5,,DevOps cell x US SRE/DevOps ratio
+in,10,3780000,5180000,year,,2025,E,base,sre:in-est-10,,DevOps cell x US SRE/DevOps ratio
+sa,0,14200,20900,month,12,2025,E,base,sre:sa-est-0,"Entry to 5 years: same estimate, from a staffing firm's cloud and DevOps placements; at 10 years its senior SRE figure.",DevOps cell x US SRE/DevOps ratio
+sa,2-3,16900,24800,month,12,2025,E,base,sre:sa-est-2-3,,DevOps cell x US SRE/DevOps ratio
+sa,5,20500,32700,month,12,2025,E,base,sre:sa-est-5,,DevOps cell x US SRE/DevOps ratio
+uk,0,47400,61600,year,,2026,E,base,sre:uk-est-0,"Same estimate, from a recruiter's London DevOps bands.",DevOps cell x US SRE/DevOps ratio
+uk,2-3,56400,73300,year,,2026,E,base,sre:uk-est-2-3,,DevOps cell x US SRE/DevOps ratio
+uk,5,66500,81900,year,,2026,E,base,sre:uk-est-5,,DevOps cell x US SRE/DevOps ratio
+uk,10,86300,113000,year,,2026,E,base,sre:uk-est-10,,DevOps cell x US SRE/DevOps ratio
+sa,10,35000,50000,month,12,2025,G,base,sre:sa-g-10,,
+id,0,3325700,3325700,month,12,2026,S,base,devops:id-pns devops:id-tf,Government computer staff (Pranata Komputer) with a degree: basic pay plus the functional allowance; the agency's performance allowance is not included. Private pay is not published by experience.,
+id,2-3,3413500,3413500,month,12,2026,S,base,devops:id-pns devops:id-tf,,
+id,5,3504000,3629300,month,12,2026,S,base,devops:id-pns devops:id-tf,,
+id,10,3930500,4493900,month,12,2026,S,base,devops:id-pns devops:id-tf,,
+us,0,79121,79121,year,,2026,G,base,sre:us-g-0,"Averages by years of experience of a salary-data firm: under 1, 2--4, 5--8, over 8 years.",
+us,2-3,114093,114093,year,,2026,G,base,sre:us-g-2,,
+us,5,138920,138920,year,,2026,G,base,sre:us-g-5,,
+us,10,163895,163895,year,,2026,G,base,sre:us-g-10,,

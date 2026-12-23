@@ -1,0 +1,16 @@
+{"slug": "waterproofing-technician", "p": "wproof", "uk": {"soc": "5314", "title": "Roofers, roof tilers and slaters"}, "fr": {"pcs": "632E"},
+ "us": {"p10": 37460, "p50": 55440, "ids": ["roof:us-pay-p10", "roof:us-pay-p50"], "src": "BOOK1-ROOF"},
+ "proxy": {"slug": "roofer", "name": "roofer", "ratio": 1.0, "ratio_id": "wproof:all-ratio", "src": "BOOK1-ROOF", "how": "ratio 1 (flat roofers and waterproofers are coded with roofers)", "ccs": ["br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b ststfi:nl-bi-roof wproof:nl-kitter ststfi:nl-bi-week","Guaranteed wage of the construction agreement (cao Bouw & Infra), January 2026, group B (Dakdekker II, also the sealant applicator), times 2,080 hours (40 a week); 8 % holiday allowance on top.",""],
+        ["2-3","20.02","21.24","hour","2080","2026","E","base","roof:nl-est ststfi:nl-bi-b ststfi:nl-bi-c","","from group B (Dakdekker II) to group C (Dakdekker I)"],
+        ["5","21.24","21.24","hour","2080","2026","E","base","roof:nl-est ststfi:nl-bi-c","","group C (Dakdekker I) assumed"],
+        ["10","24.9","24.9","hour","2080","2025","E","base","roof:nl-est-cbs roof:nl-cbs","","CBS 86355 073 median, all ages, for 10 years"]],
+ "es": [["0","23831.20","23831.20","year","","2026","A","total","elec:es-madrid-ix wproof:es-scope","Minimum total pay of the Madrid construction agreement (2026), second-class tradesman (assumed level).",""],
+        ["2-3","23831.20","25103.23","year","","2026","E","total","elec:es-madrid-ix elec:es-madrid-viii wproof:es-scope","","from the second-class to the first-class tradesman of the Madrid construction agreement"],
+        ["5","25103.23","25103.23","year","","2026","A","total","elec:es-madrid-viii wproof:es-scope","First-class tradesman.",""],
+        ["10","25103.23","25103.23","year","","2026","A","total","elec:es-madrid-viii wproof:es-scope","",""]],
+ "pt": [["0","980","980","month","14","2026","A","base","wproof:pt-cct elec:pt-14","Madeira construction agreement (regional), 2026: trainee waterproofer, month times 14.",""],
+        ["2-3","980","996.35","month","14","2026","E","base","wproof:pt-est wproof:pt-cct elec:pt-14","","from trainee to waterproofer of the Madeira construction agreement"],
+        ["5","996.35","996.35","month","14","2026","A","base","wproof:pt-cct elec:pt-14","Waterproofer (impermeabilizador).",""],
+        ["10","996.35","996.35","month","14","2026","A","base","wproof:pt-cct elec:pt-14","",""]]}}

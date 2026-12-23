@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,buscd:fr-est-0 buscd:fr-bts,,"INSEE 2023, unit 641B, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,buscd:fr-est-2-3 buscd:fr-bts,,"INSEE 2023, unit 641B, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,buscd:fr-est-5 buscd:fr-bts,,"INSEE 2023, unit 641B, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,buscd:fr-est-10 buscd:fr-bts,,"INSEE 2023, unit 641B, median band of ages 31--34"
+nl,0,3014.72,3014.72,month,12,2026,A,base,buscd:nl-tab,"Agreement for private coach transport, January 2026, one step a year assumed; city and regional buses have another agreement.",step 0
+nl,2-3,3222.85,3247.15,month,12,2026,A,base,buscd:nl-tab,,steps 2 and 3
+nl,5,3295.32,3295.32,month,12,2026,A,base,buscd:nl-tab,,step 5
+nl,10,3523.93,3523.93,month,12,2026,A,base,buscd:nl-tab,,step 10
+es,0,19086.85,19086.85,year,,2025,A,base,buscd:es-tab,"Company agreement of the long-distance coach operator Transportes Bacoma, table of 2025: the newly hired driver, then the driver who knows the lines, after about nine months of training and practice.",driver newly hired
+es,2-3,22230.05,22230.05,year,,2025,A,base,buscd:es-tab,,driver
+es,5,22230.05,22230.05,year,,2025,A,base,buscd:es-tab,,driver
+es,10,22230.05,22230.05,year,,2025,A,base,buscd:es-tab,,driver
+pt,0,1085.1,1085.1,month,14,2026,A,base,buscd:pt-tab buscd:pt-solo elec:pt-14,"Company agreement of STCP, the city buses of Porto, text of February 2026: base pay and seniority with 26\,\% for driving without a conductor; the groups for the years are assumed; 14 payments.",group G
+pt,2-3,1199.23,1199.23,month,14,2026,A,base,buscd:pt-tab buscd:pt-solo elec:pt-14,,"group I, over 2 years"
+pt,5,1277.58,1277.58,month,14,2026,A,base,buscd:pt-tab buscd:pt-solo elec:pt-14,,"group J, over 4 years"
+pt,10,1424.32,1424.32,month,14,2026,A,base,buscd:pt-tab buscd:pt-solo elec:pt-14,,"group K, over 9 years"
+br,0,3330.37,3330.37,month,13,2026,S,base,buscd:br-ere elec:br-13,"Notice of the town of Erechim, Rio Grande do Sul, 2026, bus driver, 40 hours a week; one sum, whatever the years; 13 payments.",municipal bus driver
+br,2-3,3330.37,3330.37,month,13,2026,S,base,buscd:br-ere elec:br-13,,municipal bus driver
+br,5,3330.37,3330.37,month,13,2026,S,base,buscd:br-ere elec:br-13,,municipal bus driver
+br,10,3330.37,3330.37,month,13,2026,S,base,buscd:br-ere elec:br-13,,municipal bus driver
+in,0,20960,20960,month,12,2026,S,base,veh:in-tgs,"First step of the scale for bus drivers of the state bus company of Telangana, notice of 2025, before allowances.",
+in,2-3,22570.0,22570.0,month,12,2026,E,base,buscd:in-est-2-3 veh:in-tgs indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,5,24300.0,24300.0,month,12,2026,E,base,buscd:in-est-5 veh:in-tgs indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,10,28170.0,28170.0,month,12,2026,E,base,buscd:in-est-10 veh:in-tgs indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,"The minimum wage of 2026 of Jakarta, at entry; no pay table of a bus company was found.",the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,3560,3560,month,12,2026,S,base,indpay:sa-b indpay:sa-def,"Basic pay of a Saudi government wage earner of class B (a craftsman, the group of drivers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3890,4055,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,5,4385,4385,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,10,5210,5210,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+us,0,40030,40030,year,,2025,E,base,buscd:us-est-0 buscd:us-oes,"Survey of employed transit and intercity bus drivers, 2025; school bus drivers are counted apart and earn less.",the 10th percentile
+us,2-3,47530,47530,year,,2025,E,base,buscd:us-est-2-3 buscd:us-oes,,the 25th percentile
+us,5,53290,53290,year,,2025,E,base,buscd:us-est-5 buscd:us-oes,,half-way from the 25th percentile to the median
+us,10,59050,59050,year,,2025,E,base,buscd:us-est-10 buscd:us-oes,,the median
+uk,0,26330,26330,year,,2025,E,base,buscd:uk-est-0 buscd:uk-ashe,,the 10th percentile
+uk,2-3,30840,30840,year,,2025,E,base,buscd:uk-est-2-3 buscd:uk-ashe,,the 25th percentile
+uk,5,33590,33590,year,,2025,E,base,buscd:uk-est-5 buscd:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,36350,36350,year,,2025,E,base,buscd:uk-est-10 buscd:uk-ashe,,the median

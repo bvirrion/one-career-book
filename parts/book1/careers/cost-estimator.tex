@@ -1,0 +1,228 @@
+% ============================================================================
+% Profile: Cost estimator (slug cost-estimator), Book 1, written 2026-12-12 (stint 13).
+% Codes (not printed): UK SOC 2020 3541 (estimators, valuers and assessors); US 13-1051 cost estimators; France
+% PCS-ESE 472C (métreurs); Spain CNO-11 subgroup 31 assumed (science and engineering technicians); Netherlands cao
+% Bouw & Infra ladder 4 Calculatie, levels 3-4 assumed; Portugal Madeira CCTV Tirocinante then Medidor Orçamentista;
+% Indonesia Juru Hitung Kuantitas levels 4-6.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/cost-estimator.md).
+% Scope: the contractor's or subcontractor's estimator who prices tenders. The quantity surveyor (previous chapter)
+% manages a project's cost for client or contractor; the US counts both as cost estimators (rows qsurv:us-*).
+% Pay: NL A Calculatie 3 then 4 (assumed); PT A Madeira; UK E SOC 3541; FR E 472C; ES E EES 31; US E cost estimators;
+% BR/IN/ID/SA = building surveyor x 1.0659 (cestim:all-ratio).
+% ============================================================================
+\chapter{Cost estimator}\label{ch:cost-estimator}
+
+\omimg{book1/ai/cost-estimator-main.jpg}{0.7\linewidth}{A cost estimator takes off quantities on screen and notes a
+supplier's price.}
+
+\begin{ataglance}
+\glance{The job}{Works out what a piece of construction work will cost a contractor: takes off quantities from the drawings, prices labour, materials and plant, gathers suppliers' and subcontractors' quotes and prepares the price for the tender.} % ledger: cestim:uk-tasks, qsurv:nl-calc, qsurv:us-tasks
+\glance{Route in}{A technician course or degree in construction or engineering, or years in the trades followed by training in estimating.} % ledger: cestim:uk-routes, qsurv:us-edu, qsurv:pt-cnq
+\glance{Licence}{None required in the countries read; graded job-title certificates in Indonesia.} % ledger: cestim:id-jhk
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2643}--\usd{6196} (India, estimate) to \usd{48530} (United States, estimate); after 10 years from \usd{3882}--\usd{10778} (Indonesia, estimate) to \usd{84610} (United States, estimate).} % ledger: cestim:in-est-0, cestim:us-est, cestim:id-est-10
+\glance{Hours}{Full time, at a desk; longer before tender deadlines.} % ledger: qsurv:us-hours
+\glance{Status}{Employees of contractors and specialist subcontractors; some self-employed.} % ledger: qsurv:us-emp
+\end{ataglance}
+
+\section{The job}
+
+A contractor wins work by offering a price before anything is built; the cost estimator makes that price. From the
+drawings and the specification, the estimator measures the quantities (so many square metres of wall, so many tonnes
+of steel), prices each item with the labour, materials and plant it needs, asks suppliers and subcontractors for quotes,
+and adds the site overheads. The finished estimate goes to the management, who decide the final tender price. % ledger: cestim:uk-tasks, qsurv:nl-calc, qsurv:us-tasks
+
+The tasks: % ledger: cestim:uk-tasks, qsurv:nl-calc, qsurv:us-tasks
+\begin{itemize}[nosep]
+\item read the drawings and the tender documents;
+\item take off quantities, today mostly on screen from drawings or a BIM model;
+\item cost labour, materials and equipment item by item;
+\item ask suppliers and subcontractors for prices and compare the quotes;
+\item prepare the estimate and the bid, and update it as costs change;
+\item after the work, compare the real cost with the estimate (post-calculation).
+\end{itemize}
+
+\paragraph{Estimator and quantity surveyor.} The two jobs share the measuring and the pricing. The estimator works
+before the contract is won, for the contractor; the quantity surveyor (previous chapter) manages the cost through the
+whole project, for the client or the contractor. The US counts both as cost estimators, and the Dutch construction
+agreement puts both on one cost-estimating ladder. % ledger: qsurv:us-tasks, qsurv:nl-calc, qsurv:uk-map
+
+\paragraph{Not only buildings.} In the US a third of cost estimators work for specialty trade contractors and 12\,\%
+in manufacturing; 15\,\% work in building construction and 5\,\% in heavy and civil engineering. % ledger: qsurv:us-emp
+
+\input{parts/book1/people/cost-estimator} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} At a desk in the contractor's office: measuring on screen, phoning suppliers for prices, checking
+quotes, building the estimate in a spreadsheet or estimating software, meeting the management before a tender goes
+out. Site visits are rarer than for the quantity surveyor, mostly to see a site before pricing it. % ledger: cestim:uk-tasks, qsurv:us-edu
+
+\paragraph{The week.} Full time. US cost estimators mostly work full time and some more than 40 hours a week, to meet
+tender deadlines; the Dutch construction agreement sets an average of 40 hours a week for its staff. Saudi labour law
+caps the week at 48 hours. % ledger: qsurv:us-hours, stctec:nl-uta-week, bsurv:sa-hours
+
+\section{Routes in}
+
+Many estimators start from a technician course or degree in construction, engineering or business; others come from
+the trades or the site, with several years of experience, and learn estimating software on the job. % ledger: cestim:uk-routes, qsurv:us-edu, qsurv:pt-cnq, stctec:fr-mec-ill
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.3cm, align=center, execute at begin node={\hyphenpenalty=10000}, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of secondary school};
+\node[box] (tec) at (4.4,1.5) {Technician course in cost management or building (2 years)};
+\node[box] (deg) at (4.4,0) {Degree in construction or engineering};
+\node[box] (tr) at (4.4,-1.5) {A trade or site work, several years};
+\node[box] (j) at (8.8,0) {Junior estimator};
+\node[box] (s) at (13.0,0) {Estimator, then senior estimator};
+\draw[->, omCard, thick] (sec.east) -- (tec.west);
+\draw[->, omCard, thick] (sec.east) -- (deg.west);
+\draw[->, omCard, thick] (sec.east) -- (tr.west);
+\draw[->, omCard, thick] (tec.east) -- (j.west);
+\draw[->, omCard, thick] (deg.east) -- (j.west);
+\draw[->, omCard, thick] (tr.east) -- (j.west);
+\draw[->, omCard, thick] (j) -- (s);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes.}
+\end{omfigure}
+% ledger: cestim:uk-routes, qsurv:us-edu, stctec:fr-mec-ill, cestim:uk-prog
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{3.2cm}@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & BTS in construction cost management (\loc{Management économique de la construction}) & 2 & \nodata \\ % ledger: stctec:fr-mec-ill
+Netherlands & mbo level 4 in building; hbo bachelor in building engineering & 3--4; 4 & \nodata \\ % ledger: stctec:nl-mbo4, stctec:nl-4yr, archt:nl-hbo
+Spain & higher technician in organising and controlling construction works (with a module in quantities and valuations); degree in building & 2; 4 & \nodata \\ % ledger: stctec:es-ococ, stctec:es-ococ-y2, bco:es-upm
+Portugal & specialist technician in measurement and estimating (level 5) & \nodata & \nodata \\ % ledger: qsurv:pt-cnq
+Brazil & technical course in buildings & 2--4 & registration with the technicians' council \\ % ledger: archt:br-ifmg-h, archt:br-ifmg-sem, archt:br-crt
+India & no course of its own found & \nodata & \nodata \\
+Indonesia & national job titles of quantity calculator at levels 4 to 6 & \nodata & certificate of the job title's level \\ % ledger: cestim:id-jhk
+Saudi Arabia & no course of its own found & \nodata & \nodata \\
+United States & bachelor's in construction or engineering, or years in construction & \nodata & \nodata \\ % ledger: qsurv:us-edu
+United Kingdom & construction or business apprenticeship; college course & \nodata & \nodata \\ % ledger: cestim:uk-routes
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No licence is needed to estimate in the countries read; Indonesia grades its quantity calculators by national job-title certificates. % ledger: cestim:id-jhk
+
+\section{How selective it is, and where to study}
+
+The technician courses that lead to estimating select on the school file; places are not scarce in most of them. The
+French cost-management BTS, shared with the quantity surveyor, is described in the previous chapter. % ledger: stctec:fr-mec-ill, elec:nl-toelating
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the courses are taught & How places are given, with the figures found \\
+\midrule
+France & BTS at lycées, by school or apprenticeship & Parcoursup, on the school file: Lycée Le Corbusier, Illkirch, 198 applicants for 30 places (2025) \\ % ledger: stctec:fr-mec-ill
+Netherlands & mbo colleges; hbo universities of applied sciences & mbo: a right to a place if registered by 1 April \\ % ledger: elec:nl-toelating
+Spain & vocational schools; university schools of building & vocational: by school marks; degree: national entrance mark, Universidad Politécnica de Madrid cut-off 7.637 out of 14 (2025--26) \\ % ledger: bco:es-upm
+Portugal & polytechnic institutes & \nodata \\ % ledger: qsurv:pt-cnq
+Brazil & federal institutes; SENAI & IFSP building technician, 43 applicants for 40 evening places (2026) \\ % ledger: stctec:br-ifsp-edif
+India & \nodata & \nodata \\
+Indonesia & vocational schools and polytechnics; certification of the job title & no figures found \\ % ledger: cestim:id-jhk
+Saudi Arabia & \nodata & \nodata \\
+United States & universities; on-the-job training & \nodata \\ % ledger: qsurv:us-edu
+United Kingdom & colleges; apprenticeships with an employer & the employer's hiring \\ % ledger: cestim:uk-routes
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Indonesia: graded certificates.} The quantity calculator (\loc{juru hitung kuantitas}) has three national
+levels, junior (level 4), middle (5) and senior (6), for buildings and for roads and bridges, in the field of
+construction cost estimating. % ledger: cestim:id-jhk
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are the construction agreement's staff salaries on the cost-estimating ladder (\textsf{A}): level 3
+at entry and level 4 from five years, assumed, with the agreement's rises after two and six years on a level, for a
+40-hour week. The Portuguese figures are minimums of Madeira's construction agreement (\textsf{A}): the trainee at
+entry, \eur{980} a month, then the measurer-estimator, \eur{1467}, 14 times a year; they hold for Madeira only. The
+British figures come from the official survey of estimators, valuers and assessors (median \gbp{39689} for full-time
+jobs), the French from that of quantity surveyors and other building technicians, the Spanish from that of science and
+engineering technicians, read at the age of each point (\textsf{E}). In the US the cost estimators' 10th percentile,
+\usd{48530}, is taken as entry pay and the median, \usd{78740}, at five years (\textsf{E}). Brazil, India, Indonesia and
+Saudi Arabia: the building surveyor's pay times 1.0659, the British ratio of the two occupations' medians
+(\textsf{E}). % ledger: cestim:nl-place, cestim:nl-est, stctec:nl-uta-week, qsurv:pt-cct, cestim:pt-place, cestim:uk-ashe, cestim:fr-bts, cestim:es-ees, qsurv:us-p10, qsurv:us-pay, cestim:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/cost-estimator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{cost-estimator}{Gross pay of cost estimators by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a published range is shown. The table above gives local
+currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} England's construction careers site gives about \gbp{25000} for a newly trained
+estimator and up to \gbp{75000} with experience. The 90th percentile of US cost estimators is \usd{130820}. The
+British survey groups estimators with valuers and loss assessors outside construction. % ledger: cestim:uk-pay, qsurv:us-p90, cestim:uk-soc
+
+\paragraph{What makes pay grow.} The step up the cost-estimating ladder in the Netherlands, where the level sets the
+salary band; the size of the projects priced; the move to senior estimator or estimating manager. % ledger: qsurv:nl-calc, cestim:uk-pay
+
+\paragraph{How the estimates were made.} The British, French and Spanish surveys give pay by age, not by experience:
+work is taken to start at about 22 in Britain and 20 in France and Spain, and each point gets its age's pay. In the US
+the 2--3-year figure lies halfway between the 10th percentile and the median, and the 10-year figure is the median
+times the Dutch painting agreement's rise from 5 to 10 years. The building surveyor's cells used for four countries are
+traced in that chapter. % ledger: cestim:uk-est-ashe, cestim:fr-est-bts, cestim:es-est-ees, cestim:us-est, ststfi:nl-share, ststfi:nl-r, cestim:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Desk work.} Drawings, estimating software, BIM and CAD, spreadsheets, the phone. % ledger: qsurv:us-edu, cestim:uk-tasks
+\item \textbf{Deadlines.} Tenders close on a fixed date and an estimate cannot be late; US cost estimators often work
+more than 40 hours a week. % ledger: qsurv:us-hours
+\item \textbf{Exactness.} A missed item or a wrong quantity changes the price; after the work, the post-calculation
+compares the estimate with the real cost. % ledger: qsurv:nl-calc
+\item \textbf{On site.} A construction site card may be needed for site visits in Britain. % ledger: cestim:uk-routes
+\end{itemize}
+
+\paragraph{Fewer estimators to come in the US.} US employment of cost estimators is projected to fall by 3\,\% between
+2025 and 2035, while \num{17600} posts a year open to replace those who leave. % ledger: qsurv:us-proj
+
+\section{Where it leads}
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.3cm, align=center, execute at begin node={\hyphenpenalty=10000}, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (a) at (0,0) {Junior estimator};
+\node[role] (p) at (4.2,0) {Estimator};
+\node[role] (s) at (8.4,0) {Senior estimator};
+\node[role] (c) at (12.6,0) {Estimating manager};
+\node[lat] (q) at (8.4,-1.6) {Quantity surveyor};
+\node[lat] (w) at (4.2,-1.6) {Construction planner};
+\draw[->, omCard, thick] (a) -- (p);
+\draw[->, omCard, thick] (p) -- (s);
+\draw[->, omCard, thick] (s) -- (c);
+\draw[->, omCard, thick, dashed] (p) -- (q);
+\draw[->, omCard, thick, dashed] (p) -- (w);
+\end{tikzpicture}
+\par\smallskip{\small Possible moves; no source read gives the usual years before them. Dashed: lateral moves.}
+\end{omfigure}
+% ledger: cestim:uk-prog, qsurv:nl-calc
+
+\paragraph{Estimating manager.} England's construction careers site names senior estimator and estimating manager as
+the next steps. In the Dutch ladder, the top level negotiates the price with the management and leads 5 to 10 staff in
+estimating, work preparation and purchasing. % ledger: cestim:uk-prog, qsurv:nl-calc
+
+\section{Related careers}
+
+Quantity surveyor (\cref{ch:quantity-surveyor}); construction planner (\cref{ch:construction-planner}); construction project manager (\cref{ch:construction-project-manager}); construction site manager (\cref{ch:site-manager}); draughtsperson and BIM technician
+(\cref{ch:bim-technician}). % ledger: qsurv:uk-map
+
+\label{ch:cost-estimator:end}

@@ -1,0 +1,232 @@
+% Profile: clinical pharmacist (Book 5, written 2026-12-19, stint 18). Facts: sources/ledger/clinical-pharmacist.md;
+% shared rows from hospital-pharmacist.md (hphar), study-pharmacy.md (stpharm), community-pharmacist.md (cphar),
+% study-medicine.md (stmed).
+% Codes (not printed): O*NET-SOC 29-1051.00 Pharmacists; ISCO-08 2262 Pharmacists; SOC 2020 2251.
+\chapter{Clinical pharmacist}\label{ch:clinical-pharmacist}
+\omimg{book5/ai/clinical-pharmacist-ward-round.jpg}{0.72\linewidth}{On a medical ward round: the clinical pharmacist
+goes through a patient's medicines with the doctor and the nurse at the bedside.}
+
+\begin{ataglance}
+\glance{The job}{Works with the doctors and nurses on each patient's drug treatment: reviews prescriptions,
+adjusts doses, watches for interactions and side effects, reconciles the medicines at admission and discharge, and
+advises the team.}% ledger: cphar:us-tasks, clph:br-cff
+\glance{Route in}{The pharmacy degree, then the hospital pharmacy training of France, Spain and the Netherlands, a
+one- or two-year residency in the US, or NHS posts from band 6 in the UK.}% ledger: hphar:fr-des, hphar:es-fh, hphar:nl-train, stpharm:us-route, clph:us-pgy1, stpharm:uk-hc
+\glance{Licence}{Registration as a pharmacist; no separate register in the countries read: in the US a voluntary
+board certification (BCPS).}% ledger: clph:br-cff, clph:us-bcps, stpharm:uk-hc
+\glance{Pay}{At entry from \usd{2115} a year (Indonesia, a civil-service pharmacist's basic pay) to \usd{62945}
+(the Netherlands, an estimate); at 10 years from \usd{2469} (Indonesia) to \usd{157290} (the US median in
+hospitals).}% ledger: stmed:id-3b, hphar:nl-est-0, stpharm:us-bls
+\glance{Hours}{Day work on the wards and in clinics, with the hospital pharmacy's guards: three to five a month for
+Spanish residents; nights, weekends and holidays in US hospitals.}% ledger: hphar:es-fh, stpharm:us-bls
+\glance{Status}{Employees of hospitals and health services; 32~\% of US pharmacist jobs are in hospitals and 6~\% in
+ambulatory care.}% ledger: stpharm:us-bls
+\end{ataglance}
+
+\section{The job}
+The clinical pharmacist takes the medicines from the shelf to the patient. Where the hospital pharmacist
+(\cref{ch:hospital-pharmacist}) runs the supply, the production and the dispensing, the clinical pharmacist works in
+the team that treats the patient. Reviewing prescriptions for accuracy and suitability, working out drug regimens
+with the doctors and advising on interactions, side effects and doses are the two most important tasks of US
+pharmacists. % ledger: cphar:us-tasks
+
+\paragraph{A role, not a register.} In the countries read for this chapter clinical pharmacy is a role within the
+hospital pharmacy or primary care, not a separate profession with its own register. France and Spain train it inside the
+hospital pharmacy specialty: Spanish residents spend their fourth year in clinical rotations. Brazil's Federal Council
+of Pharmacy gave every registered pharmacist the same list of clinical duties in 2013. The UK's pharmacists work in
+hospitals, mental health services and general practice under the one registration. The US adds a voluntary board
+certification, the pharmacotherapy specialist (BCPS). % ledger: hphar:fr-des, hphar:es-fh, clph:br-cff, stpharm:uk-hc, clph:us-bcps
+
+\paragraph{The duties.} The Brazilian list is a precise description of the work: a care relationship centred on the
+patient; planning and evaluating drug therapy; analysing prescriptions; interventions and written opinions to the
+team to add, substitute, adjust or stop a drug; clinical case discussions; consultations in a private room; access
+to the patient record; requesting laboratory tests to monitor treatment; monitoring drug levels with clinical
+pharmacokinetics; acting on interactions and drug-related incidents; a care plan; and a reconciled list of medicines
+at admission, transfer and discharge. % ledger: clph:br-cff
+
+\paragraph{Fields.} Clinical pharmacists specialise like the doctors they work with: Brazil's federal hospitals
+recruit oncology clinical pharmacists, and a US first-year residency rotates through primary care, anticoagulation,
+internal medicine, intensive care or emergency, and infectious diseases. % ledger: hphar:br-onco, clph:us-pgy1
+
+\input{parts/book5/people/clinical-pharmacist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{The ward.} The day follows the ward: the clinical pharmacist reviews the new prescriptions with the
+team, reconciles the medicines of the patients admitted, transferred or going home, sees patients in consultation and
+requests a drug level where a treatment needs one. % ledger: clph:br-cff
+
+\paragraph{Exactness.} 89~\% of US pharmacists call exactness extremely important and 71~\% the consequence of an
+error extremely serious; 48~\% are exposed to disease or infection every day. % ledger: cphar:us-ctx
+
+\paragraph{Guards and the week.} The clinical pharmacist shares the hospital pharmacy's guards: three to five a month
+for Spanish residents, nights, weekends and holidays in US hospitals. A residency year at the VA in Ann Arbor brings 13 days of
+annual leave, 13 of sick leave and 11 holidays. % ledger: hphar:es-fh, stpharm:us-bls, clph:us-pgy1
+
+\section{Routes in}
+The pharmacy degree comes first. The hospital training follows in France, Spain and the Netherlands (four years or
+more, paid, by competition in France and Spain). In the US the PharmD is followed, for clinical posts, by a residency
+of one or two years: a first year (PGY-1) and, for a field, a second (PGY-2); the certification as
+pharmacotherapy specialist asks for more than two years of experience and an exam. In the UK NHS pharmacists start
+at band 6 after the foundation year. % ledger: hphar:fr-des, hphar:es-fh, hphar:nl-train, stpharm:us-route, clph:us-pgy1, clph:us-pgy2, clph:us-bcps, stpharm:uk-hc
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (deg) at (0,0) {Pharmacy degree\\ (PharmD in the US)};
+\node[box] (tr) at (3.9,1.3) {Hospital pharmacy\\ training (FR, ES, NL)};
+\node[box] (rs) at (3.9,-1.3) {PGY-1, PGY-2\\ residency (US)};
+\node[box] (cp) at (7.8,0) {Clinical\\ pharmacist};
+\node[box] (bc) at (11.7,0) {Board certified\\ (BCPS, US)};
+\draw[->, omCard] (deg) |- (tr);
+\draw[->, omCard] (deg) |- (rs);
+\draw[->, omCard] (tr) -| (cp);
+\draw[->, omCard] (rs) -| (cp);
+\draw[->, omCard] (deg) -- (cp);
+\draw[->, omCard, dashed] (cp) -- (bc);
+\end{tikzpicture}% ledger: hphar:fr-des, hphar:es-fh, hphar:nl-train, clph:us-pgy1, clph:us-pgy2, clph:us-bcps, stpharm:uk-hc
+\par\smallskip{\small The routes onto the wards: a hospital training in France, Spain and the Netherlands, a
+residency in the US, a post straight after the degree and registration elsewhere. Dashed: a certification, after
+two years or more.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & Pharmacy studies, then the internship and the \loc{DES de pharmacie hospitalière} & studies + 4--5 years & internship competition \\% ledger: stpharm:fr-route, hphar:fr-des
+Netherlands & Master's in \loc{Farmacie}, then the training as \loc{ziekenhuisapotheker} & 3 + 3 years + training & selection \\% ledger: stpharm:nl-uu, stpharm:nl-master, hphar:nl-train
+Spain & \loc{Grado en Farmacia}, then the residency (FIR) in \loc{Farmacia Hospitalaria} & 5 + 4 years & national FIR exam \\% ledger: stpharm:es-plan, hphar:es-fh, hphar:es-fir27
+Portugal & \loc{Mestrado integrado em Ciências Farmacêuticas} & 5 years & national access contest \\% ledger: stpharm:pt-ul
+Brazil & \loc{Graduação em Farmácia}; a residency for oncology posts & 5 years or more & university entrance exam \\% ledger: stpharm:br-unesp, hphar:br-onco
+India & B.Pharm, registration, experience for a central hospital post & 4 + 2 years & \nodata \\% ledger: stpharm:in-uips, stpharm:in-reg
+Indonesia & \loc{Sarjana Farmasi}, then the professional programme to \loc{apoteker} & bachelor's + 1 year & national test or school record \\% ledger: stpharm:id-ugm, stpharm:id-apt
+Saudi Arabia & PharmD with an internship year, then the licensure exam & 6 years & \nodata \\% ledger: stpharm:sa-ksu, stpharm:sa-sple
+United States & PharmD, then a PGY-1 and often a PGY-2 residency & 4 + 1--2 years & residency match \\% ledger: stpharm:us-route, clph:us-pgy1
+United Kingdom & MPharm, the foundation year, then NHS posts & 4 + 1 years & UCAS, A levels, interview \\% ledger: stpharm:uk-hc, stpharm:uk-man
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} The pharmacist's basic qualification is recognised automatically between EU
+countries; the hospital specialty and a US certification are not part of it. % ledger: stpharm:all-eu
+
+\FloatBarrier
+
+
+\section{How selective it is, and where to study}
+\paragraph{The training posts.} The degree is the first selection (the schools are in \cref{ch:community-pharmacist});
+the hospital training is the second. Spain offered 377 residency places to pharmacists for 2027 through one national
+exam; France fills its pharmacy internship by national competition. A US residency is entered through a national match
+after applications: the VA in Ann Arbor offers five first-year places and one second-year place in pharmacy
+administration and leadership. % ledger: hphar:es-fir27, stpharm:fr-route, clph:us-pgy1, clph:us-pgy2
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Clinical training & Places and selection \\
+\midrule
+France & Pharmacy internship, DES of hospital pharmacy & national competition \\% ledger: stpharm:fr-route, hphar:fr-des
+Netherlands & Training as \loc{ziekenhuisapotheker} & \nodata \\% ledger: hphar:nl-train
+Spain & Pharmacy residency (FIR), clinical rotations in year 4 & 377 places for all pharmacy specialties (2027) \\% ledger: hphar:es-fir27, hphar:es-fh
+Portugal & \nodata & \nodata \\% ledger: stpharm:pt-ul
+Brazil & Oncology pharmacy residency or specialisation, or three years' work in oncology & \nodata \\% ledger: hphar:br-onco
+India & \nodata & \nodata \\% ledger: stpharm:in-reg
+Indonesia & Professional programme, 1,200 hours of placements & \nodata \\% ledger: stpharm:id-apt
+Saudi Arabia & Internship year inside the PharmD & \nodata \\% ledger: stpharm:sa-ksu
+United States & PGY-1, then PGY-2 residency (VA Ann Arbor) & 5 PGY-1 places, 1 PGY-2 place; a match \\% ledger: clph:us-pgy1, clph:us-pgy2
+United Kingdom & Foundation training year & competitive; most places in community pharmacies \\% ledger: stpharm:uk-man
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\section{Pay by experience}
+\begin{measure}
+Base pay from the first post as a qualified pharmacist, the hospital training posts included; the clinical pharmacist
+is paid as a hospital pharmacist almost everywhere, so most cells are the hospital pharmacist's (see
+\cref{ch:hospital-pharmacist} for each country's scale). Two differ: the US entry is a first-year residency stipend
+(VA, 2027--2028), then the BLS hospital figures; the UK assumes a move to band 7 at 5 years and to band 8a at 10, the
+grades above the band 6 start. Twenty-three cells (\textsf{E}) are estimates, the method of each
+in the ledger.
+% ledger: clph:us-pgy1, hphar:us-est-2-3, hphar:us-est-5, stpharm:us-bls, hphar:uk-b6, clph:uk-est-5, clph:uk-est-10, apn:uk-b7-8a, stmed:fr-int-1, stmed:fr-int-3, hphar:fr-est-5, hphar:fr-est-10, hphar:es-res, stmed:es-fea, hphar:es-est-10, hphar:nl-est-0, hphar:nl-est-2-3, hphar:nl-est-5, hphar:nl-est-10, hphar:pt-est-0, hphar:pt-est-2-3, hphar:pt-est-5, hphar:pt-est-10, cphar:br-ebserh, cphar:br-est-2-3, cphar:br-est-5, cphar:br-est-10, phtech:in-post, bmls:in-cells, cphar:in-est-2-3, cphar:in-est-5, hphar:in-est-10, stmed:id-grade, stmed:id-3b, cphar:sa-scale, cphar:sa-est-5, cphar:sa-est-10, dent:nl-cbs, dent:pt-ratio, hphar:br-tasks, hphar:fr-ph, phtech:in-senior
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/clinical-pharmacist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{clinical-pharmacist}{Pay of a clinical pharmacist at entry and after 2--3, 5 and 10 years (training posts
+included), thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Residency pay.} A US first-year residency at the VA in Ann Arbor pays an estimated \usd{54263} for
+2027--2028 and its second-year residency \usd{58021}, against a median of \usd{157290} for pharmacists in hospitals in
+2025. % ledger: clph:us-pgy1, clph:us-pgy2, stpharm:us-bls
+
+\paragraph{The NHS grades.} In England band 7 starts at \gbp{49387} and band 8a runs from \gbp{57528} to
+\gbp{64750}; chief pharmacists reach band 9. % ledger: apn:uk-b7-8a, stpharm:uk-hc
+
+\FloatBarrier
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Guards.} Three to five guard shifts a month for Spanish residents; nights, weekends and holidays in US
+hospitals. % ledger: hphar:es-fh, stpharm:us-bls
+\item \textbf{Precision.} 89~\% of US pharmacists call exactness extremely important and 71~\% the consequence of an
+error extremely serious. % ledger: cphar:us-ctx
+\item \textbf{Infection.} 48~\% of US pharmacists are exposed to disease or infection every day. % ledger: cphar:us-ctx
+\item \textbf{Prescribing.} In Brazil a 2013 resolution of the Federal Council of Pharmacy regulates prescribing by
+pharmacists, beside their clinical duties. % ledger: clph:br-cff
+\end{itemize}
+
+\section{Where it leads}
+The clinical pharmacist specialises in a field, takes the lead of a clinical team or of the whole pharmacy, or moves to
+research and industry. % ledger: clph:us-pgy2, clph:us-bcps, stpharm:uk-hc, hphar:br-onco
+
+\paragraph{Specialisation.} The second residency year and the board certification are the US steps; oncology is a
+field of its own in Brazil's federal hospitals; a second-year residency may also lead to pharmacy administration and
+leadership. % ledger: clph:us-pgy2, clph:us-bcps, hphar:br-onco
+
+\paragraph{Across.} The hospital pharmacist (\cref{ch:hospital-pharmacist}) runs the pharmacy that the clinical
+pharmacist works from; the industrial pharmacist (\cref{ch:industrial-pharmacist}) and the regulatory affairs
+specialist (\cref{ch:regulatory-affairs-specialist}) are the industry's posts open to the same degree.
+% ledger: stpharm:uk-hc
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (en) at (0,0) {Clinical\\ pharmacist};
+\node[role] (sp) at (5.2,0) {Specialist: oncology,\\ intensive care\ldots};
+\node[role] (ld) at (10.4,0) {Lead or chief\\ pharmacist};
+\node[lat] (hp) at (0,-2.6) {Hospital\\ pharmacist};
+\node[lat] (rs) at (5.2,-2.6) {Research,\\ clinical trials};
+\node[lat] (in) at (10.4,-2.6) {Industry,\\ regulation};
+\draw[->, omCard] (en.east) -- node[yrs, above] {PGY-2,\\ BCPS} (sp.west);
+\draw[->, omCard] (sp.east) -- node[yrs, above] {NHS band\\ 8a--9} (ld.west);
+\draw[omCard, dashed] (en.south) -- (0,-1.7) -- (10.4,-1.7);
+\draw[->, omCard, dashed] (0,-1.7) -- (hp.north);
+\draw[->, omCard, dashed] (5.2,-1.7) -- (rs.north);
+\draw[->, omCard, dashed] (10.4,-1.7) -- (in.north);
+\end{tikzpicture}% ledger: clph:us-pgy2, clph:us-bcps, hphar:br-onco, apn:uk-b7-8a, stpharm:uk-hc
+\par\smallskip{\small The usual moves; dashed: a move to another setting.}
+\end{omfigure}
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Hospital pharmacist} (\cref{ch:hospital-pharmacist}): the same hospital pharmacy, its supply and
+production.
+\item \textbf{Community pharmacist} (\cref{ch:community-pharmacist}): the same degree, at the counter.
+\item \textbf{Internal medicine physician} (\cref{ch:internal-medicine-physician}) and \textbf{infectious disease
+specialist} (\cref{ch:infectious-disease-specialist}): doctors of the teams the clinical pharmacist works in.
+\item \textbf{Industrial pharmacist} (\cref{ch:industrial-pharmacist}) and \textbf{regulatory affairs specialist}
+(\cref{ch:regulatory-affairs-specialist}): the industry's posts.
+\item \textbf{Pharmacy technician} (Book~4): the technical team of the pharmacy.
+\end{itemize}
+\label{ch:clinical-pharmacist:end}

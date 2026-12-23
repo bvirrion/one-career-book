@@ -1,0 +1,50 @@
+# Ledger --- medical dosimetrist (prefix `mdos`), Book 4, written 2026-12-12
+
+Facts printed in `parts/book4/careers/medical-dosimetrist.tex`. Shared rows cited from `radiation-therapist.md`,
+`radiographer.md`, `nuclear-medicine-technologist.md`, `study-medical-technology.md`, `occupational-therapist.md`,
+`nurse.md` and `medical-physicist.md` (book 7). Pages read on 2026-12-12. Scope: the health professional who designs
+and calculates radiotherapy treatment plans (the arrangement of the beams and the dose) with the medical physicist
+and the radiation oncologist. A profession of its own in the United States (medical dosimetrist, certified by the
+MDCB); in the UK a clinical technologist in radiotherapy physics (``dosimetrist''); in France a post open to
+radiographers and science graduates after a professional licence, not a regulated profession; in India posts such as
+scientific assistant (dosimetry). Spain's radiotherapy title is ``Radioterapia y Dosimetría''. No separate dosimetrist
+post found in the Netherlands, Portugal, Brazil, Indonesia or Saudi Arabia: their rows show the radiation therapist's
+or radiographer's post, the nearest.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| US-ONET-MDOS | O*NET OnLine, 29-2036.00 Medical Dosimetrists, details page (tasks, work context, education, wages and employment 2025, projections 2025--2035, industries) | https://www.onetonline.org/link/details/29-2036.00 |
+| US-VA-MDOS-TAMPA | USAJOBS 874229500, Therapeutic Radiologic Technologist-Dosimetrist, GS-0648, Department of Veterans Affairs, James A. Haley VA Healthcare System, Tampa (open 24 June 2026) | https://www.usajobs.gov/job/874229500 |
+| US-VA-MDOS-ORLANDO | USAJOBS 885525100, Therapeutic Radiologic Technologist (Dosimetrist), GS-0648, Orlando VA Healthcare System (open 21 September 2026) | https://www.usajobs.gov/job/885525100 |
+| US-OPM-RUS26 | US Office of Personnel Management, Salary Table 2026-RUS (Rest of U.S., General Schedule, effective January 2026) | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/RUS.aspx |
+| US-UWL-MDOS | University of Wisconsin--La Crosse, Medical Dosimetry (M.S.), programme effectiveness data | https://www.uwlax.edu/academics/grad/medical-dosimetry/program-effectiveness-data/ |
+| US-MIAMI-MDOS | University of Miami, M.S. in Medical Radiation Dosimetry, programme effectiveness data | https://med.miami.edu/graduate-studies/master-programs/ms-in-medical-radiation-dosimetry/program-effectiveness-data |
+| UK-CHRISTIE-RTP | The Christie NHS Foundation Trust (Manchester), Radiotherapy physics: professions | https://christie.nhs.uk/your-treatment-and-care/services/christie-medical-physics-and-engineering/radiotherapy-physics/professions |
+| FR-RNCP40807 | France Compétences, RNCP40807, Licence professionnelle Métiers de la santé : technologies (published 23 June 2025, registration until 31 December 2029) | https://www.francecompetences.fr/recherche/rncp/40807 |
+| IN-TMC-2023 | Tata Memorial Centre, advertisement VAR/2023/014 of 4 October 2023, positions at Homi Bhabha Cancer Hospital and Mahamana Pandit Madanmohan Malviya Cancer Centre, Varanasi | https://tmc.gov.in/event/upload/04102023_8/ADVT-VAR-2023%20014%20FINAL.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| mdos:all-codes | Classification codes (not printed): O*NET-SOC 29-2036.00 Medical Dosimetrists; ISCO-08 3211 assumed (as radt:all-isco) | code | code | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-tasks | US: tasks rated most important: design the arrangement of radiation fields to spare critical structures; plan beam-modifying devices; identify and outline body structures on images; calculate the treatment delivered at each session; calculate or check prescribed doses; develop treatment plans with the oncology team; supervise or carry out simulations to locate tumours; create and transfer reference images and markers for image-guided therapy | list | text | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-jobs | US, 2025: employment; projected openings a year 2025--2035; share of jobs in health care and social assistance | 3500; 200; 89 | jobs; openings a year; % | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-growth | US: projected employment growth 2025--2035 (``faster than average'') | 5--6 | % | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-median | US: median pay of medical dosimetrists, 2025 (70.90 an hour) | 147470 | USD a year | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-edu | US: education required of new hires (share of respondents): bachelor's degree; post-baccalaureate certificate; master's degree | 40; 35; 15 | % of respondents | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-week | US: 40 hours a week; more than 40; regular schedule | 79; 21; 80 | % of respondents | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-ctx | US work context (share of respondents): being exact extremely important 85; time pressure every day 100; face-to-face discussions every day 85; sitting continually or almost continually 79; exposed to radiation every day 25 (never 35); a lot of freedom to set tasks and priorities 45; some freedom to make decisions 55; constant contact with others 35 and most of the time 35 | 85; 100; 85; 79; 25; 35; 45; 55; 35; 35 | % of respondents | US-ONET-MDOS | 2026-12-12 |
+| mdos:us-va | US, Veterans Affairs, Tampa (Florida), June 2026: therapeutic radiologic technologist-dosimetrist, GS-9 to GS-11, full performance GS-11, 89,109 to 139,535 a year (local pay); GS-9 with the basic requirements only; GS-10 and GS-11 each need one year at the grade below; GS-11 staff dosimetrist: complex planning (3D conformal, IMRT, VMAT, stereotactic), image fusion (CT, MRI, PET), contouring; a bachelor's degree and a JRCERT-accredited dosimetry programme of at least 12 months; MDCB certification, or a temporary appointment of up to two years to obtain it; Monday to Friday, 8:00 to 16:30 | 9; 11; 89109; 139535; 12; 2 | grade; grade; USD a year; USD a year; months; years | US-VA-MDOS-TAMPA | 2026-12-12 |
+| mdos:us-va-12 | US, Veterans Affairs, Orlando, September 2026: dosimetrist at GS-12 (full performance of that post), 104,754 to 136,183 a year; one year at the grade below; MDCB certification (CMD); bachelor's degree plus a dosimetry programme of at least 12 months, required since 1 January 2017; IMRT, VMAT, SBRT, SRS plans, monitor-unit and dose calculations, quality assurance, in-vivo dosimetry, chart checks; Monday to Friday, 8:00 to 16:30 | 12; 104754; 136183; 2017 | grade; USD a year; USD a year; year | US-VA-MDOS-ORLANDO | 2026-12-12 |
+| mdos:us-gs | General Schedule 2026, Rest of U.S.: GS-9 step 1; GS-11 steps 1, 4 and 6 | 61722; 74678; 82148; 87128 | USD a year | US-OPM-RUS26 | 2026-12-12 |
+| mdos:us-gs12 | General Schedule 2026, Rest of U.S.: GS-12 step 1 | 89508 | USD a year | US-OPM-RUS26 | 2026-12-12 |
+| mdos:us-path | Path used: GS-9 at entry, GS-10 after a year, GS-11 (full performance) after two, as the Tampa ladder allows; then within-grade steps (occth:us-wgi): step 1 at 2.5 years, step 4 at 5, step 6 at 10 (reached at 9) | 2.5; 5; 10 | years | US-VA-MDOS-TAMPA | 2026-12-12 |
+| mdos:us-uwl | US, University of Wisconsin--La Crosse, M.S. in medical dosimetry: first-attempt credentialing exam pass rate 2020--2024, 128 of 132 (97 %); 2024: 37 of 38; job placement within 12 months 138 of 138; completion 2024: 40 of 40 who started | 128; 132; 97; 37; 38; 138; 40 | students; students; %; students; students; graduates; students | US-UWL-MDOS | 2026-12-12 |
+| mdos:us-miami | US, University of Miami, M.S. in medical radiation dosimetry: first-attempt exam pass rate over five years 10 of 11 (91 %); job placement 16 of 16; 2026: 4 of 4 who started graduated; JRCERT benchmark 75 % | 10; 11; 91; 16; 4; 75 | students; students; %; graduates; students; % | US-MIAMI-MDOS | 2026-12-12 |
+| mdos:uk-christie | UK, The Christie (Manchester): dosimetrists, also called clinical technologists, plan and check treatments, run quality assurance on linear accelerators, verify the dose of patient plans and work in brachytherapy; some make immobilisation devices in the mould room; route 1: a two-year graduate certificate with university block weeks and a portfolio, employed as trainees, entry with a physics degree; route 2: about two years of portfolio evidence assessed by a viva; then the Register of Clinical Technologists; clinical scientists (radiotherapy physicists) must be registered with the HCPC; their role includes planning treatments, commissioning equipment, quality assurance, radiation protection and teaching | 2; 2 | years; years | UK-CHRISTIE-RTP | 2026-12-12 |
+| mdos:fr-lp | France: professional licence ``Métiers de la santé : technologies'' (RNCP40807, level 6, active 2025--2029), option 3 dosimetrist: preparing and planning radiotherapy treatments with the medical physicist, dose-calculation tools; entry with the radiographer's diploma or 120 science ECTS; certifiers: Cnam and the universities of Aix-Marseille, Bordeaux, Brest, Lille, Rouen Normandie, Tours and Marie-et-Louis-Pasteur; ``dosimetrists are not a regulated profession in the public health code''; target posts include hospital higher technician | 6; 120; 7 | level; ECTS; universities | FR-RNCP40807 | 2026-12-12 |
+| mdos:in-post | India, Tata Memorial Centre (Varanasi), October 2023: Scientific Assistant `B' (Dosimetry), 1 post, pay level 6, cell 1 (35,400 a month plus allowances); age up to 30; B.Sc. physics (50 %) plus a postgraduate diploma in radiotherapy technology approved by the AERB and one year of experience, or a 3--4-year B.Sc. in radiotherapy technology and three years of experience | 6; 35400; 30; 1; 3 | pay level; INR a month; years; year; years | IN-TMC-2023 | 2026-12-12 |
+| mdos:us-va-loan | US, Veterans Affairs, Tampa, June 2026: open only to current permanent employees of the James A. Haley system; eligible for the Education Debt Reduction Program, student-loan repayment of up to 200,000 subject to approval | 200000 | USD | US-VA-MDOS-TAMPA | 2026-12-12 |

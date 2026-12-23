@@ -1,0 +1,53 @@
+# Ledger --- analytical chemist (prefix `anac`), Book 8, no. 33, written 2026-12-22
+
+Shared rows: study-sciences-pay.md (`scipay`), study-sciences-schools.md (`scist`), study-science-degrees.md (`scideg`), science communicator (`scom:fr-ins`), chemist (`chms`), quality control analyst (`qca`), chemistry technician (`chemt:br-reg`).
+Codes (not printed): O*NET-SOC 19-2031.00; ISCO-08 2113; SOC 2020 2111.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-PROSP-ANA | Prospects, job profile: analytical chemist | https://www.prospects.ac.uk/job-profiles/analytical-chemist |
+| NL-AT-GD | AcademicTransfer, Royal GD (animal health service), researcher in analytical chemistry, July 2026 | https://www.academictransfer.com/nl/jobs/362949/onderzoeker-rd-analytische-chemie/ |
+| ES-IMDEA-AN | IMDEA Agua, call for laboratory staff for the PTA programme 2026 | https://agua.imdea.org/expresion-de-interes-imdea-agua-busca-personal-tecnico-de-laboratorio-para-la-convocatoria-pta-2026/ |
+| US-USAJ-MEADE | USAJOBS, Department of the Army, physical scientist (forensic chemistry), drug testing laboratory, Fort Meade, October 2026 | https://www.usajobs.gov/job/888516500 |
+| US-USAJ-PSA | USAJOBS, Pretrial Services Agency for the District of Columbia, forensic toxicologist or chemist, January 2026 | https://www.usajobs.gov/job/856126400 |
+| US-USAJ-AF | USAJOBS, Department of the Air Force, chemist, 2026 | https://chemistry.usajobs.gov/job/852868300 |
+| UK-KENT-SO | Kent County Council, Kent Scientific Services, scientific officer (analytical chemist), November 2025 | https://jobsearch.kent.gov.uk/jobs/job/Scientific-Officer/13930 |
+| ID-BPOM-8 | Badan POM, information on the posts of the civil-service competition of 2024, annex 8 | https://casn.pom.go.id/storage/document/information/d18eb484-15a5-49d1-9c86-f1fc25d6d90b |
+| BR-UFAM-4 | Universidade Federal do Amazonas, notice 04 of 10 February 2026, competition for technical-administrative staff | https://edoc.ufam.edu.br/bitstream/123456789/11386/2/Edital%2004%20de%202026%20-%20PSTEC%202026-NS.pdf |
+| DGAEP-SRAP | Direção-Geral da Administração e do Emprego Público, SRAP 2026, tabelas remuneratórias (10 April 2026) | https://www.dgaep.gov.pt/upload/catalogo/SRAP_2026.pdf |
+| BR-FIOTEC-QA | Fiotec (Fiocruz support foundation), Analista de Garantia da Qualidade PL I, Bio-Manguinhos, selection of February 2026 | https://www.fiotec.fiocruz.br/pt/vagas-projetos/processos-seletivos-simplificados/em-aberto/especialista-em-analista-qualidade-pl-i |
+| BR-MGI-T91 | Ministério da Gestão e da Inovação em Serviços Públicos, Tabela de remuneração dos servidores públicos federais nº 91 (April 2026), page 147 | https://www.gov.br/servidor/pt-br/observatorio-de-pessoal-govbr/arquivos-tabelas/tabelas-remun-no-91-sub-cargos-mai26-matriz-2.pdf/ |
+| SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| anac:uk-pay | United Kingdom, analytical chemist: early career 26,000 to 30,000 a year, with experience 30,000 to 40,000, senior or head of a laboratory 40,000 to 60,000 | 26000-30000; 30000-40000; 40000-60000 | GBP a year | UK-PROSP-ANA | 2026-12-22 |
+| anac:uk-day | United Kingdom, same page: plans and runs analyses of samples (gas and liquid chromatography, mass spectrometry, spectroscopy), reads the data in the laboratory information system, develops, validates and repairs methods and instruments, writes reports; products safe and effective, pollutants found and controlled | list | text | UK-PROSP-ANA | 2026-12-22 |
+| anac:uk-hours | United Kingdom, same page: 37 to 40 hours a week, in some places rotating shifts of eight hours; laboratory and computer; strict deadlines; routine analysis may mean the same work for long periods, less so in senior posts; freelance advice possible at senior level | 37-40; 8 | hours | UK-PROSP-ANA | 2026-12-22 |
+| anac:uk-route | United Kingdom, same page: good degree in chemistry or a related subject; scientist apprenticeship at degree level; with a higher national diploma start as an analytical technician; master's or doctorate not required, helpful for research; a year in industry or a summer placement is valued | list | text | UK-PROSP-ANA | 2026-12-22 |
+| anac:uk-kent | United Kingdom, Kent, Public Analyst laboratory for food and feed, November 2025: analytical chemist, at least a higher national certificate; foods, farm products and consumer goods for trading standards and port health officers all over England; support for the Mastership in Chemical Analysis, the diploma the law asks of a Public Analyst | 1 | post | UK-KENT-SO | 2026-12-22 |
+| anac:nl-gd | Netherlands, animal health service GD in Deventer, researcher in analytical chemistry, July 2026: 4,200 to 6,500 a month by experience; university level, or higher professional degree with experience; residues and biomarkers by LC-MS, new methods, accredited to ISO 17025; nearly 4 million tests a year; 25 days of holiday and 11 further days off | 4200-6500; 4000000; 25; 11 | EUR a month; tests; days | NL-AT-GD | 2026-12-22 |
+| anac:es-imdea | Spain, water institute in Alcalá de Henares, analyst for new pollutants by mass spectrometry, 2026: university degree in chemistry or higher vocational diploma; three-year contract, if the state agency grants the money; at least 27,185 a year with a university degree, 20,263 with the vocational diploma; no experience required | 27185; 20263; 3 | EUR a year; years | ES-IMDEA-AN | 2026-12-22 |
+| anac:es-imdea-lab | Spain, same page: the institute detects pollutants and checks water, soils and sediments | list | text | ES-IMDEA-AN | 2026-12-22 |
+| anac:us-meade | United States, army drug testing laboratory at Fort Meade, October 2026: grades GS-9 to GS-11, 70,623 to 111,087 a year, permanent, one post; confirms drugs in urine by GC-MS and LC-MS/MS, checks the data, tunes the instruments, keeps the chain of custody; GS-9: a year of such work or a master's; laboratory certificate within six months | 70623-111087; 1; 6 | USD a year; post; months | US-USAJ-MEADE | 2026-12-22 |
+| anac:us-psa | United States, drug testing laboratory of the Washington courts, January 2026: GS-9, 70,623 to 91,815 a year, promotion to GS-12 possible; tests, repairs, expert witness in court; 30 semester hours of chemistry, or toxicology; master's in place of experience; drug test | 70623-91815; 30 | USD a year; hours | US-USAJ-PSA | 2026-12-22 |
+| anac:us-af | United States, Air Force, chemists, 2026: GS-11 needs a year at GS-9, GS-12 a year at GS-11, GS-13 a year at GS-12; applies analytical chemistry to polluted ground, checks calibrators and control values for trends | 1 | year at each grade | US-USAJ-AF | 2026-12-22 |
+| anac:id-bpom | Indonesia, food and drug authority, competition of 2024: first-level expert supervisor of medicines and food, earnings 6,240,000 to 10,000,000 a month; testing named among the tasks, with inspection, evaluation and information | 6240000-10000000 | IDR a month | ID-BPOM-8 | 2026-12-22 |
+| anac:br-ufam | Brazil, federal university in Manaus, chemist, 2026: 5,215.39 a month from April 2026; chromatography and mass spectrometry among the subjects of the examination; registration with the council | 5215.39; 1 | BRL a month; post | BR-UFAM-4 | 2026-12-22 |
+| anac:pt-est-5 | Estimate, Portugal 5 years: public service, técnico superior (scipay:pt-ts): first position kept until a move to the second, assumed by the tenth year | 1499.15 | EUR a month | DGAEP-SRAP | 2026-12-22 |
+| anac:pt-est-10 | Estimate, Portugal 10 years: public service, técnico superior (scipay:pt-ts): first position kept until a move to the second, assumed by the tenth year | 1762.31 | EUR a month | DGAEP-SRAP | 2026-12-22 |
+| anac:br-est-10 | Estimate, Brazil 10 years: pay of a middle-level analyst in the public vaccine laboratory (qca:br-qa) grown by 16.7 per cent, the growth of the Fiocruz scale between five and ten years (virol:br-scale) | 9434 | BRL a month | BR-FIOTEC-QA; BR-MGI-T91 | 2026-12-22 |
+| anac:id-est-5 | Estimate, Indonesia 5 years: earnings of a first-level expert of the food and drug authority (anac:id-bpom); no pay by years of service found; same grade, and the top of its range after ten years, assumed | 6240000; 10000000 | IDR a month | ID-BPOM-8 | 2026-12-22 |
+| anac:id-est-10 | Estimate, Indonesia 10 years: earnings of a first-level expert of the food and drug authority (anac:id-bpom); no pay by years of service found; same grade, and the top of its range after ten years, assumed | 10000000 | IDR a month | ID-BPOM-8 | 2026-12-22 |
+| anac:sa-est-0 | Estimate, Saudi Arabia 0 years: no published pay found; general civil-service scale, grade 7 (scipay:sa-g7), one step a year, assumed for a graduate chemist in a public laboratory | 7010 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
+| anac:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: no published pay found; general civil-service scale, grade 7 (scipay:sa-g7), one step a year, assumed for a graduate chemist in a public laboratory | 7740; 8105 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
+| anac:sa-est-5 | Estimate, Saudi Arabia 5 years: no published pay found; general civil-service scale, grade 7 (scipay:sa-g7), one step a year, assumed for a graduate chemist in a public laboratory | 8835 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
+| anac:sa-est-10 | Estimate, Saudi Arabia 10 years: no published pay found; general civil-service scale, grade 7 (scipay:sa-g7), one step a year, assumed for a graduate chemist in a public laboratory | 10660 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
+| anac:us-est-10 | Estimate, United States 10 years: top of the range of the army laboratory (anac:us-meade), assumed after ten years | 111087 | USD a year | US-USAJ-MEADE | 2026-12-22 |
+| anac:nl-est-5 | Estimate, Netherlands 5 years: the whole range advertised by the animal health service for a researcher in analytical chemistry (anac:nl-gd), pay by experience, assumed | 4200; 6500 | EUR a month | NL-AT-GD | 2026-12-23 |
+| anac:nl-est-10 | Estimate, Netherlands 10 years: top of the same range (anac:nl-gd), assumed after ten years | 6500 | EUR a month | NL-AT-GD | 2026-12-23 |
+| anac:id-est-2-3 | Estimate, Indonesia 2--3 years: earnings of a first-level expert of the food and drug authority (anac:id-bpom); no pay by years of service found; same grade assumed | 6240000; 10000000 | IDR a month | ID-BPOM-8 | 2026-12-23 |

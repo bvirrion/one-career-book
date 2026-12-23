@@ -1,0 +1,46 @@
+# Ledger --- dental therapist (prefix `dther`), Book 4, written 2026-12-12
+
+Facts printed in `parts/book4/careers/dental-therapist.tex`. Shared rows cited from `dental-hygienist.md` (pay rows of
+the nearest post in nl, es, pt, br, in, sa, us; Indonesian post; Dutch bachelor; Spanish C1; UK route),
+`dental-nurse.md` (French dental assistant's agreement, Indonesian terapis gigi dan mulut, Brazilian ASB and TSB
+supervision), `dental-technician.md` (GDC register 2025), `occupational-therapist.md` (NHS bands, Indonesia II/c,
+Portugal and Saudi estimates), `arth`/`optom` (band 6). Pages read on 2026-12-12.
+Scope: the dental care professional who examines, fills and extracts teeth within a limited scope, on a dentist's
+prescription or agreement: dental therapist (UK, GDC-registered; often trained with dental hygiene), dental
+therapist or advanced dental therapist (some US states), \loc{terapis gigi dan mulut} (Indonesia). Elsewhere no such
+profession: the nearest regulated post is the dental hygienist (Netherlands, Spain, Portugal, India, Saudi Arabia,
+US federal service), the oral health technician (Brazil, whose scope includes placing restorative material) and the
+dental assistant (France).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| NHS-HC-DTH | NHS Health Careers, ``Dental therapist'' | https://www.healthcareers.nhs.uk/explore-roles/dental-team/roles-dental-team/dental-therapist |
+| UK-KCL-DTH | King's College London, ``Dental Therapy \& Hygiene BSc'' (UCAS A900), entry requirements, 2027 entry | https://www.kcl.ac.uk/study/undergraduate/courses/dental-therapy-and-hygiene-bsc/entry-requirements |
+| GDC-STATS-2025 | General Dental Council, news release of 7 May 2026 on the Registration Statistical Report 2025 (register at December 2025) | https://www.gdc-uk.org/news-blogs/news/detail/2026/05/07/internationally-qualified-dentists-outnumber-uk-qualified-dentists-joining-gdc-register-for-first-time |
+| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| US-MN-150A105 | Minnesota Statutes 2026, section 150A.105 Dental therapist (Office of the Revisor of Statutes) | https://www.revisor.mn.gov/statutes/?id=150A.105 |
+| US-ADHA-DT | American Dental Hygienists' Association, ``Dental Therapy is Authorized by State Law'' (December 2022) | https://www.adha.org/wp-content/uploads/2022/12/Dental_Therapy_Authorized_by_State_Law.pdf |
+| BR-L11889 | Lei n.º 11.889, de 24 de dezembro de 2008, Técnico em Saúde Bucal and Auxiliar em Saúde Bucal (Planalto copy) | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11889.htm |
+| ID-KMK1513-2022 | Kementerian Kesehatan, repository of the Directorate General of Health Workers: ``Standar Kompetensi Kerja Bidang Terapi Gigi dan Mulut'', Keputusan Menteri Kesehatan HK.01.07/MENKES/1513/2022 (catalogue record; read through the search engine's copy) | https://repositori-ditjen-nakes.kemkes.go.id/id/eprint/536 |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| dther:all-codes | Classification codes (not printed): ISCO-08 3251 Dental assistants and therapists; no O*NET-SOC code of its own (US dental therapists fall under 29-1299 Health diagnosing and treating practitioners, all other); no US federal series | 3251 | code | NHS-HC-DTH | 2026-12-12 |
+| dther:uk-scope | UK: dental therapists prevent and treat oral disease and educate patients: fillings on baby and adult teeth, scaling and polishing, fluoride and fissure sealants, dental x-rays, impressions, preformed crowns, extraction of baby teeth; inhalation sedation as an extra skill; patients of all ages, including anxious patients, people with learning or physical disabilities, high levels of untreated decay, or no regular NHS care | list | text | NHS-HC-DTH | 2026-12-12 |
+| dther:uk-where | UK: mainly general dental practices, some in hospitals and community dental services; self-employed or employed by a practice; NHS hospital and community posts about 37.5 hours a week; practice hours vary, with some evenings or weekends | 37.5 | hours a week | NHS-HC-DTH | 2026-12-12 |
+| dther:uk-route | UK: a dental therapy degree and GDC registration are required; BSc three years full time; part-time courses for dental hygienists; usually three A levels at ABB to BBB with a science such as biology; some accept a BTEC science diploma, an Access diploma or a dental nursing qualification; combined courses at Cardiff (BSc Dental Therapy and Dental Hygiene) and Portsmouth (BSc Dental Hygiene and Dental Therapy), three years each; at least 5,000 GBP a year of student support, not repaid | 3; 5000 | years; GBP a year | NHS-HC-DTH | 2026-12-12 |
+| dther:uk-pay | UK: NHS hospital or community starting pay band 5 or 6; adverts: Royal Wolverhampton (fixed term) 39,959--48,117; Community Dental Services CIC, Norwich (permanent) 49,387--56,515 | 5; 6; 39959; 48117; 49387; 56515 | band; band; GBP a year; GBP a year; GBP a year; GBP a year | NHS-HC-DTH | 2026-12-12 |
+| dther:uk-moves | UK: with experience, education and supervisory roles; further training in sedation or in the care of patients with conditions such as diabetes; oral health training for other staff in public health | list | text | NHS-HC-DTH | 2026-12-12 |
+| dther:uk-kcl | King's College London, Dental Therapy \& Hygiene BSc (A900), 2027 entry: three years; A levels BBB with biology or chemistry and a second science, maths or psychology (BB for GDC-registered dental nurses); five GCSEs at 5/C with maths and English; Casper situational judgement test; remote interview; occupational health and DBS checks; aged 18 by 1 January of year 1; last cycle about 1,500 applications, about 100 interviewed, about 55 offers | 3; 1500; 100; 55 | years; applications; interviews; offers | UK-KCL-DTH | 2026-12-12 |
+| dther:uk-gdc | GDC register, December 2025: dental therapists 8,661, up 21 % in a year; 1,044 new registrations as dental therapists came from internationally qualified dentists, 71 % of the new registrations | 8661; 21; 1044; 71 | people; percent; people; percent | GDC-STATS-2025 | 2026-12-12 |
+| dther:uk-est-2-3 | Estimate, UK 2--3 years: band 6 assumed from 2 years (Health Careers: band 5 or 6 at start; band 6 adverts), first point (optom:uk-b6, under 2 years in the band) | 39959 | GBP a year | NHS-HC-DTH; NHS-HC-AFC | 2026-12-12 |
+| dther:uk-est-5 | Estimate, UK 5 years: band 6 from 2 years, 2--5 years in the band (optom:uk-b6) | 42170 | GBP a year | NHS-HC-DTH; NHS-HC-AFC | 2026-12-12 |
+| dther:uk-est-10 | Estimate, UK 10 years: band 6, more than 5 years in the band (optom:uk-b6) | 48117 | GBP a year | NHS-HC-DTH; NHS-HC-AFC | 2026-12-12 |
+| dther:us-mn | Minnesota: the dental therapist practises under a written collaborative management agreement with a Minnesota-licensed dentist, filed with the board each year; mainly in settings serving low-income, uninsured and underserved patients or in shortage areas (clinics where at least 50 % of patients are on a state health programme, disabled or uninsured on low income); a dentist may have at most five dental therapists under agreement; a therapist may supervise at most four dental assistants; general supervision: x-rays, polishing, fluoride varnish, sealants, temporary and atraumatic restorations, local anaesthetic, nitrous oxide; indirect supervision: cavity preparation and restoration of primary and permanent teeth, pulpotomies and extractions of primary teeth, preformed crowns, space maintainers; may dispense analgesics, anti-inflammatories and antibiotics, never narcotics | 50; 5; 4 | percent; therapists; assistants | US-MN-150A105 | 2026-12-12 |
+| dther:us-states | US: dental therapy authorised by state law (ADHA, December 2022): Minnesota (2009, also advanced dental therapist), Maine (2014), Vermont (2016), Washington (2017, tribal lands), Arizona and Michigan (2018), Idaho and Montana (2019, tribal lands), Nevada, Connecticut and New Mexico (2019), Oregon (2021), Colorado (2022): 13 states; most require a licence, many dual licensing as a hygienist, and 500 to 1,500 hours under direct supervision before working under an agreement; five more states pursuing it; Idaho and Oregon require a CODA-accredited programme (Oregon, or a pilot project) and Maine aligned its education with CODA standards; Minnesota's advanced dental therapist adds oral assessment, treatment planning and routine non-surgical extractions of certain diseased teeth | 13; 2009; 500; 1500 | states; year; hours; hours | US-ADHA-DT | 2026-12-12 |
+| dther:br-tsb | Brazil: the técnico em saúde bucal (TSB), Lei 11.889/2008, registers with the federal and regional councils of dentistry; under a dentist's supervision (direct for all clinical work) applies fluoride, removes biofilm, takes dental images in clinics, inserts and distributes restorative material in direct restorations, removes sutures; may not practise on their own | 2008 | year | BR-L11889 | 2026-12-12 |
+| dther:id-skk | Indonesia: national work competence standard for dental and oral therapy (terapi gigi dan mulut), KMK HK.01.07/MENKES/1513/2022 | 1513; 2022 | decree; year | ID-KMK1513-2022 | 2026-12-12 |

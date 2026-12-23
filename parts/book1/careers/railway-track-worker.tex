@@ -1,0 +1,202 @@
+% ============================================================================
+% Profile: Railway track worker (slug railway-track-worker), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): US SOC 47-4061; UK SOC 2020 8153 (OCC0317E); PCS-ESE 621E (assumed); ES CNO-11 96 (assumed).
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/railway-track-worker.md).
+% Scope: laying, renewing, inspecting and maintaining track, sleepers, ballast and switches; track machine crews.
+% Not signalling or overhead lines (other operatives of the same apprenticeship).
+% Pay: NL A cao Bouw & Infra A / B / C (rail infra firms have cao Railinfrastructuur, not read); FR E 621E;
+% ES E EES 96; UK E map median 39,406 x group 81 age profile (no ASHE median for 8153); US E O*NET 47-4061 median,
+% p10 by laborers' ratio; PT/BR/IN/ID/SA groundworker x 1.0362.
+% ============================================================================
+\chapter{Railway track worker}\label{ch:railway-track-worker}
+
+\omimg{book1/ai/railway-track-worker-sleepers.jpg}{0.7\linewidth}{A track gang renews a stretch of railway in the evening
+under floodlights, setting new rails on concrete sleepers over fresh ballast.}
+
+\begin{ataglance}
+\glance{The job}{Lays, renews, inspects and maintains railway track: rails, sleepers, ballast and switches, by hand and with track machines, often in evening and weekend shifts.} % ledger: railt:us-def, railt:us-tasks, railt:uk-ncs
+\glance{Route in}{A level-2 rail engineering apprenticeship in England; a level-3 track layer's certificate (CQP) in France; often hired as a trainee from 18.} % ledger: railt:uk-std, railt:fr-cqp, railt:uk-ncs
+\glance{Licence}{None found; in Britain a medical and regular drug and alcohol checks; in Spain a 20-hour track safety course.} % ledger: railt:uk-ncs, railt:es-c20
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1528}--\usd{3910} (India, estimate) to \usd{52270} (United States, estimate); after 10 years from \usd{2313}--\usd{6953} (India, estimate) to \usd{75290} (United States, estimate).} % ledger: railt:in-est-0, railt:us-est, railt:in-est-10
+\glance{Hours}{42 to 47 a week in England, with evening, weekend and bank holiday shifts; 40 in the Dutch construction agreement.} % ledger: railt:uk-ncs, ststfi:nl-bi-week
+\glance{Status}{Employees of rail infrastructure managers and track contractors; in the US, railroads and government.} % ledger: railt:uk-occ, railt:us-jobs
+\end{ataglance}
+
+\section{The job}
+
+Trains run on rails fixed to sleepers that rest on a bed of crushed stone, the ballast. The railway track worker lays
+this track, renews it and keeps it in shape. England's occupational map places the rail infrastructure operative in
+the firms that look after tracks, signals and stations on underground, overground and high-speed networks, helping to
+build, maintain and repair track ``ensuring the safe and efficient operation of railway systems''. % ledger: railt:uk-occ
+The US database lists, among the tasks: patrol track sections to find damaged or broken track, repair and adjust
+switches, cut rails to length with rail saws, lay track to gauge, drive spikes to secure rails, and tighten joint bolts. % ledger: railt:us-tasks
+
+\paragraph{How many.} The US counts \num{17400} track laying and maintenance equipment operators in 2025, with slower
+than average growth expected to 2035 and about \num{1200} openings over the ten years. % ledger: railt:us-jobs
+
+\paragraph{Main specialisations.} Track renewal and construction; maintenance and inspection; switches and crossings,
+which the Dutch construction agreement names in its track layer's function; and the operators of ballast cleaning and
+tamping machines. % ledger: railt:nl-func, railt:us-def
+
+\input{parts/book1/people/railway-track-worker} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The shift.} England's careers service lists the work: lay and repair track, sleepers and ballast, inspect the
+track for defects, maintain tunnels, embankments, bridges and drainage, and clear obstacles after bad weather. Shifts
+run in the evenings, at weekends and on bank holidays. % ledger: railt:uk-ncs
+
+\paragraph{The week.} 42 to 47 hours in England; 40 in the Dutch construction agreement; the legal week is 35 hours in
+France; Saudi law allows up to 48 (36 in Ramadan for Muslim workers). % ledger: railt:uk-ncs, ststfi:nl-bi-week, elec:fr-35h, plumb:sa-hours
+
+\paragraph{Employers.} Rail maintenance and construction firms and the organisations that run the networks; in the US,
+transportation and government are the top industries. % ledger: railt:uk-occ, railt:us-jobs
+
+\section{Routes in}
+
+England has a level-2 apprenticeship, France a level-3 certificate of the trade; elsewhere track workers are hired and
+trained in the gang, as trainees. % ledger: railt:uk-std, railt:fr-cqp, railt:uk-ncs
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of compulsory\\schooling};
+\node[box] (co) at (4.4,0.8) {Rail apprenticeship\\or track certificate};
+\node[box] (lab) at (4.4,-0.8) {Trainee hired\\from 18};
+\node[box] (q) at (8.8,0) {Railway track\\worker};
+\node[box] (al) at (13.0,0) {Team leader or\\track inspector};
+\draw[->, omCard, thick] (sec.east) -- (co.west);
+\draw[->, omCard, thick] (sec.east) -- (lab.west);
+\draw[->, omCard, thick] (co.east) -- (q.west);
+\draw[->, omCard, thick] (lab.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes; in the US, 68\,\% of track workers say a new hire needs a high school diploma.}
+\end{omfigure}
+% ledger: railt:uk-ncs, railt:us-edu
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & CQP \loc{Poseur de voies ferrées} (level 3), by continuing training or a professionalisation contract & under 1 & none found \\ % ledger: railt:fr-cqp
+Netherlands & no course of the trade found & 0 & none found \\
+Spain & no certificate of the trade found; a 20-hour track safety course & 0 & none found \\ % ledger: railt:es-c20
+Portugal & no course of the trade found & 0 & none found \\
+Brazil & no course of the trade found & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & \nodata \\
+United States & 68\,\% of new hires need a high school diploma & 0 & none found \\ % ledger: railt:us-edu
+United Kingdom & Rail Engineering Operative apprenticeship (level 2) & \nodata & medical; drug and alcohol checks \\ % ledger: railt:uk-std, railt:uk-ncs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade; Britain's medical and drug and alcohol checks
+are set by the employer's selection. % ledger: railt:uk-ncs
+
+\section{How selective it is, and where to study}
+
+The employer hires, in every country read; the French certificate is taken by adults in training or under contract. % ledger: railt:fr-cqp, railt:uk-ncs
+
+\paragraph{England.} The rail engineering operative apprenticeship (ST0317) has a new version, 2.0, for starts from
+July 2026, with an infrastructure option; the careers service says it usually asks for some GCSEs including English and
+maths, and that the level-3 technician apprenticeship asks for five GCSEs at grades 9 to 4. Trainees hired directly
+must be over 18; selection includes a medical with hearing and vision checks, followed by regular drug and alcohol
+checks, and the careers service adds a driving licence and living within an hour of the work. % ledger: railt:uk-std, railt:uk-ncs
+
+\paragraph{France.} The track layer's certificate (\loc{CQP Poseur de voies ferrées}, RNCP36722) is awarded by the rail
+works contractors with the building and public works branch, to adults in training or on a professionalisation
+contract, not through apprenticeship or school. 28 people earned it in 2018 and 33 in 2017; all were in work six
+months later. % ledger: railt:fr-cqp
+
+\paragraph{The school level asked for.} Low. Among US track workers, 68\,\% say a new hire needs a high school diploma,
+26\,\% less and 3\,\% an associate's degree. % ledger: railt:us-edu
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are agreement minimums (\textsf{A}) of the construction agreement, January 2026, times \num{2080}
+hours: the track worker (group A), then the track and switch layer (group B, then C at ten years, by assumption); firms
+in rail infrastructure have their own agreement, not read. The other figures are estimates (\textsf{E}): skilled
+public-works workers in France (2023) and labourers of construction and mining in Spain (2022), by assumption; in
+Britain the median shown by the occupational map along the age profile of plant and machine operatives (2025); the US
+track operators' own median (2025), with a 10th percentile scaled from construction laborers. Portugal, Brazil,
+India, Indonesia and Saudi Arabia: the groundworker's figures times 1.04, the British ratio of the two occupations'
+median pay. % ledger: ststfi:nl-bi-a, ststfi:nl-bi-b, ststfi:nl-bi-c, railt:nl-est, railt:nl-scope, railt:fr-bts, railt:es-ees, railt:uk-note, railt:uk-ashe, railt:us-pay, railt:us-p10, railt:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/railway-track-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{railway-track-worker}{Gross pay of railway track workers by years of experience, at purchasing-power parity
+(PPP), thousands of international dollars a year; the midpoint of a published range is shown. The table above gives
+local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} England's careers service gives \gbp{28000} for a starter to \gbp{43000} for an
+experienced track worker, and the occupational map a median of \gbp{39406}. The US median is \usd{70070}
+(\usd{33.69} an hour), the highest in the table. % ledger: railt:uk-ncs, railt:uk-occ, railt:us-pay
+
+\paragraph{How the estimates were made.} The French, Spanish and British surveys give pay by age: work is taken to
+start at about 20 in France and Spain and 22 in Britain, and each point gets its age's pay. In the US, entry is the 10th
+percentile and five years the median. The groundworker's cells used for five countries are traced in that chapter
+(\cref{ch:groundworker}). % ledger: railt:fr-est-bts, railt:es-est-ees, railt:uk-est-ashe, railt:us-est, railt:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{A live railway.} England's careers service calls it ``a safety critical environment around live wires
+and on train tracks''; the work is physically demanding, outdoors in all weathers, with safety clothing. % ledger: railt:uk-ncs
+\item \textbf{Shifts.} Evenings, weekends and bank holidays in England. % ledger: railt:uk-ncs
+\item \textbf{Equipment.} 60\,\% of US track workers are exposed to hazardous equipment at least monthly. % ledger: railt:us-ctx
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for construction as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Spain, 2025 (provisional): 11.32 fatal accidents per \num{100000} construction workers, against 2.81 for all
+sectors; % ledger: roof:es-con-fatal
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{In the gang and beyond.} England's careers service names the team supervisor or leader and, with further
+training, the engineering technician, track inspector, project manager, surveyor or track designer. In the Dutch
+agreement the track layer moves from work under supervision (group B) to work on his own (group C). % ledger: railt:uk-ncs, railt:nl-func
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Track worker};
+\node[role] (sk) at (3.6,0) {Team leader};
+\node[role] (sv) at (7.2,0) {Track inspector or\\technician};
+\node[lat, text width=3.2cm] (sp) at (11.0,0) {Surveyor or\\track designer};
+\draw[->, omCard, thick] (p) -- (sk);
+\draw[->, omCard, thick] (sk) -- (sv);
+\draw[->, omCard, thick, dashed] (sk.south) -- ++(0,-0.3) -| (sp.south);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves; no source read gives the usual years before them. Dashed: with further training.}
+\end{omfigure}
+% ledger: railt:uk-ncs
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US;
+French site foremen are in the band from \eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Groundworker (\cref{ch:groundworker}); tunnel worker (\cref{ch:tunnel-worker}); road construction worker
+(\cref{ch:road-construction-worker}); plant operator (\cref{ch:plant-operator}). % ledger: railt:uk-occ
+
+\label{ch:railway-track-worker:end}

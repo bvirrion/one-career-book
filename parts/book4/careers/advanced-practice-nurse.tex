@@ -1,0 +1,230 @@
+% Profile: advanced practice nurse (Book 4, ruling 14, written 2026-12-11). Facts:
+% sources/ledger/advanced-practice-nurse.md; nurse pay rows from nurse.md; Spanish and Portuguese estimates from
+% midwife.md (same specialist-nurse scale).
+% Codes (not printed): ISCO-08 2221 Nursing professionals; O*NET-SOC 29-1171.00 Nurse Practitioners;
+% ROME: no separate code found (J1506 covers nursing).
+% ledger: apn:all-isco, apn:all-onet
+\chapter{Advanced practice nurse}\label{ch:advanced-practice-nurse}
+\omimg{book4/ai/apn-consultation.jpg}{0.85\linewidth}{An advanced practice nurse examines a patient and reviews the
+treatment in a primary-care consulting room.}
+
+\begin{ataglance}
+\glance{The job}{An experienced nurse with a master's who examines patients, diagnoses, follows chronic conditions,
+orders tests and, within limits set by law, prescribes.}% ledger: apn:us-tasks, apn:fr-tasks
+\glance{Route in}{A nursing degree, two or more years as a nurse, then a two-year master's; in the US a master's after
+the nursing licence.}% ledger: apn:fr-de, apn:nl-manp, apn:in-npcc, midw:us-route
+\glance{Licence}{The nurse's registration, plus a specialist title or licence where one exists (US, Netherlands,
+France, Saudi Arabia).}% ledger: midw:us-route, apn:nl-vs, apn:fr-de, nurse:sa-apn
+\glance{Pay}{Entry from \usd{2115} a year (Indonesia, estimate) to \usd{167687} (one California employer; the median of
+all US nurse practitioners is \usd{132300}); in Europe \usd{30038} (France) to \usd{65028} (UK); at 10 years \usd{2469}
+to \usd{204332}. Where no such post exists, the figures are the specialist nurse's or estimates.}% ledger: apn:id-est-0, apn:us-uc, apn:us-pay, apn:fr-steps, apn:uk-b7-8a, apn:id-est-10, fx:id-2025, fx:fr-2025, fx:uk-2025
+\glance{Hours}{Long weeks: 52\,\% of US nurse practitioners work more than 40 hours a week.}% ledger: apn:us-ctx
+\glance{Status}{Mostly employed: in the US 46\,\% of advanced practice nurses work in doctors' offices and 25\,\% in
+hospitals; in France some practise privately within coordinated primary-care teams.}% ledger: apn:us-where, apn:fr-tasks
+\end{ataglance}
+
+\section{The job}
+Advanced practice nurses examine, diagnose, follow patients with
+long-term conditions, order tests and adjust treatments. How far they may go is set by each country's law.
+% ledger: apn:us-tasks, apn:fr-tasks
+\begin{itemize}[nosep]
+\item \textbf{Assess:} take histories, examine, and interpret symptoms and test results.
+\item \textbf{Diagnose and treat:} make diagnoses and plan treatment, including for complex or emergency conditions
+(US).
+\item \textbf{Prescribe:} prescribe medicines (US), or order some tests, renew prescriptions and adjust treatments
+(France).
+\item \textbf{Follow up and educate:} follow chronic conditions, prevent and screen, teach patients to manage their
+illness.
+\item \textbf{Coordinate:} coordinate the care of complex patients with doctors and other professionals. % ledger: apn:us-tasks, apn:fr-tasks
+\end{itemize}
+
+\paragraph{Where they work.} In the US 46\,\% of nurse anaesthetists, midwives and practitioners work in doctors'
+offices, 25\,\% in hospitals and 9\,\% in outpatient centres. France's advanced practice nurses work in hospitals,
+social-care homes and private practice within coordinated primary-care structures, where patients may see them
+directly. % ledger: apn:us-where, apn:fr-tasks
+
+\paragraph{One title, several jobs.} The US nurse practitioner, the UK's advanced practitioner, France's
+\loc{infirmier en pratique avancée} and the Dutch \loc{verpleegkundig specialist} are the clearest cases. Spain,
+Portugal and Brazil have specialist nurses instead, trained after the nursing degree; India trains nurse practitioners
+in critical care and in midwifery. % ledger: apn:all-onet, apn:uk-ap, apn:fr-de, apn:nl-vs, apn:es-spec, nurse:pt-levels, apn:br-spec, apn:in-npcc, stnurs:in-npm
+
+\paragraph{Specialisations.} France has five fields: stable chronic conditions in primary care, cancer, mental
+health, kidney disease and emergency care. The Netherlands has five specialisms, among them preventive, acute,
+intensive and chronic care and mental health. % ledger: apn:fr-fields, apn:nl-manp
+
+\input{parts/book4/people/advanced-practice-nurse} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{The consultation.} Much of the day is a list of consultations. The nurse takes the history, examines,
+reads the test results, adjusts the treatment or renews the prescription, and explains to the patient how to manage
+the condition. % ledger: apn:fr-tasks, apn:us-tasks
+
+\paragraph{Records and coordination.} Every consultation ends in the record: the care plan and its outcome. The
+nurse also coordinates the care of complex patients with the doctors and other professionals. % ledger: apn:us-tasks, apn:fr-tasks
+
+\paragraph{Close work.} All US nurse practitioners report face-to-face discussions every day; 70\,\% work very close to
+patients, and 87\,\% are exposed to disease or infection every day. % ledger: apn:us-ctx
+\paragraph{The week.} 52\,\% of US nurse practitioners work more than 40 hours a week and 48\,\% exactly 40; 91\,\%
+keep a regular schedule, though some are on call. 74\,\% make decisions every day, and 96\,\% use
+e-mail every day. In French public hospitals the nurse's year is at most 1,607 hours, and the Dutch hospital agreement
+sets 36 hours a week on average. % ledger: apn:us-ctx, apn:us-sched, apn:us-aprn, apn:us-decide, apn:us-email, nurse:fr-hours-year, nurse:nl-hours
+
+
+\section{Routes in}
+Every route starts with a nursing degree and years of practice; the advanced title then needs a master's.
+% ledger: apn:uk-ap, apn:fr-de, apn:nl-manp
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.75cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (deg) at (0,0) {Nursing degree,\\ 3--5 years};
+\node[box] (wrk) at (3.5,0) {Work as a nurse,\\ 1--3 years};
+\node[box] (mas) at (7.0,0) {Master's or\\ residency,\\ 2 years};
+\node[box] (apn) at (10.5,0) {Advanced\\ practice nurse};
+\draw[->, omCard] (deg) -- (wrk); \draw[->, omCard] (wrk) -- (mas); \draw[->, omCard] (mas) -- (apn);
+\end{tikzpicture}% ledger: nurse:fr-de, nurse:br-grad, apn:fr-de, apn:nl-manp, apn:in-npcc
+\par\smallskip{\small The usual route to an advanced practice nurse's first post.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Licence or registration \\
+\midrule
+France & \loc{Diplôme d'État d'infirmier en pratique avancée} (master's grade) & 3\,+\,2 & state diploma \\% ledger: nurse:fr-de, apn:fr-de
+Netherlands & Master Advanced Nursing Practice (dual, 120 ECTS) & 4\,+\,2 & specialists' register \\% ledger: nurse:nl-hbo, apn:nl-manp, apn:nl-vs
+Spain & specialist nurse residency (EIR) after the nursing degree & 4\,+\,-- & College of nursing \\% ledger: nurse:es-grado, stnurs:es-eir-total, nurse:es-coleg
+Portugal & specialist nurse, after a post-degree course & 4\,+\,-- & Order of nurses \\% ledger: nurse:pt-lic, nurse:pt-levels, nurse:pt-ordem
+Brazil & nursing residency or specialisation & 5\,+\,-- & Regional nursing council \\% ledger: nurse:br-grad, apn:br-spec, nurse:br-coren
+India & M.Sc.\ Nursing (Nurse Practitioner in Critical Care) & 4\,+\,2 & State nursing council \\% ledger: nurse:in-bsc, apn:in-npcc
+Indonesia & \nodata & -- & \nodata \\
+Saudi Arabia & bachelor's in nursing and an advanced master's & -- & SCFHS classification \\% ledger: nurse:sa-apn
+United States & BSN, then a master's (nurse practitioner) & 4\,+\,-- & RN, certification, state licence \\% ledger: nurse:us-bsn, midw:us-route
+United Kingdom & master's in advanced clinical practice & 3\,+\,-- & NMC register \\% ledger: nurse:uk-years, apn:uk-ap, midw:uk-nmc
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} The general-care nurse is one of the professions that the European Union
+recognises automatically, but advanced practice is not: the specialist title has to be obtained again in the new
+country. % ledger: apn:all-eu
+
+\section{How selective it is, and where to study}
+Advanced practice is reached in two steps: the nursing degree, whose selection the nurse's profile (\cref{ch:nurse}) gives country by
+country, and then a master's or a postgraduate course that selects on experience. The first step is open in the
+Netherlands and in most Indian colleges and very selective in Spain (11 to 12 out of 14 in most faculties), the United
+Kingdom accepts about 55\,\% of nursing applicants, and in the United States 65,398 qualified applications to
+bachelor's programmes were turned away in 2024. % ledger: nurse:nl-sel, stnurs:in-inc-bsc, nurse:es-sel-most, nurse:uk-sel-rate, nurse:us-sel-away
+
+\paragraph{France.} The state diploma of advanced practice nurse is a two-year university course with the master's
+grade, open to holders of the nursing state diploma, in five fields: stable chronic conditions and prevention in primary
+care, oncology and haemato-oncology, psychiatry and mental health, chronic kidney disease, dialysis and transplantation, and emergency care; six universities in the Paris
+region teach it. A nurse needs
+three years of practice before working as an advanced practice nurse. % ledger: apn:fr-de, apn:fr-fields
+
+\paragraph{Netherlands.} The \loc{verpleegkundig specialist} holds the Master Advanced Nursing Practice, a two-year
+dual \loc{hbo} master of 120 ECTS in which the nurse studies and works at once; it is open to bachelor nurses with at
+least two years of relevant experience; the graduate registers in one of five specialisms. The title is protected
+and kept in a specialists' register. % ledger: apn:nl-manp, apn:nl-vs
+
+\paragraph{Spain and Brazil.} Spain's specialist nurses are trained through the national EIR exam, which offered
+2,279 specialty places to nurses for 2026. In Brazil the specialist nurse posts of the federal university hospitals'
+national competition ask for a nursing residency or a postgraduate course in the field. % ledger: stnurs:es-eir-total, apn:br-spec
+
+\paragraph{India.} The M.Sc.\ Nursing (Nurse Practitioner in Critical Care) is a two-year postgraduate residency
+approved by the Indian Nursing Council, for registered B.Sc.\ nurses with at least 55\,\% and one year of experience.
+The midwifery counterpart, the Nurse Practitioner in Midwifery, is an 18-month programme designed by the Council.
+% ledger: apn:in-npcc, stnurs:in-npm
+
+\paragraph{Indonesia and Saudi Arabia.} No advanced practice post or course with published admission figures was
+found. Both civil services place a master's degree higher on their scales: grade III/b in Indonesia, and in Saudi
+Arabia level 2 of the specialists' category for a master's without experience. % ledger: apn:id-grade, apn:sa-entry
+
+\paragraph{The UK and the US.} In England advanced practice is most often prepared through a post-registration
+master's, and trainee advanced clinical practitioners are often on band 7 while they study. In the US nurse
+practitioners need at least a master's degree in their role, and some take a doctor of nursing practice; they hold a
+state nurse's licence and an advanced-practice licence, and most states ask for national certification. 65\,\% of new
+hires hold a master's and 26\,\% a doctorate. % ledger: apn:uk-ap, apn:uk-bands, apn:us-aprn, apn:us-edu
+
+\Needspace*{0.55\textheight}
+\section{Pay by experience}
+\begin{dated}{2026}
+\input{figdata/out/advanced-practice-nurse_pay.tex}
+\end{dated}
+
+\begin{measure}[what the figures measure]
+Every published figure is base pay from a public pay scale or a collective agreement, at the step that the years
+since the first advanced-practice post give. Promotions are left out, except where they come as a matter of course: the
+UK figures follow the usual move from a trainee post on band 7 to band 8a, and Saudi Arabia's estimates follow the
+scale's earliest promotions, so both are an upper path. The US figures are one employer's, California's public
+university hospitals, above the national median of \usd{132300}. Where the country has no advanced-practice post, the
+figures are the specialist nurse's (Spain, Portugal), the graduate nurse's on the federal universities' career of
+technical staff (Brazil, class E, one step a year), or estimates (India, Indonesia). Figures marked \textsf{E} are
+estimates; in Portugal a move to the next position needs eight appraisal points, so the first position is assumed at 5
+years and the second at 10. % ledger: apn:uk-bands, nurse:sa-promo, apn:us-uc, apn:us-pay, apn:es-spec, nurse:pt-levels, occth:br-pcctae-e, occth:br-pcctae-step, apn:in-est-0, apn:id-est-0, midw:pt-est-5, midw:pt-est-10
+\end{measure}
+
+\paychart{advanced-practice-nurse}{Base pay of an advanced practice nurse at entry and after 2--3, 5 and 10 years,
+thousands of international dollars a year at purchasing-power parity; the US figures are one California employer's.}
+
+\paragraph{Pay in national statistics.} In the UK the median full-time nurse practitioner earned \gbp{46100} in 2025
+(10th percentile \gbp{29538}, 75th \gbp{53230}; about 77,000 jobs). In France the median of full-time specialised
+nurses other than psychiatric and children's nurses was \eur{50000} or more in 2023. In the Netherlands
+specialised nurses earned a median of \eur{34.70} an hour in 2025, special payments excluded. In the US the 336,300
+nurse practitioners earned a median of \usd{132300}, and the group's median was \usd{142240} in hospitals and
+\usd{131940} in physicians' offices (May 2025); about 32,200 posts open each year in the three occupations together.
+% ledger: apn:uk-ashe-2234, apn:fr-insee-all-431D, apn:nl-cbs-A000290, apn:us-jobs2, apn:us-pay, apn:us-ind-pay, apn:us-openings
+
+\paragraph{What makes pay grow.} Steps with years of service: in France a step every two years; in the Netherlands one
+a year. In the UK the move from trainee to qualified practitioner moves the post from band 7 to 8a. % ledger: apn:fr-dur, nurse:nl-periodiek, apn:uk-bands
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Long weeks.} 52\,\% of US nurse practitioners work more than 40 hours a week. % ledger: apn:us-ctx
+\item \textbf{Infection.} 87\,\% are exposed to disease or infection every day. % ledger: apn:us-ctx
+\item \textbf{On your feet.} 57\,\% stand about half the time. % ledger: apn:us-ctx
+\item \textbf{Responsibility.} 83\,\% have a lot of freedom to make decisions; 70\,\% rate the consequence of an error
+as extremely serious and 74\,\% being exact as extremely important. % ledger: apn:us-freedom, apn:us-error, apn:us-exact
+\item \textbf{The public.} 13\,\% deal with angry people every day and 43\,\% at least once a week; 48\,\% work under
+time pressure every day. % ledger: apn:us-angry, apn:us-press
+\end{itemize}
+
+\section{Where it leads}
+The advanced practice nurse already stands near the top of the clinical nursing ladder. The moves from there are to
+senior and leading roles, to teaching and research, which the UK counts among the job's four pillars. % ledger: apn:uk-ap
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (tr) at (0,0) {Trainee advanced\\ practitioner\\ (UK band 7)};
+\node[role] (ap) at (5.2,0) {Advanced\\ practitioner\\ (UK band 8a)};
+\node[role] (sc) at (10.4,0) {France: second\\ grade};
+\node[lat] (edu) at (0,-2.6) {Teaching};
+\node[lat] (res) at (5.2,-2.6) {Research};
+\node[lat] (lead) at (10.4,-2.6) {Leadership and\\ management};
+\draw[->, omCard] (tr) -- node[yrs, below] {master's} (ap);
+\draw[->, omCard] (ap) -- node[yrs, below] {10 years} (sc);
+\draw[omCard, dashed] (tr.south) -- (0,-1.45) -- (10.4,-1.45);
+\draw[->, omCard, dashed] (0,-1.45) -- (edu.north);
+\draw[->, omCard, dashed] (5.2,-1.45) -- (res.north);
+\draw[->, omCard, dashed] (10.4,-1.45) -- (lead.north);
+\end{tikzpicture}% ledger: apn:uk-bands, apn:fr-dur, apn:uk-ap
+\par\smallskip{\small The usual moves in advanced practice; dashed: the other pillars of the job.}
+\end{omfigure}
+
+\paragraph{Senior grades.} In the UK the trainee on band 7 moves to band 8a once the master's pathway is complete. In
+France the second grade is open after a year in step 4 and ten years in a category A paramedical corps. % ledger: apn:uk-bands, apn:fr-dur
+
+\paragraph{Lateral moves.} England's framework puts leadership and management, education and research beside
+clinical practice. % ledger: apn:uk-ap
+\paragraph{Pay of the next posts.} In the US nurse anaesthetists, another advanced-practice role, earned a median of \usd{236590} in May 2025, against \usd{132300} for nurse practitioners. In the UK the
+qualified advanced practitioner moves from band 7 to band 8a. % ledger: apn:us-pay, apn:uk-bands
+
+
+\section{Related careers}
+Nurse (\cref{ch:nurse}); midwife (\cref{ch:midwife}); physician associate (\cref{ch:physician-associate}); general practitioner; paramedic
+(\cref{ch:paramedic}). % ledger: apn:all-isco
+
+\label{ch:advanced-practice-nurse:end}

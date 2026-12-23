@@ -1,0 +1,259 @@
+% ============================================================================
+% Profile: Glass production operator (slug glass-production-operator), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8181; UK SOC 2020 8119; US SOC 51-9041 (51-9051 for the furnace); ROME H2801, H2805; PCS-ESE 626B.
+% Scope: automatic making of bottles, flat glass, tubes and fibre; the hand glassblower as the neighbouring post.
+% Pay: the basis of every row is in data/pay/glass-production-operator.csv and in the measure box.
+\chapter{Glass production operator}\label{ch:glass-production-operator}
+
+\omimg{book2/ai/glass-production-operator-main.jpg}{0.76\linewidth}{A glass production operator checks a bottle that has just left
+the mould. It is far too hot to touch, so tongs hold it.}
+
+\begin{ataglance}
+\glance{The job}{Runs the furnaces and machines that turn sand and recycled glass into bottles, panes, tubes or fibre.} % ledger: glasop:uk-roles, glasop:uk-hot, glasop:uk-furnace
+\glance{Route in}{Industrial experience and training on the job; or a course, from 160 hours in Brazil to a two-year diploma plus a specialisation in France.} % ledger: glasop:uk-enc25, indrt:br-fic-vidro, glasop:fr-cs, elec:fr-cap-years
+\glance{Licence}{None found for the job itself. In France a firm may ask for a lift-truck card or an electrical authorisation.} % ledger: glasop:fr-h2801-in
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1701} (India) to \usd{39983} (the Netherlands); after 10 years from \usd{2096} (India) to between \usd{50035} and \usd{53326} (the United Kingdom, estimate).} % ledger: glasop:in-up, glasop:nl-grid, glasop:uk-est-10
+\glance{Hours}{Often shifts round the clock, because molten glass needs continuous work: 33.6 to 38 hours a week in two Dutch plants, 39 in an English one.} % ledger: glasop:nl-hours, glasop:uk-encirc, glasop:fr-cs
+\glance{Status}{Employee of a glass maker, in a crew.} % ledger: glasop:uk-encirc
+\end{ataglance}
+
+\section{The job}
+
+The raw materials of glass melt at \num{1500} to \num{1650}\,°C. The glass is then shaped, and cooled slowly. The operators keep that chain running. British employers describe three
+posts. % ledger: glasop:int-temp, glasop:uk-roles
+
+\paragraph{The furnace.} The batch and furnace operator feeds raw materials such as sand and broken glass into the furnace and sends the melted glass on to the machines. This operator checks the
+levels by hand, repairs the furnace while it is hot, and keeps fuel use and emissions down. % ledger: glasop:uk-furnace, glasop:fr-h2801
+
+\paragraph{The hot end.} Here bottles and jars are made. Shears cut the stream of glass into gobs, lumps just big enough for one bottle, and each gob falls into a
+mould. The operator: % ledger: glasop:uk-hot, glasop:fr-h2801
+\begin{itemize}[nosep]
+\item watches several sections of the machine at once;
+\item takes samples of the hot bottles and looks for bubbles, scratches and uneven walls;
+\item greases the moulds, which is called swabbing;
+\item changes moulds, and corrects the timing of the machine.
+\end{itemize}
+
+\paragraph{Flat glass.} In the float process the operators follow one endless ribbon of glass. They check its colour, its density and the specks caught inside it, and later handle the cut
+sheets. % ledger: glasop:uk-flat
+
+\paragraph{Tubes and fibre.} Some firms draw tubes for medicines, others spin fibre for wind turbines. A Portuguese operator feeds glass tubes into a machine that turns them into ampoules, flasks and tubes for
+tablets. % ledger: glasop:fr-firms, glasop:uk-roles, glasop:pt-task
+
+\paragraph{Not the glassblower.} A person who shapes glass by hand, with a flame and simple tools, has another trade: in the US three in four of these workers say that nothing in their job is
+automated. % ledger: glasop:us-hand
+
+\input{parts/book2/people/glass-production-operator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The handover.} At one English bottle works the day crew starts at 07:00 and the night crew at 19:00. The crew that leaves tells the next one what went wrong and what was
+changed. % ledger: glasop:uk-encirc, glasop:fr-tasks
+
+\paragraph{First round.} The operator looks at the screens and the machine: the annealing oven, called the lehr, the press, and the feeders that bring the
+glass. % ledger: glasop:fr-h2801
+
+\paragraph{Sample after sample.} Again and again a set of bottles is checked. The operator gauges them and looks for scratches, bubbles and uneven walls. A radar system watches
+the line as well. % ledger: glasop:uk-encirc, glasop:fr-h2801
+
+\paragraph{A fault.} Bottles from one mould come out marked. The cause may be a dirty mould, shears in the wrong place or a thermal shock. The operator corrects it, or changes the mould while the other sections keep
+running. % ledger: glasop:fr-h2801, glasop:fr-tasks
+
+\paragraph{Swabbing.} At regular intervals the moulds are lubricated. The operator works close to hot, moving parts, by a fixed method. % ledger: glasop:uk-hot, glasop:uk-hse
+
+\paragraph{A new bottle.} When the order changes, the crew stops the run, takes the tooling down, cleans the unit, fits the new moulds and sets the machine
+again. % ledger: glasop:fr-tasks
+
+\paragraph{The log.} Quantities, sizes and settings are recorded before the next handover. % ledger: glasop:us-def, glasop:fr-tasks
+
+\section{Routes in}
+
+Experience in another factory opens the door. The French occupation sheet accepts experience in glass, steel or metals without any diploma. One English bottle maker trains new
+operators for eight weeks, on days, before they join a crew. % ledger: glasop:fr-h2801-in, glasop:uk-enc25
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Worker from\\another factory};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Training in the firm\\(8 weeks)};
+\node[box] (sch) at (4.6,1.1) {Production or\\electrical course\\(2--3 years)};
+\node[box] (op) at (9.2,0) {Glass production\\operator};
+\node[box] (al) at (13.5,1.1) {Setter or\\furnace pilot};
+\node[box] (sv) at (13.5,-1.1) {Crew supervisor};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in. The eight weeks are those of one English firm in 2025.}
+\end{omfigure}
+% ledger: glasop:uk-enc25, glasop:fr-cs, machop:nl-mb, glasop:fr-h2801-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & CAP for production operators or electricians, then \loc{certificat de spécialisation Conduite d'équipements verriers} & 2 y, then the certificate & end of lower secondary \\ % ledger: glasop:fr-cs, elec:fr-cap-years
+Netherlands & \loc{Mechanisch operator B} (mbo level 3), or hire on the starter's rate & 3 y & none found \\ % ledger: machop:nl-mb, glasop:nl-steps
+Spain & certificate \loc{Operaciones en línea automática de fabricación y transformación de vidrio} (level 2), or hire & 580 h & lower secondary for a helper \\ % ledger: glasop:es-cert, glasop:es-g4
+Portugal & \loc{Técnico/a de Vidro} (level 4), or trainee in the firm & 3 y; 4 y & 9 years of school for the course \\ % ledger: indrt:pt-cnq-glass, elec:pt-cp, glasop:pt-posts
+Brazil & short course \loc{Operador de Produção de Vidraria e Decoração} & 160 h & none found \\ % ledger: indrt:br-fic-vidro
+India & \loc{Glass Manufacturing Technician} (national level 4) & \num{1200} h & class 10 and two years of experience, or other routes \\ % ledger: glasop:in-msme
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & hire as an assistant technician & --- & a training certificate, or primary school and a year of experience \\ % ledger: indpay:sa-def
+United States & on-the-job training & --- & high-school diploma \\ % ledger: bls:nc-extruding
+United Kingdom & hire with industrial experience, training in the firm & 8 weeks & production experience \\ % ledger: glasop:uk-enc25
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{France: a new certificate.} The certificate for running glass equipment was created in February 2026, and its first exams are planned for 2027. It covers the preparation of a run, the running and
+adjusting of the machines, and part of their upkeep. Workers can also obtain it on the strength of their experience. % ledger: glasop:fr-cs
+
+\paragraph{Spain: one certificate, four trades.} Of its 580 hours, 160 are for melting and automatic forming and 160 for tempering, bending and laminating. Double glazing and surface treatment take 90 hours
+each. % ledger: glasop:es-cert
+
+\paragraph{England: an apprenticeship that closed.} A level-3 apprenticeship for glass operators was written in 2017, for 30 to 36 months of training. It has since been
+withdrawn. % ledger: glasop:uk-app, glasop:uk-wd
+
+\paragraph{Moving between countries.} No licence for the job was found. The machines, on the other hand, are alike: the text from England and the one from France describe the
+same checks, faults and mould changes. % ledger: glasop:uk-hot, glasop:fr-tasks, glasop:fr-h2801
+
+\section{How selective it is, and where to study}
+
+No source gives a mark or a number of places for a glass course. What the firms ask for is experience. % ledger: glasop:uk-encirc, glasop:uk-enc25
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées}, apprentice centres; the firm & points from the marks of the last year of lower secondary, for the CAP \\ % ledger: glasop:fr-cs, elec:fr-affelnet
+Netherlands & mbo colleges; the glassworks & right to a place for those registered by 1 April \\ % ledger: machop:nl-mb, elec:nl-toelating
+Spain & centres that give the certificate; the firm & employer's own hiring \\ % ledger: glasop:es-cert, glasop:es-g4
+Portugal & courses of the national catalogue; the firm & holders of a suitable course start as third-year trainees \\ % ledger: indrt:pt-cnq-glass, glasop:pt-course
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-vidro
+India & technology centres of the ministry for small firms & none found \\ % ledger: glasop:in-msme
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & the factory & none found \\ % ledger: indpay:sa-def
+United States & the factory & employer's own hiring \\ % ledger: bls:nc-extruding
+United Kingdom & the factory & assessment centre at one bottle maker \\ % ledger: glasop:uk-enc25
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a course with a next step.} The course for glass technicians has 510 hours of theory and 330 of practice in its \num{1200} hours. It leads on to the post of supervisor of a glass
+plant. % ledger: glasop:in-msme
+
+\paragraph{England: what an advertisement asks.} In 2026 the English bottle maker wanted experience in a factory, some understanding of how glass is made, attention to detail, and people who can work alone as
+well as in a team. % ledger: glasop:uk-encirc
+
+\section{Pay by experience}
+
+\begin{measure}
+Three countries have an agreement for glass (\textsf{A}). The Dutch figures come from one firm with two plants, and scale 5 is this book's assumption. The Spanish table names the machinist of
+automatic container glass, in group 4. The Portuguese one is that of a firm of 84 people that makes flasks from tube. In all three the years are assumed. Brazil starts at the
+floor set by law for the glass industry of Rio Grande do Sul (\textsf{S}) and goes on by estimate (\textsf{E}). India is the legal minimum of Uttar Pradesh by skill class (\textsf{S}); the text does not list the
+trades it covers. Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). Indonesia is an estimate from the minimum wage of Jakarta (\textsf{E}). The US takes the percentiles of forming-machine operators, glass included
+(\textsf{E}). Britain takes those of process workers, then the range that one bottle maker advertised in 2026 (\textsf{E}). France is the median pay band by age, in 2023, of the skilled operators who make metal, glass and building materials, among them those who run the machines for hollow glass (\textsf{E}). % ledger: glasop:nl-grid, glasop:nl-place, glasop:es-grid, glasop:es-place, glasop:pt-grid, glasop:pt-posts, glasop:br-rs, indpay:br-imb-step, glasop:in-up, glasop:in-place, indpay:sa-c, indpay:sa-def, indpay:id-est-0, glasop:us-oes, glasop:uk-ashe, glasop:uk-encirc, glasop:fr-bts, glasop:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/glass-production-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{glass-production-operator}{Gross pay of glass production operators by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a range is shown. The table above gives local currency and US
+dollars at market exchange rates.}
+
+\paragraph{The Netherlands: the shifts pay.} The table shows the salary without its supplements. Work in continuous shifts adds 28.5\,\% to it, the holiday allowance 8\,\% and the year-end payment 5\,\%. A shift
+at the hot end adds \eur{2.75} for the heat. % ledger: glasop:nl-extra
+
+\paragraph{Britain: a rise in one year.} For the same post the English firm offered \gbp{35000} to \gbp{38500} in March 2025, and \gbp{38000} to \gbp{40500} in the summer of
+2026. % ledger: glasop:uk-enc25, glasop:uk-encirc
+
+\paragraph{France: levels of the agreement.} In mechanical glass making a beginner in the post stands at coefficient 180 at least and a confirmed operator at 190. The minimum rates were \eur{1901.78} and \eur{1922.70} a month in April 2025, well
+under the survey in the table. % ledger: glasop:fr-grid, glasop:fr-place, glasop:fr-bts
+
+\paragraph{Spain: nights and years.} An hour at night is paid 25\,\% more on the base. Every three years of service add 3\,\% of the base, six times at most. % ledger: glasop:es-extra, glasop:es-seniority
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Heat.} The furnace, the forming machines and the annealing oven all give off heat, and repairs are done close to them. The World Bank Group's guidelines ask for shorter turns in the hot
+places. % ledger: glasop:int-heat
+\item \textbf{Noise.} Pressing machines can reach 100 decibels, and hearing loss is a typical illness of bottle works. % ledger: glasop:int-noise
+\item \textbf{On one's feet.} 65\,\% of US forming-machine operators stand almost all the time. For 93\,\% the pace of the machine matters a great deal. % ledger: glasop:us-stand
+\item \textbf{Glass and burns.} 54\,\% of them have small cuts or burns every day. Flying glass can hurt the eyes. % ledger: glasop:us-ctx, glasop:int-heat
+\item \textbf{Protection.} Safety shoes, glasses, helmet, gloves and a fire-resistant suit are required in France. % ledger: glasop:fr-h2801-in
+\end{itemize}
+
+\paragraph{Nights and long breaks.} The English crews work four days and then have four days off. After seven rounds of this they have 18 days off in a row. Nights are part of it, and in France so are
+weekends and holidays. % ledger: glasop:uk-encirc, glasop:fr-h2801-in
+
+\paragraph{What is hard.} A fault has to be found and corrected while the line runs, in heat and noise. % ledger: glasop:uk-nature, glasop:fr-tasks, glasop:int-noise
+
+\paragraph{Accidents in figures.} US glass makers recorded 3.5 injuries and illnesses for 100 full-time workers in 2024, against 2.7 in all of manufacturing. In Britain the main causes are lifting and carrying, flying or falling
+objects, moving machinery, and slips. % ledger: indrt:us-inj-glass, indrt:us-inj-manuf, glasop:uk-hse
+
+\paragraph{Jobs.} A furnace is a long investment: its lining lasts 6 to 12 years. The English works belongs to a firm that has more than \num{2000} employees and makes about 3 billion bottles and jars a year. % ledger: glasop:int-refr, glasop:uk-enc-size
+
+\section{Where it leads}
+
+\paragraph{Setting the machines.} The setter prepares the tooling and the settings for others. In the Portuguese firm this step is worth two pay groups, from \eur{1188.50} to \eur{1271} a
+month. % ledger: glasop:pt-posts, glasop:pt-grid, glasop:pt-task
+
+\paragraph{The control room.} The pilot of a glass plant follows the mixing and the melting on screens. % ledger: glasop:fr-tasks, glasop:fr-h2801-next
+
+\paragraph{A crew, or repairs.} The French sheet also names the supervisor of a production crew and the maintenance worker. In Spain the leader of a small team is in group 5, at \eur{20160} a
+year. % ledger: glasop:fr-h2801-next, glasop:es-g4, glasop:es-grid
+
+\paragraph{Another material.} Food, chemicals, ceramics, metals and plastics use similar lines, and the sheet lists them as close jobs. % ledger: glasop:fr-h2801-next
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Line helper};
+\node[role] (op) at (4.7,0) {Glass production\\operator};
+\node[role] (st) at (9.4,0) {Setter};
+\node[role] (sv) at (13.6,0) {Crew supervisor};
+\node[lat] (sm) at (0,-1.6) {Operator in plastics,\\food or metals};
+\node[role] (qc) at (4.7,-1.6) {Quality controller};
+\node[role] (sa) at (9.4,-1.6) {Furnace pilot};
+\node[role] (ow) at (13.6,-1.6) {Maintenance\\technician};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--3 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--6 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {3--5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {months} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {4--6 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {2 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where glass production operators come from and go. The years are this book's orders of magnitude, without a
+source; the dashed box is a sideways move.}
+\end{omfigure}
+% ledger: glasop:fr-h2801-next, glasop:es-place, glasop:pt-posts
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Machine operator (\cref{ch:machine-operator}): the same watch over a machine, in many industries.
+\item Plastics moulding technician (\cref{ch:plastics-moulding-technician}): moulds too, at a far lower temperature.
+\item Foundry worker (\cref{ch:foundry-worker}): pours metal instead of glass, at a similar heat.
+\item Production supervisor (\cref{ch:production-supervisor}): leads the crew.
+\end{itemize}
+\label{ch:glass-production-operator:end}

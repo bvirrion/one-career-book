@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,clad:fr-est-bts clad:fr-bts,,"BTS 2023 PCS 632E, ages 19-22"
+fr,2-3,28000,29999,year,,2023,E,base,clad:fr-est-bts clad:fr-bts,,"BTS 2023 PCS 632E, ages 23-26"
+fr,5,28000,29999,year,,2023,E,base,clad:fr-est-bts clad:fr-bts,,"BTS 2023 PCS 632E, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,clad:fr-est-bts clad:fr-bts,,"BTS 2023 PCS 632E, ages 27-30"
+nl,0,18.95,18.95,hour,2080,2026,A,base,ststfi:nl-bi-a clad:nl-func ststfi:nl-bi-week,"Guaranteed wage of the construction agreement (cao Bouw & Infra), January 2026, group A (aluminium facade setter), times 2,080 hours (40 a week); 8 % holiday allowance on top.",
+nl,2-3,18.95,20.02,hour,2080,2026,E,base,clad:nl-est ststfi:nl-bi-a ststfi:nl-bi-b clad:nl-func,,from group A (facade setter) to group B (facade cladder and welder)
+nl,5,20.02,20.02,hour,2080,2026,E,base,clad:nl-est ststfi:nl-bi-b clad:nl-func,,group B (facade cladder and welder) assumed
+nl,10,24.9,24.9,hour,2080,2025,E,base,clad:nl-est clad:nl-cbs,,"CBS 86355 073 median, all ages, for 10 years"
+es,0,23831.20,23831.20,year,,2026,A,total,elec:es-madrid-ix clad:es-scope,"Minimum total pay of the Madrid construction agreement (2026), second-class tradesman (assumed level).",
+es,2-3,23831.20,25103.23,year,,2026,E,total,elec:es-madrid-ix elec:es-madrid-viii clad:es-scope,,from the second-class to the first-class tradesman of the Madrid construction agreement
+es,5,25103.23,25103.23,year,,2026,A,total,elec:es-madrid-viii clad:es-scope,First-class tradesman.,
+es,10,25103.23,25103.23,year,,2026,A,total,elec:es-madrid-viii clad:es-scope,,
+pt,0,968,1410,month,14,2026,E,base,clad:pt-est-0 roof:pt-wi-start clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+pt,2-3,980,1440,month,14,2026,E,base,clad:pt-est-2-3 roof:pt-est-2-3 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+pt,5,991,1470,month,14,2026,E,base,clad:pt-est-5 roof:pt-wi-5y clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+pt,10,1060,1580,month,14,2026,E,base,clad:pt-est-10 roof:pt-est-10 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+br,0,1750,2420,month,13,2024,E,base,clad:br-est-0 roof:br-est-0 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+br,2-3,1860,2620,month,13,2024,E,base,clad:br-est-2-3 roof:br-est-2-3 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+br,5,1960,2820,month,13,2024,E,base,clad:br-est-5 roof:br-est-5 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+br,10,2110,3030,month,13,2024,E,base,clad:br-est-10 roof:br-est-10 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+in,0,21200,64700,month,12,2026,E,base,clad:in-est-0 roof:in-est-0 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+in,2-3,23500,76400,month,12,2026,E,base,clad:in-est-2-3 roof:in-est-2-3 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+in,5,25800,87900,month,12,2026,E,base,clad:in-est-5 roof:in-est-5 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+in,10,27700,94500,month,12,2026,E,base,clad:in-est-10 roof:in-est-10 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+id,0,3690000,9230000,month,12,2026,E,base,clad:id-est-0 roof:id-est-0 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+id,2-3,3930000,10100000,month,12,2026,E,base,clad:id-est-2-3 roof:id-est-2-3 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+id,5,4170000,10900000,month,12,2026,E,base,clad:id-est-5 roof:id-est-5 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+id,10,4480000,11800000,month,12,2026,E,base,clad:id-est-10 roof:id-est-10 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+sa,0,1980,3700,month,12,2025,E,base,clad:sa-est-0 roof:sa-est-0 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+sa,2-3,2010,3940,month,12,2025,E,base,clad:sa-est-2-3 roof:sa-est-2-3 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+sa,5,2040,4180,month,12,2025,E,base,clad:sa-est-5 roof:sa-est-5 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+sa,10,2190,4490,month,12,2025,E,base,clad:sa-est-10 roof:sa-est-10 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+us,0,2920,5470,month,12,2026,E,base,clad:us-est-0 roof:us-wi-start clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+us,2-3,2970,5830,month,12,2026,E,base,clad:us-est-2-3 roof:us-est-2-3 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+us,5,3020,6180,month,12,2026,E,base,clad:us-est-5 roof:us-wi-5y clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+us,10,3240,6640,month,12,2026,E,base,clad:us-est-10 roof:us-est-10 clad:all-ratio,,the roofer's pay in the same country times the ratio 1 (sheeters and cladders are coded with roofers)
+uk,0,28240,28240,year,,2025,E,base,clad:uk-est-ashe clad:uk-ashe clad:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 22"
+uk,2-3,28240,28240,year,,2025,E,base,clad:uk-est-ashe clad:uk-ashe clad:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 24.5"
+uk,5,28900,28900,year,,2025,E,base,clad:uk-est-ashe clad:uk-ashe clad:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 27"
+uk,10,32240,32240,year,,2025,E,base,clad:uk-est-ashe clad:uk-ashe clad:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 32"

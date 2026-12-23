@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic bakp:fr-843,"Legal minimum wage at entry, December 2026, which has overtaken the first step of the craft bakery agreement.",
+fr,2-3,26000,27999,year,,2023,E,base,past:fr-est past:fr-insee,,"BTS 2023 PCS 636C, ages 23-26"
+fr,5,28000,29999,year,,2023,E,base,past:fr-est past:fr-insee,,"BTS 2023 PCS 636C, ages 27-30"
+fr,10,28000,29999,year,,2023,E,base,past:fr-est past:fr-insee,,"BTS 2023 PCS 636C, ages 31-34"
+nl,0,17.35,17.35,hour,1976,2026,A,base,bakp:nl-uur bakp:nl-jobs,"Craft bakeries' agreement, July 2026, 38 hours a week: baker I (scale 3), then II and III (scales 4 and 5), without the holiday allowance and the night supplement.",
+nl,2-3,18.56,18.56,hour,1976,2026,E,base,past:nl-est bakp:nl-uur bakp:nl-jobs,,"baker II, scale 4, step 3"
+nl,5,19.77,19.77,hour,1976,2026,E,base,past:nl-est bakp:nl-uur bakp:nl-jobs,,"baker II, scale 4, step 6"
+nl,10,22.34,22.34,hour,1976,2026,E,base,past:nl-est bakp:nl-uur bakp:nl-jobs,,"baker III, end of scale 5"
+es,0,18848.10,18848.10,year,,2026,A,base,bakp:es-val bakp:es-groups,"Bakery agreement of the Comunitat Valenciana, 2026 (15 payments): group 4 at entry, then group 3.",
+es,2-3,20574.90,20574.90,year,,2026,E,base,baker:es-est bakp:es-val bakp:es-groups,,"group 3 of the agreement, autonomous work"
+es,5,20574.90,20574.90,year,,2026,E,base,baker:es-est bakp:es-val bakp:es-groups,,"group 3 of the agreement, autonomous work"
+es,10,20574.90,20574.90,year,,2026,E,base,baker:es-est bakp:es-val bakp:es-groups,,"group 3 of the agreement, autonomous work"
+pt,0,920.00,920.00,month,14,2026,S,base,minw:pt-rmmg bakp:pt-acip,"National minimum wage of 2026, above the bakers' rows (855 to 906) of the last agreement table found, that of 2024.",
+pt,2-3,920.00,920.00,month,14,2026,S,base,minw:pt-rmmg bakp:pt-acip,,
+pt,5,920.00,920.00,month,14,2026,S,base,minw:pt-rmmg bakp:pt-acip,,
+pt,10,920.00,920.00,month,14,2026,S,base,minw:pt-rmmg bakp:pt-acip,,
+br,0,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,"Collective-meals agreement of the State of Rio de Janeiro: baker, no seniority steps.",
+br,2-3,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+br,5,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+br,10,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+in,0,18000,18000,month,12,2025,S,base,hosp:in-rb-bakery indpay:in-l1,"Baker's mate of the President's House (Rashtrapati Bhavan), the first bakery grade: pay level 1, cells 1/4/6/11, basic pay before allowances and without promotion.",
+in,2-3,19700,19700,month,12,2025,S,base,hosp:in-rb-bakery indpay:in-l1,,
+in,5,20900,20900,month,12,2025,S,base,hosp:in-rb-bakery indpay:in-l1,,
+in,10,24200,24200,month,12,2025,S,base,hosp:in-rb-bakery indpay:in-l1,,
+id,0,6300000,6300000,month,12,2026,E,base,past:id-est minw:id-ump hosp:br-ratio,"Around Jakarta's minimum wage of 2026.",the Jakarta minimum times the Brazilian ratio of a baker's floor to an auxiliary's
+id,2-3,6740000,6740000,month,12,2026,E,base,past:id-est minw:id-ump hosp:br-ratio bakp:nl-uur,,the entry estimate raised by the Dutch growth of the baker
+id,5,7180000,7180000,month,12,2026,E,base,past:id-est minw:id-ump hosp:br-ratio bakp:nl-uur,,same method
+id,10,8110000,8110000,month,12,2026,E,base,past:id-est minw:id-ump hosp:br-ratio bakp:nl-uur,,same method
+sa,0,3560,3560,month,12,2025,E,base,past:sa-est hosp:sa-cells hosp:sa-jobs,"Scale of Saudi craft workers in government bodies, in which cooks are classed.",the cooks' class B taken for a baker
+sa,2-3,4055,4055,month,12,2025,E,base,past:sa-est hosp:sa-cells hosp:sa-jobs,,same method
+sa,5,4385,4385,month,12,2025,E,base,past:sa-est hosp:sa-cells hosp:sa-jobs,,same method
+sa,10,5510,5510,month,12,2025,E,base,past:sa-est cook:sa-est hosp:sa-jobs,,class C reached after six years of experience
+us,0,28120,28120,year,,2025,E,base,past:us-est past:us-pay hosp:us-years,"National wages of bakers, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,32690,32690,year,,2025,E,base,past:us-est past:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,37160,37160,year,,2025,E,base,past:us-est past:us-pay hosp:us-years,,the median annual wage
+us,10,39930,39930,year,,2025,E,base,past:us-est past:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage at entry, then the full-time median of bakers in ASHE 2025.",
+uk,2-3,26690,26690,year,,2025,E,base,baker:uk-est hosp:uk-trade,,halfway between entry and 5 years
+uk,5,28600,28600,year,,2025,E,base,baker:uk-est baker:uk-ashe hosp:uk-trade,,ASHE 2025 median of bakers times the age profile of the food trades at 22-29
+uk,10,30380,30380,year,,2025,E,base,baker:uk-est baker:uk-ashe hosp:uk-trade,,the same at 30-39

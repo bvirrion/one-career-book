@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,cplan:fr-est-bts cplan:fr-bts,,"BTS 2023 PCS 472C, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,cplan:fr-est-bts cplan:fr-bts,,"BTS 2023 PCS 472C, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,cplan:fr-est-bts cplan:fr-bts,,"BTS 2023 PCS 472C, ages 23-26"
+fr,10,35000,39999,year,,2023,E,base,cplan:fr-est-bts cplan:fr-bts,,"BTS 2023 PCS 472C, ages 27-30"
+nl,0,19.19,19.19,hour,2080,2026,A,base,stctec:nl-uta-3 cplan:nl-ladder cplan:nl-place cplan:nl-est,"Cao Bouw & Infra staff table 4.9 from 1 January 2026, ladder 3 work preparation, levels 3 then 4 assumed; 40-hour week.",level 3 minimum (assumed)
+nl,2-3,19.96,19.96,hour,2080,2026,A,base,stctec:nl-uta-3 stctec:nl-uta-grow cplan:nl-place cplan:nl-est,,level 3 at 104 % (assumed)
+nl,5,21.70,21.70,hour,2080,2026,A,base,stctec:nl-uta-4 cplan:nl-place cplan:nl-est,,level 4 minimum (assumed)
+nl,10,25.17,25.17,hour,2080,2026,A,base,stctec:nl-uta-4 stctec:nl-uta-grow cplan:nl-place cplan:nl-est,,level 4 at 116 % (assumed)
+es,0,15420,15420,year,,2022,E,base,cplan:es-est-ees cplan:es-ees cplan:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 20"
+es,2-3,15990,15990,year,,2022,E,base,cplan:es-est-ees cplan:es-ees cplan:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 22.5"
+es,5,18830,18830,year,,2022,E,base,cplan:es-est-ees cplan:es-ees cplan:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 25"
+es,10,24520,24520,year,,2022,E,base,cplan:es-est-ees cplan:es-ees cplan:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 30"
+pt,0,980.00,980.00,month,14,2026,A,base,qsurv:pt-cct cplan:pt-place,"Madeira construction agreement 2026 minimum (regional): trainee at entry, planner after, placing assumed; 14 payments.",Tirocinante (assumed)
+pt,2-3,1320.38,1320.38,month,14,2026,A,base,qsurv:pt-cct cplan:pt-place,,Planificador
+pt,5,1320.38,1320.38,month,14,2026,A,base,qsurv:pt-cct cplan:pt-place,,Planificador
+pt,10,1320.38,1320.38,month,14,2026,A,base,qsurv:pt-cct cplan:pt-place,,"Planificador (minimum, no seniority step)"
+br,0,2200,3050,month,13,2024,E,base,cplan:br-est-0 bsurv:br-est-0 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+br,2-3,2410,3410,month,13,2024,E,base,cplan:br-est-2-3 bsurv:br-est-2-3 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+br,5,2610,3760,month,13,2024,E,base,cplan:br-est-5 bsurv:br-est-5 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+br,10,2810,4040,month,13,2024,E,base,cplan:br-est-10 bsurv:br-est-10 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+in,0,21200,49600,month,12,2026,E,base,cplan:in-est-0 bsurv:in-est-0 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+in,2-3,26700,66200,month,12,2026,E,base,cplan:in-est-2-3 bsurv:in-est-2-3 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+in,5,32000,82400,month,12,2026,E,base,cplan:in-est-5 bsurv:in-est-5 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+in,10,34500,88500,month,12,2026,E,base,cplan:in-est-10 bsurv:in-est-10 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+id,0,4370000,10000000,month,12,2026,E,base,cplan:id-est-0 bsurv:id-est-0 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+id,2-3,4930000,12700000,month,12,2026,E,base,cplan:id-est-2-3 bsurv:id-est-2-3 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+id,5,5470000,15300000,month,12,2026,E,base,cplan:id-est-5 bsurv:id-est-5 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+id,10,5880000,16300000,month,12,2026,E,base,cplan:id-est-10 bsurv:id-est-10 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+sa,0,3130,3130,month,12,2025,E,base,cplan:sa-est-0 bsurv:sa-est-0 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+sa,2-3,4040,4040,month,12,2025,E,base,cplan:sa-est-2-3 bsurv:sa-est-2-3 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+sa,5,4950,4950,month,12,2025,E,base,cplan:sa-est-5 bsurv:sa-est-5 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+sa,10,5330,5330,month,12,2025,E,base,cplan:sa-est-10 bsurv:sa-est-10 cplan:all-ratio,,the building surveyor's pay in the same country times the British ratio of quality control and planning engineers' median to building and civil engineering technicians'
+us,0,61580,61580,year,,2025,E,base,cplan:us-est cplan:us-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,82180,82180,year,,2025,E,base,cplan:us-est cplan:us-p10 cplan:us-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,102320,102320,year,,2025,E,base,cplan:us-est cplan:us-pay,,the median annual wage
+us,10,109940,109940,year,,2025,E,base,cplan:us-est cplan:us-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,33340,33340,year,,2025,E,base,cplan:uk-est-ashe cplan:uk-ashe cplan:uk-ashe-age,,"ASHE 2025 SOC 2481 median x group 24 age profile, age 22"
+uk,2-3,33340,33340,year,,2025,E,base,cplan:uk-est-ashe cplan:uk-ashe cplan:uk-ashe-age,,"ASHE 2025 SOC 2481 median x group 24 age profile, age 24.5"
+uk,5,34610,34610,year,,2025,E,base,cplan:uk-est-ashe cplan:uk-ashe cplan:uk-ashe-age,,"ASHE 2025 SOC 2481 median x group 24 age profile, age 27"
+uk,10,40930,40930,year,,2025,E,base,cplan:uk-est-ashe cplan:uk-ashe cplan:uk-ashe-age,,"ASHE 2025 SOC 2481 median x group 24 age profile, age 32"

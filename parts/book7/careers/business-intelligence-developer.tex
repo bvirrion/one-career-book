@@ -1,0 +1,225 @@
+% Profile: business intelligence developer (Book 7, 2026-12-12). Facts: sources/ledger/business-intelligence-developer.md
+% (prefix bidev); context rows from data-analyst.md (danal), data-engineer.md (deng) and software-developer.md (dev).
+% Codes (not printed): ISCO-08 2521 Database designers and administrators (no separate code); O*NET-SOC 15-1243.01 Data
+% Warehousing Specialists and 15-2051.01 Business Intelligence Analysts; UK SOC 2020 2134 (no separate code); ROME M1805.
+\chapter{Business intelligence developer}\label{ch:business-intelligence-developer}
+\omimg{book7/ai/business-intelligence-developer-dashboard.jpg}{0.72\linewidth}{A business intelligence developer going
+over a dashboard with a colleague: behind each chart lies a model of the company's data that the developer built.}
+
+\begin{ataglance}
+\glance{The job}{Builds the systems that turn an organisation's data into reports: the data warehouse, the loads that fill
+it from the other systems, the data models, and the dashboards and reports that managers read.}% ledger: bidev:us-dws-tasks, danal:us-tasks
+\glance{Route in}{A degree in computing, information systems, mathematics or a related field, usually a bachelor's or a
+master's; some come from data analysis, and tool certificates help.}% ledger: bidev:us-dws-edu, danal:us-edu, bidev:all-pl300
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{3284}--\usd{5258} (Indonesia, estimate) to \usd{65835}--\usd{79002}
+(United Kingdom, London); after 10 years from \usd{12307}--\usd{23887} (Indonesia, estimate) to \usd{168396} (United
+States). Cells marked E are estimates.}% ledger: bidev:id-est-0, bidev:uk-g-3, bidev:id-est-10, bidev:us-g-10
+\glance{Hours}{Full time, usually about 40 hours a week in office hours; longer around month ends and
+deadlines.}% ledger: bidev:us-dws-edu, danal:us-hours, danal:uk-hours
+\glance{Status}{Employees in nearly every sector, in the organisation's own IT or data team or in IT service and
+consulting firms.}% ledger: danal:uk-emp, bidev:in-g-5
+\end{ataglance}
+
+\section{The job}
+An organisation's data are spread over many systems: sales, accounting, stock, customers, staff. Each answers its own
+questions, but a manager who asks how sales changed by region and product over five years needs the data brought
+together, cleaned and arranged for such questions. The business intelligence developer, or BI developer, builds that.
+The US description of data warehousing specialists lists the core of the work: develop the process models of the
+warehouse (sourcing, loading, transformation, extraction); map the data between the source systems, the warehouse and
+the smaller data marts; write the extraction procedures from systems such as billing or claims; design and build the
+warehouse's database structures; verify the accuracy and quality of the data; and set the standards of names and
+structure.% ledger: bidev:us-dws-tasks
+
+\paragraph{From warehouse to dashboard.} On top of the warehouse sit the reports: the description of business
+intelligence analysts in the same US database lists standard or custom reports for managers, and the upkeep of the
+reporting tools, databases and dashboards. The BI developer builds the models that those reports read, often a
+``semantic model'' of measures and dimensions, writes the queries, and builds the dashboards; the data analyst then
+uses them to answer questions, and the data engineer, in larger teams, runs the pipelines that bring in the raw
+data.% ledger: danal:us-tasks, bidev:us-dws-tasks, danal:uk-prog
+
+\paragraph{The tools.} The US database names the technologies most asked for in the work: reporting and dashboard tools
+such as Microsoft Power BI, Tableau and SQL Server Reporting Services; statistics packages such as SAS and SPSS; and % ledger: bidev:us-dws-tech
+the database languages, Oracle PL/SQL among them. A London recruiter's guide lists the job under several titles: BI % ledger: bidev:us-dws-tech
+developer, Power BI developer, data warehouse developer.% ledger: bidev:us-dws-tech, bidev:uk-g-other
+
+\paragraph{How many.} No country counts BI developers apart. The US counts data warehousing specialists with the
+database architects, 69,500 jobs in 2025, with growth much faster than average to 2035 and 3,900 openings a year; the
+business intelligence analysts are counted with the data scientists, 275,600 jobs.% ledger: bidev:us-dws-pay, danal:us-parent
+
+\input{parts/book7/people/business-intelligence-developer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The day often starts with the state of the data: whether the loads into the warehouse ran, whether the figures match
+their sources, whether a report broke because a source system changed. Troubleshooting and checking data quality are
+named tasks of the job. Then comes the longer work: a new data source to bring into the warehouse, a model to extend
+for a new question, a dashboard to build with the department that asked for it, a slow query to speed up. Much of it
+is done alone at a screen, but the requests come from people: in the US database of business intelligence analysts,
+81\,\% say working in a team is very or extremely important, and 41\,\% speak in public, presenting results, at least
+once a month.% ledger: bidev:us-dws-tasks, danal:us-wc-team, danal:us-wc-speak
+
+\paragraph{The week.} In the US database, 52\,\% of data warehousing specialists and 67\,\% of business intelligence
+analysts report a typical week of 40 hours; the English careers service gives data analysts 37 to 40 hours, often
+office hours, with longer days near deadlines and reporting cycles, such as the closing of the month or the year.
+Where the employer applies the French IT sector agreement, the standard week is 35 hours; the Spanish IT agreement caps
+the year at 1,800 hours. The law caps the week elsewhere: 48 hours on average in the United Kingdom unless the worker
+opts out; 44 hours in Brazil, cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48
+in Saudi Arabia.% ledger: bidev:us-dws-edu, danal:us-hours, danal:uk-hours, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Employed or self-employed.} Most BI developers are employees, in the data team of a company or public body or
+in an IT service or consulting firm that builds reporting systems for clients; the Indian recruiter's guide, for
+example, lists the job in banks, consulting firms and the capability centres of multinationals. Freelancers exist, but
+no source counts them.% ledger: danal:uk-emp, bidev:in-g-5
+
+\paragraph{Remote work.} The work is done at a screen and much of it can be done from home: 63.0\,\% of the US computer
+and mathematical occupations teleworked at least part of their hours in November 2026; the English careers service
+describes data analysts' work as office, remote or hybrid.% ledger: dev:us-telework, danal:uk-env
+
+\section{Routes in}
+No country licenses the job. In the US database, 78\,\% of respondents ask new data warehousing specialists for a
+bachelor's degree, and for business intelligence analysts 68\,\% ask for a bachelor's and 23\,\% for a master's. The
+degrees are those of the developer and the analyst: computing, information systems, mathematics or statistics. India has
+a national qualification for business intelligence analysts, at level 5 of its framework, of 480 hours. England's level 4
+data analyst apprenticeship (24 months) is one route in by work. Many come from data analysis or from database work and
+learn the warehouse on the job. Tool certificates are common: Microsoft's Power BI data analyst certificate, for % ledger: bidev:all-pl300
+example, is a 100-minute proctored exam on preparing, modelling, visualising and securing data, renewed every 12 months
+by a free online test.% ledger: dev:all-licence, bidev:us-dws-edu, danal:us-edu, danal:in-qp-bi, danal:uk-st0118, bidev:all-pl300
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing or data & 7 & 5 & none \\% ledger: quant:fr-ing, quant:fr-master
+Netherlands & HBO bachelor in ICT; WO bachelor and master & 6; 7 & 4; 3+1 & none \\% ledger: dev:nl-hbo, quant:nl-bachelor, quant:nl-master
+Spain & \loc{grado} in computer engineering or data science & 6 & 4 & none \\% ledger: dev:es-grado, stcomp:es-nc-data
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science or information systems & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech, BCA or B.Sc.; BI analyst qualification & 6; 4 & 3--4; -- & none \\% ledger: dev:in-ug, danal:in-qp-bi
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's degree; some a master's & 6; 7 & 4; 6 & none \\% ledger: bidev:us-dws-edu, danal:us-edu, dev:us-bach-years
+United Kingdom & degree; level 4 data analyst apprenticeship & 6; 5 & 3; 2 & none \\% ledger: dev:uk-degree-years, danal:uk-st0118
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (3.9,1.0) {Degree in computing,\\information systems\\or mathematics};
+\node[box] (app) at (3.9,-1.0) {Apprenticeship or\\national qualification\\(UK, India)};
+\node[box] (an) at (7.8,-1.0) {Data analyst or\\database post};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (bi) at (11.7,0) {BI developer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (app.west);
+\draw[->] (deg.east) -- (bi.west); \draw[->] (app.east) -- (an.west); \draw[->] (an.east) -- (bi.west);
+\draw[->] (deg.east) -| (an.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree, often straight into a junior BI post, or a few years of data analysis
+or database work first.}
+\end{omfigure}% ledger: bidev:us-dws-edu, danal:in-qp-bi, danal:uk-st0118, bidev:us-g-rel
+
+\paragraph{Moving between countries.} With no licence, the employer judges the skills: SQL, data models, the reporting
+tools, which are the same everywhere. Tool certificates are taken online in many languages, Microsoft's in ten. % ledger: bidev:all-pl300
+Reports are written in the language of the business, which is often the local one.% ledger: dev:all-licence, bidev:all-pl300
+
+\section{How selective it is, and where to study}
+The degrees are those of the developer and the analyst, from open universities and short programmes to very selective
+schools; the table gives the computing degrees, with their schools and admission figures country by country (those in
+mathematics and statistics are in the data analyst's chapter, \cref{ch:data-analyst}).
+
+\input{parts/book7/schools/computing}
+
+\paragraph{What is particular.} India's national qualification for business intelligence analysts asks for an undergraduate diploma, or a three-year diploma after class 10 with 1.5 years of relevant experience, and takes 480 hours, of which 90 on the job. In
+England, the Government Statistical Service runs its own level 4 data analyst apprenticeship, for which GCSE English and
+mathematics at grade C or above are asked. Employers recruit juniors on SQL and on a reporting tool; a junior BI
+developer in the United States averages \usd{69817}.% ledger: danal:in-qp-bi, danal:uk-gss-appr, bidev:us-g-rel
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} No country publishes the pay of BI developers apart. In France, the
+employer-run survey of managers (APEC) gives a median of \eur{50000} for its ``business intelligence'' family in 2025,
+\eur{45000} under 35 and \eur{60000} over 45. In Brazil the official hiring records give business intelligence analysts
+an average of \brl{5798} a month. In the United States the median of database architects, the group of data
+warehousing specialists, was \usd{139500} in 2025.% ledger: danal:fr-apec-bi, danal:fr-apec-bi-age, danal:br-caged, bidev:us-dws-pay
+
+\begin{measure}[What the pay figures measure]
+\textbf{G}, salary guides: recruiters in France (Paris region), the United Kingdom (London, permanent posts; 0--3 years
+for entry and 2--3 years) and India (banks, consulting firms and capability centres, 3--6 and 6--10 years), and a
+salary-data firm's averages by years in the United States. \textbf{R}, self-reported: a survey of IT professionals in
+Portugal, for business applications (BI, CRM, ERP) as a group. \textbf{O}: Brazil's official hiring records for BI
+analysts, a proxy, taken as 5 years. \textbf{E}, estimates: in Brazil and India, from those points along the US growth of
+the BI developer; in the Netherlands, Spain, Indonesia and Saudi Arabia, the developer's pay
+(\cref{ch:software-developer}) times the French guide's BI developer/developer ratio at the same band (0.90 to 0.94).
+All figures are gross base pay.% ledger: bidev:fr-g-0, bidev:uk-g-3, bidev:in-g-5, bidev:us-g-0, bidev:pt-r-0, danal:br-caged, bidev:br-est-0, bidev:in-est-0, bidev:nl-est-0
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/business-intelligence-developer_pay.tex}
+\end{dated}
+
+\paychart{business-intelligence-developer}{Gross pay of BI developers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} The scope of the work: from reports on one system to the design of the whole warehouse
+and its models. In the US salary-data firm's figures a junior BI developer averages \usd{69817}, a lead developer
+\usd{120650}. The tools count too: in the London guide a Power BI developer with 5 years or more earns
+\gbp{85000}--\gbp{100000} and a data warehouse developer \gbp{85000}--\gbp{105000}, against \gbp{70000}--\gbp{95000} for
+the general title. In India, the guide pays business intelligence and analytics in product, internet and fintech firms
+more than in banks and consulting firms (30--50 against 20--35 lakh rupees at 3--6 years).% ledger: bidev:us-g-rel, bidev:uk-g-other, bidev:uk-g-10, danal:in-bi
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Screen work.} The work is done seated at a screen, indoors; in the US database of business intelligence
+analysts nobody reports exposure to hazardous conditions.% ledger: danal:us-wc-sit, danal:us-wc-indoors, danal:us-wc-hazard
+\item \textbf{Exactness.} A wrong figure in a report can travel to the top of the organisation; the US database counts being exact or accurate among the demands of the work, and troubleshooting the warehouse is part of it.% ledger: danal:us-wc-exact, bidev:us-dws-tasks
+\item \textbf{Deadlines.} Month ends, year ends and reporting cycles bring longer days.% ledger: danal:uk-hours
+\item \textbf{Requests.} Many people ask for reports, and the developer must set priorities among them; conflict
+situations arise at least monthly for 45\,\% of BI analysts in the US database.% ledger: danal:us-wc-conflict, danal:us-wc-priorities
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Lead developer and BI manager.} The BI developer becomes the lead of a team, then the manager of business
+intelligence. In the US salary-data firm's figures, a lead BI developer averages \usd{120650}, a BI manager
+\usd{139086}, a BI director \usd{214169} and a vice-president of business intelligence \usd{258447}; in the London guide a
+BI manager earns \gbp{80000}--\gbp{90000} with up to 3 years in the post and \gbp{100000}--\gbp{120000} after
+5.% ledger: bidev:us-g-rel, bidev:uk-g-other
+
+\paragraph{BI project manager.} In France the guide lists the BI or big data project manager, at \eur{60000}--\eur{75000}
+after 5--10 years and over \eur{75000} later.% ledger: bidev:fr-g-next
+
+\paragraph{Data architect and data engineer.} Those who prefer the design of the data move to the data architect's post (\cref{ch:data-architect}): \eur{90000}--\eur{120000} after 5--10 years in the French guide, \gbp{100000}--\gbp{140000} after 5 years in the
+London guide. Those who prefer the pipelines move to data engineering (\cref{ch:data-engineer}).% ledger: bidev:fr-g-next, bidev:uk-g-other
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {BI developer};
+\node[role] (lead) at (4.2,0) {Lead BI developer};
+\node[role] (mgr) at (8.4,0) {BI manager};
+\node[role] (dir) at (12.6,0) {BI director};
+\node[side] (pm) at (2.6,-2.4) {BI project\\manager};
+\node[side] (arch) at (6.2,-2.4) {Data architect};
+\node[side] (eng) at (9.8,-2.4) {Data engineer};
+\draw[->, omCard, thick] (t) -- (lead);
+\draw[->, omCard, thick] (lead) -- (mgr);
+\draw[->, omCard, thick] (mgr) -- (dir);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (9.8,-1.3);
+\foreach \n/\x in {pm/2.6,arch/6.2,eng/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up in a business intelligence team; dashed: moves to
+project management, data architecture or data engineering.}
+\end{omfigure}% ledger: bidev:us-g-rel, bidev:fr-g-next, bidev:uk-g-other
+
+\section{Related careers}
+Next to the BI developer in this book are the data analyst (\cref{ch:data-analyst}), who uses the reports, the data
+engineer (\cref{ch:data-engineer}), who builds the pipelines, the database administrator
+(\cref{ch:database-administrator}), who runs the databases underneath, and the data architect (\cref{ch:data-architect}), who designs the whole;
+the ERP consultant (\cref{ch:erp-consultant}) works on the systems from which much of the data
+comes.% ledger: danal:uk-prog, bidev:us-dws-tasks
+
+\label{ch:business-intelligence-developer:end}

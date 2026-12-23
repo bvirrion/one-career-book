@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,minw:fr-smic,Legal minimum at the start; 35 hours a week.,
+fr,2-3,13.19,14.29,hour,1820,2026,E,base,mktg:fr-est-2-3 farmp:fr-insee,,most frequent pay band of vegetable growers
+fr,5,13.19,14.29,hour,1820,2026,E,base,mktg:fr-est-5 farmp:fr-insee,,most frequent pay band of vegetable growers
+fr,10,13.99,14.79,hour,1820,2026,E,base,mktg:fr-est-10 farmp:fr-pay farmp:fr-steps,,steps 6 and 7 of the farm agreement assumed
+nl,0,16.74,16.74,hour,1976,2026,A,base,farmp:nl-gt farmp:nl-gtf,"Agreement for greenhouses, independent grower's hand, one step a year; 38 hours a week, holiday allowance left out.",
+nl,2-3,18.0,18.64,hour,1976,2026,A,base,farmp:nl-gt farmp:nl-gtf,,
+nl,5,20.0,20.0,hour,1976,2026,A,base,farmp:nl-gt farmp:nl-gtf,,
+nl,10,21.46,21.46,hour,1976,2026,A,base,farmp:nl-gt farmp:nl-gtf,,
+es,0,17094,17094,year,,2026,S,base,farmp:es-cr minw:es-smi,"Farm agreement of the province of Ciudad Real, greenhouse worker, raised to the legal minimum.",
+es,2-3,17094,17094,year,,2026,S,base,farmp:es-cr minw:es-smi,,
+es,5,17494.24,17494.24,year,,2026,E,base,mktg:es-est-5 farmp:es-crc,,supplement for years of service counted on top
+es,10,18294.72,18294.72,year,,2026,E,base,mktg:es-est-10 farmp:es-crc,,supplement for years of service counted on top
+pt,0,930,930,month,14,2026,A,base,farmp:pt-rib,"Agreement of the farmers of Ribatejo, qualified operator; 14 payments, meal allowance left out.",
+pt,2-3,930,930,month,14,2026,A,base,farmp:pt-rib,,
+pt,5,940,940,month,14,2026,E,base,mktg:pt-est-5 farmp:pt-rib,,specialised operator assumed
+pt,10,940,940,month,14,2026,E,base,mktg:pt-est-10 farmp:pt-rib,,specialised operator assumed
+br,0,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,Regional minimum of the state of Paraná for farm workers.,
+br,2-3,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,,
+br,5,2443,2443,month,13,2026,E,base,mktg:br-est-5 farmp:br-cna,,mean of the self-employed in agribusiness
+br,10,2443,2972,month,13,2026,E,base,mktg:br-est-10 farmp:br-cna,,from the mean of the self-employed to that of employees
+in,0,12896,15262,month,12,2026,E,base,mktg:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",semi-skilled class assumed
+in,2-3,13988,16562,month,12,2026,E,base,mktg:in-est-2-3 farmp:in-month minw:in-agri,,skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,mktg:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,13988,16562,month,12,2026,E,base,mktg:in-est-10 farmp:in-month minw:in-agri,,skilled class assumed
+id,0,2592154.06,2592154.06,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the district of Karanganyar in Central Java, first year of work.",
+id,2-3,2673807,2673807,month,12,2026,E,base,mktg:id-est-2-3 mktg:id-kar,,minimum of the district times the seniority of the civil service
+id,5,2758052,2758052,month,12,2026,E,base,mktg:id-est-5 mktg:id-kar,,minimum of the district times the seniority of the civil service
+id,10,3026858,3026858,month,12,2026,E,base,mktg:id-est-10 mktg:id-kar,,minimum of the district times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,"Pay table of government wage earners, farm worker with a school certificate, who moves up to class C after two years; for Saudi nationals only.",
+sa,2-3,4280,4280,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,,
+sa,5,4895,4895,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,,
+sa,10,5920,5920,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,,
+us,0,34320,34320,year,,2025,E,base,mktg:us-est-0 farmp:us-crop,"National wages of crop, nursery and greenhouse workers.",25th percentile
+us,2-3,35660,35660,year,,2025,E,base,mktg:us-est-2-3 farmp:us-crop,,median
+us,5,38840,38840,year,,2025,E,base,mktg:us-est-5 farmp:us-crop,,75th percentile
+us,10,45690,45690,year,,2025,E,base,mktg:us-est-10 farmp:us-crop,,90th percentile
+uk,0,13.48,13.48,hour,2028,2026,E,base,mktg:uk-est-0 farmp:uk-wal mktg:uk-calc,"Legal farm wages of Wales, 39 hours a week.",grade C assumed
+uk,2-3,13.48,14.79,hour,2028,2026,E,base,mktg:uk-est-2-3 farmp:uk-wal mktg:uk-calc,,grade C to D assumed
+uk,5,14.79,14.79,hour,2028,2026,E,base,mktg:uk-est-5 farmp:uk-wal mktg:uk-calc,,grade D assumed
+uk,10,16.23,16.23,hour,2028,2026,E,base,mktg:uk-est-10 farmp:uk-wal mktg:uk-calc,,"grade E, manager, assumed"

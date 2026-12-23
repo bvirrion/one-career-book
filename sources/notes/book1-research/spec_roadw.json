@@ -1,0 +1,12 @@
+{"slug": "road-construction-worker", "p": "roadw", "uk": {"soc": "8152", "title": "Road construction operatives", "grp": "81"}, "es": {"sub": "96"}, "fr": {"pcs": "621E"},
+ "us": {"p10": 39790, "p50": 53340, "ids": ["roadw:us-p10", "roadw:us-pay"], "src": "ONET-PAVE"},
+ "proxy": {"slug": "groundworker", "name": "groundworker", "ratio": 1.0270, "ratio_id": "roadw:all-ratio", "src": "BOOK1-GRNDW", "how": "British ratio of road construction operatives' to groundworkers' median pay", "ccs": ["br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","18.95","18.95","hour","2080","2026","A","base","ststfi:nl-bi-a clab:nl-func roadw:nl-est ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: road-building helper (group A), asphalt finisher (group B, three years of experience asked), screed operator (\\\\loc{balkman}, group D, placed at ten years by assumption), times 2,080 hours (40 a week); one wage per group; 8 % holiday allowance on top.","group A"],
+        ["2-3","18.95","18.95","hour","2080","2026","A","base","ststfi:nl-bi-a roadw:nl-func roadw:nl-est","","group A (three years needed for B)"],
+        ["5","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b roadw:nl-func roadw:nl-est","","Asfaltafwerker, group B"],
+        ["10","22.68","22.68","hour","2080","2026","A","base","ststfi:nl-bi-d roadw:nl-func roadw:nl-est","","Balkman, group D, assumed"]],
+ "pt": [["0","980","980","month","14","2026","A","base","roadw:pt-cct elec:pt-14","Madeira construction agreement (regional), 2026: the bitumen spreader's learner, then the bitumen spreader (\\\\loc{espalhador de betuminosos}), placed on the points by assumption; month times 14.","learner"],
+        ["2-3","996.35","996.35","month","14","2026","A","base","roadw:pt-cct elec:pt-14","","bitumen spreader, placing assumed"],
+        ["5","996.35","996.35","month","14","2026","A","base","roadw:pt-cct elec:pt-14","","bitumen spreader"],
+        ["10","996.35","996.35","month","14","2026","A","base","roadw:pt-cct elec:pt-14","","bitumen spreader"]]}}

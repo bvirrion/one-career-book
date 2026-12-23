@@ -1,0 +1,113 @@
+@title Tyre technician
+@note Codes (not printed): ISCO-08 8219/7231; UK SOC 2020 8145; US SOC 49-3093; ROME I1604; CBO 9921-15.
+@note Scope: tyres and wheels of cars, lorries, farm and building machines, in shops and at the roadside. The rest of the car is the car mechanic's; making tyres is factory work.
+@note Pay: FR A car trade 2026; NL A tyre trade 2026; ES A Navarra workshops 2025; PT A Madeira 2026; BR S+E São Miguel do Araguaia; IN S+E Puducherry workshops; ID S/E Tangerang; SA S class B; US E 49-3093; UK E minimum wage and ASHE 8145.
+@img 0.76 | A lorry tyre is filled from a distance, inside a steel cage.
+@g The job | Changes, repairs, balances and checks the tyres and wheels of vehicles. | tyret:us-tasks, tyret:nl-tasks
+@g Route in | Training at work, a short course, or an apprenticeship of up to three years. | tyret:uk-route, tyret:br-tyre, veh:in-py
+@g Licence | None for the trade. | tyret:uk-route, tyret:fr-vi
+@g Pay | PAYLINE | auto
+@g Hours | 42 to 44 a week in Britain, on shifts with evenings, weekends and holidays. | tyret:uk-hours
+@g Status | Employee of a tyre shop, a fast-fit centre, a garage or a fleet. | tyret:uk-tasks, tyret:nl-heavy, veh:pt-ant
+@sec The job
+T Four patches of rubber are all that connects a car with the road. The tyre technician looks after them, on cars and lorries, tractors and diggers. The steps are nearly always the same: | tyret:us-tasks, tyret:uk-big
+* raising the vehicle, taking off the wheel; | tyret:us-tasks
+* parting tyre and rim on a machine; | tyret:us-tasks
+* looking for the hole, then plugging or patching it; | tyret:us-tasks
+* mounting the tyre, with a new valve; | tyret:us-tasks
+* filling it to the right pressure; | tyret:us-tasks, tyret:fr-vi
+* balancing the wheel, tightening it, checking the rest. | tyret:us-tasks, tyret:nl-tasks
+
+P Where is the leak? | If the eye does not find the hole, water does. The tyre goes into a bath, and a row of bubbles points to the spot. | tyret:us-tasks
+P Weights of a few grams. | A machine spins the wheel and shows where it is too light. The technician hammers a small counterweight onto the rim. | tyret:us-tasks
+P Aligning the wheels. | Tyres that wear on one side tell of wheels that do not run straight. Setting them right belongs to the job of the more experienced fitters in the Dutch trade. | tyret:nl-tasks, tyret:nl-grp
+P Rubber with a radio. | Many wheels now carry a sensor for the pressure. It has to be replaced, programmed and introduced to the car. French lorry tyres may have a chip as well, so that a fleet can follow them from a desk. | tyret:nl-tasks, tyret:fr-vi
+P Lorries, tractors, diggers. | This is a branch of its own. The tyres are regrooved when the profile gets low, moved from axle to axle, and sorted at the end: use again, retread or recycle. | tyret:fr-vi, tyret:nl-heavy
+P Wheels in several parts. | Some lorries and machines have rims made of rings that lock into each other. The tyre is emptied before such a wheel comes off, and the rim is searched for cracks, rust and bends. A dangerous one is taken out of use. | tyret:uk-split
+P Going out to the wheel. | A lorry with a burst tyre cannot come to the shop. The fitter loads the service van, drives out, makes the place safe and works alone. | tyret:nl-heavy, tyret:fr-vi
+P Advice at the counter. | How many kilometres are left, which tyre suits a van that is always full, can this hole be mended? Dutch fitters are expected to look further than the question of the customer. | tyret:nl-tasks, tyret:nl-heavy, tyret:nl-adv
+P More than tyres. | Fast-fit centres also look at batteries, lights, exhausts and brakes, and sell what the check brings to light. | tyret:uk-tasks, tyret:fr-sr
+@people
+@sec A working day
+T This is a possible first Saturday of November in a tyre shop in a small town near Utrecht. | tyret:nl-load
+P Eight o'clock. | Frost on the fields, and eleven cars at the gate. Everybody has thought of winter tyres on the same night. | tyret:nl-load
+P Rhythm. | Lift up, five nuts off, wheel down, wheel up, five nuts on. Two fitters work on one car and hardly speak. By ten they have done nine. | tyret:us-tasks
+P A surprise. | In the tread of a summer tyre sits a screw, in the next one half a key. The owner has been looking for that key since August. | tyret:us-tasks
+P Soup. | Standing up, because of the queue. | tyret:us-ctx
+P One o'clock, the telephone. | A lorry on the hard shoulder, rear axle, outer tyre in shreds. Compressor, jack, cones, a new tyre of nearly sixty kilos. The older fitter takes the van. | tyret:nl-heavy, tyret:nl-load
+P On the roadside. | Cones first, coffee never. The lorries that pass push the air like a hand. An hour later the driver signs with cold fingers. | tyret:nl-heavy
+P Six o'clock. | Four hundred wheels stand in the rack with a name on each. Hands under warm water. Nobody lifts anything until Monday. | tyret:nl-load
+@sec Routes in
+T Of the trades around the car this one asks for the least schooling, and many learn it from a colleague. Even so, some countries have courses and certificates. | tyret:br-tyre, tyret:fr-vi, tyret:uk-route
+@route Helper in\\a garage | Lower second-\\ary school | Safety training\\for inflation | Short course\\or first job | Tyre\\technician | All-round\\technician | Shop\\supervisor | The handbook of the Dutch trade has four steps, from assistant to specialist. | tyret:nl-grp, tyret:uk-next, tyret:uk-hse
+@rt
+France & training at work, or vehicle \loc{CAP}; then the trade's certificate for lorry tyres & 2 y for the \loc{CAP} & \loc{CAP}: lower secondary school | tyret:fr-vi, stappr:fr-pfmp-cap
+Netherlands & assistant in a tyre shop, or \loc{mbo} level 2 for vehicles & 1--2 y & \loc{vmbo} diploma for the \loc{mbo} | tyret:nl-grp, veh:nl-bas
+Spain & \loc{Técnico en Electromecánica de Vehículos Automóviles} & \num{2000} h & lower secondary certificate | veh:es-em, elec:es-cut-and25
+Portugal & apprentice in a tyre station, then fitter & up to 2 y & the employer's choice | tyret:pt-app
+Brazil & short course for tyre repair, alignment and balancing & 160 h & primary education completed | tyret:br-tyre
+India & hire as a helper, then tyreman & \nodata & the employer's choice | veh:in-py
+Indonesia & vocational secondary school (SMK), light vehicles & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, vehicles & 3 y & intermediate school | elec:sa-tvtc-inst
+United States & hire and training on the job & \nodata & the employer's choice | tyret:us-tasks, tyret:us-emp
+United Kingdom & apprenticeship as autocare technician (level 2), or a course in tyre fitting & up to 3 y & usually some GCSEs | tyret:uk-route
+
+P Brazil: 160 hours. | The course covers cold and hot repairs, inner tubes, balancing, alignment and help at the roadside. The town of São Miguel do Araguaia asks for such a course when it hires. | tyret:br-tyre, tyret:br-req
+P France: a certificate for the heavy end. | The trade has one for the tyres of lorries, farm machines and diggers, with breakdown jobs done alone. A vehicle certificate is advised first. | tyret:fr-vi
+P Netherlands: four steps on paper. | The job handbook says what an assistant, a basic, an all-round and a specialist technician can do. The step decides the pay group. | tyret:nl-grp
+P Britain: wide rather than deep. | The apprenticeship for autocare technicians covers tyres, exhausts, brakes and batteries. It takes up to three years. | tyret:uk-route, tyret:uk-tasks
+P Portugal: named in the agreement. | The Madeira agreement lists a tyre fitter and a specialised one. In haulage a tyre fitter mounts and removes tyres and repairs punctures. | tyret:pt-mad, veh:pt-antd
+P What the assistant meets. | The Dutch handbook lists balancing, cleaning hubs and rims, repairs and a last check. The assistant is in the lowest pay group, A. | tyret:nl-tasks, tyret:nl-grp
+P Moving between countries. | The work is alike. For the service van a driving licence that counts in the country is needed, and in France or Britain a local vehicle certificate helps. | tyret:us-tasks, tyret:nl-heavy
+@sec How selective it is, and where to study
+T Weight is part of the job: a Dutch fitter for lorries lifts up to 60 kilos at a time. For the lorry branch, the French certificate asks for people who can go out to a breakdown and work there alone. | tyret:nl-load, tyret:nl-heavy, tyret:fr-vi
+@st
+France & tyre firms, vocational schools, apprentice centres & lower secondary school for the \loc{CAP} | tyret:fr-vi, stappr:fr-app-age
+Netherlands & tyre shops and \loc{mbo} schools & \loc{vmbo} diploma for the \loc{mbo} | veh:nl-bas, tyret:nl-grp
+Spain & vocational schools & lower secondary certificate | veh:es-em, elec:es-cut-and25
+Portugal & tyre stations and hauliers & hired as an apprentice | tyret:pt-app, veh:pt-ant
+Brazil & technical institutes & primary education completed | tyret:br-tyre
+India & workshops & \nodata | veh:in-py
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institutes & intermediate school | elec:sa-tvtc-inst
+United States & tyre shops and fleets & the employer's choice | tyret:us-emp, tyret:us-tasks
+United Kingdom & fast-fit centres with a training provider; colleges & usually some GCSEs | tyret:uk-route
+
+@sec Pay by experience
+M The Netherlands has an agreement for the tyre trade alone, and Madeira one that names the tyre fitter; the Spanish figures are the specialist's in the workshops of Navarra (\textsf{A}). France is read from the agreement of its car trade, which places tyre operators at step 3 and specialists at step 6. Brazil is one town's own tyre repairer, India the legal minimum of a tyreman in Puducherry, Indonesia the minimum for the tyre industry near Jakarta, and Saudi Arabia a public scale (\textsf{S}). Britain and the United States are estimates from surveys (\textsf{E}). | tyret:nl-tab, tyret:pt-mad, veh:es-nav, veh:br-sma, veh:in-py, veh:id-tyre, indpay:sa-b, veh:fr-sal, veh:fr-rnq, tyret:uk-ashe, tyret:us-oes
+@pay tyre technicians
+P Netherlands: heavy pays more. | The fitter for lorry tyres stands in group D, the one for car tyres in group B. At the last step D has about \eur{340} a month more. | tyret:nl-grp, tyret:nl-top
+P United States: below the mechanic. | Half of the tyre repairers earned more than \usd{37710} in 2025, against \usd{50620} for car mechanics. | tyret:us-oes, carme:us-oes
+P Portugal: a small step with a name. | On Madeira a specialised fitter has \eur{37} a month more than a plain one. The foreman has \eur{10} on top of that. | tyret:pt-mad
+P France: specialists at step 6. | A tyre operator starts at step 3 of the trade's ladder, \eur{1936} a month. The certificate for lorry tyres leads to step 6, \eur{2005}. | veh:fr-rnq, veh:fr-sal, tyret:fr-vi
+P Brazil: a thousand reais. | The town in Goiás pays its tyre repairer \num{3200} reais a month and its mechanic \num{4200}. | veh:br-sma
+P India: just above the helper. | A tyreman's legal minimum in Puducherry is \num{14701} rupees a month, a helper's \num{14316}. | veh:in-py
+P Britain: a flat start. | A quarter of the full-time tyre, exhaust and windscreen fitters earned less than \gbp{26879} in 2025, and a quarter more than \gbp{37246}. | tyret:uk-ashe
+@sec Working conditions
+T Percentages are answers of US tyre repairers. | tyret:us-ctx
+* \textbf{Unheated halls.} 95\,\% work in them every day. | tyret:us-ctx
+* \textbf{Weather.} 65\,\% are outdoors every day. | tyret:us-ctx
+* \textbf{Dirt and dust.} 61\,\% meet them daily. | tyret:us-ctx
+* \textbf{Cuts and burns.} 60\,\% have them daily. | tyret:us-ctx
+* \textbf{Awkward positions.} 56\,\% daily. | tyret:us-ctx
+
+P Weight, again and again. | In the season a Dutch car-tyre fitter handles 5 to 15 kilos up to sixty times a day. With lorry tyres it can be 60 kilos, some twenty times. | tyret:nl-load
+P What hurts most often. | Nearly half of the reported accidents in Britain come from lifting. Another quarter come from tools, above all tyre levers. | tyret:uk-hse
+P What kills. | The sidewall of a lorry tyre holds back a force of more than 34 tonnes. If it bursts, the blast flies out at an angle of up to 45 degrees. Many people have died this way. | veh:uk-tyr
+P Distance and a cage. | So the hose is long, the fitter stands aside, and the wheel sits in a cage or a clamp. Air goes in gently until the edge of the tyre sits right. Nobody walks away while it fills. | veh:uk-tyr, veh:uk-whl
+P Very large tyres. | Those of farms and quarries may not fit into any cage, and each job needs its own plan. | tyret:uk-big
+P Protection. | 94\,\% of the US repairers wear protective equipment daily. Half of them have great heat or cold every day, and half stand almost all the time. | tyret:us-ctx
+P The week. | 44\,\% work more than 40 hours. British technicians have 42 to 44, with evenings, weekends and holidays on shifts. | tyret:us-ctx, tyret:uk-hours
+P Jobs. | The United States had \num{112200} tyre repairers in 2025. Growth of 3 to 4\,\% is expected by 2035, with \num{12900} openings a year. | tyret:us-emp
+P What it takes. | Strength used wisely, speed without hurry, friendliness at the counter, and respect for compressed air. | tyret:nl-load, tyret:uk-tasks, veh:uk-tyr
+@sec Where it leads
+P All-round technician. | Aligns wheels, sets sensors, advises customers and helps younger colleagues. | tyret:nl-grp, tyret:nl-tasks
+P Lorry and machine tyres. | Heavier, outdoors, more independent, and better paid in the Netherlands. | tyret:nl-heavy, tyret:nl-grp
+P Car mechanic. | A fitter who also learns brakes and suspension can move over to general repairs. | tyret:uk-next, tyret:uk-tasks
+P Supervisor or manager of a centre. | Plans the bays, keeps the stock, and stands at the counter when it is full. | tyret:uk-next, veh:br-smat
+@map Assistant | Tyre\\technician | All-round\\technician | Shop\\supervisor | ~Heavy vehicle\\tyres | ~Car\\mechanic | ~Parts\\sales | ~Trainer | 1 y | 4 y | 4 y | 1 y | 3 y | 6 mo | 2 y | tyre technicians | tyret:nl-grp, tyret:uk-next, tyret:uk-route
+@sec Related careers
+R Car mechanic (\cref{ch:car-mechanic}): starts where the wheel ends.
+R Vehicle body repairer (\cref{ch:vehicle-body-repairer}): the same yard, after a harder knock.
+R Warehouse operative: also lifts, stacks and counts, without the compressed air.
+R Plastics moulding technician (\cref{ch:plastics-moulding-technician}): shapes materials like rubber in a press.

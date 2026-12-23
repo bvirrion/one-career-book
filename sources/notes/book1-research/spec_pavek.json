@@ -1,0 +1,12 @@
+{"slug": "paving-and-kerb-layer", "p": "pavek", "uk": {"soc": "9121", "title": "Groundworkers", "grp": "91"}, "es": {"sub": "72"}, "fr": {"pcs": "621E"},
+ "us": {"p10": 37230, "p50": 49910, "ids": ["pavek:us-p10", "pavek:us-pay"], "src": "ONET-PAVER"},
+ "proxy": {"slug": "groundworker", "name": "groundworker", "ratio": 1.0592, "ratio_id": "pavek:all-ratio", "src": "BOOK1-GRNDW", "how": "US ratio of the segmental pavers' group's to construction laborers' median pay", "ccs": ["br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b pavek:nl-func pavek:nl-est ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: paving labourer or paver II (group B), then paver I (group D, from five years by assumption), times 2,080 hours (40 a week); one wage per group; 8 % holiday allowance and a tool allowance on top.","group B"],
+        ["2-3","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b pavek:nl-func pavek:nl-est","","group B"],
+        ["5","22.68","22.68","hour","2080","2026","A","base","ststfi:nl-bi-d pavek:nl-func pavek:nl-est","","Straatmaker I, group D, assumed"],
+        ["10","22.68","22.68","hour","2080","2026","A","base","ststfi:nl-bi-d pavek:nl-func pavek:nl-est","","Straatmaker I, group D"]],
+ "pt": [["0","980","980","month","14","2026","A","base","pavek:pt-cct elec:pt-14","Madeira construction agreement (regional), 2026: the sett paver's learner, then the sett paver (\\\\loc{calceteiro}), placed on the points by assumption; month times 14.","learner"],
+        ["2-3","1023","1023","month","14","2026","A","base","pavek:pt-cct elec:pt-14","","calceteiro, placing assumed"],
+        ["5","1023","1023","month","14","2026","A","base","pavek:pt-cct elec:pt-14","","calceteiro"],
+        ["10","1023","1023","month","14","2026","A","base","pavek:pt-cct elec:pt-14","","calceteiro"]]}}

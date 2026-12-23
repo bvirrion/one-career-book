@@ -1,0 +1,114 @@
+@title Vehicle body repairer
+@note Codes (not printed): ISCO-08 7213; UK SOC 2020 5232; US SOC 49-3021; CNO-11 7313; ROME I1606; KldB 25222.
+@note Scope: dents, panels, frames, glass and plastic parts of vehicles after accidents or rust. Paint has the next chapter; sheet metal in factories is the sheet metal worker's.
+@note Pay: FR E INSEE 634A; NL A motor trade 2026; ES A Navarra workshops 2025; PT S/A minimum wage and construction agreement 2026; BR S+E Paraná; IN S+E Puducherry workshops; ID S/E Tangerang; SA S class B; US E 49-3021; UK E ASHE 5232.
+@img 0.76 | The hammer on one side, a steel block on the other, and the dent has nowhere to go.
+@g The job | Gives damaged vehicles their shape and strength back. | vbody:uk-tasks, vbody:us-tasks
+@g Route in | A course or an apprenticeship of one to three years. | vbody:nl-2, vbody:nl-3, vbody:in-iti
+@g Licence | None to start; clearance or training for work near high-voltage parts. | veh:fr-cp, veh:uk-evp
+@g Pay | PAYLINE | auto
+@g Hours | 42 to 44 a week in Britain, sometimes with evenings and weekends. | vbody:uk-hours
+@g Status | Employee of a bodyshop, a garage or a fleet; later perhaps an own shop. | vbody:uk-next, veh:pt-antd
+@sec The job
+T After an accident a car is more than ugly. A bent frame pulls to one side, a door that does not close lets water in, and the next crash finds a weaker shell. The body repairer puts all of that right: | vbody:us-tasks, vbody:in-iti, vbody:es-new
+* reading the damage report and the estimate; | vbody:us-tasks
+* taking off bumpers, wings, doors and glass; | vbody:uk-tasks, vbody:in-iti
+* beating out dents, or cutting out the piece; | vbody:us-tasks
+* pulling the frame straight; | vbody:us-tasks, vbody:in-iti
+* welding or gluing in new parts; | vbody:uk-tasks, veh:fr-cp
+* smoothing, priming, and a test drive. | vbody:us-tasks
+
+P A dent from two sides. | One hand holds a steel block behind the dent, the other strikes from the front with a light hammer. What cannot be beaten flat is filled and sanded. | vbody:us-tasks
+P Straight by hydraulics. | A twisted car is chained or clamped to a bench. Hydraulic arms pull at it, and a measuring system says how far each point still is from where the maker put it. | vbody:us-tasks, vbody:in-iti
+P Repair or replace? | The first decision is about method and money. In the Netherlands it separates the first repairer from the second. In Britain it stands at the top of the list of tasks. | vbody:nl-3, vbody:uk-tasks
+P Not only steel. | Plastic bumpers can be mended too, and aluminium cars have a chapter of their own in the Indian course. Spanish planners expect more alloys, more composites and new ways of joining them. | vbody:in-iti, vbody:in-alu, vbody:es-new
+P Glass. | A windscreen is cut out, the frame is cleaned, a line of glue is laid, and the new pane has to sit right the first time. | vbody:in-iti, veh:fr-cp
+P Everything on wheels. | In Spain the same title covers cars, lorries, tractors, building machines and trains. | vbody:es-jobs
+P The rust side. | Not all damage comes from a crash. Small holes and rusty patches are filled, and where the metal is too thin a new piece is made and welded in. | vbody:uk-tasks
+P The file. | The customer is told what will be done, and a record of the work is kept. It begins with a list of the damage and ends with a check of the finished car. | vbody:uk-tasks, vbody:nl-3
+P Electronics behind the wing. | Before a panel is cut or welded, the high-voltage cables of an electric car have to be found. Mechanical and electronic parts that are in the way come out first. | veh:uk-evp, veh:fr-cp
+@people
+@sec A working day
+T This is a possible Monday in a bodyshop with six people near Porto. | vbody:nl-film
+P Eight o'clock. | The weekend has left three guests in the yard. One has lost a mirror, one a door, one its good looks from the front to the middle. | vbody:nl-film
+P Eyes and fingertips. | The repairer runs a flat hand along a wing with the eyes closed. The palm feels the wave that the eye does not see. | vbody:us-tasks
+P The bench. | The third car is clamped down. A chain tightens, the metal groans, and a number on the measuring arm creeps towards zero. Then a pause, and a little more, because steel springs back. | vbody:us-tasks, vbody:in-iti
+P Lunch at one. | The smell of filler stays in the jacket. Somebody has brought grilled sardines, which helps. | vbody:us-ctx
+P Sparks. | Curtain closed, screen down, extraction on. A new sill goes in, weld by weld, never two in the same place one after the other, so that the metal stays cool. | vbody:us-tasks
+P A visitor. | The owner of the car with the lost door asks whether it can be ready on Thursday. ``Friday'', says the repairer, and does not apologise. | vbody:uk-tasks
+P Six o'clock. | The door closes with the right sound. That sound is worth the afternoon. | vbody:us-tasks
+@sec Routes in
+T Two crafts meet here, metal and paint. Some countries teach them together, others give each its own diploma. | veh:fr-car, veh:fr-pei, veh:fr-cp, vbody:es-jobs
+@route Trained car\\mechanic | Secondary\\school | Course in\\body repair | Vocational\\course | Vehicle body\\repairer | First repairer\\or lead hand | Bodyshop\\manager | A mechanic can cross the workshop and learn to shape metal. | vbody:uk-route, vbody:uk-next, vbody:nl-3
+@rt
+France & \loc{CAP Carrossier automobile} & 2 y & lower secondary school | veh:fr-car, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, accident repairer, then first repairer & 1--2 y, then 2--3 y & \loc{vmbo} diploma | vbody:nl-2, vbody:nl-3
+Spain & \loc{Técnico en Carrocería} & \num{2000} h & lower secondary certificate | veh:es-ca, elec:es-cut-and25
+Portugal & hire as a trainee, then third, second and first class & \nodata & the employer's choice | veh:pt-con, veh:pt-ant
+Brazil & short course for car bodies, or apprenticeship in sheet metal & 240 h, or 960--\num{1600} h & 18 to 24 years for the apprenticeship | indrt:br-fic-funil, veh:br-apps
+India & trade certificate Mechanic Auto Body Repair (ITI) & 1 y & tenth class | vbody:in-iti
+Indonesia & vocational secondary school (SMK), vehicle bodywork & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school | elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire and training on the job & \nodata & the employer's choice | vbody:us-tasks, vbody:us-emp
+United Kingdom & apprenticeship (level 3), or a college course & \nodata & usually 5 GCSEs | vbody:uk-route
+
+P France: one craft or both. | One \loc{CAP} is for body repair, another for paint. A qualification of the trade itself joins them, and asks for the electrical clearance needed near high-voltage parts. | veh:fr-car, veh:fr-pei, veh:fr-cp
+P Netherlands: a van in Honselersdijk. | In a film for future students, an apprentice walks round a dented delivery van and counts the dents. His shop does the whole job: plates, paint, and a clean car at the end. In the last school year 45\,\% of the students at this level passed. | vbody:nl-film, vbody:nl-2
+P India: one year, twenty to a class. | Trainees weld with gas and with the arc, cut with plasma, repair plastic, fit doors and windscreens, and pull frames straight. | vbody:in-iti
+P Britain: three apprenticeships. | Panel, paint, and accident repair each have their own at level 3. A trained mechanic or a sprayer may also apply directly. | vbody:uk-route
+P Spain: a title that travels far. | With \num{2000} hours of training, a holder may work on cars or on trains, as a repairer, a painter or a fitter of glass. | vbody:es-jobs, veh:es-ca
+P Brazil: 240 hours. | The federal guide of short courses gives this length for a car body repairer, against 400 for a mechanic of light vehicles. | indrt:br-fic-funil, indrt:br-fic-autoleve
+P Netherlands: what level 2 teaches. | Taking parts off and putting them back, beating out dents, welding, and the electronic systems behind the panels. | vbody:nl-2
+P Moving between countries. | A certificate helps to show which welding and which electrical work a person has been trained for. | veh:fr-cp, vbody:in-iti
+@sec How selective it is, and where to study
+T School results matter less than hands and eyes. The course is still not a formality: less than half of the Dutch students at the first level passed in the last school year. | vbody:nl-2
+@st
+France & vocational schools and apprentice centres & lower secondary school | veh:fr-car, stappr:fr-app-age
+Netherlands & \loc{mbo} schools and training firms & \loc{vmbo} diploma; 45\,\% of students pass at the first level | vbody:nl-2
+Spain & vocational schools & lower secondary certificate | veh:es-ca, elec:es-cut-and25
+Portugal & workshops of hauliers and builders & hired as a trainee | veh:pt-ant, veh:pt-con
+Brazil & technical institutes; firms with apprentices & 18 to 24 years for the apprenticeship | indrt:br-fic-funil, veh:br-apps
+India & industrial training institutes, 20 to a class & tenth class, from 14 years | vbody:in-iti
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school | elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & bodyshops, dealers and training programmes & the employer's choice | vbody:us-emp
+United Kingdom & bodyshops with a training provider; colleges & usually 5 GCSEs | vbody:uk-route
+
+@sec Pay by experience
+M The Netherlands and Spain use agreements of the car trade. Portugal has none for the mainland that could be found, so the metal trades in the building agreement stand in, after a start at the minimum wage (\textsf{A}). Brazil begins with the regional minimum of Paraná, India with the legal minimum for car workshops in Puducherry, and Indonesia with the minimum for bodywork factories near Jakarta; Saudi Arabia is a public scale (\textsf{S}). France, Britain and the United States are estimates from surveys (\textsf{E}). | veh:nl-tab, veh:es-nav, veh:pt-con, minw:pt-rmmg, indpay:br-pr-3, veh:in-py, veh:id-tang, indpay:sa-b, vbody:us-oes, vbody:uk-ashe, vbody:fr-bts
+@pay vehicle body repairers
+P United States: ahead of the mechanic. | Half of the body repairers earned more than \usd{54890} in 2025, and half of the car mechanics more than \usd{50620}. | vbody:us-oes, carme:us-oes
+P The Netherlands: no group B. | Accident repair starts at group C in the Dutch scale, while bicycles, cars and lorries begin at B. | veh:nl-fam
+P France: three steps. | The list of posts in the French car trade puts a preparer at step 3, a body repairer at step 6 and a confirmed one at step 9. Someone who also paints can reach step 12, with a minimum of \eur{2293} a month. | veh:fr-rnq, veh:fr-sal
+P Indonesia: where the factories are. | The minimum for bodywork in Tangerang is more than twice that of a town like Surakarta in Central Java. | veh:id-tang, veh:id-sol
+P Portugal: one shelf for the metal trades. | In the building agreement a body repairer, a car mechanic and a painter of machines share the same three classes. The first class has \eur{43} a month more than the third. | veh:pt-con
+P India: the tinker. | The official list of Puducherry calls the job tinker. A tinker's minimum is \num{14970} rupees a month, an assistant's \num{14796}. | veh:in-py
+P Britain: a wide middle. | One full-time body repairer in ten earned less than \gbp{26066} in 2025, and a quarter more than \gbp{43427}. | vbody:uk-ashe
+@sec Working conditions
+T The figures are the answers of US body repairers. | vbody:us-ctx
+* \textbf{Dust and fumes.} All of them meet these every day. | vbody:us-ctx
+* \textbf{Noise.} 84\,\% have it daily. | vbody:us-ctx
+* \textbf{Danger.} 81\,\% work with hazardous things daily. | vbody:us-ctx
+* \textbf{Knees and back.} 81\,\% kneel or crouch for at least half of the time. | vbody:us-ctx
+* \textbf{Long weeks.} 66\,\% work more than 40 hours. | vbody:us-ctx
+
+P Masks and screens. | Almost nine out of ten wear protective equipment every day. Grinding, welding and sanding each fill the air with something different. | vbody:us-ctx, vbody:us-tasks
+P Paint in the next room. | The mist of two-pack paint cannot be seen and can bring asthma. People who work close to the booth are sometimes affected as well as the sprayer. | veh:uk-iso, vbody:uk-near
+P Heat and batteries. | A repaired electric car may have to lose its battery before it goes into a warm paint booth. | veh:uk-evp
+P No rest for the hands. | 95\,\% use them almost all the time, and half of the repairers bend or twist almost without a break. | vbody:us-ctx
+P Halls without heating. | Three quarters work in them every day. | vbody:us-ctx
+P Hurry. | More than half feel time pressure every day. | vbody:us-ctx
+P Jobs. | The United States had \num{163200} body repairers in 2025. Growth of 3 to 4\,\% is expected by 2035, with \num{12600} openings a year. | vbody:us-emp
+P Stricter work. | Spanish planners expect lighter vehicles, tougher safety rules and more precise machines, so the work will be checked more closely. | vbody:es-new
+P What it takes. | An eye for a line, patient hands, a feeling for metal, and no fear of noise. | vbody:uk-tasks, vbody:us-ctx
+@sec Where it leads
+P First repairer. | Chooses the method, plans the job and signs it off. | vbody:nl-3, vbody:uk-next
+P Damage assessor. | Goes from car to car for a workshop or an insurer, and puts a price on each dent. | vbody:uk-next
+P Dents without paint. | Some specialise in pressing out dents without spraying afterwards, or repair cars at the customer's door. | vbody:nl-film, vbody:uk-next
+P Bodyshop manager or owner. | Runs people, times and quotations. | vbody:uk-next
+@map Trainee | Vehicle body\\repairer | First\\repairer | Bodyshop\\manager | ~Vehicle paint\\technician | ~Sheet metal\\worker | ~Damage\\assessor | ~Welder | 1 y | 4 y | 5 y | 1 y | 1 y | 3 y | 1 y | vehicle body repairers | vbody:uk-next, vbody:es-jobs, veh:fr-cp
+@sec Related careers
+R Sheet metal worker (\cref{ch:sheet-metal-worker}): shapes new sheets, not wounded ones.
+R Vehicle paint technician (\cref{ch:vehicle-paint-technician}): takes over where the sanding ends.
+R Car mechanic (\cref{ch:car-mechanic}): what moves and what makes it move.
+R Metal fabricator (\cref{ch:metal-fabricator}): frames and tanks, with the same torch.

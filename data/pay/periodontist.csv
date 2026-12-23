@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,50000,50000,year,,2023,E,base,dent:fr-est-0 dent:fr-insee,"No dental specialty of periodontics in France: the dentist's figures, salaried dentists' gross pay (floor of the top band of the INSEE table), then at 10 years the average income of self-employed dentists in 2021, after practice expenses",INSEE-BTS2023 PCS 311C ages 23-26: the median is in the top band; its floor
+fr,2-3,50000,50000,year,,2023,E,base,dent:fr-est-2-3,,INSEE-BTS2023 PCS 311C ages 27-30: the floor of the top band
+fr,5,72700,72700,year,,2023,E,base,dent:fr-est-5,,Linear between the 2-3-year floor and the 10-year income
+fr,10,118100,118100,year,,2021,O,total,stdent:fr-income,,
+nl,0,33.1,33.1,hour,2080,2025,E,base,dent:nl-est-0 dent:nl-cbs dent:nl-brc,"No legal specialism of periodontics: the dentist's figures, the CBS occupation group of doctors, dentists, vets and pharmacists, hourly pay times 40 hours x 52",CBS 86355 group 1011 p25
+nl,2-3,37.65,37.65,hour,2080,2025,E,base,dent:nl-est-2-3,,CBS 86355 group 1011 (p25 + median) / 2
+nl,5,42.2,42.2,hour,2080,2025,E,base,dent:nl-est-5,,CBS 86355 group 1011 median
+nl,10,52.65,52.65,hour,2080,2025,E,base,dent:nl-est-10,,CBS 86355 group 1011 (median + p75) / 2
+es,0,50398.06,50398.06,year,,2026,S,base,dent:es-odo,"No recognised dental specialty in Spain: the Balearic health service's primary-care dentist, 14 payments, as for the dentist",
+es,2-3,50398.06,50398.06,year,,2026,S,base,dent:es-odo,,
+es,5,51104.66,51104.66,year,,2026,E,base,dent:es-est-5,,Primary-care dentist's pay plus one three-year seniority supplement
+es,10,52517.86,52517.86,year,,2026,E,base,dent:es-est-10,,Primary-care dentist's pay plus three seniority supplements
+pt,0,45888.25,45888.25,year,,2026,E,base,dent:pt-est-0 dent:pt-sns,"No pay scale yet for the national health service's dentists (2026): Spain's public dentist scaled by the two countries' hospital specialist pay, as for the dentist",Spain's primary-care dentist x Portugal/Spain hospital specialist entry pay (0.9105)
+pt,2-3,45888.25,45888.25,year,,2026,E,base,dent:pt-est-2-3,,As at entry
+pt,5,46531.62,46531.62,year,,2026,E,base,dent:pt-est-5,,Spain's 5-year cell x 0.9105
+pt,10,47818.36,47818.36,year,,2026,E,base,dent:pt-est-10,,Spain's 10-year cell x 0.9105
+br,0,6955.58,6955.58,month,13,2024,S,base,dent:br-ebserh perio:br-ebserh,"Federal university hospitals (Ebserh), 30 hours a week: the general dentist's post during the specialty training, then the periodontist's post, paid the same",
+br,2-3,6955.58,6955.58,month,13,2024,S,base,dent:br-ebserh,,
+br,5,7053.10,7053.10,month,13,2024,E,base,dent:br-est-5,,Ebserh pay x the Spanish public dentist's growth over five years
+br,10,7248.14,7248.14,month,13,2024,E,base,dent:br-est-10,,Ebserh pay x the Spanish public dentist's growth over ten years
+in,0,56100,56100,month,12,2026,E,base,omfs:in-est-0 stdent:in-mds,"Central government hospitals, basic pay: the three MDS years in periodontology at the medical junior resident's level 10 (an estimate), then a dental senior resident at level 11; allowances excluded",Pay level 10 of the medical junior resident applied to the first MDS year
+in,2-3,61300,61300,month,12,2026,E,base,omfs:in-est-23,,Pay level 10 of the medical junior resident applied to the MDS years
+in,5,67700,67700,month,12,2026,S,base,omfs:in-sr,,
+in,10,78500,78500,month,12,2026,E,base,omfs:in-est-10,,Pay level 11 with five yearly increments
+id,0,2903600,2903600,month,12,2024,S,base,stmed:id-grade stmed:id-3b,"Civil-service dentist, grade III/b (also the first grade of a specialist), basic pay at 0, 2, 4 and 10 years in grade; allowances not included",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,9200,9200,month,12,2025,S,base,stmed:sa-res stdent:sa-board stdent:sa-group,"Health jobs scale (dentists are in the physicians' category), basic pay a month: resident level 1 steps 1 and 3 during the Saudi Board, then registrar level 1 steps 1 and 4; the 15 % scarcity allowance of registrars in periodontics excluded",
+sa,2-3,10190,10190,month,12,2025,S,base,stmed:sa-res,,
+sa,5,11190,11190,month,12,2025,S,base,stmed:sa-reg omfs:sa-scarcity,,
+sa,10,12855,12855,month,12,2025,S,base,stmed:sa-reg,,
+us,0,101801,101801,year,,2026,S,base,perio:us-ucsf,"A university residency's salary (UCSF, years 1 and 3 of 36 months; some programmes pay little and charge tuition), then the May 2025 median of dentists, all other specialists, the BLS line that contains periodontists",
+us,2-3,107917,107917,year,,2026,S,base,perio:us-ucsf,,
+us,5,178060.88,178060.88,year,,2025,E,base,perio:us-est-5,,"Median of dentists, all other specialists, divided by the Dutch academic specialist's growth over five steps"
+us,10,224990,224990,year,,2025,O,base,stdent:us-bls,,
+uk,0,43893,43893,year,,2026,S,base,stdent:uk-pay perio:uk-train,"England, hospital route: dental foundation training, dental core training years 1-2, specialty training years 2-3, then the consultant scale (years 0-2), consultant posts in the field being in restorative dentistry, a programme of at least five years",
+uk,2-3,55355,55355,year,,2026,S,base,stdent:uk-dct,,
+uk,5,67998,67998,year,,2026,S,base,stdent:uk-dct,,
+uk,10,113565,113565,year,,2026,S,base,stmed:uk-cons perio:uk-rest,,

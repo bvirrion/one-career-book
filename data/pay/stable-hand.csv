@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,stabh:fr-pay minw:fr-smic,"Agreement for riding centres, groom, raised to the legal minimum; after seven years in charge of the stable.",
+fr,2-3,12.51,12.51,hour,1820,2026,S,base,stabh:fr-pay minw:fr-smic,,
+fr,5,12.51,12.73,hour,1820,2026,E,base,stabh:fr-est-5 stabh:fr-pay,,legal minimum to head of the stable assumed
+fr,10,12.73,12.73,hour,1820,2026,A,base,stabh:fr-pay stabh:fr-head,,
+nl,0,2756.4,2756.4,month,12,2026,A,base,farmp:nl-pd stabh:nl-dh08,"Agreement for livestock farms, function ""worker in a horse farm"", group E; holiday allowance left out.",
+nl,2-3,2913.8,2992.6,month,12,2026,A,base,farmp:nl-pd stabh:nl-dh08,,
+nl,5,3150.5,3150.5,month,12,2026,A,base,farmp:nl-pd stabh:nl-dh08,,
+nl,10,3150.5,3150.5,month,12,2026,A,base,farmp:nl-pd stabh:nl-dh08,,
+es,0,17094,17094,year,,2026,S,base,farmp:es-av farmp:es-avc,"Farm agreement of the province of Ávila, stockman without qualification.",
+es,2-3,17094,17094,year,,2026,S,base,farmp:es-av farmp:es-avc,,
+es,5,17948.7,17948.7,year,,2026,E,base,stabh:es-est-5 farmp:es-av farmp:es-avc,,supplement of 5 per cent after four years counted on top
+es,10,18803.4,18803.4,year,,2026,E,base,stabh:es-est-10 farmp:es-av farmp:es-avc,,two supplements counted on top
+pt,0,975,975,month,14,2026,A,base,farmp:pt-al stabh:pt-eq,"Agreement of the farmers of Baixo Alentejo, horse keeper and breaker; 14 payments, meal allowance left out.",
+pt,2-3,975,975,month,14,2026,A,base,farmp:pt-al stabh:pt-eq,,
+pt,5,984.5,984.5,month,14,2026,A,base,farmp:pt-al stabh:pt-eq,,
+pt,10,994,994,month,14,2026,A,base,farmp:pt-al stabh:pt-eq,,
+br,0,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,"Regional minimum of Rio Grande do Sul, which names riding establishments.",
+br,2-3,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,,
+br,5,2443,2443,month,13,2026,E,base,stabh:br-est-5 farmp:br-cna,,mean of the self-employed in agribusiness
+br,10,2443,2972,month,13,2026,E,base,stabh:br-est-10 farmp:br-cna,,from the mean of the self-employed to that of employees
+in,0,12636,13962,month,12,2026,E,base,stabh:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",unskilled class assumed
+in,2-3,12636,13962,month,12,2026,E,base,stabh:in-est-2-3 farmp:in-month minw:in-agri,,unskilled class assumed
+in,5,12896,15262,month,12,2026,E,base,stabh:in-est-5 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,10,12896,15262,month,12,2026,E,base,stabh:in-est-10 farmp:in-month minw:in-agri,,semi-skilled class assumed
+id,0,2570000,2570000,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the city of Surakarta, first year of work.",
+id,2-3,2650955,2650955,month,12,2026,E,base,stabh:id-est-2-3 stabh:id-ska,,minimum of the city times the seniority of the civil service
+id,5,2734480,2734480,month,12,2026,E,base,stabh:id-est-5 stabh:id-ska,,minimum of the city times the seniority of the civil service
+id,10,3000989,3000989,month,12,2026,E,base,stabh:id-est-10 stabh:id-ska,,minimum of the city times the seniority of the civil service
+sa,0,3560,3560,month,12,2026,S,base,farmp:sa-crf stabh:sa-gr,"Pay table of government wage earners, craftsmen, among whom the rules name grooms; for Saudi nationals only.",
+sa,2-3,3890,4280,month,12,2026,S,base,farmp:sa-crf stabh:sa-gr,,
+sa,5,4690,4690,month,12,2026,S,base,farmp:sa-crf stabh:sa-gr,,
+sa,10,6130,6130,month,12,2026,S,base,farmp:sa-crf stabh:sa-gr,,
+us,0,27250,27250,year,,2025,E,base,stabh:us-est-0 farmp:us-w3,"National wages of animal caretakers, stable attendants included.",10th percentile
+us,2-3,29820,29820,year,,2025,E,base,stabh:us-est-2-3 farmp:us-w3,,25th percentile
+us,5,35360,35360,year,,2025,E,base,stabh:us-est-5 farmp:us-w3,,median
+us,10,40050,40050,year,,2025,E,base,stabh:us-est-10 farmp:us-w3,,75th percentile
+uk,0,25775.88,25775.88,year,,2026,S,base,minw:uk-nlw cropf:uk-basis,"Legal minimum for 39 hours a week, above the middle pay of animal care in 2025.",
+uk,2-3,25775.88,25775.88,year,,2026,S,base,minw:uk-nlw cropf:uk-basis,,
+uk,5,27868,27868,year,,2026,E,base,stabh:uk-est-5 scipay:uk-6129,,"75th percentile of animal care occupations, 2025"
+uk,10,28000,28000,year,,2026,E,base,stabh:uk-est-10 stabh:uk-groom,,"experienced, careers service"

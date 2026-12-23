@@ -1,0 +1,26 @@
+% ============================================================================
+% One Career Book 7: Maths and Computing
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH nice -n 19 latexmk -outdir=build/book7 one_career_book_7_maths-and-computing.tex
+% Gates:  tools/gates.sh book7 --log
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Book 7: Maths and Computing}
+\title{One Career Book 7: Maths and Computing}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/book7-preface}
+\tableofcontents
+\mainmatter
+\input{parts/book7/book}
+
+\end{document}

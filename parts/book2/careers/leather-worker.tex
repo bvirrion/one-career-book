@@ -1,0 +1,260 @@
+% ============================================================================
+% Profile: Leather worker (slug leather-worker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7536, 7535; UK SOC 2020 5412; US SOC 51-6041; PCS-ESE 627C; CNO-11 7837, 7836.
+% Scope: makers of bags, small leather goods, belts and saddles; the tanner, who makes the leather, as the neighbouring post.
+% Pay: the basis of every row is in data/pay/leather-worker.csv and in the measure box.
+\chapter{Leather worker}\label{ch:leather-worker}
+
+\omimg{book2/ai/leather-worker-main.jpg}{0.76\linewidth}{A leather worker sews a handbag with two needles and one waxed
+thread. The clamp holds the leather and leaves both hands free.}
+
+\begin{ataglance}
+\glance{The job}{Makes bags, wallets, belts, luggage or saddles from leather, by hand or with machines.} % ledger: leath:fr-cap, leath:nl-saddle
+\glance{Route in}{Hired and trained by the firm; or a course, from 160 hours in Brazil to three years in France and the Netherlands.} % ledger: leath:es-new, indrt:br-fic-bolsas, shoe:fr-dip, leath:nl-saddle-y
+\glance{Licence}{None found in the ten countries.} % ledger: leath:nl-reg, leath:uk-route
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2285} (Indonesia) to between \usd{33470} and \usd{35949} (the Netherlands, estimate); after 10 years from \usd{2668} (Indonesia, estimate) to \usd{48899} (the Netherlands, estimate).} % ledger: indpay:id-jt-leather, leath:nl-est-0, leath:id-est-10, leath:nl-est-10
+\glance{Hours}{37 to 40 hours a week in Britain; \num{1768} hours a year in Spain.} % ledger: leath:uk-ncs, leath:es-hours
+\glance{Status}{Employee of a workshop or factory; some work from home or run their own business.} % ledger: leath:uk-next
+\end{ataglance}
+
+\section{The job}
+
+A handbag starts as a few flat panels, a lining, some thread and metal parts. The leather worker: % ledger: leath:fr-cap, leath:us-tasks, leath:uk-std
+\begin{itemize}[nosep]
+\item checks the colour, the texture and the strength of the leather;
+\item cuts the pieces, with a press or by hand;
+\item thins the leather where it will be folded or sewn;
+\item glues and stitches the parts;
+\item dyes and smooths the edges, and fits the clasps and buckles;
+\item examines the finished piece.
+\end{itemize}
+
+\paragraph{Bags first.} In France handbags made up nearly two thirds of the leather goods sold by their makers in 2016. Workshops also make wallets, luggage and watch straps, and parts for
+cars and boats. % ledger: leath:fr-focus, leath:fr-cap2
+
+\paragraph{The posts of a workshop.} The Spanish agreement separates the cutter of hides, the one who thins the leather, the machinist, and the assemblers of belts, bags and travel goods. Helpers cut
+the linings, glue, press and punch. % ledger: leath:es-posts
+
+\paragraph{The saddler.} A saddle has to suit a rider and a horse. The Dutch saddler chooses the tree, the frame inside the saddle, builds the parts, fills the cushions, and also
+repairs and sells. % ledger: leath:nl-saddle
+
+\paragraph{Before the bag: the tanner.} Tanners turn raw hides into leather. They soak and lime the hides, treat them with minerals, plant extracts or oils, dry them, finish the surface, then test and grade the
+result. In Britain one apprenticeship covers both trades. % ledger: leath:fr-posts, leath:fr-tan, leath:uk-tan, leath:uk-std
+
+\input{parts/book2/people/leather-worker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The skins.} Leather is a natural material, and no two hides are alike. The worker looks for faults, compares colours and feels the thickness before
+anything is cut. % ledger: leath:us-tasks, leath:uk-std, shoe:nl-rep
+
+\paragraph{Cutting.} Templates mark the pieces. Large runs go under a press, small ones are cut by
+hand. % ledger: leath:uk-std
+
+\paragraph{Preparing.} A machine splits a thick piece, another thins its edges. Glue or tape holds the parts in place, and they are grouped in packets for the next
+table. % ledger: leath:fr-cap, leath:uk-std
+
+\paragraph{Sewing and assembling.} Here the flat pieces take their shape. A French workshop works by the piece, by the packet or by the batch: one bag at a time, or the same part many times in a
+row. % ledger: leath:fr-cap
+
+\paragraph{The edge.} The cut edges are dressed and finished one by one. Then come the clasps, rings and
+buckles. % ledger: leath:fr-cap
+
+\paragraph{A repair.} Workshops also take back trunks, saddles, belts and purses. In the US the list goes on to
+baseball gloves. % ledger: leath:us-tasks
+
+\paragraph{A small firm.} The Dutch saddler works in a firm of one to a few people, and spends part of the day advising, pricing and selling. 69\,\% of US leather workers and shoe repairers are on the telephone every
+day. % ledger: leath:nl-small, leath:nl-saddle, leath:us-free
+
+\section{Routes in}
+
+Leather goods can be learnt in the firm. Under the Spanish agreement a beginner from another trade becomes a second-class craftsperson after 42 months at the
+latest, and the firm has to train them. % ledger: leath:es-new
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Applicant from\\another trade};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Beginner's level\\(42 months at most)};
+\node[box] (sch) at (4.6,1.1) {Leather course\\(1--3 years)};
+\node[box] (op) at (9.2,0) {Leather worker};
+\node[box] (al) at (13.5,1.1) {Prototypes or\\own workshop};
+\node[box] (sv) at (13.5,-1.1) {Team coordinator};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in. The beginner's level is the Spanish one of 2026.}
+\end{omfigure}
+% ledger: leath:es-new, leath:in-cts, leath:nl-saddle-y, leath:uk-next, leath:fr-posts
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP Maroquinerie}; \loc{bac pro Métiers du cuir}, leather goods or saddlery & 2 y; 3 y & end of lower secondary \\ % ledger: leath:fr-train, elec:fr-cap-years, shoe:fr-dip
+Netherlands & \loc{Zadel- en tuigenmaker} (mbo level 3), at school or four days a week in a firm & 3 y & lower-secondary diploma of the middle level (\loc{vmbo kader}) or higher \\ % ledger: leath:nl-saddle, leath:nl-saddle-y, leath:nl-reg
+Spain & hire at the beginner's level; course \loc{Marroquinero artesano} & 600 h & primary school certificate \\ % ledger: leath:es-new, leath:es-course
+Portugal & \loc{Técnico/a de Marroquinaria} (level 4) & 3 y & 9 years of school \\ % ledger: indrt:pt-cnq-leather, elec:pt-cp
+Brazil & short course for makers of bags (\loc{Confeccionador de Bolsas}) & 160 h & none found \\ % ledger: indrt:br-fic-bolsas
+India & ITI trade \loc{Leather Goods Maker} & 1 y & class 8 completed \\ % ledger: leath:in-cts
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & hire as a craftsman & --- & none found \\ % ledger: indpay:sa-def
+United States & on-the-job training & --- & high-school diploma, or less \\ % ledger: leath:us-edu
+United Kingdom & \loc{Leather Craftsperson} apprenticeship (level 2), or direct hire & 15 months & some GCSEs for the apprenticeship \\ % ledger: leath:uk-app, leath:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a purse first.} The ITI trainees begin with a purse, a key case and a belt. Later they learn the machines that press, split, emboss and
+stitch. % ledger: leath:in-learn
+
+\paragraph{Brazil: the hide or the bag.} The federal guide lists 160 hours for making bags, and 300 hours for the work of a
+tannery. % ledger: indrt:br-fic-bolsas, indrt:br-fic-curtume
+
+\paragraph{Moving between countries.} The Dutch register says that the saddler's trade is not regulated, and no licence was found in the other countries. British
+employers look for practical ability and enthusiasm. % ledger: leath:nl-reg, leath:uk-route, leath:uk-able
+
+\section{How selective it is, and where to study}
+
+No source gives a mark needed to enter. The figures found are the size of a class and the number of
+posts. % ledger: leath:in-cts, leath:in-clri
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées}, apprentice centres and adult training & points from the marks of the last year of lower secondary \\ % ledger: leath:fr-cap2, elec:fr-affelnet
+Netherlands & mbo colleges and training firms & right to a place for those registered by 1 April \\ % ledger: leath:nl-reg, elec:nl-toelating
+Spain & the firm; courses such as the Andalusian one & the firm's own hiring; assessment every year \\ % ledger: leath:es-new, leath:es-course
+Portugal & courses of the national catalogue & none found \\ % ledger: indrt:pt-cnq-leather
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-bolsas
+India & industrial training institutes (ITI) & 20 trainees a class; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: leath:in-cts, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & the workshop & none found \\ % ledger: indpay:sa-def
+United States & the workshop & employer's own hiring \\ % ledger: leath:us-edu
+United Kingdom & the firm; the Society of Master Saddlers for saddlery & employer's own hiring; five GCSEs for the level-3 saddler \\ % ledger: leath:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: two posts.} The Central Leather Research Institute in Chennai advertised for technicians in 2025. In June 2026 it cut the list: the two posts for a leather-goods maker
+stayed, the one for a footwear maker was cancelled. % ledger: leath:in-clri
+
+\paragraph{Spain: one course.} The Andalusian programme for craft leather goods has 600 hours, 480 of them at the bench. It goes from the drawing and the pattern to the finished
+piece. % ledger: leath:es-course
+
+\paragraph{France: who works there.} Seven in ten leather craftspeople are women. The two-year diploma is open to pupils, apprentices and adults, and leads to craft firms, factories and luxury
+houses. % ledger: leath:fr-women, leath:fr-cap2
+
+\section{Pay by experience}
+
+\begin{measure}
+Two countries take an agreement of the leather-goods trade (\textsf{A}). In Spain the yearly sum is this book's: fourteen payments, the 9\,\% profit share and the full incentive. Portugal is the saddler of a general agreement of the Aveiro
+district (\textsf{A}). In both the years are this book's assumption. India is a technician of a public leather institute (\textsf{S}), Saudi Arabia a craftsman of a public
+scale for Saudi nationals (\textsf{S}). Brazil and Indonesia start at the legal floor for leather goods, in Rio Grande do Sul and in the Demak district (\textsf{S}), and go on by
+estimate (\textsf{E}). The Netherlands has no group for leather in its statistics: the figures (\textsf{E}) are those of factory helpers, then of machine operators, and say little about a
+saddler. The US takes the percentiles of the occupation, which includes shoe repair (\textsf{E}). Britain combines the legal minimum, the published middle of the pay range and
+the figure of the careers service (\textsf{E}). France is the median pay band, by age, of the group in which its statistics count saddlers and leather-goods makers (\textsf{E}). Tailors, cloth workers and cobblers are in the same group, so the row is also that of the shoemaker in \cref{ch:shoemaker}. % ledger: leath:fr-grid, leath:fr-place, leath:es-grid, leath:es-year, leath:es-place, indpay:pt-ave, leath:pt-place, leath:in-clri, indpay:in-l2, indpay:in-da, indpay:sa-b, indpay:sa-def, leath:br-rs, indpay:id-jt-leather, indpay:id-sen, indpay:br-imb-step, leath:nl-cbs, leath:us-oes, leath:uk-ashe, leath:uk-ncs, indpay:uk-floor, leath:fr-bts, leath:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/leather-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{leather-worker}{Gross pay of leather workers by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a range is shown. The table above gives local currency and US
+dollars at market exchange rates.}
+
+\paragraph{France: the minimum and the real pay.} The agreement of the trade set minimum rates of \eur{1867} a month for level I and \eur{1899} for level III in February 2026. By December the legal minimum had reached \eur{1897.35}. The
+table is higher, because it shows what tailors and leather craftsmen are paid over a full year, not the least a firm may pay. % ledger: leath:fr-grid, minw:fr-smic, leath:fr-bts
+
+\paragraph{Spain: small steps.} Between the helper and the second-class craftsperson the 2026 table leaves about \eur{21} a month, all of it in the incentive. Seniority adds 3\,\% of the base for every three
+years. % ledger: leath:es-grid, leath:es-seniority
+
+\paragraph{India outside the institute.} In 2024 the minimum of a skilled leather worker in Puducherry was \inr{11937} a month before allowances. The institute's technician starts at almost three times that. % ledger: leath:in-py, indpay:in-l2, indpay:in-da
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Hands and feet.} All US leather workers and shoe repairers use their hands almost all the time, and 68\,\% stand almost all the
+time. % ledger: leath:us-hands
+\item \textbf{Glue, dye and dust.} 78\,\% are exposed to contaminants every day. British apprentices are taught the rules on chemicals, dust and
+fire. % ledger: leath:us-haz, leath:uk-haz
+\item \textbf{Presses and blades.} As many, 78\,\%, work near dangerous equipment every day, and 64\,\% in disturbing
+noise. % ledger: leath:us-haz
+\item \textbf{Freedom.} Three in four have much freedom to set their own tasks. % ledger: leath:us-free
+\end{itemize}
+
+\paragraph{In the tannery: a deadly gas.} Hydrogen sulphide can form in tanneries and in their waste water. The United Nations' industrial agency says that it has killed workers many times, and runs a course on
+how to deal with it. % ledger: leath:un-h2s
+
+\paragraph{What is hard.} Careful work at a set speed. The Spanish agreement asks a second-class craftsperson to keep to the cycle times and to adapt quickly when the model
+changes. % ledger: leath:es-new
+
+\paragraph{Accidents in figures.} In France the group of industries that holds leather, textiles, wood and glass had 33.3 work accidents for \num{1000} employees in 2024. US leather makers recorded 4.0 injuries and
+illnesses for 100 full-time workers, 2.7 of them with time off or lighter duties. % ledger: indrt:fr-if-f, indrt:us-inj-leather
+
+\paragraph{Jobs.} French makers employed \num{15700} people in 2016. Four houses, Chanel, Hermès, Longchamp and Louis Vuitton, made nearly two thirds of the sales. The US
+had \num{10300} leather workers and shoe repairers in 2025. % ledger: leath:fr-emp, leath:fr-focus, leath:us-jobs
+
+\section{Where it leads}
+
+\paragraph{Better pieces.} First class, in Spain, means that the person changes from one model to the next with ease and sees a problem coming. Some workers then make prototypes, with the
+designers. % ledger: leath:es-new, leath:fr-posts
+
+\paragraph{Other people's work.} The next Spanish level coordinates a team. In India the supervisor studies the design, chooses the process and answers for the
+finish. % ledger: leath:es-new, leath:in-super
+
+\paragraph{A name of one's own.} British leather workers may sell at craft fairs, at trade events and online. Others specialise in patterns, furniture restoration or quality control, or train
+beginners. % ledger: leath:uk-next
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Helper};
+\node[role] (op) at (4.7,0) {Leather worker};
+\node[role] (st) at (9.4,0) {First-class maker,\\prototypes};
+\node[role] (sv) at (13.6,0) {Workshop\\supervisor};
+\node[lat] (sm) at (0,-1.6) {Shoemaker or\\upholsterer};
+\node[role] (qc) at (4.7,-1.6) {Quality controller\\or trainer};
+\node[role] (sa) at (9.4,-1.6) {Saddler\\(more study)};
+\node[role] (ow) at (13.6,-1.6) {Own workshop};
+\draw[->, omCard, thick] (g) -- node[yrs] {2--4 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--6 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sa);
+\draw[->, omCard, thick] (sa) -- node[yrs] {3--5 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where leather workers come from and go. The years are this book's orders of magnitude, without a
+source; the dashed box is a sideways move.}
+\end{omfigure}
+% ledger: leath:es-new, leath:uk-next, leath:nl-saddle, leath:in-super
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Shoemaker (\cref{ch:shoemaker}): shapes the leather over a last.
+\item Upholsterer (\cref{ch:upholsterer}): covers seats with leather and cloth.
+\item Sewing machinist (\cref{ch:sewing-machinist}): the same seams, mostly in cloth.
+\item Tailor and dressmaker (\cref{ch:tailor-and-dressmaker}): patterns, cutting and fitting for one person.
+\end{itemize}
+\label{ch:leather-worker:end}

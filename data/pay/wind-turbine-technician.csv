@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,wind:fr-est-bts wind:fr-bts,,"BTS 2023 PCS 477B, ages 19-22"
+fr,2-3,35000,39999,year,,2023,E,base,wind:fr-est-bts wind:fr-bts,,"BTS 2023 PCS 477B, ages 23-26"
+fr,5,35000,39999,year,,2023,E,base,wind:fr-est-bts wind:fr-bts,,"BTS 2023 PCS 477B, ages 23-26"
+fr,10,40000,49999,year,,2023,E,base,wind:fr-est-bts wind:fr-bts,,"BTS 2023 PCS 477B, ages 27-30"
+nl,0,2914,2914,month,12,2026,A,base,stelen:nl-ti-d0 solar:nl-fc-38 wind:nl-place,"Cao TI minimum, March 2026: the grading handbook places wind-turbine installations in family 38 (function groups 4 to 9); salary group D at entry and 2--3 years, group E from 5 years, placing assumed; a step a year to year 7; 8\,\% holiday allowance on top.","group D assumed, 0 function years"
+nl,2-3,2973,2996,month,12,2026,A,base,stelen:nl-ti-d2 stelen:nl-ti-d3 wind:nl-place,,"group D, 2-3 function years"
+nl,5,3002,3002,month,12,2026,A,base,elec:nl-pay-e0 wind:nl-place,,"group E assumed, 0 function years"
+nl,10,3263,3263,month,12,2026,A,base,elec:nl-pay-e5 elec:nl-fj wind:nl-place,,"group E assumed, 5 function years"
+es,0,19450,19450,year,,2022,E,base,wind:es-est-ees wind:es-ees wind:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 20"
+es,2-3,19630,19630,year,,2022,E,base,wind:es-est-ees wind:es-ees wind:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 22.5"
+es,5,20510,20510,year,,2022,E,base,wind:es-est-ees wind:es-ees wind:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 25"
+es,10,22290,22290,year,,2022,E,base,wind:es-est-ees wind:es-ees wind:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 30"
+pt,0,974,974,month,14,2026,E,base,wind:pt-est-0 elec:pt-cct-960 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+pt,2-3,1000,1120,month,14,2026,E,base,wind:pt-est-2-3 elec:pt-cct-988 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+pt,5,1120,1120,month,14,2026,E,base,wind:pt-est-5 elec:pt-cct-1108 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+pt,10,1120,1120,month,14,2026,E,base,wind:pt-est-10 elec:pt-cct-1108 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+br,0,1770,2460,month,13,2024,E,base,wind:br-est-0 elec:br-cct-meio wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+br,2-3,1850,2620,month,13,2024,E,base,wind:br-est-2-3 elec:br-est-2-3 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+br,5,1920,2790,month,13,2024,E,base,wind:br-est-5 elec:br-est-5 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+br,10,2010,2910,month,13,2024,E,base,wind:br-est-10 elec:br-est-10 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+in,0,13600,32100,month,12,2026,E,base,wind:in-est-0 elec:in-est-0 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+in,2-3,16000,43500,month,12,2026,E,base,wind:in-est-2-3 elec:in-est-2-3 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+in,5,18600,54900,month,12,2026,E,base,wind:in-est-5 elec:in-est-5 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+in,10,19400,57400,month,12,2026,E,base,wind:in-est-10 elec:in-est-10 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+id,0,3950000,8040000,month,12,2026,E,base,wind:id-est-0 elec:id-est-0 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+id,2-3,4130000,8290000,month,12,2026,E,base,wind:id-est-2-3 elec:id-est-2-3 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+id,5,4300000,8550000,month,12,2026,E,base,wind:id-est-5 elec:id-est-5 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+id,10,4500000,8940000,month,12,2026,E,base,wind:id-est-10 elec:id-est-10 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+sa,0,3300,3300,month,12,2025,E,base,wind:sa-est-0 elec:sa-est-0 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+sa,2-3,3700,3700,month,12,2025,E,base,wind:sa-est-2-3 elec:sa-est-2-3 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+sa,5,4080,4780,month,12,2025,E,base,wind:sa-est-5 elec:sa-est-5 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+sa,10,4260,4990,month,12,2025,E,base,wind:sa-est-10 elec:sa-est-10 wind:all-ratio,,the electrician's pay in the same country times the US ratio of wind turbine technicians' median wage to electricians'
+us,0,49230,49230,year,,2025,E,base,wind:us-est wind:us-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,56760,56760,year,,2025,E,base,wind:us-est wind:us-p10 wind:us-p50 ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,64120,64120,year,,2025,E,base,wind:us-est wind:us-p50,,the median annual wage
+us,10,68900,68900,year,,2025,E,base,wind:us-est wind:us-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,38640,38640,year,,2025,E,base,wind:uk-est-ashe wind:uk-ashe wind:uk-ashe-age,,"ASHE 2025 SOC 3113 median x group 31 age profile, age 22"
+uk,2-3,38640,38640,year,,2025,E,base,wind:uk-est-ashe wind:uk-ashe wind:uk-ashe-age,,"ASHE 2025 SOC 3113 median x group 31 age profile, age 24.5"
+uk,5,39410,39410,year,,2025,E,base,wind:uk-est-ashe wind:uk-ashe wind:uk-ashe-age,,"ASHE 2025 SOC 3113 median x group 31 age profile, age 27"
+uk,10,43270,43270,year,,2025,E,base,wind:uk-est-ashe wind:uk-ashe wind:uk-ashe-age,,"ASHE 2025 SOC 3113 median x group 31 age profile, age 32"

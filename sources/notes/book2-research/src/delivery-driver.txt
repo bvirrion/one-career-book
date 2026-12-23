@@ -1,0 +1,111 @@
+@title Delivery driver
+@note Codes (not printed): ISCO-08 8322; UK SOC 2020 8214; US SOC 53-3033; CNO-11 8412; ROME N4105; KldB 52182.
+@note Scope: vans and small lorries that need no professional licence, from the depot to the door. Lorry drivers and removals have chapters of their own; postal workers and couriers on bicycles are named only in passing.
+@note Pay: FR E INSEE 643A; NL A haulage scale C; ES A Madrid logistics; PT A ANTRAM; BR A Guarulhos; IN S+E central minimum; ID S/E Tangerang district; SA S class B; US E 53-3033; UK E ASHE 8214.
+@img 0.76 | The last kilometre is the only one the customer sees.
+@g The job | Carries parcels, food, medicine or furniture from the depot to the door. | deliv:uk-tasks, deliv:fr-emp
+@g Route in | Hired with a car licence, or a course of a few months to a year. | deliv:uk-route, roadt:es-cert, indrt:in-cts-ldv
+@g Licence | Car licence (B) up to 3.5 tonnes; C1 for 7.5 tonnes; a licence for public transport in some countries. | deliv:uk-lic, roadt:br-cat, roadt:id-sima
+@g Pay | PAYLINE | auto
+@g Hours | 20 to 42 a week in Britain; more than 40 for most in the United States. | deliv:uk-hours, deliv:us-ctx
+@g Status | Employee of a carrier, a shop or a wholesaler, or self-employed. | deliv:fr-emp, deliv:fr-self, bls:delivery-truck-drivers-and-driver-sales-workers
+@sec The job
+T A delivery driver starts with a full van and a list. By the end of the shift the van should be empty, and every line on the list signed, photographed or explained. In between come: | deliv:uk-tasks, deliv:fr-load
+* loading, with the last address at the back; | deliv:uk-tasks
+* planning the round and changing it on the way; | deliv:uk-tasks, deliv:nl-sys
+* finding the door, the bell and the right person; | deliv:nl-kc
+* carrying, by hand or on a trolley, often upstairs; | deliv:nl-load, deliv:us-tasks
+* signatures, invoices, sometimes payment; | deliv:uk-tasks, deliv:us-tasks
+* bringing back what could not be delivered. | deliv:uk-tasks
+
+P Before the key turns. | The French description of the trade opens with checks: the papers of the van and of the goods, the state of the vehicle, the hand-held device, and the load compared with the instructions. Whatever does not match is reported before leaving. | deliv:fr-start
+P Loading is thinking. | Weight is spread over the floor, wedged and lashed. The parcels go in so that they come out in the order of the streets. When the right box lies under the wrong one, the time saved at the depot is lost again in the street. | deliv:fr-load, deliv:uk-tasks
+P Forty to sixty stops. | That is the measure for a town courier in the Dutch description of the job: 40 to 60 items a day, 5 to 15 trips, about \num{55000} kilometres a year, much of it in narrow centres. | deliv:nl-kc
+P Or a fixed line across the country. | Other couriers drive the same route every day, past shops, clinics and firms, about \num{80000} kilometres a year. They know when each place opens. They also take returns back. | deliv:nl-sys
+P The right person signs. | The driver counts the items, looks for damage, and has the right person sign. Goods that arrive broken are noted on the spot, with the customer beside the box. | deliv:nl-kc, deliv:fr-load
+P More than handing over. | A washing machine may have to be set up and started, and the old one taken away. Empty crates and pallets travel back to the depot. | deliv:fr-load
+P Behind the door. | Some customers hear badly, move slowly or cannot lift. Taking that into account is written into the French certificate. | deliv:fr-dis
+P When the plan breaks. | A closed road, a flat tyre, nobody at home. The driver calls the planner, updates the tracking and takes the next address first. Changing a wheel or a bulb is part of the trade. | deliv:us-tasks, deliv:uk-tasks, deliv:nl-sys
+P Who sends the vans out. | Parcel and express carriers, wholesalers, shops, pharmacies' suppliers and factories with vehicles of their own. Many drivers who deliver to homes work in very small firms, or for themselves. | deliv:fr-emp, deliv:fr-self
+@people
+@sec A working day
+T This is a possible day on a town round in Utrecht, with 52 stops. | deliv:nl-kc
+P Quarter to seven. | The depot smells of cardboard and coffee. The driver walks round the van, looks at the tyres and the lights, and scans the first cage. One box rattles. It stays behind with a note. | deliv:fr-start, deliv:us-tasks
+P Loading. | Shops first, they open at nine. A long parcel for a school lies flat along the side. The medicine box gets the place next to the seat. | deliv:uk-tasks
+P The bridge. | It is open, and nine cyclists are waiting. The driver uses the time to turn three stops around on the screen. | deliv:nl-sys
+P Third floor. | A printer, 24 kilos, no lift. The man who opens the door is on crutches, so the box goes all the way to the desk. | deliv:nl-load, deliv:fr-dis
+P Nobody. | Number 14 does not answer, number 16 does, and signs. The app wants to know who took it. | deliv:nl-kc
+P Sandwich at the canal. | Both feet out of the van, engine off, twenty minutes. | deliv:nl-load
+P Rain at three. | The last eleven stops take as long as the twenty before. A woman holds an umbrella over the scanner, not over the driver. | deliv:nl-load
+P Back. | Two parcels undelivered, four returns, kilometres noted. Tomorrow the bridge will be open again. | deliv:uk-tasks
+@sec Routes in
+T There are two doors. One is a short course or apprenticeship. The other is a driving licence and the first weeks beside a colleague. | deliv:uk-route, deliv:fr-tp
+@route A driving\\licence | Secondary\\school | First weeks\\beside a colleague | Short course or\\apprenticeship | Delivery\\driver | Lorry\\driver | Route\\co-ordinator | Two ways in: straight from the licence, or through a course. | deliv:uk-route, deliv:uk-next, deliv:fr-tp
+@rt
+France & professional title \loc{Conducteur livreur sur véhicule utilitaire léger}, or direct hiring & none found & car licence (B) for the job | deliv:fr-tp, deliv:fr-start
+Netherlands & hired with licence B; the firm teaches the round & none found & licence B | deliv:nl-kc
+Spain & professional certificate for home delivery and collection & 210 h & none found | roadt:es-cert
+Portugal & hired as driver of light vehicles, or as driver's helper first & none found & car licence | roadt:pt-tab
+Brazil & hired with licence B; C above 3.5 tonnes & a year with B before C & paid driving noted on the licence | roadt:br-cat, roadt:br-paid
+India & trade certificate Driver cum Mechanic, light vehicles (ITI), then the licence for transport vehicles & 6 months & eighth class; 20 years for a transport vehicle | indrt:in-cts-ldv, roadt:in-age
+Indonesia & car licence (SIM A), or SIM A for public transport & none found & 17 years, or 20 | roadt:id-sima
+Saudi Arabia & hired with the licence of the transport authority & none found & licence for road transport | roadt:sa-drv
+United States & hired with a high-school diploma as a rule & short training on the job & driving licence | bls:delivery-truck-drivers-and-driver-sales-workers
+United Kingdom & level 2 apprenticeship as express delivery operative or urban driver, or direct hiring & around 1 y & some GCSEs | deliv:uk-route
+
+P Britain: a year, paid. | Carriers, removal firms and shops take apprentices. An urban driver also learns small lorries, for which a car licence is not enough. | deliv:uk-route, deliv:uk-lic
+P France: a title for the van. | The title stands on level 3, the level of a first trade diploma. It covers preparing the vehicle, loading, driving, handing over and the papers. | deliv:fr-tp, deliv:fr-load
+P Spain: 210 hours. | The certificate for home delivery is among the shortest in the transport list. A driver of buses or heavy lorries needs far more. | roadt:es-cert
+P India: the workshop first. | In six months the trainees of the light-vehicle trade learn to drive and to repair. A transport vehicle may be driven from 20, after a year with a car licence. | indrt:in-cts-ldv, roadt:in-age
+P Brazil: a line on the licence. | Whoever drives for money has that noted on the licence. Above 3.5 tonnes the car category ends, and category C asks for a year with B. | roadt:br-paid, roadt:br-cat
+P Indonesia: three years older. | A private car may be driven at 17. The car licence for public transport starts at 20. | roadt:id-sima
+P Portugal: from the passenger seat. | The haulage agreement has a post for the driver's helper, less than five euros a month below the driver of a van. Helping comes first, driving after. | roadt:pt-tab
+P Moving between countries. | A driver keeps the skills and learns the rest again: parking rules, papers, and the language at the door. In the European Union, no professional qualification is asked below the lorry categories. | roadt:eu-scope, deliv:nl-kc
+@sec How selective it is, and where to study
+T Few drivers are asked for a school certificate. Firms look at the driving licence, and at how somebody treats a box and a stranger. | deliv:uk-route, deliv:nl-sys
+@st
+France & training centres for the title; parcel firms & driving licence, checked with the vehicle | deliv:fr-tp, deliv:fr-start
+Netherlands & in the firm, on the round & licence B | deliv:nl-kc
+Spain & training centres for the certificate; firms & none found | roadt:es-cert
+Portugal & in the haulage firm & car licence | roadt:pt-tab
+Brazil & driving school, then the firm & a negative drug test only for C, D and E | roadt:br-paid
+India & industrial training institutes & eighth class | indrt:in-cts-ldv
+Indonesia & driving school, then the firm & 17 or 20 years by kind of licence | roadt:id-sima
+Saudi Arabia & approved training providers & licence of the transport authority | roadt:sa-drv
+United States & on the job & no formal course as a rule | bls:delivery-truck-drivers-and-driver-sales-workers
+United Kingdom & transport, courier and removal firms with a training provider & some GCSEs, usually English and maths, for the apprenticeship | deliv:uk-route
+
+@sec Pay by experience
+M France, the United States and Britain are estimated from surveys (\textsf{E}). The Netherlands, Spain, Portugal and Brazil print what agreements of the haulage trade grant (\textsf{A}). India is the legal minimum for semi-skilled work and Indonesia the minimum of a district for dispatch services, both raised by estimate in the later years. Saudi Arabia is a public scale (\textsf{S}). | deliv:fr-bts, roadt:nl-c, roadt:es-mvan, roadt:pt-tab, roadt:br-gua, minw:in-constr, roadt:id-tan2, indpay:sa-b, deliv:us-oes, deliv:uk-ashe
+@pay delivery drivers
+P United States: the parcel firms pay best. | The median is \usd{44860}. Drivers of couriers earn \usd{47700}, those of shops \usd{34350}. The best-paid tenth has more than \usd{80310}. | bls:delivery-truck-drivers-and-driver-sales-workers
+P Britain: per hour or per parcel. | Employees have a wage. Self-employed drivers tend to be paid by the delivery, bring their own van and pay for its insurance, and their month can look different every time. | deliv:uk-self
+P Netherlands: six steps. | Scale C of the haulage agreement starts at \eur{2717.80} a month and ends at \eur{3306.57}. A courier on a bicycle stands one scale lower, one on international trips one or two scales higher. | roadt:nl-c, deliv:nl-bike, deliv:nl-int
+P Spain: two years count. | The Madrid agreement adds \eur{43.79} a month after two years, twice as much after four and four times as much after nine. | roadt:es-mlos
+P Brazil: one floor. | The agreement north-east of São Paulo sets \num{2660.40} reais a month for a driver with licence B, and \num{2956.92} for one with C or D. A heavier licence is the way to a higher floor. | roadt:br-gua
+@sec Working conditions
+T US light truck drivers were asked how they work. | deliv:us-ctx
+* \textbf{In the cab.} 85\,\% drive a closed vehicle every day. | deliv:us-ctx
+* \textbf{And out of it.} 71\,\% are outdoors in all weather daily. | deliv:us-ctx
+* \textbf{Against the clock.} 56\,\% have time pressure every day. | deliv:us-ctx
+* \textbf{Long weeks.} 72\,\% work more than 40 hours. | deliv:us-ctx
+* \textbf{People.} 79\,\% are in contact with others all the time. | deliv:us-ctx
+
+P Knees and back. | Dutch couriers seldom lift more than 30 kilos. What tires them is the same seat all day, dozens of times in and out, and stairs. | deliv:nl-load
+P On foot. | Half of the American drivers walk or run for more than half of their time. | deliv:us-walk
+P Stress and theft. | The French description says it plainly: a tight round can cause stress, and a driver has to watch out for crime. | deliv:fr-cond
+P Early or late. | Goods for shops go out before opening time, parcels for homes until the evening. British rounds include evenings and weekends. | deliv:uk-hours, deliv:nl-sys
+P How big is it? | The United States has \num{1068500} employed light truck drivers. With drivers who also sell, and with the self-employed, the count comes to 1.5 million. | deliv:us-emp, bls:delivery-truck-drivers-and-driver-sales-workers
+P What it takes. | A calm foot, a good memory for streets, and a friendly word at the fiftieth door. | deliv:nl-sys, deliv:uk-tasks
+@sec Where it leads
+P Lorry driver. | A heavier licence opens larger vehicles and higher pay floors. In Brazil the step from B to C asks for a year of driving first. | roadt:br-cat, roadt:br-gua
+P Delivery co-ordinator. | Divides the rounds, answers the drivers' calls and speaks to angry customers. | deliv:uk-next
+P Transport manager. | Answers for vehicles, drivers and costs. | deliv:uk-next
+P Cash and valuables. | In Britain this needs a security licence and special training. | deliv:uk-next
+P A van of one's own. | The driver becomes a firm: more freedom, and also the repairs, the insurance and the weeks without orders. | deliv:uk-self, deliv:fr-self
+@map Driver's\\helper | Delivery\\driver | Delivery\\co-ordinator | Transport\\manager | ~Lorry\\driver | ~Warehouse\\operative | ~Taxi\\driver | ~Self-employed\\with a van | 1 y | 4 y | 5 y | 2 y | 1 y | 1 y | 3 y | delivery drivers | deliv:uk-next, roadt:pt-tab
+@sec Related careers
+R Lorry driver (\cref{ch:lorry-driver}): the same road with a professional licence and a logbook.
+R Taxi and ride-hail driver (\cref{ch:taxi-driver}): carries people, who talk back.
+R Warehouse operative (\cref{ch:warehouse-operative}): packs what the van carries.
+R Removals operative (\cref{ch:removals-operative}): fewer stops, and much heavier boxes.

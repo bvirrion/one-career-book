@@ -1,0 +1,12 @@
+{"slug": "demolition-operative", "p": "demol", "uk": {"soc": "8159", "title": "Construction operatives n.e.c."}, "es": {"sub": "96"}, "nl": {"brc": "0731"},
+ "us": {"p10": 34820, "p50": 46680, "ids": ["scaf:us-lab-pay", "scaf:us-lab-pay"], "src": "BOOK1-SCAF"},
+ "proxy": {"slug": "scaffolder", "name": "scaffolder", "ratio": 1.0, "ratio_id": "demol:all-ratio", "src": "BOOK1-SCAF", "how": "ratio 1 (demolition workers are classified with scaffolders)", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b demol:nl-func ststfi:nl-bi-week","Guaranteed wage of the construction agreement (cao Bouw & Infra), January 2026, group B (Sloper II), times 2,080 hours (40 a week); 8 % holiday allowance on top.",""],
+        ["2-3","20.02","21.24","hour","2080","2026","E","base","demol:nl-est ststfi:nl-bi-b ststfi:nl-bi-c demol:nl-func","","from group B (Sloper II) to group C (Sloper I)"],
+        ["5","21.24","21.24","hour","2080","2026","E","base","demol:nl-est ststfi:nl-bi-c demol:nl-func","","group C (Sloper I) assumed"],
+        ["10","24.3","24.3","hour","2080","2025","E","base","demol:nl-est demol:nl-cbs","","CBS 86355 0731 median, all ages, for 10 years"]],
+ "fr": [["0","24000","25999","year","","2023","E","base","demol:fr-est demol:fr-bts","","BTS 2023 PCS 681A, ages 23-26"],
+        ["2-3","24000","25999","year","","2023","E","base","demol:fr-est demol:fr-bts","","BTS 2023 PCS 681A, ages 23-26"],
+        ["5","24000","25999","year","","2023","E","base","demol:fr-est demol:fr-bts","","BTS 2023 PCS 681A, ages 27-30"],
+        ["10","26000","27999","year","","2023","E","base","demol:fr-est demol:fr-bts","","BTS 2023 PCS 681A, ages 31-34"]]}}

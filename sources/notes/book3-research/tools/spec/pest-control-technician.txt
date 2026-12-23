@@ -1,0 +1,252 @@
+@@slug pest-control-technician
+@@title Pest control technician
+@@prefix pestc
+@@job_en a pest control technician
+@@paywho an employed pest control technician
+@@codes ISCO-08 7544 Fumigators and other pest and weed controllers; O*NET 37-2021.00; SOC 2020 6121; ROME K2305; RNCP41350
+@@shared `study-security-cleaning-pay.md` (`cleanpay`), `minw`, `indpay`, `hosp`, `leis`, `bls`
+@@sources
+FR-CQP | France compétences, RNCP41350, CQP Technicien en maîtrise du risque nuisible | https://www.francecompetences.fr/recherche/rncp/41350/
+FR-CERTI | Ministry for the environment (France), note on the certificate for biocides, May 2025 | https://draaf.paca.agriculture.gouv.fr/IMG/pdf/notice_explicative_certibiocide_mai_2025.pdf
+FR-RS6442 | France compétences, RS6442, individual certificate for biocides, category pests | https://www.francecompetences.fr/recherche/rs/6442/
+NL-ONDGEW | Netherlands, government portal for entrepreneurs, use of pesticides and biocides | https://ondernemersplein.overheid.nl/gewasbeschermingsmiddelen-en-biociden-gebruiken
+NL-RVO-IPM | Netherlands Enterprise Agency (RVO), rodent control by integrated pest management | https://www.rvo.nl/onderwerpen/bestrijdingsmiddelen/knaagdierbeheersing
+ES-DDD | State agreement for disinfection, insect and rat control 2024--2026 (BOE 261, 29 October 2024), text with wage tables | https://ccoo.app/convenio/convenio-colectivo-desinfeccion-desinsectacion-y-desratizacion-de-espana/
+ES-RD830 | Royal Decree 830/2010, training for treatments with biocides, consolidated | https://www.boe.es/buscar/pdf/2010/BOE-A-2010-11157-consolidado.pdf
+PT-GROQ-DDD | Boletim do Trabalho e Emprego 26 of 2026, agreement GROQUIFAR--FIEQUIMETAL for pest control firms, 17 April 2026 | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte26_2026.pdf
+BR-RDC622 | ANVISA (Brazil), resolution RDC 622 of 9 March 2022, firms for the control of vectors and urban pests | https://ses.sp.bvs.br/wp-content/uploads/2022/03/U_RS-MS-ANVISA-RDC-622_090322.pdf
+BR-SEAC25 | Agreement of service firms of the city of Rio de Janeiro, 2025, from a tender file of the Brazilian Institute of Museums | https://www.gov.br/museus/pt-br/acesso-a-informacao/licitacoes-e-contratos/licitacoes/licitacoes-2025/pregao-n90005_2025-cct-rj.pdf
+IN-RULES71 | India, Insecticides Rules 1971, as amended | https://py.gov.in/sites/default/files/insecticidesrules1971.pdf
+SA-IRSHAD | Human Resources Development Fund (Saudi Arabia), career guidance, pest control technician | https://irshad.hrdf.org.sa/en/careers/search-job/3842
+US-ONET | O*NET OnLine, 37-2021.00, Pest Control Workers | https://www.onetonline.org/link/details/37-2021.00
+US-EPA | US Environmental Protection Agency, federal certification standards for pesticide applicators | https://www.epa.gov/pesticide-worker-safety/federal-certification-standards-pesticide-applicators
+UK-NCS | National Careers Service, pest control technician | https://nationalcareers.service.gov.uk/job-profiles/pest-control-technician
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+@@rows
+fr-job | France, certificate of pest technician: parasites, insects, rodents, pigeons, micro-organisms; physical or chemical treatments, traps, bird barriers, baits; assesses the site, finds entry points and paths, makes rooms safe, prepares products, advises the client, treats waste and dead rodents, fills in the record; most often works alone, with a work order, under a team leader | text | text | FR-CQP
+fr-why | France, the same: new pests spread with world trade, growing cities and a changing climate | text | text | FR-CQP
+fr-rate | France, the same: 12 holders in 2022, 24 in 2023, 24 in 2024; in work six months later 73, 81 and 72 %, in the trade 64, 71 and 50 % | 12; 24; 24; 73; 81; 72; 64; 71; 50 | persons; % | FR-CQP
+fr-certi | France, certificate for biocides, category pests (rats, insects, other vertebrates): needed to use, choose or sell professional products; 21 hours in three days, valid for 5 years, renewed in the same way | 21; 3; 5 | hours; days; years | FR-CERTI
+fr-test | France, the certificate for biocides: final test, results sent to the ministry, which issues it | text | text | FR-RS6442
+fr-place | Placed by this book, France: legal minimum on hiring (level 1 lies below it); level 3 after two and three years with 2 and 3 %; level 4 after five with 3 %; level 5 after ten with 9 % | 1897.35; 1986.07; 2005.54; 2062.19; 2302.22 | EUR a month | FR-CQP
+nl-cert | Netherlands: professional pest controllers need a proof of competence from the register RPMV, after a course and an examination; valid for 5 years; renewed with further training and proof of work by the rules | 5 | years | NL-ONDGEW
+nl-ipm | Netherlands, rodents, since 1 January 2023: first watch, then make the place unfit for them, then traps, poison only when that fails; rodents can become resistant, and poison harms other animals | 2023 | year | NL-RVO-IPM
+nl-est | Estimate, Netherlands: no agreement for pest control found; placed at groups 3 and 4 of the cleaning agreement (cleanpay:nl-sch), group 3 steps 1, 3 and 4, group 4 last step | 2750; 2938; 3036; 3180 | EUR a month | NL-ONDGEW
+es-tab | Spain, state agreement 2026, a month, 14 times: assistant 1,269.43; driver-applicator second class 1,350.25; first class 1,394.40; team coordinator 1,442.43; service supervisor 1,530.69; technical head 2,043.94; 4 % of base pay for each five years of service | 1269.43--2043.94; 4 | EUR a month; % | ES-DDD
+es-place | Placed by this book, Spain: assistant on hiring; applicator second class after two and three years, with one five-year supplement (54.01) after five; first class after ten with two (55.78 each) | 1269.43; 1350.25; 1404.26; 1505.96 | EUR a month | ES-DDD
+es-jobs | Spain, the same: the assistant is in training and goes with a trained applicator; the applicator second class has the legal training, a driving licence and drives the van; the first class guides up to 2 applicators, the coordinator 3 to 8 | 2; 3--8 | applicators | ES-DDD
+es-hours | Spain, the same: 1,755 hours a year; services at night or on Sunday 25 euros each; public holiday worked 76 euros in 2026; 30 days of holiday; three uniforms a year with shoes; regular health checks; use of the worker's car 0.42 euros a km | 1755; 25; 76; 30; 3; 0.42 | hours; EUR; days; uniforms | ES-DDD
+es-train | Spain: people who apply biocides prove their training by a vocational title or a level-2 certificate in pest control; special courses for gases and very toxic products; at least 20 hours of further training every five years | 2; 20; 5 | level; hours; years | ES-RD830
+pt-tab | Portugal, pest control firms, a month from 1 January 2026: trainee 932; technician second class 947; first class 955; supervisor 965; operations manager 977; head of service 993; technical director 1,269 | 932--1269 | EUR a month | PT-GROQ-DDD
+pt-steps | Portugal: trainees become second-class technicians after two years, these first class after three; trainee from 16 with compulsory schooling; 40 hours a week, 8 a day | 2; 3; 16; 40 | years; age; hours | PT-GROQ-DDD
+pt-job | Portugal: the second-class technician works in buildings, outdoors, in vehicles and on goods, with or without biocides, but not with gas; tells clients when rooms can be used again and treated goods eaten; the first class also fumigates and leads a team when no supervisor is there | text | text | PT-GROQ-DDD
+br-tab | Brazil, city of Rio de Janeiro, floors a month from 1 March 2025: pest controller 1,973.47, with motorcycle 2,057.89; an extra for unhealthy work is paid | 1973.47; 2057.89 | BRL a month | BR-SEAC25
+br-rdc | Brazil: only licensed firms, with a technical head of higher or vocational education who trains the operators; changing room with shower; products carried apart from the passengers, in a vehicle used for nothing else, never by bus; triple washing and return of containers | text | text | BR-RDC622
+br-paper | Brazil: after each job the client receives a sheet with the pest, the date, the chemical group, name and concentration of the product, the guarantee and advice; monitoring at least once a month | 1 | month | BR-RDC622
+in-rule | India: spraying or gassing in homes, public or private premises or land for payment is a commercial pest control operation; restricted insecticides need a licence, gas a further permission of the plant protection adviser | text | text | IN-RULES71
+in-gear | India: overalls with hood or hat, rubber gloves to half-way up the forearm, dust-proof goggles and boots, washable; a register of periodical medical examinations; workers taught the signs of poisoning and first aid | text | text | IN-RULES71
+in-est | Estimate, India: placed at the semi-skilled, from five years the skilled level of Karnataka's minimum wages (leis:in-kar), zones 3 to 1 | 21251.30; 25714.07; 23376.43; 28285.47 | INR a month | IN-RULES71
+sa-job | Saudi Arabia, national careers site: advice to clients on prevention, choice of treatment, search for the source, stock of pesticides, driving; related studies plant protection, parasites, insects | text | text | SA-IRSHAD
+sa-est | Estimate, Saudi Arabia: placed at class B of the government's wage scale, the entry class of the craft group (hosp:sa-jobs, hosp:sa-cells), steps 1, 3, 4, 6 and 11 | 3560; 3890; 4055; 4385; 5210 | SAR a month | SA-IRSHAD
+us-tasks | United States, tasks: inspects buildings for the source and the damage; measures the space and works out amounts and cost; sprays, dusts, gasses; sets traps and bait; bores openings to reach nests; covers buildings with sheets for gas, posts warnings and locks the doors | text | text | US-ONET
+us-out | United States: in a vehicle every day 95 %; outdoors in all weathers every day 81 % | 95; 81 | % of workers | US-ONET
+us-risk | United States: contaminants every day 66 %; hazardous conditions every day 52 %; small burns, cuts, bites or stings every day 35 %; cramped places every day 16 %, every week 48 % | 66; 52; 35; 16; 48 | % of workers | US-ONET
+us-gear | United States: common protective gear every day 47 %; breathing apparatus or full suit every day 18 % | 47; 18 | % of workers | US-ONET
+us-week | United States: 40 hours a week 51 %, more 45 % | 51; 45 | % of workers | US-ONET
+us-free | United States: a lot of freedom in decisions 48 %, some 52 %; time pressure every day 43 % | 48; 52; 43 | % of workers | US-ONET
+us-face | United States: talks face to face every day 81 % | 81 | % of workers | US-ONET
+us-stand | United States: walking more than half of the time or almost always 83 %; standing 73 % | 83; 73 | % of workers | US-ONET
+us-edu | United States, usual education of a new worker: high-school diploma 85 % | 85 | % of answers | US-ONET
+us-jobs | United States: 108,700 jobs in 2025, growth of 5 to 6 % by 2035 | 108700; 5--6 | jobs; % | US-ONET
+us-epa | United States: whoever applies or supervises restricted pesticides must be certified, by a written or a practical test of the state; core knowledge of labels, safety and first aid and one category; renewed as a rule every 3 to 5 years with further courses | 3--5 | years | US-EPA
+uk-entry | United Kingdom: direct application, full training on the job; courses of the trade associations; Level 2 Award in Pest Management; background check and full driving licence | 2 | level | UK-NCS
+uk-day | United Kingdom: planned visits, surveys, traps and chemicals, removal of dead animals, samples for analysis, advice, urgent calls, return visits; homes and businesses; at height, dirty, cramped | text | text | UK-NCS
+uk-pay | United Kingdom, careers service: 27,000 at the start, 37,000 with experience; 42 to 45 hours a week | 27000; 37000; 42--45 | GBP a year; hours | UK-NCS
+uk-up | United Kingdom, next steps: team supervisor, technical manager, site surveyor, trainer, own business, environmental health after further training | text | text | UK-NCS
+uk-ashe | United Kingdom, pest control officers, full-time, 2025: median 28,317.2; four in ten below 26,942.4, six in ten below 29,635.6 | 28317.2; 26942.4; 29635.6 | GBP a year | UK-ASHE-14
+pt-extra | Portugal, the same: overtime 95 % more by day, 125 % by night, at most 200 hours a year; rest days and public holidays 160 % more and a day off within three days; at least 12 hours before the next shift; night from 20 to 7 | 95; 125; 200; 160; 12 | %; hours | PT-GROQ-DDD
+br-sign | Brazil: only specialised firms may be hired; their premises may not stand in a shared building; in shared, commercial or service buildings posters give the date, the product and the telephone of the poison centre | text | text | BR-RDC622
+br-where | Brazil, places of work: food and medicine factories, hospitals, clubs, shopping centres, homes, aircraft, ships, airports, ports | text | text | BR-RDC622
+fr-load | France, certificate: chooses kinds and amounts, checks tools and protective gear, loads the vehicle by the rules for dangerous goods and the safety sheets, explains the steps to the client, puts up signs, thinks of people who are disabled or frail | text | text | FR-CQP
+us-core | United States, core knowledge of a certified applicator: labels, hazards, first aid, protective equipment, pesticides in the environment, pests, equipment, laws; ten federal categories, one of them buildings, food places and health | 10 | categories | US-EPA
+es-trial | Spain, state agreement: trial period of one month for assistants and second-class applicators; joint accident insurance | 1 | month | ES-DDD
+fr-secure | France, certificate: after the treatment the technician puts up signs, warns the client of the remaining risks, cleans and maintains tools and protective gear, and stores products by the rules | text | text | FR-CQP
+pt-team | Portugal, pest control firms: head of service with 12 years of schooling, who supports the technical director; operations manager plans the technicians' diary and writes reports; warehouse keeper looks after biocides and equipment | 12 | years | PT-GROQ-DDD
+br-store | Brazil: containers go back to the firm straight after use and are made useless; every procedure is written down | text | text | BR-RDC622
+us-inspect | United States, tasks: recommends work that keeps pests out, drives the truck with the spraying gear, records what was done, cleans the site afterwards | text | text | US-ONET
+uk-want | United Kingdom: between 8 and 18, at short notice; patience and calm in stressful situations, good speech, attention to detail, work alone, safe use and disposal of chemicals, organising the day; experience in building or with chemicals is useful | 8; 18 | clock hours | UK-NCS
+es-assist | Spain, the same agreement: the assistant accompanies a trained applicator and helps, without applying or handling products; the driver-applicator has the training required by law and a driving licence and must drive the firm's vehicle | text | text | ES-DDD
+@@pay
+@fr|month|12|2026|Legal minimum, then agreement of pest control firms, levels 3, 4 and 5 with seniority, 35 hours a week.
+0 1897.35 S minw:fr-smic fr-place
+2-3 1986.07,2005.54 A fr-place cleanpay:fr-1605 cleanpay:fr-1605-sen
+5 2062.19 A fr-place cleanpay:fr-1605 cleanpay:fr-1605-sen
+10 2302.22 A fr-place cleanpay:fr-1605 cleanpay:fr-1605-sen
+@nl|month|12|2026|From the agreement of cleaning firms, July 2026, groups 3 and 4, 38 hours a week.
+0 2750 E nl-est cleanpay:nl-sch|group 3, step 1, of the cleaning agreement
+2-3 2938,3036 E nl-est cleanpay:nl-sch|group 3, steps 3 and 4
+5 3036 E nl-est cleanpay:nl-sch|group 3, step 4
+10 3180 E nl-est cleanpay:nl-sch|group 4, last step
+@es|month|14|2026|State agreement of pest control firms, assistant, then applicator of second and first class, with seniority.
+0 1269.43 A es-tab es-jobs
+2-3 1350.25 A es-tab es-place
+5 1404.26 A es-tab es-place
+10 1505.96 A es-tab es-place
+@pt|month|14|2026|Agreement of pest control firms, trainee, then technician of second and first class.
+0 932 A pt-tab pt-steps
+2-3 947 A pt-tab pt-steps
+5 955 A pt-tab pt-steps
+10 955 A pt-tab pt-steps
+@br|month|13|2025|Agreement of service firms of Rio de Janeiro, March 2025, without and with motorcycle.
+0 1973.47,2057.89 A br-tab
+2-3 1973.47,2057.89 A br-tab
+5 1973.47,2057.89 A br-tab
+10 1973.47,2057.89 A br-tab
+@in|month|12|2026|From the legal minimum in Karnataka, May 2026, semi-skilled, later skilled level, zones 3 to 1.
+0 21251.30,25714.07 E in-est leis:in-kar|the semi-skilled level
+2-3 21251.30,25714.07 E in-est leis:in-kar|the semi-skilled level
+5 23376.43,28285.47 E in-est leis:in-kar|the skilled level
+10 23376.43,28285.47 E in-est leis:in-kar|the skilled level
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Government wages scale for Saudis, class B, in which this book places the job.
+0 3560 E sa-est hosp:sa-cells|class B, step 1
+2-3 3890,4055 E sa-est hosp:sa-cells|class B, steps 3 and 4
+5 4385 E sa-est hosp:sa-cells|class B, step 6
+10 5210 E sa-est hosp:sa-cells|class B, step 11
+@us|year||2025|Pay of all pest control workers, 2025, placed on years by this book.
+0 34680 E bls:pest-control-workers hosp:us-years|the tenth percentile
+2-3 40024 E bls:pest-control-workers hosp:us-years|between the tenth percentile and the median
+5 45250 O bls:pest-control-workers
+10 48621 E bls:pest-control-workers hosp:us-years|the median with the growth of other trades
+@uk|year||2025|Legal minimum of April 2026, then the pay of full-time pest control officers, placed on years by this book.
+0 24784.50 S hosp:uk-nlw-year
+2-3 26942.4 E uk-ashe|the 40th percentile of the trade
+5 28317.2 O uk-ashe
+10 29635.6 E uk-ashe|the 60th percentile of the trade
+@@people
+pest control technicians
+30/72/50, 36/84/60, 28/78/53, 28/76/52, 18/62/38
+{98}{12}{98}{12}
+finding out where an animal comes from, measuring products and calming clients; little fear of dirt, animals and tight places.
+@@img
+pest-control-technician-kitchen
+A pest control technician looks for the way in behind a kitchen cupboard.
+In the kitchen of a small restaurant in Valencia before opening time, a pest control technician, a woman in her forties of Spanish origin in plain grey overalls, nitrile gloves and knee pads, kneels and shines a torch behind a steel cupboard; a closed black bait box and a plain tool case stand beside her on the tiled floor, a cook in a white jacket watches from the doorway.
+@@glance
+The job: Finds out how pests get in, removes them and keeps them out. {{fr-job, uk-day}}
+Route in: Training at work, then a certificate for the products. {{uk-entry, fr-certi, nl-cert}}
+Licence: A proof of competence in most countries, renewed every few years. {{fr-certi, nl-cert, us-epa}}
+Hours: 42 to 45 a week in the UK; urgent calls. {{uk-pay, uk-day}}
+Status: Employee of a pest control firm or owner of one. {{fr-job, uk-up}}
+@@job
+A pest control technician deals with rats, mice, insects, birds and germs where people live, work and store food. The search for the cause comes before the treatment. {{fr-job, us-tasks}}
+- Inspection: entry points, paths, droppings, damage. {{fr-job, us-tasks}}
+- Prevention: gaps to close, waste to move, advice. {{nl-ipm, uk-day}}
+- Traps and barriers: traps, bait boxes, nets against birds. {{fr-job}}
+- Products: sprays, powders, baits, sometimes gas. {{us-tasks}}
+- Return visits: a check that the pest has gone. {{uk-day}}
+- Records: what was used, where and how much. {{br-paper, fr-job}}
+P Poison comes last. :: Dutch rules put rodent control in four steps: watch, make the place unfit for the animals, set traps, and use poison only if that fails. Rats can become resistant, and the poison harms other animals. {{nl-ipm}}
+P The detective part. :: The French technician talks with the client, looks for the places where the animals enter and pass, and then chooses the method that suits the site. {{fr-job}}
+P Gas. :: For a treatment by gas a whole building is covered with sheets, its vents are taped, its doors locked and warnings posted. In Portugal only a first-class technician may do it; India asks for a further permission. {{us-tasks, pt-job, in-rule}}
+P When may people come back? :: The technician tells the client when a treated room can be used again and when treated goods can be eaten. {{pt-job}}
+P Paper for the client. :: In Brazil each job ends with a sheet: the pest, the date, the product and its strength, the guarantee and some advice. {{br-paper}}
+P More work ahead. :: The French trade expects new pests, brought by world trade, growing cities and a changing climate. {{fr-why}}
+P How many? :: The United States has 108{,}700 pest control workers. {{us-jobs}}
+P Where they work. :: The Brazilian rule names food and medicine factories, hospitals, clubs, shopping centres, homes, ships, aircraft and airports. {{br-where}}
+P Ready to go. :: Before leaving, the French technician chooses the products and their amounts, checks tools and protective gear, and loads the van by the rules for dangerous goods. On the site come the talk with the client, the signs, and care for people who are disabled or frail. {{fr-load}}
+P Before leaving. :: The French technician puts up signs, tells the client which risks remain, and takes away dead animals and soiled gear as waste. American workers clean the site and recommend repairs that keep the pest out. {{fr-secure, fr-job, us-inspect}}
+P Who may touch the products? :: The Spanish assistant, still in training, goes along and helps, but neither applies the products nor handles them. The driver-applicator has the training required by law and drives the firm's van. {{es-assist}}
+@@day
+P Seven o'clock. :: The technician loads the van: traps, bait boxes, a ladder, two sprayers, clean overalls. Eight addresses today. {{uk-day, us-out}}
+P Half past seven. :: A bakery has mice. Behind the oven a pipe goes through the wall, with a gap as wide as a thumb. The gap is closed, twelve traps are set and drawn on a plan. {{fr-job, nl-ipm}}
+P Eleven o'clock. :: In a flat on the fifth floor a couple have not slept for a week. The technician finds the bedbugs in the slats of the bed, explains the treatment and what must be washed hot. {{uk-day}}
+P Three o'clock. :: Return visit to a school kitchen: the boxes are untouched for the third time. The technician signs the sheet and moves the next visit to a month later. {{br-paper, uk-day}}
+P Half past four. :: An urgent call: a wasps' nest above a nursery door. {{uk-day}}
+@@routes
+The trade takes beginners without a diploma and trains them. The products, however, may be used only by people who have proved that they know them. {{uk-entry, es-jobs, fr-certi}}
+@@fig
+Compulsory/schooling
+Trainee with/a trained/colleague
+Certificate/for the/products
+Pest control/technician
+Team leader,/own firm
+In France the course for the certificate lasts three days, in Portugal a trainee stays one for two years.
+uk-entry, fr-certi, pt-steps, uk-up
+@@table
+fr | \loc{Certibiocide nuisibles} (certificate for biocides); trade certificate CQP | 21 hours | valid for 5 years | fr-certi, fr-job
+nl | proof of competence of the register RPMV, after course and examination | \nodata | valid for 5 years, then further training | nl-cert
+es | level-2 certificate in pest control or vocational title | \nodata | 20 hours of further training every five years | es-train
+pt | training inside or outside the firm | 2 as a trainee | from 16, compulsory schooling | pt-steps, pt-job
+br | training by the firm's technical head | \nodata | licensed firm with a technical head | br-rdc
+in | \nodata | \nodata | licence for restricted insecticides | in-rule
+id | \nodata | none found | none found | indpay:id-est-0
+sa | none compulsory found; related degrees in plant protection | none found | none found | sa-job
+us | high-school diploma, training on the job | under 1 | certification for restricted pesticides | us-edu, us-epa
+uk | training on the job; Level 2 Award in Pest Management | none | background check, driving licence | uk-entry
+@@move
+P Moving between countries. :: Certificates for biocides are national. The French one is renewed by the same course every five years, the Dutch one by further training and proof of practice; American states hold their own tests under federal standards. Spain and the United Kingdom also ask for a driving licence. {{fr-certi, nl-cert, us-epa, uk-entry, es-jobs}}
+@@select
+Firms look for people who can work alone, talk with clients and drive. {{fr-job, uk-entry, es-jobs}}
+P France. :: The certificate for biocides takes 21 hours and ends with a test; the ministry issues it. The trade certificate is rare, with 24 holders in 2024. Of those of 2023, 81\,\% were in work after six months. {{fr-certi, fr-test, fr-rate}}
+P Netherlands. :: The proof of competence comes after a course and an examination and lasts five years. To renew it a technician must show further training and five years of work by the rules. {{nl-cert}}
+P Spain. :: The usual proof is a vocational title or a certificate of level 2 in pest control. Gases and very toxic products need a course of their own. The trial period of a new assistant lasts one month. {{es-train, es-trial}}
+P Portugal. :: A trainee can begin at 16. The step to technician comes after two years, to the first class after three more. {{pt-steps}}
+P United States. :: Restricted pesticides may be applied only by certified people or under their eyes. The state tests knowledge of labels, dangers, first aid, protective gear and the law, and one of ten fields, such as buildings and food places. {{us-epa, us-core}}
+P United Kingdom. :: Many firms train newcomers completely. Experience in building, customer service or work with chemicals is useful, and the background is checked. {{uk-entry}}
+P India. :: The licence belongs to the firm. For work with gas a further permission is needed from the state's adviser on plant protection. {{in-rule}}
+P Saudi Arabia. :: The national careers site links the job with studies of plant protection, parasites and insects, and lists skills from chemistry to driving. {{sa-job}}
+@@measure
+Base pay of \textbf{employees}, full-time, without extras for nights, holidays or unhealthy work. France, Spain, Portugal and Brazil show agreements for pest control; grades and years were placed by this book. The United States and the United Kingdom show the spread of pay in the trade, placed on years. The Netherlands are an estimate from the cleaning agreement, India from legal minimums, Saudi Arabia from the state's wage scale, Indonesia from the minimum wage. Figures marked \textsf{E} are estimates. {{fr-place, es-place, nl-est, in-est, sa-est, uk-ashe}}
+@@paytext
+P Steps in France. :: The agreement has eight levels, and nobody may stay longer than two years on the first. Seniority adds 2\,\% after two years and 18\,\% after twenty. {{cleanpay:fr-1605, cleanpay:fr-1605-sen}}
+P Spain. :: A first-class applicator has \eur{1394} a month, fourteen times a year, and 4\,\% more for each five years with the firm. A job at night or on Sunday brings \eur{25}, a public holiday \eur{76}. {{es-tab, es-hours}}
+P Brazil. :: In Rio de Janeiro the floor is \brl{1973} a month, or \brl{2058} for those who ride a motorcycle. An extra for unhealthy work comes on top. {{br-tab}}
+P United States. :: Half of the workers earned less than \usd{45250} in 2025, the best-paid tenth more than \usd{61890}. {{bls:pest-control-workers}}
+P United Kingdom. :: The median of full-time employees was \gbp{28317} in 2025. The careers service names \gbp{27000} at the start and \gbp{37000} with experience. {{uk-ashe, uk-pay}}
+P Outlook. :: American employment is expected to grow by 5 to 6\,\% by 2035. {{us-jobs}}
+P Overtime in Portugal. :: It brings 95\,\% more by day and 125\,\% by night. Work on a rest day or a public holiday brings 160\,\% more and a day off soon after. {{pt-extra}}
+@@cond
+- Road: In a vehicle every day for 95\,\% of US workers. {{us-out}}
+- Weather: Outdoors every day for 81\,\%. {{us-out}}
+- Products: Contaminants every day for 66\,\%. {{us-risk}}
+- Tight places: Cramped or awkward every week or more for 64\,\%. {{us-risk}}
+P Bites and stings. :: More than a third of the American workers get small cuts, burns, bites or stings every day. {{us-risk}}
+P Dressed for it. :: India prescribes overalls with a hood or hat, rubber gloves up to the middle of the forearm, goggles and boots, all washable. In the United States one worker in five wears breathing apparatus or a full suit every day. {{in-gear, us-gear}}
+P Health checks. :: Spanish firms must follow the health of their staff, and Indian employers keep a register of medical examinations. Workers there learn to recognise poisoning. {{es-hours, in-gear}}
+P Clean before going home. :: Brazilian firms must have a changing room with a shower. Products travel in a vehicle used for nothing else, apart from the passengers, and never by bus. {{br-rdc}}
+P Hours. :: Half of the American workers have 40 hours a week and nearly all the others more. In Spain the year has 1{,}755 hours, in Portugal the week 40. British technicians work between eight and six, sometimes at short notice. {{us-week, es-hours, pt-steps, uk-want}}
+P Freedom. :: The technician mostly works alone. All American workers have at least some freedom in their decisions, and nearly half have a lot. {{fr-job, us-free}}
+P People. :: The British service asks for patience, calm in stressful situations and good speech. Four American workers in five talk with others face to face every day. {{uk-want, us-face}}
+P On foot. :: Five American workers in six walk for more than half of the time, three in four stand as long. {{us-stand}}
+P Signs on the door. :: In shared buildings in Brazil a poster tells the date, the product and the telephone number of the poison centre. {{br-sign}}
+P Overtime. :: The Portuguese agreement lets it reach 200 hours a year and wants twelve hours of rest before the next shift. {{pt-extra}}
+P Empty containers. :: Brazilian rules want them back at the firm straight after use, rinsed three times and made useless. {{br-store, br-rdc}}
+@@lead
+The Portuguese agreement shows the ladder: trainee, technician of second and first class, supervisor, operations manager, head of service. {{pt-tab, pt-steps}}
+@@map
+Trainee,/assistant
+Pest control/technician
+Team leader,/supervisor
+Technical/manager
+Site/surveyor
+Trainer
+Environmental/health
+Own firm
+pt-tab, uk-up, es-jobs
+@@leadtext
+P Team leader. :: A Spanish coordinator guides three to eight applicators at \eur{1442} a month, a service supervisor has \eur{1531}. {{es-jobs, es-tab}}
+P Technical head. :: Brazilian law asks each firm for one: a person of higher or vocational education who chooses products, trains the operators and answers for the work. In the Spanish agreement the post brings \eur{2044} a month. {{br-rdc, es-tab}}
+P Supervisor in Portugal. :: After three years in the first class a technician may train newcomers and lead a team, at \eur{965} a month. {{pt-tab, pt-job}}
+P Other work. :: British technicians become surveyors or trainers, open their own business, or go into environmental health after further study. {{uk-up}}
+P The office side. :: In Portuguese firms an operations manager plans the technicians' diary, and a warehouse keeper looks after products and equipment. {{pt-team}}
+@@related
+Cleaner | cleaner | cleans floors, desks and washrooms
+Environmental health officer | - | inspects kitchens and homes; another book of this series
+Refuse collector | - | takes away waste; another book of this series
+Window cleaner | window-cleaner | also travels from client to client
+uk-up, br-rdc

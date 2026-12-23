@@ -1,0 +1,222 @@
+% Profile: penetration tester (Book 7, 2026-12-12). Facts: sources/ledger/penetration-tester.md (prefix pentest);
+% context rows from cybersecurity-analyst.md (cyber: BLS and O*NET information security analysts, ANSSI survey, UK
+% cyber workforce survey, ISC2 study), machine-learning-engineer.md (mle: French developer grid row),
+% software-developer.md (dev) and quant.md (quant).
+% Codes (not printed): ISCO-08 2529 (database and network professionals n.e.c.); O*NET-SOC 15-1212.00 Information
+% Security Analysts (pentesters among them); UK SOC 2135 cyber security professionals; ROME M1844.
+\chapter{Penetration tester}\label{ch:penetration-tester}
+\omimg{book7/ai/penetration-tester-client.jpg}{0.72\linewidth}{A penetration tester at work in a client's meeting
+room, her laptop wired into the client's network, while the client's IT manager takes notes.}
+
+\begin{ataglance}
+\glance{The job}{Breaks into an organisation's computers, networks and applications, with its written permission,
+to find the weaknesses before criminals do; then reports what was found, how serious it is and how to fix
+it.}% ledger: pentest:uk-tasks, pentest:us-desc
+\glance{Route in}{A degree in computer science or cyber security, or a first post in systems administration,
+development or IT support; then certifications in penetration testing.}% ledger: pentest:uk-routes, pentest:uk-cert
+\glance{Licence}{None in general; to test UK government systems, a firm in the national CHECK scheme, with staff who
+have passed an accredited exam.}% ledger: pentest:uk-check, pentest:uk-cert
+\glance{Pay}{In US dollars, entry from \usd{3758}--\usd{6015} (Indonesia, estimate) to \usd{84546} (United States);
+after 10 years from \usd{14055}--\usd{27382} (Indonesia, estimate) to \usd{149993} (United States). Cells marked E
+are estimates.}% ledger: pentest:id-est-0, pentest:us-g-0, pentest:id-est-10, pentest:us-g-10
+\glance{Hours}{Full time, 37 to 40 hours a week in the UK; work may fall outside 9am to 5pm; travel to clients.}% ledger: pentest:uk-hours
+\glance{Status}{Employees of security consultancies or of large organisations' own teams; some freelance, paid by
+the day.}% ledger: pentest:uk-emp, pentest:uk-pay
+\end{ataglance}
+
+\section{The job}
+Breaking into a computer without permission is a crime: in England and Wales, under the Computer Misuse Act, it can
+bring up to two years in prison. The penetration tester does exactly that, with permission. An organisation, a bank,
+a hospital, a ministry, hires the tester to attack its own systems as a criminal would, and to report every way in
+that was found before a criminal finds it. The UK graduate careers service lists the duties: agree with the client
+what will be tested; plan and carry out tests of networks, systems, and web and mobile applications; simulate
+security breaches; look for the gaps that people leave, such as weak password policies or loose access rights;
+write scripts and tools; then write a report with the findings, their level of risk and the fixes, present it to
+management, and train the staff.% ledger: pentest:uk-cma, pentest:uk-tasks
+
+\paragraph{How a test runs.} The written agreement comes first: what may be attacked, when, and how far the tester
+may go. Then comes the test itself, which the US salary-data firm describes in three kinds: black-box, where the
+tester knows only what an outsider knows; gray-box, with some inside information; and white-box, with full access to
+the code and the design. The tester uses standard tools to map the network and probe the applications, writes
+scripts in languages such as Python or Bash, and follows public methods for testing, such as those of the OWASP
+project for web applications. Every finding is checked, explained and ranked; the report is the
+product.% ledger: pentest:us-desc
+
+\paragraph{Specialisations.} Some testers work on web and mobile applications, others on networks and
+infrastructure, others on the people, and the gaps that human error leaves, such as weak passwords or loose access rights. The
+widest tests, which imitate a real attacker, are called red-team exercises; the US description asks the tester to
+know their protocols.% ledger: pentest:uk-tasks, pentest:us-desc
+
+\paragraph{Who employs them.} The UK careers service names security consultancies first, and in-house teams at banks
+and financial services, cloud services, hospitals, government, retail, media technology, utilities and energy. In
+France, 16\,\% of the 1,720 professionals in the national security agency's 2025 survey of the field were
+consultants. No country counts penetration testers apart: the US Bureau of Labor Statistics counts them with the
+192,900 information security analysts of 2025.% ledger: pentest:uk-emp, cyber:fr-anssi-jobs, cyber:fr-anssi-n, cyber:us-jobs
+
+\input{parts/book7/people/penetration-tester} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+No source gives the tester's hours by the clock; the duties give the parts of the day. A day of testing starts with
+the plan and the rules agreed with the client, then hours of probing, trying one way in after another and noting
+every step so that the client can repeat it. A good part of the week goes to writing: the report is long, precise,
+and read by managers as well as by technicians. Between tests come meetings to scope the next job, and time to learn
+new attacks and tools.% ledger: pentest:uk-tasks, pentest:us-desc
+
+\paragraph{The week.} The UK careers service gives 37 to 40 hours a week, with flexible schedules common and work
+that may fall outside 9am to 5pm. In the closest US group, information security analysts, 62\,\% work more than 40 hours a week.
+The law caps the week: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil, cut
+by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi Arabia. The Spanish IT
+agreement caps the year at 1,800 hours.% ledger: pentest:uk-hours, cyber:us-onet-week, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week, dev:es-1800
+
+\paragraph{Where.} At an office, at home, or on the client's site; tests run on site or remotely. Travel to clients is likely, abroad at times. Some posts
+require a security clearance.% ledger: pentest:uk-hours
+
+\paragraph{Employed or freelance.} Testers are employed by consultancies or in-house teams; with several years of
+experience some work freelance,
+on contracts, at \gbp{500} to \gbp{1500} a day in the United Kingdom according to the careers service.% ledger: pentest:uk-pay, pentest:uk-prog
+
+\section{Routes in}
+No country licenses the job in general. The UK careers service lists degrees in computer science, computing and
+information systems, computer systems engineering, cyber security, forensic computing or network management; other
+degrees are possible with a strong grounding in computer systems. In England, two level-6 apprenticeships lead to
+it: the Cyber Security Technical Professional integrated degree and the Government Security Cyber Degree
+Apprenticeship. Many start in systems administration, development or IT support. The US salary-data firm's entry
+level typically asks a bachelor's degree in computer science.% ledger: dev:all-licence, pentest:uk-routes, pentest:us-desc
+
+\paragraph{Certifications.} The trade has its own exams. The UK careers service names the CREST Registered Penetration Tester, the EC-Council
+Certified Ethical Hacker and the OffSec Certified Professional (OSCP); the US description names the OSCP and two GIAC
+certificates. To test UK government and critical national infrastructure under the national CHECK scheme, a tester
+needs a CREST or Cyber Scheme exam accredited by the national cyber security centre.% ledger: pentest:uk-cert, pentest:us-desc, pentest:uk-check
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (deg) at (0,0.8) {Degree in computing\\or cyber security};
+\node[box=omGlance!12] (app) at (0,-1.0) {Degree\\apprenticeship (UK)};
+\node[box] (it) at (4.0,-1.0) {Systems admin,\\developer or\\IT support};
+\node[box] (cert) at (7.9,0) {Penetration-testing\\certification};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (pt) at (11.8,0) {Penetration\\tester};
+\draw[->] (deg.east) -- (cert.west); \draw[->] (deg.east) -- (it.north west);
+\draw[->] (app.east) -- (it.west); \draw[->] (it.east) -- (cert.west); \draw[->] (cert) -- (pt);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree or an apprenticeship, often a first post in IT, and certifications in
+penetration testing.}
+\end{omfigure}% ledger: pentest:uk-routes, pentest:uk-cert
+\input{parts/book7/schools/computing}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing or cyber security & 7 & 5 & none \\% ledger: quant:fr-ing, quant:fr-master, cyber:fr-anssi-dip
+Netherlands & HBO or WO bachelor in computing & 6 & 3--4 & none \\% ledger: quant:nl-bachelor
+Spain & \loc{grado} in computer engineering; \loc{máster} in cyber security & 6; 7 & 4+1 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech in computer science & 6 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science & 6 & 4 & none \\% ledger: pentest:us-desc, dev:us-bach-years
+United Kingdom & degree or degree apprenticeship (level 6) & 6 & 3 & CHECK for public systems \\% ledger: pentest:uk-routes, pentest:uk-check, dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} The certifications are international; the CHECK scheme and security
+clearances are national.% ledger: pentest:uk-cert, pentest:uk-check, pentest:uk-hours
+
+\section{How selective it is, and where to study}
+The degrees are those of the developer and the cybersecurity analyst, from open universities to very selective
+engineering schools; the table gives the computing schools and their admission figures. In France, 74\,\% of the professionals in
+the national security agency's survey had five years of higher education or more.% ledger: cyber:fr-anssi-dip
+
+
+\paragraph{What employers look at.} The US Bureau of Labor Statistics notes that many employers of information security analysts
+prefer candidates with a certification, and that related work experience may be needed.% ledger: cyber:us-cert, cyber:us-exp, pentest:uk-cert
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} No country publishes the pay of penetration testers apart. In the United
+States the median of information security analysts was \usd{129180} in May 2025; in the United Kingdom the median of
+cyber security professionals in full-time jobs was \gbp{55180} in 2025.% ledger: cyber:us-pay, cyber:uk-ashe
+
+\begin{measure}[What the pay figures measure]
+\textbf{G}, salary guides: recruiters' guides in France (pentester, Paris region, 0--2, 2--5, 5--10 years) and Spain
+(1--3, 4--7, 8+ years in the post), a staffing firm in Saudi Arabia (mid-level, 3--5 years), the UK graduate careers
+service (starting pay), and a salary-data firm's levels in the United States (0--2, 2--4, 4--7, 7+ years).
+\textbf{E}, estimates. Where the country's sources give some points of the career, the others follow the US growth
+of the career (Spain at entry, Saudi Arabia, the United Kingdom after entry). Where they give none (the Netherlands,
+Portugal, Brazil, India, Indonesia), a ratio is used: the software developer's pay (\cref{ch:software-developer})
+times the French guide's pentester/developer ratio (1.03 at entry, 1.07 after), as in France at 10 years. All figures
+are gross base pay.% ledger: pentest:fr-g-0, pentest:es-g-1, pentest:sa-g-5, pentest:uk-pay, pentest:us-g-0, pentest:es-est-0, pentest:uk-est-10, pentest:nl-est-0, pentest:fr-est-10
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/penetration-tester_pay.tex}
+\end{dated}
+
+\paychart{penetration-tester}{Gross pay of penetration testers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} Certifications, the move to team leader, and specialisation. The UK careers service
+gives about \gbp{54000}--\gbp{56000} on average with experience and about \gbp{86000} for a senior tester or team
+leader; the UK estimates in the table, drawn from starting pay, are well below those averages. In the US levels the
+average rises from \usd{84546} at 0--2 years to \usd{149993} at 7 years and more, and \usd{174312} at the fifth level.
+In Spain the guide puts the pentester a little above the ``ethical hacker'' of the same table.% ledger: pentest:uk-pay, pentest:uk-est-10, pentest:us-g-0, pentest:us-g-10, pentest:es-g-1
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Within the law.} Every test needs the client's written permission and agreed limits; outside them, the
+same acts are crimes.% ledger: pentest:uk-cma
+\item \textbf{Stress.} In France, 62\,\% of the security professionals surveyed find their work stressful; across
+countries, 48\,\% of the ISC2 study's respondents say they are exhausted keeping up with threats.% ledger: cyber:fr-anssi-stress, cyber:isc2-exhaust
+\item \textbf{Deadlines and odd hours.} Work may fall outside office hours; in the US group, 35\,\% face time pressure at least once a week and 14\,\% every day.% ledger: pentest:uk-hours, cyber:us-onet-time
+\item \textbf{Consequences of error.} A test that crashes a live system can disrupt the client's business; 33\,\% of US
+information security analysts call the consequence of an error extremely serious.% ledger: cyber:us-onet-error
+\item \textbf{Satisfaction.} 68\,\% of the ISC2 study's respondents are satisfied with their job.% ledger: cyber:isc2-sat
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Team leader and specialist.} The UK careers service gives the path: penetration tester after the
+qualifications, team leader after around 3 to 5 years, then specialist practitioner, project leader or manager after a
+further 2 to 3 years, at about \gbp{86000} on average for a senior tester or team leader.% ledger: pentest:uk-prog, pentest:uk-pay
+
+\paragraph{Consultancy and freelance.} With further experience, consultancy or work of one's own, at \gbp{500} to
+\gbp{1500} a day in the United Kingdom.% ledger: pentest:uk-prog, pentest:uk-pay
+
+\paragraph{Lateral moves.} The tester's knowledge of attacks serves the defence: security engineering (\cref{ch:security-engineer}),
+security operations (\cref{ch:cybersecurity-analyst}) and digital forensics (\cref{ch:digital-forensics-analyst}). Information security analysts may advance to chief security officer, among the
+US computer and information systems managers.% ledger: pentest:uk-prog, cyber:us-adv
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role] (it) at (0,0) {IT support, admin\\or developer};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (4.2,0) {Penetration\\tester};
+\node[role] (lead) at (8.4,0) {Team leader\\(3--5 years)};
+\node[role] (mgr) at (12.6,0) {Specialist, project\\lead or manager};
+\node[side] (sec) at (2.6,-2.4) {Security engineer\\or analyst};
+\node[side] (for) at (6.2,-2.4) {Digital forensics};
+\node[side] (con) at (9.8,-2.4) {Consultant or\\freelance};
+\draw[->, omCard, thick] (it) -- (t);
+\draw[->, omCard, thick] (t) -- (lead);
+\draw[->, omCard, thick] (lead) -- node[above, font=\scriptsize, align=center] {+2--3\\years} (mgr);
+\draw[omCard!70, dashed] (t.south) -- (4.2,-1.3) -- (9.8,-1.3);
+\draw[omCard!70, dashed] (4.2,-1.3) -- (2.6,-1.3);
+\foreach \n/\x in {sec/2.6,for/6.2,con/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up in testing; dashed: moves to defence, to forensics,
+or to consulting and freelance work.}
+\end{omfigure}% ledger: pentest:uk-prog, cyber:us-adv
+
+\section{Related careers}
+Next to the penetration tester in this book are the cybersecurity analyst (\cref{ch:cybersecurity-analyst}), who
+watches and defends the systems the tester attacks, the security engineer (\cref{ch:security-engineer}), who builds the defences, the digital
+forensics analyst (\cref{ch:digital-forensics-analyst}), who investigates attacks after the fact, and the network engineer (\cref{ch:network-engineer}) and web developer (\cref{ch:web-developer}), whose systems
+are tested.% ledger: pentest:uk-tasks, cyber:us-tasks
+
+\label{ch:penetration-tester:end}

@@ -1,0 +1,220 @@
+@@slug bookseller
+@@title Bookseller
+@@prefix bksel
+@@job_en a bookseller
+@@paywho an employed bookseller
+@@codes ISCO-08 5223 Shop sales assistants; SOC 2020 7111 Sales and retail assistants; RNCP41840; SOC 41-2031 Retail Salespersons
+@@shared `study-retail-pay.md` (`retpay`), `salesa`, `bls`, `leis`, `indpay`, `hrec`, `hosp`, `minw`
+@@sources
+FR-RNCP-LIB | France compétences, RNCP41840, Brevet professionnel Libraire | https://www.francecompetences.fr/recherche/rncp/41840
+UK-BA-BK | The Booksellers Association (UK and Ireland), job description, bookseller, entry level | https://www.booksellers.org.uk/getattachment/industryinfo/industryinfo/Bookseller-job-descriptions/Bookseller-Job-Description.pdf.aspx?lang=en-GB
+UK-BA-SBK | The Booksellers Association (UK and Ireland), job description, senior bookseller | https://www.booksellers.org.uk/getattachment/industryinfo/industryinfo/Bookseller-job-descriptions/Senior-Bookseller-Job-Description.pdf.aspx?lang=en-GB
+UK-PROSP-BK | Prospects, job profile, bookseller | https://www.prospects.ac.uk/job-profiles/bookseller
+UK-MWOW-BK | My World of Work (Skills Development Scotland), bookseller | https://www.myworldofwork.co.uk/search-job-profiles/job-profiles/bookseller
+NL-CAO-BK | FNV, cao for bookshops and office-supply shops (Boekhandel en Kantoorvakhandel) 2025--2027 | https://www.fnv.nl/getmedia/87807ea8-123e-4e95-add7-a1e589f99682/602-boek-en-kantoorvakhandel-cao-2025-2027.pdf?ext=.pdf
+PT-APEL | Jornal Oficial da Região Autónoma da Madeira 16 of 19 August 2026, agreement of publishers and booksellers (APEL--SITESE), consolidated | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/CC%20-%20EDITORES%20E%20LIVREIROS.pdf
+ES-GRAN | BOE-A-2026-3276, national agreement of department stores, pay of 2026 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3276
+@@rows
+fr-role | France, professional certificate Libraire, level 4: chooses and orders a range of books, sets them out on shelves and in the window, reads the trade press, meets publishers' representatives, receives and advises, organises readings and signings, follows stock and inventory; in a bookshop or the book department of a large shop | 4 | level | FR-RNCP-LIB
+fr-range | France, the same: balance between new titles and older stock, between books that sell fast and slowly; negotiates conditions of purchase; deals with returns to publishers; second-hand books are not part of it | text | text | FR-RNCP-LIB
+fr-sell | France, the same: offers several similar titles, a replacement if a book is missing, bibliographic searches, customer orders, loyalty schemes; sales by telephone and internet; tenders and accounts of libraries and other public bodies | text | text | FR-RNCP-LIB
+fr-event | France, the same: plans events, thematic lists and tables, windows; measures the result of a signing or a fair | text | text | FR-RNCP-LIB
+fr-need | France, the same: needs a solid general culture and methods of keeping it up to date; independent with customers, able to guide a newcomer; after some years head of a department or of a sales team | text | text | FR-RNCP-LIB
+fr-market | France, the same: the work asks for constant adaptation to changes in the book market, the behaviour of customers and the ways of selling | text | text | FR-RNCP-LIB
+fr-est | Placed by this book, France, grid of bookshops (retpay:fr-3013): legal minimum in the first years, seller E at five years 1,876 + 30, seller F at ten 1,952 + 60 | 1906; 2012 | EUR a month | FR-RNCP-LIB
+uk-ba | United Kingdom, trade association: helps to find books, recommends, keeps shelves in order, till, deliveries, displays by new title or season; learns the interests of the neighbourhood; reports to the owner or manager; no qualification or experience required, customer service useful | text | text | UK-BA-BK
+uk-qual | United Kingdom, trade association, qualities: enthusiasm, dealing with colleagues and customers, patience, organisation, clear speech and writing, calm under pressure, common sense, energy | text | text | UK-BA-BK
+uk-senior | United Kingdom, trade association, senior bookseller: trains new staff, windows, goods in, orders, returns, opening and closing, runs book clubs; likely at least a year as a bookseller; later assistant manager, manager or own shop | 1 | year | UK-BA-SBK
+uk-tasks | United Kingdom, Prospects: searches titles by computer or print sources, online and mail orders, buys from catalogues and representatives, invoices, stock checks, events, set texts with teachers and librarians, accounts of schools and councils, sales targets; higher up staff training and budgets | text | text | UK-PROSP-BK
+uk-till | United Kingdom, Prospects: payments by cash, card and voucher, often with an electronic till | text | text | UK-PROSP-BK
+uk-campus | United Kingdom, Prospects: bookshops on a campus often employ students on temporary contracts | text | text | UK-PROSP-BK
+uk-train | United Kingdom, Prospects: induction with an introduction to the business and basic techniques; then bibliographic searching, customer service, children's books, event management; social media increasingly important, to attract younger readers; courses of the trade association | text | text | UK-PROSP-BK
+uk-people | United Kingdom, Prospects: ability and confidence to deal with a range of people, team work, work under pressure and in busy periods | text | text | UK-PROSP-BK
+uk-find | United Kingdom, Prospects: some jobs are secured through speculative applications; the Booksellers Association and the Antiquarian Booksellers' Association publish directories of members; the part of staff in buying stock varies from shop to shop | text | text | UK-PROSP-BK
+uk-antiq | United Kingdom, Prospects: the Antiquarian Booksellers' Association; postgraduate courses in the history of the book for those interested in antiquarian bookselling | text | text | UK-PROSP-BK
+uk-special | United Kingdom, Prospects: independent shops may specialise, for example in children's literature or antiquarian books | text | text | UK-PROSP-BK
+uk-cash | United Kingdom, Prospects: pays invoices, unpacks, refills shelves, cashes up, tidies | text | text | UK-PROSP-BK
+uk-prior | United Kingdom, trade association: ability to prioritise and to multi-task; passion for books | text | text | UK-BA-BK
+sc-school | United Kingdom, Scotland, careers service: specialist shops consult teachers of schools, colleges and universities on the right text books and on enough copies | text | text | UK-MWOW-BK
+uk-pay | United Kingdom, Prospects: starting pay about 17,000, up to 21,000 on average (below the full-time legal minimum of 2026, hosp:uk-nlw-year); senior or experienced 25,000 on average; upwards of 36,000 possible in a trade survey of 2025; pay modest | 17000; 21000; 25000; 36000 | GBP a year | UK-PROSP-BK
+uk-hours | United Kingdom, Prospects: opening hours, weekends and holidays, Christmas the busiest time, evenings at signings; part-time work common; mostly on site; long standing, heavy boxes | text | text | UK-PROSP-BK
+uk-route | United Kingdom, Prospects: open to all graduates; a degree or diploma in literature or business helps but is not essential; specialist shops may ask for a degree; retail experience helps; training on the job; some large firms have schemes for trainee managers | text | text | UK-PROSP-BK
+uk-up | United Kingdom, Prospects: a subject, a section or floor, assistant manager, manager; a graduate can manage a branch within three years; large chains promote from within, sometimes in another town; small shops offer less; publishing is a competitive way out | 3 | years | UK-PROSP-BK
+uk-empl | United Kingdom, Prospects: chains hold the largest share of bookselling; small private shops a substantial part; supermarkets, book clubs, online | text | text | UK-PROSP-BK
+sc-tasks | United Kingdom, Scotland, careers service: buys from publishers or wholesalers, decides what can be sold, displays in the shop or online, accounting, returns; also e-readers, stationery, cards; specialist shops for second-hand, religious or legal books; events with authors; websites with post or collection | text | text | UK-MWOW-BK
+sc-route | United Kingdom, Scotland, careers service: some employers ask for level 4 to 6 of the Scottish framework, most for a higher national diploma or a degree, for example in literature or business | 4--6 | SCQF level | UK-MWOW-BK
+nl-scale | Netherlands, bookshops and office-supply shops, table of 1 January 2026, group 5 of 9, a month of 38 hours a week: start 2,434.86; step 2 2,521.23; step 3 2,564.42; step 5 2,650.80; top, step 8, 2,780.37; raised by 1 % on 1 July 2026 | 2434.86; 2521.23; 2564.42; 2650.80; 2780.37; 1 | EUR a month; % | NL-CAO-BK
+nl-calc | Derived, Netherlands, July 2026: legal minimum 14.99 (minw:nl-hour) x 1,976 / 12 = 2,468.35 above the start of group 5; steps 2, 3, 5 and 8 x 1.01 | 2468.35; 2546.44; 2590.06; 2677.31; 2808.17 | EUR a month | NL-CAO-BK
+nl-time | Netherlands, the same: 38 hours a week on average; 50 % more on weekdays from 21.00 to 7.00 and on Sundays and holidays until 19.00; 100 % on Saturdays from 18.00 | 38; 50; 100 | hours; %; % | NL-CAO-BK
+pt-jobs | Portugal, booksellers' agreement: levels 1 to 6 do every task of the shop: receiving, pricing, storing, refilling, displaying books, serving, selling, payment, inventories; a specialist coordinates a section, settles disputes with customers, follows targets; a manager runs a section or shop; a shops manager follows several | text | text | PT-APEL
+pt-time | Portugal, the same: 40 hours a week, 8 a day; two years in each level; an extra for every Sunday worked; special rules for large book fairs such as those of Lisbon and Porto | 40; 8; 2 | hours; hours; years | PT-APEL
+es-est | Estimate, Spain: no agreement of bookshops was found; the agreement of department stores (retpay:es-gran): base group, then professionals | 17284.12; 17802.65 | EUR a year | ES-GRAN
+us-est | Derived, United States: midway between the lowest tenth 13.08 and the median 17.03, and between the median and the highest tenth 23.02 of all retail salespersons (bls:retail-sales-workers); no figure for bookshops | 15.06; 20.03 | USD an hour | UK-PROSP-BK
+uk-est | Estimate, United Kingdom: legal minimum of 2026 up to five years, since the figures of Prospects lie below it; 25,000 for senior booksellers at ten years | 24784.50; 25000 | GBP a year | UK-PROSP-BK
+br-est | Brazil: no agreement for bookshops read; general floors of retail (retpay:br-ceara, retpay:br-itajai) | 1702.27; 2380 | BRL a month | UK-PROSP-BK
+@@pay
+@fr|month|12|2026|Agreement of bookshops: legal minimum in the first years, then sellers E and F with the seniority bonus.
+0 1897.35 S minw:fr-smic fr-est
+2-3 1897.35 S minw:fr-smic fr-est
+5 1906 A retpay:fr-3013 fr-est
+10 2012 A retpay:fr-3013 fr-est
+@nl|month|12|2026|Agreement of bookshops, July 2026, group 5 of 9 chosen by this book; 38 hours a week; legal minimum at the start.
+0 2468.35 S minw:nl-hour nl-calc
+2-3 2546.44,2590.06 A nl-scale nl-calc
+5 2677.31 A nl-scale nl-calc
+10 2808.17 A nl-scale nl-calc
+@es|year||2026|No agreement of bookshops found; agreement of department stores, base group and professionals.
+0 17284.12 E es-est retpay:es-gran|base group
+2-3 17802.65 E es-est retpay:es-gran|professionals
+5 17802.65 E es-est retpay:es-gran|professionals
+10 17802.65 E es-est retpay:es-gran|professionals
+@pt|month|14|2026|Agreement of publishers and booksellers, bookseller, levels 1 to 6, two years in each.
+0 930 A retpay:pt-apel pt-jobs
+2-3 938 A retpay:pt-apel pt-time
+5 946 A retpay:pt-apel pt-time
+10 970 A retpay:pt-apel pt-time
+@br|month|13|2026|General floors of retail, from Baturité (Ceará) to Itajaí (Santa Catarina); bookshops are not named.
+0 1702.27,2155 A retpay:br-ceara retpay:br-itajai br-est
+2-3 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+5 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+10 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, shop assistant (unskilled), then salesman (semi-skilled); zone 3 to zone 1.
+0 19319.36,23376.43 S leis:in-kar retpay:in-kar-jobs
+2-3 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+5 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+10 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|The pay at which a Saudi counts fully in a private firm's quota, raised by the steps of a government scale.
+0 4000 E hrec:sa-est retpay:sa-sales|the threshold itself
+2-3 4370 E hrec:sa-est|the threshold raised by the steps of class B
+5 4930 E hrec:sa-est|the threshold raised by the steps of class B
+10 5850 E hrec:sa-est|the threshold raised by the steps of class B
+@us|hour|2080|2025|All retail salespersons: lowest tenth, median and points between; no figure for bookshops.
+0 13.08 R bls:retail-sales-workers
+2-3 15.06 E us-est|midway between the lowest tenth and the median
+5 17.03 R bls:retail-sales-workers
+10 20.03 E us-est|midway between the median and the highest tenth
+@uk|year||2026|Legal minimum of April 2026 at 37.5 hours a week; average of senior booksellers at ten years.
+0 24784.50 S hosp:uk-nlw-year
+2-3 24784.50 S hosp:uk-nlw-year uk-est
+5 24784.50 S hosp:uk-nlw-year uk-est
+10 25000 E uk-est uk-pay|average of senior booksellers in the Prospects profile
+@@people
+booksellers
+70/98/88, 32/80/56, 25/76/50, 35/82/60, 24/72/46
+{99}{12}{109}{12}
+reading, recommending and following new titles call for openness and a good command of language.
+@@img
+bookseller-shelving
+A bookseller puts new books on the shelves.
+In a small independent bookshop with worn wooden floorboards, a bookseller, a woman in her sixties of Latin American origin with grey curly hair, reading glasses on a cord and a mustard cardigan, stands beside a cart of books with plain unlettered covers and slides one onto a high shelf; a teenage customer sits on a low stool leafing through a book in the background; warm lamps, rain on the window, no readable text on any cover.
+@@glance
+The job: Chooses, orders, displays and sells books and advises readers. {{fr-role, uk-ba}}
+Route in: Straight into a shop, or with a certificate or a degree. {{uk-ba, sc-route, fr-role}}
+Licence: None in the sources read. {{uk-ba, fr-role}}
+Hours: Opening hours of the shop, weekends and holidays included. {{uk-hours}}
+Status: Employee of a chain or a small shop, or owner. {{uk-empl, uk-senior}}
+@@job
+A bookseller helps people to find books and recommends some that they did not ask for. The rest of the work is trade: to choose, order, unpack, display and sell, and to send back what did not sell. {{uk-ba, fr-role, fr-range}}
+- Range: new titles, older stock, orders with publishers and wholesalers. {{fr-range, sc-tasks}}
+- Shop: shelves, tables, windows, deliveries, returns. {{fr-event, uk-tasks}}
+- Advice: recommend, search for titles, order what is missing. {{fr-sell, uk-tasks}}
+- Till: cash, cards, vouchers. {{uk-till}}
+- Events: readings, signings, book clubs. {{fr-role, uk-senior}}
+- Institutions: schools, universities, libraries, town councils. {{uk-tasks, fr-sell}}
+P Fast and slow books. :: A range has titles that sell quickly and titles that sell slowly, new books and older stock. The bookseller looks for the balance and has to give reasons for the choice, with the shop's policy and its customers in mind. {{fr-range}}
+P Keeping up. :: Booksellers follow what is published through the trade press, through the representatives of the publishers and at events of the trade. They also learn the reading interests of the neighbourhood, and with the owner they develop the range and collect ideas for displays. {{fr-role, uk-ba}}
+P Books that go back. :: Returns to publishers belong to the job in France and the UK. The French certificate also covers the negotiation of conditions of purchase and the regular inventory. {{fr-range, fr-role, uk-tasks}}
+P If the book is not there. :: Then the French standard asks for a similar or complementary title, a replacement, a search or an order for the customer. {{fr-sell}}
+P Tables, windows, lists. :: Displays show new titles or the theme of a season. The French certificate adds thematic lists of books, the arrangement of the shop and a look at the result: did the signing or the fair bring customers? {{uk-ba, fr-event}}
+P Teachers and libraries. :: Specialist shops agree on set texts with teachers and librarians and make sure that there are enough copies. Libraries and other public bodies order by tender or on account. {{uk-tasks, sc-school, fr-sell}}
+P Special shops. :: Some deal in second-hand, religious or legal books, others in books for children or in old and rare ones. {{sc-tasks, uk-special}}
+P More than books. :: Many shops also sell e-readers, stationery, cards and gifts. Websites take orders that are posted or collected in the shop. {{sc-tasks}}
+P How big is it? :: In the UK chains hold the largest share of the market and small private shops a substantial part of it; supermarkets, discount stores and online sellers sell books too. {{uk-empl}}
+@@day
+P Half past nine. :: Four boxes stand by the door. The bookseller checks the delivery note, puts customers' orders behind the counter and finds room on the table for the new novels. {{uk-ba, uk-tasks, fr-role}}
+P Half past ten. :: A grandfather looks for a present for a girl of nine who likes horses but not ponies. Three books are on the counter, and he takes the thinnest and the thickest. {{uk-ba, fr-sell}}
+P Noon. :: A school orders thirty copies of one play. The publisher has twelve in stock. Telephone, search, a second edition, a note to the teacher. {{uk-tasks, fr-sell}}
+P Three o'clock. :: The shelf of travel guides is thinned out. What has not moved for months goes back to the publisher. {{fr-range, uk-tasks}}
+P Half past six. :: Chairs between the shelves, a glass of water, a pile of books for the signing. The author's train is late. The bookseller reads the first page aloud. {{fr-role, uk-tasks, uk-hours}}
+@@routes
+The British trade association says that no qualification and no experience is required, though work with customers is useful. {{uk-ba}}
+@@fig
+Secondary/school
+Certificate/or degree
+Work in/a shop
+Bookseller
+Senior/bookseller
+Two ways into the bookshop: with a certificate or degree, or straight from school or another shop.
+fr-role, uk-ba, uk-route, uk-senior
+@@table
+fr | \loc{Brevet professionnel Libraire} (bookseller), level 4 | \nodata | none named | fr-role
+nl | none named in the agreement | -- | none named | nl-scale
+es | none found | -- | \nodata | es-est
+pt | none named | 2 years a level | functions defined in the agreement of booksellers | pt-jobs, pt-time
+br | course for sellers | 160 hours | none named | salesa:br-course
+in | none named | -- | shop staff on Karnataka's list of legal minimums | retpay:in-kar-jobs
+id | course for shop assistants | 1 month | none named | salesa:id-course
+sa | none named | -- | 60\,\% of sales jobs for Saudis in firms with three or more | retpay:sa-sales
+us | high school diploma in most shops | -- | none named | salesa:us-edu
+uk | none required; a degree or diploma helps | -- | none named | uk-ba, uk-route
+@@move
+P Moving between countries. :: No licence is named in the sources. The French certificate asks for a solid general culture and for following what is published. {{fr-need, fr-role}}
+@@select
+Enthusiasm for books, patience, organisation, calm under pressure and clear speech and writing are on the list of the British trade association. {{uk-qual}}
+P France. :: The professional certificate is a level-4 qualification. Its fields are the range, the display and supply, the sale, and events and promotion. Those who hold it work alone with customers and can guide a newcomer. {{fr-role, fr-event, fr-need}}
+P United Kingdom. :: Booksellers mostly learn on the job. A degree or diploma in literature or business can help, and specialist shops may ask for a degree. Some large firms run schemes for trainee managers. {{uk-route}}
+P Scotland. :: The careers service finds that some employers are content with school certificates, while most ask for a higher national diploma or a degree. {{sc-route}}
+P Portugal. :: The agreement of publishers and booksellers has six levels for the job, with two years in each. The tasks are the same in all of them: receiving, pricing, storing and displaying books, serving customers, taking payment and helping with inventories. {{pt-jobs, pt-time}}
+P Learning in the shop. :: British newcomers begin with an introduction to the business and the basic techniques of selling books. Courses follow on searching for titles, customer service, events or books for children. Knowledge of social media is increasingly wanted, to reach younger readers. {{uk-train}}
+P Finding a post. :: Some posts in the UK are filled by people who write to a shop without an advertisement. The trade associations publish directories of their members. How far shop staff take part in buying varies from one shop to the next. {{uk-find}}
+P What helps. :: Experience in retail or with the public improves the chances in the UK. Bookshops on a campus often take students on short contracts. {{uk-route, uk-campus}}
+@@measure
+Base pay of \textbf{employees}, full-time. France, the Netherlands and Portugal show agreements of bookshops; this book places the years in the French grades and has chosen the middle of nine Dutch groups. Spain shows department stores, Brazil the general floors of retail, India a legal minimum for shops, by zone. The US figures cover all retail salespersons, since none was found for bookshops. The UK row stands at the legal minimum, because the published figures for booksellers lie below or close to it. Indonesia starts from the minimum wage, Saudi Arabia from the pay that counts for the quota. Figures marked \textsf{E} are estimates. {{fr-est, nl-calc, pt-time, es-est, br-est, leis:in-kar, us-est, uk-est, uk-pay, indpay:id-est-0, hrec:sa-est}}
+@@paytext
+P No figure for bookshops. :: The American statistics count bookshop staff among all retail salespersons, whose median was \usd{17.03} an hour in 2025. The highest tenth earned more than \usd{23.02}. {{us-est, bls:retail-sales-workers}}
+P Modest. :: That is the word of the British careers site Prospects. It names \gbp{25000} on average for senior or experienced booksellers, hardly more than the legal minimum for full-time work in 2026. In a trade survey of 2025 some earned \gbp{36000} or more. {{uk-pay, hosp:uk-nlw-year}}
+P Six small steps. :: A Portuguese bookseller starts at \eur{930} a month and reaches \eur{970} on the sixth level. A specialist who coordinates a section has \eur{980}, the manager of a bookshop \eur{1030}. {{retpay:pt-apel, pt-jobs}}
+P France. :: The first three levels of the bookshops' agreement lie below the legal minimum, which then applies. The highest level for sellers is \eur{1952} a month, and long service adds \eur{30} to \eur{80}. {{retpay:fr-3013, minw:fr-smic}}
+P The Dutch scale. :: In group 5 the pay rises over eight yearly steps by about 14\,\%. Work on Sundays until seven in the evening brings 50\,\% more. {{nl-scale, nl-time}}
+@@cond
+- On the feet: British booksellers stand for long periods. {{uk-hours}}
+- Weight: Boxes of books are heavy. {{uk-hours}}
+- Busiest time: Christmas. {{uk-hours}}
+- Working week: 38 hours in the Netherlands, 40 in Portugal. {{nl-time, pt-time}}
+- Contracts: Part-time work is common in the UK. {{uk-hours}}
+P Evenings and Sundays. :: Work follows the opening hours, with weekends and holidays, and signings may take place in the evening. Portuguese booksellers get an extra for every Sunday worked. The agreement has special rules for large book fairs such as those of Lisbon and Porto. {{uk-hours, pt-time}}
+P Targets. :: Prospects lists sales targets and a review of results among the tasks. In Portugal a specialist follows the targets for sales, stock and quality of service and proposes corrections. {{uk-tasks, pt-jobs}}
+P Reading. :: The French certificate expects a bookseller to read the trade press, to meet the publishers' representatives and to take part in events of the trade. The market for books changes all the time, and so do the habits of the customers. {{fr-role, fr-market}}
+P Paper and money. :: Invoices, stock checks, cashing up and tidying belong to the job as well. Higher up come the training of staff, the budget and the reports on sales. {{uk-tasks, uk-cash}}
+P Energy. :: Good energy levels and common sense stand on the British list beside the love of books, and so does the ability to set priorities and do several things at once. {{uk-qual, uk-prior}}
+P Customers of every kind. :: British sources ask for the confidence to deal with a wide range of people, for patience and for teamwork. Prospects adds the ability to work under pressure in busy periods. {{uk-qual, uk-people}}
+P Company. :: British booksellers report to the owner or the manager of the shop. The trade association also asks for good dealings with colleagues. {{uk-ba, uk-qual}}
+@@lead
+After at least a year in the shop a bookseller may become a senior bookseller, says the British trade association. {{uk-senior}}
+@@map
+Work in/a shop
+Bookseller
+Senior/bookseller
+Bookshop/manager
+Own/bookshop
+Publishing
+Subject or/section
+Several/shops
+uk-senior, uk-up, pt-jobs
+@@leadtext
+P In the shop. :: Senior booksellers train newcomers, look after windows and orders, open and close the shop and run book clubs. In a large shop the way leads through a subject, a section or a floor. {{uk-senior, uk-up}}
+P Management. :: A graduate can manage a branch within three years. Large chains promote from within, sometimes only in another town; small shops have fewer posts. {{uk-up}}
+P France. :: After some years of experience holders of the certificate can become heads of a department or lead a sales team. {{fr-need}}
+P Old books. :: Antiquarian bookselling has its own association in the UK, and universities offer postgraduate courses in the history of the book. {{uk-antiq}}
+P Publishing. :: Knowledge of the trade helps there, but the competition is strong. {{uk-up}}
+@@related
+Sales assistant | sales-assistant | advises and sells in all kinds of shops
+Store manager | store-manager | runs a shop, its staff and its figures
+Event planner | event-planner | organises events from the idea to the bill
+Visual merchandiser | visual-merchandiser | builds windows and displays
+uk-up, uk-tasks

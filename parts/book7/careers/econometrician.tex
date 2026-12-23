@@ -1,0 +1,192 @@
+% Profile: econometrician (Book 7, 2026-12-12). Facts: sources/ledger/econometrician.md (prefix econom); context rows
+% from statistician.md (stat), quant.md (quant: degree lengths, O*NET quantitative analysts), software-developer.md (dev).
+% Codes (not printed): ISCO-08 2631 (economists); O*NET-SOC 19-3011 Economists; UK SOC 2020 2433 (ASHE estimates).
+\chapter{Econometrician}\label{ch:econometrician}
+\omimg{book7/ai/econometrician-forecast.jpg}{0.72\linewidth}{An econometrician at a public economic institute goes
+through a forecast with a junior colleague.}
+
+\begin{ataglance}
+\glance{The job}{Builds and estimates statistical models of the economy and of economic behaviour, from data, to measure
+effects and to forecast: an economist whose main tool is statistics.}% ledger: econom:us-tasks, econom:uk-prog
+\glance{Route in}{A degree in economics, econometrics, statistics or mathematics, then usually a master's; some posts
+require a doctorate.}% ledger: econom:us-edu, econom:uk-routes
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{4282}--\usd{6846} (Indonesia, estimate) to \usd{96019} (United States);
+after 10 years from \usd{17551}--\usd{34082} (Indonesia, estimate) to \usd{302769} (United States). Cells marked E
+are estimates.}% ledger: econom:id-est-0, econom:us-g-0, econom:id-est-10, econom:us-g-10
+\glance{Hours}{Full time, office hours: 37 to 39 hours a week in England.}% ledger: econom:uk-hours, econom:us-hours
+\glance{Status}{Employees, above all of governments and statistical offices, consultancies, finance and
+insurance, and universities.}% ledger: econom:us-ind, stat:fr-role, econom:uk-hours
+\end{ataglance}
+
+\section{The job}
+Economists study how an economy works; econometricians are the economists who measure it. The US Bureau of Labor
+Statistics describes economists who collect and analyse statistical data, using mathematical models and statistical
+software to interpret trends and make forecasts; the English careers service lists research, analysing statistics and
+creating models to forecast economic developments. Econometrics is that toolkit: regressions, time series, panel data
+and the methods that separate a cause from a mere correlation.% ledger: econom:us-tasks, econom:uk-prog
+
+\paragraph{The questions.} How much will prices rise next year? Did a training programme raise the earnings of the
+people who took it? How will demand for electricity respond to a price rise? Each question becomes a model, the model
+is estimated on data, and the answer comes with a measure of its uncertainty.% ledger: econom:us-tasks
+
+\paragraph{Who employs them.} In the United States, the largest employers of economists are the federal government
+(26\,\%), consulting firms (22\,\%), state governments (14\,\%), finance and insurance (9\,\%) and local governments
+(9\,\%). Statistical offices employ many: the French office of statistics, Insee, has about 1,500 statistical attachés,
+experts who collect, analyse and produce figures on French society and its economy.% ledger: econom:us-ind, stat:fr-role
+
+\paragraph{The numbers.} No country counts econometricians apart from other economists. The United States counted
+18,600 economists in 2025, a number projected to grow by 5\,\% to 2035, faster than average, with about 1,100 openings
+a year.% ledger: econom:us-jobs
+
+\input{parts/book7/people/econometrician} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+No source gives the econometrician's day by the clock; the tasks give its parts. Hours go to preparing data, writing
+and running code that estimates the models, and checking the results against other data and other methods. Then the
+results become a report, a policy note or a paper, discussed with colleagues and with the people who asked the
+question. In a forecasting team the calendar is set by the release of new official figures and by the dates of
+forecasts.% ledger: econom:us-tasks, econom:uk-prog
+
+\paragraph{The week.} Most US economists work full time and some more than 40 hours a week; in England, 37 to 39 hours,
+usually between 8am and 6pm. The law caps the week: 48 hours on average in the United Kingdom unless the worker opts
+out; 44 hours in Brazil, cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in
+Saudi Arabia.% ledger: econom:us-hours, econom:uk-hours, quant:uk-wtr, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Where.} In an office or at a university.% ledger: econom:uk-hours
+
+\paragraph{Employed or self-employed.} Almost all are employees; no source counts the self-employed.% ledger: econom:us-ind
+
+\section{Routes in}
+No licence is needed. The usual route is a degree in economics or a related subject such as statistics or mathematics,
+covering both macro- and microeconomics, then a master's: in the United States a master's is the typical entry,
+some government posts take a bachelor's with enough economics, statistics or mathematics, and some positions require a
+Ph.D. In England, some employers prefer a master's in economics; degree apprenticeships train professional economists
+(level 6) and senior professional economists (level 7), and the government economic service recruits assistant
+economists through the Fast Stream, from an economics degree or a combined degree at least half economics.% ledger: dev:all-licence, econom:uk-routes, econom:us-edu
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (be) at (0,0.8) {Bachelor's in\\economics or\\econometrics};
+\node[box=omGlance!12] (bm) at (0,-1.0) {Bachelor's in\\mathematics or\\statistics};
+\node[box] (ms) at (4.0,0) {Master's in\\economics or\\econometrics};
+\node[box] (phd) at (7.9,-1.0) {Doctorate\\(some posts)};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (v) at (11.8,0) {Econometrician};
+\draw[->] (be.east) -- (ms.west); \draw[->] (bm.east) -- (ms.west);
+\draw[->] (ms.east) -- (phd.west); \draw[->] (ms.east) -- (v.west);
+\draw[->] (phd.east) -- (v.south west);
+\draw[->, dashed] (be.north) -- ++(0,0.5) -| (v.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: usually a master's after a degree in economics or a quantitative subject; some
+government posts take a bachelor's (dashed); some positions require a doctorate.}
+\end{omfigure}% ledger: econom:us-edu, econom:uk-routes
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Licence \\
+\midrule
+France & \loc{master} in economics or econometrics; Insee competitive examination & 7 & none \\% ledger: quant:fr-master, stat:fr-att-2027
+Netherlands & WO master in econometrics or economics & 7 & none \\% ledger: quant:nl-master
+Spain & \loc{grado} and \loc{máster} in economics & 6; 7 & none \\% ledger: quant:es-grado, quant:es-master
+Portugal & \loc{licenciatura} and \loc{mestrado} & 6; 7 & none \\% ledger: quant:pt-lic, quant:pt-mestrado
+Brazil & \loc{bacharelado}, then \loc{mestrado} & 6; 7 & none \\% ledger: quant:br-mestrado
+India & B.A. or B.Sc. in economics, then M.A. or M.Sc. & 6; 7 & none \\% ledger: quant:in-ug
+Indonesia & \loc{sarjana} (S1), then \loc{Magister} (S2) & 6; 7 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's, then master's & 6; 7 & none \\% ledger: quant:sa-bachelor, quant:sa-master
+United States & master's (typical entry); Ph.D.\ for some posts & 7; 8 & none \\% ledger: econom:us-edu, quant:us-master
+United Kingdom & bachelor's, often a master's; degree apprenticeships & 6; 7 & none \\% ledger: econom:uk-routes, quant:uk-bachelor
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\input{parts/book7/schools/maths}% placed after the qualifications table: placed earlier it took a page of its own
+
+\paragraph{Moving between countries.} The profession is not regulated, so employers judge foreign degrees
+themselves.% ledger: quant:all-enic
+
+\section{How selective it is, and where to study}
+The route runs through economics, statistics or mathematics, then a master's: the table gives the mathematics
+programmes and their admission figures, from open universities to the most selective schools. In France, Insee
+recruits about 70 statistical attachés a year by competitive examination; the 2027 external examination offers 13
+places in economics and social sciences and 7 in economics and management, beside 25 in mathematics.% ledger: stat:fr-role, stat:fr-att-2027
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} In the United States the median of economists was \usd{124720} in May 2025:
+\usd{173990} in finance and insurance, \usd{144680} in the federal government, \usd{141010} in consulting,
+\usd{100370} in local and \usd{78080} in state governments. In the United Kingdom the median of actuaries, economists
+and statisticians in full-time jobs was \gbp{53201} in 2025.% ledger: econom:us-pay, econom:us-ind-pay, econom:uk-ashe
+
+\begin{measure}[What the pay figures measure]
+\textbf{G}, salary guides: a US salary-data firm's pay of econometricians by years of experience (less than 1, 2--4,
+5--8 and over 8 years), and the English careers service's starting pay. \textbf{E}, estimates. In the United Kingdom
+after entry, the official median of actuaries, economists and statisticians along the age profile of their
+professional group; elsewhere, no guide has an econometrician row, so the software developer's pay
+(\cref{ch:software-developer}) times the US firm's econometrician/developer ratio (1.18 at entry, 1.40 at 2--3 years,
+1.34 at 5 years, and the 5-year ratio at 10 years, the source's figure for over 8 years being far above the trend of its
+other points). All figures are gross base pay.% ledger: econom:us-g-0, econom:us-g-10, econom:uk-pay, econom:uk-est-ashe, econom:fr-est-0, econom:fr-est-10
+\end{measure}
+
+\paragraph{What makes pay grow.} Experience, the employer and the sector: in the US official figures, economists in
+finance earn more than twice as much as those in state governments. The US firm's figure for over 8 years,
+\usd{302769}, is far above its 5--8-year figure, \usd{172179}: a quirk of the source, kept as published. In England,
+the careers service gives \gbp{35000} at the start and \gbp{60000} with experience.% ledger: econom:us-ind-pay, econom:us-g-5, econom:us-g-10, econom:uk-pay
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/econometrician_pay.tex}
+\end{dated}
+
+\paychart{econometrician}{Gross pay of econometricians by years of experience, at purchasing-power parity, thousands
+of international dollars a year (midpoint of a published range).}
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Office work.} Hours are regular, in an office or at a university, at a screen.% ledger: econom:uk-hours
+\item \textbf{Deadlines.} Forecasts and policy notes come with dates; some US economists work more than 40 hours a
+week.% ledger: econom:us-hours
+\item \textbf{Public scrutiny.} Official figures and analyses feed decisions and public
+debate.% ledger: stat:fr-role
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior economist.} With experience, a senior economic adviser in a government department or a financial
+institution; or a specialism, such as environmental economics. No source gives the years of each step.% ledger: econom:uk-prog
+
+\paragraph{Research.} With a doctorate, research at a university.% ledger: econom:us-edu, econom:uk-hours
+
+\paragraph{Lateral moves.} To statistics (\cref{ch:statistician}), to data science (\cref{ch:data-scientist}), or to
+finance as a quantitative analyst (\cref{ch:quant}) or a model validation analyst (\cref{ch:model-validation-analyst});
+finance pays economists the most in the US official figures.% ledger: econom:us-ind, econom:us-ind-pay
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role] (ms) at (0,0) {Master's in\\economics};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (v) at (4.2,0) {Econometrician};
+\node[role] (sr) at (8.4,0) {Senior economic\\adviser};
+\node[role] (spec) at (12.6,0) {Specialist\\(e.g.\ environment)};
+\node[side] (s) at (2.6,-2.4) {Statistician};
+\node[side] (ds) at (6.2,-2.4) {Data scientist};
+\node[side] (q) at (9.8,-2.4) {Quant or model\\validator};
+\draw[->, omCard, thick] (ms) -- (v);
+\draw[->, omCard, thick] (v) -- (sr);
+\draw[->, omCard, thick] (sr) -- (spec);
+\draw[omCard!70, dashed] (v.south) -- (4.2,-1.3) -- (9.8,-1.3);
+\draw[omCard!70, dashed] (4.2,-1.3) -- (2.6,-1.3);
+\foreach \n/\x in {s/2.6,ds/6.2,q/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up; dashed: moves to statistics, data science or
+finance. No source gives the years of each step.}
+\end{omfigure}% ledger: econom:uk-prog, econom:us-ind
+
+\section{Related careers}
+Next to the econometrician in this book are the statistician (\cref{ch:statistician}), the data scientist
+(\cref{ch:data-scientist}), the quantitative analyst (\cref{ch:quant}) and the model validation analyst
+(\cref{ch:model-validation-analyst}).% ledger: econom:us-ind
+
+\label{ch:econometrician:end}

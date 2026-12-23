@@ -1,0 +1,247 @@
+% ============================================================================
+% Profile: metal fabricator (slug metal-fabricator), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7214; UK SOC 2020 5212; US SOC 51-2041; PCS-ESE 623A; CNO-11 7314.
+% Scope: plates, beams and tubes cut, assembled and fitted into structures and frames, in the factory. Thin sheet is the sheet metal
+% worker's, tanks and pressure vessels the boilermaker's; welding as a trade and steel erection on building sites are in Book 1.
+% Pay: the basis of every row is in data/pay/metal-fabricator.csv and in the measure box.
+\chapter{Metal fabricator}\label{ch:metal-fabricator}
+
+\omimg{book2/ai/metal-fabricator-main.jpg}{0.76\linewidth}{A metal fabricator checks with a steel square that a plate stands
+upright on the beam. Only then is it welded.}
+
+\begin{ataglance}
+\glance{The job}{Builds large things out of steel plates, beams and tubes: bridge parts, ship sections, frames, platforms.} % ledger: metfab:uk-work, metfab:us-fws
+\glance{Route in}{A course of one to three years, or an apprenticeship of three and a half.} % ledger: metfab:in-weld, indrt:nl-cons, metfab:uk-app
+\glance{Licence}{None found for the assembly; for some welds an approval may be asked.} % ledger: indrt:nl-cons, indrt:es-sold-robot
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from between \usd{3702} and \usd{6462} (India, public companies) to \usd{40707} (the Netherlands); after 10 years from \usd{4872} (Indonesia, estimate) to between \usd{48310} and \usd{52694} (the United Kingdom, estimate).} % ledger: indpay:in-psu, indpay:nl-mt-e, indpay:id-est-10, metfab:uk-est-10
+\glance{Hours}{Often long: 65\,\% of US fabricators work more than 40 hours a week; shifts in France.} % ledger: metfab:us-week, metfab:fr-cidj-cond
+\glance{Status}{Employee; some start their own metal workshop.} % ledger: metfab:fr-cidj-next
+\end{ataglance}
+
+\section{The job}
+
+A bridge, a ship and a crane begin the same way: with flat plates and long beams on the floor of a hall. The metal fabricator makes them into one piece. The work is
+to: % ledger: metfab:uk-work, metfab:us-fws, metfab:us-tasks
+\begin{itemize}[nosep]
+\item read the drawing and mark the metal;
+\item cut, drill, bend and roll the parts;
+\item set them in their exact place and fix them there for the moment;
+\item weld or bolt them together, or hand them to a welder;
+\item check, straighten and correct.
+\end{itemize}
+
+\paragraph{Fitting is the art.} Before a weld, two parts have to sit in their exact place. The fabricator pushes, lifts and turns them with jacks, wedges and hammers until they sit on the
+line. % ledger: metfab:us-fws
+
+\paragraph{Heat moves steel.} A weld pulls the metal out of shape. So the assembly is braced before the welding, and parts that have bent are straightened with a
+torch. % ledger: metfab:us-fws
+
+\paragraph{From half a millimetre to more than twenty.} British apprentices learn on steel, aluminium and titanium. Some products fit in one hand. Others need several cranes at
+once. % ledger: metfab:uk-work
+
+\paragraph{Factory, site or building.} Most of this chapter is about the factory and the shipyard. In France the same name also covers the maker of gates, windows and locks for
+buildings. % ledger: metfab:fr-cidj-where, metfab:uk-work
+
+\input{parts/book2/people/metal-fabricator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The drawing.} The fabricator lists the plates and profiles and the order of the steps. Materials and tasks are planned before the first cut. % ledger: metfab:us-tasks
+
+\paragraph{Marking.} Lines are drawn on the steel with chalk, a square and a punch, or a computer does it. % ledger: metfab:us-fws, metfab:fr-cidj
+
+\paragraph{Cutting and bending.} Shears, drills, flame cutters and rolls are set up and run one after the other. % ledger: metfab:us-tasks
+
+\paragraph{Under the crane.} The big pieces hang from an overhead crane. The fabricator guides them into position, and a colleague helps. % ledger: metfab:us-tasks, metfab:us-week, metfab:fr-cidj-cond
+
+\paragraph{Lining up.} The working lines are checked again and again. A clamp, a wedge, a few blows of the hammer: now the plate stands straight. % ledger: metfab:us-fws
+
+\paragraph{Joining.} The parts are bolted or welded. Braces and clips stay on until then, so that the heat does not pull the piece out of line. % ledger: metfab:us-fws, metfab:us-tasks
+
+\paragraph{Checking.} Tape and square go over the finished piece. What does not agree with the drawing is corrected. % ledger: metfab:us-tasks
+
+\section{Routes in}
+
+One year in India, three in the Netherlands, 42 months for the English apprentice. Many countries teach welding, sheet work and structures in one course. % ledger: metfab:in-weld, indrt:nl-cons, metfab:uk-app, indrt:es-sold
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Any schooling};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Trainee, then\\operative\\(grades 1 to 3)};
+\node[box] (sch) at (4.6,1.1) {Course or\\apprenticeship\\(1--3.5 years)};
+\node[box] (op) at (9.2,0) {Metal fabricator\\(craft, grade 4)};
+\node[box] (al) at (13.5,1.1) {Advanced craft\\(grade 5)};
+\node[box] (sv) at (13.5,-1.1) {Working team\\leader (grade 6)};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (al.south) -- (sv.north);
+\end{tikzpicture}
+\par\smallskip{\small The grades are those of the British agreement for large industrial sites.}
+\end{omfigure}
+% ledger: indpay:uk-naeci-grades, metfab:uk-app, metfab:in-weld
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP métallier}, or \loc{bac pro Technicien en chaudronnerie industrielle} & 3 y (\loc{bac pro}) & end of lower secondary \\ % ledger: metfab:fr-cidj-study, metfab:fr-chaud, shoe:fr-dip
+Netherlands & \loc{Allround constructiewerker} (mbo level 3) & 3 y & lower secondary diploma (vmbo) \\ % ledger: indrt:nl-cons
+Spain & \loc{Técnico en Soldadura y Calderería} (grado medio) & \num{2000} h & lower secondary certificate \\ % ledger: indrt:es-sold, elec:es-title
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & short course \loc{Montador de Estruturas Metálicas} & 200 h & none found \\ % ledger: indrt:br-fic-montestr
+India & ITI trade \loc{Welder (Structural)} & 1 y & class 8 \\ % ledger: metfab:in-weld
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & learning on the job & --- & employer's choice \\ % ledger: metfab:us-tasks
+United Kingdom & \loc{Metal fabricator} apprenticeship (level 3) & 42 months & employer's own hiring \\ % ledger: metfab:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Britain: from the bottom up.} On large industrial sites a newcomer starts in grade 1 and may climb to craft through training. Advanced craft asks for a level 3 qualification and at least two years in the craft
+grade. % ledger: indpay:uk-naeci-grades
+
+\paragraph{The Netherlands: school or firm.} One path is mostly school, with at least a fifth of the time in practice. On the other the trainee works four days a week in a firm and has one day of
+lessons. % ledger: indrt:nl-cons-paths
+
+\paragraph{India: a welder first.} The structural welder learns to cut plates with gas and plasma, to weld in every position, and to bend and straighten metal for structures. Class 8 is enough to
+enter. % ledger: metfab:in-weld
+
+\paragraph{Brazil: helping first.} A short federal course for assemblers of metal structures takes 200 hours. At Nuclep, a maker of heavy equipment, people without experience clean, move loads and protect metal surfaces.
+Cutting and forming open after a year and a half, plate work and welding under guidance after two. % ledger: indrt:br-fic-montestr, indpay:br-nuc-posts, indpay:br-nuc-exp
+
+\paragraph{Moving between countries.} The Dutch qualification states that the profession is not regulated in the Netherlands. Welders are a special case: in Spain those who work on trains, aircraft and nuclear equipment must be
+approved. % ledger: indrt:nl-cons, indrt:es-sold-robot
+
+\section{How selective it is, and where to study}
+
+Class 8 is enough for the Indian course, and on large British sites a trainee starts in the lowest of six grades. The craft is the fourth. % ledger: metfab:in-weld, indpay:uk-naeci-grades
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées} and apprentice centres & points from the marks of the last year of lower secondary \\ % ledger: metfab:fr-cidj-study, elec:fr-affelnet
+Netherlands & mbo colleges and training firms & right to a place for those registered by 1 April \\ % ledger: indrt:nl-cons-paths, elec:nl-toelating
+Spain & vocational schools & none found \\ % ledger: indrt:es-sold
+Portugal & vocational schools and training centres & none found \\ % ledger: elec:pt-cp
+Brazil & SENAI schools, for example & Minas Gerais: two tests of 10 questions each, and a rank order \\ % ledger: indrt:br-senai-mg-test
+India & industrial training institutes (ITI) & 20 trainees a class; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: metfab:in-weld, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & institutes of the training corporation (TVTC) & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & the workshop or the shipyard & employer's own hiring \\ % ledger: metfab:us-tasks
+United Kingdom & firms and colleges & employer's own hiring for the apprenticeship \\ % ledger: metfab:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a public employer's test.} BEML, which makes rail and mining equipment, looked for 127 fitters and 44 welders in 2026. A computer test of 100 questions decided, with 60 of them on the
+trade. % ledger: machop:in-beml-test
+
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}); this book assumes the group and the years. Three countries have public scales
+(\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment. India shows two public engineering companies, which hire fitters and welders. Saudi Arabia is a public scale for Saudi nationals. No current agreement of a
+fabrication workshop was found in the US or in Britain. The US figures are the lowest tenth, the first quarter and the median of all fabricators, read as years; the British ones join the legal minimum and points of the national pay survey
+(\textsf{E}). Indonesia is an estimate from the minimum wage of Jakarta (\textsf{E}). France is the median pay band by age, in 2023, of skilled metalworkers and locksmiths, the makers of metal structures included (\textsf{E}). % ledger: indpay:fr-met-1, indpay:fr-met-5, metfab:fr-place, indpay:nl-mt-e, metfab:nl-place, indpay:es-met-g4, metfab:es-place, indpay:pt-aim, indpay:pt-aim-posts, metfab:pt-place, indpay:br-nuc, metfab:br-place, indpay:in-psu, metfab:in-place, indpay:sa-b, indpay:sa-def, metfab:us-oes, metfab:us-est-0, indpay:uk-floor, metfab:uk-ashe, metfab:uk-est-2-3, indpay:id-est-0, metfab:fr-bts, metfab:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/metal-fabricator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{metal-fabricator}{Gross pay of metal fabricators by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a range is shown. The table above gives local currency and US
+dollars at market exchange rates.}
+
+\paragraph{Britain: the site pays more than the workshop.} An advanced craftsperson on a large site earns \gbp{23.45} an hour, about \gbp{46300} a year. The median of all full-time plate workers, smiths and moulders was
+\gbp{36686} in 2025. % ledger: indpay:uk-naeci, metfab:uk-ashe
+
+\paragraph{The United States: shipyards against the average.} The federal grade 10 in the Norfolk area of Virginia, a region of shipyards, pays from \usd{32.07} to \usd{37.41} an hour. Across the country half of the fabricators earned between \usd{45610}
+and \usd{61250} in 2025. % ledger: indpay:us-fws-nor, metfab:us-oes
+
+\paragraph{Portugal: one grade for three trades.} The metal agreement puts the maker of metal structures in the same grades as the fitter and the toolmaker, with minimums of \eur{945} to \eur{970} a month, paid 14 times. A
+meal allowance of \eur{7.30} a day comes on top. % ledger: indpay:pt-aim, indpay:pt-aim-posts, elec:pt-14
+
+\paragraph{France: beginner and agreement.} The careers service CIDJ gives a beginner between the legal minimum and \eur{2100} a month. The minimum rates of the metal agreement run from about \eur{22700} to \eur{26700} a year in the classes that suit the trade, and the table, a survey of real pay, stands above them. % ledger: metfab:fr-cidj-pay, indpay:fr-met-1, indpay:fr-met-5, metfab:fr-place, metfab:fr-bts
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Noise and dust.} 76\,\% of US fabricators have disturbing noise every day, 81\,\% dust, fumes or other contaminants. % ledger: metfab:us-ctx
+\item \textbf{Weight.} Loads of up to 23 kilograms are lifted by hand; the crane takes the rest. % ledger: metfab:us-risk
+\item \textbf{Body.} Standing, kneeling, crawling and climbing ladders are all part of the trade. % ledger: metfab:us-risk
+\item \textbf{Weather.} Shipyard and site work goes on in rain and cold; 33\,\% feel very hot or very cold places every day. % ledger: metfab:us-risk, metfab:us-ctx
+\end{itemize}
+
+\paragraph{The dangers.} Flying particles and the flash of welding threaten the eyes, fumes the lungs. There are burns, broken bones and falls from ladders. Helmet, gloves, glasses and safety shoes are worn every day. The French sheet adds strict safety rules and special clothing. % ledger: metfab:us-risk, metfab:us-week
+
+\paragraph{Hours and shifts.} The British agreement counts a week of 38 hours, before overtime. French workshops often run in shifts. In the US only about a third of the fabricators keep to 40
+hours. % ledger: indpay:uk-naeci, metfab:fr-cidj-cond, metfab:us-week
+
+\paragraph{What is hard.} The pieces are heavy, yet the fit has to be exact: 86\,\% call exactness very or extremely important. Deadlines press on 43\,\% every day. % ledger: metfab:us-ctx2, metfab:us-week
+
+\paragraph{Accidents in figures.} French metal industries had 22.6 work accidents for \num{1000} employees in 2024, against 26.4 in all sectors. US shipyards and boat yards, which employ many fabricators, recorded 4.2 injuries and illnesses for 100 full-time
+workers. % ledger: indrt:fr-if-a, indrt:fr-if-all, indrt:us-inj-ship
+
+\paragraph{Customers.} Ships, machines, petrochemical and offshore works, vehicles and food equipment: the Dutch qualification names them all. % ledger: indrt:nl-cons-work
+
+\section{Where it leads}
+
+\paragraph{Leading the team.} In Britain the working chargehand earns a grade more, still with tools in hand. In the Netherlands the next steps are team leader and work planner. % ledger: indpay:uk-naeci-grades, indrt:nl-cons-next
+
+\paragraph{Changing trade.} The Dutch qualification names two neighbours as next steps, the welder and the sheet worker. % ledger: indrt:nl-cons-next
+
+\paragraph{One's own workshop.} French fabricators can start a small firm and work on building sites. % ledger: metfab:fr-cidj-next
+
+\needspace{20\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Workshop helper};
+\node[role] (op) at (4.7,0) {Metal fabricator};
+\node[role] (st) at (9.4,0) {Work planner};
+\node[role] (sv) at (13.6,0) {Workshop manager};
+\node[lat] (sm) at (0,-1.6) {Welder};
+\node[role] (qc) at (4.7,-1.6) {Working team\\leader};
+\node[lat] (sa) at (9.4,-1.6) {Welding or quality\\inspector};
+\node[role] (ow) at (13.6,-1.6) {Own metal\\workshop};
+\draw[->, omCard, thick] (g) -- node[yrs] {2--4 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {4--6 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sa);
+\draw[->, omCard, thick] (qc.south) -- ++(0,-0.45) -| node[yrs, pos=0.25] {5--10 y} (ow.south);
+\end{tikzpicture}
+\par\smallskip{\small Where metal fabricators come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: indrt:nl-cons-next, indpay:uk-naeci-grades, metfab:fr-cidj-next
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Sheet metal worker (\cref{ch:sheet-metal-worker}): the same steps with thin metal.
+\item Boilermaker (\cref{ch:boilermaker}): plates rolled into vessels that have to stay tight.
+\item CNC machinist (\cref{ch:cnc-machinist}): works to finer sizes, on a machine.
+\item Welder and structural steel erector (Book~1): join the parts, and put them up on the site.
+\end{itemize}
+\label{ch:metal-fabricator:end}

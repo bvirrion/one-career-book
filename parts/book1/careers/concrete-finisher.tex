@@ -1,0 +1,250 @@
+% ============================================================================
+% Profile: Concrete finisher (slug concrete-finisher), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): ISCO-08 7114 Concrete placers, concrete finishers and related workers; UK SOC 2020 8159
+% (assumed); PCS-ESE 621B Ouvriers qualifiés du travail du béton; US O*NET 47-2051 Cement Masons and Concrete
+% Finishers; ROME F1701.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/concrete-finisher.md).
+% Scope: the worker who places, spreads, levels, smooths and cures poured concrete: slabs, floors, walks, roads,
+% kerbs, and finishes or repairs concrete structures. Formwork and reinforcement are the formwork carpenter's and the
+% steel fixer's chapters; sand-cement screeds and terrazzo are the screed layer's. Pay: NL the construction
+% agreement's Betonwerker lines (A, E) and CBS 0731 (E); FR, ES, UK official tables (E); US the trade's median (E);
+% five countries the bricklayer's cells times a US ratio (E).
+% ============================================================================
+\chapter{Concrete finisher}\label{ch:concrete-finisher}
+
+\omimg{book1/ai/concrete-finisher-slab.jpg}{0.7\linewidth}{A concrete finisher smooths a fresh slab by hand from knee
+boards while a younger colleague runs a power trowel behind him.}
+
+\begin{ataglance}
+\glance{The job}{Places, spreads, levels and smooths freshly poured concrete for floors, slabs, walks, roads and kerbs, forms its joints and edges, watches its curing, and finishes and repairs concrete structures.} % ledger: conc:us-def, conc:uk-citb-tasks, conc:nl-func
+\glance{Route in}{Mostly on the job, after a start as a labourer or helper; construction apprenticeships and college courses teach the basics.} % ledger: conc:uk-citb-tasks, conc:uk-lab, conc:us-zone
+\glance{Licence}{None found; a construction-site card may be needed in Britain.} % ledger: conc:uk-citb-tasks
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1804}--\usd{4612} (India, estimate) to \usd{47054} (Netherlands, agreement minimum); after 10 years from \usd{2740}--\usd{8206} (India, estimate) to \usd{61270} (United States, estimate).} % ledger: conc:in-est-0, conc:in-est-10, ststfi:nl-bi-b, conc:us-est
+\glance{Hours}{35 to 48 hours a week by country; 40 in the Dutch construction agreement; pours can make long days.} % ledger: elec:fr-35h, plumb:sa-hours, ststfi:nl-bi-week, conc:us-time
+\glance{Status}{Mostly employees of builders, concrete contractors and civil-engineering firms; the US counts \num{204800} cement masons and concrete finishers.} % ledger: conc:us-jobs
+\end{ataglance}
+
+\section{The job}
+
+Concrete arrives wet from the mixer truck and starts to set within hours: in that time it must be spread, levelled
+and given its surface. The US directory defines the trade as smoothing and finishing the surfaces of poured concrete
+such as floors, walks, sidewalks, roads and curbs; the Dutch construction agreement adds the finishing of concrete
+structures, wear layers and simple repairs. % ledger: conc:us-def, conc:nl-func
+
+The work, as the US directory and Britain's construction training board list it:
+\begin{itemize}[nosep]
+\item prepare the area and check that the forms are properly built, set to the pitch and depth wanted;
+\item guide the truck driver and the chute, and direct the casting with the labourers who spread the concrete;
+\item spread, level and smooth the concrete with rake, screed, float and hand or power trowel, then check
+measurements and levels;
+\item mould the expansion joints and edges, or roughen the surface with a broom where grip is needed;
+\item watch how wind, heat and cold affect the curing, and repair small surface defects.
+\end{itemize}
+% ledger: conc:us-def, conc:uk-citb-tasks
+
+\paragraph{Main specialisations.} The Dutch agreement separates the concrete worker of group B, who makes concrete
+elements, finishes structures and applies wear layers, from the concrete worker of group C, who drills, saws,
+injects and repairs concrete on his own with the machines. % ledger: conc:nl-func
+
+\input{parts/book1/people/concrete-finisher} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} The day is set by the pour: the concrete is booked, arrives, and must be finished before it
+sets, whatever the weather. In the US, 84\,\% of cement masons and concrete finishers work outdoors in all weather
+every day, 82\,\% stand almost all the time, and 52\,\% work under time pressure every day. % ledger: conc:us-out, conc:us-stand, conc:us-time
+
+\paragraph{The week.} The Dutch construction agreement sets an average of 40 hours; England's careers service gives
+40 to 44 for the construction labourer, who also lays concrete. The legal week is 35 hours in France; the Madrid
+construction agreement sets 40 and a Brazilian construction agreement 44; Saudi law allows up to 48 (36 in Ramadan
+for Muslim workers). In the US, a 40-hour week and a shorter one are equally the most frequent answers, 26\,\%
+each. % ledger: ststfi:nl-bi-week, conc:uk-lab, elec:fr-35h, elec:es-madrid-hours, elec:br-cct-44h, plumb:sa-hours, conc:us-week
+
+\paragraph{Employed or self-employed.} Concrete finishers work for builders, concrete contractors and civil-engineering
+firms; no source read gives the share of self-employed. % ledger: conc:us-jobs
+
+\section{Routes in}
+
+The trade is learnt mostly on the job: in the US the most frequent answer on new hires' education is less than a high
+school diploma (52\,\%). Construction apprenticeships and college courses teach the basics, and in France and Spain
+the reinforced-concrete parts of the building courses come closest. % ledger: conc:us-zone, conc:uk-citb-tasks, conc:fr-route, ststfi:es-cons-y1
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of lower secondary\\(about age 15--16)};
+\node[box] (sch) at (4.4,1.4) {Building course with\\reinforced concrete};
+\node[box] (col) at (4.4,0) {Construction\\apprenticeship};
+\node[box] (job) at (4.4,-1.4) {Labourer or helper,\\trained on the job};
+\node[box] (q) at (8.8,0) {Concrete finisher};
+\node[box] (al) at (13.0,0) {Team leader,\\site supervisor};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (col.west);
+\draw[->, omCard, thick] (sec.east) -- (job.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (col.east) -- (q.west);
+\draw[->, omCard, thick] (job.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes. No qualification of the trade's own was found, and no licence.}
+\end{omfigure}
+% ledger: conc:uk-citb-tasks, conc:uk-lab, conc:fr-route, ststfi:es-constr
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no course of its own identified; the nearest is the \loc{CAP Constructeur d'ouvrages en béton armé} & 2 & none found \\ % ledger: conc:fr-route, form:fr-cap, elec:fr-cap-years
+Netherlands & no course identified on an official page read; concrete workers' groups of the construction agreement & \nodata & none found \\ % ledger: conc:nl-func
+Spain & \loc{Técnico en Construcción} (intermediate vocational; 160 hours of reinforced concrete) & 2 & \nodata \\ % ledger: ststfi:es-constr, ststfi:es-cons-y1
+Portugal & no course identified on an official page read & \nodata & \nodata \\
+Brazil & no route found on an official page read & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv
+United States & training on the job; 52\,\% of new hires have less than a high school diploma & \nodata & none found \\ % ledger: conc:us-zone
+United Kingdom & a construction apprenticeship (none named for the trade) or a college course & \nodata & CSCS card on sites \\ % ledger: conc:uk-citb-tasks
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.\par} % ledger: elec:sa-pv
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade, so a concrete finisher who moves needs no
+recognition to work. % ledger: conc:fr-route, conc:uk-citb-tasks
+
+\section{How selective it is, and where to study}
+
+No country read selects for the trade by a national competitive exam: a place is given on school marks, by right, on a
+short test, or by an employer. The table below gives, country by country, where the building trades are taught and how
+places are given. % ledger: elec:fr-affelnet, elec:nl-toelating, elec:us-jatc-rank, conc:uk-citb-tasks
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trade is taught & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées professionnels}; apprentice training centres (CFA) & year-9 marks scored through Affelnet, up to ten wishes; an apprentice needs an employer's contract \\ % ledger: elec:fr-affelnet, form:fr-cap
+Netherlands & mbo colleges, at school (BOL) or four days a week in a firm (BBL) & a right to a place if registered by 1 April; BBL needs a recognised training firm \\ % ledger: elec:nl-toelating, elec:nl-bbl
+Spain & public institutes (IES) and integrated vocational centres & lower-secondary marks within priority groups; in Andalucía, 7 of 8 centres of the construction course admitted every first-group applicant (2025) \\ % ledger: ststfi:es-cut-cons
+Portugal & \loc{cursos profissionais} of public secondary and vocational schools, three years & open after the 9th grade; no figures found \\ % ledger: elec:pt-cp
+Brazil & federal institutes; SENAI; firms that hire apprentices & a test only where applicants outnumber places; firms must take apprentices for 5--15\,\% of skilled jobs \\ % ledger: elec:br-ifsp-noexam, stappr:br-apr-quota
+India & government and private ITIs, in units of about 20 seats & state merit lists on class-10 marks (Goa: 30\,\% of seats for women) \\ % ledger: elec:in-merit, elec:in-unit
+Indonesia & public and private vocational schools (SMK) & report marks of five semesters, achievements or a test; 15\,\% of places for poor or disabled pupils \\ % ledger: elec:id-smk-sel, elec:id-smk-quota
+Saudi Arabia & TVTC institutes of industry, architecture and construction, after intermediate school & the school certificate; no figures found \\ % ledger: stappr:sa-tvtc-inst, stappr:sa-tvtc-ind
+United States & training on the job & the employer's hiring; no figures found \\ % ledger: conc:us-zone
+United Kingdom & an employer, with a college or training provider & the employer's hiring; 58.3\,\% of construction apprentices achieved (2024/25) \\ % ledger: conc:uk-citb-tasks, stappr:uk-con-ach-rate
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The school level asked for.} The lowest of the building trades: the US places the trade in its two
+lowest preparation zones, and the most frequent answer on new hires' education is less than a high school
+diploma. % ledger: conc:us-zone
+
+\paragraph{Courses.} In Spain the \loc{Técnico en Construcción} teaches 160 hours of reinforced concrete in its first
+year, beside 190 of formwork; in France the reinforced-concrete CAP trains for building standard concrete structures
+and checking them. % ledger: ststfi:es-cons-y1, form:fr-cap
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are the construction agreement's guaranteed wages (cao Bouw \& Infra, January 2026) for the
+concrete worker's own lines: group B at entry (\textsf{A}), group C assumed reached between two and five years, and
+the median of structural building workers (national statistics office, 2025) standing for ten years
+(\textsf{E}). % ledger: ststfi:nl-bi-b, ststfi:nl-bi-c, conc:nl-func, conc:nl-est, conc:nl-cbs
+The French, Spanish and British figures are estimates (\textsf{E}) from the official pay surveys, read at the age each
+point falls in: skilled concrete workers in France (2023), structural building workers in Spain (2022), and in
+Britain construction operatives not elsewhere classified (2025, median \gbp{32630}), the group assumed to count
+concrete finishers. US cement masons and concrete finishers earned a median of \usd{57020} in 2025. Portugal,
+Brazil, India, Indonesia and Saudi Arabia publish no pay for the trade: their figures are the bricklayer's of the
+same country times 0.92, the US ratio of concrete finishers' to brickmasons' median pay. % ledger: conc:fr-bts, conc:fr-est-bts, conc:es-ees, conc:uk-ashe, conc:uk-soc, conc:us-pay, conc:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/concrete-finisher_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{concrete-finisher}{Gross pay of concrete finishers by years of experience, at purchasing-power parity
+(PPP), thousands of international dollars a year; the midpoint of a published range is shown. The table above gives
+local currency and US dollars at market exchange rates.}
+
+\paragraph{How the estimates were made.} The official surveys give pay by age, not by experience: work is taken to
+start at about 20 (22 in Britain, whose youngest age band counts apprentices), and each point gets the pay of its
+age. In the US, the trade's 10th percentile could not be read, so entry is its median times the carpenters' ratio of
+the 10th percentile to the median, and five years the median. Britain's construction training board quotes around
+\gbp{24000} for a newly trained and up to \gbp{48000} for an experienced concrete finisher (guide
+figures). % ledger: conc:uk-est-ashe, conc:fr-est-bts, conc:es-est-ees, conc:us-p10-est, conc:us-est, conc:uk-citb-pay
+
+\paragraph{What makes pay grow.} The function and the machines. In the Dutch agreement the concrete worker who
+drills, saws, injects and repairs concrete on his own with the machines is paid in group C, \eur{21.24} an hour
+against \eur{20.02} in group B; running the team on a pour adds the rest. % ledger: ststfi:nl-bi-b, ststfi:nl-bi-c, conc:nl-func, conc:uk-lab
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Knees and back.} Finishing is done bent over the slab: the most frequent US answer is kneeling,
+crouching or stooping almost all the time (33\,\%). % ledger: conc:us-kneel
+\item \textbf{Weather and temperature.} 84\,\% work outdoors every day, and 67\,\% face very hot or cold temperatures
+once a week or more. % ledger: conc:us-out, conc:us-temp
+\item \textbf{Cement, machines and cuts.} 55\,\% are exposed to contaminants every day and 56\,\% to hazardous
+equipment; 86\,\% wear protective equipment every day; the most frequent answer for minor burns and cuts is every
+day (29\,\%). % ledger: conc:us-cont, conc:us-haz, conc:us-ppe, conc:us-cuts
+\item \textbf{No second chance.} Set concrete cannot be reworked: the most frequent US answer rates the consequence
+of an error as extremely serious (44\,\%). % ledger: conc:us-err
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for the building sector as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths, 22 of
+them from falls from height; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Higher grades.} The US directory has the concrete finisher direct the casting and supervise the labourers
+who spread the concrete; England's careers service names team leader and site supervisor as the next steps from
+labouring on site. Britain's training board mentions senior and specialist roles without naming
+them. % ledger: conc:us-def, conc:uk-lab, conc:uk-citb-pay
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Concrete finisher};
+\node[role] (fm) at (4.2,1.2) {Concrete team\\leader};
+\node[role] (ss) at (8.6,1.2) {Site supervisor};
+\node[role] (rp) at (4.2,-0.4) {Concrete repair,\\drilling and sawing};
+\node[lat] (sc) at (4.2,-2.0) {Screed and\\terrazzo layer};
+\draw[->, omCard, thick] (p) -- (fm);
+\draw[->, omCard, thick] (fm) -- (ss);
+\draw[->, omCard, thick] (p) -- (rp);
+\draw[->, omCard, thick, dashed] (p) -- (sc);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves; no source read gives the usual years before them. Dashed: a lateral move.}
+\end{omfigure}
+% ledger: conc:us-def, conc:uk-lab, conc:nl-func
+
+\paragraph{Pay of the next role.} The usual next role is the foreman. In the official surveys, supervisors of
+building trades earn a median of \gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022
+(\usd{39383}), \eur{31.40} an hour in the Netherlands, or \eur{65312} a year at 40 hours (\usd{73801}, a group that
+also counts industrial production managers), and \usd{79920} in the US; French site foremen are in the band from
+\eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-nl-0722, plumb:next-nl-0722-y, plumb:next-nl-0722-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Screed and terrazzo layer (\cref{ch:screed-and-terrazzo-layer}); formwork carpenter (\cref{ch:formwork-carpenter});
+steel fixer (\cref{ch:steel-fixer}); bricklayer and mason (\cref{ch:bricklayer}); paving and kerb
+layer (\cref{ch:paving-and-kerb-layer}). % ledger: conc:us-def, conc:nl-func
+
+\label{ch:concrete-finisher:end}

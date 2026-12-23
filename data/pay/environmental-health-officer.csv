@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,E,base,ehoff:fr-est-0 minw:fr-smic,"Scale of the second grade of category B, into which sanitary technicians are recruited, assumed; the legal minimum replaces the first steps; bonuses left out.",legal minimum in place of steps 1 and 2 of the grade
+fr,2-3,1897.35,1897.35,month,12,2026,E,base,ehoff:fr-est-2-3 minw:fr-smic,,legal minimum in place of step 3 of the grade
+fr,5,1944,1944,month,12,2026,E,base,ehoff:fr-est-5 emd:fr-grid,,step 4 of the grade assumed
+fr,10,2171,2171,month,12,2026,E,base,ehoff:fr-est-10 emd:fr-grid,,step 7 of the grade assumed
+nl,0,3568,3568,month,12,2026,A,base,bco:nl-cao-9 ehoff:nl-omwb,"Scale 9 of the municipal agreement, the scale of an inspector for complaints at an environment service: steps 0, 2 and 3, 5 and 10; personal budget left out.",
+nl,2-3,3846,3985,month,12,2026,A,base,bco:nl-cao-9 ehoff:nl-omwb,,
+nl,5,4262,4262,month,12,2026,A,base,bco:nl-cao-9 ehoff:nl-omwb,,
+nl,10,4957,4957,month,12,2026,A,base,bco:nl-cao-9 ehoff:nl-omwb,,
+es,0,50812.18,50812.18,year,,2026,S,base,ehoff:es-ib,"Public health technician of the Balearic health service, group A1; one supplement for each three years of service.",
+es,2-3,50812.18,50812.18,year,,2026,S,base,ehoff:es-ib,,
+es,5,51518.78,51518.78,year,,2026,S,base,ehoff:es-calc,,
+es,10,52931.98,52931.98,year,,2026,S,base,ehoff:es-calc,,
+pt,0,1446.51,1446.51,month,14,2026,S,base,occth:pt-tru-15 ehoff:pt-mad,"Career of the technicians of diagnostics and therapeutics, area environmental health, 14 payments; a rise agreed in July 2026 is not included.",
+pt,2-3,1446.51,1446.51,month,14,2026,S,base,occth:pt-pos1 occth:pt-tru-15,,
+pt,5,1446.51,1446.51,month,14,2026,E,base,ehoff:pt-est-5 occth:pt-pos1 occth:pt-tru-15,,first position assumed
+pt,10,1657.04,1657.04,month,14,2026,E,base,ehoff:pt-est-10 occth:pt-levels occth:pt-est-10,,second position assumed
+br,0,10118.44,10118.44,month,13,2026,S,base,ehoff:br-go occth:br-13,"Public health inspector of the state of Goiás, pay of the competition notice, incentive bonus left out.",
+br,2-3,10118.44,10118.44,month,13,2026,S,base,ehoff:br-go occth:br-13,,
+br,5,10118.44,10118.44,month,13,2026,E,base,ehoff:br-est-5 ehoff:br-go occth:br-13,,"first level of the career assumed, later levels not read"
+br,10,10118.44,10118.44,month,13,2026,E,base,ehoff:br-est-10 ehoff:br-go occth:br-13,,"first level of the career assumed, later levels not read"
+in,0,35400,35400,month,12,2026,E,base,ehoff:in-est-0 scipay:in-l6,"Level 6 of the public pay table, assumed for a food safety officer of a state; allowances left out.",level 6 assumed
+in,2-3,37600,37600,month,12,2026,E,base,ehoff:in-est-2-3 scipay:in-l6,,level 6 assumed
+in,5,41100,41100,month,12,2026,E,base,ehoff:in-est-5 scipay:in-l6,,level 6 assumed
+in,10,47600,47600,month,12,2026,E,base,ehoff:in-est-10 scipay:in-l6,,level 6 assumed
+id,0,2785700,2785700,month,12,2024,E,base,ehoff:id-est-0 scipay:id-pns3,"Basic pay of a civil servant of grade III, the grade of a graduate sanitarian; allowances left out.",civil-service scale assumed
+id,2-3,2873500,2873500,month,12,2024,E,base,ehoff:id-est-2-3 scipay:id-pns3,,civil-service scale assumed
+id,5,2964000,3089300,month,12,2024,E,base,ehoff:id-est-5 scipay:id-pns3,,civil-service scale assumed
+id,10,3390500,3533900,month,12,2024,E,base,ehoff:id-est-10 scipay:id-pns3,,civil-service scale assumed
+sa,0,7130,7130,month,12,2025,E,base,ehoff:sa-est-0 medphys:sa-health,"Scale of health professions in the public service, specialist with a bachelor's, assumed.","specialist of the health scale, assumed"
+sa,2-3,7950,8360,month,12,2025,E,base,ehoff:sa-est-2-3 medphys:sa-health,,"specialist of the health scale, assumed"
+sa,5,9210,9210,month,12,2025,E,base,ehoff:sa-est-5 medphys:sa-health,,"specialist of the health scale, assumed"
+sa,10,11480,11480,month,12,2025,E,base,ehoff:sa-est-10 medphys:sa-health,,"specialist of the health scale, assumed"
+us,0,52520,52520,year,,2025,E,base,ehoff:us-est-0 scipay:us-192041,National wages of environmental scientists and specialists.,10th percentile
+us,2-3,59945,59945,year,,2025,E,base,ehoff:us-est-2-3 scipay:us-192041,,a quarter of the way from the 10th percentile to the median
+us,5,67370,67370,year,,2025,E,base,ehoff:us-est-5 scipay:us-192041,,half way from the 10th percentile to the median
+us,10,82220,82220,year,,2025,E,base,ehoff:us-est-10 scipay:us-192041,,median
+uk,0,44989.6,44989.6,year,,2026,S,base,ehoff:uk-midl,"Four council posts in Scotland: first point, a scale with yearly steps, a principal officer, a post with supervision.",
+uk,2-3,45495.33,52944.7,year,,2026,S,base,ehoff:uk-glas,,
+uk,5,50061,54738,year,,2026,S,base,ehoff:uk-prin,,
+uk,10,51506,56329,year,,2026,S,base,ehoff:uk-high,,

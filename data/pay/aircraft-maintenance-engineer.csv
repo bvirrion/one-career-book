@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,airme:fr-est-0 airme:fr-bts,,"INSEE 2023, unit 477C, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,airme:fr-est-2-3 airme:fr-bts,,"INSEE 2023, unit 477C, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,airme:fr-est-5 airme:fr-bts,,"INSEE 2023, unit 477C, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,airme:fr-est-10 airme:fr-bts,,"INSEE 2023, unit 477C, median band of ages 27--30"
+nl,0,2831.54,2831.54,month,12,2026,A,base,airme:nl-klm airme:nl-place,"Agreement of a large airline's ground staff, scales from July 2026; the groups are assumed and the first amount of each is shown; licence, shift and holiday pay come on top.","group F, first amount"
+nl,2-3,2913.91,2913.91,month,12,2026,A,base,airme:nl-klm airme:nl-place,,"group G, first amount"
+nl,5,3099.47,3099.47,month,12,2026,A,base,airme:nl-klm airme:nl-place,,"group H, first amount"
+nl,10,3525.1,3525.1,month,12,2026,A,base,airme:nl-klm airme:nl-place,,"group J, first amount"
+es,0,22000,22000,year,,2025,A,base,airme:es-swift airme:es-prog,"Agreement of a cargo airline's maintenance staff, in force from January 2025: mechanics first, technicians once they hold a B licence; the years are assumed within the limits it sets.",mechanic A
+es,2-3,28000,30000,year,,2025,A,base,airme:es-swift airme:es-prog,,mechanics B and C
+es,5,36000,38500,year,,2025,A,base,airme:es-swift airme:es-prog,,"technicians A and B, with a B licence"
+es,10,42500,46000,year,,2025,A,base,airme:es-swift airme:es-prog,,technicians C and D
+pt,0,1150.5,1150.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,"Agreement of a large aircraft maintenance company, July 2025; the higher amounts at five and ten years are for holders of a B or C licence; 14 payments; certificates and shifts are paid on top.",level 14
+pt,2-3,1270.5,1334.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,,levels 16 and 17
+pt,5,1404.5,1581.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,,levels 18 and 20
+pt,10,1581.5,1795.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,,levels 20 and 22
+br,0,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,"Basic pay of a technician in mechanics at INB, the federal maker of nuclear fuel, notice of 2026, in place of the pay of aircraft mechanics, which was not found; 13 payments.",
+br,2-3,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,,
+br,5,3555.56,3555.56,month,13,2026,E,base,airme:br-est-5 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by one grade of 3\,\%"
+br,10,3662.23,3662.23,month,13,2026,E,base,airme:br-est-10 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by two grades of 3\,\%"
+in,0,35002,35002,month,12,2026,S,base,airme:in-hal airme:in-calc indpay:in-ida,"Notice of the public aircraft maker, February 2026, fitters: basic pay of 22,000 with 59.1\,\% dearness allowance and 3\,\% more a year; the post is for four years, so the later steps assume a second one; house rent and other allowances not counted.","fitter, scale C-5"
+in,2-3,37134,38248,month,12,2026,S,base,airme:in-hal airme:in-calc indpay:in-ida,,two to three increments
+in,5,40577,40577,month,12,2026,E,base,airme:in-hal airme:in-calc indpay:in-ida airme:in-est-5,,five increments
+in,10,47040,47040,month,12,2026,E,base,airme:in-hal airme:in-calc indpay:in-ida airme:in-est-10,,ten increments
+id,0,5360000,5360000,month,12,2026,E,base,chipfab:id-est-0 chipfab:id-btm,The Batam minimum wage of 2026 at entry; no scale of an airline or repair firm was found.,the Batam minimum wage times the seniority steps of the civil service
+id,2-3,5530000,5530000,month,12,2026,E,base,chipfab:id-est-2-3 chipfab:id-btm,,the Batam minimum wage times the seniority steps of the civil service
+id,5,5700000,5700000,month,12,2026,E,base,chipfab:id-est-5 chipfab:id-btm,,the Batam minimum wage times the seniority steps of the civil service
+id,10,6260000,6260000,month,12,2026,E,base,chipfab:id-est-10 chipfab:id-btm,,the Batam minimum wage times the seniority steps of the civil service
+sa,0,5150,5150,month,12,2026,S,base,indpay:sa-d indpay:sa-def,"Basic pay of a Saudi government wage earner of class D (a technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,5640,5885,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,5,6375,6375,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,10,7600,7600,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+us,0,48780,48780,year,,2025,E,base,airme:us-est-0 airme:us-oes,,the 10th percentile
+us,2-3,62630,62630,year,,2025,E,base,airme:us-est-2-3 airme:us-oes,,the 25th percentile
+us,5,71250,71250,year,,2025,E,base,airme:us-est-5 airme:us-oes,,half-way from the 25th percentile to the median
+us,10,79870,79870,year,,2025,E,base,airme:us-est-10 airme:us-oes,,the median
+uk,0,34205,34205,year,,2025,E,base,airme:uk-est-0 airme:uk-ashe,"Earnings survey of 2025, full-time aircraft maintenance and related trades; the years are placed by assumption.",twentieth percentile
+uk,2-3,36353,36353,year,,2025,E,base,airme:uk-est-2-3 airme:uk-ashe,,lower quarter
+uk,5,43042,43042,year,,2025,E,base,airme:uk-est-5 airme:uk-ashe,,fortieth percentile
+uk,10,46052,46052,year,,2025,E,base,airme:uk-est-10 airme:uk-ashe,,median

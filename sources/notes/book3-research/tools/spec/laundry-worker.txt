@@ -1,0 +1,244 @@
+@@slug laundry-worker
+@@title Laundry and dry-cleaning worker
+@@prefix laund
+@@job_en a laundry or dry-cleaning worker
+@@paywho an employed laundry worker
+@@codes ISCO-08 8157 Laundry machine operators, 9121 Hand launderers and pressers; O*NET 51-6011.00; SOC 2020 9224; ROME D1205 and K2201; RNCP42127
+@@shared `study-security-cleaning-pay.md` (`cleanpay`), `minw`, `indpay`, `hosp`, `leis`, `carpay`, `nyst`, `bls`, `retpay`
+@@sources
+NL-CAO-TEX | FNV, cao Textielverzorging 1 September 2026 to 1 November 2027, with wage tables and list of jobs | https://www.fnv.nl/getmedia/2784cd30-fe18-4c48-949c-12e34b15ce7f/314-textielverzorging-cao-01-05-2025-tm-31-08-2026-v17122025.pdf?ext=.pdf
+ES-RIOJA | Laundry industries of La Rioja, collective agreement 2026--2029 (Boletín Oficial de La Rioja 232) | https://ccoo.app/wp-content/uploads/ccoo-covenants/convenio-colectivo-industrias-de-lavanderia-de-la-rioja-de-la-rioja.pdf
+FR-2002 | Juristique, minimum pay of the laundry agreement (IDCC 2002), amendment of 11 February 2026 | https://www.juristique.org/conventionnel/salaires-blanchisserie-laveries-2026
+FR-CAP | France compétences, RNCP42127, CAP Métiers de l'entretien des textiles, option blanchisserie | https://www.francecompetences.fr/recherche/rncp/42127
+FR-INRS-DRY | INRS, ED 6308, Le pressing: nettoyage à sec ou aquanettoyage, 2018 | https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6308.pdf
+UK-SKILLS | Skills England, occupation OCC0604, commercial laundry operative | https://occupational-maps.skillsengland.education.gov.uk/maps/occupation/OCC0604
+UK-HSE-SR5 | Health and Safety Executive, COSHH sheet SR5, dry cleaning using chlorinated solvent | https://www.hse.gov.uk/PUBNS/guidance/sr05.pdf
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+US-ONET | O*NET OnLine, 51-6011.00, Laundry and Dry-Cleaning Workers | https://www.onetonline.org/link/details/51-6011.00
+US-WA-LW1 | Washington State, classified job specification 679E, Laundry Worker 1 | https://ofm.wa.gov/state-human-resources/compensation-job-classes/ClassifiedJobListing/Specifications/39
+US-IA-LW1 | State of Iowa, job class description 07305, Laundry Worker 1 | https://das.iowa.gov/laundry-worker-1-07305
+PT-PORTO | Boletim do Trabalho e Emprego 27 of 2026, agreement of shops and services of Porto, definitions and levels | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte27_2026.pdf
+ID-306 | Ministry of Manpower (Indonesia), decree 306 of 2016, national work standard for laundry | https://jdih.kemnaker.go.id/peraturan/detail/1455/keputusan-menteri-ketenagakerjaan-nomor-306-tahun-2016
+UK-ST0604 | Institute for Apprenticeships, ST0604, textile care operative, end-point assessment plan, 2018 | https://www.skillsengland.education.gov.uk/media/1720/st0604_textile-care-operative_l2_ap-for-publication_050418.pdf
+@@rows
+nl-tab | Netherlands, textile care, euros an hour from January 2026, steps 0 to 6: group 2 15.45, 15.57, 15.72, 15.84, 15.98, 16.12, 16.25; group 3 15.89, 16.02, 16.16, 16.30, 16.44, 16.57, 16.71; group 4 16.20 to 17.03; group 5 17.31 to 18.24; 4.3 % more from 31 December 2026 | 15.45--18.24 | EUR an hour | NL-CAO-TEX
+nl-jobs | Netherlands, jobs by group: 2 sorter, stain remover, mangle worker, ironer, folder, packer; 3 universal presser, sorter of dirty linen, shop assistant, mender; 4 washer on the washing line, who runs and watches the automatic process, universal dry cleaner, van driver, working foreman of the finishing room, worker for sterile medical instruments; 5 lorry driver, working foreman of the washing process | text | text | NL-CAO-TEX
+nl-place | Placed by this book, Netherlands: group 2 on hiring; group 3, steps 2 and 3, after two and three years; group 3, step 5, after five; group 4, last step, after ten; 36 hours x 52 weeks = 1,872 hours | 15.45; 16.16; 16.30; 16.57; 17.03; 1872 | EUR an hour; hours a year | NL-CAO-TEX
+nl-hours | Netherlands: 36 hours a week, Monday to Friday between 6 and 19; dry cleaners also on Saturday from 6 to 17; 184 hours of leave a year | 36; 184 | hours | NL-CAO-TEX
+nl-extra | Netherlands, laundries: 45 % more before 6 and after 20 and on Saturday by day, 90 % on Sunday, 180 % on public holidays; two shifts in turn 15 %, three shifts 18 %; holiday pay 8.33 % and year-end pay 5.33 % of the yearly wage | 45; 90; 180; 15; 18; 8.33; 5.33 | % | NL-CAO-TEX
+nl-old | Netherlands: in groups 2 and 3, from 2027, those with seven years to the state pension may work 80 % of their hours for 90 % of the pay with full pension; the places go to younger workers | 7; 80; 90 | years; % | NL-CAO-TEX
+nl-55 | Netherlands: part-time workers and those of 55 and older cannot be obliged to work overtime | 55 | years | NL-CAO-TEX
+es-tab | Spain, La Rioja, 2026, a month, 14 times: labourer 1,221; officer of production, first class, 1,263.73; head of section or shift 1,353.74; deputy head of production 1,401.12; head of production 1,450.16 | 1221--1450.16 | EUR a month | ES-RIOJA
+es-def | Spain, La Rioja: the labourer does elementary operations of production; the officer sets and controls mangles, washers, driers and the washing tunnel, watches the packing machines, sews and irons by hand; the head of production organises the staff | text | text | ES-RIOJA
+es-hours | Spain, La Rioja: 1,810 hours in 2026, 1,780 in 2029; night hours from 22 to 6 25 % more; public holiday worked 90 euros; 31 days of holiday; two sets of work clothes a year; trial period one month for labourers | 1810; 1780; 25; 90; 31; 2; 1 | hours; %; EUR; days; sets; month | ES-RIOJA
+fr-tab | France, laundries, 2026, a month for 35 hours: 1-1 1,823.03; 2-1 1,839.07; 2-2 1,855.37; 2-3 1,880.87; 3-1 1,886.65; 3-2 1,912.71; 4-1 1,967.22; supervisors 5-1 1,986.35 to 6-1 2,216.81; dry cleaners A1 1,823.03, B1 1,856.08, C1 1,898.37; the legal minimum applies where it is higher | 1823.03--2216.81 | EUR a month | FR-2002
+fr-place | Placed by this book, France: legal minimum on hiring and after two and three years, step 3-2 after five years, 4-1 after ten | 1897.35; 1912.71; 1967.22 | EUR a month | FR-2002
+fr-cap | France, trade certificate CAP in textile care, options laundry and dry cleaning: receives, marks and sorts, finds and treats stains, chooses the programme, washes, dries, irons, presses, folds, checks, stores, delivers; can be reached at school, as apprentice or by experience; opens jobs as skilled worker, production agent, employee of a dry cleaner; registered until August 2031 | text | text | FR-CAP
+fr-chip | France: laundries for hire of linen work under industrial conditions, with stricter rules of hygiene; articles carry chips, clothes come out of automatic dispensers | text | text | FR-CAP
+fr-tonne | France, dry cleaning: a shop that treats 100 kg a day, about 180 garments, easily moves one tonne in all: receiving, sorting, loading, unloading, ironing, hanging | 100; 180; 1 | kg; garments; tonne | FR-INRS-DRY
+fr-iron | France, dry cleaning: the iron strains shoulders, elbows and wrists by its weight, the height of the table and repetition; standing still, heat and vapour add to it; humidity should stay between 40 and 70 % | 40--70 | % | FR-INRS-DRY
+fr-perc | France: since 1 March 2013 no new machine with perchloroethylene next to homes, shops or offices; those there had to go by 2022; machines for cleaning with water or with other solvents replace them step by step; about 2,300 firms in 2017, 85 % of them small | 2013; 2022; 2300; 85 | year; firms; % | FR-INRS-DRY
+fr-sep | France: a dry cleaner's shop should keep reception, machines, ironing and storage apart, one function for each space | text | text | FR-INRS-DRY
+uk-job | United Kingdom, commercial laundry operative, level 2: linen for hotels, restaurants, hospitals and care homes, work clothes for factories; sorts, cleans, dries, finishes, prepares for the customer; reports to a shift manager, team leader or supervisor; works in a team under supervision | 2 | level | UK-SKILLS
+uk-know | United Kingdom, apprentices learn: the chemistry of stains, creases and greying; care labels and fibres; washers, extractors, driers, folders, ironers, calenders; decontamination of hospital linen; standards for high-visibility, flame and chemical protection; solvents of dry cleaning; safe entry to a tunnel washer | text | text | UK-SKILLS
+uk-perc | United Kingdom: perchloroethylene may cause cancer; solvent vapours cause headaches, dizziness and nausea; closed machines, good ventilation, no eating, drinking or smoking in the workroom, a delay before the door opens, spills dealt with at once | text | text | UK-HSE-SR5
+uk-ashe | United Kingdom, launderers, dry cleaners and pressers, about 7,000 full-time employees in 2025: median 23,506.3; seven in ten below 24,557.2 | 23506.3; 24557.2 | GBP a year | UK-ASHE-14
+us-body | United States: standing almost all the time 70 %; repeating the same movements almost all the time 60 %; walking 40 %; bending or twisting 40 % | 70; 60; 40; 40 | % of workers | US-ONET
+us-pace | United States: pace set by the machines extremely important for 47 %; time pressure every day 49 % | 47; 49 | % of workers | US-ONET
+us-risk | United States: contact with disease or infection every day 41 %, never 37 %; hazardous conditions every day 35 %; contaminants every day 37 %; protective gear every day 59 % | 41; 37; 35; 37; 59 | % of workers | US-ONET
+us-heat | United States: very hot or cold every day 18 %, never 59 %; disturbing noise every day 18 % | 18; 59; 18 | % of workers | US-ONET
+us-week | United States: 40 hours a week 68 %, fewer 29 % | 68; 29 | % of workers | US-ONET
+us-edu | United States, usual education of a new worker: high-school diploma 74 %, less 21 %; training on the job from a few days to a year | 74; 21; 1 | % of answers; year | US-ONET
+us-tasks | United States, tasks: examine and sort by colour, fabric and dirt; start washers, driers, extractors; choose the solvent for a stain and brush or steam it out; mark with codes or names; clean filters; count, fold, wrap, hang | text | text | US-ONET
+us-jobs | United States: 204,900 jobs in 2025, growth of 3 to 4 % by 2035, 28,200 openings, those from replacement included | 204900; 3--4; 28200 | jobs; %; openings | US-ONET
+us-auto | United States: work moderately automated for 46 %, not at all for 38 % | 46; 38 | % of workers | US-ONET
+us-team | United States: working in a team very or extremely important for 77 % | 77 | % of workers | US-ONET
+wa-job | United States, Washington State, institutions: runs washers, extractors, mangles, presses; prepares bleach, starch and disinfecting solutions; counts, marks, sorts, folds, bundles; oils and adjusts machines; trains patients or inmates who help | text | text | US-WA-LW1
+ia-job | United States, Iowa: weighs the load, chooses formula and cycle by linen, colour, fabric and dirt; looks for tears, holes and missing buttons and passes them to the sewing room; name tapes on residents' clothes; delivers by van or cart | text | text | US-IA-LW1
+pt-job | Portugal, Porto: the laundry operator receives, examines and hands back clothes, washes by hand or machine, irons, takes payment, looks after the equipment | text | text | PT-PORTO
+pt-lev | Portugal, Porto: laundry operator third class level VIII, second VII, first VI, three years in each before the next; head of a laundry level II | 3 | years | PT-PORTO
+pt-place | Placed by this book, Portugal: third class on hiring, second class after three and five years, first class after ten | 950; 960; 990 | EUR a month | PT-PORTO
+id-std | Indonesia, national work standard of November 2016, in force: collecting, sorting, records, washing, wet and dry cleaning, extractor, drier, iron, check and mending; for tourism, hotels, hospitals and shops | 2016 | year | ID-306
+br-est | Estimate, Brazil: no agreement for laundries was found in an open source; placed at the base floor of service firms in Rio de Janeiro (hosp:br-serv) | 1730.75 | BRL a month | US-ONET
+in-est | Estimate, India, from five years: placed at the semi-skilled level of Karnataka (leis:in-kar) | 21251.30; 25714.07 | INR a month | US-ONET
+sa-est | Estimate, Saudi Arabia: placed at class A of the government's wage scale, the entry class of cleaners and porters (hosp:sa-jobs, hosp:sa-cells) | 3000--4250 | SAR a month | US-ONET
+fr-staff | France, dry-cleaning shops: four employees in five are women; hours often shifted, over six days a week, longer in autumn and spring; few hold a diploma, although the CAP exists | 80; 6 | %; days | FR-INRS-DRY
+fr-burn | France, dry cleaning: burns from irons and from steam pipes without insulation; rooms often narrow and crowded; most stain removers irritate the skin and the eyes and are applied by hand with a small bottle or a brush | text | text | FR-INRS-DRY
+uk-plan | United Kingdom, plan of 2018 for the apprenticeship: at least 12 months, usually 12 to 14, a fifth of the time away from the job; options commercial laundry and dry or wet cleaning; then a knowledge test and a practical assessment | 12--14; 20 | months; % | UK-ST0604
+@@pay
+@fr|month|12|2026|Legal minimum, then agreement of laundries, steps 3-2 and 4-1, 35 hours a week.
+0 1897.35 S minw:fr-smic fr-place
+2-3 1897.35 S minw:fr-smic fr-place
+5 1912.71 A fr-tab fr-place
+10 1967.22 A fr-tab fr-place
+@nl|hour|1872|2026|Agreement of textile care, January 2026, groups 2, 3 and 4, 36 hours a week, without holiday and year-end pay.
+0 15.45 A nl-tab nl-jobs nl-place
+2-3 16.16,16.30 A nl-tab nl-place
+5 16.57 A nl-tab nl-place
+10 17.03 A nl-tab nl-place
+@es|month|14|2026|Agreement of laundry industries of La Rioja, labourer, then officer of production, first class.
+0 1221 A es-tab es-def
+2-3 1221 A es-tab es-def
+5 1263.73 A es-tab es-def
+10 1263.73 A es-tab es-def
+@pt|month|14|2026|Agreement of shops and services of Porto, laundry operator of third, second and first class.
+0 950 A retpay:pt-porto pt-lev
+2-3 950,960 A retpay:pt-porto pt-place
+5 960 A retpay:pt-porto pt-place
+10 990 A retpay:pt-porto pt-place
+@br|month|13|2025|From the base floor of service firms in Rio de Janeiro, March 2025.
+0 1730.75 E br-est hosp:br-serv|the base floor of service firms
+2-3 1730.75 E br-est hosp:br-serv|the base floor of service firms
+5 1730.75 E br-est hosp:br-serv|the base floor of service firms
+10 1730.75 E br-est hosp:br-serv|the base floor of service firms
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, zones 3 to 1: unskilled list, which names the washerman; later the semi-skilled level.
+0 19319.36,23376.43 S carpay:in-ayah leis:in-kar
+2-3 19319.36,23376.43 S carpay:in-ayah leis:in-kar
+5 21251.30,25714.07 E in-est leis:in-kar|the semi-skilled level
+10 21251.30,25714.07 E in-est leis:in-kar|the semi-skilled level
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Government wages scale for Saudis, class A, in which this book places the job.
+0 3000 E sa-est hosp:sa-cells|class A, step 1
+2-3 3250,3375 E sa-est hosp:sa-cells|class A, steps 3 and 4
+5 3625 E sa-est hosp:sa-cells|class A, step 6
+10 4250 E sa-est hosp:sa-cells|class A, step 11
+@us|year||2026|New York State, launderer, grade 5, April 2026.
+0 35856 S nyst:scale nyst:grades
+2-3 38320,39552 S nyst:scale nyst:grades
+5 42016 S nyst:scale nyst:grades
+10 44480 S nyst:scale nyst:grades
+@uk|year||2026|Legal minimum of April 2026, above the median of the trade in 2025.
+0 24784.50 S hosp:uk-nlw-year
+2-3 24784.50 S hosp:uk-nlw-year
+5 24784.50 S hosp:uk-nlw-year uk-ashe
+10 24784.50 S hosp:uk-nlw-year uk-ashe
+@@people
+laundry workers
+22/64/40, 34/82/57, 24/74/48, 30/80/54, 28/74/50
+{92}{12}{94}{12}
+steady manual work in a team at the pace of machines; care with fabrics and labels counts, long schooling hardly.
+@@img
+laundry-worker-mangle
+A laundry worker feeds sheets into a large roller iron.
+In a bright industrial laundry in Surabaya, a laundry worker, a man in his fifties of Javanese origin in a plain blue short-sleeved uniform, safety shoes and hair net, smooths a white sheet onto the feed belt of a large flatwork ironer; behind him a younger woman stacks folded towels on a steel trolley, rows of big washing machines in the background, light steam in the air.
+@@glance
+The job: Washes, dry-cleans, irons and folds clothes and linen for others. {{us-tasks, uk-job}}
+Route in: Training at work, or a certificate in textile care. {{us-edu, fr-cap, uk-job}}
+Hours: 36 a week in the Dutch agreement, 40 for two in three US workers. {{nl-hours, us-week}}
+Body: Seven US workers in ten stand almost all the time. {{us-body}}
+Status: Employee of an industrial laundry, a dry cleaner's shop, a hospital or another institution. {{uk-job, pt-job, wa-job}}
+@@job
+A laundry worker takes in what is dirty and gives it back clean, dry, pressed and complete. In a shop one person may see to a coat from the counter to the hanger; in an industrial laundry each worker has a station on the line. {{pt-job, nl-jobs, es-def}}
+- Sorting: by colour, fabric and dirt. {{us-tasks}}
+- Washing: loads weighed, programme and products chosen. {{ia-job, fr-cap}}
+- Stains: found, named and treated by hand. {{us-tasks, fr-cap}}
+- Finishing: driers, roller irons, presses, steam. {{uk-know, wa-job}}
+- Checking: tears, holes and missing buttons looked for. {{ia-job}}
+- Handing over: counted, folded, wrapped or hung. {{us-tasks}}
+P Whose linen? :: British commercial laundries clean sheets and tablecloths for hotels and restaurants, linen for hospitals and care homes, and work clothes for factories. Often they own the linen and hire it out. {{uk-job, fr-chip}}
+P Stains are chemistry. :: British apprentices learn why a fabric creases, goes grey or loses its colour, and which stain asks for which treatment. The dry cleaner chooses the solvent by the fabric and the kind of stain, then brushes, dabs or steams. {{uk-know, us-tasks}}
+P Dry is not dry. :: Dry cleaning washes in a liquid too, but in a solvent instead of water. In France machines that work with water or with other solvents are replacing the older ones. {{fr-perc}}
+P Hospital linen. :: It must be decontaminated by a standard of its own, and surgical gowns count as medical devices. Dutch laundries also employ people who clean, check and pack sterile instruments. {{uk-know, nl-jobs}}
+P Clothes that protect. :: British operatives learn the standards for high-visibility jackets and for clothing against heat, flames, welding sparks and chemicals. {{uk-know}}
+P Machines. :: The Spanish officer sets driers, roller irons and the washing tunnel so that the linen flows from one to the next. Workers in Iowa and Washington State also clean and oil their machines and report faults. {{es-def, ia-job, wa-job}}
+P Chips and labels. :: So that nothing is lost, articles are marked with a code or a name. French laundries sew in chips, and clothes come out of automatic dispensers. {{us-tasks, fr-chip}}
+P At the counter. :: The Portuguese laundry operator receives and examines the clothes, washes, irons, hands them back and takes the money. {{pt-job}}
+P How many? :: The United States has 204{,}900 laundry and dry-cleaning workers. France had about 2{,}300 dry-cleaning firms in 2017, most of them small. {{us-jobs, fr-perc}}
+P Who works in the shops? :: In French dry-cleaning shops four employees in five are women. Work lies on six days of the week and is heavier in spring and autumn. {{fr-staff}}
+P By hand or by machine? :: Nearly half of the American workers call their job moderately automated, more than a third not automated at all. {{us-auto}}
+P In institutions. :: Laundry workers of Washington State serve hospitals and other institutions of the state. They also train and watch the patients or inmates who work beside them. {{wa-job}}
+@@day
+P Six o'clock. :: The first lorry brings cages of hotel linen. The worker sorts at the belt: sheets, towels, tablecloths, and one bathrobe that belongs to a guest. {{uk-job, us-tasks}}
+P Half past seven. :: Two hundred kilos go into the washing tunnel. On the screen each load has a number and a programme. {{es-def, uk-know}}
+P Ten o'clock. :: At the roller iron two people feed in the sheets, edge to edge. One sheet has a tear; it goes into the cart for the sewing room. {{ia-job, nl-jobs}}
+P Noon. :: The folding machine stops. The worker presses the stop button, finds a twisted towel and calls the mechanic about a worn belt. {{uk-know, wa-job}}
+P Two o'clock. :: The cages for the evening are counted against the list. Four pillowcases are missing; they are still in the drier. {{us-tasks}}
+@@routes
+Many start without any certificate and learn beside a colleague. A school or an apprenticeship leads to the same machines with more theory. {{us-edu, fr-cap, uk-job}}
+@@fig
+School,/any level
+Training/on the job
+Certificate or/apprenticeship/in textile care
+Laundry or/dry-cleaning/worker
+Machine leader,/section head
+In the United States the training at work lasts from a few days to a year.
+us-edu, fr-cap, uk-job, es-def
+@@table
+fr | CAP \loc{Métiers de l'entretien des textiles} (certificate in textile care) | \nodata | options laundry or dry cleaning; not compulsory | fr-cap
+nl | none in the agreement; steps by experience | none | none | nl-tab, nl-jobs
+es | none for a labourer (La Rioja) | none | trial period of one month | es-hours, es-def
+pt | none in the agreement; three classes | 3 in each class | none | pt-lev
+br | \nodata | \nodata | \nodata | br-est
+in | none; on the unskilled list in Karnataka | none | none found | carpay:in-ayah
+id | national work standard for laundry | \nodata | none found | id-std
+sa | none found | none | none found | sa-est
+us | high-school diploma or less, training on the job | up to 1 | none | us-edu, bls:nc-laundry
+uk | none, or level-2 apprenticeship commercial laundry operative | 1 for the apprenticeship | none | uk-job, uk-plan
+@@move
+P Moving between countries. :: No country was found to ask for a licence. Care labels carry international symbols. Rules on solvents differ: France has pushed perchloroethylene out of shops next to homes, while the British guide still describes how to use it safely. {{uk-know, fr-perc, uk-perc}}
+@@select
+The trade is open to beginners. In the American survey one answer in five says that a new worker needs no high-school diploma. {{us-edu}}
+P France. :: The \loc{CAP} has two options, laundry and dry cleaning. It can be reached at school, as an apprentice or by proving experience. Pupils learn to receive, sort, treat stains, wash, iron, check and deliver, and to talk with customers. {{fr-cap}}
+P United Kingdom. :: The apprenticeship has level 2. Its subjects run from fibres and care labels to hospital hygiene, dry-cleaning solvents and the safe way into a tunnel washer. {{uk-know, uk-job}}
+P Netherlands. :: The agreement ranks jobs, not diplomas. Folding, ironing and packing stand in group 2, pressing all kinds of clothes in group 3, running the washing line in group 4. {{nl-jobs}}
+P Portugal. :: An operator of the third class becomes second after three years and first after three more. {{pt-lev}}
+P Indonesia. :: A national standard of 2016 describes the work, from collecting and sorting to wet and dry cleaning, ironing and mending. Schools, firms and examining bodies use it for hotels, hospitals and shops. {{id-std}}
+P What employers ask. :: Washington State wants knowledge of bleaches, soaps and starches, and the ability to follow instructions. British operatives are to put safety first and to adapt when the work changes. {{wa-job, uk-job}}
+P How long it takes. :: The British plan of 2018 foresaw twelve to fourteen months for the apprentice, with a fifth of the time away from the work station, a test of knowledge and a practical one. {{uk-plan}}
+P With or without a diploma. :: The French institute for safety at work notes that few employees of dry-cleaning shops hold a diploma, although the certificate exists. {{fr-staff}}
+@@measure
+Base pay of \textbf{employees}, full-time, without extras for shifts, nights or holidays. The Netherlands, Spain and Portugal show agreements that name the job; France its agreement where it exceeds the legal minimum. The United States show the launderer of New York State. India and the United Kingdom show the legal minimum. Brazil, Indonesia and Saudi Arabia are estimates from neighbouring jobs or minimum wages. Grades and years were placed by this book; figures marked \textsf{E} are estimates. {{nl-place, fr-place, pt-place, es-tab, br-est, sa-est, in-est}}
+@@paytext
+P Close to the minimum. :: Five of the seven French steps for workers lie below the legal minimum, which then applies. In La Rioja a labourer has exactly the Spanish minimum, \eur{1221} fourteen times a year. {{fr-tab, minw:fr-smic, es-tab, minw:es-smi}}
+P United Kingdom. :: Half of the full-time workers earned less than \gbp{23506} in 2025. A full year at the legal minimum of April 2026 gives more. {{uk-ashe, hosp:uk-nlw-year}}
+P United States. :: The median was \usd{34890} in 2025. {{bls:nc-laundry}}
+P Shifts. :: Dutch laundries pay 15\,\% more for two shifts in turn and 18\,\% for three. Work on a Sunday brings 90\,\% more, on a public holiday 180\,\%. {{nl-extra}}
+P Nights in Spain. :: In La Rioja night hours bring 25\,\% more, a public holiday worked \eur{90}. {{es-hours}}
+P On top. :: Dutch workers receive holiday pay of 8.33\,\% and year-end pay of 5.33\,\%, which the table leaves out. Wages rise by 4.3\,\% on 31 December 2026. {{nl-extra, nl-tab}}
+P Outlook. :: American employment is expected to grow by 3 to 4\,\% by 2035, with 28{,}200 openings, those that replace people who leave included. {{us-jobs}}
+@@cond
+- Body: On the feet almost all the time for 70\,\% of US workers. {{us-body}}
+- Pace: Set by the machines; time pressure every day for 49\,\%. {{us-pace}}
+- Infection: Dirty linen brings contact with germs every day for 41\,\%. {{us-risk}}
+- Heat: Damp heat from irons, boilers and pipes. {{fr-iron}}
+P A tonne a day. :: A French dry cleaner's shop that treats 180 garments a day moves about one tonne in all, because each piece is lifted several times: at the counter, into the machine, out of it, onto the table, onto the hanger. {{fr-tonne}}
+P The iron. :: Its weight, the height of the table and the same movement over and over strain shoulders, elbows and wrists. {{fr-iron}}
+P The solvent. :: Perchloroethylene may cause cancer, and its vapour brings headaches, dizziness and nausea. British rules want closed machines, fresh air, no food in the workroom and a pause before the door of the machine opens. {{uk-perc}}
+P The way out of it. :: Since 2013 no new French machine with this solvent may stand next to homes, shops or offices, and the old ones had to go by 2022. {{fr-perc}}
+P One room, one job. :: The French institute for safety at work advises shops to keep the counter, the machines, the irons and the clean clothes apart. {{fr-sep}}
+P Protection. :: Three American workers in five wear gloves, safety shoes or other protective gear every day. Noise disturbs 18\,\% daily, and great heat or cold as many. {{us-risk, us-heat}}
+P Together. :: For 77\,\% of the Americans working in a team is very or extremely important. {{us-team}}
+P Hours. :: Dutch laundries work from Monday to Friday between six in the morning and seven in the evening, dry cleaners also on Saturday. La Rioja counts 1{,}810 hours a year, falling to 1{,}780 by 2029. {{nl-hours, es-hours}}
+P Older workers. :: From 55 a Dutch worker need not do overtime. In the lower groups, seven years before the pension, four days of work can be paid as four and a half. {{nl-55, nl-old}}
+P Burns and splashes. :: Irons burn, and so do bare steam pipes in narrow rooms. Most stain removers irritate the skin and the eyes. {{fr-burn}}
+P Leave. :: A Dutch full-time worker has 184 hours of leave a year, a worker in La Rioja 31 days. {{nl-hours, es-hours}}
+P The week. :: Two American workers in three have 40 hours a week, most of the others fewer. {{us-week}}
+@@lead
+The Spanish agreement shows the steps: labourer, officer, head of a section or shift, deputy head and head of production. {{es-tab, es-def}}
+@@map
+Folder,/sorter
+Laundry or/dry-cleaning/worker
+Section or/shift head
+Head of/production
+Presser,/mender
+Worker for/sterile/instruments
+Delivery/driver
+Machine/mechanic
+nl-jobs, es-tab, es-def
+@@leadtext
+P At the machines. :: Dutch washers and dry cleaners who solve every problem of the process stand in group 4, at \eur{16.20} to \eur{17.03} an hour. The working foreman of the washing process stands in group 5, up to \eur{18.24}. {{nl-jobs, nl-tab}}
+P Section head. :: In La Rioja a head of section or shift has \eur{1354} a month, the head of production \eur{1450}. In Porto the head of a laundry stands at level II, \eur{1110} a month. {{es-tab, pt-lev, retpay:pt-porto}}
+P Supervisor. :: French supervisors of the trade begin at \eur{1986} a month. {{fr-tab}}
+P Beside the line. :: Van and lorry drivers, menders and shop assistants belong to the same Dutch agreement, so that a change of job need not be a change of firm. {{nl-jobs}}
+P Sterile instruments. :: In the Netherlands the same agreement covers the people who prepare medical instruments, from group 4 upwards. {{nl-jobs}}
+@@related
+Hotel housekeeper | hotel-housekeeper | sends the linen and gets it back
+Cleaner | cleaner | cleans rooms instead of clothes
+Tailor and dressmaker | - | makes and mends clothes; another book of this series
+Textile machine operator | - | makes the fabric; another book of this series
+Hospital porter | hospital-porter | carries linen and patients in a hospital
+nl-jobs, uk-job

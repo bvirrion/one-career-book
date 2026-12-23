@@ -1,0 +1,264 @@
+% ============================================================================
+% Profile: electronics assembler (slug electronics-assembler), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8212; UK SOC 2020 8141; US SOC 51-2022; PCS-ESE 672A/622E; CNO-11 8202; ROME H2602.
+% Scope: puts electronic products together in series. Repairing them is the electronics technician; control cabinets the panel builder; chips the semiconductor technician (book of technology).
+% Pay: the basis of every row is in data/pay/electronics-assembler.csv and in the measure box.
+\chapter{Electronics assembler}\label{ch:electronics-assembler}
+
+\omimg{book2/ai/electronics-assembler-main.jpg}{0.76\linewidth}{A machine has placed the small parts. The rest is done by hand.}
+
+\begin{ataglance}
+\glance{The job}{Puts circuit boards, wires and housings together to make electronic products.} % ledger: elasm:us-tasks, elasm:fr-cab
+\glance{Route in}{Learnt on the job in some months; courses are short.} % ledger: plineop:us-ooh-train, elasm:us-edu, elasm:in-essc, elasm:uk-ncs
+\glance{Licence}{None found.} % ledger: elasm:us-edu, elasm:uk-ncs
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2257} (India, estimate) to \usd{38740} (the Netherlands); after 10 years from \usd{3034} (India, estimate) to \usd{45850} (the United States, estimate).} % ledger: indpay:in-est-0, indpay:nl-mt-c, indpay:in-est-10, elasm:us-est-10
+\glance{Hours}{A fixed timetable; shifts are possible.} % ledger: elasm:us-ctx, elasm:fr-cab-cond
+\glance{Status}{Employee of a maker of electronic goods or of a subcontractor.} % ledger: elasm:br-cct, elasm:fr-cab-cond
+\end{ataglance}
+
+\section{The job}
+
+A telephone, a car key, a hearing aid: each was once a tray of parts. The electronics assembler turns the tray into a product. The work includes: % ledger: elasm:us-tasks, elasm:fr-cab
+
+\begin{itemize}[nosep]
+\item reading the assembly plan; % ledger: elasm:fr-cab, elasm:in-essc
+\item placing and soldering parts; % ledger: elasm:fr-cab, elasm:us-tasks
+\item connecting wires and cables; % ledger: elasm:us-tasks, elasm:fr-cab
+\item mounting boards in their housing; % ledger: elasm:in-essc, elasm:us-tasks
+\item testing, and noting the result; % ledger: elasm:us-tasks, elasm:in-essc
+\item cleaning and packing. % ledger: elasm:us-tasks
+\end{itemize}
+
+\paragraph{What the machines do.} In large series, machines place the tiny parts and solder them. Assemblers feed and watch them, and add what a machine cannot hold: plugs, large parts, cables. % ledger: elasm:fr-cab
+
+\paragraph{Small and smaller.} Parts shrink from year to year. Many are placed under a magnifying glass or a camera, with tweezers. % ledger: elasm:fr-reac
+
+\paragraph{Reading by colour.} Parts and wires carry colours. An assembler knows them as others know road signs, and sees at once when the yellow wire sits where the blue one should be. % ledger: elasm:fr-cab
+
+\paragraph{A good joint.} Solder should flow round the wire. If there is too little of it, the joint breaks; if there is too much, it touches its neighbour. Each joint is looked at. % ledger: elasm:fr-cab, elasm:us-tasks
+
+\paragraph{Tools of the bench.} Wire strippers, screwdrivers, a soldering iron, a file, a voltmeter. Some workshops add small machines that put a part in its place, or take a bad one off again. % ledger: elasm:fr-cab
+
+\paragraph{Line or bench?} On a line every person adds one thing, and the product moves on. In small series, for aircraft or medical devices, one person may build a whole unit and check it too. % ledger: elasm:fr-reac, elasm:us-tasks
+
+\paragraph{Still handwork.} 27\,\% of the American assemblers say that their work is not automated at all, and 52\,\% only slightly. % ledger: elasm:us-ctx
+
+\paragraph{Where they work.} With makers of telephones, television sets, cars, aircraft and medical devices, and with firms that assemble for others. In Brazil the industry of Manaus, in the rain forest, has a pay agreement of its own. % ledger: elasm:fr-cab-cond, elasm:br-cct, chipfab:id-btm
+
+\input{parts/book2/people/electronics-assembler} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible day in a firm that makes control units for heating systems. % ledger: elasm:us-tasks
+
+\paragraph{The coat and the strap.} At the door the assembler puts on a special coat and a strap on the wrist. A small spark from the hand can harm a chip. % ledger: elasm:fr-cab-cond, elasm:in-esd
+
+\paragraph{The plan.} Today it is a new version. One plug has moved, and the team leader shows where. % ledger: elasm:us-tasks, elasm:fr-cab
+
+\paragraph{The first ten.} They are built slowly. The tester accepts nine of them and refuses one. % ledger: elasm:us-tasks, elasm:in-essc
+
+\paragraph{Looking for the reason.} Under the magnifying glass there is a thin thread of solder between two pins. It is removed, and the tenth passes too. % ledger: elasm:in-essc, elasm:fr-cab
+
+\paragraph{Rhythm.} Then the hands know the way: board, two plugs, four screws, cover, test. One unit takes three minutes. % ledger: elasm:us-ctx, elasm:us-tasks
+
+\paragraph{A change of place.} After the break the assembler goes to the soldering bench, where large parts are fitted by hand. The fume is sucked away right beside the iron. % ledger: elasm:fr-cab, elasm:uk-solder
+
+\paragraph{A question.} A delivery of screws is a little too long. The assembler stops and calls, before a hundred covers have a crack. % ledger: elasm:us-tasks
+
+\paragraph{The end.} The count, the faults, the reasons. The bench is wiped for the late shift. % ledger: elasm:us-tasks, elasm:fr-cab-cond
+
+\section{Routes in}
+
+This is one of the electronic trades that can be entered without a diploma. Firms show the work themselves. % ledger: elasm:us-edu, elasm:uk-ncs
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Production\\worker};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Training\\on the line};
+\node[box] (sch) at (4.6,1.1) {Short course or\\vocational school};
+\node[box] (op) at (9.2,0) {Electronics\\assembler};
+\node[box] (al) at (13.5,1.1) {Team leader\\or tester};
+\node[box] (sv) at (13.5,-1.1) {Electronics\\technician};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small The door is open, and more training opens the next one.}
+\end{omfigure}
+% ledger: elasm:uk-ncs, elasm:fr-cab-study, elasm:in-essc
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{titre professionnel Agent de montage et de câblage en électronique}, or a vocational baccalaureate & 7 months, or 3 y & reading, writing, counting (title) \\ % ledger: elasm:fr-afpa, elasm:fr-cab-study, elec:fr-bacpro-years
+Netherlands & training in the firm & --- & employer's choice \\ % ledger: indpay:nl-mt-c
+Spain & \loc{Título Profesional Básico en Electricidad y Electrónica} & \num{2000} h & none found \\ % ledger: elasm:es-fpb
+Portugal & training in the firm; steps by years of service & 2 y at first & employer's choice \\ % ledger: indpay:pt-ani-op
+Brazil & training in the firm & --- & employer's choice \\ % ledger: elasm:br-cct
+India & \loc{Electronic Hardware Assembly Operator}, or ITI trade \loc{Electronics Mechanic} & 450 h, or 2 y & class 12, or class 10 with a certificate or experience \\ % ledger: elasm:in-essc, eltech:in-dgt
+Indonesia & vocational school (SMK), industrial electronics & 3 y & selection by school marks or a test \\ % ledger: indrt:id-smk-3y, elec:id-smk-sel
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & training in the firm & several months & high-school diploma 46\,\%, less 35\,\% \\ % ledger: plineop:us-ooh-train, elasm:us-edu
+United Kingdom & direct application, or apprenticeship (level 2 or 3) & --- & some employers ask for school certificates \\ % ledger: elasm:uk-ncs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a course for the post.} It lasts at most 450 hours, a third of them in a firm. Trainees check parts, assemble, test, and look for the cause when the result is wrong. % ledger: elasm:in-essc
+
+\paragraph{Portugal: class by class.} The agreement counts the operator's years. After two years in the third class and four in the second comes the first. % ledger: indpay:pt-ani-op
+
+\paragraph{Spain: a title for beginners.} The basic course takes two school years. The assembler and the tester of circuit boards are among the jobs it names. % ledger: elasm:es-fpb
+
+\paragraph{France: seven months.} A state title for adults takes \num{1015} hours. It covers soldering by hand and by machine, and the wiring of boards into a larger unit. From there a further course leads to electronics technician. % ledger: elasm:fr-afpa, elasm:fr-reac
+
+\paragraph{Britain: try and see.} Firms may give a short practical test at the interview. School certificates count with some of them. % ledger: elasm:uk-ncs
+
+\paragraph{Brazil: a city of factories.} In Manaus one convention covers the makers of motorcycles, air conditioners, batteries and electrical parts. An assembler can change the product without changing the agreement. % ledger: elasm:br-cct
+
+\paragraph{The first weeks.} In France the assembler learns to check a finished piece against its file. % ledger: elasm:fr-reac
+
+\paragraph{Moving between countries.} No licence was found in any of the ten countries, and the products are the same. The chance depends on where the factories are. % ledger: elasm:us-edu, elasm:uk-ncs, elasm:br-cct
+
+\section{How selective it is, and where to study}
+
+In the US 35\,\% of the answers ask for less than a high-school diploma. Some British firms give a practical test at the interview. % ledger: elasm:us-edu, elasm:uk-ncs
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & Afpa and other training centres, \loc{lycées}, the firm & interview, places by centre \\ % ledger: elasm:fr-afpa, elasm:fr-cab-study
+Netherlands & the firm & employer's choice \\ % ledger: elasm:nl-place
+Spain & vocational schools & none found \\ % ledger: elasm:es-fpb
+Portugal & the firm & employer's choice \\ % ledger: indpay:pt-ani-op
+Brazil & the firm & employer's choice \\ % ledger: elasm:br-cct
+India & training centres; industrial training institutes & 24 places in each class of the longer trade \\ % ledger: elasm:in-essc, eltech:in-dgt
+Indonesia & vocational schools (SMK), the firm & marks of five half-years, or a test, at the schools \\ % ledger: elec:id-smk-sel
+Saudi Arabia & technical colleges & secondary-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & the firm & employer's own hiring \\ % ledger: elasm:us-edu
+United Kingdom & the firm & certificates or a practical test, by employer \\ % ledger: elasm:uk-ncs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands and the Madrid region are metal agreements, with the class assumed by this book, and Portugal is the agreement for electrical goods, where the operator moves up with the years (\textsf{A}). Brazil is the convention of the industry of Manaus, from the floor for electrical components to that for finished goods; its later years are estimates (\textsf{A}, \textsf{E}). India is estimated from the mean wage of all factory workers, and Indonesia from the minimum wage of Batam (\textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). The United States and Britain are pay surveys for assemblers of electrical and electronic goods (\textsf{E}). France is the median pay band by age, in 2023, of unskilled workers in electricity and electronics, wirers of circuit boards included, from the legal minimum up (\textsf{E}). % ledger: elasm:nl-place, indpay:nl-mt-c, elasm:es-place, indpay:es-met-g4, indpay:pt-ani-op, elasm:br-cct, indpay:in-asi, chipfab:id-btm, indpay:sa-b, indpay:sa-def, elasm:fr-bts, elasm:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/electronics-assembler_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{electronics-assembler}{Gross pay of electronics assemblers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: a narrow range.} The median was \usd{45850} in 2025. Half of the group earned between \usd{38380} and \usd{51670}. % ledger: elasm:us-oes
+
+\paragraph{Manaus: by product.} Who builds motorcycles or solar inverters has a floor of \brl{2600} a month, finished electrical goods \brl{2368.30}, components \brl{1858.41}. The firm gives three meals a day. % ledger: elasm:br-cct, elasm:br-meals
+
+\paragraph{Britain.} The careers service gives \gbp{22000} to \gbp{28000} for production workers in general; the lower figure is under the legal minimum of 2026 for a full-time year, about \gbp{24785}. % ledger: elasm:uk-ncs, indpay:uk-floor
+
+\paragraph{Portugal: near the minimum.} The step from the first to the last class is less than \eur{90} a month. % ledger: indpay:pt-ani-op
+
+\paragraph{What experience changes.} It changes the tasks more than the pay: from one step of the line to every step, then to testing and to teaching others. % ledger: elasm:us-tasks, indpay:pt-ani-op
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Hands.} 84\,\% of the US group use them all the time. % ledger: elasm:us-ctx
+\item \textbf{Exactness.} As many call it extremely important. % ledger: elasm:us-ctx
+\item \textbf{A fixed timetable.} All of those asked have one. % ledger: elasm:us-ctx
+\item \textbf{Little noise.} Only 14\,\% have it every day. % ledger: elasm:us-ctx
+\item \textbf{Under time.} 45\,\% feel pressure every day, and 40\,\% every week. % ledger: elasm:us-ctx
+\end{itemize}
+
+\paragraph{The pace.} For 71\,\% the speed of the equipment is very or extremely important. % ledger: elasm:us-ctx
+
+\paragraph{The danger.} The fume of some solder can cause asthma and skin disease. A cough or a tight chest has to be reported early, and the face stays out of the fume. % ledger: elasm:uk-solder
+
+\paragraph{What is hard.} The exactness has to last all day, on parts so small that magnifying devices are used, while the same movement comes back again and again. % ledger: elasm:us-ctx, elasm:fr-reac
+
+\paragraph{The body.} French safety experts count repeated movements among the causes of disorders of the joints and muscles, which are more than 80\,\% of all recognised occupational diseases there. % ledger: elasm:fr-tms, elasm:us-ctx
+
+\paragraph{Shifts.} In France shifts are possible, and so is work on call in the evening and at the weekend. % ledger: elasm:fr-cab-cond
+
+\paragraph{The surroundings.} It is a clean industry, but not a perfect one: 41\,\% have dust or fumes around them every day, and 75\,\% wear safety equipment. % ledger: elasm:us-ctx
+
+\paragraph{The subcontractor.} In France much of the work is done at small subcontractors, on single pieces or in small series. The same title also covers the repair of boards. % ledger: elasm:fr-reac
+
+\paragraph{Special rooms.} Some products are built in rooms with controlled air, in protective clothing. % ledger: elasm:fr-cab-cond
+
+\paragraph{What it takes.} The assembler has to read a wiring plan, know parts and wires by their colours and judge a solder joint by eye. % ledger: elasm:fr-cab
+
+\paragraph{Jobs.} In the United States \num{246300} people assembled electrical and electronic goods in 2025. % ledger: elasm:us-emp
+
+\section{Where it leads}
+
+\paragraph{Team leader.} It is the usual next step, in France and in Britain. % ledger: elasm:fr-cab-study, elasm:uk-ncs
+
+\paragraph{Testing and quality.} Who finds faults quickly can move to production control. % ledger: elasm:fr-cab-study, elasm:uk-ncs
+
+\paragraph{A better-paid product.} In Manaus the floor for solar inverters lies 40\,\% above that for electrical components. Moving to another branch can bring more than waiting for the next step. % ledger: elasm:br-cct
+
+\paragraph{Electronics technician.} With a longer course the assembler learns why a circuit works, and not only how it is put together. % ledger: eltech:in-dgt2, elasm:fr-cab-study
+
+\paragraph{Wiring of larger things.} Cabinets, machines and automated systems need the same hands, with more knowledge of electricity. % ledger: elasm:fr-cab-study
+
+\paragraph{Teaching the newcomers.} Explaining the work to others is already part of the job in the United States. % ledger: elasm:us-tasks
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Production\\worker};
+\node[role] (op) at (4.7,0) {Electronics\\assembler};
+\node[role] (st) at (9.4,0) {Team\\leader};
+\node[role] (sv) at (13.6,0) {Production\\supervisor};
+\node[lat] (sm) at (0,-1.6) {Electronics\\technician};
+\node[lat] (qc) at (4.7,-1.6) {Panel\\builder};
+\node[lat] (sa) at (9.4,-1.6) {Quality\\inspector};
+\node[lat] (ow) at (13.6,-1.6) {Trainer};
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {4 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {3 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where electronics assemblers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: elasm:uk-ncs, elasm:fr-cab-study, elasm:us-tasks
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Electronics technician (\cref{ch:electronics-technician}): finds out why a board does not work.
+\item Production line operator (\cref{ch:production-line-operator}): works at the same pace, with other products.
+\item Quality inspector (\cref{ch:quality-inspector}): checks the finished units.
+\item Electrical panel builder (\cref{ch:electrical-panel-builder}): wires cabinets, with larger parts and shorter series.
+\end{itemize}
+\label{ch:electronics-assembler:end}

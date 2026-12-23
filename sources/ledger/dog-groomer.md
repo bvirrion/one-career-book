@@ -1,0 +1,85 @@
+# Ledger --- dog-groomer (prefix `dogg`), Book 3, written 2026-12-22
+
+Facts printed in `parts/book3/careers/dog-groomer.tex`. Shared rows: `study-leisure-pay.md` (`leis`), `study-hairbeauty-pay.md` (`hairb`),
+`study-hospitality-pay.md` (`hosp`), `study-us-bls.md` (`bls`), `study-indonesia-pay` (`indpay`), `study-minimum-wage.md` (`minw`), `hotel-receptionist.md` (`hrec`), `barista.md` (`barista`), `barber.md` (`hairb`), `study-us-bls.md` (`bls`). Pages read on 2026-12-22.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| FR-1978-SAL | French branch of florists, pet sale and pet services, agreement on minimum pay of 10 March 2026 | https://fgtafo.fr/wp-content/uploads/2026/03/Accord-Salaires-du-10-mars-2026-fleuristes-vente-et-services-des-animaux-familiers_biffe.pdf |
+| FR-1978-SAL7 | The same branch, agreement on minimum pay of 9 July 2026 | https://www.juristique.org/wp-content/uploads/2026/09/accord-du-9-juillet-2026-salaires-fleuristes-services-animaux-familiers.pdf |
+| FR-1978-CLA | The same branch, agreement on job classification of 23 April 2025 | https://presse.tripalio.fr/wp-content/uploads/2025/06/IDCC-1978-Accord-collectif-national-classifications-professionnelles.pdf |
+| FR-AN-4345 | French National Assembly, written question 4345 and answer, profession of pet groomer | https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4345.pdf |
+| FR-RNCP-42614 | France compétences, RNCP 42614, Toiletteur canin | https://www.francecompetences.fr/recherche/rncp/42614 |
+| NL-DIBEVO-26 | Dutch agreement of pet shops and music shops 2026--2027, with pay scales from 1 July 2026 | https://www.salaris-informatie.nl/images/stories/CAO/dierenspeciaalzaken/cao-dibevo-2026-2027.pdf |
+| NL-STCRT-21221 | Staatscourant 2025, 21221, the same agreement declared binding, with the job groups | https://zoek.officielebekendmakingen.nl/stcrt-2025-21221.pdf |
+| NL-ABHB | ABHB, Dutch association of pet groomers, About the association | https://abhb.nl/trimmers/over-de-abhb/ |
+| NL-ABHB-EX | ABHB, entrance examination | https://abhb.nl/trimmers/lidmaatschap/toelatingsexamen/ |
+| NL-ABHB-OPL | ABHB, recognised schools | https://abhb.nl/trimmers/lidmaatschap/erkende-opleidingsinstituten/ |
+| NL-ABHB-VIS | ABHB, what happens in a visit to the salon | https://abhb.nl/het-trimbezoek-wat-kun-je-verwachten/ |
+| ES-BOE-ISKAY | BOE-A-2025-46, first agreement of the Iskaypet group (pet shops), 2025--2027 | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-46 |
+| ES-INCUAL-705 | INCUAL, qualification AGA705_2, hygienic and aesthetic care of pets | https://incual.educacion.gob.es/documents/20195/94271/AGA705_2+-+Q_Documento+publicado.pdf/c1668615-fa11-481d-8f5e-ab5a0fc9ac46 |
+| BR-CE-PET | Ceará, agreement of pet shops, kennels, veterinary clinics and pet hotels, amendment 2026 (CE001240/2026) | https://www.fecomercio-ce.com.br/wp-content/uploads/2026/08/TERMO-ADITIVO_CCT-2026_SINDPETSHOP-2026.pdf |
+| UK-NCS-DOG | National Careers Service, Dog groomer | https://nationalcareers.service.gov.uk/job-profiles/dog-groomer |
+| UK-SKE-943 | Skills England, apprenticeship standard ST0943, Dog groomer | https://skillsengland.education.gov.uk/apprenticeships/st0943-v1-1 |
+| ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025, Table 14 (approved data, study-uk-ashe) | https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14 |
+| US-ONET-2021 | O*NET OnLine, 39-2021.00 Animal Caretakers | https://www.onetonline.org/link/details/39-2021.00 |
+| B3-SHARED | Rows of the shared ledgers of Book 3 | sources/ledger/study-leisure-pay.md |
+
+## Rows
+
+| id | claim | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| dogg:fr-pay | France, minimum a month (151.67 hours) by the agreement of 10 March 2026: coefficient 130 1,903.08; 210 1,913.55; 220 1,924.00; 230 1,934.46; 310 1,944.91; 330 1,965.83; 410 1,976.29; 430 2,059.93; 510 2,159.27 | 1903.08; 1913.55; 1934.46; 1965.83; 1976.29; 2059.93; 2159.27 | EUR a month | FR-1978-SAL | 2026-12-22 |
+| dogg:fr-pay7 | France, a further agreement of 9 July 2026, not yet valid when signed: coefficient 210 1,949; 330 2,001; 430 2,095; valid after its extension by decree | 1949; 2001; 2095 | EUR a month | FR-1978-SAL7 | 2026-12-22 |
+| dogg:fr-class | France, job classification: assistant groomer coefficient 130; groomer 210 to 230, with 220 after six months at 210 and 230 after six months at 220; qualified groomer 310 to 330, a certificate of level 3 and two years of practice, 330 after 24 months in the group; experienced groomer 410 to 430; winner of the best-craftsman title and heads of salons above | 130; 210; 230; 310; 330; 410; 6; 24 | coefficient; months | FR-1978-CLA | 2026-12-22 |
+| dogg:fr-est | Estimate, France: coefficient 430 at 10 years, placed by this book; it asks for level 4 or matching experience | 2059.93 | EUR a month | FR-1978-CLA | 2026-12-22 |
+| dogg:fr-law | France: a law of 14 February 2022 wanted a qualification for pet grooming; the government did not issue the decree, because the Council of State saw no sufficient link with animal or public health; the work stays open without a qualification; two certificates exist, CTM at level 3 and BTM | 2022; 3 | year; level | FR-AN-4345 | 2026-12-22 |
+| dogg:fr-rncp | France, register, dog groomer, level 3: works alone or in a team under a manager; needs a good physical condition; may run a salon; diagnosis with the client, cleaning and disinfecting of tools, clipping, ears, nails, untangling, bath, drying, finishing by breed, sale, records | 3 | level | FR-RNCP-42614 | 2026-12-22 |
+| dogg:fr-rncp2 | France, register: stops the bleeding of a nail cut too short; adapts temperature and air flow of the dryer so as not to frighten the dog or harm the coat; states length and price of the visit first; avoids waste of water and products | text | text | FR-RNCP-42614 | 2026-12-22 |
+| dogg:fr-cut | France, register: removes superfluous hair with scissors or clippers to ease untangling; adapts the temperature of the bath; keeps products out of eyes and ears; dries with towels, then dryer; evens out clipped parts; finishes with scissors and combs; brings out the build of the dog and hides its faults | text | text | FR-RNCP-42614 | 2026-12-22 |
+| dogg:fr-biz | France, register: studies the area and the competitors, finds a legal form, advertises the salon, manages appointments and stock | text | text | FR-RNCP-42614 | 2026-12-22 |
+| dogg:fr-lev | France, classification: at 210 classic operations whose control can be immediate; at level III the employee can detect abnormal behaviour and reports it to a superior | text | text | FR-1978-CLA | 2026-12-22 |
+| dogg:fr-sell | France, register: orders, receives and displays products for sale, keeps stock, sells, takes payment, writes invoices | text | text | FR-RNCP-42614 | 2026-12-22 |
+| dogg:fr-aid | France, classification, pet services: holders of a level 3 certificate with a further certificate in animal behaviour, welfare or first aid for dogs and cats move automatically to coefficient 230 after 12 months and 320 after 24 months; knowledge may come from practice as well as school | 230; 12; 320; 24 | coefficient; months | FR-1978-CLA | 2026-12-22 |
+| dogg:es-sell | Spain, the qualification: gives the client an estimate of price and time; handles complaints by the rules | text | text | ES-INCUAL-705 | 2026-12-22 |
+| dogg:es-calm | Spain, the qualification: approaches the animal gradually and quietly, creates a bond and gives it confidence | text | text | ES-INCUAL-705 | 2026-12-22 |
+| dogg:es-jobs | Spain, the qualification, jobs: groomers of dogs, cats and other pets, representatives for hygiene and beauty products, receptionists of salons | text | text | ES-INCUAL-705 | 2026-12-22 |
+| dogg:nl-team | Netherlands: the association sends a team to world team contests | text | text | NL-ABHB | 2026-12-22 |
+| dogg:nl-dream | Netherlands: the work is often seen as creative, with a low investment and free choice of hours; the association calls that true, but not wholly | text | text | NL-ABHB-OPL | 2026-12-22 |
+| dogg:nl-abol | Netherlands: legal requirements for the trade were abolished in 1996; the association, founded in 1991, demands a diploma; code of conduct of 10 guidelines; seeks a recognised quality mark; member of Dibevo | 1996; 1991; 10 | year; year; guidelines | NL-ABHB | 2026-12-22 |
+| dogg:nl-exam | Netherlands, entrance examination of the association for holders of other diplomas: one hour of theory, practice in three parts, 183 euros before tax | 1; 3; 183 | hour; parts; EUR | NL-ABHB-EX | 2026-12-22 |
+| dogg:nl-school | Netherlands, recognised schools: theory in monthly lessons and home study, a minimum of days in a grooming salon; knowledge of coat, behaviour and illness; somebody else's animal is in the groomer's care for some hours | text | text | NL-ABHB-OPL | 2026-12-22 |
+| dogg:nl-visit | Netherlands, a visit: combing through and untangling; cutting, plucking, clipping or thinning by type of coat; washing and drying; shaping to breed or wish; the owner says a short goodbye; dogs, cats and rabbits | text | text | NL-ABHB-VIS | 2026-12-22 |
+| dogg:nl-scale | Netherlands, pet shops, a month of 38 hours from 1 July 2026: group II 2,474.54; 2,509.25; 2,543.97; 2,578.68; group III 2,509.25 to 2,649.76; group IV 2,578.68 to 2,786.96; never below the legal minimum an hour | 2474.54; 2543.97; 2578.68; 2649.76; 2786.96 | EUR a month | NL-DIBEVO-26 | 2026-12-22 |
+| dogg:nl-groups | Netherlands, job groups of the same agreement: II simple work under guidance; III work for which trade knowledge is needed; IV much trade knowledge, on one's own; groomers are not named | text | text | NL-STCRT-21221 | 2026-12-22 |
+| dogg:nl-est | Estimate, Netherlands: the legal minimum of 14.99 an hour x 7.6 hours x 261 days / 12 = 2,477.85 at entry; group II after two years 2,543.97; last step of group III 2,649.76; last step of group IV 2,786.96 (dogg:nl-scale, dogg:nl-groups, minw:nl-hour) | 2477.85; 2543.97; 2649.76; 2786.96 | EUR a month | NL-DIBEVO-26 | 2026-12-22 |
+| dogg:es-pay | Spain, agreement of a group of pet-shop chains, 2026: groomer (professionals, level V) 17,284.12 euros a year; specialist 17,802.65; second manager 17,802.65; manager 19,404.85; paid in 14 parts | 17284.12; 17802.65; 19404.85; 14 | EUR a year; payments | ES-BOE-ISKAY | 2026-12-22 |
+| dogg:es-four | Spain, the same: pay for seniority every four years, a year: first period 255.79, second 225.98, third 201.94 | 255.79; 225.98; 201.94 | EUR a year | ES-BOE-ISKAY | 2026-12-22 |
+| dogg:es-calc | Spain, computed: one period after five years, 17,284.12 + 255.79 = 17,539.91; two after ten years, + 225.98 = 17,765.89 | 17539.91; 17765.89 | EUR a year | ES-BOE-ISKAY | 2026-12-22 |
+| dogg:es-job | Spain, the same: the groomer washes, cares for hygiene, gives aesthetic services and attends to clients; same group as sellers and warehouse hands | text | text | ES-BOE-ISKAY | 2026-12-22 |
+| dogg:es-qual | Spain, national qualification of level 2, 420 hours: running a salon 60, hygienic care 180, trimming 180; own business or employed; dogs, cats and other pets | 2; 420; 60; 180; 180 | level; hours | ES-INCUAL-705 | 2026-12-22 |
+| dogg:es-tasks | Spain, the qualification: first look at coat, skin, breed and behaviour; brushing, knots; nails, ears, eyes, pads; bath by type of hair; drying; machine, scissors and hand techniques; records; basic help for scratches, bites and heat stroke; muzzle and other restraint | text | text | ES-INCUAL-705 | 2026-12-22 |
+| dogg:pt-est | Estimate, Portugal: no agreement for groomers was found; the legal minimum (minw:pt-rmmg) at entry, then the two grades of the agreement of shops and services of Porto (barista:pt-porto): 960, 990 from the fifth year | 920; 960; 990 | EUR a month | B3-SHARED | 2026-12-22 |
+| dogg:br-pay | Brazil, Ceará 2026, agreement of pet shops, kennels, clinics, dog schools and pet hotels: floor after the third month 1,639.22 reais in firms with up to ten employees, 1,718.00 in larger ones; one floor for every job; 4.4 % more for higher pay | 1639.22; 1718.00; 4.4 | BRL a month; % | BR-CE-PET | 2026-12-22 |
+| dogg:in-est | Estimate, India: legal minimum of Karnataka, Bengaluru zone (leis:in-kar): semi-skilled work at entry, skilled from 2--3 years, highly skilled at 10 years | 25714.07; 28285.47; 31114.02 | INR a month | B3-SHARED | 2026-12-22 |
+| dogg:uk-pay | United Kingdom, careers service: 15,000 pounds at the start, 23,000 with experience; evenings and weekends, as customers demand; 30 to 37 hours a week | 15000; 23000; 30--37 | GBP a year; hours | UK-NCS-DOG | 2026-12-22 |
+| dogg:uk-job | United Kingdom: checks health, temperament, skin and parasites; bathes, dries, trims with clippers or scissors; manages behaviour; advises owners; payments and records; salon, client's home, shop or veterinary practice; dusty and physically demanding | text | text | UK-NCS-DOG | 2026-12-22 |
+| dogg:uk-skill | United Kingdom, skills: customer service, attention to detail, initiative, work with the hands, patience and calm, clear speech | text | text | UK-NCS-DOG | 2026-12-22 |
+| dogg:uk-steps | United Kingdom, ways in: college, apprenticeship, assistant in a kennel or salon, private courses; no set entry requirements for the apprenticeship; steps: own business at home or mobile, own salon, teaching | text | text | UK-NCS-DOG | 2026-12-22 |
+| dogg:uk-app | United Kingdom, apprenticeship of level 2, typically 12 months and an assessment of 3 months; duties: plan of the groom, health and stress signs, handling, products, bath, drying, nails, trims, first aid for dogs, cleaning, payment | 2; 12; 3 | level; months; months | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-stop | United Kingdom, the same: recognises when a groom has to stop, for the welfare of the dog, the groomer or others; reports signs that need a vet; knows the law on animal welfare, dangerous dogs and hazardous substances | text | text | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-plan | United Kingdom, the same: the plan takes account of breed, size, life stage, coat, illness, medicine, allergies, known temperament and behaviour; handling is adapted when conditions change | text | text | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-nail | United Kingdom, the same: trims nails to the best length, with regard to the angle of the cut, and avoids the quick; knows what to do if a nail bleeds | text | text | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-clean | United Kingdom, the same: cleans and sterilises equipment, disinfects the work area, disposes of waste by the rules | text | text | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-talk | United Kingdom, the same: difficult conversations with customers and handling of complaints | text | text | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-zoo | United Kingdom, the same: diseases that pass from animals to people (zoonotic) and the rules on hazardous substances (COSHH) for shampoos and cleaning products | text | text | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-peer | United Kingdom, the same: shares knowledge with newly appointed groomers and volunteers | text | text | UK-SKE-943 | 2026-12-22 |
+| dogg:uk-col | United Kingdom, college courses from beginners to advanced, the higher ones with canine behaviour, styling by breed and running a business; volunteering in kennels and rescue centres helps with applications | text | text | UK-NCS-DOG | 2026-12-22 |
+| dogg:uk-ashe | United Kingdom, animal care occupations (6129), employees full-time, 2025: median 25,124; 17,000 of 26,000 jobs are full-time | 25124; 17000; 26000 | GBP a year; jobs | ONS-ASHE-T14 | 2026-12-22 |
+| dogg:uk-est | Estimate, United Kingdom, animal care services (6129), full-time median 25,124 pounds, 2025 (hosp:uk-trade): legal minimum at entry and 2--3 years; 5 years 25,124 x 0.9783 = 24,580, under the legal minimum of 24,784.50, which is printed instead; 10 years x 1.0393 = 26,110 | 24580; 26110 | GBP a year | ONS-ASHE-T14 | 2026-12-22 |
+| dogg:us-group | United States: dog groomers, bathers and pet stylists are counted with animal caretakers | text | text | US-ONET-2021 | 2026-12-22 |
+| dogg:us-work | United States, animal caretakers: 78 % disturbing noise every day; 58 % small cuts, bites, stings or burns every day; 56 % stand all or almost all the time; 63 % contaminants every day; 45 % exposed to disease every day; 78 % teamwork extremely important | 78; 58; 56; 63; 45; 78 | % | US-ONET-2021 | 2026-12-22 |
+| dogg:us-work2 | United States, animal caretakers: 38 % use their hands all or almost all the time, 26 % more than half; 37 % bend or twist more than half the time, 19 % nearly always; 32 % deal with an unpleasant person every week but not every day, 13 % every day | 38; 26; 37; 19; 32; 13 | % | US-ONET-2021 | 2026-12-22 |
+| dogg:us-est | Estimate, United States (bls:animal-care-and-service-workers-care, hosp:us-years): 27,250; 27,250 + 0.5056 x 8,110 = 31,350; 35,360; x 1.0745 = 37,990 | 27250; 31350; 35360; 37990 | USD a year | B3-SHARED | 2026-12-22 |

@@ -1,0 +1,61 @@
+# Ledger --- pharmaceutical physician (prefix `pharmp`), Book 5, written 2026-12-18 (stint 14)
+
+Facts printed in `parts/book5/careers/pharmaceutical-physician.tex`. A doctor who works on medicines in the
+pharmaceutical industry, contract research organisations or medicines regulators. No pay of pharmaceutical
+physicians is published in the ten countries except the US regulator's pay bands: the table gives the doctor's first
+posts and, at 5 and 10 years, the US Food and Drug Administration's physician bands (S) or, elsewhere, the public
+hospital doctor's pay at the same point as a stand-in (E). Shared rows cited from `study-medicine.md` (`stmed`),
+`radiologist.md` (`rad`), `general-practitioner.md` (`gp`), `emergency-physician.md` (`em`) and
+`clinician-scientist.md` (`clsci`). Not readable: the BLS OEWS occupation and industry pages (redirect to the OEWS home
+page); no recruiter salary guide was used (none found without a form or a download path).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-FPM-PMST | Faculty of Pharmaceutical Medicine, ``Enrol on to PMST'' (Pharmaceutical Medicine Specialty Training) | https://www.fpm.org.uk/training-examinations/pharmaceutical-medicine-specialty-training/enrol-on-to-pmst |
+| UK-FPM-C2010 | Faculty of Pharmaceutical Medicine, ``PMST'' (2010 curriculum page: structure and the Diploma in Pharmaceutical Medicine) | https://www.fpm.org.uk/training-examinations/pmst/ |
+| UK-FED-PM | The Federation of the Royal Colleges of Physicians of the UK, ``Pharmaceutical medicine'' (specialty page) | https://www.thefederation.uk/specialties/pharmaceutical-medicine |
+| US-FDA-T21 | US Food and Drug Administration, ``Title 21 Career Fields and Pay'' (content current as of 13 January 2025) | https://www.fda.gov/about-fda/jobs-fda/title-21-career-fields-pay |
+| US-OPM-DCB26 | US Office of Personnel Management, ``Salary Table 2026-DCB'', locality pay area of Washington-Baltimore-Arlington, effective January 2026 | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/DCB.aspx |
+| FR-ARR-2023-EMOL | Arrêté du 29 juin 2023 modifiant l'arrêté du 8 juillet 2022 relatif aux émoluments, rémunérations ou indemnités des personnels médicaux, pharmaceutiques et odontologiques exerçant leurs fonctions dans les établissements publics (JORF 2 July 2023, texte 22), annexes I to XI, amounts at 1 July 2023 (copy hosted by the Fédération hospitalière de France) | https://emploi.fhf.fr/sites/default/files/2023-07/Arr%C3%AAt%C3%A9%20du%2029%20juin%202023%20modifiant%20l%27arr%C3%AAt%C3%A9%20du%208%20juillet%202022.pdf |
+| NL-CAO-UMC-2026 | Cao umc 2026--2027, version of 2 June 2026, annex C (copy published by the FNV union) | https://www.fnv.nl/getmedia/85697937-beb4-427b-b9ba-510cdf78ddbc/1192-universitair-medische-centra-cao-01-01-2026-tm-31-12-2027-v02062026.pdf?ext=.pdf |
+| ES-IBSALUT-2026 | Servei de Salut de les Illes Balears (IB-Salut), ``Tablas retributivas 2026'', Tablas I and II (01-01-2026) | https://ibsalut.es/docs/rrhh/normativa/instrucciones%20y%20circulares/es/Tablas%20retributivas_2026_ESP.pdf |
+| PT-DL29A | Decreto-Lei n.º 29-A/2026, de 30 de janeiro, Diário da República 1.ª série n.º 21, suplemento (annex: amounts of the single pay table, TRU, 2026; copy hosted by a public university's HR page) | https://drh.tecnico.ulisboa.pt/files/sites/45/dl29_a_2026_brap.pdf |
+| BR-EBSERH-ED2026M | Empresa Brasileira de Serviços Hospitalares (Ebserh), Concurso Público 01/2026, Edital nº 02, Área Médica, 5 January 2026, amended 24 February 2026 (FGV), Annex III | https://conhecimento.fgv.br/sites/default/files/concursos/edital-no-02-area-medica-edital-retificado-2-24.02.2026.pdf |
+| IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India: rule 10 and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
+| ID-PP5-2024 | Peraturan Pemerintah No. 5 Tahun 2024, Lampiran: Daftar gaji pokok pegawai negeri sipil (in force from 1 January 2024; certified copy hosted by Universitas Gadjah Mada) | https://luk.tsipil.ugm.ac.id/atur/PP5-2024GajiPNS.pdf |
+| SA-HJ-2025 | Health Jobs Regulation (لائحة الوظائف الصحية) with its pay scale approved by Royal Order 4097/MB of 25/6/1432 H (2011), guide document posted in January 2025 by a public university (Qassim University) | https://www.qu.edu.sa/wp-content/uploads/2025/05/v1/2025-01-22-10-33-53_الوظائف-الصحية.pdf |
+| UK-UCEA-2026 | UCEA, ``Clinical academic pay scales (England) from 1 April 2026 (updated August 2026)'' (the NHS 2016 resident doctors' and 2003 consultant pay scales; copy on the University of Sussex HR pages) | https://www.sussex.ac.uk/humanresources/documents/ucea-202026-27-20clinical-20academic-20salary-20scales-20(england)-20updated-20aug-202026-20--20final.pdf |
+| ES-CSIF-FSE26 | CSIF, ``Plazas de Formación Sanitaria Especializada 2026'' (by specialty), 17 July 2025 | https://www.csif.es/es/noticia/portada/cantabriasanidad/articulo/75157 |
+| UK-NHSE-CR2025 | NHS England, Medical Hub, ``2025 competition ratios'' | https://medical.hee.nhs.uk/medical-training-recruitment/medical-specialty-training/competition-ratios/2025-competition-ratios |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| pharmp:uk-def | United Kingdom: pharmaceutical medicine is the medical scientific discipline of the discovery, development, evaluation, registration, monitoring and medical aspects of the marketing of medicines; pharmaceutical physicians work in pharmaceutical companies, contract research organisations and medicines regulatory agencies; more than 1,200 work in the UK; entry to training after four years of clinical competence in managing patients (acute and long-term illness, multidisciplinary meetings, research participants, prescribing) | 1200; 4 | doctors; years | UK-FED-PM | 2026-12-18 |
+| pharmp:uk-pmst | United Kingdom: Pharmaceutical Medicine Specialty Training, a four-year programme; applicants have at least four years of clinical training or experience, GMC registration with a licence to practise, and work for a UK-based pharmaceutical organisation that is a GMC-approved training location; an enrolment fee and an annual fee | 4; 4 | years | UK-FPM-PMST | 2026-12-18 |
+| pharmp:uk-dpm | United Kingdom: PMST combines a knowledge-based examination, the Diploma in Pharmaceutical Medicine (no alternative examination), passed before the CCT or CESR and entry to the GMC specialist register, with workplace training in six modules: medicines regulation, clinical pharmacology, statistics and data management, clinical development, healthcare marketplace, drug safety surveillance | 6 | modules | UK-FPM-C2010 | 2026-12-18 |
+| pharmp:uk-cp | United Kingdom, 2025 recruitment: clinical pharmacology and therapeutics ST4 16 applications for 8 posts (ratio 2.00) | 16; 8; 2.00 | applications; posts; ratio | UK-NHSE-CR2025 | 2026-12-18 |
+| pharmp:es-fc | Spain, 2026 selection: 24 MIR places in Farmacología Clínica out of 9,276 | 24; 9276 | places | ES-CSIF-FSE26 | 2026-12-18 |
+| pharmp:us-fda | United States, Food and Drug Administration: physicians work on the development, review and regulation of products, reviewing clinical trial data and adverse event reports and giving medical input to regulatory decisions; Title 21 pay bands: physician (non-supervisory) band C, GS-14 equivalent; team lead or senior band D, GS-15; supervisory D to F; executive G to H | 1 | bands | US-FDA-T21 | 2026-12-18 |
+| pharmp:us-gs | United States, General Schedule 2026, Washington-Baltimore-Arlington locality, a year: GS-14 steps 1, 4, 7, 10 143,913; 158,306; 172,700; 187,093; GS-15 steps 1, 4 169,279; 186,207; steps 7 and 10 limited to 197,200 | 143913; 169279 | USD a year | US-OPM-DCB26 | 2026-12-18 |
+| pharmp:fr-est-5 | France, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (33,643.13 a year, stmed:fr-ast) | 33643.13 | EUR a year | FR-ARR-2023-EMOL | 2026-12-18 |
+| pharmp:fr-est-10 | France, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (58,082.41 a year, stmed:fr-ph, stmed:fr-ph-dur) | 58082.41 | EUR a year | FR-ARR-2023-EMOL | 2026-12-18 |
+| pharmp:nl-est-5 | Netherlands, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (5,507.00 a month (12 payments), stmed:nl-aios) | 5507 | EUR a month | NL-CAO-UMC-2026 | 2026-12-18 |
+| pharmp:nl-est-10 | Netherlands, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (12,146.00 a month (12 payments), stmed:nl-ums) | 12146 | EUR a month | NL-CAO-UMC-2026 | 2026-12-18 |
+| pharmp:es-est-5 | Spain, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (54,413.14 a year, stmed:es-fea) | 54413.14 | EUR a year | ES-IBSALUT-2026 | 2026-12-18 |
+| pharmp:es-est-10 | Spain, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (55,119.74 a year, rad:es-est-10) | 55119.74 | EUR a year | ES-IBSALUT-2026 | 2026-12-18 |
+| pharmp:pt-est-5 | Portugal, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (2,516.53 a month (14 payments), stmed:pt-int, stmed:pt-tru) | 2516.53 | EUR a month | PT-DL29A | 2026-12-18 |
+| pharmp:pt-est-10 | Portugal, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (3,538.86 a month (14 payments), stmed:pt-car, stmed:pt-tru) | 3538.86 | EUR a month | PT-DL29A | 2026-12-18 |
+| pharmp:br-est-5 | Brazil, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (11,464.35 a month (13 payments), stmed:br-ebserh) | 11464.35 | BRL a month | BR-EBSERH-ED2026M | 2026-12-18 |
+| pharmp:br-est-10 | Brazil, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (14,485.86 a month (13 payments), rad:br-est-10) | 14485.86 | BRL a month | BR-EBSERH-ED2026M | 2026-12-18 |
+| pharmp:in-est-5 | India, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (67,700.00 a month (12 payments), stmed:in-sr, stmed:in-l11) | 67700 | INR a month | IN-7CPC-RULES | 2026-12-18 |
+| pharmp:in-est-10 | India, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (78,500.00 a month (12 payments), rad:in-est-10) | 78500 | INR a month | IN-7CPC-RULES | 2026-12-18 |
+| pharmp:id-est-5 | Indonesia, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (3,089,300.00 a month (12 payments), stmed:id-3b) | 3089300 | IDR a month | ID-PP5-2024 | 2026-12-18 |
+| pharmp:id-est-10 | Indonesia, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (3,390,500.00 a month (12 payments), stmed:id-3b) | 3390500 | IDR a month | ID-PP5-2024 | 2026-12-18 |
+| pharmp:sa-est-5 | Saudi Arabia, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (11,190.00 a month (12 payments), stmed:sa-reg) | 11190 | SAR a month | SA-HJ-2025 | 2026-12-18 |
+| pharmp:sa-est-10 | Saudi Arabia, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (12,855.00 a month (12 payments), stmed:sa-reg) | 12855 | SAR a month | SA-HJ-2025 | 2026-12-18 |
+| pharmp:uk-est-5 | United Kingdom, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 5 years (67,998.00 a year, stmed:uk-fy) | 67998 | GBP a year | UK-UCEA-2026 | 2026-12-18 |
+| pharmp:uk-est-10 | United Kingdom, estimate: no published pay for pharmaceutical physicians; stand-in: the public hospital doctor's pay at 10 years (113,565.00 a year, stmed:uk-cons) | 113565 | GBP a year | UK-UCEA-2026 | 2026-12-18 |

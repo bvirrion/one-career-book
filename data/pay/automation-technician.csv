@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,autotec:fr-est-0 autotec:fr-bts,,"INSEE 2023, unit 473B, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,autotec:fr-est-2-3 autotec:fr-bts,,"INSEE 2023, unit 473B, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,autotec:fr-est-5 autotec:fr-bts,,"INSEE 2023, unit 473B, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,autotec:fr-est-10 autotec:fr-bts,,"INSEE 2023, unit 473B, median band of ages 27--30"
+nl,0,3391,3391,month,12,2026,A,base,indpay:nl-mt-g autotec:nl-place,"Metal and engineering agreement, March 2026, group G, a step a year to the seventh, placing assumed; 8\,\% holiday allowance and 14\,\% for shift work on top.",group G
+nl,2-3,3528,3604,month,12,2026,A,base,indpay:nl-mt-g autotec:nl-place,,group G
+nl,5,3742,3742,month,12,2026,A,base,indpay:nl-mt-g autotec:nl-place,,group G
+nl,10,3889,3889,month,12,2026,A,base,indpay:nl-mt-g autotec:nl-place,,"group G, top step"
+es,0,23930.65,23930.65,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map autotec:es-place,"Metal agreement of the Madrid region, tables of 2026, yearly pay; the groups for the years are assumed.",group 4
+es,2-3,23930.65,23930.65,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map autotec:es-place,,group 4
+es,5,26768.79,26768.79,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map autotec:es-place,,group 3
+es,10,26768.79,29689.98,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map autotec:es-place,,groups 3 to 2
+pt,0,1108,1108,month,14,2026,A,base,indpay:pt-ani-to elec:pt-14 autotec:pt-place,"Agreement of the electrical and electronic goods industry, April 2026, operational technician; the steps follow the years of service; 14 payments.",first step
+pt,2-3,1108,1223,month,14,2026,A,base,indpay:pt-ani-to elec:pt-14 autotec:pt-place,,first and second steps
+pt,5,1244,1244,month,14,2026,A,base,indpay:pt-ani-to elec:pt-14 autotec:pt-place,,years 5 and 6
+pt,10,1373,1455,month,14,2026,A,base,indpay:pt-ani-to elec:pt-14 autotec:pt-place,,"over six years, and principal technician"
+br,0,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,"Basic pay of a technician in automation at INB, the federal maker of nuclear fuel, notice of 2026; 13 payments.",
+br,2-3,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,,
+br,5,3555.56,3555.56,month,13,2026,E,base,autotec:br-est-5 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by one grade of 3\,\%"
+br,10,3662.23,3662.23,month,13,2026,E,base,autotec:br-est-10 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by two grades of 3\,\%"
+in,0,42343,42343,month,12,2026,S,base,autotec:in-hal-m indpay:in-hal indpay:in-ida,"Operator with an engineering diploma, on tenure of at most four years at the public aircraft maker HAL: basic pay with dearness allowance and allowances.",
+in,2-3,45590.0,45590.0,month,12,2026,E,base,autotec:in-est-2-3 autotec:in-hal-m indpay:in-hal indpay:in-ida indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,5,49090.0,49090.0,month,12,2026,E,base,autotec:in-est-5 autotec:in-hal-m indpay:in-hal indpay:in-ida indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,10,56910.0,56910.0,month,12,2026,E,base,autotec:in-est-10 autotec:in-hal-m indpay:in-hal indpay:in-ida indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; industrial districts set their own.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (an assistant technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,46840,46840,year,,2025,E,base,autotec:us-est-0 autotec:us-oes,,the 10th percentile
+us,2-3,60040,60040,year,,2025,E,base,autotec:us-est-2-3 autotec:us-oes,,the 25th percentile
+us,5,67060,67060,year,,2025,E,base,autotec:us-est-5 autotec:us-oes,,half-way from the 25th percentile to the median
+us,10,74090,74090,year,,2025,E,base,autotec:us-est-10 autotec:us-oes,,the median
+uk,0,31230,31230,year,,2025,E,base,autotec:uk-est-0 autotec:uk-ashe,,the 10th percentile
+uk,2-3,37900,37900,year,,2025,E,base,autotec:uk-est-2-3 autotec:uk-ashe,,the 25th percentile
+uk,5,43030,43030,year,,2025,E,base,autotec:uk-est-5 autotec:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,48150,48150,year,,2025,E,base,autotec:uk-est-10 autotec:uk-ashe,,the median

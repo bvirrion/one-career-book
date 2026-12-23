@@ -1,0 +1,221 @@
+% Profile: cryptographer (Book 7, 2026-12-12). Facts: sources/ledger/cryptographer.md (prefix crypto); context rows
+% from mathematician.md (math: BLS mathematicians, research pay scales), cybersecurity-analyst.md (cyber: ANSSI survey,
+% ISC2 study), security-engineer.md (seceng), software-developer.md (dev) and quant.md (quant).
+% Codes (not printed): ISCO-08 2120 (mathematicians) or 2529 (security professionals); O*NET-SOC 15-2021.00
+% Mathematicians or 15-1212.00 Information Security Analysts (no code of its own); UK SOC 2020 2135 (ASHE estimates);
+% ROME M1844.
+\chapter{Cryptographer}\label{ch:cryptographer}
+\omimg{book7/ai/cryptographer-seminar.jpg}{0.72\linewidth}{Two cryptographers work through a proof at the blackboard
+of a university seminar room.}
+
+\begin{ataglance}
+\glance{The job}{Designs, analyses and tests the mathematical methods that keep data secret and prove who sent it:
+encryption, signatures, key exchange; looks for their weaknesses before others do.}% ledger: crypto:uk-gchq, crypto:fr-rennes
+\glance{Route in}{A master's in mathematics or computer science with cryptography, often a doctorate; government
+posts may take a bachelor's in mathematics.}% ledger: crypto:fr-rennes, crypto:fr-aac, math:us-edu
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{3685}--\usd{5899} (Indonesia, estimate) to \usd{82682} (United States);
+after 10 years from \usd{12672}--\usd{24615} (Indonesia, estimate) to \usd{165146} (United States). Cells marked E
+are estimates.}% ledger: crypto:id-est-0, crypto:us-g-0, crypto:id-est-10, crypto:us-g-10
+\glance{Hours}{Full time; no source gives the cryptographer's hours apart.}% ledger: crypto:uk-gchq
+\glance{Status}{Employees of government security agencies, defence, security and technology firms, banks, and
+universities and research institutes.}% ledger: math:us-ind, crypto:fr-rennes, crypto:fr-aac
+\end{ataglance}
+
+\section{The job}
+Every card payment, every message sent through a phone application, every software update checked before it is
+installed rests on a few pieces of mathematics: ciphers that scramble data, signatures that prove who wrote it, and
+protocols that let two machines agree on a secret key over a public network. The cryptographer designs those
+methods, proves what can be proved about them, and attacks them to find their weaknesses. The UK's intelligence and
+cyber security agency, GCHQ, describes its own work as lying where mathematics, cryptography and data science meet: it
+analyses and tests the strength of cryptographic systems, identifies weaknesses, works with partners on algorithms and
+systems made for them, and researches public-key cryptography and quantum systems.% ledger: crypto:uk-gchq
+
+\paragraph{The branches.} A master's that trains cryptographers in Rennes lists the parts of the field: symmetric
+cryptography (the same key to lock and unlock), asymmetric or public-key cryptography (a public key to lock, a
+private one to unlock), post-quantum cryptography, cryptanalysis (breaking ciphers), side-channel attacks (reading a
+key from the power use or timing of a chip) and error-correcting codes. Some cryptographers work on paper, proving
+the security of a scheme or finding a flaw in it; others build it into software and hardware, where most real
+breaks happen.% ledger: crypto:fr-rennes
+
+\paragraph{The quantum deadline.} A large quantum computer could break the encryption that protects nearly all online
+activity today. In August 2024, after a process started in 2015 that assessed 82 algorithms from 25
+countries, the US standards institute NIST published its first three post-quantum standards: one for encryption,
+ML-KEM, and two for signatures, ML-DSA and SLH-DSA, the last built on a different mathematical approach as a backup.
+Moving the world's systems to them is a large part of today's applied work; NIST encouraged administrators to start
+at once.% ledger: crypto:all-nist, crypto:all-nist-why
+
+\paragraph{Who employs them.} Governments first: in the United States, 53\,\% of mathematicians work for the federal
+government. Then defence and security firms, telecoms and technology companies, banks and payment networks, and universities and research
+institutes. The Rennes master draws its teachers from the defence procurement agency's information-control centre, a
+telecoms laboratory and a security consultancy; the Versailles master points its graduates to a doctorate and
+research, or to high-technology firms in computer security. No country counts cryptographers apart.% ledger: math:us-ind, crypto:fr-rennes, crypto:fr-aac
+
+\input{parts/book7/people/cryptographer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+No source gives the cryptographer's day by the clock. The work is quiet and long: reading papers and standards,
+working through proofs on a board or on paper, writing code that tests an idea or attacks a cipher, and long
+discussions with colleagues. In industry, part of the week goes to reviewing the cryptography in products,
+answering engineers' questions and following the standards bodies; in research, to writing papers and
+teaching.% ledger: crypto:uk-gchq, crypto:fr-rennes, crypto:fr-aac
+
+\paragraph{The week.} Most posts are full time; no source counts the cryptographer's hours apart.
+The law caps the week: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil, cut
+by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi Arabia. The Spanish IT
+agreement caps the year at 1,800 hours.% ledger: dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week, dev:es-1800
+
+\paragraph{Where.} In an office, a laboratory or a university; some government posts require a security clearance.% ledger: crypto:uk-gchq, dforen:uk-quals
+
+\paragraph{Employed or self-employed.} Most work for government, firms and universities; no source counts the
+self-employed.% ledger: math:us-ind
+
+\section{Routes in}
+No licence is needed. Cryptography is taught at master's level, in mathematics or computer science, and
+research posts ask for a doctorate. In the United States, federal government posts for mathematicians need at least
+a bachelor's or significant coursework in mathematics, and private industry typically asks for a master's or a
+doctorate; in the US salary-data firm's sample of cryptologists, 61\,\% hold a bachelor's degree and 13\,\% a
+master's.% ledger: dev:all-licence, math:us-edu, crypto:us-edu, crypto:fr-rennes
+
+\paragraph{Specialised masters.} In France, the Rennes master in IT mathematics and cryptography takes students with a
+bachelor's in mathematics for two years (120 ECTS), with the defence procurement agency's cryptography laboratory as
+a partner and the national cyber security agency's SecNumedu label. The first year in applied algebra and cryptology
+at Paris-Saclay, taught at Versailles, takes 20 students a year with a licence in mathematics, mathematics-computing or
+mathematics-physics.% ledger: crypto:fr-rennes, crypto:fr-aac
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (bm) at (0,0.8) {Bachelor's in\\mathematics};
+\node[box=omGlance!12] (bc) at (0,-1.0) {Bachelor's in\\computer science};
+\node[box] (ms) at (4.0,0) {Master's with\\cryptography};
+\node[box] (phd) at (7.9,-1.0) {Doctorate\\(research posts)};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (c) at (11.8,0) {Cryptographer};
+\draw[->] (bm.east) -- (ms.west); \draw[->] (bc.east) -- (ms.west);
+\draw[->] (ms.east) -- (phd.west); \draw[->] (ms.east) -- (c.west);
+\draw[->] (phd.east) -- (c.south west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a master's with cryptography, often a doctorate for research
+posts.}
+\end{omfigure}% ledger: crypto:fr-rennes, math:us-edu
+
+\input{parts/book7/schools/maths}% placed here so that the float lands before the Pay section
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Licence \\
+\midrule
+France & \loc{master} in mathematics or computing with cryptography; \loc{doctorat} for research & 7; 8 & none \\% ledger: quant:fr-master, crypto:fr-rennes
+Netherlands & WO master in mathematics or computing, then PhD for research & 7; 8 & none \\% ledger: quant:nl-master
+Spain & \loc{grado} and \loc{máster}, then \loc{doctorado} for research & 6--8 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} and \loc{mestrado}, then \loc{doutoramento} & 6--8 & none \\% ledger: dev:pt-lic, quant:pt-mestrado
+Brazil & \loc{bacharelado}, \loc{mestrado}, then \loc{doutorado} & 6--8 & none \\% ledger: quant:br-mestrado
+India & B.Tech or B.Sc., M.Tech or M.Sc., then PhD & 6--8 & none \\% ledger: dev:in-ug, quant:in-ug
+Indonesia & \loc{sarjana} (S1), \loc{Magister} (S2), then \loc{Doktor} (S3) & 6--8 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's and master's, then PhD & 6--8 & none \\% ledger: dev:sa-bach, quant:sa-master
+United States & bachelor's (government); master's or PhD (industry) & 6--8 & none \\% ledger: math:us-edu
+United Kingdom & degree in mathematics; PhD for research & 6; 8 & none \\% ledger: math:uk-lect, crypto:uk-gchq
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} The mathematics is the same everywhere and research posts recruit
+internationally; some government posts require a national security clearance.% ledger: dforen:uk-quals, math:us-ind
+
+\section{How selective it is, and where to study}
+The route runs through mathematics: the table gives the mathematics programmes and their admission figures, from
+open universities to the most selective schools. The specialised masters are small: 20 places in the Versailles first
+year in applied algebra and cryptology. GCHQ publishes a sample mathematics aptitude test for applicants to its
+mathematics posts, which tells the level it expects.% ledger: crypto:fr-aac, crypto:uk-gchq-test
+
+\paragraph{The doctorate.} Research posts need a doctorate, three to four years after the master's, usually paid: a
+doctoral contract of at least \eur{2300} a month for three years in France; Dutch PhD candidates are employees, on
+\eur{3204} a month in their first year; Spanish predoctoral contracts pay a share of a lecturer's salary rising from
+56\,\% to 75\,\% over four years.% ledger: math:fr-doc, math:nl-phd, math:es-predoc
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} No country publishes the pay of cryptographers apart. The nearest
+official figures are those of mathematicians in the United States, a median of \usd{126710} in May 2025, and of
+cyber security professionals in the United Kingdom, a median of \gbp{55180} in full-time jobs in 2025. New
+doctorates in mathematics and statistics in the United States expected a median of \usd{150000} in industry against
+\usd{68000} in academia in 2024.% ledger: math:us-pay, crypto:uk-ashe, math:us-sed
+
+\begin{measure}[What the pay figures measure]
+\textbf{G}, salary guide: a US salary-data firm's pay of cryptologists by years of experience (less than 1 year,
+2--4, 5--8, over 8). \textbf{E}, estimates. No source in the other countries gives the cryptographer's pay. In the
+United Kingdom the table uses the official median of cyber security professionals along the age profile of their
+professional group; elsewhere, the software developer's pay (\cref{ch:software-developer}) times the US firm's
+cryptologist/developer ratio (1.01 at entry, 1.12 at 2--3 and 5 years, 0.96 at 10 years). The figures describe posts
+in government and industry; research posts follow public scales, given below. All figures are gross base
+pay.% ledger: crypto:us-g-0, crypto:us-g-10, crypto:uk-est-ashe, crypto:fr-est-0, crypto:fr-est-10
+\end{measure}
+
+\paragraph{What makes pay grow.} Experience and the move to senior roles. In the US figures, pay rises from
+\usd{82682} at entry to \usd{120622} at 2--4 years and \usd{165146} after 8 years. Research posts follow public scales:
+a French CNRS research fellow starts at \eur{2358} a month gross and reaches \eur{3190} after about eight years.% ledger: crypto:us-g-0, crypto:us-g-2, crypto:us-g-10, math:fr-crcn
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/cryptographer_pay.tex}
+\end{dated}
+
+\paychart{cryptographer}{Gross pay of cryptographers by years of experience, at purchasing-power parity, thousands of
+international dollars a year (midpoint of a published range).}
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Clearance.} Some government posts require a security clearance, and work on classified systems
+cannot be published.% ledger: dforen:uk-quals, crypto:uk-gchq
+\item \textbf{Long problems.} Standards take years: NIST's post-quantum process ran from 2015 to 2024.% ledger: crypto:all-nist
+\item \textbf{Consequences of error.} A flaw in a widely used scheme exposes every system that uses it; the move to
+post-quantum methods is driven by such a risk.% ledger: crypto:all-nist-why
+\item \textbf{Stress and satisfaction.} In France, 62\,\% of the security professionals surveyed by the national
+security agency find their work stressful; 68\,\% of the ISC2 study's respondents are satisfied with their
+job.% ledger: cyber:fr-anssi-stress, cyber:isc2-sat
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and principal cryptographer.} In industry and agencies the path is technical: from cryptographer to
+senior and principal cryptographer, leading the design or review of a product's security, or a team. No source gives
+the years of each step; in the US figures, pay after 8 years is twice entry pay.% ledger: crypto:us-g-0, crypto:us-g-10
+
+\paragraph{Research.} With a doctorate, a research post in a university or an institute: in France a CNRS research
+fellow, in the Netherlands a postdoc and then an assistant professor; the mathematician's profile
+(\cref{ch:mathematician}) gives the steps.% ledger: math:fr-crcn, math:nl-phd
+
+\paragraph{Lateral moves.} To security engineering and architecture (\cref{ch:security-engineer}), to computer
+science research (\cref{ch:computer-scientist}), or to quantitative finance (\cref{ch:quant}), which hires the same
+mathematics.% ledger: seceng:uk-st-know, math:us-ind
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role] (ms) at (0,0) {Master's or\\doctorate};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (c) at (4.2,0) {Cryptographer};
+\node[role] (sr) at (8.4,0) {Senior or principal\\cryptographer};
+\node[role] (lead) at (12.6,0) {Head of a\\cryptography team};
+\node[side] (se) at (2.6,-2.4) {Security engineer\\or architect};
+\node[side] (res) at (6.2,-2.4) {Researcher\\(university)};
+\node[side] (q) at (9.8,-2.4) {Quantitative\\analyst};
+\draw[->, omCard, thick] (ms) -- (c);
+\draw[->, omCard, thick] (c) -- (sr);
+\draw[->, omCard, thick] (sr) -- (lead);
+\draw[omCard!70, dashed] (c.south) -- (4.2,-1.3) -- (9.8,-1.3);
+\draw[omCard!70, dashed] (4.2,-1.3) -- (2.6,-1.3);
+\foreach \n/\x in {se/2.6,res/6.2,q/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up in cryptography; dashed: moves to security
+engineering, research or finance. No source gives the years of each step.}
+\end{omfigure}% ledger: crypto:us-g-10, math:fr-crcn
+
+\section{Related careers}
+Next to the cryptographer in this book are the security engineer (\cref{ch:security-engineer}), who puts cryptography
+into systems, the mathematician (\cref{ch:mathematician}), the computer scientist (\cref{ch:computer-scientist}), the
+penetration tester (\cref{ch:penetration-tester}), who attacks systems in practice, and the digital forensics analyst
+(\cref{ch:digital-forensics-analyst}), who at times must recover encrypted data.% ledger: crypto:uk-gchq, dforen:us-tasks
+
+\label{ch:cryptographer:end}

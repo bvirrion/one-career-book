@@ -1,0 +1,115 @@
+@title Electronics assembler
+@note Codes (not printed): ISCO-08 8212; UK SOC 2020 8141; US SOC 51-2022; PCS-ESE 672A/622E; CNO-11 8202; ROME H2602.
+@note Scope: puts electronic products together in series. Repairing them is the electronics technician; control cabinets the panel builder; chips the semiconductor technician (book of technology).
+@note Pay: FR, NL, ES A metal; PT A electrical goods; BR A Manaus convention, later years E; IN E factory survey; ID E Batam minimum; SA S class B; US E percentiles; UK E ASHE 8141.
+@img 0.76 | A machine has placed the small parts. The rest is done by hand.
+@g The job | Puts circuit boards, wires and housings together to make electronic products. | elasm:us-tasks, elasm:fr-cab
+@g Route in | Learnt on the job in some months; courses are short. | plineop:us-ooh-train, elasm:us-edu, elasm:in-essc, elasm:uk-ncs
+@g Licence | None found. | elasm:us-edu, elasm:uk-ncs
+@g Pay | PAYLINE | auto
+@g Hours | A fixed timetable; shifts are possible. | elasm:us-ctx, elasm:fr-cab-cond
+@g Status | Employee of a maker of electronic goods or of a subcontractor. | elasm:br-cct, elasm:fr-cab-cond
+@sec The job
+T A telephone, a car key, a hearing aid: each was once a tray of parts. The electronics assembler turns the tray into a product. The work includes: | elasm:us-tasks, elasm:fr-cab
+* reading the assembly plan; | elasm:fr-cab, elasm:in-essc
+* placing and soldering parts; | elasm:fr-cab, elasm:us-tasks
+* connecting wires and cables; | elasm:us-tasks, elasm:fr-cab
+* mounting boards in their housing; | elasm:in-essc, elasm:us-tasks
+* testing, and noting the result; | elasm:us-tasks, elasm:in-essc
+* cleaning and packing. | elasm:us-tasks
+
+P What the machines do. | In large series, machines place the tiny parts and solder them. Assemblers feed and watch them, and add what a machine cannot hold: plugs, large parts, cables. | elasm:fr-cab
+P Small and smaller. | Parts shrink from year to year. Many are placed under a magnifying glass or a camera, with tweezers. | elasm:fr-reac
+P Reading by colour. | Parts and wires carry colours. An assembler knows them as others know road signs, and sees at once when the yellow wire sits where the blue one should be. | elasm:fr-cab
+P A good joint. | Solder should flow round the wire. If there is too little of it, the joint breaks; if there is too much, it touches its neighbour. Each joint is looked at. | elasm:fr-cab, elasm:us-tasks
+P Tools of the bench. | Wire strippers, screwdrivers, a soldering iron, a file, a voltmeter. Some workshops add small machines that put a part in its place, or take a bad one off again. | elasm:fr-cab
+P Line or bench? | On a line every person adds one thing, and the product moves on. In small series, for aircraft or medical devices, one person may build a whole unit and check it too. | elasm:fr-reac, elasm:us-tasks
+P Still handwork. | 27\,\% of the American assemblers say that their work is not automated at all, and 52\,\% only slightly. | elasm:us-ctx
+P Where they work. | With makers of telephones, television sets, cars, aircraft and medical devices, and with firms that assemble for others. Manaus in the Brazilian rain forest and the Indonesian island of Batam live partly from this work. | elasm:fr-cab-cond, elasm:br-cct, chipfab:id-btm
+@people
+@sec A working day
+T This is a possible day in a firm that makes control units for heating systems. | elasm:us-tasks
+P The coat and the strap. | At the door the assembler puts on a special coat and a strap on the wrist. A small spark from the hand can harm a chip. | elasm:fr-cab-cond, elasm:in-esd
+P The plan. | Today it is a new version. One plug has moved, and the team leader shows where. | elasm:us-tasks, elasm:fr-cab
+P The first ten. | They are built slowly. The tester accepts nine of them and refuses one. | elasm:us-tasks, elasm:in-essc
+P Looking for the reason. | Under the magnifying glass there is a thin thread of solder between two pins. It is removed, and the tenth passes too. | elasm:in-essc, elasm:fr-cab
+P Rhythm. | Then the hands know the way: board, two plugs, four screws, cover, test. One unit takes three minutes. | elasm:us-ctx, elasm:us-tasks
+P A change of place. | After the break the assembler goes to the soldering bench, where large parts are fitted by hand. The fume is sucked away right beside the iron. | elasm:fr-cab, elasm:uk-solder
+P A question. | A delivery of screws is a little too long. The assembler stops and calls, before a hundred covers have a crack. | elasm:us-tasks
+P The end. | The count, the faults, the reasons. The bench is wiped for the late shift. | elasm:us-tasks, elasm:fr-cab-cond
+@sec Routes in
+T This is one of the electronic trades that can be entered without a diploma. Firms show the work themselves. | elasm:us-edu, elasm:uk-ncs
+@route Production\\worker | Secondary\\school | Training\\on the line | Short course or\\vocational school | Electronics\\assembler | Team leader\\or tester | Electronics\\technician | The door is open, and more training opens the next one. | elasm:uk-ncs, elasm:fr-cab-study, elasm:in-essc
+@rt
+France | \loc{titre professionnel Agent de montage et de câblage en électronique}, or a vocational baccalaureate & 7 months, or 3 y & reading, writing, counting (title) | elasm:fr-afpa, elasm:fr-cab-study, elec:fr-bacpro-years
+Netherlands | training in the firm & \nodata & employer's choice | indpay:nl-mt-c
+Spain | \loc{Título Profesional Básico en Electricidad y Electrónica} & \num{2000} h & \nodata | elasm:es-fpb
+Portugal | training in the firm; steps by years of service & 2 y in the lowest class & employer's choice | indpay:pt-ani-op
+Brazil | training in the firm & \nodata & employer's choice | elasm:br-cct
+India | \loc{Electronic Hardware Assembly Operator}, or ITI trade \loc{Electronics Mechanic} & 450 h, or 2 y & class 12, or class 10 with a certificate or experience | elasm:in-essc, eltech:in-dgt
+Indonesia | vocational school (SMK), industrial electronics & 3 y & selection by school marks or a test | indrt:id-smk-3y, elec:id-smk-sel
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | training in the firm & several months & high-school diploma 46\,\%, less 35\,\% | plineop:us-ooh-train, elasm:us-edu
+United Kingdom | direct application, or apprenticeship (level 2 or 3) & \nodata & some employers ask for school certificates | elasm:uk-ncs
+
+P India: a course for the post. | It lasts at most 450 hours, a third of them in a firm. Trainees check parts, assemble, test, and look for the cause when the result is wrong. | elasm:in-essc
+P Portugal: class by class. | The agreement counts the operator's years. After two years in the third class and four in the second comes the first. | indpay:pt-ani-op
+P Spain: a title for beginners. | The basic course takes two school years. The assembler and the tester of circuit boards are among the jobs it names. | elasm:es-fpb
+P France: seven months. | A state title for adults takes \num{1015} hours. It covers soldering by hand and by machine, and the wiring of boards into a larger unit. From there a further course leads to electronics technician. | elasm:fr-afpa, elasm:fr-reac
+P Britain: try and see. | Firms may give a short practical test at the interview. School certificates count with some of them. | elasm:uk-ncs
+P Brazil: a city of factories. | In Manaus one convention covers the makers of motorcycles, air conditioners, batteries and electrical parts. An assembler can change the product without changing the agreement. | elasm:br-cct
+P The first weeks. | The newcomer sits beside an experienced colleague and does one step of the work, again and again, until it is right without thinking. Then comes the next. | elasm:us-tasks, elasm:us-ctx
+P Moving between countries. | No licence was found in any of the ten countries, and the products are the same. The chance depends on where the factories are. | elasm:us-edu, elasm:uk-ncs, elasm:br-cct
+
+@sec How selective it is, and where to study
+T Employers look at hands and care more than at diplomas. | elasm:us-edu, elasm:uk-ncs
+@st
+France | Afpa and other training centres, \loc{lycées}, the firm & interview, places by centre | elasm:fr-afpa, elasm:fr-cab-study
+Netherlands | the firm & employer's choice | elasm:nl-place
+Spain | vocational schools & \nodata | elasm:es-fpb
+Portugal | the firm & employer's choice | indpay:pt-ani-op
+Brazil | the firm & employer's choice | elasm:br-cct
+India | training centres; industrial training institutes & 24 places in each class of the longer trade | elasm:in-essc, eltech:in-dgt
+Indonesia | vocational schools (SMK), the firm & marks of five half-years, or a test, at the schools | elec:id-smk-sel
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | the firm & employer's own hiring | elasm:us-edu
+United Kingdom | the firm & certificates or a practical test, by employer | elasm:uk-ncs
+
+@sec Pay by experience
+M France, the Netherlands and the Madrid region are metal agreements, with the class assumed by this book, and Portugal is the agreement for electrical goods, where the operator moves up with the years (\textsf{A}). Brazil is the convention of the industry of Manaus, from the floor for electrical components to that for finished goods; its later years are estimates (\textsf{A}, \textsf{E}). India is estimated from the mean wage of all factory workers, and Indonesia from the minimum wage of Batam (\textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). The United States and Britain are pay surveys for assemblers of electrical and electronic goods (\textsf{E}). | elasm:fr-place, indpay:fr-met-1, elasm:nl-place, indpay:nl-mt-c, elasm:es-place, indpay:es-met-g4, indpay:pt-ani-op, elasm:br-cct, indpay:in-asi, chipfab:id-btm, indpay:sa-b, indpay:sa-def
+@pay electronics assemblers
+P The United States: a narrow range. | The median was \usd{45850} in 2025. Half of the group earned between \usd{38380} and \usd{51670}. | elasm:us-oes
+P Manaus: by product. | Who builds motorcycles or solar inverters has a floor of \brl{2600} a month, finished electrical goods \brl{2368.30}, components \brl{1858.41}. The firm gives three meals a day. | elasm:br-cct, elasm:br-meals
+P Britain. | The careers service gives \gbp{22000} to \gbp{28000} for production workers in general. | elasm:uk-ncs
+P Portugal: near the minimum. | The step from the first to the last class is less than \eur{90} a month. | indpay:pt-ani-op
+P What experience changes. | It changes the tasks more than the pay: from one step of the line to every step, then to testing and to teaching others. | elasm:us-tasks, indpay:pt-ani-op
+@sec Working conditions
+* \textbf{Hands.} 84\,\% of the US group use them all the time. | elasm:us-ctx
+* \textbf{Exactness.} As many call it extremely important. | elasm:us-ctx
+* \textbf{A fixed timetable.} All of those asked have one. | elasm:us-ctx
+* \textbf{Little noise.} Only 14\,\% have it every day. | elasm:us-ctx
+* \textbf{Under time.} 45\,\% feel pressure every day, and 40\,\% every week. | elasm:us-ctx
+
+P The pace. | For 71\,\% the speed of the equipment is very or extremely important. On a line the next board does not wait. | elasm:us-ctx
+P The danger. | The fume of some solder can cause asthma and skin disease. A cough or a tight chest has to be reported early, and the face stays out of the fume. | elasm:uk-solder
+P What is hard. | To be as careful with unit three hundred as with unit one. The eyes and the neck get tired before the hands do. | elasm:us-ctx, elasm:us-tasks
+P The body. | The work is light, but the same small movement comes back hundreds of times a day. French safety experts count repeated movements among the causes of disorders of the joints and muscles, which are more than 80\,\% of all recognised occupational diseases there. | elasm:fr-tms, elasm:us-ctx
+P Shifts. | Some factories run day and night. In others only the day counts, and the evening is free. | elasm:fr-cab-cond, elasm:us-ctx
+P The surroundings. | It is a clean industry, but not a perfect one: 41\,\% have dust or fumes around them every day, and 75\,\% wear safety equipment. | elasm:us-ctx
+P Maker or subcontractor? | A maker builds one family of products for years. A subcontractor builds for many customers, so the product may change from week to week, and with it the plan, the parts and the test. | elasm:fr-cab-cond, elasm:br-cct
+P Special rooms. | Some products are built in rooms with filtered air. Then the assembler wears a full suit, and every tool has been cleaned. | elasm:fr-cab-cond
+P What it takes. | Good near sight, calm fingers, sure colours, and the honesty to put a bad piece aside. | elasm:fr-cab, elasm:us-ctx
+P Jobs. | In the United States \num{246300} people assemble electrical and electronic goods. The number should grow by 5 to 6\,\% until 2035, with \num{25900} openings a year. | elasm:us-emp
+@sec Where it leads
+P Team leader. | It is the usual next step, in France and in Britain. | elasm:fr-cab-study, elasm:uk-ncs
+P Testing and quality. | Who finds faults quickly can move to production control. | elasm:fr-cab-study, elasm:uk-ncs
+P A better-paid product. | In Manaus the floor for solar inverters lies 40\,\% above that for electrical components. Moving to another branch can bring more than waiting for the next step. | elasm:br-cct
+P Electronics technician. | With a longer course the assembler learns why a circuit works, and not only how it is put together. | eltech:in-dgt2, elasm:fr-cab-study
+P Wiring of larger things. | Cabinets, machines and automated systems need the same hands, with more knowledge of electricity. | elasm:fr-cab-study
+P Teaching the newcomers. | Explaining the work to others is already part of the job in the United States. | elasm:us-tasks
+@map Production\\worker | Electronics\\assembler | Team\\leader | Production\\supervisor | ~Electronics\\technician | ~Panel\\builder | ~Quality\\inspector | ~Trainer | 1 y | 4 y | 5 y | 3 y | 2 y | 3 y | 3 y | electronics assemblers | elasm:uk-ncs, elasm:fr-cab-study, elasm:us-tasks
+@sec Related careers
+R Electronics technician (\cref{ch:electronics-technician}): finds out why a board does not work.
+R Production line operator (\cref{ch:production-line-operator}): works at the same pace, with other products.
+R Quality inspector (\cref{ch:quality-inspector}): checks the finished units.
+R Semiconductor fabrication technician: makes the chips, and has a chapter in another book of the series.

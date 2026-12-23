@@ -1,0 +1,261 @@
+% ============================================================================
+% Profile: rolling-stock technician (slug rolling-stock-technician), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7233 / 7412; UK SOC 2020 5236; US SOC 49-3043; CNO-11 7401; ROME I1310; KldB 25232.
+% Scope: maintenance and repair of trains, metro cars, trams and wagons in depots and works. Track, signals and train driving are not covered.
+% Pay: the basis of every row is in data/pay/rolling-stock-technician.csv and in the measure box.
+\chapter{Rolling-stock technician}\label{ch:rolling-stock-technician}
+
+\omimg{book2/ai/rolling-stock-technician-main.jpg}{0.76\linewidth}{Regular checks on brakes and couplings are part of the job.}
+
+\begin{ataglance}
+\glance{The job}{Maintains trains, metros and trams, and repairs them.} % ledger: rolst:uk-tasks, rolst:us-tasks
+\glance{Route in}{An apprenticeship or a vocational course of two to four years.} % ledger: rolst:uk-route, rolst:es-title, rolst:in-gmrc
+\glance{Licence}{A certificate for each kind of vehicle in Indonesia; medical checks in Britain and India.} % ledger: rolst:id-cert, rolst:uk-med, rolst:in-gmrc
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1928} (India) to \usd{46800} (the United States, estimate); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{75809} (the United Kingdom, estimate).} % ledger: rolst:in-gmrc, rolst:us-est-0, indpay:id-est-10, rolst:uk-est-10
+\glance{Hours}{36 to 48 a week, in shifts, nights included.} % ledger: rolst:nl-ns, rolst:uk-ncs, rolst:in-work
+\glance{Status}{Employee of a railway, a metro or a train maker.} % ledger: rolst:pt-metro, rolst:es-alst, rolst:br-cbtu
+\end{ataglance}
+
+\section{The job}
+
+Technicians inspect the cars that come into the yard, record their condition and repair what is worn or broken. The work covers: % ledger: rolst:us-tasks
+
+\begin{itemize}[nosep]
+\item brakes and couplings, checked regularly; % ledger: rolst:uk-tasks
+\item wheels, bearings and axles, inspected and measured; % ledger: rolst:us-tasks
+\item bodywork, roofs and undercarriages; % ledger: rolst:uk-tasks, rolst:us-tasks
+\item pumps, valves and compressors; % ledger: rolst:us-tasks
+\item electrical controls for driving and braking; % ledger: rolst:us-tasks
+\item lighting, control panels and communication in the cars. % ledger: rolst:uk-tasks
+\end{itemize}
+
+\paragraph{Heavy units.} Parts of locomotives and cars are taken out with hoists, jacks and torches, and tested before and after the repair. % ledger: rolst:us-tasks
+
+\paragraph{A wheel is measured, too.} The seats of the wheels on the axle are checked with a micrometer. In Philadelphia machinists work on wheels, axles and bearings to five ten-thousandths of an inch. % ledger: rolst:us-tasks, rolst:us-septa
+
+\paragraph{Air for the brakes.} Take apart, test, put together again: that is the rhythm for mechanical, electrical and pneumatic systems alike. % ledger: rolst:uk-tasks
+
+\paragraph{Software.} The Spanish title names loading software and reading diagnoses among the posts it leads to, beside traction, brakes and the systems for comfort. % ledger: rolst:es-title
+
+\paragraph{Paper that counts.} The condition of each car is recorded, and written instructions are followed step by step. % ledger: rolst:us-tasks, rolst:uk-tasks
+
+\paragraph{Not only trains.} In the metros of Gujarat the same maintainers may be sent to lifts, escalators, track or fare gates. % ledger: rolst:in-work
+
+\paragraph{When a car arrives.} What has to be done before it goes out again is written down first: worn bearings, damaged seals, damaged couplers. Roofs and paint are part of the work too. % ledger: rolst:us-tasks
+
+\input{parts/book2/people/rolling-stock-technician} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible night in a metro depot in Lisbon. % ledger: rolst:pt-metro
+
+\paragraph{Eleven in the evening.} The last trains roll in, warm and dusty, and stop with a sigh of air. Six are on the list. % ledger: rolst:us-tasks
+
+\paragraph{The pit.} Lamp on the helmet, down three steps. Brake pads first: one is worn thin on the left, and its neighbour is fine. The number goes on the sheet. % ledger: rolst:uk-tasks
+
+\paragraph{The door.} Passengers have complained about door four. It closes, it opens, it closes. On the twentieth time it stops halfway, and that is good news. % ledger: rolst:uk-tasks
+
+\paragraph{Three o'clock.} Soup from a flask, and a discussion about football that has gone on since September. % ledger: rolst:us-ctx
+
+\paragraph{Lifting.} Two colleagues bring a motor on the hoist. Nobody stands below, and one person gives the signals. % ledger: rolst:us-tasks
+
+\paragraph{The test.} Air in, brake on, brake off, lights, voices from the loudspeaker. A second pair of eyes signs under the first. % ledger: rolst:uk-tasks
+
+\paragraph{Half past five.} The first train leaves with a few people on it, half asleep. Nobody notices the brakes. % ledger: rolst:uk-tasks
+
+\section{Routes in}
+
+Spain has a course only for trains. In the Netherlands and Britain railways train their own people, and in Britain they also take fitters and electricians. % ledger: rolst:nl-bbl, rolst:uk-route, rolst:es-title
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Track worker\\or car mechanic};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Mechanical or\\electrical trade};
+\node[box] (sch) at (4.6,1.1) {Apprenticeship\\in a depot};
+\node[box] (op) at (9.2,0) {Rolling-stock\\technician};
+\node[box] (al) at (13.5,1.1) {Team leader\\or chief};
+\node[box] (sv) at (13.5,-1.1) {Fleet or depot\\manager};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small One way starts at school, the other in a neighbouring job.}
+\end{omfigure}
+% ledger: rolst:uk-route, rolst:pt-metro
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP} or \loc{bac pro} in maintenance, then training by the employer & 2--3 y & lower secondary school; employers prefer two or three years more, after the baccalaureate \\ % ledger: indmaint:fr-route
+Netherlands & paid training as a mechanic of trains (mbo, \loc{bbl}) at the national railway & 4 days of work and 1 of school a week & none found \\ % ledger: rolst:nl-bbl
+Spain & \loc{Técnico en Mantenimiento de Material Rodante Ferroviario} & \num{2000} h & lower secondary certificate \\ % ledger: rolst:es-title, elec:es-cut-and25
+Portugal & \loc{Técnico de Manutenção Industrial} (level 4), then a depot & 3 y & 9 years of school \\ % ledger: indmaint:pt-atec
+Brazil & \loc{Técnico em Manutenção de Máquinas Industriais}, then a public test & \num{1200} h & none found \\ % ledger: indmaint:br-senai
+India & ITI as fitter, electrician or electronics mechanic, then a test & 2 y & class 10; 18 to 25 years \\ % ledger: rolst:in-gmrc
+Indonesia & basic training for maintenance staff, then a certificate & --- & upper secondary school, no colour blindness \\ % ledger: rolst:id-cert
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & training on the job & moderate & high-school diploma \\ % ledger: bls:railroad-occupations
+United Kingdom & apprenticeship (level 3 or 4) & 3--4 y & 5 GCSEs, or A levels for level 4 \\ % ledger: rolst:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Spain: a title of its own.} It covers the mechanics, the compressed air, the electricity and the electronics of trains in \num{2000} hours. % ledger: rolst:es-title
+
+\paragraph{Netherlands: four days in the workshop.} Trainees work in Haarlem, Amsterdam or Leidschendam and go to school on the fifth day. They are paid from the start, and the railway guarantees them a post afterwards. % ledger: rolst:nl-bbl
+
+\paragraph{Britain: through the side door.} Fitters, electricians, vehicle and aircraft mechanics and coach builders can apply directly. Track workers can move over after more training. % ledger: rolst:uk-route
+
+\paragraph{Britain: from the school desk.} The apprenticeship teaches what all rail technicians share, and then the special part for trains. The national network, the transport company of London and makers of trains take apprentices. % ledger: rolst:uk-emp
+
+\paragraph{India: a hundred questions.} 40 are on technical knowledge and 20 on the Gujarati language. A medical examination follows, and candidates who have had LASIK surgery on their eyes are refused. % ledger: rolst:in-test
+
+\paragraph{India: a promise with a price.} Those who are selected sign a surety of \num{125000} rupees, about nine months of training pay. % ledger: rolst:in-test, rolst:in-gmrc
+
+\paragraph{Indonesia: a certificate for each kind.} Vehicles with electric drive, with another drive and without any have separate certificates. Each has two levels, and the second takes four years of work at the first, a course and a test. % ledger: rolst:id-cert
+
+\paragraph{Eyes, ears and drugs.} Technicians in Britain work around live wires and on tracks. Their hearing and vision are examined, and tests for drugs and alcohol are regular. % ledger: rolst:uk-med
+
+\section{How selective it is, and where to study}
+
+The metro of Gujarat has a test, a medical examination and an age limit. A British technician has to pass a medical check. % ledger: rolst:in-gmrc, rolst:in-test, rolst:uk-med
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées}, apprentice centres & none found \\ % ledger: indmaint:fr-route
+Netherlands & workshops of the national railway & a contract as a trainee \\ % ledger: rolst:nl-bbl
+Spain & vocational training centres & lower secondary certificate \\ % ledger: rolst:es-title, elec:es-cut-and25
+Portugal & training centres such as ATEC & 9th year \\ % ledger: indmaint:pt-atec
+Brazil & SENAI schools & 310 free places in Minas Gerais in 2026 for machine maintenance \\ % ledger: indrt:br-senai-mg-mach
+India & industrial training institutes, then a metro company & a test of 100 questions, medical category B-1 \\ % ledger: rolst:in-test, rolst:in-gmrc
+Indonesia & training for railway maintenance staff & a health certificate and a competence test \\ % ledger: rolst:id-cert
+Saudi Arabia & technical colleges & secondary-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & railways and transport companies & high-school diploma \\ % ledger: bls:railroad-occupations, rolst:us-septa
+United Kingdom & railways, metro and engineering firms & medical check \\ % ledger: rolst:uk-route, rolst:uk-med
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands is the agreement of the national railway, Spain that of a train maker's site in Madrid, and Portugal that of the Lisbon metro (\textsf{A}). Brazil is the table of a federal urban-train company, India the notice of a metro company, where two years of training on a stipend come before the scale, and Saudi Arabia a public scale (\textsf{S}). Indonesia is a legal minimum, the United States is the national survey, and France the survey band by age of mechanics in industry and transport (\textsf{E}). Britain takes the careers service's figures up to five years (\textsf{G}) and the higher ones of a survey, which also counts train builders, at ten (\textsf{E}). % ledger: rolst:nl-ns, rolst:es-alst, rolst:pt-metro, rolst:br-cbtu, rolst:in-gmrc, indpay:sa-c, indpay:id-est-0, rolst:us-oes, rolst:uk-ncs, rolst:uk-ashe, rolst:fr-bts, rolst:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/rolling-stock-technician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{rolling-stock-technician}{Gross pay of rolling-stock technicians by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{Portugal: eight steps, forty-two years.} Seven points in the yearly appraisal lead to the next step at the Lisbon metro. Without them a step lasts six years at most. The first is worth \eur{1210.38} a month and the eighth \eur{1687.77}, and allowances come on top. % ledger: rolst:pt-metro, rolst:pt-prog
+
+\paragraph{India: a contract with a scale.} Two years of training at \num{14000} rupees a month are followed by a five-year contract on a scale that starts at \num{20000} and ends at \num{60000}, before the dearness allowance. % ledger: rolst:in-gmrc
+
+\paragraph{United States: from city to city.} In Philadelphia a first-class machinist for rail vehicles starts at \usd{36.23} to \usd{38.41} an hour and has \usd{40.36} to \usd{42.67} after a year. Half of all repairers in the country earned more than \usd{67530} in 2025. % ledger: rolst:us-septa, rolst:us-oes
+
+\paragraph{Britain: two pictures.} The careers service writes \gbp{45000} for experienced technicians. In the earnings survey half of the full-time workers of the group had more than \gbp{64644}, and the group also builds trains. % ledger: rolst:uk-ncs, rolst:uk-ashe
+
+\paragraph{Netherlands: a step a year.} Scale 54 begins at \eur{2725.56} a month for a week of 36 hours and ends at \eur{3432.60}. % ledger: rolst:nl-ns
+
+\paragraph{Spain: a maker's table.} The Madrid agreement gives \eur{28288.40} a year in its lowest group. % ledger: rolst:es-alst
+
+\paragraph{Brazil: small steps.} The federal company's table rises by about 2\,\% from one level to the next. Level 201 is worth \num{3020.04} reais a month, and level 210 is worth \num{3630.72}. % ledger: rolst:br-cbtu
+
+\paragraph{Britain: agency work.} Rail technicians who are employed through an agency for a short time may have a higher hourly rate. % ledger: rolst:uk-emp
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The figures come from US rail car repairers who were asked about their work. % ledger: rolst:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Hands and protection.} 89\,\% use their hands almost all the time, and as many wear protective equipment daily. % ledger: rolst:us-ctx
+\item \textbf{Halls without heating.} 82\,\% work in them daily. % ledger: rolst:us-ctx
+\item \textbf{Dust, oil and fumes.} 72\,\% meet them daily. % ledger: rolst:us-ctx
+\item \textbf{Noise and bad light.} 70\,\% have each of them daily. % ledger: rolst:us-ctx
+\item \textbf{Heights.} 22\,\% work high up every day. % ledger: rolst:us-ctx
+\end{itemize}
+
+\paragraph{The train that starts.} In 2023 a member of staff was struck in a Bristol depot by a train leaving the shed at 16 kilometres an hour, and was seriously hurt. The route past the door was one the worker used regularly. % ledger: rolst:uk-raib
+
+\paragraph{Others depend on it.} 44\,\% carry very high responsibility for the safety of others, and for 37\,\% a mistake would be extremely serious. % ledger: rolst:us-err
+
+\paragraph{On foot.} 64\,\% stand almost all the time. % ledger: rolst:us-ctx
+
+\paragraph{Pace.} 45\,\% work under time pressure every day, and 42\,\% call exactness extremely important. % ledger: rolst:us-ctx, rolst:us-err
+
+\paragraph{Skin and knuckles.} 59\,\% have small burns or cuts daily, and as many are outdoors every day. % ledger: rolst:us-ctx
+
+\paragraph{When trains sleep.} Shifts cover evenings, weekends and bank holidays. A driving licence helps to reach shifts outside the hours of public transport. % ledger: rolst:uk-med, rolst:uk-ncs
+
+\paragraph{Jobs.} The United States had \num{20100} repairers in 2025. % ledger: rolst:us-emp
+
+\section{Where it leads}
+
+\paragraph{Specialist.} Electronics technicians start one step above the other trades at the Lisbon metro. % ledger: rolst:pt-metro
+
+\paragraph{Chief of a workshop team.} Chiefs there start at \eur{1899.16} a month, more than the last step of a skilled worker. % ledger: rolst:pt-metro
+
+\paragraph{Assessor.} In Indonesia people with a diploma and four years in the railways can qualify to test others. % ledger: rolst:id-ass
+
+\paragraph{Train maker.} A Spanish maker's agreement has the same kind of workers in its lower groups, with a table that goes up to \eur{47631.49} a year. % ledger: rolst:es-alst, rolst:uk-route
+
+\paragraph{Fleet work at the desk.} The Spanish title also leads to posts for software, diagnosis and communication networks on board. % ledger: rolst:es-title
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Fitter or\\trainee};
+\node[role] (op) at (4.7,0) {Rolling-stock\\technician};
+\node[role] (st) at (9.4,0) {Electronics\\specialist};
+\node[role] (sv) at (13.6,0) {Chief of a\\workshop};
+\node[lat] (sm) at (0,-1.6) {Aircraft\\mechanic};
+\node[lat] (qc) at (4.7,-1.6) {Industrial\\electrician};
+\node[lat] (sa) at (9.4,-1.6) {Lift\\technician};
+\node[lat] (ow) at (13.6,-1.6) {Assessor of\\technicians};
+\draw[->, omCard, thick] (g) -- node[yrs] {2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {6 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where rolling-stock technicians come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: rolst:pt-metro, rolst:id-cert, rolst:uk-route
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): heavy vehicles, but on tyres.
+\item Industrial electrician (\cref{ch:industrial-electrician}): the same currents, in a factory.
+\item Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): machines that stay where they are.
+\item Aircraft maintenance engineer (\cref{ch:aircraft-maintenance-engineer}): the same care, for vehicles that fly.
+\end{itemize}
+\label{ch:rolling-stock-technician:end}

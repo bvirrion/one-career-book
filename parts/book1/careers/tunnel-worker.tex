@@ -1,0 +1,199 @@
+% ============================================================================
+% Profile: Tunnel worker (slug tunnel-worker), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): UK SOC 2020 8139 (OCC0375 Tunnelling operative); PCS-ESE 621G (assumed); ES CNO-11 81
+% (assumed); US no occupation of its own (construction laborers' pay used).
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/tunnel-worker.md).
+% Scope: tunnelling operatives and miners of civil tunnels and shafts (hand and machine tunnelling, pipejacking,
+% sprayed concrete, shaft sinking, drill and blast), TBM crews. Not mining for minerals.
+% Pay: FR E 621G; ES E EES 81; UK E SOC 8139; US E construction laborers (neighbour); NL/PT/BR/IN/ID/SA
+% groundworker x 0.7693 (UK 8139/9121).
+% ============================================================================
+\chapter{Tunnel worker}\label{ch:tunnel-worker}
+
+\omimg{book1/ai/tunnel-worker-tbm.jpg}{0.7\linewidth}{A tunnel crew behind a tunnel-boring machine guides a curved
+concrete lining segment into place under bright work lights.}
+
+\begin{ataglance}
+\glance{The job}{Excavates, supports and lines tunnels and shafts for railways, roads and water works: by hand, with tunnel-boring machines, by pipejacking, sprayed concrete or drill and blast, in a team underground.} % ledger: tunnw:uk-occ
+\glance{Route in}{A level-2 apprenticeship of 12 to 18 months in England; a 590-hour certificate for tunnel-boring machines in Spain; elsewhere learned on the job.} % ledger: tunnw:uk-std, tunnw:es-cp
+\glance{Licence}{In Spain, preventive training set by the mining safety rules, and a mining authority's certificate to drive vehicles underground.} % ledger: tunnw:es-req
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1133}--\usd{2905} (India, estimate) to \usd{33899}--\usd{39548} (France, estimate); after 10 years from \usd{1721}--\usd{5163} (India, estimate) to \usd{50160} (United States, estimate).} % ledger: tunnw:in-est-0, tunnw:fr-est-bts, tunnw:in-est-10, tunnw:us-est
+\glance{Hours}{No figure found for the trade; the legal week is 35 hours in France.} % ledger: elec:fr-35h
+\glance{Status}{Employees of tunnelling and civil engineering contractors, in crews on large projects.} % ledger: tunnw:uk-occ, tunnw:uk-gc
+\end{ataglance}
+
+\section{The job}
+
+Railways, metro lines, road tunnels, sewers and water mains run through tunnels and shafts dug underground. The
+tunnel worker excavates them, supports the ground and forms the lining. England's occupational map describes the
+tunnelling operative as part of a larger team that uses hand tunnelling, machine tunnelling, pipejacking, sprayed
+concrete lining, shaft sinking and drill and blast, for projects such as rail lines and water works. % ledger: tunnw:uk-occ
+Its duties: handle and convey materials to and from the working face, guide and maintain plant and vehicles, follow
+tunnel entry and emergency escape procedures, and install ventilation, water supply and materials handling. % ledger: tunnw:uk-duties
+
+\paragraph{How many.} No country read counts tunnel workers on their own. The US has no occupation for them, and
+Britain places them in a unit of plant and machine operatives not elsewhere classified, which has \num{11000}
+full-time jobs in all. % ledger: tunnw:us-none, tunnw:uk-occ, tunnw:uk-ashe
+
+\paragraph{Main specialisations.} Hand tunnelling and shaft sinking; the crews of tunnel-boring machines, for soft
+ground and for rock, which Spain trains separately; pipejacking of small tunnels for pipes; sprayed concrete lining;
+and drill and blast in rock. % ledger: tunnw:uk-occ, tunnw:es-cp
+
+\input{parts/book1/people/tunnel-worker} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} Go Construct describes the work: prepare the site before tunnelling, move and organise tools,
+equipment and materials, load and unload deliveries, support the construction underground and record information with
+digital tools. The job asks for comfort working in enclosed spaces. % ledger: tunnw:uk-gc
+
+\paragraph{The week.} No source read gives the hours of tunnel workers. The legal week is 35 hours in France; a Brazilian
+construction agreement sets 44; Saudi law allows up to 48 (36 in Ramadan for Muslim workers). % ledger: elec:fr-35h, elec:br-cct-44h, plumb:sa-hours
+
+\paragraph{Employers.} Tunnelling and civil engineering contractors on large projects such as rail lines and water
+works. % ledger: tunnw:uk-occ
+
+\section{Routes in}
+
+England and Spain have courses of the trade; elsewhere tunnel workers are hired, often from groundworks, and trained in
+the crew. % ledger: tunnw:uk-std, tunnw:es-cp, tunnw:uk-prog
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of compulsory\\schooling};
+\node[box] (co) at (4.4,0.8) {Tunnelling\\apprenticeship or course};
+\node[box] (lab) at (4.4,-0.8) {Groundworks or\\site labouring};
+\node[box] (q) at (8.8,0) {Tunnel worker};
+\node[box] (al) at (13.0,0) {Senior operative\\or supervisor};
+\draw[->, omCard, thick] (sec.east) -- (co.west);
+\draw[->, omCard, thick] (sec.east) -- (lab.west);
+\draw[->, omCard, thick] (co.east) -- (q.west);
+\draw[->, omCard, thick] (lab.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes; in England employers set their own entry requirements.}
+\end{omfigure}
+% ledger: tunnw:uk-std, tunnw:uk-gc, tunnw:uk-prog
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no national qualification of the trade found & 0 & none found \\ % ledger: tunnw:fr-none
+Netherlands & no course of the trade found & 0 & none found \\
+Spain & certificate IEXM0310, machine tunnelling with tunnel-boring machines (level 3, 590 hours) & under 1 & mining safety training; a certificate to drive vehicles underground \\ % ledger: tunnw:es-cp, tunnw:es-req
+Portugal & no course of the trade found & 0 & none found \\
+Brazil & no course of the trade found & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & \nodata \\
+United States & no occupation of its own; trained on the job & 0 & none found \\ % ledger: tunnw:us-none
+United Kingdom & Tunnelling operative apprenticeship (level 2), with the level-2 NVQ diploma in tunnelling operations & 1--1.5 & CSCS card on sites \\ % ledger: tunnw:uk-std, tunnw:uk-gc
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade as such; Spain applies its mining safety rules
+underground, and Britain may ask for a construction card on site. % ledger: tunnw:es-req, tunnw:uk-gc
+
+\section{How selective it is, and where to study}
+
+The employer hires, in every country read. England's apprenticeship and Spain's certificate are the only courses of
+the trade found; Spain's level-3 certificates check key skills on entry. % ledger: tunnw:uk-std, tunnw:es-cp, pipel:es-access
+
+\paragraph{England.} The tunnelling operative apprenticeship (ST0375, level 2) typically takes 12 to 18 months, with a
+funding band of up to \gbp{12000}; the apprentice must hold the level-2 NVQ diploma in tunnelling operations before the
+end-point assessment, and one without level-1 English and maths must reach it. Employers set their own entry
+requirements. Starts are paused until an assessment organisation is recognised. % ledger: tunnw:uk-std
+
+\paragraph{Spain.} The level-3 certificate IEXM0310 (590 hours) trains the crews of tunnel-boring machines: 210 hours
+each for soil and rock machines, 50 hours of risk prevention underground and a 120-hour placement. It belongs to the
+extractive industries family and corresponds to no vocational degree. % ledger: tunnw:es-cp
+
+\paragraph{The school level asked for.} Low. England's apprenticeship has no national entry requirement, and in Spain
+the tunnel-boring certificate is level 3, above the level-2 paving certificate. % ledger: tunnw:uk-std, tunnw:es-cp, pavek:es-cp
+
+\section{Pay by experience}
+
+\begin{measure}
+No country publishes pay for tunnel workers alone, and every figure is an estimate (\textsf{E}). In France and Spain
+they come from the survey groups that hold underground miners: skilled miners and quarry workers (France, 2023) and
+operators of fixed plant and machinery (Spain, 2022), by assumption. In Britain they are the unit of the tunnelling
+operative, plant and machine operatives not elsewhere classified (2025). The US figures are a neighbour's: construction
+laborers and helpers (2025). For the six other countries the figures are also a neighbour's: the groundworker's
+figures times 0.77, the British ratio of that unit's median pay to groundworkers'. % ledger: tunnw:fr-bts, tunnw:es-ees, tunnw:uk-ashe, tunnw:uk-occ, tunnw:us-none, scaf:us-lab-pay, tunnw:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/tunnel-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{tunnel-worker}{Gross pay of tunnel workers by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a published range is shown. The table above gives local
+currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} England's occupational map shows a median of \gbp{27172} for tunnelling operatives;
+Go Construct gives around \gbp{27000} for a newly trained operative and up to \gbp{36500} with experience, with more
+for senior operatives and supervisors. % ledger: tunnw:uk-occ, tunnw:uk-gc
+
+\paragraph{How the estimates were made.} The French, Spanish and British surveys give pay by age: work is taken to
+start at about 20 in France and Spain and 22 in Britain, and each point gets its age's pay. In the US, entry is the 10th
+percentile and five years the median. The groundworker's cells used for six countries are traced in that chapter
+(\cref{ch:groundworker}). % ledger: tunnw:fr-est-bts, tunnw:es-est-ees, tunnw:uk-est-ashe, tunnw:us-est, tunnw:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Underground.} Work in enclosed spaces, under tunnel entry and emergency escape procedures, with
+ventilation and water installed as the tunnel advances. % ledger: tunnw:uk-gc, tunnw:uk-duties
+\item \textbf{Machines and materials.} The crew guides plant, machinery and vehicles, and loads and conveys
+materials to and from the working face. % ledger: tunnw:uk-duties
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for construction as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Spain, 2025 (provisional): 11.32 fatal accidents per \num{100000} construction workers, against 2.81 for all
+sectors; % ledger: roof:es-con-fatal
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{In the crew and beyond.} Go Construct names senior operatives and supervisors; England's occupational map
+links the tunnelling operative to the groundworker and the piling attendant. % ledger: tunnw:uk-gc, tunnw:uk-prog
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Tunnel worker};
+\node[role] (sk) at (3.6,0) {Machine crew or\\senior operative};
+\node[role] (sv) at (7.2,0) {Supervisor};
+\node[lat, text width=3.2cm] (sp) at (11.0,0) {Groundworks\\or piling};
+\draw[->, omCard, thick] (p) -- (sk);
+\draw[->, omCard, thick] (sk) -- (sv);
+\draw[->, omCard, thick, dashed] (p.south) -- ++(0,-0.3) -| (sp.south);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves; no source read gives the usual years before them. Dashed: a lateral move.}
+\end{omfigure}
+% ledger: tunnw:uk-gc, tunnw:uk-prog, tunnw:es-cp
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US;
+French site foremen are in the band from \eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Groundworker (\cref{ch:groundworker}); pipelayer (\cref{ch:pipelayer}); plant operator (\cref{ch:plant-operator});
+piling rig operator (\cref{ch:piling-rig-operator}); railway track worker (\cref{ch:railway-track-worker}). % ledger: tunnw:uk-prog
+
+\label{ch:tunnel-worker:end}

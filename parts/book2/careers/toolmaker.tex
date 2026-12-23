@@ -1,0 +1,252 @@
+% ============================================================================
+% Profile: toolmaker (slug toolmaker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7222; UK SOC 2020 5222; US SOC 51-4111; PCS-ESE 623B; CNO-11 7322.
+% Scope: tools, jigs, fixtures, gauges, punches and dies, moulds; series parts belong to the CNC machinist.
+% Pay: the basis of every row is in data/pay/toolmaker.csv and in the measure box.
+\chapter{Toolmaker}\label{ch:toolmaker}
+
+\omimg{book2/ai/toolmaker-main.jpg}{0.76\linewidth}{A toolmaker polishes the hollow of a mould. Every fault left in the steel
+will show on each part the mould makes.}
+
+\begin{ataglance}
+\glance{The job}{Makes the moulds, dies, jigs and gauges with which factories make everything else.} % ledger: toolm:us-gauge, toolm:us-fws
+\glance{Route in}{A machining or toolmaking course of two to three and a half years, or up from machinist.} % ledger: toolm:in-tdm, toolm:nl-apv, cncmac:uk-app, toolm:uk-route
+\glance{Licence}{None found in the ten countries.} % ledger: toolm:uk-route, toolm:fr-cidj-study
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from between \usd{3702} and \usd{6462} (India, a public company) to \usd{44680} (the United States, estimate); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{64050} (the United States, estimate).} % ledger: indpay:in-psu, toolm:us-est-0, indpay:id-est-10, toolm:us-est-10
+\glance{Hours}{40 to 46 hours a week in Britain, with some shifts; regular hours for 98\,\% in the US.} % ledger: toolm:uk-ncs, toolm:us-noise
+\glance{Status}{Employee; in France more than nine owners in ten began as workers.} % ledger: toolm:fr-cidj-up
+\end{ataglance}
+
+\section{The job}
+
+A plastic bottle top needs a mould. A car door needs a die, which presses it out of a flat sheet. Somebody has to make that mould and that die, out of steel. % ledger: toolm:us-gauge, toolm:fr-cidj, toolm:us-fws
+
+\needspace{4\baselineskip}
+\noindent The toolmaker makes: % ledger: toolm:us-gauge, toolm:fr-cidj, toolm:us-fws
+\begin{itemize}[nosep]
+\item moulds, which give plastic, rubber or molten metal its shape;
+\item punches and dies, which cut and bend sheet metal in a press;
+\item jigs and fixtures, which hold a part still or guide a drill;
+\item gauges, which tell whether a size is right.
+\end{itemize}
+
+\paragraph{Machine, then hand.} The blocks are cut on milling machines, lathes and grinders. Then come the file, the scraper and the polishing stone, until the pieces fit each other very
+exactly. % ledger: toolm:fr-cidj, toolm:us-tasks
+
+\paragraph{Sparks as a tool.} Not every shape is cut with a blade. Indian trainees learn to shape steel with electric sparks, or with a charged wire, to two hundredths of a
+millimetre. % ledger: toolm:in-tdm-content
+
+\paragraph{The test.} A tool is finished when it works. The toolmaker mounts it on the press or the moulding machine, runs a few parts, measures them and touches up the
+steel. % ledger: toolm:fr-cidj, toolm:us-13
+
+\paragraph{Repair.} Moulds and dies wear and break. The toolmaker takes them apart, repairs them and puts them back to work, sometimes at the
+customer's factory. % ledger: toolm:fr-cqp, toolm:fr-cidj-visit
+
+\input{parts/book2/people/toolmaker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The idea.} The order may be a full set of drawings, a sketch, or only a sample of the part to be made. The toolmaker has to see the hollow that will give this
+shape. % ledger: toolm:us-fws, toolm:fr-cidj-skill
+
+\paragraph{The steel.} The metal is chosen for its hardness and for the heat it must stand. Hardening changes its size a little, and the plan allows for that. % ledger: toolm:us-tasks, toolm:us-mat
+
+\paragraph{Cutting.} The dimensions are worked out, the program goes into the machine and the block takes its rough form. % ledger: toolm:us-13, toolm:uk-task
+
+\paragraph{Hardening.} The parts leave for the furnace, and perhaps for a coating. The toolmaker arranges it and works on another tool in the meantime. % ledger: toolm:us-13
+
+\paragraph{Fitting.} Back on the bench, the halves are brought together. Where two faces do not meet exactly, there is more filing, scraping or polishing. % ledger: toolm:fr-cidj, toolm:us-fws
+
+\paragraph{The trial.} The tool goes on the machine. The first parts are measured. If they are not right, the tool is opened and
+corrected. % ledger: toolm:fr-cidj, toolm:us-13
+
+\paragraph{A repair in between.} A damaged die comes back from the press. It is taken apart, mended and tried again. Another tool may be repaired at the customer's own
+factory. % ledger: toolm:fr-cqp, toolm:fr-cidj-visit
+
+\section{Routes in}
+
+Two ways lead here. One is a course that names toolmaking, as in India and France. The other is a machining course followed by years next to an experienced
+toolmaker. % ledger: toolm:in-tdm, toolm:fr-cidj-study, toolm:uk-route, toolm:us-fws
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {CNC machinist};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Simple tools\\under guidance};
+\node[box] (sch) at (4.6,1.1) {Toolmaking or\\machining course\\(2--3.5 years)};
+\node[box] (op) at (9.2,0) {Toolmaker};
+\node[box] (al) at (13.5,1.1) {Mould or die\\designer};
+\node[box] (sv) at (13.5,-1.1) {Toolroom\\team leader};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sch.south) -- (tr.north);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small School is the start only: the full trade is learnt on simple tools first.}
+\end{omfigure}
+% ledger: toolm:us-fws, toolm:fr-cidj-up, toolm:in-tdm, toolm:es-cert-jobs
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP outillages}, or \loc{bac pro Technicien en réalisation de produits mécaniques}, tooling option & 3 y (\loc{bac pro}) & end of lower secondary \\ % ledger: toolm:fr-cidj-study, cncmac:fr-bac, shoe:fr-dip
+Netherlands & \loc{Allround precisieverspaner} (mbo level 3), then a toolroom & 3 y & none found \\ % ledger: toolm:nl-apv
+Spain & \loc{Técnico en Mecanizado}; certificates for moulds and for dies & \num{2000} h; 630 h & lower secondary certificate \\ % ledger: cncmac:es-tm, toolm:es-cert, elec:es-title
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & short courses: mechanical fitter, milling, grinding & 160--200 h & none found \\ % ledger: indrt:br-fic-ajust, indrt:br-fic-fresa, indrt:br-fic-retif
+India & ITI trade \loc{Tool and Die Maker (Dies and Moulds)} & 2 y & class 10 with science and mathematics \\ % ledger: toolm:in-tdm
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & long training on the job & --- & high-school diploma \\ % ledger: bls:machinists-and-tool-and-die-makers-tool
+United Kingdom & \loc{Machining technician} apprenticeship (level 3), or college & 42 months & five GCSEs for level 3 \\ % ledger: cncmac:uk-app, toolm:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a trade of its own.} The first year goes to the file, the drill, the lathe, the milling machine and the grinder. In the second, trainees build moulds and learn to repair the machines
+themselves. % ledger: toolm:in-tdm-content
+
+\paragraph{France: a certificate for experienced hands.} The \loc{CQP outilleur de forme} covers the finishing, the trials and the repair of moulds and dies. It is open after a placement test to people with a
+lower certificate or with work experience. % ledger: toolm:fr-cqp
+
+\paragraph{The United States: two grades, two kinds of trust.} The grade 11 toolmaker makes drills, simple dies, jigs and gauges from detailed drawings, and asks more experienced colleagues for advice. The grade 13 toolmaker
+starts from a sketch or a model, plans everything alone and makes complex dies and moulds. % ledger: toolm:us-fws, toolm:us-13
+
+\paragraph{Moving between countries.} No licence for the trade was found in the ten countries. British colleges and firms ask for schooling or experience, and no more. % ledger: toolm:uk-route
+
+\section{How selective it is, and where to study}
+
+The trade is small. Britain had about \num{7000} full-time jobs for toolmakers in 2025, against \num{45000} for machine setters. % ledger: toolm:uk-ashe, cncmac:uk-ashe
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées} and apprentice centres & points from the marks of the last year of lower secondary \\ % ledger: toolm:fr-cidj-study, elec:fr-affelnet
+Netherlands & mbo colleges and training firms & right to a place for those registered by 1 April \\ % ledger: toolm:nl-apv, elec:nl-toelating
+Spain & vocational schools & marks for machining: 5.00 (all admitted) to 6.58 in 22 results of Andalusia, 2025 \\ % ledger: machop:es-cut
+Portugal & vocational schools and training centres & none found \\ % ledger: elec:pt-cp
+Brazil & SENAI schools, for example & Minas Gerais: two tests of 10 questions each, and a rank order \\ % ledger: indrt:br-senai-mg-test
+India & industrial training institutes (ITI) & 24 trainees a class; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: toolm:in-tdm, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & institutes of the training corporation (TVTC) & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & the toolroom & employer's own hiring \\ % ledger: bls:machinists-and-tool-and-die-makers-tool
+United Kingdom & colleges and firms & employer's own hiring for the apprenticeship \\ % ledger: toolm:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Spain: two certificates for specialists.} One is for moulds, the other for the dies that cut and shape sheet metal. Each takes 630 hours, at a level above the machining
+diploma. % ledger: toolm:es-cert, toolm:es-cert-jobs
+
+\paragraph{Netherlands: up to the laboratory.} The Dutch machining diploma names the toolroom among its workplaces. A holder can go on to become an instrument maker for
+research. % ledger: toolm:nl-apv
+
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}); Portugal names the maker of tools and moulds, and for the others this book assumes a group one
+step above the machinist. Three countries have public scales (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment with a toolroom; private firms may pay less. India shows two public
+engineering companies, which hire machinists and fitters and name no toolmaker. Saudi Arabia is a public scale for Saudi nationals. The US figures are percentiles of all tool and
+die makers, read as years (\textsf{E}). In Britain no open post with a scale was found: the figures are those of the careers service and two points of the pay distribution of the trade
+(\textsf{E}). Indonesia is an estimate from the minimum wage of Jakarta (\textsf{E}). France is the median pay band by age, in 2023, of the group of skilled mechanics to which its statistics assign the toolmaker (\textsf{E}). The rows of Portugal, Brazil, India, Indonesia and Saudi Arabia are, but for one group in Portugal, those of the machinist in \cref{ch:cnc-machinist}. % ledger: indpay:fr-met-5, indpay:fr-met-9, toolm:fr-place, indpay:nl-mt-f, toolm:nl-place, indpay:es-met-g4, toolm:es-place, indpay:pt-aim, indpay:pt-aim-posts, toolm:pt-place, indpay:br-nuc, toolm:br-place, indpay:in-psu, toolm:in-place, indpay:sa-b, indpay:sa-def, toolm:us-oes, toolm:uk-ncs, toolm:uk-ashe, indpay:id-est-0, toolm:fr-bts, toolm:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/toolmaker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{toolmaker}{Gross pay of toolmakers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: paid above the machinist.} The median toolmaker earned \usd{64050} in 2025, the median machinist \usd{58750}. The best-paid tenth of toolmakers earned more than
+\usd{92680}. In the federal workshops around Norfolk, in Virginia, the full level ends at \usd{44.03} an hour, about \usd{91600} a year. % ledger: indpay:us-fws-nor, toolm:us-fws, bls:machinists-and-tool-and-die-makers-tool, bls:machinists-and-tool-and-die-makers-mach
+
+\paragraph{Portugal: the same grades as the machinist.} The agreement of the metal industry puts the maker of tools, moulds and dies in grades 7 to 9, with the operator of machine tools and the
+fitter. % ledger: indpay:pt-aim-posts
+
+\paragraph{Brazil and India: large public employers.} At Nuclep toolroom work begins in the category open after two years. After six years the pay is almost four times that of a beginner without
+experience. The Indian scale adds 3\,\% a year. % ledger: toolm:br-place, indpay:br-nuc, indpay:br-nuc-exp, indpay:in-psu
+
+\paragraph{France: three figures for a start.} The careers service CIDJ gives \eur{2000} a month for a beginner. The metal agreement's minimum rate for class 5, where this book would place the first job, is \eur{24510} a year. The survey in the table counts what was paid in jobs held all year, and shows more than either. % ledger: toolm:fr-cidj-pay, indpay:fr-met-5, toolm:fr-place, toolm:fr-bts
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Exactness.} Extremely important for 80\,\% of US toolmakers, the highest answer on the scale. % ledger: toolm:us-ctx
+\item \textbf{The cost of an error.} Very serious or worse, say 70\,\%. % ledger: toolm:us-ctx
+\item \textbf{Machines close by.} 69\,\% work near dangerous equipment every day, and all wear protective equipment. % ledger: toolm:us-ctx
+\item \textbf{Standing and bending.} 87\,\% stand for more than half of the day; loads go up to 18 kilograms. % ledger: toolm:us-ctx, toolm:us-risk
+\end{itemize}
+
+\paragraph{Skin, eyes and hands.} Chips, grit and hot metal fly towards skin and eyes. Coolants and oils can irritate the skin. Grinding wheels and cutters are a danger to the
+fingers. % ledger: toolm:us-risk
+
+\paragraph{Hours.} Britain gives 40 to 46 hours a week, between eight in the morning and six in the evening, with shifts in some firms. Nearly all US toolmakers have a regular
+schedule. % ledger: toolm:uk-ncs, toolm:us-noise
+
+\paragraph{What is hard.} A fault may show only at the trial, when the steel has been cut and hardened. 40\,\% are under time pressure every
+day. % ledger: toolm:us-ctx, toolm:us-noise
+
+\paragraph{Accidents.} No figure for toolrooms alone was found. The rate of the machine shops, where many of them stand, is in \cref{ch:cnc-machinist}. % ledger: indrt:us-inj-machshop
+
+\paragraph{Customers.} Orders come from makers of cars, household appliances and building products. Moulds and dies also have to be looked after: the French certificate covers planned upkeep as well as repairs after a fault. % ledger: toolm:fr-cidj-skill, toolm:fr-cqp
+
+\section{Where it leads}
+
+\paragraph{Design.} The Spanish mould certificate prepares for the drawing of moulds on a computer as well as for their assembly. % ledger: toolm:es-cert-jobs
+
+\paragraph{Leading or changing side.} The British careers service names the shift supervisor, the engineering technician, the maintenance engineer and quality control. % ledger: toolm:uk-next
+
+\paragraph{One's own toolroom.} In France the owners come from the shop floor: more than nine in ten are former workers. % ledger: toolm:fr-cidj-up
+
+\needspace{20\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {CNC machinist};
+\node[role] (op) at (4.7,0) {Toolmaker};
+\node[role] (st) at (9.4,0) {Mould or die\\designer};
+\node[role] (sv) at (13.6,0) {Head of a\\design office};
+\node[lat] (sm) at (0,-1.6) {Quality or\\metrology technician};
+\node[role] (qc) at (4.7,-1.6) {Toolroom\\team leader};
+\node[lat] (sa) at (9.4,-1.6) {Instrument maker\\for research};
+\node[role] (ow) at (13.6,-1.6) {Own toolmaking\\firm};
+\draw[->, omCard, thick] (g) -- node[yrs] {4--6 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5--10 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1--2 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (qc.south) -- ++(0,-0.45) -| node[yrs, pos=0.25] {5--10 y} (ow.south);
+\end{tikzpicture}
+\par\smallskip{\small Where toolmakers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: toolm:es-cert-jobs, toolm:uk-next, toolm:nl-apv, toolm:fr-cidj-up
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item CNC machinist (\cref{ch:cnc-machinist}): the same machines, for parts in series.
+\item Plastics moulding technician (\cref{ch:plastics-moulding-technician}): sets up the machine that uses the mould.
+\item Additive manufacturing technician (\cref{ch:additive-manufacturing-technician}): makes shapes without a mould.
+\item Metrology technician (\cref{ch:metrology-technician}): checks the gauges with which the mould is measured.
+\end{itemize}
+\label{ch:toolmaker:end}

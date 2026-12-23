@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,29940,38922,year,,2026,A,base,embed:fr-smh,"Industry collective agreement (metalworking): minimum pay of class 12, the usual class of a new engineer (an assumption: the agreement does not name the job), 35-hour base to the forfait-jours rate; actual pay is above the minimum.",
+fr,2-3,31437,40868,year,,2026,A,base,embed:fr-smh,,
+fr,5,33952,44138,year,,2026,A,base,embed:fr-smh,,
+fr,10,37000,48100,year,,2026,A,base,embed:fr-smh,,
+nl,0,3380,4272,month,12,2026,R,base,embed:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of the occupation, all ages (38-hour week, without holiday allowance).",
+nl,2-3,3650,4690,month,12,2026,E,base,embed:nl-est-2-3,,geometric mean of the entry and 5-year figures
+nl,5,3942,5145,month,12,2026,R,base,embed:nl-wi,,
+nl,10,5697,5697,month,12,2025,O,base,embed:nl-cbs,,
+es,0,28000,38000,year,,2026,G,base,embed:es-g-1,"C and C++ developers, recruiter's guide: 1--3 (entry and 2--3 years), 4--7, 8+ years.",
+es,2-3,28000,38000,year,,2026,G,base,embed:es-g-1,,
+es,5,38000,60000,year,,2026,G,base,embed:es-g-4,,
+es,10,60000,75000,year,,2026,G,base,embed:es-g-8,,
+pt,0,31200,31200,year,,2025,E,base,embed:pt-est-0,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+pt,2-3,31200,31200,year,,2025,E,base,embed:pt-est-2-3,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+pt,5,39200,39200,year,,2025,E,base,embed:pt-est-5,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+pt,10,59000,59000,year,,2025,E,base,embed:pt-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+br,0,9530,9530,month,13,2026,E,base,embed:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
+br,2-3,11300,11300,month,13,2026,E,base,embed:br-est-2-3,,official average x US growth of the career from 5 years to this point
+br,5,14267.24,14267.24,month,13,2026,O,base,embed:br-caged,,
+br,10,16900,16900,month,13,2026,E,base,embed:br-est-10,,official average x US growth of the career from 5 years to this point
+in,0,386000,849000,year,,2025,E,base,embed:in-est-0,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio (an estimate built on an estimate)
+in,2-3,508000,1120000,year,,2025,E,base,embed:in-est-2-3,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+in,5,980000,1960000,year,,2025,E,base,embed:in-est-5,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+in,10,2700000,3630000,year,,2025,E,base,embed:in-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+id,0,5080000,8120000,month,12,2026,E,base,embed:id-est-0,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+id,2-3,5080000,8120000,month,12,2026,E,base,embed:id-est-2-3,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+id,5,9800000,17600000,month,12,2026,E,base,embed:id-est-5,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+id,10,18700000,36300000,month,12,2026,E,base,embed:id-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+sa,0,12200,18300,month,12,2025,E,base,embed:sa-est-0,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+sa,2-3,12200,18300,month,12,2025,E,base,embed:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+sa,5,17600,27400,month,12,2025,E,base,embed:sa-est-5,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
+sa,10,24800,38600,month,12,2025,E,base,embed:sa-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio (an estimate built on an estimate)
+us,0,80013,80013,year,,2026,G,base,embed:us-g-0,"Embedded software engineers, averages by level of a salary-data firm: 0--2, 2--4, 4--7, 7+ years.",
+us,2-3,94762,94762,year,,2026,G,base,embed:us-g-2,,
+us,5,119752,119752,year,,2026,G,base,embed:us-g-5,,
+us,10,141506,141506,year,,2026,G,base,embed:us-g-10,,
+uk,0,34000,41900,year,,2025,E,base,embed:uk-est,"Official median of the occupation (SOC 2134, Programmers and software development professionals, all ages, 56,770 a year) moved to each point by the age profile of its group (graduates enter at about 22).","ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 p25 to median, route entry at 22"
+uk,2-3,41900,41900,year,,2025,E,base,embed:uk-est,,"ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 median, route entry at 22"
+uk,5,41900,56400,year,,2025,E,base,embed:uk-est,,"ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 to 30-39 medians, route entry at 22"
+uk,10,56400,56400,year,,2025,E,base,embed:uk-est,,"ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 30-39 median, route entry at 22"

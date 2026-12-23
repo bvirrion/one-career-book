@@ -1,0 +1,239 @@
+% Profile: data scientist (Book 7, 2026-12-11). Facts: sources/ledger/data-scientist.md (prefix dsci); the Portuguese
+% and Indian pay rows are shared with the data engineer (deng); route rows from software-developer.md (dev) and
+% quant.md (quant).
+% Codes (not printed): O*NET-SOC 15-2051 Data Scientists; SOC 2018 15-2051; ISCO-08 2120 Mathematicians, actuaries
+% and statisticians or 2511 Systems analysts; ROME M1403 or M1805.
+\chapter{Data scientist}\label{ch:data-scientist}
+\omimg{book7/ai/data-scientist-model.jpg}{0.72\linewidth}{A data scientist fitting a model to data: the work joins
+statistics and programming.}
+
+\begin{ataglance}
+\glance{The job}{Collects and analyses data, builds and tests statistical and machine-learning models on it, and
+presents what they show to the people who decide.}% ledger: dsci:us-tasks, dsci:uk-tasks
+\glance{Route in}{A degree in mathematics, statistics, computer science or engineering; some employers require or
+prefer a master's or a doctorate. In England also a level 6 degree apprenticeship.}% ledger: dsci:us-edu, dsci:uk-routes
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{4763}--\usd{7647} (Indonesia, estimate) to \usd{73810} (United States) a year; after 10 years from \usd{16167}--\usd{31388} (Indonesia, estimate) to \usd{131670}--\usd{184338} (United Kingdom). Cells marked E are estimates.}% ledger: dsci:id-est-0, dsci:us-g-0, dsci:id-est-10, dsci:uk-g-10
+\glance{Hours}{Full time; 37 to 39 a week in the UK, often with flexible hours.}% ledger: dsci:uk-hours, dsci:us-ind
+\glance{Status}{Employees in media and publishing, insurance, IT firms, banking, health and government; some freelance
+consultants.}% ledger: dsci:us-ind, dsci:uk-routes, dsci:uk-prog
+\end{ataglance}
+
+\section{The job}
+A data scientist turns data into answers by building models. The US Bureau of Labor Statistics lists the steps: decide
+which data are available and useful for a question, collect and sort them, analyse them, build, test and update
+algorithms and models, present the findings in charts, and make recommendations to the people who decide. The UK
+national careers service adds the other half: setting up automated data systems, keeping to data-security and quality
+standards, and explaining to different audiences what data science can do for them.% ledger: dsci:us-tasks, dsci:uk-tasks
+
+The job sits between the data analyst (\cref{ch:data-analyst}), who describes what the data show, and the
+machine-learning engineer (\cref{ch:machine-learning-engineer}), who puts models into products. It has its own US
+occupation code: about 275,600 jobs in 2025, with a median pay of \usd{120230}. The largest employers there are
+publishing, broadcasting and content providers (12\,\%), insurance carriers, computer systems design and the head
+offices of companies (10\,\% each), and credit firms (6\,\%).% ledger: dsci:us-jobs, dsci:us-pay, dsci:us-ind
+
+\paragraph{How many.} The US household survey has no row for data scientists; its neighbours are statisticians,
+32.8\,\% of them women with a median age of 40.6, and computer and information research scientists. In a worldwide
+developer survey, 1.2\,\% of the 43,560 respondents named data scientist as their job (self-reported). Brazil gave the
+job its own code in the national classification of occupations, in the family of statistics professionals, with
+higher education required and three to four years of experience for full practice; its official hiring records
+counted 2,296 hires in twelve months. India's IT skills council notes that its national classification has no code
+for it. The Netherlands counted almost 560,000 people in an ICT occupation in 2025; in the European Union, ICT
+specialists numbered 10.45 million, 19.5\,\% of them women and 68.8\,\% with a tertiary degree. In Saudi Arabia,
+women make up 35\,\% of the technology workforce, against 7\,\% in 2018.% ledger: dsci:us-cps-adj, dsci:us-so-share, dsci:br-cbo, dsci:br-caged, dsci:in-qp, dsci:nl-count, dsci:eu-ict, dsci:sa-tech-women
+
+\input{parts/book7/people/data-scientist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+A question arrives from a manager or another team, about which customers are likely to leave, a price, or the stock
+needed next month. The data scientist finds the data that bear on it, writes code to clean and join them, tries several
+models, tests them on data they have not seen, and prepares charts and a short account of what the best model shows and
+how sure it is. The work is in an office or remote, in a data-oriented programming language and with statistical,
+database and presentation software.% ledger: dsci:us-tasks, dsci:us-edu, dsci:uk-hours
+
+\paragraph{The week.} The UK national careers service gives 37 to 39 hours a week, flexible between 8\,a.m.\ and 6\,p.m.; in the
+United States most data scientists work full time. The legal frame is the general one: 35 hours as the standard week in
+French IT service firms (Syntec), at most 1,800 hours a year in Spain's IT agreement, an average of 48 hours over 17
+weeks in the United Kingdom unless the worker opts out, 44 hours in Brazil (being cut to 40), 40 in Indonesia and 48 in
+Saudi Arabia.% ledger: dsci:uk-hours, dsci:us-ind, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Hours and status by country.} In the US database, 63\,\% of data scientists report a 40-hour week and
+38\,\% more than 40, and 84\,\% a regular schedule. A UK graduate careers service gives core hours of 8\,a.m.\ to
+6\,p.m., Monday to Friday, with weekend or late work on short projects. Brazil's hiring records give an average
+contract of 42 hours a week. In France, among the people in digital occupations, 79\,\% are private-sector employees,
+10\,\% public employees and 11\,\% self-employed or heads of a firm, and 74\,\% had teleworked in the previous four
+weeks (2023); in the Netherlands, 15\,\% of ICT workers are self-employed. In the US, 63.0\,\% of people at work in
+computer and mathematical occupations teleworked in November 2026, 36.0\,\% for all their hours.% ledger: dsci:us-wc-hours, dsci:us-wc-schedule, dsci:uk-prosp-hours, dsci:br-caged, dsci:fr-num-status, dsci:fr-num-tele, dsci:nl-selfemp, dsci:us-telework
+
+\section{Routes in}
+No country licenses the job. In the United States a bachelor's degree is the usual entry, in mathematics, statistics,
+computer science, business or engineering, and some employers require or prefer a master's or a doctorate. The UK
+national careers service names mathematics, statistics, data science, computer science and operational research, with
+physics, engineering and psychology as degrees that also carry much statistics; a graduate of another subject can take a
+postgraduate conversion master's. England also has a level 6 data scientist degree apprenticeship, and level 7
+apprenticeships for AI data specialists. The degrees are in mathematics and statistics, computer science and physics; their schools are named in the next section.% ledger: dsci:us-edu, dsci:uk-routes
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & \loc{master} or engineering degree in data science or statistics & 7 & 5 & none \\% ledger: quant:fr-master, quant:fr-ing
+Netherlands & WO bachelor and master in data science, mathematics or computing & 6; 7 & 3+1 & none \\% ledger: quant:nl-bachelor, quant:nl-master
+Spain & \loc{grado} in data science or mathematics & 6 & 4 & none \\% ledger: dev:es-grado, stcomp:es-nc-data
+Portugal & \loc{licenciatura} in computing or mathematics & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech in computer science & 6 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in statistics or informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing or statistics & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's; master's or doctorate preferred by some & 6; 7--8 & 4 & none \\% ledger: dsci:us-edu, dev:us-bach-years
+United Kingdom & degree; conversion master's; level 6 apprenticeship & 6; 7 & 3; 1 & none \\% ledger: dsci:uk-routes, dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (q) at (4.2,0.9) {Degree in maths,\\statistics or computing};
+\node[box] (o) at (4.2,-0.9) {Degree in another\\subject};
+\node[box] (m) at (8.4,0) {Master's or doctorate\\(or conversion master's)};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (12.6,0) {Data scientist};
+\draw[->] (sec.east) -- (q.west); \draw[->] (sec.east) -- (o.west);
+\draw[->] (q.east) -- (m.west); \draw[->] (o.east) -- (m.west);
+\draw[->] (m) -- (job);
+\draw[->] (q.north) -- (4.2,2.0) -| (job.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a quantitative degree, straight to the job or through a master's or doctorate; a
+graduate of another subject through a conversion master's.}
+\end{omfigure}% ledger: dsci:us-edu, dsci:uk-routes
+\input{parts/book7/schools/maths}
+
+\paragraph{Moving between countries.} With no licence, the employer judges the degree and the work done.% ledger: dev:all-licence
+
+\section{How selective it is, and where to study}
+The tables give, country by country, the schools and programmes of the usual routes, with their admission figures.
+
+\input{parts/book7/schools/computing}
+
+What is particular to this job is the level of study it
+draws on: some US employers require or prefer a master's or a doctorate, and the UK careers service describes conversion
+master's for graduates of other subjects. In the US database, 48\,\% of respondents ask new data scientists for a
+bachelor's degree and 44\,\% for a master's. In France, the public employment service reports that nearly 40\,\% of professionals in
+artificial intelligence are self-taught or come from short intensive courses.% ledger: dsci:us-edu, dsci:uk-routes, dsci:us-onet-edu, dsci:us-edu-ooh, dsci:fr-ft-selftaught
+
+\paragraph{Apprenticeships and graduate schemes.} England's data scientist degree apprenticeship (level 6) lasts
+typically 36 months, with public funding up to \gbp{19000}; providers usually ask for three A levels with one in a
+science subject, or a level 3 apprenticeship. The UK careers service also lists the level 5 data engineer, and level 7
+apprenticeships for digital and technology specialists and AI data specialists, and names two professional bodies,
+the Institute of Analytics and the Royal Statistical Society. A graduate careers service gives about two years for
+graduate training schemes and two years of experience before accreditation as a data science professional. The civil
+service's Fast Stream recruited in 2025 through its statistics scheme (45 places, 1,057 first-preference
+applications, 47 recommended, 4.4\,\%) and its operational research scheme (38, 708, 46, 6.5\,\%).% ledger: dsci:uk-st0585, dsci:uk-ncs-appr, dsci:uk-prosp-prog, dsci:uk-faststream-gss
+
+\paragraph{National standards.} India's IT skills council approved in October 2025 a data scientist qualification at
+level 6 of the national framework: 630 hours, 120 of them on the job, open after a four-year degree, or a three-year
+degree and 18 months of experience. Indonesia's labour ministry set a national competency standard for data science in
+2020, on which the certification schemes for data scientists and senior data scientists are
+built.% ledger: dsci:in-qp, dsci:id-skkni
+
+\FloatBarrier
+\needspace{8\baselineskip}% keeps the heading with the pay-measure box
+\section{Pay by experience}
+\begin{measure}[What the pay figures measure]
+Only the United States publishes official pay for the occupation, for all levels together (median \usd{120230}).
+\textbf{G}, by experience: a salary-data firm (US), the national careers service at entry and a recruiter's London bands
+after (UK), recruiters' guides for Spain and the Paris region (France, data engineers and data scientists together),
+contract data scientists and engineers (India), a recruitment platform (Indonesia, 2--5 years) and a staffing firm
+(Saudi Arabia, mid-level). \textbf{R}, a survey of tech workers in Portugal (data science and engineering together) and
+a careers guide's ranges in the Netherlands (0--2, 3--5 and over 5 years). \textbf{O}, Brazil: the average pay of data
+scientists in the official hiring records, placed at 5 years. \textbf{E}, estimates: in Brazil the official average moved to the other points by the US growth of the career; elsewhere the
+developer's pay in the same country and at the same point (\cref{ch:software-developer}) times the ratio of
+data-scientist to Java-developer pay in the Spanish guide (1.31 up to 3 years, 1.20 at 4--7, 1.23 after 8); in France
+at 10 years, where the guide gives only a floor of \eur{75000}, the same French guide's ratio to
+developers.% ledger: dsci:us-pay, dsci:nl-nbg, dsci:br-caged, dsci:es-g-1, dsci:es-g-4, dsci:es-g-8, dev:es-g-2, dev:es-g-5, dev:es-g-10, dsci:fr-g-10, dsci:fr-est-10, deng:pt-r-0, deng:in-g-2, dsci:id-g-5, dsci:sa-g-5
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/data-scientist_pay.tex}
+\end{dated}
+
+
+\paychart{data-scientist}{Gross pay of data scientists by years of experience, at purchasing-power parity, thousands of
+international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} Experience and the level of the post: in the United States the average rises from
+\usd{73810} at level I to \usd{131663} at level IV (7 years or more) and \usd{176594} at level V. In the United Kingdom
+the national careers service gives \gbp{32000} for a starter and \gbp{83000} for an experienced data scientist
+(\usd{42100} and \usd{109300}); London recruiters' bands are higher, \gbp{100000}--\gbp{140000} after 5
+years. A graduate careers service gives \gbp{25000}--\gbp{30000} for a junior, \gbp{40000}--\gbp{60000} after a few
+years and over \gbp{60000} for lead and chief posts, \gbp{100000} or more in some cases; contractors earn
+\gbp{450}--\gbp{500} a day. In France the public employment service gives \eur{43000}--\eur{55000} a year, up to
+\eur{80000} for experts.% ledger: dsci:us-g-0, dsci:us-g-10, dsci:uk-pay, dsci:uk-pay-usd, dsci:uk-g-10, dsci:uk-prosp-pay, dsci:fr-ft-range
+
+\paragraph{Official figures without years.} In the US, a tenth of data scientists earned less than \usd{67240} in May
+2025 and a tenth more than \usd{199130}; the median was \usd{142240} in publishing and broadcasting, \usd{132380} in
+computer systems design, \usd{129490} in credit firms and \usd{108650} in insurance. In Brazil the official hiring
+records give a median of \brl{9323} a month, 13 times a year (\brl{121199}). In Spain, IT professionals earned a mean
+of \eur{45094} in 2022, and in the Netherlands the median hourly pay of ICT occupations comes to \eur{68962} a year for a
+38-hour week. In France, a survey of private-sector managers gives \eur{54000} for the big-data family, which includes
+data scientists, from \eur{48000} under 35 to \eur{70000} over 45; full-time IT study and development engineers had an
+official median of \eur{50000} or more from age 31 (2023). Respondents of a developer survey who named the job reported
+a median of \usd{145000} in the US and \usd{82910} worldwide (self-reported).% ledger: dsci:us-pay-dist, dsci:us-indpay, dsci:br-caged-med, dev:br-13th, dsci:es-ine-27, dsci:nl-cbs-08, dsci:nl-cbs-08-year, dsci:fr-apec-bigdata, dsci:fr-insee, dsci:us-so-pay
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Office or remote.} The UK careers service gives office or remote work and flexible hours.% ledger: dsci:uk-hours
+\item \textbf{At the screen.} In the US database, 76\,\% of data scientists sit continually, 96\,\% use e-mail every
+day and 91\,\% work indoors every day; none reports exposure to hazardous conditions.% ledger: dsci:us-wc-office
+\item \textbf{Pressure and freedom.} Time pressure comes every week for 52\,\% and every month for 36\,\%; 24\,\% have
+a lot of freedom to make decisions, 56\,\% some and 20\,\% limited freedom; 65\,\% call the job highly
+competitive.% ledger: dsci:us-wc-time, dsci:us-wc-freedom, dsci:us-wc-competition
+\item \textbf{Errors.} An error is very serious for 17\,\%, serious for 22\,\%, fairly serious for 39\,\% and not
+serious at all for 17\,\%.% ledger: dsci:us-wc-error
+\item \textbf{People.} 56\,\% are in contact with others about half the time.% ledger: dsci:us-wc-office
+\item \textbf{Rules on data.} Data security and quality standards are part of the job.% ledger: dsci:uk-tasks
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and principal.} The UK national careers service names senior and principal data scientist, and
+specialising in artificial intelligence, machine learning, data engineering or database management. A US salary-data
+firm's fifth level, with 7--10 years, averages \usd{176594}. A graduate careers service gives two to five years to a
+senior post. India's qualification file names data science consultant and product manager at the same level, and chief
+data officer at the next.% ledger: dsci:uk-prog, dsci:us-g-10, dsci:uk-prosp-prog, dsci:in-qp-next
+
+\paragraph{The pay of the next roles.} In the US, computer and information systems managers had a median of
+\usd{175140} in May 2025 (\usd{200510} in the information industries, \usd{182510} in finance and insurance); 25.1\,\%
+of them are women, with a median age of 46.4. The neighbouring occupations had \usd{140300} (computer and information
+research scientists), \usd{130000} (actuaries) and \usd{124720} (economists). Respondents of a developer survey who work
+as AI or machine-learning engineers reported \usd{189500} in the US (self-reported).% ledger: dsci:us-next-mgr, dsci:us-next-research, dsci:us-so-pay
+
+\paragraph{Side moves.} The same source names a strategy manager's post, academic research and university teaching,
+satellite and telescope data for the space industry, and freelance data consultancy.% ledger: dsci:uk-prog
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (e) at (0,0) {Data scientist};
+\node[role] (s) at (4.2,0) {Senior data scientist\\{\scriptsize US: \usd{176594}}};
+\node[role] (p) at (8.4,0) {Principal data\\scientist};
+\node[side] (ml) at (0,-2.4) {Machine-learning\\specialist};
+\node[side] (a) at (4.2,-2.4) {Research and\\university teaching};
+\node[side] (f) at (8.4,-2.4) {Freelance data\\consultant};
+\draw[->, omCard, thick] (e) -- (s); \draw[->, omCard, thick] (s) -- (p);
+\draw[->, omCard!70, dashed] (e) -- (ml); \draw[->, omCard!70, dashed] (e.south east) -- (a.north west);
+\draw[->, omCard!70, dashed] (s.south east) -- (f.north west);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up; dashed: side moves.}
+\end{omfigure}% ledger: dsci:uk-prog, dsci:us-g-10
+
+\section{Related careers}
+The neighbours in this book are the data analyst (\cref{ch:data-analyst}), the data engineer (\cref{ch:data-engineer}),
+the machine-learning engineer (\cref{ch:machine-learning-engineer}), the statistician (\cref{ch:statistician}), the
+operations research analyst (\cref{ch:operations-research-analyst}) and the AI research scientist
+(\cref{ch:ai-research-scientist}).% ledger: dsci:uk-prog, dsci:uk-routes
+
+\label{ch:data-scientist:end}

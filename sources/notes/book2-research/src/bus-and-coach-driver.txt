@@ -1,0 +1,105 @@
+@title Bus and coach driver
+@note Codes (not printed): ISCO-08 8331; UK SOC 2020 8212; US SOC 53-3052; CNO-11 8420; ROME N4103; KldB 52132.
+@note Scope: city and country buses, school runs, long-distance and holiday coaches. Trams, metros and trains belong to Book 3 or to the railways.
+@note Pay: FR A FNTV 140V; NL A private coaches; ES A Bacoma 2025; PT A STCP with 26 %; BR S Erechim; IN S+E TGSRTC; ID S/E Jakarta; SA S class B; US E 53-3052; UK E ASHE 8212.
+@img 0.76 | The ramp goes down first, and the timetable waits.
+@g The job | Drives passengers along a route, on time and without a jolt. | buscd:fr-tp, buscd:uk-med
+@g Route in | Hired with a car licence and trained in weeks, or an apprenticeship of a year. | buscd:uk-route, roadt:eu-cpc
+@g Licence | Bus licence (category D or its equal) and, in Europe, a professional qualification. | roadt:eu-aged, roadt:us-end, buscd:pt-cam
+@g Pay | PAYLINE | auto
+@g Hours | About 40 a week, in shifts from the first bus to the last, weekends included. | buscd:uk-ncs, buscd:uk-med
+@g Status | Employee of a bus company, a town or a coach firm. | buscd:br-ere, buscd:fr-tp
+@sec The job
+T A bus driver does three jobs at once: driver, ticket office and the calmest person on board. The three hold: | buscd:fr-work, buscd:fr-calm
+* a walk around the vehicle before leaving; | buscd:us-tasks, buscd:br-erew
+* the route, the stops and the timetable; | buscd:fr-tp, buscd:pt-work
+* tickets, questions and connections; | buscd:fr-work
+* ramps, prams, wheelchairs and slow knees; | buscd:us-tasks, buscd:uk-staff
+* what to do when somebody shouts, falls or smokes; | buscd:fr-calm, buscd:us-tasks
+* a log of times, kilometres and incidents. | buscd:br-erew, buscd:uk-coach
+
+P Before the first stop. | Oil, water, fuel, brakes, tyres, lights, papers. In a Brazilian town the driver also sweeps the inside and may have to change a wheel. | buscd:br-erew, buscd:us-tasks
+P The timetable and the road. | The times are printed, the traffic is not. The Porto agreement puts it kindly: the driver keeps to the times whenever possible. An on-board system tells the control room where each bus is. | buscd:pt-work, buscd:fr-saeiv
+P Alone with fifty people. | Where the conductor has gone, the driver sells and checks the tickets. In Porto this work alone adds 26\,\% to the pay. A passenger without a ticket is not the driver's fault. | buscd:pt-solo, buscd:pt-work
+P Keeping the peace. | French drivers learn how to behave so that trouble does not start, how to calm a quarrel, and whom to call. After an accident they protect, alert and help, in this order. | buscd:fr-calm
+P Many kinds of line. | City lines, country lines, school runs, airport shuttles, services for people who cannot walk far, and coaches across borders. One licence covers them all. The days have little in common. | buscd:fr-tp
+P On a coach. | The driver greets the group, looks at travel documents, loads the suitcases, speaks into the microphone and deals with the border police. The road lies in between. | buscd:uk-coach, buscd:us-tasks
+P Learning a line. | On the long Spanish lines from Seville and Málaga to Catalonia a new driver needs about nine months, beside colleagues who know every stop. | buscd:es-nine
+@people
+@sec A working day
+T This is a possible early shift on a city line in Porto. | buscd:pt-work
+P Ten to five. | The depot is lit like a stage. The driver walks round bus and mirror, tries the doors, the ramp and the horn, and finds a schoolbag from yesterday. | buscd:us-tasks
+P First run. | Bakers, cleaners, a nurse asleep before the second stop. Nobody speaks. The heating is turned up by two degrees. | buscd:us-tasks
+P Half past seven. | Standing room only. A van has parked in the bend. The driver folds in the mirror, counts to three and passes with a hand's breadth on each side. | buscd:us-ctx
+P Four minutes late. | A woman with a walking frame gets on. The bus leaves when she sits. Now it is five minutes. | buscd:us-tasks
+P A quarrel at the back. | Two men, one seat. The driver stops, stands up, and asks which of them gets off first. Neither, it turns out. | buscd:fr-calm
+P Break at the terminus. | Soup from a flask, a short walk around the fountain, because the back asks for it. | buscd:us-ctx
+P Handing over. | Mileage, one loose handrail, one schoolbag. The next driver moves the seat forward. | buscd:br-erew
+@sec Routes in
+T Two ways lead to the same licence. Either a firm hires a car driver and pays for the training, or an apprenticeship or a course comes first. | buscd:uk-route, buscd:fr-tp
+@route A car licence\\and some practice | Secondary\\school | Training paid\\by a bus company | Course or\\apprenticeship | Bus and coach\\driver | Instructor or\\inspector | Depot manager\\or scheduler | Both ways end with the bus licence and, in Europe, the professional qualification. | buscd:uk-route, buscd:uk-next, roadt:eu-cpc
+@rt
+France & professional title \loc{Conducteur de transport en commun sur route} & 280 h, or 140 h in the short form & 21 or 23 years by length of the qualification | buscd:fr-tp, roadt:eu-cpc, roadt:eu-aged
+Netherlands & bus licence D with code 95 & 280 h, or 140 h & 21 or 23 years by length of the qualification | roadt:nl-c95, roadt:eu-cpc, roadt:eu-aged
+Spain & professional certificate for driving buses, then the company's lines & 370 h & 21 or 23 years | roadt:es-cert, buscd:es-nine, roadt:eu-aged
+Portugal & bus licence with the certificate of aptitude (CAM) & 280 h, or 140 h & 21 or 23 years | buscd:pt-cam, roadt:eu-cpc, roadt:eu-aged
+Brazil & licence D and a course for passenger transport & 2 y with licence B, or 1 y with C & over 21 | roadt:br-spec, buscd:br-erea
+India & licence for heavy passenger vehicles, then a driving test at the bus company & 18 months with the licence & 22 to 35 years; secondary school | veh:in-tgsd
+Indonesia & licence SIM B I for public transport & 12 months with the licence below & 22 years | roadt:id-simb
+Saudi Arabia & training with an approved provider, then the driver's licence of the transport authority & none found & licence for road transport | roadt:sa-drv
+United States & hired with a diploma; commercial licence with the endorsement for passengers & training on the job & high-school diploma as a rule | bls:bus-drivers-transit, roadt:us-end, roadt:us-eld
+United Kingdom & hired and trained, or an apprenticeship & 1--6 weeks, or 12 months & a car licence, with 6 months of practice | buscd:uk-route
+
+P Europe: 280 hours or 140. | Behind the word qualification stand 280 hours, part of them at the wheel, or a short form of 140. The long form lets a driver start two years earlier. Every five years come 35 more hours. | roadt:eu-cpc, roadt:eu-aged, roadt:eu-per
+P Telangana: a thousand places. | The state bus company asked in 2025 for drivers from 22 to 35, with at least 18 months on a heavy licence. The driving test counted for 60 points out of 100, school marks and years of licence for the rest. | veh:in-tgsd
+P Brazil: a town and its bus. | Erechim asked for some primary school, licence D and the passenger course. Experience brought points. | buscd:br-erea
+P Britain: paid from the first day. | Most firms want six months of car driving and do the rest themselves. The training for the licence takes one to six weeks. | buscd:uk-route
+P United States: school buses count apart. | They need their own endorsement and are often a part-time job. The training provider must be on the federal list. | roadt:us-end, roadt:us-eld, bls:bus-drivers-school
+P Still allowed at sixty? | In Britain a driver of 45 or over renews the bus licence every five years. | buscd:uk-renew
+P Moving between countries. | The European directive makes the qualification the same everywhere in the Union. New lines and a new language stay to be learnt. | roadt:eu-scope, buscd:fr-lang
+@sec How selective it is, and where to study
+T Bus companies test driving and behaviour more than school marks. Public employers rank the candidates by points. | veh:in-tgsd, buscd:br-erea
+@st
+France & training centres for the title; bus companies & a title of level 3 | buscd:fr-tp
+Netherlands & training firms; examinations at the CBR & examinations for code 95 | roadt:nl-c95
+Spain & training centres for the certificate; coach firms & none found | roadt:es-cert, buscd:es-nine
+Portugal & approved training centres & certificate of aptitude | buscd:pt-cam
+Brazil & driving schools; town halls & points for experience, in one town | buscd:br-erea
+India & state bus companies; \num{1000} places in Telangana in 2025 & 60 points for driving, 40 for school marks and years of licence | veh:in-tgsd
+Indonesia & driving schools and bus firms & 22 years and the licence below | roadt:id-simb
+Saudi Arabia & approved training providers & licence of the transport authority | roadt:sa-drv
+United States & transit agencies and coach firms, with a listed training provider & high-school diploma as a rule | bls:bus-drivers-transit, roadt:us-eld
+United Kingdom & bus and coach companies & 6 months of car driving; some GCSEs for the apprenticeship | buscd:uk-route
+
+@sec Pay by experience
+M France, the Netherlands, Spain and Portugal print agreements (\textsf{A}); two of them belong to one company each. Brazil is the pay of a town, India the scale of a state bus company, Saudi Arabia a public scale (\textsf{S}). Indonesia starts from the minimum wage of Jakarta. The United States and Britain are estimated from surveys (\textsf{E}). | buscd:fr-tab, buscd:nl-tab, buscd:es-tab, buscd:pt-tab, buscd:br-ere, veh:in-tgs, minw:id-ump, indpay:sa-b, buscd:us-oes, buscd:uk-ashe
+@pay bus and coach drivers
+P United States: long lines and school runs. | Transit and intercity drivers have a median of \usd{59050}, school bus drivers \usd{47920}. One driver in ten earns more than \usd{84700}. | bls:bus-drivers-transit, bls:bus-drivers-school
+P Britain: a week of 40 hours. | In the year to March 2025 bus and coach drivers earned \gbp{639} a week for 40 hours. On coach holidays some firms pay by the day, from \gbp{120}. | buscd:uk-med, buscd:uk-ncs
+P France: a Sunday has a price. | Every Sunday or public holiday at the wheel adds \eur{48.85} to the guaranteed pay. | buscd:fr-tab
+P Spain: knowing the lines pays. | At one coach company a new driver earns \eur{3143} a year less than one who knows the lines. Learning them takes about nine months beside experienced colleagues. | buscd:es-tab, buscd:es-nine
+P India: a long ladder. | Drivers of the Telangana buses start at \num{20960} rupees a month and can reach \num{60080}. | veh:in-tgs
+@sec Working conditions
+T US bus drivers were asked about their work. | buscd:us-ctx
+* \textbf{Seated.} 87\,\% sit almost all the time. | buscd:us-ctx
+* \textbf{On the clock.} 64\,\% feel time pressure every day. | buscd:us-ctx
+* \textbf{High stakes.} 61\,\% say a mistake would be extremely serious. | buscd:us-ctx
+* \textbf{Noise.} 52\,\% have it daily. | buscd:us-ctx
+* \textbf{Tempers.} 29\,\% meet angry or rude people every day. | buscd:us-ctx
+
+P Split days. | Children go to school in the morning and home in the afternoon, and so do the buses. A Dutch coach firm may impose only a limited number of split duties, and a break in a long duty is paid with \eur{15.92}. | buscd:nl-split
+P Hours at the wheel. | On longer routes the European limits apply: nine hours of driving a day, ten twice a week, and 45 minutes of break after four and a half. The tachograph remembers everything. | roadt:uk-hrs, roadt:uk-rest
+P Everybody on board. | Nearly all English bus operators, 97\,\%, ask their drivers for training in how to help people with disabilities. | buscd:uk-staff
+P How big is it? | The United States has \num{166400} employed transit and intercity drivers. The local bus companies of England have about \num{92457} full-time staff, workshops and offices included. | buscd:us-emp, buscd:uk-staff
+P What it takes. | A soft foot, a clear voice, and the ability to be late without driving faster. | buscd:fr-calm, buscd:us-ctx
+@sec Where it leads
+P Instructor or examiner. | Sits beside the learners and passes on what the lines have taught. | buscd:uk-next
+P Inspector. | Watches lines, stops and punctuality from outside the bus. | buscd:uk-next
+P Scheduler. | Builds the timetable and the duties, and hears from every colleague what is wrong with them. | buscd:uk-next
+P Depot manager. | Answers for buses, drivers and the first departure of the day. | buscd:uk-next
+P Coaches of one's own. | A British driver needs the certificate of a transport manager for that. | buscd:uk-next
+@map Holder of a\\car licence | Bus and coach\\driver | Instructor or\\inspector | Depot\\manager | ~Lorry\\driver | ~Taxi\\driver | ~Scheduler | ~Coach firm\\owner | 1 y | 5 y | 5 y | 1 y | 1 y | 4 y | 5 y | bus and coach drivers | buscd:uk-next, buscd:uk-route
+@sec Related careers
+R Taxi and ride-hail driver (\cref{ch:taxi-driver}): one passenger at a time, and no timetable.
+R Lorry driver (\cref{ch:lorry-driver}): the same training rules, and a load that never complains.
+R Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): reads what the driver writes in the evening.

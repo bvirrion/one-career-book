@@ -1,0 +1,110 @@
+@title Refuse collector
+@note Codes (not printed): ISCO-08 9611; UK SOC 2020 9225; US SOC 53-7081; CNO-11 9441; ROME K2303; KldB 53332.
+@note Scope: loaders and driver-loaders of household and business refuse, with street work where one service does both. Sorting plants have the next chapter.
+@note Pay: FR S+E Paris then INSEE 644A; NL A municipal scale 5 (assumed); ES A Majadahonda; PT S operational assistants; BR A Teresina with 40 %; IN S+E central minimum cleaning A; ID S/E Surakarta; SA S class A; US S+E New York; UK E ASHE 9225.
+@img 0.76 | Gone before most of the street is awake.
+@g The job | Collects refuse street by street, empties the bins and keeps the round moving. | refus:nl-loader, refus:us-tasks
+@g Route in | No diploma; tests of strength and sense for public employers. | refus:fr-exam, refus:us-nych
+@g Licence | None for loaders; the lorry licence for those who drive. | refus:us-nych, refus:nl-drive
+@g Pay | PAYLINE | auto
+@g Hours | 35 to 44 a week, early or late. | refus:es-35, refus:br-ter, refus:fr-paris
+@g Status | Employee of a town, or of a firm that works for it. | refus:fr-paris, refus:es-maj
+@sec The job
+T A town notices refuse collectors when they do not come. When they do, it takes a driver, one to three loaders and one lorry: | refus:nl-press, refus:br-ter
+* bags, wheeled bins, old sofas; | refus:nl-loader
+* the lift that tips the bin, and the press behind it; | refus:nl-loader, refus:us-tasks
+* signals to the driver; | refus:nl-loader
+* sweeping up what falls; | refus:nl-loader
+* a word or a tag for whoever put out the wrong thing; | refus:us-tasks, refus:nl-loader
+* unloading, and washing the lorry. | refus:us-tasks
+
+P A clever line. | Good loaders walk so that the lorry hardly ever stands still. On the far side of the road they also watch the traffic from both directions. | refus:nl-loader
+P The step at the back. | The loader steps on and off it all day. Signs with the hand or a buzzer tell the driver when to stop and when to go on. | refus:nl-heavy, refus:nl-loader
+P The press. | The loader runs it as well as the lift for the bins. Bystanders are kept away, and at the back of the lorry there is a signal button on each side. | refus:nl-loader, refus:nl-press, refus:us-tasks
+P Restaurants, hospitals, offices. | On the rounds for firms the bins are bigger, up to \num{1100} litres, and there are about a hundred of them a day. The loader lifts the lid first. Chemicals and asbestos do not belong inside. | refus:nl-firm
+P Rounds of their own. | Paper, glass, food scraps, used oil and old computers are fetched on different days or by different lorries. | refus:us-tasks
+P The careful round. | Laboratories, dentists and workshops have waste that nobody may press. One driver fetches it, checks the packing, takes samples, weighs, labels, sorts, and says no if something is wrong. | refus:nl-haz
+P Streets as well. | In Paris the same people also sweep and wash pavements and clear the markets. In autumn come the leaves, in winter snow and ice. They belong to one of 140 workshops across the city. | refus:fr-work, refus:fr-140
+P Talking to residents. | Is a mattress allowed? Where does the lamp go? The team knows the rules, applies them, and sends people with a complaint to the office. | refus:nl-loader
+P How many people? | In Teresina three collectors go out with every household lorry. In New York the workers drive as well, which is why the city asks for a lorry licence. | refus:br-ter, refus:us-nych
+@people
+@sec A working day
+T This is a possible morning in the east of Paris. | refus:fr-work
+P Twenty to six. | Coffee in the workshop, gloves on the radiator. The list says boulevard, market, school street. | refus:fr-140
+P The boulevard. | Green lids, two by two. The lift hums, a baker waves with a floury hand. | refus:nl-loader
+P A narrow street. | A delivery van, a scooter, forty centimetres. One collector stands on the pavement, in sight of the mirror, and shows the driver the gap. | refus:uk-route
+P Broken glass. | It glitters through a bag. That one is held away from the leg and goes in alone. | refus:nl-risk
+P Before eight. | The school street has to be done before the children come. It is, by six minutes. | refus:uk-route
+P The market. | Crates, cabbage leaves, one lost glove. Brooms first, then the hose, and the square shines. | refus:fr-work
+P Noon. | Shower. The town smells of lunch. | refus:es-35
+@sec Routes in
+T No diploma stands at the gate. Public employers test, private firms try people out. | refus:fr-exam, refus:es-maj
+@route No diploma\\needed | A lorry\\licence | Tests of the town\\or a trial | Hired as driver\\and loader | Refuse\\collector | Driver or\\team leader | Workshop\\manager | Loaders can become drivers; drivers often load as well. | refus:fr-exam, refus:nl-drive, refus:us-nych
+@rt
+France & recruitment tests of the town, or hired by a firm & no course & no diploma; citizenship of the European Union for the town | refus:fr-exam
+Netherlands & hired as a loader; lorry licence for the driver & none found & none found | refus:nl-loader, refus:nl-drive
+Spain & hired by the firm of the town; certificate for urban and industrial waste & 390 h for the certificate & none found | refus:es-maj, roadt:es-cerw
+Portugal & public recruitment as operational assistant & none found & none found | scipay:pt-ao
+Brazil & hired by the cleaning firm of the town & none found & none found | refus:br-ter
+India & hired by the town or a contractor & none found & none found | minw:in-clean
+Indonesia & hired by the town or a contractor & none found & none found | veh:id-sol
+Saudi Arabia & hired and trained in the firm & none found & none found | indpay:sa-a
+United States & in New York a written examination, a list, physical and medical tests & none found & lorry licence, class A or B | refus:us-nych
+United Kingdom & hired by the council or a firm & none found & none found | refus:uk-route
+
+P Paris: a map and a container. | In an hour the candidates answer short questions and find a route on a map. Those who pass talk about themselves for a while, then carry, load and roll a container against the clock. | refus:fr-exam
+P New York: a number on a list. | The written examination gives a score and a place. Then candidates wait until the department may hire and their number is called. Physical test, medical test and lorry licence follow. | refus:us-nych
+P Spain: a certificate of 390 hours. | There is one for urban and industrial waste. The agreement of Majadahonda also has a reserve. Its members stand in for loaders and drivers, and an examination decides who drives. | roadt:es-cerw, refus:es-res
+P Netherlands: three kinds of driver. | One only drives, one drives and loads, one collects paint and batteries. Each stands one pay scale above the one before. | refus:nl-drive
+P Teresina: everything in the agreement. | Loaders, sweepers and drivers of the city's cleaning firms share one agreement, which fixes the pay, the week of 44 hours, and even the number of people behind a lorry. | refus:br-ter
+P Moving between countries. | Bins and lorries are alike. The town posts of Paris are open to citizens of the European Union. | refus:fr-exam
+@sec How selective it is, and where to study
+T The work is learnt on the lorry. The tests ask whether somebody can lift, read a map and work with others. | refus:fr-exam, refus:nl-loader
+@st
+France & town services and private firms & written, oral and practical tests in Paris | refus:fr-exam
+Netherlands & towns and waste firms & none found | refus:nl-loader
+Spain & firms under contract; training centres for the certificate & none found | refus:es-maj, roadt:es-cerw
+Portugal & town services & public recruitment | scipay:pt-ao
+Brazil & cleaning firms & none found | refus:br-ter
+India & towns and contractors & none found | minw:in-clean
+Indonesia & towns and contractors & none found | veh:id-sol
+Saudi Arabia & in the firm & none found | indpay:sa-a
+United States & town departments and private firms & examination and list in New York | refus:us-nych
+United Kingdom & councils and waste firms & none found | refus:uk-route
+
+@sec Pay by experience
+M France, Portugal, Saudi Arabia and the United States print the pay of public employers (\textsf{S}); the French and American cells for later years contain estimates. The Netherlands, Spain and Brazil are agreements (\textsf{A}). India and Indonesia start from legal minimums. Britain is a survey (\textsf{E}). | refus:fr-paris, scipay:pt-ao, indpay:sa-a, refus:us-nyc, parke:nl-tab, refus:es-maj, refus:br-ter, minw:in-clean, veh:id-sol, refus:uk-ashe
+@pay refuse collectors
+P United States: New York is not the rule. | The city pays \usd{95316} after five and a half years, twice the first pay. Certain posts and overtime bring more. In the whole country the median is \usd{49690}, and one collector in ten earns more than \usd{75900}. | refus:us-nyc, refus:us-nycx, refus:us-med
+P Spain: nights and wheels. | In Majadahonda a loader has \eur{24088.92} a year by day and \eur{25652.15} by night. The driver of the lorry gets \eur{26576.94}. | refus:es-maj
+P Brazil: forty per cent for the risk to health. | On the base of \num{1658.76} reais a month comes an allowance for unhealthy work, which brings the collector to \num{2322.26}. | refus:br-ter, refus:br-terv
+P Netherlands: town or firm. | The table shows the scale of the towns. Waste firms have an agreement of their own, with \eur{2768} to \eur{2943} a month for loaders in 2025 and up to \eur{3303} for drivers who also load. | parke:nl-tab, refus:nl-geo
+P Paris: days off count too. | Next to about \eur{2032} a month at the start stand 27 days of leave and 14 to 18 more in return for longer weeks. | refus:fr-paris
+@sec Working conditions
+T US collectors describe their work: | refus:us-ctx
+* \textbf{Outdoors.} 95\,\%, every day, in any weather. | refus:us-ctx
+* \textbf{Protected.} 99\,\% wear protective equipment daily. | refus:us-ctx
+* \textbf{Repeating.} 57\,\% make the same movements nearly all the time. | refus:us-ctx
+* \textbf{Beside a machine.} 57\,\% work with dangerous equipment daily. | refus:us-ctx
+* \textbf{Against the clock.} 50\,\% have time pressure every day. | refus:us-ctx
+
+P What it weighs. | Two or three bags in one grip, many times a day, and now and then a piece of furniture of 35 kilos. Bins have to go over kerbs and round parked cars. | refus:nl-heavy
+P Noise and smell. | Dust, exhaust and smell come with the job, and on the rounds for firms hearing protection is worn all day. | refus:nl-firm, refus:nl-risk
+P Traffic. | The street is crossed again and again. In Britain a moving vehicle is behind almost every second death at work in waste and recycling. | refus:nl-risk, forkl:uk-fat
+P Reversing. | The best reverse is none. Rounds are planned with loops, one side of the street at a time, and away from schools when children come and go. | refus:uk-route
+P Passers-by. | People on foot are run over by refuse lorries every year. The team looks out for them as much as for itself. | refus:uk-people, refus:nl-loader
+P Six deaths, four thousand injuries. | These are British figures for a year in the whole waste sector, sorting plants included. Work had also made about four workers in a hundred ill. | refus:uk-stat, refus:uk-ill
+P Early, and then free. | Many rounds begin before dawn. In Majadahonda the week has 35 hours, and the last ten minutes of the day are for washing. | refus:es-35, refus:fr-paris
+P How big is it? | The United States has \num{156400} employed collectors. | refus:us-emp
+P What it takes. | Strong legs, good temper in the rain, and pride in an empty street. | refus:us-ctx, refus:nl-loader
+@sec Where it leads
+P Driver. | The usual next step, and a scale higher in the Netherlands. | refus:nl-drive
+P Hazardous waste. | Asks for the rules on dangerous goods, and for patience with papers. It is paid two scales above a loader's in the Netherlands. | refus:nl-haz, refus:nl-drive
+P Team leader. | Paris tells its candidates that they can rise in the service and stay in the city. | refus:fr-up
+P A driver by examination. | In Majadahonda loaders sit an examination, join the reserve of drivers, and move up when a post falls free. | refus:es-res
+P Another district. | With 140 workshops, a change of streets is possible without a change of employer. | refus:fr-up, refus:fr-140
+@map New\\loader | Refuse\\collector | Team\\leader | Workshop\\manager | ~Refuse lorry\\driver | ~Hazardous waste\\driver | ~Recycling plant\\operative | ~Street\\cleaner | 1 y | 5 y | 6 y | 2 y | 3 y | 1 y | 1 y | refuse collectors | refus:nl-drive, refus:fr-up
+@sec Related careers
+R Recycling plant operative (\cref{ch:recycling-plant-operative}): opens what the lorry brings.
+R Lorry driver (\cref{ch:lorry-driver}): the same licence and fewer stops.
+R Removals operative (\cref{ch:removals-operative}): carries furniture that is still wanted.

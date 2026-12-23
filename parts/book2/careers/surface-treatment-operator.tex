@@ -1,0 +1,245 @@
+% ============================================================================
+% Profile: surface treatment operator (slug surface-treatment-operator), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8122; UK SOC 2020 8115; US SOC 51-4193; PCS-ESE 628E/623G; CNO-11 7322/8122.
+% Scope: baths and chemistry: plating, anodising, galvanising, pickling, phosphating, and the automatic lines. Spray painting is the
+% industrial spray painter's; heat treatment is named only.
+% Pay: the basis of every row is in data/pay/surface-treatment-operator.csv and in the measure box.
+\chapter{Surface treatment operator}\label{ch:surface-treatment-operator}
+
+\omimg{book2/ai/surface-treatment-operator-main.jpg}{0.76\linewidth}{A rack of small parts leaves the bath with a new skin of nickel.}
+
+\begin{ataglance}
+\glance{The job}{Gives metal parts a thin new skin, in baths of chemicals or by electric current, against rust and wear.} % ledger: surft:fr-cidj, surft:in-job
+\glance{Route in}{Training on the job, a certificate of 530 hours in Spain, or a course of two or three years.} % ledger: surft:us-fws, surft:es-cert, surft:in-cts, surft:fr-cidj-study
+\glance{Licence}{None found in the ten countries.} % ledger: surft:es-cert, surft:fr-cidj-study
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from between \usd{3702} and \usd{6462} (India, a public company) to \usd{38740} (the Netherlands); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{43960} (the United States, estimate).} % ledger: indpay:id-est-0, indpay:nl-mt-c, indpay:id-est-10, surft:us-est-10
+\glance{Hours}{Often two shifts in France; 40 hours a week for 66\,\% of US platers.} % ledger: surft:fr-cidj-cond, surft:us-ctx
+\glance{Status}{Employee, often of a small or medium firm.} % ledger: surft:fr-cidj-where
+\end{ataglance}
+
+\section{The job}
+
+Bare steel rusts. A layer of zinc can stop that. Other layers make a part harder to wear out, or simply more beautiful. The metal inside stays the same, but its surface does not. % ledger: surft:fr-cidj, surft:in-course, surft:in-galv
+
+\needspace{4\baselineskip}
+\noindent The operator: % ledger: surft:fr-cidj, surft:in-course, surft:in-galv
+\begin{itemize}[nosep]
+\item cleans the part until nothing is left between metal and coating;
+\item hangs it on a rack and dips it in one bath after another;
+\item sets the current, the temperature and the time;
+\item rinses, dries and inspects;
+\item keeps the baths clean and at the right strength.
+\end{itemize}
+
+\paragraph{How plating works.} The part hangs in a solution of the metal and is connected to the negative pole. The current carries the metal through the liquid and lays it on the part. % ledger: surft:in-job
+
+\paragraph{How galvanising works.} Here there is no current. Iron parts go through acid, then through flux, then into molten zinc. The operator skims the dirt off the bath. % ledger: surft:in-galv
+
+\paragraph{Aluminium.} It is treated and coloured in special solutions. The worker is then called an anodiser. % ledger: surft:in-job
+
+\paragraph{A name for each bath.} The Spanish certificate leads to the posts of galvaniser and enameller, and to machines that clean, coat, deburr or polish metal. In India the one who plates with gold is a
+gilder. % ledger: surft:es-jobs, surft:in-job
+
+\paragraph{Metals and more.} Plastic, glass and ceramics are treated too. The Indian course plates plastic with copper and nickel, and prepares circuit boards. % ledger: surft:fr-cidj, surft:in-course
+
+\input{parts/book2/people/surface-treatment-operator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The baths first.} Level and temperature are checked, and water is added. The solution is measured, because the result depends on it. % ledger: surft:us-fws, surft:in-job
+
+\paragraph{Cleaning.} Grease goes, then oxide. Places that must stay bare are covered with tape or a liquid mask. % ledger: surft:es-prep
+
+\paragraph{Racking.} The parts are hung so that the current reaches them all. From their surface the operator works out the current. % ledger: surft:us-calc, surft:us-fws
+
+\paragraph{The dip.} The time depends on the metal and on the thickness that is wanted. The gauges are watched, and the line is stopped if something is wrong. % ledger: surft:us-tasks, surft:in-job
+
+\paragraph{Rinse and dry.} Hot water, then cold. The parts dry in sawdust or in a spinning dryer. % ledger: surft:in-job, surft:in-dry
+
+\paragraph{Inspection.} Bubbles, bare spots and uneven areas are looked for, and the thickness is measured. The sheet that follows the parts is filled in. % ledger: surft:us-tasks, surft:us-calc, surft:fr-cidj
+
+\section{Routes in}
+
+India has a course of two years under the name of the trade. Spain has a certificate, France a school diploma, and in the US the skill is learnt at the tanks. % ledger: surft:in-cts, surft:es-cert, surft:fr-cidj-study, surft:us-fws
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Any schooling};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Routine plating,\\work checked\\(grade 7)};
+\node[box] (sch) at (4.6,1.1) {Course of\\2--3 years, or\\530-hour certificate};
+\node[box] (op) at (9.2,0) {Plater or treatment\\operator (grade 9)};
+\node[box] (al) at (13.5,1.1) {Technician\\(BTS)};
+\node[box] (sv) at (13.5,-1.1) {Team leader};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in. The grades are those of US federal workshops.}
+\end{omfigure}
+% ledger: surft:us-fws, surft:in-cts, surft:es-cert, surft:fr-cidj-study
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Traitements des matériaux} & 3 y & end of lower secondary \\ % ledger: surft:fr-cidj-study, shoe:fr-dip
+Netherlands & \loc{Mechanisch operator B} (mbo level 3), or learning on the job & 3 y & lower secondary diploma (vmbo) \\ % ledger: machop:nl-mb, indrt:nl-cons
+Spain & certificate \loc{Tratamientos Superficiales} (level 2) & 530 h & none found \\ % ledger: surft:es-cert
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & short course \loc{Operador de Galvanoplastia} & 160 h & none found \\ % ledger: indrt:br-fic-galvan
+India & ITI trade \loc{Electroplater} & 2 y & class 10 with science and mathematics \\ % ledger: surft:in-cts
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & hire as an assistant technician & --- & a training certificate, or primary school and a year of experience \\ % ledger: indpay:sa-def
+United States & learning on the job & --- & employer's choice \\ % ledger: surft:us-tasks
+United Kingdom & learning on the job & --- & employer's choice \\ % ledger: steelop:uk-ashe
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: every metal once.} The trainees plate with copper, nickel, chromium, silver and gold. They colour aluminium, coat with powder and test how well the layer holds. The course has \num{2400} hours and 300 more in a firm or on a
+project. % ledger: surft:in-cts, surft:in-course
+
+\paragraph{France: a branch with its own ladder.} The \loc{bac pro Traitements des matériaux} is the first step. A \loc{BTS} in the same field follows, or a \loc{BUT} in materials science. Employers often want technical English
+from the technician. % ledger: surft:fr-cidj-study, surft:fr-cidj-skill
+
+\paragraph{Spain: with a certificate in safety.} The course has 190 hours on treatments, 170 on painting and finishing, 120 on automatic lines and 80 in a firm. One unit of 30 hours, shared by the first two, is about risks to people and nature. It counts as the
+basic level of risk prevention. % ledger: surft:es-cert, surft:es-safety
+
+\paragraph{The United States: from routine to gold.} At grade 7 the processes are laid down, and the supervisor checks. At grade 9 the plater works with rare and precious metals, on exactly limited areas, with little
+instruction. % ledger: surft:us-fws
+
+\paragraph{Moving between countries.} No licence for the trade was found in the ten countries. Copper, nickel and silver plating are in the Indian course and in the US standard alike. % ledger: surft:in-course, surft:us-fws
+
+\section{How selective it is, and where to study}
+
+India asks for science and mathematics at the end of class 10, and a class has 20 places. In France the technician's posts go by preference to people with two years of study after the \loc{bac}. % ledger: surft:in-cts, surft:fr-cidj-study
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées} & points from the marks of the last year of lower secondary \\ % ledger: surft:fr-cidj-study, elec:fr-affelnet
+Netherlands & mbo colleges; the firm & right to a place for those registered by 1 April \\ % ledger: machop:nl-mb, elec:nl-toelating
+Spain & centres that give the certificate; the firm & none found \\ % ledger: surft:es-cert
+Portugal & vocational schools and training centres & none found \\ % ledger: elec:pt-cp
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-galvan
+India & industrial training institutes (ITI) & 20 trainees a unit; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: surft:in-cts, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & the factory & employer's own hiring \\ % ledger: indpay:sa-def
+United States & the plating shop & employer's own hiring \\ % ledger: surft:us-tasks
+United Kingdom & the plating shop & employer's own hiring \\ % ledger: steelop:uk-ashe
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). Portugal names the operator of material treatments; elsewhere this book assumes the group, and everywhere the years. Three countries have public scales (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment, for workers who treat, blast and paint metal. India shows two public engineering companies, for operators and artisans in general. Saudi Arabia is a public
+scale for Saudi nationals. The US figures are percentiles of all plating machine operators, read as years (\textsf{E}). Britain joins the legal minimum and points of the pay distribution of metal
+making and treating operatives (\textsf{E}). Indonesia is an estimate from the minimum wage of Jakarta (\textsf{E}). France is the median pay band by age, in 2023, of skilled workers in the heat and surface treatment of metals (\textsf{E}). % ledger: indpay:fr-met-1, indpay:fr-met-5, surft:fr-place, indpay:nl-mt-c, surft:nl-place, indpay:es-met-g4, surft:es-place, indpay:pt-aim, surft:pt-post, indpay:br-nuc, surft:br-place, indpay:in-psu, surft:in-place, indpay:sa-def, surft:us-oes, indpay:uk-floor, steelop:uk-ashe, indpay:id-est-0, surft:fr-bts, surft:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/surface-treatment-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{surface-treatment-operator}{Gross pay of surface treatment operators by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: the government pays far more.} The median plating machine operator had \usd{43960} in 2025, and a tenth had more than \usd{60370}. In the federal workshops around Norfolk, in Virginia, a grade 9 plater starts at \usd{30.19} an hour, about
+\usd{62800} a year. % ledger: surft:us-oes2, indpay:us-fws-nor
+
+\paragraph{Brazil: treatment after a year and a half.} At Nuclep the category for heat treatment, blasting and painting asks for eighteen months of experience and starts at \brl{3625} a month. The next steps come with three and four
+years. % ledger: indpay:br-nuc, indpay:br-nuc-exp, surft:br-place
+
+\paragraph{Portugal: a post of its own.} The metal agreement has a line for the operator of material treatments, in grades 8 to 10. The minimum goes from \eur{935} to \eur{955} a month, paid 14 times. % ledger: surft:pt-post, indpay:pt-aim
+
+\paragraph{France: agreement and survey.} The careers service CIDJ lets the pay begin at the legal minimum and rise with experience and diploma. The minimum rates of the metal agreement for the classes of this work end at \eur{25780} a year; the survey found \eur{30000} or more after ten years. % ledger: surft:fr-cidj-cond, indpay:fr-met-5, surft:fr-place, surft:fr-bts
+
+\paragraph{Britain: counted with the steelworks.} The official statistics put platers in one group with furnace and mill operators. The median of the group was \gbp{32861} in 2025. % ledger: steelop:uk-ashe
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Acids and fumes.} 73\,\% of US platers meet hazardous conditions every day, 86\,\% fumes, dust or other contaminants. % ledger: surft:us-ctx
+\item \textbf{Heavy clothing.} Rubber gloves and apron, goggles, face shield, sometimes a respirator: the US standard itself calls them uncomfortable. % ledger: surft:us-risk
+\item \textbf{Damp and heat.} The air is humid; 64\,\% feel great heat or cold every day. % ledger: surft:us-risk, surft:us-ctx
+\item \textbf{Standing and bending.} 53\,\% stand almost all the time. Some parts weigh up to 18 kilograms. % ledger: surft:us-exact, surft:us-risk
+\end{itemize}
+
+\paragraph{The dangers.} Acid burns, hot baths scald, and some products irritate the skin. The French careers service asks for strict respect of the safety rules. The reason is simple: some of the products in the baths are dangerous. % ledger: surft:us-risk, surft:fr-cidj-skill
+
+\paragraph{Accidents in figures.} US firms that coat, engrave and heat-treat metal recorded 4.0 injuries and illnesses for 100 full-time workers in 2024. Two thirds of the cases, 2.7, led to days away or a change of
+task. % ledger: indrt:us-inj-coating
+
+\paragraph{What is hard.} The clock rules: 94\,\% of US platers have time pressure every day. For 86\,\% exactness is very or extremely important. % ledger: surft:us-ctx, surft:us-exact
+
+\paragraph{Hours.} In France the work is often done in two shifts, one early and one late. In the US 34\,\% work more than 40 hours a week. % ledger: surft:fr-cidj-cond, surft:us-ctx
+
+\paragraph{Together.} 74\,\% of US platers call teamwork very or extremely important. The French careers service puts it among the qualities of the job, with rigour and precision. % ledger: surft:us-exact, surft:fr-cidj-skill
+
+\paragraph{Automatic lines.} French technicians control heating, cooling and baths through software. In Spain 120 hours of the certificate are for the control and the programming of such lines. % ledger: surft:fr-cidj, surft:es-auto
+
+\paragraph{Employers.} Treatment is used in every branch of industry. Most employers are small or medium firms that do nothing else; aircraft and car factories hire as well. % ledger: surft:fr-cidj, surft:fr-cidj-where
+
+\section{Where it leads}
+
+\paragraph{Leading.} After some years the French technician can become team leader. % ledger: surft:fr-cidj-study
+
+\paragraph{The laboratory.} Testing laboratories hire people who know treatments. The \loc{BTS} and the \loc{BUT} in materials lead there. % ledger: surft:fr-cidj-where, surft:fr-cidj-study
+
+\paragraph{Neighbouring machines.} The Spanish certificate covers painting, polishing and metal spraying as well. % ledger: surft:es-cert, surft:es-jobs
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Racker, cleaner\\of parts};
+\node[role] (op) at (4.7,0) {Treatment operator};
+\node[role] (st) at (9.4,0) {Bath or process\\technician};
+\node[role] (sv) at (13.6,0) {Workshop manager};
+\node[lat] (sm) at (0,-1.6) {Industrial spray\\painter};
+\node[role] (qc) at (4.7,-1.6) {Team leader};
+\node[lat] (sa) at (9.4,-1.6) {Heat treater};
+\node[lat] (ow) at (13.6,-1.6) {Laboratory\\technician};
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {2 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where treatment operators come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: surft:fr-cidj-study, surft:fr-cidj-where, surft:es-jobs
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Steel production operator (\cref{ch:steel-production-operator}): makes the sheet that is then coated with zinc.
+\item Semiconductor fabrication technician (\cref{ch:semiconductor-fabrication-technician}): thin layers and baths, in a clean room.
+\item Metal fabricator (\cref{ch:metal-fabricator}): builds what is sent for galvanising.
+\item Industrial spray painter (\cref{ch:industrial-spray-painter}): protects metal with a gun instead of a bath.
+\end{itemize}
+\label{ch:surface-treatment-operator:end}

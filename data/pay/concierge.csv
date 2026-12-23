@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2228.03,2228.03,month,12,2026,A,base,concg:fr-place hosp:fr-hcr-month,"Hotels, cafés and restaurants agreement, November 2026: concierge, level IV, step 1, to level V, step 1.",
+fr,2-3,2285.67,2285.67,month,12,2026,A,base,concg:fr-place hosp:fr-hcr-month,,
+fr,5,2382.74,2382.74,month,12,2026,A,base,concg:fr-place hosp:fr-hcr-month,,
+fr,10,2851.40,2851.40,month,12,2026,A,base,concg:fr-place hosp:fr-hcr-month,,
+nl,0,2468.35,2468.35,month,12,2026,A,base,concg:nl-place hosp:nl-loon hosp:nl-jobs-hotel,"Horeca-cao, July 2026, 38 hours a week: concierge II, group IV, at 10 years concierge III, without the 8\,\% holiday allowance.",
+nl,2-3,2562.13,2562.13,month,12,2026,E,base,concg:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 2 of group IV
+nl,5,2718.95,2718.95,month,12,2026,E,base,concg:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 5 of group IV
+nl,10,3002,3002,month,12,2026,E,base,concg:nl-place hosp:nl-loon hosp:nl-steps,,group V reached with five more steps of 2 per cent
+es,0,1364.86,1364.86,month,14,2026,A,base,concg:es-place hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: concierge, with the seniority supplement, in 14 payments.",
+es,2-3,1364.86,1364.86,month,14,2026,A,base,concg:es-place hosp:es-soria,,
+es,5,1405.81,1405.81,month,14,2026,A,base,concg:es-place hosp:es-soria hosp:es-soria-sen,,
+es,10,1583.24,1583.24,month,14,2026,A,base,concg:es-place hosp:es-soria hosp:es-soria-sen,,
+pt,0,953,953,month,14,2026,A,base,concg:pt-place,"Agreement of the hotel association AHP 2026, group A: hotel porter 2nd then 1st grade, at 10 years deputy head porter, in 14 payments.",
+pt,2-3,957,957,month,14,2026,A,base,concg:pt-place,,
+pt,5,957,957,month,14,2026,A,base,concg:pt-place,,
+pt,10,1084,1084,month,14,2026,A,base,concg:pt-place,,
+br,0,1890.36,1890.36,month,13,2026,A,base,barista:br-erechim barista:br-place,"Agreement of hotels, restaurants and bars of Erechim, April 2026: one floor for every job, plus 3\,\% for each five years with the employer.",
+br,2-3,1890.36,1890.36,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+br,5,1947.07,1947.07,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+br,10,2003.78,2003.78,month,13,2026,A,base,barista:br-erechim barista:br-place,,
+in,0,14450,14450,month,12,2024,E,base,concg:in-est hrec:in-pudu,"No published figure for a concierge.",Puducherry minimum wage of a receptionist times the US ratio of concierge to desk clerk; no steps found
+in,2-3,14450,14450,month,12,2024,E,base,concg:in-est hrec:in-pudu,,same method
+in,5,14450,14450,month,12,2024,E,base,concg:in-est hrec:in-pudu,,same method
+in,10,14450,14450,month,12,2024,E,base,concg:in-est hrec:in-pudu,,same method
+id,0,3267693,3267693,month,12,2026,S,base,concg:id-est hosp:id-bali,"Bali 2026: minimum wage of star hotels, accommodation and food service, without the yearly holiday allowance.",
+id,2-3,3743500,3743500,month,12,2026,E,base,concg:id-est concg:ratio,,the receptionist's estimate times the US ratio of concierge to desk clerk
+id,5,3861500,3861500,month,12,2026,E,base,concg:id-est concg:ratio,,same method
+id,10,4237800,4237800,month,12,2026,E,base,concg:id-est concg:ratio,,same method
+sa,0,4440,4440,month,12,2026,E,base,concg:sa-est minw:sa-nitaqat,"A Saudi employee.",the receptionist's estimate times the US ratio of concierge to desk clerk
+sa,2-3,4850,4850,month,12,2026,E,base,concg:sa-est minw:sa-nitaqat,,same method
+sa,5,5480,5480,month,12,2026,E,base,concg:sa-est minw:sa-nitaqat,,same method
+sa,10,6500,6500,month,12,2026,E,base,concg:sa-est minw:sa-nitaqat,,same method
+us,0,31620,31620,year,,2025,E,base,concg:us-est concg:us-pay hosp:us-years,"National wages of concierges, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,35330,35330,year,,2025,E,base,concg:us-est concg:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,38950,38950,year,,2025,E,base,concg:us-est concg:us-pay hosp:us-years,,the median annual wage
+us,10,41850,41850,year,,2025,E,base,concg:us-est concg:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; no survey row for concierges.",
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,,
+uk,5,29690,29690,year,,2025,E,base,concg:uk-est hrec:uk-ashe,,the receptionist's figure times the US ratio of concierge to desk clerk
+uk,10,31850,31850,year,,2025,E,base,concg:uk-est hrec:uk-ashe,,same method

@@ -1,0 +1,113 @@
+@title Heavy equipment mechanic
+@note Codes (not printed): ISCO-08 7233; UK SOC 2020 5223; US SOC 49-3042; CNO-11 7403; ROME I1603; KldB 25222.
+@note Scope: excavators, bulldozers, cranes, dumpers and forklifts, on building sites, in mines and quarries. Farm machines and lorries have chapters of their own.
+@note Pay: FR A SDLM 2026; NL A metal group F assumed; ES A Madrid metal 2026; PT S+A legal minimum, construction; BR S+E town in Goiás; IN S BEML and BHEL; ID S/E Semarang sector; SA S class C; US S federal wage schedule; UK E+G NCS.
+@img 0.76 | A small worn part can stop a very large machine.
+@g The job | Keeps excavators, bulldozers, cranes and forklifts working. | hvyeq:uk-tasks, hvyeq:us-tasks
+@g Route in | An apprenticeship or a vocational course of two to three years. | hvyeq:uk-route, hvyeq:in-iti, veh:fr-mat
+@g Licence | A site card and a driving licence in Britain; no licence for the trade was found elsewhere. | hvyeq:uk-card
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 44 a week, with some nights away from home. | hvyeq:uk-hours, hvyeq:uk-place
+@g Status | Employee of a dealer, a hire firm, a builder, a mine or an army; some have their own business. | veh:fr-mat, hvyeq:uk-next, hvyeq:us-5803
+@sec The job
+T Heavy machines break down where they work: on a building site, in a quarry, in a yard. The mechanic goes to them, or takes them apart in the workshop. The work holds: | hvyeq:uk-tasks
+* service visits, planned in advance; | hvyeq:uk-tasks, hvyeq:us-tasks
+* breakdown calls to sites and quarries; | hvyeq:uk-tasks
+* pumps, cylinders and hoses; | hvyeq:uk-tasks, hvyeq:us-5803
+* gearboxes, tracks and bearings; | hvyeq:us-tasks
+* wiring and computers; | hvyeq:us-tasks, hvyeq:uk-tasks
+* a test, a safety check and a signature. | hvyeq:uk-tasks
+
+P Oil under pressure. | Hydraulic systems lift, turn and push. When one of them no longer reaches its speed, pressure or lifting power, the mechanic traces the fault through pumps, valves and cylinders. | hvyeq:us-5803, hvyeq:us-5803t
+P By eye, by ear, by meter. | US rules for the trade ask for all three. The list of instruments runs from engine analysers and injector testers to calipers that measure a worn bearing. | hvyeq:us-5803, hvyeq:us-5803t
+P Sitting in the cab. | To find a fault the mechanic drives the machine: digs, turns, lifts, and listens. | hvyeq:us-tasks
+P How much repair is enough? | A mechanic at the full level of the US federal trade decides alone how far to take a machine apart, and usually nobody checks the work afterwards. | hvyeq:us-5803
+P A family of giants. | Indian trainees learn hydraulic shovels, walking draglines, bulldozers, dumpers, graders and drills for blast holes. Conveyor belts and compressors belong to it too. | hvyeq:in-cont
+P Small machines count. | Forklifts and lifting platforms have a course of their own in Britain. | hvyeq:uk-route, hvyeq:uk-tasks
+P Paper. | Each machine has a book in which every service is written. The mechanic also keeps the shelf of spare parts full. | hvyeq:us-tasks, hvyeq:uk-tasks
+@people
+@sec A working day
+T This is a possible Monday for a field mechanic of a hire firm near Rotterdam. | hvyeq:uk-tasks
+P Half past six. | The van starts, the coffee does not stay in the cup. First stop: a new school, where an excavator lifts its arm and lets it sink again. | hvyeq:uk-tasks
+P Mud. | The bucket goes flat on the ground before anybody opens anything. The mechanic lets the pressure out, waits, and only then takes a spanner to the hose. | hvyeq:uk-hitch, hvyeq:uk-tasks
+P A ring. | Out comes a rubber seal as thin as a bootlace, with a nick in it. The operator looks at the seal, then at the thirty tonnes behind it, and shakes her head. | hvyeq:us-tasks
+P Eleven o'clock. | A forklift in a cold store will not go backwards. A pedal switch, frozen. Ten minutes. | hvyeq:uk-tasks
+P Lunch in the van. | The phone rings twice. One customer wants to know when, the other wants to know why. | hvyeq:us-ctx
+P The long one. | A bulldozer needs new track rollers. It takes a crane, a colleague and most of the afternoon, and both of them have to shout. | hvyeq:us-opmw
+P Ten to five. | Everything is noted: hours, parts, pressure before and after. The mechanic washes to the elbows and drives home with one seal in a bag, for the trainees. | hvyeq:uk-tasks
+@sec Routes in
+T The trade takes people from schools, from lorry workshops and from armies. Of the Indian course 300 hours are spent at work. | hvyeq:uk-route, hvyeq:in-iti
+@route Lorry or farm\\mechanic | Secondary\\school | Vocational\\course | Training by\\a maker or dealer | Heavy equipment\\mechanic | Field\\technician | Workshop head\\or own business | One way starts at school, the other with lorries, tractors or military vehicles. | hvyeq:uk-route, hvyeq:uk-next
+@rt
+France & \loc{CAP Maintenance des matériels}, option building and handling machines & 2 y & lower secondary school | veh:fr-mat, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, basic then all-round technician of vehicles and mobile machines & 1--2 y, then 2--3 y & \loc{vmbo} diploma for the second level | veh:nl-bas, veh:nl-all
+Spain & \loc{Técnico en Electromecánica de Maquinaria} & \num{2000} h & lower secondary certificate | veh:es-mq, elec:es-cut-and25
+Portugal & car mechatronics technician, level 4, for light vehicles; then in the firm & 180 credit points & \nodata | veh:pt-tma, veh:pt-con
+Brazil & apprenticeship for diesel vehicles or forklifts, or a course for heavy road vehicles & 960--\num{1600} h, or 400 h & 18 to 24 years for the apprenticeship | veh:br-app, indrt:br-fic-pesado
+India & trade certificate Mechanic Mining Machinery (ITI) & 2 y & tenth class with science and mathematics | hvyeq:in-iti
+Indonesia & vocational secondary school (SMK), heavy equipment & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school | elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire and training on the job & long training & high-school diploma as a rule | bls:heavy-vehicle-and-mobile-equipment-service-technicians
+United Kingdom & apprenticeship (level 2 or 3) & 2--3 y & some GCSEs, or 5 for level 3 | hvyeq:uk-route
+
+P India: made for mines. | The course for mining machinery lasts two years. It begins with files and lathes, to a fifth of a millimetre, and ends with draglines, dumpers and surface miners. Of its hours, 300 are spent at work. | hvyeq:in-cont, hvyeq:in-iti
+P Britain: three courses. | One leads to maintenance mechanic, one to maintenance technician, and one to forklifts and lifting platforms. Whoever has repaired lorries, buses, tractors or military vehicles can apply for a job directly. | hvyeq:uk-route
+P A card for the gate. | Without a construction skills card, or an equal one, nobody trains or works on a British building site. A full driving licence is needed too. | hvyeq:uk-card
+P France: machines that lift and dig. | The \loc{CAP} for machines has an option for building and handling equipment. Hire firms and dealers take the holders, and so do the workshops of towns. | veh:fr-mat
+P Spain: quarries included. | The title names posts for building machines and for those of mines and quarries. One of them is the fitter who sets diesel injection. | veh:es-mqj
+P United States: from repairer to mechanic. | In federal workshops a repairer gets help with the hard cases. Two grades higher the mechanic works alone. Tanks, locomotives and floating cranes are one grade higher again. | hvyeq:us-5803
+P Brazil: forklifts by contract. | Among the apprenticeships is one for forklift mechanics. It lasts 960 to \num{1600} hours, of which 480 to 800 are theory. | veh:br-app
+P Moving between countries. | Site cards are national. British sites ask for the British card or an equal one. | hvyeq:uk-card
+@sec How selective it is, and where to study
+T The courses are open to most school leavers. On British sites a skills card and a driving licence come on top. | hvyeq:uk-route, hvyeq:us-5803
+@st
+France & vocational schools and apprentice centres & lower secondary school | veh:fr-mat, stappr:fr-app-age
+Netherlands & \loc{mbo} schools, or four days a week in a firm & \loc{vmbo} diploma for the second level | veh:nl-all, veh:nl-bbl
+Spain & vocational schools & lower secondary certificate | veh:es-mq, elec:es-cut-and25
+Portugal & training centres of the car industry, then building firms & \nodata | veh:pt-tma, veh:pt-con
+Brazil & technical institutes, and firms with apprentices & 18 to 24 years for the apprenticeship | veh:br-app, indrt:br-fic-pesado
+India & industrial training institutes, 24 to a class & tenth class with science and mathematics | hvyeq:in-iti
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school | elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & dealers, builders and public workshops & high-school diploma as a rule | bls:heavy-vehicle-and-mobile-equipment-service-technicians, hvyeq:us-5803
+United Kingdom & firms that service heavy machines, with a training provider & some GCSEs, or 5 for level 3; a site card | hvyeq:uk-route, hvyeq:uk-card
+
+@sec Pay by experience
+M France is the agreement of the firms that sell, hire and repair such machines; the Netherlands the agreement of metal and engineering firms; Spain the metal agreement of Madrid; Portugal, after the entry step, the metal trades of the construction agreement (\textsf{A}). Brazil is a town's own mechanic, India two public companies, one of which builds mining machines, Indonesia a minimum wage for firms that hire out such machines, Saudi Arabia a public scale and the United States the federal schedule for Virginia (\textsf{S}). Britain is an estimate (\textsf{E}) that ends at the figure of the careers service (\textsf{G}). | veh:fr-sdlm, indpay:nl-mt-f, indpay:es-met-g4, veh:pt-con, veh:br-sma, indpay:in-psu, veh:id-semh, indpay:sa-c, indpay:us-fws-nor, hvyeq:uk-hours
+@pay heavy equipment mechanics
+P United States: the federal ladder. | In the Norfolk area a repairer of grade 8 started at \usd{28.31} an hour in November 2025, and a mechanic of grade 10 reached \usd{37.41} on the last step. | indpay:us-fws-nor, hvyeq:us-place
+P United States: the wider market. | One such mechanic in ten earned less than \usd{46820} in 2025, half more than \usd{65510}, and one in ten more than \usd{94460}. | hvyeq:us-oesw
+P Who pays most. | By branch, transport and warehousing comes first in the United States, with a median of \usd{68600}. Civil engineering follows with \usd{63770}. These figures also count mechanics of farm machines and of trains. | bls:heavy-vehicle-and-mobile-equipment-service-technicians
+P Portugal: close together. | Between the third class and the first lie \eur{43} a month in the construction agreement. | veh:pt-con
+P Indonesia: a minimum for the machine trade. | In Semarang firms that hire out building machines have a minimum wage of their own, \num{3721126} rupiah a month. The general one is \num{3701709}. | veh:id-semh, veh:id-sem
+P India: a maker's scale. | BEML, which builds such machines, pays its contract fitters \num{16900} rupees a month, raised by 3\,\% a year, and a dearness allowance on top. | indpay:in-beml, indpay:in-psu
+@sec Working conditions
+T The figures come from US mechanics of mobile heavy equipment who were asked about their work. | hvyeq:us-ctx
+* \textbf{Protection.} All of them wear it every day. | hvyeq:us-ctx
+* \textbf{Dirt and fumes.} 78\,\% meet them daily. | hvyeq:us-ctx
+* \textbf{Dangerous machines.} 71\,\% are near them daily. | hvyeq:us-ctx
+* \textbf{Tight places.} 69\,\% work in cramped positions daily. | hvyeq:us-ctx
+* \textbf{Heat and cold.} 60\,\% have great heat or cold daily. | hvyeq:us-ctx
+
+P Grease that kills. | In Britain a fitter tightened the track of a piling rig with a grease gun. The connection came off, and grease under high pressure went into the body. The fitter died. Parts that have once come off under pressure must never be used again. | hvyeq:uk-track
+P Who may touch a track. | Only trained people tighten tracks, within the limits of the maker, and each time goes into the log. A track that keeps getting loose has a cause, and that cause has to be found. | hvyeq:uk-trackr
+P The missing pin. | Quick hitches change the bucket of an excavator rapidly. The semi-automatic kind needs a pin. Without it the machine works on, until the power drops and the bucket falls. | hvyeq:uk-hitch
+P Heavy and high. | The US standard speaks of parts of up to 18 kilograms lifted alone, of ladders and platforms, and of mud, snow and ice. | hvyeq:us-opmw
+P Outdoors and in cold halls. | 55\,\% work outdoors every day, and 80\,\% in halls without heating or cooling. | hvyeq:us-ctx
+P Noise and telephone. | 62\,\% have the one daily, and 62\,\% the other. | hvyeq:us-ctx
+P Away from home. | British pages mention evenings, weekends and nights in another town. | hvyeq:uk-hours, hvyeq:uk-place
+P Quick decisions. | 79\,\% decide something every day, and 43\,\% say that an error could be extremely serious. | hvyeq:us-resp
+P Jobs. | The United States had \num{180300} of these mechanics in 2025. Growth of at least 7\,\% is expected by 2035, with \num{15000} openings a year. | hvyeq:us-emp
+P What it takes. | Strength used with care, a feeling for pressure, patience in the rain, and honesty in the log. | hvyeq:uk-tasks, hvyeq:uk-trackr
+@sec Where it leads
+P Field technician. | Has a van, a district and the hard faults. | hvyeq:uk-next, hvyeq:uk-tasks
+P Technical adviser of a maker. | A representative for technical services works for a maker or a dealer and helps its customers. | hvyeq:uk-next
+P Workshop head. | Shares out jobs and people, and signs for the results. | hvyeq:uk-next
+P Own business. | Some start a firm for service and repair. | hvyeq:uk-next
+P Trainer. | Teaches apprentices, on site and in the workshop. | hvyeq:uk-next
+@map Trainee or\\lorry mechanic | Heavy equipment\\mechanic | Field\\technician | Workshop\\head | ~Farm machinery\\technician | ~Millwright | ~Technical\\adviser | ~Trainer | 2 y | 4 y | 5 y | 1 y | 2 y | 2 y | 3 y | heavy equipment mechanics | hvyeq:uk-next, hvyeq:uk-route
+@sec Related careers
+R Agricultural machinery technician (\cref{ch:agricultural-machinery-technician}): the same hydraulics, in fields and at harvest time.
+R Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): meets engines of the same size every day, on wheels.
+R Quarry worker (\cref{ch:quarry-worker}): drives the machines, and calls when they stop.
+R Millwright (\cref{ch:millwright}): moves and sets heavy machines that will then stand still for years.

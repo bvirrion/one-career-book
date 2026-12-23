@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2660,2660,month,12,2026,S,base,watrm:fr-draaf,"Officer for water quantity in the state service of a region, by experience.",
+fr,2-3,2660,3215,month,12,2026,E,base,watrm:fr-est-2-3 watrm:fr-draaf,,lower half of the range assumed
+fr,5,2660,3770,month,12,2026,E,base,watrm:fr-est-5 watrm:fr-draaf,,"the whole range, by experience, assumed"
+fr,10,3770,3770,month,12,2026,S,base,watrm:fr-draaf,,
+nl,0,3893,3893,month,12,2026,E,base,watrm:nl-est-0 hydgo:nl-ws,"Agreement of the water authorities: scales 9 and 10 at first, then scale 11, advertised for an experienced adviser.",scale 9 assumed
+nl,2-3,3893,4313,month,12,2026,E,base,watrm:nl-est-2-3 hydgo:nl-ws,,scale 9 to the start of scale 10 assumed
+nl,5,4313,4313,month,12,2026,E,base,watrm:nl-est-5 hydgo:nl-ws,,start of scale 10 assumed
+nl,10,4780,6583,month,12,2026,A,base,watrm:nl-dommel,,
+es,0,36675.74,36675.74,year,,2026,E,base,watrm:es-est-0 scipay:es-csic watrm:es-duero,"State staff of group A1, level 24, assumed for a river basin authority.","group A1, level 24 assumed"
+es,2-3,37382.34,37382.34,year,,2026,E,base,watrm:es-est-2-3 scipay:es-csic watrm:es-duero,,"group A1, level 24 assumed"
+es,5,37382.34,37382.34,year,,2026,E,base,watrm:es-est-5 scipay:es-csic watrm:es-duero,,"group A1, level 24 assumed"
+es,10,38795.54,38795.54,year,,2026,E,base,watrm:es-est-10 scipay:es-csic watrm:es-duero,,"group A1, level 24 assumed"
+pt,0,1499.15,1499.15,month,14,2026,S,base,watrm:pt-apa scipay:pt-ts occth:pt-14,"Graduate scale of the state, on which the environment agency hired for the northern river basins; 14 payments.",
+pt,2-3,1499.15,1499.15,month,14,2026,S,base,watrm:pt-apa scipay:pt-ts occth:pt-14,,
+pt,5,1499.15,1499.15,month,14,2026,E,base,watrm:pt-est-5 watrm:pt-apa scipay:pt-ts occth:pt-14,,"first position kept, assumed"
+pt,10,2245.48,2245.48,month,14,2026,E,base,watrm:pt-est-10 watrm:pt-apa scipay:pt-ts occth:pt-14,,fourth position assumed
+br,0,17726.42,17726.42,month,12,2026,S,base,watrm:br-ana,"National water agency, all-in pay of a specialist, one step a year.",
+br,2-3,18442.57,18811.42,month,12,2026,E,base,watrm:br-est-2-3 watrm:br-ana,,one step a year assumed
+br,5,19853.59,19853.59,month,12,2026,E,base,watrm:br-est-5 watrm:br-ana,,one step a year assumed
+br,10,22802.19,22802.19,month,12,2026,E,base,watrm:br-est-10 watrm:br-ana,,one step a year assumed
+in,0,56100,56100,month,12,2026,E,base,watrm:in-est-0 scipay:in-l10,"Engineers and scientists of the central water services, pay level 10, basic pay; allowances left out.",level 10 assumed
+in,2-3,59500,59500,month,12,2026,E,base,watrm:in-est-2-3 scipay:in-l10,,level 10 assumed
+in,5,65000,65000,month,12,2026,E,base,watrm:in-est-5 scipay:in-l10,,level 10 assumed
+in,10,75400,75400,month,12,2026,E,base,watrm:in-est-10 scipay:in-l10,,level 10 assumed
+id,0,2785700,2785700,month,12,2024,E,base,watrm:id-est-0 scipay:id-pns3,Basic pay of a civil servant of grade III; rivers and reservoirs are run by the state. Allowances left out.,civil-service scale assumed
+id,2-3,2873500,2873500,month,12,2024,E,base,watrm:id-est-2-3 scipay:id-pns3,,civil-service scale assumed
+id,5,2964000,3089300,month,12,2024,E,base,watrm:id-est-5 scipay:id-pns3,,civil-service scale assumed
+id,10,3390500,3533900,month,12,2024,E,base,watrm:id-est-10 scipay:id-pns3,,civil-service scale assumed
+sa,0,8010,8010,month,12,2024,E,base,watrm:sa-est-0 scipay:sa-g8,"No published pay found: general civil-service scale, grade 8, basic pay.",grade 8 of the general scale assumed
+sa,2-3,8840,9255,month,12,2024,E,base,watrm:sa-est-2-3 scipay:sa-g8,,grade 8 of the general scale assumed
+sa,5,10085,10085,month,12,2024,E,base,watrm:sa-est-5 scipay:sa-g8,,grade 8 of the general scale assumed
+sa,10,12160,12160,month,12,2024,E,base,watrm:sa-est-10 scipay:sa-g8,,grade 8 of the general scale assumed
+us,0,54542,54542,year,,2026,S,base,watrm:us-lc,Federal river operations on the Colorado; at ten years the head of a water rights section in Oregon.,
+us,2-3,74678,74678,year,,2026,E,base,watrm:us-est-2-3 scipay:us-gs,,grade GS-11 after yearly promotions assumed
+us,5,89508,89508,year,,2026,E,base,watrm:us-est-5 scipay:us-gs,,"grade GS-12, first step, assumed"
+us,10,82008,126828,year,,2026,S,base,watrm:us-or-y,,
+uk,0,33000,33000,year,,2026,G,base,watrm:uk-pay,Pay guides for planners and engineers in the water industry.,
+uk,2-3,33000,40000,year,,2026,E,base,watrm:uk-est-2-3 watrm:uk-pay watrm:uk-eng,,from a newly trained planner to an experienced engineer
+uk,5,40000,55000,year,,2026,G,base,watrm:uk-eng,,
+uk,10,61000,61000,year,,2026,G,base,watrm:uk-pay,,

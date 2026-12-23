@@ -1,0 +1,246 @@
+% ============================================================================
+% Profile: bus and coach driver (slug bus-and-coach-driver), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8331; UK SOC 2020 8212; US SOC 53-3052; CNO-11 8420; ROME N4103; KldB 52132.
+% Scope: city and country buses, school runs, long-distance and holiday coaches. Trams, metros and trains belong to Book 3 or to the railways.
+% Pay: the basis of every row is in data/pay/bus-and-coach-driver.csv and in the measure box.
+\chapter{Bus and coach driver}\label{ch:bus-and-coach-driver}
+
+\omimg{book2/ai/bus-and-coach-driver-main.jpg}{0.76\linewidth}{The ramp goes down first, and the timetable waits.}
+
+\begin{ataglance}
+\glance{The job}{Drives passengers along a route, on time and without a jolt.} % ledger: buscd:fr-tp, buscd:uk-med
+\glance{Route in}{Hired with a car licence and trained in weeks, or an apprenticeship of a year.} % ledger: buscd:uk-route, roadt:eu-cpc
+\glance{Licence}{Bus licence (category D or its equal) and, in Europe, a professional qualification.} % ledger: roadt:eu-aged, roadt:us-end, buscd:pt-cam
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2886} (India) to \usd{40879} (the Netherlands); after 10 years from \usd{3878} (India, estimate) to \usd{59050} (the United States, estimate).} % ledger: veh:in-tgs, buscd:nl-tab, buscd:in-est-10, buscd:us-est-10
+\glance{Hours}{About 40 a week, in shifts from the first bus to the last, weekends included.} % ledger: buscd:uk-ncs, buscd:uk-med
+\glance{Status}{Employee of a bus company, a town or a coach firm.} % ledger: buscd:br-ere, buscd:fr-tp
+\end{ataglance}
+
+\section{The job}
+
+A bus driver does three jobs at once: driver, ticket office and keeper of the peace. The three hold: % ledger: buscd:fr-work, buscd:fr-calm
+
+\begin{itemize}[nosep]
+\item a walk around the vehicle before leaving; % ledger: buscd:us-tasks, buscd:br-erew
+\item the route, the stops and the timetable; % ledger: buscd:fr-tp, buscd:pt-work
+\item tickets, questions and connections; % ledger: buscd:fr-work
+\item ramps, prams, wheelchairs and slow knees; % ledger: buscd:us-tasks, buscd:uk-staff
+\item what to do when somebody shouts, falls or damages a seat; % ledger: buscd:fr-calm, buscd:us-tasks
+\item a log of times, kilometres and incidents. % ledger: buscd:br-erew, buscd:uk-coach
+\end{itemize}
+
+\paragraph{Before the first stop.} Oil, water, fuel, brakes, tyres, lights, papers. In a Brazilian town the driver also sweeps the inside and may have to change a wheel. % ledger: buscd:br-erew, buscd:us-tasks
+
+\paragraph{The timetable and the road.} The times are printed, the traffic is not. The Porto agreement puts it kindly: the driver keeps to the times whenever possible. An on-board system tells the control room where each bus is. % ledger: buscd:pt-work, buscd:fr-saeiv
+
+\paragraph{Alone with the passengers.} Where the conductor has gone, the driver sells and checks the tickets. In Porto this work alone adds 26\,\% to the pay. A passenger without a ticket is not the driver's fault. % ledger: buscd:pt-solo, buscd:pt-work
+
+\paragraph{Keeping the peace.} French drivers learn how to behave so that trouble does not start, how to calm a quarrel, and whom to call. After an accident they protect, alert and help, in this order. % ledger: buscd:fr-calm
+
+\paragraph{Many kinds of line.} City lines, country lines, school runs, airport shuttles, services for people who cannot walk far, and coaches across borders. One licence covers them all. % ledger: buscd:fr-tp
+
+\paragraph{On a coach.} The driver greets the group, looks at travel documents, loads the suitcases, speaks into the microphone and deals with the border police. % ledger: buscd:uk-coach, buscd:us-tasks
+
+\paragraph{Learning a line.} On the long Spanish lines from Seville and Málaga to Catalonia a new driver needs about nine months, beside colleagues who know every stop. % ledger: buscd:es-nine
+
+\input{parts/book2/people/bus-and-coach-driver} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible early shift on a city line in Porto. % ledger: buscd:pt-work
+
+\paragraph{Ten to five.} The depot is lit like a stage. The driver walks round the bus, sets the mirrors, tries the doors, the ramp and the horn, and finds a schoolbag from yesterday. % ledger: buscd:us-tasks
+
+\paragraph{First run.} Bakers, cleaners, a nurse asleep before the second stop. Nobody speaks. The heating is turned up by two degrees. % ledger: buscd:us-tasks
+
+\paragraph{Half past seven.} Standing room only. A van has parked in the bend. The driver folds in the mirror, counts to three and passes with a hand's breadth on each side. % ledger: buscd:us-ctx
+
+\paragraph{Four minutes late.} A woman with a walking frame gets on. The bus leaves when she sits. Now it is five minutes. % ledger: buscd:us-tasks
+
+\paragraph{A quarrel at the back.} Two men, one seat. The driver stops, stands up, and asks which of them gets off first. Neither, it turns out. % ledger: buscd:fr-calm
+
+\paragraph{Break at the terminus.} Soup from a flask, a short walk around the fountain, because the back asks for it. % ledger: buscd:us-ctx
+
+\paragraph{Handing over.} Mileage, one loose handrail, one schoolbag. The next driver moves the seat forward. % ledger: buscd:br-erew
+
+\section{Routes in}
+
+Two ways lead to the same licence. Either a firm hires a car driver and pays for the training, or an apprenticeship or a course comes first. % ledger: buscd:uk-route, buscd:fr-tp
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {A car licence\\and some practice};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Training paid\\by a bus company};
+\node[box] (sch) at (4.6,1.1) {Course or\\apprenticeship};
+\node[box] (op) at (9.2,0) {Bus and coach\\driver};
+\node[box] (al) at (13.5,1.1) {Instructor or\\inspector};
+\node[box] (sv) at (13.5,-1.1) {Depot manager\\or scheduler};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Both ways end with the bus licence and, in Europe, the professional qualification.}
+\end{omfigure}
+% ledger: buscd:uk-route, buscd:uk-next, roadt:eu-cpc
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & professional title \loc{Conducteur de transport en commun sur route} & 280 h, or 140 h & 21 or 23 years by length of the qualification \\ % ledger: buscd:fr-tp, roadt:eu-cpc, roadt:eu-aged
+Netherlands & bus licence D with code 95 & 280 h, or 140 h & 21 or 23 years by length of the qualification \\ % ledger: roadt:nl-c95, roadt:eu-cpc, roadt:eu-aged
+Spain & professional certificate for driving buses, then the company's lines & 370 h & 21 or 23 years \\ % ledger: roadt:es-cert, buscd:es-nine, roadt:eu-aged
+Portugal & bus licence with the certificate of aptitude (CAM) & 280 h, or 140 h & 21 or 23 years \\ % ledger: buscd:pt-cam, roadt:eu-cpc, roadt:eu-aged
+Brazil & licence D and a course for passenger transport & --- & over 21; 2 years with licence B or 1 with C \\ % ledger: roadt:br-spec, buscd:br-erea
+India & licence for heavy passenger vehicles, then a driving test at the bus company & --- & 22 to 35 years; licence held for 18 months; secondary school \\ % ledger: veh:in-tgsd
+Indonesia & licence SIM B I for public transport & --- & 22 years; the licence below held for 12 months \\ % ledger: roadt:id-simb
+Saudi Arabia & training with an approved provider, then the driver's licence of the transport authority & --- & licence for road transport \\ % ledger: roadt:sa-drv
+United States & hired with a diploma; commercial licence with the endorsement for passengers & on the job & high-school diploma as a rule \\ % ledger: bls:bus-drivers-transit, roadt:us-end, roadt:us-eld
+United Kingdom & hired and trained, or an apprenticeship & 1--6 weeks or 1 y & a car licence, with 6 months of practice \\ % ledger: buscd:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Europe: 280 hours or 140.} Behind the word qualification stand 280 hours, part of them at the wheel, or a short form of 140. The long form lets a driver start two years earlier. Every five years come 35 more hours. % ledger: roadt:eu-cpc, roadt:eu-aged, roadt:eu-per
+
+\paragraph{Telangana: a thousand places.} The state bus company asked in 2025 for drivers from 22 to 35, with at least 18 months on a heavy licence. % ledger: veh:in-tgsd
+
+\paragraph{Brazil: a town and its bus.} Erechim asked for some primary school, licence D and the passenger course. Experience brought points. % ledger: buscd:br-erea
+
+\paragraph{Britain: paid from the first day.} Most firms want six months of car driving and do the rest themselves. The training for the licence takes one to six weeks. % ledger: buscd:uk-route
+
+\paragraph{United States: school buses count apart.} They need their own endorsement and are often a part-time job. The training provider must be on the federal list. % ledger: roadt:us-end, roadt:us-eld, bls:bus-drivers-school
+
+\paragraph{Still allowed at sixty?} In Britain a driver of 45 or over renews the bus licence every five years. % ledger: buscd:uk-renew
+
+\paragraph{Moving between countries.} The European directive makes the qualification the same everywhere in the Union. New lines and a new language stay to be learnt. % ledger: roadt:eu-scope, buscd:fr-lang
+
+\section{How selective it is, and where to study}
+
+Where a public company hires, candidates are ranked by points, and the driving test weighs more than school. British firms mostly look at how long somebody has driven a car. % ledger: veh:in-tgsd, buscd:br-erea, buscd:uk-route
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & training centres for the title; bus companies & a title of level 3 \\ % ledger: buscd:fr-tp
+Netherlands & training firms; examinations at the CBR & examinations for code 95 \\ % ledger: roadt:nl-c95
+Spain & training centres for the certificate; coach firms & none found \\ % ledger: roadt:es-cert, buscd:es-nine
+Portugal & approved training centres & certificate of aptitude \\ % ledger: buscd:pt-cam
+Brazil & driving schools; town halls & points for experience, in one town \\ % ledger: buscd:br-erea
+India & state bus companies; \num{1000} places in Telangana in 2025 & 60 points for driving, 40 for school marks and years of licence \\ % ledger: veh:in-tgsd
+Indonesia & driving schools and bus firms & 22 years and the licence below \\ % ledger: roadt:id-simb
+Saudi Arabia & approved training providers & licence of the transport authority \\ % ledger: roadt:sa-drv
+United States & transit agencies and coach firms, with a listed training provider & high-school diploma as a rule \\ % ledger: bls:bus-drivers-transit, roadt:us-eld
+United Kingdom & bus and coach companies & 6 months of car driving; some GCSEs for the apprenticeship \\ % ledger: buscd:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, Spain and Portugal print agreements (\textsf{A}); the last two belong to one company each. Brazil is the pay of a town, India the scale of a state bus company, Saudi Arabia a public scale (\textsf{S}). Indonesia starts from the minimum wage of Jakarta. The United States and Britain are estimated from surveys, and France is the survey band by age of drivers in public transport (\textsf{E}). % ledger: buscd:nl-tab, buscd:es-tab, buscd:pt-tab, buscd:br-ere, veh:in-tgs, minw:id-ump, indpay:sa-b, buscd:us-oes, buscd:uk-ashe, buscd:fr-bts, buscd:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/bus-and-coach-driver_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{bus-and-coach-driver}{Gross pay of bus and coach drivers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{United States: long lines and school runs.} Transit and intercity drivers have a median of \usd{59050}, school bus drivers \usd{47920}. One driver in ten earns more than \usd{84700}. % ledger: bls:bus-drivers-transit, bls:bus-drivers-school
+
+\paragraph{Britain: a week of 40 hours.} In the year to March 2025 bus and coach drivers earned \gbp{639} a week for 40 hours. On coach holidays some firms pay by the day, from \gbp{120}. % ledger: buscd:uk-med, buscd:uk-ncs
+
+\paragraph{France: a Sunday has a price.} Every Sunday or public holiday at the wheel adds \eur{48.85} to the guaranteed pay. This minimum rate is \eur{2004.41} a month on hiring and \eur{2164.76} after ten years; the survey in the table shows clearly more. % ledger: buscd:fr-tab, buscd:fr-bts
+
+\paragraph{Spain: knowing the lines pays.} At one coach company a new driver earns \eur{3143} a year less than one who knows the lines. % ledger: buscd:es-tab
+
+\paragraph{India: a long ladder.} Drivers of the Telangana buses start at \num{20960} rupees a month and can reach \num{60080}. % ledger: veh:in-tgs
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+US bus drivers were asked about their work. % ledger: buscd:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Seated.} 87\,\% sit almost all the time. % ledger: buscd:us-ctx
+\item \textbf{On the clock.} 64\,\% feel time pressure every day. % ledger: buscd:us-ctx
+\item \textbf{High stakes.} 61\,\% say a mistake would be extremely serious. % ledger: buscd:us-ctx
+\item \textbf{Noise.} 52\,\% have it daily. % ledger: buscd:us-ctx
+\item \textbf{Tempers.} 29\,\% meet angry or rude people every day. % ledger: buscd:us-ctx
+\end{itemize}
+
+\paragraph{Split days.} Children go to school in the morning and home in the afternoon, and so do the buses. A Dutch coach firm may impose only a limited number of split duties, and a break in a long duty is paid with \eur{15.92}. % ledger: buscd:nl-split
+
+\paragraph{Hours at the wheel.} On longer routes the European limits for lorry drivers apply (\cref{ch:lorry-driver}). Most vehicles record the hours on a tachograph. % ledger: roadt:uk-hrs, roadt:uk-rest
+
+\paragraph{Everybody on board.} Nearly all English bus operators, 97\,\%, ask their drivers for training in how to help people with disabilities. % ledger: buscd:uk-staff
+
+\paragraph{How big is it?} The United States has \num{166400} employed transit and intercity drivers. The local bus companies of England have \num{92457} full-time staff, workshops and offices included. % ledger: buscd:us-emp, buscd:uk-staff
+
+\section{Where it leads}
+
+\paragraph{Instructor or examiner.} Teaches new drivers or tests them. % ledger: buscd:uk-next
+
+\paragraph{Inspector.} Checks the service instead of driving it. % ledger: buscd:uk-next
+
+\paragraph{Scheduler.} Builds the timetable and the duties of the drivers. % ledger: buscd:uk-next
+
+\paragraph{Depot manager.} Answers for the buses and the drivers of one depot. % ledger: buscd:uk-next
+
+\paragraph{Coaches of one's own.} A British driver needs the certificate of a transport manager for that. % ledger: buscd:uk-next
+
+\needspace{17\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Holder of a\\car licence};
+\node[role] (op) at (4.7,0) {Bus and coach\\driver};
+\node[role] (st) at (9.4,0) {Instructor or\\inspector};
+\node[role] (sv) at (13.6,0) {Depot\\manager};
+\node[lat] (sm) at (0,-1.6) {Lorry\\driver};
+\node[lat] (qc) at (4.7,-1.6) {Taxi\\driver};
+\node[lat] (sa) at (9.4,-1.6) {Scheduler};
+\node[lat] (ow) at (13.6,-1.6) {Coach firm\\owner};
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {4 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where bus and coach drivers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: buscd:uk-next, buscd:uk-route
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Taxi and ride-hail driver (\cref{ch:taxi-driver}): one passenger at a time, and no timetable.
+\item Lorry driver (\cref{ch:lorry-driver}): the same training rules, and a load that never complains.
+\item Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): reads what the driver writes in the evening.
+\end{itemize}
+\label{ch:bus-and-coach-driver:end}

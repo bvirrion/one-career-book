@@ -1,0 +1,111 @@
+@title Mechatronics and robotics technician
+@note Codes (not printed): ISCO-08 3115/7233; UK SOC 2020 3113; US SOC 17-3024; PCS-ESE 477B; CNO-11 3126; ROME I1304/H1208.
+@note Scope: machines where mechanics, electronics and software are one, robots among them. The programs of a line are the automation technician's.
+@note Pay: FR, NL, ES, PT A metal; BR S/E INB; IN S/E HAL; ID E Jakarta minimum; SA S class D; US S Postal Service grades 10 and 11; UK E ASHE 3113.
+@img 0.76 | Half mechanic, half electronics specialist, and the robot needs both halves.
+@g The job | Builds, starts up and repairs machines that join mechanics, electronics and software. | mectro:fr-def, mectro:fr-tech, mectro:us-tasks
+@g Route in | A technician's course or a trade course of about two years, or an apprenticeship. | mectro:nl-km, mectro:in-dgt, mectro:es-tsm, mectro:uk-app
+@g Licence | None found for the job; electrical work follows the national rules. | mectro:us-edu, elec:fr-habil-law
+@g Pay | PAYLINE | auto
+@g Hours | A regular week, but a long one: 71\,\% work more than 40 hours in the US. | mectro:us-ctx
+@g Status | Employee of a factory, a machine maker or a repair service. | mectro:fr-where
+@sec The job
+T A robot arm is a strong skeleton with motors in its joints, nerves of cable and a small computer that tells it where to go. If it shakes, the reason may lie in any of them. The mechatronics technician is trained for all of them at once. The work includes: | mectro:fr-def, mectro:us-tasks, mectro:fr-tech
+* fitting arms, belts, motors and sensors; | mectro:us-tasks, mectro:in-dgt2
+* wiring and soldering; | mectro:in-dgt2, mectro:us-tasks
+* loading software and setting values; | mectro:us-tasks, mectro:us-usps-et
+* starting up and testing machines; | mectro:fr-tech, mectro:es-tsm
+* finding faults and changing parts; | mectro:fr-tech, mectro:us-usps-et
+* ordering parts and writing reports. | mectro:fr-tech
+
+P Three subjects, one machine. | The word is made of mechanics and electronics, and computing belongs to it as well. Anti-lock brakes, washing machines, drones and driverless carts in warehouses are all built this way. | mectro:fr-def
+P One person instead of three. | A mechanic may stop at the plug and an electrician at the bearing. This technician goes on, from the worn wheel to the wrong number in the program. | mectro:fr-tech, mectro:us-tasks
+P Oscilloscope and spanner. | Tools of both worlds lie in the same bag. One shows the shape of a current, the other tightens a bolt. | mectro:us-tasks
+P Robots that work beside people. | Some robots stand in a cage, others share the bench with workers. These have to stop in time, and somebody has to test that they do. | mectro:fr-inrs, mectro:fr-def
+P Hardware and software. | At the American Postal Service the same technician aligns a machine, overhauls it and looks after its software. It is one post, not two. | mectro:us-usps-et
+P Talking to the designers. | In the Netherlands these mechanics also advise the people who draw the machine, since they know what breaks. | mectro:nl-km
+P Where they work. | Car and aircraft makers, energy, chemicals, buildings, the armed forces, and the sorting centres of the post. | mectro:fr-where, mectro:us-usps-et, mectro:uk-app
+@people
+@sec A working day
+T This is a possible day in a sorting centre for parcels. | mectro:us-usps-et
+P The round. | Before the parcels come, the technician walks along the machine and listens. One belt whistles. It is a roller, and it can wait until noon. | mectro:fr-tech, mectro:us-usps-et
+P A blind camera. | A camera that reads the labels makes mistakes. Its lens is clean, but it sits two millimetres too low after yesterday's repair. It is set again and tested with thirty parcels. | mectro:us-usps-et, mectro:us-ctx
+P The arm. | A robot arm that lifts parcels stops with an error at the same place each time. The technician blocks the machine and moves the joint slowly by hand. | mectro:fr-tech, mectro:fr-inrs
+P Two causes. | A cable inside the arm is worn where it bends. And because of it the motor had been getting a wrong signal for days. Both the cable and the setting are put right. | mectro:us-tasks, mectro:us-usps-et
+P Slow, then fast. | The arm runs at low speed, without a load. Then with a load, then at full speed. Nobody stands inside its reach. | mectro:fr-inrs, mectro:fr-tech
+P The roller. | It takes ten minutes, with the new part that was ordered last week. | mectro:fr-tech
+P The report. | Fault, cause, part, time. The last line asks for a better holder for the cable. | mectro:fr-tech, mectro:nl-km
+@sec Routes in
+T Mechatronics is a young subject between older ones. Some come through a course with that name, others through mechanics or electricity. | mectro:nl-km, mectro:in-dgt, mectro:fr-study
+@route Mechanic or\\electrician | Secondary\\school | Apprenticeship\\in mechatronics | Course in\\mechatronics | Mechatronics\\technician | Senior\\technician | Mechatronics\\engineer | Some of each: metal, current and code. | mectro:uk-app, mectro:nl-km, mectro:fr-study
+@rt
+France | BTS in the design and building of automatic systems, or in naval mechatronics & 2 y & \nodata | mectro:fr-study
+Netherlands | \loc{Eerste monteur mechatronica} (mbo) & 2--3 y & vmbo or mbo level 2 diploma | mectro:nl-km, autotec:nl-mec
+Spain | \loc{Técnico Superior en Mecatrónica Industrial} & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses | mectro:es-tsm, ltec:es-lacc
+Portugal | industrial maintenance, mechatronics (level 4), at ATEC & 3 y & 9 years of school | indmaint:pt-atec
+Brazil | technical course in electromechanics & \num{1300} h & beside upper secondary school, in Santa Catarina | indrt:br-senai-sc
+India | ITI trade \loc{Technician Mechatronics} & 2 y & class 10 with science and mathematics | mectro:in-dgt
+Indonesia | vocational school (SMK), mechatronics; applied bachelor at a polytechnic & 4 y (SMK) & selection by school marks or a test | indrt:id-smk-4y, mectro:id-pol, elec:id-smk-sel
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | associate degree or a certificate after high school & 2 y (degree) & high-school diploma | mectro:us-edu
+United Kingdom | apprenticeship, mechatronics maintenance technician & \nodata & employer's choice | mectro:uk-app
+
+P India: from file to robot. | The course begins with filing and drilling, goes on with turning and wiring, and ends with sensors and robots. Trainees build a small machine that picks things up and puts them down. | mectro:in-dgt2
+P The Netherlands: electricity first. | Electrical engineering, electronics and computing make the base, then come hydraulics and compressed air. Some schools ask for mathematics or physics. | mectro:nl-km
+P Spain: a step higher. | The higher course is about planning and leading: installing whole lines, testing them, heading a team. | mectro:es-tsm
+P Portugal: free, with a placement. | The three-year course at ATEC costs nothing. It gives the school-leaving diploma as well, and a placement in a firm is part of it. | indmaint:pt-atec
+P England: made by its employers. | An airport, car makers, the Royal Mail and the armed forces helped to write the apprenticeship. It shows how wide the field is. | mectro:uk-app
+P The first year. | Nobody is good at all three subjects at once. A former mechanic learns to read a circuit, and a former electrician learns what play in a bearing feels like. | mectro:fr-tech, mectro:in-dgt2
+P Moving between countries. | Courses in India, Spain and the Netherlands carry the same name and teach the same parts. The rules for electrical work are national. | mectro:nl-km, mectro:in-dgt, elec:fr-habil-law, elec:us-licence
+
+@sec How selective it is, and where to study
+T The courses are not the hardest to enter, but not everybody gets to the end. | mectro:nl-km, mectro:in-dgt
+@st
+France | \loc{lycées}, apprentice centres & \nodata | mectro:fr-study
+Netherlands | mbo colleges & right to a place for those registered by 1 April; 77\,\% of the students passed | elec:nl-toelating, mectro:nl-km
+Spain | vocational training centres & \nodata | mectro:es-tsm
+Portugal | training centre ATEC & 9th year; a course starts only with enough trainees | indmaint:pt-atec
+Brazil | SENAI schools & classes of mostly 35 places in Santa Catarina | indrt:br-senai-sc
+India | industrial training institutes & 24 places in each class | mectro:in-dgt
+Indonesia | vocational schools (SMK); polytechnics & marks of five half-years, or a test, at the schools | elec:id-smk-sel, mectro:id-pol
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | community colleges; the employer & a test of maintenance knowledge at the Postal Service | mectro:us-usps-chs, mectro:us-edu
+United Kingdom | the firm, with a training provider & employer's choice of the apprentice | mectro:uk-app
+
+@sec Pay by experience
+M The four European agreements of the metal industry do not name this technician, so this book assumes the grades (\textsf{A}). Brazil is a technician in electromechanics at the federal company INB. India is an operator with a trade certificate at the public aircraft maker HAL, a post of at most four years; later years are estimates in both countries (\textsf{S}, \textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}), and Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). The United States is the scale of the Postal Service for the technicians of its sorting machines, with the move to the higher grade assumed (\textsf{S}). Britain is the pay survey for engineering technicians (\textsf{E}). | mectro:fr-place, indpay:fr-met-5, mectro:nl-place, indpay:nl-mt-f, mectro:es-place, indpay:es-met-g4, mectro:pt-place, indpay:pt-aim, indpay:br-inb, mectro:in-hal-m, indpay:in-hal, indpay:sa-d, indpay:sa-def, mectro:us-apwu, mectro:us-place, indmaint:us-grades
+@pay mechatronics technicians
+P The United States: a public employer above the middle. | The median of the group was \usd{73900} in 2025, and one in ten earned more than \usd{109890}. At the Postal Service an electronics technician starts at \usd{78237}. | mectro:us-oes, mectro:us-apwu
+P Small steps, often. | There the pay goes up every 30 weeks, by \usd{920} in grade 10 and \usd{1034} in grade 11. | indmaint:us-steps, mectro:us-apwu
+P What experience changes. | It moves the technician from the part to the system. In Spain those with the higher title plan the work and lead the tests of whole lines. | mectro:es-tsm, mectro:fr-tech
+P Shifts. | Work in shifts adds 14\,\% in the Dutch agreement. | indpay:nl-mt-shift
+P India: more with a diploma. | HAL starts an operator with a trade certificate at \inr{22000} a month before allowances, and one with a diploma at \inr{23000}. | indpay:in-hal
+P Brazil. | The technician at INB starts at \brl{3452} a month, without allowances. | indpay:br-inb
+@sec Working conditions
+* \textbf{Exact.} 70\,\% of the US group call exactness extremely important. | mectro:us-ctx
+* \textbf{Indoors.} 80\,\% work in heated or cooled rooms every day. | mectro:us-ctx
+* \textbf{With the hands.} 52\,\% use them all the time. | mectro:us-ctx
+* \textbf{Under pressure.} 49\,\% feel time pressure every day. | mectro:us-ctx
+* \textbf{Noise.} It is daily for 36\,\%, which is less than in most repair trades. | mectro:us-ctx, indmaint:us-ctx
+
+P The danger. | An arm can crush or strike, and so can its gripper or the piece it holds. French safety experts add burns and vibration, and the strain of working next to a machine that moves by itself. | mectro:fr-inrs
+P What is hard. | There are three possible culprits for each fault, and they hide behind one another. Changing the part that is burnt helps little if the program burnt it. | mectro:fr-tech, mectro:us-tasks
+P Never done with learning. | Electric drives are slowly taking the place of compressed air and hydraulics, says the Spanish course text. The technician who learnt on air cylinders has to learn motors and their software. | mectro:es-tsm
+P Factory or service. | In a factory the technician stays with the same machines and learns their weak points. In an after-sales service every customer has another model, and the technician also has to explain what was done. | mectro:fr-where, mectro:fr-tech
+P The hours. | 83\,\% have a regular schedule, but 71\,\% work more than 40 hours a week. | mectro:us-ctx
+P Responsibility. | 44\,\% say a mistake could be extremely serious. A third have a very high responsibility for the safety of others. | mectro:us-ctx
+P Checks before the contract. | A public employer may look beyond the diploma. The Postal Service asks for a drug test, a check of the criminal record and a test of knowledge. | mectro:us-usps-chs
+P What it takes. | Curiosity for more than one subject, clean hands for the electronics and strong ones for the rest. | mectro:fr-tech, mectro:us-ctx
+P A small trade with many neighbours. | The US group has only \num{15700} people, and \num{1400} openings a year. Many others do similar work under the name of mechanic, electrician or automation technician. | mectro:us-emp, indmaint:us-emp
+@sec Where it leads
+P Team leader. | Spanish graduates may head a team of fitters or of maintainers. | mectro:es-tsm
+P Start-ups. | Makers of machines need people who install and explain them at the customer's. | mectro:fr-tech, mectro:fr-where
+P The laboratory and the design office. | Technicians who build and test the first model of a machine work with the engineers. | mectro:fr-tech, mectro:fr-where
+P More study. | A vocational bachelor in mechatronics and robotics follows the French two-year diplomas. Design posts ask for five years in all. | mectro:fr-study
+P The armed forces. | The French air force trains mechatronics specialists, and the British forces use the civil apprenticeship. | mectro:fr-def, mectro:uk-app
+@map Mechanic or\\electrician | Mechatronics\\technician | Senior\\technician | Mechatronics\\engineer | ~Automation\\technician | ~Service technician\\for robots | ~Industrial\\electrician | ~Maintenance\\team leader | 3 y | 5 y | 5 y | 3 y | 2 y | 3 y | 5 y | mechatronics technicians | mectro:fr-study, mectro:es-tsm, mectro:fr-tech
+@sec Related careers
+R Automation and PLC technician (\cref{ch:automation-technician}): writes and changes the programs of the whole line.
+R Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): keeps all the machines of a factory running, old ones as well.
+R Millwright (\cref{ch:millwright}): puts heavy machines in their place.
+R Mechatronics and robotics engineer: designs the machines, and has a chapter in the book of engineering.

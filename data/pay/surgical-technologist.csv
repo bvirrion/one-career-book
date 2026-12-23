@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2102.03,2102.03,month,12,2026,S,base,stech:fr-ibode otn:fr-grid physio:fr-grid physio:fr-dur physio:fr-s1 physio:fr-point,"No surgical technologist: scrub acts are reserved to IBODE nurses; the IBODE grid of public hospitals (G2), steps 1/2/3/6.",
+fr,2-3,2215.25,2215.25,month,12,2026,S,base,physio:fr-dur physio:fr-s2,,
+fr,5,2353.09,2353.09,month,12,2026,S,base,physio:fr-dur physio:fr-s3,,
+fr,10,2771.53,2771.53,month,12,2026,S,base,physio:fr-dur physio:fr-s6,,
+nl,0,3903,3903,month,12,2026,A,base,param:nl-fwg55 otn:nl-amphia nurse:nl-periodiek,"Operatieassistent: hospital agreement, group 55 (an employer's placement), one step a year, August 2026.",
+nl,2-3,4444,4444,month,12,2026,A,base,param:nl-fwg55 nurse:nl-periodiek,,
+nl,5,4824,4824,month,12,2026,A,base,param:nl-fwg55 nurse:nl-periodiek,,
+nl,10,5313,5313,month,12,2026,A,base,param:nl-fwg55 nurse:nl-periodiek,,
+es,0,34603.10,34603.10,year,,2026,S,base,stech:es-bq nurse:es-ib-entry,"No surgical technologist: the scrub nurse; the Balearic Islands health service's hospital nurse, 14 payments, 2026.",
+es,2-3,35200,35200,year,,2026,S,base,nurse:es-est-2-3,,
+es,5,35200,35200,year,,2026,S,base,nurse:es-est-5,,
+es,10,36400,36400,year,,2026,S,base,nurse:es-est-10,,
+pt,0,1657.04,1657.04,month,14,2026,S,base,nurse:pt-levels nurse:pt-tru-19 nurse:pt-14 nurse:pt-appraisal,"No surgical technologist post found: the public nursing career, the nearest regulated post, first position, 14 payments.",
+pt,2-3,1657.04,1657.04,month,14,2026,S,base,nurse:pt-levels occth:pt-pos1 nurse:pt-tru-19 nurse:pt-14 nurse:pt-appraisal,,
+pt,5,23200,23200,year,,2026,E,base,nurse:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,26100,26100,year,,2026,E,base,nurse:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,3181.39,3181.39,month,13,2026,S,base,stech:br-cofen lpn:br-pcctae-d occth:br-pcctae-step occth:br-pcctae-cargos nurse:br-13,"No regulated profession: instrumentation is a nursing activity; the federal universities' nursing technician (PCCTAE class D), steps 1/4/6/11, 13 payments.",
+br,2-3,3588.97,3588.97,month,13,2026,S,base,lpn:br-pcctae-d,,
+br,5,3889.29,3889.29,month,13,2026,S,base,lpn:br-pcctae-d,,
+br,10,4754.71,4754.71,month,13,2026,S,base,lpn:br-pcctae-d,,
+in,0,29200,29200,month,12,2025,S,base,stech:in-cre4 bmls:in-cells occth:in-incr,"OT technologist of the All India Institutes of Medical Sciences, pay level 5, cells 1/4/6/11, basic pay before allowances; no move to OT technician (level 6) assumed.",
+in,2-3,31900,31900,month,12,2025,S,base,bmls:in-cells,,
+in,5,33900,33900,month,12,2025,S,base,bmls:in-cells,,
+in,10,39200,39200,month,12,2025,S,base,bmls:in-cells,,
+id,0,2485900,2485900,month,12,2024,S,base,stech:id-none lpn:id-post occth:id-2c,"No civil-service post of its own: the Diploma III nurse's grade II/c, the nearest regulated post, by years in grade.",
+id,2-3,2564200,2564200,month,12,2024,S,base,occth:id-2c,,
+id,5,2645000,2645000,month,12,2024,S,base,occth:id-2c,,
+id,10,2902800,2902800,month,12,2024,S,base,occth:id-2c,,
+sa,0,69000,69000,year,,2025,E,base,phtech:sa-est-0 phtech:sa-group stech:sa-hrdf,"Health-jobs scale of 2011, technicians, entry after a two-year intermediate diploma in operating rooms.",technicians' column of the public scale; level 1 step 4
+sa,2-3,77900,77900,year,,2025,E,base,phtech:sa-est-2-3,,promoted at the earliest date the rules allow
+sa,5,91600,91600,year,,2025,E,base,phtech:sa-est-5,,same path
+sa,10,116500,116500,year,,2025,E,base,phtech:sa-est-10,,same path
+us,0,40736,40736,year,,2026,S,base,stech:us-gs stech:us-path stech:us-va-aa,"Federal General Schedule (Veterans Affairs surgical technician): GS-5 at entry to the full-performance GS-7, Rest of U.S.; posts in high-cost areas pay more.",
+us,2-3,50460,50460,year,,2026,S,base,stech:us-gs stech:us-path,,
+us,5,55506,55506,year,,2026,S,base,stech:us-gs stech:us-path,,
+us,10,58871,58871,year,,2026,S,base,stech:us-gs stech:us-path,,
+uk,0,32073,32073,year,,2026,S,base,otn:uk-moves nurse:uk-b5-1,"No surgical technologist: the scrub role belongs to theatre nurses and operating department practitioners, NHS England band 5, April 2026, no move to band 6.",
+uk,2-3,34592,34592,year,,2026,S,base,nurse:uk-b5-2,,
+uk,5,39043,39043,year,,2026,S,base,nurse:uk-b5-3,,
+uk,10,39043,39043,year,,2026,S,base,nurse:uk-b5-3,,

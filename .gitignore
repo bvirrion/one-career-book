@@ -1,0 +1,22 @@
+# Build output
+build/
+version.tex
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+**/__pycache__/
+.pytest_cache/
+
+# Run-time files of the usage watcher (main session)
+sources/PAUSE
+sources/usage_watch.pid
+sources/usage_watch.log
+
+# Local drafts (sample PDFs for review)
+draft/
+
+# Raw downloads of the approved datasets (tools/fetch_data.py); derived tables live in data/derived/
+data/raw/

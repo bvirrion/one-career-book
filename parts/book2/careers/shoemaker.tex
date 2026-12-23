@@ -1,0 +1,273 @@
+% ============================================================================
+% Profile: Shoemaker (slug shoemaker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7536 and 8156; UK SOC 2020 5412; US SOC 51-6041, 51-6042; PCS-ESE 627C; CNO-11 7837.
+% Scope: makers of shoes in a factory or a bespoke workshop; the repairer (cobbler) as the neighbouring post.
+% Pay: the basis of every row is in data/pay/shoemaker.csv and in the measure box.
+\chapter{Shoemaker}\label{ch:shoemaker}
+
+\omimg{book2/ai/shoemaker-main.jpg}{0.76\linewidth}{A shoemaker pulls the leather upper over the last with pliers. The last
+is the wooden foot that gives the shoe its shape.}
+
+\begin{ataglance}
+\glance{The job}{Makes shoes from flat pieces of leather and other materials, in a factory or by hand to measure.} % ledger: shoe:fr-ops, shoe:uk-steps
+\glance{Route in}{Direct hire and training on the job; or a course, from 160 hours in Brazil to three years in France.} % ledger: shoe:us-edu, indrt:br-fic-calcados, shoe:fr-dip
+\glance{Licence}{None found in the ten countries.} % ledger: shoe:uk-app, shoe:us-edu
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2257} (India, estimate) to \usd{34274} (the Netherlands); after 10 years from \usd{3034} (India, estimate) to \usd{40370} (the Netherlands).} % ledger: indpay:in-est-0, indpay:in-est-10, shoe:nl-3, shoe:fr-est-10
+\glance{Hours}{\num{1776} hours a year in Spanish factories; in the US most machine operators work 40 hours a week, and three in ten work less.} % ledger: shoe:es-hours, shoe:us-week
+\glance{Status}{Employee of a factory or workshop; many repairers have their own business.} % ledger: shoe:uk-ind, shoe:nl-count
+\end{ataglance}
+
+\section{The job}
+
+A shoe is an object with volume, made from flat pieces. A French description counts more than 150 operations. In the factory they
+follow one order, and the bench has much the same one: % ledger: shoe:fr-ops, shoe:uk-steps
+\begin{itemize}[nosep]
+\item cut the pieces around the patterns, by hand, with a press or with a laser (\emph{clicking});
+\item thin the edges, so that the seams lie flat (\emph{skiving});
+\item glue the lining and stitch the upper, the top part of the shoe (\emph{closing});
+\item stretch the upper over the last, a foot of wood or plastic (\emph{lasting});
+\item glue or stitch the sole, then fix the heel;
+\item trim, colour and polish, put in the insole and the laces, check and pack.
+\end{itemize}
+
+\paragraph{In the factory.} The steps are shared out. The Spanish title names the posts one by one: cutter of leather, operator of the lasting, sole or finishing machine,
+industrial sewer, assembler. British makers work quickly to a written specification, in a team led by a
+supervisor. % ledger: shoe:es-tec, shoe:uk-team
+
+\paragraph{At the bench.} The bespoke maker does it all for one customer: draws the outline of the foot, takes its print, and has them carried over to a wooden last. About thirty such makers are left in
+France. % ledger: shoe:fr-bott
+
+\paragraph{Feet that need more.} An orthopaedic shoemaker builds footwear for people with deformed feet or legs, on a last made for them and sometimes from a plaster cast. The shoe follows a doctor's
+prescription. % ledger: shoe:in-ortho, shoe:es-comp
+
+\paragraph{The repairer.} The cobbler mends shoes, belts and bags, and sells laces and polish. In France the course for this trade also covers
+copying keys, engraving and sharpening. No two repairs are the same, as leather is a natural material. % ledger: shoe:nl-rep, shoe:fr-cord
+
+\input{parts/book2/people/shoemaker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The order.} The day starts with a work order or a tag on the parts: model, size, materials, number of pairs. The maker prepares the lasts and the machine, and checks the leather for
+faults. % ledger: shoe:us-tasks, shoe:es-comp, shoe:uk-team
+
+\paragraph{The cut.} The patterns are laid out so that little leather is lost. Indian trainees learn to cut by hand, with
+a knife. % ledger: shoe:in-job
+
+\paragraph{The upper.} Edges are thinned, linings glued, eyelets punched. Then come the seams: the parts are aligned and guided under the needle, and loose thread is cut
+off. % ledger: shoe:in-job, shoe:us-tasks
+
+\paragraph{On the last.} The upper is rolled and pulled over the last, and nailed or stapled underneath. Light hammer blows give it its shape, and the maker keeps the toe and the heel in
+line. % ledger: shoe:in-job, shoe:us-tasks
+
+\paragraph{The sole.} It is cemented, or sewn with waxed thread. Work with solvent glue is done under an
+extractor. % ledger: shoe:uk-steps, shoe:in-job, shoe:uk-sr22
+
+\paragraph{The fitting.} In a bespoke workshop a customer comes in. A Dutch maker prepares a first trial shoe, mostly of transparent plastic, to see where the foot presses. The last is
+corrected, and a second trial shoe follows. % ledger: shoe:nl-maker
+
+\paragraph{The finish.} The edge of the sole is trimmed and the leather coloured and polished. The two shoes of a pair are compared, faults are put right, and the pair goes back on the lasts to keep its
+shape. % ledger: shoe:in-job, shoe:us-tasks
+
+\paragraph{The clock.} 54\,\% of US shoe machine operators work under time pressure every day. In Spain a part of the staff has seasonal permanent
+contracts, and is called back, by seniority, when there are orders. % ledger: shoe:us-time, shoe:es-season
+
+\section{Routes in}
+
+A factory can take a beginner for one machine. The whole shoe takes longer: two or three years of school in France, three years in a Dutch private
+course. % ledger: shoe:us-edu, shoe:fr-dip, shoe:nl-course
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.6) {Applicant\\without a diploma};
+\node[box] (sec) at (0,1.6) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.6) {Hired for one\\machine};
+\node[box] (ap) at (4.6,0) {Apprenticeship\\(1--2 years)};
+\node[box] (sch) at (4.6,1.6) {School course\\(1--3 years)};
+\node[box] (fa) at (9.2,-0.8) {Factory\\shoemaker};
+\node[box] (be) at (9.2,1.6) {Bespoke or ortho\-paedic maker};
+\node[box] (al) at (13.5,0) {Team leader, or\\own workshop};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (ap.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (fa.south west);
+\draw[->, omCard, thick] (ap.east) -- (fa.west);
+\draw[->, omCard, thick] (sch.east) -- (fa.north west);
+\draw[->, omCard, thick] (sch.east) -- (be.west);
+\draw[->, omCard, thick] (fa.east) -- (al.south west);
+\draw[->, omCard, thick] (be.east) -- (al.north west);
+\end{tikzpicture}
+\par\smallskip{\small Three ways into the shoe factory, and one to the bespoke and orthopaedic trades.}
+\end{omfigure}
+% ledger: shoe:us-edu, shoe:uk-app, shoe:fr-dip, shoe:in-cts, shoe:uk-next, shoe:fr-ortho
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP Chaussure} or \loc{CAP Cordonnier bottier}; \loc{bac pro Métiers du cuir}, footwear & 2 y; 3 y & end of lower secondary \\ % ledger: shoe:fr-dip
+Netherlands & \loc{Schoenhersteller} (mbo levels 2 and 3) at work and school; \loc{Shoe developer} (level 4) at school & --- & prior schooling set for each level \\ % ledger: shoe:nl-mbo, elec:nl-toelating
+Spain & \loc{Técnico en Calzado y Complementos de Moda} (middle grade) & \num{2000} h & end of lower secondary \\ % ledger: shoe:es-tec, sewmac:es-cut
+Portugal & \loc{Técnico/a de Calçado e de Componentes para Calçado} (level 4), new in 2026 & 3 y & 9 years of school \\ % ledger: indrt:pt-cnq-shoe, elec:pt-cp
+Brazil & short courses for maker, assembler or stitcher of shoes (\loc{Confeccionador}, \loc{Montador}, \loc{Pespontador}) & 160 h & none found \\ % ledger: indrt:br-fic-calcados, indrt:br-fic-montcalc, indrt:br-fic-pespont
+India & ITI trade \loc{Footwear Maker} & 1 y & class 8 completed \\ % ledger: shoe:in-cts
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & hire as a craftsman & --- & none found \\ % ledger: indpay:sa-def
+United States & on-the-job training & --- & high-school diploma, or less \\ % ledger: shoe:us-edu
+United Kingdom & direct hire; \loc{Footwear Manufacturer} apprenticeship (level 2) & 12--15 months & set by the employer \\ % ledger: shoe:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{One year in India.} The \loc{Footwear Maker} trade has \num{1200} hours of teaching and 150 hours in a firm or on a group project. The trainee learns
+to make a complete shoe by hand. Afterwards come the industry, an apprenticeship, or a course to become an
+instructor. % ledger: shoe:in-cts, shoe:in-job, shoe:in-next
+
+\paragraph{Portugal: a new course.} In June 2026 the national catalogue replaced the level-2 course for footwear operators with a level-4 one, for technicians of footwear and its
+components. % ledger: indrt:pt-cnq-shoe
+
+\paragraph{Moving between countries.} No licence for making shoes was found. The British, Indian and Spanish course documents describe much the same steps,
+from the cutting to the finish. % ledger: shoe:uk-steps, shoe:in-job, shoe:es-comp
+
+\section{How selective it is, and where to study}
+
+Few places teach the whole trade: the Dutch courses are all in one school. Factories choose their own
+beginners. % ledger: shoe:nl-mbo, shoe:uk-app
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées}; training centre of the leather trades (CTC); Institut Colbert, Cholet, for pattern makers & points from the marks of the last year of lower secondary \\ % ledger: shoe:fr-ctc, elec:fr-affelnet
+Netherlands & Dutch HealthTec Academy (MBO Amersfoort) & right to a place for those registered by 1 April \\ % ledger: shoe:nl-mbo, elec:nl-toelating
+Spain & vocational schools & marks of lower secondary \\ % ledger: shoe:es-tec, sewmac:es-cut
+Portugal & CFPIC, the footwear industry's training centre, in Felgueiras and São João da Madeira & none found \\ % ledger: shoe:pt-cfpic
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-calcados
+India & industrial training institutes (ITI); Footwear Design and Development Institute (FDDI) for the degree & 20 trainees a class; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: shoe:in-cts, shoe:in-fddi, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & the workshop & none found \\ % ledger: indpay:sa-def
+United States & the factory & employer's own hiring \\ % ledger: shoe:us-edu
+United Kingdom & the firm: about 30 larger makers and 60 small ones & employer's own hiring \\ % ledger: shoe:uk-ind, shoe:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The Netherlands: one school.} The three mbo courses are given by one academy, part of MBO Amersfoort. In the figures of 2022, 86\,\% of those with the level-2 diploma went to work, and all of those with level
+3. % ledger: shoe:nl-mbo, shoe:nl-work
+
+\paragraph{Portugal: the industry's own centre.} CFPIC runs courses for people who have finished class 12, others for people out of work, and short modules with a
+certificate. % ledger: shoe:pt-cfpic
+
+\paragraph{India: a degree too.} The national footwear institute FDDI offers a four-year degree in footwear design and production, after class 12. The age limit is
+25. % ledger: shoe:in-fddi
+
+\section{Pay by experience}
+
+\begin{measure}
+Three countries have an agreement of the shoe trade itself (\textsf{A}): the Netherlands, scale 3 of seven, a step a year; Spain, levels 2 to 5 of the
+five in manufacture; and Portugal, four degrees of production pay. Where a shoemaker stands on each of them is this book's
+assumption. Brazil starts at the wage floor (\textsf{S}) that the state of Rio Grande do Sul sets for workers in clothing and footwear without another floor;
+Indonesia at the minimum wage (\textsf{S}) of the footwear industry in the city of Semarang. Saudi Arabia is a public scale (\textsf{S}) for Saudi craftsmen in
+government service. The rest is estimated (\textsf{E}): in France from the median pay band by age, in 2023, of one statistical group for tailors, cloth workers and leather craftsmen, cobblers included, in India from the mean factory wage, in the US from the percentiles of shoe machine operators, in Brazil and Indonesia after some years from the steps of
+public scales. Britain publishes only the middle of the range, so the first two figures are the legal
+minimum. % ledger: shoe:nl-3, shoe:nl-place, shoe:es-lev, shoe:es-place, indpay:pt-shoe, shoe:pt-place, shoe:br-rs, indpay:br-imb-step, indpay:id-jt-shoe, indpay:id-sen, indpay:sa-b, indpay:sa-def, shoe:fr-bts, indpay:in-asi, shoe:us-oes, shoe:uk-ashe, indpay:uk-floor, shoe:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/shoemaker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{shoemaker}{Gross pay of shoemakers by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a range is shown. The table above gives local currency and US
+dollars at market exchange rates.}
+
+\paragraph{Close to the minimum.} The lowest level of a Spanish shoe factory has \eur{17500} a year, some \eur{400} above the legal minimum for a full year. The highest, level 5, has
+\eur{19273}. In Portugal degree VII brings \eur{925} a month, and degree III \eur{1000}. % ledger: shoe:es-lev, minw:es-smi, indpay:pt-shoe
+
+\paragraph{The repair shop.} The same Spanish agreement has a table for cobblers: \eur{16878} in the first year, \eur{18285} from the second, and
+\eur{18944} after six years. In the US the median of repairers, \usd{37800}, is above that of machine operators, \usd{35650}. % ledger: shoe:es-rep, shoe:us-jobs-rep, shoe:us-oes
+
+\paragraph{Higher scales.} The Dutch agreement also covers orthopaedic shoemaking. Its top scale, the seventh, runs from \eur{3412} a month after a year to
+\eur{3810} after seven. % ledger: shoe:nl-7
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Glue vapour.} The vapour of solvent glue can cause headache, dizziness and nausea. British guidance asks for extraction when gluing takes more than half an hour a day, and warns against
+glues with n-hexane, which damages the nerves. % ledger: shoe:uk-sr22
+\item \textbf{Hands.} All US shoe machine operators use their hands almost all the time, and 88\,\% repeat the same
+movements. % ledger: shoe:us-hands
+\item \textbf{Machines.} 69\,\% work near dangerous equipment every day, and 77\,\% wear protective equipment
+daily. % ledger: shoe:us-haz, shoe:us-ppe
+\item \textbf{Dust and noise.} Half are exposed to contaminants every day (52\,\%), and about as many to disturbing noise
+(48\,\%). % ledger: shoe:us-haz
+\end{itemize}
+
+\paragraph{What is hard.} In the factory, the same movement again and again, against the clock. At the bench it is the leather, a natural material of which each piece differs. % ledger: shoe:us-hands, shoe:us-time, shoe:nl-rep
+
+\paragraph{Accidents in figures.} US makers of leather goods, shoes among them, recorded 4.0 injuries and illnesses for 100 full-time workers in 2024; the figure for all manufacturing is
+2.7. % ledger: indrt:us-inj-leather, indrt:us-inj-manuf
+
+\paragraph{Jobs.} The French industry went through some twenty years of closures and restructuring, and had 99 firms with \num{4997} employees in 2017. The US counted
+\num{4600} shoe machine operators in 2025. In the Netherlands it is the owners who are missing: many repairers are close to retirement, and their
+workshops are for sale. % ledger: shoe:fr-close, shoe:fr-ind, shoe:us-jobs, shoe:nl-work
+
+\section{Where it leads}
+
+\paragraph{Up in the factory.} Some British makers stay in production, some move to the hard pieces that need the most skill, others lead a team or become
+managers. The Indian curriculum gives the same ladder: senior maker, supervisor, manager. % ledger: shoe:uk-next, shoe:in-next
+
+\paragraph{Design.} In France a two-year BTS covers shoes and leather goods, and a 13-month course in Cholet trains pattern makers for shoes, by turns at school and in a
+firm. % ledger: shoe:fr-dip, shoe:fr-ctc
+
+\paragraph{Own workshop.} Of the 720 Dutch repair firms, 43\,\% have one person. New shoes are a harder market: in French luxury shoes the name of the house counts for much, which makes it difficult to
+start. % ledger: shoe:nl-count, shoe:fr-own
+
+\paragraph{Towards health care.} Dutch repairers also get small orthopaedic work, and orders to adapt ready-made shoes. How much depends on the rules of the health
+insurers. % ledger: shoe:nl-care
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Beginner on one\\machine};
+\node[role] (op) at (4.7,0) {Shoemaker};
+\node[role] (sv) at (9.4,0) {Team leader};
+\node[role] (mg) at (13.6,0) {Production\\manager};
+\node[lat] (sm) at (0,-1.6) {Sewing machinist\\or leather worker};
+\node[role] (pa) at (4.7,-1.6) {Pattern maker\\(more study)};
+\node[role] (or) at (9.4,-1.6) {Bespoke or ortho\-paedic maker};
+\node[role] (ow) at (13.6,-1.6) {Own workshop};
+\draw[->, omCard, thick] (g) -- node[yrs] {2--3 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (sv) -- node[yrs] {5 y} (mg);
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1--2 y} (pa);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (or);
+\draw[->, omCard, thick] (or) -- node[yrs] {5 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where shoemakers come from and go. The years are this book's orders of magnitude, without a
+source; the dashed box is a sideways move.}
+\end{omfigure}
+% ledger: shoe:uk-next, shoe:in-next, shoe:fr-dip, shoe:fr-ortho, shoe:nl-count
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Sewing machinist (\cref{ch:sewing-machinist}): stitches cloth, on machines much like those of the shoe's upper.
+\item Upholsterer (\cref{ch:upholsterer}): cuts and stretches leather and cloth over a frame.
+\item Leather worker (\cref{ch:leather-worker}): makes bags, belts and gloves from the same hides.
+\item Prosthetist and orthotist (Book~4): fits supports and insoles, as a health professional.
+\end{itemize}
+\label{ch:shoemaker:end}

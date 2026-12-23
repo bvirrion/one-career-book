@@ -1,0 +1,243 @@
+% ============================================================================
+% Profile: taxi and ride-hail driver (slug taxi-driver), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8322; UK SOC 2020 8213; US SOC 53-3054; CNO-11 8412; ROME N4102; KldB 52122.
+% Scope: taxis, private hire cars booked by phone or app, and care transport by car. Buses have a chapter of their own.
+% Pay: the basis of every row is in data/pay/taxi-driver.csv and in the measure box.
+\chapter{Taxi and ride-hail driver}\label{ch:taxi-driver}
+
+\omimg{book2/ai/taxi-driver-main.jpg}{0.76\linewidth}{The meter counts minutes and kilometres. The rest of the ride is up to the driver.}
+
+\begin{ataglance}
+\glance{The job}{Takes people where they want to go, by car, day and night.} % ledger: taxid:uk-tasks, taxid:us-tasks
+\glance{Route in}{A driving licence of some years, then a check, a course and an examination.} % ledger: taxid:fr-cond, taxid:uk-cond
+\glance{Licence}{Nearly always: a driver's card from the city or the state, and one for the vehicle.} % ledger: taxid:uk-law, taxid:nl-card, taxid:us-tlc
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2696} (Indonesia) to \usd{36471} (the Netherlands); after 10 years from \usd{3147} (Indonesia, estimate) to \usd{46085} (the United Kingdom).} % ledger: veh:id-sem, taxid:nl-tab, taxid:id-est-10, taxid:uk-pay
+\glance{Hours}{Variable, with evenings, nights and weekends.} % ledger: taxid:uk-hrs, taxid:nl-duty
+\glance{Status}{Mostly self-employed; some are employees of a taxi firm.} % ledger: bls:taxi-drivers-and-chauffeurs-taxi, taxid:fr-rent
+\end{ataglance}
+
+\section{The job}
+
+Passengers name a place, and the driver answers for the way, the price and the car. The work holds: % ledger: taxid:uk-tasks, taxid:us-tasks
+
+\begin{itemize}[nosep]
+\item taking orders by radio, phone or app; % ledger: taxid:uk-tasks, taxid:us-tasks
+\item choosing the way, with an eye on the traffic; % ledger: taxid:uk-tasks
+\item helping with bags, wheelchairs and doors; % ledger: taxid:uk-tasks, taxid:us-tlc
+\item the fare: meter, card, receipt; % ledger: taxid:us-tasks
+\item a clean car with good tyres and working lights; % ledger: taxid:us-tasks
+\item accounts, because most drivers are a firm. % ledger: taxid:uk-tasks, bls:taxi-drivers-and-chauffeurs-taxi
+\end{itemize}
+
+\paragraph{Two trades that look alike.} A taxi may wait at a rank and be waved down in the street. A private hire car, the kind that comes through an app, may only be booked. In England and Wales the two need different licences, and so do they in France. % ledger: taxid:uk-law, taxid:fr-hail, taxid:fr-vtc
+
+\paragraph{The Knowledge.} Anyone can stop a London taxi and ask for any street. So its drivers have to learn the city by heart and pass an examination that is simply called the Knowledge. % ledger: taxid:uk-know
+
+\paragraph{Care on wheels.} Part of the Dutch work is done by contract: known passengers, on fixed routes, at fixed times. There is a smaller card for it. The driver handles no money. % ledger: taxid:nl-card, taxid:nl-tip
+
+\paragraph{The price of standing at the rank.} In France only a taxi with a licence from the town may be hailed. Free ones are given by waiting list, others are sold from colleague to colleague. Whoever rents one in Paris, car included, pays about \eur{3500} a month before the first fare. % ledger: taxid:fr-hail, taxid:fr-rent
+
+\paragraph{Half guide, half porter.} Which hotel, which restaurant? Advice to passengers belongs to the service. Luggage does too. % ledger: taxid:us-tasks
+
+\paragraph{The car as a tool.} Before the shift the driver tests lights, brakes, horn and wipers. Tyres, oil and water follow, and then a vacuum cleaner. % ledger: taxid:us-tasks
+
+\paragraph{Through the screen.} Platforms pass requests to private hire drivers. In France such a driver may sign up with several of them, needs the state's card all the same, and the firm must be on a register. % ledger: taxid:fr-app
+
+\input{parts/book2/people/taxi-driver} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible evening for a private hire driver in Lyon. % ledger: taxid:fr-app
+
+\paragraph{Four o'clock.} Vacuum cleaner, windows, a bottle of water in each door. The left rear tyre gets some air. % ledger: taxid:us-tasks
+
+\paragraph{The first call.} Two suitcases and a cello for the station. The cello gets the front seat and a belt. % ledger: taxid:uk-tasks
+
+\paragraph{Half past six.} The tunnel is closed. The screen insists on it. The driver takes the bridge and says why, and the passenger stops looking at her watch. % ledger: taxid:uk-tasks
+
+\paragraph{A quiet hour.} Coffee standing up, with three taxi drivers who have been waiting since five. They talk about the waiting list for licences. % ledger: taxid:fr-hail
+
+\paragraph{Nine thirty.} An old man after an operation. Door, arm, seat, belt, and eight floors with the lift at the other end. Nothing of that is in the price. % ledger: taxid:uk-tasks
+
+\paragraph{After midnight.} Four students sing. The fifth is pale. The window goes down and the car takes the smooth road along the river. % ledger: taxid:us-tasks
+
+\paragraph{Two o'clock.} The takings are written down before bed, with the kilometres beside them. % ledger: taxid:uk-tasks
+
+\section{Routes in}
+
+A driving licence is only the ticket to the queue. What follows is a check of the person, a course or a book, and an examination. % ledger: taxid:fr-cond, taxid:uk-cond, taxid:us-tlc
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.5cm, align=center, minimum height=1.15cm, inner sep=3pt}, >=Stealth]
+\node[box] (s0) at (0,0) {A car licence,\\held 1 to 3 years};
+\node[box] (s1) at (3.4,0) {Medical and\\background check};
+\node[box] (s2) at (6.8,0) {Course and\\examination};
+\node[box] (s3) at (10.2,0) {Driver's card\\or licence};
+\node[box] (s4) at (13.6,0) {Taxi or ride-hail\\driver};
+\draw[->, omCard, thick] (s0.east) -- (s1.west);
+\draw[->, omCard, thick] (s1.east) -- (s2.west);
+\draw[->, omCard, thick] (s2.east) -- (s3.west);
+\draw[->, omCard, thick] (s3.east) -- (s4.west);
+\end{tikzpicture}
+\par\smallskip{\small The order changes from city to city; the steps hardly do.}
+\end{omfigure}
+% ledger: taxid:fr-cond, taxid:uk-cond, taxid:us-tlc
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & examination for taxi or private hire (\loc{VTC}), then a professional card & 50--300 h, optional & licence B for 3 years \\ % ledger: taxid:fr-cond, taxid:fr-course, taxid:fr-vtc
+Netherlands & examinations for the \loc{chauffeurskaart}, full or limited & --- & driving licence; Dutch, the language of the examinations \\ % ledger: taxid:nl-card
+Spain & professional certificate for cars and vans in urban transport & 280 h & none found \\ % ledger: roadt:es-cert
+Portugal & course and examination for the taxi certificate, or the course for platform drivers & 125 h, or 50 h & licence B for more than 3 years on the platforms \\ % ledger: taxid:pt-cmt, taxid:pt-tvdh
+Brazil & licence B with paid driving noted on it & --- & driving licence \\ % ledger: roadt:br-paid, roadt:br-cat
+India & licence for transport vehicles & 1 y with a car & 20 years \\ % ledger: roadt:in-age
+Indonesia & licence SIM A for public transport & --- & 20 years \\ % ledger: roadt:id-sima
+Saudi Arabia & driver's licence of the transport authority & --- & licence for road transport \\ % ledger: roadt:sa-drv
+United States & licence of the city; in New York a course and an examination & 24 h and 6 h & 19 years in New York \\ % ledger: taxid:us-tlc
+United Kingdom & licence of the council, or of Transport for London & --- & licence held 12 months, 3 years in London \\ % ledger: taxid:uk-cond, taxid:uk-law
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{France: two examinations, two cards.} Both test the rules on paper and the driving on the road. The taxi card holds in one department, and in four at the most after extra training. The private hire card holds in the whole country. % ledger: taxid:fr-course, taxid:fr-dep, taxid:fr-app
+
+\paragraph{France: no short cut any more.} Until the summer of 2026, experience as a driver could replace the private hire examination. Since 12 August it no longer does. % ledger: taxid:fr-vtc
+
+\paragraph{New York: from 19.} A licence of a chauffeur class, at most five points in fifteen months, a medical, a drug test, a 24-hour course with an examination, and training with cars that take a wheelchair. % ledger: taxid:us-tlc
+
+\paragraph{England: fit and proper.} The council looks at the person before the driving: convictions, health, and often local knowledge. The minimum age is 18, in some areas 21. % ledger: taxid:uk-law, taxid:uk-cond
+
+\paragraph{Netherlands: in Dutch.} The examinations are taken in Dutch. Whoever is still learning the language can start with regular rides on the limited card, which still asks for its own examinations. % ledger: taxid:nl-card
+
+\paragraph{Spain: a certificate.} It takes 280 hours and covers urban transport with cars and vans, so it opens the door to delivery work as well. % ledger: roadt:es-cert
+
+\paragraph{Portugal: 125 hours or 50.} The taxi certificate asks for a course of at least 125 hours and an examination, the certificate for platform drivers for a course of at least 50 hours. The second one is valid for five years. % ledger: taxid:pt-cmt, taxid:pt-tvdh, taxid:pt-tvde
+
+\paragraph{Moving between countries.} Here a card stops at the border, and often at the city limits. Even inside England a driver, the car and the operator need licences from one and the same authority. % ledger: taxid:uk-law, taxid:fr-dep
+
+\section{How selective it is, and where to study}
+
+No school certificate is asked in France, whatever the level of the candidate. The filters are the record, the doctor and the examination. % ledger: taxid:fr-vtc, taxid:fr-cond
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & approved training centres; examination at the chamber of trades & open to every level of schooling \\ % ledger: taxid:fr-course, taxid:fr-vtc
+Netherlands & training firms; examinations at the CBR & by examination, in Dutch \\ % ledger: taxid:nl-card
+Spain & training centres for the certificate & none found \\ % ledger: roadt:es-cert
+Portugal & approved training centres & examination of the transport institute for taxis; course passed for the platforms \\ % ledger: taxid:pt-cmt, taxid:pt-tvde
+Brazil & driving school & none found \\ % ledger: roadt:br-paid
+India & driving school & a year of experience with a light vehicle \\ % ledger: roadt:in-age
+Indonesia & driving test for public transport & 20 years \\ % ledger: roadt:id-sima
+Saudi Arabia & approved training providers & licence of the transport authority \\ % ledger: roadt:sa-drv
+United States & approved course, in New York 24 h & examination of the city \\ % ledger: taxid:us-tlc
+United Kingdom & self-study for the Knowledge in London; elsewhere the council's tests & background check, medical, driving assessment \\ % ledger: taxid:uk-know, taxid:uk-cond
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The figures are for employed drivers. The Netherlands and Spain are agreements of the trade (\textsf{A}). Portugal is the minimum wage, Indonesia the minimum of one city, Saudi Arabia a public scale, and Brazil and India the drivers of two public bodies (\textsf{S}, later years estimated). France is the survey band of employed drivers between 27 and 30, printed for all four points because no younger age is published, and the United States a survey too (\textsf{E}). Britain runs from the legal minimum, for 37.5 hours a week, to the careers service's figure at ten years (\textsf{G}), with a straight line between. % ledger: taxid:fr-bts, taxid:nl-tab, taxid:es-tab, minw:pt-rmmg, indpay:br-imb-aux, roadt:in-nmp, veh:id-sem, indpay:sa-b, taxid:us-oes, taxid:uk-pay, taxid:fr-pcs, indpay:uk-floor
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/taxi-driver_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{taxi-driver}{Gross pay of employed taxi drivers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{United States: few wages, many owners.} \num{204200} taxi drivers are on a payroll. Counted with chauffeurs and shuttle drivers, 86\,\% of the trade work for themselves, and no wage survey sees them. % ledger: taxid:us-emp, bls:taxi-drivers-and-chauffeurs-taxi
+
+\paragraph{Netherlands: tips are in the table.} A driver who only works from the rank or the street stops at step 8, \eur{2860.26} a month. The agreement gives the reason: tips. Colleagues with other work climb to step 12, \eur{3087.80}. % ledger: taxid:nl-tip, taxid:nl-tab
+
+\paragraph{Netherlands: come back in time.} A year in the trade is a step. After three years away the steps are gone. % ledger: taxid:nl-year
+
+\paragraph{Spain: a floor under the meter.} The national agreement guarantees \eur{17500} a year. Driver and firm may agree on a share of the takings on top. % ledger: taxid:es-tab, taxid:es-hours
+
+\paragraph{Britain: five things decide.} Hours, place, length of the trips, the number of other taxis, and the contract. The careers service speaks of \gbp{35000} with experience. % ledger: taxid:uk-hrs, taxid:uk-pay
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+No survey of working conditions was found for this trade alone. Agreements and official pages describe the hours. % ledger: taxid:nl-duty, taxid:es-hours, taxid:uk-hrs
+
+\begin{itemize}[nosep]
+\item \textbf{A break.} Dutch drivers get at least 15 minutes. % ledger: taxid:nl-duty
+\item \textbf{A night's rest.} At least 10 hours in 24 in the Netherlands, 12 between two days in Spain. % ledger: taxid:nl-duty, taxid:es-hours
+\item \textbf{Split days.} When two parts of a duty stretch over more than 12 hours, Dutch firms pay 10\,\% more for the time beyond. % ledger: taxid:nl-duty
+\item \textbf{Evenings and weekends.} They belong to the job. % ledger: taxid:uk-hrs
+\end{itemize}
+
+\paragraph{The car has a day off too.} In Spanish towns that give each taxi a rest day, the driver rests on the same day. % ledger: taxid:es-hours
+
+\paragraph{No safety net.} A Paris driver who rents licence and car has no unemployment insurance when the work stops. % ledger: taxid:fr-rent
+
+\paragraph{Checked before the start.} In London the command of English is tested as well. % ledger: taxid:uk-cond
+
+\paragraph{How big is it?} England counted \num{381092} driver licences in April 2024 and \num{313008} vehicles. 82\,\% of these were private hire cars. % ledger: taxid:uk-num
+
+\section{Where it leads}
+
+\paragraph{Control room.} Larger firms make experienced drivers supervisors of the dispatch. % ledger: taxid:uk-next
+
+\paragraph{Operator.} Runs a firm with other people at the wheel. % ledger: taxid:uk-next
+
+\paragraph{A licence of one's own.} French towns give priority on the waiting list to those who have driven as employee or tenant for two years. % ledger: taxid:fr-hail
+
+\paragraph{The council's side of the desk.} Some move into the licensing office of a council. % ledger: taxid:uk-next
+
+\paragraph{Bigger vehicles.} A bus needs another licence and more training. % ledger: roadt:eu-aged, roadt:uk-cpc
+
+\needspace{17\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Holder of a\\car licence};
+\node[role] (op) at (4.7,0) {Taxi or ride-hail\\driver};
+\node[role] (st) at (9.4,0) {Owner of a taxi\\licence and car};
+\node[role] (sv) at (13.6,0) {Operator with\\several cars};
+\node[lat] (sm) at (0,-1.6) {Delivery\\driver};
+\node[lat] (qc) at (4.7,-1.6) {Bus and coach\\driver};
+\node[lat] (sa) at (9.4,-1.6) {Chauffeur};
+\node[lat] (ow) at (13.6,-1.6) {Licensing office\\of a council};
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {3 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where taxi drivers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: taxid:uk-next, taxid:fr-hail
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Bus and coach driver (\cref{ch:bus-and-coach-driver}): many passengers, one timetable.
+\item Delivery driver (\cref{ch:delivery-driver}): the same streets, and the load stays silent.
+\item Car mechanic (\cref{ch:car-mechanic}): looks after the one tool a taxi driver has.
+\end{itemize}
+\label{ch:taxi-driver:end}

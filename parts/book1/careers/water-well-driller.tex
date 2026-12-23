@@ -1,0 +1,201 @@
+% ============================================================================
+% Profile: Water well driller (slug water-well-driller), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): US SOC 47-5023 Earth drillers, except oil and gas (shared with the site investigation
+% driller); UK SOC 2020 8132 (assumed); PCS-ESE 621G (assumed); ES CNO-11 81 (assumed).
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/water-well-driller.md).
+% Scope: boreholes for water supply, irrigation and ground-source heat (geothermal boreholes), with casing, screens,
+% grouting, development and pumping tests. Site investigation drilling: its own chapter.
+% Pay: NL A cao Bouw & Infra B/C/D (Boorassistent, Boormeester II, I); PT A Madeira sondador; FR E 621G; ES E EES
+% 81; UK E SOC 8132; US E O*NET 47-5023 median, p10 by laborers' ratio; BR/IN/ID/SA groundworker x 1.0109.
+% ============================================================================
+\chapter{Water well driller}\label{ch:water-well-driller}
+
+\omimg{book1/ai/water-well-driller-rig.jpg}{0.7\linewidth}{A driller and his assistant add a drill rod to a
+truck-mounted rig drilling a water borehole on a farm.}
+
+\begin{ataglance}
+\glance{The job}{Drills boreholes for drinking water, irrigation and ground-source heat with truck-mounted rigs: positions the rig, drills by the method suited to the ground, sets casing and screens, grouts and develops the well, and tests the pump.} % ledger: wwdri:us-def, wwdri:us-tasks, wwdri:fr-cqp
+\glance{Route in}{A level-2 drilling certificate (690 hours) or the intermediate excavation and drilling degree in Spain; a branch certificate (CQP) for assistant drillers in France; elsewhere learned on the rig.} % ledger: wwdri:es-cp, wwdri:fr-cqp
+\glance{Licence}{In Spain, mining safety training, and in some regions an authorisation by type of machine.} % ledger: wwdri:es-req
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1487}--\usd{3814} (India, estimate) to \usd{49192} (United Kingdom, estimate); after 10 years from \usd{2258}--\usd{6774} (India, estimate) to \usd{64670} (United States, estimate).} % ledger: wwdri:in-est-0, wwdri:uk-est-ashe, wwdri:in-est-10, wwdri:us-est
+\glance{Hours}{53\,\% of US earth drillers work more than 40 hours a week; 40 in the Dutch construction agreement.} % ledger: wwdri:us-ctx, ststfi:nl-bi-week
+\glance{Status}{Employees of drilling contractors and public works firms.} % ledger: wwdri:us-jobs, wwdri:fr-cqp
+\end{ataglance}
+
+\section{The job}
+
+Wells and boreholes bring up groundwater for drinking, farms and industry, and closed boreholes carry the heat of the
+ground to heat pumps. The water well driller makes them. The French branch certificate describes the work: drilling by
+the method suited to the ground (rotary, down-the-hole hammer or percussion), equipping the borehole with casing,
+cement grout around it, screens and a gravel pack, developing the well with test pumps, and protecting it. % ledger: wwdri:fr-cqp
+The US database adds the rig work: guide truck-mounted rigs into position and level them, align the drill, attach bits
+and rods as the hole deepens, adjust pressure and rotary speed to the rock, and flush the cuttings out. % ledger: wwdri:us-tasks
+
+\paragraph{How many.} The US counts \num{19500} earth drillers outside oil and gas in 2025, a group that also holds
+blast-hole and exploration drillers, with average growth expected to 2035 and about \num{1400} openings over the ten
+years. % ledger: wwdri:us-jobs, wwdri:us-def
+
+\paragraph{Main specialisations.} Water wells for supply and irrigation; geothermal boreholes for heat pumps;
+dewatering wells on building sites, a line of work the Dutch construction agreement covers; and deep drilling, which
+has its own head driller's function there. % ledger: wwdri:fr-cqp, wwdri:nl-func
+
+\input{parts/book1/people/water-well-driller} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} The assistant driller prepares and secures the site, brings the rig, handles the rods, prepares the
+casing and the cement grout, drives telehandlers, excavators and loaders, takes part in the pumping tests and does the
+rig's daily maintenance; on large sites two assistants work together. % ledger: wwdri:fr-cqp
+
+\paragraph{The week.} 53\,\% of US earth drillers work more than 40 hours a week; 40 hours in the Dutch construction
+agreement; the legal week is 35 hours in France; Saudi law allows up to 48 (36 in Ramadan for Muslim workers). % ledger: wwdri:us-ctx, ststfi:nl-bi-week, elec:fr-35h, plumb:sa-hours
+
+\paragraph{Employers.} Drilling contractors and public works firms; construction is the US drillers' top industry,
+with mining and quarrying. % ledger: wwdri:us-jobs, wwdri:fr-cqp
+
+\section{Routes in}
+
+Spain has a drilling certificate and a vocational degree, France a branch certificate for assistant drillers;
+elsewhere drillers start as assistants on the rig. % ledger: wwdri:es-cp, wwdri:fr-cqp, wwdri:nl-func
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of compulsory\\schooling};
+\node[box] (co) at (4.4,0.8) {Drilling course or\\certificate};
+\node[box] (lab) at (4.4,-0.8) {Drilling assistant\\on the rig};
+\node[box] (q) at (8.8,0) {Water well\\driller};
+\node[box] (al) at (13.0,0) {Head driller\\or own firm};
+\draw[->, omCard, thick] (sec.east) -- (co.west);
+\draw[->, omCard, thick] (sec.east) -- (lab.west);
+\draw[->, omCard, thick] (co.east) -- (q.west);
+\draw[->, omCard, thick] (lab.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes; in the US, 73\,\% of earth drillers say a new hire needs a high school diploma.}
+\end{omfigure}
+% ledger: wwdri:nl-func, wwdri:us-edu
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & CQP \loc{Assistant-foreur en géothermie de surface et forage d'eau} (branch certificate) & \nodata & none found \\ % ledger: wwdri:fr-cqp
+Netherlands & no course of the trade found & 0 & none found \\
+Spain & certificate IEXM0209 \loc{Sondeos} (level 2, 690 hours), or the degree \loc{Técnico en Excavaciones y Sondeos} & under 1 & mining safety training; a regional authorisation in some regions \\ % ledger: wwdri:es-cp, wwdri:es-req
+Portugal & none: hired as a learner under the Madeira agreement & 0 & none \\ % ledger: wwdri:pt-cct
+Brazil & no course of the trade found & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & \nodata \\
+United States & 73\,\% of new hires need a high school diploma, 12\,\% a post-secondary certificate & 0 & none found \\ % ledger: wwdri:us-edu
+United Kingdom & no course or occupation profile of the trade found & 0 & none found \\ % ledger: wwdri:uk-soc
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the driller as such; Spain applies its mining safety
+rules. % ledger: wwdri:es-req
+
+\section{How selective it is, and where to study}
+
+The employer hires, in every country read; Spain's level-2 certificates check key skills on entry. % ledger: wwdri:es-cp, pipel:es-access
+
+\paragraph{Spain.} The level-2 drilling certificate IEXM0209 (690 hours) covers preparing the borehole (210 hours),
+drilling (260 hours) and sampling with geotechnical and hydrogeological tests (240 hours), each with a shared 50-hour
+risk-prevention unit, and an 80-hour placement. It corresponds to the intermediate vocational degree in excavation and
+drilling. To work, the mining safety rules ask for preventive training for the post, and some regions ask for an
+authorisation by type of machine. % ledger: wwdri:es-cp, wwdri:es-req
+
+\paragraph{France.} The branch certificate for assistant drillers in shallow geothermal and water drilling was created
+in December 2023 by the building and public works employment committees, with the well and water-drilling contractors'
+union; it is classified at level II, position 1, of the public works workers' agreement, and is not registered in the
+national directories. % ledger: wwdri:fr-cqp
+
+\paragraph{The school level asked for.} Low. Among US earth drillers, 73\,\% say a new hire needs a high school
+diploma, 15\,\% less and 12\,\% a post-secondary certificate. % ledger: wwdri:us-edu
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch and Portuguese figures are agreement minimums (\textsf{A}): the drilling assistant (group B), driller II
+(group C) and driller I (group D) of the Dutch construction agreement, January 2026, times \num{2080} hours, placed on
+the points by assumption; the driller (\loc{sondador}) of the Madeira agreement and his learner (2026, 14 payments,
+regional). The other figures are estimates (\textsf{E}): skilled miners and quarry workers in France (2023) and
+operators of fixed plant and machinery in Spain (2022), by assumption; mining and quarry workers in Britain (2025), by
+assumption; the US earth drillers' own median (2025), with a 10th percentile scaled from construction laborers.
+Brazil, India, Indonesia and Saudi Arabia: the groundworker's figures times 1.01, the British ratio of that unit's
+median pay to groundworkers'. % ledger: ststfi:nl-bi-b, ststfi:nl-bi-c, ststfi:nl-bi-d, wwdri:nl-est, wwdri:pt-cct, wwdri:fr-bts, wwdri:es-ees, wwdri:uk-soc, wwdri:uk-ashe, wwdri:us-pay, wwdri:us-p10, wwdri:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/water-well-driller_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{water-well-driller}{Gross pay of water well drillers by years of experience, at purchasing-power parity
+(PPP), thousands of international dollars a year; the midpoint of a published range is shown. The table above gives
+local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} The US median is \usd{60190} (\usd{28.94} an hour). In the Dutch agreement the
+driller who works on his own is two groups above the drilling assistant; in Madeira the driller earns \eur{1046.08} a
+month, like the trench shoring worker. % ledger: wwdri:us-pay, wwdri:nl-func, wwdri:pt-cct, grndw:pt-cct
+
+\paragraph{How the estimates were made.} The French, Spanish and British surveys give pay by age: work is taken to
+start at about 20 in France and Spain and 22 in Britain, and each point gets its age's pay. In the US, entry is the 10th
+percentile and five years the median. The groundworker's cells used for four countries are traced in that chapter
+(\cref{ch:groundworker}). % ledger: wwdri:fr-est-bts, wwdri:es-est-ees, wwdri:uk-est-ashe, wwdri:us-est, wwdri:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Weather, noise and dust.} 79\,\% of US earth drillers work outdoors in all weathers every day, 65\,\%
+in uncomfortable noise every day; the French certificate names heavy loads, noise and dust. % ledger: wwdri:us-ctx, wwdri:fr-cqp
+\item \textbf{The rig.} 71\,\% are exposed to hazardous equipment every day. % ledger: wwdri:us-ctx
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for construction as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Spain, 2025 (provisional): 11.32 fatal accidents per \num{100000} construction workers, against 2.81 for all
+sectors; % ledger: roof:es-con-fatal
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Up the rig.} The Dutch construction agreement sets the ladder: drilling assistant (group B), driller II
+(group C), driller I with several drilling systems (group D), and head driller for deep borings (group E). % ledger: wwdri:nl-func
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Drilling assistant};
+\node[role] (sk) at (3.6,0) {Water well\\driller};
+\node[role] (sv) at (7.2,0) {Head driller,\\deep borings};
+\node[lat, text width=3.2cm] (sp) at (11.0,0) {Site investigation\\drilling};
+\draw[->, omCard, thick] (p) -- (sk);
+\draw[->, omCard, thick] (sk) -- (sv);
+\draw[->, omCard, thick, dashed] (sk.south) -- ++(0,-0.3) -| (sp.south);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves; no source read gives the usual years before them. Dashed: a lateral move.}
+\end{omfigure}
+% ledger: wwdri:nl-func, wwdri:es-cp
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US;
+French site foremen are in the band from \eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Plumber (\cref{ch:plumber}); groundworker (\cref{ch:groundworker}); pipelayer (\cref{ch:pipelayer}); site investigation
+driller (\cref{ch:site-investigation-driller}); piling rig operator (\cref{ch:piling-rig-operator}). % ledger: wwdri:es-cp, wwdri:nl-func
+
+\label{ch:water-well-driller:end}

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,elec:fr-est-bts elec:fr-bts,,"BTS 2023 PCS 633A, ages 19-22"
+fr,2-3,28000,29999,year,,2023,E,base,elec:fr-est-bts elec:fr-bts,,"BTS 2023 PCS 633A, ages 23-26"
+fr,5,28000,29999,year,,2023,E,base,elec:fr-est-bts elec:fr-bts,,"BTS 2023 PCS 633A, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,elec:fr-est-bts elec:fr-bts,,"BTS 2023 PCS 633A, ages 27-30"
+nl,0,3002,3002,month,12,2026,A,base,elec:nl-pay-e0 elec:nl-fc-35 elec:nl-fc-groups elec:nl-holiday elec:nl-38h,"Cao TI minimum, March 2026, group E (all-round installer, MBO 3): a step a year to year 7; 8\,\% holiday allowance on top.",
+nl,2-3,3111,3154,month,12,2026,A,base,elec:nl-pay-e2 elec:nl-pay-e3 elec:nl-fj,,
+nl,5,3263,3263,month,12,2026,A,base,elec:nl-pay-e5 elec:nl-fj,,
+nl,10,3411,3411,month,12,2026,A,base,elec:nl-pay-e7 elec:nl-fj,,
+es,0,19450,19450,year,,2022,E,base,elec:es-est-ees elec:es-ees elec:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 20"
+es,2-3,19630,19630,year,,2022,E,base,elec:es-est-ees elec:es-ees elec:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 22.5"
+es,5,20510,20510,year,,2022,E,base,elec:es-est-ees elec:es-ees elec:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 25"
+es,10,22290,22290,year,,2022,E,base,elec:es-est-ees elec:es-ees elec:es-ees-age,,"EES 2022 subgroup 75 median x major group 7 age profile, age 30"
+pt,0,960,960,month,14,2026,A,base,elec:pt-cct-960 elec:pt-cct-career elec:pt-cct-pq elec:pt-14,"Agreement minimum, April 2026: \loc{praticante} 1 year, \loc{pré-oficial} 2, then \loc{oficial}; 14 payments.",
+pt,2-3,988,1108,month,14,2026,A,base,elec:pt-cct-988 elec:pt-cct-1108 elec:pt-cct-career elec:pt-14,,
+pt,5,1108,1108,month,14,2026,A,base,elec:pt-cct-1108 elec:pt-cct-career elec:pt-14,,
+pt,10,1108,1108,month,14,2026,A,base,elec:pt-cct-1108 elec:pt-cct-career elec:pt-14,,
+br,0,1749.00,2422.20,month,13,2024,A,base,elec:br-cct-meio elec:br-cct-oficial elec:br-13 elec:br-cct-44h,"Minimum of one regional agreement (Maranhão, 2024), \loc{meio oficial} to \loc{oficial}; 13 payments.",
+br,2-3,1820,2580,month,13,2024,E,base,elec:br-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
+br,5,1890,2750,month,13,2024,E,base,elec:br-est-5 elec:br-wi-start elec:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
+br,10,1980,2870,month,13,2024,E,base,elec:br-est-10 elec:nl-r105,,"5 years plus 4.5\,\% (Dutch scale)"
+in,0,13400,31600,month,12,2026,E,base,elec:in-est-0 elec:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,2-3,15800,42900,month,12,2026,E,base,elec:in-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
+in,5,18300,54100,month,12,2026,E,base,elec:in-est-5 elec:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,10,19100,56600,month,12,2026,E,base,elec:in-est-10 elec:nl-r105,,"5 years plus 4.5\,\% (Dutch scale)"
+id,0,3890000,7920000,month,12,2026,E,base,elec:id-est-0 elec:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5,,"WageIndicator take-home pay grossed up (3\,\% social insurance, 5\,\% tax)"
+id,2-3,4070000,8170000,month,12,2026,E,base,elec:id-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
+id,5,4240000,8430000,month,12,2026,E,base,elec:id-est-5 elec:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5,,"WageIndicator take-home pay grossed up (3\,\% social insurance, 5\,\% tax)"
+id,10,4430000,8810000,month,12,2026,E,base,elec:id-est-10 elec:nl-r105,,"5 years plus 4.5\,\% (Dutch scale)"
+sa,0,3250,3250,month,12,2025,E,base,elec:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean,,average expatriate wage times the US ratio of electricians' pay to the mean wage
+sa,2-3,3650,3650,month,12,2025,E,base,elec:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean,,average expatriate wage times the US ratio of electricians' pay to the mean wage
+sa,5,4020,4710,month,12,2025,E,base,elec:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean,,average expatriate wage times the US ratio of electricians' pay to the mean wage
+sa,10,4200,4920,month,12,2025,E,base,elec:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean,,average expatriate wage times the US ratio of electricians' pay to the mean wage
+us,0,57670,57670,year,,2026,G,base,elec:us-sc-1,"Salary.com levels I (0--1 years) to IV (5--7), median base pay; method not stated.",
+us,2-3,64708,64708,year,,2026,G,base,elec:us-sc-2,,
+us,5,71346,83510,year,,2026,G,base,elec:us-sc-3 elec:us-sc-4,,
+us,10,74600,87300,year,,2026,E,base,elec:us-est-10 elec:nl-r105,,"5 years plus 4.5\,\% (Dutch scale)"
+uk,0,18.38,18.38,hour,1950,2026,A,base,elec:uk-jib-el elec:uk-sjib-week,"JIB rates, January 2026, times 1,950 hours: Electrician, Approved (after 2 years), Technician (3 more); years from the Scottish grading rules.",
+uk,2-3,20.08,20.08,hour,1950,2026,A,base,elec:uk-jib-ae elec:uk-sjib-ae elec:uk-sjib-week,,
+uk,5,20.08,22.7,hour,1950,2026,A,base,elec:uk-jib-ae elec:uk-jib-tech elec:uk-sjib-tech elec:uk-sjib-week,,
+uk,10,20.08,22.7,hour,1950,2026,A,base,elec:uk-jib-ae elec:uk-jib-tech elec:uk-sjib-tech elec:uk-sjib-week,,

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2228.03,2228.03,month,12,2026,A,base,restm:fr-place hosp:fr-hcr-month,"Hotels, cafés and restaurants agreement, November 2026: restaurant manager from level IV, then restaurant director, level V.",
+fr,2-3,2382.74,2382.74,month,12,2026,A,base,restm:fr-place hosp:fr-hcr-month,,
+fr,5,2851.40,2851.40,month,12,2026,A,base,restm:fr-place hosp:fr-hcr-month,,
+fr,10,3370.11,3370.11,month,12,2026,A,base,restm:fr-place hosp:fr-hcr-month,,
+nl,0,3176.01,3176.01,month,12,2026,A,base,restm:nl-place hosp:nl-loon hosp:nl-jobs-hotel,"Horeca-cao, July 2026, 38 hours a week: manager of a house of 30 to 50 workers, group VIII, without the 8\,\% holiday allowance.",
+nl,2-3,3304.33,3304.33,month,12,2026,E,base,restm:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 2 of group VIII
+nl,5,3506.58,3506.58,month,12,2026,E,base,restm:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 5 of group VIII
+nl,10,4027.96,4027.96,month,12,2026,A,base,restm:nl-place hosp:nl-loon hosp:nl-jobs-hotel,,
+es,0,1422.04,1422.04,month,14,2026,A,base,restm:es-place hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: head of restaurant, with the seniority supplement, in 14 payments.",
+es,2-3,1422.04,1422.04,month,14,2026,A,base,restm:es-place hosp:es-soria,,
+es,5,1464.70,1464.70,month,14,2026,A,base,restm:es-place hosp:es-soria hosp:es-soria-sen,,
+es,10,1649.57,1649.57,month,14,2026,A,base,restm:es-place hosp:es-soria hosp:es-soria-sen,,
+pt,0,1028,1028,month,14,2026,A,base,restm:pt-place hosp:pt-rest,"Restaurant agreement 2026: manager, at 10 years director, in 14 payments.",
+pt,2-3,1028,1028,month,14,2026,A,base,restm:pt-place hosp:pt-rest,,
+pt,5,1028,1028,month,14,2026,A,base,restm:pt-place hosp:pt-rest,,
+pt,10,1431,1431,month,14,2026,A,base,restm:pt-place hosp:pt-rest,,
+br,0,2241.80,2241.80,month,13,2024,A,base,restm:br-place hosp:br-meals,"Collective-meals agreement of the State of Rio de Janeiro, September 2024: restaurant head, supervisor, coordinator.",
+br,2-3,2241.80,2241.80,month,13,2024,A,base,restm:br-place hosp:br-meals,,
+br,5,2472.80,2472.80,month,13,2024,A,base,restm:br-place hosp:br-meals,,
+br,10,2622.40,2622.40,month,13,2024,A,base,restm:br-place hosp:br-meals,,
+in,0,24356,24356,month,12,2025,E,base,restm:in-est hosp:in-delhi,"From Delhi's legal minimum wages.",Delhi minimum wage of supervisory staff with a degree
+in,2-3,25340,25340,month,12,2025,E,base,restm:in-est hosp:in-delhi hosp:nl-loon,,the same raised by the Dutch growth of the restaurant manager
+in,5,26890,26890,month,12,2025,E,base,restm:in-est hosp:in-delhi hosp:nl-loon,,same method
+in,10,30890,30890,month,12,2025,E,base,restm:in-est hosp:in-delhi hosp:nl-loon,,same method
+id,0,4021500,4021500,month,12,2026,E,base,restm:id-est hosp:id-bali hosp:br-meals,"From the 2026 minimum wage of Bali's star hotels and food service, without the yearly holiday allowance.",the Bali minimum times the Brazilian ratio of a restaurant head to an auxiliary
+id,2-3,4183900,4183900,month,12,2026,E,base,restm:id-est hosp:nl-loon,,the entry estimate raised by the Dutch growth of the restaurant manager
+id,5,4440100,4440100,month,12,2026,E,base,restm:id-est hosp:nl-loon,,same method
+id,10,5100200,5100200,month,12,2026,E,base,restm:id-est hosp:nl-loon,,same method
+sa,0,6867,6867,month,12,2026,E,base,restm:sa-est minw:sa-nitaqat hosp:sa-cells,"A Saudi employee.",the full-quota pay raised by the ratio of class D to class A of the government scale
+sa,2-3,7520,7520,month,12,2026,E,base,restm:sa-est minw:sa-nitaqat hosp:sa-cells,,same method
+sa,5,8500,8500,month,12,2026,E,base,restm:sa-est minw:sa-nitaqat hosp:sa-cells,,same method
+sa,10,10133,10133,month,12,2026,E,base,restm:sa-est minw:sa-nitaqat hosp:sa-cells,,same method
+us,0,45960,45960,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,"National wages of food service managers, 2025, an occupation shared with catering managers.",10th percentile of annual wages taken as entry pay
+us,2-3,57810,57810,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,69390,69390,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,,the median annual wage
+us,10,74560,74560,year,,2025,E,base,catm:us-est bls:food-service-managers hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24920,24920,year,,2025,E,base,restm:uk-est restm:uk-ashe,"Full-time pay of restaurant and catering establishment managers, 2025.",10th percentile taken as entry pay
+uk,2-3,28280,28280,year,,2025,E,base,restm:uk-est restm:uk-ashe,,halfway between entry and 5 years
+uk,5,31650,31650,year,,2025,E,base,restm:uk-est restm:uk-ashe,,the full-time median
+uk,10,38230,38230,year,,2025,E,base,restm:uk-est restm:uk-ashe,,the 75th percentile

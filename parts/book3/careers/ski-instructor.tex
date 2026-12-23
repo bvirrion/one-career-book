@@ -1,0 +1,208 @@
+% Profile: ski-instructor (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/ski-instructor.md and the shared rows named there.
+% Codes (not printed): ISCO-08 3422/3423; O*NET-SOC 25-3021.00 (US job orders); SOC 2020 3432; PCS 424A; RNCP24662.
+\chapter{Ski instructor}\label{ch:ski-instructor}
+\omimg{book3/ai/ski-instructor-children.jpg}{0.82\linewidth}{An instructor leads a line of children down an easy slope.}
+
+\begin{ataglance}
+\glance{The job}{Teaches skiing or snowboarding to children and adults and brings the group back safely.}% ledger: skii:fr-job, skii:us-l2, skii:uk-out
+\glance{Route in}{Four days for a first Dutch diploma; three to four years for the French state diploma.}% ledger: skii:nl-course, skii:fr-isere
+\glance{Licence}{A state diploma by law in France, and by law in Spain and Portugal; free practice in the UK.}% ledger: skii:fr-course, skii:es-rule, skii:pt-rule, skii:uk-basi
+\glance{Pay}{Entry from \usd{4173} a year (Indonesia, estimate) to \usd{49140} (US, estimate); at 10 years \usd{4652} (Brazil) to \usd{69160} (US), estimates.}% ledger: indpay:id-est-0, skii:us-est, skii:us-l1, skii:br-est, skii:br-rs, skii:us-l3p
+\glance{Hours}{35 a week in US job orders, for a season of about half a year.}% ledger: skii:us-l1, skii:us-l2
+\glance{Status}{Mostly self-employed in France; for most in Europe a job beside another one.}% ledger: skii:fr-status, skii:eu-count
+\end{ataglance}
+
+\section{The job}
+The ski instructor matches pupils to groups, plans the lessons, shows the techniques and helps pupils on and off the
+chairlift. Safety and the dangers off the pistes are part of the teaching. % ledger: skii:us-l2, skii:fr-isere
+\begin{itemize}[nosep]
+\item \textbf{Sorting:} who can do what, and which group fits. % ledger: skii:us-l2
+\item \textbf{Showing:} the wedge, the turn, the stop, at half speed. % ledger: skii:us-l2, skii:uk-out
+\item \textbf{Correcting:} one fault at a time, by age and way of learning. % ledger: skii:us-l2
+\item \textbf{Leading:} the chairlift, the line, the last run. % ledger: skii:us-l2
+\item \textbf{Protecting:} rules of the piste, weather, dangers off it. % ledger: skii:fr-isere, skii:us-l2
+\item \textbf{Around it:} equipment, meeting point, telephone, tidying. % ledger: skii:us-l2
+\end{itemize}
+
+\paragraph{Three kinds of lesson.} Beginners need the basics. Advanced skiers want to leave the prepared slope. The young racer trains between gates, and there the instructor becomes a coach: in the French course competition has a module of its own. % ledger: skii:fr-course, skii:fr-job
+
+\paragraph{Where the job ends.} A French ski instructor may go on and off the pistes, but not onto unmarked glaciers, nor where ropes and climbing technique are needed. Beyond that line the work belongs to the mountain guide (\cref{ch:mountain-guide}). % ledger: skii:fr-job
+
+\paragraph{More than skis.} Snowboarding belongs to the same diploma in France. % ledger: skii:fr-course
+
+\paragraph{Skis, boards and chairs.} The British and US associations certify separately for alpine skiing, snowboarding, telemark and cross-country. Both also have an adaptive branch, and the US association has certificates of its own for teaching children and for freestyle. % ledger: skii:uk-disc, skii:us-disc
+
+\paragraph{Snow without mountains.} Dutch instructors teach in snow halls: first lessons, group outings, birthday parties. Indonesia has four indoor snow parks, from Makassar to Bekasi. India keeps a national institute for skiing at Gulmarg, in the Himalaya. % ledger: skii:nl-course, skii:id-halls, skii:in-note
+
+\paragraph{How many.} A European study of 2015 counted 17,000 instructors in France, 15,000 in Austria and 14,000 each in Germany and Italy. The British association had 6,000 members. Seven or eight in ten were men, and for most of them it was a second job. % ledger: skii:eu-count
+
+\input{parts/book3/people/ski-instructor} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Before nine.} The instructor looks at the weather and the list, meets the pupils and sends each to the group that fits. % ledger: skii:us-l2
+
+\paragraph{Morning, first run.} A talk about safety comes first, then a few turns on a gentle slope, one after the other. The instructor watches from below and says one thing to each. % ledger: skii:uk-out, skii:us-l2
+
+\paragraph{The chairlift.} Getting on and off is a lesson in itself. The instructor helps the small ones, then the group collects at the top. % ledger: skii:us-l2
+
+\paragraph{Afternoon.} A private pupil wants to ski off the piste. Snow, slope and equipment are checked first. % ledger: skii:fr-job, skii:uk-out
+
+\paragraph{After the lifts close.} Equipment goes back, the plan for tomorrow is written, and shifts end around four or five. In the weeks before the season there is cleaning, sorting of uniforms, and the telephone. % ledger: skii:us-l2
+
+\section{Routes in}
+Good skiing is only the entry ticket: the courses are about teaching and safety. % ledger: skii:fr-course, skii:nl-course, skii:uk-basi
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b0) at (0,0) {Strong skier,\\ from 16};
+\node[box] (b1) at (3.15,0) {First level:\\ days or weeks\\ of course};
+\node[box] (b2) at (6.3,0) {Teaching\\ practice in a\\ ski school};
+\node[box] (b3) at (9.45,0) {Highest level,\\ state diploma};
+\node[box] (b4) at (3.15,-1.8) {Sports club,\\ racing};
+\draw[->, omCard] (b0) -- (b1); \draw[->, omCard] (b1) -- (b2); \draw[->, omCard] (b2) -- (b3);
+\draw[->, omCard] (b0) |- (b4); \draw[->, omCard] (b4) -| (b2);
+\end{tikzpicture}% ledger: skii:nl-course, skii:es-rule, skii:fr-course, skii:uk-basi
+\par\smallskip{\small From skier to instructor: the first level opens the ski school, the last one opens the mountain.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{Diplôme d'État de ski}, national instructor (level 6) & 3--4 & the state diploma; trainees only on the pistes \\% ledger: skii:fr-course, skii:fr-isere, skii:fr-train
+Netherlands & ski instructor, levels of the ski federation & 4 days for level 2 & none; schools ask for the diploma \\% ledger: skii:nl-course
+Spain & \loc{Técnico Deportivo en Esquí Alpino}, two levels & 465 h for level 1 & required; law of the region in some \\% ledger: skii:es-rule
+Portugal & \loc{Treinador de esqui alpino}, two levels & 60 h and 800 h for level 2 & title of coach, by law \\% ledger: skii:pt-rule
+Brazil & none named in the sources read & -- & physical education has a register of its own \\% ledger: fitn:br-law
+India & courses of a national mountain institute, grade A & -- & 3 years of experience, medical certificate \\% ledger: skii:in-note
+Indonesia & none named in the sources read & -- & none found \\% ledger: skii:id-halls
+Saudi Arabia & none named in the sources read & -- & none found \\% ledger: hrec:sa-est
+United States & certificate of the instructors' association, levels 1 to 3 & -- & asked by the resorts; background check \\% ledger: skii:us-l1, skii:us-l2, skii:us-l3, skii:us-l3p
+United Kingdom & certificate of the British association, levels 1 to 4 & 23 days for level 4 & none; checks for work with children \\% ledger: skii:uk-basi
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Many instructors work abroad, and Europe has a common yardstick for it. Eleven countries agreed that instructors of the highest level who pass two tests are spared further checks.
+The Eurotest is a race against a base time, plus 18\,\%; the second test is about safety in the mountains. % ledger: skii:eu-card, skii:eu-test, skii:fr-course
+
+\section{How selective it is, and where to study}
+The clock selects at the top, a red slope at the bottom. % ledger: skii:eu-test, skii:nl-course
+
+\paragraph{France.} An entry test opens the course. It has two weeks of preparation, 25 days of practice in a ski school, the Eurotest, four weeks of teaching and safety, another 25 days in the school, and five last weeks with competition, technique and safety off the piste.
+A job sheet of 2014 speaks of three to four years and about \eur{4000}. Trainees may already teach for pay, on the pistes. % ledger: skii:fr-course, skii:fr-isere, skii:fr-train
+
+\paragraph{Netherlands.} Four days in a snow hall, from the age of 16, with an exam in theory and practice, for \eur{425}. The candidate shows technique and gives a first lesson that is safe and fun. The highest level is learnt in Austria and Switzerland, with a module on avalanches. % ledger: skii:nl-course, skii:nl-b
+
+\paragraph{Spain and Portugal.} Spain's first level has 465 hours. The entry exam has three technical exercises and a giant slalom against the clock. Portugal makes no difference between coach and instructor; its second level adds a placement of 800 hours to 60 hours of course. % ledger: skii:es-rule, skii:pt-rule
+
+\paragraph{India.} The institute at Gulmarg hires for the season. It wants basic, intermediate and advanced courses with grade A, a course on teaching methods and three years of experience. % ledger: skii:in-note
+
+\paragraph{Who comes first.} The Dutch and Spanish courses begin at 16, with a skier who already turns well. The course adds what skiing alone does not teach: how to show and explain a movement, and how a first lesson stays both safe and fun. % ledger: skii:nl-course, skii:es-rule
+
+\paragraph{United States.} Resorts ask for the certificate of the association of instructors and pay by its level. One in California also checks the background of each candidate, and trains on the job. % ledger: skii:us-l1, skii:us-l2, skii:us-l3
+
+\paragraph{United Kingdom.} Four levels. The last takes 23 days of courses, 200 hours of teaching since the level before, a written project and an interview. A criminal-record check and a first-aid certificate keep the licence valid. % ledger: skii:uk-basi
+
+\Needspace*{0.15\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Base pay of \textbf{employees}, as if they worked all year; most instructors work for a season, and in France most are self-employed. The US row takes four job orders of resorts, one certificate level for each column, at 35 hours a week; the resorts lie in different states, so the row is not one ladder and its upper end falls along the way.
+France uses the national sports agreement, the Netherlands all employed sports instructors, Portugal the sports instructors of hotels, the UK all sports coaches above the legal minimum. Spain and Brazil start at a legal minimum. India borrows the scale of another mountain institute.
+Indonesia and Saudi Arabia are built on a legal minimum and on quota pay. Figures marked \textsf{E} are estimates.
+% ledger: skii:us-est, skii:fr-est, skii:fr-status, fitn:nl-est, leis:pt-ahp-jobs, skii:uk-est, skii:es-est, skii:br-rs, skii:in-est, indpay:id-est-0, hrec:sa-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/ski-instructor_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{ski-instructor}{Base pay of an employed ski instructor at entry and after 2--3, 5 and 10 years, as if employed all year, thousands of international dollars at purchasing-power parity.}
+
+\paragraph{Paid by the level.} Orders filed with the US Department of Labor show what a certificate is worth.
+In New Mexico level 1 brings \usd{23.83} to \usd{27.00} an hour; in California level 2 \usd{23.25} to \usd{40.00}, level 3 \usd{28.00} to \usd{39.10}; in Vermont level 3 with experience \usd{32.63} to \usd{38.00}. % ledger: skii:us-l1, skii:us-l2, skii:us-l3, skii:us-l3p
+
+\paragraph{What a season brings.} The table counts 52 weeks. A real season of 26 weeks at the lowest level 2 rate gives about \usd{21160}, and the rest of the year has to come from other work. % ledger: skii:us-season
+
+\paragraph{Beside the wage.} Tips are possible in Vermont. A resort in California adds lift passes and half-price meals, and refunds certificates and part of the equipment to those who come back the next winter. % ledger: skii:us-l3p, skii:us-perk
+
+\paragraph{Coaches of racing clubs.} A club in Vail offers a coach \usd{4220.84} a month for eight and a half months, \usd{35877} in all, for one year of experience. A lead coach at another Colorado resort gets \usd{24.35} to \usd{32.00} an hour, with raises for higher certificates. % ledger: skii:us-coach, skii:us-lead
+
+\paragraph{The British comparison.} The careers service gives \gbp{23000} to \gbp{30000} a year for outdoor instructors of every kind. The median of sports coaches and instructors in full-time work was \gbp{30106} in 2025, but only 19,000 of the 65,000 jobs were full-time. % ledger: skii:uk-out, skii:uk-ashe
+
+\paragraph{Self-employed in France.} A French instructor in a ski school is paid by fees. They depend on the length of the season, the number of visitors and the status. % ledger: skii:fr-isere-pay
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Weather.} Outdoors in all weathers. % ledger: skii:uk-out
+\item \textbf{When others rest.} Weekends, evenings and holidays are working days. % ledger: skii:us-l1, skii:us-l2
+\item \textbf{Season.} About six months in US job orders, from October or November to April. % ledger: skii:us-l1, skii:us-l2
+\item \textbf{Load.} One resort asks for lifting up to 50 pounds, about 23 kilograms. % ledger: skii:us-l3p
+\item \textbf{Languages.} Hindi and English in Gulmarg. % ledger: skii:in-note
+\end{itemize}
+
+\paragraph{Languages.} Nearly half of the instructors from the Baltic countries were working abroad when the European study was made, because Russian was wanted on the slopes; many of them speak English and German as well. % ledger: skii:eu-lang
+
+\paragraph{What is hard.} The instructor answers for a group on ground that changes with the weather, and deals with incidents and accidents when they come. % ledger: skii:uk-out, skii:us-l2
+
+\paragraph{What is asked of the person.} Patience and calm, clear speech, the gift of teaching, fitness, and a sense for safety. The French job sheet adds alertness, independence and the ability to adapt. % ledger: skii:uk-skill, skii:fr-isere
+
+\paragraph{The other half of the year.} French instructors work in summer as mountain leaders or swimming teachers, or in trade, farming and hotels. A European study drew the same picture: teaching skiing is mostly a second profession. % ledger: skii:fr-isere, skii:eu-count
+
+\paragraph{Avalanches.} Off the piste the snow itself is the danger. The highest French, Dutch and British levels all contain training in mountain safety, and Dutch candidates for the last level must be ready to wear a helmet and an avalanche alarm. % ledger: skii:fr-course, skii:nl-b, skii:uk-basi
+
+\paragraph{What experience changes.} The slope. A Dutch level 2 instructor teaches beginners; the French trainee may not leave the piste. With the last level come steep terrain, racing and the training of other instructors. % ledger: skii:nl-course, skii:fr-train, skii:nl-b, skii:fr-course
+
+\section{Where it leads}
+Every level opens more of the mountain; the last steps lead off the slope and into the office. % ledger: skii:fr-isere, skii:uk-steps
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {Trainee,\\ level 1};
+\node[role] (m1) at (4,0) {Instructor};
+\node[role] (m2) at (8,0) {Full diploma,\\ off-piste, racing};
+\node[role] (m3) at (12,0) {Director of\\ a ski school};
+\node[lat] (l0) at (0,-2.8) {Mountain leader,\\ mountain guide};
+\node[lat] (l1) at (4,-2.8) {Trainer of\\ instructors};
+\node[lat] (l2) at (8,-2.8) {Coach of a\\ racing club};
+\node[lat] (l3) at (12,-2.8) {Outdoor\\ centre};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (4,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (8,-1.6) -- (l2.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l3.north);
+\end{tikzpicture}% ledger: skii:fr-isere, skii:uk-steps, skii:nl-b
+\par\smallskip{\small The usual moves of a ski instructor; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Lead instructor and director.} In Vermont a lead role puts an instructor at the upper end of the pay. In France experience and further training lead to the direction of a ski school or to the post of technical adviser. % ledger: skii:us-l3p, skii:fr-isere
+
+\paragraph{Coach.} Racing clubs need trainers for the young. The very best may work with a national team, a step named on the French job sheet. % ledger: skii:fr-isere, skii:fr-job
+
+\paragraph{Abroad.} British trainers work in resorts across Europe and in other parts of the world, and a course for level 1 can be taken at home or abroad. The certificates also carry academic credit in the Scottish education system. % ledger: skii:uk-disc
+
+\paragraph{Teaching teachers.} The highest Dutch level prepares for training new instructors, and outdoor centres in Britain also let experienced staff teach the trainees. % ledger: skii:nl-b, skii:uk-steps
+
+\paragraph{All year outdoors.} Another sport fills the summer: climbing, canoeing, walking. British outdoor instructors broaden their skills in this way, or start a firm of their own. % ledger: skii:uk-steps, skii:uk-out
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Mountain guide} (\cref{ch:mountain-guide}): glaciers, ropes and summits.
+\item \textbf{Fitness instructor} (\cref{ch:fitness-instructor}): strength and breath, indoors and all year.
+\item \textbf{Dive instructor} (\cref{ch:dive-instructor}): the same teaching under water.
+\item \textbf{Tour guide} (\cref{ch:tour-guide}): the group without the slope.
+\end{itemize}% ledger: skii:fr-job, skii:fr-isere
+\label{ch:ski-instructor:end}

@@ -1,0 +1,106 @@
+@title Non-destructive testing inspector
+@note Codes (not printed): ISCO-08 3119/7543; UK SOC 2020 3115; US SOC 17-3029.01, FWS 3705; PCS-ESE 477B; CNO-11 3129; CBO 3148-15; ROME H1506.
+@note Scope: tests that leave the part whole, by certified people. Tests that break a sample belong to the materials laboratory; dimensional checks to the quality inspector.
+@note Pay: FR, NL, PT A metal agreements, posts assumed; ES A inspection companies, levels assumed; BR A inspection companies of Sao Paulo (names the post); IN S BHEL artisan;
+@note ID E Batam minimum wage; SA S class D; US S naval shipyard (trade 3705, grades 8 and 13); UK E careers service.
+@img 0.76 | Listening to steel: ultrasound shows a crack that no eye can see.
+@g The job | Finds cracks and hidden faults in welds, pipes and machines without damaging them. | ndti:fr-job, ndti:uk-job
+@g Route in | A base in welding, metalwork or mechanics, then a certificate for each testing method. | ndti:fr-cofrend, ndti:pt-hours, ndti:es-aend
+@g Licence | Personal certificates, renewed every five years; radiography needs a radiation certificate as well in France, the US and other countries. | ndti:fr-cofrend, ndti:pt-eyes, ndti:fr-camari, ndti:us-rule
+@g Pay | PAYLINE | auto
+@g Hours | 37 to 42 a week in Britain, with weekends and shifts; irregular for 77\,\% in the US. | ndti:uk-hours, ndti:us-sched
+@g Status | Employee of a testing company, a manufacturer, a shipyard or an energy company. | ndti:fr-where, ndti:us-yard8
+@sec The job
+T A weld can look perfect and still hide a crack. Cutting it open would answer the question, but then the pipe would be lost. The inspector looks inside and leaves the part whole. Five techniques are in common use: | ndti:fr-job, ndti:uk-job
+* \textbf{penetrant}: a coloured or fluorescent liquid shows cracks at the surface; | ndti:fr-job, ndti:us-meth
+* \textbf{magnetic particles}: in a magnetic field they gather at a flaw, but only in steel and other magnetic metals; | ndti:fr-job, ndti:us-meth
+* \textbf{ultrasound}: sound waves reveal very small flaws deep inside; | ndti:fr-job, ndti:us-meth
+* \textbf{radiography}: X-rays or a radioactive source make a shadow picture of the inside; | ndti:fr-job, ndti:us-meth, ndti:fr-camari
+* \textbf{eddy currents}: a coil finds flaws near the surface, quickly, for example in tubes. | ndti:fr-job, ndti:us-meth
+
+P Three levels. | Level 1 sets up the device, tests by written instructions and does not interpret. Level 2 chooses the technique, judges the result and supervises others. Level 3 establishes the procedures. | ndti:pt-levels
+P No method finds everything. | Penetrant is simple and cheap, but it sees only the surface. Radiography leaves a permanent picture, but it is costly and brings a radiation hazard. The choice depends on the metal, the shape and the kind of flaw expected. | ndti:us-meth, ndti:fr-job
+P Where the faults come from. | New parts are tested in production. In use come wear, corrosion and cracks, and the same methods serve in maintenance. | ndti:fr-job, ndti:fr-where
+P Where they matter. | Aircraft, ships, railways, power stations, refineries, bridges and buildings are tested. | ndti:fr-where
+P More than yes or no. | The report compares the result with the code or standard. It names the risk and may propose a repair or a new check later. | ndti:us-tasks, ndti:uk-job, ndti:fr-job
+@people
+@sec A working day
+P The job sheet. | A pipeline has new welds. The plan says which ones are tested, by which method and by which standard. | ndti:uk-job, ndti:us-tasks
+P Setting up. | The device is checked and adjusted before the first test, and again after the last one. | ndti:us-yard13
+P On the pipe. | The surface is cleaned, since the ultrasonic probe needs good contact. Then it moves along the weld, and the inspector reads the signals. | ndti:us-meth, ndti:us-meth-man, ndti:uk-job
+P In a tight corner. | 45\,\% of US specialists work in cramped spaces every week and 38\,\% at height. | ndti:us-ctx
+P Out of doors. | 71\,\% are outside in all weathers at least once a week, and 14\,\% every day. | ndti:us-ctx
+P When radiation is used. | Nobody works alone. Under the US rule a second qualified person must be there and watch, so that no one walks into the area. | ndti:us-rule
+P Is it a crack? | An edge or a hole that belongs to the part can give a signal too. Interpreting is the work of level 2, with the standard at hand. | ndti:us-meth-man, ndti:pt-levels, ndti:us-tasks
+P The report. | It gives the findings, the risk and a recommendation. The records are kept, and auditors may ask for them. | ndti:uk-job, ndti:us-yard13
+P The week. | It is seldom the same twice: 77\,\% have an irregular schedule, and 73\,\% work more than 40 hours. | ndti:us-sched
+@sec Routes in
+T What counts is the certificate, method by method. Most people first learn metalwork, welding or mechanics, then take short courses, practise under supervision and pass an examination. | ndti:fr-cofrend, ndti:pt-hours, ndti:pt-exp, ndti:es-aend
+@route Skilled worker\\or inspector | Secondary\\school | Course and\\practice | Technical\\diploma | Certified\\inspector | Level 3\\expert | Team leader,\\quality manager | A trade or a diploma first, then a certificate for each method. | ndti:fr-cofrend, ndti:sa-hnd, ndti:pt-levels, ndti:fr-next
+@rt
+France | \loc{titre professionnel} or diploma in testing, with the \loc{Cofrend} certificates & varies & base in metallurgy, welding or mechanics | ndti:fr-cofrend
+Netherlands | courses for certificates of level 1 and 2 & 40--120 h a method & supervised experience, eye test | ndti:nl-hours, ndti:nl-exp
+Spain | courses approved by \loc{CERTIAEND} & varies by method & supervised experience, eye test | ndti:es-aend
+Portugal | courses recognised by \loc{RELACRE} & 40--144 h a method & 60 to 180 days of experience, eye test | ndti:pt-hours, ndti:pt-exp, ndti:pt-eyes
+Brazil | technical course, then certificates & \nodata & \nodata | ndti:br-cct
+India | trade or diploma, then courses such as \loc{RT-2} & 4 weeks & 12 to 36 months of practice | ndti:in-rt2
+Indonesia | vocational school (SMK), then hire and training & 3 y & lower secondary, on report marks | elec:id-smk-sel
+Saudi Arabia | higher diploma in inspection technology & 2 y & high school | ndti:sa-hnd
+United States | hire and training; for radiography a certificate & 2 months or more & high-school diploma 68\,\% | ndti:us-entry, ndti:us-rule
+United Kingdom | apprenticeship \loc{NDT operator} (level 2) or technician (level 3) & 18 months to 4 y & good eyesight; 5 GCSEs for level 3 | ndti:uk-op, ndti:uk-route
+
+P How long is a course? | In Portugal the direct way to level 2 takes 40 hours for magnetic particles or penetrant, 120 for radiography and 144 for ultrasound. | ndti:pt-hours
+P Practice counts as much. | Level 2 in ultrasound needs 180 days of supervised experience on welds, penetrant 60. | ndti:pt-exp
+P Radiography: a licence of its own. | In France the CAMARI has a written test, at least three months under a certified colleague and an oral test with a report. It is valid for five years. | ndti:fr-camari
+P India: a course in Mumbai. | The Bhabha Atomic Research Centre teaches radiography and radiation safety for four weeks, full time. Candidates have practice behind them. | ndti:in-rt2
+P Saudi Arabia: a two-year diploma. | The institute NTI teaches testing together with metallurgy, corrosion, heat treatment and welding. Graduates work in oil, gas, power and water. | ndti:sa-hnd
+P The US navy: radiation worker. | Even for the lower grade in the shipyard, new staff have to qualify and be certified as radiation workers. | ndti:us-yard8
+P England: no school marks asked. | The standard for the operator asks for good eyesight and physical fitness. Employers may ask for more. | ndti:uk-op
+P Moving between countries. | Spain, Portugal and the Netherlands use the same international standard, ISO 9712. Portugal can accept training from abroad when a similar body recognises it. | ndti:es-iso, ndti:pt-eyes, ndti:pt-abroad
+
+@sec How selective it is, and where to study
+T The door is open to people with a trade. The filter comes later: training, practice, examination and an eye test for every certificate. | ndti:fr-cofrend, ndti:es-aend, ndti:pt-exp
+@st
+France | vocational schools, universities, training centres & \nodata | ndti:fr-cofrend
+Netherlands | course providers; examination under Hobéon & hours and experience fixed by method | ndti:nl-hours, ndti:nl-exp
+Spain | approved training centres & hours and experience fixed by method | ndti:es-aend
+Portugal | recognised training bodies & hours and experience fixed by method | ndti:pt-hours, ndti:pt-exp
+Brazil | technical schools & \nodata | ndti:br-cct
+India | Bhabha Atomic Research Centre, Mumbai & class 12 or diploma, with 12 to 36 months of practice | ndti:in-rt2
+Indonesia | vocational schools; the firm & report marks, aptitude test | elec:id-smk-sel
+Saudi Arabia | training institute NTI & high school | ndti:sa-hnd
+United States | the employer & employer's own hiring | ndti:us-entry
+United Kingdom | the firm, with a training provider & employer's choice; eye test | ndti:uk-op, ndti:uk-route
+
+@sec Pay by experience
+M Brazil has an agreement that names this inspector: the one of the inspection companies in the state of São Paulo (\textsf{A}). It sets a floor and no steps. The US figures come from notices of a naval shipyard for this trade (\textsf{S}). Spain is the national agreement of inspection companies; France, the Netherlands and Portugal are the agreements of the metal industry (\textsf{A}). They do not name the job, so this book assumes the level. India is the artisan scale of a public boiler maker, Saudi Arabia a public scale for Saudi nationals. Everywhere the years are assumed. For Britain the careers service gives the first and the last figure, and the two between lie on a straight line (\textsf{E}). Indonesia is estimated from the minimum wage of Batam (\textsf{E}). | ndti:br-cct, indpay:us-pnsy, indpay:us-pnsy13, ndti:us-place, indpay:es-ing, indpay:es-ing-cl, ndti:es-place, indpay:fr-met-1, indpay:fr-met-5, ndti:fr-place, indpay:nl-mt-e, indpay:nl-mt-f, indpay:nl-mt-g, ndti:nl-place, indpay:pt-aim, ndti:pt-place, indpay:in-psu, ndti:in-place, indpay:sa-d, indpay:sa-def, ndti:uk-pay, chipfab:id-btm
+@pay non-destructive testing inspectors
+P The United States: two grades in one shipyard. | The examining worker does routine tests and starts at \usd{32.21} an hour. The inspector tests reactor and propulsion parts and gets up to \usd{43.71}. | indpay:us-pnsy, indpay:us-pnsy13, ndti:us-yard8, ndti:us-yard13
+P The whole US market. | The group that includes this job had a median of \usd{78350} in 2025. A quarter earned less than \usd{60390}. | ndti:us-oes
+P Brazil: far above the vehicle inspector. | In the same agreement the inspector of non-destructive testing has a floor of \brl{4973} a month, the vehicle inspector \brl{2627}. Work outside the firm adds \brl{350}. | ndti:br-cct
+P Britain. | The careers service gives \gbp{28000} for a starter and \gbp{50000} with experience. | ndti:uk-pay
+P France: the start. | The Paris youth information centre names \eur{2000} a month for a beginner. | ndti:fr-next
+@sec Working conditions
+* \textbf{Radiation.} 23\,\% of US specialists are exposed every day and 27\,\% more every week. | ndti:us-ctx
+* \textbf{Noise.} 32\,\% have disturbing noise every day. | ndti:us-ctx
+* \textbf{Heavy equipment.} A tester of aircraft parts lifts 20 to 36 kilograms at times. | ndti:us-beale
+* \textbf{Protection.} 77\,\% wear safety equipment every day. | ndti:us-ctx
+
+P What is hard. | The safety of an aircraft or a pipeline can depend on one signal. For 38\,\% an error would be extremely serious, and 41\,\% carry a very high responsibility for the safety of others. | ndti:us-err
+P Under pressure. | 36\,\% feel time pressure every day and 59\,\% every week. Customers are close: 78\,\% call dealing with them very or extremely important. | ndti:us-sched, ndti:us-cust
+P Attention. | Penetrant and magnetic tests are only as good as the person who does them. | ndti:us-meth-man
+P On aircraft. | In the US Air Force Reserve one tester may run the whole workshop alone. The parts go through all five kinds of test, and sometimes there is no ready procedure for them. | ndti:us-beale
+P The eyes. | Near vision is tested every year, with glasses if needed. | ndti:pt-eyes
+P Accidents in figures. | US manufacturing recorded 2.7 injuries and illnesses for 100 full-time workers in 2024. | indrt:us-inj-manuf
+P Job security. | The US group had \num{62400} employees in 2025. Average growth is expected until 2035, with \num{5400} openings a year. | ndti:us-emp
+@sec Where it leads
+P More methods. | Each new certificate opens another kind of work. | ndti:es-aend, ndti:uk-next
+P Level 3. | The expert establishes procedures and approves them for the whole firm. In Portugal ultrasound at level 3 needs 450 days of practice after level 2. | ndti:pt-levels, ndti:pt-exp3
+P Team, plant, quality. | In France the next posts are team leader, inspector of installations and quality manager. | ndti:fr-next
+P Out of the field. | In Britain some move to project management, technical sales or research, or study part-time to become engineers. | ndti:uk-next
+@map Welder or\\quality inspector | Certified inspector,\\level 1--2 | Level 3 expert | Quality\\manager | ~Quality\\technician | Team leader | ~Inspector of\\installations | ~Technical\\sales | 1--2 y | 5 y | 5--10 y | 2 y | 3--5 y | 5 y | 5 y | non-destructive testing inspectors | ndti:fr-next, ndti:uk-next, ndti:pt-levels
+@sec Related careers
+R Boilermaker (\cref{ch:boilermaker}): the welds of pressure vessels are among the first to be tested.
+R Quality inspector (\cref{ch:quality-inspector}): checks what can be seen and measured from outside.
+R Metal fabricator (\cref{ch:metal-fabricator}): builds the structures.
+R Foundry worker (\cref{ch:foundry-worker}): castings may hide holes and cracks.

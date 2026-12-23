@@ -1,0 +1,221 @@
+@@slug sales-assistant
+@@title Sales assistant
+@@prefix salesa
+@@job_en a sales assistant
+@@paywho an employed sales assistant
+@@codes ISCO-08 5223 Shop sales assistants; SOC 2020 7111 Sales and retail assistants; RNCP37098; SOC 41-2031 Retail Salespersons; CBO 5211-10
+@@shared `study-retail-pay.md` (`retpay`), `leis`, `indpay`, `hrec`, `hosp`, `bls`, `minw`
+@@sources
+US-ONET-SALE | O*NET OnLine, 41-2031.00 Retail Salespersons (updated 2026) | https://www.onetonline.org/link/details/41-2031.00
+US-MCX-SA | Marine Corps Exchange, sales associate NF-01, notice 877253600 | https://www.usajobs.gov/job/877253600
+UK-NCS-SA | National Careers Service, sales assistant | https://nationalcareers.service.gov.uk/job-profiles/sales-assistant
+ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025 (revised), table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+FR-RNCP-CV | France compétences, RNCP37098, Titre professionnel Conseiller de vente | https://www.francecompetences.fr/recherche/rncp/37098/
+NL-CAO-RNF | Staatscourant 2026 nr. 37008, cao Retail Non-Food 2026/27, job sheets Verkoop | https://zoek.officielebekendmakingen.nl/stcrt-2026-37008.html
+NL-SBB-RM | S-BB, qualification file Retail operationeel, Retailmedewerker, level 2 | https://kwalificatie-mijn.s-bb.nl/Details/DownloadDocument/1963515
+ES-ARTE | BOE-A-2026-16628, national agreement of textile and footwear chains | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16628
+PT-PORTO | Boletim do Trabalho e Emprego 27 of 2026, agreement of shops and services of Porto, definitions of functions | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte27_2026.pdf
+PT-SETUBAL | Boletim do Trabalho e Emprego 44 of 2026, agreement of shops of the district of Setúbal | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte44_2026.pdf
+BR-PARANAGUA | Town of Paranaguá, list of vocational courses, vendedor | https://www.paranagua.pr.gov.br/filebank/arquivo_3484.pdf
+BR-ITAJAI | Collective agreement of retail in Itajaí, Santa Catarina, 2026/27 | https://irp.cdn-website.com/ad3dfdf9/files/uploaded/CCT+Varejo+2026-2027+-+Registrada.pdf
+IN-PSSCIVE-RSA | PSSCIVE and CBSE (India), textbook Retail Sales Associate, class XI | https://cbseacademic.nic.in/web_material/Curriculum20/publication/srsec/801%20Retail%20XI.pdf
+ID-PRAM | Ministry of Manpower (Indonesia), e-training, course Pramuniaga | https://e-training.kemnaker.go.id/program/detail/290
+SA-SALES | Ministry of Human Resources and Social Development (Saudi Arabia), localisation of marketing and sales jobs, 2026 | https://www.hrsd.gov.sa/en/node/5580563
+@@rows
+us-tasks | United States, tasks: greet customers and find out what they want; recommend, select and find goods; describe goods, explain use and care; help to try on or fit; compute prices, take payment; special orders, calls to other shops; exchanges and returns; ticket, arrange and display; stocktaking; know promotions and security; recognise theft; wrap gifts; clean shelves; open and close the till; estimate quantities of paint or floor covering | text | text | US-ONET-SALE
+us-cond | United States: constant contact 89 %; talks face to face every day 88 %; dealing with customers extremely important 64 %; unpleasant or angry people every day 22 %, every week 59 %; conflicts every week 38 %; violent people every month 11 %, never 65 % | 89; 88; 64; 22; 59; 38; 11; 65 | % | US-ONET-SALE
+us-body | United States: standing continually 46 %, more than half the time 18 %; walking continually 26 %, more than half the time 43 %; sitting never 33 %; ladders never 55 % | 46; 18; 26; 43; 33; 55 | % | US-ONET-SALE
+us-work | United States: extremely competitive 39 %, highly 17 %; a lot of freedom to set tasks 35 %, some 44 %; a lot of freedom in decisions 29 %, very little 17 %; very important results of decisions 47 %; team work extremely important 50 %; exactness extremely important 43 %; time pressure every day 20 %, every month 50 % | 39; 17; 35; 44; 29; 17; 47; 50; 43; 20; 50 | % | US-ONET-SALE
+us-week | United States: more than 40 hours a week 38 %, less than 40 53 %; regular schedule 85 %, irregular 15 % | 38; 53; 85; 15 | % | US-ONET-SALE
+us-edu | United States, education asked of a new hire: high school diploma 63 %, less than that 19 %, two-year degree 10 % | 63; 19; 10 | % | US-ONET-SALE
+us-jobs | United States 2025: 3,998,100 employees, little or no change to 2035, 520,600 openings a year | 3998100; 520600 | jobs; openings | US-ONET-SALE
+us-mcx | United States, sales associate of the shops of the Marine Corps: 15 dollars an hour | 15 | USD an hour | US-MCX-SA
+uk-tasks | United Kingdom, tasks: answer questions about goods; till, returns and refunds; unpack deliveries, stock shelves, arrange displays; price up and rotate stock; promotions; keep the shop clean; physically demanding, in a shop, a stock room or a garden centre, often in uniform | text | text | UK-NCS-SA
+uk-pay | United Kingdom, careers service: 21,000 at the start, 27,000 with experience; 37 to 42 hours a week; evenings, weekends, bank holidays, on a rota | 21000; 27000; 37--42 | GBP a year; hours | UK-NCS-SA
+uk-route | United Kingdom: direct application, college course in retail skills, apprenticeships of level 2, volunteering in a charity shop, temporary work at weekends or at Christmas; foundation apprenticeship at 16 to 21; some employers want school certificates in English and maths; over 18 to sell alcohol and other restricted goods | 2; 16--21; 18 | level; years; years | UK-NCS-SA
+uk-skill | United Kingdom, asked for: customer service, team work, clear speech, attention to detail, patience and calm, selling, initiative, maths, a computer or hand-held device | text | text | UK-NCS-SA
+uk-up | United Kingdom: supervisor, head of department or store manager; after-sales service, visual merchandising or buying; an own shop or stall | text | text | UK-NCS-SA
+uk-voice | United Kingdom, a sales colleague in an electronics shop, in the careers service's film: aisles filled, price tags right; patience, confidence and solving problems grew with time; helping someone is rewarding; no day is the same | text | text | UK-NCS-SA
+uk-ashe | United Kingdom, sales and retail assistants, full-time, median 2025 | 25046 | GBP a year | ONS-ASHE-T14
+fr-tp | France, professional title Conseiller de vente: advises and demonstrates, answers objections, negotiates, closes the sale, follows up; deliveries, shelves, promotions; analyses own sales against targets; looks after the shop's reputation on social networks; negotiates within limits; protective equipment for handling; Saturdays, Sundays and holidays possible; pay generally with a fixed and a variable part | text | text | FR-RNCP-CV
+fr-exam | France, the same, examination: practical part of 2 hours in food, clothing or home goods, with a delivery, a promotion, a sales talk and a complaint; technical interview of 30 minutes on a table of figures; 12 product sheets and a slide show of the candidate, 1 h 10 min | 2; 30; 12; 1.17 | hours; minutes; sheets; hours | FR-RNCP-CV
+nl-jobs | Netherlands, job sheets of non-food shops: A helps now and then under supervision; B helps customers, till, stock; C advises and sells, new goods on display, demonstrations, fitting room, at least 3 years in the job to solve common problems; D also finds differences in the till and guides sellers; E advises on buying, orders, organises shows, regular and demanding customers | 3 | years | NL-CAO-RNF
+nl-trend | Netherlands, the same, grades C to E: keeping up with developments and trends is necessary; grade E keeps up with customers' wishes and creates a friendly atmosphere in the shop | text | text | NL-CAO-RNF
+nl-risk | Netherlands, the same: wrong advice can lead to dissatisfied customers and to a loss of sales and reputation | text | text | NL-CAO-RNF
+nl-know | Netherlands, non-food shops, grades C to E: general secondary level with knowledge of materials or fabrics from a specialised vocational course, of the whole range, the till and the procedures | text | text | NL-CAO-RNF
+nl-diploma | Netherlands, retail worker, vocational level 2: receives, informs and advises customers, closes the sale; no legal professional requirements | 2 | level | NL-SBB-RM
+es-rest | Spain, textile and footwear chains: 1,770 hours a year in 2026; two days of rest a week, a day and a half in shops of up to six; eight free weekends a year in 2026, eleven later; Sundays and holidays voluntary as long as enough people offer; days of six to nine hours in full-time contracts, at least four in part-time ones | 1770; 2; 8; 11; 6--9; 4 | hours; days; weekends; weekends; hours; hours | ES-ARTE
+es-group | Spain, the same: sellers without experience in group 5, no training needed but an adaptation in the firm; automatic rise to group 4 after fifteen months | 15 | months | ES-ARTE
+pt-def | Portugal, definition of the shop assistant (caixeiro): sells, asks what the customer wants, helps with the choice, states the price, packs, takes orders, at times stocktaking; arranges shop windows and displays | text | text | PT-PORTO
+pt-calc | Portugal, Setúbal, placing by this book: third class at 0 and 2--3 years, second at 5, first at 10; lowest to highest group of firms (retpay:pt-setubal) | 957--1068; 973--1084; 989--1100 | EUR a month | PT-SETUBAL
+br-course | Brazil, course for sellers: 160 hours, after complete lower secondary school; presents goods, negotiates and argues, demonstrates, sells and follows up, displays, records goods in and out | 160 | hours | BR-PARANAGUA
+br-comm | Brazil, Itajaí: sellers paid only by commission get at least the floor of the trade in a month of low sales | text | text | BR-ITAJAI
+in-book | India, textbook for class XI: sales credit, helping customers to choose, answering questions, techniques of closing a sale; the seller should read about the goods, listen, focus and speak clearly | text | text | IN-PSSCIVE-RSA
+id-course | Indonesia, state course for shop assistants: about a month, 30 % online and 70 % in a centre, Monday to Saturday 7.45 to 15.45, 16 places, lodging; 14 modules, among them product knowledge, security, signs, stocktaking, display; the ministry says that retail firms large and small need the job | 1; 30; 70; 16; 14 | month; %; %; places; modules | ID-PRAM
+fr-calc | Derived, France: category 5 with the bonus after 3 years, 1,878 + 36; category 5 with the bonus after 9 years, 1,878 + 66 (retpay:fr-1483, retpay:fr-1483-cl); below 5 years the legal minimum (minw:fr-smic) is higher than the category | 1914; 1944 | EUR a month | FR-RNCP-CV
+us-est | Estimate, United States: midway between the exchange's 15 dollars and the national median of 17.03, and midway between the median and the highest tenth of 23.02 (bls:retail-sales-workers) | 16.02; 20.03 | USD an hour | US-ONET-SALE
+@@pay
+@fr|month|12|2026|Agreement of clothing shops; legal minimum in the first years, then category 5, qualified seller, with seniority bonus.
+0 1897.35 S minw:fr-smic retpay:fr-1483-cl
+2-3 1897.35 S minw:fr-smic retpay:fr-1483-cl
+5 1914 A fr-calc retpay:fr-1483
+10 1944 A fr-calc retpay:fr-1483
+@nl|hour|1976|2026|Agreement of non-food shops, table of fashion, jewellers and perfumery, July 2026; groups B, then C; 38 hours a week.
+0 14.99 A retpay:nl-rnf nl-jobs
+2-3 15.29,15.44 A retpay:nl-rnf nl-jobs
+5 15.91,16.15 A retpay:nl-rnf nl-jobs
+10 16.15,17.48 A retpay:nl-rnf nl-jobs
+@es|year||2026|Agreement of textile and footwear chains, seller, group 5 and after fifteen months group 4.
+0 18200 A retpay:es-arte es-group
+2-3 19200 A retpay:es-arte es-group
+5 19200 A retpay:es-arte es-group
+10 19200 A retpay:es-arte es-group
+@pt|month|14|2026|Agreement of shops of Setúbal, shop assistant, third to first class, from the smallest to the largest firms.
+0 957,1068 A pt-calc retpay:pt-setubal
+2-3 957,1068 A pt-calc retpay:pt-setubal
+5 973,1084 A pt-calc retpay:pt-setubal
+10 989,1100 A pt-calc retpay:pt-setubal
+@br|month|13|2026|Floors of retail, from Baturité (Ceará) to Itajaí (Santa Catarina); commission not counted.
+0 1702.27,2155 A retpay:br-ceara retpay:br-itajai
+2-3 1702.27,2380 A retpay:br-ceara retpay:br-itajai
+5 1702.27,2380 A retpay:br-ceara retpay:br-itajai
+10 1702.27,2380 A retpay:br-ceara retpay:br-itajai
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, shop assistant (unskilled), then salesman (semi-skilled); zone 3 to zone 1.
+0 19319.36,23376.43 S leis:in-kar retpay:in-kar-jobs
+2-3 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+5 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+10 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|The pay at which a Saudi counts fully in a private firm's quota, raised by the steps of a government scale.
+0 4000 E hrec:sa-est retpay:sa-sales|the threshold itself
+2-3 4370 E hrec:sa-est|the threshold raised by the steps of class B
+5 4930 E hrec:sa-est|the threshold raised by the steps of class B
+10 5850 E hrec:sa-est|the threshold raised by the steps of class B
+@us|hour|2080|2025|Shops of the Marine Corps at entry; national median of retail salespersons, commission included, at five years.
+0 15 S us-mcx
+2-3 16.02 E us-est|midway between the entry rate and the median
+5 17.03 R bls:retail-sales-workers
+10 20.03 E us-est|midway between the median and the highest tenth
+@uk|year||2026|Legal minimum of April 2026 at 37.5 hours a week; median of 2025; careers service for ten years.
+0 24784.50 S hosp:uk-nlw-year
+2-3 25046 R uk-ashe
+5 25046 R uk-ashe
+10 27000 G uk-pay
+@@people
+sales assistants
+30/78/55, 25/72/50, 45/90/70, 30/82/58, 24/72/46
+{96}{12}{100}{12}
+extraversion and warmth sell; talking about goods all day pulls the verbal score a little above the mathematical one.
+@@img
+sales-assistant-shoe-fitting
+A sales assistant helps a customer to try on walking shoes.
+In a bright outdoor-equipment shop, a sales assistant, a man in his late twenties of West African origin with short twists and a plain rust-coloured shirt, kneels on one knee and checks the fit at the toe of a hiking boot on the foot of a seated older customer in a raincoat; an open plain shoebox and a second pair beside them, a wall of boots behind, soft daylight from the shop window.
+@@glance
+The job: Finds out what customers need, advises, sells, keeps the shop floor in order. {{us-tasks, uk-tasks}}
+Route in: Direct application, a course or an apprenticeship in retail. {{uk-route, nl-diploma, br-course}}
+Licence: None in the sources read; over 18 for restricted goods in the UK. {{uk-route, nl-diploma}}
+Hours: 37 to 42 a week in the UK, with evenings, weekends and holidays. {{uk-pay}}
+Status: Employee of a shop or chain; an own shop is a later step. {{retpay:es-arte, uk-up}}
+@@job
+A sales assistant finds out what a customer wants, shows the goods, answers questions and closes the sale. The rest of the time goes to deliveries, shelves, displays and the till. {{us-tasks, uk-tasks, pt-def}}
+- Advice: use and care of the goods, sizes, quantities of paint or floor covering. {{us-tasks}}
+- The sale: price, payment, packing, special orders. {{us-tasks, pt-def}}
+- After the sale: returns, exchanges, refunds, complaints. {{us-tasks, uk-tasks, fr-tp}}
+- Goods: deliveries unpacked, shelves stocked, prices marked, stock counted. {{uk-tasks, us-tasks}}
+- Display: tickets, arrangements, promotions, at times the shop window. {{us-tasks, pt-def}}
+- Security: recognising risks and theft. {{us-tasks}}
+P Five grades of one job. :: The Dutch non-food shops describe the work in steps. In the first a helper serves now and then, under supervision. In the third the seller advises, demonstrates and works in the fitting room, and solving the common problems takes at least three years in the job. In the fifth the seller deals with regular and demanding customers, orders goods, advises on buying and organises shows. {{nl-jobs}}
+P Sales talk. :: The French title for sales advisers lists the parts: welcome, analysis of needs, argument, answer to objections, negotiation, conclusion. Beyond a certain limit the superior decides on the price. {{fr-tp}}
+P Shop and internet. :: The same French title counts online orders and the shop's reputation on social networks among the seller's duties. {{fr-tp}}
+P Regular customers. :: Sellers of the higher Dutch grades keep up with the wishes of their customers and with trends in the trade. {{nl-trend}}
+P Figures. :: French sales advisers compare their own results with the targets and look for the causes of a gap. {{fr-tp}}
+P How big is it? :: The US counts 3,998,100 retail salespersons. Little or no change is expected until 2035, with 520,600 openings a year. {{us-jobs}}
+@@day
+P Half past nine. :: A pallet of boxes waits in the stock room. The sales assistant checks the delivery, puts price tags on forty jackets and hangs them by size. {{uk-tasks, fr-tp}}
+P Eleven o'clock. :: A customer wants shoes for a wedding and for afterwards. Three pairs come out of the stock room; the second one fits. The assistant explains how to look after the leather. {{us-tasks}}
+P Two o'clock. :: Three people wait at once: one with a return without a receipt, one who only wants a size, one who has read everything about a coat and doubts the price. The assistant answers the short question first. {{us-tasks, uk-tasks, fr-tp}}
+P Four o'clock, no customers. :: A size is missing, and a call to another branch finds it. The table by the entrance is folded again, and the window gets a new pair of boots. {{us-tasks, pt-def}}
+P Closing. :: The till is counted, the fitting rooms are emptied. The day's sales lie a little under the target, and the rain is written down as the reason. {{us-tasks, fr-tp}}
+@@routes
+In the US 63\,\% of employers ask for a high school diploma and 19\,\% for less. {{us-edu}}
+@@fig
+Secondary/school
+Course or/apprenticeship/in retail
+Weekend or/seasonal/work
+Sales/assistant
+Supervisor,/store/manager
+Two ways into sales: a course or an apprenticeship, or weekend and seasonal work.
+uk-route, uk-up
+@@table
+fr | \loc{Titre professionnel Conseiller de vente} (sales adviser) | \nodata | none named | fr-tp, fr-exam
+nl | \loc{Retailmedewerker} (retail worker), vocational level 2 | \nodata | no legal requirements for the job | nl-diploma
+es | none needed in the chains' agreement; adaptation in the firm | -- | none named | es-group
+pt | \nodata | \nodata | function defined in the agreements of the trade | pt-def
+br | course for \loc{vendedor} (seller) | 160 hours | none named | br-course
+in | vocational subject at school, class XI | \nodata | none named | in-book
+id | state course \loc{Pramuniaga} (shop assistant) | 1 month | none named | id-course
+sa | none named | -- | 60\,\% of sales jobs for Saudis, in firms with three or more | retpay:sa-sales
+us | high school diploma, most often | -- | none named | us-edu
+uk | none required; college course or apprenticeship, level 2 | -- | over 18 to sell alcohol and other restricted goods | uk-route
+@@move
+P Moving between countries. :: None of the sources names a licence, and the Dutch file states that the law sets no requirements. Clear speech is on the British list of skills. In Saudi Arabia private firms with three or more jobs in marketing and sales must give 60\,\% of them to Saudis. {{nl-diploma, uk-skill, retpay:sa-sales}}
+@@select
+Experience is helpful but not essential, says the British careers service. {{uk-route}}
+P What is asked for. :: The British list has customer service, clear speech, attention to detail, patience, calm under stress, selling, initiative and maths. {{uk-skill}}
+P United Kingdom. :: People apply directly, take a college course in retail skills or begin an apprenticeship of level 2; the foundation apprenticeship is open from 16 to 21. Volunteering in a charity shop and temporary work at weekends or at Christmas count as ways in. Some employers want school certificates in English and maths. {{uk-route}}
+P France. :: The examination for the title of sales adviser has a practical part of two hours, in food, clothing or home goods. It includes a delivery, a promotion, a sales talk and a complaint. The candidate also reads a table of sales figures and presents twelve product sheets made beforehand. {{fr-exam}}
+P Spain. :: The textile and footwear chains take sellers without experience and without special training. After fifteen months they rise to the next group by themselves. {{es-group}}
+P Netherlands. :: The vocational diploma of retail worker, level 2, covers welcome, information, advice and the closing of a sale. For the higher grades of seller the agreement asks for knowledge of materials from a specialised course. {{nl-diploma, nl-know}}
+P Indonesia. :: The ministry's course lasts about a month, for 16 people, with 30\,\% of it online and the rest in a centre with lodging. Product knowledge, security, signs, stocktaking and display are among its 14 modules. {{id-course}}
+P India. :: Schools offer retail as a vocational subject. The textbook for class XI teaches how to help customers to choose, how to answer questions and how to close a sale. {{in-book}}
+P Brazil. :: A course for sellers takes 160 hours after lower secondary school. {{br-course}}
+@@measure
+Base pay of \textbf{employees}, full-time, without commission and without supplements for Sundays. France, the Netherlands, Spain, Portugal and Brazil show agreements of the trade; where the French category lies below the legal minimum, the legal minimum is printed. The years are placed in the Dutch groups and the Portuguese classes by this book. India shows a legal minimum, by zone. The US median includes commission and tips. The UK row runs from the legal minimum to the careers service's figure. Indonesia and Saudi Arabia are built on minimum figures. Figures marked \textsf{E} are estimates. {{fr-calc, retpay:nl-rnf, retpay:es-arte, pt-calc, retpay:br-ceara, leis:in-kar, bls:retail-sales-workers, uk-pay, hrec:sa-est, indpay:id-est-0}}
+@@paytext
+P Commission. :: The French title says that pay generally has a fixed and a variable part. In Itajaí, in the south of Brazil, sellers who live on commission alone are guaranteed the floor of the trade when their sales fall short. {{fr-tp, br-comm}}
+P Years of practice. :: French clothing shops sort their sellers by practice: under three months, up to one year, up to three, up to five, then qualified. In 2026 the first four of these categories lie below the legal minimum of \eur{1897}. The bonus for seniority starts after three years, at \eur{34} to \eur{37} a month. {{retpay:fr-1483-cl, retpay:fr-1483, minw:fr-smic}}
+P What is sold matters. :: American vehicle dealers pay a median of \usd{19.83} an hour, building materials shops \usd{17.82}, shops for sports and hobbies \usd{16.61}. A tenth of all retail salespersons earn less than \usd{13.08} an hour and a tenth more than \usd{23.02}. {{bls:retail-sales-workers}}
+P Steps by performance. :: In Dutch fashion shops the third group starts at \eur{15.21} an hour and climbs to \eur{17.48} in eight years; after the fourth year the steps of 2\,\% depend on performance. {{retpay:nl-rnf}}
+P Sundays in Spain. :: The chains pay \eur{45} more for a full Sunday and \eur{70} for a holiday in 2026. {{retpay:es-arte}}
+P Skill in India. :: Karnataka's list of legal minimums puts the shop assistant among the unskilled and the salesman among the semi-skilled, which makes a difference of about 2,300 rupees a month in the highest zone. {{retpay:in-kar-jobs, leis:in-kar}}
+@@cond
+- Contact: 88\,\% of US salespersons talk with people face to face every day. {{us-cond}}
+- On the feet: 69\,\% walk for more than half of the time, 64\,\% stand. {{us-body}}
+- Angry customers: 59\,\% meet them every week, 22\,\% every day. {{us-cond}}
+- Competition: 39\,\% call their work extremely competitive. {{us-work}}
+- Hours: 53\,\% work less than 40 a week, 38\,\% more. {{us-week}}
+P Opening hours. :: Working time follows the shop's. British sales assistants work evenings, weekends and bank holidays on a rota. French sales advisers may work on Saturdays, Sundays and holidays, and outside opening hours for special sales. {{uk-pay, fr-tp}}
+P Free weekends. :: The Spanish chains owe their staff eight free weekends in 2026, and eleven a year later on. Staff have two days of rest a week, or a day and a half in shops of up to six people. Work on Sundays is voluntary as long as enough people offer. {{es-rest}}
+P Conflict. :: For 38\,\% of US salespersons conflicts come up every week. Violent people are met every month by 11\,\% and never by 65\,\%. {{us-cond}}
+P Freedom. :: In setting their tasks 35\,\% have a lot of freedom and 44\,\% some. In decisions 29\,\% have a lot and 17\,\% very little. {{us-work}}
+P Pace and care. :: Time pressure is daily for 20\,\% and monthly for 50\,\%. Exactness is extremely important for 43\,\%, team work for 50\,\%. For 47\,\% their decisions have very important results for colleagues or the firm. {{us-work}}
+P Length of the day. :: In the Spanish chains a full-time day has six to nine hours, and a part-time day at least four, for 1,770 hours a year in 2026. {{es-rest}}
+P The body. :: The British careers service calls the surroundings physically demanding. The French title asks for protective equipment when goods are handled. {{uk-tasks, fr-tp}}
+P A mistake in advice. :: The Dutch job sheets name the risk: a customer who is badly advised is dissatisfied, and the shop loses sales and reputation. {{nl-risk}}
+P One seller's view. :: In the careers service's film a seller of electronics keeps the aisles filled and the price tags right. Patience, confidence and the solving of problems have grown with time. Helping someone with a problem is called rewarding, and no day is the same as another. {{uk-voice}}
+@@lead
+The British careers service names supervisor, head of department and store manager, or a specialism in after-sales service, visual merchandising or buying. {{uk-up}}
+@@map
+Weekend or/seasonal work
+Sales/assistant
+Supervisor or/first seller
+Store manager
+After-sales/service
+Visual/merchandiser
+Buyer
+Commercial/representative
+uk-up, retpay:fr-1483-cl, retpay:sa-sales
+@@leadtext
+P First seller, head of shop. :: In French clothing shops the first seller has a full command of the work, trains the others and leads the team. The head of shop goes on selling and guides a team of sellers. In 2026 the agreement gives them at least \eur{2043} and \eur{2158} a month. {{retpay:fr-1483-cl, retpay:fr-1483}}
+P Display and buying. :: Visual merchandising and buying are the specialisms on the British list. In the Dutch job sheets the highest grade of seller already advises the buyers. {{uk-up, nl-jobs}}
+P An own shop. :: An independent shop or a stall is the last direction named. {{uk-up}}
+@@related
+Cashier | cashier | registers goods and takes payment
+Visual merchandiser | visual-merchandiser | designs windows and displays
+Store manager | store-manager | runs the shop, its staff and its figures
+Beautician | beautician | advises on products and gives treatments
+uk-up, us-tasks

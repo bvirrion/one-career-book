@@ -1,0 +1,213 @@
+@@slug car-salesperson
+@@title Car salesperson
+@@prefix carsal
+@@job_en a car salesperson
+@@paywho an employed car salesperson
+@@codes ISCO-08 5223 Shop sales assistants; SOC 2020 7115 Vehicle and parts salespersons and advisers; RNCP36990; SOC 41-2031 Retail Salespersons
+@@shared `study-retail-pay.md` (`retpay`), `salesa`, `bls`, `leis`, `indpay`, `hrec`, `hosp`, `minw`
+@@sources
+FR-RNCP-VA | France compétences, RNCP36990, Vendeur automobile | https://www.francecompetences.fr/recherche/rncp/36990/
+FR-PAYFIT-1090 | PayFit, the agreement of the motor trade (IDCC 1090), calculation of pay | https://payfit.com/fr/ccn/automobile/calcul-de-salaire/
+UK-NCS-SR | National Careers Service, sales representative | https://nationalcareers.service.gov.uk/job-profiles/sales-representative
+UK-FCA-208 | Financial Conduct Authority, PS20/8, Motor finance discretionary commission models, July 2020 | https://www.fca.org.uk/publication/policy/ps20-8.pdf
+ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025 (revised), table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+NL-CAO-MVT | Staatscourant 2025 nr. 28099, cao Motorvoertuigenbedrijf en Tweewielerbedrijf | https://zoek.officielebekendmakingen.nl/stcrt-2025-28099.html
+NL-CBS-86355 | CBS (Statistics Netherlands), hourly pay by occupational group 2025, via data/derived/nl_cbs_86355.csv | data/derived/PAY_DATA.md
+ES-SEV-AUT | Agreement of the trade in cars, motorcycles and bicycles of the province of Seville 2026--2028, published on 4 August 2026, text kept by the union CCOO | https://ccoo.app/wp-content/uploads/ccoo-covenants/convenio-colectivo-comercio-del-automovil-motocicletas-bicicletas-y-sus-accesorios-de-sevilla.pdf
+PT-PORTO | Boletim do Trabalho e Emprego 27 of 2026, agreement of shops and services of Porto | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte27_2026.pdf
+US-ONET-SALE | O*NET OnLine, 41-2031.00 Retail Salespersons (car salesman among the job titles; updated 2026) | https://www.onetonline.org/link/details/41-2031.00
+US-CA-DMV | California Department of Motor Vehicles, vehicle salesperson license | https://www.dmv.ca.gov/portal/vehicle-industry-services/occupational-licensing/occupational-licenses/vehicle-salesperson-license/
+@@rows
+fr-tasks | France, title Vendeur automobile: sells new vehicles, finance and simple extra services, takes used vehicles in part exchange; finds and keeps customers in the field, by phone and online; explains the technique in plain words; static presentation and test drive within the traffic rules; negotiates and closes within consumer law; administration of the sale, reports on sales, quality procedures; follows agents and repairers in the area | text | text | FR-RNCP-VA
+fr-sell | France, the same: telephone calls with a script, questions, rephrasing, answers to objections; an online contact is to become a meeting; active listening, needs put in order; recognises signs of buying; measures the results of the search for customers and corrects them; legal and administrative points at every stage of the sale; finance offered within the rules | text | text | FR-RNCP-VA
+fr-used | France, the same: identifies a used vehicle, judges its technical and outer state, uses price guides and the market; presents and defends the price of the part exchange | text | text | FR-RNCP-VA
+fr-where | France, the same: mostly in small and medium firms that sell and repair cars, usually tied to the network of a maker or importer; works on instructions under the direct control of superiors, by targets of number and quality | text | text | FR-RNCP-VA
+fr-access | France, the same: level 5; candidates hold a level-5 qualification or the equivalent; leads to the job of confirmed car salesperson at step 20 of the agreement; open to apprentices; puts disabled customers in touch with those who can adapt a vehicle | 5; 20 | level; step | FR-RNCP-VA
+fr-var | France, motor trade: a salesperson with variable pay has a fixed part of at least 50 % of the minimum of the step; fixed part and commission together reach at least the whole minimum every month | 50; 100 | % | FR-PAYFIT-1090
+fr-est | Placed by this book, France: legal minimum at entry; step 17 (retpay:fr-1090) after two years, step 20 for the confirmed salesperson at five, step 23 at ten | 1897.35; 2241; 2259; 2541 | EUR a month | FR-RNCP-VA
+uk-tasks | United Kingdom, sales representative: contacts customers, presents products, quotes, agrees prices and delivery, after-sales service, product launches, industry trends, sales targets | text | text | UK-NCS-SR
+uk-pay | United Kingdom, sales representative: 23,000 at the start, 50,000 with experience; 37 to 45 hours a week, evenings and weekends; an advertised salary may include earnings that depend on targets; vehicles are one of the sectors named | 23000; 50000; 37--45 | GBP a year; hours | UK-NCS-SR
+uk-route | United Kingdom, sales representative: apprenticeships from level 2 to 6, a degree, from a sales office, or directly; employers expect confidence, enthusiasm, good communication; experience in sales or customer service helps | 2--6 | level | UK-NCS-SR
+uk-skill | United Kingdom, asked for: selling, customer service, persuading and negotiating, persistence, speech, team work, openness to change, administration, a computer | text | text | UK-NCS-SR
+uk-up | United Kingdom: area or regional manager with a sales team; marketing, product and account management | text | text | UK-NCS-SR
+uk-fca | United Kingdom: since 28 January 2021 the financial regulator bans commission that is linked to an interest rate which the broker of a car loan can set; the regulator found that such commission gave brokers a strong incentive to raise the customer's interest; estimated saving 165 million pounds a year | 165 | million GBP a year | UK-FCA-208
+uk-ashe | United Kingdom, vehicle and parts salespersons and advisers, full-time 2025: lowest quarter below 28,515, median 32,007, highest quarter above 35,256 | 28515; 32007; 35256 | GBP a year | ONS-ASHE-T14
+nl-cao | Netherlands, motor trade: the chapters on working hours, pay scales, allowances and overtime do not apply to sellers; at least the legal minimum wage in every pay period; general rises count for the fixed pay; on a public holiday worked a paid day off instead | text | text | NL-CAO-MVT
+nl-holi | Netherlands, the same: a seller's salary is the fixed pay plus commission; holiday pay is worked out on both, up to 8 % of three times the legal minimum | 8; 3 | %; times | NL-CAO-MVT
+nl-cbs | Netherlands, sales staff in shops 2025, an hour: lowest quarter below 14.40, median 17.30, highest quarter above 19.20 | 14.40; 17.30; 19.20 | EUR an hour | NL-CBS-86355
+nl-est | Estimate, Netherlands: midway between the legal minimum of 14.99 (minw:nl-hour) and the median 17.30 | 16.15 | EUR an hour | NL-CBS-86355
+es-pay | Spain, Seville, trade in cars, from 27 July 2026, a month: salesperson 1,125.87; shop assistant 1,099.07; head of sales 1,226.73; director 1,404.39; four extra payments a year; 5 % more per four years, at most three times | 1125.87; 1099.07; 1226.73; 1404.39; 4; 5 | EUR a month; payments; % | ES-SEV-AUT
+es-time | Spain, Seville, the same: 1,792 hours a year, at most 10 hours a day | 1792; 10 | hours | ES-SEV-AUT
+es-calc | Derived, Spain: salesperson 1,125.87; with one four-year supplement x 1.05 = 1,182.16; with two x 1.10 = 1,238.46; 16 payments a year | 1125.87; 1182.16; 1238.46 | EUR a month | ES-SEV-AUT
+pt-est | Estimate, Portugal: the agreement of the motor trade was not found; levels VII (seller, 960) and V (senior shop assistant, 1,010) of the shops of Porto (retpay:pt-porto) | 960; 1010 | EUR a month | PT-PORTO
+us-role | United States: car salesman is one of the job titles among retail salespersons; motor vehicles are named among the goods | text | text | US-ONET-SALE
+us-more | United States, retail salespersons: outdoors every day 32 %, never 43 %; in a closed vehicle every day 29 %, never 63 % | 32; 43; 29; 63 | % | US-ONET-SALE
+us-ca | United States, California: a licence is needed to sell vehicles or vehicle contracts for a dealer or to supervise such sales; application, fingerprints, background check; fee 50 dollars | 50 | USD | US-CA-DMV
+us-est | Derived, United States: the median at vehicle dealers, 19.83, times the ratios of all retail salespersons (bls:retail-sales-workers): 13.08/17.03, midway to the median, 20.03/17.03 (salesa:us-est) | 15.23; 17.53; 23.32 | USD an hour | US-ONET-SALE
+br-est | Brazil: no agreement for car dealers read; general floors of retail (retpay:br-ceara, retpay:br-itajai); those paid only by commission get at least the floor (salesa:br-comm) | 1702.27; 2380 | BRL a month | US-ONET-SALE
+@@pay
+@fr|month|12|2026|Agreement of the motor trade, 2026: legal minimum at entry, then steps 17, 20 and 23; commission above the step not counted.
+0 1897.35 S minw:fr-smic fr-est
+2-3 2241 A retpay:fr-1090 fr-est
+5 2259 A retpay:fr-1090 fr-est
+10 2541 A retpay:fr-1090 fr-est
+@nl|hour|1976|2025|The agreement gives sellers the legal minimum plus commission; then national figures for sales staff in shops; 38 hours a week.
+0 14.99 S minw:nl-hour nl-cao
+2-3 16.15 E nl-est|midway between the legal minimum and the median
+5 17.30 R nl-cbs
+10 19.20 R nl-cbs
+@es|month|16|2026|Agreement of the trade in cars of Seville, salesperson, with a supplement every four years; commission not counted.
+0 1125.87 A es-pay es-calc
+2-3 1125.87 A es-pay es-calc
+5 1182.16 A es-pay es-calc
+10 1238.46 A es-pay es-calc
+@pt|month|14|2026|Agreement of the shops of Porto; the agreement of the motor trade was not found.
+0 960 E pt-est|level of a seller
+2-3 960 E pt-est|level of a seller
+5 960 E pt-est|level of a seller
+10 1010 E pt-est|level of a senior shop assistant
+@br|month|13|2026|General floors of retail, from Baturité (Ceará) to Itajaí (Santa Catarina); commission not counted.
+0 1702.27,2155 A retpay:br-ceara retpay:br-itajai br-est
+2-3 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+5 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+10 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, sales representative (semi-skilled), then sales executive (highly skilled); zone 3 to zone 1.
+0 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+2-3 25714.07,31114.02 S leis:in-kar retpay:in-kar-jobs
+5 25714.07,31114.02 S leis:in-kar retpay:in-kar-jobs
+10 25714.07,31114.02 S leis:in-kar retpay:in-kar-jobs
+@id|month|12|2026|From the minimum wage of Jakarta, 2026; commission not counted.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|The pay at which a Saudi counts fully in a private firm's quota, raised by the steps of a government scale.
+0 4000 E hrec:sa-est retpay:sa-sales|the threshold itself
+2-3 4370 E hrec:sa-est|the threshold raised by the steps of class B
+5 4930 E hrec:sa-est|the threshold raised by the steps of class B
+10 5850 E hrec:sa-est|the threshold raised by the steps of class B
+@us|hour|2080|2025|National median of sales staff at vehicle dealers, commission included, at five years; the other points from the spread of all sales staff.
+0 15.23 E us-est|the median times the ratio of the lowest tenth
+2-3 17.53 E us-est|midway to the median
+5 19.83 R bls:retail-sales-workers
+10 23.32 E us-est|the median times the ratio above it
+@uk|year||2025|Vehicle and parts salespersons, full-time; at entry the legal minimum of April 2026.
+0 24784.50 S hosp:uk-nlw-year
+2-3 28515 R uk-ashe
+5 32007 R uk-ashe
+10 35256 R uk-ashe
+@@people
+car salespeople
+32/80/57, 38/83/62, 50/93/75, 22/72/44, 18/65/38
+{99}{12}{101}{12}
+finding and persuading customers raises extraversion; offers, loans and part exchange need sound arithmetic.
+@@img
+car-salesperson-test-drive
+A car salesperson explains a car to a customer before a test drive.
+On the forecourt of a car dealer after light rain, a car salesperson, a woman in her forties of South Asian origin in a navy blazer and dark trousers, stands beside the open driver's door of a plain silver hatchback without any badge and points towards the dashboard; an older man in a corduroy jacket bends to look inside; a row of unbranded parked cars, wet asphalt, soft grey daylight.
+@@glance
+The job: Sells new and used cars, finance and services, and takes cars in part exchange. {{fr-tasks}}
+Route in: From sales or customer service, or a course in car sales. {{uk-route, fr-access}}
+Licence: Needed in California; none named in the other sources read. {{us-ca, fr-access, uk-route}}
+Hours: 37 to 45 a week in UK sales jobs, evenings and weekends included. {{uk-pay}}
+Status: Employee, often with commission on top of fixed pay. {{fr-var, nl-cao}}
+@@job
+A car salesperson finds out what a customer needs, shows a car, lets the customer drive it and agrees on the price. The sale often includes a loan, extra services and the customer's old car. {{fr-tasks}}
+- Finding customers: visits, telephone calls, online contacts. {{fr-tasks}}
+- Showing: the car at rest, then a test drive within the traffic rules. {{fr-tasks}}
+- Offering: price, finance and services as one package. {{fr-tasks}}
+- Part exchange: check, value and buy the old car. {{fr-used}}
+- Paperwork: contract, delivery date, reports on sales. {{fr-tasks, uk-tasks}}
+- Afterwards: questions, problems and the next sale. {{uk-tasks, fr-tasks}}
+P Listening first. :: The French standard wants questions, active listening and a list of needs in their order before any car is shown. Then come arguments, answers to objections and an eye for the moment when the customer is ready to buy. {{fr-sell}}
+P From screen to showroom. :: Contacts begin online or by telephone, sometimes with a script. The aim is to turn them into a meeting face to face. The salesperson measures what each action brings and changes the plan if it brings little. {{fr-sell}}
+P Technique in plain words. :: The French title asks for the skill of explaining car technology so that a customer sees what it brings. Customers with a disability are put in touch with specialists who can adapt a vehicle. {{fr-tasks, fr-access}}
+P What is the old car worth? :: The salesperson identifies the car, judges its technical and outer state, looks into price guides and at the market, then presents the price and defends it. {{fr-used}}
+P Loans. :: Selling finance is part of the French job description. In the UK the regulator has since 2021 banned commission that rises with an interest rate the dealer can set. It had found that such commission gave a strong incentive to make the loan dearer. {{fr-tasks, uk-fca}}
+P After the sale. :: Questions and problems come back to the salesperson, who also keeps in contact for the next car. British sales representatives attend conferences and launches of new products and follow the trends of their industry. {{uk-tasks, fr-tasks}}
+P Where. :: In France the job is mostly found in small and medium firms that sell and repair cars and belong to the network of a maker or an importer. {{fr-where}}
+P How big is it? :: The US counts car salespeople among its nearly four million retail salespersons, a group in which little or no change is expected until 2035. {{us-role, salesa:us-jobs}}
+@@day
+P Nine o'clock. :: Three messages came in overnight. One asks for a small car with a high seat. The salesperson calls back and arranges a visit at eleven. {{fr-tasks}}
+P Eleven o'clock. :: First the questions: town or motorway, how many people, what goes in the boot. Then two cars side by side. {{fr-tasks}}
+P Half past eleven, on the road. :: The customer drives, the salesperson sits beside and names each function when it is needed. At the roundabout nobody talks. {{fr-tasks}}
+P Two o'clock. :: The old car stands in the yard. Tyres, paint, service book, a dent in the rear door. The value from the price guide goes down a little, and the salesperson explains why. {{fr-used}}
+P Four o'clock. :: One offer on one page: the car, the part exchange, the loan, the delivery date. The customer wants to sleep on it. A note goes into the calendar for Thursday. {{fr-tasks, uk-tasks}}
+@@routes
+In the US 63\,\% of employers of retail salespersons ask for a high school diploma, 19\,\% for less. {{salesa:us-edu}}
+@@fig
+Secondary/school
+Course in/car sales
+Sales office,/shop or customer/service
+Car/salesperson
+Head/of sales
+Two ways into the showroom: a course in car sales, or experience in selling.
+uk-route, fr-access, es-pay
+@@table
+fr | \loc{Vendeur automobile} (car salesperson), level 5 | \nodata | none named | fr-access
+nl | none named | -- | sellers have rules of their own in the agreement | nl-cao
+es | none named | -- | salesperson named in the agreement of Seville | es-pay
+pt | none named | -- | \nodata | pt-est
+br | course for sellers | 160 hours | none named | salesa:br-course
+in | none named | -- | sales executives on Karnataka's list of legal minimums | retpay:in-kar-jobs
+id | course for shop assistants | 1 month | none named | salesa:id-course
+sa | none named | -- | 60\,\% of sales jobs for Saudis in firms with three or more | retpay:sa-sales
+us | high school diploma | -- | California: licence with background check | salesa:us-edu, us-ca
+uk | apprenticeship, level 2 to 6, or directly | -- | none named | uk-route
+@@move
+P Moving between countries. :: Contracts, consumer law and traffic rules are national, and the French title examines them. California asks for its own licence, with fingerprints, a background check and a fee of \usd{50}. {{fr-tasks, us-ca}}
+@@select
+The British careers service lists selling, persuading, negotiating, persistence, clear speech, team work and administration. Employers in sales expect confidence and enthusiasm. {{uk-skill, uk-route}}
+P France. :: The title belongs to the motor trade itself and is open to apprentices. Candidates already hold a level-5 qualification or the equivalent. It leads to the job of confirmed car salesperson at step 20 of the agreement. {{fr-access}}
+P United Kingdom. :: Sales apprenticeships run from level 2 to level 6. Others start as administrators in a sales office or apply directly; experience in sales or with customers is very useful. {{uk-route}}
+P United States. :: Sales staff mostly need a high school diploma or less. In California anyone who sells vehicles or vehicle contracts for a dealer, or supervises such sales, needs a licence. {{salesa:us-edu, us-ca}}
+P Netherlands. :: The agreement of the motor trade names the seller and the sales representative as jobs with their own rules on pay and hours. {{nl-cao}}
+P Brazil. :: Public courses for sellers have 160 hours: presenting goods, negotiating, demonstrating, selling and following up. {{salesa:br-course}}
+P Saudi Arabia. :: Since April 2026, 60\,\% of the marketing and sales jobs in private firms with three or more of them go to Saudis. The retail sales representative and the sales manager are on the list. {{retpay:sa-sales}}
+@@measure
+Base pay of \textbf{employees}, full-time; commission is counted only where the source includes it, as in the US and UK figures. France and Spain show agreements of the motor trade; this book places the years in the French steps. The Netherlands start at the legal minimum and go on with figures for all sales staff in shops. Brazil shows general floors of retail, India a legal minimum, by zone. The UK figures take in sellers of parts. Portugal shows an agreement for shops, Indonesia starts from the minimum wage, Saudi Arabia from the pay that counts for the quota. Figures marked \textsf{E} are estimates. {{fr-est, es-calc, nl-cao, nl-cbs, br-est, leis:in-kar, uk-ashe, us-est, pt-est, indpay:id-est-0, hrec:sa-est, bls:retail-sales-workers}}
+@@paytext
+P Fixed and variable. :: In the French motor trade the fixed part of a salesperson's pay is at least half of the minimum of the step. Fixed part and commission together have to reach the whole minimum every month; if not, the employer pays the difference. {{fr-var}}
+P A Dutch exception. :: The pay scales of the Dutch motor trade do not apply to sellers, nor do its rules on working hours and overtime. The agreement secures the legal minimum wage in every pay period. General rises are added to the fixed pay, and holiday pay counts the commission too, up to a limit. {{nl-cao, nl-holi}}
+P Spain. :: In Seville a car salesperson has \eur{1125.87} a month, sixteen times a year, and 5\,\% more after every four years, up to three times. A head of sales has \eur{1226.73}. {{es-pay}}
+P More than in other shops. :: American retail salespersons at vehicle dealers have a median of \usd{19.83} an hour. It is \usd{17.82} in shops for building materials, \usd{16.61} in sports and hobby shops and \usd{17.03} for all. {{bls:retail-sales-workers}}
+P The middle half in the UK. :: Half of the full-time sellers and advisers for vehicles and parts earned between \gbp{28515} and \gbp{35256} in 2025. The careers service warns that an advertised salary in sales may include money that depends on targets. {{uk-ashe, uk-pay}}
+P A wide range. :: For sales representatives in general, vehicles included, the British careers service gives \gbp{23000} at the start and \gbp{50000} with experience. {{uk-pay}}
+@@cond
+The American figures cover all retail salespersons, car sellers among them. {{us-role}}
+- Customers: 89\,\% are in constant contact with others. {{salesa:us-cond}}
+- Competition: 56\,\% call it high or extreme. {{salesa:us-work}}
+- Outdoors: 32\,\% are outside every day, 43\,\% never. {{us-more}}
+- In a vehicle: 29\,\% every day. {{us-more}}
+- Angry people: 81\,\% meet them at least every week. {{salesa:us-cond}}
+P Targets. :: The French job works by targets of number and quality that superiors set, under their direct control, and with reports on what was sold. The British description ends with sales targets too. {{fr-where, fr-tasks, uk-tasks}}
+P Hours. :: British sales representatives have 37 to 45 hours a week, evenings and weekends included. The Seville agreement sets 1,792 hours a year and at most ten hours a day. A Dutch seller who works on a public holiday gets a paid day off instead. {{uk-pay, es-time, nl-cao}}
+P Team work. :: It is extremely important for 50\,\% of US retail salespersons, and 88\,\% talk with others face to face every day. {{salesa:us-work, salesa:us-cond}}
+P Freedom. :: In the US 79\,\% of retail salespersons have some or a lot of freedom to set their own tasks. {{salesa:us-work}}
+P Paper. :: Beside the customers stand the files: the administration of each sale, reports on the sales activity and the quality procedures of the firm. {{fr-tasks}}
+P Law at every step. :: The French title examines the legal and administrative side at each stage. The British regulator expected its ban on certain commissions to save customers about \gbp{165} million a year. {{fr-sell, uk-fca}}
+P On the feet. :: 64\,\% of US retail salespersons stand for more than half of the time, and 69\,\% walk or run for more than half of it. {{salesa:us-body}}
+P Conflicts. :: 38\,\% of US retail salespersons have conflicts to deal with at least every week. For 47\,\% their decisions have very important results. {{salesa:us-cond, salesa:us-work}}
+@@lead
+A confirmed car salesperson stands at step 20 of the French agreement; in the UK a good record in sales can lead to the post of area or regional manager with a team. {{uk-up}}
+@@map
+Junior/seller
+Confirmed car/salesperson
+Head/of sales
+Branch/director
+Product/management
+Marketing
+Account/management
+Regional/manager
+uk-up, fr-access, es-pay
+@@leadtext
+P Inside the dealer's firm. :: The Seville agreement has a head of sales above the salesperson, with \eur{1226.73} a month, and a director with \eur{1404.39}. {{es-pay}}
+P Outside customers. :: The French title also trains for visits to business customers and for looking after the agents and repairers of an area. {{fr-tasks}}
+P A region. :: British area and regional managers support a sales team. {{uk-up}}
+P Away from the showroom. :: Marketing, product management and account management are the side ways that the British careers service names. {{uk-up}}
+@@related
+Sales assistant | sales-assistant | advises and sells in all kinds of shops
+Store manager | store-manager | runs a shop, its staff and its figures
+Travel agent | travel-agent | advises customers and sells journeys
+Car mechanic | - | services and repairs the cars; Book 2 of this series
+uk-tasks, fr-where

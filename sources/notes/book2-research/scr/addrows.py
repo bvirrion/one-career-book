@@ -1,0 +1,25 @@
+import re
+p="sources/ledger/study-industrial-routes.md"; t=open(p).read()
+src=["| IR-ES-ADM26 | Ministerio de Educación, Formación Profesional y Deportes, Instrucciones de admisión a formación profesional, 2026-27 (schools managed by the ministry) | https://www.educacionfpydeportes.gob.es/va/dam/jcr:337cb1b6-3477-4db5-b8e0-8ea94930b6a6/instrucciones-admision-fp-26-27.pdf |",
+"| IR-PT-IEFP | IEFP, Cursos de educação e formação para jovens | https://www.iefp.pt/cursos-de-educacao-e-formacao-para-jovens |",
+"| IR-PT-MODATEX | MODATEX, Portuguese training centre of the textile and clothing industries, level-5 courses | https://www.modatex.pt/article/modatex_formacaonivel5 |",
+"| IR-SA-TVTC | Technical and Vocational Training Corporation (Saudi Arabia), TVTC at a Glance (December 2020) | https://tvtc.gov.sa/En/MediaCenter/DocumentsLibrary/Documents1/TVTC-at-a-Glance.pdf |"]
+D="2026-12-22"
+fic={"marc-min":("Marceneiro","first stage of primary school, not necessarily completed"),"marcmaq-min":("Operador de Máquinas de Marcenaria","first stage of primary school, not necessarily completed"),
+"costur-min":("Costureiro and Costureiro Industrial do Vestuário","second stage of primary school, not necessarily completed"),"alfaiate-min":("Alfaiate","primary school (Ensino Fundamental) completed"),
+"textil-min":("Operador de Processos da Indústria Têxtil","second stage of primary school, not necessarily completed"),"tecelao-min":("Tecelão, Tecelão de Malhas","second stage of primary school, not necessarily completed"),
+"carpnaval-min":("Carpinteiro Naval","primary school (Ensino Fundamental) completed")}
+rows=[f"| indrt:br-fic-{k} | Brazil, federal short-course guide: {a}, minimum schooling: {b} | 1 | rule | IR-BR-FIC | {D} |" for k,(a,b) in fic.items()]
+rows+=[f"| indrt:es-gb-entry | Spain, basic vocational titles (grado básico), schools managed by the ministry, 2026-27: age 15 to 17 within the year, third year of compulsory secondary school attended (exceptionally the second), on the proposal of the teaching team or at the family's request | 15--17 | years of age | IR-ES-ADM26 | {D} |",
+f"| indrt:pt-cef | Portugal, education and training courses for young people (cursos de educação e formação): from age 15, for those at risk of leaving school or who have left it, with schooling from the 6th year or less up to secondary | 15 | years of age | IR-PT-IEFP | {D} |",
+f"| indrt:pt-modatex5 | Portugal, MODATEX, level-5 courses: higher professional technician course about 1,675 hours, of which more than 675 in firms, ages 18 to 29, 12th year completed; specialisation course (CET) 1,200 to 1,560 hours, from age 18, 12th year completed; tailoring is among its areas | 1675 | hours | IR-PT-MODATEX | {D} |",
+f"| indrt:sa-tvtc-maj | Saudi Arabia, TVTC: among the programmes of its colleges and institutes fashion design, food production and food safety; among those of the partnership institutes printing and packaging, fashion, plastic manufacturing technology, shipbuilding and maintenance, food technology | 8 | programmes | IR-SA-TVTC | {D} |",
+f"| indrt:sa-tvtc-inst | Saudi Arabia, TVTC secondary industrial institutes: after intermediate school or the first or second year of secondary, 3 years, diploma; evening programmes for trades according to the needs of firms | 3 | years | IR-SA-TVTC | {D} |",
+f"| indrt:br-senai-mg-marc | Brazil, SENAI Minas Gerais 2026, industrial apprenticeship in cabinetmaking (marcenaria): Contagem 40 places, Ubá 22; ages 16 to 22; 911.25 hours | 62 | places | IR-BR-SENAIMG | {D} |",
+f"| indrt:br-senai-mg-vest | Brazil, SENAI Minas Gerais 2026, industrial apprenticeship in garment making (confecção do vestuário): Juiz de Fora 22 places, Patos de Minas 25; ages 16 to 22; 911.25 hours | 47 | places | IR-BR-SENAIMG | {D} |",
+f"| indrt:br-senai-mg-estof | Brazil, SENAI Minas Gerais 2026, industrial apprenticeship in furniture upholstery (estofamento de móveis): Ubá 22 places; ages 16 to 22; 911.25 hours | 22 | places | IR-BR-SENAIMG | {D} |",
+f"| indrt:br-senai-mg-req | Brazil, SENAI Minas Gerais 2026, schooling asked of apprentices: enrolled in the 9th year of primary school, or in secondary school, or secondary school completed | 1 | rule | IR-BR-SENAIMG | {D} |",
+f"| indrt:in-ats-uphh | India, Apprenticeship Training Scheme, Upholsterer: 1,000 hours of basic training and 3,120 on the job; armchair and barrel-back seats, sofas with rolled arms, seats of auto-rickshaws, cars, trucks and buses, railway coaches, aircraft and ships; templates that waste little material; splitting leather; care of sewing machines | 4120 | hours | IR-IN-ATS-UPH | {D} |",
+f"| indrt:in-ats-uphj | India, the same curriculum, jobs described: furniture upholsterer; vehicle upholsterer (cushions, lining of roof and doors, materials against sound and draughts, fabric roofs); cushion and mattress maker | 3 | jobs | IR-IN-ATS-UPH | {D} |"]
+i=t.index("## Rows"); t=t[:i].rstrip()+"\n"+"\n".join(src)+"\n\n"+t[i:].rstrip()+"\n"+"\n".join(rows)+"\n"
+open(p,"w").write(t)

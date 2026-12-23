@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,taxid:fr-est-0 taxid:fr-bts,,"INSEE 2023, unit 642A, median band of ages 27--30"
+fr,2-3,26000,27999,year,,2023,E,base,taxid:fr-est-2-3 taxid:fr-bts,,"INSEE 2023, unit 642A, median band of ages 27--30"
+fr,5,26000,27999,year,,2023,E,base,taxid:fr-est-5 taxid:fr-bts,,"INSEE 2023, unit 642A, median band of ages 27--30"
+fr,10,26000,27999,year,,2023,E,base,taxid:fr-est-10 taxid:fr-bts,,"INSEE 2023, unit 642A, median band of ages 27--30"
+nl,0,2689.62,2689.62,month,12,2026,A,base,taxid:nl-tab,"Agreement for care transport and taxis, January 2026; the steps count years of experience; a driver who works only on street taxis stops at step 8, because of the tips.","step 5, the first in use"
+nl,2-3,2689.62,2689.62,month,12,2026,A,base,taxid:nl-tab,,step 5
+nl,5,2689.62,2746.52,month,12,2026,A,base,taxid:nl-tab,,steps 5 and 6
+nl,10,2860.26,2974.04,month,12,2026,A,base,taxid:nl-tab,,"step 8, street taxi, to step 10"
+es,0,17500,17500,year,,2025,A,base,taxid:es-tab,"National taxi agreement, guaranteed pay of 2025 for 1,780 hours; a share of the takings may be agreed on top; the specialised driver after ten years is assumed.",driver
+es,2-3,17500,17500,year,,2025,A,base,taxid:es-tab,,driver
+es,5,17500,17500,year,,2025,A,base,taxid:es-tab,,driver
+es,10,19500,19500,year,,2025,A,base,taxid:es-tab,,specialised driver
+pt,0,920,920,month,14,2026,S,base,minw:pt-rmmg elec:pt-14,The national minimum wage; no pay table for taxi or platform drivers was found; 14 payments.,
+pt,2-3,920,920,month,14,2026,S,base,minw:pt-rmmg elec:pt-14,,
+pt,5,920,920,month,14,2026,S,base,minw:pt-rmmg elec:pt-14,,
+pt,10,920,920,month,14,2026,S,base,minw:pt-rmmg elec:pt-14,,
+br,0,2076.02,2076.02,month,13,2026,S,base,indpay:br-imb-aux elec:br-13,"First step for drivers in the pay table of the public company IMBEL, April 2026, used because no floor for taxi drivers was found; most taxi drivers work for themselves; 13 payments.",first step
+br,2-3,2076.02,2076.02,month,13,2026,S,base,indpay:br-imb-aux elec:br-13,,first step
+br,5,2138.3,2138.3,month,13,2026,E,base,taxid:br-est-5 indpay:br-imb-aux indpay:br-imb-step,,"one grade of 3\,\% more"
+br,10,2202.45,2202.45,month,13,2026,E,base,taxid:br-est-10 indpay:br-imb-aux indpay:br-imb-step,,"two grades of 3\,\% more"
+in,0,27400,27400,month,12,2026,S,base,roadt:in-nmp,"First step for staff car drivers, grade II, of a public port authority, before allowances; drivers with a cab of their own live from the fares.",
+in,2-3,29500.0,29500.0,month,12,2026,E,base,taxid:in-est-2-3 roadt:in-nmp indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,5,31760.0,31760.0,month,12,2026,E,base,taxid:in-est-5 roadt:in-nmp indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,10,36820.0,36820.0,month,12,2026,E,base,taxid:in-est-10 roadt:in-nmp indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+id,0,3701709,3701709,month,12,2026,S,base,veh:id-sem,"Minimum wage of 2026 of the city of Semarang, Central Java, at entry; drivers of the ride-hail platforms are not covered by it.",
+id,2-3,3818000.0,3818000.0,month,12,2026,E,base,taxid:id-est-2-3 veh:id-sem indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,3939000.0,3939000.0,month,12,2026,E,base,taxid:id-est-5 veh:id-sem indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,4322000.0,4322000.0,month,12,2026,E,base,taxid:id-est-10 veh:id-sem indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3560,3560,month,12,2026,S,base,indpay:sa-b indpay:sa-def,"Basic pay of a Saudi government wage earner of class B (a craftsman, the group of drivers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3890,4055,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,5,4385,4385,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,10,5210,5210,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+us,0,34650,34650,year,,2025,E,base,taxid:us-est-0 taxid:us-oes,"Survey of employed taxi drivers, 2025; 86\,\% of the trade, with chauffeurs and shuttle drivers, are self-employed and not counted.",the 10th percentile
+us,2-3,37790,37790,year,,2025,E,base,taxid:us-est-2-3 taxid:us-oes,,the 25th percentile
+us,5,39940,39940,year,,2025,E,base,taxid:us-est-5 taxid:us-oes,,half-way from the 25th percentile to the median
+us,10,42100,42100,year,,2025,E,base,taxid:us-est-10 taxid:us-oes,,the median
+uk,0,24780.0,24780.0,year,,2026,E,base,taxid:uk-est-0 taxid:uk-pay taxid:uk-hrs minw:uk-nlw,"From the legal minimum of 2026 for a week of 37.5 hours, the full-time year of this book, to the figure of the careers service for experienced drivers; most are self-employed.",legal minimum of 12.71 an hour for 37.5 hours a week
+uk,2-3,27340.0,27340.0,year,,2026,E,base,taxid:uk-est-2-3 taxid:uk-pay taxid:uk-hrs minw:uk-nlw,,a quarter of the way from the first to the last step
+uk,5,29890.0,29890.0,year,,2026,E,base,taxid:uk-est-5 taxid:uk-pay taxid:uk-hrs minw:uk-nlw,,half-way from the first to the last step
+uk,10,35000,35000,year,,2026,G,base,taxid:uk-pay,,"the careers service, experienced"

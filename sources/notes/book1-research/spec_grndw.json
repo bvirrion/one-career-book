@@ -1,0 +1,16 @@
+{"slug": "groundworker", "p": "grndw", "uk": {"soc": "9121", "title": "Groundworkers", "grp": "91"}, "es": {"sub": "96"},
+ "us": {"p10": 34820, "p50": 46680, "ids": ["scaf:us-lab-pay", "scaf:us-lab-pay"], "src": "BOOK1-CLAB"},
+ "proxy": {"slug": "construction-labourer", "name": "construction labourer", "ratio": 1.2492, "ratio_id": "grndw:all-ratio", "src": "BOOK1-CLAB", "how": "British ratio of groundworkers' to elementary construction workers' median pay", "ccs": ["br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","18.95","18.95","hour","2080","2026","A","base","ststfi:nl-bi-a grndw:nl-func-a ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: group A (groundworker within the construction helper), group B (road-building groundworker, two years of experience), group C (skilled ground, water and road worker), times 2,080 hours (40 a week); one wage per group, no steps; 8 % holiday allowance on top.",""],
+        ["2-3","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b grndw:nl-func-b grndw:nl-est","","group B from two years of road-building experience"],
+        ["5","21.24","21.24","hour","2080","2026","E","base","grndw:nl-est ststfi:nl-bi-c grndw:nl-func-c","","group C (Vakman GWW) assumed"],
+        ["10","24.3","24.3","hour","2080","2025","E","base","grndw:nl-est demol:nl-cbs","","CBS 86355 0731 median, all ages, for 10 years"]],
+ "fr": [["0","26000","27999","year","","2023","E","base","grndw:fr-est grndw:fr-bts","","BTS 2023 PCS 671C, ages 23-26"],
+        ["2-3","26000","27999","year","","2023","E","base","grndw:fr-est grndw:fr-bts","","BTS 2023 PCS 671C, ages 23-26"],
+        ["5","30000","34999","year","","2023","E","base","grndw:fr-est grndw:fr-bts","","BTS 2023 PCS 621E, ages 27-30"],
+        ["10","30000","34999","year","","2023","E","base","grndw:fr-est grndw:fr-bts","","BTS 2023 PCS 621E, ages 31-34"]],
+ "pt": [["0","980","980","month","14","2026","A","base","grndw:pt-cct grndw:pt-est elec:pt-14","Madeira construction agreement (regional), 2026: the shoring worker's learner, then the shoring worker (\\\\loc{entivador}), placed on the points by assumption; month times 14.","learner"],
+        ["2-3","1046.08","1046.08","month","14","2026","A","base","grndw:pt-cct grndw:pt-est elec:pt-14","","entivador, placing assumed"],
+        ["5","1046.08","1046.08","month","14","2026","A","base","grndw:pt-cct grndw:pt-est elec:pt-14","","entivador"],
+        ["10","1046.08","1046.08","month","14","2026","A","base","grndw:pt-cct grndw:pt-est elec:pt-14","","entivador"]]}}

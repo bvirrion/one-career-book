@@ -1,0 +1,263 @@
+% ============================================================================
+% Profile: bicycle mechanic (slug bicycle-mechanic), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7234; UK SOC 2020 5249; US SOC 49-3091; ROME I1607; KldB 25242.
+% Scope: bicycles, cargo bicycles and electric bicycles. Motorcycles and scooters have a chapter of their own; making bicycles is factory work.
+% Pay: the basis of every row is in data/pay/bicycle-mechanic.csv and in the measure box.
+\chapter{Bicycle mechanic}\label{ch:bicycle-mechanic}
+
+\omimg{book2/ai/bicycle-mechanic-main.jpg}{0.76\linewidth}{Half a turn on one spoke, and the wheel runs true again.}
+
+\begin{ataglance}
+\glance{The job}{Repairs, assembles and adjusts bicycles, with and without a motor.} % ledger: bicym:us-tasks, bicym:nl-3
+\glance{Route in}{A course or an apprenticeship of one to three years, or a start in the shop.} % ledger: bicym:nl-2, bicym:nl-3, bicym:uk-route
+\glance{Licence}{None.} % ledger: bicym:uk-route, bicym:fr-cyc
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1821} (Indonesia) to \usd{39951} (the Netherlands); after 10 years from \usd{2126} (Indonesia, estimate) to \usd{48020} (the Netherlands).} % ledger: veh:id-suk, veh:nl-tab, bicym:id-est-10
+\glance{Hours}{37 to 44 a week in Britain, sometimes with evenings and weekends.} % ledger: bicym:uk-hours
+\glance{Status}{Employee of a shop or a hire company; some later open their own.} % ledger: bicym:uk-route, bicym:nl-film3, bicym:uk-next
+\end{ataglance}
+
+\section{The job}
+
+A chain jumps, a wheel wobbles, the motor of an e-bike goes quiet. The bicycle mechanic finds out why, repairs it, and explains it across the counter: % ledger: bicym:nl-film2, bicym:uk-tasks
+
+\begin{itemize}[nosep]
+\item mending punctures, changing tyres; % ledger: bicym:nl-film2, bicym:us-tasks
+\item setting gears and brakes; % ledger: bicym:us-tasks, bicym:nl-film2
+\item replacing chains, cables, bearings, crank axles; % ledger: bicym:nl-film2, bicym:nl-2
+\item straightening and building wheels; % ledger: bicym:us-tasks
+\item putting new bicycles together; % ledger: bicym:us-tasks, bicym:fr-cyc
+\item saying what it will cost, and selling. % ledger: bicym:uk-tasks, bicym:us-tasks
+\end{itemize}
+
+\paragraph{The wheel.} A wheel is held in shape by the pull of its spokes. The mechanic turns it slowly, looks for the place where it leans, and changes the pull there. Some build whole wheels from a rim, a hub and a bundle of spokes. % ledger: bicym:us-tasks
+
+\paragraph{A box on Monday.} New bicycles have to be put together and set before anybody can ride them. In France the mechanic also looks for damage from the journey. % ledger: bicym:fr-cyc, bicym:fr-box
+
+\paragraph{Bicycles with a plug.} Electric ones are connected to a computer, which reads out their faults. % ledger: bicym:nl-film3, bicym:nl-film2
+
+\paragraph{Made to measure.} Saddle, handlebars, frame: a bicycle has to suit the body that rides it and what it is used for. Setting it up is part of the sale. % ledger: bicym:us-tasks, bicym:us-fit
+
+\paragraph{Tyres without tubes.} On newer wheels the tyre sits airtight on the rim, with no tube inside. Fitting and repairing them has joined the list of tasks. % ledger: bicym:us-tasks
+
+\paragraph{The counter.} A Dutch course teaches how to receive customers and how to sell. American bicycle repairers sell bicycles and accessories as well. % ledger: bicym:nl-3, bicym:nl-2, bicym:us-tasks
+
+\paragraph{Stock and paper.} Parts are ordered, counted and stored, and each repair gets its ticket with an estimate. % ledger: bicym:uk-tasks, bicym:us-tasks
+
+\paragraph{On the road.} Mechanics go to cycling events with a box of tools. Some work from a van and mend bicycles where their owners live. % ledger: bicym:uk-tasks, bicym:nl-film3
+
+\input{parts/book2/people/bicycle-mechanic} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible Saturday in spring in a bicycle shop in Utrecht. % ledger: bicym:nl-film2, bicym:nl-film3
+
+\paragraph{Half past eight.} The mechanic wheels last night's repairs to the window: a child's bicycle with new training wheels, a cargo bicycle, a racing machine that weighs less than its lock. % ledger: bicym:nl-film2
+
+\paragraph{Nine o'clock.} The door opens and does not close again. The first sunny weekend has reminded a whole district of its flat tyres. % ledger: bicym:uk-hours
+
+\paragraph{The puzzle.} An e-bike stops helping on every hill. The computer finds nothing. The mechanic rides it round the corner, comes back, and pulls a tiny magnet from the spokes. It had turned sideways. % ledger: bicym:nl-film3
+
+\paragraph{Lunch.} Cheese sandwich, eaten with black fingers, held by the paper. % ledger: bicym:us-ctx
+
+\paragraph{Two o'clock.} A woman of seventy wants to ride again after an operation. Lower step, wider saddle, brakes that a weak hand can pull. It takes forty minutes and nobody hurries. % ledger: bicym:us-tasks
+
+\paragraph{The wheel.} Between two customers a bent rim sits in the stand. Tick, tick, says the gauge, then less often, then not at all. % ledger: bicym:us-tasks
+
+\paragraph{Six o'clock.} Forty tubes sold, eleven bicycles mended, one tandem still a mystery. % ledger: bicym:uk-tasks
+
+\section{Routes in}
+
+Courses are short, and in some countries none was found for bicycles alone. % ledger: bicym:uk-route, bicym:nl-2, veh:br-appb
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Shop\\assistant};
+\node[box] (sec) at (0,1.1) {Lower\\secondary school};
+\node[box] (tr) at (4.6,-1.1) {Trainee mechanic\\in the shop};
+\node[box] (sch) at (4.6,1.1) {Short course or\\apprenticeship};
+\node[box] (op) at (9.2,0) {Bicycle\\mechanic};
+\node[box] (al) at (13.5,1.1) {First\\mechanic};
+\node[box] (sv) at (13.5,-1.1) {Workshop\\manager};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small In Britain a shop assistant can become a trainee mechanic.}
+\end{omfigure}
+% ledger: bicym:uk-route, bicym:nl-3, bicym:uk-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & certificate of the trade, \loc{Mécanicien cycles} & --- & none found \\ % ledger: bicym:fr-cyc
+Netherlands & \loc{mbo}, bicycle technician, then first technician & 1--2 y, then 2--3 y & \loc{vmbo} diploma \\ % ledger: bicym:nl-2, bicym:nl-3
+Spain & training at work, or the vehicle title & \num{2000} h for the title & lower secondary certificate \\ % ledger: veh:es-em, elec:es-cut-and25
+Portugal & hire and training on the job & --- & the employer's choice \\ % ledger: indpay:pt-aim-posts
+Brazil & short course for bicycle mechanics, or apprenticeship & 160 h, or 800--\num{1280} h & 18 to 24 years for the apprenticeship \\ % ledger: indrt:br-fic-bici, veh:br-appb
+India & trade certificate Mechanic Two and Three Wheeler (ITI), or a start as a helper & 1 y & tenth class with science and mathematics \\ % ledger: motom:in-iti
+Indonesia & vocational secondary school (SMK), motorcycles & 3 y & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, vehicles & 3 y & intermediate school \\ % ledger: elec:sa-tvtc-inst
+United States & hire and training in a shop & --- & the employer's choice \\ % ledger: bicym:us-tasks, bicym:us-emp
+United Kingdom & apprenticeship as bicycle mechanic (level 2) & 1--2 y & usually some GCSEs \\ % ledger: bicym:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Two levels, two kinds of work.} The first covers bearings, lights, brakes and new bicycles. The second adds racing and electric machines, difficult faults and selling. % ledger: bicym:nl-2, bicym:nl-3
+
+\paragraph{France: a certificate for one trade.} It covers maintenance, assembly, and the simpler jobs on electric bicycles. The current version runs until October 2027. % ledger: bicym:fr-cyc
+
+\paragraph{Brazil: the shorter apprenticeship.} A bicycle apprentice has 800 to \num{1280} hours, a car apprentice 960 to \num{1600}. The short course takes 160 hours. % ledger: veh:br-appb, veh:br-app, indrt:br-fic-bici
+
+\paragraph{India and Indonesia: next door.} No course for bicycles alone was found in either. The nearest ones are for motorcycles, and a helper can also start in a workshop. % ledger: motom:in-iti, indrt:id-smk-3y, veh:in-py
+
+\paragraph{Britain: from the till to the bench.} Shops and hire firms with a workshop take trainees from among their own assistants. The trade also has qualifications of its own. % ledger: bicym:uk-route
+
+\paragraph{Netherlands: an apprentice's list.} Punctures, chains, crank axles, brake and gear cables, and lights. The trainer still checks the motor and the software of electric bicycles. % ledger: bicym:nl-film2
+
+\paragraph{Moving between countries.} No licence stands in the way. The language matters, because the work is done with customers. % ledger: bicym:uk-route
+
+\section{How selective it is, and where to study}
+
+It takes years to master the trade, says a Dutch trainer, who looks for patience, love of technique, ease with customers and with the computer. Half of the students at the first Dutch level passed in the last school year. % ledger: bicym:nl-film3, bicym:nl-2
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & training centres of the car and cycle trade & none found \\ % ledger: bicym:fr-cyc
+Netherlands & \loc{mbo} schools and bicycle shops & \loc{vmbo} diploma; 50\,\% of students pass at the first level \\ % ledger: bicym:nl-2
+Spain & shops; vocational schools for vehicles & lower secondary certificate for the title \\ % ledger: veh:es-em, elec:es-cut-and25
+Portugal & shops & the employer's choice \\ % ledger: indpay:pt-aim-posts
+Brazil & technical institutes; firms with apprentices & 18 to 24 years for the apprenticeship \\ % ledger: indrt:br-fic-bici, veh:br-appb
+India & industrial training institutes, 20 to a class & tenth class, from 14 years \\ % ledger: motom:in-iti
+Indonesia & vocational secondary schools & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & industrial secondary institutes & intermediate school \\ % ledger: elec:sa-tvtc-inst
+United States & bicycle shops & the employer's choice \\ % ledger: bicym:us-emp, bicym:us-tasks
+United Kingdom & shops with a training provider; colleges & usually some GCSEs \\ % ledger: bicym:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands has an agreement that names bicycle work. Spain is read from the workshops of Navarra and Portugal from its metal agreement, after a start at the minimum wage (\textsf{A}). Brazil begins with the regional minimum of Paraná, India with the minimum for helpers in the car workshops of Puducherry, Indonesia with the minimum wage of a district in Central Java; Saudi Arabia is a public scale (\textsf{S}). The United States is a survey (\textsf{E}). France is the survey band, by age, of all vehicle mechanics, bicycle mechanics among them, and may be too high for the small shops (\textsf{E}). Britain runs from the legal minimum, for 37.5 hours a week, to the careers service's figure at ten years (\textsf{G}), with a straight line between. % ledger: veh:nl-tab, veh:nl-fam, minw:pt-rmmg, indpay:pt-aim, indpay:br-pr-3, veh:in-py, veh:id-suk, indpay:sa-b, bicym:us-oes, bicym:uk-hours, bicym:fr-bts, bicym:fr-pcs, veh:es-nav, indpay:uk-floor
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/bicycle-mechanic_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{bicycle-mechanic}{Gross pay of bicycle mechanics by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{Netherlands: level with cars.} In the Dutch agreement the bicycle ladder runs from group B to group F, exactly like the one for cars. % ledger: veh:nl-fam
+
+\paragraph{United States: the bottom of the workshop.} Half of the bicycle repairers earned more than \usd{42780} in 2025. For motorcycle mechanics the middle was \usd{48580}, for car mechanics \usd{50620}. % ledger: bicym:us-oes, motom:us-oes, carme:us-oes
+
+\paragraph{Britain: a short ladder.} Between a starter and an experienced cycle mechanic the careers service sees only \gbp{7000}. For a motorcycle mechanic the gap is \gbp{15000}. % ledger: bicym:uk-hours, motom:uk-hours
+
+\paragraph{France: a ladder with names.} A bicycle mechanic starts at step 3 of the trade's twelve, \eur{1936} a month. A specialist stands at step 6, a technical adviser for bicycles at step 9 with \eur{2144}. All of them are minimum rates. % ledger: veh:fr-sal, veh:fr-rnq, bicym:fr-rnq9
+
+\paragraph{France: where the money is.} Specialised shops sell only one bicycle in five, but take 58\,\% of the money spent. The technical machines, electric ones above all, are bought from them. % ledger: bicym:fr-shops
+
+\paragraph{Spain: near the bottom of the workshop.} The table reads a bicycle mechanic as a specialist, \eur{26425} a year in Navarra, and later as a third-class craftsman, \eur{26854}. The two classes above were left out, because the agreement does not name bicycles. % ledger: veh:es-nav
+
+\paragraph{India: near the floor.} A fitter's helper has a legal minimum of \num{14481} rupees a month in Puducherry, an assistant fitter \num{14796}. % ledger: veh:in-py
+
+\paragraph{Brazil: a general floor.} No agreement for bicycle shops was found. The figure is the least that Paraná allows for industrial workers, \num{2250.04} reais a month. % ledger: indpay:br-pr-3
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The figures are answers of US bicycle repairers. % ledger: bicym:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Talking.} 98\,\% speak with people face to face every day. % ledger: bicym:us-ctx
+\item \textbf{Telephone.} It rings daily for 92\,\%. % ledger: bicym:us-ctx
+\item \textbf{On foot.} 78\,\% stand almost all the time. % ledger: bicym:us-ctx
+\item \textbf{Freedom.} 65\,\% decide a great deal on their own. % ledger: bicym:us-ctx
+\item \textbf{Outdoors.} 26\,\% go out every day. % ledger: bicym:us-ctx
+\end{itemize}
+
+\paragraph{Cleaner than cars.} One in four works daily with dirt, dust or fumes. Among car mechanics it is more than two in three. % ledger: bicym:us-ctx, carme:us-ctx
+
+\paragraph{Always somebody there.} 41\,\% are in contact with other people all the time, on top of the daily talks in the shop. % ledger: bicym:us-ctx
+
+\paragraph{The week.} It has 37 to 44 hours in Britain. Repairs at cycling events can be part of the job. % ledger: bicym:uk-hours, bicym:uk-tasks
+
+\paragraph{Weekends.} British cycle mechanics may work evenings, weekends and holidays, on a rota. % ledger: bicym:uk-hours
+
+\paragraph{Heat and cold.} Three quarters work at least once a week in a room without heating or cooling. % ledger: bicym:us-ctx
+
+\paragraph{Jobs.} The American trade had only \num{12200} employees in 2025. % ledger: bicym:us-emp
+
+\paragraph{Electric machines.} Among the specialised French shops they carry much of the trade, and French car centres now sell them too. % ledger: bicym:fr-shops, bicym:fr-auto
+
+\paragraph{Sales in France.} There 2.8 million bicycles were sold in 2021, 5\,\% more than two years before. % ledger: bicym:fr-grow
+
+\section{Where it leads}
+
+\paragraph{First mechanic.} Gets the electric and the racing machines, and the difficult faults. % ledger: bicym:nl-3
+
+\paragraph{Workshop manager or instructor.} Plans the work of a big shop, or teaches the trade. % ledger: bicym:uk-next
+
+\paragraph{E-bike specialist.} With electrical engineering in the course, the second Dutch level prepares for these machines. % ledger: bicym:nl-3
+
+\paragraph{Own shop or van.} One can combine workshop and sales, or drive to the customers. % ledger: bicym:nl-film3, bicym:uk-next
+
+\paragraph{Racing team.} In Britain the national team employs its own mechanics. % ledger: bicym:uk-next
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Helper};
+\node[role] (op) at (4.7,0) {Bicycle\\mechanic};
+\node[role] (st) at (9.4,0) {First\\mechanic};
+\node[role] (sv) at (13.6,0) {Workshop\\manager};
+\node[lat] (sm) at (0,-1.6) {Motorcycle\\mechanic};
+\node[lat] (qc) at (4.7,-1.6) {Mobile\\mechanic};
+\node[lat] (sa) at (9.4,-1.6) {Team\\mechanic};
+\node[lat] (ow) at (13.6,-1.6) {Shop\\owner};
+\draw[->, omCard, thick] (g) -- node[yrs] {6 mo} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {3 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where bicycle mechanics come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: bicym:uk-next, bicym:nl-3, bicym:nl-film3
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Motorcycle mechanic (\cref{ch:motorcycle-mechanic}): chain, brakes and an engine in between.
+\item Watchmaker (\cref{ch:watchmaker}): patience, and far smaller wheels.
+\item Car mechanic (\cref{ch:car-mechanic}): the same trade, with an engine and a larger workshop.
+\item Tyre technician (\cref{ch:tyre-technician}): punctures of another size.
+\end{itemize}
+\label{ch:bicycle-mechanic:end}

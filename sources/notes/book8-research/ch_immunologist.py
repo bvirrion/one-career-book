@@ -1,0 +1,65 @@
+from mkch import *
+from paylib import RESLED
+p='imnl'
+E4=lambda cc:', '.join(f'{p}:{cc}-est-{x}' for x in ('0','2-3','5','10'))
+d=dict(slug='immunologist',title='Immunologist',no=13,prefix='imnl',codes='O*NET-SOC 19-1042.00 (nearest); ISCO-08 2131; SOC 2020 2112',art='an immunologist',plural='immunologists',
+img='immunologist-cytometer',cap='Loading a rack of blood cells into a flow cytometer, which counts them one at a time by type.',
+glance=[('The job','Studies how the body defends itself, and why the defence fails or attacks the body; works on vaccines and treatments.','imnl:uk-ox, imnl:us-tasks'),
+('Route in','A degree in a life science or medicine, then a doctorate in immunology or a neighbouring field.','imnl:uk-ox, nrsc:us-edu'),
+('Licence','None found for research; the physician and the hospital scientist are registered.','imnl:uk-ox, scist:uk-stp'),
+('Pay',r"After the doctorate, from \usd{2916} a year (Indonesia) to \usd{64800} (US); ten years on, from \usd{3848} to \usd{103410}.",'phys:id-pns, phys:id-tf, imnl:us-est-0, imnl:us-est-10'),
+('Hours',r"Full time; 48~\% of US medical scientists, the nearest group, work more than 40 a week.",'imnl:uk-ox, nrsc:us-ctx'),
+('Status','Employee of a university, institute, hospital or medicines company, often on a fixed-term contract.','imnl:uk-ox, nrsc:us-ind')],
+job=[("Two people get the same vaccine and only one is protected. Explaining that difference, and then reducing it, is the kind of problem an immunologist works on.",'imnl:uk-ox'),
+('Vaccines.',"The vaccine group in Oxford looks inside the lymph nodes of younger people, older people and people on drugs that weaken their defences, to see what the vaccine sets in motion there.",'imnl:uk-ox'),
+('Cells and proteins.',"A flow cytometer sorts and counts the cells of the blood; other tests measure the antibodies and the messenger proteins. Sequencing then reads which genes are active, cell by cell.",'imnl:uk-ox, imnl:us-tasks'),
+('Disease.',"What causes an illness, how it spreads, how it can be prevented: medical scientists plan and direct such studies in people and in animals.",'imnl:us-tasks'),
+('From the laboratory to production.',"Methods of immunisation, doses and manufacture have to be standardised before a product can be given to everyone.",'imnl:us-tasks')],
+people='55/88/73, 54/88/72, 24/65/44, 35/73/55, 28/68/48',reason=(118,12,118,12),why='holders of a doctorate in an experimental medical science',
+day=[('Fresh samples.',"Samples of blood and tissue are prepared, cells are kept alive in culture, and the instruments are run: the cytometer, the plate reader, the sequencer.",'imnl:us-tasks, imnl:uk-ox'),
+('Behind the hood.',"Strict safety procedures govern the handling of toxic or infected material. 14~\\% of US medical scientists are exposed to infections every day, 28~\\% more at least once a week, and 20~\\% never.",'imnl:us-tasks, nrsc:us-ctx'),
+('Records and results.',"Excellent records are asked for in so many words by the Oxford post; so are manuscripts, and a statistical mind.",'imnl:uk-ox'),
+('Other people.',"Junior members of the team are trained, and results are discussed with the other groups of the network that shares the study.",'imnl:uk-ox'),
+('The week.',"46~\\% of US medical scientists work 40 hours and 48~\\% more; 83~\\% have a regular schedule.",'nrsc:us-ctx')],
+routes=[("The research immunologist holds a doctorate. The physician of the same name studied medicine and then a speciality, and belongs to Book~5.",'imnl:uk-ox, algy:fr-des'),
+('The usual path.',"Biology, biochemistry, biomedical sciences or medicine come first, then a master's, then doctoral work, three years of it in France.",'phys:fr-doc, imnl:uk-ox, scipay:in-icmrb'),
+('After the doctorate.',"A first postdoctoral post is followed by a senior one. Oxford asks for experience after the doctorate, a strong list of publications and the ability to win grants.",'imnl:uk-ox'),
+('Without a doctorate.',"India's medical research council accepts a master's in immunology for its national examination for scientists.",'scipay:in-icmrb'),
+('The hospital laboratory.',"In the UK the scientist training programme has specialities close to immunology, such as the matching of tissues for transplants: 158 applicants for 7 posts in 2026.",'scist:uk-stp26, scist:uk-stp'),
+('Moving between countries.',"Research contracts draw applicants from many countries: 33 for Spain's Ramón y Cajal call of 2025. A registered hospital post has national conditions.",'nrsc:es-ryc, scist:uk-stp')],
+fig1=routes(['Upper-secondary\\\\ certificate','Degree in a\\\\ life science','Degree in\\\\ medicine',"Master's",'Doctorate in\\\\ immunology','Senior scientist or\\\\ group leader','Postdoctoral\\\\ contracts'],doc=True),
+fig1led='imnl:uk-ox, scipay:in-icmrb, phys:uk-prog',fig1cap='From school to a senior post in research.',
+rt=dict(fr=('Doctorate, then competition for the research bodies','3 years (doctorate)','competition','phys:fr-doc, phys:fr-crcn'),nl=("Master's, then doctorate",'\\nodata','vacancy, as an employee','phys:nl-phd'),
+es=('Doctorate, then national contracts','1--4 years (paid contract)','national calls','phys:es-predoc, nrsc:es-ryc'),pt=('Doctorate with a national grant','\\nodata','national call','phys:pt-grant'),br=('Doctorate with a national grant','\\nodata','\\nodata','phys:br-grants'),
+**{'in':("Master's in immunology, or doctorate",'\\nodata','national examination; 35 years old at most','scipay:in-icmrb'),'id':('\\nodata','\\nodata','\\nodata','phys:id-pns'),'sa':('\\nodata','\\nodata','\\nodata','phys:sa-fac'),
+'us':("Doctorate (36~\\%) or master's (25~\\%)",'\\nodata','\\nodata','nrsc:us-edu'),'uk':('PhD and experience after it','\\nodata','vacancy','imnl:uk-ox')}),
+sel=[('Contracts.',"Fixed terms are the rule at the start: two years for the senior post in Oxford, with an extension if new money is found.",'imnl:uk-ox'),
+('Competition.',"39~\\% of US medical scientists call their field extremely competitive and 35~\\% highly competitive. The country has 181,000 of them and expects 10,500 openings a year.",'nrsc:us-ctx, nrsc:us-ind'),
+('The studies before.',"In Spain health biology at Alcalá closed at 11.839 out of 14 in 2025--2026, against 9.700 for biology in the same university. In France 1,931 people applied for the 95 places of the biology preparatory class in Grenoble.",'scist:es-mad, scist:fr-bcpst-grenoble')],
+st=dict(fr=('Lycée Champollion, Grenoble, \\loc{BCPST}','95 places, 1,931 applicants (2026)','scist:fr-bcpst-grenoble'),nl=('Universiteit Utrecht, \\loc{Biologie}','no limit on places stated','scist:nl-uu-bio'),
+es=('Universidad de Alcalá, \\loc{Biología Sanitaria}','cut-off mark 11.839 out of 14 (2025--2026)','scist:es-mad'),pt=('Universidade de Lisboa, \\loc{Bioquímica}','70 places; last placed 145.5 out of 200 (2026--2027)','scist:pt-ul-bioquimica'),
+br=('Unesp, \\loc{Ciências Biomédicas}','32 places (2026), 27.3 applicants a place at the exam before','scist:br-unesp'),**{'in':('Medical research council, Scientist~B','25 posts, all subjects (2026)','scipay:in-icmrb'),
+'id':('Universitas Gadjah Mada, \\loc{Biologi}','225 places','scist:id-ugm'),'sa':('\\nodata','\\nodata','phys:sa-fac'),'us':('Cal Poly, San Luis Obispo, science and mathematics','30.3~\\% of applicants selected (2025)','scist:us-calpoly-sci'),
+'uk':('NHS training programme, tissue matching','158 applicants, 7 posts (2026)','scist:uk-stp26')}),
+meas="Base pay of a researcher in immunology, counted from the first post after the doctorate; the physician is in Book~5. Public research pays all sciences on the same scales: contract and permanent researchers in France, postdocs and researchers of the Dutch universities, national contracts in Spain, the research career in Portugal, professors and institute researchers in Brazil, research associates in India, researchers of the state in Indonesia, assistant professors in Saudi Arabia. US: national percentiles of medical scientists, the nearest group. UK: posts advertised in Manchester and Oxford in 2026. Eight cells (\\textsf{E}) are estimates, the method of each in the ledger.",
+measled=RESLED+', imnl:in-est-5, imnl:in-est-10, '+E4('us')+', nrsc:uk-man, imnl:uk-ox, phys:uk-york, imnl:uk-est-2-3, imnl:uk-est-10',
+pay=[('The senior step.',"In Britain a postdoctoral researcher in a division of immunology was offered \\gbp{37694} in October 2026, and a senior one in Oxford \\gbp{49119} to \\gbp{58265}.",'nrsc:uk-man, imnl:uk-ox'),
+('By employer.',"The US median of medical scientists is \\usd{125700} in research firms, \\usd{98620} in hospitals and \\usd{81910} in medical laboratories.",'bls:medical-scientists'),
+('Scientist or researcher in India.',"The council's scientist enters at \\inr{56100} a month with a master's, on the government pay scale; the research associate has \\inr{58000} with a doctorate, on a contract.",'scipay:in-icmrb, scipay:in-l10, phys:in-ra')],
+cond=[('Employers.',"Among US medical scientists 35~\\% work in scientific and technical services, 33~\\% in health care and 21~\\% in education.",'nrsc:us-ind'),
+('Hazards.',"36~\\% face hazardous conditions every day.",'nrsc:us-ctx'),
+('Deadlines.',"They press every day for 16~\\%, every week for 38~\\%, every month for 47~\\%.",'nrsc:us-ctx'),
+('Exactness.',"It is extremely important for 57~\\%.",'nrsc:us-ctx')],
+fig2=moves(['Postdoctoral\\\\ immunologist','Senior\\\\ immunologist','Group leader','Professor or head\\\\ of an institute'],['Vaccine and medicine\\\\ development','Clinical trials','Hospital\\\\ laboratory','Regulation of\\\\ medicines']),
+fig2led='imnl:uk-ox, imnl:us-tasks, phys:uk-prog, scist:uk-stp',fig2cap='The research ladder. Dashed: other places where the same knowledge is used.',
+lead=[('Leading.',"The senior post already includes a budget to manage and grants to apply for. The group leader lives by them, and stable posts without teaching are rare.",'imnl:uk-ox, phys:uk-prog')],
+rel=["\\textbf{Allergist and immunologist} (Book~5): the physician who treats allergies and failures of the defences.","\\textbf{Microbiologist} (\\cref{ch:microbiologist}): studies the germs against which the body defends itself.","\\textbf{Clinical research associate} (\\cref{ch:clinical-research-associate}): follows the vaccine trials in the hospitals.","\\textbf{Neuroscientist} (\\cref{ch:neuroscientist}): the same career ladder, another system of the body.","\\textbf{Virologist} and \\textbf{pharmacologist} (this book): the virus, and the medicine."],
+prompt="""A university immunology laboratory, medium shot from the side: an immunologist, a man in his thirties of West African appearance with
+short hair and a short beard, wearing a buttoned white laboratory coat, clear safety glasses and blue nitrile gloves, places a
+small plastic rack of capped tubes into the open sample drawer of a white benchtop flow cytometer, a compact box without any
+markings. On the bench beside him: an ice bucket with a few tubes, a set of pipettes on a stand, a covered multi-well plate.
+In the background, slightly out of focus, a colleague, a woman in her fifties of East Asian appearance, in the same
+protection, works with a pipette at a biosafety cabinet with its glass front lowered. Clean, bright, orderly. No labels,
+signs, logos or lettering anywhere; no screens. Concentrated, calm, everyday. Realistic scene; ordinary natural faces, not any
+real person, no readable text, no logo.""")
+chapter(d)

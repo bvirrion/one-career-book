@@ -1,0 +1,260 @@
+% ============================================================================
+% Profile: instrumentation technician (slug instrumentation-technician), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7421/3139; UK SOC 2020 5224; US SOC 49-9012, WG-3359; PCS-ESE 478B; CNO-11 7531/3139; ROME I1318.
+% Scope: measuring and control instruments in process plants. Laboratory measurement of parts is the metrology technician; machine programs the automation technician.
+% Pay: the basis of every row is in data/pay/instrumentation-technician.csv and in the measure box.
+\chapter{Instrumentation technician}\label{ch:instrumentation-technician}
+
+\omimg{book2/ai/instrumentation-technician-main.jpg}{0.76\linewidth}{The control room sees only what these instruments tell it.}
+
+\begin{ataglance}
+\glance{The job}{Installs, checks and repairs the instruments that measure and control a plant.} % ledger: instec:us-3359, instec:us-tasks, instec:fr-act
+\glance{Route in}{A two- or three-year course in instrumentation, or an apprenticeship.} % ledger: instec:fr-cidj, instec:nl-km, instec:in-dgt, instec:uk-app
+\glance{Licence}{None found for instruments; electrical work follows the national rules.} % ledger: instec:us-edu, elec:fr-habil-law
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{4173} (Indonesia, estimate) to \usd{45910} (the United States, estimate); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{74340} (the United States, estimate).} % ledger: indpay:id-est-0, instec:us-est-0, indpay:id-est-10, instec:us-est-10
+\glance{Hours}{40 a week for 61\,\% in the US; refineries run in shifts.} % ledger: instec:us-ctx, instec:in-iocl
+\glance{Status}{Employee of a plant, a utility or a service company.} % ledger: instec:fr-sect, instec:in-iocl, instec:nl-km
+\end{ataglance}
+
+\section{The job}
+
+Nobody can look into a closed tank or a hot pipe. Instruments do it: they feel pressure, heat, flow and level, and send a number to the control room. The instrumentation technician makes sure that the number is true. The work includes: % ledger: instec:us-tasks, instec:us-3359-10, instec:in-dgt2
+
+\begin{itemize}[nosep]
+\item fitting instruments to tanks and pipes; % ledger: instec:us-3359, instec:br-senai, instec:in-dgt2
+\item comparing them with an exact standard; % ledger: instec:in-dgt2, instec:us-tasks
+\item repairing valves, gauges and transmitters; % ledger: instec:us-tasks, instec:in-dgt2
+\item testing the alarms and switches; % ledger: instec:uk-bf, instec:us-tasks
+\item setting up the controllers; % ledger: instec:fr-act, instec:in-dgt2
+\item recording every result. % ledger: instec:us-tasks
+\end{itemize}
+
+\paragraph{What a loop is.} A sensor measures the level in a tank. A controller compares it with the level that is wanted. A valve opens a little more or a little less. This circle works day and night, and it is called a control loop. % ledger: instec:fr-def, instec:fr-act
+
+\paragraph{Calibration.} Every instrument drifts with time. So the technician gives it a known pressure or a known temperature and looks at what it shows. If it is wrong, it is set again. % ledger: instec:in-dgt2, instec:us-tasks
+
+\paragraph{How to make a known pressure.} One old and very exact way is a set of weights on a small piston, the dead weight tester. For heat there is an oil bath with a second, better thermometer in it. % ledger: instec:in-dgt2
+
+\paragraph{Signals.} Instruments report to a control system over cables and networks. Trainees in India learn the digital language of the newer ones, which can be read and set from a distance. % ledger: instec:in-dgt2, instec:br-senai
+
+\paragraph{Many trades in one box.} A transmitter holds a mechanical part, an electrical one and some electronics, and often compressed air moves the valve behind it. % ledger: instec:us-3359, instec:in-dgt2
+
+\paragraph{The last guard.} A level switch acts only when a tank gets too full. It has to be tested all the same, by raising a small lever. % ledger: instec:uk-bf
+
+\paragraph{Where they work.} Chemicals, oil and gas, medicines, food, paper, energy, water and waste. % ledger: instec:fr-sect, instec:us-3359-10
+
+\input{parts/book2/people/instrumentation-technician} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible day in a chemical plant. % ledger: instec:fr-sect, instec:fr-act
+
+\paragraph{A strange number.} The control room calls. Tank four shows the same level since midnight, although product is flowing in. % ledger: instec:us-tasks, instec:uk-bf
+
+\paragraph{The papers first.} The technician opens the loop diagram and finds the transmitter, its cable and the valve that depends on it. The operators switch that loop to manual. % ledger: instec:fr-act, instec:us-3359-10
+
+\paragraph{On the tank.} It is a climb of many steps, in rain. The transmitter is alive, but its small pipe is blocked. % ledger: instec:us-ctx, instec:in-dgt2
+
+\paragraph{Cleaning and checking.} The pipe is flushed. Then the instrument gets three known pressures, one after the other, and gives three right answers. % ledger: instec:in-dgt2, instec:us-tasks
+
+\paragraph{Back in service.} The control room sees the level move again. Both sides confirm it before the loop goes back to automatic. % ledger: instec:fr-act, instec:us-ctx
+
+\paragraph{The yearly test.} After lunch the high-level switch of another tank is tested. A lever is raised, and the alarm sounds. The lever goes back, and its padlock is closed. % ledger: instec:uk-bf
+
+\paragraph{In the workshop.} A control valve lies open on the bench. The seat is worn, so a new one goes in, and it is tested for leaks. % ledger: instec:us-tasks, instec:in-dgt2
+
+\paragraph{Writing.} Value before, value after, what was changed. The next test is compared with it. % ledger: instec:us-tasks, instec:fr-act
+
+\section{Routes in}
+
+Instruments are taught as a subject of their own in some countries. In others they are part of electricity or of automation. % ledger: instec:fr-cidj, instec:in-dgt, instec:nl-km, instec:es-auto
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Industrial\\electrician};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Apprenticeship\\in a plant};
+\node[box] (sch) at (4.6,1.1) {Course in\\instrumentation};
+\node[box] (op) at (9.2,0) {Instrumentation\\technician};
+\node[box] (al) at (13.5,1.1) {Senior\\technician};
+\node[box] (sv) at (13.5,-1.1) {Control\\engineer};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Physics and electricity at school, then the instruments of a real plant.}
+\end{omfigure}
+% ledger: instec:fr-cidj, instec:nl-km, instec:uk-app
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{BTS Contrôle industriel et régulation automatique} & 2 y & baccalaureate; also vocational ones \\ % ledger: instec:fr-cidj
+Netherlands & \loc{Eerste monteur service en onderhoud elektrotechniek en instrumentatie} (mbo) & 2--3 y & vmbo or mbo level 2 diploma \\ % ledger: instec:nl-km
+Spain & \loc{Técnico Superior en Automatización y Robótica Industrial} & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses \\ % ledger: instec:es-auto, ltec:es-lacc
+Portugal & \loc{cursos profissionais} (level 4) & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & \loc{Técnico em Instrumentação Industrial} & \num{1200} h & none found \\ % ledger: instec:br-senai
+India & ITI trade \loc{Instrument Mechanic}, or a diploma in instrumentation & 2 y (ITI) & class 10 with science and mathematics \\ % ledger: instec:in-dgt, instec:in-iocl
+Indonesia & vocational school (SMK), instrumentation and process automation & 4 y & selection by school marks or a test \\ % ledger: indrt:id-smk-4y, elec:id-smk-sel
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & high school or a certificate after it, then training in the firm & --- & high-school diploma 47\,\%, certificate 42\,\% \\ % ledger: instec:us-edu
+United Kingdom & apprenticeship in engineering maintenance, control and instrumentation (level 3) & --- & employer's choice \\ % ledger: instec:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{France: a diploma known by four letters.} The CIRA course has 32 to 33 hours a week and a placement of twelve to sixteen weeks. It can also be done as an apprentice. % ledger: instec:fr-cidj
+
+\paragraph{India: quantity by quantity.} In the second year trainees measure pressure, flow, level, heat, humidity and acidity, one after the other. Then come valves and controllers. % ledger: instec:in-dgt2
+
+\paragraph{The Netherlands: together with electricity.} The same course covers electrical maintenance and instruments. Students also learn to plan a job alone. % ledger: instec:nl-km
+
+\paragraph{Spain: inside automation.} The higher course is about installations that measure, regulate and control. One of the jobs it names is the designer of measuring systems. % ledger: instec:es-auto
+
+\paragraph{Brazil: the continuous process.} SENAI's course is made for plants where the product never stops flowing, and for the networks that link the instruments. % ledger: instec:br-senai
+
+\paragraph{England: one of three fields.} An apprentice in maintenance chooses mechanics, electricity, or control and instrumentation. % ledger: instec:uk-app
+
+\paragraph{The first year.} It is spent on simple devices and standard repairs, with the manual beside the instrument. Faults that wander from one part to another come later. % ledger: instec:us-3359-10
+
+\paragraph{Moving between countries.} Pressure and heat are measured in the same way everywhere. The rules for electrical work are national, and in France the employer has to authorise each worker. % ledger: elec:fr-habil-law, elec:fr-habil, elec:us-licence, instec:in-dgt2
+
+\section{How selective it is, and where to study}
+
+Classes are small, and a refinery looks at the marks as well as the diploma. % ledger: instec:in-dgt, instec:in-iocl
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées}, apprentice centres & application through Parcoursup \\ % ledger: instec:fr-cidj
+Netherlands & mbo colleges & right to a place for those registered by 1 April; 70\,\% of the students passed \\ % ledger: elec:nl-toelating, instec:nl-km
+Spain & vocational training centres & none found \\ % ledger: instec:es-auto
+Portugal & vocational schools & diploma of the 9th year \\ % ledger: elec:pt-cp
+Brazil & SENAI schools & none found \\ % ledger: instec:br-senai
+India & industrial training institutes; the firm & 24 places in each class; a diploma with 50\,\% of the marks at Indian Oil \\ % ledger: instec:in-dgt, instec:in-iocl
+Indonesia & vocational schools (SMK) & marks of five half-years, or a test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & technical colleges & secondary-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & the employer; community colleges & employer's own hiring \\ % ledger: instec:us-edu
+United Kingdom & the firm, with a training provider & employer's choice of the apprentice \\ % ledger: instec:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands and Portugal are agreements of the metal industry, and Spain is the agreement of the chemical industry, where many of these technicians work. None of them names the post, so this book assumes the grade (\textsf{A}). Brazil is a technician in instrumentation at the federal company INB, and India is a post for instrumentation in the refineries of Indian Oil (\textsf{S}); their later years are estimates (\textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}), and Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). The US figures are percentiles of those who install and repair controls and valves, the closest group, and Britain is the pay survey for makers and repairers of precision instruments (\textsf{E}). France is the median pay band by age, in 2023, of technicians who install and maintain industrial equipment, instrument technicians of refineries among them (\textsf{E}). % ledger: instec:nl-place, indpay:nl-mt-f, instec:pt-place, indpay:pt-aim, instec:es-place, indpay:es-qui-3, indpay:es-qui-5, indpay:br-inb, instec:in-iocl, indpay:sa-d, indpay:sa-def, instec:us-oes, instec:fr-bts, instec:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/instrumentation-technician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{instrumentation-technician}{Gross pay of instrumentation technicians by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: above the mechanics.} The median of the group that repairs controls and valves was \usd{74340} in 2025, against \usd{64520} for machinery mechanics. One in ten earned more than \usd{112500}. % ledger: instec:us-oes, indmaint:us-oes
+
+\paragraph{What experience changes.} It takes the technician from single devices to whole systems, where a wrong number in one place comes from a fault in another. % ledger: instec:us-3359-10, instec:us-3359-11
+
+\paragraph{Three grades.} In the federal service grade 8 is for simple devices, 10 for instruments of several linked parts and 11 for the hardest faults. In the workshops around Norfolk, in Virginia, grade 11 ends at \usd{39.63} an hour, about \usd{82400} a year. % ledger: indpay:us-fws-nor, instec:us-3359-10, instec:us-3359-11
+
+\paragraph{India: a refinery post.} Indian Oil starts at \inr{25000} a month before the dearness allowance, on a scale that goes up to \inr{105000}. % ledger: instec:in-iocl
+
+\paragraph{Spain: nights and shifts.} The chemical agreement pays \eur{15.30} more for a full night. % ledger: indpay:es-qui-night
+
+\paragraph{Brazil.} Instruments, electronics and automation have the same first pay at INB: \brl{3452} a month. % ledger: indpay:br-inb
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Outdoors.} 74\,\% of the US group work outside in all weather every day. % ledger: instec:us-ctx
+\item \textbf{On the road.} 68\,\% are in a vehicle every day, from one valve to the next. % ledger: instec:us-ctx
+\item \textbf{Noise.} 54\,\% have it every day. % ledger: instec:us-ctx
+\item \textbf{Protection.} 97\,\% wear safety equipment every day. % ledger: instec:us-ctx
+\item \textbf{Or quietly at a bench.} Workshop posts mean long hours of sitting, in good light, now and then in a clean room. % ledger: instec:us-3359-cond
+\end{itemize}
+
+\paragraph{Users and suppliers.} The French course prepares for both sides: the plants that use the instruments and the firms that supply them and start them up. Contact with users and customers is part of the work. % ledger: instec:fr-act, instec:fr-sect
+
+\paragraph{Together.} 58\,\% call teamwork extremely important, and 45\,\% are under time pressure every day. % ledger: instec:us-ctx
+
+\paragraph{The danger.} 56\,\% meet hazardous conditions every day: gas, chemicals, voltage. In the workshop it is solvents, hot solder and small shocks. % ledger: instec:us-ctx, instec:us-3359-cond
+
+\paragraph{What a small mistake can do.} After the explosion at the Buncefield oil depot in 2005 the British safety authority warned of one detail. A level switch could look sound in the test and still not work, if its lever was not locked back in place. % ledger: instec:uk-bf
+
+\paragraph{What is hard.} The number is wrong, but which of ten parts is lying? The sensor, the cable, the converter, the valve, or the process itself? % ledger: instec:us-3359-10, instec:fr-act
+
+\paragraph{When the manual ends.} For the rarest instruments the papers are vague or missing. Then the technician has to invent the test. % ledger: instec:us-3359-11
+
+\paragraph{The hours.} 61\,\% have a 40-hour week. A plant that never stops may add shifts. % ledger: instec:us-ctx, instec:in-iocl
+
+\paragraph{What it takes.} The French course wants somebody careful and analytical, who can talk with users and customers. In the US 51\,\% call exactness extremely important. % ledger: instec:fr-act, instec:us-ctx
+
+\paragraph{Jobs.} The US group had \num{50400} people in 2025. In France the rules on emissions to air, water and soil give the instruments new tasks. % ledger: instec:us-emp, instec:fr-why
+
+\section{Where it leads}
+
+\paragraph{Into the control system.} French graduates of this course also program the system behind the instruments and start up new plants. % ledger: instec:fr-act
+
+\paragraph{Design.} French graduates draw the diagrams of the loops and list the instruments. In Spain the designer of measuring systems is one of the jobs of the higher course. % ledger: instec:fr-act, instec:es-auto
+
+\paragraph{The hardest instruments.} At the highest federal grade mechanics make parts themselves and write new test methods. % ledger: instec:us-3359-11
+
+\paragraph{Many industries.} The French course leads to chemicals, oil and gas, medicines, food, paper, energy, water and waste, and a change between them is possible without a new diploma. % ledger: instec:fr-sect, instec:fr-cidj
+
+\paragraph{More study.} A vocational bachelor can follow the French course. % ledger: instec:fr-cidj
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Industrial\\electrician};
+\node[role] (op) at (4.7,0) {Instrumentation\\technician};
+\node[role] (st) at (9.4,0) {Senior\\technician};
+\node[role] (sv) at (13.6,0) {Control-systems\\engineer};
+\node[lat] (sm) at (0,-1.6) {Automation\\technician};
+\node[lat] (qc) at (4.7,-1.6) {Metrology\\technician};
+\node[lat] (sa) at (9.4,-1.6) {Plant\\operator};
+\node[lat] (ow) at (13.6,-1.6) {Service technician\\for instruments};
+\draw[->, omCard, thick] (g) -- node[yrs] {3 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {6 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {4 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where instrumentation technicians come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: instec:fr-act, instec:es-auto, instec:fr-cidj
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Industrial electrician (\cref{ch:industrial-electrician}): brings the power, where this technician brings the signal.
+\item Automation technician (\cref{ch:automation-technician}): programs the controller that reads the instrument.
+\item Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): repairs the pump that the instrument watches.
+\item Control and automation engineer (Book~6): designs the whole control system.
+\end{itemize}
+\label{ch:instrumentation-technician:end}

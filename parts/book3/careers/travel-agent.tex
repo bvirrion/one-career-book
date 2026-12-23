@@ -1,0 +1,214 @@
+% Profile: travel agent (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/travel-agent.md; shared rows from
+% study-travel-pay.md, study-hospitality-pay.md, study-industry-pay.md, hotel-receptionist.md, study-minimum-wage.md, study-us-bls.md.
+% Codes (not printed): ISCO-08 4221 Travel consultants and clerks; O*NET-SOC 41-3041.00 Travel Agents.
+\chapter{Travel agent}\label{ch:travel-agent}
+\omimg{book3/ai/travel-agent-desk-map.jpg}{0.82\linewidth}{A travel agent shows a trip to two customers.}
+
+\begin{ataglance}
+\glance{The job}{Finds out what a traveller wants, proposes and prices a trip, books it, and helps when something goes wrong.}% ledger: trava:nl-job, trava:us-tasks, trava:uk-tasks
+\glance{Route in}{Vocational course in travel or tourism, an apprenticeship, or training on the job.}% ledger: trava:nl-school, trava:uk-ncs, trava:fr-bts
+\glance{Licence}{None for the employee; in many places the firm must be registered and give financial guarantees.}% ledger: trava:fr-reg, trava:us-ca, trava:uk-atol
+\glance{Pay}{Entry from \usd{3086} a year (India, legal minimum of Delhi) to \usd{34610} (United States); at 10 years
+\usd{3353} (India) to \usd{53900} (United States).}% ledger: trava:in-est, trava:us-est
+\glance{Hours}{37 to 40 a week, often with Saturdays; evenings and Sundays in some firms.}% ledger: trava:uk-ncs, trav:nl-hours, trav:pt-rule, trava:fr-bts
+\glance{Status}{Employee of an agency, a tour operator or a business-travel firm; about one in eight self-employed in the US.}% ledger: bls:travel-agents, trava:nl-biz
+\end{ataglance}
+
+\section{The job}
+The travel agent finds out what the customer wants, searches for offers, calculates the price, books, checks the
+travel documents and takes the first complaints. The wish of the customer is often vague, says the Dutch agreement,
+and the agent has to show what personal advice adds to the internet. % ledger: trava:nl-job, trava:us-tasks
+\begin{itemize}[nosep]
+\item \textbf{Asking:} destination, dates, budget, habits, and the wish behind a vague request. % ledger: trava:us-tasks, trava:nl-job
+\item \textbf{Proposing:} match the wish with offers, search alternatives, calculate the price. % ledger: trava:nl-job
+\item \textbf{Booking:} flights, hotels, cars, tours, insurance; changes and cancellations. % ledger: trava:nl-job, trava:us-tasks, trava:uk-tasks
+\item \textbf{Informing:} passports, visas, vaccinations, local customs. % ledger: trava:uk-tasks, trava:us-tasks
+\item \textbf{Checking:} names, dates, tickets, invoices, payments. % ledger: trava:nl-job, trava:us-tasks
+\item \textbf{Repairing:} a cancelled flight, a refund, a complaint after the trip. % ledger: trava:uk-tasks, trava:nl-job
+\end{itemize}
+
+\paragraph{Holidays or business.}  The Dutch agreement puts business and group travel one grade above the shop. % ledger: trava:nl-job, trava:nl-biz, trav:nl-jobs
+
+\paragraph{Sellers, builders, ticket specialists.} The French agreement names three neighbours: the adviser who sells, the \loc{forfaitiste} who builds packages and writes the
+programme, and the ticketing adviser, mostly for business trips. The diploma in tourism leads to all three. % ledger: trava:fr-bts, trav:fr-advise
+
+\paragraph{Four kinds of employer.} In a shop customers walk in or come by appointment. In a contact centre the calls follow one another and run a fairly fixed course. A tour operator's sales desk serves
+other travel agents first, and the final customer after them. A group department makes everything to measure: about 20 people count as a group, and special rules can start from 12.
+% ledger: trava:nl-job, trav:nl-channels
+
+\paragraph{How big it is.} The US counts 61,500 employees in the occupation. The Portuguese agreement
+covers 520 firms and some 4,000 workers, so an agency is usually a small team. In France 86\,\% of the jobs specific to tourism are held by women. % ledger: bls:travel-agents, trava:us-proj, trav:pt-scale, trav:fr-advise
+
+\input{parts/book3/people/travel-agent} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Opening.} The shop is opened by the rules of the brand, brochures are put in order, messages are read. A tour operator has changed a flight; two
+customers must be called before they find out alone. % ledger: trava:nl-job, trava:uk-tasks
+
+\paragraph{Customers.} Some have an appointment, others walk in, others telephone or write. A conversation goes from the wish to the offer,
+then to the details that cost money when they are wrong: the spelling of a name, the date on a passport. % ledger: trava:nl-job, trava:us-onet, trava:uk-tasks
+
+\paragraph{Files.} Between customers the agent follows open bookings: options that expire, payments due, travel documents to check and to send, a credit note to claim. Each
+contact is written in the system, with the customer's habits and usual budget. % ledger: trava:nl-job
+
+\paragraph{Learning.} Offers change all the time. Agents follow training and workshops, study destinations alone, and in some firms take trips
+organised to discover the product. % ledger: trava:nl-job, trava:br-job
+
+\section{Routes in}
+Few countries ask for a diploma. A vocational course of one to three years is the usual way in; some employers train beginners themselves. % ledger: trava:uk-ncs, trava:nl-school, trava:fr-bts, trava:es-fp
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (sch) at (0,0) {Secondary\\ school};
+\node[box] (voc) at (3.15,0) {Travel or tourism\\ course};
+\node[box] (int) at (6.3,0) {Internship in\\ an agency};
+\node[box] (age) at (9.45,0) {Travel agent};
+\node[box] (tra) at (3.15,-1.8) {Trainee or\\ apprentice};
+\node[box] (cer) at (6.3,-1.8) {Course in fares\\ and ticketing};
+\draw[->, omCard] (sch) -- (voc); \draw[->, omCard] (voc) -- (int); \draw[->, omCard] (int) -- (age);
+\draw[->, omCard] (sch) |- (tra); \draw[->, omCard] (tra) -- (cer); \draw[->, omCard] (cer) -| (age);
+\end{tikzpicture}% ledger: trava:nl-school, trava:fr-bts, trava:uk-ncs, trava:iata
+\par\smallskip{\small Two ways to the desk: by a course with internships, or directly as a trainee.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{BTS Tourisme} (higher technician, tourism) & 2 & firm registered, with guarantee and insurance \\% ledger: trava:fr-bts, trava:fr-reg, biot:fr-tech-route
+Netherlands & \loc{Zelfstandig medewerker tourism} (tourism worker, level 3) & 3 & Dutch and one foreign language \\% ledger: trava:nl-school, trava:nl-job
+Spain & \loc{Técnico Superior en Agencias de Viajes y Gestión de Eventos} (higher technician), 2,000 hours & 2 & none found for the employee \\% ledger: trava:es-fp, foodr:es-two
+Portugal & \loc{Técnico de turismo} (tourism technician) in the pay agreement & -- & beginner's grade for one year \\% ledger: trava:pt-job, trav:pt-rule
+Brazil & travel agent classed as technician of secondary level & -- & none found for the employee \\% ledger: trava:br-job
+India & bachelor in tourism and travel & 3 & class 12 and an entrance test at the national institute \\% ledger: trava:in-bba
+Indonesia & \loc{Usaha Perjalanan Wisata} (applied bachelor, tour and travel business) & 4 & none found for the employee \\% ledger: trava:id-d4
+Saudi Arabia & none found & -- & half of a firm's travel agents Saudi, since April 2026 \\% ledger: trav:sa-local
+United States & high-school diploma or a two-year degree & 0--2 & California: seller registers each year \\% ledger: bls:travel-agents, trava:us-edu, trava:us-ca
+United Kingdom & travel consultant, level 3 apprenticeship; college course & 1 & packages with a flight sold under the ATOL scheme \\% ledger: trava:uk-ncs, trava:uk-atol
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} The trade is much the same everywhere, and so are the airlines' rules. The International Air Transport Association runs courses from
+beginner to manager, on fares, travel formalities and booking systems, in authorised centres in many countries. What does not travel is the customer: selling needs the
+local language, and knowledge of what people there like to do with their holidays. % ledger: trava:iata, trava:nl-job
+
+\section{How selective it is, and where to study}
+Getting in is not hard. Good candidates have already served customers, speak a second language and know their geography. % ledger: trava:uk-ncs, trava:nl-job
+
+\paragraph{United Kingdom.} An apprenticeship takes about a year and usually asks for five GCSEs, English and mathematics included. Trainees are also taken without fixed
+requirements. % ledger: trava:uk-ncs
+
+\paragraph{Netherlands.} The three-year course at Groningen has two internships of four months each, at home or abroad. It teaches the building of trips, advice, and
+online content. School costs are \eur{925} in the first year, \eur{340} in the second. % ledger: trava:nl-school
+
+\paragraph{France and Spain.} The French diploma has three parts: customers, the building of a trip, tourist information. The Spanish one joins agencies and events
+in the same 2,000 hours, so its graduates can also apply to event firms. It is worth two pay levels on the first day: \eur{1219} a month, sixteen times a year, instead
+of \eur{1026}. % ledger: trava:fr-bts, trava:es-fp, trav:es-entry, trav:es-scale
+
+\paragraph{India.} The national institute of tourism offers 375 places in five cities, after class 12 and an entrance test of 100 questions, half of
+them on general knowledge. The six semesters cost about \inr{306500}. % ledger: trava:in-bba
+
+\paragraph{Saudi Arabia.} Since April 2026 half of the travel agents, ticket clerks and tour organisers of a tourism firm must be Saudi, and from January 2028 half of the travel agency managers. For a
+citizen it is an open door; for a foreigner half of the places are left. % ledger: trav:sa-local
+
+\paragraph{Indonesia.} At the polytechnic of Makassar students learn on two airline booking systems and take practice groups out in the school's own buses. Graduates
+can issue tickets, build packages and lead a group. % ledger: trava:id-d4
+
+\Needspace*{0.15\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Base pay for full-time work. France, the Netherlands, Spain and Portugal have an agreement for travel agencies, which sets the least that an employer may pay. The
+steps at 5 and 10 years are read from the scale in Spain and chosen by this book in the other three. The US and UK rows come from national pay surveys of travel agents; the US one includes
+commissions. India, Brazil and Indonesia are regional minimum wages, for want of any readable scale,
+Saudi Arabia the pay at which a citizen counts fully in the employment quota. Figures marked \textsf{E} are estimates.
+% ledger: trav:fr-scale, trav:nl-scale, trav:es-scale, trav:pt-scale, bls:travel-agents, trav:uk-ashe, trava:in-est, trava:br-est, indpay:id-est-0, hrec:sa-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/travel-agent_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{travel-agent}{Base pay of a travel agent at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at
+purchasing-power parity.}
+
+\paragraph{Near the minimum.} In four European agreements the first grade is at or close to the legal minimum wage, and in Spain, France and the
+Netherlands the law has overtaken it. Ten years bring about 12 to 25\,\% more in this table. % ledger: trava:es-path, trav:fr-scale, trav:nl-floor, trav:pt-scale, trava:nl-est, trava:fr-est
+
+\paragraph{What makes pay grow.} Targets, first: sellers are followed by the number and value of their bookings, and US wages count commissions. Then the kind of customer:
+business travel is graded higher than the shop in the Netherlands, and in the UK a quarter of full-time agents earn more than \gbp{37528}. Last, a team:
+a Dutch branch manager has a scale from \eur{2719} to \eur{3709} a month. % ledger: trava:nl-job, bls:travel-agents, trav:nl-jobs, trav:uk-ashe, trav:nl-scale
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{A desk and a screen.} Work is done sitting; the Dutch description warns of strain on the eyes and the back. % ledger: trava:us-onet, trava:nl-job
+\item \textbf{Exactness.} 78\,\% of US agents call it extremely important, and half say that an error has very serious results. % ledger: trava:us-onet
+\item \textbf{People all day.} 59\,\% are in constant contact with others. % ledger: trava:us-onet
+\item \textbf{Sales targets.} The month is measured in bookings. % ledger: trava:uk-ncs, trava:nl-job
+\item \textbf{Saturdays.} Dutch ordinary hours run from Monday to Saturday; in France an exceptional Sunday is paid 75\,\% more, a usual one at least 15\,\%. % ledger: trav:nl-hours, trav:fr-sunday
+\item \textbf{Work from home.} Mobile sellers work at home, in several shops, or at the customer's table. % ledger: trava:nl-job
+\end{itemize}
+
+\paragraph{What is hard.} The customer can buy the same flight alone. An agent has to be worth the visit, with advice that a website does not give, and the Dutch agreement says so in the job description. Changes, cancellations and first complaints go through the agent too. % ledger: trava:nl-job, trava:uk-tasks, trava:iata
+
+\paragraph{Seasons.} The year has peaks. The Portuguese agreement names three: the turn of the year, the ski campaigns from mid-November to March, and May to September; firms may hire on
+fixed-term contracts for them. Spanish agencies work 1,752 hours a year. Rest falls on Sunday and half of Saturday or Monday, except in shopping centres, tourist areas and the
+high season. % ledger: trav:pt-season, trav:es-hours
+
+\paragraph{The perk.} Travel, now and then. In the Netherlands a seller of holidays talks with the employer once a year about a study trip. If the firm asks for the trip, it pays transport, meals, nights
+and the normal working hours. Leave is 25 days, as for everybody in the trade. % ledger: trav:nl-study
+
+\paragraph{The first year.} In Portugal a newcomer is a beginner for a year, then moves up by right. In France the first group is also limited to one year: simple operations, precise
+instructions, a colleague who checks. The newcomer learns the products, the booking system and the way to ask questions, and calls an expert when a request is too difficult. % ledger: trav:pt-rule, trav:fr-groups, trava:nl-job
+
+\paragraph{What changes with experience.} The Dutch seller keeps customer profiles and calls in an expert for difficult trips. The experienced French adviser takes complex trips and may run a small branch alone. % ledger: trava:nl-job, trav:fr-advise
+
+\section{Where it leads}
+Up to a branch, or sideways to the people who make the trips. % ledger: trava:uk-ncs, trava:fr-bts
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (tra) at (0,0) {Trainee};
+\node[role] (age) at (4.0,0) {Travel agent};
+\node[role] (sen) at (8.0,0) {Experienced agent,\\ team leader};
+\node[role] (man) at (12.0,0) {Branch manager};
+\node[lat] (biz) at (0,-2.8) {Business-travel\\ consultant};
+\node[lat] (pro) at (4.0,-2.8) {Package builder,\\ product manager};
+\node[lat] (eve) at (8.0,-2.8) {Event planner};
+\node[lat] (own) at (12.0,-2.8) {Own agency,\\ home-based agent};
+\draw[->, omCard] (tra) -- (age); \draw[->, omCard] (age) -- (sen); \draw[->, omCard] (sen) -- (man);
+\draw[omCard, dashed] (age.south) -- (4.0,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12.0,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (biz.north);
+\draw[->, omCard, dashed] (4.0,-1.6) -- (pro.north);
+\draw[->, omCard, dashed] (8.0,-1.6) -- (eve.north);
+\draw[->, omCard, dashed] (12.0,-1.6) -- (own.north);
+\end{tikzpicture}% ledger: trava:uk-ncs, trava:fr-bts, trava:es-fp, trav:nl-jobs, trava:nl-job
+\par\smallskip{\small The usual moves of a travel agent; dashed: a change of speciality or of status.}
+\end{omfigure}
+
+\paragraph{Head of an agency.} In Portugal the head of an agency has \eur{1399} a month where a beginner has \eur{938}. Spanish supervisors
+stand at \eur{1676} to \eur{1992}, sixteen times a year. In the UK travel agency managers earn \gbp{32823} on average. % ledger: trav:pt-scale, trav:es-scale, trav:es-super, trav:uk-ashe
+
+
+
+\paragraph{One's own agency.} A firm that sells trips holds other people's money, so the law watches it. France requires registration, a financial guarantee and insurance; California a yearly
+registration, and forbids paying one passenger's trip with another's money. A British seller of packages with flights needs the ATOL protection. % ledger: trava:fr-reg, trava:us-ca, trava:uk-atol
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Tour guide} (\cref{ch:tour-guide}): meets the traveller at the other end.
+\item \textbf{Hotel receptionist} (\cref{ch:hotel-receptionist}): bookings and guests, on shifts.
+\item \textbf{Holiday representative} (\cref{ch:holiday-representative}): looks after customers in the resort.
+\item \textbf{Event planner} (\cref{ch:event-planner}): builds trips and meetings for groups.
+\end{itemize}% ledger: trava:es-fp, trava:fr-bts
+\label{ch:travel-agent:end}

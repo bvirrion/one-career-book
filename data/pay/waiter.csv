@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1908.01,1908.01,month,12,2026,A,base,waiter:fr-place hosp:fr-hcr-month hosp:fr-hcr-jobs hosp:fr-hcr-dipl,"Hotels, cafés and restaurants agreement, November 2026: a waiter with a CAP, from level II, step 1, to level III, step 1.",
+fr,2-3,1941.38,1941.38,month,12,2026,A,base,waiter:fr-place hosp:fr-hcr-month hosp:fr-hcr-jobs hosp:fr-hcr-dipl,,
+fr,5,2036.93,2036.93,month,12,2026,A,base,waiter:fr-place hosp:fr-hcr-month hosp:fr-hcr-jobs hosp:fr-hcr-dipl,,
+fr,10,2061.20,2061.20,month,12,2026,A,base,waiter:fr-place hosp:fr-hcr-month hosp:fr-hcr-jobs hosp:fr-hcr-dipl,,
+nl,0,2468.35,2468.35,month,12,2026,A,base,waiter:nl-place hosp:nl-loon hosp:nl-jobs hosp:nl-steps,"Horeca-cao, July 2026, 38 hours a week: waiter, group III, without the 8\,\% holiday allowance.",
+nl,2-3,2554.85,2554.85,month,12,2026,E,base,waiter:nl-place hosp:nl-loon hosp:nl-jobs hosp:nl-steps,,indicative step 2 of group III
+nl,5,2582.71,2582.71,month,12,2026,A,base,waiter:nl-place hosp:nl-loon hosp:nl-jobs hosp:nl-steps,,
+nl,10,2582.71,2582.71,month,12,2026,A,base,waiter:nl-place hosp:nl-loon hosp:nl-jobs hosp:nl-steps,,
+es,0,1298.44,1298.44,month,14,2026,A,base,hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: waiter, with the seniority supplement, in 14 payments.",
+es,2-3,1298.44,1298.44,month,14,2026,A,base,hosp:es-soria,,
+es,5,1337.39,1337.39,month,14,2026,A,base,cook:es-sen hosp:es-soria hosp:es-soria-sen,,
+es,10,1506.19,1506.19,month,14,2026,A,base,cook:es-sen hosp:es-soria hosp:es-soria-sen,,
+pt,0,926,926,month,14,2026,A,base,waiter:pt-place hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,"Restaurant agreement 2026: restaurant trainee, then second and first grade of the service, in 14 payments.",
+pt,2-3,952,952,month,14,2026,A,base,waiter:pt-place hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+pt,5,952,952,month,14,2026,A,base,waiter:pt-place hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+pt,10,974,974,month,14,2026,A,base,waiter:pt-place hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+br,0,2465.73,2465.73,month,13,2025,A,base,hosp:br-serv,"Services agreement of the city of Rio de Janeiro, March 2025: floor of waiters, no seniority steps.",
+br,2-3,2465.73,2465.73,month,13,2025,A,base,hosp:br-serv,,
+br,5,2465.73,2465.73,month,13,2025,A,base,hosp:br-serv,,
+br,10,2465.73,2465.73,month,13,2025,A,base,hosp:br-serv,,
+in,0,18000,18000,month,12,2025,S,base,indpay:in-l1 hosp:in-rb-house,"President's House, New Delhi: silverman, pay level 1, cells 1/4/6/11, without promotion, basic pay before allowances.",
+in,2-3,19700,19700,month,12,2025,S,base,indpay:in-l1 hosp:in-rb-house,,
+in,5,20900,20900,month,12,2025,S,base,indpay:in-l1 hosp:in-rb-house,,
+in,10,24200,24200,month,12,2025,S,base,indpay:in-l1 hosp:in-rb-house,,
+id,0,5729876,5729876,month,12,2026,S,base,minw:id-ump,"Minimum wage of Jakarta 2026, without the yearly holiday allowance.",
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,same method
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,same method
+sa,0,3000,3000,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,"Class A of the scale of Saudi workers in government bodies, which names waiters, one step a year.",
+sa,2-3,3250,3375,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+sa,5,3625,3625,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+sa,10,4250,4250,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+us,0,18100,18100,year,,2025,E,base,waiter:us-est waiter:us-pay hosp:us-years,"National wages of waiters, 2025, tips included, at full-time hours.",10th percentile of annual wages taken as entry pay
+us,2-3,26760,26760,year,,2025,E,base,waiter:us-est waiter:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,35230,35230,year,,2025,E,base,waiter:us-est waiter:us-pay hosp:us-years,,the median annual wage
+us,10,37850,37850,year,,2025,E,base,waiter:us-est waiter:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week, tips not included.",
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,,
+uk,5,24784.50,24784.50,year,,2026,E,base,crew:uk-est hosp:uk-nlw-year,,still the National Living Wage
+uk,10,26510,26510,year,,2026,E,base,crew:uk-est crew:uk-age hosp:uk-nlw-year,,the minimum times the pay of elementary workers aged 30--39 over 22--29

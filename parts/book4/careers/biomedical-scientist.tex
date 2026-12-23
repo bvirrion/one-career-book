@@ -1,0 +1,269 @@
+% Profile: biomedical laboratory scientist (Book 4, ruling 14, written 2026-12-11). Facts:
+% sources/ledger/biomedical-scientist.md; shared scale rows from occupational-therapist.md, radiographer.md,
+% dietitian.md, nurse.md, audiologist.md.
+% Codes (not printed): ISCO-08 3212 Medical and pathology laboratory technicians; O*NET-SOC 29-2011.00 Medical and
+% Clinical Laboratory Technologists; ROME J1302 Analyses médicales.
+% ledger: bmls:all-isco, bmls:all-onet, bmls:all-rome
+\chapter{Biomedical laboratory scientist}\label{ch:biomedical-scientist}
+\omimg{book4/ai/biomedical-scientist-lab.jpg}{0.85\linewidth}{A biomedical laboratory scientist loads blood samples
+into an analyser in a hospital laboratory.}
+
+\begin{ataglance}
+\glance{The job}{Analyses blood, urine, tissue and other samples in a medical laboratory, so that doctors can diagnose
+disease and follow treatment; runs and checks the analysers and validates the results.}% ledger: bmls:us-tasks, bmls:fr-tasks, bmls:uk-route
+\glance{Route in}{A two-year vocational course in Spain, a vocational diploma in France, a bachelor's in the UK (three years), the
+Netherlands and the US; in India a diploma or a bachelor's in medical laboratory technology.}% ledger: bmls:es-tslcb, bmls:fr-access, bmls:uk-route, bmls:nl-bml, bmls:us-route, bmls:in-senior
+\glance{Licence}{Registration in the UK (HCPC) and Brazil (council of biomedicine); in some US states; a certificate
+to take blood in France.}% ledger: bmls:uk-route, bmls:br-post, bmls:us-route, bmls:fr-access
+\glance{Pay}{Entry from \usd{2029} a year (Indonesia) to \usd{50460} (United States, federal scale); at 10 years
+\usd{2369} to \usd{74070}; the US median of all laboratory technologists and technicians is \usd{62930}.}% ledger: occth:id-3a, bmls:us-gs, bmls:us-pay, fx:id-2025
+\glance{Hours}{Hospital laboratories never close: shifts, nights, weekends and on-call duty.}% ledger: bmls:us-where, bmls:fr-tasks
+\glance{Status}{Employed: in the US 43\,\% work in hospitals and 19\,\% in medical and diagnostic laboratories.}% ledger: bmls:us-where
+\end{ataglance}
+
+\section{The job}
+Biomedical laboratory scientists receive the samples, run the
+analyses, check that the results are plausible and send them to the doctors. % ledger: bmls:us-tasks, bmls:fr-tasks
+\begin{itemize}[nosep]
+\item \textbf{Receive:} check and record each sample, prepare it for the analysis.
+\item \textbf{Analyse:} chemical analysis of blood, urine or spinal fluid; blood cell counts; bacteria and viruses.
+\item \textbf{Validate:} compare results with earlier ones and with reference values, check their accuracy.
+\item \textbf{Equipment:} set up, check and maintain the analysers; manage reagents and stocks.
+\item \textbf{Samples:} in France, take blood with the required certificate. % ledger: bmls:us-tasks, bmls:fr-tasks, bmls:fr-access
+\end{itemize}
+
+\paragraph{Where biomedical scientists work.} In hospital laboratories, private medical laboratories, blood services
+and research: in the US 43\,\% work in hospitals, 19\,\% in medical and diagnostic laboratories and 10\,\% in doctors'
+offices. % ledger: bmls:us-where, bmls:fr-tasks, bmls:uk-where
+
+\paragraph{Specialisations.} In the UK: infection sciences, blood sciences, cellular sciences, and genomic or genetic
+sciences; in France: haematology, biochemistry, bacteriology, immunology, virology, parasitology and cytology.
+% ledger: bmls:uk-spec, bmls:fr-tasks
+
+\input{parts/book4/people/biomedical-scientist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Samples in, results out.} The scientist checks and records them, loads the analysers, watches the runs, and validates the results before they
+go to the doctors. % ledger: bmls:fr-tasks, bmls:us-tasks
+
+\paragraph{Protection.} 85\,\% of US laboratory technologists are exposed to disease or infection every day and 93\,\%
+wear protective equipment every day. % ledger: bmls:us-ctx
+
+\paragraph{Contact.} The work is mostly away from patients: 66\,\% sit about half the time. In France the laboratory
+technician also takes blood samples. % ledger: bmls:us-ctx, bmls:fr-tasks
+\paragraph{The week.} In the UK the careers service gives 38 to 40 hours a week, with evenings, weekends and bank
+holidays on shifts. In the US 50\,\% of laboratory technologists work 40 hours, 20\,\% more and 29\,\% less; 89\,\% keep
+a regular schedule, and 63\,\% work under time pressure every day.
+Hospital and public posts follow their own rules: at most 1,607 hours a year in French public hospitals, 36 hours a
+week on average under the Dutch hospital agreement, 35 hours a week in the Portuguese public service. The legal week
+is 40 hours in Indonesia and up to 48 in Saudi Arabia; Brazil's falls from 44 to 40 hours under an amendment of
+October 2026.
+% ledger: bmls:uk-ncs-hours, bmls:us-week, bmls:us-sched, bmls:us-press, nurse:fr-hours-year, nurse:nl-hours, occth:pt-week, dev:br-week, dev:id-week, dev:sa-week
+
+
+\section{Routes in}
+The routes run from a two-year vocational course to a four-year bachelor's. % ledger: bmls:es-tslcb, bmls:nl-bml
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.75cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (sec) at (0,0) {End of\\ secondary school};
+\node[box] (voc) at (3.5,0.8) {Vocational course\\ or diploma, 2 years};
+\node[box] (deg) at (3.5,-0.8) {Bachelor's,\\ 3--4 years};
+\node[box] (reg) at (7.0,0) {Registration or\\ certification};
+\node[box] (bms) at (10.5,0) {Biomedical\\ scientist};
+\draw[->, omCard] (sec) -- (voc); \draw[->, omCard] (sec) -- (deg);
+\draw[->, omCard] (voc) -- (reg); \draw[->, omCard] (deg) -- (reg); \draw[->, omCard] (reg) -- (bms);
+\end{tikzpicture}% ledger: bmls:es-tslcb, bmls:nl-bml, bmls:uk-route, bmls:us-dha
+\par\smallskip{\small The usual routes to a biomedical laboratory scientist's first post.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Licence or registration \\
+\midrule
+France & BTS in biological analysis, \loc{DETAB} or DUT in biological engineering & -- & blood-sampling certificate \\% ledger: bmls:fr-access
+Netherlands & \loc{Biologie en Medisch Laboratoriumonderzoek} (hbo bachelor) & 4 & \nodata \\% ledger: bmls:nl-bml
+Spain & \loc{Técnico Superior en Laboratorio Clínico y Biomédico} (vocational) & 2 & \nodata \\% ledger: bmls:es-tslcb
+Portugal & \loc{Licenciatura em Ciências Biomédicas Laboratoriais} & -- & \nodata \\% ledger: bmls:pt-cbl
+Brazil & \loc{Biomedicina} (degree); or \loc{Técnico em Análises Clínicas} & -- & Council of biomedicine \\% ledger: bmls:br-post
+India & Diploma in MLT after class 12; or a bachelor's in MLT & -- & \nodata \\% ledger: bmls:in-senior
+Indonesia & \loc{Diploma IV} or \loc{Diploma III} in medical laboratory technology & -- & STR and practice permit \\% ledger: bmls:id-post, occth:id-str
+Saudi Arabia & Clinical laboratory sciences, with a year of internship & 4\,+\,1 & SCFHS, MoH licence \\% ledger: bmls:sa-ju, occth:sa-law
+United States & bachelor's with a medical laboratory science programme & -- & Some states; certification \\% ledger: bmls:us-route, bmls:us-dha
+United Kingdom & BSc in biomedical science (IBMS-accredited); or apprenticeship & 3 & HCPC register \\% ledger: bmls:uk-route
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} Biomedical laboratory scientists are not among the seven professions that the
+European Union recognises automatically, and the training ranges from a two-year vocational course to a four-year
+bachelor's, so a move usually means a recognition procedure. % ledger: bmls:all-eu, bmls:es-tslcb, bmls:nl-bml
+
+\section{How selective it is, and where to study}
+The laboratory is reached by a bachelor's in four countries and by a technician's course or vocational title in the
+others, and few publish admission figures.
+
+\paragraph{France, the Netherlands, Brazil, India and Indonesia.} In France the laboratory technician holds a BTS in
+biological analysis, the state diploma of technician in biomedical analysis (DETAB) or a technological university
+diploma in biological engineering, all vocational, and needs a certificate to take blood samples. The Dutch
+\loc{Biologie en Medisch Laboratoriumonderzoek} is a four-year \loc{hbo} bachelor (240 ECTS, with a 30-ECTS placement
+and a 30-ECTS thesis) at Hanze, the Hogeschool Utrecht, HAN, Leiden and NHL Stenden. Brazil's \loc{biomédico} holds a
+degree in biomedicine and registers with the regional council of biomedicine. India's laboratory posts at the AIIMS
+take a diploma in medical laboratory technology after class 12 in science, or a bachelor's. Indonesia's civil service
+takes Diploma IV holders in medical laboratory technology as experts and Diploma III holders as skilled staff.
+% ledger: bmls:fr-access, bmls:nl-bml, bmls:br-post, bmls:in-senior, bmls:id-post
+
+\paragraph{Portugal.} The course is offered at several schools, with 50 places at Bragança,
+53 at Egas Moniz and 35 at Castelo Branco for 2026--2027. % ledger: bmls:pt-cbl
+\paragraph{What the UK and US ask.} The UK's careers service lists a degree accredited by the Institute of Biomedical
+Science and approved by the HCPC, usually with five GCSEs at grades 9 to 4 and three A levels including biology and
+chemistry; staff already in a health service or research laboratory can take the Level 6 degree apprenticeship, about
+three years. In the US 52\,\% of new hires hold a bachelor's degree, and some states license laboratory staff.
+% ledger: bmls:uk-ncs-entry, bmls:us-edu, bmls:us-licence
+
+\paragraph{Portugal: the marks of the last student placed.} At Castelo Branco's health school the last student placed
+in laboratory sciences in 2025 had 124.5 out of 200 in the first phase of the national access competition and 118.5 in
+the second, below imaging and radiotherapy (137.5) and physiotherapy (148.8) at the same school.
+% ledger: stmedt:pt-ipcb
+
+\paragraph{Other countries.} In Saudi Arabia, King Saud University ranks applicants to its applied medical sciences
+programmes, clinical laboratory sciences among them, on the school mark (30\,\%), Qudurat (30\,\%) and Tahsili
+(40\,\%); Jouf University's programme adds a one-year internship to four years of study. In Spain the clinical and
+biomedical laboratory title is a higher vocational course of 2,000 hours.
+% ledger: stmedt:sa-ksu, bmls:sa-ju, bmls:es-tslcb
+
+\paragraph{The first years.} Dutch graduates of the biology and medical laboratory bachelor take five months on
+average to find a substantial job; about a year and a half after the diploma 38\,\% hold a permanent contract, 82\,\%
+work in their field and 68\,\% at their level, for \eur{2870} a month and 36 hours a week; 28\,\% work as life-science
+analysts and 27\,\% in medical and pathology laboratories. In Spain, of the 2020--2021 graduates of the higher health
+titles, laboratory among them, 44.4\,\% were registered as working a year later and 54.9\,\% three years later. In the
+UK the Health and Care Professions Council's register held 29,771 biomedical scientists on 2 December 2026, and 93\,\%
+of the students who completed an approved course in 2024 joined it. In the United States about 20,800 posts open each
+year, for 343,000 jobs.
+% ledger: stmedt:nl-sk-bml, stmedt:es-ins-cfgs, streh:uk-hcpc-med, streh:uk-hcpc-join, bmls:us-openings, bmls:us-jobs
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.07cm, y=1.0cm, font=\footnotesize]
+\draw[black!40] (0,-2.6) -- (100,-2.6);
+\foreach \v in {0,25,50,75,100} {\draw[black!40] (\v,-2.6) -- (\v,-2.72); \node[black!60, below] at (\v,-2.68) {\v\,\%};}
+\foreach \i/\lab/\b/\m in {0/Permanent contract/38/83, 1/Work in the field/82/96, 2/Work at the level/68/96} {
+  \fill[omCard] (0,-\i) rectangle (\b,-\i+0.3); \node[anchor=west, font=\scriptsize] at (\b+1,-\i+0.15) {\b\,\%};
+  \fill[omGlance!60] (0,-\i-0.3) rectangle (\m,-\i); \node[anchor=west, font=\scriptsize] at (\m+1,-\i-0.15) {\m\,\%};
+  \node[anchor=east] at (-1,-\i) {\lab};
+}
+\fill[omCard] (0,-3.45) rectangle (3,-3.3); \node[anchor=west] at (3.5,-3.37) {laboratory bachelor};
+\fill[omGlance!60] (55,-3.45) rectangle (58,-3.3); \node[anchor=west] at (58.5,-3.37) {imaging and radiotherapy bachelor};
+\end{tikzpicture}% ledger: stmedt:nl-sk-bml, stmedt:nl-sk-mbrt
+\par\smallskip{\small Netherlands: graduates of two bachelors about a year and a half after the diploma.}
+\end{omfigure}
+
+
+\Needspace*{0.55\textheight}
+\section{Pay by experience}
+\begin{dated}{2026}
+\input{figdata/out/biomedical-scientist_pay.tex}
+\end{dated}
+
+\begin{measure}[what the figures measure]
+Every published figure is base pay from a public pay scale or a collective agreement, at the step that the years of
+service give, with no promotion except in the United States, where the figures follow the federal medical
+technologist's path from GS-7 to GS-9 after a year, and in Saudi Arabia, where the estimates follow the scale's
+earliest promotions. Across the whole of the United States the median of all clinical laboratory technologists and
+technicians is \usd{62930}, the 10th percentile \usd{38910} and the 90th \usd{100990}. Brazil's figures follow the
+federal universities' career of technical staff, class E (graduate posts), one step a year; India's are the junior
+technologist's. Figures marked \textsf{E} are estimates: in Portugal a move to the next position needs eight appraisal
+points, so the first position is assumed at 5 years and the second at 10.
+% ledger: bmls:us-path, occth:sa-promo, bmls:us-pay, occth:br-pcctae-e, occth:br-pcctae-step, bmls:in-post, occth:pt-est-5, occth:pt-est-10
+\end{measure}
+
+\paychart{biomedical-scientist}{Base pay of a biomedical laboratory scientist at entry and after 2--3, 5 and 10 years,
+thousands of international dollars a year at purchasing-power parity.}
+\paragraph{Pay in national statistics.} In the UK the median full-time biochemist or biomedical scientist earned
+\gbp{48000} in 2025 (10th percentile \gbp{31485}, 75th \gbp{57165}; about 40,000 jobs); the careers service gives
+\gbp{30000} for a starter and \gbp{53000} for an experienced scientist. In France the median of full-time medical
+technicians lay between \eur{35000} and \eur{39999} in 2023. In the US the median was \usd{69190} in private hospitals,
+which employ 36\,\% of laboratory technologists and technicians, and \usd{58320} in medical laboratories (May 2025);
+about 20,800 posts open each year.
+% ledger: bmls:uk-ashe-2113, bmls:uk-ncs-pay, bmls:fr-insee-all-433A, bmls:us-ind-pay, bmls:us-ind-share, bmls:us-openings
+
+
+\paragraph{What makes pay grow.} Steps with years of service, and senior grades: in India a technologist with five
+years in the grade can become a senior technician, two pay levels up; in the UK a specialist biomedical scientist is
+on band 6. % ledger: bmls:in-senior, bmls:in-post, bmls:uk-route
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Infection.} Samples can carry infectious agents: 85\,\% are exposed to disease or infection every day.
+% ledger: bmls:us-ctx, bmls:fr-tasks
+\item \textbf{Protective equipment.} Gowns, masks and gloves: 93\,\% wear protective equipment every day. % ledger: bmls:us-ctx, bmls:fr-tasks
+\item \textbf{Shifts.} Hospital laboratories run day and night: nights, weekends, holidays and on-call duty. % ledger: bmls:us-where, bmls:fr-tasks, bmls:us-dha
+\item \textbf{Precision.} 95\,\% rate being exact as extremely important and 61\,\% the consequence of an error as
+extremely serious; 62\,\% rate repeating the same tasks as extremely important. % ledger: bmls:us-exact, bmls:us-error, bmls:us-repeat
+\item \textbf{Hazards.} 30\,\% meet hazardous conditions every day and 28\,\% contaminants; the hands work continually
+for 65\,\%, and repetitive motion can injure. % ledger: bmls:us-hazard, bmls:us-contam, bmls:us-hands, bmls:us-injury
+\item \textbf{Decisions.} 47\,\% have a lot of freedom to make decisions, 41\,\% some. % ledger: bmls:us-freedom
+\item \textbf{Away from patients.} Most of the work is at the bench and the analysers, indoors in a controlled
+environment for 95\,\%. % ledger: bmls:us-ctx, bmls:us-tasks, bmls:us-indoors
+\end{itemize}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.07cm, y=0.5cm, font=\footnotesize]
+\draw[black!40] (0,-8.6) -- (100,-8.6);
+\foreach \v in {0,25,50,75,100} {\draw[black!40] (\v,-8.6) -- (\v,-8.72); \node[black!60, below] at (\v,-8.68) {\v\,\%};}
+\foreach \i/\lab/\v in {0/Being exact extremely important/95, 1/Indoors every day/95, 2/Protective equipment every day/93,
+  3/Disease or infection every day/85, 4/Hands used continually/65, 5/Teamwork extremely important/65,
+  6/Time pressure every day/63, 7/An error extremely serious/61, 8/Hazardous conditions every day/30} {
+  \fill[omGlance!70] (0,-\i-0.3) rectangle (\v,-\i+0.3); \node[anchor=west, font=\scriptsize] at (\v+1,-\i) {\v\,\%};
+  \node[anchor=east] at (-1,-\i) {\lab};
+}
+\end{tikzpicture}% ledger: bmls:us-exact, bmls:us-indoors, bmls:us-ctx, bmls:us-hands, bmls:us-team, bmls:us-press, bmls:us-error, bmls:us-hazard
+\par\smallskip{\small United States: share of clinical laboratory technologists who report each condition (O*NET).}
+\end{omfigure}
+
+\section{Where it leads}
+Biomedical laboratory scientists specialise in one discipline, then move towards specialist, senior and management
+posts, or into research and teaching. % ledger: bmls:uk-spec, bmls:fr-moves
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (bms) at (0,0) {Biomedical\\ scientist};
+\node[role] (spec) at (5.2,1.8) {Specialist\\ (UK band 6)};
+\node[role] (sen) at (5.2,0) {India: senior\\ technician (level 7)};
+\node[role] (man) at (10.4,0) {Laboratory\\ management};
+\node[lat] (res) at (0,-2.6) {Research and\\ development};
+\node[lat] (tea) at (5.2,-2.6) {Teaching,\\ training};
+\node[lat] (coo) at (10.4,-2.6) {France: care\\ coordination};
+\draw[->, omCard] (bms.east) -- node[yrs, above, sloped] {specialisation} (spec.west);
+\draw[->, omCard] (bms) -- node[yrs, below] {5 years} (sen);
+\draw[->, omCard] (sen) -- node[yrs, below] {experience} (man);
+\draw[omCard, dashed] (bms.south) -- (0,-1.45) -- (10.4,-1.45);
+\draw[->, omCard, dashed] (0,-1.45) -- (res.north);
+\draw[->, omCard, dashed] (5.2,-1.45) -- (tea.north);
+\draw[->, omCard, dashed] (10.4,-1.45) -- (coo.north);
+\end{tikzpicture}% ledger: bmls:uk-spec, bmls:uk-route, bmls:in-senior, bmls:fr-moves
+\par\smallskip{\small The usual moves from a biomedical laboratory scientist's first post; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Senior grades.} In the UK a specialist biomedical scientist is on band 6 and a consultant scientist on band
+8c or 8d; in India a technologist becomes a senior technician after five years. % ledger: bmls:uk-route, bmls:uk-spec, bmls:in-senior
+
+\paragraph{Lateral moves.} France's job directory lists research and development, training and the coordination of
+care services; the UK's careers service lists quality, safety and laboratory management and the pharmaceutical
+sector. % ledger: bmls:fr-moves, bmls:uk-spec
+\paragraph{Pay of the next posts.} In the UK the specialist biomedical scientist's band 6 and the consultant
+scientist's bands 8c and 8d are the senior grades; the careers service gives \gbp{53000} for an experienced
+scientist. Band 6 pays \gbp{39959} under two years and \gbp{48117} from five years (April 2026). In the US federal
+service the medical technologist's GS-9 pays \usd{63780} at its second step and \usd{74070} at its seventh.
+% ledger: bmls:uk-route, bmls:uk-spec, bmls:uk-ncs-pay, nurse:uk-b6-1, nurse:uk-b6-3, bmls:us-dha, bmls:us-gs
+
+
+\section{Related careers}
+Radiographer (\cref{ch:radiographer}); pharmacy technician (\cref{ch:pharmacy-technician}); medical laboratory
+technician; clinical scientist; research technician. % ledger: bmls:all-isco, bmls:fr-moves
+
+\label{ch:biomedical-scientist:end}

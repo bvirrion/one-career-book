@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,24000,25999,year,,2023,E,base,param:fr-age-est-0 param:fr-insee-0,"No paramedics in France: the salaried ambulance driver, the nearest job; INSEE median pay band by age, 2023, full-time jobs held all year; entry at about 21.","INSEE-BTS2023 PCS 526E, ages 19--22, route entry at 21"
+fr,2-3,26000,27999,year,,2023,E,base,param:fr-age-est-2-3 param:fr-insee-2-3,,"INSEE-BTS2023 PCS 526E, ages 23--26, route entry at 21"
+fr,5,26000,27999,year,,2023,E,base,param:fr-age-est-5 param:fr-insee-5,,"INSEE-BTS2023 PCS 526E, ages 23--26, route entry at 21"
+fr,10,28000,29999,year,,2023,E,base,param:fr-age-est-10 param:fr-insee-10,,"INSEE-BTS2023 PCS 526E, ages 31--34, route entry at 21"
+nl,0,4246,4246,month,12,2026,A,base,param:nl-fb param:nl-fwg60 param:nl-tables,"Ambulance nurse, function group 60 of the ambulance function book; the agreement follows the hospital tables, August 2026; holiday pay and year-end bonus not included.",
+nl,2-3,4824,4824,month,12,2026,A,base,param:nl-fwg60,,
+nl,5,5211,5211,month,12,2026,A,base,param:nl-fwg60,,
+nl,10,5958,5958,month,12,2026,A,base,param:nl-fwg60,,
+es,0,30743.94,30743.94,year,,2026,A,base,param:es-ts-tables param:es-ts-senior param:es-tes,"Emergency technician (TES), ambulance transport agreement of the Basque Country, 2026, with its seniority complement.",
+es,2-3,31666.26,31666.26,year,,2026,A,base,param:es-ts-pts param:es-ts-senior,,
+es,5,32281.14,32281.14,year,,2026,A,base,param:es-ts-pts param:es-ts-senior,,
+es,10,33818.33,33818.33,year,,2026,A,base,param:es-ts-pts param:es-ts-senior,,
+pt,0,983.00,983.00,month,14,2026,S,base,param:pt-teph param:pt-l6 occth:pt-14,"Pre-hospital emergency technician (INEM), first position, level 6, 14 payments.",
+pt,2-3,983.00,983.00,month,14,2026,S,base,param:pt-teph occth:pt-pos1 param:pt-l6 occth:pt-14,,
+pt,5,13800,13800,year,,2026,E,base,param:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,14500,14500,year,,2026,E,base,param:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,58600,58600,year,,2026,E,base,param:br-est-0 param:br-samu,"No paramedics in Brazil: SAMU basic crews include a nursing technician; Ebserh technical level, 36-hour week.",technical level of a public hospital company
+br,2-3,66100,66100,year,,2026,E,base,param:br-est-2-3,,entry grown as the federal universities' technician scale grows (one step a year)
+br,5,71600,71600,year,,2026,E,base,param:br-est-5,,same method
+br,10,87600,87600,year,,2026,E,base,param:br-est-10,,same method
+in,0,306000,306000,year,,2025,E,base,param:in-l4,"No public paramedic scale found: pay matrix level 4, basic pay before allowances.",pay matrix level 4 x 12
+in,2-3,334800,334800,year,,2025,E,base,param:in-l4,,same
+in,5,355200,355200,year,,2025,E,base,param:in-l4,,same
+in,10,411600,411600,year,,2025,E,base,param:in-l4,,same
+id,0,29830800,29830800,year,,2024,E,base,param:id-est occth:id-2c,"No paramedic post: a Diploma III nurse's first grade, II/c.",grade II/c x 12
+id,2-3,30770400,30770400,year,,2024,E,base,occth:id-2c,,same
+id,5,31740000,31740000,year,,2024,E,base,occth:id-2c,,same
+id,10,34833600,34833600,year,,2024,E,base,occth:id-2c,,same
+sa,0,7130,7130,month,12,2025,S,base,param:sa-ems occth:sa-spec-1,"Health-jobs scale of 2011, still published in 2025: specialist (bachelor's in emergency medical services), level 1, steps 1 and 4.",
+sa,2-3,8360,8360,month,12,2025,S,base,occth:sa-spec-4,,
+sa,5,111000,111000,year,,2025,E,base,occth:sa-est-5,,"along the scale, promoted at the earliest date the rules allow"
+sa,10,138000,138000,year,,2025,E,base,occth:sa-est-10,,same path
+us,0,40736,40736,year,,2026,S,base,param:us-ihs param:us-path,"Federal General Schedule (Indian Health Service): GS-5 to GS-7 a grade a year, Rest of U.S., 2026.",
+us,2-3,50460,50460,year,,2026,S,base,param:us-path,,
+us,5,55506,55506,year,,2026,S,base,param:us-path,,
+us,10,58871,58871,year,,2026,S,base,param:us-path,,
+uk,0,32073,32073,year,,2026,S,base,nurse:uk-b5-1 param:uk-route,"NHS England band 5, band 6 after two years, April 2026.",
+uk,2-3,39959,39959,year,,2026,S,base,param:uk-b6,,
+uk,5,42170,42170,year,,2026,S,base,param:uk-b6,,
+uk,10,48117,48117,year,,2026,S,base,param:uk-b6,,

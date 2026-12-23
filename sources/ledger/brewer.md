@@ -1,0 +1,72 @@
+# Ledger --- brewer (prefix `brewr`), Book 8, no. 39, written 2026-12-22
+
+Shared rows: study-sciences-schools.md (`scist`), study-science-degrees.md (`scideg`), food scientist (`fdsc`), chemist (`chms`), industry pay of Book 2 (`indpay`), bartender (`barten`, ban in Saudi Arabia).
+Codes (not printed): O*NET-SOC 51-9012.00; ISCO-08 2145, 8160; CBO 8401-10.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-PROSP-BREW | Prospects, job profile: Technical brewer | https://www.prospects.ac.uk/job-profiles/technical-brewer |
+| UK-NCS-BREW | National Careers Service, technical brewer | https://nationalcareers.service.gov.uk/job-profiles/technical-brewer |
+| UK-HW-BREW | Heriot-Watt University, BSc Brewing and Distilling | https://www.hw.ac.uk/study/undergraduate/brewing-and-distilling |
+| FR-CIDJ-BRASS | CIDJ (national youth information centre), brasseur-malteur | https://www.cidj.com/s-orienter/metiers/brasseur-malteur-brasseur-malteuse |
+| FR-BDF-BRASS | Brasseurs de France, advertisement of a brewery in Gisors, January 2026 | https://brasseurs-de-france.com/wp-content/uploads/2026/01/Offre-emploi-Brasseur-2026.pdf |
+| FR-IDCC1513-47 | Agreement no. 47 of 17 September 2026 on minimum pay, production of bottled water, soft drinks and beer (IDCC 1513), copy of the signed text | https://www.juristique.org/wp-content/uploads/2026/11/avenant-47-du-17-septembre-2026-salaires-eaux-embouteillees.pdf |
+| NL-GULP-CAO | Collective agreement of the Gulpener brewery, 1 January 2026 to 31 December 2027 | https://www.fnv.nl/getmedia/1560028d-6231-4a01-8e55-4c35d53d193d/543-gulpener-bierbrouwerij-bv-cao-01-01-2026-tm-31-12-2027-v16122026.pdf?ext=.pdf |
+| ES-BOE-HEINEKEN | BOE-A-2026-14408, collective agreement of Heineken España, July 2026 | https://www.boe.es/boe/dias/2026/07/02/pdfs/BOE-A-2026-14408.pdf |
+| PT-AE-ECM26 | Company agreement of the Madeira brewery (Empresa de Cervejas da Madeira), March 2026 | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/AE%20CERVEJAS%202026.pdf |
+| US-ONET-STILL | O*NET OnLine, 51-9012.00, separating, filtering, clarifying, precipitating and still machine setters, operators and tenders | https://www.onetonline.org/link/summary/51-9012.00 |
+| US-MNM-519012 | My Next Move, 51-9012.00, salary (wage data of 2025) | https://www.mynextmove.org/profile/state/51-9012.00 |
+| IN-VLB-BLR | VLB Berlin, craft brewing course for India, Bengaluru, 2026 | https://www.vlb-berlin.org/en/craftbrewingindia2026 |
+| DE-VLB-CBM | VLB Berlin, certified brewmaster course 2027 | https://www.vlb-berlin.org/en/brewmaster |
+| BR-UFAM-4 | Universidade Federal do Amazonas, notice 04 of 10 February 2026, competition for technical-administrative staff | https://edoc.ufam.edu.br/bitstream/123456789/11386/2/Edital%2004%20de%202026%20-%20PSTEC%202026-NS.pdf |
+| BR-FIOTEC-QA | Fiotec (Fiocruz support foundation), Analista de Garantia da Qualidade PL I, Bio-Manguinhos, selection of February 2026 | https://www.fiotec.fiocruz.br/pt/vagas-projetos/processos-seletivos-simplificados/em-aberto/especialista-em-analista-qualidade-pl-i |
+| BR-MGI-T91 | Ministério da Gestão e da Inovação em Serviços Públicos, Tabela de remuneração dos servidores públicos federais nº 91 (April 2026), page 147 | https://www.gov.br/servidor/pt-br/observatorio-de-pessoal-govbr/arquivos-tabelas/tabelas-remun-no-91-sub-cargos-mai26-matriz-2.pdf/ |
+| IN-NIFTT-YP | National Institute of Food Technology, Entrepreneurship and Management, Thanjavur, walk-in interview of 27 February 2026 | https://www.niftem-t.ac.in/docs/ypnotfication.pdf |
+| IN-NIFTT-AUG | NIFTEM Thanjavur, walk-in interview of 17 August 2026 | https://www.niftem-t.ac.in/docs/win-not1.pdf |
+| MW-ID-UMP | Kementerian Ketenagakerjaan (Indonesia), ``Wamenaker Apresiasi Paket Kebijakan Kesejahteraan Pekerja DKI Pascapenetapan UMP 2026'', 8 January 2026 | https://kemnaker.go.id/news/detail/wamenaker-apresiasi-paket-kebijakan-kesejahteraan-pekerja-dki-pascapenetapan-ump-2026-bisa-dicontoh-oleh-daerah-lain |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| brewr:uk-pay | United Kingdom, brewers: start 28,000 to 32,000 a year, 35,000 with experience; apprentices 21,500 to 27,000; team leaders and shift brewers 32,000 to 40,000; experienced technical brewers 35,000 to 45,000; head brewers 35,000 to 50,000, 60,000 or more in some breweries; less in small independent breweries | 28000-32000; 35000; 21500-27000; 32000-40000; 35000-45000; 35000-50000; 60000 | GBP a year | UK-PROSP-BREW | 2026-12-22 |
+| brewr:uk-job | United Kingdom, same page: buys hops, yeast and cereal; watches fermentation, temperature and samples; counts and crops yeast; records; new recipes for seasons; suppliers, stock, budget, staff; cleaning; labels; one part of the process in a large brewery, all of it in a small one | list | text | UK-PROSP-BREW | 2026-12-22 |
+| brewr:uk-cond | United Kingdom, same page: 40 hours a week, shifts, weekends, evenings and early starts; calls at short notice; production area loud, hot and wet; protective clothing; good fitness | 40 | hours | UK-PROSP-BREW | 2026-12-22 |
+| brewr:uk-route | United Kingdom, same page: degree in a science, engineering or food technology; entry without a degree as production assistant or brewery technician; level 4 apprenticeship; certificates, diploma and master brewer of the chartered institute; British qualifications known abroad; few large breweries offer training | 4 | level | UK-PROSP-BREW | 2026-12-22 |
+| brewr:uk-ncs | United Kingdom, technical brewer: starter 24,000, experienced 35,000 a year; two or three A levels for a degree; for a direct application usually two years of experience in brewing | 24000; 35000; 2 | GBP a year; years | UK-NCS-BREW | 2026-12-22 |
+| brewr:uk-hw | United Kingdom, Heriot-Watt University in Edinburgh: only first degree of its kind in the country, three or four years; brewery and distillery on the site; brewing taught since 1903; biology, process engineering, beverage microbiology, analysis | 3-4; 1903 | years; year | UK-HW-BREW | 2026-12-22 |
+| brewr:fr-job | France: water, barley malt, hops and yeast; malting, brewing, fermentation; in large plants automated, the brewer has become a skilled operator under an engineer who chooses barley and hops, sets times and temperatures and selects the yeast; small breweries give the trade new life; pay at the start the minimum wage; hot, damp workshop | list | text | FR-CIDJ-BRASS | 2026-12-22 |
+| brewr:fr-route | France, same page: school diplomas and technical courses of the food industry; university diplomas for brewery operators and technicians; master in fermentation processes for wine and beer; for a brewery of one's own no diploma is required; openings limited in the large breweries, small ones steadier since 2025 | list | text | FR-CIDJ-BRASS | 2026-12-22 |
+| brewr:fr-ad | France, brewery in Gisors, Normandy, January 2026: brewer, six months, 39 hours, shifts 6 to 15 and 13 to 22; four vessels of 50 hectolitres; follows fermentation, cleans and disinfects tanks, stocks, hygiene rules; two years of study in food production; forklift, work at height, heavy loads | 6; 39; 4; 50; 2 | months; hours; vessels; hl; years | FR-BDF-BRASS | 2026-12-22 |
+| brewr:fr-min | France, agreement for bottled water, soft drinks and beer, lowest monthly pay for 35 hours from 1 September 2026: technicians level 4 2,396.86 and 2,466.84; level 5 2,641.69, 2,711.72, 2,781.74; level 6 2,956.49, 3,096.47, 3,307.19; managers level 7 from 3,551.12, level 8 up to 5,247.65 | 2396.86; 2466.84; 2641.69; 2711.72; 2781.74; 2956.49; 3096.47; 3307.19; 3551.12; 5247.65 | EUR a month | FR-IDCC1513-47 | 2026-12-22 |
+| brewr:nl-gulp | Netherlands, Gulpener brewery, group F (all-round operator, beer preparation), monthly pay from 1 January 2026 with 0; 2; 3; 5; 10 years in the job (last step) | 2939; 3048; 3095; 3207; 3468 | EUR a month | NL-GULP-CAO | 2026-12-22 |
+| brewr:nl-shift | Netherlands, same agreement: supplement of 13 % for two shifts, 20 % for three | 13; 20 | % | NL-GULP-CAO | 2026-12-22 |
+| brewr:es-hei | Spain, Heineken España, yearly pay by level: 4 29,445; 5 35,720; 6 37,745; 7 42,410; 8 45,205; 9 46,580; new staff get 80 % in the first year, 85 % in the second, 90 % in the third, 95 % in the fourth, then all of it | 29445; 35720; 37745; 42410; 45205; 46580; 80; 85; 90; 95 | EUR a year; % | ES-BOE-HEINEKEN | 2026-12-22 |
+| brewr:es-lev | Spain, same agreement, production: level 6 runs one area of production, records and analyses its data, trains others; level 8 coordinates and supervises teams of operators; areas such as brewhouse, fermentation, cellar and filter, laboratory | 6; 8 | levels | ES-BOE-HEINEKEN | 2026-12-22 |
+| brewr:pt-ecm | Portugal, Madeira brewery, monthly pay from January 2026: beer production operator 1,000; shift head 1,315.45; production technician 1,480.05; quality technician 1,845.59; manager of the quality process 2,167.29 | 1000; 1315.45; 1480.05; 1845.59; 2167.29 | EUR a month | PT-AE-ECM26 | 2026-12-22 |
+| brewr:us-pay | United States, workers who run separating, filtering and still equipment, a group that names brewers first, 2025: 10 % earn less than 36,200 a year; median 51,610; 10 % more than 79,750 | 36200; 51610; 79750 | USD a year | US-MNM-519012 | 2026-12-22 |
+| brewr:us-group | United States, same group: brewer, cellar worker and winemaker among the job titles, beside blenders and machine tenders of the paper industry; 61,400 jobs in 2025, number falling; 94 % meet loud noise every day, 81 % work more than 40 hours | 61400; 94; 81 | jobs; % of answers | US-ONET-STILL | 2026-12-22 |
+| brewr:in-course | India, Bengaluru, February 2026: five-day course for craft brewers from a Berlin institute, 25 places, 40,000 rupees; participants follow a brew of their own | 5; 25; 40000 | days; places; INR | IN-VLB-BLR | 2026-12-22 |
+| brewr:de-cbm | Germany, Berlin: certified brewmaster course in English, six months, about 30 lessons a week and practical work, at least three months of practice in a brewery beforehand, 19,250 euros in 2027; many participants from overseas | 6; 30; 3; 19250 | months; lessons; months; EUR | DE-VLB-CBM | 2026-12-22 |
+| brewr:fr-est-5 | Estimate, France 5 years: lowest pay of technicians of level 5 (brewr:fr-min), a move assumed after five years | 2641.69; 2781.74 | EUR a month | FR-IDCC1513-47 | 2026-12-22 |
+| brewr:fr-est-10 | Estimate, France 10 years: lowest pay of level 6 (brewr:fr-min), a move assumed after ten years | 2956.49; 3307.19 | EUR a month | FR-IDCC1513-47 | 2026-12-22 |
+| brewr:es-est-10 | Estimate, Spain 10 years: level 8 of the same agreement, supervisor of a team of operators (brewr:es-hei), assumed after ten years | 45205 | EUR a year | ES-BOE-HEINEKEN | 2026-12-22 |
+| brewr:br-est-0 | Estimate, Brazil 0 years: no published pay of a brewer found; pay of a federal university chemist (chms:br-ufam) assumed for a graduate | 5215.39 | BRL a month | BR-UFAM-4; BR-FIOTEC-QA; BR-MGI-T91 | 2026-12-22 |
+| brewr:br-est-2-3 | Estimate, Brazil 2--3 years: middle-level analyst of the public vaccine laboratory (qca:br-qa) assumed | 8082.55 | BRL a month | BR-UFAM-4; BR-FIOTEC-QA; BR-MGI-T91 | 2026-12-22 |
+| brewr:br-est-5 | Estimate, Brazil 5 years: middle-level analyst of the public vaccine laboratory (qca:br-qa) assumed | 8082.55 | BRL a month | BR-UFAM-4; BR-FIOTEC-QA; BR-MGI-T91 | 2026-12-22 |
+| brewr:br-est-10 | Estimate, Brazil 10 years: the same pay grown by 16.7 per cent, the growth of the Fiocruz scale between five and ten years (virol:br-scale) | 9434 | BRL a month | BR-UFAM-4; BR-FIOTEC-QA; BR-MGI-T91 | 2026-12-22 |
+| brewr:in-est-0 | Estimate, India 0 years: no published pay of a brewer found; young professional in food technology (fdsc:in-yp) assumed | 25000 | INR a month | IN-NIFTT-YP; IN-NIFTT-AUG | 2026-12-22 |
+| brewr:in-est-2-3 | Estimate, India 2--3 years: project associate with a master's in food technology (fdsc:in-ys) assumed | 31000 | INR a month | IN-NIFTT-YP; IN-NIFTT-AUG | 2026-12-22 |
+| brewr:in-est-5 | Estimate, India 5 years: associate in food product development (fdsc:in-ys) assumed | 45000 | INR a month | IN-NIFTT-YP; IN-NIFTT-AUG | 2026-12-22 |
+| brewr:in-est-10 | Estimate, India 10 years: young scientist in food technology with at least three years of experience (fdsc:in-ys) assumed | 55000 | INR a month | IN-NIFTT-YP; IN-NIFTT-AUG | 2026-12-22 |
+| brewr:id-est-0 | Estimate, Indonesia 0 years: no published pay of a brewer found; the Jakarta minimum wage of 2026 (minw:id-ump, 5,729,876) times the seniority growth of the civil-service scale (indpay:id-est); a floor, a graduate probably earns more | 5730000 | IDR a month | MW-ID-UMP | 2026-12-22 |
+| brewr:id-est-2-3 | Estimate, Indonesia 2--3 years: no published pay of a brewer found; the Jakarta minimum wage of 2026 (minw:id-ump, 5,729,876) times the seniority growth of the civil-service scale (indpay:id-est); a floor, a graduate probably earns more | 5910000 | IDR a month | MW-ID-UMP | 2026-12-22 |
+| brewr:id-est-5 | Estimate, Indonesia 5 years: no published pay of a brewer found; the Jakarta minimum wage of 2026 (minw:id-ump, 5,729,876) times the seniority growth of the civil-service scale (indpay:id-est); a floor, a graduate probably earns more | 6100000 | IDR a month | MW-ID-UMP | 2026-12-22 |
+| brewr:id-est-10 | Estimate, Indonesia 10 years: no published pay of a brewer found; the Jakarta minimum wage of 2026 (minw:id-ump, 5,729,876) times the seniority growth of the civil-service scale (indpay:id-est); a floor, a graduate probably earns more | 6690000 | IDR a month | MW-ID-UMP | 2026-12-22 |
+| brewr:us-est-0 | Estimate, United States 0 years: 10th percentile of the group that includes brewers (brewr:us-pay) | 36200 | USD a year | US-MNM-519012 | 2026-12-22 |
+| brewr:us-est-2-3 | Estimate, United States 2--3 years: half way from the 10th percentile to the median (brewr:us-pay) | 43905 | USD a year | US-MNM-519012 | 2026-12-22 |
+| brewr:us-est-5 | Estimate, United States 5 years: median of the group (brewr:us-pay) | 51610 | USD a year | US-MNM-519012 | 2026-12-22 |
+| brewr:us-est-10 | Estimate, United States 10 years: half way from the median to the 90th percentile (brewr:us-pay) | 65680 | USD a year | US-MNM-519012 | 2026-12-22 |
+| brewr:uk-whisky | United Kingdom, same page: more than 11,000 people directly employed in the Scotch whisky industry in Scotland | 11000 | people | UK-HW-BREW | 2026-12-22 |

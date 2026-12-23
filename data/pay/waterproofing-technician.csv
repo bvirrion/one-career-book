@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,wproof:fr-est-bts wproof:fr-bts,,"BTS 2023 PCS 632E, ages 19-22"
+fr,2-3,28000,29999,year,,2023,E,base,wproof:fr-est-bts wproof:fr-bts,,"BTS 2023 PCS 632E, ages 23-26"
+fr,5,28000,29999,year,,2023,E,base,wproof:fr-est-bts wproof:fr-bts,,"BTS 2023 PCS 632E, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,wproof:fr-est-bts wproof:fr-bts,,"BTS 2023 PCS 632E, ages 27-30"
+nl,0,20.02,20.02,hour,2080,2026,A,base,ststfi:nl-bi-b ststfi:nl-bi-roof wproof:nl-kitter ststfi:nl-bi-week,"Guaranteed wage of the construction agreement (cao Bouw & Infra), January 2026, group B (Dakdekker II, also the sealant applicator), times 2,080 hours (40 a week); 8 % holiday allowance on top.",
+nl,2-3,20.02,21.24,hour,2080,2026,E,base,roof:nl-est ststfi:nl-bi-b ststfi:nl-bi-c,,from group B (Dakdekker II) to group C (Dakdekker I)
+nl,5,21.24,21.24,hour,2080,2026,E,base,roof:nl-est ststfi:nl-bi-c,,group C (Dakdekker I) assumed
+nl,10,24.9,24.9,hour,2080,2025,E,base,roof:nl-est-cbs roof:nl-cbs,,"CBS 86355 073 median, all ages, for 10 years"
+es,0,23831.20,23831.20,year,,2026,A,total,elec:es-madrid-ix wproof:es-scope,"Minimum total pay of the Madrid construction agreement (2026), second-class tradesman (assumed level).",
+es,2-3,23831.20,25103.23,year,,2026,E,total,elec:es-madrid-ix elec:es-madrid-viii wproof:es-scope,,from the second-class to the first-class tradesman of the Madrid construction agreement
+es,5,25103.23,25103.23,year,,2026,A,total,elec:es-madrid-viii wproof:es-scope,First-class tradesman.,
+es,10,25103.23,25103.23,year,,2026,A,total,elec:es-madrid-viii wproof:es-scope,,
+pt,0,980,980,month,14,2026,A,base,wproof:pt-cct elec:pt-14,"Madeira construction agreement (regional), 2026: trainee waterproofer, month times 14.",
+pt,2-3,980,996.35,month,14,2026,E,base,wproof:pt-est wproof:pt-cct elec:pt-14,,from trainee to waterproofer of the Madeira construction agreement
+pt,5,996.35,996.35,month,14,2026,A,base,wproof:pt-cct elec:pt-14,Waterproofer (impermeabilizador).,
+pt,10,996.35,996.35,month,14,2026,A,base,wproof:pt-cct elec:pt-14,,
+br,0,1750,2420,month,13,2024,E,base,wproof:br-est-0 roof:br-est-0 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+br,2-3,1860,2620,month,13,2024,E,base,wproof:br-est-2-3 roof:br-est-2-3 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+br,5,1960,2820,month,13,2024,E,base,wproof:br-est-5 roof:br-est-5 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+br,10,2110,3030,month,13,2024,E,base,wproof:br-est-10 roof:br-est-10 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+in,0,21200,64700,month,12,2026,E,base,wproof:in-est-0 roof:in-est-0 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+in,2-3,23500,76400,month,12,2026,E,base,wproof:in-est-2-3 roof:in-est-2-3 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+in,5,25800,87900,month,12,2026,E,base,wproof:in-est-5 roof:in-est-5 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+in,10,27700,94500,month,12,2026,E,base,wproof:in-est-10 roof:in-est-10 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+id,0,3690000,9230000,month,12,2026,E,base,wproof:id-est-0 roof:id-est-0 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+id,2-3,3930000,10100000,month,12,2026,E,base,wproof:id-est-2-3 roof:id-est-2-3 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+id,5,4170000,10900000,month,12,2026,E,base,wproof:id-est-5 roof:id-est-5 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+id,10,4480000,11800000,month,12,2026,E,base,wproof:id-est-10 roof:id-est-10 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+sa,0,1980,3700,month,12,2025,E,base,wproof:sa-est-0 roof:sa-est-0 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+sa,2-3,2010,3940,month,12,2025,E,base,wproof:sa-est-2-3 roof:sa-est-2-3 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+sa,5,2040,4180,month,12,2025,E,base,wproof:sa-est-5 roof:sa-est-5 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+sa,10,2190,4490,month,12,2025,E,base,wproof:sa-est-10 roof:sa-est-10 wproof:all-ratio,,the roofer's pay in the same country times the ratio 1 (flat roofers and waterproofers are coded with roofers)
+us,0,37460,37460,year,,2025,E,base,wproof:us-est roof:us-pay-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,46550,46550,year,,2025,E,base,wproof:us-est roof:us-pay-p10 roof:us-pay-p50 ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,55440,55440,year,,2025,E,base,wproof:us-est roof:us-pay-p50,,the median annual wage
+us,10,59570,59570,year,,2025,E,base,wproof:us-est roof:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,28240,28240,year,,2025,E,base,wproof:uk-est-ashe wproof:uk-ashe wproof:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 22"
+uk,2-3,28240,28240,year,,2025,E,base,wproof:uk-est-ashe wproof:uk-ashe wproof:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 24.5"
+uk,5,28900,28900,year,,2025,E,base,wproof:uk-est-ashe wproof:uk-ashe wproof:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 27"
+uk,10,32240,32240,year,,2025,E,base,wproof:uk-est-ashe wproof:uk-ashe wproof:uk-ashe-age,,"ASHE 2025 SOC 5314 median x group 53 age profile, age 32"

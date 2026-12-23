@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,19406.35,19406.35,year,,2023,S,base,stmed:fr-int-1 fpat:fr-des,"Interne in legal medicine (years 1 and 3 of four), then hospital assistant (years 1--2) and hospital practitioner, step 2; on-call shifts, the exclusive public-service allowance and expert fees not included.",
+fr,2-3,28408.30,28408.30,year,,2023,S,base,stmed:fr-int-3,,
+fr,5,33643.13,33643.13,year,,2023,S,base,stmed:fr-ast,,
+fr,10,58082.41,58082.41,year,,2023,S,base,stmed:fr-ph stmed:fr-ph-dur,,
+nl,0,4642,4642,month,12,2026,A,base,stmed:nl-aios path:nl-emc,"University hospitals: doctor in training at scale 11a (pathology, five years, before forensic work), steps 0, 2 and 5, then the academic medical specialist scale (UMS), step 4; holiday allowance and year-end payment excluded.",
+nl,2-3,4987,4987,month,12,2026,A,base,stmed:nl-aios,,
+nl,5,5507,5507,month,12,2026,A,base,stmed:nl-aios,,
+nl,10,12146,12146,month,12,2026,A,base,stmed:nl-ums,,
+es,0,20301.12,20301.12,year,,2026,S,base,stmed:es-res fpat:es-prog,"Resident in Medicina Legal y Forense (years 1 and 3 of four, Balearic health service scale, 14 payments), then forensic doctor of the Administration of Justice: salary and general post supplement (type III); extra payments and the specific supplement not included.",
+es,2-3,24185.39,24185.39,year,,2026,S,base,stmed:es-res,,
+es,5,42189.36,42189.36,year,,2026,S,base,fpat:es-pay,,
+es,10,43602.56,43602.56,year,,2026,E,base,fpat:es-est-10,,Forensic doctor's salary and post supplement plus two three-year supplements
+pt,0,1920.20,1920.20,month,14,2026,S,base,stmed:pt-int stmed:pt-tru fpat:pt-places,"Public medical career, 14 payments: common year (level 24), internship in legal medicine (levels 30 and 35), then assistente position 1 (level 53).",
+pt,2-3,2245.48,2245.48,month,14,2026,S,base,stmed:pt-int stmed:pt-tru,,
+pt,5,2516.53,2516.53,month,14,2026,S,base,stmed:pt-int stmed:pt-tru,,
+pt,10,3538.86,3538.86,month,14,2026,S,base,stmed:pt-car stmed:pt-tru,,
+br,0,12360.80,12360.80,month,12,2026,S,base,fpat:br-pi,"State forensic doctor (perito médico-legista) of the Piauí civil police, entered by public examination with a medical degree; the monthly pay of the edital counted 12 times; later points estimated.",
+br,2-3,13657.01,13657.01,month,12,2026,E,base,fpat:br-est-2,,Initial pay scaled by the Dutch academic specialist's growth over the same years
+br,5,15618.57,15618.57,month,12,2026,E,base,fpat:br-est-5,,Initial pay scaled by the Dutch academic specialist's growth over the same years
+br,10,17576.44,17576.44,month,12,2026,E,base,fpat:br-est-10,,Initial pay scaled by the Dutch academic specialist's growth over the same years
+in,0,56100,56100,month,12,2026,S,base,em:in-jr stmed:in-l10,"Central government hospitals, basic pay: junior resident at level 10 (cells 1 and 4, through the three-year MD), then senior resident at level 11; non-practising and dearness allowances excluded.",
+in,2-3,61300,61300,month,12,2026,S,base,stmed:in-l10 anae:in-md,,
+in,5,67700,67700,month,12,2026,S,base,stmed:in-sr stmed:in-l11,,
+in,10,78500,78500,month,12,2026,E,base,rad:in-est-10,,Pay level 11 with five yearly increments
+id,0,3200000,6500000,month,12,2026,S,base,gp:id-bbh,"Internship living allowance by area (year 1), then civil-service doctor, grade III/b (also the first grade of a specialist), basic pay after 2, 4 and 10 years in grade; allowances excluded.",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b stmed:id-grade,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,9200,9200,month,12,2025,S,base,stmed:sa-res,"Health jobs scale, basic pay a month: resident level 1 steps 1 and 3 during the residency, then registrar level 1 steps 1 and 4; allowances excluded.",
+sa,2-3,10190,10190,month,12,2025,S,base,stmed:sa-res,,
+sa,5,11190,11190,month,12,2025,S,base,stmed:sa-reg,,
+sa,10,12855,12855,month,12,2025,S,base,stmed:sa-reg,,
+us,0,95772,95772,year,,2026,S,base,stmed:us-res fpat:us-acgme,"Resident at UC San Diego Health, postgraduate years 1 and 3 (anatomic pathology, then the 12-month forensic fellowship); at 5 years an estimate; at 10 years the May 2025 median of all pathologists (no separate figure for forensic pathologists).",
+us,2-3,101887,101887,year,,2026,S,base,stmed:us-res,,
+us,5,247238.62,247238.62,year,,2025,E,base,path:us-est-5,,Median of pathologists divided by the Dutch academic specialist's growth over five steps
+us,10,312400,312400,year,,2025,O,base,path:us-pay,,
+uk,0,41226,41226,year,,2026,S,base,stmed:uk-fy path:uk-train,"England: foundation year 1, histopathology ST1 and ST4 (forensic training follows the two common years), then consultant (years 0--2); fees for forensic post-mortems not included.",
+uk,2-3,55355,55355,year,,2026,S,base,stmed:uk-fy,,
+uk,5,67998,67998,year,,2026,S,base,stmed:uk-fy fpat:uk-rcpath,,
+uk,10,113565,113565,year,,2026,S,base,stmed:uk-cons,,

@@ -1,0 +1,113 @@
+@title Removals operative
+@note Codes (not printed): ISCO-08 9333; UK SOC 2020 9253 (nearest); US SOC 53-7062; CNO-11 9811; ROME N1103/N4101; KldB 51322.
+@note Scope: household and office removals, with export packing. Parcel delivery and warehouse work have their own chapters.
+@note Pay: FR S minimum, then E INSEE 676B; NL A haulage B, C, D by the removals reference functions; ES A Guadalajara; PT A driver's helper; BR A Guarulhos helper then stower; IN S+E loading A; ID S/E Cilacap; SA S class A; US E 53-7062; UK E ASHE 9253.
+@img 0.76 | A whole household, one piece at a time.
+@g The job | Packs, carries, loads and sets up again what people and firms own. | remov:uk-tasks, remov:nl-mover
+@g Route in | Hired as a helper, or a vocational course of the trade. | remov:uk-route, remov:fr-cap
+@g Licence | Car licence for a light van; category C1 or C for larger ones. | remov:uk-route, remov:fr-cap
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 45 a week, with evenings and weekends. | remov:uk-ncs
+@g Status | Employee of a removals firm; later sometimes one's own firm. | remov:uk-ncs, remov:uk-next
+@sec The job
+T On moving day strangers carry a family's life down the stairs. Those strangers are removals operatives, and they do more than carry: | remov:nl-help, remov:uk-tasks
+* list and label; | remov:uk-tasks, remov:nl-asst
+* wrap glasses, books and lamps; | remov:nl-asst, remov:nl-mover
+* take beds and cupboards apart; | remov:uk-tasks, remov:nl-asst
+* load so that nothing moves; | remov:nl-mover, remov:us-secure
+* drive; | remov:nl-mover, remov:uk-tasks
+* put it all together again at the other end. | remov:nl-asst
+
+P The list. | Before the first box leaves, the team goes through the rooms with the customer. What comes along, what stays, what breaks easily? | remov:uk-tasks
+P Paper, blankets, boxes. | Plates, clothes and books each have a way of packing. Clocks, paintings and musical instruments are left to experienced hands. | remov:nl-asst, remov:nl-mover
+P Every screw. | Furniture that can be taken apart is taken apart. Each piece gets a code, so that the bed is a bed again in the evening. | remov:nl-asst
+P The way out. | Stairs, a hoist, a furniture lift at the window, a low trolley in the corridor. The team chooses, and the person at the open window takes special care. | remov:nl-help, remov:nl-fore
+P A puzzle in the van. | What goes in first, what stands on what, what is tied where: an experienced worker decides the order of loading. Straps and padding do the rest. | remov:nl-mover, remov:us-secure
+P Pianos and safes. | The Spanish agreement names both among the things a packer carries up and down, together with pictures, clothes and machines. | remov:es-pack
+P Offices, trade fairs, other continents. | Some teams move firms at the weekend or build up exhibitions. Export packers fill sea containers and crates for air freight, with papers in English. | remov:uk-next, remov:nl-export, remov:uk-ncs
+P Before the engine starts. | Papers, vehicle, trailer, load: the French diploma has the driver check whether they fit together. | remov:fr-fork
+P Into store. | Some goods do not go to a new home at once. They are listed, coded and put into a warehouse, and a storage report says what stands there. | remov:nl-stores, remov:nl-asst
+P When something is scratched. | A small dent or a loose strip is often mended on the spot. What cannot be mended goes into the damage report. | remov:nl-mover, remov:nl-asst
+@people
+@sec A working day
+T This is a possible move from a third floor in Utrecht to a house with a garden. | remov:nl-mover
+P Half past seven. | Tea on the last free chair. The customer has not slept. The foreperson walks through the rooms and says which is first. | remov:nl-fore
+P The lift. | It climbs up the front of the house like a slow insect. Window out, blankets on, first sofa down. | remov:nl-help
+P The cupboard. | Six doors, twenty-four screws, one bag with a number on it. | remov:nl-asst
+P The aquarium. | Empty, the fish are with an aunt. Two people carry it, and nobody says a word till it stands in the van. | remov:nl-mover
+P Rain. | Mats in the hall, dry blankets, wet shoulders. | remov:nl-heavy
+P The new house. | The boxes find their rooms by colour. A child asks for one with a dinosaur on it. It was loaded last, on purpose. | remov:nl-asst
+P Six o'clock. | The bed stands. The customer signs, and falls onto it. | remov:nl-asst
+@sec Routes in
+T Many firms take people without any certificate and teach them beside the team. France and the Netherlands also have diplomas for this trade. | remov:uk-route, remov:fr-cap, remov:nl-asst
+@route No certificate\\or school | CAP for\\removals | Trial days\\with a team | Hired as helper;\\apprentice | Removals\\operative | Foreperson | Manager or\\own firm | A diploma of the trade, or straight into a team as a helper. | remov:fr-cap, remov:uk-route, remov:nl-scale
+@rt
+France & CAP for removals with a light van; or hired as a helper & none found & none found | remov:fr-cap
+Netherlands & hired as a helper; the trade's diplomas for assistant, removals worker and foreperson & none found & none found | remov:nl-help, remov:nl-asst, remov:nl-fore
+Spain & hired as a hand, later packer & none found & none found | remov:es-pack, lorry:es-gua
+Portugal & hired as a driver's helper & none found & none found | roadt:pt-tab
+Brazil & hired as a helper & none found & none found | roadt:br-gua
+India & hired as a loader & none found & none found | minw:in-clean
+Indonesia & hired in the firm & none found & none found | veh:id-cil
+Saudi Arabia & hired in the firm & none found & none found | indpay:sa-a
+United States & trained on the job & short & no certificate as a rule | bls:hand-laborers-and-material-movers
+United Kingdom & level 2 apprenticeship, or direct application & none found & none for direct application | remov:uk-route
+
+P France: a CAP of its own. | It is built around the padded van, with or without a trailer or a furniture lift. Pupils learn to pack, take apart, carry and drive. They also have French, history and mathematics, like every CAP, and lessons in how to behave in other people's homes. | remov:fr-cap, remov:fr-gen, remov:fr-serv
+P Netherlands: a diploma for each step. | Assistant, removals worker, foreperson: the trade has an examination for all three, and a certificate for safe work. Forepersons need first aid too. | remov:nl-asst, remov:nl-fore
+P United Kingdom: straight in. | Firms train on the job and ask for no particular qualification. Delivery or warehouse work helps, and so does a licence for vans between 3.5 and 7.5 tonnes. | remov:uk-route
+P Spain: from hand to packer. | Hands work under the packers. The packer knows how to wrap, take apart and rig the lifting gear, and can stand in for the foreperson. | remov:es-pack, remov:es-hand
+P Moving between countries. | The craft travels. What has to be there is enough of the language to agree with a nervous customer about a grandfather's clock. | remov:nl-client
+@sec How selective it is, and where to study
+T Nobody asks for marks. Firms look for people who are strong, on time and honest, since they are let into every room. | remov:nl-help, remov:fr-serv, remov:uk-route
+@st
+France & vocational schools and apprentice centres; removals firms & none found | remov:fr-cap
+Netherlands & removals firms; the trade's own examinations & none found | remov:nl-asst
+Spain & removals firms & none found | remov:es-pack
+Portugal & haulage and removals firms & none found | roadt:pt-tab
+Brazil & haulage and removals firms & none found | roadt:br-gua
+India & in the firm & none found | minw:in-clean
+Indonesia & in the firm & none found | veh:id-cil
+Saudi Arabia & in the firm & none found | indpay:sa-a
+United States & in the firm & none found | bls:hand-laborers-and-material-movers
+United Kingdom & removals firms; apprenticeships & none found | remov:uk-route
+
+@sec Pay by experience
+M The Netherlands, Spain, Portugal and Brazil are agreements (\textsf{A}). France begins at the legal minimum (\textsf{S}) and goes on with a survey (\textsf{E}). India, Indonesia and Saudi Arabia start from legal minimums or a public scale. The United States and Britain are surveys of wider groups. | roadt:nl-ab, roadt:nl-c, roadt:nl-d, lorry:es-gua, roadt:pt-tab, roadt:br-gua, minw:fr-smic, remov:fr-bts, minw:in-clean, veh:id-cil, indpay:sa-a, remov:us-oes, remov:uk-ashe
+@pay removals operatives
+P Netherlands: three posts, three scales. | A helper stands in scale B, an assistant in C, a full removals worker in D. The export packer earns as much as the removals worker, the foreperson one scale more. | remov:nl-scale
+P Spain: the packer's step. | In Guadalajara a packer of removals has \eur{20291.06} a year, a hand \eur{20128.19}. A driver gets \eur{20499.33}. | lorry:es-gua
+P Brazil: helper and stower. | Near São Paulo a helper has a floor of \num{2108.03} reais a month. Whoever stows the load has \num{2490.34}. | roadt:br-gua
+P Britain: the careers service says less. | It gives \gbp{26000} for experienced removals workers. For 40 hours a week that lies below the legal minimum of 2026, so the table uses the survey instead. | remov:uk-ncs, remov:uk-min
+@sec Working conditions
+T Americans who move goods by hand say: | remov:us-ctx
+* \textbf{Hands.} 74\,\% use them almost all the time. | remov:us-ctx
+* \textbf{Outdoors.} 76\,\% are out every day, in any weather. | remov:us-ctx
+* \textbf{Exact.} For 58\,\% exactness is extremely important. | remov:us-ctx
+* \textbf{Protected.} 80\,\% wear protective equipment daily. | remov:us-ctx
+* \textbf{Long weeks.} 62\,\% work more than 40 hours. | remov:us-ctx
+
+P Twenty kilos, dozens of times. | Now and then it is forty. The shapes are awkward, the stairs narrow, and the day is spent standing, bending and reaching. | remov:nl-heavy
+P On one's own or in a team. | Standard moves are routine for an experienced worker, who still does most of them as one of a team. | remov:nl-own
+P Lifting well. | British safety advice: plan the way, feet apart, load close to the waist, turn with the feet and not with the back. There is no fixed weight limit in the law. Employers have to avoid dangerous lifting where they can and use aids where they cannot. | wareh:uk-lift, wareh:uk-mh
+P The window. | Reaching out of an open window for a load on the hoist is a moment of danger. Habit is no protection, so the rules are the same on the hundredth move as on the first. | remov:nl-heavy, remov:nl-help
+P Dust and grease. | Kitchen goods can be greasy, and the blankets that protect the furniture are full of dust. | remov:nl-heavy
+P The day ends with the last box. | A move that has begun is finished, as overtime if need be, within the legal limit. That is how the agreement of Córdoba puts it. Evenings and weekends are part of the job in Britain. | remov:es-over, remov:uk-ncs
+P Backs and shoulders. | In British transport and storage, work gives painful muscles or joints to about \num{1890} of every \num{100000} people, against \num{1180} in all industries together. Furniture lifts, hoists and trolleys are there to be used. | wareh:uk-msd, remov:nl-help
+P Damage. | Goods can be fragile and dear to their owner. A Dutch removals worker answers for the damage that care could have prevented. | remov:nl-own
+P On the road. | About \num{35000} kilometres a year in the van, according to the Dutch description. | remov:nl-heavy
+P How big is it? | The United States has \num{2940300} employed hand movers of goods. Furniture movers are not counted apart. | remov:us-emp
+P A carpenter in the team. | Spanish firms may have one of their own, for crates and for the wooden parts of a move. | remov:es-carp
+P What it takes. | A strong back that is used with sense, patience with stairs and with people, and the tact not to comment on what is in the cellar. | remov:nl-client, remov:nl-heavy
+@sec Where it leads
+P Foreperson. | Leads a team of about five, looks at the house, and decides how it will be done. | remov:nl-fore
+P Manager of large moves. | Large or unusual moves, some to neighbouring countries, with several teams and up to fifteen people. | remov:nl-site
+P Estimator. | Visits before the move, puts a value on it, agrees the contract and checks the result. | remov:es-insp
+P Leading people. | Forepersons guide, instruct and correct, and stay tactful when a customer is in tears or in a hurry. On big moves the manager hires extra hands or a second lift. | remov:nl-warn
+P Specialist. | Office moves, exhibitions, or crates for overseas. | remov:uk-next, remov:nl-export
+P A firm of one's own. | Removals, or clearing houses. | remov:uk-next
+@map New\\helper | Removals\\operative | Foreperson | Own removals\\firm | ~Export\\packer | ~Removals\\estimator | ~Lorry\\driver | ~Warehouse\\operative | 2 y | 5 y | 6 y | 3 y | 4 y | 2 y | 1 y | removals operatives | remov:nl-scale, remov:uk-next
+@sec Related careers
+R Lorry driver (\cref{ch:lorry-driver}): the road without the stairs.
+R Warehouse operative (\cref{ch:warehouse-operative}): boxes that nobody is sad about.
+R Delivery driver (\cref{ch:delivery-driver}): many doors a day instead of two.

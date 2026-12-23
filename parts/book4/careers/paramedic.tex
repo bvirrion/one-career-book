@@ -1,0 +1,267 @@
+% Profile: paramedic (Book 4, ruling 14, written 2026-12-11). Facts: sources/ledger/paramedic.md; shared scale rows
+% from occupational-therapist.md, nurse.md.
+% Codes (not printed): ISCO-08 3258 Ambulance workers; O*NET-SOC 29-2043.00 Paramedics; ROME J1305 Conduite de
+% véhicules sanitaires (the nearest French job: France has no paramedics).
+% ledger: param:all-isco, param:all-onet, param:all-rome
+\chapter{Paramedic}\label{ch:paramedic}
+\omimg{book4/ai/paramedic-roadside.jpg}{0.85\linewidth}{Two paramedics care for a patient beside an ambulance.}
+
+\begin{ataglance}
+\glance{The job}{Reaches the sick and injured first, outside hospital: assesses, decides, resuscitates and stabilises
+with equipment and drugs, then takes the patient to hospital.}% ledger: param:uk-route, param:us-tasks
+\glance{Route in}{A three- or four-year degree in the UK, a bachelor's in Saudi Arabia, a two-year vocational course
+in Spain, EMT then paramedic training in the US; in the Netherlands a nurse; France and Brazil have no
+paramedics.}% ledger: param:uk-route, param:sa-ems, param:es-tes, param:us-route, param:nl-crew, param:fr-none, param:br-samu
+\glance{Licence}{Required: all US states, the UK's register (HCPC).}% ledger: param:us-route, param:uk-route
+\glance{Pay}{Entry from \usd{1810} a year (Indonesia, estimate) to \usd{57575} (Netherlands, ambulance nurse); the UK
+pays \usd{42231} at entry and \usd{63356} at 10 years; the US median of paramedics is \usd{60600}.}% ledger: param:id-est, param:nl-fwg60, nurse:uk-b5-1, param:uk-b6, param:us-pay, fx:id-2025, fx:nl-2025, fx:uk-2025
+\glance{Hours}{Shifts around the clock: nights, weekends and holidays; some US shifts last 12, 18 or 24 hours, and
+97\,\% of US paramedics work more than 40 hours a week.}% ledger: param:us-where, param:us-ctx, param:uk-route
+\glance{Status}{Employed by public services, ambulance services and hospitals: in the US 38\,\% work for local
+government and 38\,\% for ambulance services.}% ledger: param:us-where
+\end{ataglance}
+
+\section{The job}
+Paramedics bring emergency care to the patient before hospital. They assess the patient, decide what to do, treat
+on the spot and take the patient to hospital, often working with the
+police and the fire service. % ledger: param:uk-route, param:us-tasks
+\begin{itemize}[nosep]
+\item \textbf{Assess:} find the nature and extent of the illness or injury and set the priorities.
+\item \textbf{Resuscitate:} cardiac care such as defibrillation; life support.
+\item \textbf{Treat:} emergency interventions and drugs before hospital.
+\item \textbf{Coordinate:} work with the other emergency teams, the police and the fire service.
+\item \textbf{Reassure:} comfort the patient and support relatives and the public. % ledger: param:us-tasks, param:uk-route
+\end{itemize}
+
+\paragraph{Where paramedics work.} In the US 38\,\% work for local government, 38\,\% for ambulance services and
+17\,\% for hospitals. In the UK they are based at ambulance stations; some work alone on a motorbike or bicycle, or
+give advice by phone from a control room. % ledger: param:us-where, param:uk-route
+
+\paragraph{Who is in the ambulance.} The crew differs by country. In the Netherlands an emergency ambulance carries a
+nurse and a driver. In Brazil the basic ambulances of the SAMU emergency service carry a driver and a nursing
+technician, the advanced ones a driver, a nurse and a doctor. France has no paramedic profession: its nearest job is
+the ambulance driver, who may give first aid, and emergency teams include doctors, nurses and firefighters.
+% ledger: param:nl-crew, param:br-samu, param:fr-none
+
+\paragraph{Specialisations.} In the UK: stroke care, air ambulance, team leader. % ledger: param:uk-moves
+
+\input{parts/book4/people/paramedic} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{The shift.} A shift starts with checking the vehicle and its equipment. Each call means driving to the patient, an assessment and treatment on the spot, and often the journey to hospital.
+% ledger: param:fr-none, param:us-tasks
+
+\paragraph{Pressure.} 71\,\% of US paramedics say the consequence of an error is extremely serious; 48\,\% deal with
+violent or aggressive people at least once a month; 84\,\% are outdoors in all weather every day.
+% ledger: param:us-ctx
+\paragraph{The week.} In the UK the careers service gives 37 to 42 hours a week, with evenings, weekends and bank
+holidays on shifts; in the US 97\,\% of paramedics work more than 40 hours, and 35\,\% have irregular schedules. The
+Basque ambulance agreement in Spain caps the ordinary working year at 1,682 hours from 2026. French public hospitals
+allow at most 1,607 hours a year, 9 hours a day for day teams and 10 for night teams.
+% ledger: param:uk-ncs-hours, param:us-ctx, param:us-sched, param:es-ts-hours, nurse:fr-hours-year, nurse:fr-day
+
+\paragraph{Decisions.} 61\,\% of US paramedics have a lot of freedom to make decisions and 58\,\% make decisions every
+day; 48\,\% carry a very high responsibility for others' health and safety.
+% ledger: param:us-freedom, param:us-decide, param:us-safety
+
+
+\section{Routes in}
+The routes run from a short technician's course to a university degree, and in some countries through nursing.
+% ledger: param:us-route, param:uk-route, param:nl-crew
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.75cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (sec) at (0,0) {End of\\ secondary school};
+\node[box] (voc) at (3.5,1.55) {Vocational or\\ EMT course};
+\node[box] (deg) at (3.5,0) {Paramedic degree,\\ 3--4 years};
+\node[box] (nur) at (3.5,-1.55) {Nursing degree\\ (Netherlands)};
+\node[box] (reg) at (7.0,0) {Licence or\\ registration};
+\node[box] (par) at (10.5,0) {Paramedic};
+\draw[->, omCard] (sec) -- (voc); \draw[->, omCard] (sec) -- (deg); \draw[->, omCard] (sec) -- (nur);
+\draw[->, omCard] (voc) -- (reg); \draw[->, omCard] (deg) -- (reg); \draw[->, omCard] (nur) -- (reg);
+\draw[->, omCard] (reg) -- (par);
+\end{tikzpicture}% ledger: param:es-tes, param:us-route, param:uk-route, param:nl-crew
+\par\smallskip{\small The usual routes to a paramedic's first post.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Licence or registration \\
+\midrule
+France & no paramedics; \loc{diplôme d'État d'ambulancier} (ambulance driver) & -- & prefectoral authorisation \\% ledger: param:fr-none
+Netherlands & nurse in high-complexity ambulance care & -- & \nodata \\% ledger: param:nl-crew
+Spain & \loc{Técnico en Emergencias Sanitarias} (vocational) & -- & \nodata \\% ledger: param:es-tes
+Portugal & \loc{Técnico de emergência pré-hospitalar} (INEM career) & -- & \nodata \\% ledger: param:pt-teph
+Brazil & no paramedics; nursing technicians in SAMU crews & -- & -- \\% ledger: param:br-samu
+India & \nodata & -- & \nodata \\% ledger: param:in-l4
+Indonesia & no paramedic post; nurses & -- & -- \\% ledger: param:id-est
+Saudi Arabia & Bachelor of Science in Emergency Medical Services & -- & SCFHS, MoH licence \\% ledger: param:sa-ems, occth:sa-law
+United States & EMT, then paramedic programme (certificate or associate's) & -- & State licence \\% ledger: param:us-route
+United Kingdom & paramedic science degree; or student paramedic & 3--4 & HCPC register \\% ledger: param:uk-route
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} Paramedics are not among the seven professions that the European Union
+recognises automatically, and France has no such profession, so a move usually means a recognition procedure, or in
+the Netherlands a nursing qualification. % ledger: param:all-eu, param:fr-none, param:nl-crew
+
+\section{How selective it is, and where to study}
+Admission figures were found for the Dutch bachelor, three British degrees and, as exam results, the American
+programmes; elsewhere what follows describes how entry works. France, Brazil and Indonesia have no paramedic
+profession: the ambulance is reached through the ambulance driver's diploma or through nursing.
+% ledger: param:fr-none, param:br-samu, param:id-est
+
+\paragraph{France.} The ambulance driver's state diploma (\loc{diplôme d'État d'ambulancier}, 801 hours) is entered on
+a file and an interview, often grouped by region. Before the interview the candidate spends 70 hours on an observation
+placement in an ambulance company or a hospital transport service. The interview lasts at most 20 minutes and is marked
+out of 20: a five-minute presentation about the placement (8 marks) and a fifteen-minute discussion with the jury (12
+marks). A driving licence past its probation period is required; no national count of places was found.
+% ledger: stpara:fr-dea
+
+\paragraph{Netherlands.} Ambulance nurses come through nursing, which has no selection, then ambulance nursing. The
+four-year bachelor in \loc{Medische Hulpverlening} has a fixed capacity at each of its three schools for 2027--2028: 52
+places at HAN, 48 at Hogeschool Rotterdam and 52 at Hogeschool Utrecht, 152 in all, with three attempts allowed.
+% ledger: param:nl-crew, nurse:nl-sel, stpara:nl-mhv, stpara:nl-nf
+
+\paragraph{Spain and Portugal.} Spain's \loc{Técnico en Emergencias Sanitarias} is an intermediate vocational title of
+2,000 hours, entered without a published cut-off. Portugal's pre-hospital emergency technicians are recruited into the
+INEM's public career and trained inside it, from its first position. % ledger: stpara:es-level, param:pt-teph
+
+\paragraph{Brazil, India and Indonesia.} In Brazil nursing technicians and nurses crew the SAMU ambulances, so the route
+is a nursing technician's course or a nursing degree. No paramedic course or recruitment rule was found for India.
+Indonesia's list of civil-service health posts has no paramedic; ambulance crews are nurses. % ledger: param:br-samu, param:in-l4, param:id-est
+
+\paragraph{Saudi Arabia.} King Saud University's Prince Sultan College for Emergency Medical Services teaches a
+Bachelor of Science in Emergency Medical Services; like the university's other health colleges it ranks applicants on
+the school mark (30\,\%), the aptitude test Qudurat (30\,\%) and the achievement test Tahsili (40\,\%). No cut-off is
+published. % ledger: stpara:sa-ksu, param:sa-ems, nurse:sa-sel-tests
+
+\paragraph{United States.} A paramedic programme needs EMT certification first; community colleges award certificates
+or associate's degrees, and some universities a bachelor's. Of the paramedics' new hires, 42\,\% hold a post-secondary
+certificate and 26\,\% an associate's degree. No national admission rate is published, only the National Registry's
+exam results: in 2025, 73\,\% of paramedic graduates nationally passed at the first attempt, and 63\,\% in Florida, where
+the programmes' first-attempt rates ranged from 22\,\% to 100\,\%. % ledger: param:us-route, param:us-edu, stpara:us-nremt, stpara:us-fl-prog
+
+\paragraph{United Kingdom.} The careers service lists three routes: an HCPC-approved paramedic science degree of
+usually three years full time, the Level 6 degree apprenticeship, also about three years, and a start as an ambulance
+care assistant or emergency medical technician followed by a paramedic training scheme. The degree usually asks for
+two or three A levels including a science, five GCSEs and a full manual driving licence; a student paramedic post with
+an ambulance trust asks for five GCSEs, physical fitness and two years of driving, and pays a salary while the employer
+pays the fees. % ledger: param:uk-route, param:uk-ncs-routes
+
+\begin{dated}{2027}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+University, paramedic science & Typical offer \\
+\midrule
+University of Bradford & 128 UCAS points, ABB with a science; four years with a placement year \\% ledger: stpara:uk-brad
+University of Portsmouth & 120--128 points (ABB--BBB), with 32 points from one science A level \\% ledger: stpara:uk-port
+Birmingham City University & 120 points (BBB) with a health, psychology, social science or science subject; an
+interview \\% ledger: stpara:uk-bcu
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\Needspace*{0.55\textheight}
+\section{Pay by experience}
+\begin{dated}{2026}
+\input{figdata/out/paramedic_pay.tex}
+\end{dated}
+
+\begin{measure}[what the figures measure]
+Published figures are base pay from public pay scales and collective agreements, at the step that the years of
+service give. Spain's are those of an emergency technician under the Basque ambulance agreement, with its seniority
+complement (3\,\% after three years, then 1\,\% a year); the Netherlands' are those of an ambulance nurse, group 60 of
+the ambulance function book, paid on the hospital tables. Where no paramedic post exists, the figures are estimates,
+marked \textsf{E}: the median pay band of salaried ambulance drivers by age in France, a nursing technician's pay grown
+on the federal universities' technician scale in Brazil, a Diploma III nurse's grade in Indonesia, a level of the
+central pay matrix in India. The US figures follow the federal ladder of the advertised post (a grade a year to
+GS-7); across the whole of the United States the median of paramedics is \usd{60600}, the 10th percentile
+\usd{44230} and the 90th \usd{84850}. Shift and overtime pay, large in this job, are left out.
+% ledger: param:es-ts-tables, param:es-ts-senior, param:nl-fb, param:nl-fwg60, param:fr-age-est-0, param:br-est-2-3, param:id-est, param:in-l4, param:us-path, param:us-pay
+\end{measure}
+
+\paychart{paramedic}{Base pay of a paramedic at entry and after 2--3, 5 and 10 years, thousands of international
+dollars a year at purchasing-power parity.}
+\paragraph{Pay in national statistics.} In the UK the median full-time paramedic earned \gbp{53466} in 2025 (10th
+percentile \gbp{37256}, 75th \gbp{60574}; about 32,000 jobs); the careers service gives \gbp{32000} for a starter and
+\gbp{48000} for an experienced paramedic. In France the median of full-time salaried ambulance drivers lay between
+\eur{28000} and \eur{29999} in 2023.
+% ledger: param:uk-ashe-2255, param:uk-ncs-pay, param:fr-insee-all-526E
+\paragraph{Where the pay differs.} In the US 102,200 paramedics worked in 2025, 38\,\% for local government and 38\,\%
+for ambulance services; their medians were \usd{61980} and \usd{60040}. The 181,900 emergency medical technicians, the
+grade below, had a median of \usd{44470}.
+% ledger: param:us-jobs2, param:us-ind-share, param:us-ind-pay, param:us-emt-pay
+
+
+
+\paragraph{What makes pay grow.} Steps with years of service, and grades: the UK moves paramedics from band 5 to band 6
+after two years; the US federal post rises a grade a year to GS-7; Portugal's emergency technicians climb eight
+positions and can become coordinators. % ledger: param:uk-route, param:us-ihs, param:pt-teph
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Shifts.} Nights, weekends and holidays; some US shifts last 12, 18 or 24 hours. % ledger: param:us-where, param:uk-route
+\item \textbf{Long weeks.} 97\,\% of US paramedics work more than 40 hours a week. % ledger: param:us-ctx
+\item \textbf{Outdoors and on the road.} 84\,\% are outdoors in all weather and 90\,\% in a vehicle every day. % ledger: param:us-ctx
+\item \textbf{Infection and aggression.} 87\,\% are exposed to disease every day; 48\,\% meet violent people at least once a
+month. % ledger: param:us-ctx
+\item \textbf{Physical work.} 45\,\% bend or twist more than half the time; 19\,\% kneel or crouch more than half the
+time and 32\,\% about half. % ledger: param:us-ctx, param:us-kneel
+\item \textbf{Weather and hazards.} 29\,\% face very hot or cold temperatures every day; 26\,\% meet hazardous
+conditions at least once a week; 90\,\% wear protective equipment every day. % ledger: param:us-temp, param:us-hazard, param:us-ppe
+\item \textbf{Conflict.} 48\,\% meet conflict at least once a week; 17\,\% deal with angry people every day.
+% ledger: param:us-conflict, param:us-angry
+\item \textbf{Contaminants.} 35\,\% are exposed to contaminants every day. % ledger: param:us-contam
+\item \textbf{Injuries.} The US statistics office counts EMTs and paramedics among the occupations with the highest
+rates of injury and illness. % ledger: param:us-injury
+\end{itemize}
+
+\section{Where it leads}
+Paramedics become experienced and specialist paramedics, lead teams, join the air ambulance, or move into teaching,
+research and management. % ledger: param:uk-moves
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (par) at (0,0) {Paramedic};
+\node[role] (spec) at (5.2,1.8) {Specialist\\ (stroke care,\\ air ambulance)};
+\node[role] (exp) at (5.2,0) {Experienced\\ paramedic (UK\\ band 6)};
+\node[role] (lead) at (10.4,0) {Team leader,\\ coordinator};
+\node[lat] (ctl) at (0,-2.6) {Control room};
+\node[lat] (tea) at (5.2,-2.6) {Teaching,\\ research};
+\node[lat] (man) at (10.4,-2.6) {Management};
+\draw[->, omCard] (par.east) -- node[yrs, above, sloped] {training} (spec.west);
+\draw[->, omCard] (par) -- node[yrs, below] {2 years (UK)} (exp);
+\draw[->, omCard] (exp) -- node[yrs, below] {experience} (lead);
+\draw[omCard, dashed] (par.south) -- (0,-1.45) -- (10.4,-1.45);
+\draw[->, omCard, dashed] (0,-1.45) -- (ctl.north);
+\draw[->, omCard, dashed] (5.2,-1.45) -- (tea.north);
+\draw[->, omCard, dashed] (10.4,-1.45) -- (man.north);
+\end{tikzpicture}% ledger: param:uk-moves, param:uk-route, param:pt-teph
+\par\smallskip{\small The usual moves from a paramedic's first post; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Senior grades.} The UK's experienced paramedic is a senior role with more responsibility; Portugal's
+emergency technicians can become operational and general coordinators, up to level 19. % ledger: param:uk-moves, param:pt-teph
+
+\paragraph{Lateral moves.} Advice by phone from a control room, teaching, research and management; in the UK, after
+at least two years and further training, specialist paramedic or emergency care practitioner. In the Netherlands the
+nurse dispatcher of the control room is in group 50. % ledger: param:uk-route, param:uk-moves, param:uk-ncs-moves, param:nl-fb
+
+\paragraph{Pay of the next posts.} Under the Basque ambulance agreement an emergency technician coordinator earns
+\eur{36425} a year against \eur{30744} for a technician (2026). In the UK the experienced paramedic moves from band 5
+to band 6 after two years (\gbp{39959} to \gbp{48117}); the careers service gives \gbp{48000} for an experienced
+paramedic. % ledger: param:es-ts-tables, param:uk-b6, param:uk-ncs-pay
+
+\section{Related careers}
+Nurse (\cref{ch:nurse}); advanced practice nurse (\cref{ch:advanced-practice-nurse}); firefighter; ambulance driver;
+emergency call handler. % ledger: param:all-isco, param:fr-none
+
+\label{ch:paramedic:end}

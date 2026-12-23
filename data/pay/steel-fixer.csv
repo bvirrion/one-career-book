@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,stfx:fr-est-bts stfx:fr-bts,,"BTS 2023 PCS 621B, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,stfx:fr-est-bts stfx:fr-bts,,"BTS 2023 PCS 621B, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,stfx:fr-est-bts stfx:fr-bts,,"BTS 2023 PCS 621B, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,stfx:fr-est-bts stfx:fr-bts,,"BTS 2023 PCS 621B, ages 27-30"
+nl,0,20.02,20.02,hour,2080,2026,A,base,ststfi:nl-bi-b stfx:nl-func ststfi:nl-bi-week,"Guaranteed wage of the construction agreement (cao Bouw & Infra), January 2026, group B (IJzervlechter II), times 2,080 hours (40 a week); 8 % holiday allowance on top.",
+nl,2-3,20.02,22.68,hour,2080,2026,E,base,stfx:nl-est ststfi:nl-bi-b ststfi:nl-bi-d,,from group B (IJzervlechter II) to group D (IJzervlechter I)
+nl,5,22.68,22.68,hour,2080,2026,E,base,stfx:nl-est ststfi:nl-bi-d,,group D (IJzervlechter I) assumed
+nl,10,24.3,24.3,hour,2080,2025,E,base,stfx:nl-est stfx:nl-cbs,,"CBS 86355 0731 median, all ages, for 10 years"
+es,0,16690,16690,year,,2022,E,base,stfx:es-est-ees stfx:es-ees stfx:es-ees-age,,"EES 2022 subgroup 71 median x major group 7 age profile, age 20"
+es,2-3,16850,16850,year,,2022,E,base,stfx:es-est-ees stfx:es-ees stfx:es-ees-age,,"EES 2022 subgroup 71 median x major group 7 age profile, age 22.5"
+es,5,17610,17610,year,,2022,E,base,stfx:es-est-ees stfx:es-ees stfx:es-ees-age,,"EES 2022 subgroup 71 median x major group 7 age profile, age 25"
+es,10,19130,19130,year,,2022,E,base,stfx:es-est-ees stfx:es-ees stfx:es-ees-age,,"EES 2022 subgroup 71 median x major group 7 age profile, age 30"
+pt,0,928,1430,month,14,2026,E,base,stfx:pt-est-0 carp:pt-wi-start stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+pt,2-3,932,1420,month,14,2026,E,base,stfx:pt-est-2-3 carp:pt-est-2-3 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+pt,5,934,1410,month,14,2026,E,base,stfx:pt-est-5 carp:pt-wi-5y stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+pt,10,1000,1520,month,14,2026,E,base,stfx:pt-est-10 carp:pt-est-10 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+br,0,1700,2360,month,13,2024,E,base,stfx:br-est-0 elec:br-cct-meio stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+br,2-3,1810,2650,month,13,2024,E,base,stfx:br-est-2-3 carp:br-est-2-3 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+br,5,1910,2930,month,13,2024,E,base,stfx:br-est-5 carp:br-est-5 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+br,10,2050,3140,month,13,2024,E,base,stfx:br-est-10 carp:br-est-10 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+in,0,13900,35500,month,12,2026,E,base,stfx:in-est-0 carp:in-est-0 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+in,2-3,16800,47300,month,12,2026,E,base,stfx:in-est-2-3 carp:in-est-2-3 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+in,5,19700,58800,month,12,2026,E,base,stfx:in-est-5 carp:in-est-5 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+in,10,21100,63200,month,12,2026,E,base,stfx:in-est-10 carp:in-est-10 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+id,0,3840000,9040000,month,12,2026,E,base,stfx:id-est-0 carp:id-est-0 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+id,2-3,3960000,9010000,month,12,2026,E,base,stfx:id-est-2-3 carp:id-est-2-3 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+id,5,4080000,8990000,month,12,2026,E,base,stfx:id-est-5 carp:id-est-5 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+id,10,4380000,9670000,month,12,2026,E,base,stfx:id-est-10 carp:id-est-10 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+sa,0,1920,2830,month,12,2025,E,base,stfx:sa-est-0 carp:sa-est-0 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+sa,2-3,2000,3050,month,12,2025,E,base,stfx:sa-est-2-3 carp:sa-est-2-3 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+sa,5,2060,3240,month,12,2025,E,base,stfx:sa-est-5 carp:sa-est-5 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+sa,10,2220,3480,month,12,2025,E,base,stfx:sa-est-10 carp:sa-est-10 stfx:all-ratio,,the carpenter's pay in the same country times the US ratio of rebar workers' to carpenters' median pay
+us,0,39340,39340,year,,2025,E,base,stfx:us-est stfx:us-p10-est,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,49260,49260,year,,2025,E,base,stfx:us-est stfx:us-p10-est stfx:us-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,58970,58970,year,,2025,E,base,stfx:us-est stfx:us-pay,,the median annual wage
+us,10,63360,63360,year,,2025,E,base,stfx:us-est stfx:us-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,31590,31590,year,,2025,E,base,stfx:uk-est-ashe stfx:uk-ashe stfx:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 22"
+uk,2-3,31590,31590,year,,2025,E,base,stfx:uk-est-ashe stfx:uk-ashe stfx:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 24.5"
+uk,5,32340,32340,year,,2025,E,base,stfx:uk-est-ashe stfx:uk-ashe stfx:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 27"
+uk,10,36070,36070,year,,2025,E,base,stfx:uk-est-ashe stfx:uk-ashe stfx:uk-ashe-age,,"ASHE 2025 SOC 5319 median x group 53 age profile, age 32"

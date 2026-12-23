@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,gardn:fr-c1,"Category C of the towns, first grade: the legal minimum tops up the index; bonuses left out.",
+fr,2-3,1897.35,1897.35,month,12,2026,S,base,gardn:fr-c1,,
+fr,5,1897.35,1897.35,month,12,2026,S,base,gardn:fr-c1,,
+fr,10,1897.35,1897.35,month,12,2026,S,base,gardn:fr-c1,,
+nl,0,2472,2472,month,12,2026,E,base,gardn:nl-est-0 gardn:nl-gem4,"Agreement of the towns, 36 hours a week; no open post with its scale could be read.",scale 4 assumed
+nl,2-3,2579,2672,month,12,2026,E,base,gardn:nl-est-2-3 gardn:nl-gem4,,scale 4 assumed
+nl,5,2858,2858,month,12,2026,E,base,gardn:nl-est-5 gardn:nl-gem4,,scale 4 assumed
+nl,10,3323,3323,month,12,2026,E,base,gardn:nl-est-10 gardn:nl-gem4,,scale 4 assumed
+es,0,17760,17760,year,,2026,A,base,gardn:es-yr gardn:es-pay,"State gardening agreement: labourer, then assistant gardener or gardener, then gardener with seniority.",
+es,2-3,18742.2,19541.55,year,,2026,A,base,gardn:es-yr gardn:es-pay,,
+es,5,19944.45,19944.45,year,,2026,A,base,gardn:es-yr gardn:es-pay,,
+es,10,21496.2,21496.2,year,,2026,A,base,gardn:es-yr gardn:es-pay,,
+pt,0,934.99,934.99,month,14,2026,S,base,scipay:pt-ao,"Public service, manual posts (assistente operacional), first position.",
+pt,2-3,934.99,934.99,month,14,2026,S,base,scipay:pt-ao,,
+pt,5,983.0,983.0,month,14,2026,E,base,gardn:pt-est-5 scipay:pt-ao,,second position assumed
+pt,10,1035.63,1035.63,month,14,2026,E,base,gardn:pt-est-10 scipay:pt-ao,,third position assumed
+br,0,1793.6,1793.6,month,13,2026,S,base,gardn:br-jand,"Town of Jandira (São Paulo), 40 hours; one town, not the country.",
+br,2-3,1793.6,1958.1,month,13,2026,E,base,gardn:br-est-2-3 gardn:br-jand,,up to the next pay class of the town
+br,5,1958.1,1958.1,month,13,2026,E,base,gardn:br-est-5 gardn:br-jand,,next pay class of the town assumed
+br,10,2316.84,2316.84,month,13,2026,E,base,gardn:br-est-10 gardn:br-jand,,third pay class of the town assumed
+in,0,18000,18000,month,12,2026,E,base,gardn:in-est-0 gardn:in-l1,"No official notice for a gardener (mali) read; central matrix, level 1, basic pay.",level 1 assumed
+in,2-3,19100,19700,month,12,2026,E,base,gardn:in-est-2-3 gardn:in-l1,,level 1 assumed
+in,5,20900,20900,month,12,2026,E,base,gardn:in-est-5 gardn:in-l1,,level 1 assumed
+in,10,24200,24200,month,12,2026,E,base,gardn:in-est-10 gardn:in-l1,,level 1 assumed
+id,0,3701709,3701709,month,12,2026,S,base,veh:id-sem,"Legal minimum of the city of Semarang, first year of work.",
+id,2-3,3818313,3818313,month,12,2026,E,base,gardn:id-est-2-3 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+id,5,3938618,3938618,month,12,2026,E,base,gardn:id-est-5 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+id,10,4322486,4322486,month,12,2026,E,base,gardn:id-est-10 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,E,base,gardn:sa-est-0 indpay:sa-a indpay:sa-b farmp:sa-ord,"Pay table of government wage earners, ordinary group; for Saudi nationals only.",class A assumed
+sa,2-3,3250,3560,month,12,2026,E,base,gardn:sa-est-2-3 indpay:sa-a indpay:sa-b farmp:sa-ord,,from class A after two years to class B
+sa,5,3890,3890,month,12,2026,E,base,gardn:sa-est-5 indpay:sa-a indpay:sa-b farmp:sa-ord,,"class B after two years, assumed"
+sa,10,4715,4715,month,12,2026,E,base,gardn:sa-est-10 indpay:sa-a indpay:sa-b farmp:sa-ord,,"class B after seven years, assumed"
+us,0,31150,31150,year,,2025,E,base,gardn:us-est-0 farmp:us-w3,National wages of landscaping and groundskeeping workers.,10th percentile
+us,2-3,36190,36190,year,,2025,E,base,gardn:us-est-2-3 farmp:us-w3,,25th percentile
+us,5,39150,39150,year,,2025,E,base,gardn:us-est-5 farmp:us-w3,,median
+us,10,46830,46830,year,,2025,E,base,gardn:us-est-10 farmp:us-w3,,75th percentile
+uk,0,27319,27319,year,,2026,S,base,gardn:uk-aber,"City of Aberdeen, 35 hours a week, from the lowest to the highest step.",
+uk,2-3,27319,30012,year,,2026,S,base,gardn:uk-aber,,
+uk,5,30012,30012,year,,2026,S,base,gardn:uk-aber,,
+uk,10,30012,30012,year,,2026,S,base,gardn:uk-aber,,

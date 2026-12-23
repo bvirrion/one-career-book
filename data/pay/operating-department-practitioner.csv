@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1944.50,1944.50,month,12,2026,S,base,nurse:fr-grades nurse:fr-dur nurse:fr-s1 nurse:fr-point stech:fr-ibode anes:fr-excl,"No operating department practitioner: anaesthesia (nurse anaesthetist), scrub (IBODE) and recovery are nurses' roles; the hospital nurse's grade 1, the nearest regulated post after a three-year course, steps 1/3/4/6, no promotion.",
+fr,2-3,2200.48,2200.48,month,12,2026,S,base,nurse:fr-dur nurse:fr-s3 nurse:fr-point,,
+fr,5,2303.86,2303.86,month,12,2026,S,base,nurse:fr-dur nurse:fr-s4 nurse:fr-point,,
+fr,10,2550.00,2550.00,month,12,2026,S,base,nurse:fr-dur nurse:fr-s6 nurse:fr-point,,
+nl,0,3903,3903,month,12,2026,A,base,param:nl-fwg55 anes:nl-jbz nurse:nl-periodiek otn:nl-amphia,"Operatieassistent and anesthesiemedewerker (the two Dutch theatre trades): hospital agreement, group 55 (employers' placements), one step a year, August 2026.",
+nl,2-3,4444,4444,month,12,2026,A,base,param:nl-fwg55 nurse:nl-periodiek,,
+nl,5,4824,4824,month,12,2026,A,base,param:nl-fwg55 nurse:nl-periodiek,,
+nl,10,5313,5313,month,12,2026,A,base,param:nl-fwg55 nurse:nl-periodiek,,
+es,0,34603.10,34603.10,year,,2026,S,base,nurse:es-ib-entry stech:es-bq,"No operating department practitioner: theatre and recovery nurses; the Balearic Islands health service's hospital nurse, 14 payments, 2026.",
+es,2-3,35200,35200,year,,2026,S,base,nurse:es-est-2-3,,
+es,5,35200,35200,year,,2026,S,base,nurse:es-est-5,,
+es,10,36400,36400,year,,2026,S,base,nurse:es-est-10,,
+pt,0,1657.04,1657.04,month,14,2026,S,base,nurse:pt-levels nurse:pt-tru-19 nurse:pt-14 nurse:pt-appraisal,"No operating department practitioner: the public nursing career, the nearest regulated post, first position, 14 payments.",
+pt,2-3,1657.04,1657.04,month,14,2026,S,base,nurse:pt-levels occth:pt-pos1 nurse:pt-tru-19 nurse:pt-14 nurse:pt-appraisal,,
+pt,5,23200,23200,year,,2026,E,base,nurse:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,26100,26100,year,,2026,E,base,nurse:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,5215.39,5215.39,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13 stech:br-cofen,"No operating department practitioner: the federal universities' nurse (PCCTAE class E), the nearest regulated post with a degree, steps 1/4/6/11, 13 payments.",
+br,2-3,5883.55,5883.55,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,5,6375.89,6375.89,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,10,7794.61,7794.61,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+in,0,29200,29200,month,12,2025,S,base,stech:in-cre4 bmls:in-cells occth:in-incr,"Anaesthesia and OT technologist of the All India Institutes of Medical Sciences, pay level 5, cells 1/4/6/11, basic pay before allowances; no move to OT technician (level 6) assumed.",
+in,2-3,31900,31900,month,12,2025,S,base,bmls:in-cells,,
+in,5,33900,33900,month,12,2025,S,base,bmls:in-cells,,
+in,10,39200,39200,month,12,2025,S,base,bmls:in-cells,,
+id,0,2485900,2485900,month,12,2024,S,base,anes:id-sippa occth:id-grade occth:id-2c,"No operating department practitioner: the anaesthesia nurse (penata anestesi, Diploma III), civil-service grade II/c, by years in grade.",
+id,2-3,2564200,2564200,month,12,2024,S,base,occth:id-2c,,
+id,5,2645000,2645000,month,12,2024,S,base,occth:id-2c,,
+id,10,2902800,2902800,month,12,2024,S,base,occth:id-2c,,
+sa,0,7130,7130,month,12,2025,S,base,occth:sa-spec-1 odp:sa-at,"Anaesthesia technologist with a bachelor's degree: health-jobs scale of 2011, still published in 2025, specialist, level 1, steps 1 and 4.",
+sa,2-3,8360,8360,month,12,2025,S,base,occth:sa-spec-4,,
+sa,5,111000,111000,year,,2025,E,base,occth:sa-est-5,,"along the scale, promoted at the earliest date the rules allow"
+sa,10,138000,138000,year,,2025,E,base,occth:sa-est-10,,same path
+us,0,40736,40736,year,,2026,S,base,stech:us-gs stech:us-path stech:us-va-aa odp:us-at,"No operating department practitioner: the federal surgical technician (Veterans Affairs), GS-5 at entry to the full-performance GS-7, Rest of U.S.; posts in high-cost areas pay more.",
+us,2-3,50460,50460,year,,2026,S,base,stech:us-gs stech:us-path,,
+us,5,55506,55506,year,,2026,S,base,stech:us-gs stech:us-path,,
+us,10,58871,58871,year,,2026,S,base,stech:us-gs stech:us-path,,
+uk,0,32073,32073,year,,2026,S,base,odp:uk-band nurse:uk-b5-1,"NHS England, band 5, then band 6 as a senior ODP after at least two years, April 2026.",
+uk,2-3,34592,34592,year,,2026,S,base,nurse:uk-b5-2,,
+uk,5,42170,42170,year,,2026,E,base,odp:uk-est-5 odp:uk-b6 odp:uk-b6-2,,band 6 (senior ODP) assumed after 2 to 3 years at band 5
+uk,10,48117,48117,year,,2026,E,base,odp:uk-est-10 nurse:uk-b6-3,,same path

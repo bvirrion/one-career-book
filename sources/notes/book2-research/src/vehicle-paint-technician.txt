@@ -1,0 +1,112 @@
+@title Vehicle paint technician
+@note Codes (not printed): ISCO-08 7132; UK SOC 2020 5233; US SOC 51-9124; CNO-11 7232; ROME H3404; KldB 22222.
+@note Scope: refinishing of cars and other road vehicles. Beating out and welding is the vehicle body repairer's; painting made parts in factories is the industrial spray painter's.
+@note Pay: FR E INSEE 634A; NL A motor trade, painting 2026; ES A Madrid metal 2026; PT A road haulage 2026; BR S Nuclep; IN S+E Puducherry workshops; ID S/E Serang; SA S class B; US E 51-9124; UK E minimum wage and ASHE 5233.
+@img 0.76 | Most of the work is done before the gun is switched on.
+@g The job | Prepares and repaints vehicles so that the repair cannot be found. | vpain:us-tasks, veh:fr-pei, vpain:uk-app
+@g Route in | A course or an apprenticeship of one to three years. | vpain:nl-2, vpain:nl-3, vpain:in-iti
+@g Licence | None for the trade; in Britain compulsory training before two-pack paints are used. | veh:uk-isot
+@g Pay | PAYLINE | auto
+@g Hours | 42 to 44 a week in British bodyshops, sometimes with evenings and weekends. | vpain:uk-app
+@g Status | Employee of a bodyshop, a dealer, a garage or a haulier. | vpain:fr-place, veh:pt-antd
+@sec The job
+T A repaired panel and the rest of the car have to look like one. The paint technician sees to that, and the work goes in a fixed order: | vpain:us-tasks, vpain:uk-app, vpain:in-skills
+* filling and sanding small scratches; | vpain:us-tasks, vpain:nl-film
+* masking what must stay clean; | vpain:nl-2, vpain:nl-film
+* removing dust and grease; | vpain:nl-film, vpain:us-tasks
+* mixing the colour to match the car; | vpain:us-tasks, vpain:uk-app
+* spraying primer, colour and lacquer; | vpain:us-tasks, vpain:nl-2
+* drying, correcting, polishing. | vpain:us-tasks, vpain:in-skills
+
+P Feel, not look. | An apprentice in Houten in the Netherlands explains the test. The place is filled and sanded until the hand notices nothing. Then the eye will not find it either. | vpain:nl-film
+P A computer proposes, the painter decides. | Indian trainees learn to use a system that finds the mix for a colour. They also learn to tint by hand, both plain and metallic paints. | vpain:in-skills
+P The booth. | Air is moved through a closed cabin while the painter works, to carry the mist away. There are cabins with one room and with two, and others only for drying. | vpain:in-skills, vpain:nl-3, veh:uk-iso
+P Names for mistakes. | Paint that sinks into tiny dimples is called orange peel. Too much of it runs, or sags. Blisters and streaks have causes too, and the painter looks for them before spraying again. | vpain:in-skills, vpain:us-tasks
+P The gun needs care. | After the work it is taken apart, cleaned with solvent and brushes, and put together again. The leftovers count as dangerous waste and have to be got rid of as such. | vpain:us-tasks, vpain:in-skills
+P Rust kept out. | Undercoats, sealed seams and other protection against corrosion are part of the job. | vpain:us-tasks, vpain:in-skills
+P Plastic as well. | The French certificate includes mending damaged plastic parts before they are painted, and getting the car ready for its owner. | veh:fr-pei
+P Not only cars. | Spanish holders of the bodywork title may paint lorries, tractors, building machines and trains. | vpain:es-jobs
+@people
+@sec A working day
+T This is a possible Wednesday in a bodyshop on the edge of Rotterdam. | vpain:nl-film
+P Seven thirty. | A red bonnet, a white van, and a grey car whose grey exists in five versions. The painter puts the grey car last and thinks about it all morning. | vpain:us-tasks
+P Paper and tape. | Windows, lamps, tyres and rubber disappear under paper. Good masking takes twenty minutes; cleaning a badly masked window takes longer. | vpain:nl-2
+P Ten, the suit. | White overall, hood, gloves, mask with its own air. Through the visor the world becomes quiet, apart from the breathing. | vpain:nl-film, veh:uk-iso
+P The bonnet. | Left to right, right to left, each stroke half over the one before. For ten minutes nobody may knock on the door. | vpain:us-tasks
+P Waiting. | The gun is empty, but the visor stays down. The number on the door says how long the cabin needs until its air is clean. | veh:uk-clr, veh:uk-isou
+P Two o'clock, grey. | A test card is sprayed, dried and held against the car, first under the lamp, then outside. Too blue. One drop less, a second card. ``That one'', says the apprentice, before the painter does. | vpain:in-skills, vpain:nl-3
+P Half past four. | A single hair has landed on the van's roof. It will be sanded out tomorrow. The painter says something short in the direction of the cat. | vpain:in-skills
+@sec Routes in
+T Some countries give paint its own diploma, others teach it together with bodywork. | veh:fr-pei, vpain:es-jobs
+@route Body\\repairer | Secondary\\school | Training for\\two-pack paint | Vocational\\course | Vehicle paint\\technician | First painter | Paint shop\\leader | Body repairers and painters often learn the other half of the work later. | vpain:fr-place, veh:uk-isot, vpain:nl-3
+@rt
+France & \loc{CAP Peintre automobile} & 2 y & lower secondary school | veh:fr-pei, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, car sprayer, then first car sprayer & 1--2 y, then 2--3 y & \loc{vmbo} diploma | vpain:nl-2, vpain:nl-3
+Spain & \loc{Técnico en Carrocería} & \num{2000} h & lower secondary certificate | veh:es-ca, elec:es-cut-and25
+Portugal & hire as a trainee, then painter level 1 and level 2 & \nodata & the employer's choice | veh:pt-ant
+Brazil & short courses for the preparer and for the painter & 200 h and 160 h & \nodata | indrt:br-fic-prepauto, indrt:br-fic-pintauto
+India & trade certificate Mechanic Auto Body Painting (ITI) & 1 y & tenth class | vpain:in-iti
+Indonesia & vocational secondary school (SMK), vehicle bodywork & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school | elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire and training on the job & \nodata & the employer's choice | vpain:us-tasks, vpain:us-jobs
+United Kingdom & apprenticeship for paint technicians (level 3) & \nodata & usually 5 GCSEs | vpain:uk-app
+
+P Brazil: preparation takes longer to learn. | The federal guide of short courses gives 200 hours to the person who prepares the car and 160 to the one who paints it. | indrt:br-fic-prepauto, indrt:br-fic-pintauto
+P India: a gun on a screen. | In the one-year course the first strokes can be made on a simulator, without using paint. Later come real guns, two kinds of booth and masks with their own air. | vpain:in-iti, vpain:in-skills
+P Netherlands: one in four. | At the first level only 25\,\% of the students passed in the last school year. The second level adds the theory of colour, kinds of lacquer, and the booths themselves. | vpain:nl-2, vpain:nl-3
+P France: a certificate with its own name. | The \loc{CAP} leads to independent bodyshops, to dealers and to garages. Body repair is the usual second speciality. | vpain:fr-place, veh:fr-pei
+P Britain: training before the first shot. | Employers must see to it that a sprayer has completed the training for two-pack paints, and that it is repeated at least every five years. | veh:uk-isot
+P Portugal: by levels. | In the workshops of hauliers the painter prepares surfaces, applies primer, undercoat and enamel, and mixes the paint when needed. | veh:pt-antd, veh:pt-ant
+P Netherlands: before the lacquer. | Level 2 teaches preparing, protecting, sanding, cleaning and priming, and then lacquering and finishing. | vpain:nl-2
+P Moving between countries. | The two-pack training is asked for by law in Britain, and has to be shown to the employer there. | veh:uk-isot
+@sec How selective it is, and where to study
+T Schools ask for little on paper. What sorts people out is patience, colour vision and the willingness to do a surface again. | vpain:nl-2, vpain:uk-app, vpain:us-tasks
+@st
+France & vocational schools and apprentice centres & lower secondary school | veh:fr-pei, stappr:fr-app-age
+Netherlands & \loc{mbo} schools and training firms & \loc{vmbo} diploma; 25\,\% of students pass at the first level | vpain:nl-2
+Spain & vocational schools & lower secondary certificate | veh:es-ca, elec:es-cut-and25
+Portugal & workshops of hauliers & hired as a trainee | veh:pt-ant
+Brazil & technical institutes & \nodata | indrt:br-fic-pintauto
+India & industrial training institutes, 20 to a class & tenth class, from 14 years | vpain:in-iti
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school | elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & bodyshops and factories & the employer's choice | vpain:us-jobs
+United Kingdom & bodyshops with a training provider; colleges & usually 5 GCSEs | vpain:uk-app
+
+@sec Pay by experience
+M The Dutch figures come from the car trade, where painting has a ladder of its own; the Spanish ones from the metal agreement of Madrid; the Portuguese ones from the workshops of haulage companies, which name the painter (\textsf{A}). Brazil shows a federal company that paints heavy equipment, India the legal minimum for painters in the car workshops of Puducherry, Indonesia the minimum for vehicle factories in Serang, and Saudi Arabia a public scale (\textsf{S}). France, Britain and the United States are estimates from surveys (\textsf{E}). | veh:nl-tab, veh:nl-fam, indpay:es-met-g4, veh:pt-ant, indpay:br-nuc-posts, veh:in-py, veh:id-ser, indpay:sa-b, vpain:fr-bts, vpain:uk-ashe, vpain:us-oes
+@pay vehicle paint technicians
+P Netherlands: the lowest first step. | Painting is the only craft in the Dutch car trade whose ladder begins at group A. It ends at E, one below mechanics and body repairers. | veh:nl-fam
+P Britain: close to the body repairer. | Half of the full-time paint technicians earned more than \gbp{34156} in 2025, and half of the body repairers more than \gbp{35030}. | vpain:uk-ashe, vbody:uk-ashe
+P United States: counted with factories. | Painters in repair shops share one group with people who coat glass, cloth or metal on machines. Its median was \usd{48250} in 2025. | vpain:us-jobs, vpain:us-oes
+P India: painter and spray painter. | Puducherry has two minimum rates: \num{14737} rupees a month for a painter, \num{14970} for a spray painter. An assistant has \num{14619}. | veh:in-py
+P France: the same ladder as body repair. | Preparer, specialist, confirmed painter: steps 3, 6 and 9 of the trade's list, as for those who beat out the dents. The minimum goes from \eur{1936} to \eur{2144} a month; the survey figures in the table are higher. | veh:fr-rnq, veh:fr-sal, vpain:fr-bts
+P Portugal: no difference by craft. | Painter, electrician, mechanic and sheet-metal worker of the same level are paid the same. | veh:pt-ant
+P Spain: by group, not by trade. | The Madrid agreement sorts all metal workers into the same groups, so the level of the post decides and not the spray gun. | indpay:es-met-g4
+@sec Working conditions
+T The figures come from US workers who spray and coat, vehicle painters among them. | vpain:us-ctx
+* \textbf{Busy hands.} 87\,\% use them almost all the time. | vpain:us-ctx
+* \textbf{Noise.} 79\,\% have it daily. | vpain:us-ctx
+* \textbf{Fumes and dust.} 74\,\% meet them every day. | vpain:us-ctx
+* \textbf{On foot.} 69\,\% stand almost all the time. | vpain:us-ctx
+* \textbf{Hurry.} 68\,\% feel time pressure daily. | vpain:us-ctx
+
+P The danger nobody sees. | Paint in two parts hardens with isocyanates. Its mist is invisible and one of the main causes of asthma from work in Britain, and vehicle painters have been the group most at risk for years. | veh:uk-iso
+P A career can end there. | Most sprayers who are found to have this asthma have to leave the trade. Later even very small amounts can bring on an attack. | veh:uk-isou, vpain:uk-iso2
+P So, rules. | Always a mask fed with clean air, never only a filter. Lungs and skin are checked regularly, and a urine sample shows whether the protection works. | veh:uk-iso, veh:uk-isou
+P The smoke test. | How long does a booth need to clear? It is filled with artificial smoke until the far wall vanishes, then the fans are switched on and the time is taken. The result hangs on the door. | veh:uk-clr
+P ``Water-based'' is not ``harmless''. | Some water-based paints and almost all lacquers contain isocyanates too. | veh:uk-isot, vpain:uk-iso2
+P Hot, cold, dangerous. | 58\,\% face hazardous conditions daily, and 48\,\% great heat or cold. 55\,\% wear special protection such as breathing equipment every day. | vpain:us-ctx
+P Jobs. | The American group had \num{164800} workers in 2025. Growth of 3 to 4\,\% is expected by 2035, with \num{15300} openings a year. | vpain:us-jobs
+P What it takes. | A calm arm, sharp eyes for colour, patience, and strict habits with masks. | vpain:nl-film, veh:uk-iso, vpain:uk-app
+@sec Where it leads
+P First painter. | Knows colours and lacquers well enough to decide how a job is done. | vpain:nl-3
+P Leader of the paint shop. | In France this comes after several years: a team, or the whole paint unit. | vpain:fr-place
+P Body repair as a second craft. | A painter who can also beat out dents can do a small job alone, from the first look to the polish. | vpain:fr-place, vpain:uk-next
+P Assessor, manager or own business. | Some estimate damage for insurers or repair scratches at the customer's door. | vpain:uk-next
+@map Preparer | Vehicle paint\\technician | First\\painter | Paint shop\\leader | ~Vehicle body\\repairer | ~Industrial spray\\painter | ~Damage\\assessor | ~Surface treatment\\operator | 1 y | 4 y | 4 y | 1 y | 6 mo | 3 y | 6 mo | vehicle paint technicians | vpain:fr-place, vpain:uk-next, vpain:nl-3
+@sec Related careers
+R Vehicle body repairer (\cref{ch:vehicle-body-repairer}): hands over a smooth panel, or hears about it.
+R Industrial spray painter (\cref{ch:industrial-spray-painter}): new parts, long series, no old colour to match.
+R Surface treatment operator (\cref{ch:surface-treatment-operator}): protects metal in baths.
+R Furniture maker (\cref{ch:cabinetmaker-and-furniture-maker}): lacquer on wood.

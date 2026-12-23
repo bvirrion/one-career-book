@@ -1,0 +1,261 @@
+% Profile: machine-learning engineer (Book 7, 2026-12-11). Facts: sources/ledger/machine-learning-engineer.md
+% (prefix mle); route rows from software-developer.md (dev) and quant.md (quant).
+% Codes (not printed): no code of its own; counted with software developers (ISCO-08 2512; O*NET-SOC 15-1252) or with
+% data scientists (O*NET-SOC 15-2051); ROME M1805 or M1403.
+\chapter{Machine-learning engineer}\label{ch:machine-learning-engineer}
+\omimg{book7/ai/machine-learning-engineer-training.jpg}{0.72\linewidth}{A machine-learning engineer following the
+training of a model: the program learns its behaviour from data.}
+
+\begin{ataglance}
+\glance{The job}{Builds, tests and deploys machine-learning models: programs that learn their behaviour from data, used
+in products and services; the UK national careers service files it under AI engineer.}% ledger: mle:uk-tasks
+\glance{Route in}{A degree in artificial intelligence, computer science, data science, software engineering or
+mathematics; some employers want a postgraduate qualification. In England also a level 6 apprenticeship.}% ledger: mle:uk-routes
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{3758}--\usd{6015} (Indonesia, estimate) to \usd{103759} (United States) a year; after 10 years from \usd{13545}--\usd{26290} (Indonesia, estimate) to \usd{163060} (United States). Cells marked E are estimates.}% ledger: mle:id-est-0, mle:us-g-0, mle:id-est-10, mle:us-g-10
+\glance{Hours}{Full time, 37 to 40 a week in the UK, usually 9\,a.m.\ to 5\,p.m.}% ledger: mle:uk-hours
+\glance{Status}{Employees of firms that build or use AI, in an office, at a client's site or remote; some consultants
+and founders.}% ledger: mle:uk-hours, mle:uk-prog
+\end{ataglance}
+
+\section{The job}
+A machine-learning model is a program whose behaviour is not written rule by rule but fitted to examples: it learns from
+past data to recognise, sort or predict. The machine-learning engineer builds such models and makes them work in a
+product. The UK national careers service lists the duties: work with the business to define the problem to solve,
+develop the models and algorithms, test prototypes and analyse data to improve them, find and fix faults, assess the
+risks of a new program, deploy the solution with a team, and keep up with advances in the field.% ledger: mle:uk-tasks
+
+The job is the meeting point of the data scientist (\cref{ch:data-scientist}), who builds models to answer questions,
+and the software developer (\cref{ch:software-developer}), who builds products. No official classification has a code
+for it; the UK careers service treats ``machine-learning engineer'' as another title of AI engineer.% ledger: mle:uk-tasks
+
+\paragraph{MLOps.} Some engineers specialise in running models rather than building them. A cloud provider's
+architecture guide defines MLOps as ``an ML engineering culture and practice that aims at unifying ML system
+development (Dev) and ML system operation (Ops)'', and notes that ``only a small fraction of a real-world ML system is
+composed of the ML code'': the rest collects and checks the data, retrains the models, deploys them and watches how
+they behave. The MLOps engineer builds those pipelines, between the machine-learning engineer and the DevOps engineer
+(\cref{ch:devops-engineer}); in France recruiters' ranges put MLOps engineers at \eur{60000}--\eur{85000}, against
+\eur{55000}--\eur{85000} for machine-learning engineers.% ledger: mle:all-mlops, deng:fr-ft-mlops
+
+\paragraph{How many.} Because the job has no code, no country counts its members. The nearest official series are
+wider. In the United States data scientists held 275{,}600 jobs in 2025 and software developers numbered 2{,}254{,}000,
+of whom 20.3\,\% were women, with a median age of 38.6. % ledger: mle:us-dsci-jobs, mle:us-cps-swdev
+The European Union counted 10.45 million ICT specialists in 2025 (5.0\,\% of all employment), 80.5\,\% of them men and
+68.8\,\% with a tertiary degree; France had 1.4 million and Spain 1.1 million. % ledger: mle:eu-ict
+In the Netherlands the number of employed software and application developers doubled in ten years, from 89{,}000 in
+2015 to 176{,}000 in 2025.% ledger: mle:nl-cbs-0814-n
+
+\paragraph{AI skills by country.} A yearly report on artificial intelligence counts AI skills in job ads and in
+professional-network profiles, a wider group than this job. In 2025 AI skills were asked in 2.6\,\% of all US job ads,
+1.9\,\% of UK ones and 3.3\,\% of Spanish ones; in the US they appeared in 13.2\,\% of ads in the information sector, and
+California alone posted 170{,}881 such ads, 17.2\,\% of the US total. The Python language appeared in
+258{,}674 US ads asking for AI skills. % ledger: mle:us-ai-post, mle:us-ai-sector, mle:us-ai-state, mle:us-ai-python
+India's profiles list AI skills at 3.0 times the world average, the highest rate, against 2.0 in the United States;
+the United Arab Emirates, India and Saudi Arabia more than doubled their share of AI talent between 2019 and 2025, and
+Indonesia had the fastest growth of AI hiring against all hiring in 2025 (31.7\,\%). Women were 34.3\,\% of US AI talent,
+and in India men list AI skills at 3.1 times the world average, women at 1.9.% ledger: mle:in-ai-skill, mle:all-ai-growth, mle:id-ai-hire, mle:us-ai-women, mle:in-ai-gap
+
+\input{parts/book7/people/machine-learning-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The engineer prepares the data a model will learn from, writes the code that trains it, runs the training on computers
+built for the task, and measures the result on data the model has not seen. When a version is good enough it is
+deployed, with the team, into the product, then watched: its errors are analysed and fixed, and its risks assessed. The
+work is in an office, at a client's business or remote.% ledger: mle:uk-tasks, mle:uk-hours
+
+\paragraph{The week.} The UK national careers service gives 37 to 40 hours a week, usually 9\,a.m.\ to 5\,p.m.; a UK
+graduate careers service adds that extra hours or weekend work may come with a project, that the work needs long
+concentration, and that remote, hybrid, part-time and freelance contract work exist. Among US data scientists, the
+closest counted occupation, 63\,\% report a 40-hour week and 38\,\% more than 40; 84\,\% keep a regular schedule.% ledger: mle:uk-hours, mle:uk-prosp-hours, mle:uk-prosp-cond, mle:us-dsci-week, mle:us-dsci-sched
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Working time of the job, as the sources give it \\
+\midrule
+France & 35-hour standard week in IT service firms (Syntec agreement)\\% ledger: dev:fr-35h
+Spain & at most 1,800 hours a year (national IT agreement)\\% ledger: dev:es-1800
+United Kingdom & 37--40 hours, 9\,a.m.\ to 5\,p.m.; at most 48 on average over 17 weeks unless the worker opts out\\% ledger: mle:uk-hours, dev:uk-48h
+Brazil & 44 hours a week, being cut to 40\\% ledger: dev:br-week
+Indonesia & 40 hours a week\\% ledger: dev:id-week
+Saudi Arabia & 48 hours a week\\% ledger: dev:sa-week
+United States & 40 hours for 63\,\% of data scientists, more for 38\,\%\\% ledger: mle:us-dsci-week
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Status.} In the United States the largest employers of data scientists are
+publishing and broadcasting (12\,\% of jobs), insurance, computer systems design and company head offices (10\,\% each),
+and most work full time. The UK graduate careers service names large technology companies, many with graduate schemes,
+and the medical, engineering and internet-security sectors; some engineers work as freelance contractors, at about
+\gbp{575} a day at mid-level.% ledger: mle:us-dsci-ind, mle:uk-prosp-employers, mle:uk-prosp-pay
+
+\section{Routes in}
+No country licenses the job. The UK national careers service names degrees in artificial intelligence, software
+engineering, computer science, data science or mathematics, and notes that some employers want a postgraduate
+qualification in a related subject such as machine learning. England has apprenticeships at several levels: AI and
+automation practitioner (level 4), machine learning engineer (level 6) and AI data specialist (level 7). The degrees are in computer science or mathematics and statistics; the computing schools are named in the next section.% ledger: mle:uk-routes
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing or AI & 7 & 5 & none \\% ledger: quant:fr-ing, quant:fr-master
+Netherlands & WO bachelor and master in AI or computing & 6; 7 & 3+1 & none \\% ledger: quant:nl-bachelor, quant:nl-master
+Spain & \loc{grado} in computer engineering or AI & 6 & 4 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech in computer science & 6 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science & 6 & 4 & none \\% ledger: dev:us-bach-years
+United Kingdom & degree, sometimes a postgraduate one; level 6 apprenticeship & 6; 7 & 3; 1 & none \\% ledger: mle:uk-routes, dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (4.2,0.9) {Degree in computing,\\AI or mathematics};
+\node[box] (app) at (4.2,-0.9) {Apprenticeship\\(England, level 6)};
+\node[box] (pg) at (8.4,0.9) {Postgraduate\\qualification};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (12.6,0) {Machine-learning\\engineer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (app.west);
+\draw[->] (deg) -- (pg); \draw[->] (pg.east) -- (job.north west);
+\draw[->] (deg.south east) -- (job.west);
+\draw[->] (app.east) -- (job.south west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree, sometimes followed by a postgraduate qualification, or in England an
+apprenticeship.}
+\end{omfigure}% ledger: mle:uk-routes
+
+\paragraph{Moving between countries.} With no licence, the employer judges the degree and the work done; the UK careers
+service lists work overseas and remote roles among the openings.% ledger: dev:all-licence, mle:uk-prog
+
+\section{How selective it is, and where to study}
+The table gives, country by country, the schools and programmes of the usual routes, with their admission figures.
+
+\input{parts/book7/schools/computing}
+
+What is particular to this job is its level: the UK
+careers service puts maths and analytical thinking first among the skills, and a UK graduate careers service writes
+that most employers look for a master's or a PhD, while a first degree in computer science or mathematics is widely
+accepted. Programming is expected, often in Python, Java and C++, and entry without a degree is possible with the skills
+and a relevant course. % ledger: mle:uk-skills, mle:uk-routes, mle:uk-prosp-quals, mle:uk-prosp-lang
+In the United States 48\,\% of data scientists say a new hire needs a bachelor's degree and 44\,\% a master's; O*NET
+places the occupation in Job Zone Four, ``considerable preparation needed''.% ledger: mle:us-dsci-edu, mle:us-dsci-zone
+
+\paragraph{The apprenticeship.} England's level 6 machine-learning-engineer apprenticeship (standard ST1398) runs about
+24 months before the final assessment, with up to \gbp{22000} of government funding for the training; its first
+version opened to new starts on 18 December 2024, and a revised assessment plan applies from 11 December
+2026.% ledger: mle:uk-appr-l6, mle:uk-appr-dates
+
+\paragraph{Experience before the first post.} Internships or placements during the degree are a common route, and since
+the role is recent, related experience in software or data work can stand in for it. % ledger: mle:uk-prosp-exp
+Competition is felt on the job too: 65\,\% of US data scientists call their work highly
+competitive.% ledger: mle:us-dsci-compet
+
+\needspace{0.45\textheight}% keeps the heading with the pay table
+\section{Pay by experience}
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/machine-learning-engineer_pay.tex}
+\end{dated}
+
+\begin{measure}[What the pay figures measure]
+No statistics office of the ten countries publishes the job's pay by experience. \textbf{G}: a salary-data firm (US,
+whose upper levels are titled algorithm engineer); the national careers service at entry and a recruiter's London bands
+for AI and machine-learning specialists after (UK); recruiters' guides for Spain and the Paris region; contract AI and
+machine-learning posts (India); a staffing firm (Saudi Arabia, mid-level and senior AI engineers). \textbf{R}, the
+Netherlands: a careers guide's ranges for 0--2, 3--5 and over 5 years. \textbf{E}, estimates in Portugal, Brazil and
+Indonesia, and in Saudi Arabia up to 3 years, where no figure by experience was found: the developer's pay in the same
+country and at the same point (\cref{ch:software-developer}) times the ratio of machine-learning-engineer to developer
+pay in the French guide (1.03 or 1.00 at every point).% ledger: mle:nl-nbg, mle:es-hays10, mle:fr-g-0, mle:fr-g-10, mle:fr-g-dev, mle:es-g-4
+\end{measure}
+
+\paychart{machine-learning-engineer}{Gross pay of machine-learning engineers by years of experience, at
+purchasing-power parity, thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} The guides show the job above general development where both are published: in Spain
+\eur{50000}--\eur{60000} at 1--3 years, against \eur{25000}--\eur{40000} for a Java developer; in the United States an
+average of \usd{103759} at the first level against \usd{81690} for a developer. The UK careers service gives
+\gbp{35000} for a starter and \gbp{75000} for an experienced engineer (\usd{46100} and \usd{98800}); a UK graduate
+careers service gives \gbp{33000}--\gbp{39000} for graduates, up to \gbp{81000} after 3--5 years and over \gbp{140000}
+for senior, specialist and lead roles.% ledger: mle:es-g-1, dev:es-g-2, mle:us-g-0, dev:us-g-0, mle:uk-pay, mle:uk-pay-usd, mle:uk-prosp-pay
+
+\paragraph{The official figures for the wider group.} Statistics offices publish the pay of the occupations that hold
+the job, by spread or by age rather than by experience:
+\begin{itemize}
+\item \textbf{United States}, data scientists, 2025: median \usd{120230}; a tenth earn under \usd{67240} and a tenth over
+\usd{199130}. The median is highest in publishing and broadcasting (\usd{142240}) and lowest of the large employers in
+insurance (\usd{108650}).% ledger: mle:us-dsci-pct, mle:us-dsci-ind-pay
+\item \textbf{United Kingdom}, programmers and software development professionals working full time, 2025: median
+\gbp{56770}, a quarter under \gbp{42235}, a quarter over \gbp{75647}. In the wider group of science and technology
+professionals the median rises from \gbp{38796} at 22--29 to \gbp{52176} at 30--39.% ledger: mle:uk-ashe-2134, mle:uk-ashe-age21
+\item \textbf{Netherlands}, software and application developers: median hourly pay \eur{24.2} in 2015 and \eur{34.6} in
+2025, without holiday and year-end payments; system analysts and ICT advisers \eur{39.4}.% ledger: mle:nl-cbs-0814, mle:nl-cbs-0813
+\item \textbf{Spain}, information technology professionals, 2022: mean \eur{45094} a year, against \eur{26949} for all
+occupations; a tenth under \eur{25979}, a tenth over \eur{67741}. Scientific and intellectual professions average
+\eur{30841} at 25--34 and \eur{37959} at 35--44.% ledger: mle:es-ine-27, mle:es-ine-all, mle:es-ine-age2
+\item \textbf{France}, engineers and managers in IT study and development working full time all year, 2023: median in
+the band \eur{40000}--\eur{49999} from 23 to 30 years of age, and \eur{50000} or more from 31.% ledger: mle:fr-insee-388a
+\end{itemize}
+
+\section{Working conditions}
+No survey covers the job alone; the closest figures are those of US data scientists, answering the O*NET survey.
+\begin{itemize}
+\item \textbf{Office, client or remote.} The UK careers service gives all three; a UK graduate careers service adds
+remote or hybrid work.% ledger: mle:uk-hours, mle:uk-prosp-hours
+\item \textbf{At the screen.} 76\,\% of US data scientists sit continually or almost continually.% ledger: mle:us-dsci-sit
+\item \textbf{Deadlines.} 52\,\% meet time pressure at least once a week, 36\,\% at least once a month.% ledger: mle:us-dsci-press
+\item \textbf{Errors.} 17\,\% call the consequence of an error very serious, 22\,\% serious and 39\,\% fairly serious;
+assessing the risks of a new program is one of the duties the UK careers service lists.% ledger: mle:us-dsci-error, mle:uk-tasks
+\item \textbf{People.} 56\,\% are in contact with others about half the time, 20\,\% most of the time.% ledger: mle:us-dsci-contact
+\item \textbf{Who is there.} In the European Union 19.5\,\% of ICT specialists are women; among US AI talent,
+34.3\,\%.% ledger: mle:eu-ict, mle:us-ai-women
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and lead.} The UK careers service names a more senior role and responsibility for a team or project,
+and a UK graduate careers service notes that reaching a senior level often means managing a team; at large
+multinationals experienced engineers can earn over \gbp{200000}. A US salary-data firm's lead level, with 7--10 years,
+averages \usd{193386}; a Saudi staffing firm gives AI and machine-learning leads \sar{50000}--\sar{75000} a
+month.% ledger: mle:uk-prog, mle:uk-prosp-prog, mle:uk-prosp-top, mle:us-g-lead, mle:sa-g-10
+
+\paragraph{Management.} The manager of the field is counted: US computer and information systems managers held 685{,}800
+jobs in 2025, at a median of \usd{175140} (\usd{200510} in the information industry); a quarter of them are women and
+their median age is 46.4. In the United Kingdom information technology directors working full time have a median of
+\gbp{94998}, IT project managers \gbp{59404} and research and development managers \gbp{55542}; Dutch ICT managers earn a
+median \eur{48.4} an hour, and French IT project leaders reach the \eur{50000}-or-more band from 31 years of
+age.% ledger: mle:us-mgr, mle:us-mgr-ind, mle:us-mgr-cps, mle:uk-ashe-mgr, mle:nl-cbs-0533, mle:fr-insee-388c
+
+\paragraph{Side moves.} The same sources name setting up a business, consultancy, freelance contracts, and work
+overseas or in remote roles. The research side of the field has its own chapter, the AI research scientist
+(\cref{ch:ai-research-scientist}).% ledger: mle:uk-prog, mle:uk-prosp-cond
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (e) at (0,0) {Machine-learning\\engineer};
+\node[role] (s) at (4.2,0) {Senior engineer};
+\node[role] (l) at (8.4,0) {Lead\\{\scriptsize US: \usd{193386}}};
+\node[role] (m) at (12.6,0) {IT manager\\{\scriptsize US median: \usd{175140}}};
+\node[side] (c) at (2.1,-2.3) {Consultant or\\own business};
+\node[side] (r) at (6.3,-2.3) {Work overseas or\\remote};
+\draw[->, omCard, thick] (e) -- (s); \draw[->, omCard, thick] (s) -- (l); \draw[->, omCard, thick] (l) -- (m);
+\draw[->, omCard!70, dashed] (e.south) -- (c.north); \draw[->, omCard!70, dashed] (s.south) -- (r.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up; dashed: side moves.}
+\end{omfigure}% ledger: mle:uk-prog, mle:us-g-lead, mle:us-mgr
+
+\section{Related careers}
+The neighbours in this book are the data scientist (\cref{ch:data-scientist}), the data engineer
+(\cref{ch:data-engineer}), the software developer (\cref{ch:software-developer}) and the AI research scientist
+(\cref{ch:ai-research-scientist}).% ledger: mle:uk-tasks
+
+\label{ch:machine-learning-engineer:end}

@@ -1,0 +1,212 @@
+@@slug store-manager
+@@title Store manager
+@@prefix stoma
+@@job_en a store manager
+@@paywho an employed store manager
+@@codes ISCO-08 1420 Retail and wholesale trade managers, 5222 Shop supervisors; SOC 2020 1150 Managers and directors in retail and wholesale; RNCP38666; SOC 41-1011 First-Line Supervisors of Retail Sales Workers
+@@shared `study-retail-pay.md` (`retpay`), `bls`, `leis`, `indpay`, `hosp`, `minw`
+@@sources
+FR-RNCP-REM | France compétences, RNCP38666, Titre professionnel Responsable d'établissement marchand | https://www.francecompetences.fr/recherche/rncp/38666/
+US-ONET-SUP | O*NET OnLine, 41-1011.00 First-Line Supervisors of Retail Sales Workers (store manager among the job titles; updated 2026) | https://www.onetonline.org/link/details/41-1011.00
+UK-NCS-RM | National Careers Service, retail manager | https://nationalcareers.service.gov.uk/job-profiles/retail-manager
+ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025 (revised), table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+NL-CAO-RNF | Staatscourant 2026 nr. 37008, cao Retail Non-Food 2026/27, job sheets Verkoopleiding | https://zoek.officielebekendmakingen.nl/stcrt-2026-37008.html
+ES-TODOFP-GV | TodoFP (Ministry of Education, Spain), Técnico Superior en Gestión de Ventas y Espacios Comerciales | https://www.todofp.es/que-estudiar/familias-profesionales/comercio-marketing/gestion-ventas-espacios-comerciales.html
+PT-PORTO | Boletim do Trabalho e Emprego 27 of 2026, agreement of shops and services of Porto, definitions of functions | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte27_2026.pdf
+PT-SETUBAL | Boletim do Trabalho e Emprego 44 of 2026, agreement of shops of the district of Setúbal | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte44_2026.pdf
+@@rows
+fr-role | France, title Responsable d'établissement marchand, level 6: runs the shop within the law and the commercial strategy of the chain, for the satisfaction of customers and for profit; plans the supply chain, sets the range of products, studies trends, sales, returns and expectations, presents forecasts, follows key figures and corrects | 6 | level | FR-RNCP-REM
+fr-staff | France, the same: works out the need for staff, sets up recruitment, finds tutors, organises training and the first weeks of new staff, takes into account workers and customers with a disability | text | text | FR-RNCP-REM
+fr-where | France, the same: small, medium or large shops, food or other goods; on the sales floor, in the stockroom and in an office; employed by a chain, whose directives hold, or independent | text | text | FR-RNCP-REM
+fr-hours | France, the same: hours may be shifted, on-call duty is possible, some Sundays and public holidays; in contact with hauliers, suppliers, stock managers, shelf staff, security, maintenance and the services of the chain | text | text | FR-RNCP-REM
+fr-jobs | France, the same, jobs opened: director of a shop, of a supermarket, of a pick-up point for online orders, head of a boutique or branch | text | text | FR-RNCP-REM
+us-tasks | United States, tasks: greets and helps customers, answers complaints; directs staff in selling, stocktaking and counting receipts; checks prices and displays; helps with difficult sales; assigns duties; work schedules and time cards; also cleans shelves and sells; reports; reorders stock; safety and security rules; estimates demand; price policy; hires, trains, assesses, promotes, dismisses; promotions; budgets | text | text | US-ONET-SUP
+us-titles | United States, job titles in this group: store manager, department manager and supervisor, bakery, grocery and meat department manager, shift manager | text | text | US-ONET-SUP
+us-people | United States: constant contact 85 %; talks face to face every day 97 %; team work extremely important 78 %; angry people every day 15 %, every week 42 %; conflicts every day 16 %, every week 37 % | 85; 97; 78; 15; 42; 16; 37 | % | US-ONET-SUP
+us-work | United States: a lot of freedom in decisions 47 %, some 35 %; time pressure every day 37 %, every week 49 %; very high responsibility for the safety of others 49 %; very important results of decisions 37 %; extremely or highly competitive 36 %; not at all competitive 27 % | 47; 35; 37; 49; 49; 37; 36; 27 | % | US-ONET-SUP
+us-body | United States: standing continually 27 %, more than half the time 35 %, about half 33 %; hands continually 45 %; sitting about half the time 33 %, less 47 % | 27; 35; 33; 45; 33; 47 | % | US-ONET-SUP
+us-edu | United States, education asked of a new hire: high school diploma 52 %, two-year degree 19 %, less than high school 14 % | 52; 19; 14 | % | US-ONET-SUP
+uk-tasks | United Kingdom: manages and motivates a team, tracks stock, negotiates with wholesalers, organises promotions and events, deals with complaints, analyses sales and forecasts, budgets and reports, recruits and trains, security against fraud and theft; in a store or an office; may be physically active | text | text | UK-NCS-RM
+uk-pay | United Kingdom, careers service: 26,000 at the start, 60,000 with experience; 40 to 42 hours a week; evenings, weekends, public holidays | 26000; 60000; 40--42 | GBP a year; hours | UK-NCS-RM
+uk-route | United Kingdom: degree and a graduate scheme of a chain; college; apprenticeships of level 3, 4 or 6; from sales assistant to supervisor or department manager; from management in a related industry; by taking over a business or opening a franchise | 3; 4; 6 | level | UK-NCS-RM
+uk-skill | United Kingdom, asked for: customer service, leadership, selling, team work, business management, patience and calm under stress, clear speech, watching over one's own work and that of colleagues, a computer | text | text | UK-NCS-RM
+uk-up | United Kingdom: several stores of a region; customer service, training or supply chain; own retail business; online selling as a way to gain experience before a shop is opened | text | text | UK-NCS-RM
+uk-ashe | United Kingdom, managers and directors in retail and wholesale, full-time 2025: lowest tenth below 25,720, lowest quarter below 30,005, median 38,461, highest quarter above 52,498 | 25720; 30005; 38461; 52498 | GBP a year | ONS-ASHE-T14
+nl-jobs | Netherlands, job sheets of non-food shops, about full-time staff led: D assists in a small shop and replaces the manager; E coordinates a shop, about 5; F a medium-sized shop, about 10; G one large shop or 3 to 7 shops, about 30; H 5 to 12 shops, about 50 | 5; 10; 30; 50 | staff | NL-CAO-RNF
+nl-tasks | Netherlands, the same: E and F select, hire and dismiss staff, train and motivate them, hold appraisal interviews; own ideas within procedures; demanding customers, suppliers, services; mistakes lead to financial loss, gaps in staffing, unhappy customers; G watches targets for turnover and result | text | text | NL-CAO-RNF
+nl-own | Netherlands, the same: managers bring in own ideas and take initiatives on customers, complaints, slow-selling goods and training; decisions mostly taken alone with some experience; grade D plans staffing, trains and motivates, assists and replaces the manager | text | text | NL-CAO-RNF
+nl-know | Netherlands, the same: vocational level 4 (mbo) with knowledge of materials for E; a management course too for F and G; F needs at least a year in a leading job for its decisions, G at least a year as branch manager | 1; 1 | years | NL-CAO-RNF
+es-ts | Spain, higher technician in sales management and commercial spaces: 2,000 hours; leads to head of shop or section among others | 2000 | hours | ES-TODOFP-GV
+pt-def | Portugal, definitions in Porto: the commercial manager organises and directs a shop for the employer, supervises the staff, cares for an attractive display, settles differences between customers and sellers, answers for the goods, checks till and stock; the head of shop directs a supermarket, controls purchases and sales | text | text | PT-PORTO
+fr-est | Placed by this book, France, clothing and textile shops (retpay:fr-1483, retpay:fr-1483-cl): head of shop, first grade of supervisors, 2,158 up to five years; first grade of managers, 2,579, at ten | 2158; 2579 | EUR a month | FR-RNCP-REM
+nl-est | Placed by this book, Netherlands, table of fashion (retpay:nl-rnf): grade E, first step, third and fourth, sixth; grade F, top, at ten years | 16.06; 16.71; 17.04; 17.73; 22.63 | EUR an hour | NL-CAO-RNF
+es-calc | Derived, Spain: store manager in the agreement of textile and footwear chains 20,740 (retpay:es-arte); at Lidl 29,500, 33,000 to 36,000 after two to three years, 38,200 from the fifth (retpay:es-lidl) | 20740; 29500; 36000; 38200 | EUR a year | ES-TODOFP-GV
+ratio | Derived, Portugal, smallest firms of Setúbal (retpay:pt-setubal): head of shop 1,105 and commercial manager 1,295 over a shop assistant of first class, 989 | 1.117; 1.309 | ratio | PT-SETUBAL
+br-est | Estimate, Brazil: the floor of retail in Itajaí, 2,380 (retpay:br-itajai), times the two ratios | 2659; 3116 | BRL a month | PT-SETUBAL
+id-est | Estimate, Indonesia: the minimum wage of Jakarta with its later steps (indpay:id-est-0 to -10) times the first ratio up to three years, then the second | 6401000; 6603000; 7987000; 8760000 | IDR a month | PT-SETUBAL
+us-est | Derived, United States: the national median 48,520 (bls:nc-sup-retail) times ratios of retail salespersons (bls:retail-sales-workers): 13.08/17.03, midway to the median, 20.03/17.03 | 37266; 42893; 57067 | USD a year | US-ONET-SUP
+@@pay
+@fr|month|12|2026|Agreement of clothing and textile shops: head of shop, then the first grade of managers.
+0 2158 A retpay:fr-1483 fr-est
+2-3 2158 A retpay:fr-1483 fr-est
+5 2158 A retpay:fr-1483 fr-est
+10 2579 A retpay:fr-1483 fr-est
+@nl|hour|1976|2026|Agreement of non-food shops, table of fashion, July 2026: grade E (small shop), then grade F (medium-sized shop); 38 hours a week.
+0 16.06 A retpay:nl-rnf nl-est
+2-3 16.71,17.04 A retpay:nl-rnf nl-est
+5 17.73 A retpay:nl-rnf nl-est
+10 22.63 A retpay:nl-rnf nl-est
+@es|year||2026|From the agreement of textile and footwear chains to that of the Lidl group, store manager.
+0 20740,29500 A retpay:es-arte retpay:es-lidl es-calc
+2-3 20740,36000 A retpay:es-arte retpay:es-lidl es-calc
+5 20740,38200 A retpay:es-arte retpay:es-lidl es-calc
+10 20740,38200 A retpay:es-arte retpay:es-lidl es-calc
+@pt|month|14|2026|Agreement of shops of Setúbal, head of shop, then commercial manager; from the smallest to the largest firms.
+0 1105,1216 A retpay:pt-setubal pt-def
+2-3 1105,1216 A retpay:pt-setubal pt-def
+5 1295,1406 A retpay:pt-setubal pt-def
+10 1295,1406 A retpay:pt-setubal pt-def
+@br|month|13|2026|Floor of retail in Itajaí with the Portuguese difference between a head of shop and a shop assistant.
+0 2659 E br-est|the floor times the ratio of a head of shop
+2-3 2659 E br-est|the floor times the ratio of a head of shop
+5 3116 E br-est|the floor times the ratio of a commercial manager
+10 3116 E br-est|the floor times the ratio of a commercial manager
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, supervisor (skilled), then manager (highly skilled); zone 3 to zone 1.
+0 23376.43,28285.47 S leis:in-kar retpay:in-kar-jobs
+2-3 25714.07,31114.02 S leis:in-kar retpay:in-kar-jobs
+5 25714.07,31114.02 S leis:in-kar retpay:in-kar-jobs
+10 25714.07,31114.02 S leis:in-kar retpay:in-kar-jobs
+@id|month|12|2026|From the minimum wage of Jakarta, 2026, with the Portuguese difference between a head of shop and a shop assistant.
+0 6401000 E id-est|the minimum wage times the ratio of a head of shop
+2-3 6603000 E id-est|the later step times the same ratio
+5 7987000 E id-est|the later step times the ratio of a commercial manager
+10 8760000 E id-est|the later step times the ratio of a commercial manager
+@sa|month|12|2026|Class C of the government's scale for operating staff, steps 1, 3, 6 and 11.
+0 4280 E hosp:sa-cells retpay:sa-groc|step 1 of class C, placed by this book
+2-3 4690 E hosp:sa-cells|step 3 of class C, placed by this book
+5 5305 E hosp:sa-cells|step 6 of class C, placed by this book
+10 6330 E hosp:sa-cells|step 11 of class C, placed by this book
+@us|year||2025|National median of first-line supervisors in retail at five years; the other points from the spread among sales staff.
+0 37266 E us-est|the median times the ratio of the lowest tenth
+2-3 42893 E us-est|midway to the median
+5 48520 R bls:nc-sup-retail
+10 57067 E us-est|the median times the ratio above it
+@uk|year||2025|Managers and directors in retail and wholesale, full-time: lowest tenth, lowest quarter, median, highest quarter.
+0 25720 R uk-ashe
+2-3 30005 R uk-ashe
+5 38461 R uk-ashe
+10 52498 R uk-ashe
+@@people
+store managers
+42/84/66, 58/94/80, 55/93/76, 40/84/64, 14/58/32
+{101}{12}{101}{12}
+running staff and figures calls for order, energy and calm under pressure.
+@@img
+store-manager-morning-briefing
+A store manager briefs the staff before opening.
+In the aisle of a mid-sized shop for household goods before opening time, a store manager, a man in his early forties of North African origin in a plain dark shirt with rolled sleeves and a blank clipboard, talks to four staff members of different ages in plain teal aprons who stand in a half circle; a pallet of cardboard boxes half unpacked behind them, shelves of pans and baskets without labels, bright ceiling light.
+@@glance
+The job: Runs a shop: its staff, its goods, its customers and its figures. {{fr-role, uk-tasks}}
+Route in: Up from the shop floor, or through a course or degree. {{uk-route}}
+Licence: None in the sources read. {{uk-route, fr-role}}
+Hours: 40 to 42 a week in the UK, evenings, weekends and holidays included. {{uk-pay}}
+Status: Employee of a chain or of an owner, or independent. {{fr-where}}
+@@job
+A store manager answers for everything that happens in a shop. Customers should be satisfied and come back, there should be enough staff, well trained, and the shop should earn money. {{fr-role, fr-staff}}
+- Staff: hire, train, plan the week, assess, sometimes dismiss. {{us-tasks, nl-tasks}}
+- Goods: choose the range, order, check stock, prices and displays. {{fr-role, us-tasks}}
+- Customers: help, settle complaints, follow what they expect. {{uk-tasks, fr-role}}
+- Figures: sales, forecasts, budget, reports to the chain. {{uk-tasks, fr-role}}
+- Safety: rules on health and safety, measures against theft and fraud. {{us-tasks, uk-tasks}}
+- Promotions: sales weeks, events, advertising. {{us-tasks, uk-tasks}}
+P Selling too. :: American store managers also tidy shelves, build displays and serve customers. When a sale is difficult or complicated, the staff turn to them. {{us-tasks}}
+P Chain or independent. :: In a chain the manager follows the directives of the firm and brings forecasts and proposals to the superiors. An independent manager sets the policy of the shop alone. {{fr-where, fr-role}}
+P Five people or fifty. :: Dutch job sheets measure the job by the shop: about 5 full-time staff in a small one, about 10 in a medium-sized one, about 30 in a large one or a group of three to seven. {{nl-jobs}}
+P Which goods, and how many? :: The manager reads the sales, the returns and the wishes of customers, follows trends and sets a range that suits the place. Orders and deliveries are planned from these figures. In the US estimating demand and reordering stock at a set level are listed among the tasks. {{fr-role, us-tasks}}
+P New people. :: The need for staff is worked out post by post. Then come the job advertisement, the interviews, a tutor for the first weeks and training. Workers with a disability may need something of their own, and the plan takes this into account. {{fr-staff}}
+P Peace between two sides. :: The agreement of Porto expects the manager to settle differences between customers and sellers, to keep the goods attractive on the shelves and to check the till and the stock. {{pt-def}}
+P Three workplaces. :: The French description names the sales floor, the stockroom and an office. Drivers, suppliers, security, maintenance and the departments of the chain all need answers. {{fr-where, fr-hours}}
+P How big is it? :: The US counts 1,419,800 first-line supervisors of retail sales workers. Department and shift managers are among them. {{bls:nc-sup-retail, us-titles}}
+@@day
+P Half past seven. :: The delivery is on the ramp, one pallet short. The store manager signs for what is there, notes what is not and calls the warehouse. {{us-tasks, fr-hours}}
+P Quarter to nine. :: Five minutes with the staff before the doors open. Yesterday's sales, today's promotion, who takes which department. A sick call has come in, and the plan for the tills is changed. {{us-tasks, uk-tasks}}
+P Eleven o'clock. :: A customer brings back a mixer that never worked. The receipt is missing. The store manager listens, looks up the sale and settles it. {{us-tasks, uk-tasks}}
+P Two o'clock, in the office. :: A job interview, then the figures. Garden chairs sell badly, fans have run out. The next order looks different. {{fr-role, fr-staff}}
+P Six o'clock. :: A walk through the aisles with a trainee: a wrong price, a blocked emergency exit, an empty shelf. {{us-tasks, fr-staff}}
+@@routes
+In the US 52\,\% of employers ask for a high school diploma, 19\,\% for a two-year degree and 14\,\% for less. {{us-edu}}
+@@fig
+Secondary/school
+Course, degree/or apprenticeship
+Sales/assistant
+Supervisor or/department/manager
+Store/manager
+Two ways to the manager's job: up from the shop floor, or through a course.
+uk-route, nl-jobs, us-titles
+@@table
+fr | \loc{Responsable d'établissement marchand} (head of a shop), level 6 | \nodata | none named | fr-role
+nl | vocational level 4, then a management course | \nodata | none named | nl-know
+es | \loc{Técnico Superior en Gestión de Ventas y Espacios Comerciales} (sales and commercial spaces) | 2,000 hours | none named | es-ts
+pt | none named | -- | functions defined in the agreement of Porto | pt-def
+br | none found | -- | \nodata | br-est
+in | none named | -- | managers on Karnataka's list of legal minimums | retpay:in-kar-jobs
+id | none found | -- | \nodata | id-est
+sa | none named | -- | half of the branch managers of larger grocery shops must be Saudis | retpay:sa-groc
+us | high school diploma, work experience | under 5 years | none named | us-edu, bls:nc-sup-retail
+uk | apprenticeship of level 3, 4 or 6, a degree, or from the shop floor | -- | none named | uk-route
+@@move
+P Moving between countries. :: No source read names a licence for running a shop. Rules on hiring, hours and safety are national, and the French title examines them. In Saudi Arabia half of the managers and assistant managers of larger grocery shops have to be Saudis. {{fr-role, fr-staff, retpay:sa-groc}}
+@@select
+The British careers service lists leadership, business management, customer service, selling, patience and calm in stressful situations. {{uk-skill}}
+P United Kingdom. :: Sales assistants can move up to supervisor or department manager through training and promotion. Graduates join the management schemes of retail chains, and apprenticeships exist at levels 3, 4 and 6. Managers from related industries switch over, and some take over a shop or open a franchise. {{uk-route}}
+P France. :: The professional title is a level-6 qualification. It covers the range of goods, the experience of customers, the commercial and financial side, and recruiting and training staff. Workers and customers with a disability are part of it. {{fr-role, fr-staff}}
+P Netherlands. :: The agreement of the non-food shops expects vocational level 4 with knowledge of the materials sold. For a medium-sized shop it adds a management course and at least a year in a leading job. {{nl-know}}
+P Spain. :: Head of shop is among the jobs of the higher technician in sales management and commercial spaces, a course of 2,000 hours. {{es-ts}}
+P Portugal. :: The agreement of Setúbal has two grades for the job: head of shop, and above it the commercial manager who directs a shop for the employer. {{retpay:pt-setubal, pt-def}}
+P United States. :: The usual entry is a high school diploma with less than five years of experience in a related job. {{bls:nc-sup-retail}}
+@@measure
+Base pay of \textbf{employees}, full-time. France, the Netherlands, Spain and Portugal show agreements of the retail trade that name heads of shops; this book places the years in their grades. The Spanish range runs from clothing chains to one supermarket chain. India shows a legal minimum, by zone. The UK figures cover managers and directors in retail and wholesale of all ages, so the years are only a guide. The US median covers all first-line supervisors in shops. Brazil and Indonesia carry the Portuguese difference between a head of shop, or later a commercial manager, and a shop assistant; Saudi Arabia shows a government scale. Figures marked \textsf{E} are estimates. {{fr-est, nl-est, es-calc, retpay:pt-setubal, leis:in-kar, uk-ashe, us-est, ratio, br-est, id-est, hosp:sa-cells}}
+@@paytext
+P The size of the shop counts. :: In the Dutch agreement the manager of a small shop starts at \eur{16.06} an hour. The grade for medium-sized shops ends at \eur{22.63}, the one for a large shop or several shops at \eur{25.14}. {{nl-jobs, retpay:nl-rnf}}
+P One title, two agreements. :: A store manager in a Spanish clothing or shoe chain has at least \eur{20740} a year, and \eur{1450} more with a staff of over six. At Lidl in Spain a store manager starts at \eur{29500} and reaches \eur{38200} after four yearly steps. {{retpay:es-arte, retpay:es-lidl}}
+P Food and clothing in France. :: In clothing and textile shops the head of a shop has at least \eur{2158} a month, the first grade of managers \eur{2579}. In food shops the seventh of eight levels begins at \eur{2973.57}. {{retpay:fr-1483, retpay:fr-1483-cl, retpay:fr-2216}}
+P A wide spread in the UK. :: A tenth of the full-time managers and directors in retail and wholesale earned less than \gbp{25720} in 2025, a quarter more than \gbp{52498}. The careers service gives \gbp{26000} to \gbp{60000}. {{uk-ashe, uk-pay}}
+@@cond
+- Staff: Team work is extremely important for 78\,\%. {{us-people}}
+- Freedom: 47\,\% have a lot of freedom in their decisions. {{us-work}}
+- Time pressure: 86\,\% feel it at least every week. {{us-work}}
+- Conflicts: 53\,\% have them at least every week. {{us-people}}
+- On the feet: 62\,\% stand for more than half of the time. {{us-body}}
+P Hours. :: British retail managers have 40 to 42 hours a week, evenings, weekends and public holidays among them. In France the hours may be shifted, some Sundays and holidays are worked and on-call duty is possible. {{uk-pay, fr-hours}}
+P The rota. :: At Lidl in Spain rosters are known seven days ahead, people who work five days have two days of rest, and staff may ask for at least six free weekends a year. In French food shops the rota is posted two weeks ahead. The manager plans within these rules. {{retpay:es-lidl-r, retpay:fr-2216-r}}
+P Own ideas. :: Dutch store managers work within procedures but may bring in ideas on slow-selling goods, complaints, training and displays. After some experience they mostly decide alone. {{nl-tasks, nl-own}}
+P Angry customers. :: 57\,\% of the US supervisors meet unpleasant or angry people at least every week. Dutch job sheets give the demanding customers and the complaints to the manager. {{us-people, nl-tasks}}
+P Answering for others. :: 49\,\% carry very high responsibility for the safety of other people. For 37\,\% their decisions have very important results. {{us-work}}
+P When things go wrong. :: Mistakes in leading people, in checks or in advice can bring financial loss, gaps in the rota, unhappy customers and a poor image, says the Dutch agreement. {{nl-tasks}}
+P Sitting down. :: 47\,\% of the US supervisors sit for less than half of the time, 33\,\% for about half of it. {{us-body}}
+P Calm. :: Patience and the ability to stay calm in stressful situations stand on the British list, next to an eye on one's own work and that of colleagues. {{uk-skill}}
+P Competition. :: 36\,\% call their job extremely or highly competitive, 27\,\% not competitive at all. {{us-work}}
+@@lead
+With experience a retail manager may take on several stores in a region. {{uk-up}}
+@@map
+Supervisor
+Store/manager
+Manager of a/large store
+Regional/manager
+Supply/chain
+Staff/training
+Customer/service
+Own shop/or franchise
+uk-up, uk-route, nl-jobs
+@@leadtext
+P One region. :: The Dutch job sheets describe a manager for 5 to 12 shops who leads about 50 full-time staff in different places and holds talks with the branch managers. {{nl-jobs}}
+P The step before. :: In a small Dutch shop an assistant to the manager carries out and coordinates the work, plans the staffing and stands in when the manager is away. {{nl-jobs, nl-own}}
+P Special fields. :: Customer service, training and the supply chain are the fields that the British careers service names. {{uk-up}}
+P Self-employed. :: Some open a shop of their own. Selling online is a way to gain experience and to study the market first. {{uk-up}}
+P Larger shops. :: The French title leads to the management of supermarkets, large stores, branches and pick-up points for online orders. {{fr-jobs}}
+@@related
+Sales assistant | sales-assistant | advises customers and sells on the shop floor
+Cashier | cashier | takes the payments and helps customers at the till
+Visual merchandiser | visual-merchandiser | makes the windows and displays
+Hotel manager | hotel-manager | runs a house with guests, staff and figures
+uk-up, uk-tasks

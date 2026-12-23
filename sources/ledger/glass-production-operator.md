@@ -1,0 +1,104 @@
+# Ledger --- Glass production operator (prefix `glasop`), Book 2, written 2026-12-22
+
+Pay: agreements of the glass industry in France, the Netherlands (Ardagh Glass), Spain and Portugal (Normax); the wage floor of the
+glass industry of Rio Grande do Sul; the minimum wages of Uttar Pradesh. Shared rows used: `indpay`, `indrt`, `minw`, `elec`, `bls`.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, gross annual pay by PCS-ESE and age, via data/derived/fr_insee_bts2023.csv | data/derived/PAY_DATA.md |
+| INSEE-PCS626B | INSEE, PCS 2003, unit 626b, list of the trades it holds | https://www.insee.fr/fr/metadonnees/pcs2003/professionRegroupee/626b |
+| ONET-W | O*NET OnLine (US Department of Labor), local wages, 51-9041, Bureau of Labor Statistics wage data 2025 | https://www.onetonline.org/link/localwages/51-9041.00 |
+| IP-BR-IMB | IMBEL, pay table of April 2026 (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
+| FR-669-S | Accord du 6 mars 2025 sur les salaires minima, fabrication mécanique du verre (IDCC 669) | https://presse.tripalio.fr/wp-content/uploads/2025/06/IDCC-669-Accord-collectif-salaires.pdf |
+| FR-669-C | Avenant du 18 décembre 2024 à l'accord du 10 juillet 2024, classification, IDCC 669, on fiche-paie.fr | https://fiche-paie.fr/convention-collective/industries-de-fabrication-mecanique-du-verre-0669/texte/kalitext000053320392 |
+| FR-RNCP422 | France compétences, RNCP42255, certificat de spécialisation Conduite d'équipements verriers | https://www.francecompetences.fr/recherche/rncp/42255/ |
+| FR-RNCP391 | France compétences, RNCP39191, Conducteur de machines de verrerie | https://www.francecompetences.fr/recherche/rncp/39191/ |
+| LU-H2801 | ADEM (Luxembourg), copy of the French occupation sheet H2801, Conduite d'équipement de transformation du verre | https://rome.adem.etat.lu/pdf/modified/H2801_ADEM.pdf |
+| NL-ARDAGH | FNV, cao Ardagh Glass Benelux, 1 April 2026--31 March 2027 | https://www.fnv.nl/getmedia/fb753aba-52f4-45d9-b878-573c6e26e95f/259-ardagh-glass-benelux-cao-010426-310327-v110926.pdf?ext=.pdf |
+| ES-BOE-GL | XXIII Convenio estatal de industrias extractivas, industrias del vidrio, cerámicas y afines 2025--2027, BOE-A-2026-9578 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9578 |
+| ES-VICI | Lanbide, certificate VICI0412, Operaciones en línea automática de fabricación y transformación de vidrio | https://web.lanbide.eus/descargas/egailancas/certificados/ficha/VICI0412_FIR.pdf |
+| PT-NORMAX26 | Normax and FEVICCOM, amended agreement, BTE 34/2026 | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte34_2026.pdf |
+| PT-NORMAX25 | Normax and FEVICCOM, consolidated agreement, BTE 39/2025 | https://bte.dgcp.mtsss.gov.pt/completos/2025/bte39_2025.pdf |
+| BR-RS | Lei RS 16.514 of 20 May 2026, wage floors of Rio Grande do Sul | https://www.legisweb.com.br/legislacao/?id=496030 |
+| IN-UP-MW | Uttar Pradesh, interim order on minimum wages from 1 April 2026, copy on comply4hr.com | https://comply4hr.com/mw/UP2026UP2026AP2.pdf |
+| IN-MSME-GL | MSME Technology Centre, Glass Manufacturing Technician | https://msmetcerp.cttc.gov.in/qualifications/glass-manufacturing-technician |
+| US-ONET-EX | O*NET OnLine, Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders 51-9041.00 | https://www.onetonline.org/link/details/51-9041.00 |
+| US-ONET-GB | O*NET OnLine, Glass Blowers, Molders, Benders, and Finishers 51-9195.04 | https://www.onetonline.org/link/details/51-9195.04 |
+| UK-ENC26 | Encirc, vacancy IS Operator, Elton, closing 22 July 2026 | https://careers.encirc360.com/jobs/job/IS-Operator/1725 |
+| UK-ENC25 | Encirc, vacancy IS Operator, Elton, closing 17 March 2025 | https://careers.encirc360.com/jobs/job/IS-Operator/1070 |
+| UK-ST0206 | Apprenticeship standard ST0206/01, Glass Manufacturing Operator, 2017, on dera.ioe.ac.uk | https://dera.ioe.ac.uk/id/eprint/29459/1/Apprenticeship_Standard__Glass_Manufacturing_Operator.pdf |
+| UK-ST0206W | Skills England, ST0206 Glass manufacturing operator | https://skillsengland.education.gov.uk/apprenticeships/st0206 |
+| UK-HSE-GL | Health and Safety Executive, Glass and glazing | https://www.hse.gov.uk/non-metallic-minerals/glass.htm |
+| ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025, Table 14 (occupation), via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md |
+| IFC-GL | International Finance Corporation, EHS guidelines for glass manufacturing, 2007 | https://www.ifc.org/content/dam/ifc/doc/2000/2007-glass-manufacturing-ehs-guidelines-en.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| glasop:fr-pcs | France, INSEE's list of trades for unit 626B (other skilled operators: metal making, glass, building materials) names: Verrier; Conducteur de machine formage verre creux; Conducteur de trempe | 626B | unit | INSEE-PCS626B | 2026-12-23 |
+| glasop:fr-bts | France, INSEE Base Tous salariés 2023, PCS-ESE 626B other skilled operators: metal making, glass, building materials, full-time jobs held all year, median band of gross annual pay by age: 19-22 28 000 à 29 999 euros; 23-26 30 000 à 34 999 euros; 27-30 30 000 à 34 999 euros; 31-34 30 000 à 34 999 euros; all ages 30 000 à 34 999 euros | bands | EUR a year | INSEE-BTS2023 | 2026-12-22 |
+| glasop:fr-est-0 | Estimate, France, 0 years: the median band of the age group reached (glasop:fr-bts), work taken to start at about 20, age group ages 19--22 | 28000--29999 | EUR a year | INSEE-BTS2023 | 2026-12-22 |
+| glasop:fr-est-2-3 | Estimate, France, 2--3 years: the median band of the age group reached (glasop:fr-bts), work taken to start at about 20, age group ages 23--26 | 30000--34999 | EUR a year | INSEE-BTS2023 | 2026-12-22 |
+| glasop:fr-est-5 | Estimate, France, 5 years: the median band of the age group reached (glasop:fr-bts), work taken to start at about 20, age group ages 23--26 | 30000--34999 | EUR a year | INSEE-BTS2023 | 2026-12-22 |
+| glasop:fr-est-10 | Estimate, France, 10 years: the median band of the age group reached (glasop:fr-bts), work taken to start at about 20, age group ages 27--30 | 30000--34999 | EUR a year | INSEE-BTS2023 | 2026-12-22 |
+| glasop:us-oes | United States, wages of Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders (SOC 51-9041), May 2025: P10 34,630, P25 38,360, median 45,760, P75 52,580, P90 63,450 | 45760 | USD a year | ONET-W | 2026-12-22 |
+| glasop:us-est-0 | Estimate, United States, 0 years: the 10th percentile of the full-time pay of the occupation (glasop:us-oes) | 34630 | USD a year | ONET-W | 2026-12-22 |
+| glasop:us-est-2-3 | Estimate, United States, 2--3 years: the 25th percentile of the full-time pay of the occupation (glasop:us-oes) | 38360 | USD a year | ONET-W | 2026-12-22 |
+| glasop:us-est-5 | Estimate, United States, 5 years: half-way from the 25th percentile to the median of the full-time pay of the occupation (glasop:us-oes) | 42060 | USD a year | ONET-W | 2026-12-22 |
+| glasop:us-est-10 | Estimate, United States, 10 years: the median of the full-time pay of the occupation (glasop:us-oes) | 45760 | USD a year | ONET-W | 2026-12-22 |
+| glasop:br-est-5 | Estimate, Brazil, 5 years: the entry range (glasop:br-rs, glasop:br-rs) times one grade of 3 % (indpay:br-imb-step): 2,049.76 x 1.03; 2,049.76 x 1.03 | 2111.25--2111.25 | BRL a month | IP-BR-IMB | 2026-12-22 |
+| glasop:br-est-10 | Estimate, Brazil, 10 years: the entry range (glasop:br-rs, glasop:br-rs) times two grades of 3 % (indpay:br-imb-step): 2,049.76 x 1.0609; 2,049.76 x 1.0609 | 2174.59--2174.59 | BRL a month | IP-BR-IMB | 2026-12-22 |
+| glasop:fr-grid | France, mechanical glass making, monthly minimum for 151.67 hours from 1 April 2025: coefficient 125 1,801.84; 165 1,880.94; 180 1,901.78; 190 1,922.70; 200 1,945.93; 215 2,023.82; 230 2,100.33; 250 2,252.23 | 1801.84--2252.23 | EUR a month | FR-669-S | 2026-12-22 |
+| glasop:fr-place | France, same branch, classification of December 2024: a beginner machine operator or setter who holds the post at coefficient 180 at least, a confirmed one at 190; stand-ins and staff in training are left out; the 2026 grid was not found in an open source; the years are assumed by this book | 180 / 190 | coefficients | FR-669-C | 2026-12-22 |
+| glasop:fr-cs | France, certificat de spécialisation Conduite d'équipements verriers, created in February 2026, first exams in 2027: prepares and approves production, runs the equipment, adjusts during production, second-level upkeep; after a CAP of production operator or electrician; the trade is often worked in three or five shift crews because the material needs continuous work; also open through validated experience | 1 | diploma | FR-RNCP422 | 2026-12-22 |
+| glasop:fr-firms | France, same record: the industry makes tubes for medicines, perfume bottles, food and drink containers, tableware | 4 | products | FR-RNCP422 | 2026-12-22 |
+| glasop:fr-tasks | France, older diploma for operators of glass machines: takes the instructions of the crew before, spots faults, stops a run at the right moment, passes the instructions on; takes down and fits tooling, cleans the unit, sets the new run, changes a faulty mould on a running machine, checks products at set intervals; a control room follows the mixing and melting | 1 | list | FR-RNCP391 | 2026-12-22 |
+| glasop:fr-h2801 | France, occupation sheet H2801: sets and watches an automatic installation; samples and checks for scratches, bubbles, straightness, thickness; finds causes such as dirty moulds, badly placed shears, thermal shock; watches the lehr, the press, the feeders; materials such as sand and broken glass (calcin) | 1 | list | LU-H2801 | 2026-12-22 |
+| glasop:fr-h2801-in | France, same sheet: open with a CAP to bac in mechanics or electricity, or with industrial experience and no diploma; cards for lift trucks may be asked; shifts, weekends, holidays or nights; safety shoes, glasses, helmet, gloves, fire-resistant suit | 1 | rule | LU-H2801 | 2026-12-22 |
+| glasop:fr-h2801-next | France, same sheet, close jobs: food, chemical, ceramics, metal and plastics equipment operator, pilot of a glass plant; later jobs: crew supervisor, setter, maintenance | 1 | list | LU-H2801 | 2026-12-22 |
+| glasop:nl-grid | Netherlands, Ardagh Glass (Dongen and Moerdijk), monthly scale 5 from 1 April 2026, steps 0 to 7: 2,948.64; 2,992.91; 3,039.75; 3,081.60; 3,128.47; 3,175.39; 3,222.24; 3,269.64; starter's rate of 90 % 2,653.79 | 2653.79--3269.64 | EUR a month | NL-ARDAGH | 2026-12-22 |
+| glasop:nl-steps | Netherlands, same agreement: a step may be given after 6, 12 or 18 months; an extra year for those three years or more at the top; the starter's rates are for people without experience or training for the post | 6--18 | months | NL-ARDAGH | 2026-12-22 |
+| glasop:nl-place | Netherlands, same agreement: the post of machine operator is not placed in a scale in the text read; this book assumes scale 5, in the middle of the scales 3 to 7 | 5 | scale | NL-ARDAGH | 2026-12-22 |
+| glasop:nl-extra | Netherlands, same agreement, on top of the salary: continuous shifts 28.5 %, three shifts 20 %, two shifts 11.7 % (Moerdijk 20 %); holiday allowance 8 %; year-end pay 5 %; heat allowance 2.75 euros a shift worked at the hot end | 28.5 | % | NL-ARDAGH | 2026-12-22 |
+| glasop:nl-hours | Netherlands, same agreement: 38 hours a week on average, 33.6 on continuous rosters | 33.6--38 | hours a week | NL-ARDAGH | 2026-12-22 |
+| glasop:es-grid | Spain, glass, ceramics and extractive industries, yearly pay 2026, base for 455 days and attendance bonus for 280: group 1 17,480.05; 2 17,598.35; 3 17,912.30; 4 18,904.20; 5 20,160.00; 6 21,593.25; 7 23,495.15 | 17480.05--23495.15 | EUR a year | ES-BOE-GL | 2026-12-22 |
+| glasop:es-place | Spain, same agreement, automatic container glass: first- and second-class machinist and melter in group 4; furnace and line helpers in group 3 in other branches of glass; the years are assumed by this book | 2--4 | groups | ES-BOE-GL | 2026-12-22 |
+| glasop:es-seniority | Spain, same agreement: 3 % of the base for every three years, six times at most; group 4 base 16,434.60, three supplements 1,479.11; sum 20,383.31 | 20383.31 | EUR a year | ES-BOE-GL | 2026-12-22 |
+| glasop:es-g4 | Spain, same agreement: group 4 works on its own initiative under supervision, may have helpers, and asks for upper-secondary level or a vocational certificate with experience; group 2 asks for lower secondary and a short adaptation; group 5 supervises a small team | 3 | groups | ES-BOE-GL | 2026-12-22 |
+| glasop:es-extra | Spain, same agreement: night hours paid 25 % more on the base; working year of 1,747 hours in 2026 | 1747 | hours a year | ES-BOE-GL | 2026-12-22 |
+| glasop:es-cert | Spain, professional certificate VICI0412, level 2: 580 hours, of which melting and automatic forming 160; tempering, bending and laminating 160; double glazing 90; surface treatments 90; practice in a firm 80 | 580 | hours | ES-VICI | 2026-12-22 |
+| glasop:pt-grid | Portugal, Normax agreement, pay from 1 January 2026: group 4 1,271; 6 1,188.50; 12 935.50; 13 930; 14 927.50; 15 925; 16 922.50; 17 920; meal allowance of 8.75 euros a day; 84 workers | 920--1271 | EUR a month | PT-NORMAX26 | 2026-12-22 |
+| glasop:pt-posts | Portugal, same firm, posts: operator-setter of machines (tube glass) in group 4, machine operator (tube glass) in group 6; general trainee of the first year in group 16, second 15, third 14, fourth 12 | 4--16 | groups | PT-NORMAX25 | 2026-12-22 |
+| glasop:pt-task | Portugal, same agreement: the machine operator feeds the machine with glass tube, in normal work and when the product changes, and cleans it; ampoules, flasks, tubes for tablets; the operator-setter also cleans and prepares the tooling | 1 | list | PT-NORMAX25 | 2026-12-22 |
+| glasop:pt-course | Portugal, same agreement: a holder of a course suited to the post starts as a third-year trainee at least | 3 | trainee year | PT-NORMAX25 | 2026-12-22 |
+| glasop:br-rs | Brazil, state of Rio Grande do Sul, wage floor by law of 20 May 2026, industries of glass, crystal, mirrors, tableware ceramics and porcelain; for workers without a floor set by a federal law or a collective agreement | 2049.76 | BRL a month | BR-RS | 2026-12-22 |
+| glasop:in-up | India, Uttar Pradesh, minimum wages from 1 April 2026, a month: Gautam Buddha Nagar and Ghaziabad unskilled 13,690, semi-skilled 15,059, skilled 16,868; districts with a municipal corporation 13,006, 14,306, 16,025; other districts 12,356, 13,590, 15,224 | 12356--16868 | INR a month | IN-UP-MW | 2026-12-22 |
+| glasop:in-place | India, same order: 74 scheduled employments, without a list in the text read, so that the cover of glass making is assumed; the skill class for each number of years is assumed by this book | 74 | employments | IN-UP-MW | 2026-12-22 |
+| glasop:in-msme | India, Glass Manufacturing Technician, national level 4: 1,200 hours, of which 510 of theory and 330 of practice are taught; entry after class 10 with two years of experience, or other routes; next step glass plant supervisor | 1200 | hours | IN-MSME-GL | 2026-12-22 |
+| glasop:us-def | United States, forming machine operators: set up, operate or tend machines such as glass-forming machines to shape products such as glassware, brick or soap; adjust speeds, pressures, temperatures; watch lights and gauges; clear jams, remove defective products; record production | 1 | list | US-ONET-EX | 2026-12-22 |
+| glasop:us-ctx | United States, same occupation, every day: noise 85, contaminants 79, very hot or cold temperatures 63, minor burns or cuts 54 | 85 / 79 / 63 / 54 | % | US-ONET-EX | 2026-12-22 |
+| glasop:us-stand | United States, same occupation: standing almost all the time 65; pace set by the machine very or extremely important 93; 40 hours a week 74, more 26 | 65 / 93 / 74 | % | US-ONET-EX | 2026-12-22 |
+| glasop:us-hand | United States, glass blowers, molders, benders and finishers: heat glass until it bends, shape, bend and join it with hand tools, blow tubing; work not automated at all, share of answers 74 | 74 | % | US-ONET-GB | 2026-12-22 |
+| glasop:uk-roles | United Kingdom, glass manufacturing operator, 2017: three main posts, batch and furnace operator, hot-end machine operator (container glass), flat-glass process operator; bottles, windows, fibre for wind turbines | 3 | posts | UK-ST0206 | 2026-12-22 |
+| glasop:uk-hot | United Kingdom, same standard, hot-end machine operator: runs the individual-section machine, changes moulds, checks containers by hand, takes them to the lehr, lubricates the machine (swabbing), watches several sections at once, changes timings; a gob is a lump of molten glass | 1 | list | UK-ST0206 | 2026-12-22 |
+| glasop:uk-furnace | United Kingdom, same standard, batch and furnace operator: delivers raw materials to the furnace and glass to forming, checks batch and glass levels by hand, makes hot repairs, tunes emissions and efficiency; can run the feed by hand if the automatic system stops | 1 | list | UK-ST0206 | 2026-12-22 |
+| glasop:uk-flat | United Kingdom, same standard, flat-glass operator: runs the float process, hot repairs, checks colour, density and inclusions, handles flat glass | 1 | list | UK-ST0206 | 2026-12-22 |
+| glasop:uk-nature | United Kingdom, same standard: hot conditions, a fast pace, strict safety rules | 1 | statement | UK-ST0206 | 2026-12-22 |
+| glasop:uk-app | United Kingdom, same standard: 30 to 36 months; three to five GCSEs with English, mathematics and a science, typically | 30--36 | months | UK-ST0206 | 2026-12-22 |
+| glasop:uk-wd | United Kingdom, same apprenticeship, level 3: withdrawn | withdrawn | status | UK-ST0206W | 2026-12-22 |
+| glasop:uk-encirc | United Kingdom, Encirc, Elton (Cheshire), individual-section machine operator, July 2026: 38,000 to 40,500 pounds; four days on, four off, 07:00 to 19:00 and nights, 39 hours a week on average; 18 days off after seven rotations; checks bottle sets for defects, gauges, watches radar systems; asks for industrial experience and an understanding of glass making | 38000--40500 | GBP a year | UK-ENC26 | 2026-12-22 |
+| glasop:uk-enc25 | United Kingdom, same post, March 2025: 35,000 to 38,500 pounds; eight weeks of training on days, then a crew; production experience required; assessment centre | 35000--38500 | GBP a year | UK-ENC25 | 2026-12-22 |
+| glasop:uk-enc-size | United Kingdom, same firm: more than 2,000 employees, about 3 billion bottles and jars a year, sites in Derrylin, Elton and Bristol | 2000 | employees | UK-ENC26 | 2026-12-22 |
+| glasop:uk-hse | United Kingdom, glass: main causes of injury are handling, lifting and carrying, moving, flying or falling objects, moving machinery, slips and trips; main illnesses musculoskeletal disorders and skin disease; a code of practice covers forming machines | 4 | causes | UK-HSE-GL | 2026-12-22 |
+| glasop:uk-ashe | United Kingdom, ASHE 2025 Table 14, SOC 2020 8119 Process operatives n.e.c. (glass and ceramics operatives included), full-time employee jobs, gross annual pay: P20 25,242.8; P25 26,069; median 31,710.5; P70 36,042.5 | 31710.5 | GBP a year | ONS-ASHE-T14 | 2026-12-22 |
+| glasop:uk-est-0 | Estimate, United Kingdom, entry: the National Living Wage for a full-time year (indpay:uk-floor) to the P20 of process operatives (glasop:uk-ashe) | 24780--25240 | GBP a year | ONS-ASHE-T14 | 2026-12-22 |
+| glasop:uk-est-2-3 | Estimate, United Kingdom, 2--3 years: the P25 to the median of process operatives (glasop:uk-ashe) | 26070--31710 | GBP a year | ONS-ASHE-T14 | 2026-12-22 |
+| glasop:uk-est-5 | Estimate, United Kingdom, 5 years: the median to the P70 of process operatives (glasop:uk-ashe) | 31710--36040 | GBP a year | ONS-ASHE-T14 | 2026-12-22 |
+| glasop:uk-est-10 | Estimate, United Kingdom, 10 years: the pay advertised by one bottle maker in 2026 for an operator with experience (glasop:uk-encirc) | 38000--40500 | GBP a year | UK-ENC26 | 2026-12-22 |
+| glasop:int-noise | World Bank Group guidelines, glass: hearing loss is a typical illness of container-glass works; pressing machines reach 100 decibels or more | 100 | dB(A) | IFC-GL | 2026-12-22 |
+| glasop:int-heat | Same guidelines: heat exposure in furnace, forming and annealing areas and in repairs; shorter work periods in the heat; dust of raw materials and oil smoke from hot moulds; flying glass can hurt the eyes | 1 | list | IFC-GL | 2026-12-22 |
+| glasop:int-temp | Same guidelines: the mixture is melted at 1,500 to 1,650 degrees Celsius, then conditioned, formed, and cooled slowly in the annealing lehr | 1500--1650 | degrees Celsius | IFC-GL | 2026-12-22 |
+| glasop:int-refr | Same guidelines: the lining of a furnace is renewed every 6 to 12 years | 6--12 | years | IFC-GL | 2026-12-22 |

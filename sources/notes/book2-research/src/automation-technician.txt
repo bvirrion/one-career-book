@@ -1,0 +1,112 @@
+@title Automation and PLC technician
+@note Codes (not printed): ISCO-08 3139/7421; UK SOC 2020 5249; US SOC 49-2094, WG-2606; PCS-ESE 473B; CNO-11 3139; ROME I1302.
+@note Scope: programs and controls of machines. The mechanics and electronics of robots as a whole are in the chapter on mechatronics; process instruments in the chapter on instrumentation. PLC = programmable logic controller.
+@note Pay: FR E INSEE 473B; NL, ES A metal; PT A electrical goods; BR S/E INB; IN S/E HAL; ID E Jakarta minimum; SA S class C; US S FWS 2606; UK E ASHE 5249.
+@img 0.76 | The machine does exactly what the program says. That is the problem.
+@g The job | Programs, tests and repairs the controls that make machines run by themselves. | autotec:fr-def, autotec:fr-maint, autotec:uk-app
+@g Route in | A technician's course of one to three years, or four years as an apprentice. | autotec:in-dgt, autotec:pt-cenfim, autotec:nl-mec, autotec:uk-app
+@g Licence | None found for programming; electrical work follows the national rules. | autotec:us-edu, elec:fr-habil-law
+@g Pay | PAYLINE | auto
+@g Hours | Often two or three shifts in France; 44\,\% work more than 40 hours in the US. | autotec:fr-cond, autotec:us-ctx
+@g Status | Employee of a factory, a machine maker or an engineering company. | autotec:fr-cond, autotec:uk-app2
+@sec The job
+T A bottle arrives, a sensor sees it, a valve opens, the bottle is filled. Behind this stands a small, tough computer in a steel cabinet: the programmable logic controller, or PLC. The automation technician writes to it, reads from it and finds out why it waits. The work includes: | autotec:uk-app, autotec:fr-maint
+* connecting sensors, valves and motors; | autotec:uk-app, autotec:fr-maint
+* writing and changing programs; | autotec:fr-maint, autotec:pt-cenfim
+* setting up the screens of the operators; | autotec:pt-cenfim, autotec:in-dgt
+* starting up new machines; | autotec:uk-app2, autotec:es-auto
+* finding faults in program, cable or part; | autotec:fr-steps, autotec:us-2606-11
+* making the line faster or safer. | autotec:uk-app, autotec:br-senai
+
+P The logic. | If the guard is closed, and the bottle is there, and the tank is not empty, then open the valve. A program is hundreds of such sentences. When one condition is missing, everything stands still. | autotec:us-2606, autotec:fr-maint
+P Following the signal. | The technician traces a signal from the sensor through the cable and the program to the motor. It changes its form on the way: from digital to electrical, from electrical to mechanical. | autotec:us-2606-11
+P Knowing the product. | A controller cannot be judged without knowing what it controls. Someone who works on a filling line has to understand filling. | autotec:us-2606-11
+P Small changes. | A new bottle size comes. The technician changes the speed, the times and the quantities, and tests with a few hundred empty ones. | autotec:fr-maint
+P Parts wear out here too. | Cylinders leak, relays stick, plugs get dirty, batteries run down. For these the technician needs a screwdriver, not a keyboard. | autotec:fr-maint
+P Two kinds of test. | First the machine is checked at a standstill, part by part. Then it runs, and the technician compares what the program orders with what the parts do. | autotec:fr-steps, autotec:fr-maint
+P With the others. | The electrician brings the power, the mechanic moves the parts, and the production team knows what the line should do. The technician is the one who joins them. | autotec:uk-app2, autotec:us-ctx
+P Where they work. | Cars, food, aircraft, water, nuclear power, medicines, warehouses. | autotec:fr-cond, autotec:uk-app2, autotec:us-2606
+@people
+@sec A working day
+T This is a possible day in a factory for drinks. | autotec:fr-cond
+P The first message. | The late shift writes that the packing robot stopped four times. Each time it started again after a push on the button. | autotec:fr-steps, autotec:fr-cond
+P Connecting. | The technician plugs a portable computer into the cabinet and watches the program run. One line stays dark: the robot is waiting for a signal. | autotec:fr-maint, autotec:fr-steps
+P To the place. | The signal should come from a small sensor under the belt. It is covered with dust and answers only now and then. | autotec:fr-maint, autotec:us-tasks
+P Stop, clean, test. | The line is stopped and the sensor cleaned and moved a little. Then the technician looks at the signal for ten minutes. | autotec:fr-steps
+P Why did it happen? | A cover is missing, so dust falls on it. A new cover is ordered, or the fault will be back next week. | autotec:fr-steps
+P The new bottle. | In the afternoon the program for another size is loaded. The first bottles are too full, and the time is shortened a little. | autotec:fr-maint
+P A copy. | The changed program is saved, with the date and the reason. The colleague on the night shift has to understand it. | autotec:us-tasks, autotec:fr-steps
+P From far away. | A second site calls. Many systems can be watched from a distance, so the first look is taken from the desk. | autotec:uk-app2
+@sec Routes in
+T The way in goes through electricity, mechanics or a course in automation itself. In France every level of diploma opens some post in the field. | autotec:fr-cond, autotec:nl-mec, autotec:in-dgt
+@route Industrial\\electrician | Secondary\\school | Apprenticeship\\in automation | Technician's course\\in automation | Automation\\technician | Start-up\\specialist | Automation\\engineer | Electricity, logic and a machine to try them on. | autotec:uk-app, autotec:es-auto, autotec:pt-cenfim
+@rt
+France | \loc{BTS Maintenance des systèmes} or another diploma in automation & 2 y & \nodata | autotec:fr-cond, indmaint:fr-ms
+Netherlands | \loc{Eerste monteur mechatronica} (mbo level 3), then level 4 & 2--3 y & vmbo or mbo level 2 diploma | autotec:nl-mec
+Spain | \loc{Técnico Superior en Automatización y Robótica Industrial} & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses | autotec:es-auto, ltec:es-lacc
+Portugal | specialist technician in automation, robotics and maintenance (level 5) & \num{1675} h & 12 years of school, 18 to 29 years old | autotec:pt-cenfim
+Brazil | \loc{Técnico em Automação Industrial} & \num{1200}--\num{1300} h & beside upper secondary school, in Santa Catarina | autotec:br-senai, indrt:br-senai-sc
+India | ITI trade for process control and automation & 1 y & class 10 | autotec:in-dgt
+Indonesia | vocational school (SMK), industrial automation & 4 y & selection by school marks or a test | indrt:id-smk-4y, elec:id-smk-sel
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | associate degree, or a certificate after high school & 2 y & high-school diploma | autotec:us-edu
+United Kingdom | apprenticeship (level 4) & 48 months & employer's choice | autotec:uk-app
+
+P Portugal: hour by hour. | The course gives 50 hours to programmable controllers and 50 to robots, and 25 each to operator panels, drives and networks. English for industry has 50 hours too. The placement in a firm lasts 650. | autotec:pt-cenfim
+P England: a long apprenticeship. | It takes 48 months and ends at level 4, a step above the usual trade. Apprentices build panels, lay cables, and program controllers and robots. | autotec:uk-app
+P Spain: named jobs. | Graduates can start up new systems, lead a maintenance team, design networks or program robots. | autotec:es-auto
+P India: one year. | The shortest course teaches controllers, screens and supervision software for many kinds of factory. | autotec:in-dgt
+P The Netherlands: three subjects. | Metal, electricity and controls are taught together, with hydraulics and compressed air. | autotec:nl-mec
+P The first year. | It is a year of cables and cards. A beginner checks connections and changes parts that somebody else has found faulty. Finding the fault alone comes later. | autotec:us-2606-8
+P Moving between countries. | Courses in Portugal and in India teach the same kinds of controllers and screens, so the programs look alike. For work on the electrical side, national rules apply. | autotec:pt-cenfim, autotec:in-dgt, elec:fr-habil-law, elec:us-licence
+
+@sec How selective it is, and where to study
+T Few courses publish their numbers. Most of them ask for a school certificate. | autotec:in-dgt, autotec:pt-cenfim
+@st
+France | \loc{lycées}, apprentice centres & \nodata | autotec:fr-cond, indmaint:fr-ms
+Netherlands | mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain | vocational training centres & \nodata | autotec:es-auto
+Portugal | training centre CENFIM & 18 to 29 years old, 12 years of school | autotec:pt-cenfim
+Brazil | SENAI schools & classes of mostly 35 places in Santa Catarina | indrt:br-senai-sc
+India | industrial training institutes & 20 places in each class | autotec:in-dgt
+Indonesia | vocational schools (SMK) & marks of five half-years, or a test | elec:id-smk-sel
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | community colleges & \nodata | autotec:us-edu
+United Kingdom | the firm, with a training provider & employer's choice of the apprentice | autotec:uk-app
+
+@sec Pay by experience
+M France is the median pay band, by age, of technicians for development and production methods in electricity and electronics, and Britain the pay survey for electrical and electronic trades without a line of their own (\textsf{E}). The Netherlands, the Madrid region and Portugal are agreements; none names this technician, so the grades are assumed by this book (\textsf{A}). Brazil is a technician in automation at the federal company INB. India is an operator with a diploma at the public aircraft maker HAL, a post of at most four years; later years are estimates (\textsf{S}, \textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}), and Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). The United States is the federal scale for mechanics of industrial controls in the Norfolk area (\textsf{S}). | autotec:nl-place, indpay:nl-mt-g, autotec:es-place, indpay:es-met-g4, autotec:pt-place, indpay:pt-ani-to, indpay:br-inb, autotec:in-hal-m, indpay:in-hal, indpay:sa-c, indpay:sa-def, autotec:us-place, indpay:us-fws-nor, autotec:us-2606
+@pay automation technicians
+P The United States. | The median of the group that repairs industrial electronics was \usd{74090} in 2025. The lowest tenth had less than \usd{46840}, the highest tenth more than \usd{105590}. | autotec:us-oes
+P Against the other trades. | That median is \usd{9570} above that of industrial machinery mechanics. | autotec:us-oes, indmaint:us-oes
+P Portugal: a ladder with a name at the top. | After more than six years an operational technician has \eur{1373} a month, and a principal technician \eur{1455}. | indpay:pt-ani-to
+P What experience changes. | It is the size of the system. A beginner is given one card or one chassis, a full mechanic a machine with one or two axes, and the most experienced a warehouse that a computer runs or the controls of a nuclear plant. | autotec:us-2606-8, autotec:us-2606-11
+P Shifts. | Where the line runs in shifts, extra pay comes on top: 14\,\% in the Dutch metal agreement. | indpay:nl-mt-shift
+P Brazil. | INB pays \brl{3452} a month at the start, without allowances. | indpay:br-inb
+@sec Working conditions
+* \textbf{Indoors.} 88\,\% of the US group work in heated or cooled rooms every day. | autotec:us-ctx
+* \textbf{Still a factory.} All of them wear safety equipment every day. | autotec:us-ctx
+* \textbf{With people.} 75\,\% call teamwork extremely important. | autotec:us-ctx
+* \textbf{Uneven weeks.} 55\,\% have an irregular schedule. | autotec:us-ctx
+
+P The danger. | A machine under test may move when nobody expects it, because the program has just been changed. Voltage and compressed air are there as well. 42\,\% call the result of a mistake serious, and 34\,\% very serious. | autotec:us-ctx, autotec:fr-maint
+P What is hard. | Everybody sees the machine standing still, but nobody sees the cause. The technician stands at a screen while the whole shift waits. | autotec:fr-steps, autotec:us-ctx
+P Always another type. | The first question at any cabinet is which controller sits inside. Each has its own language and its own way to be connected, and new ones keep coming. | autotec:fr-steps, autotec:fr-cond, autotec:fr-maint
+P Factory or supplier? | In a factory the technician stays with the same machines and belongs to a team. A technician of a supplier goes to the customers, installs, starts up and explains, and works more alone. | autotec:uk-app2
+P The papers. | A repair ends with a record: the fault, its cause, the part, a signature. The next technician starts from it. | autotec:fr-steps, autotec:us-tasks
+P The hours. | In French industry this technician usually works in two or three shifts. In the United States 44\,\% have more than 40 hours a week. | autotec:fr-cond, autotec:us-ctx
+P What it takes. | Method and logic, says the French guidance, and the will to learn new equipment again and again. | autotec:fr-cond
+P Jobs. | The US group has \num{65500} people. Its number should hardly change until 2035, with \num{4700} openings a year. | autotec:us-emp
+@sec Where it leads
+P Start-ups. | Some specialise in bringing new lines to life, for a maker or a supplier. | autotec:es-auto, autotec:uk-app2
+P Robots and networks. | Spanish graduates can turn to the programming of robots or to the networks that join machines. | autotec:es-auto
+P Leading a team. | Heads of assembly or of maintenance for automated systems come from this work. | autotec:es-auto
+P Harder systems. | The federal grades in the United States go up to 12, one above the grade for machining centres and nuclear plant controls. | autotec:us-2606, autotec:us-2606-11
+P The supplier's side. | A technician who knows both machines and customers can move to support, where faults are often solved from a distance. | autotec:uk-app2
+P Engineering. | With a degree the technician can become an automation engineer, who designs the systems. | autotec:fr-eng
+@map Industrial\\electrician | Automation\\technician | Start-up\\specialist | Automation\\engineer | ~Mechatronics\\technician | ~Instrumentation\\technician | ~Maintenance\\team leader | ~Technical sales | 3 y | 4 y | 5 y | 2 y | 3 y | 5 y | 5 y | automation technicians | autotec:es-auto, autotec:fr-eng, autotec:uk-app2
+@sec Related careers
+R Instrumentation technician (\cref{ch:instrumentation-technician}): looks after the sensors of a chemical plant or a refinery.
+R Industrial electrician (\cref{ch:industrial-electrician}): wires the cabinet in which the controller sits.
+R Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): repairs what the program moves.
+R Control and automation engineer: designs whole systems, and has a chapter in the book of engineering.

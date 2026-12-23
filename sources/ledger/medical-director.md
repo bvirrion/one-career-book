@@ -1,0 +1,44 @@
+# Ledger --- medical director (prefix `mdir`), Book 5, written 2026-12-18 (stint 15)
+
+Facts printed in `parts/book5/careers/medical-director.tex`. The doctor who leads the medical side of a hospital,
+a health service or a company. The pay table follows the doctor's route to the post (training posts, then the
+hospital specialist); the management posts and their own figures are in the text (Spain's heads of section and
+service, France's heads of department and of pôle, India's Central Health Service ladder, Saudi Arabia's supervision
+allowance, the NHS trusts' medical directors, the US managers' median). Shared rows cited from `study-medicine.md`
+(`stmed`), `general-practitioner.md` (`gp`), `emergency-physician.md` (`em`) and `internal-medicine-physician.md`
+(`im`). Not readable: the NHS England very senior managers' framework pages (long reads that return empty to
+automated reading, logged by stint 14, not retried); no Dutch, Portuguese, Brazilian or Indonesian scale for medical
+management posts was found.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| ES-IBSALUT-2026 | Servei de Salut de les Illes Balears (IB-Salut), ``Tablas retributivas 2026'', Tablas I and II (01-01-2026) | https://ibsalut.es/docs/rrhh/normativa/instrucciones%20y%20circulares/es/Tablas%20retributivas_2026_ESP.pdf |
+| FR-FHF-GUIDEPH | Fédération hospitalière de France, ``Guide du praticien hospitalier dans les établissements publics de santé'', February 2026 | https://www.fhf.fr/sites/default/files/2026-05/Guide%20du%20PH.pdf |
+| IN-UPSC-CMS26 | Union Public Service Commission, Combined Medical Services Examination 2026, Examination Notice No. 9/2026-CMS, 11 March 2026 | https://upsc.gov.in/uploads/2026/05/Combined-Medical-Services-Examination-2026-Notice-E.pdf |
+| SA-HJ-2025 | Health Jobs Regulation (لائحة الوظائف الصحية) with its pay scale approved by Royal Order 4097/MB of 25/6/1432 H (2011), guide published by Qassim University (2025): rules of the supervision allowance | https://www.qu.edu.sa/wp-content/uploads/2025/05/v1/2025-01-22-10-33-53_الوظائف-الصحية.pdf |
+| UK-DHSC-SSRB26 | Department of Health and Social Care, ``The Department of Health and Social Care's written evidence to the Senior Salaries Review Body for the pay round 2026 to 2027'', published 30 October 2025, tables 5 and 6 (NHS England earnings statistics) | https://assets.publishing.service.gov.uk/media/6903bbb720da736e65913186/dhsc-written-evidence-for-ssrb-pay-round-2026-to-2027.pdf |
+| UK-RO-2010 | The Medical Profession (Responsible Officers) Regulations 2010 (SI 2010/2841), regulation 7 | https://www.legislation.gov.uk/uksi/2010/2841/regulation/7 |
+| US-BLS-OOH-MHSM | US Bureau of Labor Statistics, Occupational Outlook Handbook, ``Medical and Health Services Managers'' (pay of May 2025, projections 2025--35) | https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm |
+| US-BLS-OOH-PHYS | US Bureau of Labor Statistics, Occupational Outlook Handbook, Physicians and Surgeons (pay of May 2025) | https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm |
+| NL-CAO-UMC-2026 | Cao umc 2026--2027 (1 January 2026 to 31 December 2027), version of 2 June 2026, annex C (copy published by the FNV union) | https://www.fnv.nl/getmedia/85697937-beb4-427b-b9ba-510cdf78ddbc/1192-universitair-medische-centra-cao-01-01-2026-tm-31-12-2027-v02062026.pdf?ext=.pdf |
+| BR-EBSERH-ED2026M | Empresa Brasileira de Serviços Hospitalares (Ebserh), Concurso Público 01/2026, Edital nº 02, Área Médica, 5 January 2026, amended 24 February 2026 (FGV), Annex III | https://conhecimento.fgv.br/sites/default/files/concursos/edital-no-02-area-medica-edital-retificado-2-24.02.2026.pdf |
+| IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India: rule 10 and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| mdir:es-posts | Spain, Balearic health service, 2026, total a year (14 payments), group A1: hospital specialist (adjunto, FEA, level 24) 54,413.14; head of section (jefe de sección, level 26) 61,048.30; head of service (jefe de servicio, level 28; also head of the emergency service and admissions coordinator) 69,235.70; medical coordinator of primary care teams 59,478.34; director of a basic health zone 53,386.90; hospital directors (medical director, manager) are management staff (personal directivo), not in these tables | 54413.14; 61048.30; 69235.70; 59478.34; 53386.90 | EUR a year | ES-IBSALUT-2026 | 2026-12-18 |
+| mdir:fr-alloc | France, public hospitals, 2026: monthly allowance of 200 for a practitioner who heads a department (chef de service) and 400 for the head of a pôle (chef de pôle), plus a variable yearly part of at most 4,800 for the head of pôle; i.e. 2,400 and 4,800 a year (plus up to 4,800) | 200; 400; 4800; 2400 | EUR a month; EUR a month; EUR a year; EUR a year | FR-FHF-GUIDEPH | 2026-12-18 |
+| mdir:in-ladder | India, Central Health Service ladder of general duty medical officers (NDMC section of the 2026 notice): Medical Officer level 10 (56,100), Senior Medical Officer level 11 (67,700-208,700), Chief Medical Officer level 12 (78,800-209,200), Chief Medical Officer non-functional selection grade level 13 (118,500-214,100) and Senior Administrative Grade level 14 (144,200-218,200), a month; private practice of any kind prohibited | 10; 11; 12; 13; 14; 144200; 218200 | level; level; level; level; level; INR a month; INR a month | IN-UPSC-CMS26 | 2026-12-18 |
+| mdir:sa-sup | Saudi Arabia, health jobs regulation (Council of Ministers decision 178 of 1/6/1430 H): a flat monthly supervision allowance for the medical director and the heads of medical and health departments, 3,000 in general hospitals and central laboratories and 5,000 in specialist and reference hospitals; paid to one head per department, who does the supervisory job in addition to the clinical work | 3000; 5000 | SAR a month | SA-HJ-2025 | 2026-12-18 |
+| mdir:uk-vsm | United Kingdom (England), NHS trusts, 12 months to March 2025: medical directors among very senior managers, mean basic pay per full-time equivalent 153,892, mean earnings per person 188,087 (257 in the monthly sample); chief executives 211,988 and 231,355; all very senior managers in trusts basic pay per FTE 150,290 (8 % of earnings not basic pay); the very senior managers' threshold is 110,000 | 153892; 188087; 257; 211988; 231355; 150290; 8; 110000 | GBP a year; GBP a year; persons; GBP a year; GBP a year; GBP a year; %; GBP a year | UK-DHSC-SSRB26 | 2026-12-18 |
+| mdir:uk-ro | United Kingdom: a responsible officer (the doctor who oversees the revalidation of an organisation's doctors) must be a medical practitioner, fully registered throughout the five years before appointment | 5 | years | UK-RO-2010 | 2026-12-18 |
+| mdir:us-mhsm | United States, May 2025: medical and health services managers (including clinical managers of a department) median 123,860 a year (p10 73,390, p90 224,340); in hospitals 133,580; 640,400 jobs in 2025, +24 % 2025-35; typically a bachelor's degree and less than 5 years of experience in an administrative or clinical role; most full time, some more than 40 hours a week, evening, weekend or on-call work possible | 123860; 73390; 224340; 133580; 640400; 24 | USD a year; USD a year; USD a year; USD a year; jobs; % | US-BLS-OOH-MHSM | 2026-12-18 |
+| mdir:us-est-5 | United States, estimate: five years after the medical degree, two years after a three-year residency: the May 2025 median of all physicians (275,930, stmed:us-oes) divided by the Dutch academic specialist's growth over five steps (12,676 / 10,032, stmed:nl-ums) | 218375.65 | USD a year | US-BLS-OOH-PHYS; NL-CAO-UMC-2026 | 2026-12-18 |
+| mdir:es-est-10 | Spain, estimate: hospital specialist's pay (54,413.14, stmed:es-fea) plus one three-year seniority supplement (706.60, stmed:es-trienio) | 55119.74 | EUR a year | ES-IBSALUT-2026 | 2026-12-18 |
+| mdir:br-est-10 | Brazil, estimate: Ebserh specialist's pay (11,464.35, stmed:br-ebserh) times the Dutch academic specialist's growth over five steps (12,676 / 10,032, stmed:nl-ums) | 14485.86 | BRL a month | BR-EBSERH-ED2026M; NL-CAO-UMC-2026 | 2026-12-18 |
+| mdir:in-est-10 | India, estimate: pay level 11 with five yearly increments, cell 6 (78,500, stmed:in-l11) | 78500 | INR a month | IN-7CPC-RULES | 2026-12-18 |
+| mdir:uk-withhold | United Kingdom (England), NHS: under the very senior managers' framework, organisations were advised to withhold the 2025--26 pay award from very senior managers of NHS providers and integrated care boards that were in the Recovery Support Programme in 2024--25 (in place of the lowest segment of the new oversight framework) | 2025 | year | UK-DHSC-SSRB26 | 2026-12-18 |

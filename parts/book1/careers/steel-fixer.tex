@@ -1,0 +1,246 @@
+% ============================================================================
+% Profile: Steel fixer (slug steel-fixer), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): ISCO-08 7214 Structural-metal preparers and erectors (steel fixers counted there); UK SOC 2020
+% 5319/06 Steel fixers and underpinners; PCS-ESE 621B Ouvriers qualifiés du travail du béton; US O*NET 47-2171
+% Reinforcing Iron and Rebar Workers; ROME F1701.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/steel-fixer.md).
+% Scope: the worker who cuts, bends, places and ties the steel reinforcement (rebar, mesh) of concrete structures.
+% Formwork is the formwork carpenter's chapter; structural steel frames are the steel erector's. Pay: NL the
+% construction agreement's IJzervlechter lines (A, E) and CBS 0731 (E); FR, ES, UK official tables (E); US the
+% rebar workers' median (E); five countries the carpenter's cells times a US ratio (E).
+% ============================================================================
+\chapter{Steel fixer}\label{ch:steel-fixer}
+
+\omimg{book1/ai/steel-fixer-slab.jpg}{0.7\linewidth,height=7.8cm,keepaspectratio}{A steel fixer ties the crossings of a reinforcement mesh laid on
+a slab deck; an apprentice brings bent bars.}
+
+\begin{ataglance}
+\glance{The job}{Measures, cuts and bends steel reinforcing bars and mesh from drawings and bending schedules, places them in the formwork and ties them together, so that the concrete poured round them can carry loads.} % ledger: stfx:us-def, stfx:uk-ncs-tasks, stfx:nl-func, stfx:uk-map
+\glance{Route in}{An apprenticeship of up to two years (England), a building course that teaches reinforced concrete (Spain), or a start as a helper trained on the job.} % ledger: stfx:uk-ncs-app, ststfi:es-constr, stfx:nl-func
+\glance{Licence}{None found; a construction-site card in England.} % ledger: stfx:uk-ncs-app
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1914}--\usd{4888} (India, estimate) to \usd{47054} (Netherlands, agreement minimum); after 10 years from \usd{2905}--\usd{8701} (India, estimate) to \usd{63360} (United States, estimate).} % ledger: stfx:in-est-0, stfx:in-est-10, ststfi:nl-bi-b, stfx:us-est
+\glance{Hours}{35 to 48 hours a week by country; 40 in the Dutch construction agreement, 42 to 44 in England.} % ledger: elec:fr-35h, plumb:sa-hours, ststfi:nl-bi-week, stfx:uk-ncs-hours
+\glance{Status}{Mostly employees of builders, civil-engineering firms and reinforcement subcontractors; the US counts \num{16600} rebar workers.} % ledger: stfx:uk-map, stfx:us-jobs
+\end{ataglance}
+
+\section{The job}
+
+Concrete resists crushing but cracks when it is pulled; steel bars cast inside it take the pull. The steel fixer puts
+that steel in place. The US directory defines the trade as positioning and securing steel bars or mesh in concrete
+forms to reinforce concrete; England's occupational map describes the steel reinforcement of commercial and
+industrial units, multi-storey housing and civil-engineering works. % ledger: stfx:us-def, stfx:uk-map
+
+The work, as England's careers service and the US directory list it:
+\begin{itemize}[nosep]
+\item work out the quantities, sizes, shapes and positions of the bars from the drawings and instructions;
+\item measure, cut and bend bars or mesh with hand and power tools;
+\item unload the steel and move it with cranes or forklifts;
+\item place and space the bars in the forms, on blocks that hold them off the deck, and tie them together with wire,
+clips or welds;
+\item secure the steel to the concrete bases and install beams and pre-cast slabs;
+\item work with the engineers, the steel erectors and the other trades on site.
+\end{itemize}
+% ledger: stfx:uk-ncs-tasks, stfx:us-def
+
+\paragraph{Main specialisations.} The Dutch construction agreement has two levels: the steel fixer of group B bends
+and fixes the reinforcement and helps to put it in place; the steel fixer of group D does all the bending, cutting
+and fixing from drawings on his own, sets out the work and makes the bending schedules. % ledger: stfx:nl-func
+
+\input{parts/book1/people/steel-fixer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} The day runs to the construction programme: the steel must be fixed and checked before the
+concrete pour. England's careers service describes work on high-rise buildings and other structures, often at height,
+outdoors in all weathers and in cramped spaces, and physically demanding. In the US, the most frequent answer for
+exposure to high places is once a week or more (37\,\%). % ledger: stfx:uk-map, stfx:uk-ncs-env, stfx:us-high
+
+\paragraph{The week.} England's careers service gives 42 to 44 hours a week, occasionally in the evening or at the
+weekend; the Dutch construction agreement sets an average of 40. The legal week is 35 hours in France; the Madrid
+construction agreement sets 40 and a Brazilian construction agreement 44; Saudi law allows up to 48 (36 in Ramadan
+for Muslim workers); 72\,\% of US rebar workers work a 40-hour week. % ledger: stfx:uk-ncs-hours, ststfi:nl-bi-week, elec:fr-35h, elec:es-madrid-hours, elec:br-cct-44h, plumb:sa-hours, stfx:us-40h
+
+\paragraph{Employed or self-employed.} Steel fixers work for builders, civil-engineering firms and reinforcement
+subcontractors. No source read gives the share of self-employed. % ledger: stfx:uk-map
+
+\section{Routes in}
+
+The trade is learnt in an apprenticeship, within a wider building course, or on the job as a helper. % ledger: stfx:uk-ncs-app, ststfi:es-constr, stfx:nl-func
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of lower secondary\\(about age 15--16)};
+\node[box] (sch) at (4.4,1.4) {Building course with\\reinforced concrete};
+\node[box] (col) at (4.4,0) {Apprenticeship\\(up to 2 years)};
+\node[box] (job) at (4.4,-1.4) {Helper, trained\\on the job};
+\node[box] (q) at (8.8,0) {Steel fixer};
+\node[box] (al) at (13.0,0) {Supervisor, safety\\supervisor, technician};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (col.west);
+\draw[->, omCard, thick] (sec.east) -- (job.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (col.east) -- (q.west);
+\draw[->, omCard, thick] (job.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes. England's apprenticeship usually asks for some GCSEs including English and
+maths. No licence for the trade was found.}
+\end{omfigure}
+% ledger: stfx:uk-ncs-app, ststfi:es-constr, stfx:nl-func, stfx:uk-ncs-prog
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no course of its own identified; the nearest is the \loc{CAP Constructeur d'ouvrages en béton armé} & 2 & none found \\ % ledger: stfx:fr-route, form:fr-cap, elec:fr-cap-years
+Netherlands & no course identified on an official page read; steel fixers' groups of the construction agreement & \nodata & none found \\ % ledger: stfx:nl-func
+Spain & \loc{Técnico en Construcción} (intermediate vocational; 160 hours of reinforced concrete) & 2 & \nodata \\ % ledger: ststfi:es-constr, ststfi:es-cons-y1
+Portugal & no course identified on an official page read & \nodata & \nodata \\
+Brazil & no route found on an official page read & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv
+United States & training on the job; 45\,\% of new hires have a high school diploma & \nodata & none found \\ % ledger: stfx:us-zone
+United Kingdom & Steel Fixer apprenticeship (level 2) & up to 2 & CSCS card on sites \\ % ledger: stfx:uk-ncs-app, stfx:uk-map
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.\par} % ledger: elec:sa-pv
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade, so a steel fixer who moves needs no
+recognition to work. % ledger: stfx:uk-ncs-app, stfx:fr-route
+
+\section{How selective it is, and where to study}
+
+No country read selects for the trade by a national competitive exam: a place is given on school marks, by right, on a
+short test, or by an employer who signs an apprenticeship contract. The table below gives, country by country, where
+the building trades are taught and how places are given. % ledger: elec:fr-affelnet, elec:nl-toelating, elec:us-jatc-rank, stfx:uk-ncs-app
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trade is taught & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées professionnels}; apprentice training centres (CFA) & year-9 marks scored through Affelnet, up to ten wishes; an apprentice needs an employer's contract \\ % ledger: elec:fr-affelnet, form:fr-cap
+Netherlands & mbo colleges, at school (BOL) or four days a week in a firm (BBL) & a right to a place if registered by 1 April; BBL needs a recognised training firm \\ % ledger: elec:nl-toelating, elec:nl-bbl
+Spain & public institutes (IES) and integrated vocational centres & lower-secondary marks within priority groups; in Andalucía, 7 of 8 centres of the construction course admitted every first-group applicant (2025) \\ % ledger: ststfi:es-cut-cons
+Portugal & \loc{cursos profissionais} of public secondary and vocational schools, three years & open after the 9th grade; no figures found \\ % ledger: elec:pt-cp
+Brazil & federal institutes; SENAI; firms that hire apprentices & a test only where applicants outnumber places; firms must take apprentices for 5--15\,\% of skilled jobs \\ % ledger: elec:br-ifsp-noexam, stappr:br-apr-quota
+India & government and private ITIs, in units of about 20 seats & state merit lists on class-10 marks (Goa: 30\,\% of seats for women) \\ % ledger: elec:in-merit, elec:in-unit
+Indonesia & public and private vocational schools (SMK) & report marks of five semesters, achievements or a test; 15\,\% of places for poor or disabled pupils \\ % ledger: elec:id-smk-sel, elec:id-smk-quota
+Saudi Arabia & TVTC institutes of industry, architecture and construction, after intermediate school & the school certificate; no figures found \\ % ledger: stappr:sa-tvtc-inst, stappr:sa-tvtc-ind
+United States & training on the job & the employer's hiring; no figures found \\ % ledger: stfx:us-zone
+United Kingdom & an employer, with a college & the employer's hiring; 58.3\,\% of construction apprentices achieved (2024/25) \\ % ledger: stfx:uk-ncs-app, stappr:uk-con-ach-rate
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The school level asked for.} Low. The US places the trade in its two lowest preparation zones, and the
+most frequent answer on new hires' education is a high school diploma (45\,\%); England's apprenticeship usually asks
+for some GCSEs including English and maths. % ledger: stfx:us-zone, stfx:uk-ncs-app
+
+\paragraph{England and Spain.} England's Steel Fixer apprenticeship (level 2, up to two years) covers building to
+design and specification, measuring, cutting and bending the steel, installing it, quality checks and work at height.
+Spain's \loc{Técnico en Construcción} (2,000 hours) names the steel fixer among its jobs and teaches 160 hours of
+reinforced concrete in the first year, beside formwork and masonry. % ledger: stfx:uk-ncs-app, stfx:uk-map, ststfi:es-constr, ststfi:es-cons-y1
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are the construction agreement's guaranteed wages (cao Bouw \& Infra, January 2026) for the
+steel fixer's own lines: group B at entry (\textsf{A}), group D (all work from drawings) assumed reached between two
+and five years, and the median of structural building workers (national statistics office, 2025) standing for ten
+years (\textsf{E}). % ledger: ststfi:nl-bi-b, ststfi:nl-bi-d, stfx:nl-func, stfx:nl-est, stfx:nl-cbs
+The French, Spanish and British figures are estimates (\textsf{E}) from the official pay surveys, read at the age each
+point falls in: skilled concrete workers in France (2023), structural building workers in Spain (2022), and in
+Britain the building trades not elsewhere classified (2025, median \gbp{35178}), the group in which the English
+occupational map places steel fixers. US rebar workers earned a median of \usd{58970} in 2025. Portugal, Brazil,
+India, Indonesia and Saudi Arabia publish no pay for the trade: their figures are the carpenter's of the same country
+times 0.97, the US ratio of rebar workers' to carpenters' median pay. % ledger: stfx:fr-bts, stfx:fr-est-bts, stfx:es-ees, stfx:uk-ashe, stfx:uk-map, stfx:us-pay, stfx:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/steel-fixer_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{steel-fixer}{Gross pay of steel fixers by years of experience, at purchasing-power parity (PPP), thousands
+of international dollars a year; the midpoint of a published range is shown. The table above gives local currency
+and US dollars at market exchange rates.}
+
+\paragraph{How the estimates were made.} The official surveys give pay by age, not by experience: work is taken to
+start at about 20 (22 in Britain, whose youngest age band counts apprentices), and each point gets the pay of its
+age. In the US, the rebar workers' 10th percentile could not be read, so entry is their median times the carpenters'
+ratio of the 10th percentile to the median, and five years the median. England's careers service quotes
+\gbp{22000} for a starting and \gbp{45000} for an experienced steel fixer (guide figures). % ledger: stfx:uk-est-ashe, stfx:fr-est-bts, stfx:es-est-ees, stfx:us-p10-est, stfx:us-est, stfx:uk-ncs-pay
+
+\paragraph{What makes pay grow.} The function more than the years. In the Dutch agreement a steel fixer who works
+from drawings on his own and makes the bending schedules is paid in group D, \eur{22.68} an hour against \eur{20.02}
+in group B; supervision adds the rest. % ledger: ststfi:nl-bi-b, ststfi:nl-bi-d, stfx:nl-func, stfx:uk-ncs-prog
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Height and weather.} England's careers service names work often at height, outdoors in all weathers and
+in cramped spaces; US rebar workers most often answer that they are exposed to high places once a week or
+more. % ledger: stfx:uk-ncs-env, stfx:us-high
+\item \textbf{Posture and weight.} Bars are carried and tied bent over the deck: the most frequent US answer is
+kneeling, crouching or stooping less than half the time (36\,\%). % ledger: stfx:us-kneel
+\item \textbf{Tools and cuts.} 36\,\% of US rebar workers are exposed to hazardous equipment every day, and the most
+frequent answer for minor burns and cuts is once a week or more (23\,\%). % ledger: stfx:us-haz, stfx:us-cuts
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for the building sector as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths, 22 of
+them from falls from height; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Higher grades.} England's careers service names site safety supervisor and engineering technician, and
+related work in welding, scaffolding and training; Spain's construction course names the team leader of steel fixing
+among its jobs. % ledger: stfx:uk-ncs-prog, ststfi:es-constr
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Steel fixer};
+\node[role] (fm) at (4.2,1.2) {Steel-fixing\\team leader};
+\node[role] (ss) at (4.2,-0.4) {Site safety\\supervisor};
+\node[role] (et) at (8.6,-0.4) {Engineering\\technician};
+\node[lat] (sc) at (4.2,-2.0) {Welder, scaffolder,\\trainer};
+\draw[->, omCard, thick] (p) -- (fm);
+\draw[->, omCard, thick] (p) -- (ss);
+\draw[->, omCard, thick] (ss) -- (et);
+\draw[->, omCard, thick, dashed] (p) -- (sc);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves after qualifying; no source read gives the usual years before them. Dashed:
+lateral moves.}
+\end{omfigure}
+% ledger: stfx:uk-ncs-prog, ststfi:es-constr
+
+\paragraph{Pay of the next role.} The usual next role is the foreman. In the official surveys, supervisors of
+building trades earn a median of \gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022
+(\usd{39383}), \eur{31.40} an hour in the Netherlands, or \eur{65312} a year at 40 hours (\usd{73801}, a group that
+also counts industrial production managers), and \usd{79920} in the US; French site foremen are in the band from
+\eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-nl-0722, plumb:next-nl-0722-y, plumb:next-nl-0722-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Formwork carpenter (\cref{ch:formwork-carpenter}); scaffolder (\cref{ch:scaffolder}); welder (\cref{ch:welder}); concrete finisher (\cref{ch:concrete-finisher});
+steel erector (\cref{ch:steel-erector}); bricklayer and mason (\cref{ch:bricklayer}). % ledger: stfx:uk-ncs-prog, ststfi:es-constr
+
+\label{ch:steel-fixer:end}

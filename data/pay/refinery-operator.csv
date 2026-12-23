@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,refop:fr-est-0 refop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,refop:fr-est-2-3 refop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,refop:fr-est-5 refop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,refop:fr-est-10 refop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 31--34"
+nl,0,2589,2589,month,13,2025,A,base,refop:nl-tab refop:nl-post,"Company agreement of Zeeland Refinery, October 2025: learner, then process operator 4, 3 and 1; the years are assumed; 13 payments, and 30\,\% on top for round-the-clock shifts.","learner, group VIII"
+nl,2-3,2999,2999,month,13,2025,A,base,refop:nl-tab refop:nl-post,,"process operator 4, group V, step 2"
+nl,5,3408,3408,month,13,2025,A,base,refop:nl-tab refop:nl-post,,"process operator 3, group IV, step 7"
+nl,10,4029,4029,month,13,2025,A,base,refop:nl-tab refop:nl-post,,"process operator 1, group II, step 10"
+es,0,24334.1,24334.1,year,,2023,A,base,refop:es-tab refop:es-post,"Agreement of the Moeve refineries near Gibraltar and in Tenerife, final values of 2023: field operator at level 5, then 6 and 7; the levels after entry are assumed; shift pay comes on top.","level 5, first year"
+es,2-3,31874.26,35851.22,year,,2023,A,base,refop:es-tab refop:es-post,,"level 5, second and third year"
+es,5,45365.79,45365.79,year,,2023,A,base,refop:es-tab refop:es-post,,"level 6, fifth year"
+es,10,49134.38,49134.38,year,,2023,A,base,refop:es-tab refop:es-post,,level 7
+pt,0,1199,1199,month,14,2026,A,base,refop:pt-tab refop:pt-post elec:pt-14,"Company agreement of Petrogal, May 2026: technician for production I, then II; the steps for the years are assumed; 14 payments.","level H, step 1"
+pt,2-3,1361,1468,month,14,2026,A,base,refop:pt-tab refop:pt-post elec:pt-14,,"level H, steps 2 and 3"
+pt,5,1606,1740,month,14,2026,A,base,refop:pt-tab refop:pt-post elec:pt-14,,"level H, steps 4 and 5"
+pt,10,2106,2201,month,14,2026,A,base,refop:pt-tab refop:pt-post elec:pt-14,,"level G, steps 1 to 3"
+br,0,5878.82,5878.82,month,13,2023,S,base,refop:br-petro elec:br-13,"Technical-level post in operation at Petrobras, notice of December 2023: guaranteed lowest pay in all; 13 payments.",on admission
+br,2-3,5967.0,5967.0,month,13,2023,E,base,refop:br-est-2-3 refop:br-petro indpay:br-imb-step,,"the pay on admission raised by half a grade of 3\,\%"
+br,5,6055.18,6055.18,month,13,2023,E,base,refop:br-est-5 refop:br-petro indpay:br-imb-step,,"the pay on admission raised by one grade of 3\,\%"
+br,10,6236.84,6236.84,month,13,2023,E,base,refop:br-est-10 refop:br-petro indpay:br-imb-step,,"the pay on admission raised by two grades of 3\,\%"
+in,0,26500,26500,month,12,2026,S,base,refop:in-bpcl,"State company Bharat Petroleum, notice of July 2026: first basic pay of a process technician; the dearness allowance and others come on top and are not in this figure.",
+in,2-3,28530.0,28530.0,month,12,2026,E,base,refop:in-est-2-3 refop:in-bpcl indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,5,30720.0,30720.0,month,12,2026,E,base,refop:in-est-5 refop:in-bpcl indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+in,10,35610.0,35610.0,month,12,2026,E,base,refop:in-est-10 refop:in-bpcl indpay:in-bhel,,"the first step raised by the yearly increment of 3\,\%"
+id,0,4024614.91,4024614.91,month,12,2026,S,base,refop:id-bpp,"Legal minimum of 2026 for oil refining in the city of Balikpapan, East Kalimantan, where one of the state refineries stands; no published pay of the company was found.",
+id,2-3,4151000.0,4151000.0,month,12,2026,E,base,refop:id-est-2-3 refop:id-bpp indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,4282000.0,4282000.0,month,12,2026,E,base,refop:id-est-5 refop:id-bpp indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,4700000.0,4700000.0,month,12,2026,E,base,refop:id-est-10 refop:id-bpp indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,5150,5150,month,12,2026,S,base,indpay:sa-d indpay:sa-def,"Basic pay of a Saudi government wage earner of class D (a skilled technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,5640,5885,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,5,6375,6375,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,10,7600,7600,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+us,0,57110,57110,year,,2025,E,base,refop:us-est-0 refop:us-oes,,the 10th percentile
+us,2-3,77510,77510,year,,2025,E,base,refop:us-est-2-3 refop:us-oes,,the 25th percentile
+us,5,87110,87110,year,,2025,E,base,refop:us-est-5 refop:us-oes,,half-way from the 25th percentile to the median
+us,10,96710,96710,year,,2025,E,base,refop:us-est-10 refop:us-oes,,the median
+uk,0,24784.5,24784.5,year,,2025,E,base,refop:uk-est-0 refop:uk-ashe,"Survey of 2025 for chemical and related process operatives; no survey counts refineries alone, so the upper half of the group is used from the second year on.","the legal minimum of 2026 for a full-time year (indpay:uk-floor), just above the 10th percentile"
+uk,2-3,33902,33902,year,,2025,E,base,refop:uk-est-2-3 refop:uk-ashe,,the median
+uk,5,38170,38170,year,,2025,E,base,refop:uk-est-5 refop:uk-ashe,,half-way from the median to the 75th percentile
+uk,10,42439,42439,year,,2025,E,base,refop:uk-est-10 refop:uk-ashe,,the 75th percentile

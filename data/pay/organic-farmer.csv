@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,minw:fr-smic farmp:fr-pay,"Farm agreement of July 2026, 35 hours a week; the same for organic farms.",
+fr,2-3,12.84,12.84,hour,1820,2026,E,base,orgfm:fr-est-2-3 farmp:fr-pay farmp:fr-steps,,step 4 assumed
+fr,5,13.99,13.99,hour,1820,2026,E,base,orgfm:fr-est-5 farmp:fr-pay farmp:fr-steps,,step 6 assumed
+fr,10,15.79,15.79,hour,1820,2026,E,base,orgfm:fr-est-10 farmp:fr-pay farmp:fr-steps,,"step 8, head of a farm, assumed"
+nl,0,3096.07,3096.07,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf orgfm:nl-hb,"Agreement for open cultivation, group H, in which an organic farm near Alkmaar placed its employed farmer in 2026.",
+nl,2-3,3362.2,3496.1,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf orgfm:nl-hb,,
+nl,5,3762.23,3762.23,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf orgfm:nl-hb,,
+nl,10,4428.39,4428.39,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf orgfm:nl-hb,,
+es,0,17094,17094,year,,2026,S,base,farmp:es-av minw:es-smi,"Farm agreement of the province of Ávila: worker, then qualified worker with supplements.",
+es,2-3,17399.2,17399.2,year,,2026,A,base,farmp:es-av,,
+es,5,18269.16,18269.16,year,,2026,A,base,farmp:es-avc,,
+es,10,19388.6,19388.6,year,,2026,E,base,orgfm:es-est-10 farmp:es-avc,,foreman assumed
+pt,0,920,920,month,14,2026,A,base,farmp:pt-rib,"Agreement of the farmers of Ribatejo: operator, qualified operator.",
+pt,2-3,930,930,month,14,2026,A,base,farmp:pt-rib,,
+pt,5,940,940,month,14,2026,E,base,orgfm:pt-est-5 farmp:pt-rib,,specialised operator assumed
+pt,10,985,985,month,14,2026,E,base,orgfm:pt-est-10 farmp:pt-rib,,technician assumed
+br,0,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,Regional minimum of Rio Grande do Sul for farm work; then mean incomes in agribusiness.,
+br,2-3,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,,
+br,5,2443,2443,month,13,2026,E,base,orgfm:br-est-5 farmp:br-cna,,mean of the self-employed in agribusiness assumed
+br,10,2443,2972,month,13,2026,E,base,orgfm:br-est-10 farmp:br-cna,,mean of the self-employed to that of employees
+in,0,12636,13962,month,12,2026,S,base,farmp:in-month minw:in-agri,"Legal minimum for farm work in the national sphere, 26 days a month, by class of skill.",
+in,2-3,13988,16562,month,12,2026,E,base,orgfm:in-est-2-3 farmp:in-month minw:in-agri,,skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,orgfm:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,15262,18330,month,12,2026,E,base,orgfm:in-est-10 farmp:in-month minw:in-agri,,highly skilled class assumed
+id,0,2537949,2537949,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the district of Boyolali in Central Java, for all work; it holds for the first year.",
+id,2-3,2617894,2617894,month,12,2026,E,base,orgfm:id-est-2-3 orgfm:id-boy,,minimum of Boyolali with the seniority of the civil service
+id,5,2700378,2700378,month,12,2026,E,base,orgfm:id-est-5 orgfm:id-boy,,minimum of Boyolali with the seniority of the civil service
+id,10,2963563,2963563,month,12,2026,E,base,orgfm:id-est-10 orgfm:id-boy,,minimum of Boyolali with the seniority of the civil service
+sa,0,3000,3000,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,"Pay table of government wage earners, which names farm workers; Saudi nationals only.",
+sa,2-3,3250,3560,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,5,3560,3890,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,10,4280,5100,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+us,0,32900,34320,year,,2025,E,base,orgfm:us-est-0 farmp:us-crop,"National pay survey of May 2025: crop workers, then supervisors of farm workers.",lowest tenth to lower quarter of crop workers
+us,2-3,35660,35660,year,,2025,E,base,orgfm:us-est-2-3 farmp:us-crop,,median of crop workers
+us,5,38840,38990,year,,2025,E,base,orgfm:us-est-5 farmp:us-crop farmp:us-w1,,upper quarter of crop workers to lowest tenth of supervisors
+us,10,46670,46670,year,,2025,E,base,orgfm:us-est-10 farmp:us-w1,,lower quarter of supervisors
+uk,0,12.71,12.71,hour,2028,2026,S,base,farmp:uk-wal,"Legal farm wages of Wales by grade, 39 hours a week.",
+uk,2-3,13.48,13.48,hour,2028,2026,E,base,orgfm:uk-est-2-3 farmp:uk-wal,,grade C assumed
+uk,5,14.79,14.79,hour,2028,2026,E,base,orgfm:uk-est-5 farmp:uk-wal,,grade D assumed
+uk,10,14.79,14.79,hour,2028,2026,E,base,orgfm:uk-est-10 farmp:uk-wal,,grade D assumed

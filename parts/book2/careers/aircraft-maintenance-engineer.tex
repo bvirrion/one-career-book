@@ -1,0 +1,259 @@
+% ============================================================================
+% Profile: aircraft maintenance engineer (slug aircraft-maintenance-engineer), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7232 / 3115; UK SOC 2020 5234; US SOC 49-3011; CNO-11 7401; ROME I1602; KldB 25222.
+% Scope: mechanical maintenance of aircraft on the line and in the hangar, licensed and unlicensed. Avionics has its own chapter; aircraft design does not belong here.
+% Pay: the basis of every row is in data/pay/aircraft-maintenance-engineer.csv and in the measure box.
+\chapter{Aircraft maintenance engineer}\label{ch:aircraft-maintenance-engineer}
+
+\omimg{book2/ai/aircraft-maintenance-engineer-main.jpg}{0.76\linewidth}{The signature on the logbook matters as much as the spanner.}
+
+\begin{ataglance}
+\glance{The job}{Inspects, services and repairs aircraft, and certifies the work.} % ledger: airme:us-tasks, airme:uk-tasks
+\glance{Route in}{A technical course or an apprenticeship of two to four years, then experience for a licence.} % ledger: airme:uk-route, airme:in-iti, airme:br-lic, airme:eu-valid
+\glance{Licence}{Needed to sign an aircraft back into service; not to work under supervision.} % ledger: airme:es-prog, airme:eu-cat, airme:uk-route
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{3903} (Indonesia, estimate) to \usd{48780} (the United States, estimate); after 10 years from \usd{4559} (Indonesia, estimate) to \usd{79870} (the United States, estimate).} % ledger: chipfab:id-est-0, airme:us-est-0, chipfab:id-est-10, airme:us-est-10
+\glance{Hours}{About 40 a week, with evening and weekend shifts.} % ledger: airme:uk-hours
+\glance{Status}{Employee of an airline, a repair company, an aircraft maker or the armed forces.} % ledger: airme:nl-klm, airme:pt-ogma, airme:in-hal, airme:uk-route
+\end{ataglance}
+
+\section{The job}
+
+An aircraft may fly only when the work on it has been done, inspected and signed for. That is the job, and it holds: % ledger: airme:us-tasks, airme:eu-cat
+
+\begin{itemize}[nosep]
+\item regular inspections of landing gear, hydraulics and structure; % ledger: airme:us-tasks
+\item cracks and corrosion, looked for with X-rays and magnets; % ledger: airme:us-tasks
+\item worn parts measured, and replaced; % ledger: airme:us-tasks
+\item engines taken off, repaired, refitted and tested; % ledger: airme:us-tasks
+\item faults traced with the help of the manuals; % ledger: airme:us-tasks
+\item logbooks and safety documents. % ledger: airme:uk-tasks
+\end{itemize}
+
+\paragraph{Line and base.} On the line the aircraft is between two flights, and the work is small: scheduled checks and simple faults. In the hangar it can stay for weeks. A Boeing in one British report had been there for 26 days. % ledger: airme:eu-cat, airme:uk-cper
+
+\paragraph{Who may sign.} In Europe an A licence covers minor tasks on the line. A B1 licence covers the structure, the engines and the mechanical and electrical systems, and B2 the electronics. % ledger: airme:eu-cat
+
+\paragraph{The book decides.} Manuals and service bulletins say whether a damaged part can be repaired or has to go. Each repair is written down in a log. % ledger: airme:us-tasks
+
+\paragraph{Looking inside metal.} X-rays and magnets show what the eye cannot see: corrosion, distortion and cracks in the fuselage, the wings and the tail. Measuring instruments then say how much of a part has worn away. % ledger: airme:us-tasks
+
+\paragraph{An engine on a hoist.} Engines are lifted off with hoists or fork-lift trucks, put together again after the repair and tested before the aircraft gets them back. % ledger: airme:us-tasks
+
+\paragraph{Two panels.} After that Boeing's long check two small panels were missing on a wing. The work had been signed for by someone who was not permitted to sign it. On approach the aircraft pulled to the right, and it landed safely. % ledger: airme:uk-cper
+
+\paragraph{One key.} In 2019 a panel on the wing of an Airbus was left in the maintenance position with its key still in place. It rose in flight, with 69 people on board. Nobody was hurt. % ledger: airme:uk-dbcd
+
+\input{parts/book2/people/aircraft-maintenance-engineer} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible night shift at an airport in Spain. % ledger: airme:es-swift
+
+\paragraph{Ten in the evening.} Four aircraft for the night, one with a remark from the captain: vibration, left side, during descent. % ledger: airme:us-tasks
+
+\paragraph{On the ladder.} Lamp, mirror, gloved fingers. The landing gear is dusty and sound. A brake is close to its limit, so it goes on the list. % ledger: airme:us-tasks
+
+\paragraph{The remark.} Two hours of looking for something that shook at eight thousand metres and now stands still. A worn bearing, in the end, no bigger than a coin. % ledger: airme:us-tasks
+
+\paragraph{Half past two.} Tortilla in the crew room. Everybody speaks softly, nobody knows why. % ledger: airme:us-ctx
+
+\paragraph{The count.} Every tool has its place in the drawer. One gap, and nobody goes home. The gap is a torch, and the torch is in a pocket. % ledger: airme:us-tasks
+
+\paragraph{The signature.} Date, time, licence number, name. The pen stops for a second, as it does every night. % ledger: airme:uk-tasks
+
+\paragraph{Seven o'clock.} The captain asks whether the aircraft is ready. It is. % ledger: airme:uk-tasks
+
+\section{Routes in}
+
+First comes the trade, then the licence. In Brazil and the United States it takes at least 18 months of practice. % ledger: airme:eu-valid, airme:br-lic, airme:pt-prog
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Fitter or\\car mechanic};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Mechanic under\\supervision};
+\node[box] (sch) at (4.6,1.1) {Technical\\course};
+\node[box] (op) at (9.2,0) {Aircraft\\maintenance\\engineer};
+\node[box] (al) at (13.5,1.1) {Type ratings,\\team leader};
+\node[box] (sv) at (13.5,-1.1) {Quality or\\station manager};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small One way leads through an approved course, the other through practice.}
+\end{omfigure}
+% ledger: airme:es-prog, airme:us-faa, airme:uk-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP} or \loc{bac pro} in maintenance; the European licence later & 2--3 y & lower secondary school; employers prefer two or three years more, after the baccalaureate \\ % ledger: indmaint:fr-route, airme:eu-cat
+Netherlands & technical course (mbo level 3); the European licence later & 2--3 y & vmbo or mbo level 2 diploma \\ % ledger: indmaint:nl-km, airme:eu-cat
+Spain & \loc{Técnico Superior en mantenimiento aeromecánico de aviones con motor de turbina} & \num{2540} h & none found \\ % ledger: airme:es-title
+Portugal & basic training for the licence, then a repair company & --- & none found \\ % ledger: airme:pt-prog
+Brazil & approved course, practice, theory and practical examinations & 18 or 30 months & 18 years old, secondary school \\ % ledger: airme:br-lic
+India & trade certificate \loc{Aeronautical Structure and Equipment Fitter} (ITI) & 2 y & tenth class with science and mathematics \\ % ledger: airme:in-iti
+Indonesia & vocational secondary school (SMK), aviation programmes & 3 y & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & approved course, or practice under a certified mechanic; then three tests & 18 or 30 months & none found \\ % ledger: airme:us-faa, bls:aircraft-and-avionics-equipment-mechanics-and-technicians-air
+United Kingdom & apprenticeship (level 3) & 3--4 y & 4 or 5 GCSEs with English, mathematics and science \\ % ledger: airme:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Europe: a licence with a memory.} It is valid for five years. Whoever wants to certify also needs six months of experience within the last two years. % ledger: airme:eu-valid
+
+\paragraph{Europe: from A to B1.} Holders of an A licence for jets can move up. They need further modules and two years of practice in the higher category. % ledger: airme:eu-valid
+
+\paragraph{India: the marks count.} The public aircraft maker wants a trade certificate and a national apprenticeship certificate, or three years of apprenticeship, and marks of at least 60\,\%. % ledger: airme:in-hal
+
+\paragraph{Spain: mechanic, then technician.} At one cargo airline the graduate of a course starts as a mechanic under supervision. An A licence lifts them to the third level of mechanics, and a B licence makes them technicians. % ledger: airme:es-prog
+
+\paragraph{Spain: no promotion by birthday.} Two years are set for each of the first two levels of mechanics. For the levels of technicians it is two to five years, with an appraisal each time. % ledger: airme:es-prog
+
+\paragraph{Brazil: three ratings.} Airframe, engines and avionics are separate. 18 months of practice are enough for one of them, 30 for more. The licence itself never expires. % ledger: airme:br-lic
+
+\paragraph{United States: practice counts, class does not.} Civilians can learn under a mechanic with a certificate. The months have to be documented, and time spent in training is not accepted as experience. % ledger: airme:us-faa
+
+\paragraph{India: to a quarter of a millimetre.} The first year of the trade is filing, turning, sheet metal and rivets, and the second adds carbon and glass fibre. % ledger: airme:in-iti
+
+\paragraph{Britain: in uniform.} The British air force, navy and army train aircraft technicians as well. % ledger: airme:uk-route
+
+\section{How selective it is, and where to study}
+
+Schools ask for science and mathematics. Another filter comes later, with the examinations for the licence. % ledger: airme:in-iti, airme:uk-route, airme:br-lic
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées}, apprentice centres & none found \\ % ledger: indmaint:fr-route
+Netherlands & mbo colleges & right to a place for those registered by 1 April \\ % ledger: elec:nl-toelating
+Spain & vocational training centres & none found \\ % ledger: airme:es-title
+Portugal & repair companies and their training & an appraisal for every step \\ % ledger: airme:pt-prog
+Brazil & schools approved by the aviation authority & theory and practical examinations \\ % ledger: airme:br-lic
+India & industrial training institutes, 20 to a class & tenth class; 60\,\% of the marks for the public aircraft maker \\ % ledger: airme:in-iti, airme:in-hal
+Indonesia & vocational secondary schools & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & technical colleges & secondary-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & approved schools, repair stations, flying clubs & a written, an oral and a practical test \\ % ledger: airme:us-faa
+United Kingdom & airlines, repair companies, colleges, armed forces & 4 or 5 GCSEs with English, mathematics and science \\ % ledger: airme:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands and Spain are agreements of airlines, and Portugal that of a repair company (\textsf{A}). India and Brazil start from public companies, the Brazilian one outside aviation, and are extended by this book; Saudi Arabia is a public scale (\textsf{S}). Indonesia is a legal minimum, and the United States and Britain are national surveys (\textsf{E}). France is the survey band by age of technicians who install and maintain equipment, those of aircraft among them (\textsf{E}). % ledger: airme:nl-klm, airme:es-swift, airme:pt-ogma, airme:in-hal, indpay:sa-d, chipfab:id-btm, airme:us-oes, airme:uk-ashe, airme:fr-bts, airme:fr-pcs, indpay:br-inb
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/aircraft-maintenance-engineer_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{aircraft-maintenance-engineer}{Gross pay of aircraft maintenance engineers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{Spain: the licence pays.} At a cargo airline the first mechanics have \eur{22000} a year. The first technicians, with a B licence, have \eur{36000}, and the last \eur{55000}. % ledger: airme:es-swift, airme:es-prog
+
+\paragraph{Spain: a hunt for people.} Another airline raised the pay of its licensed technicians by 5 to 23\,\% in January 2026 and gave the state of the market as the reason. % ledger: airme:es-ae
+
+\paragraph{Portugal: six levels at once.} Trainees of a large repair company start at level 14, \eur{1150.50} a month. The licence takes them straight to level 20, \eur{1581.50}. % ledger: airme:pt-prog, airme:pt-ogma
+
+\paragraph{Britain: half earn more.} \gbp{46052} is the median of the full-time workers of the trade. A fifth of them have less than \gbp{34205}. % ledger: airme:uk-ashe
+
+\paragraph{Netherlands: an allowance for each type.} Licensed staff of the largest airline are paid extra for each kind of aircraft they may certify, up to three kinds. % ledger: airme:nl-cert
+
+\paragraph{United States: airlines pay most.} Half of the mechanics in air transport earned more than \usd{96170} in 2025, against \usd{82720} in aircraft factories. % ledger: bls:aircraft-and-avionics-equipment-mechanics-and-technicians-air
+
+\paragraph{India: four years at a time.} Fitters of the public aircraft maker have a basic pay of \num{22000} rupees a month and a contract of four years. % ledger: airme:in-hal
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The figures come from US aircraft mechanics who were asked about their work. % ledger: airme:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Exactness.} For 77\,\% it is extremely important. % ledger: airme:us-ctx
+\item \textbf{Noise.} 76\,\% have it daily. % ledger: airme:us-ctx
+\item \textbf{Hangars without heating.} 72\,\% work in them daily. % ledger: airme:us-ctx
+\item \textbf{Fuel, oil and solvents.} 63\,\% meet contaminants daily. % ledger: airme:us-ctx
+\item \textbf{Heights.} 40\,\% are high up at least every week. % ledger: airme:us-ctx
+\end{itemize}
+
+\paragraph{When it has to fly.} 39\,\% feel time pressure every day. In the case of the missing panels the investigators named weak supervision and habits that had become normal. % ledger: airme:us-ctx, airme:uk-cper
+
+\paragraph{Tested again.} Certifying staff of the largest Dutch airline have their skills and knowledge checked every two years. Two failures in a row cost them the right to sign. % ledger: airme:nl-cert
+
+\paragraph{Where the work is.} A hangar, the aircraft itself, a factory, an office or a laboratory: British technicians can be in any of them. The space may be cramped. % ledger: airme:uk-hours
+
+\paragraph{The danger.} 42\,\% meet dangerous conditions daily, and 70\,\% wear protective equipment every day. % ledger: airme:us-ctx
+
+\paragraph{Shifts.} Work in three shifts brings \eur{348.40} more a month at the Portuguese company. % ledger: airme:pt-ogma
+
+\paragraph{Jobs.} The United States had \num{140000} mechanics in 2025. % ledger: airme:us-emp
+
+\section{Where it leads}
+
+\paragraph{More types.} Each further kind of aircraft on the licence widens the work, and at some airlines also the pay. % ledger: airme:nl-cert
+
+\paragraph{Team leader or supervisor.} Workshop supervisor or senior technician is the usual next step in Britain. % ledger: airme:uk-next
+
+\paragraph{Quality or production.} Quality control and production management are fields to specialise in. % ledger: airme:uk-next
+
+\paragraph{Aerospace engineer.} Further training opens the design office. % ledger: airme:uk-next
+
+\paragraph{Testing or simulators.} The Spanish title also names non-destructive testing and the upkeep of flight simulators. % ledger: airme:es-title
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Mechanic under\\supervision};
+\node[role] (op) at (4.7,0) {Aircraft\\maintenance\\engineer};
+\node[role] (st) at (9.4,0) {Team leader or\\supervisor};
+\node[role] (sv) at (13.6,0) {Production\\manager};
+\node[lat] (sm) at (0,-1.6) {Non-destructive\\tester};
+\node[lat] (qc) at (4.7,-1.6) {Avionics\\technician};
+\node[lat] (sa) at (9.4,-1.6) {Simulator\\technician};
+\node[lat] (ow) at (13.6,-1.6) {Aerospace\\engineer};
+\draw[->, omCard, thick] (g) -- node[yrs] {3 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {6 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where aircraft maintenance engineers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: airme:uk-next, airme:es-title, airme:es-prog
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Avionics technician (\cref{ch:avionics-technician}): the electronics of the same aircraft.
+\item Non-destructive testing inspector (\cref{ch:non-destructive-testing-inspector}): finds the crack before it grows.
+\item Composites technician (\cref{ch:composites-technician}): builds and repairs parts of carbon and glass fibre.
+\item Rolling-stock technician (\cref{ch:rolling-stock-technician}): the same care, on rails.
+\end{itemize}
+\label{ch:aircraft-maintenance-engineer:end}

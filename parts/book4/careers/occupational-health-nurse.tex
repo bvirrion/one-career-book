@@ -1,0 +1,227 @@
+% Profile: occupational health nurse (Book 4, rulings 13-14, written 2026-12-12, stint 5). Facts:
+% sources/ledger/occupational-health-nurse.md; shared rows from nurse.md, emergency-nurse.md, mental-health-nurse.md,
+% occupational-therapist.md, study-nursing-midwifery.md.
+% Codes (not printed): ISCO-08 2221 Nursing professionals; O*NET-SOC 29-1141.00 Registered Nurses (no separate
+% code); ROME J1506 Soins infirmiers généralistes.
+% ledger: ohn:all-codes
+\chapter{Occupational health nurse}\label{ch:occupational-health-nurse}
+\omimg{book4/ai/occupational-health-nurse-spirometry.jpg}{0.85\linewidth}{An occupational health nurse runs a lung
+function test for a factory worker.}
+
+\begin{ataglance}
+\glance{The job}{Looks after the health of people at work: health checks and surveillance of workers exposed to
+risks, immunisations, advice and training on health at work, first care, and the link between the worker, the
+employer and the occupational physician.}% ledger: ohn:uk-tasks, ohn:fr-l4624, ohn:br-team
+\glance{Route in}{The nurse's degree, then occupational health training: 240 hours of theory and a 105-hour placement
+in France, the SCPHN occupational health course in the UK, a specialisation for the Brazilian
+\loc{enfermeiro do trabalho}.}% ledger: ohn:fr-r4623, ohn:uk-entry, ohn:br-team
+\glance{Licence}{The nurse's registration; in Spain the occupational nursing specialist title.}% ledger: nurse:uk-nmc, mhn:es-eir
+\glance{Pay}{Entry from \usd{2029} a year (Indonesia) to \usd{43771} (Netherlands) and \usd{126408} (one Californian
+employer); at 10 years \usd{2369} to \usd{56382} and \usd{160170}: the general nurse's scales.}% ledger: nurse:id-3a-0, nurse:nl-fwg45-0, nurse:us-uc-0, nurse:id-3a-10, nurse:nl-fwg45-10, nurse:us-uc-10
+\glance{Hours}{Mostly daytime, on the employer's working hours; in Brazil at least 15 hours a week part-time or 30
+full-time in the company's service.}% ledger: ohn:br-hours, ohn:uk-tasks
+\glance{Status}{Employed by occupational health services, companies of every sector, hospitals and public
+employers.}% ledger: ohn:uk-tasks, ohn:fr-l4623, ohn:br-team
+\end{ataglance}
+
+\section{The job}
+The occupational health nurse looks after the health of people at work rather than of patients in hospital: checks
+that work does not harm the worker's health and that the worker's health allows the work. % ledger: ohn:uk-tasks, ohn:fr-l4624
+
+\paragraph{Health checks and surveillance.} The nurse carries out health needs assessments and health surveillance of
+workers exposed to risks, such as lung function tests, gives immunisations and takes blood samples. In France every
+worker has an information and prevention visit within three months of starting a job, and the follow-up that
+the occupational physician leads can be entrusted to the nurse, at a frequency that takes account of the working
+conditions, the worker's health, age and risks. % ledger: ohn:uk-tasks, ohn:fr-vip, ohn:fr-l4624
+
+\paragraph{Prevention and training.} The nurse gives training and information on health at work, and works with the
+safety staff on the risks of the workplace. % ledger: ohn:uk-tasks, ohn:br-team
+
+\paragraph{A team.} In Brazil a company's specialised safety and occupational medicine service (SESMT) is made of the
+occupational physician, the safety engineer, the safety technician, the occupational health nurse (\loc{enfermeiro do
+trabalho}) and the occupational nursing technician, sized by the number of workers and the risk of the activity. In
+the UK the nurse works alone or in an occupational health team. % ledger: ohn:br-team, ohn:uk-tasks
+
+\paragraph{Where.} The work spans every sector: the public sector, health and social care, construction,
+manufacturing, retail, banking, rail and universities, in the list of the NHS careers service. Brazilian hospitals,
+clinics and maternity units with more than 500 workers must employ a full-time occupational health nurse.
+% ledger: ohn:uk-tasks, ohn:br-hosp
+
+\input{parts/book4/people/occupational-health-nurse} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Appointments.} Much of the day is a list of appointments: information and prevention visits for new
+workers, periodic follow-up of workers whose frequency depends on their work and its risks, health surveillance and
+immunisations, all under the authority of the occupational physician. % ledger: ohn:fr-vip, ohn:fr-l4624, ohn:uk-tasks
+
+\paragraph{On site.} Some of the time is spent at the workplaces themselves: tests such as lung function, training
+sessions, and the risk work with the safety staff. % ledger: ohn:uk-tasks, ohn:br-team
+
+\paragraph{Hours.} The work follows the employer's working hours: in Brazil the occupational health nurse gives the
+company's service at least 15 hours a week part-time or 30 full-time, during the establishment's working hours, while
+technicians work 44. The NHS careers service lists flexible and part-time working among the role's benefits.
+% ledger: ohn:br-hours, ohn:uk-tasks
+
+\paragraph{Status.} The occupational health nurse is employed: by an occupational health service that covers many
+companies, as in France, or by the company itself, as in Brazil's company services; no source gives a share of
+self-employed occupational health nurses. % ledger: ohn:fr-l4623, ohn:br-team
+
+\section{Routes in}
+The occupational health nurse is a registered nurse; France requires a specific occupational health training, the UK
+offers a specialist qualification, and Brazil names the occupational health nurse in its company health services.
+% ledger: ohn:fr-l4623, ohn:uk-entry, ohn:br-team
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=3.2cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (sec) at (0,0) {Upper secondary\\ school};
+\node[box] (deg) at (3.8,0) {Nursing degree,\\ 3 to 5 years};
+\node[box] (job) at (7.6,1.3) {Post in occupational\\ health};
+\node[box] (course) at (7.6,-1.3) {Training: 345 hours (FR);\\ SCPHN (UK)};
+\node[box] (ohn) at (11.4,0) {Occupational\\ health nurse};
+\draw[->, omCard] (sec) -- (deg);
+\draw[->, omCard] (deg) -- (job); \draw[->, omCard] (job) -- (course);
+\draw[->, omCard] (job) -- (ohn); \draw[->, omCard] (course) -- (ohn);
+\end{tikzpicture}% ledger: ohn:fr-l4623, ohn:fr-r4623, ohn:uk-entry
+\par\smallskip{\small The usual routes into occupational health nursing; in France the training is taken within a
+year of recruitment.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Licence or registration \\
+\midrule
+France & \loc{Diplôme d'État d'infirmier}, then the occupational health training (240 + 105 hours) & 3+ & Ordre des infirmiers \\% ledger: nurse:fr-de, ohn:fr-r4623, nurse:fr-ordre
+Netherlands & Nursing bachelor & 4 & BIG register \\% ledger: nurse:nl-hbo, nurse:nl-big
+Spain & \loc{Grado en Enfermería}, then EIR in \loc{Enfermería del Trabajo} & 4+ & \loc{colegio}; specialist title \\% ledger: nurse:es-grado, mhn:es-eir, nurse:es-coleg
+Portugal & \loc{Licenciatura em Enfermagem} & 4 & Ordem dos Enfermeiros \\% ledger: nurse:pt-lic, nurse:pt-ordem
+Brazil & \loc{Bacharelado em Enfermagem}, then occupational health nursing (\loc{enfermeiro do trabalho}) & 5+ & regional nursing council \\% ledger: nurse:br-grad, ohn:br-team, nurse:br-coren
+India & B.Sc.\ Nursing & 4 & State Nursing Council \\% ledger: nurse:in-bsc, nurse:in-qual
+Indonesia & \loc{Ners} (bachelor and professional year) & 4 & registration, practice permit \\% ledger: nurse:id-years, nurse:id-sip
+Saudi Arabia & Bachelor of Science in Nursing with an internship year & 5 & SCFHS classification \\% ledger: nurse:sa-nursing
+United States & BSN or ADN, then the NCLEX & 2--4 & state RN licence \\% ledger: nurse:us-route, nurse:us-bsn, nurse:us-licence
+United Kingdom & BSc in nursing; SCPHN occupational health (postgraduate diploma, BSc or MSc) & 3+ & NMC register \\% ledger: nurse:uk-route, ohn:uk-entry, nurse:uk-nmc
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} The general-care nurse is recognised automatically in the European Union;
+France's occupational health training and the UK's SCPHN qualification are national, so a nurse who moves may have to
+take the new country's training. % ledger: nurse:all-eu-auto, ohn:fr-l4623, ohn:uk-entry
+
+\section{How selective it is, and where to study}
+\paragraph{The nursing degree.} In France 116,000 candidates chose the nursing course on Parcoursup in 2025 for about
+25,000 places; in Spain most nursing faculties asked between 11 and 12 in 2026; in Brazil the federal universities
+admit by the national exam (SiSU cut-offs in 2025: 749.72 at UNIFESP São Paulo, 731.91 at UFRJ); in India 507
+B.Sc.\ Nursing seats in nine central institutes were allotted by NEET-UG rank in 2025; at Universitas Indonesia
+7.14\,\% of 616 applicants were admitted to nursing through the school-record route in 2024; King Saud University
+admits to its health colleges on the school grade and two national tests; in the UK 26,315 of 47,660 nursing
+applicants were accepted in 2025. % ledger: nurse:fr-sel-cands, nurse:es-sel-most, nurse:br-sel-sisu, nurse:in-sel-neet, nurse:id-sel-ui, stnurs:sa-ksu-adm, nurse:uk-sel-ucas
+
+\paragraph{France: the training after recruitment.} An occupational health service may recruit a state-registered
+nurse without the training, but must then enrol the nurse within twelve months, and pays for it: at least 240 hours
+of theory and a 105-hour placement in occupational health. One route is a university diploma: Université Paris Cité's
+inter-university diploma for occupational health nurses, 2026--2027, has 115 places for nurses already working in an
+occupational health service, with a tutoring occupational physician; 242.5 hours of teaching from November to April in
+five-day modules; a final four-hour written exam, a placement report and a viva, with a pass mark of 10 out of 20;
+fees of \eur{3500} when an employer pays, \eur{3000} when the nurse pays, plus \eur{300} for the file.
+% ledger: ohn:fr-l4623, ohn:fr-r4623, ohn:fr-diu
+
+\paragraph{United Kingdom: straight in, then SCPHN.} A registered nurse or midwife can take an occupational health
+nurse post straight after registration; the specialist qualification is the Specialist Community Public Health Nurse
+course in occupational health, at postgraduate diploma, BSc or MSc level, the qualification also held by health
+visitors and school nurses. % ledger: ohn:uk-entry
+
+\paragraph{Spain and Brazil.} Spain trains occupational health nurses as specialists, through its nurse residency (EIR)
+in \loc{Enfermería del Trabajo}, with 117 places in the 2027 offer out of 2,341 for all specialties; in Brazil the \loc{enfermeiro do trabalho} holds the training and
+registration of the profession, under the rules of the company safety and health services. No occupational health
+course for nurses was read for the Netherlands, Portugal, India, Indonesia, Saudi Arabia or the US.
+% ledger: mhn:es-eir, ohn:br-team
+
+\Needspace*{0.45\textheight}
+\section{Pay by experience}
+\begin{dated}{2026}
+\input{figdata/out/occupational-health-nurse_pay.tex}
+\end{dated}
+
+\begin{measure}[what the figures measure]
+Base pay. No country of this book publishes a pay scale for the occupational health nurse that was read for this
+profile, so the figures are the general nurse's public or hospital scale, a reference point rather than the
+occupational health nurse's own pay: the public hospital grid in France (occupational health services pay under
+their own agreements, not read), group 45 of the hospital agreement in the Netherlands, the Balearic health service in
+Spain, the public career in Portugal, the federal universities' career in Brazil, the central nursing officer in
+India, the civil-service grade in Indonesia, the health-jobs scale in Saudi Arabia, NHS band 5 in the UK, one
+employer's agreement in the US. Portugal's and Saudi Arabia's later points (\textsf{E}) assume a promotion.
+% ledger: nurse:fr-s1, nurse:nl-fwg45-0, nurse:es-ib-entry, nurse:pt-tru-19, occth:br-pcctae-e, nurse:in-cells, nurse:id-3a-0, nurse:sa-spec-1, nurse:uk-b5-1, nurse:us-uc-0, nurse:pt-est-5, nurse:sa-est-5
+\end{measure}
+
+\paychart{occupational-health-nurse}{Base pay on the general nurse's scales at entry and after 2--3, 5 and 10 years,
+thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Pay in national statistics.} No statistics office publishes occupational health nurses separately. In the
+US the median registered nurse earned \usd{97550} in May 2025; in the UK the median full-time ``other nursing
+professional'' earned \gbp{42354} in 2025. % ledger: nurse:us-pay-p50, nurse:uk-ashe-2237
+
+\paragraph{What makes pay grow.} The specialist qualification. NHS occupational health nurses are usually on band 5
+or 6, and most qualified occupational health nurses move into band 7: band 6 starts at \gbp{39959} and band 7 at
+\gbp{49387}, against \gbp{32073} for band 5. % ledger: ohn:uk-bands, nurse:uk-b5-1, nurse:uk-b6-1, nurse:uk-b7-1
+
+\FloatBarrier
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Daytime work.} The hours follow the employer's; the NHS careers service lists flexible and part-time
+working among the role's benefits.
+% ledger: ohn:br-hours, ohn:uk-tasks
+\item \textbf{Between worker and employer.} The service is organised by the employer, but the follow-up is about the
+worker's health, under the occupational physician's authority. % ledger: ohn:fr-l4623, ohn:fr-l4624, ohn:br-team
+\item \textbf{The workplace's risks.} Health surveillance of workers exposed to risks, such as lung function tests, is
+part of the work. % ledger: ohn:uk-tasks
+\item \textbf{Alone or in a small team.} The nurse works alone or in an occupational health team. % ledger: ohn:uk-tasks
+\end{itemize}
+
+\section{Where it leads}
+The occupational health nurse moves up to specialist and lead posts, into management of an occupational health
+service, or into teaching; across, to public health and school nursing, or to health and safety work.
+% ledger: ohn:uk-bands, ohn:uk-entry
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (ohn) at (0,0) {Occupational\\ health nurse};
+\node[role] (spec) at (5.2,1.0) {Qualified OH nurse\\ (band 7, UK)};
+\node[role] (lead) at (5.2,-1.0) {Service manager,\\ teaching};
+\node[lat] (sch) at (0,-3.2) {School and public\\ health nursing};
+\node[lat] (com) at (5.2,-3.2) {Community\\ nursing};
+\node[lat] (hs) at (10.4,-3.2) {Health and safety\\ work};
+\draw[->, omCard] (ohn.east) -- node[yrs, above, sloped] {SCPHN} (spec.west);
+\draw[->, omCard] (ohn.east) -- (lead.west);
+\draw[omCard, dashed] (ohn.south) -- (0,-2.2) -- (10.4,-2.2);
+\draw[->, omCard, dashed] (0,-2.2) -- (sch.north);
+\draw[->, omCard, dashed] (5.2,-2.2) -- (com.north);
+\draw[->, omCard, dashed] (10.4,-2.2) -- (hs.north);
+\end{tikzpicture}% ledger: ohn:uk-bands, ohn:uk-entry, ohn:br-team
+\par\smallskip{\small The usual moves from an occupational health nurse's post; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Qualified posts.} In the NHS most occupational health nurses who hold the specialist qualification move
+into band 7, which starts at \gbp{49387}. % ledger: ohn:uk-bands, nurse:uk-b7-1
+
+\paragraph{Across.} The SCPHN qualification is shared with health visitors and school nurses, whose posts are in the
+school and public health nurse's chapter (\cref{ch:school-nurse}). In Brazil the occupational health nurse works in the same
+service as the safety engineers and technicians, one of whose careers, the construction health and safety
+officer, is described in the book on building trades. % ledger: ohn:uk-entry, ohn:br-team
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{School and public health nurse} (\cref{ch:school-nurse}): the other SCPHN fields.
+\item \textbf{Community nurse} (\cref{ch:community-nurse}): nursing outside hospital.
+\item \textbf{Nurse} (\cref{ch:nurse}): the general registered nurse.
+\item \textbf{Occupational therapist} (\cref{ch:occupational-therapist}): helps people back into daily life and work
+after illness.
+\item \textbf{Occupational physician}: the doctor who leads the follow-up (in the book on
+medicine).
+\end{itemize}
+\label{ch:occupational-health-nurse:end}

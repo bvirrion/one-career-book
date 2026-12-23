@@ -1,0 +1,210 @@
+% Profile: orthoptist (Book 4, ruling 14, written 2026-12-12). Facts: sources/ledger/orthoptist.md.
+% Codes (not printed): ROME J1407; ISCO-08 2267 or 3259 assumed; no O*NET occupation of its own.
+% Scope: the health professional who assesses and treats disorders of eye movement and binocular vision. Rows
+% without an orthoptist post show the nearest regulated post (named in the CSV notes and the measure box).
+% ledger: orthp:all-codes
+\chapter{Orthoptist}\label{ch:orthoptist}
+\omimg{book4/ai/orthoptist-child.jpg}{0.72\linewidth}{An orthoptist moves a small light slowly to one side while a
+child on her father's lap follows it with her eyes.}
+
+\begin{ataglance}
+\glance{The job}{Assesses and treats problems of eye movement and of the two eyes working together (squint, double
+vision, lazy eye), mostly in children and in adults after a stroke, with eye doctors.}% ledger: orthp:uk-hc, optom:fr-orthoptist, orthp:us-role
+\glance{Route in}{A three-year certificate in France, a three- or four-year degree in the United Kingdom, a four-year
+hbo bachelor in the Netherlands, a bachelor's then a two-year programme in the United States.}% ledger: orthp:fr-lyon, orthp:uk-hc, orthp:nl-hbo, orthp:us-role
+\glance{Licence}{Registration with the Health and Care Professions Council (United Kingdom); a state diploma in
+France; national certification in the United States.}% ledger: orthp:uk-ncs, orthp:fr-lyon, orthp:us-mayo
+\glance{Pay}{United Kingdom \usd{42231} at entry (NHS band 5); France \usd{26367} at entry and \usd{34577} at 10
+years (public hospitals); Brazil \usd{12135} at entry (federal universities).}% ledger: occth:uk-b5, occth:fr-s1, occth:fr-s6, occth:br-pcctae-e, fx:uk-2025, fx:fr-2025, fx:br-2025
+\glance{Hours}{About 37.5 hours a week in the NHS; Dutch orthoptists average about 24 hours, most of them part
+time.}% ledger: orthp:uk-hc, orthp:nl-work
+\glance{Status}{Mostly employees of hospitals and eye clinics; some work in private practice.}% ledger: orthp:nl-work, orthp:uk-ncs
+\end{ataglance}
+
+\section{The job}
+An orthoptist looks after how the eyes move and work together. A squint, double vision, a lazy eye or a paralysed
+eye muscle are the core of the work; eye doctors refer the patients, and the orthoptist measures, treats and
+follows them. % ledger: orthp:uk-hc, optom:fr-orthoptist, orthp:us-role
+\begin{itemize}[nosep]
+\item \textbf{Assess:} measure vision and eye movements, the angle of a squint and how the two eyes work together;
+assess the vision of babies and young children. % ledger: orthp:uk-hc, orthp:us-role
+\item \textbf{Treat:} re-educate the eyes on a doctor's prescription, with eye exercises, contact lenses and
+low-vision aids. % ledger: optom:fr-orthoptist, orthp:uk-ncs
+\item \textbf{Examine for the eye doctor:} visual fields, colour vision and other tests; in the United Kingdom also
+glaucoma, cataract and retinal clinics. % ledger: optom:fr-orthoptist, orthp:uk-ncs
+\item \textbf{Low vision and neurology:} help people with poor sight, and patients after a stroke or a head injury;
+spot signs of neurological disease. % ledger: orthp:uk-hc, orthp:uk-ncs, optom:fr-orthoptist
+\item \textbf{Screening:} take part in vision screening in the community and in schools. % ledger: orthp:uk-ncs
+\end{itemize}
+
+\paragraph{How many.} France counted 6,410 orthoptists at the start of 2024; the British register held 1,624 in
+December 2026; in the Netherlands 589 people on the paramedical register were surveyed in 2023, and 88\,\% of those who answered were
+working as orthoptists. % ledger: orthp:fr-count, orthp:uk-hcpc, orthp:nl-reg, orthp:nl-work
+
+\input{parts/book4/people/orthoptist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{The clinic.} The day is a list of appointments in an eye department: a young child with a squint, a
+child back for a check, an adult with double vision after a stroke, a patient sent for a visual field test. Each visit
+is measurement first, then advice to the patient or the family and a note for the doctor. % ledger: orthp:uk-hc, orthp:uk-ncs, optom:fr-orthoptist
+
+\paragraph{Working with children.} Much of the work is with babies and children, whose eyes are still developing;
+the orthoptist assesses the vision of babies and works with the parents. % ledger: orthp:uk-hc, optom:fr-orthoptist
+
+\paragraph{The week.} In the NHS the standard week is around 37.5 hours and may include evenings and weekends; the
+careers service gives 37 to 40 hours. A Dutch survey of 2023 found that working orthoptists averaged just over 24
+hours a week, and those under 35 about 25.6 hours. % ledger: orthp:uk-hc, orthp:uk-ncs, orthp:nl-work
+
+\paragraph{Where they work.} Most work in hospitals; in the Netherlands more and more also in optical shops and
+private clinics, and 15\,\% also work as optometrists. UK orthoptists work in NHS and private hospitals, in the
+community and in schools, and some in private practice. % ledger: orthp:nl-work, orthp:uk-hc, orthp:uk-ncs
+
+\section{Routes in}
+Orthoptics is taught at university or university-college level, in three or four years, except in the United States,
+where a two-year programme follows a bachelor's. % ledger: orthp:fr-lyon, orthp:uk-hc, orthp:nl-hbo, orthp:us-role
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.75cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (sec) at (0,0) {End of\\ secondary school};
+\node[box] (deg) at (3.5,1.2) {Orthoptics degree\\ or certificate,\\ 3--4 years};
+\node[box] (ba) at (3.5,-1.2) {United States:\\ any bachelor's};
+\node[box] (prog) at (7.0,-1.2) {Orthoptic\\ programme, 2 years};
+\node[box] (reg) at (7.0,1.2) {Registration\\ (UK: HCPC)};
+\node[box] (op) at (10.5,0) {Orthoptist};
+\draw[->, omCard] (sec) |- (deg); \draw[->, omCard] (sec) |- (ba);
+\draw[->, omCard] (deg) -- (reg); \draw[->, omCard] (ba) -- (prog);
+\draw[->, omCard] (reg) -| (op);
+\draw[->, omCard] (prog) -| node[font=\scriptsize, below, pos=0.25] {board exam} (op);
+\end{tikzpicture}% ledger: orthp:fr-lyon, orthp:uk-hc, orthp:uk-ncs, orthp:nl-hbo, orthp:us-role, orthp:us-mayo
+\par\smallskip{\small The usual routes into orthoptics: a dedicated course in Europe, a bachelor's and a two-year
+programme in the United States.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Licence or registration \\
+\midrule
+France & \loc{Certificat de capacité d'orthoptiste} (certificate of capacity, licence level) & 3 & state diploma \\% ledger: orthp:fr-lyon
+Netherlands & hbo bachelor \loc{Orthoptie}, Hogeschool Utrecht only & 4 & paramedical register \\% ledger: orthp:nl-hbo, orthp:nl-reg
+Spain & no orthoptist profession found (optician-optometrists) & -- & -- \\
+Portugal & \loc{Licenciatura} in orthoptics (a diagnosis and therapy profession) & \nodata & \nodata \\% ledger: prosor:pt-tsdt
+Brazil & \nodata & \nodata & \nodata \\% ledger: occth:br-pcctae-cargos
+India & B.Sc. in ophthalmic techniques (nearest course found) & \nodata & \nodata \\% ledger: orthp:in-post
+Indonesia & no orthoptist profession found & -- & -- \\
+Saudi Arabia & no orthoptist profession found & -- & -- \\
+United States & a bachelor's, then an accredited orthoptic programme & 4\,+\,2 & national certification \\% ledger: orthp:us-role, orthp:us-mayo
+United Kingdom & BSc Orthoptics, or a pre-registration MSc, or a degree apprenticeship & 3--4 & HCPC registration \\% ledger: orthp:uk-hc, orthp:uk-ncs
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} Orthoptics is not among the professions the European Union recognises
+automatically, and it does not exist as a profession in every country: an orthoptist who moves applies to the
+regulator or the register of the new country, which compares the training. % ledger: physio:all-eu-auto, orthp:uk-ncs
+
+\section{How selective it is, and where to study}
+\paragraph{France.} The certificate of capacity is taught in faculties of medicine and health, entered on Parcoursup,
+and is selective. At Université Lyon 1, 936 candidates applied for 40 places in 2025: 185 were ranked, 123 received an
+offer and 40 enrolled, 87\,\% of them with a general baccalauréat; 42 places are offered in 2026. At the Université de
+Caen Normandie, 301 applied for 15 places, 115 were ranked and 48 received an offer. The course lasts six semesters
+(180 ECTS, licence level) and costs \eur{330} a year, nothing for grant holders. % ledger: orthp:fr-lyon, orthp:fr-caen
+
+\paragraph{Netherlands.} The four-year hbo bachelor is taught only at the Hogeschool Utrecht: 190 students were
+enrolled in 2022, about 50 per year of study, and the school expected an intake of 45 a year; recent cohorts took 4.4
+years on average to graduate. A study for the professional association found a shortage of 3 to 6\,\% in 2023. % ledger: orthp:nl-hbo, orthp:nl-work
+
+\paragraph{United Kingdom.} Four universities teach orthoptics: Liverpool and Sheffield in three years (four with
+Sheffield's foundation year), Glasgow Caledonian in four, and University College London through a two-year
+pre-registration MSc. Entry usually asks for five GCSEs at grades 9 to 4 including English, maths and science and three
+A levels including a science. A three-year Level 6 degree apprenticeship with an NHS trust is the other route. % ledger: orthp:uk-hc, orthp:uk-ncs
+
+\paragraph{United States.} The programmes accredited by the American Orthoptic Council take graduates with a
+bachelor's for about two years and are small: Mayo Clinic's
+24-month programme in Minnesota takes one student a year, with applications from November to March. Graduates sit the
+Council's national board examination. % ledger: orthp:us-role, orthp:us-mayo
+
+\paragraph{Portugal and Brazil.} Portugal trains orthoptists in a \loc{licenciatura} as one of its diagnosis and
+therapy professions; Brazil's federal universities have an orthoptist post. This profile found no admission figures
+in either country. % ledger: prosor:pt-tsdt, occth:br-pcctae-cargos
+
+\paragraph{Spain, India, Indonesia and Saudi Arabia.} This profile found no orthoptist profession: in Spain the
+optician-optometrist does this work; India's public hospitals hire ophthalmic technicians with a B.Sc. in ophthalmic
+techniques (AIIMS New Delhi, level 6). % ledger: optom:es-ib-entry, orthp:in-post
+
+\Needspace*{0.15\textheight}
+\section{Pay by experience}
+% The pay table floats (Step 3, 2026-12-13): the box below fills the page when the table does not fit.
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/orthoptist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\begin{measure}[what the figures measure]
+Base pay before allowances, from public pay scales. Five rows are the orthoptist's own posts: the public hospitals in
+France (grid G1), NHS band 5 in the United Kingdom, the diagnosis and therapy career in Portugal, the federal
+universities' class E post in Brazil, and, as an estimate, group 55 of the Dutch hospital agreement. The others show
+the nearest regulated post: the optician-optometrist in Spain, the ophthalmic technician of AIIMS in India, the
+refractionist-optician in Indonesia, the specialist (bachelor's) column in Saudi Arabia, and the ophthalmic health
+technician of Veterans Affairs (GS-8) in the United States. % ledger: optom:fr-grid, occth:uk-b5, prosor:pt-tsdt, occth:br-pcctae-cargos, orthp:nl-est-0, optom:es-ib-entry, orthp:in-post, optom:id-post, occth:sa-spec-1, orthp:us-opht
+\end{measure}
+
+\paychart{orthoptist}{Base pay of an orthoptist, or of the nearest regulated post (see the measure box), at entry and
+after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{United Kingdom.} The careers service puts starting pay at about \gbp{32000} and experienced pay at about
+\gbp{65000}. % ledger: orthp:uk-ncs
+
+\paragraph{United States.} The ophthalmic health technician post of Veterans Affairs in Syracuse paid \usd{55882} to
+\usd{72644} at GS-8 in 2026, Monday to Friday, 07:30 to 16:00. % ledger: orthp:us-opht
+
+\paragraph{What makes pay grow.} Steps on the public scales; in the NHS a specialist, senior or head orthoptist's
+post; private practice. % ledger: orthp:uk-hc, orthp:uk-ncs
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Children and families.} A large part of the work is with young children and their parents. % ledger: orthp:uk-hc
+\item \textbf{Close, precise work.} Measurements of vision and eye movements must be exact. % ledger: orthp:uk-hc, optom:fr-orthoptist
+\item \textbf{Part time is common.} Dutch orthoptists average about 24 hours a week. % ledger: orthp:nl-work
+\item \textbf{Hours.} Mostly daytime clinics; NHS posts may include evenings and weekends. % ledger: orthp:uk-hc
+\end{itemize}
+This profile found no published figures on injuries or strain among orthoptists.
+
+\section{Where it leads}
+Orthoptists specialise, take senior and head posts, move into research and teaching, or set up in private practice;
+some also train as optometrists. % ledger: orthp:uk-ncs, orthp:uk-hc, orthp:nl-work
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    >=Stealth]
+\node[role] (a) at (0,0) {Orthoptist};
+\node[role] (s) at (4.6,1.25) {Specialist: children,\\ diabetes};
+\node[role] (h) at (9.6,1.25) {Head or consultant\\ orthoptist};
+\node[role] (r) at (4.6,0) {Research and\\ teaching};
+\node[lat] (p) at (4.6,-1.3) {Private practice};
+\node[lat] (o) at (9.6,-1.3) {Optometrist\\ (a second degree)};
+\draw[->, omCard] (a.east) -- (s.west);
+\draw[->, omCard] (s) -- (h);
+\draw[->, omCard] (a.east) -- (r.west);
+\draw[->, omCard, dashed] (a.south) |- (p.west);
+\draw[->, omCard, dashed] (p.east) -- (o.west);
+\end{tikzpicture}% ledger: orthp:uk-ncs, orthp:uk-hc, orthp:nl-work
+\par\smallskip{\small The usual moves from an orthoptist's first post; dashed: lateral moves.}
+\end{omfigure}
+
+\enlargethispage{3\baselineskip}% keeps Related careers with the chapter (layout, 2026-12-12)
+\paragraph{Specialist and head posts.} In the NHS a specialist orthoptist, then a senior or head orthoptist who runs a
+team or a department; the careers service gives about \gbp{65000} for an experienced orthoptist. % ledger: orthp:uk-hc, orthp:uk-ncs
+
+\paragraph{Research, teaching, private practice and optometry.} In universities and hospital research teams; in France and the
+United Kingdom some orthoptists work in their own practice or a private clinic; in the Netherlands 15\,\% of orthoptists also work as
+optometrists. % ledger: optom:fr-orthoptist, orthp:uk-ncs, orthp:nl-work
+
+\section{Related careers}
+Optometrist (\cref{ch:optometrist}); dispensing optician (\cref{ch:dispensing-optician}); speech and language therapist (\cref{ch:speech-therapist}); occupational therapist (\cref{ch:occupational-therapist}); ophthalmologist. % ledger: orthp:uk-hc
+
+\label{ch:orthoptist:end}

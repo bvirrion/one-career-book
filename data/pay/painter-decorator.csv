@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,24000,25999,year,,2023,E,base,paint:fr-est-bts paint:fr-bts,,"BTS 2023 PCS 632G, ages 19-22"
+fr,2-3,26000,27999,year,,2023,E,base,paint:fr-est-bts paint:fr-bts,,"BTS 2023 PCS 632G, ages 23-26"
+fr,5,26000,27999,year,,2023,E,base,paint:fr-est-bts paint:fr-bts,,"BTS 2023 PCS 632G, ages 23-26"
+fr,10,28000,29999,year,,2023,E,base,paint:fr-est-bts paint:fr-bts,,"BTS 2023 PCS 632G, ages 27-30"
+nl,0,3299,3299,month,12,2026,A,base,ststfi:nl-savg-4-1 ststfi:nl-savg-lg,"Minimum of the painting agreement (SAVG), July 2026, wage group 4 (Schilder 2): a step a year to step 9; holiday allowance on top.",
+nl,2-3,3515,3627,month,12,2026,A,base,ststfi:nl-savg-4-3 ststfi:nl-savg-4-4 ststfi:nl-savg-step,,
+nl,5,3837,3837,month,12,2026,A,base,ststfi:nl-savg-4-6 ststfi:nl-savg-step,,
+nl,10,4123,4123,month,12,2026,A,base,ststfi:nl-savg-4-9 ststfi:nl-savg-step,,
+es,0,16250,16250,year,,2022,E,base,paint:es-est-ees paint:es-ees paint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 20"
+es,2-3,16400,16400,year,,2022,E,base,paint:es-est-ees paint:es-ees paint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 22.5"
+es,5,17140,17140,year,,2022,E,base,paint:es-est-ees paint:es-ees paint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 25"
+es,10,18620,18620,year,,2022,E,base,paint:es-est-ees paint:es-ees paint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 30"
+pt,0,1019,1535,month,14,2026,R,base,paint:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
+pt,2-3,1030,1540,month,14,2026,E,base,paint:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+pt,5,1033,1553,month,14,2026,R,base,paint:pt-wi-5y elec:pt-14,,
+pt,10,1110,1670,month,14,2026,E,base,paint:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+br,0,1749.0,2422.2,month,13,2024,A,base,elec:br-cct-meio elec:br-cct-oficial paint:br-cct-cat elec:br-13,"Minimum of one regional construction agreement (Maranhão, 2024), \loc{meio oficial} to \loc{oficial}; 13 payments.",
+br,2-3,1850,2600,month,13,2024,E,base,paint:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+br,5,1950,2780,month,13,2024,E,base,paint:br-est-5 paint:br-wi-start paint:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
+br,10,2100,2990,month,13,2024,E,base,paint:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+in,0,15600,51800,month,12,2026,E,base,paint:in-est-0 paint:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,2-3,18000,64700,month,12,2026,E,base,paint:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+in,5,20300,77300,month,12,2026,E,base,paint:in-est-5 paint:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,10,21800,83000,month,12,2026,E,base,paint:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+id,0,3820000,9210000,month,12,2026,E,base,paint:id-est-0 paint:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,2-3,4010000,9480000,month,12,2026,E,base,paint:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+id,5,4200000,9750000,month,12,2026,E,base,paint:id-est-5 paint:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,10,4520000,10500000,month,12,2026,E,base,paint:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+sa,0,1630,3330,month,12,2025,E,base,paint:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean paint:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,1680,3630,month,12,2025,E,base,paint:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean paint:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,1740,3910,month,12,2025,E,base,paint:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean paint:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,1870,4200,month,12,2025,E,base,paint:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean paint:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,2403,4930,month,12,2026,R,base,paint:us-wi-start,"WageIndicator survey, month times 12.",
+us,2-3,2490,5360,month,12,2026,E,base,paint:us-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+us,5,2572,5777,month,12,2026,R,base,paint:us-wi-5y,,
+us,10,2760,6210,month,12,2026,E,base,paint:us-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+uk,0,29880,29880,year,,2025,E,base,paint:uk-est-ashe paint:uk-ashe paint:uk-ashe-age,,"ASHE 2025 SOC 5323 median x group 53 age profile, age 22"
+uk,2-3,29880,29880,year,,2025,E,base,paint:uk-est-ashe paint:uk-ashe paint:uk-ashe-age,,"ASHE 2025 SOC 5323 median x group 53 age profile, age 24.5"
+uk,5,30590,30590,year,,2025,E,base,paint:uk-est-ashe paint:uk-ashe paint:uk-ashe-age,,"ASHE 2025 SOC 5323 median x group 53 age profile, age 27"
+uk,10,34120,34120,year,,2025,E,base,paint:uk-est-ashe paint:uk-ashe paint:uk-ashe-age,,"ASHE 2025 SOC 5323 median x group 53 age profile, age 32"

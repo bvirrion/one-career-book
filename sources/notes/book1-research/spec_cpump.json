@@ -1,0 +1,41 @@
+{
+"slug": "concrete-pump-operator",
+"p": "cpump",
+"uk": {
+"soc": "8229",
+"title": "Mobile machine drivers and operatives n.e.c."
+},
+"es": {
+"sub": "83"
+},
+"fr": {
+"pcs": "621C"
+},
+"nl": {
+"brc": "1215"
+},
+"us": {
+"p10": 41550,
+"p50": 59600,
+"ids": [
+"plant:us-pay-p10",
+"plant:us-pay-p50"
+],
+"src": "BLS-OOH-CEO"
+},
+"proxy": {
+"slug": "plant-operator",
+"name": "plant operator",
+"ratio": 1,
+"ratio_id": "cpump:all-ratio",
+"src": "BOOK1-PLANT",
+"how": "ratio of 1 (the US counts the trade with construction equipment operators)",
+"ccs": [
+"pt",
+"br",
+"in",
+"id",
+"sa"
+]
+}
+}

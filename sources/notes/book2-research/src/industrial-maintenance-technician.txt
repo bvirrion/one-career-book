@@ -1,0 +1,120 @@
+@title Industrial maintenance technician
+@note Codes (not printed): ISCO-08 7233/3115; UK SOC 2020 5223; US SOC 49-9041; PCS-ESE 477B; CNO-11 7403; ROME I1304.
+@note Scope: keeps production machines running, all fields together. Millwright, industrial electrician, instrumentation and automation technicians have their own chapters.
+@note Pay: FR E INSEE bands 477B; NL, ES metal agreements A; PT A electrical goods (operational technician); BR S Nuclep; IN S BHEL; ID E Jakarta minimum; SA S class B; US S Postal Service grades 7 and 9; UK E ASHE 5223.
+@img 0.76 | The line has stopped, and everyone is waiting for one pair of hands.
+@g The job | Keeps the machines of a factory running: checks, greases, finds the fault, repairs, tests. | indmaint:fr-prev, indmaint:us-tasks
+@g Route in | Two to three years of vocational training, at school or in a firm. | indmaint:nl-km, indmaint:es-tme, indmaint:pt-atec, indmaint:in-fit
+@g Licence | None for the job; in France authorisations for certain equipment. | indmaint:fr-emec, indmaint:us-edu
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 42 a week in Britain; shifts where the factory runs in shifts. | indmaint:uk-ncs, indmaint:fr-shift
+@g Status | Employee of a factory, of a maintenance company or of the maker of the machines. | indmaint:fr-where
+@sec The job
+T A factory makes money only while its machines run. The maintenance technician keeps them running. Part of the work is planned, and part of it starts with a call for help. It includes: | indmaint:fr-prev, indmaint:us-tasks
+* checking settings, levels and wear; | indmaint:fr-prev, indmaint:us-tasks
+* cleaning, greasing and adjusting; | indmaint:us-tasks
+* changing worn parts before they break; | indmaint:fr-prev
+* finding out why a machine has stopped; | indmaint:fr-prev
+* repairing it, testing it and handing it back; | indmaint:fr-prev, indmaint:es-tme
+* writing down what was done. | indmaint:fr-rec, indmaint:es-tme
+
+P Before the fault. | Preventive maintenance is calm work with a list: oil levels, belts, bearings, the setting of a sensor. If it is done well, nobody notices it. | indmaint:fr-prev, indmaint:us-usps-pit
+P After the fault. | Corrective maintenance begins with a question: what exactly has failed? The technician looks, measures and tries. Then the part is repaired or replaced, and the machine is set again. | indmaint:fr-prev
+P A little of everything. | One machine can hold a motor, a gearbox, valves for compressed air, a hydraulic press and a program. A technician has to know something about each. | indmaint:fr-field, indmaint:uk-ncs
+P The sign and the cause. | In a complex machine one sign can come from many causes. A jerking arm may point to a worn guide, a leaking valve or a bad contact. The best technicians read an electrical fault from the way the mechanics move. | indmaint:us-5350-11
+P Precise when needed. | On machine tools some parts are aligned to two ten-thousandths of an inch, about five thousandths of a millimetre. | indmaint:us-5350
+P The electromechanic. | In France this is a neighbour with nearly the same work. That job leans more to electricity: pumps, compressors, motors, transformers. The maintenance technician covers a wider field. | indmaint:fr-emec, indmaint:fr-field
+P Better, not only repaired. | A part that fails every month is a badly chosen part. Technicians suggest changes, help to choose new machines and take part in installing them. | indmaint:fr-rec
+P Where they work. | Food, cars, medicines, metal, electronics, nuclear power, warehouses, water and waste. Some stay with one factory. Others work for a maintenance company, or for the maker of the machines. | indmaint:fr-where
+@people
+@sec A working day
+T This is a possible day in a factory with an early shift. | indmaint:fr-shift
+P Handing over. | The night shift reports. A conveyor stopped twice, and the cause was not found. | indmaint:fr-shift, indmaint:fr-rec
+P First round. | The technician walks along the line, listens, looks at the gauges and tops up the oil in a gearbox. | indmaint:fr-prev, indmaint:uk-ncs
+P The planned job. | A pump has to be greased and its seal changed. The machine is stopped for an hour, as agreed with production. | indmaint:fr-prev, indmaint:fr-field
+P The call. | The conveyor has stopped again. Nothing can be packed. The operator tells what happened just before. | indmaint:us-ctx2, indmaint:fr-prev
+P Making it safe. | First the machine is cut off from its power, so that nothing can start by itself. Three in four of the accidents in one study happened on a running machine or one that started again. | indmaint:eu-risk
+P The search. | The motor is fine, and so is the belt. A bearing in a roller is hot. When it swells, the protection trips. | indmaint:us-usps-pit, indmaint:us-tasks
+P The repair. | The roller comes out, the bearing is pressed off and a new one goes in. It is done half lying under the frame. | indmaint:us-tasks, indmaint:us-5350
+P The test. | The line runs slowly, then at full speed. The guard is back in its place before anyone else comes near. | indmaint:es-tme, indmaint:fr-prev
+P At the computer. | The job goes into the maintenance software: the cause, the part, the time. The next shift will find it there. | indmaint:fr-rec
+P The end of the shift. | One bearing is missing from the store now, so a new one is ordered. | indmaint:uk-ncs
+P How often is it urgent? | 22\,\% of US mechanics work under time pressure every day, and another 49\,\% once a week or more. | indmaint:us-ctx2
+@sec Routes in
+T The job is learnt with tools in the hand. Most countries have a course of two or three years for it, and many employers train their own people as well. | indmaint:nl-km, indmaint:es-tme, indmaint:pt-atec, indmaint:in-fit, indmaint:us-usps-pit
+@route Machine\\operator | Secondary\\school | Apprenticeship\\in a factory | Vocational course\\in maintenance | Maintenance\\technician | Senior\\technician | Team\\leader | School or apprenticeship first, then the machines of one factory. | indmaint:nl-km, indmaint:es-tme, indmaint:fr-emec-up
+@rt
+France | \loc{CAP} or \loc{bac pro} with experience, or \loc{BTS Maintenance des systèmes} & 2--3 y & after the baccalaureate, preferred by employers | indmaint:fr-route, indmaint:fr-ms
+Netherlands | \loc{Eerste monteur service en onderhoud werktuigbouw} (mbo) & 2--3 y & vmbo or mbo level 2 diploma | indmaint:nl-km
+Spain | \loc{Técnico en Mantenimiento Electromecánico} & \num{2000} h & \nodata | indmaint:es-tme
+Portugal | \loc{Técnico de Manutenção Industrial} (level 4) & 3 y & 9 years of school | indmaint:pt-atec
+Brazil | \loc{Técnico em Manutenção de Máquinas Industriais} & \num{1200} h & \nodata | indmaint:br-senai
+India | ITI trade \loc{Fitter} & 2 y & class 10 with science and mathematics | indmaint:in-fit
+Indonesia | diploma (D3) in machine maintenance & 3 y & upper secondary, test; at most 21 years old | mplan:id-polman
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | certificate after high school, or training on the job & over 1 y on the job & high-school diploma | indmaint:us-edu, bls:industrial-machinery-mechanics-and-maintenance-workers-and-millwrights
+United Kingdom | apprenticeship (level 3), college or T Level & \nodata & 4 or 5 GCSEs for a T Level | indmaint:uk-app, indmaint:uk-ncs-in
+
+P France: four kinds of system. | The two-year higher course lets students choose: production lines, energy and fluids, wind turbines, or lifts. All four are maintenance, but the workplaces have little in common. | indmaint:fr-ms
+P The Netherlands: four days at work. | On the work-based path a student works four days a week, usually with a contract and pay, and spends one day at school. The other path is school with placements. | indmaint:nl-km
+P Spain: one course, seven jobs. | The electromechanical course names seven jobs, from maintenance mechanic to the fitter of pneumatic and hydraulic automation. Students also learn to draw up a budget. | indmaint:es-tme-jobs, indmaint:es-tme
+P Portugal: a school diploma as well. | The training centre ATEC takes pupils after the ninth year, free of charge. After three years they have the trade and the diploma of the twelfth year. | indmaint:pt-atec
+P India: the fitter. | This trade is one of the most popular at the industrial training institutes. Trainees learn bench work, the lathe, hydraulic and pneumatic circuits and the care of machines. | indmaint:in-fit
+P England: choosing a field. | The apprenticeship for one field is mechanical, electrical, or control and instrumentation. A second apprenticeship joins two of them. | indmaint:uk-app
+P The US post office. | It hires maintenance mechanics from the age of 18, after a drug test and a background check. Training for higher posts is free. | indmaint:us-usps-pit
+P The first year. | A beginner helps a skilled colleague to take machines apart, change parts and put them together again. The hard faults come later. | indmaint:us-usps-pit, indmaint:us-5350-11
+P Moving between countries. | Pumps, bearings and motors are alike everywhere. The papers for electrical work are national, and in France certain equipment may be touched only with an authorisation. | indmaint:fr-emec, elec:us-licence
+
+@sec How selective it is, and where to study
+T Most courses ask for a school certificate, and few of them publish how many candidates they turn away. The figures below show how the doors differ. | indmaint:nl-km, indmaint:in-fit, indrt:br-senai-mg-mach
+@st
+France | \loc{lycées}, apprentice centres & \nodata | indmaint:fr-route, indmaint:fr-ms
+Netherlands | mbo colleges & right to a place for those registered by 1 April; 70\,\% of the students passed | elec:nl-toelating, indmaint:nl-km-stat
+Spain | vocational training centres & \nodata | indmaint:es-tme
+Portugal | training centres such as ATEC & 9th year; the course runs with enough trainees | indmaint:pt-atec
+Brazil | SENAI schools & 310 free places in Minas Gerais in 2026 for machine maintenance | indrt:br-senai-mg-mach
+India | industrial training institutes & 20 places in each class | indmaint:in-fit
+Indonesia | Politeknik Manufaktur Bandung & national test score or own test | mplan:id-polman
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | community colleges; the employer & test and background check at the post office | indmaint:us-edu, indmaint:us-usps-pit, indmaint:us-steps
+United Kingdom | colleges; the firm, with a training provider & employer's choice of the apprentice | indmaint:uk-ncs-in, indmaint:uk-app
+
+@sec Pay by experience
+M Hardly any scale names this technician, so the figures come from neighbours. France is the median pay band of technicians who install and maintain industrial equipment, by age, and Britain the pay survey for fitters (\textsf{E}). The Netherlands and the Madrid region are metal agreements, Portugal the agreement for electrical goods, with grades assumed by this book (\textsf{A}). Brazil is the federal company Nuclep, where only the category at ten years names maintenance (\textsf{S}). India is the artisan scale of BHEL (\textsf{S}), Saudi Arabia a public scale for Saudi nationals (\textsf{S}). Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). The United States is the Postal Service: a maintenance mechanic for three years, then a mechanic for the sorting machines (\textsf{S}). | indmaint:nl-place, indpay:nl-mt-e, indmaint:es-place, indpay:es-met-g4, indmaint:pt-place, indpay:pt-ani-to, indmaint:br-place, indpay:br-nuc, mplan:br-nuc, indmaint:in-place, indpay:in-bhel, indpay:sa-b, indpay:sa-def, indmaint:us-place, indmaint:us-apwu, indmaint:us-grades
+@pay industrial maintenance technicians
+P The United States: a wide range. | The median was \usd{64520} in 2025. One in ten earned less than \usd{46120}, and one in ten more than \usd{95170}. | indmaint:us-oes
+P A step every few months. | At the US post office a grade 7 mechanic moves up every 36 weeks, and from grade 9 every 30 weeks. Overtime is paid at one and a half times the rate. | indmaint:us-steps
+P Britain. | The careers service gives \gbp{27000} for a starter and \gbp{48000} with experience. | indmaint:uk-ncs
+P Portugal: years of service. | In the agreement for electrical goods an operational technician goes from \eur{1108} a month in the first year to \eur{1373} after more than six. | indpay:pt-ani-to
+P The Netherlands: extras. | The agreement adds 14\,\% for shift work. | indpay:nl-mt-shift
+P By industry. | In the United States the median of the wider group is \usd{65220} in manufacturing and \usd{62450} in wholesale trade. | bls:industrial-machinery-mechanics-and-maintenance-workers-and-millwrights
+@sec Working conditions
+* \textbf{Noise.} 43\,\% of US mechanics have it every day. | indmaint:us-ctx
+* \textbf{Dirt.} 44\,\% meet oil, dust or fumes every day. | indmaint:us-ctx
+* \textbf{Safety equipment.} 87\,\% wear it every day. | indmaint:us-ctx
+* \textbf{Narrow and high places.} 42\,\% work in cramped space and 45\,\% at a height, once a week or more. | indmaint:us-ctx
+* \textbf{On one's feet.} 40\,\% stand nearly all day. | indmaint:us-ctx
+
+P The danger. | In several European countries around 10 to 15\,\% of fatal accidents at work were linked to maintenance in 2006. In the United States \num{8.9} of every \num{100000} workers in installation, maintenance and repair died at work in 2024. | indmaint:eu-risk, indrt:us-fatal-maint
+P Small injuries. | 46\,\% have small burns, cuts or stings every day. | indmaint:us-ctx
+P Hot and cold. | In Spain 44\,\% of maintenance workers are exposed to heat in summer, against 19\,\% of other workers. In winter it is the cold. | indmaint:eu-expo
+P What is hard. | After a breakdown everybody wants the machine back at once. The technician has to think slowly while others are in a hurry, often next to a line that is still running. | indmaint:eu-expo, indmaint:us-ctx2
+P Nights and weekends. | Where the machines run day and night, the maintenance staff work in two or three shifts, and some are on call. The US post office asks for weekends and holidays. | indmaint:fr-shift, indmaint:fr-emec, indmaint:us-usps-pit
+P The hours. | 53\,\% of US mechanics work 40 hours a week and 47\,\% more. For 76\,\% the timetable is regular. | indmaint:us-ctx2
+P Rarely alone. | For 54\,\% teamwork is extremely important. | indmaint:us-ctx2
+P What it takes. | Good hands, patience, order and a sense of danger. French guidance asks for somebody careful who also reacts quickly. | indmaint:fr-field, indmaint:us-ctx
+P Working for an outside firm. | Factories often give maintenance to other companies. Their technicians see many machines, and they have to learn a new place, with its own dangers, each time. | indmaint:eu-expo, indmaint:fr-where
+P Jobs. | The United States has \num{446900} industrial machinery mechanics. Their number is expected to grow by 7\,\% or more until 2035, with \num{44400} openings a year. | indmaint:us-emp
+@sec Where it leads
+P Harder machines. | At the US post office the ladder goes from grade 6 for a maintenance mechanic to grade 11 for an electronic technician. The tests are open from the first day. | indmaint:us-grades, indmaint:us-steps
+P A field of one's own. | Hydraulics, robots, electrical drives: a French employer may ask for deep knowledge of one field. | indmaint:fr-field, indmaint:fr-emec
+P Planning the work of others. | At Nuclep the technicians of the ninth category plan and supervise mechanical and electrical maintenance (\cref{ch:maintenance-planner}). | mplan:br-nuc
+P Leading. | French electromechanics become team leaders, project officers for new installations, or heads of maintenance. | indmaint:fr-emec-up
+P Teaching. | Some train the people who use the machines, beside their own work. | indmaint:fr-rec
+P More study. | Dutch and Portuguese graduates can go on to the next level of technical training, and in Portugal to higher education. | indmaint:nl-km, indmaint:pt-atec
+@map Machine\\operator | Maintenance\\technician | Maintenance\\team leader | Head of\\maintenance | ~Automation\\technician | ~Maintenance\\planner | ~Technician at a\\machine maker | ~Trainer | 3 y | 5--8 y | 5--10 y | 3 y | 5 y | 2 y | 5 y | industrial maintenance technicians | indmaint:fr-emec-up, indmaint:fr-where, mplan:br-nuc
+@sec Related careers
+R Maintenance planner (\cref{ch:maintenance-planner}): decides when the machine stops, and has the parts ready.
+R Machine operator (\cref{ch:machine-operator}): is the first to hear that something sounds wrong.
+R Millwright (\cref{ch:millwright}): installs and aligns heavy machines where the maintenance technician keeps them running.
+R Automation and PLC technician (\cref{ch:automation-technician}): looks for the fault in the program and the controls.

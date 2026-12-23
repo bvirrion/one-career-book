@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,wtchm:fr-est-0 wtchm:fr-bts,,"INSEE 2023, unit 634D, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,wtchm:fr-est-2-3 wtchm:fr-bts,,"INSEE 2023, unit 634D, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,wtchm:fr-est-5 wtchm:fr-bts,,"INSEE 2023, unit 634D, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,wtchm:fr-est-10 wtchm:fr-bts,,"INSEE 2023, unit 634D, median band of ages 27--30"
+nl,0,2914,2914,month,12,2026,E,base,wtchm:nl-gz wtchm:nl-place,"Agreement of the gold and silver trade, March 2026, taken as the nearest because no agreement for watch repair was found; group D, then E and F.","the gold and silver trade agreement, taken as the nearest, group D, year 0"
+nl,2-3,2973,2996,month,12,2026,E,base,wtchm:nl-gz wtchm:nl-place,,"the gold and silver trade agreement, taken as the nearest, group D, years 2 and 3"
+nl,5,3263,3263,month,12,2026,E,base,wtchm:nl-gz wtchm:nl-place,,"the gold and silver trade agreement, taken as the nearest, group E, year 5"
+nl,10,3651,3651,month,12,2026,E,base,wtchm:nl-gz wtchm:nl-place,,"the gold and silver trade agreement, taken as the nearest, group F, top step"
+es,0,22030.78,22030.78,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map wtchm:es-place wtchm:es-scope,"Metal agreement of the Madrid region, tables of 2026, yearly pay; the groups for the years are assumed.",group 6
+es,2-3,22263.68,22263.68,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map wtchm:es-place wtchm:es-scope,,group 5
+es,5,22263.68,22263.68,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map wtchm:es-place wtchm:es-scope,,group 5
+es,10,23930.65,23930.65,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map wtchm:es-place wtchm:es-scope,,group 4
+pt,0,960,990,month,14,2026,A,base,wtchm:pt-porto elec:pt-14,"Trade agreement of the Porto district and others, July 2026, repairers of watches; the classes for the years are assumed; 14 payments.","level VII to VI, before and in the third class"
+pt,2-3,1010,1010,month,14,2026,A,base,wtchm:pt-porto elec:pt-14,,"level V, second class"
+pt,5,1060,1060,month,14,2026,A,base,wtchm:pt-porto elec:pt-14,,"level IV, first class"
+pt,10,1090,1090,month,14,2026,A,base,wtchm:pt-porto elec:pt-14,,"level III, specialised"
+br,0,1621,1783,month,13,2026,A,base,wtchm:br-mg elec:br-13 minw:br-sm,"Convention for jewellery and watches in Minas Gerais, March 2026: the floor after one year in the firm; before that, at least the national minimum wage; 13 payments.",minimum wage to floor
+br,2-3,1783,1783,month,13,2026,A,base,wtchm:br-mg elec:br-13,,floor after one year
+br,5,1836.49,1836.49,month,13,2026,E,base,wtchm:br-est-5 wtchm:br-mg elec:br-13 indpay:br-imb-step,,"the floor raised by 3\,\% every five years"
+br,10,1891.58,1891.58,month,13,2026,E,base,wtchm:br-est-10 wtchm:br-mg elec:br-13 indpay:br-imb-step,,"the floor raised by 3\,\% every five years"
+in,0,18000,18000,month,12,2026,E,base,wtchm:in-titan,"One notice of a large watch company on the public skills portal, May 2026, for zero to six years of experience, cost to the employer.",bottom of the range of one notice
+in,2-3,18000,22000,month,12,2026,E,base,wtchm:in-titan,,range of one notice
+in,5,22000,22000,month,12,2026,E,base,wtchm:in-titan,,top of the range of one notice
+in,10,25504,25504,month,12,2026,E,base,wtchm:in-est-10 wtchm:in-titan indpay:in-bhel,,"top of the range raised by 3\,\% a year"
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; industrial districts set their own.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,3560,3560,month,12,2026,E,base,indpay:sa-b indpay:sa-def wtchm:sa-place,"Basic pay of a Saudi government wage earner of class B, taken because no pay for watchmakers was found; other nationals are paid by contract.","class B of the public scale, assumed"
+sa,2-3,3890,4055,month,12,2026,E,base,indpay:sa-b indpay:sa-def wtchm:sa-place,,"class B of the public scale, assumed"
+sa,5,4385,4385,month,12,2026,E,base,indpay:sa-b indpay:sa-def wtchm:sa-place,,"class B of the public scale, assumed"
+sa,10,5210,5210,month,12,2026,E,base,indpay:sa-b indpay:sa-def wtchm:sa-place,,"class B of the public scale, assumed"
+us,0,34240,34240,year,,2025,E,base,wtchm:us-est-0 wtchm:us-oes,,the 10th percentile
+us,2-3,47650,47650,year,,2025,E,base,wtchm:us-est-2-3 wtchm:us-oes,,the 25th percentile
+us,5,57440,57440,year,,2025,E,base,wtchm:us-est-5 wtchm:us-oes,,half-way from the 25th percentile to the median
+us,10,67230,67230,year,,2025,E,base,wtchm:us-est-10 wtchm:us-oes,,the median
+uk,0,28430,28430,year,,2025,E,base,wtchm:uk-est-0 wtchm:uk-ashe,,the 20th percentile
+uk,2-3,30760,30760,year,,2025,E,base,wtchm:uk-est-2-3 wtchm:uk-ashe,,the 25th percentile
+uk,5,34490,34490,year,,2025,E,base,wtchm:uk-est-5 wtchm:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,38230,38230,year,,2025,E,base,wtchm:uk-est-10 wtchm:uk-ashe,,the median

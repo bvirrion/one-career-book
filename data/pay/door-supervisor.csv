@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic,"Agreement of private security, as for a guard; a club that hires its own staff follows another agreement.",
+fr,2-3,1908.54,1908.54,month,12,2026,A,base,cleanpay:fr-1351 cleanpay:fr-coef,,
+fr,5,1946.71,1946.71,month,12,2026,A,base,guard:fr-place cleanpay:fr-1351-sen,,
+fr,10,2061.22,2061.22,month,12,2026,A,base,guard:fr-place cleanpay:fr-1351-sen,,
+nl,0,14.99,14.99,hour,1872,2026,S,base,doors:nl-place minw:nl-hour,"Agreement for events and hospitality security, scale A, with the legal minimum of 2026, 36 hours a week.",
+nl,2-3,14.99,15.18,hour,1872,2026,A,base,doors:nl-place doors:nl-steps,,
+nl,5,15.75,15.75,hour,1872,2026,A,base,doors:nl-place doors:nl-steps,,
+nl,10,17.15,17.15,hour,1872,2026,A,base,doors:nl-place doors:nl-steps,,
+es,0,19584.40,19584.40,year,,2026,A,base,doors:es-pay,"State agreement of clubs and dance halls, control and security staff.",
+es,2-3,19584.40,19584.40,year,,2026,A,base,doors:es-pay,,
+es,5,19584.40,19584.40,year,,2026,A,base,doors:es-pay,,
+es,10,19584.40,19584.40,year,,2026,A,base,doors:es-pay,,
+pt,0,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,"Agreement of security companies, guard.",
+pt,2-3,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+pt,5,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+pt,10,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+br,0,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,"Agreement of Rio Grande do Sul, event guard, 220 hours a month; the supplement for danger is not included.",
+br,2-3,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,,
+br,5,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,,
+br,10,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,,
+in,0,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,"Legal minimum in the central sphere, guards without arms, 26 days a month, areas C to A.",
+in,2-3,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,,
+in,5,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,,
+in,10,20644,26624,month,12,2026,S,base,guard:in-month minw:in-watch,,
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,4000,4000,month,12,2026,E,base,doors:sa-est minw:sa-nitaqat,"Estimated as for security guards, from the threshold of the quota for national workers.",the pay from which a Saudi counts fully in the quota
+sa,2-3,4330,4500,month,12,2026,E,base,doors:sa-est hosp:sa-cells,,the threshold with two and three steps of class A
+sa,5,4830,4830,month,12,2026,E,base,doors:sa-est hosp:sa-cells,,the threshold with five steps of class A
+sa,10,5670,5670,month,12,2026,E,base,doors:sa-est hosp:sa-cells,,the threshold with ten steps of class A
+us,0,30210,30210,year,,2025,E,base,bls:security-guards-guard hosp:us-years,"Security guards, by the spread of pay; no figure for clubs alone.",the pay below which a tenth of the guards lie
+us,2-3,34159,34159,year,,2025,E,base,doors:us-est hosp:us-years,,about half of the way from there to the median
+us,5,38020,38020,year,,2025,O,base,bls:security-guards-guard,,
+us,10,40852,40852,year,,2025,E,base,doors:us-est hosp:us-years,,the median with a fixed yearly growth
+uk,0,24784.50,24784.50,year,,2025,S,base,hosp:uk-nlw-year,"Legal minimum of April 2026, then guards and door supervisors together, full-time, by the spread of pay.",
+uk,2-3,27827.9,27827.9,year,,2025,E,base,doors:uk-ashe,,the pay below which a quarter of the group lie
+uk,5,33829.2,33829.2,year,,2025,O,base,doors:uk-ashe,,
+uk,10,39100.3,39100.3,year,,2025,E,base,doors:uk-ashe,,the pay above which a quarter of the group lie

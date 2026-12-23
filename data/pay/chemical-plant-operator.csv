@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,cheop:fr-est-0 cheop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,cheop:fr-est-2-3 cheop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,cheop:fr-est-5 cheop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,cheop:fr-est-10 cheop:fr-bts,,"INSEE 2023, unit 625A, median band of ages 31--34"
+nl,0,3129,3129,month,13,2026,A,base,cheop:nl-lanx cheop:nl-post,"Company agreement of Lanxess in Rotterdam, April 2026: learner, field operator, panel operator, all-round operator; the years are assumed; 13 payments, and 30.5\,\% on top for round-the-clock shifts.","learner, group E"
+nl,2-3,3266,3757,month,13,2026,A,base,cheop:nl-lanx cheop:nl-post,,"field operator, lower half of group F"
+nl,5,4043,4043,month,13,2026,A,base,cheop:nl-lanx cheop:nl-post,,"panel operator, middle of group G"
+nl,10,4441,5101,month,13,2026,A,base,cheop:nl-lanx cheop:nl-post,,"all-round operator, upper half of group H"
+es,0,23561.31,23561.31,year,,2026,A,base,indpay:es-qui-def indpay:es-qui-3 cheop:es-place,"Chemical industry agreement, 2026, guaranteed yearly pay: group 4 covers process operators; group 3 on entry and group 5 after ten years are assumed; shift pay comes on top.",group 3
+es,2-3,26201.81,26201.81,year,,2026,A,base,indpay:es-qui-def indpay:es-qui-3 cheop:es-place,,group 4
+es,5,26201.81,26201.81,year,,2026,A,base,indpay:es-qui-def indpay:es-qui-3 cheop:es-place,,group 4
+es,10,29856.97,29856.97,year,,2026,A,base,indpay:es-qui-def indpay:es-qui-3 cheop:es-place indpay:es-qui-5,,group 5
+pt,0,935,945,month,14,2026,A,base,indpay:pt-qui-low indpay:pt-qui-high cheop:pt-place elec:pt-14,"Chemical industry agreement, 2026, smaller and larger firms; the groups for the years are assumed; 14 payments.",group IX
+pt,2-3,942,955,month,14,2026,A,base,indpay:pt-qui-low indpay:pt-qui-high cheop:pt-place elec:pt-14,,group VIII
+pt,5,950,999,month,14,2026,A,base,indpay:pt-qui-low indpay:pt-qui-high cheop:pt-place elec:pt-14,,group VII
+pt,10,970,1042,month,14,2026,A,base,indpay:pt-qui-low indpay:pt-qui-high cheop:pt-place elec:pt-14,,group VI
+br,0,2295.81,2354.98,month,13,2025,A,base,cheop:br-floor elec:br-13,"Agreement of the makers of industrial chemicals, paints, plastics and others with the workers of Vinhedo, São Paulo, November 2025: lowest pay in smaller and larger firms; 13 payments.",
+br,2-3,2330.25,2390.3,month,13,2025,E,base,cheop:br-est-2-3 cheop:br-floor indpay:br-imb-step,,"the lowest pay raised by half a grade of 3\,\%"
+br,5,2364.68,2425.63,month,13,2025,E,base,cheop:br-est-5 cheop:br-floor indpay:br-imb-step,,"the lowest pay raised by one grade of 3\,\%"
+br,10,2435.62,2498.4,month,13,2025,E,base,cheop:br-est-10 cheop:br-floor indpay:br-imb-step,,"the lowest pay raised by two grades of 3\,\%"
+in,0,22000,47800,month,12,2026,S,base,cheop:in-rcf,"State fertiliser company RCF, notice of April 2026: monthly stipend during six months of training, then all pay in Mumbai, the housing allowance included.","stipend, then grade A6"
+in,2-3,50710.0,50710.0,month,12,2026,E,base,cheop:in-est-2-3 cheop:in-rcf indpay:in-bhel,,"the pay after training raised by 3\,\% a year"
+in,5,54600.0,54600.0,month,12,2026,E,base,cheop:in-est-5 cheop:in-rcf indpay:in-bhel,,"the pay after training raised by 3\,\% a year"
+in,10,63300.0,63300.0,month,12,2026,E,base,cheop:in-est-10 cheop:in-rcf indpay:in-bhel,,"the pay after training raised by 3\,\% a year"
+id,0,5469922.59,5469922.59,month,12,2026,S,base,cheop:id-cil,Legal minimum of 2026 in the city of Cilegon in Banten; no published pay of a plant was found.,
+id,2-3,5642000.0,5642000.0,month,12,2026,E,base,cheop:id-est-2-3 cheop:id-cil indpay:id-sen,,the minimum of Cilegon times the seniority steps of the civil service
+id,5,5820000.0,5820000.0,month,12,2026,E,base,cheop:id-est-5 cheop:id-cil indpay:id-sen,,the minimum of Cilegon times the seniority steps of the civil service
+id,10,6387000.0,6387000.0,month,12,2026,E,base,cheop:id-est-10 cheop:id-cil indpay:id-sen,,the minimum of Cilegon times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician, a group that includes factory workers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,48400,48400,year,,2025,E,base,cheop:us-est-0 cheop:us-oes,,the 10th percentile
+us,2-3,60330,60330,year,,2025,E,base,cheop:us-est-2-3 cheop:us-oes,,the 25th percentile
+us,5,69220,69220,year,,2025,E,base,cheop:us-est-5 cheop:us-oes,,half-way from the 25th percentile to the median
+us,10,78120,78120,year,,2025,E,base,cheop:us-est-10 cheop:us-oes,,the median
+uk,0,24780,24780,year,,2025,E,base,cheop:uk-est-0 cheop:uk-ashe indpay:uk-floor,,the legal minimum for a full-time year
+uk,2-3,29300,29300,year,,2025,E,base,cheop:uk-est-2-3 cheop:uk-ashe,,the 25th percentile
+uk,5,31600,31600,year,,2025,E,base,cheop:uk-est-5 cheop:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,33900,33900,year,,2025,E,base,cheop:uk-est-10 cheop:uk-ashe,,the median

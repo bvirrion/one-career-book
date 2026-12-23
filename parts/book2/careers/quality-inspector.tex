@@ -1,0 +1,240 @@
+% ============================================================================
+% Profile: quality inspector (slug quality-inspector), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7543; UK SOC 2020 8143; US SOC 51-9061; PCS-ESE 628B; CNO-11 7615; ROME H1506.
+% Scope: checks parts and products against a given instruction. Who writes the instructions and runs the system is the quality technician; instruments are the
+% metrology technician's; flaws under the surface the non-destructive testing inspector's.
+% Pay: the basis of every row is in data/pay/quality-inspector.csv and in the measure box.
+\chapter{Quality inspector}\label{ch:quality-inspector}
+
+\omimg{book2/ai/quality-inspector-main.jpg}{0.76\linewidth}{Pass or not: a machined ring is measured before the batch may leave.}
+
+\begin{ataglance}
+\glance{The job}{Checks materials, parts and finished goods against the drawing, and stops what does not conform.} % ledger: qinsp:fr-job, qinsp:pt-post
+\glance{Route in}{Training in the firm, a short certificate, or experience in the trade that is checked.} % ledger: qinsp:us-entry, qinsp:fr-in, qinsp:us-code
+\glance{Licence}{None found for this job; some firms give authorisations of their own.} % ledger: qinsp:fr-jobs
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2257} (India, estimate) to \usd{39513} (the Netherlands); after 10 years from \usd{3034} (India, estimate) to between \usd{49594} and \usd{52668} (the United Kingdom, estimate).} % ledger: indpay:in-est-0, indpay:nl-mt-d, indpay:in-est-10, qinsp:uk-ashe
+\glance{Hours}{37 to 42 a week in Britain, with evenings, weekends or shifts; more than 40 for half of the US inspectors.} % ledger: qinsp:uk-week, qinsp:us-week
+\glance{Status}{Employee of a factory, a warehouse or a laboratory.} % ledger: qinsp:fr-where
+\end{ataglance}
+
+\section{The job}
+
+Every product has limits: a diameter, a colour, a weight, a scratch that is still allowed. The quality inspector compares the real part with these limits and then decides. The part is accepted, repaired or thrown away. The inspector: % ledger: qinsp:fr-job, qinsp:fr-params
+
+\begin{itemize}[nosep]
+\item reads the instruction and the drawing; % ledger: qinsp:fr-job, qinsp:in-know
+\item takes every part, or a sample of the batch; % ledger: qinsp:fr-params, qinsp:in-know
+\item measures, compares or judges by eye and by touch; % ledger: qinsp:fr-params, qinsp:fr-where
+\item sets aside and labels what does not conform; % ledger: qinsp:fr-nc
+\item tells the supervisor that something is going wrong; % ledger: qinsp:us-tasks
+\item writes down each check. % ledger: qinsp:fr-nc
+\end{itemize}
+
+\paragraph{Three places.} Checks are made when material arrives, during production and at the end. Some inspectors also work in a warehouse, or in a small laboratory with tests of strength and of the grade of the metal. % ledger: qinsp:fr-where, qinsp:fr-jobs
+
+\paragraph{Accurate or precise.} Indian trainees learn the difference between the two words. A gauge that always shows the same wrong value is precise, but not accurate. % ledger: qinsp:in-know
+
+\paragraph{Big faults and small ones.} The same trainees learn to sort the features of a part into critical, major and minor ones. They also learn how many parts of a batch have to be checked, and how to draw them at random. % ledger: qinsp:in-know
+
+\paragraph{The trade behind the check.} In US federal workshops an inspector's job is filed under the trade that is inspected. The standard asks for a full knowledge of how the work is made: whoever checks painting must understand painting. % ledger: qinsp:us-code, qinsp:us-ex
+
+\paragraph{Not the quality technician.} The inspector works from precise instructions. The quality technician writes them, chooses the instruments and trains the operators who check their own work. % ledger: qinsp:fr-job, qtech:fr-job
+
+\input{parts/book2/people/quality-inspector} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The instruction.} A control plan says what is checked, how, how often and with which instrument. Some checks take every part, others only samples. % ledger: qinsp:fr-params
+
+\paragraph{The instruments.} Rulers, calipers, micrometers and gauges are cleaned and adjusted. Before measuring, the inspector makes sure that they have been calibrated. % ledger: qinsp:us-tasks, qinsp:us-bear
+
+\paragraph{Goods in.} Material that has arrived is compared with the order. Differences are reported. % ledger: qinsp:us-tasks
+
+\paragraph{At the bearing bench.} A bearing is a good example of the job, described in the US federal standard. The inspector looks for marks of heat, rust and cracks, feels the surface, and listens for odd noises. Then come the measurements: taper, clearance, roughness. The figures go on a control chart. % ledger: qinsp:us-bear
+
+\paragraph{Something is wrong.} A part outside the limits gets a label and leaves the line. The rules say whom to call and who may decide. % ledger: qinsp:fr-nc
+
+\paragraph{Close calls.} A part may lie just at the limit. In the US standard the more difficult inspection jobs are those where the inspector has to judge such cases, with instructions that do not fit completely. % ledger: qinsp:us-judge
+
+\paragraph{Talking.} 57\,\% of US inspectors are in constant contact with other people. Supervisors have to be told about problems in production, and differences in a delivery have to be reported. % ledger: qinsp:us-exact, qinsp:us-tasks
+
+\paragraph{The record.} Each check is entered on the follow-up sheet, so that a fault found later can be traced to its batch. The day may end with a report and a proposal to improve the work. % ledger: qinsp:fr-nc, qinsp:in-know
+
+\paragraph{The week.} A British week has 37 to 42 hours and may include evenings, weekends and shifts. In the US 74\,\% have a regular schedule. % ledger: qinsp:uk-week, qinsp:us-week
+
+\section{Routes in}
+
+Few countries have a school course with this name. One way in is a trade, for example machining, in which the finished part is measured as well. The other is training by the firm. % ledger: qinsp:us-code, qinsp:us-entry, cncmac:nl-apv
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Any schooling};
+\node[box] (sec) at (0,1.1) {Lower or upper\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Production\\or assembly work};
+\node[box] (sch) at (4.6,1.1) {Trade course\\or certificate in\\quality control};
+\node[box] (op) at (9.2,0) {Quality\\inspector};
+\node[box] (al) at (13.5,1.1) {Quality\\technician};
+\node[box] (sv) at (13.5,-1.1) {Senior inspector,\\supervisor};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small From the line or from a trade course to the inspector's post.}
+\end{omfigure}
+% ledger: qinsp:us-entry, qinsp:fr-in, qinsp:in-next, qinsp:uk-route
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CQP Agent de contrôle qualité dans l'industrie} (level 3) & varies & a first test of the candidate's skills \\ % ledger: qinsp:fr-in
+Netherlands & a machining course with measuring, such as \loc{Allround precisieverspaner} (mbo level 3) & 3 y & lower secondary diploma (vmbo) \\ % ledger: cncmac:nl-apv, cncmac:nl-apv-y
+Spain & \loc{Técnico en Mecanizado}, a machining diploma & 2 y & end of lower secondary \\ % ledger: cncmac:es-tm
+Portugal & \loc{cursos profissionais} (level 4) & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & short course \loc{Assistente de Controle de Qualidade} & 180 h & none found \\ % ledger: indrt:br-fic-qual
+India & \loc{Automotive Quality Inspection Technician} & 2 y & class 10, age 18 \\ % ledger: qinsp:in-cts
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute (TVTC), then hire & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & hire, then training at work & --- & high-school diploma asked by 70\,\% \\ % ledger: qinsp:us-entry
+United Kingdom & quality control assistant trained at work; higher apprenticeship (level 4) & 1--2 y & 4 or 5 GCSEs at grades 9 to 4 and A levels, for the apprenticeship \\ % ledger: qinsp:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: two years, half of them in the plant.} The course has \num{3180} hours, and \num{1740} of them are spent on the job. Trainees first assemble engines and car bodies. In the second year they check incoming material, the final line and the cars that are shipped. % ledger: qinsp:in-cts, qinsp:in-course
+
+\paragraph{France: a certificate for people at work.} The metal industry has its own certificate at level 3. The candidate is watched at the workplace and then speaks before a panel. In 2023, 143 people passed. Six months later 71\,\% had work, 58\,\% in this very trade. % ledger: qinsp:fr-in, qinsp:fr-stat
+
+\paragraph{Britain: start as an assistant.} A quality control assistant learns on the job and moves up. The other door is a higher apprenticeship of one to two years. % ledger: qinsp:uk-route
+
+\paragraph{From the machine to the bench.} The Dutch machinist measures the finished part as a normal step of the work. In US federal workshops the inspector of such parts has to know the machining trade in full. % ledger: cncmac:nl-apv, qinsp:us-code
+
+\paragraph{Moving between countries.} No licence for the job was found. In France some firms give their inspectors authorisations of their own. % ledger: qinsp:fr-jobs, qinsp:us-tasks
+
+\section{How selective it is, and where to study}
+
+The entry is open: in the US seven answers out of ten ask for a high-school diploma, and no more. The federal workshops ask for more, a full knowledge of the trade that is checked. % ledger: qinsp:us-entry, qinsp:us-code
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & training centres of the metal industry & a place through the employer or a training scheme; 143 people certified in 2023 \\ % ledger: qinsp:fr-in, qinsp:fr-stat
+Netherlands & mbo colleges and their partner firms & right to a place for those registered by 1 April \\ % ledger: elec:nl-toelating
+Spain & public and private vocational schools & none found \\ % ledger: cncmac:es-tm
+Portugal & vocational schools; the firm & none found \\ % ledger: elec:pt-cp
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-qual
+India & plants of the industrial partner, under the training ministry & 20 trainees a unit \\ % ledger: qinsp:in-cts
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & secondary industrial institutes & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & the factory & employer's own hiring \\ % ledger: qinsp:us-entry
+United Kingdom & the firm, with a training provider; colleges and universities & employer's choice; for a degree, 2 to 3 A levels \\ % ledger: qinsp:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). Portugal names the quality controller; elsewhere this book assumes the group, and everywhere the years. Brazil is the public scale (\textsf{S}) of Nuclep, a federal maker of heavy equipment, where inspection starts under supervision after two years of experience. Saudi Arabia is a public scale for Saudi nationals. The US figures are percentiles of all inspectors and testers, the British ones those of routine inspectors and testers, both read as years (\textsf{E}). India is estimated from the mean factory wage and Indonesia from the minimum wage of Jakarta (\textsf{E}). France is the median pay band by age, in 2023, of skilled inspection and test workers in mechanics (\textsf{E}). % ledger: indpay:fr-met-1, indpay:fr-met-5, qinsp:fr-place, indpay:nl-mt-d, indpay:nl-mt-e, qinsp:nl-place, indpay:es-met-g4, qinsp:es-place, indpay:pt-aim, qinsp:pt-post, indpay:br-nuc, qinsp:br-place, indpay:sa-c, indpay:sa-def, qinsp:us-oes, qinsp:uk-ashe, indpay:in-asi, indpay:id-est-0, qinsp:fr-bts, qinsp:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/quality-inspector_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{quality-inspector}{Gross pay of quality inspectors by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: the harder the product, the higher the grade.} In the federal standard a packing inspector is worth grade 5 to 7. The bearing inspector has grade 9, the inspector of small arms grade 10, the inspector of aircraft sheet metal grade 11, and the inspector of piping systems grade 13. % ledger: qinsp:us-fws, qinsp:us-ex
+
+\paragraph{The whole US market.} The median inspector had \usd{48570} in 2025. A tenth had less than \usd{35510} and a tenth more than \usd{77860}. % ledger: qinsp:us-oes
+
+\paragraph{Portugal: the same grades as the machinist.} The quality controller is in grades 7 to 9 of the metal agreement, like the operator of machine tools. The minimums run from \eur{945} to \eur{970} a month, paid 14 times. % ledger: qinsp:pt-post, indpay:pt-aim-posts, indpay:pt-aim
+
+\paragraph{Britain: survey and careers service.} The careers service gives \gbp{25000} for a starter and \gbp{40000} with experience. The median in the pay survey was \gbp{34364} in 2025. % ledger: qinsp:uk-pay, qinsp:uk-ashe
+
+\paragraph{Brazil: under supervision at first.} At Nuclep, a federal maker of heavy equipment, inspection under supervision starts after two years of experience, at \brl{4394.76} a month. Technical work in quality control asks for four years and starts at \brl{6461.02}. % ledger: qinsp:br-place, indpay:br-nuc
+
+\paragraph{Shifts.} In the Dutch metal industry work in shifts adds 14\,\%. % ledger: indpay:nl-mt-shift
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{In the hall.} 66\,\% of US inspectors work every day in halls without climate control. % ledger: qinsp:us-ctx
+\item \textbf{Noise and fumes.} 69\,\% are exposed to contaminants every day and 52\,\% to disturbing noise. % ledger: qinsp:us-ctx
+\item \textbf{Protection.} 93\,\% wear safety equipment, such as shoes or glasses, every day. % ledger: qinsp:us-ctx
+\item \textbf{On the feet, with loads.} 41\,\% stand almost all the time. A bearing inspector often lifts 9 to 14~kilograms, at times 23. % ledger: qinsp:us-ctx, qinsp:us-bear-phys
+\end{itemize}
+
+\paragraph{Or in a clean room.} Some parts are inspected in very clean rooms, in a coverall with hood, gloves and covered shoes. % ledger: qinsp:us-bear-phys
+
+\paragraph{What is hard.} For 96\,\% of US inspectors exactness is very or extremely important. The inspector also has to say no: a rejected part means scrap or repair for the colleagues who made it. % ledger: qinsp:us-exact, qinsp:fr-nc, qinsp:fr-job
+
+\paragraph{With others.} 86\,\% call teamwork very or extremely important. % ledger: qinsp:us-exact
+
+\paragraph{Under pressure.} 27\,\% feel time pressure every day, against 57\,\% of the machinists. % ledger: qinsp:us-ctx, cncmac:us-ctx
+
+\paragraph{Accidents in figures.} US manufacturing recorded 2.7 injuries and illnesses for 100 full-time workers in 2024. % ledger: indrt:us-inj-manuf
+
+\paragraph{Jobs.} \num{602000} people did this work in the US in 2025. % ledger: qinsp:us-emp
+
+\section{Where it leads}
+
+\paragraph{Harder products.} The federal standard of the US has three levels of difficulty, which are also a ladder: simple goods, then parts with close limits, then complete systems with parts from several trades. % ledger: qinsp:us-fws
+
+\paragraph{Into quality management.} In Britain the next steps are quality manager and consultant. Some move to health and safety or to project management. % ledger: qinsp:uk-next
+
+\paragraph{India: supervisor or teacher.} The Indian technician can rise to senior technician, supervisor and manager, or teach in a training institute. % ledger: qinsp:in-next
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Production or\\assembly worker};
+\node[role] (op) at (4.7,0) {Quality inspector};
+\node[role] (st) at (9.4,0) {Senior or final\\inspector};
+\node[role] (sv) at (13.6,0) {Quality manager};
+\node[lat] (sm) at (0,-1.6) {Metrology\\technician};
+\node[role] (qc) at (4.7,-1.6) {Quality\\technician};
+\node[lat] (sa) at (9.4,-1.6) {Non-destructive\\testing inspector};
+\node[lat] (ow) at (13.6,-1.6) {Health and\\safety officer};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5--10 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2--4 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1--2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {3 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where quality inspectors come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: qinsp:uk-next, qinsp:in-next, qinsp:us-fws, qinsp:fr-jobs
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item CNC machinist (\cref{ch:cnc-machinist}): makes the parts, and measures them first.
+\item Quality technician (\cref{ch:quality-technician}): looks for the cause of the faults that the inspector finds.
+\item Semiconductor fabrication technician (\cref{ch:semiconductor-fabrication-technician}): measures thin layers in a clean room.
+\item Industrial spray painter (\cref{ch:industrial-spray-painter}): the finish that the inspector judges.
+\end{itemize}
+\label{ch:quality-inspector:end}

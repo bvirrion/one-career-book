@@ -1,0 +1,111 @@
+@title Watchmaker
+@note Codes (not printed): ISCO-08 7311; UK SOC 2020 5224; US SOC 49-9064; PCS-ESE 637B; ROME B1604; CNO-11 7611; CBO 7411.
+@note Scope: repairs, services and assembles watches and clocks. Jewellers and goldsmiths, and engineers who design movements, are not here.
+@note Pay: FR A BJOH; NL E gold and silver trade; ES A Madrid metal; PT A traders of Porto; BR A/E Minas Gerais convention; IN E one notice; ID E Jakarta minimum; SA E class B; US E OES 49-9064; UK E ASHE 5224.
+@img 0.76 | A mechanical movement on the bench. Everything on this table has its place.
+@g The job | Repairs, cleans and regulates watches and clocks. | wtchm:us-tasks, wtchm:fr-job
+@g Route in | A course of seven months to four years, or an apprenticeship of two years. | wtchm:fr-afpa, wtchm:nl-zad, wtchm:uk-se
+@g Licence | None found; brands give their own certificates. | wtchm:fr-rncp, wtchm:nl-parts
+@g Pay | PAYLINE | auto
+@g Hours | By day, at a fixed timetable; busier in some seasons. | wtchm:us-ctx, wtchm:fr-job
+@g Status | Employee of a jeweller, a brand or a service centre, or own business. | wtchm:fr-job, wtchm:nl-advice, wtchm:uk-se
+@sec The job
+T Nobody needs a watchmaker to know the time. People bring a watch because it was their grandfather's, or because it cost as much as a car. The work includes: | wtchm:fr-rncp, wtchm:uk-se
+* finding out why a watch stops or runs late; | wtchm:us-tasks, wtchm:fr-job
+* telling the customer what the repair will cost; | wtchm:fr-rncp, wtchm:fr-cap
+* taking the movement apart and cleaning it; | wtchm:us-tasks, wtchm:pt-porto2
+* replacing worn parts, or making them; | wtchm:us-tasks, wtchm:pt-porto2
+* oiling, putting together, regulating; | wtchm:pt-porto2, wtchm:us-tasks
+* closing the case and testing that it keeps water out. | wtchm:fr-job, wtchm:uk-se
+
+P Two kinds of watch. | A quartz watch has a battery, a circuit and few wheels. A mechanical watch has a spring, and dozens of parts that must share its force evenly. The first often needs only a new battery; the second is taken apart to the last screw. | wtchm:fr-rncp, wtchm:uk-se, wtchm:us-tasks
+P Under the loupe. | Without a strong lens, the parts are only glitter. Screws are picked up with very fine tweezers, and a hair-thin spring must never be touched in the wrong place. | wtchm:fr-job, wtchm:us-nsc
+P Listening to a watch. | A machine records the ticking and draws it as a line. A straight line means that the watch runs well. When it slopes, the watchmaker turns a tiny lever and listens again. | wtchm:us-tasks
+P Making what cannot be bought. | For old watches no parts are left. Then an axle is turned on a lathe that fits on a table. | wtchm:us-tasks, wtchm:nl-advice, wtchm:pt-porto2
+P Complicated watches. | A chronograph also stops the time. Beginners do not touch it: the French basic certificate leaves such watches out. | wtchm:fr-cap, wtchm:uk-se
+P Shop, service centre or factory. | In a shop the watchmaker does everything and knows the owner of the watch. In the service centre of a brand one person may do only the movement and another the case. In a factory new watches are put together. | wtchm:fr-rncp
+P Clocks too. | A clock on a church or a large one in a hall cannot come to the workshop. The watchmaker goes there. | wtchm:fr-job
+@people
+@sec A working day
+T This is a possible day in the workshop behind a jeweller's shop. | wtchm:fr-job, wtchm:fr-cap
+P Clean first. | The bench is wiped and the lamp switched on. One grain of dust can stop a movement. | wtchm:fr-job
+P At the counter. | A woman brings her mother's watch. It has not run for thirty years. The watchmaker opens it, looks, and names a price and a date. She takes a day to think it over. | wtchm:fr-rncp, wtchm:fr-cap
+P Small things. | Three batteries, two straps and a new glass. Each watch is tested in water before it goes back. | wtchm:in-titan, wtchm:us-tasks
+P The large job. | An automatic watch lies in pieces in a tray with compartments, in the order in which they came off. The parts go through the cleaning machine. | wtchm:us-tasks
+P Two hours without a word. | Wheel by wheel, screw by screw, a drop of oil where the maker wants it and nowhere else. | wtchm:pt-porto2, wtchm:uk-se
+P It runs. | The balance begins to swing. The recorder says eight seconds too fast a day, so it is regulated. | wtchm:us-tasks
+P A letter from the brand. | A part has been ordered, and the answer is that the watch has to be sent in. The customer has to be told. | wtchm:nl-parts
+P The book. | Number of the watch, fault, parts, price. Tomorrow the automatic watch is checked again. | wtchm:us-tasks
+@sec Routes in
+T There are few schools, and people come to them from the whole country. Many shops also teach the trade themselves. | wtchm:nl-zad, wtchm:us-nsc, wtchm:in-titan
+@route Another\\trade | Secondary\\school | Short course\\for adults | Watchmaking\\school | Watchmaker | Specialist in\\complicated watches | Own\\workshop | A school for the young, and a short course for those who change trade. | wtchm:fr-afpa, wtchm:nl-zad, wtchm:fr-next
+@rt
+France | \loc{CAP Horlogerie}, or the title \loc{Horloger} for adults & 945 h (title) & last school years, a certificate, or experience (title) | wtchm:fr-cap, wtchm:fr-afpa
+Netherlands | \loc{Uurwerktechnisch restauratiespecialist} (mbo level 4) & 4 y & vmbo diploma | wtchm:nl-zad
+Spain | level 2 certificate for quartz and electronic watches & 550 h & \nodata | wtchm:es-cert
+Portugal | \loc{Técnico de Relojoaria}, a \loc{curso profissional} & 3 y & 9 years of school | wtchm:pt-cpl, elec:pt-cp
+Brazil | training in the firm & \nodata & employer's choice | wtchm:br-mg
+India | training in the firm & \nodata & certificate of an industrial training institute, any trade (one notice) | wtchm:in-titan, wtchm:in-cts
+Indonesia | training in the firm; no course was found & \nodata & employer's choice | indpay:id-est-0
+Saudi Arabia | training in the firm; no course was found & \nodata & employer's choice | wtchm:sa-place
+United States | college or brand school, here Seattle & 2 y & application with a personal statement | wtchm:us-nsc
+United Kingdom | apprenticeship \loc{Watchmaker} (level 3), or courses & 2 y & 5 GCSEs are useful | wtchm:uk-se, wtchm:uk-ncs
+
+P Schoonhoven, a town of craftsmen. | In 2022 this was the only place in the Netherlands with a school for the trade. After two years the students choose: luxury watches, restoration, or design. Class trips go to a brand in Geneva or a museum in Neuchâtel. | wtchm:nl-zad, wtchm:nl-sbb
+P Seattle: 3000 hours. | The college course is supported by Rolex. The students service watches, and also make simple parts on a small lathe. The tuition is about \usd{20900}, and books and supplies cost \usd{6500}. | wtchm:us-nsc, wtchm:us-cb
+P France: seven months for adults. | Fourteen weeks go to simple watches and seven to complicated ones, with four weeks in a firm. The price of \eur{13283} can be paid by an employer or a public fund. | wtchm:fr-afpa
+P India: no course on the list. | The national list of trades for industrial training institutes does not name watches. A large maker took people with a certificate in any trade. | wtchm:in-cts, wtchm:in-titan
+P Britain: ready, but rare. | There is an apprenticeship of two years. On the day of reading, the careers service listed no open place in England. | wtchm:uk-se, wtchm:uk-ncs
+P The first year. | It is batteries, straps, glasses and simple movements. More than half of the Dutch firms never take people straight from school, so the first post can be the hardest to find. | wtchm:nl-jobs, wtchm:in-titan, wtchm:fr-afpa
+P Moving between countries. | A movement is the same everywhere. Students in Schoonhoven can earn certificates of international brands, and Dutch experts name work abroad as one of the attractions of the trade. | wtchm:nl-zad, wtchm:nl-advice, wtchm:fr-rncp
+
+@sec How selective it is, and where to study
+T Schools are few, and a well-known one has more applications than places. | wtchm:us-nsc, wtchm:nl-zad
+@st
+France | Afpa, \loc{lycées}, apprentice centres & file, test of what is known, interview (title) | wtchm:fr-afpa, wtchm:fr-cap
+Netherlands | Vakschool Schoonhoven & vmbo diploma; right to a place for those registered by 1 April | wtchm:nl-zad, elec:nl-toelating
+Spain | recognised training centres & \nodata | wtchm:es-cert
+Portugal | Casa Pia de Lisboa & diploma of the 9th year | wtchm:pt-cpl, elec:pt-cp
+Brazil | the firm & employer's choice | wtchm:br-mg
+India | the firm & employer's choice | wtchm:in-titan
+Indonesia | the firm & employer's choice | indpay:id-est-0
+Saudi Arabia | the firm & employer's choice | wtchm:sa-place
+United States | colleges; schools with brands & one class a year in Seattle, with more applications than places | wtchm:us-nsc
+United Kingdom | training bodies; the firm & employer's choice of the apprentice | wtchm:uk-ncs, wtchm:uk-se
+
+@sec Pay by experience
+M France, Spain and Portugal are agreements that name watches or watchmakers; the levels for the years are assumed by this book (\textsf{A}). Brazil is the convention for jewellery and watches in one state, with later years estimated (\textsf{A}, \textsf{E}). For the Netherlands no agreement for watch repair was found, so the one for gold and silver is taken (\textsf{E}). India rests on one job notice, Indonesia on the minimum wage of Jakarta, and Saudi Arabia on a class of the public wage scale (\textsf{E}). The United States is the pay survey for watch and clock repairers, and Britain that for makers and repairers of precision instruments (\textsf{E}). | wtchm:fr-bjoh, wtchm:fr-place, wtchm:es-scope, wtchm:es-place, wtchm:pt-porto, wtchm:br-mg, wtchm:nl-gz, wtchm:nl-place, wtchm:in-titan, wtchm:sa-place, indpay:sa-def, wtchm:us-oes, wtchm:uk-ashe
+@pay watchmakers
+P The United States: well paid and few. | The median was \usd{67230} in 2025. One in ten earned more than \usd{109990}. The whole country has only \num{1400} employees in the trade. | wtchm:us-oes, wtchm:us-emp
+P Britain: lower than the survey says. | The careers service gives \gbp{21000} for a starter and \gbp{30000} with experience, for 42 to 44 hours a week. The survey group also contains makers of instruments. | wtchm:uk-ncs, wtchm:uk-ashe
+P Portugal: an examination for the next class. | A watchmaker may ask for one at any time. From the third class to the specialist the monthly pay goes from \eur{990} to \eur{1090}. | wtchm:pt-porto, wtchm:pt-porto2
+P What experience changes. | It opens better watches. Between a battery and a chronograph lie years, and a brand's certificate on top. | wtchm:fr-rncp, wtchm:uk-se, wtchm:fr-afpa
+P The own workshop. | The income then depends on the repairs that come in. A Dutch firm has 2.28 people on average, the owner included. | wtchm:nl-sbb, wtchm:fr-job
+@sec Working conditions
+* \textbf{The hands.} All of the US group use them all the time. | wtchm:us-ctx
+* \textbf{Seated.} 69\,\% sit almost all day. | wtchm:us-ctx
+* \textbf{Exact.} Extremely important for 86\,\%. | wtchm:us-ctx
+* \textbf{A regular day.} 87\,\% have a fixed schedule, and 47\,\% work more than 40 hours. | wtchm:us-ctx
+* \textbf{Few machines.} 95\,\% say that nothing in their work is automated. | wtchm:us-ctx
+
+P Alone and quiet. | The watchmaker mostly works alone, under artificial light, in a room with as little dust as possible. Those who need company all day will miss it. | wtchm:fr-job
+P What is hard. | Patience has to last to the end. A screw that flies off the tweezers can cost an hour, and a repair that took a day may have to be opened again. | wtchm:fr-job, wtchm:us-tasks
+P Targets. | Dutch experts warn against a romantic picture: the work is much repairing, with numbers to reach and quality to hold. | wtchm:nl-advice
+P The fight for parts. | Many brands deliver parts only to workshops that they have certified. 65\,\% of the Dutch firms call this a problem, and half expect it to become a great one. | wtchm:nl-parts
+P Independent or with a brand? | The independent workshop sees every kind of watch, and has to search for parts. A brand has the parts, the training and the rules, but always the same models. | wtchm:nl-parts, wtchm:fr-rncp, wtchm:uk-se
+P The body. | Eyes, neck and back do the work of others' legs. Cleaning fluids need fresh air: 60\,\% have dust or fumes around them every week. | wtchm:us-ctx, wtchm:us-tasks
+P What it takes. | Sure hands, patience, care for detail, and in a shop also pleasure in talking with people. | wtchm:fr-job, wtchm:uk-ncs
+P An old trade looks for young people. | 62\,\% of the Dutch owners were 55 or older in 2022. Yet the number of posts had grown in ten years, from 427 to 580, and half of the employees were women. | wtchm:nl-sbb
+P Jobs. | The trade is small. In the United States about 100 posts open a year, and the number of people should hardly change until 2035. The college in Seattle still sees a shortage: service centres in large cities search for graduates. 64\,\% of the Dutch firms call the chances after the course good or very good. | wtchm:us-emp, wtchm:us-nsc, wtchm:nl-jobs
+@sec Where it leads
+P Complicated watches. | Chronographs and other complicated pieces come with experience and further courses. | wtchm:uk-se, wtchm:fr-afpa
+P Head of the workshop. | The French careers service names the head of a workshop or of after-sales service. | wtchm:fr-next
+P Restoration. | Old clocks and watches belong to museums, collectors and churches. The British service also names the valuer of an auction house. | wtchm:uk-ncs2, wtchm:nl-zad, wtchm:fr-next
+P Own business. | For large clocks it is almost the rule, because employed posts are rare. | wtchm:nl-advice
+P Designing and making. | A few watchmakers draw and build their own watches. | wtchm:nl-zad, wtchm:uk-se
+@map Shop\\assistant | Watchmaker | Specialist in\\complicated watches | Head of\\workshop | ~Own\\workshop | ~Restorer | ~Brand\\trainer | ~Precision\\mechanic | 3 y | 5 y | 5 y | 5 y | 6 y | 5 y | 2 y | watchmakers | wtchm:fr-next, wtchm:uk-ncs2, wtchm:nl-zad
+@sec Related careers
+R Electronics assembler (\cref{ch:electronics-assembler}): works with parts as small, in long series.
+R Electronics technician (\cref{ch:electronics-technician}): looks for faults that cannot be seen under a loupe.
+R Instrumentation technician (\cref{ch:instrumentation-technician}): calibrates larger instruments, in plants.
+R Jeweller: works in the same shop, with metal and stones, and has a chapter in another book of the series.

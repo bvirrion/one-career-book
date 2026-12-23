@@ -1,0 +1,258 @@
+% ============================================================================
+% Profile: refuse collector (slug refuse-collector), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 9611; UK SOC 2020 9225; US SOC 53-7081; CNO-11 9441; ROME K2303; KldB 53332.
+% Scope: loaders and driver-loaders of household and business refuse, with street work where one service does both. Sorting plants have the next chapter.
+% Pay: the basis of every row is in data/pay/refuse-collector.csv and in the measure box.
+\chapter{Refuse collector}\label{ch:refuse-collector}
+
+\omimg{book2/ai/refuse-collector-main.jpg}{0.76\linewidth}{Gone before most of the street is awake.}
+
+\begin{ataglance}
+\glance{The job}{Collects refuse street by street, empties the bins and keeps the round moving.} % ledger: refus:nl-loader, refus:us-tasks
+\glance{Route in}{No diploma; tests of strength and sense for public employers.} % ledger: refus:fr-exam, refus:us-nych
+\glance{Licence}{None for loaders; the lorry licence for those who drive.} % ledger: refus:us-nych, refus:nl-drive
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1872} (Indonesia) to \usd{33590} (the United States, estimate); after 10 years from \usd{2185} (Indonesia, estimate) to \usd{49690} (the United States, estimate).} % ledger: veh:id-sol, refus:us-est-0, refus:id-est-10, refus:us-est-10
+\glance{Hours}{35 to 44 a week, early or late.} % ledger: refus:es-35, refus:br-ter, refus:fr-paris
+\glance{Status}{Employee of a town, or of a firm that works for it.} % ledger: refus:fr-paris, refus:es-maj
+\end{ataglance}
+
+\section{The job}
+
+It takes a driver, one to three loaders and one lorry to empty the bins of a district. The work holds: % ledger: refus:nl-press, refus:br-ter
+
+\begin{itemize}[nosep]
+\item bags, wheeled bins, old sofas; % ledger: refus:nl-loader
+\item the lift that tips the bin, and the press behind it; % ledger: refus:nl-loader, refus:us-tasks
+\item signals to the driver; % ledger: refus:nl-loader
+\item sweeping up what falls; % ledger: refus:nl-loader
+\item a word or a tag for whoever put out the wrong thing; % ledger: refus:us-tasks, refus:nl-loader
+\item unloading, and washing the lorry. % ledger: refus:us-tasks
+\end{itemize}
+
+\paragraph{A clever line.} Good loaders walk so that the lorry hardly ever stands still. On the far side of the road they also watch the traffic from both directions. % ledger: refus:nl-loader
+
+\paragraph{The step at the back.} The loader steps on and off it all day. Signs with the hand or a buzzer tell the driver when to stop and when to go on. % ledger: refus:nl-heavy, refus:nl-loader
+
+\paragraph{The press.} The loader runs it as well as the lift for the bins. Bystanders are kept away, and at the back of the lorry there is a signal button on each side. % ledger: refus:nl-loader, refus:nl-press, refus:us-tasks
+
+\paragraph{Restaurants, hospitals, offices.} On the rounds for firms the bins are bigger, up to \num{1100} litres, and there are about a hundred of them a day. The loader lifts the lid first. Chemicals and asbestos do not belong inside. % ledger: refus:nl-firm
+
+\paragraph{Rounds of their own.} Paper, glass, food scraps, used oil and old computers are fetched on different days or by different lorries. % ledger: refus:us-tasks
+
+\paragraph{The careful round.} Laboratories, dentists and workshops have waste that nobody may press. One driver fetches it, checks the packing, takes samples, weighs, labels, sorts, and says no if something is wrong. % ledger: refus:nl-haz
+
+\paragraph{Streets as well.} In Paris the same people also sweep and wash pavements and clear the markets. In autumn come the leaves, in winter snow and ice. % ledger: refus:fr-work
+
+\paragraph{Talking to residents.} Is a mattress allowed? Where does the lamp go? The team knows the rules, applies them, and sends people with a complaint to the office. % ledger: refus:nl-loader
+
+\paragraph{How many people?} In Teresina three collectors go out with every household lorry. In New York the workers drive as well, which is why the city asks for a lorry licence. % ledger: refus:br-ter, refus:us-nych
+
+\input{parts/book2/people/refuse-collector} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible morning in the east of Paris. % ledger: refus:fr-work
+
+\paragraph{Twenty to six.} Coffee in the workshop, gloves on the radiator. The list says boulevard, market, school street. % ledger: refus:fr-140
+
+\paragraph{The boulevard.} Green lids, two by two. The lift hums, a baker waves with a floury hand. % ledger: refus:nl-loader
+
+\paragraph{A narrow street.} A delivery van, a scooter, forty centimetres. One collector stands on the pavement, in sight of the mirror, and shows the driver the gap. % ledger: refus:uk-route
+
+\paragraph{Broken glass.} It glitters through a bag. That one is held away from the leg and goes in alone. % ledger: refus:nl-risk
+
+\paragraph{Before eight.} The school street has to be done before the children come. It is, by six minutes. % ledger: refus:uk-route
+
+\paragraph{The market.} Crates, cabbage leaves, one lost glove. Brooms first, then the hose, and the square shines. % ledger: refus:fr-work
+
+\paragraph{Noon.} Shower. The town smells of lunch. % ledger: refus:es-35
+
+\section{Routes in}
+
+Paris asks for no diploma. It tests its candidates instead, and so does New York. % ledger: refus:fr-exam, refus:us-nych
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Application to\\a town};
+\node[box] (sec) at (0,1.1) {Application to\\a private firm};
+\node[box] (tr) at (4.6,-1.1) {Tests of\\the town};
+\node[box] (sch) at (4.6,1.1) {Training on\\the lorry};
+\node[box] (op) at (9.2,0) {Refuse\\collector};
+\node[box] (al) at (13.5,1.1) {Driver or\\team leader};
+\node[box] (sv) at (13.5,-1.1) {Workshop\\manager};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Firms hire directly, some towns test first. With a lorry licence, a loader can become a driver.}
+\end{omfigure}
+% ledger: refus:fr-exam, refus:nl-drive, refus:us-nych
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & recruitment tests of the town, or hired by a firm & no course & no diploma; citizenship of the European Union for the town \\ % ledger: refus:fr-exam
+Netherlands & hired as a loader; lorry licence for the driver & no set course & none found \\ % ledger: refus:nl-loader, refus:nl-drive
+Spain & hired by the firm of the town; certificate for urban and industrial waste & 390 h & none found \\ % ledger: refus:es-maj, roadt:es-cerw
+Portugal & public recruitment as operational assistant & no set course & none found \\ % ledger: scipay:pt-ao
+Brazil & hired by the cleaning firm of the town & no set course & none found \\ % ledger: refus:br-ter
+India & hired by the town or a contractor & no set course & none found \\ % ledger: minw:in-clean
+Indonesia & hired by the town or a contractor & no set course & none found \\ % ledger: veh:id-sol
+Saudi Arabia & hired and trained in the firm & no set course & none found \\ % ledger: indpay:sa-a
+United States & in New York a written examination, a list, physical and medical tests & --- & lorry licence, class A or B \\ % ledger: refus:us-nych
+United Kingdom & hired by the council or a firm & no set course & none found \\ % ledger: refus:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Paris: a map and a container.} In an hour the candidates answer short questions and find a route on a map. Those who pass talk about themselves for a while, then carry, load and roll a container against the clock. % ledger: refus:fr-exam
+
+\paragraph{New York: a number on a list.} The written examination gives a score and a place. Then candidates wait until the department may hire and their number is called. Physical test, medical test and lorry licence follow. % ledger: refus:us-nych
+
+\paragraph{Spain: a certificate of 390 hours.} There is one for urban and industrial waste. That is as long as the one for drivers of heavy lorries. % ledger: roadt:es-cerw, roadt:es-cert
+
+\paragraph{Netherlands: three kinds of driver.} The job descriptions of the haulage trade know three. One only drives, one drives and loads, one collects paint and batteries. Each stands one pay scale above the one before. % ledger: refus:nl-drive
+
+\paragraph{Teresina: everything in the agreement.} Loaders, sweepers and drivers of the city's cleaning firms share one agreement, which fixes the pay, the week of 44 hours, and even the number of people behind a lorry. % ledger: refus:br-ter
+
+\paragraph{Moving between countries.} Bins and lorries are alike. A post with a town may ask for a certain citizenship. % ledger: refus:fr-exam
+
+\section{How selective it is, and where to study}
+
+The work is learnt on the lorry. The tests ask whether somebody can lift, read a map and work with others. % ledger: refus:fr-exam, refus:nl-loader
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & town services and private firms & written, oral and practical tests in Paris \\ % ledger: refus:fr-exam
+Netherlands & towns and waste firms & none found \\ % ledger: refus:nl-loader
+Spain & firms under contract; training centres for the certificate & none found \\ % ledger: refus:es-maj, roadt:es-cerw
+Portugal & town services & public recruitment \\ % ledger: scipay:pt-ao
+Brazil & cleaning firms & none found \\ % ledger: refus:br-ter
+India & towns and contractors & none found \\ % ledger: minw:in-clean
+Indonesia & towns and contractors & none found \\ % ledger: veh:id-sol
+Saudi Arabia & in the firm & none found \\ % ledger: indpay:sa-a
+United States & town departments and private firms & examination and list in New York \\ % ledger: refus:us-nych
+United Kingdom & councils and waste firms & none found \\ % ledger: refus:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+Portugal and Saudi Arabia print the pay of public employers (\textsf{S}). France is the survey band by age of the workers who keep towns clean and treat waste, refuse collectors among them (\textsf{E}). The Netherlands, Spain and Brazil are agreements (\textsf{A}). India and Indonesia start from legal minimums. Britain and the United States are surveys of the whole country (\textsf{E}); a single city can pay far more, as the text on New York shows. % ledger: scipay:pt-ao, indpay:sa-a, refus:us-oes, parke:nl-tab, refus:es-maj, refus:br-ter, minw:in-clean, veh:id-sol, refus:uk-ashe, refus:fr-bts, refus:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/refuse-collector_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{refuse-collector}{Gross pay of refuse collectors by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{United States: New York is not the rule.} The city pays \usd{95316} after five and a half years, twice the first pay. Certain posts and overtime bring more. In the whole country the median is \usd{49690}, and one collector in ten earns more than \usd{75900}. % ledger: refus:us-nyc, refus:us-nycx, refus:us-med
+
+\paragraph{Spain: nights and wheels.} In Majadahonda a loader has \eur{24088.92} a year by day and \eur{25652.15} by night. The driver of the lorry gets \eur{26576.94}. % ledger: refus:es-maj
+
+\paragraph{Spain: years count.} In the same town base pay grows by 5\,\% after every two years, three times in all, and then by 7\,\% every five years. % ledger: refus:es-ant
+
+\paragraph{Brazil: forty per cent for the risk to health.} On the base of \num{1658.76} reais a month comes an allowance for unhealthy work, which brings the collector to \num{2322.26}. % ledger: refus:br-ter, refus:br-terv
+
+\paragraph{Netherlands: town or firm.} The table shows the scale of the towns. Waste firms have an agreement of their own, with \eur{2768} to \eur{2943} a month for loaders in 2025 and up to \eur{3303} for drivers who also load. % ledger: parke:nl-tab, refus:nl-geo
+
+\paragraph{Paris: days off count too.} Next to about \eur{2032} a month at the start stand 27 days of leave and 14 to 18 more in return for longer weeks. % ledger: refus:fr-paris
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+US collectors describe their work: % ledger: refus:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Outdoors.} 95\,\%, every day, in any weather. % ledger: refus:us-ctx
+\item \textbf{Protected.} 99\,\% wear protective equipment daily. % ledger: refus:us-ctx
+\item \textbf{Repeating.} 57\,\% make the same movements nearly all the time. % ledger: refus:us-ctx
+\item \textbf{Beside a machine.} 57\,\% work with dangerous equipment daily. % ledger: refus:us-ctx
+\item \textbf{Against the clock.} 50\,\% have time pressure every day. % ledger: refus:us-ctx
+\end{itemize}
+
+\paragraph{What it weighs.} Two or three bags in one grip, many times a day, and now and then a piece of furniture of 35 kilos. Bins have to go over kerbs and round parked cars. % ledger: refus:nl-heavy
+
+\paragraph{Noise and smell.} Dust, exhaust and smell come with the job, and on the rounds for firms hearing protection is worn all day. % ledger: refus:nl-firm, refus:nl-risk
+
+\paragraph{Traffic.} The street is crossed again and again. In Britain a moving vehicle is behind almost every second death at work in waste and recycling. % ledger: refus:nl-risk, forkl:uk-fat
+
+\paragraph{Reversing.} The best reverse is none. Rounds are planned with loops, one side of the street at a time, and away from schools when children come and go. % ledger: refus:uk-route
+
+\paragraph{Passers-by.} People on foot are run over by refuse lorries every year. The team looks out for them as much as for itself. % ledger: refus:uk-people, refus:nl-loader
+
+\paragraph{Six deaths, four thousand injuries.} These are British figures for a year in the whole waste sector, sorting plants included. Work had also made about four workers in a hundred ill. % ledger: refus:uk-stat, refus:uk-ill
+
+\paragraph{Hours.} Paris warns of rotating and unusual hours. In Majadahonda the week has 35 hours, and the last ten minutes of the day are for washing. % ledger: refus:es-35, refus:fr-paris
+
+\paragraph{How big is it?} The United States has \num{156400} employed collectors. % ledger: refus:us-emp
+
+\section{Where it leads}
+
+\paragraph{Driver.} The next step for a loader with a lorry licence. The driver often still gets out and loads. % ledger: refus:nl-drive
+
+\paragraph{Hazardous waste.} Asks for the rules on dangerous goods, and for exact papers. % ledger: refus:nl-haz
+
+\paragraph{Team leader.} Paris tells its candidates that they can rise in the service and stay in the city. % ledger: refus:fr-up
+
+\paragraph{A driver by examination.} In Majadahonda loaders sit an examination, join the reserve of drivers, and move up when a post falls free. % ledger: refus:es-res
+
+\paragraph{Another district.} With 140 workshops, a change of streets is possible without a change of employer. % ledger: refus:fr-up, refus:fr-140
+
+\needspace{17\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {New\\loader};
+\node[role] (op) at (4.7,0) {Refuse\\collector};
+\node[role] (st) at (9.4,0) {Team\\leader};
+\node[role] (sv) at (13.6,0) {Workshop\\manager};
+\node[lat] (sm) at (0,-1.6) {Refuse lorry\\driver};
+\node[lat] (qc) at (4.7,-1.6) {Recycling plant\\operative};
+\node[lat] (sa) at (9.4,-1.6) {Street\\cleaner};
+\node[lat] (ow) at (13.6,-1.6) {Hazardous waste\\driver};
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {6 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {1 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where refuse collectors come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: refus:nl-drive, refus:fr-up
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Recycling plant operative (\cref{ch:recycling-plant-operative}): opens what the lorry brings.
+\item Lorry driver (\cref{ch:lorry-driver}): the same licence and fewer stops.
+\item Removals operative (\cref{ch:removals-operative}): carries furniture that is still wanted.
+\end{itemize}
+\label{ch:refuse-collector:end}

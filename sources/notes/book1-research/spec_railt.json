@@ -1,0 +1,8 @@
+{"slug": "railway-track-worker", "p": "railt", "uk": {"soc": "8153", "title": "Rail construction and maintenance operatives", "grp": "81", "median": 39406, "median_id": "railt:uk-occ", "median_src": "SE-OCC0317E"}, "es": {"sub": "96"}, "fr": {"pcs": "621E"},
+ "us": {"p10": 52270, "p50": 70070, "ids": ["railt:us-p10", "railt:us-pay"], "src": "ONET-RAIL"},
+ "proxy": {"slug": "groundworker", "name": "groundworker", "ratio": 1.0362, "ratio_id": "railt:all-ratio", "src": "BOOK1-GRNDW", "how": "ratio of the British rail infrastructure operative's to groundworkers' median pay", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","18.95","18.95","hour","2080","2026","A","base","ststfi:nl-bi-a railt:nl-func railt:nl-est ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: track worker (group A), track and switch layer II (group B), then I (group C, at ten years by assumption), times 2,080 hours (40 a week); firms in rail infrastructure have their own agreement, not read.","group A"],
+        ["2-3","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b railt:nl-func railt:nl-est","","group B, assumed"],
+        ["5","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b railt:nl-func railt:nl-est","","group B"],
+        ["10","21.24","21.24","hour","2080","2026","A","base","ststfi:nl-bi-c railt:nl-func railt:nl-est","","group C, assumed"]]}}

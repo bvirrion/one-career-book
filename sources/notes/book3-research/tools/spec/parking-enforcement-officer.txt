@@ -1,0 +1,247 @@
+@@slug parking-enforcement-officer
+@@title Parking enforcement officer
+@@prefix parke
+@@job_en a parking enforcement officer
+@@paywho an officer employed by a town or its parking company
+@@codes ISCO-08 5414/9623 (parking wardens and controllers are placed differently by country); SOC 2020 6312; SOC 33-3041 Parking Enforcement Workers; ROME K1707
+@@shared `study-us-bls.md` (`bls`), `minw`, `leis`, `indpay`, `hosp`
+@@sources
+UK-NCS-CEO | National Careers Service, civil enforcement officer | https://nationalcareers.service.gov.uk/job-profiles/civil-enforcement-officer
+UK-DFT-CPE | Department for Transport, guidance for local authorities on enforcing parking restrictions | https://www.gov.uk/government/publications/civil-enforcement-of-parking-contraventions/guidance-for-local-authorities-on-enforcing-parking-restrictions
+UK-GRA-CEO | Gravesham Borough Council, vacancy Civil Enforcement Officer (Parking), December 2026 | https://www.gravesham.gov.uk/jobs/civil-enforcement-officer-parking
+UK-LIV-CEO | Liverpool City Council, vacancy Civil Enforcement Officer, 2026 | https://jobs.liverpool.gov.uk/jobs/job/Civil-Enforcement-Officer/1449
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+US-ONET-PE | O*NET OnLine, 33-3041.00 Parking Enforcement Workers (updated 2026) | https://www.onetonline.org/link/details/33-3041.00
+US-MV-26 | City of Mount Vernon (Washington), salary schedule PROTEC17, 2026 | https://www.mountvernonwa.gov/DocumentCenter/View/18268/2026-Protec
+FR-AN-ASVP | Assemblée nationale (France), written question 20758 and the minister's answer on ASVP officers, 2013 | https://www2.assemblee-nationale.fr/questions/detail/14/qe/20758/(vue)/pdf
+FR-STAINS | Ville de Stains (France), job description ASVP | https://stains.fr/wp-content/uploads/2020/12/fiche-de-poste-agent-de-surveillance-de-la-voie-publique-1.pdf
+FR-STLEU | Ville de Saint-Leu-la-Forêt (France), job description ASVP | https://saint-leu-la-foret.fr/wp-content/uploads/2024/12/ASVP.pdf
+NL-TED-BOA | Tenderned (Netherlands), answers in the tender for the hire of parking controllers and enforcement officers, 19 March 2026 | https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties/412501/documenten/13921286/content
+NL-CAO-GEM | VNG and unions, Cao Gemeenten 2025--2027, text with the change of July 2026 (salary table) | https://www.caogemeenten.nl/static/upload/raw/eb3e2804-77ae-40ed-a266-3d98bbe07d52/Tekst+cao+gemeenten+2025-2027+met+tussentijdse+wijziging+juli+2026+voor+SZW.pdf
+ES-ORA | BOE-A-2024-9673, sixth state agreement of on-street parking and vehicle removal | https://www.boe.es/boe/dias/2024/05/14/pdfs/BOE-A-2024-9673.pdf
+ES-ORA24 | BOE-A-2024-16580, pay tables of 2024 of that agreement | https://www.boe.es/boe/dias/2024/08/09/pdfs/BOE-A-2024-16580.pdf
+PT-EMEL | Boletim do Trabalho e Emprego 41/2025, company agreement of EMEL, Lisbon, 8 November 2025 | https://bte.gep.msess.gov.pt/completos/2025/bte41_2025.pdf
+BR-UMU | Prefeitura de Umuarama (Paraná), notice 082/2026 of a public competition, traffic officer | https://umuarama.pr.gov.br/files/Atos/arquivo/edital%20-%201784739262.pdf
+IN-DTTDC | Delhi Tourism, tender for parking sites, conditions for the contractor | https://delhitourism.gov.in/dttdc/pdf/FinalParkingtenderaftenightparking.pdf
+ID-PERDA5 | Province of Jakarta, regional regulation 5 of 2012 on parking | https://peraturan.bpk.go.id/Download/356295/Perda%20DKI%20Nomor%205%20Tahun%202012.pdf
+SA-RIY | Riyadh Municipality, Riyadh Parking | https://alriyadh.gov.sa/en/initiatives/riyadh-parking
+@@rows
+uk-tasks | United Kingdom, tasks: patrol streets and car parks and check tickets; advise the public; details and pictures of wrongly parked vehicles, penalty charge notices; report faults of meters and signs; court or tribunal if a ticket is disputed; work with the police | text | text | UK-NCS-CEO
+uk-entry | United Kingdom: no set qualifications; customer-service experience valued; training by the employer in parking policy, traffic regulations, evidence, permits and exemptions; driving licence for some jobs | text | text | UK-NCS-CEO
+uk-hours | United Kingdom: 37 to 42 hours a week, evenings, weekends and bank holidays on a rota; physically and emotionally demanding, all weathers | 37--42 | hours a week | UK-NCS-CEO
+uk-guide | United Kingdom, careers service: 24,000 at the start, 31,000 with experience | 24000; 31000 | GBP a year | UK-NCS-CEO
+uk-up | United Kingdom: senior enforcement officer, team supervisor, parking manager | text | text | UK-NCS-CEO
+uk-skills | United Kingdom, asked for: attention to detail, understanding people's reactions, working alone, patience and calm, accepting criticism, some legal knowledge | text | text | UK-NCS-CEO
+dft-aim | England, guidance: parking controls observed and enforced in a fair, accurate and consistent manner; authorities should set no targets for revenue or the number of notices | text | text | UK-DFT-CPE
+dft-uni | England, guidance: the officer must wear a uniform that shows the task, the authority's name and a personal number; a criminal-record check is recommended | text | text | UK-DFT-CPE
+dft-10 | England, guidance: no penalty for staying up to ten minutes beyond a permitted parking period | 10 | minutes | UK-DFT-CPE
+dft-ev | England, guidance: a notice records among others the contravention code, the start and end of observation, its own number and the officer's number; photographs and notes are kept as evidence | text | text | UK-DFT-CPE
+dft-more | England, guidance: also checking equipment, reporting defective signs and road markings, leaflets and warnings, witness statements, appearing before a parking adjudicator; reports of vehicles that seem abandoned | text | text | UK-DFT-CPE
+dft-abuse | England, guidance: good relations with the police help against threats and abuse aimed at enforcement officers | text | text | UK-DFT-CPE
+dft-disc | England, guidance: decisions on whether to cancel a fine should rest mainly with office staff, to protect officers from allegations of inconsistency, favouritism or bribery | text | text | UK-DFT-CPE
+dft-fix | England, guidance: a notice must be fixed to the vehicle or given to the person who appears to be in charge of it; drivers should learn of it at the time where possible | text | text | UK-DFT-CPE
+fr-days | France: Stains gives 35 days of leave for a 35-hour week and works with a team leader of the municipal police; Saint-Leu-la-Forêt has a week of 38 hours over 4.5 days | 35; 38; 4.5 | days; hours; days | FR-STAINS
+br-test | Brazil, Umuarama: the best 100 of the written test, with at least half of the marks, are called to the fitness test; a medical certificate is needed | 100 | persons | BR-UMU
+gra | United Kingdom, Gravesham 2026: 27,664 to 29,461 including allowances; 37 hours, shifts over seven days; on foot and by vehicle; reports potholes, street lights, abandoned cars, graffiti; driving licence, criminal-record check | 27664; 29461; 37 | GBP a year; hours | UK-GRA-CEO
+gra-mid | Derived, United Kingdom: half of the way between the two Gravesham amounts | 28562 | GBP a year | UK-GRA-CEO
+liv | United Kingdom, Liverpool: outdoors in all weathers, on foot for long periods, some lifting; shift and weekend allowances; at least 27 days of holiday, 32 after five years | 27; 32 | days | UK-LIV-CEO
+uk-ashe | United Kingdom, parking and civil enforcement occupations, full-time, 2025: a quarter earn less than 26,653.3, median 29,555.1, a quarter more than 32,931.0; 10,000 jobs | 26653.3; 29555.1; 32931.0; 10000 | GBP a year; jobs | UK-ASHE-14
+us-tasks | United States, tasks: patrol on foot or by vehicle; look up registrations on a hand-held computer; warnings and citations; tow trucks called; tyres marked with chalk to check time limits; logs; missing signals and signs reported; court hearings | text | text | US-ONET-PE
+us-out | United States: outdoors every day 97 %; in a vehicle every day 93 %; sitting almost all the time 53 %, less than half of the time 47 %; contaminants every day 58 %; disturbing noise every day 37 % | 97; 93; 53; 47; 58; 37 | % | US-ONET-PE
+us-angry | United States: unpleasant or angry people every day 36 %, every week 45 %; violent or aggressive people every week 15 %, a few times a year 64 % | 36; 45; 15; 64 | % | US-ONET-PE
+us-exact | United States: being exact extremely important 82 %, the rest very important; dealing with the public extremely important 85 %; time pressure every day 32 % | 82; 85; 32 | % | US-ONET-PE
+us-week | United States: 40 hours a week 32 %, less 68 %; regular schedule 78 %, irregular 22 % | 32; 68; 78; 22 | % | US-ONET-PE
+us-less | United States: jobs expected to decline from 2025 to 2035; 800 openings | 800 | openings | US-ONET-PE
+us-mv | United States, Mount Vernon (Washington) 2026, eight steps: 45,660; 47,486; 49,386; 51,361; 53,416; 55,552; 57,774; 60,085; permit technician 61,189 to 80,520, code compliance officer 70,834 to 93,212 | 45660; 60085 | USD a year | US-MV-26
+us-place | Placed by this book, United States: one step a year in the Mount Vernon schedule; steps 3 and 4 after two and three years, step 6 after five, the last after seven | 49386; 51361; 55552; 60085 | USD a year | US-MV-26
+fr-power | France, answer of the minister: named by the mayor, approved by the prosecutor, sworn in by a court, unarmed; may fine for obstructive, excessive or forbidden parking but not for dangerous parking; also for a missing insurance certificate, dirt in public places, noise, parking in station yards | text | text | FR-AN-ASVP
+fr-n | France: about 6,100 such officers in 2012; no corps of their own; from the administrative or technical corps or on contract | 6100 | persons | FR-AN-ASVP
+fr-stains | France, Stains: technical corps, category C; also prevention near schools, control of access to public buildings, ceremonies; 35 hours a week, evenings, weekends and holidays according to events; outdoors | 35 | hours a week | FR-STAINS
+fr-stleu | France, Saint-Leu-la-Forêt: safety at school gates, pedestrian and bicycle permits for children, market rounds, lists of abandoned vehicles for the pound; no diploma asked, car licence, self-control, diplomacy, discretion, initiative | text | text | FR-STLEU
+nl-scale | Netherlands, tender of 2026: parking controllers of the municipality in scale 5 or 6, enforcement officers with police powers (boa) in 6 or 7; parking controllers have no such powers and are outside the compulsory refresher training | 5--6; 6--7 | scale | NL-TED-BOA
+nl-req | Netherlands, the same: experience accepted instead of a level-3 diploma for parking controllers, with a certificate in life support | 3 | level | NL-TED-BOA
+nl-tab | Netherlands, municipal agreement from 1 July 2026, scale 5, steps 0, 1, 2, 3, 5 and 10: 2,472; 2,556; 2,658; 2,760; 2,965; 3,476; last step 3,579; scale 6 2,596 to 3,743; scale 7 2,875 to 4,065 | 2472--4065 | EUR a month | NL-CAO-GEM
+es-task | Spain, controller: checks vehicles in the regulated zone, their ticket, its time and zone; writes the report of an offence; checks the ticket machines; explains them to users; radio, portable computer or vehicle | text | text | ES-ORA
+es-up | Spain: head of service and foreman stand above the controllers and the tow-truck drivers | text | text | ES-ORA
+es-year | Spain: at most 1,731 hours a year; a public holiday worked is given back on another day within two months | 1731; 2 | hours; months | ES-ORA
+es-24 | Spain, pay table of 2024: controller 16,339.67 a year in all, below the legal minimum of 2026; tow-truck driver 17,903.40 | 16339.67; 17903.40 | EUR a year | ES-ORA24
+pt-start | Portugal, Lisbon (EMEL): six months at the first level, then the second; within the next six months the course for accreditation by the national road-safety authority; then the first level of technician | 6; 6 | months | PT-EMEL
+pt-task | Portugal, EMEL: fines and notifies offenders, writes warnings and reports, clamps, releases and removes vehicles, informs citizens; may lead teams | text | text | PT-EMEL
+pt-tab | Portugal, EMEL 2025, traffic enforcement officer: 985; 1,005; then 1,050; 1,095; 1,145; 1,195; 1,245; 1,290 and on to 2,140; one level up after three years with a good assessment | 985--2140 | EUR a month | PT-EMEL
+pt-place | Placed by this book, Portugal: 985 on hiring; 1,050 after two and three years; 1,095 after five; 1,195 after ten | 985; 1050; 1095; 1195 | EUR a month | PT-EMEL
+pt-time | Portugal, EMEL: at most 35 hours a week and seven a day, regular hours or shifts; uniform given by the firm | 35; 7 | hours | PT-EMEL
+br-umu | Brazil, Umuarama 2026: traffic officer 2,682.32 a month, 40 hours; upper secondary school, licence for motorcycles and cars; written test and fitness test; 12 posts | 2682.32; 40; 12 | BRL a month; hours; posts | BR-UMU
+br-task | Brazil, the same: time limits of parking spaces, notices of offences and their settlement, sale of parking cards, guidance of drivers; also traffic control, operations on the road, works and events, road-safety lessons; shifts by rota | text | text | BR-UMU
+in-att | India, Delhi Tourism: the contractor gives an identity card to each attendant and supervisor | text | text | IN-DTTDC
+in-est | Estimate, India: parking attendants placed at unskilled, semi-skilled and skilled level of Karnataka's minimum wages (leis:in-kar), zones 3 to 1 | 19319.36--28285.47 | INR a month | IN-DTTDC
+id-juru | Indonesia, Jakarta: a parking operator must provide parking staff, attendants and coordinators; they must wear a uniform and an identity badge; rights and duties in a written work agreement | text | text | ID-PERDA5
+sa-riy | Saudi Arabia, Riyadh: over 24,000 paid spaces and 140,000 free ones for residents; 15 minutes of grace; permits and payment by application; private partners for ten years | 24000; 140000; 15; 10 | spaces; spaces; minutes; years | SA-RIY
+sa-est | Estimate, Saudi Arabia: municipal parking staff placed at class B of the government's wage scale (hosp:sa-cells), steps 1, 3, 4, 6 and 11 | 3560; 3890; 4055; 4385; 5210 | SAR a month | SA-RIY
+@@pay
+@fr|month|12|2026|Category C of the municipal civil service: the first steps lie below the legal minimum, which is paid instead.
+0 1897.35 S minw:fr-smic fr-stains
+2-3 1897.35 S minw:fr-smic mla:fr-c1
+5 1897.35 S minw:fr-smic mla:fr-c1
+10 1897.35 S minw:fr-smic mla:fr-c1
+@nl|month|12|2026|Municipal agreement, scale 5, one step a year, 36 hours a week, without the personal budget.
+0 2472 A nl-tab nl-scale
+2-3 2658,2760 A nl-tab nl-scale
+5 2965 A nl-tab nl-scale
+10 3476 A nl-tab nl-scale
+@es|month|14|2026|Legal minimum of 2026, which has overtaken the last pay table found for controllers.
+0 1221 S minw:es-smi es-24
+2-3 1221 S minw:es-smi es-24
+5 1221 S minw:es-smi es-24
+10 1221 S minw:es-smi es-24
+@pt|month|14|2025|Company agreement of EMEL, Lisbon, traffic enforcement officer.
+0 985 A pt-tab
+2-3 1050 A pt-place pt-tab
+5 1095 A pt-place pt-tab
+10 1195 A pt-place pt-tab
+@br|month|13|2026|Municipal notice, Umuarama; later steps are not published in it.
+0 2682.32 S br-umu
+2-3 2682.32 E br-umu|the starting pay kept, no table of steps found
+5 2682.32 E br-umu|the starting pay kept, no table of steps found
+10 2682.32 E br-umu|the starting pay kept, no table of steps found
+@in|month|12|2026|Minimum wages of Karnataka, zones 3 to 1.
+0 19319.36,23376.43 E in-est leis:in-kar|unskilled level
+2-3 19319.36,23376.43 E in-est leis:in-kar|unskilled level
+5 21251.30,25714.07 E in-est leis:in-kar|semi-skilled level
+10 23376.43,28285.47 E in-est leis:in-kar|skilled level
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Class B of the government's wage scale.
+0 3560 E sa-est hosp:sa-cells|first step of class B
+2-3 3890,4055 E sa-est hosp:sa-cells|steps after two and three years
+5 4385 E sa-est hosp:sa-cells|step after five years
+10 5210 E sa-est hosp:sa-cells|step after ten years
+@us|year||2026|City of Mount Vernon, Washington, eight steps, one a year.
+0 45660 S us-mv
+2-3 49386,51361 S us-place us-mv
+5 55552 S us-place us-mv
+10 60085 S us-place us-mv
+@uk|year||2026|Gravesham Borough Council, allowances included; for ten years the spread of pay of the occupation in 2025.
+0 27664 S gra
+2-3 28562 E gra-mid gra|half of the way between the two amounts
+5 29461 S gra
+10 32931 E uk-ashe|the pay above which a quarter of the officers lie
+@@people
+parking enforcement officers
+32/66/42, 38/90/62, 30/82/56, 28/78/52, 22/70/42
+{96}{12}{98}{12}
+a fine must hold before a court, which asks for care; angry drivers ask for an even temper.
+@@img
+parking-enforcement-officer-street
+An officer photographs a parked car as evidence.
+On a rainy morning in a street of old brick houses in Utrecht, a parking enforcement officer, a woman in her thirties of Surinamese origin with braided hair, in a dark blue rain jacket with reflective stripes and no lettering, holds a hand-held device and takes a picture of a small grey car that stands across a marked loading bay; bicycles against the railings, wet cobblestones, the number plate of the car is blank.
+@@glance
+The job: Checks parked vehicles, writes fines and helps drivers. {{uk-tasks, us-tasks}}
+Route in: No set diploma in most places; training by the employer. {{uk-entry, fr-stleu, nl-req}}
+Licence: Appointment by the town; in France an oath before a court. {{fr-power, pt-start, dft-uni}}
+Hours: 35 to 42 a week, with evenings and weekends by rota. {{pt-time, uk-hours, fr-stains}}
+Status: Employee of a town, its parking company or a contractor. {{gra, pt-task, es-task}}
+@@job
+A parking enforcement officer walks or drives through streets and car parks and checks that vehicles stand where they may, for as long as they may. {{uk-tasks, us-tasks}}
+- Checks: tickets, permits, time limits, zones. {{es-task, uk-tasks}}
+- Fines: vehicle, place and time recorded, pictures taken, a notice left. {{uk-tasks, dft-ev}}
+- Removal: tow trucks called, wheels clamped where the law allows it. {{us-tasks, pt-task}}
+- Information: rules, machines, directions. {{es-task, us-tasks}}
+- Reports: broken meters, missing signs, holes in the road, abandoned cars. {{gra, dft-more}}
+- Disputes: evidence before a court or a tribunal. {{uk-tasks, dft-more}}
+P Fair, and seen to be fair. :: The English guidance asks for enforcement that is fair, accurate and consistent. Authorities should set no targets for the number of fines or the money that they bring. No fine may be given for the first ten minutes after a permitted time has run out. {{dft-aim, dft-10}}
+P What a fine must contain. :: The notice carries the code of the offence, the time when the officer began and ended watching, a number of its own and the number of the officer. Photographs and notes are kept in case the driver objects. {{dft-ev}}
+P More than parking. :: French officers may also fine people for dirt in public places, for noise and for a missing insurance certificate. They stand at school gates in the morning, teach children to walk and cycle safely, and make rounds on the market. {{fr-power, fr-stleu}}
+P Limits. :: French parking officers carry no weapon and may not fine a dangerously parked car; that is left to the police. In the Netherlands towns separate parking controllers from officers who hold some powers of the police. {{fr-power, nl-scale}}
+P In other countries. :: In Brazil a municipal traffic officer does the work, beside directing traffic and taking part in roadside checks. Jakarta requires every parking operator to employ attendants in uniform with a badge. Riyadh runs 24{,}000 paid spaces and 140{,}000 free ones for residents, with permits and payment by telephone. {{br-task, id-juru, sa-riy}}
+P How many? :: The minister counted about 6{,}100 French officers in 2012. The United Kingdom has some 10{,}000 full-time, the United States 9{,}400. {{fr-n, uk-ashe, bls:nc-parking-enforcement}}
+P Who may cancel a fine? :: In England the decision should mostly lie with the staff in the office. This protects officers in the street from being accused of favouring somebody or of taking money. Their own duty is to observe, to record and to leave the notice on the vehicle or in the hands of the driver. {{dft-disc, dft-fix}}
+P Towns and firms. :: Some towns employ the officers themselves. Lisbon has a municipal company with a pay agreement of its own; in Spain private firms run the paid zones and the vehicle pound under a state agreement. Dutch towns also hire controllers by tender. {{gra, pt-task, es-task, nl-scale}}
+@@day
+P Eight o'clock. :: The officer starts at a school. For half an hour cars stop where they should not; most move on after a word through the window. {{fr-stleu, uk-tasks}}
+P Nine o'clock. :: The round through the shopping streets begins. The officer reads number plates into the hand-held device, compares them with the paid tickets and notes the time beside a van in a loading bay. {{es-task, us-tasks}}
+P Ten past nine. :: The van is still there and nobody is loading. Three pictures, a line about the sign on the wall, a notice under the wiper. The driver comes out of a shop and argues; the officer explains how to object and walks on. {{dft-ev, uk-skills}}
+P Noon. :: A ticket machine takes coins and gives no paper. The officer reports it and sends people to the next one. {{es-task, dft-more}}
+P Three o'clock. :: In a side street stands a car with flat tyres and leaves on the roof. Its plate goes on the list for the pound. {{fr-stleu, gra}}
+@@routes
+Most officers enter without a diploma of the trade and learn the rules in the first weeks from their employer. {{uk-entry, fr-stleu, bls:nc-parking-enforcement}}
+@@fig
+Lower or upper/secondary/school
+Application/or public/competition
+Training in/rules and/evidence
+Parking/enforcement/officer
+Senior officer,/supervisor
+Lisbon's officers pass a course and get a national accreditation within their first year.
+uk-entry, br-umu, pt-start, uk-up
+@@table
+fr | none asked; category C post of a town | none | approval of the prosecutor and oath before a court | fr-power, fr-stleu
+nl | level-3 diploma or experience, life-support certificate | none with experience | no police powers for parking controllers | nl-req, nl-scale
+es | training by the firm that runs the zone | \nodata | reports offences under the town's by-law | es-task
+pt | course during the first year (Lisbon) | about 1 | accreditation by the road-safety authority | pt-start
+br | upper secondary, written and fitness tests | none after school | licence for motorcycle and car | br-umu
+in | none; attendants of a contractor | \nodata | identity card in Delhi's parking sites | in-att
+id | none; attendants of an operator | \nodata | uniform and badge; written agreement in Jakarta | id-juru
+sa | training by the operator | \nodata | \nodata | sa-riy
+us | high-school diploma, short training on the job | under 1 | appointment by the city | bls:nc-parking-enforcement, us-mv
+uk | none; training by the council | none | uniform with number; record check | uk-entry, dft-uni
+@@move
+P Moving between countries. :: The rules are local, down to the single street, and the powers come from the town that employs the officer. A French oath or a Portuguese accreditation has no use elsewhere. What can be carried over is experience with the public, which British employers value more than diplomas. {{fr-power, pt-start, uk-entry}}
+@@select
+Towns ask for calm people who write clearly. {{uk-skills, fr-stleu, uk-entry}}
+P France. :: The post is open without a diploma. The mayor names the officer, the prosecutor gives approval, and a court takes the oath. Towns ask for a car licence, self-control and diplomacy. {{fr-power, fr-stleu}}
+P Portugal. :: Lisbon's parking company places newcomers at a first level for six months. In the next six they take a course for the accreditation by the national road-safety authority, and rise if they pass. {{pt-start}}
+P Brazil. :: The town of Umuarama offered twelve posts in 2026. Candidates needed upper secondary school and a licence for motorcycles and cars, and sat a written test and a fitness test. {{br-umu}}
+P Netherlands. :: A town that hired parking controllers in 2026 first asked for a level-3 diploma and then agreed to take experience instead, with a certificate in life support. {{nl-req}}
+P United Kingdom. :: No qualification is laid down. Work with customers helps; the council checks the criminal record and often asks for a driving licence. {{uk-entry, gra, dft-uni}}
+P United States. :: The usual entry is a high-school diploma followed by short training at work. {{bls:nc-parking-enforcement}}
+P The Brazilian tests. :: In Umuarama only the best hundred of the written test, with at least half of the marks, go on to the test of fitness. They must bring a doctor's certificate. {{br-test}}
+P Skills. :: British employers ask for a good eye for detail, a feeling for people's reactions and the ability to work alone; the French town adds initiative and discretion. {{uk-skills, fr-stleu}}
+@@measure
+Base pay of \textbf{employees}, full-time. The Netherlands show the municipal agreement, Portugal the agreement of Lisbon's parking company, the United States the schedule of one city, the United Kingdom one council and then the spread of pay. France and Spain show the legal minimum, because the published scales lie below it. Brazil is the starting pay of one town, kept for later years. India, Indonesia and Saudi Arabia are estimates for parking staff in general. Steps and years were placed by this book; figures marked \textsf{E} are estimates. {{nl-tab, pt-place, us-place, gra, uk-ashe, mla:fr-c1, es-24, br-umu, in-est, indpay:id-est-0, sa-est}}
+@@paytext
+P Steps and years. :: Lisbon moves an officer up one level after every three years with a good assessment; the scale runs from \eur{985} to \eur{2140} a month. Dutch towns give one step a year. In Mount Vernon, a small city in the state of Washington, eight steps lead from \usd{45660} to \usd{60085}. {{pt-tab, nl-tab, us-mv}}
+P Shifts. :: Liverpool adds allowances for shifts and weekends to the salary; Gravesham counts them in its \gbp{27664} to \gbp{29461}. {{liv, gra}}
+P United States. :: Half of the officers earned less than \usd{46730} in 2025. {{bls:nc-parking-enforcement}}
+P United Kingdom. :: The median of full-time officers was \gbp{29555} in 2025, and a quarter had more than \gbp{32931}. The careers service gives \gbp{24000} at the start and \gbp{31000} with experience. {{uk-ashe, uk-guide}}
+P Overtaken by the minimum. :: The last Spanish table found, for 2024, gave a controller \eur{16340} a year in all, less than the legal minimum of 2026. A tow-truck driver under the same agreement had \eur{17903}. {{es-24, minw:es-smi}}
+P Outlook. :: The number of American posts is expected to fall by 2035. {{us-less}}
+P Netherlands. :: A controller without police powers stands in scale 5 or 6 of the municipal agreement, an enforcement officer with them in 6 or 7. Scale 5 ends at \eur{3579} a month, scale 7 at \eur{4065}. {{nl-scale, nl-tab}}
+@@cond
+- Weather: Outdoors every day for 97\,\% of US officers. {{us-out}}
+- Body: Long walks in British towns; 53\,\% of US officers sit almost all the time, in a vehicle. {{liv, us-out}}
+- Anger: Unpleasant or angry people every day for 36\,\%, every week for another 45\,\%. {{us-angry}}
+- Air: Exhaust gas or other contaminants every day for 58\,\%. {{us-out}}
+P Violence. :: Aggressive people are met every week by 15\,\% of American officers and a few times a year by most of the others. The English guidance counts on good relations with the police against threats and abuse. {{us-angry, dft-abuse}}
+P Hours. :: French, Portuguese and British officers work 35 to 42 hours, some of them in the evening and at weekends. In the United States two in three work less than 40 hours a week. A Spanish controller works at most 1{,}731 hours a year, and a public holiday worked is given back within two months. {{fr-stains, pt-time, uk-hours, us-week, es-year}}
+P Alone, but watched. :: The officer mostly works alone and wears a number by which any driver can complain. The British careers service lists the ability to accept criticism among the skills for the job. {{uk-skills, dft-uni}}
+P Exactness. :: For 82\,\% of American officers exact work is extremely important, and for all the others very important. {{us-exact, dft-ev}}
+P Holidays. :: Liverpool gives 27 days a year beside the public holidays, and 32 after five years. {{liv}}
+P The working week in a town. :: Two French towns show the range. Stains has 35 hours a week, 35 days of leave and work on evenings, Sundays and holidays when there are events; Saint-Leu-la-Forêt has 38 hours over four and a half days. {{fr-stains, fr-days}}
+P Uniform. :: The English officer must wear a uniform with the name of the authority. Lisbon's company provides the uniform and the protective gear free of charge. {{dft-uni, pt-time}}
+P Noise and haste. :: Disturbing noise reaches 37\,\% of American officers every day, and 32\,\% work under time pressure daily. The British careers service calls the work demanding for both body and mind. {{us-out, us-exact, uk-hours}}
+@@lead
+British officers become senior officers, then team supervisors, then parking managers. {{uk-up}}
+@@map
+Customer/service
+Parking/enforcement/officer
+Senior officer,/team supervisor
+Parking/manager
+Tow-truck/driver
+CCTV/operator
+Municipal/police
+Permit/office
+uk-up, es-up, us-mv, fr-power, nl-scale, uk-entry
+@@leadtext
+P Supervisor. :: Under the Spanish agreement foremen and heads of service direct the controllers and the tow-truck drivers of a zone. In Lisbon an officer may lead a team without leaving the category. {{es-up, pt-task}}
+P Wider powers. :: Dutch officers with police powers stand one scale above parking controllers, at \eur{2596} to \eur{4065} a month in scales 6 and 7. {{nl-scale, nl-tab}}
+P No ladder of its own. :: French parking officers have no career ladder of their own; they belong to the technical or administrative staff or work on contract. {{fr-n}}
+P The town hall. :: In Mount Vernon the pay table lists permit technicians from \usd{61189} and officers for building and by-law rules from \usd{70834}. {{us-mv}}
+P Manager. :: Parking manager is the third step that the British careers service names, after senior officer and team supervisor. {{uk-up}}
+@@related
+CCTV operator | cctv-operator | watches streets from a control room
+Security guard | security-guard | protects a site and the people in it
+Police officer | - | wider powers in the same streets; another book of this series
+Traffic police officer | - | controls moving traffic; another book of this series
+fr-power, es-up, br-task

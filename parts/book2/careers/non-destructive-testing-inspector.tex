@@ -1,0 +1,248 @@
+% ============================================================================
+% Profile: non-destructive testing inspector (slug non-destructive-testing-inspector), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3119/7543; UK SOC 2020 3115; US SOC 17-3029.01, FWS 3705; PCS-ESE 477B; CNO-11 3129; CBO 3148-15; ROME H1506.
+% Scope: tests that leave the part whole, by certified people. Tests that break a sample belong to the materials laboratory; dimensional checks to the quality inspector.
+% Pay: the basis of every row is in data/pay/non-destructive-testing-inspector.csv and in the measure box.
+\chapter{Non-destructive testing inspector}\label{ch:non-destructive-testing-inspector}
+
+\omimg{book2/ai/non-destructive-testing-inspector-main.jpg}{0.76\linewidth}{Listening to steel: ultrasound shows a crack that no eye can see.}
+
+\begin{ataglance}
+\glance{The job}{Finds cracks and hidden faults in welds, pipes and machines without damaging them.} % ledger: ndti:fr-job, ndti:uk-job
+\glance{Route in}{A base in welding, metalwork or mechanics, then a certificate for each testing method.} % ledger: ndti:fr-cofrend, ndti:pt-hours, ndti:es-aend
+\glance{Licence}{Personal certificates, renewed every five years; radiography needs a radiation certificate as well in France, the US and other countries.} % ledger: ndti:fr-cofrend, ndti:pt-eyes, ndti:fr-camari, ndti:us-rule
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{3903} (Indonesia, estimate) to \usd{47030} (the United States, estimate); after 10 years from \usd{4559} (Indonesia, estimate) to \usd{78350} (the United States, estimate).} % ledger: chipfab:id-est-0, ndti:us-est-0, chipfab:id-est-10, ndti:us-est-10
+\glance{Hours}{37 to 42 a week in Britain, with weekends and shifts; irregular for 77\,\% in the US.} % ledger: ndti:uk-hours, ndti:us-sched
+\glance{Status}{Employee of a testing company, a manufacturer, a shipyard or an energy company.} % ledger: ndti:fr-where, ndti:us-yard8
+\end{ataglance}
+
+\section{The job}
+
+A weld can look perfect and still hide a crack. Cutting it open would answer the question, but then the pipe would be lost. The inspector looks inside and leaves the part whole. % ledger: ndti:fr-job, ndti:uk-job
+
+\needspace{4\baselineskip}
+\noindent Five techniques are in common use: % ledger: ndti:fr-job, ndti:uk-job
+\begin{itemize}[nosep]
+\item \textbf{penetrant}: a coloured or fluorescent liquid shows cracks at the surface; % ledger: ndti:fr-job, ndti:us-meth
+\item \textbf{magnetic particles}: in a magnetic field they gather at a flaw, but only in steel and other magnetic metals; % ledger: ndti:fr-job, ndti:us-meth
+\item \textbf{ultrasound}: sound waves reveal very small flaws deep inside; % ledger: ndti:fr-job, ndti:us-meth
+\item \textbf{radiography}: X-rays or a radioactive source make a shadow picture of the inside; % ledger: ndti:fr-job, ndti:us-meth, ndti:fr-camari
+\item \textbf{eddy currents}: a coil finds flaws near the surface, quickly, for example in tubes. % ledger: ndti:fr-job, ndti:us-meth
+\end{itemize}
+
+\paragraph{Three levels.} Level 1 sets up the device, tests by written instructions and does not interpret. Level 2 chooses the technique, judges the result and supervises others. Level 3 establishes the procedures. % ledger: ndti:pt-levels
+
+\paragraph{No method finds everything.} Penetrant is simple and cheap, but it sees only the surface. Radiography leaves a permanent picture, but it is costly and brings a radiation hazard. The choice depends on the metal, the shape and the kind of flaw expected. % ledger: ndti:us-meth, ndti:fr-job
+
+\paragraph{Where the faults come from.} New parts are tested in production. In use come wear, corrosion and cracks, and the same methods serve in maintenance. % ledger: ndti:fr-job, ndti:fr-where
+
+\paragraph{Where they matter.} Aircraft, ships, railways, power stations, refineries, bridges and buildings are tested. % ledger: ndti:fr-where
+
+\paragraph{More than yes or no.} The report compares the result with the code or standard. It names the risk and may propose a repair or a new check later. % ledger: ndti:us-tasks, ndti:uk-job, ndti:fr-job
+
+\input{parts/book2/people/non-destructive-testing-inspector} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The job sheet.} A pipeline has new welds. The plan says which ones are tested, by which method and by which standard. % ledger: ndti:uk-job, ndti:us-tasks
+
+\paragraph{Setting up.} The device is checked and adjusted before the first test, and again after the last one. % ledger: ndti:us-yard13
+
+\paragraph{On the pipe.} The surface is cleaned, since the ultrasonic probe needs good contact. Then it moves along the weld, and the inspector reads the signals. % ledger: ndti:us-meth, ndti:us-meth-man, ndti:uk-job
+
+\paragraph{In a tight corner.} 45\,\% of US specialists work in cramped spaces every week and 38\,\% at height. % ledger: ndti:us-ctx
+
+\paragraph{Out of doors.} 71\,\% are outside in all weathers at least once a week, and 14\,\% every day. % ledger: ndti:us-ctx
+
+\paragraph{When radiation is used.} Nobody works alone. Under the US rule a second qualified person must be there and watch, so that no one walks into the area. % ledger: ndti:us-rule
+
+\paragraph{Is it a crack?} An edge or a hole that belongs to the part can give a signal too. Interpreting is the work of level 2, with the standard at hand. % ledger: ndti:us-meth-man, ndti:pt-levels, ndti:us-tasks
+
+\paragraph{The report.} It gives the findings, the risk and a recommendation. The records are kept, and auditors may ask for them. % ledger: ndti:uk-job, ndti:us-yard13
+
+\paragraph{The week.} It is seldom the same twice: 77\,\% have an irregular schedule, and 73\,\% work more than 40 hours. % ledger: ndti:us-sched
+
+\section{Routes in}
+
+What counts is the certificate, method by method. Most people first learn metalwork, welding or mechanics, then take short courses, practise under supervision and pass an examination. % ledger: ndti:fr-cofrend, ndti:pt-hours, ndti:pt-exp, ndti:es-aend
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Skilled worker\\or inspector};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Course and\\practice};
+\node[box] (sch) at (4.6,1.1) {Technical\\diploma};
+\node[box] (op) at (9.2,0) {Certified\\inspector};
+\node[box] (al) at (13.5,1.1) {Level 3\\expert};
+\node[box] (sv) at (13.5,-1.1) {Team leader,\\quality manager};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small A trade or a diploma first, then a certificate for each method.}
+\end{omfigure}
+% ledger: ndti:fr-cofrend, ndti:sa-hnd, ndti:pt-levels, ndti:fr-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{titre professionnel} or diploma in testing, with the \loc{Cofrend} certificates & varies & base in metallurgy, welding or mechanics \\ % ledger: ndti:fr-cofrend
+Netherlands & courses for certificates of level 1 and 2 & 40--120 h a method & supervised experience, eye test \\ % ledger: ndti:nl-hours, ndti:nl-exp
+Spain & courses approved by \loc{CERTIAEND} & varies by method & supervised experience, eye test \\ % ledger: ndti:es-aend
+Portugal & courses recognised by \loc{RELACRE} & 40--144 h a method & 60 to 180 days of experience, eye test \\ % ledger: ndti:pt-hours, ndti:pt-exp, ndti:pt-eyes
+Brazil & technical course, then certificates & --- & none found \\ % ledger: ndti:br-cct
+India & trade or diploma, then courses such as \loc{RT-2} & 4 weeks & 12 to 36 months of practice \\ % ledger: ndti:in-rt2
+Indonesia & vocational school (SMK), then hire and training & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & higher diploma in inspection technology & 2 y & high school \\ % ledger: ndti:sa-hnd
+United States & hire and training; for radiography a certificate & 2 months or more & high-school diploma 68\,\% \\ % ledger: ndti:us-entry, ndti:us-rule
+United Kingdom & apprenticeship \loc{NDT operator} (level 2) or technician (level 3) & 18 months to 4 y & good eyesight; 5 GCSEs for level 3 \\ % ledger: ndti:uk-op, ndti:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{How long is a course?} In Portugal the direct way to level 2 takes 40 hours for magnetic particles or penetrant, 120 for radiography and 144 for ultrasound. % ledger: ndti:pt-hours
+
+\paragraph{Practice counts as much.} Level 2 in ultrasound needs 180 days of supervised experience on welds, penetrant 60. % ledger: ndti:pt-exp
+
+\paragraph{Radiography: a licence of its own.} In France the CAMARI has a written test, at least three months under a certified colleague and an oral test with a report. It is valid for five years. % ledger: ndti:fr-camari
+
+\paragraph{India: a course in Mumbai.} The Bhabha Atomic Research Centre teaches radiography and radiation safety for four weeks, full time. Candidates have practice behind them. % ledger: ndti:in-rt2
+
+\paragraph{Saudi Arabia: a two-year diploma.} The institute NTI teaches testing together with metallurgy, corrosion, heat treatment and welding. Graduates work in oil, gas, power and water. % ledger: ndti:sa-hnd
+
+\paragraph{The US navy: radiation worker.} Even for the lower grade in the shipyard, new staff have to qualify and be certified as radiation workers. % ledger: ndti:us-yard8
+
+\paragraph{England: no school marks asked.} The standard for the operator asks for good eyesight and physical fitness. Employers may ask for more. % ledger: ndti:uk-op
+
+\paragraph{Moving between countries.} Spain, Portugal and the Netherlands use the same international standard, ISO 9712. Portugal can accept training from abroad when a similar body recognises it. % ledger: ndti:es-iso, ndti:pt-eyes, ndti:pt-abroad
+
+\section{How selective it is, and where to study}
+
+Training, practice under supervision, an examination and an eye test stand before every certificate. % ledger: ndti:fr-cofrend, ndti:es-aend, ndti:pt-exp
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational schools, universities, training centres & none found \\ % ledger: ndti:fr-cofrend
+Netherlands & course providers; examination under Hobéon & hours and experience fixed by method \\ % ledger: ndti:nl-hours, ndti:nl-exp
+Spain & approved training centres & hours and experience fixed by method \\ % ledger: ndti:es-aend
+Portugal & recognised training bodies & hours and experience fixed by method \\ % ledger: ndti:pt-hours, ndti:pt-exp
+Brazil & technical schools & none found \\ % ledger: ndti:br-cct
+India & Bhabha Atomic Research Centre, Mumbai & class 12 or diploma, with 12 to 36 months of practice \\ % ledger: ndti:in-rt2
+Indonesia & vocational schools; the firm & report marks, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & training institute NTI & high school \\ % ledger: ndti:sa-hnd
+United States & the employer & employer's own hiring \\ % ledger: ndti:us-entry
+United Kingdom & the firm, with a training provider & employer's choice; eye test \\ % ledger: ndti:uk-op, ndti:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+Brazil has an agreement that names this inspector: the one of the inspection companies in the state of São Paulo (\textsf{A}). It sets a floor and no steps. The US figures are percentiles of a wide group of engineering technicians in which this trade is counted; none was found for the trade alone (\textsf{E}). Spain is the national agreement of inspection companies; the Netherlands and Portugal are the agreements of the metal industry (\textsf{A}). They do not name the job, so this book assumes the level. India is the artisan scale of a public boiler maker, Saudi Arabia a public scale for Saudi nationals. Everywhere the years are assumed. For Britain the careers service gives the first and the last figure, and the two between lie on a straight line (\textsf{E}). Indonesia is estimated from the minimum wage of Batam (\textsf{E}). France is the median pay band by age, in 2023, of the technicians for production and quality control in mechanics (\textsf{E}), as for the quality technician in \cref{ch:quality-technician}. % ledger: ndti:br-cct, ndti:us-oes, indpay:es-ing, indpay:es-ing-cl, ndti:es-place, indpay:fr-met-1, indpay:fr-met-5, ndti:fr-place, indpay:nl-mt-e, indpay:nl-mt-f, indpay:nl-mt-g, ndti:nl-place, indpay:pt-aim, ndti:pt-place, indpay:in-psu, ndti:in-place, indpay:sa-d, indpay:sa-def, ndti:uk-pay, chipfab:id-btm, ndti:fr-bts, ndti:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/non-destructive-testing-inspector_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{non-destructive-testing-inspector}{Gross pay of non-destructive testing inspectors by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: two grades in one shipyard.} At a naval shipyard in Maine the examining worker does routine tests and starts at \usd{32.21} an hour. The inspector tests reactor and propulsion parts and gets up to \usd{43.71}. % ledger: indpay:us-pnsy, indpay:us-pnsy13, ndti:us-yard8, ndti:us-yard13
+
+\paragraph{The whole US market.} In the wide group of the table a quarter earned more than \usd{99310} in 2025, and one in ten more than \usd{118330}. % ledger: ndti:us-oes
+
+\paragraph{Brazil: far above the vehicle inspector.} In the same agreement the inspector of non-destructive testing has a floor of \brl{4973} a month, the vehicle inspector \brl{2627}. Work outside the firm adds \brl{350}. % ledger: ndti:br-cct
+
+\paragraph{Britain.} The careers service gives \gbp{28000} for a starter and \gbp{50000} with experience. % ledger: ndti:uk-pay
+
+\paragraph{France: the start.} The Paris youth information centre names \eur{2000} a month for a beginner. The minimum rate of the metal agreement in class 4 is a little lower, \eur{23620} a year. % ledger: ndti:fr-next, indpay:fr-met-1, ndti:fr-place
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Radiation.} 23\,\% of US specialists are exposed every day and 27\,\% more every week. % ledger: ndti:us-ctx
+\item \textbf{Noise.} 32\,\% have disturbing noise every day. % ledger: ndti:us-ctx
+\item \textbf{Heavy equipment.} A tester of aircraft parts lifts 20 to 36 kilograms at times. % ledger: ndti:us-beale
+\item \textbf{Protection.} 77\,\% wear safety equipment every day. % ledger: ndti:us-ctx
+\end{itemize}
+
+\paragraph{What is hard.} The safety of an aircraft or a pipeline can depend on one signal. For 38\,\% an error would be extremely serious, and 41\,\% carry a very high responsibility for the safety of others. % ledger: ndti:us-err
+
+\paragraph{Under pressure.} 36\,\% feel time pressure every day and 59\,\% every week. Customers are close: 78\,\% call dealing with them very or extremely important. % ledger: ndti:us-sched, ndti:us-cust
+
+\paragraph{Attention.} Penetrant and magnetic tests are only as good as the person who does them. % ledger: ndti:us-meth-man
+
+\paragraph{On aircraft.} In the US Air Force Reserve one tester may run the whole workshop alone. The parts go through all five kinds of test, and sometimes there is no ready procedure for them. % ledger: ndti:us-beale
+
+\paragraph{The eyes.} Near vision is tested every year, with glasses if needed. % ledger: ndti:pt-eyes
+
+\paragraph{Accidents in figures.} US manufacturing recorded 2.7 injuries and illnesses for 100 full-time workers in 2024. % ledger: indrt:us-inj-manuf
+
+\paragraph{Jobs.} The US group had \num{62400} employees in 2025. % ledger: ndti:us-emp
+
+\section{Where it leads}
+
+\paragraph{More methods.} Each new certificate opens another kind of work. % ledger: ndti:es-aend, ndti:uk-next
+
+\paragraph{Level 3.} The expert establishes procedures and approves them for the whole firm. In Portugal ultrasound at level 3 needs 450 days of practice after level 2. % ledger: ndti:pt-levels, ndti:pt-exp3
+
+\paragraph{Team, plant, quality.} In France the next posts are team leader, inspector of installations and quality manager. % ledger: ndti:fr-next
+
+\paragraph{Out of the field.} In Britain some move to project management, technical sales or research, or study part-time to become engineers. % ledger: ndti:uk-next
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Welder or\\quality inspector};
+\node[role] (op) at (4.7,0) {Certified inspector,\\level 1--2};
+\node[role] (st) at (9.4,0) {Level 3 expert};
+\node[role] (sv) at (13.6,0) {Quality\\manager};
+\node[lat] (sm) at (0,-1.6) {Quality\\technician};
+\node[role] (qc) at (4.7,-1.6) {Team leader};
+\node[lat] (sa) at (9.4,-1.6) {Inspector of\\installations};
+\node[lat] (ow) at (13.6,-1.6) {Technical\\sales};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5--10 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where non-destructive testing inspectors come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: ndti:fr-next, ndti:uk-next, ndti:pt-levels
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Boilermaker (\cref{ch:boilermaker}): the welds of pressure vessels are among the first to be tested.
+\item Quality inspector (\cref{ch:quality-inspector}): checks what can be seen and measured from outside.
+\item Aircraft maintenance engineer (\cref{ch:aircraft-maintenance-engineer}): has the same tests made on wings and engines.
+\item Foundry worker (\cref{ch:foundry-worker}): castings may hide holes and cracks.
+\end{itemize}
+\label{ch:non-destructive-testing-inspector:end}

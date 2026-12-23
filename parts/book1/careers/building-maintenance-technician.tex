@@ -1,0 +1,231 @@
+% ============================================================================
+% Profile: Building maintenance technician (slug building-maintenance-technician), Book 1, written 2026-12-12.
+% Codes (not printed): UK occupational map OCC0171 Property maintenance operative (level 2; SOC 2020 8159, sub-unit
+% 8159/03), apprenticeship ST0171; US BLS General Maintenance and Repair Workers (SOC 49-9071); France PCS-ESE 632K,
+% title RNCP35510/RNCP42031 (ROME I1203); Spain basic title EOCB01 (RD 127/2014 annex XI); Netherlands CBS class 073.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/building-maintenance-technician.md).
+% Scope: multi-skilled routine maintenance and minor repairs of buildings (homes, offices, schools, hotels). Specialised
+% plant (lifts, boilers, air conditioning) has its own chapters.
+% Pay: FR E 632K; NL E CBS 073 (assumed); ES E EES 72 (assumed); UK E SOC 8159; US E own p10/median; PT/BR/IN/ID/SA =
+% the electrician's cells x 0.8216 (neighbour's pay, said so in the measure box).
+% ============================================================================
+\chapter{Building maintenance technician}\label{ch:building-maintenance-technician}
+
+\omimg{book1/ai/building-maintenance-technician-main.jpg}{0.7\linewidth}{A building maintenance technician fits a
+new ceiling light in the stairwell of an apartment building.}
+
+\begin{ataglance}
+\glance{The job}{Keeps buildings in good repair: routine maintenance and small planned and urgent repairs across several trades, from a dripping tap or a broken lock to a light fitting, a door or a patch of plaster.} % ledger: bmaint:uk-std, bmaint:us-duties
+\glance{Route in}{A level-2 apprenticeship in England; an adult title in France; a two-year basic vocational title in Spain; in the US, a high school diploma and moderate-term training on the job.} % ledger: bmaint:uk-occ, bmaint:fr-tp, bmaint:es-fpb, bmaint:us-train
+\glance{Licence}{None for the person found; in the US more complex electrical or plumbing work may need a licence, by state and locality.} % ledger: bmaint:us-train, bmaint:uk-std
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1514}--\usd{3580} (India, estimate) to \usd{46302} (Netherlands, estimate); after 10 years from \usd{2162}--\usd{6402} (India, estimate) to \usd{62896} (Netherlands, estimate).} % ledger: bmaint:in-est-0, bmaint:nl-est, bmaint:in-est-10
+\glance{Hours}{Full time, with on-call evenings and weekends for emergency repairs in some posts.} % ledger: bmaint:us-hours
+\glance{Status}{Employees of property owners and managers, social landlords, schools, hotels, hospitals and factories, and of facilities-services firms.} % ledger: bmaint:us-ind, bmaint:uk-prog
+\end{ataglance}
+
+\section{The job}
+
+Every building wears out: taps drip, locks stick, lights fail, doors drop, walls crack, gutters block. The building
+maintenance technician keeps it in good repair. England's standard describes routine maintenance and minor planned and
+responsive repairs across carpentry and joinery, plumbing, plastering, brick and block work, outside works, tiling,
+painting and decorating, done safely and to the building regulations; faults beyond the technician's skills are
+reported to the specialists. % ledger: bmaint:uk-std
+
+The US description of general maintenance and repair workers lists: % ledger: bmaint:us-duties
+\begin{itemize}[nosep]
+\item inspect and diagnose problems, then decide on the repair;
+\item fix or replace faulty switches, sockets and circuit breakers;
+\item maintain and repair buildings, machines and mechanical equipment;
+\item do preventive maintenance;
+\item plan repairs from plans and diagrams;
+\item order parts, estimate repairs with clients and keep records.
+\end{itemize}
+
+\paragraph{Several trades in one.} The French title of the trade has three blocks: routine maintenance of interior
+fittings, of the electrical installation and of the heating and sanitary installation. Its job titles include
+multi-technical property maintenance agent and factotum. % ledger: bmaint:fr-tp
+
+\paragraph{How it is counted.} The US counts \num{1621800} general maintenance and repair workers (2025), a fifth of
+them in real estate and rental. England's occupational map places the trade with construction operatives not elsewhere
+classified (building maintenance operatives) and with caretakers. France counts skilled workers in the general
+maintenance of buildings. % ledger: bmaint:us-jobs, bmaint:us-ind, bmaint:uk-occ, bmaint:fr-pcs
+
+\input{parts/book1/people/building-maintenance-technician} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The day.} A list of jobs, planned and reported, often on a tablet: a tap to change in a flat, a door
+closer to adjust in a school, a light fitting in a stairwell, a planned check of the gutters. At each the technician
+finds the fault, decides the repair, does it or calls in a specialist, and records the work. % ledger: bmaint:us-duties, bmaint:uk-std
+
+\paragraph{Where it happens.} Inside and around occupied buildings: homes, offices, schools, hotels, hospitals and
+factories. In the US the largest employers are real estate (20\,\% of jobs), manufacturing (13\,\%) and government
+(12\,\%). % ledger: bmaint:us-ind
+
+\paragraph{The week.} Most work full time, and may be on call outside normal hours, evenings and weekends, for
+emergency repairs. The full-time week is 35 hours in France; Saudi labour law caps it at 48 hours. % ledger: bmaint:us-hours, elec:fr-35h, plumb:sa-hours
+
+\section{Routes in}
+
+The trade is learned on the job or in a short multi-trade course, often after a course in one building trade. % ledger: bmaint:us-train, bmaint:uk-occ, bmaint:fr-tp, bmaint:es-fpb
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of lower or upper secondary};
+\node[box] (sch) at (4.4,1.0) {Basic building course or adult title};
+\node[box] (app) at (4.4,-1.0) {Apprenticeship or training on the job};
+\node[box] (q) at (8.8,0) {Building\\maintenance technician};
+\node[box] (lic) at (13.0,0) {Specialist trade or facilities supervision};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (app.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (app.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (lic);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes. Spain's basic title takes two school years.}
+\end{omfigure}
+% ledger: bmaint:es-fpb, bmaint:us-train, bmaint:uk-prog
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & title \loc{Agent de maintenance des bâtiments} (level 3), by apprenticeship or adult training & \nodata & the employer's electrical clearance for electrical work \\ % ledger: bmaint:fr-tp, elec:fr-habil-law
+Netherlands & no course of the trade found on an official page read & \nodata & none found \\
+Spain & basic vocational title \loc{Reforma y mantenimiento de edificios} (\num{2000} hours) & 2 & none found \\ % ledger: bmaint:es-fpb
+Portugal & no route found on an official page read & \nodata & \nodata \\
+Brazil & no route found on an official page read & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv
+United States & high school diploma, then moderate-term training on the job & \nodata & a licence for complex electrical or plumbing work, by state \\ % ledger: bmaint:us-train
+United Kingdom & Level 2 apprenticeship, Property maintenance operative & \nodata & none found \\ % ledger: bmaint:uk-occ
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.\par} % ledger: elec:sa-pv
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade itself, so a technician who moves needs no
+recognition to start; specialist electrical or plumbing work follows the new country's rules for those
+trades. % ledger: bmaint:us-train, bmaint:uk-std
+
+\section{How selective it is, and where to study}
+
+No country read selects for the trade by a competitive exam: apprenticeships and jobs are given by the employer's
+hiring, the French title by training bodies without a prerequisite, and school courses on school marks or by
+right. % ledger: bmaint:fr-tp, elec:fr-affelnet, elec:es-cut-and25
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trade is taught & How places are given, with the figures found \\
+\midrule
+France & adult and apprentice training centres for the title & no prerequisite listed; no figures published \\ % ledger: bmaint:fr-tp
+Netherlands & no course of the trade found & no figures found \\
+Spain & public institutes (IES) for the basic title & no figures found \\ % ledger: bmaint:es-fpb
+Portugal & no course of the trade found & no figures found \\
+Brazil & no course of the trade found & no figures found \\
+India & no course of the trade found & no figures found \\
+Indonesia & no course of the trade found & no figures found \\
+Saudi Arabia & no course of the trade found & no figures found \\
+United States & employers & the employer's hiring \\ % ledger: bmaint:us-train
+United Kingdom & employers with a training provider & the employer's hiring \\ % ledger: bmaint:uk-occ
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{England.} The occupational map lists the property maintenance operative as a level-2 technical occupation
+with its apprenticeship approved for delivery; typical titles include maintenance technician, multi-skilled technician
+and property technician. % ledger: bmaint:uk-occ
+
+\paragraph{France.} The Ministry of Labour's title of building maintenance agent (level 3) is taken by apprenticeship,
+professionalisation contract, adult training or validation of experience, and lists no prerequisite. The version
+registered from 2021 to April 2026 has been replaced by a new one; no statistics are published. % ledger: bmaint:fr-tp
+
+\paragraph{Spain.} The basic vocational title in building renovation and maintenance lasts two school years, \num{2000}
+hours, with modules in false ceilings, painting and wallpapering, and renovation and basic maintenance of
+buildings. % ledger: bmaint:es-fpb
+
+\section{Pay by experience}
+
+\begin{measure}
+All figures are estimates (\textsf{E}): French skilled workers in the general maintenance of buildings (2023); Dutch
+building workers (2025, assumed to hold the trade); Spanish finishing and installation workers (2022, assumed);
+Britain's construction operatives not elsewhere classified, the unit that holds building maintenance operatives
+(2025); the US general maintenance and repair workers' 10th percentile and median (2025). No pay of the trade itself
+was found for Portugal, Brazil, India, Indonesia and Saudi Arabia: their figures are a neighbour's pay, the
+electrician's, times 0.8216, the British ratio of the two medians. % ledger: bmaint:fr-bts, bmaint:fr-pcs, bmaint:nl-cbs, bmaint:nl-brc, bmaint:es-ees, bmaint:es-sub, bmaint:uk-ashe, bmaint:uk-occ, bmaint:us-p10, bmaint:us-pay, bmaint:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/building-maintenance-technician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{building-maintenance-technician}{Gross pay of building maintenance technicians by years of experience, at
+purchasing-power parity (PPP), thousands of international dollars a year; the midpoint of a published range is shown.
+The table above gives local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} US general maintenance and repair workers earned a median of \usd{49590} in May
+2025; the lowest 10\,\% less than \usd{35350} and the highest 10\,\% more than \usd{77180}. England's occupational map
+shows \gbp{30396} for the property maintenance operative. % ledger: bmaint:us-pay, bmaint:us-p10, bmaint:us-p90, bmaint:uk-occ
+
+\paragraph{What makes pay grow.} The employer: in the US the median is \usd{61500} in manufacturing against
+\usd{39590} in accommodation and food services; specialist skills; supervision. % ledger: bmaint:us-ind, bmaint:uk-prog
+
+\paragraph{How the estimates were made.} The British, French and Spanish surveys give pay by age, not by experience:
+work is taken to start at about 22 in Britain and 20 in France and Spain, and each point gets its age's pay. In the
+Netherlands entry is the lower quartile and five years the median; in the US, entry is the 10th percentile and five
+years the median. The electrician's cells used for five countries are traced in that chapter. % ledger: bmaint:uk-est-ashe, bmaint:fr-est-bts, bmaint:es-est-ees, bmaint:nl-est, bmaint:us-est, bmaint:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Injuries.} The US workers have ``one of the highest rates of injuries and illnesses of all
+occupations''. % ledger: bmaint:us-injury
+\item \textbf{Electricity.} Work on switches, sockets and breakers; in France electrical work needs the employer's
+clearance. % ledger: bmaint:us-duties, elec:fr-habil-law
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{A specialist trade.} England's occupational map leads to painter and decorator, plasterer, and building
+services service and maintenance engineer (level 3). % ledger: bmaint:uk-prog
+
+\paragraph{Facilities management.} The map leads to facilities management supervisor (level 3), facilities manager
+(level 4) and senior and head of facilities management (level 6). % ledger: bmaint:uk-prog
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US. % ledger: solar:next-uk-5330, solar:next-uk-5330-usd, solar:next-es-32, solar:next-es-32-usd, solar:next-us-supv
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.4cm, align=center, minimum height=0.95cm, inner sep=2pt}, >=Stealth]
+\node[role] (r) at (0,0) {Building maintenance\\technician (level 2)};
+\node[role] (s) at (4.4,0.75) {Specialist trade (level 2--3)};
+\node[role] (f) at (4.4,-0.75) {Facilities management\\supervisor (level 3)};
+\node[role] (m) at (8.8,-0.75) {Facilities\\manager (level 4)};
+\draw[->, omCard, thick] (r) -- (s);
+\draw[->, omCard, thick] (r) -- (f);
+\draw[->, omCard, thick] (f) -- (m);
+\end{tikzpicture}
+\par\smallskip{\small The moves named by England's occupational map; no source read gives the usual years before
+them.}
+\end{omfigure}
+% ledger: bmaint:uk-prog
+
+\section{Related careers}
+
+Plumber (\cref{ch:plumber}); electrician (\cref{ch:electrician}); painter and decorator (\cref{ch:painter-decorator});
+heating and air-conditioning installer (\cref{ch:hvac-installer}); locksmith (\cref{ch:locksmith}).
+
+\label{ch:building-maintenance-technician:end}

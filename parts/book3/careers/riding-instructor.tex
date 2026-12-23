@@ -1,0 +1,187 @@
+% Profile: riding instructor (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/riding-instructor.md and the shared rows named there.
+% Codes (not printed): ISCO-08 3422 Sports coaches, instructors and officials; SOC 2020 3432; RNCP28573; crebo 25710.
+\chapter{Riding instructor}\label{ch:riding-instructor}
+\omimg{book3/ai/riding-instructor-lesson.jpg}{0.82\linewidth}{A riding instructor guides a beginner from the middle of the arena.}
+
+\begin{ataglance}
+\glance{The job}{Teaches children and adults to ride, and looks after the horses that carry them.} % ledger: ridin:uk-tasks, ridin:nl-task
+\glance{Route in}{Years in the saddle first; then a sports diploma or the exams of a riding society.} % ledger: ridin:es-test, ridin:fr-bp, ridin:uk-route
+\glance{Licence}{France: a diploma is needed to teach for pay. Elsewhere none found in the sources read; federations keep registers.} % ledger: ridin:fr-law, ridin:nl-lic
+\glance{Pay}{Entry from \usd{3717} a year (India) to \usd{39016} (Netherlands, estimate); at 10 years \usd{4652} (Brazil, estimate) to \usd{47995} (Netherlands, estimate).} % ledger: ridin:in-satara, fitn:nl-est, ridin:br-est
+\glance{Hours}{36 to 40 a week in the UK, evenings and weekends among them.} % ledger: ridin:uk-hours
+\glance{Status}{Employee of a riding school first; later often self-employed or head of a centre.} % ledger: ridin:fr-bp, ridin:uk-up
+\end{ataglance}
+
+\section{The job}
+A riding instructor teaches riders of all ages and levels and keeps riders and horses safe. In many places the care of the horses belongs to the work. % ledger: ridin:uk-tasks, ridin:es-role
+\begin{itemize}[nosep]
+\item \textbf{Teach:} seat, hands, the aids; from the first walk to the first jump. % ledger: ridin:uk-tasks, ridin:us-sam
+\item \textbf{Match:} the right horse and saddle for each rider. % ledger: ridin:fr-lesson, ridin:es-role
+\item \textbf{Protect:} check ground, tack and weather; help first after a fall. % ledger: ridin:es-role, ridin:uk-hours
+\item \textbf{Care:} feed, groom, muck out, give horses exercise. % ledger: ridin:nl-task
+\item \textbf{Lead:} rides across country, treks, days at a competition. % ledger: ridin:uk-tasks, ridin:es-role
+\item \textbf{Run the yard:} events, volunteers, customers, the plan of the day. % ledger: ridin:nl-task
+\end{itemize}
+
+\paragraph{Horse and rider as a pair.} The French diploma lists it as a skill of its own: to give out the horses according to the pupils, their level and the aim of the lesson, and with the welfare of the animals in mind. 
+The Spanish course adds the preparation of the horse, so that it goes into the lesson fit for this rider. % ledger: ridin:fr-lesson, ridin:es-role
+
+\paragraph{Not only lessons.} In a Dutch job profile teaching is one of seven main tasks. The others are training horses, looking after them, organising events, advising customers, sharing out the work of the yard, and going along with riders in their sport.
+Advice on buying and selling horses belongs to it as well. % ledger: ridin:nl-task
+
+\paragraph{Different riders.} British instructors coach riders of all ages and abilities, and prepare some for competitions. In the UK the Riding for the Disabled Association has a coaching path of its own for that work, and Spain has a specialisation in it. % ledger: ridin:uk-tasks, ridin:uk-route, ridin:es-spec
+
+\paragraph{Where.} Riding schools and livery yards, clubs, studs, trade and sport stables, holiday camps. In India boarding schools of the \emph{Sainik} type keep horses and hire an instructor who lives on the campus. US air and army bases run stables with lessons for children and adults. % ledger: ridin:nl-where, ridin:es-where, ridin:in-satara, ridin:us-sam, ridin:us-hua
+
+\paragraph{How big is it?} France alone counts nearly 37,000 active people in the 9,000 establishments of its riding federation. % ledger: ridin:fr-jobs
+
+\input{parts/book3/people/riding-instructor} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Morning: the stable.} The horses are fed. Boxes are mucked out, water is checked, a hand runs down each leg. In many schools the instructor shares this work; in a Swedish survey sent to 138 riding schools, stable work and the handling of horses often belonged to the instructor's tasks. % ledger: ridin:nl-task, ridin:se-work
+
+\paragraph{Late morning: young horses.} The instructor rides one, lunges another. An air base in Texas asks the same of its instructor: keep the horses clipped and schooled, the tack room clean. % ledger: ridin:nl-task, ridin:us-sam
+
+\paragraph{Afternoon: lessons.} School is out and the ponies are saddled. A new pupil is asked about motives and experience, and joins the group that fits. Then the lesson: a warm-up, one aim, an exercise that leads to it, praise and correction in short sentences.
+The instructor watches riders and horses, and stops an exercise when an accident threatens. % ledger: ridin:es-role, ridin:fr-lesson, ridin:uk-skill
+
+\paragraph{Evening: adults.} A group of adults rides. Afterwards the plan for the next lesson is noted, along with who made progress and who is ready for a riding exam. % ledger: ridin:uk-tasks, ridin:uk-hours
+
+\paragraph{The week.} In the UK it has 36 to 40 hours, spread over evenings, weekends and bank holidays. At one US base the post offers 20 to 40 hours, at another anything from none to 40, as needed. % ledger: ridin:uk-hours, ridin:us-sam, ridin:us-hua
+
+\section{Routes in}
+Riding comes first: the French and the Spanish course both begin with a riding test. % ledger: ridin:es-test, ridin:fr-time
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b0) at (0,-0.9) {Years of\\ riding};
+\node[box] (b1) at (3.4,0) {Sports or\\ equine diploma};
+\node[box] (b4) at (3.4,-1.8) {Groom, then\\ exams of a\\ riding society};
+\node[box] (b2) at (6.8,-0.9) {Assistant,\\ under\\ supervision};
+\node[box] (b3) at (10.2,-0.9) {Riding\\ instructor};
+\draw[->, omCard] (b0) |- (b1); \draw[->, omCard] (b0) |- (b4);
+\draw[->, omCard] (b1) -| (b2); \draw[->, omCard] (b4) -| (b2); \draw[->, omCard] (b2) -- (b3);
+\end{tikzpicture} % ledger: ridin:fr-bp, ridin:es-cycle, ridin:nl-task, ridin:uk-route, ridin:nl-lic
+\par\smallskip{\small From rider to instructor: through a school diploma, or through the stable and the exams of a society.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{BPJEPS éducateur sportif, mention équitation} (sports educator's diploma, riding) & 1--2 & diploma needed to teach a sport for pay \\ % ledger: ridin:fr-bp, ridin:fr-time, ridin:fr-law
+Netherlands & \loc{Instructeur paardensport en -houderij} (riding instructor), level 4 & -- & federation licence by diploma, two years at a time \\ % ledger: ridin:nl-task, ridin:nl-lic
+Spain & \loc{Técnico Deportivo} (sports technician) in jumping, dressage and eventing & 1,450 h & riding test; first cycle of 620 h from 16 \\ % ledger: ridin:es-cycle, ridin:es-entry
+Portugal & none named in the sources read & -- & hotels employ instructors of sport, riding among them \\ % ledger: leis:pt-ahp-jobs
+Brazil & none named in the sources read & -- & no public post found \\ % ledger: ridin:br-est
+India & matriculation and a horse riding instructor's course, or the army's \emph{Risaldar} course & -- & rules of each employer; experience with horses \\ % ledger: ridin:in-satara, ridin:in-kunj, ridin:in-bhub
+Indonesia & none named in the sources read & -- & none found \\ % ledger: indpay:id-est-0
+Saudi Arabia & none named in the sources read & -- & none found \\ % ledger: hrec:sa-est
+United States & national riding instruction certificate, asked by an employer & -- & background check; driving licence for the post read \\ % ledger: ridin:us-sam
+United Kingdom & BHS Stage 3 and 4 Coach, or ABRS+ Equestrian Coaching Certificate & -- & background check \\ % ledger: ridin:uk-route
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} The British careers service names the Equestrian Passport of the group \emph{IGEQ} as a help for instructors who want to teach abroad. It does not replace a national rule: France asks for a diploma of its own list before anybody teaches a sport for money. % ledger: ridin:uk-up, ridin:fr-law
+
+\section{How selective it is, and where to study}
+In Spain and France a riding test stands before the course. % ledger: ridin:es-test, ridin:fr-time
+
+\paragraph{Spain.} The entry test has practical, oral and written parts. The candidate leads a horse from its box, grooms it, plaits mane and tail, cleans the box, puts on the tack; then judges the animal, first standing beside it, then from the saddle. A riding test and a written paper follow.
+The first cycle has 620 hours. At the royal school of Jerez one intensive week in January took place on the spot, the rest of the theory partly at a distance, and practice ran from March to June; the course cost \eur{1930} in 2024--25, \eur{2330} with the test and the registration. % ledger: ridin:es-test, ridin:es-cycle, ridin:es-jerez
+
+\paragraph{France.} The diploma alternates school and stable for one or two years. Candidates bring a first-aid certificate and pass a riding test. A price of \eur{6000} to \eur{11000} was seen in 2013, but an apprentice is paid instead of paying. % ledger: ridin:fr-time
+
+\paragraph{Netherlands.} Riding instruction is a public vocational course at level 4. The federation then sorts instructors by diploma. Level 2 teaches by plans that others have made; level 3 takes recreational riders and the lower classes of competition; level 4 the highest classes; levels 5 and 6 national and international sport.
+A licence lasts two years and is renewed after refresher training. % ledger: ridin:nl-task, ridin:nl-lic
+
+\paragraph{United Kingdom.} Two bodies hold the exams: the British Horse Society, whose path climbs from the Stage 2 Foundation Coach to the rank of Fellow, and the ABRS+, the association of riding schools. Many begin as grooms, with an apprenticeship at level 2 or 3, and collect the coaching awards while they work. Volunteering at a stable opens doors. % ledger: ridin:bhs-path, ridin:uk-route
+
+\paragraph{India.} The school in Bhubaneswar accepts the army's \emph{Risaldar} course in place of the school certificate; the one in Kunjpura wants a riding instructor's course; Satara puts practice with horses first and calls the course desirable. % ledger: ridin:in-bhub, ridin:in-kunj, ridin:in-satara
+
+\Needspace*{0.25\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Base pay of \textbf{employees}, full-time, without prize money, lodging or the keep of a horse of their own. Two countries have an agreement that names the work: France for riding centres, Portugal for the instructor of sport in hotels. India's figures come from three boarding schools, the US figures from one stable on an air base; its post has 20 to 40 hours a week, shown here as a full year.
+The Netherlands and the UK show sports instructors of all kinds, Spain the legal minimum and a wide group of professions. Brazil, Indonesia and Saudi Arabia are built on minimum wages or quota pay of whole sectors. Figures marked \textsf{E} are estimates.
+ % ledger: ridin:fr-scale, ridin:fr-est, leis:pt-ahp, leis:pt-ahp-jobs, ridin:in-satara, ridin:in-kunj, ridin:in-bhub, ridin:us-sam, ridin:us-est, fitn:nl-est, skii:uk-est, ridin:es-est, ridin:br-est, indpay:id-est-0, hrec:sa-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/riding-instructor_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{riding-instructor}{Base pay of an employed riding instructor at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{The French ladder.} In one agreement the whole yard is lined up. A groom has \eur{1835} on paper, below the legal minimum, which therefore applies. A guide on horseback has \eur{1885}. With the teacher the scale jumps: \eur{2108} a month for the first step, then \eur{2407} and \eur{2678}. The director of a centre starts at \eur{3091}. % ledger: ridin:fr-scale, minw:fr-smic
+
+\paragraph{Three schools, three prices.} The same job in the same kind of Indian school was advertised at \inr{27000}, \inr{29200} and \inr{40000} a month. The highest offer asks for experience in a riding club. All three are contracts with fixed pay. % ledger: ridin:in-satara, ridin:in-kunj, ridin:in-bhub
+
+\paragraph{The British range.} The careers service gives \gbp{24000} for a beginner, which is a little under the legal minimum for a week of 37.5 hours, and \gbp{34000} with experience. % ledger: ridin:uk-ncs, hosp:uk-nlw-year
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Weather.} Work in the open air in all weathers. % ledger: ridin:uk-hours, ridin:fr-work
+\item \textbf{Falls and kicks.} In the Swedish survey, riding and handling horses carry the higher risk of accidents. % ledger: ridin:se-work
+\item \textbf{Neck and shoulders.} Mucking out goes with recurring pain there. % ledger: ridin:se-work
+\item \textbf{Leisure hours of others.} Evenings, weekends, bank holidays. % ledger: ridin:uk-hours
+\end{itemize}
+
+\paragraph{Danger.} The French diploma trains the instructor to step in when an accident threatens. A higher education of the instructor went with no fewer accidents in the Swedish study. % ledger: ridin:fr-lesson, ridin:se-work
+
+\paragraph{What is asked of the person.} Patience, a clear voice, calm in a stressful moment. The British list adds leadership. % ledger: ridin:uk-skill
+
+\paragraph{From supervision to one's own plans.} In the Dutch system a licence of level 2 allows lessons by plans of others or under supervision, and level 4 the training of the highest classes. The British Horse Society describes coaching as a regular income beside the riding and training of horses. % ledger: ridin:nl-lic, ridin:bhs-path
+
+\paragraph{One post or two?} The French agreement has separate posts for grooms, guides, teachers and directors, and a mixed one: the animator who is a groom as well has \eur{24} a month more than the pure groom. % ledger: ridin:fr-scale
+
+\section{Where it leads}
+The British careers service names senior posts, the training of instructors, judging, management and freelance work. % ledger: ridin:uk-up, ridin:fr-work
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {Groom or\\ assistant};
+\node[role] (m1) at (4,0) {Riding\\ instructor};
+\node[role] (m2) at (8,0) {Head instructor};
+\node[role] (m3) at (12,0) {Director or owner\\ of a centre};
+\node[lat] (l0) at (0,-2.8) {Trekking guide};
+\node[lat] (l1) at (4,-2.8) {Coach of\\ competitors};
+\node[lat] (l2) at (8,-2.8) {Competition\\ judge};
+\node[lat] (l3) at (12,-2.8) {Breeding, racing,\\ trade};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (4,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (8,-1.6) -- (l2.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l3.north);
+\end{tikzpicture} % ledger: ridin:uk-up, ridin:fr-work, ridin:fr-jobs, ridin:fr-scale
+\par\smallskip{\small The usual moves of a riding instructor; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Training instructors.} After at least two years of work a French instructor can prepare for the next diploma and train future instructors. The French agreement pays a head of teaching with a yearly contract of 218 days \eur{2858} a month. % ledger: ridin:fr-work, ridin:fr-scale
+
+\paragraph{A centre of one's own.} A French job page says that many instructors look for one later. In the UK a Level 4 certificate in horse care and management, or a degree in equine business, prepares for a riding school, a trekking centre or a company for riding holidays. Others stay freelance and teach at several centres. % ledger: ridin:fr-work, ridin:uk-up
+
+\paragraph{Out of the arena.} Breeding, racing stables, the trade in horses and saddles: French instructors move there often. % ledger: ridin:fr-work
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Animal care worker} (\cref{ch:animal-care-worker}): care of animals in shelters, kennels and stables.
+\item \textbf{Ski instructor} (\cref{ch:ski-instructor}): lessons on snow, in the season.
+\item \textbf{Fitness instructor} (\cref{ch:fitness-instructor}): exercise classes and training plans in a gym.
+\item \textbf{Mountain guide} (\cref{ch:mountain-guide}): groups in the mountains, on foot.
+\end{itemize} % ledger: ridin:nl-task, ridin:es-role, leis:pt-ahp-jobs
+\label{ch:riding-instructor:end}

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,24000,25999,year,,2023,E,base,hsof:fr-est-bts hsof:fr-bts,,"BTS 2023 PCS 477D, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,hsof:fr-est-bts hsof:fr-bts,,"BTS 2023 PCS 477D, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,hsof:fr-est-bts hsof:fr-bts,,"BTS 2023 PCS 477D, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,hsof:fr-est-bts hsof:fr-bts,,"BTS 2023 PCS 477D, ages 27-30"
+nl,0,21.70,21.70,hour,2080,2026,A,base,stctec:nl-uta-4 hsof:nl-ladder hsof:nl-place hsof:nl-est,"Cao Bouw & Infra staff table 4.9 from 1 January 2026, ladder 24 quality, safety and environment, levels 4 then 5 assumed; 40-hour week.",level 4 minimum (assumed)
+nl,2-3,22.57,22.57,hour,2080,2026,A,base,stctec:nl-uta-4 stctec:nl-uta-grow hsof:nl-place hsof:nl-est,,level 4 at 104 % (assumed)
+nl,5,24.97,24.97,hour,2080,2026,A,base,stctec:nl-uta-5 hsof:nl-place hsof:nl-est,,level 5 minimum (assumed)
+nl,10,28.97,28.97,hour,2080,2026,A,base,stctec:nl-uta-5 stctec:nl-uta-grow hsof:nl-place hsof:nl-est,,level 5 at 116 % (assumed)
+es,0,15420,15420,year,,2022,E,base,hsof:es-est-ees hsof:es-ees hsof:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 20"
+es,2-3,15990,15990,year,,2022,E,base,hsof:es-est-ees hsof:es-ees hsof:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 22.5"
+es,5,18830,18830,year,,2022,E,base,hsof:es-est-ees hsof:es-ees hsof:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 25"
+es,10,24520,24520,year,,2022,E,base,hsof:es-est-ees hsof:es-ees hsof:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 30"
+pt,0,1360,1990,month,14,2026,E,base,hsof:pt-est-0 bsurv:pt-wi-start hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+pt,2-3,1380,2110,month,14,2026,E,base,hsof:pt-est-2-3 bsurv:pt-est-2-3 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+pt,5,1410,2210,month,14,2026,E,base,hsof:pt-est-5 bsurv:pt-wi-5y hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+pt,10,1520,2370,month,14,2026,E,base,hsof:pt-est-10 bsurv:pt-est-10 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+br,0,2330,3230,month,13,2024,E,base,hsof:br-est-0 bsurv:br-est-0 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+br,2-3,2560,3620,month,13,2024,E,base,hsof:br-est-2-3 bsurv:br-est-2-3 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+br,5,2770,3990,month,13,2024,E,base,hsof:br-est-5 bsurv:br-est-5 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+br,10,2980,4290,month,13,2024,E,base,hsof:br-est-10 bsurv:br-est-10 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+in,0,22500,52600,month,12,2026,E,base,hsof:in-est-0 bsurv:in-est-0 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+in,2-3,28300,70200,month,12,2026,E,base,hsof:in-est-2-3 bsurv:in-est-2-3 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+in,5,33900,87400,month,12,2026,E,base,hsof:in-est-5 bsurv:in-est-5 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+in,10,36600,93900,month,12,2026,E,base,hsof:in-est-10 bsurv:in-est-10 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+id,0,4640000,10600000,month,12,2026,E,base,hsof:id-est-0 bsurv:id-est-0 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+id,2-3,5230000,13500000,month,12,2026,E,base,hsof:id-est-2-3 bsurv:id-est-2-3 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+id,5,5800000,16200000,month,12,2026,E,base,hsof:id-est-5 bsurv:id-est-5 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+id,10,6240000,17300000,month,12,2026,E,base,hsof:id-est-10 bsurv:id-est-10 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+sa,0,3320,3320,month,12,2025,E,base,hsof:sa-est-0 bsurv:sa-est-0 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+sa,2-3,4290,4290,month,12,2025,E,base,hsof:sa-est-2-3 bsurv:sa-est-2-3 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+sa,5,5250,5250,month,12,2025,E,base,hsof:sa-est-5 bsurv:sa-est-5 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+sa,10,5650,5650,month,12,2025,E,base,hsof:sa-est-10 bsurv:sa-est-10 hsof:all-ratio,,the building surveyor's pay in the same country times the British ratio of health and safety managers' and officers' median to building and civil engineering technicians'
+us,0,55000,55000,year,,2025,E,base,hsof:us-est hsof:us-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,72770,72770,year,,2025,E,base,hsof:us-est hsof:us-p10 hsof:us-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,90150,90150,year,,2025,E,base,hsof:us-est hsof:us-pay,,the median annual wage
+us,10,96870,96870,year,,2025,E,base,hsof:us-est hsof:us-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,38020,38020,year,,2025,E,base,hsof:uk-est-ashe hsof:uk-ashe hsof:uk-ashe-age,,"ASHE 2025 SOC 3582 median x group 35 age profile, age 22"
+uk,2-3,38020,38020,year,,2025,E,base,hsof:uk-est-ashe hsof:uk-ashe hsof:uk-ashe-age,,"ASHE 2025 SOC 3582 median x group 35 age profile, age 24.5"
+uk,5,38970,38970,year,,2025,E,base,hsof:uk-est-ashe hsof:uk-ashe hsof:uk-ashe-age,,"ASHE 2025 SOC 3582 median x group 35 age profile, age 27"
+uk,10,43700,43700,year,,2025,E,base,hsof:uk-est-ashe hsof:uk-ashe hsof:uk-ashe-age,,"ASHE 2025 SOC 3582 median x group 35 age profile, age 32"

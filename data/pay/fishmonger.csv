@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2020.15,2020.15,month,12,2026,A,base,foods:fr-fish foods:fr-fish-cl,"Fish-trade agreement, October 2026: fishmonger with the CAP, by years of service.",
+fr,2-3,2049.49,2049.49,month,12,2026,A,base,foods:fr-fish foods:fr-fish-cl,,
+fr,5,2154.96,2154.96,month,12,2026,A,base,foods:fr-fish foods:fr-fish-cl,,
+fr,10,2212.83,2212.83,month,12,2026,A,base,foods:fr-fish foods:fr-fish-cl,,
+nl,0,2598.27,2598.27,month,12,2026,S,base,foods:nl-vis-s minw:nl-hour,"Fish shops' agreement, 2026, 40 hours a week, scale 5 (fillets, sells, guides others), without the holiday allowance; the legal minimum at entry.",
+nl,2-3,2691.81,2691.81,month,12,2026,A,base,foods:nl-vis foods:nl-vis-job,,
+nl,5,2976.08,2976.08,month,12,2026,A,base,foods:nl-vis foods:nl-vis-job,,
+nl,10,2976.08,2976.08,month,12,2026,A,base,foods:nl-vis foods:nl-vis-job,,
+es,0,17312.48,17312.48,year,,2026,A,base,foods:es-zar26 foods:es-zar,"Fish trade of the province of Zaragoza, 2026: one floor for all shop grades.",
+es,2-3,17312.48,17312.48,year,,2026,A,base,foods:es-zar26 foods:es-zar,,
+es,5,17312.48,17312.48,year,,2026,A,base,foods:es-zar26 foods:es-zar,,
+es,10,17312.48,17312.48,year,,2026,A,base,foods:es-zar26 foods:es-zar,,
+pt,0,933.00,933.00,month,14,2026,A,base,foods:pt-coop foods:pt-coop-r,"Supermarkets of the farm cooperatives, 2026: operator of the meat or fish counter, one class every three years.",
+pt,2-3,933.00,933.00,month,14,2026,A,base,foods:pt-coop foods:pt-coop-r,,
+pt,5,943.00,943.00,month,14,2026,A,base,foods:pt-coop foods:pt-coop-r,,
+pt,10,950.00,950.00,month,14,2026,A,base,foods:pt-coop foods:pt-coop-r,,
+br,0,2002.00,2002.00,month,13,2024,E,base,fishm:br-est hosp:br-meals,"The butcher's floor of collective meals in the State of Rio de Janeiro.",the butcher's floor taken for a fishmonger
+br,2-3,2002.00,2002.00,month,13,2024,E,base,fishm:br-est hosp:br-meals,,same method
+br,5,2002.00,2002.00,month,13,2024,E,base,fishm:br-est hosp:br-meals,,same method
+br,10,2002.00,2002.00,month,13,2024,E,base,fishm:br-est hosp:br-meals,,same method
+in,0,20371,20371,month,12,2025,E,base,fishm:in-est hosp:in-delhi,"Delhi's legal minimum wages.",Delhi minimum wage of a semi-skilled worker
+in,2-3,22411,22411,month,12,2025,E,base,fishm:in-est hosp:in-delhi,,Delhi minimum wage of a skilled worker
+in,5,22411,22411,month,12,2025,E,base,fishm:in-est hosp:in-delhi,,same class
+in,10,22411,22411,month,12,2025,E,base,fishm:in-est hosp:in-delhi,,same class
+id,0,6300000,6300000,month,12,2026,E,base,fishm:id-est minw:id-ump hosp:br-ratio,"Around Jakarta's minimum wage of 2026.",the Jakarta minimum times the Brazilian ratio of a butcher's floor to an auxiliary's
+id,2-3,6390000,6390000,month,12,2026,E,base,fishm:id-est minw:id-ump hosp:br-ratio foods:fr-fish-cl,,the entry estimate raised by the French growth of the fishmonger
+id,5,6720000,6720000,month,12,2026,E,base,fishm:id-est minw:id-ump hosp:br-ratio foods:fr-fish-cl,,same method
+id,10,6900000,6900000,month,12,2026,E,base,fishm:id-est minw:id-ump hosp:br-ratio foods:fr-fish-cl,,same method
+sa,0,3560,3560,month,12,2025,E,base,fishm:sa-est hosp:sa-cells hosp:sa-jobs,"Scale of Saudi craft workers in government bodies, in which cooks are classed.",the cooks' class B taken for a fishmonger
+sa,2-3,4055,4055,month,12,2025,E,base,fishm:sa-est hosp:sa-cells hosp:sa-jobs,,same method
+sa,5,4385,4385,month,12,2025,E,base,fishm:sa-est hosp:sa-cells hosp:sa-jobs,,same method
+sa,10,5510,5510,month,12,2025,E,base,fishm:sa-est cook:sa-est hosp:sa-jobs,,class C reached after six years of experience
+us,0,29980,29980,year,,2025,E,base,fishm:us-est fishm:us-pay hosp:us-years,"National wages of meat, poultry and fish cutters, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,34190,34190,year,,2025,E,base,fishm:us-est fishm:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,38300,38300,year,,2025,E,base,fishm:us-est fishm:us-pay hosp:us-years,,the median annual wage
+us,10,41150,41150,year,,2025,E,base,fishm:us-est fishm:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage at entry, then the butcher's estimate scaled by the mean pay of fishmongers in ASHE 2025.",
+uk,2-3,25330,25330,year,,2025,E,base,fishm:uk-est butch:uk-est,,halfway between entry and 5 years
+uk,5,25880,25880,year,,2025,E,base,fishm:uk-est fishm:uk-ashe butch:uk-est,,the butcher's estimate times the ratio of the two mean pays
+uk,10,27500,27500,year,,2025,E,base,fishm:uk-est fishm:uk-ashe butch:uk-est,,same method

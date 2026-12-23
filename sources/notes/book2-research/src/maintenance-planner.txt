@@ -1,0 +1,112 @@
+@title Maintenance planner
+@note Codes (not printed): ISCO-08 3119/4322; UK SOC 2020 3116; US SOC 43-5061, GS 1152; PCS-ESE 477B; CNO-11 3129; ROME I1102/I1304.
+@note Scope: prepares and schedules the maintenance of machines. The mechanics and technicians who carry it out have their own chapters.
+@note Pay: years count in the post. FR, NL, ES, PT A metal agreements; BR S Nuclep (names the planning of maintenance); IN S/E Cochin Shipyard; ID E Jakarta minimum wage; SA S class D; US S General Schedule 1152 with notices; UK E ASHE 3116.
+@img 0.76 | One worn bearing, and the whole week is planned again.
+@g The job | Decides which machine is repaired when, by whom, and with which parts and tools. | mplan:us-def, mplan:us-func, mplan:es-mec
+@g Route in | Some years as a mechanic or technician, or a two- or three-year course in maintenance. | mplan:nl-so, mplan:us-wy, mplan:fr-maint2
+@g Licence | None found. | mplan:us-me-skill, mplan:es-mec
+@g Pay | PAYLINE | auto
+@g Hours | Day work: 7 am to 4.30 pm, Monday to Friday, in one US repair shop. | mplan:us-wy
+@g Status | Employee of a factory, a shipyard, a power company or the army. | mplan:fr-maint2, mplan:us-same, mplan:us-wy
+@sec The job
+T A machine has to stop for repair. Every hour costs production. So nobody may arrive and find that the seal is missing or the crane is in use. The maintenance planner sees to that before the machine stops. The work includes: | mplan:us-func, mplan:us-me
+* listing the jobs to be done; | mplan:us-func, mplan:us-me
+* estimating the hours and the trades needed; | mplan:us-func
+* ordering spare parts, tools and materials; | mplan:us-func, mplan:us-tasks
+* fixing the dates and the order; | mplan:us-func, mplan:es-mec
+* following the work and its costs. | mplan:us-func
+
+P Two kinds of maintenance. | Preventive maintenance comes before a fault: checks, grease, a worn part changed in time. Corrective maintenance comes after it. | mplan:fr-maint
+P What comes first? | Not everything can be done at once. The planner ranks them by urgency, by due date and by the room and people available. | mplan:us-func, mplan:us-me
+P The memory of the machines. | Every repair is recorded in the maintenance software. The planner uses the records to plan the next one. | mplan:fr-maint, mplan:us-me
+P No two repairs alike. | Two machines of the same type wear in different ways. So the list of jobs is different each time, and a change on the way is normal. | mplan:us-same
+P One path decides. | In a large repair some jobs can run side by side and others must wait. The longest chain sets the date. Spanish students learn to find this critical path. | mplan:es-mec
+P Planning and doing are two jobs. | The mechanic repairs. The planner makes sure that the mechanic is not kept waiting. | mplan:us-func, mplan:br-nuc
+P Near and far. | A good plan looks at next week and at next year: the work load, the space in the shop, the training of the staff, the stock of parts. | mplan:us-me
+P Pushing things along. | In English the last part of the work is called expediting. A job that is stuck gets moving again, by whatever means are suitable. | mplan:us-def, mplan:us-func
+P Where they work. | Food, cars, aircraft, medicines, energy, water, transport: every industry with machines needs maintenance. | mplan:fr-maint2
+@people
+@sec A working day
+P The night. | The planner reads what has come in. One pump has failed and an inspection is overdue. | mplan:us-me, mplan:us-tasks
+P The morning meeting. | Production, mechanics and electricians talk about the day. Which machine can stop, and when? | mplan:us-tasks, mplan:fr-maint, mplan:us-ctx
+P The plan changes. | The pump goes first, so another job has to wait. Such changes are made on the spot. | mplan:us-me
+P Work orders. | Each job gets a sheet: what is to be done, with which parts, in how many hours. | mplan:us-func, mplan:us-me-skill
+P On the phone. | A bearing is out of stock. The planner calls the supplier, then a second one, and puts the job on another day. | mplan:us-tasks, mplan:us-me
+P At the machine. | How will the heavy motor come out? The planner looks at the place and talks with the mechanic who has done it before. | mplan:us-func, mplan:us-me
+P The big stop. | In the afternoon the talk is about the yearly overhaul. The hours of each trade are added up, week by week. | mplan:us-func, mplan:us-me
+P The money. | The budget for spare parts is limited. The planner looks at what was used in the past months and decides what should lie on the shelf. | mplan:us-me
+P Closing the day. | Finished orders are entered, with the hours, the parts and the cost. | mplan:us-me, mplan:us-func
+P Pressure. | 67\,\% of US planners work against the clock every day. | mplan:us-ctx
+P The week. | It has more than 40 hours for 71\,\% of them. | mplan:us-ctx
+@sec Routes in
+T Few people start here. The planner has to know what a mechanic needs, so many have worked in maintenance first. | mplan:nl-so, mplan:us-wy, mplan:br-nuc, mplan:in-csl
+@route Mechanic or\\electrician | Secondary\\school | Years in\\maintenance | Course in maintenance\\or mechatronics | Maintenance\\planner | Head of\\maintenance | Project\\coordinator | Experience with machines comes first, then the plan. | mplan:nl-so, mplan:es-mec, mplan:br-nuc
+@rt
+France | \loc{BTS} or vocational bachelor in maintenance & 2--3 y & baccalaureate | mplan:fr-maint2, mplan:fr-cnam
+Netherlands | \loc{Technicus service en onderhoud werktuigbouw} (mbo level 4), then practice & \nodata & lower secondary diploma (vmbo) | mplan:nl-so, indrt:nl-te-y
+Spain | \loc{Técnico Superior en Mecatrónica Industrial} & \num{2000} h & \nodata | mplan:es-mec
+Portugal | \loc{cursos profissionais} (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | \loc{Técnico em Mecânica}, then practice & \num{1200} h; 9 y of practice at Nuclep & \nodata | mplan:br-senai, mplan:br-nuc
+India | polytechnic diploma in mechanical engineering, then practice & 3 y & class 10, entrance test | stitdip:in-diploma, mplan:in-csl
+Indonesia | diploma (D3) in machine maintenance & 3 y & upper secondary, test; at most 21 years old | mplan:id-polman
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | practice in a workshop and with work orders & 2 y for grade 9 & high-school diploma 37\,\% | mplan:us-me-skill, mplan:us-edu
+United Kingdom | apprenticeship in maintenance (level 3), then practice & \nodata & 3 GCSEs, or experience | mplan:uk-moet
+
+P Spain: a diploma for it. | The course in industrial mechatronics names the planning and scheduling of maintenance as the first job for its graduates. | mplan:es-mec
+P The Netherlands: a step up. | The technician for service and maintenance often has a coordinating role. From there the way leads to work planner. | mplan:nl-so
+P France: study beside work. | The Cnam, which teaches adults, has courses for this very job: preventive maintenance, corrective maintenance and how to manage them. | mplan:fr-cnam
+P The US army: from the workbench. | For the higher grade a candidate shows experience at the level of a skilled worker, and two years of preparing orders and schedules. | mplan:us-wy, mplan:us-me-skill
+P India: diploma and practice. | Cochin Shipyard asked for four years of work on cranes, pumps, compressors, piping and similar systems, on top of the three-year diploma. It had 36 posts. | mplan:in-csl
+P England: a technician first. | The apprentice installs, tests, services and repairs equipment in power stations, refineries and medicine plants, by a plan and after breakdowns. | mplan:uk-moet
+P Brazil: nine years. | At Nuclep the planning of maintenance is work for a category that asks for nine years of experience. | mplan:br-nuc
+P Moving between countries. | No licence was found. A planner speaks and writes all day, so the language of the country counts. | mplan:us-me-skill, mplan:us-ctx
+
+@sec How selective it is, and where to study
+T The courses are open to many. The post itself goes to people whom the firm trusts to keep order when things go wrong. | mplan:us-me-skill, mplan:es-mec
+@st
+France | \loc{lycées}, universities, Cnam & \nodata | mplan:fr-maint2, mplan:fr-cnam
+Netherlands | mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain | vocational training centres & \nodata | mplan:es-mec
+Portugal | vocational schools & diploma of the 9th year | elec:pt-cp
+Brazil | SENAI schools; the firm & internal steps by experience | mplan:br-senai, mplan:br-nuc
+India | polytechnics; the firm & 60\,\% of the marks and 4 years of practice at Cochin Shipyard | stitdip:in-diploma, mplan:in-csl
+Indonesia | Politeknik Manufaktur Bandung & national test score or own test | mplan:id-polman
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | the employer & employer's own hiring | mplan:us-wy
+United Kingdom | the firm, with a training provider & employer's choice of the apprentice | mplan:uk-moet
+
+@sec Pay by experience
+M Here the years count from the first post as a planner, not from the first job. The US figures follow notices of army repair shops, with their two grades. In Brazil the scale of Nuclep names the planning of maintenance (\textsf{S}). France, the Netherlands, the Madrid region and Portugal have agreements for the whole metal industry; none names this planner, so this book assumes the class (\textsf{A}). India is a junior technical assistant of a public shipyard, who stands for the planner; later years are estimates (\textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). Britain is estimated from the pay survey, Indonesia from the minimum wage of Jakarta (\textsf{E}). | mplan:us-wy, mplan:us-ct, mplan:br-nuc, indpay:br-nuc, indpay:fr-met-1, indpay:fr-met-5, mplan:fr-place, indpay:nl-mt-g, mplan:nl-place, indpay:es-met-g4, mplan:es-place, indpay:pt-aim, mfgt:pt-post, mplan:pt-place, mplan:in-csl, mplan:in-place, indpay:sa-d, indpay:sa-def, mfgt:uk-ashe
+@pay maintenance planners
+P The United States: two grades. | A repair shop in Wyoming offered \usd{50460} to \usd{80243} in 2026. An office in Maine offered \usd{69905} to \usd{90882} for the higher grade alone, with the supplement for the area. | mplan:us-wy, mplan:us-me
+P One grade below. | A shop in Connecticut wanted a planner to help a more experienced one. The post was offered at \usd{56934} to \usd{74016}. | mplan:us-ct
+P The wider US group. | Planners and expediters of all kinds had a median of \usd{59650} in 2025. The group includes simpler clerical posts. | mplan:us-oes, mplan:us-tasks
+P Brazil: well above the workshop. | Categories I and J at Nuclep start at \brl{9499} and \brl{11517} a month. A category for work without experience starts at \brl{2033}. | indpay:br-nuc, mplan:br-nuc, indpay:br-nuc-exp
+P Portugal. | The metal agreement has a technician for planning and production. This book uses its three grades here as well. | mfgt:pt-post, mplan:pt-place
+P India. | Cochin Shipyard pays \inr{42773} a month with allowances for a diploma and four years of practice. | mplan:in-csl
+@sec Working conditions
+* \textbf{Mostly at the desk.} 47\,\% sit for more than half of the day and 36\,\% almost all day. | mplan:us-ctx
+* \textbf{But close to the machines.} 73\,\% wear safety equipment every day, and 42\,\% have distracting noise. | mplan:us-ctx
+* \textbf{Always talking.} 65\,\% are in constant contact with others. | mplan:us-ctx
+* \textbf{When production runs in shifts.} The maintenance staff may follow them. | mplan:fr-maint2
+
+P What is hard. | Everybody wants to be first. The planner has to say no, explain why, and still keep the good will of all. | mplan:us-func, mplan:us-ctx
+P When the plan breaks. | A repair somewhere else can take away the people and the crane. Then the whole plan is made again. | mplan:us-same
+P Errors. | 38\,\% call the result of a mistake extremely serious. | mplan:us-ctx
+P Without a model to follow. | Some machines exist only once. For them there are few guidelines and no earlier plan, and special tools may be needed. | mplan:us-bid
+P Rarely in the rain. | 57\,\% of the US group are never outdoors in bad weather. | mplan:us-ctx
+P What it takes. | A US notice asks for initiative, quick decisions against delays, and clear speech and writing. | mplan:us-me-skill
+P Job security. | The wide US group has \num{392100} people and is expected to shrink until 2035. There are still \num{32600} openings a year. | mplan:us-emp
+@sec Where it leads
+P Bigger repairs. | In the US federal service the grades go up to 12, for ships, aircraft and other large systems. Learning to plan these takes several years. | mplan:us-level, mplan:us-same
+P Offers. | More and more US controllers work out the price of new repair work, in competition with private firms. | mplan:us-bid
+P Project coordinator. | Dutch technicians can also move into the coordination of projects. | mplan:nl-so
+P Leading. | At Nuclep the same categories plan and supervise mechanical and electrical maintenance and guide the others. | mplan:br-nuc
+@map Maintenance\\technician | Maintenance\\planner | Head of\\maintenance | Plant\\manager | ~Manufacturing\\technician | Project\\coordinator | ~Production\\supervisor | ~Spare-parts\\buyer | 5--9 y | 5 y | 5--10 y | 3 y | 3--5 y | 3 y | 3 y | maintenance planners | mplan:nl-so, mplan:br-nuc
+@sec Related careers
+R Manufacturing technician (\cref{ch:manufacturing-technician}): plans how parts are made, where the maintenance planner plans repairs.
+R Production supervisor (\cref{ch:production-supervisor}): agrees with the planner when a machine can stop.
+R Quality technician (\cref{ch:quality-technician}): asks whether a worn machine is the cause of bad parts.
+R Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): carries out the work that is planned here.

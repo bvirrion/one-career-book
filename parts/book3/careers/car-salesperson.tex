@@ -1,0 +1,208 @@
+% Profile: car salesperson (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/car-salesperson.md and the shared rows named there.
+% Codes (not printed): ISCO-08 5223 Shop sales assistants; SOC 2020 7115 Vehicle and parts salespersons and advisers; RNCP36990; SOC 41-2031 Retail Salespersons.
+\chapter{Car salesperson}\label{ch:car-salesperson}
+\omimg{book3/ai/car-salesperson-test-drive.jpg}{0.82\linewidth}{A car salesperson explains a car to a customer before a test drive.}
+
+\begin{ataglance}
+\glance{The job}{Sells new and used cars, finance and services, and takes cars in part exchange.}% ledger: carsal:fr-tasks
+\glance{Route in}{From sales or customer service, or a course in car sales.}% ledger: carsal:uk-route, carsal:fr-access
+\glance{Licence}{Needed in California; none named in the other sources read.}% ledger: carsal:us-ca, carsal:fr-access, carsal:uk-route
+\glance{Pay}{Entry from \usd{2926} a year (India) to \usd{33470} (Netherlands); at 10 years \usd{3540} (India) to \usd{48506} (US, estimate).}% ledger: leis:in-kar, retpay:in-kar-jobs, minw:nl-hour, carsal:nl-cao, carsal:us-est
+\glance{Hours}{37 to 45 a week in UK sales jobs, evenings and weekends included.}% ledger: carsal:uk-pay
+\glance{Status}{Employee, often with commission on top of fixed pay.}% ledger: carsal:fr-var, carsal:nl-cao
+\end{ataglance}
+
+\section{The job}
+A car salesperson finds out what a customer needs, shows a car, lets the customer drive it and agrees on the price. The sale often includes a loan, extra services and the customer's old car. % ledger: carsal:fr-tasks
+
+\begin{itemize}[nosep]
+\item \textbf{Finding customers:} visits, telephone calls, online contacts. % ledger: carsal:fr-tasks
+\item \textbf{Showing:} the car at rest, then a test drive within the traffic rules. % ledger: carsal:fr-tasks
+\item \textbf{Offering:} price, finance and services as one package. % ledger: carsal:fr-tasks
+\item \textbf{Part exchange:} check, value and buy the old car. % ledger: carsal:fr-used
+\item \textbf{Paperwork:} contract, delivery date, reports on sales. % ledger: carsal:fr-tasks, carsal:uk-tasks
+\item \textbf{Afterwards:} questions, problems and the next sale. % ledger: carsal:uk-tasks, carsal:fr-tasks
+\end{itemize}
+
+\paragraph{Listening first.} The French standard wants questions, active listening and a list of needs in their order before any car is shown. Then come arguments, answers to objections and an eye for the moment when the customer is ready to buy. % ledger: carsal:fr-sell
+
+\paragraph{From screen to showroom.} Contacts begin online or by telephone, sometimes with a script. The aim is to turn them into a meeting face to face. The salesperson measures what each action brings and changes the plan if it brings little. % ledger: carsal:fr-sell
+
+\paragraph{Technique in plain words.} The French title asks for the skill of explaining car technology so that a customer sees what it brings. Customers with a disability are put in touch with specialists who can adapt a vehicle. % ledger: carsal:fr-tasks, carsal:fr-access
+
+\paragraph{What is the old car worth?} The salesperson identifies the car, judges its technical and outer state, looks into price guides and at the market, then presents the price and defends it. % ledger: carsal:fr-used
+
+\paragraph{Loans.} Selling finance is part of the French job description. In the UK the regulator has since 2021 banned commission that rises with an interest rate the dealer can set. It had found that such commission gave a strong incentive to make the loan dearer. % ledger: carsal:fr-tasks, carsal:uk-fca
+
+\paragraph{After the sale.} Questions and problems come back to the salesperson, who also keeps in contact for the next car. British sales representatives attend conferences and launches of new products and follow the trends of their industry. % ledger: carsal:uk-tasks, carsal:fr-tasks
+
+\paragraph{Where.} In France the job is mostly found in small and medium firms that sell and repair cars and belong to the network of a maker or an importer. % ledger: carsal:fr-where
+
+\paragraph{How big is it?} The US counts car salespeople among its nearly four million retail salespersons. % ledger: carsal:us-role, salesa:us-jobs
+
+\input{parts/book3/people/car-salesperson} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Nine o'clock.} Three messages came in overnight. One asks for a small car with a high seat. The salesperson calls back and arranges a visit at eleven. % ledger: carsal:fr-tasks
+
+\paragraph{Eleven o'clock.} First the questions: town or motorway, how many people, what goes in the boot. Then two cars side by side. % ledger: carsal:fr-tasks
+
+\paragraph{Half past eleven, on the road.} The customer drives, the salesperson sits beside and names each function when it is needed. At the roundabout nobody talks. % ledger: carsal:fr-tasks
+
+\paragraph{Two o'clock.} The old car stands in the yard. Tyres, paint, service book, a dent in the rear door. The value from the price guide goes down a little, and the salesperson explains why. % ledger: carsal:fr-used
+
+\paragraph{Four o'clock.} One offer on one page: the car, the part exchange, the loan, the delivery date. The customer wants to sleep on it. A note goes into the calendar for Thursday. % ledger: carsal:fr-tasks, carsal:uk-tasks
+
+\section{Routes in}
+In the US 63\,\% of employers of retail salespersons ask for a high school diploma, 19\,\% for less. % ledger: salesa:us-edu
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b0) at (0,-0.9) {Secondary\\ school};
+\node[box] (b1) at (3.4,0) {Course in\\ car sales};
+\node[box] (b4) at (3.4,-1.8) {Sales office,\\ shop or customer\\ service};
+\node[box] (b2) at (6.8,-0.9) {Car\\ salesperson};
+\node[box] (b3) at (10.2,-0.9) {Head\\ of sales};
+\draw[->, omCard] (b0) |- (b1); \draw[->, omCard] (b0) |- (b4);
+\draw[->, omCard] (b1) -| (b2); \draw[->, omCard] (b4) -| (b2); \draw[->, omCard] (b2) -- (b3);
+\end{tikzpicture}% ledger: carsal:uk-route, carsal:fr-access, carsal:es-pay
+\par\smallskip{\small Two ways into the showroom: a course in car sales, or experience in selling.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{Vendeur automobile} (car salesperson), level 5 & -- & none named \\% ledger: carsal:fr-access
+Netherlands & none named & -- & sellers have rules of their own in the agreement \\% ledger: carsal:nl-cao
+Spain & none named & -- & salesperson named in the agreement of Seville \\% ledger: carsal:es-pay
+Portugal & none named & -- & none found \\% ledger: carsal:pt-est
+Brazil & course for sellers & 160 hours & none named \\% ledger: salesa:br-course
+India & none named & -- & sales executives on Karnataka's list of legal minimums \\% ledger: retpay:in-kar-jobs
+Indonesia & course for shop assistants & 1 month & none named \\% ledger: salesa:id-course
+Saudi Arabia & none named & -- & 60\,\% of sales jobs for Saudis in firms with three or more \\% ledger: retpay:sa-sales
+United States & high school diploma & -- & California: licence with background check \\% ledger: salesa:us-edu, carsal:us-ca
+United Kingdom & apprenticeship, level 2 to 6, or directly & -- & none named \\% ledger: carsal:uk-route
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Contracts, consumer law and traffic rules are national, and the French title examines them. California asks for its own licence, with fingerprints, a background check and a fee of \usd{50}. % ledger: carsal:fr-tasks, carsal:us-ca
+
+\section{How selective it is, and where to study}
+The British careers service lists selling, persuading, negotiating, persistence, clear speech, team work and administration. Employers in sales expect confidence and enthusiasm. % ledger: carsal:uk-skill, carsal:uk-route
+
+\paragraph{France.} The title belongs to the motor trade itself and is open to apprentices. Candidates already hold a level-5 qualification or the equivalent. It leads to the job of confirmed car salesperson. % ledger: carsal:fr-access
+
+\paragraph{United Kingdom.} Sales apprenticeships run from level 2 to level 6. Others start as administrators in a sales office or apply directly; experience in sales or with customers is very useful. Openness to change and confidence with a computer are on the list of skills. % ledger: carsal:uk-route, carsal:uk-skill
+
+\paragraph{United States.} Sales staff mostly need a high school diploma or less. In California anyone who sells vehicles or vehicle contracts for a dealer, or supervises such sales, needs a licence. % ledger: salesa:us-edu, carsal:us-ca
+
+\paragraph{Netherlands.} The agreement of the motor trade names the seller and the sales representative as jobs with their own rules on pay and hours. % ledger: carsal:nl-cao
+
+\paragraph{Brazil.} Public courses for sellers have 160 hours: presenting goods, negotiating, demonstrating, selling and following up. % ledger: salesa:br-course
+
+\paragraph{Saudi Arabia.} Since April 2026, 60\,\% of the marketing and sales jobs in private firms with three or more of them go to Saudis. The retail sales representative and the sales manager are on the list. % ledger: retpay:sa-sales
+
+\Needspace*{0.25\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Base pay of \textbf{employees}, full-time; commission is counted only where the source includes it, as in the US and UK figures. France and Spain show agreements of the motor trade; this book places the years in the French steps. The Netherlands start at the legal minimum and go on with figures for all sales staff in shops. Brazil shows general floors of retail, India a legal minimum, by zone. The UK figures take in sellers of parts. Portugal shows an agreement for shops, Indonesia starts from the minimum wage, Saudi Arabia from the pay that counts for the quota. Figures marked \textsf{E} are estimates.
+% ledger: carsal:fr-est, carsal:es-calc, carsal:nl-cao, carsal:nl-cbs, carsal:br-est, leis:in-kar, carsal:uk-ashe, carsal:us-est, carsal:pt-est, indpay:id-est-0, hrec:sa-est, bls:retail-sales-workers
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/car-salesperson_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{car-salesperson}{Base pay of an employed car salesperson at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Fixed and variable.} In the French motor trade the fixed part of a salesperson's pay is at least half of the minimum of the step. Fixed part and commission together have to reach the whole minimum every month; if not, the employer pays the difference. % ledger: carsal:fr-var
+
+\paragraph{A Dutch exception.} The pay scales of the Dutch motor trade do not apply to sellers, nor do its rules on working hours and overtime. The agreement secures the legal minimum wage in every pay period. General rises are added to the fixed pay, and holiday pay counts the commission too, up to a limit. % ledger: carsal:nl-cao, carsal:nl-holi
+
+\paragraph{All Dutch shops.} No figure for car sellers alone was found in the Netherlands. Sales staff in shops of every kind had a median of \eur{17.30} an hour in 2025; a quarter earned less than \eur{14.40}, a quarter more than \eur{19.20}. % ledger: carsal:nl-cbs
+
+\paragraph{Spain.} In Seville a car salesperson has \eur{1125.87} a month, sixteen times a year, and 5\,\% more after every four years, up to three times. % ledger: carsal:es-pay
+
+\paragraph{French steps.} The agreement of the motor trade has 25 steps. Step 20, that of the confirmed car salesperson, brings at least \eur{2259} a month in 2026; step 23 has \eur{2541}, the last \eur{2831}. % ledger: retpay:fr-1090, carsal:fr-access
+
+\paragraph{More than in other shops.} American retail salespersons at vehicle dealers have a median of \usd{19.83} an hour, against \usd{17.03} for all of them (\cref{ch:sales-assistant}). % ledger: bls:retail-sales-workers
+
+\paragraph{The middle half in the UK.} Half of the full-time sellers and advisers for vehicles and parts earned between \gbp{28515} and \gbp{35256} in 2025. The careers service warns that an advertised salary in sales may include money that depends on targets. % ledger: carsal:uk-ashe, carsal:uk-pay
+
+\paragraph{A wide range.} For sales representatives in general, vehicles included, the British careers service gives \gbp{23000} at the start and \gbp{50000} with experience. % ledger: carsal:uk-pay
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+The American figures cover all retail salespersons, car sellers among them. % ledger: carsal:us-role
+
+\begin{itemize}
+\item \textbf{Customers.} 89\,\% are in constant contact with others. % ledger: salesa:us-cond
+\item \textbf{Competition.} 56\,\% call it high or extreme. % ledger: salesa:us-work
+\item \textbf{Outdoors.} 32\,\% are outside every day, 43\,\% never. % ledger: carsal:us-more
+\item \textbf{In a vehicle.} 29\,\% every day. % ledger: carsal:us-more
+\end{itemize}
+
+\paragraph{Targets.} The French job works by targets of number and quality that superiors set, under their direct control, and with reports on what was sold. The British description ends with sales targets too. % ledger: carsal:fr-where, carsal:fr-tasks, carsal:uk-tasks
+
+\paragraph{Hours.} British sales representatives have 37 to 45 hours a week, evenings and weekends included. The Seville agreement sets 1,792 hours a year and at most ten hours a day. A Dutch seller who works on a public holiday gets a paid day off instead. % ledger: carsal:uk-pay, carsal:es-time, carsal:nl-cao
+
+\paragraph{Freedom.} In the US 79\,\% of retail salespersons have some or a lot of freedom to set their own tasks. % ledger: salesa:us-work
+
+\paragraph{Paper.} Beside the customers stand the files: the administration of each sale, reports on the sales activity and the quality procedures of the firm. % ledger: carsal:fr-tasks
+
+\paragraph{Law at every step.} The French title examines the legal and administrative side at each stage of a sale. The British regulator expected its ban on certain commissions to save customers about \gbp{165} million a year. % ledger: carsal:fr-sell, carsal:uk-fca
+
+\paragraph{Schedule.} It is regular for 85\,\% of US retail salespersons. A third never sit at work. % ledger: salesa:us-week, salesa:us-body
+
+\section{Where it leads}
+In the UK a good record in sales can lead to the post of area or regional manager with a team. % ledger: carsal:fr-access, carsal:uk-up
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {Junior\\ seller};
+\node[role] (m1) at (4,0) {Confirmed car\\ salesperson};
+\node[role] (m2) at (8,0) {Head\\ of sales};
+\node[role] (m3) at (12,0) {Branch\\ director};
+\node[lat] (l0) at (0,-2.8) {Product\\ management};
+\node[lat] (l1) at (4,-2.8) {Marketing};
+\node[lat] (l2) at (8,-2.8) {Account\\ management};
+\node[lat] (l3) at (12,-2.8) {Regional\\ manager};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (4,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (8,-1.6) -- (l2.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l3.north);
+\end{tikzpicture}% ledger: carsal:uk-up, carsal:fr-access, carsal:es-pay
+\par\smallskip{\small The usual moves of a car salesperson; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Inside the dealer's firm.} The Seville agreement has a head of sales above the salesperson, with \eur{1226.73} a month, and a director with \eur{1404.39}. % ledger: carsal:es-pay
+
+\paragraph{Outside customers.} The French title also trains for visits to business customers and for looking after the agents and repairers of an area. % ledger: carsal:fr-tasks
+
+\paragraph{A region.} British area and regional managers support a sales team. % ledger: carsal:uk-up
+
+\paragraph{Away from the showroom.} Marketing, product management and account management are the side ways that the British careers service names. % ledger: carsal:uk-up
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Sales assistant} (\cref{ch:sales-assistant}): advises and sells in all kinds of shops.
+\item \textbf{Store manager} (\cref{ch:store-manager}): runs a shop, its staff and its figures.
+\item \textbf{Travel agent} (\cref{ch:travel-agent}): advises customers and sells journeys.
+\item \textbf{Car mechanic}: services and repairs the cars; Book 2 of this series.
+\end{itemize}% ledger: carsal:uk-tasks, carsal:fr-where
+\label{ch:car-salesperson:end}

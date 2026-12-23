@@ -1,0 +1,108 @@
+@title Miner
+@note Codes (not printed): ISCO-08 8111; UK SOC 2020 8132; US SOC 47-5041, 47-5043; CNO-11 8111; ROME F1401.
+@note Scope: getting coal, ore or salt out below ground. The quarry in the open is the next chapter; oil and gas at sea is the one before.
+@note Pay: FR E INSEE 621G; NL none; ES A Asturian fluorspar mines 2026; PT A ANIET 2026; BR A+E Vale; IN S+E legal minimum below ground, sirdar; ID S/E coal East Kalimantan; SA S class C; US E 47-5041; UK E ASHE 8132.
+@img 0.76 | Loose rock comes down first, before anybody works under it.
+@g The job | Breaks coal, ore or salt out of the rock below ground, and holds up the roof. | miner:us-tasks, miner:us-bolt
+@g Route in | A mining course of one to four years, or hire as a helper; safety training before the first shift. | miner:es-title, miner:br-train, miner:us-40, indrt:id-smk-4y
+@g Licence | None to dig in most countries; a licence for whoever handles explosives. | miner:pt-explo, miner:es-title, miner:uk-comp
+@g Pay | PAYLINE | auto
+@g Hours | 35 hours a week below ground in Spain; often day, evening and night shifts. | miner:es-hours, miner:pt-somincor
+@g Status | Employee of a mining company or of a contractor. | miner:es-base, miner:pt-scope
+@sec The job
+T A mine is a town of dark streets that grows by a few metres a day. At the end of each street is the face, where the rock is broken. The miner works there, or keeps the streets behind it safe. The work includes: | miner:us-tasks, miner:uk-boulby
+* drilling holes for explosives, or steering a machine that cuts; | miner:us-tasks, miner:br-two
+* pulling down loose rock with a long bar; | miner:us-bolt
+* fixing the roof with steel bolts; | miner:us-bolt
+* hanging the tubes and curtains that lead fresh air to the face; | miner:us-tasks
+* testing the air for gas; | miner:us-tasks
+* loading the broken rock and driving it away. | miner:us-tasks
+
+P Two ways to break rock. | In hard rock the crew drills a pattern of holes, fills them with explosives, and leaves before the blast. In coal a machine can cut without stopping. | miner:br-two, miner:br-blast, miner:us-tasks
+P The roof is a trade of its own. | The roof bolter drills upwards, sets a bolt, and moves on by a fixed distance. In the United States these people earn more than those who drive the cutting machine. | miner:us-bolt, miner:us-boltpay
+P Rooms and pillars. | Under Lorraine a salt mine digs wide rooms and leaves thick pillars between them, 200 metres down. The pillars are good salt too, but they carry the hill. | miner:fr-salt
+P Air is brought in. | Nothing breathes down there unless a fan sends air. Tubes and curtains have to follow the face as it moves. | miner:us-tasks
+P Never alone at the face. | In Brazil at least two people must work together when rock is brought down, drilled or blasted. A machine may change that rule for some tasks. | miner:br-two
+P Below ground or not. | Many mines are open pits with giant trucks. That is another life, with weather and daylight; this chapter is about the dark one. | miner:br-ifrn, miner:id-kutim
+@people
+@sec A working day
+T This is a possible morning shift in a small metal-ore mine in the mountains of northern Spain. | miner:es-shift, miner:es-base
+P Twenty to seven. | Lamp, helmet, boots, a self-rescue mask on the belt. The crew goes in together, and the clock starts when the first of them enters. | miner:es-hours, miner:br-gas
+P The face after the blast. | The night crew fired its holes and left. The fan has cleared the smoke. The driller looks at the roof for a long time before stepping under it. | miner:us-tasks, miner:br-two
+P The bar. | With a steel bar the helper taps the rock. A clear ring is good, a dull sound means a slab about to fall. It is pulled down from a safe place. | miner:us-bolt
+P Bolts. | The machine drills upwards, and one bolt after another pins the new roof to the rock above. | miner:us-bolt
+P Twenty minutes. | Sandwiches at a table cut into the rock. It is as warm in January as in July. | miner:es-shift
+P The next round. | Dozens of holes, each at its own angle. The licensed shotfirer loads them while the others carry the tools away. | miner:es-title, miner:pt-explo
+P Ten to two. | Out into the light. The shower comes before the drive home, and the holes are fired only when nobody is left at the face. | miner:es-shift, miner:br-blast
+@sec Routes in
+T Mines teach their own people, because no two are alike. Schools for mining exist as well, most of them close to the mines. | miner:uk-comp, miner:sa-nbu, miner:br-ifrn
+@route Hire without\\a course | Secondary\\school | Safety training,\\then helper | Vocational course\\in mining | Miner | Shotfirer or\\machine driver | Team leader\\or foreman | One way starts at school, the other behind an experienced miner. | miner:es-title, miner:br-train, miner:pt-tab
+@rt
+France & hire and training by the mine; few posts & \nodata & the employer's choice | miner:fr-salt, miner:fr-end
+Netherlands & \textit{no mine since 1974} & --- & --- | miner:nl-none
+Spain & \loc{Técnico en Excavaciones y Sondeos}, or a certificate in excavation with explosives & \num{2000} h; 640 h & lower-secondary certificate | miner:es-title, miner:es-cert, elec:es-title
+Portugal & hire as a helper; an examination for explosives & \nodata & compulsory schooling, age over 21 for explosives | miner:pt-tab, miner:pt-explo
+Brazil & hire with safety training, or \loc{Técnico em Mineração} & 72 h; 2 y & secondary school for the course | miner:br-train, miner:br-ifrn
+India & three years below ground, then certificates for the post of sirdar & 3 y & age 18 | miner:in-sirdar
+Indonesia & vocational secondary school (SMK), geology and mining & 4 y & lower-secondary school | indrt:id-smk-4y
+Saudi Arabia & intermediate diploma in mining & 2 y & \nodata | miner:sa-nbu
+United States & hire, then training for new miners & 40 h, then on the job & high-school diploma asked by 81\,\% | miner:us-40, miner:us-school
+United Kingdom & hire, then work under supervision until competent & \nodata & the employer's choice | miner:uk-comp
+
+P Forty hours first. | In the United States nobody starts below ground without 40 hours of training, about eight of them in the mine itself. The map and the ways out are part of it. | miner:us-40
+P Brazil: a colleague at the elbow. | After 72 hours of lessons come at least 45 working days beside a trained colleague, for tasks such as bringing down loose rock. | miner:br-train
+P Spain: school with a card inside. | The two-year title covers what the shotfirer's card and the card for mining machines ask for. Miner, driller and shotfirer are among the jobs it names. | miner:es-title
+P India: up through certificates. | A mining sirdar looks after a district of the mine and its people. The post asks for certificates in gas testing and first aid, and three years below ground. | miner:in-sirdar
+P Portugal: explosives at 21. | The licence needs an examination and is valid for five years. It counts in mines and in quarries. | miner:pt-explo
+P Britain: competent or supervised. | The law leaves the course to the mine. It only says that nobody works there without the skill, or without somebody who has it. | miner:uk-comp
+P The first weeks. | Newcomers carry, shovel, hang air tubes, and learn the way out by heart. Drilling comes later. | miner:us-40, miner:us-tasks
+@sec How selective it is, and where to study
+T A sound back, good hearing and a clean medical report matter more than marks. The hard part is living where the mine is. | miner:us-cmm, miner:sa-nbu
+@st
+France & one salt mine dug below ground, and quarries & hired by the company | miner:fr-salt, miner:fr-end
+Netherlands & \textit{no mine since 1974} & --- | miner:nl-none
+Spain & vocational centres; mines in Asturias and elsewhere & for those who finished compulsory school | elec:es-title, miner:es-base
+Portugal & \num{220} employers in mines and quarries & hired by the company | miner:pt-scope
+Brazil & federal institutes; mining companies & secondary school for the technician's course | miner:br-ifrn
+India & state coal companies & 220 posts of sirdar in one notice, age 18 to 30 | miner:in-sirdar
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-4y
+Saudi Arabia & applied college in Arar & \nodata | miner:sa-nbu
+United States & mines and their instructors & no legal condition but the training | miner:us-40
+United Kingdom & the mines themselves & the employer's choice | miner:uk-comp
+
+@sec Pay by experience
+M Spain is the agreement of two mines in Asturias: base pay, seniority and the lowest output bonus, for 225 days of work, a number assumed by this book. Portugal is the agreement of the whole extractive industry, without the supplement for work below ground. Brazil begins with the lowest pay at the largest company (\textsf{A}). India begins with the legal minimum below ground, Indonesia with that for coal; Saudi Arabia is a public scale (\textsf{S}). France, Britain and the United States are estimates from surveys (\textsf{E}); the French and British groups also hold quarry workers. The Netherlands has no mine. | miner:es-base, miner:es-inc, miner:pt-tab, miner:br-vale, minw:in-mines, miner:id-kukar, miner:id-kutim, indpay:sa-c, miner:us-oes, miner:uk-ashe, miner:nl-none
+@pay miners
+P Paid by the metre. | More than half of what an Asturian driller earns in a day is a bonus for output. It cannot fall below \eur{54.08} a day in 2026, on a base of \eur{41.36}. | miner:es-inc, miner:es-base
+P Wet work costs extra. | Whoever drills under dripping water in these mines gets \eur{7.24} more a day. | miner:es-water
+P India: deeper is dearer. | The legal minimum for an unskilled worker is 565 rupees a day above ground and 704 below, a quarter more. | minw:in-mines
+P Coal in Borneo. | Two districts of East Kalimantan set a minimum for coal of 4.08 and 4.27 million rupiah a month in 2026. It holds for open pits and for mines below ground alike. | miner:id-kukar, miner:id-kutim
+P America: the roof pays best. | Half of the roof bolters earned more than \usd{78540} in 2025, against \usd{61810} for the drivers of cutting machines. | miner:us-boltpay
+@sec Working conditions
+T The figures are those of US drivers of cutting machines, mostly in coal. | miner:us-cmm
+* \textbf{Dust and fumes.} All of them are exposed every day. | miner:us-cmm
+* \textbf{Protection.} All wear helmet, boots and more, daily. | miner:us-cmm
+* \textbf{Noise.} 96\,\% have it every day. | miner:us-cmm
+* \textbf{Dangerous machines.} 93\,\% work beside them daily. | miner:us-cmm
+* \textbf{Bad light.} 73\,\% work in it every day, and half in cramped places. | miner:us-cmm
+
+P Heat and dryness. | In Britain's deepest mine, \num{1100} metres down, it can be 35 degrees. The ride down takes seven minutes, and visitors go in shorts. | miner:uk-boulby
+P Gas. | Coal gives off methane. In Brazil work stops when the air holds more than 1\,\% of it, and at 2\,\% nobody may enter. | miner:br-gas
+P Far fewer deaths. | In 1907 US coal mines killed \num{3242} people, the worst year on record. In 1970 it was 260, and in 2025 it was 8, among a tenth of the workers. | miner:us-dead
+P Still a hard trade. | In Spain mining and quarrying had 41 deaths for every \num{100000} workers in 2025. Rock dust harms the lungs over many years, so water is sprayed on the rock after a blast. | indrt:es-inj-extr, miner:br-dust
+P Retiring sooner. | A Spanish driller gains half a year of earlier retirement for every year at the face. Others below ground gain less. | miner:es-retire
+P Short weeks, long shifts. | Spanish law sets 35 hours a week below ground, and five a day for people who work soaked. A Portuguese copper mine agreed on days of up to 10 hours and 42 minutes, for more days off. | miner:es-hours, miner:pt-somincor
+P Saint Barbara. | On 4 December miners honour their patron saint. In the Portuguese mine it is a paid day off, and in Asturias 20 years below ground bring an award in her name. | miner:pt-somincor, miner:es-barbara
+P Jobs. | The number of US cutting-machine drivers should grow by 3 to 4\,\% by 2035, and that of roof bolters should fall. France closed its last coal face in 2004. | miner:us-emp, miner:fr-end
+P What it takes. | Patience before stepping forward, trust in the crew, no fear of the dark or of narrow places, and an ear for the rock. | miner:us-cmm, miner:us-bolt
+@sec Where it leads
+P Shotfirer or machine driver. | The first step up is a licence or a machine. Both are in the higher groups of the agreements. | miner:pt-tab, miner:pt-explo
+P Team leader and foreman. | Whoever knows the rock and the rules ends up answering for others. In India the way goes from sirdar to overman. | miner:pt-tab, miner:in-sirdar
+P Tunnels. | Railways, roads and power stations need holes through mountains. The drill is the same, and the site moves on when the job is done. | miner:es-title
+P Up to the light. | Quarries want people who can drill and blast. The work is the same, in daylight. | miner:pt-tab, miner:es-cert
+@map Miner's\\helper | Miner | Shotfirer or\\driller | Foreman | ~Quarry\\worker | ~Tunnel\\worker | ~Mining\\technician | ~Safety\\adviser | 2 y | 3 y | 6 y | 1 y | 1 y | 2 y | 3 y | miners | miner:pt-tab, miner:es-title, miner:in-sirdar
+@sec Related careers
+R Quarry worker (\cref{ch:quarry-worker}): the same rock in the open air.
+R Offshore oil and gas technician (\cref{ch:offshore-technician}): also lives by shifts, rules and gas alarms.
+R Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): repairs the machines that cut and carry.
+R Tunnel worker, in the book of building trades: digs for roads and trains.

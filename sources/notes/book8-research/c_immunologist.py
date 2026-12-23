@@ -1,0 +1,15 @@
+from mk import C
+from paylib import *
+c=C('immunologist','imnl','immunologist',13,intro='The research immunologist; the physician (allergist-immunologist) is in Book 5. Shared rows: physicist.md (`phys`), study-sciences-pay.md (`scipay`), study-sciences-schools.md (`scist`), neuroscientist.md (`nrsc`).\nCodes (not printed): O*NET-SOC 19-1042.00 (nearest); ISCO-08 2131; SOC 2020 2112.')
+c.src('ONET-MEDS','O*NET OnLine, details report 19-1042.00 Medical Scientists, Except Epidemiologists','https://www.onetonline.org/link/details/19-1042.00')
+c.row('us-tasks','United States, medical scientists, tasks: strict safety procedures with toxic materials; effects of drugs, gases, parasites and microorganisms; plan and direct studies of human or animal disease, prevention and treatment; prepare and analyse organ, tissue and cell samples; present findings; teach; standardise methods of immunisation, drug dosages and manufacture; causes and transmission of disease; flow cytometers, electron microscopes, chromatography','list','text','ONET-MEDS')
+c.src('UK-JOB-OX','jobs.ac.uk, University of Oxford, Senior Postdoctoral Immunologist, 189132, October 2026','https://www.jobs.ac.uk/job/DTE630/senior-postdoctoral-immunologist')
+c.row('uk-ox','United Kingdom, University of Oxford, vaccine group, October 2026, senior postdoctoral immunologist: 49,119 to 58,265 a year, full time, fixed term of 2 years; the immune response to vaccination inside the lymph nodes of younger, older and immunosuppressed people; flow cytometry, cell culture, serology, ELISpot, ELISA, single-cell RNA sequencing; records and data, manuscripts, training of junior members, research budget and grant applications; doctorate, experience after it and publications','49119; 58265; 2','GBP a year; years','UK-JOB-OX')
+researcher(c,'imnl','immunologist')
+us(c,'imnl',64800,103410,'scipay:us-191042','medical scientists, the nearest group',"National percentiles of medical scientists, the nearest group, mapped to experience.")
+c.est('uk-est-2-3','UK 2--3 years: half way between a first postdoctoral post in a division of immunology (nrsc:uk-man) and the start of a senior postdoctoral post (imnl:uk-ox)','43406.5','GBP a year','UK-JOB-MAN; UK-JOB-OX')
+c.est('uk-est-10','UK 10 years: low, top of the senior postdoctoral range (imnl:uk-ox); high, the grade of a research fellow at another university (phys:uk-york)','58265; 59390','GBP a year','UK-JOB-OX; YORK-PAY')
+c.pay('uk','0',37694,37694,'year','',2026,'S','nrsc:uk-man',"University posts advertised in 2026: a postdoctoral researcher in a division of immunology, then a senior postdoctoral immunologist.")
+c.pay('uk','2-3',43406.5,43406.5,'year','',2026,'E','imnl:uk-est-2-3','','half way between entry and 5 years')
+c.pay('uk','5',49119,49119,'year','',2026,'S','imnl:uk-ox'); c.pay('uk','10',58265,59390,'year','',2026,'E','imnl:uk-est-10','','top of the senior range (low), research fellow grade (high)')
+c.write()

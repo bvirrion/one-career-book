@@ -1,0 +1,206 @@
+@@slug hospital-porter
+@@title Hospital porter
+@@prefix hospp
+@@job_en a hospital porter
+@@paywho an employed hospital porter
+@@codes ISCO-08 9629, 5329; SOC 2020 9262 Hospital porters; CNAE Rev.2.1 87.99/01; SOC 31-1132 Orderlies
+@@shared `study-care-pay.md` (`carpay`), `study-ny-state-pay.md` (`nyst`), `healthcare-assistant.md` (`hca`), `hosp`, `indpay`, `skii`
+@@sources
+UK-NCS-PORTER | National Careers Service, hospital porter | https://nationalcareers.service.gov.uk/job-profiles/hospital-porter
+UK-UHB-PORTER | University Hospitals Birmingham, band 2 patient porter, NHS Jobs notice C0020-26-1098, July 2026 | https://www.jobs.nhs.uk/candidate/jobadvert/C0020-26-1098
+UK-GRAMPIAN | NHS Grampian, porter at Chalmers Hospital, Banff, June 2026 | https://apply.jobs.scot.nhs.uk/Job/JobDetail?JobId=258854
+US-ONET-ORD | O*NET OnLine, 31-1132.00 Orderlies (updated 2026) | https://www.onetonline.org/link/details/31-1132.00
+ES-SES-26 | Servicio Extremeño de Salud, pay of health-service staff 2026, tables | https://saludextremadura.ses.es/filescms/web/uploaded_files/CustomContentResources/5%20RESOLUCION%20RETRIBUCIONES,%20ANEXOS%20Y%20TABLAS%20SES%202026%20PORTAL.pdf
+PT-CNIS-25 | Boletim do Trabalho e Emprego 30 of 15 August 2025, agreement CNIS--FNE | https://bte.dgcp.mtsss.gov.pt/completos/2025/bte30_2025.pdf
+BR-ISGH | Instituto de Saúde e Gestão Hospitalar (Ceará), selection 2026/216, maqueiro, notice | https://isgh.org.br/ps/processos-seletivos/category/2404-maqueiro-2026-216?download=33599%3Aedital
+NL-CAO-ZKH | Cao Ziekenhuizen 2025--2027, salary tables from 1 August 2026 (FNV copy) | https://www.fnv.nl/getmedia/f920eb0e-c6c2-4fe0-a943-ad54741630f9/1158-ziekenhuizen-cao-1-2-2025-tm-31-1-2027-v24072025.pdf?ext=.pdf
+FR-AV33 | Bulletin officiel des conventions collectives 2023-15, private hospitals (IDCC 2264), amendment 33 | https://www.juristique.org/wp-content/uploads/2023/09/avenant-33-du-22-fevrier-2023-salaires-thermalisme.pdf
+@@rows
+uk-tasks | United Kingdom, tasks: move patients between wards and departments; meals and clean linen; clinical waste, some of it hazardous; furniture and medical equipment; records, samples and pharmacy supplies; deceased patients to the mortuary; post and parcels | text | text | UK-NCS-PORTER
+uk-hours | United Kingdom: 37 to 42 hours a week on shifts, evenings, weekends and holidays; 25,000 to 27,000 pounds | 37--42; 25000; 27000 | hours; GBP a year | UK-NCS-PORTER
+uk-route | United Kingdom: direct application; good reading and arithmetic, some employers ask for two GCSEs; manual handling is taught at the start; enhanced background checks; volunteering in the health service helps | text | text | UK-NCS-PORTER
+uk-up | United Kingdom: team leader or supervisor; related: healthcare assistant, ambulance care assistant | text | text | UK-NCS-PORTER
+uk-uhb | United Kingdom, Birmingham: tasks come from supervisors or a helpdesk controller by voice or device; patients from wards, departments or the helicopter pad, by wheelchair, bed or stretcher, over some distance; medical gases, patient notes, samples; keeps wheelchairs clean and reports faults; mortuary duties; rotating shifts; band 2; driving licence asked for | 2 | band | UK-UHB-PORTER
+uk-small | United Kingdom, a small hospital in Banff: 31.5 hours, Monday to Friday from 8; patients, equipment, waste, notes; on call in winter to grit and clear snow; full training given | 31.5 | hours a week | UK-GRAMPIAN
+us-tasks | United States, tasks of orderlies: lift patients on and off beds, tables and stretchers; take them to treatment and operating rooms; disinfect equipment, clean wheelchairs and beds and report repairs; answer emergency and fire calls; carry specimens and pharmacy items with papers; closed containers of hazardous waste | text | text | US-ONET-ORD
+us-body | United States: walking continually 70 %, standing continually 64 %, bending or twisting continually 47 % | 70; 64; 47 | % | US-ONET-ORD
+us-sick | United States: exposed to infections every day 89 %; very close to others 87 % | 89; 87 | % | US-ONET-ORD
+us-time | United States: time pressure every day 68 %; conflicts every day 52 %; a mistake would be extremely serious 54 % | 68; 52; 54 | % | US-ONET-ORD
+us-free | United States: a lot of freedom in decisions 34 %, some 50 %; working in a team extremely important 72 %; constant contact 95 % | 34; 50; 72; 95 | % | US-ONET-ORD
+us-week | United States: 40 hours a week 58 %, fewer 35 %; regular schedule 92 % | 58; 35; 92 | % | US-ONET-ORD
+us-edu | United States, education asked of a new hire: high school diploma 89 % | 89 | % | US-ONET-ORD
+us-jobs | United States 2025: 52,800 orderlies, 7,200 openings a year to 2035, average growth; median 38,290 dollars a year | 52800; 7200; 38290 | jobs; openings; USD a year | US-ONET-ORD
+pt-job | Portugal, maqueiro: goes with patients and moves them on foot, in bed, on a stretcher or in a chair to all wards, from the emergency service or the outpatient clinics | text | text | PT-CNIS-25
+es-pay | Spain, Extremadura 2026, a year: hospital porter 20,980.80; porter in charge of a shift or store 21,432.12; porter assisting at post-mortems 22,310.64; porter without patient contact 20,381.32; each three years of service 236.60 more | 20980.80; 21432.12; 22310.64; 20381.32; 236.60 | EUR a year | ES-SES-26
+es-calc | Spain: Extremadura and the Balearic Islands (hca:es-celador, 23,170.26) with one three-year step after five years and three after ten: 21,217.40 to 23,406.86; 21,690.60 to 23,880.06 | 21217.40--23406.86; 21690.60--23880.06 | EUR a year | ES-SES-26
+br-job | Brazil, Ceará 2026: maqueiro in the state's managed hospitals, 1,653 reais a month, 44 hours a week, completed secondary school; moves patients on stretchers, in cots and wheelchairs, reports incidents on the way, checks equipment | 1653; 44 | BRL a month; hours | BR-ISGH
+br-exam | Brazil, the same: test on humane care and on moving patients from stretcher to bed and wheelchair | text | text | BR-ISGH
+br-est | Estimate, Brazil: 1,653 to 1,730.75 reais with one and two steps of 3 % (skii:br-est) | 1702.59--1782.67; 1753.67--1836.15 | BRL a month | BR-ISGH
+nl-20 | Netherlands, hospitals from 1 August 2026, group 20: steps 0 to 3 2,630; 4 2,687; 5 2,750; 10 3,140; 11 3,228 | 2630; 2750; 3140; 3228 | EUR a month | NL-CAO-ZKH
+nl-est | Estimate, Netherlands: group 20 taken for patient transport; the text read names no group for it | 2630; 2750; 3140 | EUR a month | NL-CAO-ZKH
+fr-calc | France, private hospitals, stretcher bearer: 23,600 a year with 0.75, 1.75 and 3 % for experience (carpay:fr-av33x): 23,777; 24,013; 24,308 | 23777; 24013; 24308 | EUR a year | FR-AV33
+pt-calc | Portugal: level XVI 928 with one and two seniority steps of 22: 950; 972 | 950; 972 | EUR a month | PT-CNIS-25
+uk-skill | United Kingdom: customer service, sensitivity, teamwork, desire to help, communication, knowledge of public safety and security, understanding people's reactions, patience and calm, basic use of a computer or hand-held device; an understanding of the values of the health service expected; physically active work, uniform possible; employers may support qualifications in supervision and management | text | text | UK-NCS-PORTER
+us-more | United States: gloves or other common protective equipment every day 83 %, specialised protective equipment every day 40 %; unpleasant or angry people every day 34 %, weekly 44 %; aggressive people every day 19 %; very high responsibility for the health and safety of others 69 %; being exact extremely important 63 %; contaminants every day 46 %; cramped or awkward positions every day 32 % | 83; 40; 34; 44; 19; 69; 63; 46; 32 | % | US-ONET-ORD
+br-phase | Brazil, the same selection of 2026: an objective test and an assessment of the curriculum; it builds a reserve list for vacancies in Fortaleza | 2 | stages | BR-ISGH
+uk-ban | United Kingdom, Scotland, the Banff notice: band 2, 26,696 to 28,988 pounds a year full-time; shifts of 5.5 to 7.5 hours from 8 am, Saturday and Sunday off; winter on call from November to March; full clean manual driving licence, good spoken and written communication, check of the scheme for protecting vulnerable groups; occasional help at other hospitals of the region | 26696; 28988; 5.5; 7.5 | GBP a year; hours | UK-GRAMPIAN
+br-more | Brazil, the same notice, duties: takes patients to examinations, transfers, operations and discharge in stretchers, cots and wheelchairs, helps to move them in bed, under the supervision of the responsible health professional; keeps the equipment clean and in its place; takes the bodies of the dead to the mortuary; asks for humanity, management of time and initiative | text | text | BR-ISGH
+@@pay
+@fr|year||2024|Agreement of private hospitals and homes, stretcher bearer, with the supplement for experience.
+0 23600 A carpay:fr-av33
+2-3 23777 A carpay:fr-av33 fr-calc
+5 24013 A carpay:fr-av33x fr-calc
+10 24308 A carpay:fr-av33x fr-calc
+@nl|month|12|2026|Agreement of hospitals, August 2026, group 20; the group of the function is assumed.
+0 2630 E nl-20 nl-est|group 20, step 0
+2-3 2630 E nl-20 nl-est|group 20, step 3
+5 2750 E nl-20 nl-est|group 20, step 5
+10 3140 E nl-20 nl-est|group 20, step 10
+@es|year||2026|Public health services of Extremadura and the Balearic Islands, celador in hospitals, all payments of the year.
+0 20980.80,23170.26 S es-pay hca:es-celador
+2-3 20980.80,23170.26 S es-pay hca:es-celador
+5 21217.40,23406.86 S es-calc es-pay
+10 21690.60,23880.06 S es-calc es-pay
+@pt|month|14|2026|Agreement of solidarity institutions, stretcher bearer (maqueiro), level XVI, with seniority pay.
+0 928 A carpay:pt-scale carpay:pt-levels
+2-3 928 A carpay:pt-scale carpay:pt-levels
+5 950 A pt-calc carpay:pt-career
+10 972 A pt-calc carpay:pt-career
+@br|month|13|2026|Managed public hospitals of Ceará, 2026, to the agreement of service firms in Rio de Janeiro, 2025.
+0 1653,1730.75 A br-job hosp:br-serv
+2-3 1653,1730.75 A br-job hosp:br-serv
+5 1702.59,1782.67 E br-est|the same range and one step of 3\,\%
+10 1753.67,1836.15 E br-est|the same range and two steps of 3\,\%
+@in|month|12|2026|Central government hospitals, hospital attendant, pay level 1, basic pay without allowances.
+0 18000 S hca:in-l1 hca:in-ha
+2-3 19700 S hca:in-l1
+5 20900 S hca:in-l1
+10 24200 S hca:in-l1
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Government wages scale for Saudis, class A, which names porters.
+0 3000 S hosp:sa-cells hosp:sa-jobs
+2-3 3250 S hosp:sa-cells
+5 3625 S hosp:sa-cells
+10 4250 S hosp:sa-cells
+@us|year||2026|New York State, hospital attendant, grade 5 of the state's schedule.
+0 35856 S nyst:scale nyst:grades
+2-3 38320,39552 S nyst:scale nyst:grades
+5 42016 S nyst:scale nyst:grades
+10 44480 S nyst:scale nyst:grades
+@uk|year||2026|National Health Service in England, band 2, one figure for all years.
+0 25272 S hca:uk-b2 uk-uhb
+2-3 25272 S hca:uk-b2 uk-uhb
+5 25272 S hca:uk-b2 uk-uhb
+10 25272 S hca:uk-b2 uk-uhb
+@@people
+hospital porters
+26/72/49, 36/78/58, 44/84/65, 42/80/63, 24/65/42
+{95}{13}{95}{12}
+cheerful, steady under pressure (low neuroticism), sociable; average reasoning, good sense of direction.
+@@img
+hospital-porter-corridor
+A hospital porter takes a patient to the X-ray department.
+In a long bright hospital corridor, a hospital porter, a tall man in his forties of Eastern European origin in a plain grey polo shirt and dark trousers, pushes a bed in which an elderly woman under a white blanket looks up and laughs at something he said; a folder lies at her feet, a second bed is parked along the wall, daylight from a row of windows.
+@@glance
+The job: Moves patients, beds, samples and supplies through the hospital, day and night. {{uk-tasks, us-tasks}}
+Route in: Direct application; training in lifting and moving comes with the job. {{uk-route, uk-small}}
+Licence: None; background checks in the UK, a certificate in hospital services for Indian public posts. {{uk-route, hca:in-ha}}
+Hours: 37 to 42 a week in the UK, on rotating shifts. {{uk-hours, uk-uhb}}
+Status: Employee of a public or private hospital, or of a service firm. {{es-pay, carpay:fr-av33, hosp:br-serv}}
+@@job
+A hospital porter moves patients, equipment and medical supplies to where they are needed. In British hospitals the orders come from supervisors or from a helpdesk, by voice or on a hand-held device. {{uk-tasks, uk-uhb}}
+- Patients: on foot, in a wheelchair, in bed or on a stretcher, between wards, departments and operating rooms. {{uk-uhb, pt-job, us-tasks}}
+- Lifting: on and off beds, tables and stretchers. {{us-tasks, br-exam}}
+- Samples and medicines: carried with their papers. {{us-tasks, uk-tasks}}
+- Supplies: linen, meals, medical gases, furniture, post. {{uk-tasks, uk-uhb}}
+- Waste: clinical waste in closed containers, some of it hazardous. {{uk-tasks, us-tasks}}
+- The dead: moving deceased patients to the mortuary. {{uk-tasks, uk-uhb}}
+P Care for the equipment. :: Porters in Birmingham keep the wheelchairs clean and report faults. American orderlies disinfect equipment, clean beds and wheelchairs, and send for repairs. {{uk-uhb, us-tasks}}
+P Emergencies. :: American orderlies also answer emergency and fire calls. In Portugal the \loc{maqueiro} moves patients from the emergency service and the outpatient clinics to all wards. In Birmingham some arrive at the helicopter pad. {{us-tasks, pt-job, uk-uhb}}
+P Under a health professional. :: In the managed hospitals of the Brazilian state of Ceará the porter takes patients to examinations, operations and transfers and helps to move them in bed, always under the supervision of the health professional in charge. Incidents on the way are written down and reported, and the equipment is checked, cleaned and put back in its place. {{br-job, br-more}}
+P Big house, small house. :: The Birmingham notice comes from a large trust with work spread over departments and rotating shifts. A small Scottish hospital in Banff offers one post of 31.5 hours with patients, equipment, waste and notes, and on-call duty in winter to grit and clear snow. {{uk-uhb, uk-small}}
+P Several posts in Spain. :: Extremadura's health service distinguishes the porter with patient contact, the porter without it, the one in charge of a shift or a store, and the one who assists at post-mortems. {{es-pay}}
+P How big is it? :: The US counts 52,800 orderlies, with 7,200 openings a year. Other countries read here publish no separate number. {{us-jobs}}
+@@day
+P Seven o'clock. :: A look at the list: fourteen patients for theatre, the lift in the east wing is out of order. The night porter hands over the radio and says which wheelchair pulls to the left. {{uk-uhb, us-tasks}}
+P Half past seven: the first bed. :: A woman of eighty is due in theatre. Name, date of birth, wristband. Brakes off, bed rails up, into the lift. At the operating table she is moved over by the team, on a sheet and at a signal. {{us-tasks, uk-uhb}}
+P Ten o'clock: everything at once. :: The scanner is free now and not at eleven. A cool box has to go to the blood bank. In the emergency department a man refuses to sit down in the wheelchair. The porter takes the box first, because blood does not wait, and asks a colleague by radio for the scanner. {{us-tasks, us-time, uk-tasks}}
+P Two o'clock. :: Meal trolleys back, linen up, two gas bottles, a parcel. A child on the way to the ward may steer a little. {{uk-tasks, uk-uhb}}
+P Three o'clock: the mortuary. :: Two porters take a patient who has died from the ward to the mortuary. Then the hands are washed, and the next order comes in. {{uk-uhb, uk-tasks}}
+@@routes
+In the UK the way in is a direct application, and the employer teaches manual handling at the start. Brazil and India ask for a school certificate and hold selections. {{uk-route, uk-small, br-job, hca:in-ha}}
+@@fig
+School, or/work in stores,/transport
+Certificate in/hospital services/(some countries)
+Direct entry,/training in/moving patients
+Hospital porter
+Team leader/or supervisor
+Two ways into portering: a certificate, which some countries have, or direct entry with training.
+uk-route, hca:in-ha, uk-up, us-edu
+@@table
+fr | none found in the agreement of private hospitals | -- | level 3 of the agreement | carpay:fr-av33
+nl | none found | -- | group of the hospital agreement by function | nl-20
+es | \loc{Celador}, lowest group of the health service | -- | public selection of each health service | es-pay, hca:es-celador
+pt | none named for the \loc{maqueiro} | -- | level XVI of the agreement | carpay:pt-levels, pt-job
+br | secondary school, for the post read | -- | selection test | br-job, br-exam
+in | 10th class and a certificate in hospital services | \nodata | age 18 to 30 for the post read | hca:in-ha
+id | \nodata | \nodata | rules of each hospital | hosp:sa-jobs
+sa | none for class A of the wages scale | -- | class B after 3 years of experience | hosp:sa-jobs
+us | high school diploma, nearly always | -- | training by the hospital | us-edu
+uk | none; reading and arithmetic | -- | enhanced background check | uk-route
+@@move
+P Moving between countries. :: Each health service recruits by its own rules. Spanish posts are filled by the regional health services, an Indian central hospital asked for a certificate course in hospital services, and British employers run enhanced background checks. {{es-pay, hca:es-celador, hca:in-ha, uk-route}}
+@@select
+The sources ask for basic schooling and for the ability to deal with patients; experience in a hospital helps but is not essential in the UK. {{uk-route, uk-skill}}
+P United Kingdom. :: Good reading and arithmetic are asked for, and some employers want two GCSEs. A certificate in manual handling or health and safety helps, although the employer teaches both. Volunteering in the health service and experience with customers are useful. The Birmingham notice asks for a driving licence, the one in Banff for a full clean licence, good spoken and written communication and a check under Scotland's scheme for protecting vulnerable groups. {{uk-route, uk-uhb, uk-skill, uk-ban}}
+P Spain. :: The \loc{celador} is a post of the public health services, filled by each region. {{es-pay, hca:es-celador}}
+P India. :: A central hospital wanted the 10th class and a certificate course in hospital services from a recognised organisation, at an age from 18 to 30. {{hca:in-ha}}
+P Brazil. :: The selection of 2026 in Fortaleza asked for completed secondary school. It had an objective test and an assessment of the curriculum, and built a reserve list. The test covers humane care and the technique of moving patients from stretcher to bed and wheelchair. {{br-job, br-exam, br-phase}}
+P United States. :: Of the employers asked, 89\,\% want a high school diploma. {{us-edu}}
+@@measure
+Base pay of \textbf{employees}, full-time, without extra pay for nights, Sundays and holidays. Spain, the US, the UK, Saudi Arabia and India show public scales, India without allowances. France and Portugal show agreements, the French table that of 2024. The Netherlands show the hospital agreement with an assumed group. Brazil's figures run from hospitals in Ceará to the agreement of service firms in Rio. Indonesia is built on a minimum wage. Figures marked \textsf{E} are estimates. {{es-pay, hca:es-celador, nyst:grades, hca:uk-b2, hosp:sa-jobs, hca:in-l1, carpay:fr-av33, carpay:pt-levels, nl-20, br-job, hosp:br-serv, indpay:id-est-0}}
+@@paytext
+P One figure for all years. :: In England band 2 of the National Health Service has a single point, \gbp{25272} a year. In Scotland the Banff notice gave the same band as \gbp{26696} to \gbp{28988}. The careers service writes \gbp{25000} to \gbp{27000} for porters. {{hca:uk-b2, uk-uhb, uk-hours, uk-ban}}
+P Steps by service. :: New York State pays a hospital attendant \usd{35856} at the start and raises the pay every year until \usd{44480} after seven. In Extremadura each three years of service bring \eur{237} a year. {{nyst:scale, nyst:rule, es-pay}}
+P Private hospitals in France. :: Their agreement gives the stretcher bearer a yearly minimum of \eur{23600}, with a supplement for experience of 0.75\,\% after two years and 3\,\% after ten. {{carpay:fr-av33, fr-calc}}
+P The post matters more than the years. :: In Extremadura a porter without patient contact has \eur{20381} a year, one with patients \eur{20981} and one who assists at post-mortems \eur{22311}. On the Balearic Islands the same post is paid \eur{23170}. {{es-pay, hca:es-celador}}
+P Service firms. :: In Rio de Janeiro the agreement of service firms puts the hospital porter on the same floor as the cleaner, \brl{1730.75} a month. {{hosp:br-serv}}
+P Small steps in Portugal. :: The agreement of the solidarity institutions places the stretcher bearer on level XVI, \eur{928} a month in fourteen payments, eight euros above the legal minimum. Seniority adds \eur{22} after five years and as much again after ten. {{carpay:pt-scale, carpay:pt-levels, pt-calc, minw:pt-rmmg}}
+P Dutch hospitals. :: In the Dutch hospital agreement group 20 stays at \eur{2630} a month for the first three years and then rises each year to \eur{3228}; the text read names no group for patient transport, so the cell is an estimate. {{nl-20, nl-est}}
+@@cond
+- On the move: 70\,\% of US orderlies walk nearly all the time, 47\,\% bend or twist nearly all the time. {{us-body}}
+- Infections: 89\,\% are exposed to them every day. {{us-sick}}
+- Pressure: 68\,\% work under time pressure every day. {{us-time}}
+- Team: 72\,\% call working in a team extremely important. {{us-free}}
+- Mistakes: 54\,\% say that one could have extremely serious results. {{us-time}}
+P Protection. :: Gloves or other common protective equipment are worn every day by 83\,\% of US orderlies, special equipment by 40\,\%. Contaminants are met every day by 46\,\%, and 32\,\% work in cramped or awkward positions every day. {{us-more}}
+P Conflict and anger. :: More than half, 52\,\%, deal with a conflict every day. Unpleasant or angry people are part of every day for 34\,\% and of every week for 44\,\%; 19\,\% meet aggressive people daily. {{us-time, us-more}}
+P Responsibility. :: For the health and safety of others 69\,\% have a very high responsibility, and 63\,\% call exact work extremely important. In their decisions 34\,\% have a lot of freedom and 50\,\% some. {{us-more, us-free}}
+P Hours and shifts. :: British porters work 37 to 42 hours a week, with evenings, weekends and bank holidays. In Birmingham the shifts rotate; in Banff the post runs from Monday to Friday and starts at eight. Of the American orderlies 58\,\% work 40 hours and 35\,\% fewer, and 92\,\% have a regular schedule. Ceará's notice has 44 hours a week. {{uk-hours, uk-uhb, uk-small, us-week, br-job}}
+P What is asked of the person. :: The British list names service to people, sensitivity, teamwork, communication, patience and calm, and an understanding of people's reactions. Knowledge of public safety and security and the use of a hand-held device complete it. Ceará asks for humanity, management of time and initiative. {{uk-skill, br-more}}
+@@lead
+A porter can become a team leader or supervisor; related careers in the hospital start from the same experience. {{uk-up}}
+@@map
+Trainee,/first weeks
+Hospital porter
+Shift or/team leader
+Head of/portering
+Healthcare/assistant
+Ambulance care/assistant
+Operating/department/support
+Stores and/logistics
+uk-up, es-pay, uk-route
+@@leadtext
+P Leading a shift. :: British employers may support qualifications in supervision and management. In Extremadura the porter in charge of a shift or a store has \eur{451} a year more. {{uk-up, uk-skill, es-pay}}
+P Healthcare assistant. :: The careers service lists the healthcare assistant, a career of Book 4, among the related careers. {{uk-up}}
+P Ambulance care assistant. :: So is the ambulance care assistant, who drives patients to and from hospital. {{uk-up}}
+@@related
+Care assistant | care-assistant | daily help for residents of a care home
+Hotel porter | - | luggage and guests in a hotel
+Embalmer | embalmer | care for the body of a dead person
+Warehouse operative | - | receiving, storing and sending goods
+uk-up, uk-tasks

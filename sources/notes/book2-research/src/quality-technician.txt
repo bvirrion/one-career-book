@@ -1,0 +1,104 @@
+@title Quality technician
+@note Codes (not printed): ISCO-08 3119/3122; UK SOC 2020 3115; US SOC 19-4099.01, GS-1910; PCS-ESE 479B; CNO-11 3129; ROME H1506/H1502.
+@note Scope: runs the control system: plans, instructions, audits, analysis of faults. Deciding on the single part is the quality inspector's; the instruments themselves
+@note are the metrology technician's. Quality engineers are in Book 6 (Engineering).
+@note Pay: FR, NL, ES, PT A metal agreements (PT names the post); BR S Nuclep; IN S HAL then E; ID S civil servant; SA S class D; US S General Schedule; UK E ASHE 3115.
+@img 0.76 | Why again? Sorting the rejected parts is the first step to the cause.
+@g The job | Organises the checks in a factory, looks for the causes of defects and stops them from coming back. | qtech:fr-job, qtech:uk-nc
+@g Route in | A technical course of one to three years after secondary school, or experience as an inspector. | qtech:br-course, qtech:fr-but, qtech:fr-in
+@g Licence | None found; France states that the work is not regulated. | qtech:fr-where
+@g Pay | PAYLINE | auto
+@g Hours | More than 40 hours a week for 64\,\% of US quality control analysts, 40 hours for the others. | qtech:us-week
+@g Status | Employee of a factory, a laboratory or a public body; some consultants. | qtech:br-job, qtech:fr-where
+@sec The job
+T A single bad part can be thrown away. When the same defect comes back, somebody has to find out why. That is the work of the quality technician, and much of it is done before the first part is made. The technician: | qtech:us-def, qtech:uk-nc
+* writes the control plans and the instructions; | qtech:fr-tasks
+* chooses the measuring instruments and has them calibrated; | qtech:fr-tasks, qtech:us-tasks
+* trains operators to check their own work; | qtech:fr-tasks
+* gathers the figures and looks for bad trends; | qtech:us-tasks
+* carries out audits; | qtech:br-job, qtech:us-tasks
+* finds the cause of a defect and the way to end it. | qtech:br-job, qtech:uk-nc
+
+P Preventing, not sorting. | The US federal standard draws the line. The inspector decides whether a product passes. In quality assurance the same measurement is a sign: it shows where the process is weak. | qtech:us-def
+P Four parts. | England divides the work into planning, assurance, control and improvement. Assurance means audits, control means inspections. | qtech:uk-std
+P Between the departments. | The technician works with production, engineering, purchasing, suppliers and customers. Time, volumes and cost count as well. | qtech:uk-std, qtech:fr-job
+P Tools of the trade. | The Portuguese course names them: control charts, tables of possible failures and their effects, calibration, audits, and the cost of quality. | qtech:pt-course
+P In every industry. | Cars, aircraft, food, medical goods and chemicals all need the job. The names change: process quality technician, quality officer, internal auditor. | qtech:fr-where, qtech:uk-titles
+@people
+@sec A working day
+P The figures first. | The first look is at the results: how many parts were right the first time, and what was rejected. | qtech:uk-day, qtech:us-tasks
+P The meeting. | A typical day in England includes a meeting on quality. Figures, findings of audits and complaints are on the table. | qtech:uk-day
+P At the line. | A defect has come back. The technician looks at the parts, the instruction, the material and the machine, and talks with the operators. Parts that do not conform are set aside, and the departments decide together what happens to them. | qtech:us-tasks, qtech:uk-nc
+P The cause. | The trace goes back through the records. Perhaps the measuring tool has drifted, perhaps the instruction is not clear. | qtech:fr-tasks
+P Is the check itself right? | A gauge that has drifted rejects good parts or lets bad ones pass. The technician keeps the records of each instrument and watches the programme of calibration. | qtech:fr-tasks, qtech:us-tasks
+P The remedy. | A corrective action ends this defect. A preventive action keeps it from appearing elsewhere. Both are written down. | qtech:br-job
+P The audit. | On some days the technician follows a product or a process step by step and compares it with the procedure. When the customer or a certification body comes for an audit, the technician goes along. | qtech:us-tasks, qtech:br-job, qtech:uk-std
+P Helping the operators. | Many checks are done by the operators themselves. The technician explains the instruction, looks after the training and supports colleagues in other departments. | qtech:fr-tasks, qtech:uk-nc
+P A new product. | Before production starts, the technician names the risks and the critical features, and prepares the checks. | qtech:uk-nc, qtech:us-tasks
+P The week. | Among US quality control analysts 36\,\% work 40 hours a week and 64\,\% more. | qtech:us-week
+@sec Routes in
+T Two roads meet here. One goes through a technical course in quality, mechanics or industrial organisation. The other starts at the measuring bench: an inspector or operator with experience takes a certificate. | qtech:fr-but, qtech:br-course, qtech:fr-in
+@route Skilled worker\\or inspector | Upper secondary\\school | Experience and\\a certificate | Technical course\\of 1--3 years | Quality\\technician | Auditor,\\improvement\\specialist | Quality\\manager | Through school or through the workshop. | qtech:fr-in, qtech:fr-but, qtech:br-course, qtech:pt-course
+@rt
+France | \loc{BUT Qualité, logistique industrielle et organisation}, or a certificate of the metal industry (level 5) & 3 y & a test of skills or experience, for the certificate | qtech:fr-but, dev:fr-but-years, qtech:fr-in
+Netherlands | \loc{Technicus engineering} (mbo level 4) & 4 y & lower secondary diploma (vmbo) | indrt:nl-te, indrt:nl-te-y
+Spain | \loc{Técnico Superior en Programación de la Producción en Fabricación Mecánica} & \num{2000} h & \nodata | prsup:es-ts
+Portugal | adult course \loc{Técnico/a da Qualidade} (level 4) & \num{1200} h & 12 years of school | qtech:pt-course
+Brazil | \loc{Técnico em Qualidade} & \num{1000} h, 18 months & upper secondary school | qtech:br-course
+India | diploma in engineering & 3 y & class 10 with science, mathematics and English; entrance test in Delhi | stitdip:in-diploma
+Indonesia | vocational school or diploma, then hire & 3 y & lower secondary, on report marks | elec:id-smk-sel
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | hire, then training at work, or a degree & --- & high-school diploma 38\,\%, bachelor's degree 28\,\% | qtech:us-entry
+United Kingdom | apprenticeship \loc{Quality practitioner} (level 4) & 14 months & 4 or 5 GCSEs at grades 9 to 4 and A levels | qtech:uk-std, qinsp:uk-route
+
+P Brazil: evening classes. | The federal institute in Rolante, in the south, teaches the trade in three terms of evening classes. It has 35 places a year. The course is open to anyone who has finished secondary school. | qtech:br-course
+P Portugal: for adults, with or without a job. | The training plan covers calibration, statistics, audits, technical drawing, mechanical tests and some chemistry. The course has \num{1200} technical hours and is free. | qtech:pt-course
+P France: school or workshop. | The three-year \loc{BUT} trains young people. The certificate of the metal industry is for those who already have experience. It is rare: four people passed in 2024. | qtech:fr-but, qtech:fr-in
+P England: learning while working. | Apprentices prepare the final assessment for about 14 months. They work on audits, control plans and the solving of defects. | qtech:uk-std, qtech:uk-nc
+P The United States: from trainee to full level. | In the federal service grade 5 is the typical trainee. The full level starts at grade 9. | qtech:us-grade
+P Moving between countries. | France sets no rule for the job, and no source read for this chapter names a licence. The Dutch course for technicians in engineering, which includes quality checks, leads to a profession that is not regulated either. | qtech:fr-where, indrt:nl-te
+
+@sec How selective it is, and where to study
+T The door is not narrow, but it asks for more school than the measuring bench. In the US 28\,\% of the answers ask for a bachelor's degree. | qtech:us-entry
+@st
+France | universities for the \loc{BUT}; training centres of the metal industry & \nodata | qtech:fr-but, qtech:fr-in
+Netherlands | mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain | public and private vocational schools & \nodata | prsup:es-ts
+Portugal | training providers of the adult programme & free, for people with 12 years of school | qtech:pt-course
+Brazil | federal institutes, among them Rolante & 35 places a year in Rolante | qtech:br-course
+India | polytechnics & entrance test in Delhi | stitdip:in-diploma
+Indonesia | vocational schools & report marks of five semesters, aptitude test | elec:id-smk-sel
+Saudi Arabia | technical colleges & \nodata | elec:sa-tvtc-col
+United States | colleges; the firm & employer's own hiring | qtech:us-entry
+United Kingdom | the firm, with a training provider; universities & employer's choice of the apprentice | qinsp:uk-route
+
+@sec Pay by experience
+M France, the Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). Portugal names the quality technician; elsewhere this book assumes the group, and everywhere the years. The other scales are public (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment. India starts with an operator who has an engineering diploma at the aircraft maker HAL, and then adds 3\,\% a year (\textsf{E}). Indonesia is the civil servant who tests the quality of goods, basic pay and post allowance only. Saudi Arabia is a public scale for Saudi nationals, the class being assumed. The US is the federal schedule, with grades taken from the standard for quality assurance. The British figures are percentiles of the national survey for quality assurance technicians, read as years (\textsf{E}). | indpay:fr-met-5, indpay:fr-met-9, qtech:fr-place, indpay:nl-mt-f, indpay:nl-mt-g, qtech:nl-place, indpay:es-met-g4, qtech:es-place, indpay:pt-aim, qtech:pt-post, indpay:br-nuc, qtech:br-place, indpay:in-hal, qtech:in-hal-y, scipay:id-pns2a, qtech:id-pmb, indpay:sa-d, indpay:sa-def, qtech:us-place, qtech:us-grade, qtech:uk-ashe
+@pay quality technicians
+P Above the inspector. | In the Portuguese metal agreement the quality technician stands in grades 5 to 6 and the quality controller in grades 7 to 9. The step is worth \eur{15} to \eur{75} a month at the minimum rates. | qtech:pt-post, qinsp:pt-post, indpay:pt-aim
+P Indonesia: an allowance that grows. | A civil servant who tests goods gets an allowance on top of the basic pay: IDR~\num{300000} a month at the first level, \num{360000} when skilled, \num{960000} as a supervisor. | qtech:id-pmb
+P The United States: laboratories included. | The group that includes quality control analysts had a median of \usd{62280} in 2025. A quarter earned more than \usd{79780}. | qtech:us-oes
+P India: a diploma is worth a little more. | HAL starts an operator with an engineering diploma at a basic pay of \inr{23000} a month and one with a trade certificate at \inr{22000}. The contract lasts four years at most. | indpay:in-hal
+P Britain: a long scale. | The careers service gives \gbp{25000} to \gbp{40000} for work in quality control. A quarter of the quality assurance technicians earned more than \gbp{42383} in 2025. | qinsp:uk-pay, qtech:uk-ashe
+@sec Working conditions
+* \textbf{Mostly indoors.} 77\,\% of US quality control analysts work every day in rooms with climate control. | qtech:us-ctx
+* \textbf{But not only at a desk.} 59\,\% have disturbing noise every day and 64\,\% are near contaminants. | qtech:us-ctx
+* \textbf{Protection.} 92\,\% wear safety equipment every day. | qtech:us-ctx
+
+P What is hard. | The technician asks other departments to change the way they work, while time, volumes and cost still count. The figures must be right: 85\,\% call exactness extremely important, and 42\,\% say that an error would be extremely serious. | qtech:us-exact, qtech:uk-nc, qtech:fr-job
+P Where errors can come from. | In France the technician also documents the uncertainty of the measurements. No instrument is exact, and the record says by how much a result may be wrong. | qtech:fr-tasks
+P Always in contact. | 61\,\% are in constant contact with others. | qtech:us-exact
+P Under pressure. | A third feel time pressure every day. Complaints of customers have to be investigated, and nonconforming material has to be dealt with. | qtech:us-ctx, qtech:us-tasks
+P Accidents in figures. | US manufacturing recorded 2.7 injuries and illnesses for 100 full-time workers in 2024. | indrt:us-inj-manuf
+P Job security. | The US group had \num{89500} employees in 2025. An average growth is expected until 2035, with \num{11200} openings a year. | qtech:us-emp
+@sec Where it leads
+P After two or three years. | In France graduates of the \loc{BUT} move up to quality manager, auditor or continuous improvement manager. | qtech:fr-but
+P A wider field. | French job titles put quality, safety and environment together. After two or three years graduates also become officers for all three. | qtech:fr-but
+P Teaching the trade. | The English standard asks the practitioner to guide others inside and outside the quality department, a first step to leading a team. | qtech:uk-nc
+P Suppliers and projects. | English job titles show two more directions: the quality of what suppliers deliver, and the quality of a single large project. | qtech:uk-titles
+@map Quality inspector | Quality technician | Auditor,\\quality engineer | Quality manager | ~Manufacturing\\technician | Improvement\\specialist | ~Metrology\\technician | ~Consultant | 2--4 y | 3--5 y | 5 y | 2 y | 3 y | 1--2 y | 5 y | quality technicians | qtech:fr-but, qtech:br-job, qtech:uk-titles, qinsp:uk-next
+@sec Related careers
+R Quality inspector (\cref{ch:quality-inspector}): decides on the part, while the technician looks for the cause.
+R Production supervisor (\cref{ch:production-supervisor}): runs the line that the technician watches.
+R Food production operative (\cref{ch:food-production-operative}): an industry with its own quality rules.
+R Packaging technician (\cref{ch:packaging-technician}): another technician between machine and product.

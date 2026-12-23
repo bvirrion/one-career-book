@@ -1,0 +1,38 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2396.86,2396.86,month,12,2026,A,base,brewr:fr-min,"Agreement for water, soft drinks and beer, lowest pay of technicians, level 4, two steps.",
+fr,2-3,2466.84,2466.84,month,12,2026,A,base,brewr:fr-min,,
+fr,5,2641.69,2781.74,month,12,2026,E,base,brewr:fr-est-5 brewr:fr-min,,move to level 5 assumed
+fr,10,2956.49,3307.19,month,12,2026,E,base,brewr:fr-est-10 brewr:fr-min,,move to level 6 assumed
+nl,0,2939,2939,month,12,2026,A,base,brewr:nl-gulp,"Gulpener brewery, all-round operator in beer preparation, by years in the job; without shift supplement and holiday pay.",
+nl,2-3,3048,3095,month,12,2026,A,base,brewr:nl-gulp,,
+nl,5,3207,3207,month,12,2026,A,base,brewr:nl-gulp,,
+nl,10,3468,3468,month,12,2026,A,base,brewr:nl-gulp,,
+es,0,30196,30196,year,,2026,A,base,brewr:es-hei brewr:es-lev,"Heineken España, level 6, responsible for one area of production; new staff start at 80\,\% and reach the full amount after four years.",
+es,2-3,33970.5,35857.75,year,,2026,A,base,brewr:es-hei brewr:es-lev,,
+es,5,37745,37745,year,,2026,A,base,brewr:es-hei brewr:es-lev,,
+es,10,45205,45205,year,,2026,E,base,brewr:es-est-10 brewr:es-hei brewr:es-lev,,"move to level 8, supervisor of a team, assumed"
+pt,0,1480.05,1480.05,month,14,2026,A,base,brewr:pt-ecm occth:pt-14,"Madeira brewery, production technician; one amount, no steps for service.",
+pt,2-3,1480.05,1480.05,month,14,2026,A,base,brewr:pt-ecm occth:pt-14,,
+pt,5,1480.05,1480.05,month,14,2026,A,base,brewr:pt-ecm occth:pt-14,,
+pt,10,1480.05,1480.05,month,14,2026,A,base,brewr:pt-ecm occth:pt-14,,
+br,0,5215.39,5215.39,month,13,2026,E,base,brewr:br-est-0 chms:br-ufam qca:br-qa virol:br-scale,"No pay of the job found: university chemist, then analyst of a public laboratory.",pay of a federal university chemist assumed
+br,2-3,8082.55,8082.55,month,13,2026,E,base,brewr:br-est-2-3 chms:br-ufam qca:br-qa virol:br-scale,,pay of a middle-level laboratory analyst assumed
+br,5,8082.55,8082.55,month,13,2026,E,base,brewr:br-est-5 chms:br-ufam qca:br-qa virol:br-scale,,pay of a middle-level laboratory analyst assumed
+br,10,9434,9434,month,13,2026,E,base,brewr:br-est-10 chms:br-ufam qca:br-qa virol:br-scale,,"the same, grown as a public research scale"
+in,0,25000,25000,month,12,2026,E,base,brewr:in-est-0 fdsc:in-yp,No pay of the job found: project posts of a public institute for food technology.,young professional in food technology assumed
+in,2-3,31000,31000,month,12,2026,E,base,brewr:in-est-2-3 fdsc:in-ys,,project associate with a master's assumed
+in,5,45000,45000,month,12,2026,E,base,brewr:in-est-5 fdsc:in-ys,,associate in product development assumed
+in,10,55000,55000,month,12,2026,E,base,brewr:in-est-10 fdsc:in-ys,,young scientist with experience assumed
+id,0,5730000,5730000,month,12,2026,E,base,brewr:id-est-0 indpay:id-est-0 minw:id-ump,"No pay of the job found: the Jakarta minimum wage of 2026, raised by the steps of the civil service.",the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,brewr:id-est-2-3 indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,brewr:id-est-5 indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,brewr:id-est-10 indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,none,,,,,,,,barten:sa-ban,,
+us,0,36200,36200,year,,2025,E,base,brewr:us-est-0 brewr:us-pay,National wages of the group that includes brewers: between the 10th percentile and the 90th.,10th percentile of the group
+us,2-3,43905,43905,year,,2025,E,base,brewr:us-est-2-3 brewr:us-pay,,half way to the median
+us,5,51610,51610,year,,2025,E,base,brewr:us-est-5 brewr:us-pay,,median of the group
+us,10,65680,65680,year,,2025,E,base,brewr:us-est-10 brewr:us-pay,,half way from the median to the 90th percentile
+uk,0,28000,32000,year,,2026,G,base,brewr:uk-pay,"Careers service of the universities: brewer at the start and with experience, experienced technical brewer, head brewer.",
+uk,2-3,35000,35000,year,,2026,G,base,brewr:uk-pay,,
+uk,5,35000,45000,year,,2026,G,base,brewr:uk-pay,,
+uk,10,35000,50000,year,,2026,G,base,brewr:uk-pay,,

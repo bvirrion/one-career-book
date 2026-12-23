@@ -1,0 +1,116 @@
+@title Industrial electrician
+@note Codes (not printed): ISCO-08 7412; UK SOC 2020 5241; US SOC 47-2111/51-2020; PCS-ESE 628B; CNO-11 7521; BRC 0761; ROME I1309.
+@note Scope: power, motors, switchgear and controls in factories. The electrician of buildings is in the book of the building trades; programs and robots belong to the automation technician.
+@note Pay: FR E INSEE bands 628B; NL E CBS 0761; ES A metal; PT A electrical goods (PQ names the electrician); BR S/E INB; IN S/E BEML; ID E Jakarta minimum; SA S class C; US S FWS 2805; UK E ASHE 5241.
+@img 0.76 | First prove that it is dead. Then touch it.
+@g The job | Installs and repairs the power supply, motors and control cabinets of a factory. | indele:fr-work, indele:us-2805, indele:nl-km
+@g Route in | Two to three years of vocational training, or an apprenticeship. | indele:nl-km, indele:in-ele, elec:es-hours, elec:us-apprent
+@g Licence | Often: a licence in most US states, the employer's authorisation in France, a certificate in Indonesia. | elec:us-licence, elec:fr-habil-law, elec:id-skttk
+@g Pay | PAYLINE | auto
+@g Hours | Full time; shifts, nights and on-call duty in many plants. | elec:us-hours, indele:fr-cond
+@g Status | Employee of a factory, a transport company or a contractor. | indele:fr-cond, elec:us-contractors
+@sec The job
+T A house needs light and sockets. A factory needs far more: transformers, motors of every size, long cable trays and cabinets full of switches. The industrial electrician builds this network and keeps it alive. The work includes: | indele:fr-work, indele:nl-km, indele:in-ele
+* laying and connecting cables; | indele:nl-km
+* mounting switches, relays and motors; | indele:us-2805, indele:in-ele
+* measuring voltage, current, heat and insulation; | indele:fr-fault
+* finding faults and replacing parts; | indele:fr-fault
+* testing before the power comes back; | indele:fr-fault
+* keeping drawings and records in order. | indele:fr-work, indele:fr-fault
+
+P Reading the plan. | Every wire has a place in a diagram. The electrician reads it like a map and follows the current from the main switch to the motor. | indele:fr-work, indele:us-2805
+P Measuring instead of guessing. | The multimeter is the first tool. A thermal camera shows where a terminal or a motor is too hot. | indele:fr-work
+P Motors. | They drive pumps, fans, belts and presses. Trainees in India take them apart, wind new coils, reverse them and control their speed. | indele:in-ele
+P The cabinet. | A steel cabinet beside the machine holds fuses, contactors and relays. The electrician changes the worn ones and tightens the rest. | indele:fr-work
+P The border with electronics. | Some electricians find the bad circuit board and change it. Repairing the board itself is the work of an electronics technician. | indele:us-2805-elt
+P Who decides? | A beginner follows a work order. An experienced electrician gets the building plan, and chooses the cables, the routes and the method, with little or no check. | indele:us-2805
+P Where they work. | Factories, railways and other transport companies, shipyards, power stations. | indele:fr-cond, indele:us-2805-cond
+@people
+@sec A working day
+T This is a possible day in the maintenance team of a large plant. | indele:fr-work, indele:fr-cond
+P Early shift. | The night electrician reports that a fan has tripped its protection three times. | indele:fr-cond, indele:fr-work
+P The papers. | Before anything is opened, the electrician looks at the diagram, the maintenance file and the rules for switching on again. | indele:fr-work
+P Dead, and proved dead. | The fan is switched off and locked, so that no one can put it back. A tester then shows that there is really no voltage. | indele:uk-hse-dead, indele:uk-hse
+P The measurement. | The insulation of the motor is weak. Water has got into the terminal box. | indele:fr-fault
+P The change. | A new motor is lifted in with a colleague, connected and turned by hand. On the first try it runs backwards, so two wires are swapped. | indele:in-ele, indele:fr-fault, indele:us-2805-cond
+P The round. | In the afternoon there is a list: ten cabinets to open, to clean and to look at with the thermal camera. | indele:fr-work
+P A small job. | A foreman wants a socket moved. It is quick, but it goes on the drawing too. | indele:us-2805, indele:fr-fault
+P Signing. | The record says what was measured and what was replaced, and the electrician signs it. | indele:fr-fault
+P On call. | A telephone goes home with one of the team. If the power fails at night, that person comes back. | indele:fr-cond
+@sec Routes in
+T There are two doors. One is a general electrician's training, followed by work in a factory. The other is a course for industrial installations or for maintenance. | elec:es-jobs, indele:nl-km, indele:uk-app
+@route Electrician\\in buildings | Secondary\\school | Apprenticeship\\in a plant | Vocational course\\in electricity | Industrial\\electrician | Senior\\electrician | Team\\leader | Training in electricity comes first, then the plant. | elec:es-jobs, indele:nl-km, indele:us-2805
+@rt
+France | \loc{bac pro Métiers de l'électricité et de ses environnements connectés} & 3 y & \nodata | indele:fr-bac, elec:fr-bacpro-years
+Netherlands | \loc{Eerste monteur elektrotechnische industriële installaties en systemen} (mbo) & 2--3 y & vmbo or mbo level 2 diploma | indele:nl-km
+Spain | \loc{Técnico en Instalaciones Eléctricas y Automáticas} & \num{2000} h & compulsory school (ESO) | elec:es-title, elec:es-hours, elec:es-jobs, elec:es-cut-and25
+Portugal | \loc{cursos profissionais} (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | \loc{Técnico em Eletroeletrônica} & \num{1200} h & beside upper secondary school, in Santa Catarina | indele:br-senai, indrt:br-senai-sc
+India | ITI trade \loc{Electrician} & 2 y & class 10 with science and mathematics | elec:in-iti, indele:in-ele
+Indonesia | vocational school (SMK), then a certificate of competence & 3 y (installation) & selection by school marks or a test | elec:id-smk-sel, elec:id-skttk, indrt:id-smk-3y
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | apprenticeship & 4--5 y & high-school diploma or a certificate after it | elec:us-apprent, indele:us-tools
+United Kingdom | apprenticeship in engineering maintenance, electrical field (level 3) & \nodata & employer's choice | indele:uk-app
+
+P The Netherlands: a course for factories. | It is separate from the course for buildings. Students learn to lay cables and connect systems, and also to divide the work in a small team. | indele:nl-km
+P Spain: one title, many jobs. | The two-year course names the industrial electrician and the maintenance electrician beside the electrician of building sites. | elec:es-jobs, elec:es-hours
+P India: motors in the second year. | The first year is about circuits, wiring and meters. The second brings motors, control cabinets, inverters and even charging stations for cars. | indele:in-ele
+P The United States: paid hours. | Most electricians learn as apprentices for four or five years. On the Hanford site the rate rises from \usd{25.20} an hour in the first \num{1600} hours to \usd{53.55} in the last. | elec:us-apprent, indele:us-han
+P England: one field of three. | The maintenance apprenticeship can be done in electrical work, in mechanics, or in control and instrumentation. | indele:uk-app
+P France: the authorisation. | Whoever works on or near electrical installations needs one. The employer gives it after a training and a health check, and a refresher is advised every three years. | elec:fr-habil-law, elec:fr-habil, elec:fr-habil-recycle
+P Brazil: a course that counts. | The safety rule for electricity recognises as qualified only those with a specific course from the official school system. | elec:br-nr10-qual
+P The first year. | The beginner replaces switches, relays and outlets to a written order and asks when something looks strange. | indele:us-2805
+P Moving between countries. | This is one of the harder trades to carry across a border: the rules for installations, the licences and the tests are national. Saudi Arabia tests skilled workers from abroad before they get a visa. | elec:us-licence, elec:fr-habil-law, elec:id-skttk, elec:sa-pv
+
+@sec How selective it is, and where to study
+T In several countries electricians are wanted, so the training is the narrow part, not the job. | elec:nl-uwv-krap, elec:es-dc-elec, elec:us-proj
+@st
+France | \loc{lycées}, apprentice centres & \nodata | indele:fr-bac
+Netherlands | mbo colleges & right to a place for those registered by 1 April; 64\,\% of the students passed | elec:nl-toelating, indele:nl-km
+Spain | vocational training centres & everyone, or marks of up to \num{6.33} out of 10, in one school of Andalusia | elec:es-title, elec:es-cut-and25
+Portugal | vocational schools & diploma of the 9th year | elec:pt-cp
+Brazil | SENAI, federal institutes & 66 applicants for 40 places in one federal course | indele:br-senai, elec:br-ifsp-sjc
+India | industrial training institutes & 20 places in each class | elec:in-unit
+Indonesia | vocational schools (SMK) & marks of five half-years, or a test | elec:id-smk-sel
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | joint training centres, firms & the licence test: 28\,\% passed in Texas in 2025 | elec:us-apprent, elec:us-tx-jman25
+United Kingdom | the firm, with a training provider & employer's choice of the apprentice | indele:uk-app
+
+@sec Pay by experience
+M France is the median pay band of electricians who maintain industrial equipment, by age. The Netherlands and Britain are pay surveys of all electricians, so building sites are included (\textsf{E}). The Madrid region is the metal agreement, with groups assumed by this book. Portugal is the agreement for electrical goods, whose qualified trades include the electrician; it has no step after the skilled worker, so the last two figures are equal (\textsf{A}). Brazil is a technician in electrotechnics at the federal company INB, and India an operator at the public company BEML, which hired 58 electricians in 2026; later years are estimates (\textsf{S}, \textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). The United States is the federal scale for electricians in the Norfolk area (\textsf{S}). | indele:nl-cbs, indele:es-place, indpay:es-met-g4, indpay:pt-ani-pq, elec:pt-cct-pq, indpay:br-inb, indpay:in-beml, machop:in-beml-test, indpay:sa-c, indpay:sa-def, indele:us-place, indpay:us-fws-nor, indele:us-2805
+@pay industrial electricians
+P The United States: far apart. | One electrician in ten earned less than \usd{42640} in 2025, and one in ten more than \usd{108510}. The median was \usd{63190}. | indele:us-oes
+P The top of the trade. | On the Hanford site a skilled electrician has \usd{63} an hour, a foreman 10 to 20\,\% more and a general foreman 30\,\% more. | indele:us-han
+P The Netherlands. | Half of the electricians earn between \eur{20.50} and \eur{29.40} an hour. | indele:nl-cbs
+P Britain: the grade counts. | In the electrical contracting industry the national rate is \gbp{18.38} an hour for an electrician, \gbp{20.08} for an approved one and \gbp{22.70} for a technician. | elec:uk-jib-el, elec:uk-jib-ae, elec:uk-jib-tech
+P Shifts. | The Dutch metal agreement adds 14\,\% to the pay for shift work. | indpay:nl-mt-shift
+@sec Working conditions
+* \textbf{High voltage.} 73\,\% of US electricians meet hazardous conditions every day. | indele:us-ctx
+* \textbf{Bending and reaching.} 84\,\% bend or twist almost all the time. | indele:us-ctx
+* \textbf{Ladders and scaffolds.} 66\,\% are on them for most of the day. | indele:us-ctx
+* \textbf{Protection.} 95\,\% wear safety equipment every day. | indele:us-ctx
+* \textbf{Small wounds.} 65\,\% have cuts or burns every day. | indele:us-ctx
+
+P The danger. | Electricity cannot be seen or heard. In Britain a company was fined after an electrician got a severe shock: nobody had made sure that the supply was off. | indele:uk-hse-dead
+P Other forces. | A machine without power can still move, because air or oil under pressure holds it. These have to be released as well. | indele:uk-hse
+P The places. | Crane tracks nine metres up, cable tunnels, the engine room of a ship. It can be noisy, greasy and wet. | indele:us-2805-cond
+P What is hard. | A motor trips, and the cause may be heat, damp, a loose terminal or the machine behind it. The electrician rules them out one by one while production waits, and decides alone what to do. | indele:fr-fault, indele:us-2805
+P The hours. | Plants that never stop need electricians at night, on Sundays and on public holidays, by shift or by telephone. | indele:fr-cond
+P What it takes. | Exactness, which 76\,\% call extremely important, order in the papers, and the firmness to say: this stays off. | indele:us-ctx, indele:uk-hse-dead, indele:fr-work
+P Plant or contractor. | Two out of three US electricians, 66\,\%, work for electrical contractors. A contractor's crew builds a new line and moves on. The electrician of the plant stays, knows every cabinet, and is called when something fails. | elec:us-contractors, indele:fr-fault
+P Weight. | Tools and parts of up to nine kilograms are carried often, and up to eighteen now and then. | indele:us-2805-cond
+P What experience changes. | With the years the instructions get shorter. At first the order names the switch to replace; later it says only that the hall needs power. | indele:us-2805
+P Responsibility. | 69\,\% carry a very high responsibility for the safety of others. | indele:us-ctx
+P Jobs. | The Netherlands calls the shortage of electricians very great and expects it to last until 2030. In the United States the number should grow by 9\,\% in ten years. | elec:nl-uwv-krap, elec:us-proj
+@sec Where it leads
+P Special work. | At the highest federal grade in the United States electricians build prototypes and change control systems for tests. | indele:us-2805
+P Automation. | Electricians who like programs move towards controllers and robots; the Spanish title already joins the two subjects in its name. | elec:es-title, elec:es-ibte
+P Leading a team. | Dutch students learn to divide the work from the start, because the first mechanic guides others. | indele:nl-km
+P A firm of one's own. | In the United States 7\,\% of electricians are self-employed, mostly in housing. | elec:us-selfemp
+P More study. | A certificate as an installer, a diploma as a technician, or a higher course in electrical engineering can follow. | elec:es-ibt, elec:in-iti-path
+@map Electrician\\in buildings | Industrial\\electrician | Senior\\electrician | Maintenance\\manager | ~Automation\\technician | ~Panel builder | ~Maintenance\\planner | ~Own firm | 2 y | 5 y | 8 y | 3 y | 1 y | 5 y | 8 y | industrial electricians | indele:nl-km, elec:us-selfemp, elec:in-iti-path
+@sec Related careers
+R Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): looks after the whole machine, mechanics included.
+R Millwright (\cref{ch:millwright}): sets up the motor that the electrician connects.
+R Electrical panel builder (\cref{ch:electrical-panel-builder}): builds the cabinets in a workshop.
+R Electrician of buildings: works in houses and offices, and has a chapter in the book of the building trades.

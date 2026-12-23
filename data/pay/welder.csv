@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,weld:fr-est-bts weld:fr-bts,,"BTS 2023 PCS 623E, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,weld:fr-est-bts weld:fr-bts,,"BTS 2023 PCS 623E, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,weld:fr-est-bts weld:fr-bts,,"BTS 2023 PCS 623E, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,weld:fr-est-bts weld:fr-bts,,"BTS 2023 PCS 623E, ages 27-30"
+nl,0,21.24,21.24,hour,2080,2026,A,base,ststfi:nl-bi-c ststfi:nl-bi-weld ststfi:nl-bi-week,"Guaranteed wage of the construction agreement (cao Bouw & Infra), January 2026, group C (pipeline welder), times 2,080 hours (40 a week); 8 % holiday allowance on top.",
+nl,2-3,21.24,22.68,hour,2080,2026,E,base,weld:nl-est ststfi:nl-bi-c ststfi:nl-bi-d,,from group C (pipeline welder) to group D (all-round pipeline welder)
+nl,5,22.68,22.68,hour,2080,2026,E,base,weld:nl-est ststfi:nl-bi-d,,group D (all-round pipeline welder) assumed
+nl,10,24.3,24.3,hour,2080,2025,E,base,weld:nl-est-cbs weld:nl-cbs,,"CBS 86355 074  median, all ages, for 10 years"
+es,0,19770,19770,year,,2022,E,base,weld:es-est-ees weld:es-ees weld:es-ees-age,,"EES 2022 subgroup 73 median x major group 7 age profile, age 20"
+es,2-3,19950,19950,year,,2022,E,base,weld:es-est-ees weld:es-ees weld:es-ees-age,,"EES 2022 subgroup 73 median x major group 7 age profile, age 22.5"
+es,5,20850,20850,year,,2022,E,base,weld:es-est-ees weld:es-ees weld:es-ees-age,,"EES 2022 subgroup 73 median x major group 7 age profile, age 25"
+es,10,22650,22650,year,,2022,E,base,weld:es-est-ees weld:es-ees weld:es-ees-age,,"EES 2022 subgroup 73 median x major group 7 age profile, age 30"
+pt,0,978,1690,month,14,2026,R,base,weld:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
+pt,2-3,986,1700,month,14,2026,E,base,weld:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+pt,5,994,1713,month,14,2026,R,base,weld:pt-wi-5y elec:pt-14,,
+pt,10,1070,1840,month,14,2026,E,base,weld:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+br,0,2677.4,3302.2,month,13,2024,A,base,elec:br-cct-q1 ststfi:br-cct-q2 ststfi:br-cct-q1-list ststfi:br-cct-q2-list elec:br-13,"Minimum of one regional construction agreement (Maranhão, 2024), Qualificado I (welder) to Qualificado II (MIG and TIG welders); 13 payments.",
+br,2-3,2820,3530,month,13,2024,E,base,weld:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+br,5,2970,3750,month,13,2024,E,base,weld:br-est-5 weld:br-wi-start weld:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
+br,10,3190,4030,month,13,2024,E,base,weld:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+in,0,16800,31400,month,12,2026,E,base,weld:in-est-0 weld:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,2-3,20300,42700,month,12,2026,E,base,weld:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+in,5,23700,53800,month,12,2026,E,base,weld:in-est-5 weld:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,10,25500,57800,month,12,2026,E,base,weld:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+id,0,3440000,8660000,month,12,2026,E,base,weld:id-est-0 weld:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,2-3,3610000,9370000,month,12,2026,E,base,weld:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+id,5,3780000,10100000,month,12,2026,E,base,weld:id-est-5 weld:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,10,4070000,10800000,month,12,2026,E,base,weld:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+sa,0,1720,3640,month,12,2025,E,base,weld:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean weld:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,1770,3880,month,12,2025,E,base,weld:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean weld:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,1830,4110,month,12,2025,E,base,weld:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean weld:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,1960,4420,month,12,2025,E,base,weld:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean weld:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,2545,5381,month,12,2026,R,base,weld:us-wi-start,"WageIndicator survey, month times 12.",
+us,2-3,2620,5740,month,12,2026,E,base,weld:us-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+us,5,2701,6083,month,12,2026,R,base,weld:us-wi-5y,,
+us,10,2900,6540,month,12,2026,E,base,weld:us-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+uk,0,32460,32460,year,,2025,E,base,weld:uk-est-ashe weld:uk-ashe weld:uk-ashe-age,,"ASHE 2025 SOC 5213 median x group 52 age profile, age 22"
+uk,2-3,32460,32460,year,,2025,E,base,weld:uk-est-ashe weld:uk-ashe weld:uk-ashe-age,,"ASHE 2025 SOC 5213 median x group 52 age profile, age 24.5"
+uk,5,32990,32990,year,,2025,E,base,weld:uk-est-ashe weld:uk-ashe weld:uk-ashe-age,,"ASHE 2025 SOC 5213 median x group 52 age profile, age 27"
+uk,10,35660,35660,year,,2025,E,base,weld:uk-est-ashe weld:uk-ashe weld:uk-ashe-age,,"ASHE 2025 SOC 5213 median x group 52 age profile, age 32"

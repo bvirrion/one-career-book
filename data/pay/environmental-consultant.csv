@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2135,2240,month,12,2026,A,base,envc:fr-syntec,"Minimum of the agreement of consultancies for engineers: positions 1.1 and 1.2, 2.1, 2.2, 2.3.",
+fr,2-3,2315,2530,month,12,2026,A,base,envc:fr-syntec,,
+fr,5,2850,2850,month,12,2026,E,base,envc:fr-est-5 envc:fr-syntec,,position 2.2 assumed
+fr,10,3275,3275,month,12,2026,E,base,envc:fr-est-10 envc:fr-syntec,,position 2.3 assumed
+nl,0,3000,4000,month,12,2026,S,base,envc:nl-antea,"Two engineering consultancies: advertised pay of a junior soil consultant, then the scales of the other.",
+nl,2-3,3442,4130,month,12,2026,E,base,envc:nl-est-2-3 envc:nl-sweco,,lower half of scale 9 assumed
+nl,5,4575,4575,month,12,2026,E,base,envc:nl-est-5 envc:nl-sweco,,normal pay of scale 10 assumed
+nl,10,5111,5111,month,12,2026,E,base,envc:nl-est-10 envc:nl-sweco,,normal pay of scale 11 assumed
+es,0,22224.26,22224.26,year,,2024,A,base,ecolo:es-ing,"Agreement of engineering and technical-study companies, minimum of a graduate, then of level 1.",
+es,2-3,22224.26,22224.26,year,,2024,A,base,ecolo:es-ing,,
+es,5,28664.12,28664.12,year,,2024,E,base,envc:es-est-5 ecolo:es-ing,,level 1 of the agreement assumed
+es,10,28664.12,28664.12,year,,2024,E,base,envc:es-est-10 ecolo:es-ing,,level 1 of the agreement assumed
+pt,0,1499.15,1499.15,month,14,2026,E,base,envc:pt-est-0  scipay:pt-ts occth:pt-14,"No published pay of a consultancy found: scale of graduates in the public service, 14 payments.","degree career, first position assumed"
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,envc:pt-est-2-3  scipay:pt-ts occth:pt-14,,"degree career, first position assumed"
+pt,5,1499.15,1499.15,month,14,2026,E,base,envc:pt-est-5  scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,envc:pt-est-10  scipay:pt-ts occth:pt-14,,second position assumed
+br,0,8372.39,8372.39,month,13,2025,A,base,envc:br-sin occth:br-13,Minimum of registered engineers in the consultancies of São Paulo; first two years for 30 hours a week; 13 payments.,
+br,2-3,11293.7,11293.7,month,13,2025,A,base,envc:br-sin occth:br-13,,
+br,5,11293.7,11293.7,month,13,2025,A,base,envc:br-sin occth:br-13,,
+br,10,11293.7,11293.7,month,13,2025,A,base,envc:br-sin occth:br-13,,
+in,0,56000,56000,month,12,2026,E,base,envc:in-est-0 gisa:in-nrsc,"Project scientist of a public institute at first, then scientific consultant of the environment ministry, all in.",project scientist of a public institute assumed
+in,2-3,58800,61740,month,12,2026,E,base,envc:in-est-2-3 gisa:in-calc,,the same pay after one and two rises assumed
+in,5,90000,90000,month,12,2026,S,base,envc:in-natcom,,
+in,10,90000,90000,month,12,2026,E,base,envc:in-est-10 envc:in-natcom,,pay of the same grade assumed
+id,0,2785700,2785700,month,12,2024,E,base,envc:id-est-0 scipay:id-pns3,"No pay of a consultancy found: basic pay of a graduate in the civil service, grade III.",civil-service scale assumed
+id,2-3,2873500,2873500,month,12,2024,E,base,envc:id-est-2-3 scipay:id-pns3,,civil-service scale assumed
+id,5,2964000,3089300,month,12,2024,E,base,envc:id-est-5 scipay:id-pns3,,civil-service scale assumed
+id,10,3390500,3533900,month,12,2024,E,base,envc:id-est-10 scipay:id-pns3,,civil-service scale assumed
+sa,0,8010,8010,month,12,2024,E,base,envc:sa-est-0 scipay:sa-g8,"No published pay found: general civil-service scale, grade 8, basic pay.",grade 8 of the general scale assumed
+sa,2-3,8840,9255,month,12,2024,E,base,envc:sa-est-2-3 scipay:sa-g8,,grade 8 of the general scale assumed
+sa,5,10085,10085,month,12,2024,E,base,envc:sa-est-5 scipay:sa-g8,,grade 8 of the general scale assumed
+sa,10,12160,12160,month,12,2024,E,base,envc:sa-est-10 scipay:sa-g8,,grade 8 of the general scale assumed
+us,0,52520,52520,year,,2026,E,base,envc:us-est-0 scipay:us-192041,"Environmental scientists in the whole country at first, then the range of one engineering firm in New England.",lowest tenth of the occupation assumed
+us,2-3,59945,59945,year,,2026,E,base,envc:us-est-2-3 scipay:us-192041,,a quarter of the way from the lowest tenth to the median of the occupation
+us,5,82220,82220,year,,2026,E,base,envc:us-est-5 scipay:us-192041,,median of the occupation assumed
+us,10,90000,120000,year,,2026,S,base,envc:us-weston,,
+uk,0,26000,29000,year,,2026,S,base,envc:uk-brown,"A firm for contaminated land at first, then the figures of the careers service.",
+uk,2-3,30000,42000,year,,2026,G,base,envc:uk-pay,,
+uk,5,45000,60000,year,,2026,G,base,envc:uk-pay,,
+uk,10,60000,70000,year,,2026,G,base,envc:uk-pay,,

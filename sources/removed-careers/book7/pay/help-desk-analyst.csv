@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,25000,28000,year,,2026,G,base,itsup:fr-g-0,"Recruiter's guide, Paris region, fixed pay: 0--2, 2--5, 5--10, 10--15+ years.",
+fr,2-3,28000,35000,year,,2026,G,base,itsup:fr-g-2,,
+fr,5,35000,40000,year,,2026,G,base,itsup:fr-g-5,,
+fr,10,40000,45000,year,,2026,G,base,itsup:fr-g-10,,
+nl,0,2680,3217,month,12,2026,R,base,itsup:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of the occupation, all ages (38-hour week, without holiday allowance).",
+nl,2-3,2810,3400,month,12,2026,E,base,itsup:nl-est-2-3,,geometric mean of the entry and 5-year figures
+nl,5,2937,3595,month,12,2026,R,base,itsup:nl-wi,,
+nl,10,4232,4232,month,12,2025,O,base,itsup:nl-cbs,,
+es,0,22000,27000,year,,2026,G,base,helpdesk:es-ssc-0,"Multilingual service-desk agents in shared service centres, recruiter's guide: 0--5 years (entry to 5 years), 6--10 years.",
+es,2-3,22000,27000,year,,2026,G,base,helpdesk:es-ssc-0,,
+es,5,22000,27000,year,,2026,G,base,helpdesk:es-ssc-0,,
+es,10,27000,32000,year,,2026,G,base,helpdesk:es-ssc-6,,
+pt,0,17857,17857,year,,2025,R,base,itsup:pt-r-0,"Survey averages, maintenance and support: under 3 (entry and 2--3 years), 3 to 6, over 6 years.",
+pt,2-3,17857,17857,year,,2025,R,base,itsup:pt-r-0,,
+pt,5,23750,23750,year,,2025,R,base,itsup:pt-r-5,,
+pt,10,39808,39808,year,,2025,R,base,itsup:pt-r-10,,
+br,0,1930,1930,month,13,2026,E,base,itsup:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
+br,2-3,2240,2240,month,13,2026,E,base,itsup:br-est-2-3,,official average x US growth of the career from 5 years to this point
+br,5,2530.76,2530.76,month,13,2026,O,base,itsup:br-caged,,
+br,10,3130,3130,month,13,2026,E,base,itsup:br-est-10,,official average x US growth of the career from 5 years to this point
+in,0,292000,643000,year,,2025,E,base,itsup:in-est-0,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio (an estimate built on an estimate)
+in,2-3,385000,846000,year,,2025,E,base,itsup:in-est-2-3,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
+in,5,500000,1500000,year,,2025,G,base,itsup:in-g-5,Service desk in shared-service centres: 3--5 and 5--10 years.,
+in,10,1000000,2500000,year,,2025,G,base,itsup:in-g-10,,
+id,0,3325700,3325700,month,12,2026,S,base,itsup:id-pns itsup:id-tf,Government computer staff (Pranata Komputer) with a degree: basic pay plus the functional allowance; the agency's performance allowance is not included. Private pay is not published by experience.,
+id,2-3,3413500,3413500,month,12,2026,S,base,itsup:id-pns itsup:id-tf,,
+id,5,3504000,3629300,month,12,2026,S,base,itsup:id-pns itsup:id-tf,,
+id,10,3930500,4493900,month,12,2026,S,base,itsup:id-pns itsup:id-tf,,
+sa,0,9230,13800,month,12,2025,E,base,itsup:sa-est-0,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
+sa,2-3,9230,13800,month,12,2025,E,base,itsup:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
+sa,5,11900,18500,month,12,2025,E,base,itsup:sa-est-5,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
+sa,10,15300,23800,month,12,2025,E,base,itsup:sa-est-10,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio (an estimate built on an estimate)
+us,0,51788,51788,year,,2026,G,base,helpdesk:us-g-0,"Help desk analysts, averages by years of experience of a salary-data firm: under 1, 2--4, 5--8, over 8 years.",
+us,2-3,68082,68082,year,,2026,G,base,helpdesk:us-g-2,,
+us,5,75041,75041,year,,2026,G,base,helpdesk:us-g-5,,
+us,10,84293,84293,year,,2026,G,base,helpdesk:us-g-10,,
+uk,0,30000,35000,year,,2026,G,base,itsup:uk-g-3,"A recruiter's London bands for service-desk analysts: 0--3 (entry and 2--3 years), 3--5, 5+ years.",
+uk,2-3,30000,35000,year,,2026,G,base,itsup:uk-g-3,,
+uk,5,35000,45000,year,,2026,G,base,itsup:uk-g-5,,
+uk,10,45000,50000,year,,2026,G,base,itsup:uk-g-10,,

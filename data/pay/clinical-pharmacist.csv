@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,19406.35,19406.35,year,,2023,S,base,stmed:fr-int-1 hphar:fr-des,"Public hospitals: pharmacy intern (interne) in the hospital-pharmacy diploma, then the hospital practitioners' grid (praticien hospitalier), which covers pharmacists",
+fr,2-3,28408.30,28408.30,year,,2023,S,base,stmed:fr-int-3,,
+fr,5,55607.79,55607.79,year,,2023,E,base,hphar:fr-est-5 hphar:fr-ph,,Praticien hospitalier step 1 after a four-year diploma
+fr,10,62148.07,62148.07,year,,2023,E,base,hphar:fr-est-10,,Praticien hospitalier step 3 (two years a step)
+nl,0,4642,4642,month,12,2026,E,base,hphar:nl-est-0 hphar:nl-train,"Hospital pharmacist in training on the hospitals' training table (amounts not read: the university hospitals' doctor-in-training scale stands in), then no scale read: the CBS group of salaried doctors, dentists, vets and pharmacists",UMC scale 11a step 0
+nl,2-3,4987,5172,month,12,2026,E,base,hphar:nl-est-2-3,,UMC scale 11a steps 2 and 3
+nl,5,42.2,42.2,hour,2080,2025,E,base,hphar:nl-est-5 dent:nl-cbs,,CBS 86355 group 1011 median
+nl,10,52.65,52.65,hour,2080,2025,E,base,hphar:nl-est-10,,CBS 86355 group 1011 (median + p75) / 2
+es,0,20301.12,20301.12,year,,2026,S,base,hphar:es-res hphar:es-fh,"Balearic health service: pharmacy resident (FIR) for four years, then the hospital specialist (FEA); 14 payments; guard hours not included",
+es,2-3,24185.39,26127.52,year,,2026,S,base,hphar:es-res,,
+es,5,54413.14,54413.14,year,,2026,S,base,stmed:es-fea,,
+es,10,55119.74,55119.74,year,,2026,E,base,hphar:es-est-10,,FEA plus one three-year seniority supplement
+pt,0,18484.5,18484.5,year,,2026,E,base,hphar:pt-est-0 dent:pt-ratio,"No hospital-pharmacist scale read: Spain's figures scaled by the two countries' hospital specialist pay",Spain's resident year 1 x 0.9105
+pt,2-3,22021.2,23789.5,year,,2026,E,base,hphar:pt-est-2-3,,Spain's resident years 3-4 x 0.9105
+pt,5,49544.04,49544.04,year,,2026,E,base,hphar:pt-est-5,,Spain's FEA x 0.9105
+pt,10,50187.4,50187.4,year,,2026,E,base,hphar:pt-est-10,,Spain's 10-year cell x 0.9105
+br,0,8721.84,8721.84,month,13,2026,S,base,cphar:br-ebserh hphar:br-tasks,"Federal university hospitals (Ebserh), pharmacist, 40 hours a week",
+br,2-3,124000,124000,year,,2026,E,base,cphar:br-est-2-3,,As diet:br-est-2-3
+br,5,132000,132000,year,,2026,E,base,cphar:br-est-5,,As diet:br-est-5
+br,10,152000,152000,year,,2026,E,base,cphar:br-est-10,,As diet:br-est-10
+in,0,29200,29200,month,12,2026,S,base,phtech:in-post bmls:in-cells,"Government hospital pharmacist (AIIMS), pay level 5, then senior pharmacist at level 6 after six years; allowances not included",
+in,2-3,31900,31900,month,12,2026,E,base,cphar:in-est-2-3,,Pay level 5 cell 4
+in,5,33900,33900,month,12,2026,E,base,cphar:in-est-5,,Pay level 5 cell 6
+in,10,41100,41100,month,12,2026,E,base,hphar:in-est-10 phtech:in-senior,,Senior pharmacist: pay level 6 cell 6
+id,0,2903600,2903600,month,12,2024,S,base,stmed:id-grade stmed:id-3b,"Civil-service pharmacist (apoteker), grade III/b, basic pay at 0, 2, 4 and 10 years in grade; allowances not included",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,7420,7420,month,12,2025,S,base,cphar:sa-scale,"Health jobs scale, pharmacist, basic pay, one step a year",
+sa,2-3,8300,8740,month,12,2025,S,base,cphar:sa-scale,,
+sa,5,9655,9655,month,12,2025,E,base,cphar:sa-est-5,,Pharmacist level 2 step 2
+sa,10,12090,12090,month,12,2025,E,base,cphar:sa-est-10,,Pharmacist level 3 step 3
+us,0,54263,54263,year,,2027,S,base,clph:us-pgy1,"First year: a residency stipend (VA, PGY-1); then May 2025 BLS figures for hospitals: the median of pharmacists in hospitals at 10 years, earlier points scaled down",
+us,2-3,122400,122400,year,,2025,E,base,hphar:us-est-2-3,,As the hospital pharmacist (hphar:us-est-2-3)
+us,5,134100,134100,year,,2025,E,base,hphar:us-est-5,,As the hospital pharmacist (hphar:us-est-5)
+us,10,157290,157290,year,,2025,O,base,stpharm:us-bls,,
+uk,0,39959,39959,year,,2026,S,base,hphar:uk-b6 stpharm:uk-hc,"England, NHS Agenda for Change: band 6, the usual start for NHS pharmacists, then band 7 at 5 years and band 8a at 10 years (assumed)",
+uk,2-3,42170,42170,year,,2026,S,base,hphar:uk-b6,,
+uk,5,49387,49387,year,,2026,E,base,clph:uk-est-5 apn:uk-b7-8a,,Band 7 under 2 years (move to band 7 assumed)
+uk,10,57528,57528,year,,2026,E,base,clph:uk-est-10,,Band 8a under 2 years (move to band 8a assumed)

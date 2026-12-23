@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,bim:fr-est-bts bim:fr-bts,,"BTS 2023 PCS 472A, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,bim:fr-est-bts bim:fr-bts,,"BTS 2023 PCS 472A, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,bim:fr-est-bts bim:fr-bts,,"BTS 2023 PCS 472A, ages 23-26"
+fr,10,35000,39999,year,,2023,E,base,bim:fr-est-bts bim:fr-bts,,"BTS 2023 PCS 472A, ages 27-30"
+nl,0,19.19,19.19,hour,2080,2026,A,base,bim:nl-est stctec:nl-uta-3 stctec:nl-uta-teken stctec:nl-uta-week,,"staff salary minimum of the construction agreement, level 3 (drawing office)"
+nl,2-3,19.96,19.96,hour,2080,2026,E,base,bim:nl-est stctec:nl-uta-grow,,104 % of the level-3 minimum
+nl,5,21.11,23.87,hour,2080,2026,E,base,bim:nl-est stctec:nl-uta-grow stctec:nl-uta-4,,110 % of the level-3 and level-4 minimums
+nl,10,29.7,29.7,hour,2080,2025,E,base,bim:nl-est-cbs bim:nl-cbs,,"CBS 86355 0721 median, all ages, for 10 years"
+es,0,15420,15420,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 20"
+es,2-3,15990,15990,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 22.5"
+es,5,18830,18830,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 25"
+es,10,24520,24520,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 30"
+pt,0,985,1351,month,14,2026,R,base,bim:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
+pt,2-3,999,1400,month,14,2026,E,base,bim:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+pt,5,1012,1449,month,14,2026,R,base,bim:pt-wi-5y elec:pt-14,,
+pt,10,1090,1560,month,14,2026,E,base,bim:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+br,0,1790,2480,month,13,2024,E,base,bim:br-est-0 elec:br-cct-meio elec:br-cct-oficial elec:br-wi-start elec:br-13,,agreement floors times the WageIndicator ratio of drafters to electricians
+br,2-3,1980,2840,month,13,2024,E,base,bim:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+br,5,2160,3190,month,13,2024,E,base,bim:br-est-5 bim:br-wi-start bim:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
+br,10,2320,3420,month,13,2024,E,base,bim:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+in,0,19900,42700,month,12,2026,E,base,bim:in-est-0 bim:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,2-3,24400,55500,month,12,2026,E,base,bim:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+in,5,28900,68000,month,12,2026,E,base,bim:in-est-5 bim:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,10,31000,73100,month,12,2026,E,base,bim:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+id,0,3700000,6390000,month,12,2026,E,base,bim:id-est-0 bim:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,2-3,4200000,8000000,month,12,2026,E,base,bim:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+id,5,4690000,9580000,month,12,2026,E,base,bim:id-est-5 bim:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,10,5040000,10300000,month,12,2026,E,base,bim:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+sa,0,2630,2630,month,12,2025,E,base,bim:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean bim:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,3180,3180,month,12,2025,E,base,bim:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean bim:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,3730,3730,month,12,2025,E,base,bim:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean bim:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,4010,4010,month,12,2025,E,base,bim:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean bim:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,46700,46700,year,,2025,E,base,bim:us-est-0 bim:us-pay-p10,,"the 10th percentile of all US drafters, taken as entry pay"
+us,2-3,56500,56500,year,,2025,E,base,bim:us-est-2-3 bim:us-pay-p10 bim:us-pay-p50 ststfi:nl-share,,share of the way from the 10th percentile to the median (Dutch scale)
+us,5,66150,66150,year,,2025,E,base,bim:us-est-5 bim:us-pay-p50,,"the median of US architectural and civil drafters, taken as pay after 5 years"
+us,10,71100,71100,year,,2025,E,base,bim:us-est-10 bim:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,30200,30200,year,,2025,E,base,bim:uk-est-ashe bim:uk-ashe bim:uk-ashe-age,,"ASHE 2025 SOC 3120 median x group 31 age profile, age 22"
+uk,2-3,30200,30200,year,,2025,E,base,bim:uk-est-ashe bim:uk-ashe bim:uk-ashe-age,,"ASHE 2025 SOC 3120 median x group 31 age profile, age 24.5"
+uk,5,30800,30800,year,,2025,E,base,bim:uk-est-ashe bim:uk-ashe bim:uk-ashe-age,,"ASHE 2025 SOC 3120 median x group 31 age profile, age 27"
+uk,10,33820,33820,year,,2025,E,base,bim:uk-est-ashe bim:uk-ashe bim:uk-ashe-age,,"ASHE 2025 SOC 3120 median x group 31 age profile, age 32"

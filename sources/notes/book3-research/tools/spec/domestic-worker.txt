@@ -1,0 +1,192 @@
+@@slug domestic-worker
+@@title Domestic worker
+@@prefix domw
+@@job_en a domestic worker
+@@paywho an employed domestic worker
+@@codes ISCO-08 9111 Domestic cleaners and helpers, 5152 Domestic housekeepers; SOC 2020 9223, 6231; RNCP37715; SOC 37-2012
+@@shared `study-care-pay.md` (`carpay`), `home-care-worker.md` (`homec`), `indpay`, `minw`, `hosp`, `hairb`, `leis`
+@@sources
+US-ONET-MAID | O*NET OnLine, 37-2012.00 Maids and Housekeeping Cleaners (updated 2026) | https://www.onetonline.org/link/details/37-2012.00
+FR-RNCP-ADVF | France compétences, RNCP37715, professional title assistant de vie aux familles | https://www.francecompetences.fr/recherche/rncp/37715/
+NL-BD-HUIS2 | Belastingdienst (Netherlands), household work for others, kinds of work | https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/werken/niet_in_loondienst_werken/huishoudelijke_werkzaamheden_voor_anderen/u_doet_huishoudelijk_werk_voor_iemand/werkzaamheden
+SA-DOM-REG | Umm al-Qura (Saudi official gazette), regulation of domestic workers and similar workers | https://www.uqn.gov.sa/decisions-and-regulations/4002639
+UK-NCS-HK | National Careers Service, hotel housekeeper | https://nationalcareers.service.gov.uk/job-profiles/housekeeper
+ES-RD-1620 | BOE-A-2011-17975, Royal Decree 1620/2011 on family household service, consolidated text | https://www.boe.es/buscar/act.php?id=BOE-A-2011-17975
+BR-ESOCIAL-DOM | eSocial (Brazil), rights of the domestic worker | https://www.gov.br/esocial/pt-br/empregador-domestico/orientacoes/direitos-do-trabalhador-domestico
+@@rows
+fr-tasks | France, block on the home: learns what is expected, organises the visit, prepares the equipment and doses the products by the instructions, uses the technique that fits the surface; sorts, washes and irons linen, simple sewing; also simple dishes, and care of people and children | text | text | FR-RNCP-ADVF
+fr-work | France: one employer or several; hired by the household or by a service; full-time or part-time, hours with gaps; protects the own health, wears protective equipment, uses products sparingly | text | text | FR-RNCP-ADVF
+nl-tasks | Netherlands, household work covers cleaning, washing, ironing, cooking and dishes; garden; minding children; walking the dog; errands and collecting medicines; small repairs; private driver; personal care | text | text | NL-BD-HUIS2
+sa-tasks | Saudi Arabia: the regulation covers all who work for a household and people with similar jobs, on a contract registered on an electronic platform; the employer may not lay a forced task on anybody; sick leave of 30 days, half of them at full pay and half at half pay | 30 | days | SA-DOM-REG
+sa-date | Saudi Arabia: the regulation appeared in the official gazette on 18 December 2026 | 2026 | year | SA-DOM-REG
+us-body | United States, maids and housekeeping cleaners (homes, hotels, hospitals): standing continually 84 %, walking continually 72 %, bending or twisting continually 70 % | 84; 72; 70 | % | US-ONET-MAID
+us-time | United States: time pressure every day 53 %; 40 hours a week 73 %; regular schedule 86 % | 53; 73; 86 | % | US-ONET-MAID
+us-near | United States: works with others but not closely 39 %; exposed to infections every day 38 %, never 52 %; a mistake would not be serious at all 51 % | 39; 38; 52; 51 | % | US-ONET-MAID
+us-free | United States: a lot of freedom in decisions 29 %, none 24 % | 29; 24 | % | US-ONET-MAID
+us-edu | United States, education asked of a new hire: less than high school 45 %, high school diploma 36 % | 45; 36 | % | US-ONET-MAID
+us-jobs | United States 2025: 1,332,100 employees with hotels and hospitals; 175,500 openings a year to 2035; median 35,510 dollars a year | 1332100; 175500; 35510 | jobs; openings; USD a year | US-ONET-MAID
+uk-up | United Kingdom, hotel housekeepers: 21,000 to 28,000 pounds; head housekeeper, accommodation services manager; supervisors plan rotas, inspect rooms, train staff | 21000; 28000 | GBP a year | UK-NCS-HK
+es-contract | Spain: the hours are fixed by agreement between the two sides; after the day's work and the agreed presence the employee need not stay in the home; live-in staff have at least two hours a day for main meals; during leave nobody has to live in the employer's home; a pay slip for each payment | 2 | hours | ES-RD-1620
+es-rise | Spain: without an agreement pay rises each year by the average rise of the collective agreements | text | text | ES-RD-1620
+br-rest | Brazil: who lives at the workplace may stay there during leave but must not work; travel with the family is paid at 25 % more an hour | 25 | % | BR-ESOCIAL-DOM
+br-doors | Brazil: working hours must be written in the contract, and attendance is recorded for each person | text | text | BR-ESOCIAL-DOM
+fr-est | France, levels I and II of the household agreement (carpay:fr-pe), and the same with the 4 % of a branch certificate: 2,294.57 and 2,319.91 | 2206.32--2230.68; 2294.57--2319.91 | EUR a month | FR-RNCP-ADVF
+us-names | United States, reported work: maids and housekeeping cleaners keep private households, hotels, hospitals and other premises clean; repetitive movements, kneeling and lifting belong to the work | text | text | US-ONET-MAID
+@@pay
+@fr|month|12|2026|Agreement of private households, minimum for 174 hours a month, levels I and II, later with the certificate of the branch.
+0 2206.32,2230.68 A carpay:fr-pe fr-est
+2-3 2206.32,2230.68 A carpay:fr-pe fr-est
+5 2294.57,2319.91 E carpay:fr-pe fr-est|the same with the certificate of the branch, 4\,\% more
+10 2294.57,2319.91 E carpay:fr-pe fr-est|the same with the certificate of the branch, 4\,\% more
+@nl|month|12|2026|Agreement of home care, July 2026, household help of a home-care firm; private households have no agreement.
+0 2358.95 A carpay:nl-hbh
+2-3 2558.00,2657.56 A carpay:nl-hbh
+5 2859.24 A carpay:nl-hbh
+10 2859.24 A carpay:nl-hbh
+@es|month|14|2026|Legal minimum, which applies to household employees; there is no scale by years.
+0 1221 S minw:es-smi carpay:es-dom
+2-3 1221 S minw:es-smi carpay:es-dom
+5 1221 S minw:es-smi carpay:es-dom
+10 1221 S minw:es-smi carpay:es-dom
+@pt|month|14|2026|Legal minimum wage; no agreement for private households was found.
+0 920 S minw:pt-rmmg minw:pt-extra
+2-3 920 S minw:pt-rmmg minw:pt-extra
+5 920 S minw:pt-rmmg minw:pt-extra
+10 920 S minw:pt-rmmg minw:pt-extra
+@br|month|13|2026|From the national minimum wage to the regional minimum of Paraná for services.
+0 1621,2181.63 S minw:br-sm hairb:br-pr
+2-3 1621,2181.63 S minw:br-sm hairb:br-pr
+5 1669.63,2247.08 E carpay:br-dom-est|the same range and one step of 3\,\%
+10 1719.72,2314.49 E carpay:br-dom-est|the same range and two steps of 3\,\%
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, for domestic work in houses at the unskilled rate, zone 3 to zone 1.
+0 19319.36,23376.43 S carpay:in-ayah
+2-3 19319.36,23376.43 S carpay:in-ayah
+5 19319.36,23376.43 S carpay:in-ayah
+10 19319.36,23376.43 S carpay:in-ayah
+@id|month|12|2026|From the minimum wage of Jakarta, 2026, which private households are not known to follow.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|An upper mark, class A of the government's wages scale; the law leaves household pay to the contract.
+0 3000 E carpay:sa-dom-est hosp:sa-cells|class A, step 1
+2-3 3250 E carpay:sa-dom-est hosp:sa-cells|class A, step 3
+5 3625 E carpay:sa-dom-est hosp:sa-cells|class A, step 6
+10 4250 E carpay:sa-dom-est hosp:sa-cells|class A, step 11
+@us|hour|2080|2026|Minimum wage of New York State, outside and inside New York City, which applies to household workers; 2,080 hours a year.
+0 16.00,17.00 S minw:us-states carpay:us-ny-dom
+2-3 16.00,17.00 S minw:us-states carpay:us-ny-dom
+5 16.00,17.00 S minw:us-states carpay:us-ny-dom
+10 16.00,17.00 S minw:us-states carpay:us-ny-dom
+@uk|year||2026|Legal minimum for a 37.5-hour week, which has no steps for experience.
+0 24784.50 S hosp:uk-nlw-year minw:uk-nlw
+2-3 24784.50 S hosp:uk-nlw-year minw:uk-nlw
+5 24784.50 S hosp:uk-nlw-year minw:uk-nlw
+10 24784.50 S hosp:uk-nlw-year minw:uk-nlw
+@@people
+domestic workers
+24/70/46, 45/86/66, 24/66/44, 47/86/68, 28/72/50
+{95}{12}{95}{12}
+thorough and reliable (conscientiousness), content to work alone (lower extraversion); average reasoning.
+@@img
+domestic-worker-ironing
+A domestic worker irons shirts by the window of a family home.
+In a tidy laundry corner of a family house, a domestic worker, a woman in her fifties of Latin American origin in a light-green blouse and simple apron, irons a white shirt on an ironing board beside a tall window; a basket of folded towels, a row of hanging shirts, a cat asleep on a chair, morning light and a little steam.
+@@glance
+The job: Keeps a private home in order: cleaning, laundry, ironing, cooking, errands, sometimes children or older people. {{fr-tasks, nl-tasks}}
+Route in: No qualification asked in the sources read; France has a title with a block on the home. {{us-edu, fr-tasks}}
+Licence: None; contract and pay rules of household work apply. {{carpay:es-dom, carpay:br-dom, carpay:sa-dom}}
+Hours: Full-time in one home, or part-time for several employers with gaps between. {{fr-work, carpay:nl-dom, carpay:es-dom}}
+Status: Employee of a household or of a service firm; in the Netherlands, below four days a week, not employed. {{fr-work, carpay:nl-dom}}
+@@job
+A domestic worker keeps a private home clean and in order, washes and irons, and in many homes also cooks, shops or looks after people. {{fr-tasks, nl-tasks}}
+- Cleaning: each surface with the technique and the dose of product that fits it. {{fr-tasks}}
+- Laundry: sorting, washing, ironing, simple sewing. {{fr-tasks}}
+- Kitchen: simple dishes, washing up. {{nl-tasks, fr-tasks}}
+- Errands: shopping, medicines, the dog, the garden. {{nl-tasks}}
+- People: minding children, personal care, where agreed. {{nl-tasks, fr-tasks}}
+P A visit is prepared. :: The French title describes the order of the work: learn what is expected, organise the visit, prepare the equipment, dose the products by the instructions, choose the technique for the surface. The worker wears protective equipment and uses products sparingly. {{fr-tasks, fr-work}}
+P One employer or several. :: In France the worker may be hired by one household, by several, or by a service that sends its employees to the homes. {{fr-work}}
+P What counts as household work. :: The Dutch tax office draws the circle wide: cleaning, washing, ironing and cooking, the garden, minding children, walking the dog, errands, small repairs, driving and personal care. {{nl-tasks}}
+P New laws. :: In Indonesia parliament passed a law on the protection of household workers in April 2026. In Saudi Arabia a regulation for all who work for a household appeared in the official gazette on 18 December 2026; contracts are registered on an electronic platform, and an employer may not force a task on anybody. Spain and Brazil have rules of their own for work in private homes. {{carpay:id-dom, sa-date, sa-tasks, carpay:es-dom, carpay:br-dom}}
+P Neighbouring careers. :: A home care worker looks after the person first (\cref{ch:home-care-worker}), a nanny after the children (\cref{ch:nanny}), a hotel housekeeper after guest rooms (\cref{ch:hotel-housekeeper}). {{fr-tasks, uk-up}}
+P How big is it? :: The American count, 1,332,100 employees, takes homes, hotels and hospitals together, with 175,500 openings a year. No source read gives the number in private homes alone. {{us-jobs, us-names}}
+@@day
+P Eight o'clock: the first home. :: The family is leaving. On the table lies a note: guests on Saturday, please iron the blue tablecloth. The worker opens the windows, strips the beds, starts the machine. The order of the rooms is always the same, from top to bottom and from dry to wet. {{fr-tasks}}
+P Ten o'clock: bathroom and kitchen. :: Lime remover first, because it needs ten minutes. During these ten minutes the refrigerator is wiped out. Gloves on, the window open, never two products together. {{fr-tasks, fr-work}}
+P Noon. :: Half an hour for bread and the bus. The next home is three stops away. {{fr-work}}
+P One o'clock: the second home. :: An older gentleman is at home. The shirts are ironed, a lamp is changed from a ladder and not from a chair, the medicines are fetched from the pharmacy. {{nl-tasks, fr-work}}
+P Four o'clock. :: The child of the family comes home and gets a pancake. The worker writes on the pad: washing powder is running out, a tile is loose behind the door. Keys, alarm, done. {{nl-tasks, fr-tasks}}
+@@routes
+In the US 45\,\% of employers of maids and cleaners take people without a finished high school. In France a title of level 3 covers the work, among other things. {{us-edu, fr-tasks}}
+@@fig
+School or/another job
+Course or/title for/household work
+First home,/by recommen-/dation or firm
+Domestic/worker
+Housekeeper of/a large home
+Two ways into the work: with a course or title, or directly in a first home.
+fr-tasks, fr-work, uk-up, us-edu
+@@table
+fr | \loc{Titre professionnel assistant de vie aux familles} (family life assistant), level 3, voluntary | \nodata | grid of levels in the household agreement | fr-tasks, carpay:fr-pe
+nl | none | -- | fewer than 4 days a week: not employed | carpay:nl-dom
+es | none | -- | household service decree; 40 hours a week | carpay:es-dom
+pt | none | -- | 40 hours a week at most, 22 working days of leave | minw:pt-hours, minw:pt-leave
+br | none | -- | written hours; rules for household workers | carpay:br-dom, br-doors
+in | none | -- | domestic work on Karnataka's list of legal minimums | carpay:in-ayah
+id | none; training foreseen by the law of 2026 | -- | law on household workers | carpay:id-dom
+sa | none | -- | from 21 years; contract registered on a platform | carpay:sa-dom, sa-tasks
+us | none or high school diploma | -- | rights of domestic workers in New York | us-edu, carpay:us-ny-dom
+uk | none | -- | legal minimum wage, 28 days of leave | minw:uk-nlw, minw:uk-leave
+@@move
+P Moving between countries. :: In Saudi Arabia the contract of a household worker is of fixed length. It gives a full paid day off each week, 30 days of paid leave after two years with a return ticket, and one month's pay for each four years at the end. The worker has to be at least 21. Indonesia's new law asks for licences from the firms that place household workers. {{carpay:sa-dom, carpay:id-dom}}
+@@select
+No source read asks for a school certificate as a condition; the training that exists is voluntary. {{us-edu, fr-tasks}}
+P France. :: The title \emph{Assistant de vie aux familles} has three blocks, and the first is about the home and the linen: preparing equipment, measuring products, cleaning by the kind of surface, ironing, simple sewing. The others cover care of adults and of children at home, so the holder can take on more kinds of work. {{fr-tasks, homec:fr-title}}
+P United States. :: Of the employers of maids and cleaners asked, 45\,\% take people without a finished high school and 36\,\% want the diploma. {{us-edu}}
+P Indonesia. :: The new law foresees vocational training for household workers and licences for the firms that place them. {{carpay:id-dom}}
+P Saudi Arabia. :: Household workers must be at least 21 years old. {{carpay:sa-dom}}
+P Netherlands. :: Household helps in home care are employees of the care organisation and have a pay scale; those hired by a private person for fewer than four days a week are not counted as employed. {{carpay:nl-hbh, carpay:nl-dom}}
+@@measure
+Base pay of \textbf{employees}, full-time, without board and lodging. The French figures are the minimum of the agreement for private households, the Dutch ones the agreement of home-care firms that employ household helps. Spain, Portugal, Brazil, India, the US and the UK are shown at a legal minimum, because no scale by years was found: the line is flat, and real pay is what the two sides agree. Indonesia is built on a minimum wage, Saudi Arabia on an upper mark. Figures marked \textsf{E} are estimates. {{carpay:fr-pe, carpay:nl-hbh, minw:es-smi, minw:pt-rmmg, minw:br-sm, carpay:in-ayah, minw:us-states, hosp:uk-nlw-year, indpay:id-est-0, carpay:sa-dom-est}}
+@@paytext
+P A flat line. :: In Spain, Portugal, Brazil, India, the US and the UK the table shows a legal minimum at every point, because no steps for experience were found. Spain has one rule for this: without an agreement pay rises each year by the average rise of the collective agreements. {{es-rise, minw:es-smi, minw:uk-nlw}}
+P Steps where there is an agreement. :: Dutch home-care employers have six steps for household help, from \eur{2359} to \eur{2859} a month, as far as the legal minimum is not higher. In France the grid for private households begins at \eur{12.68} an hour, and a certificate of the branch adds 4 or 5\,\%. {{carpay:nl-hbh, carpay:fr-pe}}
+P Extra hours. :: In Brazil overtime costs the household at least 50\,\% more, an hour at night 20\,\% more, an hour on a journey with the family 25\,\% more. The working hours must be written in the contract, and attendance is recorded. New York pays one and a half times the wage after 40 hours a week, or after 44 for those who live in. {{carpay:br-dom, br-rest, br-doors, carpay:us-ny-dom}}
+P By the hour. :: In Spain an hour of household work costs at least \eur{9.55} in 2026, all included. {{minw:es-dom}}
+P Board and lodging. :: In Spain they may count for at most 30\,\% of the wage. In France lodging is set at \eur{71} a month and a meal at \eur{4.70}. In Brazil a worker who lives in the house may stay there during leave but must not work. {{carpay:es-dom, carpay:fr-pe, br-rest}}
+P Not employed. :: The Dutch rule for private persons means that no payroll tax or contributions are withheld for work on fewer than four days a week. {{carpay:nl-dom}}
+@@cond
+- On the feet: 84\,\% of US maids and housekeeping cleaners stand nearly all the time, 72\,\% walk nearly all the time. {{us-body}}
+- The back: 70\,\% bend or twist nearly all the time. {{us-body}}
+- Time: 53\,\% work under time pressure every day. {{us-time}}
+- Mistakes: 51\,\% say that one would not be serious at all. {{us-near}}
+P Hours. :: In Spain the limit is 40 hours of effective work a week. Presence in the house may be added by agreement, up to 20 hours a week on average. Afterwards the employee need not stay in the home, and nobody has to live there during leave. Live-in workers have at least two hours a day for the main meals. In Saudi Arabia the limit is ten hours a day, with no more than five without a break and eight hours of rest in a row. {{es-contract, carpay:es-dom, carpay:sa-dom}}
+P Weekly rest. :: Spain gives 36 hours in a row each week, Brazil one day, Saudi Arabia a full paid day, New York one day. {{carpay:es-dom, carpay:br-dom, carpay:sa-dom, carpay:us-ny-dom}}
+P Sickness and leave. :: The Saudi regulation gives 30 days of sick leave a year, half at full pay and half at half pay. Spain and Brazil give 30 days of annual leave, in Brazil with a third more pay. New York asks for three paid days off after a year. {{sa-tasks, carpay:es-dom, carpay:br-dom, carpay:us-ny-dom}}
+P Freedom and contact. :: American answers are divided: 29\,\% have a lot of freedom in their decisions, 24\,\% none. Of the workers asked, 39\,\% work with others but not closely. Infections are met every day by 38\,\% and never by 52\,\%; hotels and hospitals are included in these figures. {{us-free, us-near, us-names}}
+P Schedule. :: A regular schedule is usual in the US, for 86\,\%, and 73\,\% work 40 hours. In France the hours may have gaps. {{us-time, fr-work}}
+P Health at work. :: The French title trains its holders to look after their own health: protective equipment, instructions for use of each product, and the rules against accidents. {{fr-work, homec:fr-more}}
+P Written terms. :: Spain asks for a pay slip with each payment. New York asks for a written notice of pay and leave, Brazil for a written record of hours. {{es-contract, carpay:us-ny-dom, carpay:br-dom}}
+@@lead
+The sources describe three directions: hotels, home care, and more than one employer. {{uk-up, fr-work, carpay:nl-hbh}}
+@@map
+First home,/trial
+Domestic/worker
+Housekeeper of/a large home
+Head housekeeper,/hotel
+Home care worker
+Nanny
+Hotel/housekeeping
+Own cleaning/firm
+uk-up, fr-tasks, nl-tasks
+@@leadtext
+P Hotels. :: A hotel housekeeper earns \gbp{21000} to \gbp{28000} in the UK according to the careers service, and can become head housekeeper or accommodation services manager. Supervisors plan rotas, inspect rooms and train staff. {{uk-up}}
+P Home care. :: Dutch home-care organisations employ household helps and carers under one agreement, in different scales. The French title qualifies for both kinds of work. {{carpay:nl-hbh, carpay:nl-vvt25, fr-tasks}}
+P Several employers. :: A French household worker may have several employers at the same time or work for a service. {{fr-work}}
+@@related
+Home care worker | home-care-worker | the same homes, with care for the person
+Nanny | nanny | the children of the house
+Cleaner | - | offices, schools and stations, for a firm
+Hotel housekeeper | hotel-housekeeper | the guest rooms of a hotel
+fr-tasks, nl-tasks, uk-up

@@ -1,0 +1,259 @@
+% ============================================================================
+% Profile: quarry worker (slug quarry-worker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8111, 8112, 7542; UK SOC 2020 8132; US SOC 47-5051, 47-5022, 47-5032; CNO-11 8111; ROME F1402, F1302.
+% Scope: digging and splitting stone, sand, gravel and clay in the open, up to the crusher. Mines below ground are the chapter before; stone masons are in Book 1.
+% Pay: the basis of every row is in data/pay/quarry-worker.csv and in the measure box.
+\chapter{Quarry worker}\label{ch:quarry-worker}
+
+\omimg{book2/ai/quarry-worker-main.jpg}{0.76\linewidth}{A row of holes tells the block where to break.}
+
+\begin{ataglance}
+\glance{The job}{Gets stone, sand, gravel or clay out of the ground in the open air.} % ledger: quarry:uk-tasks, quarry:pt-task
+\glance{Route in}{Hire and training on the job, or a course of one to two years for the machines.} % ledger: quarry:uk-route, quarry:in-iti, quarry:fr-cap
+\glance{Licence}{A licence for explosives; often a card or certificate for each heavy machine.} % ledger: miner:pt-explo, quarry:uk-route
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2023} (India) to \usd{41423} (the Netherlands); after 10 years from \usd{2966} (Indonesia, estimate) to between \usd{49909} and \usd{52449} (the Netherlands).} % ledger: minw:in-mines, quarry:nl-tab, quarry:id-est-10
+\glance{Hours}{40 to 48 a week, by day, sometimes at weekends.} % ledger: quarry:uk-hours, quarry:us-ctx
+\glance{Status}{Employee of a stone, sand or cement company.} % ledger: quarry:nl-tab, quarry:br-cct, quarry:us-46
+\end{ataglance}
+
+\section{The job}
+
+Every road, wall and kitchen top began as a hole in a hill. A quarry makes two kinds of stone: broken stone by the lorry load, and whole blocks for floors and monuments. The work includes: % ledger: quarry:uk-tasks, quarry:us-split
+
+\begin{itemize}[nosep]
+\item clearing soil and bushes from the top of the rock; % ledger: quarry:in-iti
+\item drilling rows of holes; % ledger: quarry:uk-tasks, quarry:pt-task
+\item preparing a blast, with a licence; % ledger: quarry:us-blast
+\item sawing blocks out of the wall with a steel wire set with diamonds; % ledger: quarry:pt-task
+\item loading and driving trucks; % ledger: quarry:uk-tasks
+\item running the crusher and the sieves. % ledger: quarry:uk-tasks, quarry:es-place
+\end{itemize}
+
+\paragraph{Blast or saw.} For gravel, explosives bring down a whole slice of the hill in a second. For marble that would be a waste, so a wire saw cuts for hours and leaves smooth sides. % ledger: quarry:pt-task, quarry:us-blast
+
+\paragraph{Reading the grain.} Stone has directions, like wood. The splitter looks for the grain, drills a line of holes, and drives wedges into them until the block opens along the line. % ledger: quarry:us-split
+
+\paragraph{A soft landing.} A cut slice of the wall is as heavy as several trucks. Jacks or air bags push it slowly away from the hill until it tips over, and it must not break. % ledger: quarry:in-iti, quarry:pt-task
+
+\paragraph{Steps in the hill.} A quarry goes down in steps called benches. Each has a wall to work on and a floor wide enough for the machines. % ledger: quarry:in-iti, quarry:pt-task
+
+\paragraph{Jaws and sieves.} Blasted stone falls into a crusher with steel jaws and then runs over shaking sieves, which sort it by size. % ledger: quarry:uk-tasks, quarry:es-place
+
+\paragraph{Not only rock.} Sand and clay are dug as well. The sand dug near Heerlen is so pure that it is almost all quartz, and at Winterswijk the limestone kept the footprints of reptiles. % ledger: quarry:nl-sand, quarry:nl-lime
+
+\paragraph{Stone that travels.} Brazil sells polished slabs to the United States and raw blocks to China. A crack found too late means a block that nobody buys. % ledger: quarry:br-diamond
+
+\paragraph{Many posts.} The Spanish agreement names loaders, people at the mill and the crusher, drillers of two classes, and the keeper of the explosives store. % ledger: quarry:es-place
+
+\input{parts/book2/people/quarry-worker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible summer day in a granite quarry in northern Portugal that sells blocks. % ledger: quarry:pt-task
+
+\paragraph{Seven o'clock.} Cool air and long shadows. The foreman walks along the foot of the wall and looks for new cracks after the rain. % ledger: quarry:uk-reg
+
+\paragraph{The wire.} It ran through the evening and stopped short of the end. The worker changes a worn length, wets the cut, and starts it again from a distance. % ledger: quarry:pt-task
+
+\paragraph{Drilling.} Down on the floor lies yesterday's slice. The drill makes a hole every hand's width along a chalk line. % ledger: quarry:us-split
+
+\paragraph{Wedges.} Blow after blow, one wedge after the other. The sound climbs, and then the stone opens with a dry crack. % ledger: quarry:us-split
+
+\paragraph{Lunch in the shade.} The rock gives back the heat like an oven. The water can goes round. % ledger: quarry:us-ctx
+
+\paragraph{Lifting.} The loader takes a block of many tonnes and carries it low and slowly. Nobody walks beside it. % ledger: quarry:pt-task, quarry:uk-reg
+
+\paragraph{Four o'clock.} A number is painted on each block. The wire goes on sawing for another hour with one person beside it. % ledger: quarry:pt-task
+
+\section{Routes in}
+
+The quarry is still a place where people start without a diploma. The papers come one by one: loader, digger, drill, explosives. % ledger: quarry:uk-route, quarry:us-emp
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Hire without\\a course};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Labourer in\\the quarry};
+\node[box] (sch) at (4.6,1.1) {Course for\\machine drivers};
+\node[box] (op) at (9.2,0) {Quarry\\worker};
+\node[box] (al) at (13.5,1.1) {Shotfirer};
+\node[box] (sv) at (13.5,-1.1) {Site supervisor\\or manager};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small One way begins with a machine course, the other with a shovel.}
+\end{omfigure}
+% ledger: quarry:uk-route, quarry:uk-next, quarry:fr-cap
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{CAP Conducteur d'engins de travaux publics et carrières}, or hire & 2 y & lower secondary school \\ % ledger: quarry:fr-cap, stappr:fr-pfmp-cap
+Netherlands & hire and training in the pit & --- & the employer's choice \\ % ledger: quarry:nl-tab
+Spain & hire, or a certificate in excavation with explosives & 640 h & the employer's choice \\ % ledger: miner:es-cert, quarry:es-place
+Portugal & hire as extraction operator III, then II and I & --- & age over 21 for explosives \\ % ledger: quarry:pt-tab, miner:pt-explo
+Brazil & hire with safety training & 52 h and 20 days & the employer's choice \\ % ledger: quarry:br-train
+India & trade certificate for stone mining machines (ITI) & 1 y & tenth class with science and mathematics \\ % ledger: quarry:in-iti
+Indonesia & vocational secondary school (SMK), geology and mining, or hire & 4 y & lower-secondary school \\ % ledger: indrt:id-smk-4y
+Saudi Arabia & intermediate diploma in mining, or hire & 2 y & none found \\ % ledger: miner:sa-nbu
+United States & hire, then training for new miners & 24 h, then on the job & half the jobs ask for no diploma \\ % ledger: quarry:us-24, quarry:us-emp
+United Kingdom & apprenticeship for plant operators (level 2), or hire & up to 2 y & some GCSEs \\ % ledger: quarry:uk-route, quarry:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a school for stone.} Trainees learn to tell marble from granite and slate, then to drill, saw with the wire, and turn over a block with air bags. They have 150 hours at work. % ledger: quarry:in-iti
+
+\paragraph{France: one diploma, two worlds.} The machine drivers' CAP is shared with road building. It covers diggers, loaders, bulldozers and rollers. % ledger: quarry:fr-cap
+
+\paragraph{Britain: one machine well.} An apprentice masters one machine, such as a digger, a dumper or a crusher. Others follow later, each with its own test. % ledger: quarry:uk-app, quarry:uk-route
+
+\paragraph{Brazil: twelve hours, then forty.} Quarries need less classroom time than mines below ground. After it, at least 20 days are worked beside a trained colleague. % ledger: quarry:br-train
+
+\paragraph{United States: a lighter rule.} New workers in stone, sand and gravel get 24 hours of safety training, against 40 below ground. % ledger: quarry:us-24, quarry:us-46, miner:us-40
+
+\paragraph{Explosives need a licence.} In Portugal it is the same one as for a mine (\cref{ch:miner}). In Spain the keeper of the explosives store is paid like a first-class driller. % ledger: miner:pt-explo, quarry:es-place
+
+\paragraph{Moving between countries.} A loader works the same way everywhere, and so does a wire saw. Machine cards and licences for explosives are national and have to be passed again. % ledger: miner:pt-explo, quarry:uk-route
+
+\section{How selective it is, and where to study}
+
+British quarries are usually in the country, so a car or a motorcycle may be needed. No written selection was found in the ten countries. % ledger: quarry:uk-hours
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational schools and apprentice centres & lower secondary school \\ % ledger: quarry:fr-cap
+Netherlands & sand and limestone pits, many of them in Limburg & the employer's choice \\ % ledger: quarry:nl-sand, quarry:nl-lime
+Spain & quarries; training centres for explosives & the employer's choice \\ % ledger: quarry:es-place, miner:es-cert
+Portugal & \num{220} employers in mines and quarries & hired by the company \\ % ledger: miner:pt-scope
+Brazil & the quarries themselves & hired by the company \\ % ledger: quarry:br-train
+India & industrial training institutes & tenth class with science and mathematics \\ % ledger: quarry:in-iti
+Indonesia & vocational secondary schools & lower-secondary school \\ % ledger: indrt:id-smk-4y
+Saudi Arabia & applied college in Arar & none found \\ % ledger: miner:sa-nbu
+United States & the quarries themselves & no diploma asked by half of those surveyed \\ % ledger: quarry:us-emp
+United Kingdom & quarry companies with a training provider & some GCSEs, or experience with machines \\ % ledger: quarry:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands is the agreement of one company for its sand and limestone pits, Spain that of the pits that serve glass and ceramics. Portugal is a table of 2023 whose lower groups have since been overtaken by the minimum wage. Brazil begins with the floor of one state (\textsf{A}). India and Indonesia begin with a legal minimum, and the Indian row moves up one class of skill at each point; Saudi Arabia is a public scale (\textsf{S}). Britain runs from the legal minimum, for a full-time year of 37.5 hours a week, to the figure of the careers service at ten years (\textsf{G}), with a straight line between. France and the United States are estimates from surveys (\textsf{E}). % ledger: quarry:nl-tab, quarry:es-place, quarry:pt-tab, quarry:br-cct, minw:in-mines, quarry:id-lebak, indpay:sa-b, quarry:uk-pay, quarry:us-oes, quarry:fr-bts
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/quarry-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{quarry-worker}{Gross pay of quarry workers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The minimum caught up.} In Portugal the agreement of 2023 gave \eur{850} to a second-class operator. The minimum wage of 2026 is \eur{920}, so operators of the second and the third class now start at the same pay. % ledger: quarry:pt-tab, minw:pt-rmmg
+
+\paragraph{More for the licence.} Half of the US blasters earned more than \usd{61390} in 2025, and rock splitters \usd{48740}. One blaster in ten had more than \usd{99360}. % ledger: quarry:us-blast, quarry:us-oes
+
+\paragraph{Drivers do well.} Half of the drivers of loaders and diggers in US surface mines earned more than \usd{57430}. Four out of five of them work more than 40 hours a week. % ledger: quarry:us-load
+
+\paragraph{India: four classes.} The legal minimum in a quarry is that of a mine above ground. A skilled worker has 840 rupees a day, a highly skilled one 979. % ledger: minw:in-mines
+
+\paragraph{Spain: small steps.} From loader to first-class driller the yearly minimum rises by only \eur{1306}. Three supplements for years of service add another \eur{1479}. % ledger: quarry:es-place, glasop:es-grid, glasop:es-seniority
+
+\paragraph{The Netherlands: six steps.} A loader driver near Heerlen starts at \eur{2626} a month and has \eur{3164} after six years. Holiday and end-of-year pay come to about two more months. % ledger: quarry:nl-tab, quarry:nl-extra
+
+\paragraph{Brazil: nights.} In the quarries of Santa Catarina an hour between ten at night and five in the morning is paid 30\,\% more. % ledger: quarry:br-night
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The figures are those of US rock splitters. % ledger: quarry:us-ctx
+
+\begin{itemize}[nosep]
+\item \textbf{Weather.} 92\,\% are out in it every day. % ledger: quarry:us-ctx
+\item \textbf{Dust.} 71\,\% have dust or fumes in the air daily. % ledger: quarry:us-ctx
+\item \textbf{Noise.} 57\,\% have it every day. % ledger: quarry:us-ctx
+\item \textbf{Heat and cold.} Almost half meet extremes daily. % ledger: quarry:us-ctx
+\item \textbf{Shaking.} 48\,\% feel the vibration of a machine all through the body. % ledger: quarry:us-ctx
+\end{itemize}
+
+\paragraph{The fine dust.} Many stones contain quartz. In Brazil a cubic metre of air may hold at most 0.05 milligrams of its finest dust, and the roads of the quarry are kept damp. % ledger: quarry:br-wet
+
+\paragraph{Walls that move.} British law wants a specialist to assess high faces and tips, and barriers around the danger areas. % ledger: quarry:uk-reg
+
+\paragraph{Big and small.} From the cab of a loaded truck the driver may not see a person beside the wheels. Drivers and walkers use signals and separate paths. % ledger: quarry:us-load, quarry:uk-reg
+
+\paragraph{Accidents.} In US stone, sand, gravel and metal mines 25 people died in 2025, seven more than the year before, among some \num{266000} workers. % ledger: quarry:us-dead
+
+\paragraph{The blast.} Cones, a signal, a last look round, and nobody left on the quarry floor. Only the shotfirer may start it. % ledger: quarry:us-blast, quarry:uk-reg
+
+\paragraph{The week.} Three out of four US rock splitters work 40 hours. In Britain the week has 40 to 48, sometimes with weekends or shifts. % ledger: quarry:us-ctx, quarry:uk-hours
+
+\paragraph{Air and water.} A quarry can foul both. Trainees in India learn about it in the same year as drilling and blasting. % ledger: quarry:in-iti
+
+\paragraph{Jobs.} The United States had \num{3500} rock splitters in 2025, and \num{34700} drivers of digging and loading machines in surface mines. % ledger: quarry:us-emp, quarry:us-load
+
+\section{Where it leads}
+
+\paragraph{Shotfirer.} This person plans the holes, loads them, and answers for everybody's safety. % ledger: quarry:us-blast, quarry:uk-next
+
+\paragraph{Supervisor, then manager.} A site supervisor leads the crew, and a quarry manager the whole site. % ledger: quarry:uk-next
+
+\paragraph{Quality.} British workers can also move to quality control or become technicians for mineral products. % ledger: quarry:uk-next
+
+\paragraph{Machines elsewhere.} With the machine drivers' certificate a French worker can change to road building. % ledger: quarry:fr-cap
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Quarry\\labourer};
+\node[role] (op) at (4.7,0) {Quarry\\worker};
+\node[role] (st) at (9.4,0) {Shotfirer or\\supervisor};
+\node[role] (sv) at (13.6,0) {Quarry\\manager};
+\node[lat] (sm) at (0,-1.6) {Miner};
+\node[lat] (qc) at (4.7,-1.6) {Digger driver\\on sites};
+\node[lat] (sa) at (9.4,-1.6) {Stonemason};
+\node[lat] (ow) at (13.6,-1.6) {Quality\\control};
+\draw[->, omCard, thick] (g) -- node[yrs] {1 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {4 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {6 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {2 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where quarry workers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: quarry:uk-next, quarry:fr-cap, quarry:pt-tab
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Miner (\cref{ch:miner}): the same rock, without the sky.
+\item Construction plant operator and stonemason (Book~1): one moves the stone, the other shapes it.
+\item Glass production operator (\cref{ch:glass-production-operator}): melts the purest of the sand.
+\item Heavy equipment mechanic (\cref{ch:heavy-equipment-mechanic}): repairs the machines of the quarry.
+\end{itemize}
+\label{ch:quarry-worker:end}

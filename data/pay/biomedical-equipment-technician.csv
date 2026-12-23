@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,bioeq:fr-tsh minw:fr-smic bioeq:fr-sheet nurse:fr-cti,"First grade of the higher hospital technician, public hospitals: basic pay by the statutory waiting times, 2026, or the minimum wage where it is higher; the hospital supplement of \eur{183} net comes on top.","the minimum wage, above step 1"
+fr,2-3,1897.35,1897.35,month,12,2026,S,base,bioeq:fr-tsh minw:fr-smic,,"the minimum wage, above step 3"
+fr,5,1944.5,1944.5,month,12,2026,S,base,bioeq:fr-tsh,,step 4
+fr,10,2170.95,2170.95,month,12,2026,S,base,bioeq:fr-tsh,,step 7
+nl,0,3228,3463,month,12,2026,A,base,dopt:nl-fwg45 slt:nl-fwg50 nurse:nl-periodiek bioeq:nl-place,"Hospital agreement, August 2026, groups 45 and 50 assumed, a step a year; holiday allowance and year-end bonus on top.",step 0
+nl,2-3,3548,3959,month,12,2026,A,base,dopt:nl-fwg45 slt:nl-fwg50 nurse:nl-periodiek bioeq:nl-place,,step 3
+nl,5,3724,4246,month,12,2026,A,base,dopt:nl-fwg45 slt:nl-fwg50 nurse:nl-periodiek bioeq:nl-place,,step 5
+nl,10,4158,4726,month,12,2026,A,base,dopt:nl-fwg45 slt:nl-fwg50 nurse:nl-periodiek bioeq:nl-place,,step 10
+es,0,27983.84,27983.84,year,,2026,S,base,audio:es-est-0 bioeq:es-sas bioeq:es-place,"Specialist technician of the public health service, group C1, here the table of the Balearic Islands, with the supplements for years of service.",
+es,2-3,28400,28400,year,,2026,S,base,audio:es-est-2-3 bioeq:es-place,,
+es,5,28400,28400,year,,2026,S,base,audio:es-est-5 bioeq:es-place,,
+es,10,29300,29300,year,,2026,S,base,audio:es-est-10 bioeq:es-place,,
+pt,0,940,1030,month,14,2026,A,base,bioeq:pt-porto elec:pt-14,"Trade agreement of the Porto district and others, July 2026, technicians of medical electronics, by years of service; 14 payments.","assistant, or grade III under two years"
+pt,2-3,1065,1065,month,14,2026,A,base,bioeq:pt-porto elec:pt-14,,"grade III, two to four years"
+pt,5,1145,1145,month,14,2026,A,base,bioeq:pt-porto elec:pt-14,,"grade III, over four years"
+pt,10,1145,1246,month,14,2026,A,base,bioeq:pt-porto elec:pt-14,,grade III to grade II
+br,0,5007.89,5007.89,month,13,2026,E,base,bioeq:br-est-0 lpn:br-ebserh indpay:br-imb-step elec:br-13,"Technical level of the federal hospital company Ebserh, 40 hours a week, taken for the equipment technician; 3\,\% more after five years; 13 payments.",first level
+br,2-3,5007.89,5007.89,month,13,2026,E,base,bioeq:br-est-2-3 lpn:br-ebserh indpay:br-imb-step elec:br-13,,first level
+br,5,5158.13,5158.13,month,13,2026,E,base,bioeq:br-est-5 lpn:br-ebserh indpay:br-imb-step elec:br-13,,first level x yearly steps
+br,10,5312.87,5312.87,month,13,2026,E,base,bioeq:br-est-10 lpn:br-ebserh indpay:br-imb-step elec:br-13,,first level x yearly steps
+in,0,498780.0,498780.0,year,,2026,E,base,indpay:in-l4 indpay:in-da bioeq:in-place,"Central pay matrix, level 4, with 63\,\% dearness allowance, taken for the technician of a central government hospital; no notice for the post was found.",basic pay x dearness allowance
+in,2-3,530076.0,545724.0,year,,2026,E,base,indpay:in-l4 indpay:in-da bioeq:in-place,,basic pay x dearness allowance
+in,5,578976.0,578976.0,year,,2026,E,base,indpay:in-l4 indpay:in-da bioeq:in-place,,basic pay x dearness allowance
+in,10,670908.0,670908.0,year,,2026,E,base,indpay:in-l4 indpay:in-da bioeq:in-place,,basic pay x dearness allowance
+id,0,2485900,2485900,month,12,2026,S,base,occth:id-2c occth:id-grade,"Civil service, grade II/c, the entry grade with a Diploma III: basic pay alone, below the minimum wage of Jakarta; allowances come on top and differ by region.",
+id,2-3,2564200,2564200,month,12,2026,S,base,occth:id-2c occth:id-grade,,
+id,5,2645000,2645000,month,12,2026,S,base,occth:id-2c occth:id-grade,,
+id,10,2902800,2902800,month,12,2026,S,base,occth:id-2c occth:id-grade,,
+sa,0,5150,5150,month,12,2026,S,base,indpay:sa-d indpay:sa-def,"Basic pay of a Saudi government wage earner of class D (a skilled technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,5640,5885,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,5,6375,6375,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,10,7600,7600,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+us,0,38490,38490,year,,2025,E,base,bioeq:us-est-0 bioeq:us-oes,,the 10th percentile
+us,2-3,47470,47470,year,,2025,E,base,bioeq:us-est-2-3 bioeq:us-oes,,the 25th percentile
+us,5,54560,54560,year,,2025,E,base,bioeq:us-est-5 bioeq:us-oes,,half-way from the 25th percentile to the median
+us,10,61660,61660,year,,2025,E,base,bioeq:us-est-10 bioeq:us-oes,,the median
+uk,0,28392,32073,year,,2026,S,base,phtech:uk-b4 occth:uk-b5 bioeq:uk-sath bioeq:uk-nca,"National Health Service, England, April 2026: band 4 or 5 on entry, band 6 for senior posts.",band 4 to band 5
+uk,2-3,34592,34592,year,,2026,S,base,occth:uk-b5 bioeq:uk-nca,,"band 5, second step"
+uk,5,39043,39043,year,,2026,S,base,occth:uk-b5 bioeq:uk-nca,,"band 5, top step"
+uk,10,39043,48117,year,,2026,S,base,occth:uk-b5 arth:uk-b6 bioeq:uk-place,,band 5 top to band 6 top

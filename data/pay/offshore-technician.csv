@@ -1,0 +1,35 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,none,,,,,,,,ofs:fr-none,,
+nl,0,36953,36953,year,,2026,A,base,ofs:nl-tab ofs:nl-place,"Company agreement of NAM, April 2026, yearly base with all 14 payments; the groups of the first years are assumed; 25\,\% for two weeks on and two off, and 2.5\,\% of a month for each night at sea, come on top.","group 10, minimum"
+nl,2-3,41247,41247,year,,2026,A,base,ofs:nl-tab ofs:nl-place,,"group 9, minimum"
+nl,5,48014,48014,year,,2026,A,base,ofs:nl-tab ofs:nl-place,,"the agreement's example of an operator, group 8"
+nl,10,56488,56488,year,,2026,A,base,ofs:nl-tab ofs:nl-place,,"group 8, normal top"
+es,0,30140.97,30140.97,year,,2026,A,base,ofs:es-tab ofs:es-level,"Agreement of the Enagás group, which runs the Gaviota platform: technical specialists, table of 2024 with the raises agreed for 2025 and 2026; pluses for days, nights and the crane at sea come on top.",level 18
+es,2-3,36168.33,36168.33,year,,2026,A,base,ofs:es-tab ofs:es-level,,level 16
+es,5,42786.28,42786.28,year,,2026,A,base,ofs:es-tab ofs:es-level,,"level 13, the basic level"
+es,10,42786.28,46155.56,year,,2026,A,base,ofs:es-tab ofs:es-level,,levels 13 to 12
+pt,none,,,,,,,,ofs:pt-none,,
+br,0,8729.19,8729.19,month,13,2023,A,base,ofs:br-tab ofs:br-level elec:br-13,"Petrobras agreement 2023--2025, pay with the supplements for on-call work at sea and the lowest confinement supplement (10\,\%), first region; the levels after the first years are assumed; 13 payments.",level 437
+br,2-3,9060.79,9405.12,month,13,2023,A,base,ofs:br-tab ofs:br-level elec:br-13,,levels 438 and 439
+br,5,10133.5,10133.5,month,13,2023,A,base,ofs:br-tab ofs:br-level elec:br-13,,level 441
+br,10,11763.84,11763.84,month,13,2023,A,base,ofs:br-tab ofs:br-level elec:br-13,,level 445
+in,0,716000.0,716000.0,year,,2026,E,base,ofs:in-est-0 ofs:in-oil indpay:in-ida indpay:in-bhel,"Scale of Oil India for diploma holders at its wells on land, with 59.1\,\% dearness allowance and 3\,\% more a year; it stands in for the pay on the platforms, which was not found.",first step x dearness allowance
+in,2-3,770900.0,770900.0,year,,2026,E,base,ofs:in-est-2-3 ofs:in-oil indpay:in-ida indpay:in-bhel,,first step x dearness allowance x 1.03 a year
+in,5,830000.0,830000.0,year,,2026,E,base,ofs:in-est-5 ofs:in-oil indpay:in-ida indpay:in-bhel,,first step x dearness allowance x 1.03 a year
+in,10,962200.0,962200.0,year,,2026,E,base,ofs:in-est-10 ofs:in-oil indpay:in-ida indpay:in-bhel,,first step x dearness allowance x 1.03 a year
+id,0,3968518,4975637,month,12,2026,S,base,ofs:id-prov ofs:id-bont,"Legal minimum of 2026 for oil and gas extraction in East Kalimantan, off which many fields lie: the province, and the city of Bontang.",
+id,2-3,4094000.0,5132000.0,month,12,2026,E,base,ofs:id-est-2-3 ofs:id-prov indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,4223000.0,5294000.0,month,12,2026,E,base,ofs:id-est-5 ofs:id-prov indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,4634000.0,5810000.0,month,12,2026,E,base,ofs:id-est-10 ofs:id-prov indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,5150,5150,month,12,2026,S,base,indpay:sa-d indpay:sa-def,"Basic pay of a Saudi government wage earner of class D (a skilled technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,5640,5885,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,5,6375,6375,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,10,7600,7600,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+us,0,38850,38850,year,,2025,E,base,ofs:us-est-0 ofs:us-oes,Survey of 2025 for oil-field workers on land and at sea: from deck hand to derrick operator and driller; the years are assumed.,the 25th percentile of roustabouts
+us,2-3,46960,46960,year,,2025,E,base,ofs:us-est-2-3 ofs:us-oes,,the median of roustabouts
+us,5,58620,58620,year,,2025,E,base,ofs:us-est-5 ofs:us-oes,,the median of derrick operators
+us,10,67890,67890,year,,2025,E,base,ofs:us-est-10 ofs:us-oes,,the median of rotary drill operators
+uk,0,37176.3,37176.3,year,,2022,A,base,ofs:uk-tab ofs:uk-grades,"Energy Services Agreement for the British shelf, lowest rates from July 2022, 189 paid days a year; later rates were not found; the years for each grade are assumed.","grade 5, general assistant"
+uk,2-3,52984.26,52984.26,year,,2022,A,base,ofs:uk-tab ofs:uk-grades,,"grade 4, deck operator"
+uk,5,59988.6,59988.6,year,,2022,A,base,ofs:uk-tab ofs:uk-grades,,"grade 1, production technician"
+uk,10,59988.6,59988.6,year,,2022,A,base,ofs:uk-tab ofs:uk-grades,,"grade 1, production technician"

@@ -1,0 +1,250 @@
+% ============================================================================
+% Profile: miner (slug miner), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8111; UK SOC 2020 8132; US SOC 47-5041, 47-5043; CNO-11 8111; ROME F1401.
+% Scope: getting coal, ore or salt out below ground. The quarry in the open is the next chapter; oil and gas at sea is the one before.
+% Pay: FR E INSEE 621G; NL none; ES A Asturian fluorspar mines 2026; PT A ANIET 2026; BR A+E Vale; IN S+E legal minimum below ground, sirdar; ID S/E coal East Kalimantan; SA S class C; US E 47-5041; UK E ASHE 8132.
+% ============================================================================
+\chapter{Miner}\label{ch:miner}
+
+\omimg{book2/ai/miner-main.jpg}{0.76\linewidth}{Loose rock comes down first, before anybody works under it.}
+
+\begin{ataglance}
+\glance{The job}{Breaks coal, ore or salt out of the rock below ground, and holds up the roof.} % ledger: miner:us-tasks, miner:us-bolt
+\glance{Route in}{A mining course of one to four years, or hire as a helper; safety training before the first shift.} % ledger: miner:es-title, miner:br-train, miner:us-40, indrt:id-smk-4y
+\glance{Licence}{None to dig in most countries; a licence for whoever handles explosives.} % ledger: miner:pt-explo, miner:es-title, miner:uk-comp
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2520} (India) to \usd{46770} (the United States, estimate); after 10 years from between \usd{3472} and \usd{3631} (Indonesia, estimate) to \usd{61810} (the United States, estimate).} % ledger: minw:in-mines, miner:us-est-0, miner:id-est-10, miner:us-est-10
+\glance{Hours}{35 hours a week below ground in Spain; often day, evening and night shifts.} % ledger: miner:es-hours, miner:pt-somincor
+\glance{Status}{Employee of a mining company or of a contractor.} % ledger: miner:es-base, miner:pt-scope
+\end{ataglance}
+
+\section{The job}
+
+A mine is a town of dark streets that keeps growing. At the end of each street is the face, where the rock is broken. The miner works there, or keeps the streets behind it safe. The work includes: % ledger: miner:us-tasks, miner:uk-boulby
+
+\begin{itemize}[nosep]
+\item drilling holes for explosives, or steering a machine that cuts; % ledger: miner:us-tasks, miner:br-two
+\item pulling down loose rock with a long bar; % ledger: miner:us-bolt
+\item fixing the roof with steel bolts; % ledger: miner:us-bolt
+\item hanging the tubes and curtains that lead fresh air to the face; % ledger: miner:us-tasks
+\item testing the air for gas; % ledger: miner:us-tasks
+\item loading the broken rock and driving it away. % ledger: miner:us-tasks
+\end{itemize}
+
+\paragraph{Two ways to break rock.} In hard rock the crew drills a pattern of holes, fills them with explosives, and leaves before the blast. In coal a machine can cut without stopping. % ledger: miner:br-two, miner:br-blast, miner:us-tasks
+
+\paragraph{The roof is a trade of its own.} The roof bolter drills upwards, sets a bolt, and moves on by a fixed distance. % ledger: miner:us-bolt
+
+\paragraph{Rooms and pillars.} Under Lorraine a salt mine digs wide rooms and leaves thick pillars between them, 200 metres down. The pillars are good salt too, but they carry the hill. % ledger: miner:fr-salt
+
+\paragraph{Air is brought in.} Nothing breathes down there unless a fan sends air. Tubes and curtains have to follow the face as it moves. % ledger: miner:us-tasks
+
+\paragraph{Never alone at the face.} In Brazil at least two people must work together when rock is brought down, drilled or blasted. A machine may change that rule for some tasks. % ledger: miner:br-two
+
+\paragraph{Below ground or not.} Many mines are open pits with giant trucks. This chapter is about the work below ground. % ledger: miner:br-ifrn, miner:id-kutim
+
+\input{parts/book2/people/miner} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible morning shift in a small metal-ore mine in the mountains of northern Spain. % ledger: miner:es-shift, miner:es-base
+
+\paragraph{Twenty to seven.} Lamp, helmet, boots, a self-rescue mask on the belt. The crew goes in together, and the clock starts when the first of them enters. % ledger: miner:es-hours, miner:br-gas
+
+\paragraph{The face after the blast.} The night crew fired its holes and left. The fan has cleared the smoke. The driller looks at the roof for a long time before stepping under it. % ledger: miner:us-tasks, miner:br-two
+
+\paragraph{The bar.} With a steel bar the helper taps the rock. A clear ring is good, a dull sound means a slab about to fall. It is pulled down from a safe place. % ledger: miner:us-bolt
+
+\paragraph{Bolts.} The machine drills upwards, and one bolt after another pins the new roof to the rock above. % ledger: miner:us-bolt
+
+\paragraph{Twenty minutes.} Sandwiches at a table cut into the rock. It is as warm in January as in July. % ledger: miner:es-shift
+
+\paragraph{The next round.} Dozens of holes, each at its own angle. The licensed shotfirer loads them while the others carry the tools away. % ledger: miner:es-title, miner:pt-explo
+
+\paragraph{Ten to two.} Out into the light. The shower comes before the drive home, and the holes are fired only when nobody is left at the face. % ledger: miner:es-shift, miner:br-blast
+
+\section{Routes in}
+
+Mines teach their own people. Schools for mining exist as well, most of them close to the mines. % ledger: miner:uk-comp, miner:sa-nbu, miner:br-ifrn
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Hire without\\a course};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Safety training,\\then helper};
+\node[box] (sch) at (4.6,1.1) {Vocational course\\in mining};
+\node[box] (op) at (9.2,0) {Miner};
+\node[box] (al) at (13.5,1.1) {Shotfirer or\\machine driver};
+\node[box] (sv) at (13.5,-1.1) {Team leader\\or foreman};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small One way starts at school, the other behind an experienced miner.}
+\end{omfigure}
+% ledger: miner:es-title, miner:br-train, miner:pt-tab
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & hire and training by the mine; few posts & --- & the employer's choice \\ % ledger: miner:fr-salt, miner:fr-end
+Netherlands & \textit{no mine since 1974} & --- & --- \\ % ledger: miner:nl-none
+Spain & \loc{Técnico en Excavaciones y Sondeos}, or a certificate in excavation with explosives & \num{2000} h; 640 h & lower-secondary certificate \\ % ledger: miner:es-title, miner:es-cert, elec:es-title
+Portugal & hire as a helper; an examination for explosives & --- & compulsory schooling, age over 21 for explosives \\ % ledger: miner:pt-tab, miner:pt-explo
+Brazil & hire with safety training, or \loc{Técnico em Mineração} & 72 h; 2 y & secondary school for the course \\ % ledger: miner:br-train, miner:br-ifrn
+India & three years below ground, then certificates for the post of sirdar & 3 y & age 18 \\ % ledger: miner:in-sirdar
+Indonesia & vocational secondary school (SMK), geology and mining & 4 y & lower-secondary school \\ % ledger: indrt:id-smk-4y
+Saudi Arabia & intermediate diploma in mining & 2 y & none found \\ % ledger: miner:sa-nbu
+United States & hire, then training for new miners & 40 h, then on the job & high-school diploma asked by 81\,\% \\ % ledger: miner:us-40, miner:us-school
+United Kingdom & hire, then work under supervision until competent & --- & the employer's choice \\ % ledger: miner:uk-comp
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Forty hours first.} In the United States nobody starts below ground without 40 hours of training, about eight of them in the mine itself. The map and the ways out are part of it. % ledger: miner:us-40
+
+\paragraph{Brazil: a colleague at the elbow.} After 72 hours of lessons come at least 45 working days beside a trained colleague, for tasks such as bringing down loose rock. % ledger: miner:br-train
+
+\paragraph{Spain: school with a card inside.} The two-year title covers what the shotfirer's card and the card for mining machines ask for. Miner, driller and shotfirer are among the jobs it names. % ledger: miner:es-title
+
+\paragraph{India: up through certificates.} A mining sirdar looks after a district of the mine and its people. The post asks for certificates in gas testing and first aid, and three years below ground. % ledger: miner:in-sirdar
+
+\paragraph{Portugal: explosives at 21.} The licence needs an examination and is valid for five years. It counts in mines and in quarries. % ledger: miner:pt-explo
+
+\paragraph{Britain: competent or supervised.} The law leaves the course to the mine. It only says that nobody works there without the skill, or without somebody who has it. % ledger: miner:uk-comp
+
+\section{How selective it is, and where to study}
+
+In Britain the mine itself chooses its people and answers for their skill. The law only asks that nobody works there without the skill for the task, or without a skilled person beside them. % ledger: miner:uk-comp
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & one salt mine dug below ground, and quarries & hired by the company \\ % ledger: miner:fr-salt, miner:fr-end
+Netherlands & \textit{no mine since 1974} & --- \\ % ledger: miner:nl-none
+Spain & vocational centres; mines in Asturias and elsewhere & for those who finished compulsory school \\ % ledger: elec:es-title, miner:es-base
+Portugal & \num{220} employers in mines and quarries & hired by the company \\ % ledger: miner:pt-scope
+Brazil & federal institutes; mining companies & secondary school for the technician's course \\ % ledger: miner:br-ifrn
+India & state coal companies & 220 posts of sirdar in one notice, age 18 to 30 \\ % ledger: miner:in-sirdar
+Indonesia & vocational secondary schools & lower-secondary school \\ % ledger: indrt:id-smk-4y
+Saudi Arabia & applied college in Arar & none found \\ % ledger: miner:sa-nbu
+United States & mines and their instructors & no legal condition but the training \\ % ledger: miner:us-40
+United Kingdom & the mines themselves & the employer's choice \\ % ledger: miner:uk-comp
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+Spain is the agreement of two mines in Asturias: base pay, seniority and the lowest output bonus, for 225 days of work, a number assumed by this book. Portugal is the agreement of the whole extractive industry, without the supplement for work below ground. Brazil begins with the lowest pay at the largest company (\textsf{A}). India begins with the legal minimum below ground, moves up one class of skill at each of the next two points, and ends with the first pay of a sirdar in a state coal company, hence the jump between five and ten years. Indonesia begins with the legal minimum for coal, and Saudi Arabia is a public scale (\textsf{S}). France, Britain and the United States are estimates from surveys (\textsf{E}); the French and British groups also hold quarry workers, and the French band is the same at every age in the table. The Netherlands has no mine. % ledger: miner:es-base, miner:es-inc, miner:pt-tab, miner:br-vale, minw:in-mines, miner:id-kukar, miner:id-kutim, indpay:sa-c, miner:us-oes, miner:uk-ashe, miner:nl-none
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/miner_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{miner}{Gross pay of miners by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{Paid by the metre.} More than half of what an Asturian driller earns in a day is a bonus for output. It cannot fall below \eur{54.08} a day in 2026, on a base of \eur{41.36}. % ledger: miner:es-inc, miner:es-base
+
+\paragraph{Wet work costs extra.} Whoever drills under dripping water in these mines gets \eur{7.24} more a day. % ledger: miner:es-water
+
+\paragraph{India: deeper is dearer.} The legal minimum for an unskilled worker is 565 rupees a day above ground and 704 below, a quarter more. % ledger: minw:in-mines
+
+\paragraph{Coal in Borneo.} Two districts of East Kalimantan set a minimum for coal of 4.08 and 4.27 million rupiah a month in 2026. It holds for open pits and for mines below ground alike. % ledger: miner:id-kukar, miner:id-kutim
+
+\paragraph{America: the roof pays best.} Half of the roof bolters earned more than \usd{78540} in 2025, against \usd{61810} for the drivers of cutting machines. % ledger: miner:us-boltpay
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The figures are those of US drivers of cutting machines, mostly in coal. % ledger: miner:us-cmm
+
+\begin{itemize}[nosep]
+\item \textbf{Dust and fumes.} All of them are exposed every day. % ledger: miner:us-cmm
+\item \textbf{Protection.} All wear helmet, boots and more, daily. % ledger: miner:us-cmm
+\item \textbf{Noise.} 96\,\% have it every day. % ledger: miner:us-cmm
+\item \textbf{Dangerous machines.} 93\,\% work beside them daily. % ledger: miner:us-cmm
+\item \textbf{Bad light.} 73\,\% work in it every day, and half in cramped places. % ledger: miner:us-cmm
+\end{itemize}
+
+\paragraph{Heat and dryness.} In Britain's deepest mine, \num{1100} metres down, it can be 35 degrees. The ride down takes seven minutes, and visitors go in shorts. % ledger: miner:uk-boulby
+
+\paragraph{Gas.} Coal gives off methane. In Brazil work stops when the air holds more than 1\,\% of it, and at 2\,\% nobody may enter. % ledger: miner:br-gas
+
+\paragraph{Far fewer deaths.} In 1907 US coal mines killed \num{3242} people, the worst year on record. In 1970 it was 260, and in 2025 it was 8, with about a tenth as many miners as in 1907. % ledger: miner:us-dead
+
+\paragraph{Still a hard trade.} In Spain mining and quarrying had 41 deaths for every \num{100000} workers in 2025. Rock dust harms the lungs over many years, so water is sprayed on the rock after a blast. % ledger: indrt:es-inj-extr, miner:br-dust
+
+\paragraph{Retiring sooner.} A Spanish driller gains half a year of earlier retirement for every year at the face. Others below ground gain less. % ledger: miner:es-retire
+
+\paragraph{Short weeks, long shifts.} Spanish law sets 35 hours a week below ground, and five a day for people who work soaked. A Portuguese copper mine agreed on days of up to 10 hours and 42 minutes, for more days off. % ledger: miner:es-hours, miner:pt-somincor
+
+\paragraph{Saint Barbara.} On 4 December miners honour their patron saint. In the Portuguese mine it is a paid day off, and in Asturias 20 years below ground bring an award in her name. % ledger: miner:pt-somincor, miner:es-barbara
+
+\paragraph{Jobs.} The US had \num{14000} operators of machines at the face and \num{2200} roof bolters in 2025. France closed its last coal face in 2004. % ledger: miner:us-emp, miner:fr-end
+
+\section{Where it leads}
+
+\paragraph{Shotfirer or machine driver.} The first step up is a licence or a machine. Both are in the higher groups of the agreements. % ledger: miner:pt-tab, miner:pt-explo
+
+\paragraph{Team leader and foreman.} In the Portuguese agreement both stand one group above the operator of explosives. In India the way goes from sirdar to overman. % ledger: miner:pt-tab, miner:in-sirdar
+
+\paragraph{Tunnels.} The Spanish title is about excavation and drilling in general. Roads and railways need both when they go through a mountain. % ledger: miner:es-title
+
+\paragraph{Up to the light.} Quarries drill and blast as well. The Portuguese agreement covers both, and a Spanish certificate is for excavation below ground and in the open. % ledger: miner:pt-tab, miner:es-cert
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Miner's\\helper};
+\node[role] (op) at (4.7,0) {Miner};
+\node[role] (st) at (9.4,0) {Shotfirer or\\driller};
+\node[role] (sv) at (13.6,0) {Foreman};
+\node[lat] (sm) at (0,-1.6) {Quarry\\worker};
+\node[lat] (qc) at (4.7,-1.6) {Tunnel\\worker};
+\node[lat] (sa) at (9.4,-1.6) {Mining\\technician};
+\node[lat] (ow) at (13.6,-1.6) {Safety\\adviser};
+\draw[->, omCard, thick] (g) -- node[yrs] {2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {6 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {3 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where miners come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: miner:pt-tab, miner:es-title, miner:in-sirdar
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Quarry worker (\cref{ch:quarry-worker}): the same rock in the open air.
+\item Offshore oil and gas technician (\cref{ch:offshore-technician}): also lives by shifts, rules and gas alarms.
+\item Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): repairs the machines that cut and carry.
+\item Tunnel worker (Book~1): digs for roads and trains.
+\end{itemize}
+\label{ch:miner:end}

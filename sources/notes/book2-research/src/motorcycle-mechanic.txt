@@ -1,0 +1,118 @@
+@title Motorcycle mechanic
+@note Codes (not printed): ISCO-08 7231; UK SOC 2020 5231; US SOC 49-3052; CNO-11 7401; ROME I1607; KldB 25242.
+@note Scope: motorcycles, scooters, mopeds and motor three-wheelers. Bicycles and cars have chapters of their own.
+@note Pay: FR E INSEE 634C; NL A motor trade 2026; ES A Madrid metal 2026; PT A metalworking agreement 2026; BR S+E São Miguel do Araguaia; IN S+E Puducherry workshops; ID S/E Demak; SA S class C; US E 49-3052; UK E/G minimum wage and careers service.
+@img 0.76 | The whole machine is within arm's reach.
+@g The job | Services and repairs motorcycles, scooters and three-wheelers. | motom:uk-tasks, motom:in-skills
+@g Route in | A course or an apprenticeship of one to three years. | motom:in-iti, motom:uk-route, veh:fr-cap
+@g Licence | None for the trade; a motorcycle licence is usually expected. | motom:uk-route
+@g Pay | PAYLINE | auto
+@g Hours | 38 to 40 a week in Britain, by day. | motom:uk-hours
+@g Status | Employee of a dealer or workshop; an own shop is a common goal. | motom:uk-next, motom:us-tasks
+@sec The job
+T A motorcycle hides nothing. Engine, chain, brakes and forks are in plain sight, and there are only two wheels to trust. One person often does the whole job, from the oil to the electronics: | motom:us-tasks, motom:uk-tasks
+* listening to the engine, and to the customer; | motom:us-tasks
+* measuring ignition and generator; | motom:us-tasks
+* taking engines apart and building them up again; | motom:us-tasks, motom:uk-tasks
+* repairing forks, brakes, gearboxes and chains; | motom:us-tasks
+* changing and balancing tyres; | motom:us-tasks
+* a ride to make sure. | motom:uk-tasks
+
+P An engine on a table. | It is small enough to be lifted out and opened on the bench. Valves are ground, pistons and rings replaced, and everything goes back in the order given in the manual. | motom:us-tasks, motom:in-skills
+P Smoke and noise are clues. | Too much smoke, a knock, a new sound: Indian trainees learn to read each of them before a tool is touched. | motom:in-skills
+P The part that turns. | Chains stretch and wear, gearboxes and forks need new parts or a new setting. Tyres are changed, balanced and checked for pressure. | motom:us-tasks
+P Electronics too. | Modern machines need electrical and electronic checks as cars do. American mechanics list faults in the wiring among their newer tasks. | motom:uk-tasks, motom:us-tasks
+P Numbers from a test panel. | It is connected to the engine and shows what the generator delivers and when the spark comes. The mechanic compares the readings with the maker's guide. | motom:us-tasks, motom:uk-tasks
+P Two wheels, or three. | In India the same trade looks after the three-wheeled taxis, their steering and suspension, and tanks for gas instead of petrol. | motom:in-skills
+P Electric ones. | The Indian course ends with electric two- and three-wheelers: battery, motor, and how to work on them safely. | motom:in-skills
+P A machine to somebody's taste. | Owners ask for other handlebars, exhausts, seats. Some mechanics make a business of it and build one-off motorcycles. | motom:uk-tasks, motom:uk-next, motom:us-tasks
+P Time and money. | How long will it take, and what will it cost? The mechanic tells the rider before starting, and writes the work into the service record afterwards. | motom:uk-tasks
+P Bent frames. | After a fall, some mechanics beat out dents, and weld cracks in the frame. | motom:us-tasks
+@people
+@sec A working day
+T This is a possible Friday in a small shop for scooters and motorcycles in Semarang, on the north coast of Java. | motom:in-skills
+P Eight in the morning. | Nine scooters stand in a row and all their owners would like them back before noon. Oil, plugs, brake pads. The coffee stands on the compressor and shivers. | motom:us-tasks
+P The tenth. | It arrives on foot, pushed by a student. ``It just stopped.'' The mechanic turns the key, listens, sniffs at the tank, and pours in a litre of petrol. No charge. | motom:us-tasks
+P Eleven, the engine. | An old motorcycle has lost its strength. Off comes the cylinder head. One valve no longer closes, which explains everything. | motom:us-tasks, motom:in-skills
+P Midday prayer, then rice. | For an hour the street is almost quiet. | motom:uk-hours
+P Two o'clock. | The valve is ground in with paste, slowly, between two palms. A drop of petrol in the port shows whether it seals. It does. | motom:us-tasks
+P The road test. | Round the block, past the mosque, up the hill that every mechanic here uses. Second gear, third gear. The engine sings again, and the mechanic comes back with insects on the visor. | motom:uk-tasks
+P Six o'clock. | The student is back, with a full tank and two iced teas. | motom:uk-hours
+@sec Routes in
+T Some countries have a course for two-wheelers alone; elsewhere motorcycles are an option or a corner of the car mechanic's course. | motom:in-iti, veh:fr-cap, motom:uk-route, veh:nl-bas, motom:es-jobs
+@route Work on\\race teams | Secondary\\school | Motorcycle\\licence | Course or\\apprenticeship | Motorcycle\\mechanic | Diagnosis\\technician | Workshop\\manager | In Britain helping at races is a way to get known. | motom:uk-route, motom:uk-next
+@rt
+France & \loc{CAP Maintenance des véhicules}, option motorcycles & 2 y & lower secondary school | veh:fr-cap, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, basic technician of vehicles & 1--2 y & \loc{vmbo} diploma | veh:nl-bas
+Spain & \loc{Técnico en Electromecánica de Vehículos Automóviles} & \num{2000} h & lower secondary certificate | veh:es-em, motom:es-jobs, elec:es-cut-and25
+Portugal & car mechatronics technician, level 4 & 180 credit points & \nodata | veh:pt-tma
+Brazil & short course for motorcycles, or apprenticeship & 300 h, or 960--\num{1600} h & 18 to 24 years for the apprenticeship | indrt:br-fic-moto, veh:br-app
+India & trade certificate Mechanic Two and Three Wheeler (ITI) & 1 y & tenth class with science and mathematics | motom:in-iti
+Indonesia & vocational secondary school (SMK), motorcycles & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school | elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire and training on the job & \nodata & the employer's choice | motom:us-emp, motom:us-tasks
+United Kingdom & apprenticeship as motorcycle technician (level 3) & around 3 y & usually 5 GCSEs | motom:uk-route
+
+P India: a trade of its own. | One year, twenty to a class, 150 of the hours in a workplace. The syllabus runs from the file and the drill to an engine taken apart completely. | motom:in-iti, motom:in-skills
+P Britain: three years and a licence. | The apprenticeship is at level 3. Employers usually expect a motorcycle licence, since a repair ends on the road. | motom:uk-route, motom:uk-tasks
+P France: one certificate, three options. | Cars, lorries and buses, or motorcycles. The third covers service, parts, a first diagnosis and advice to riders. | veh:fr-cap
+P Netherlands: first broad, then narrow. | The basic course touches scooters and motorcycles as well as cars, lorries and tractors. In the car and two-wheeler trade the motorcycle job then has its own ladder. | veh:nl-bas, veh:nl-fam
+P Brazil: 300 hours. | Shorter than the 400 hours for cars in the same federal guide, longer than the 160 for bicycles. | indrt:br-fic-moto, indrt:br-fic-autoleve, indrt:br-fic-bici
+P Indonesia: motorcycles at school. | A three-year vocational course teaches them, next to the ones for cars, bodywork and autotronics. | indrt:id-smk-3y
+P United States: straight to work. | The trade there is small, and there are only about \num{1400} openings a year. The work itself runs from tyres to complete engines. | motom:us-emp, motom:us-tasks
+P France: first-level work. | The motorcycle option of the \loc{CAP} covers periodic service, replacing parts and fluids, simple diagnosis and advice to customers. | veh:fr-cap
+P Moving between countries. | Work follows the maker's guide, wherever the shop is. A riding licence that counts in the new country is part of what an employer will ask for. | motom:uk-tasks, motom:uk-route
+@sec How selective it is, and where to study
+T Places are few because the trade is small: the United States has nearly sixty car mechanics for every motorcycle mechanic. The British list of tasks asks for more than tuning engines: finding faults, road tests, and advice on time and cost. | motom:us-ratio, motom:uk-tasks
+@st
+France & vocational schools and apprentice centres & lower secondary school | veh:fr-cap, stappr:fr-app-age
+Netherlands & \loc{mbo} schools and workshops & \loc{vmbo} diploma | veh:nl-bas
+Spain & vocational schools & lower secondary certificate | veh:es-em, elec:es-cut-and25
+Portugal & training centres of the car industry & \nodata | veh:pt-tma
+Brazil & technical institutes; firms with apprentices & 18 to 24 years for the apprenticeship | indrt:br-fic-moto, veh:br-app
+India & industrial training institutes, 20 to a class & tenth class, from 14 years | motom:in-iti
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school | elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & dealers and workshops & the employer's choice | motom:us-emp, motom:us-tasks
+United Kingdom & dealers with a training provider; colleges & usually 5 GCSEs | motom:uk-route
+
+@sec Pay by experience
+M The Netherlands has one agreement for cars and two-wheelers. Spain and Portugal are read from their metal agreements, at grades that are assumed (\textsf{A}). Brazil is a town's vehicle mechanic, India the legal minimum for car workshops in Puducherry, Indonesia the minimum of the motorcycle industry in Demak, and Saudi Arabia a public scale (\textsf{S}). France is a survey of car mechanics and the United States one of motorcycle mechanics (\textsf{E}); Britain runs from the legal minimum to the careers service's figure (\textsf{G}). | veh:nl-tab, indpay:es-met-g4, indpay:pt-aim, veh:br-sma, veh:in-py, veh:id-moto, indpay:sa-c, motom:fr-bts, motom:us-oes, motom:uk-hours
+@pay motorcycle mechanics
+P United States: two thousand less than cars. | The middle motorcycle mechanic earned \usd{48580} in 2025, the middle car mechanic \usd{50620}. The best-paid tenth had more than \usd{74400}. | motom:us-oes, carme:us-oes
+P Britain: a better start, a lower end. | The careers service gives \gbp{25000} for beginners and \gbp{40000} for the experienced. For car mechanics it says \gbp{22000} and \gbp{42000}. | motom:uk-hours, carme:uk-hours
+P Netherlands: the same ladder. | Bicycles, scooters, motorcycles, cars and lorries all run from group B to group F. What counts is the difficulty of the work. | veh:nl-fam
+P Indonesia: a sector in the law. | In Demak the motorcycle industry has a minimum wage of its own, \num{3137685} rupiah a month. | veh:id-moto
+P India: from fitter to mechanic. | The legal minimum of an assistant fitter in Puducherry is \num{14796} rupees a month, that of a mechanic \num{15296}. | veh:in-py
+P Spain and Portugal: by grade. | Both metal agreements pay by the grade of the post, whatever the machine. In Madrid the step from group 7 to group 5 is worth about \eur{1580} a year. | indpay:es-met-g4, indpay:pt-aim, motom:es-step
+P Brazil: one word for all. | The town in Goiás hires one kind of mechanic for everything it drives, at \num{4200} reais a month. | veh:br-sma, veh:br-smam
+@sec Working conditions
+T The figures come from US motorcycle mechanics. | motom:us-ctx
+* \textbf{Hands.} All of them use them almost without a break. | motom:us-ctx
+* \textbf{Fumes and dirt.} 98\,\% meet them daily. | motom:us-ctx
+* \textbf{On foot.} 93\,\% stand almost all the time. | motom:us-ctx
+* \textbf{Noise.} 87\,\% have it every day. | motom:us-ctx
+* \textbf{Hurry.} 57\,\% feel time pressure daily. | motom:us-ctx
+
+P Mistakes are serious. | 84\,\% say an error in their work could have extremely serious results. More than half carry very high responsibility for the safety of others. | motom:us-ctx, motom:us-ctx2
+P Small wounds. | More than half have cuts or burns every day. Three quarters put on gloves, glasses or other protection daily. | motom:us-ctx
+P Exactness. | 79\,\% call it extremely important. | motom:us-ctx
+P The week. | More than half of the US mechanics work over 40 hours. In Britain 38 to 40 are usual, between eight in the morning and six in the evening. | motom:us-ctx, motom:uk-hours
+P Bending. | Nearly half bend or twist almost all the time. | motom:us-ctx
+P Talk. | Nearly eight out of ten are in constant contact with other people, customers among them. | motom:us-ctx2, motom:us-tasks
+P Riding. | 58\,\% are on an open vehicle or machine every day. | motom:us-ctx2
+P A roof over the head. | Nearly two thirds work daily in rooms with heating or cooling. Of the car mechanics, 59\,\% work every day in halls without it. | motom:us-ctx2, carme:us-ctx
+P A small team. | Six out of ten have a lot of freedom to set their own tasks and order of work. For half, working well in a group is extremely important all the same. | motom:us-free
+P Jobs. | The United States had \num{14200} motorcycle mechanics in 2025. Growth of only 1 to 2\,\% is expected by 2035, with \num{1400} openings a year. | motom:us-emp
+P What it takes. | A fine ear, patient fingers, honesty about what a repair costs, and care on the test ride. | motom:us-tasks, motom:uk-tasks, motom:us-ctx
+@sec Where it leads
+P Diagnosis technician. | Finds the faults that others have given up on. | motom:uk-next
+P Examiner. | Decides whether a motorcycle passes its yearly test. | motom:uk-next
+P Workshop manager or own shop. | An own business for sales and repairs is on the list of the British careers service. | motom:uk-next
+P Racing and custom work. | Some help at road races and motocross events. Others specialise in building motorcycles to order. | motom:uk-route, motom:uk-next
+@map Helper | Motorcycle\\mechanic | Diagnosis\\technician | Workshop\\manager | ~Car\\mechanic | ~Bicycle\\mechanic | ~Test\\examiner | ~Marine\\mechanic | 1 y | 4 y | 5 y | 1 y | 3 mo | 1 y | 1 y | motorcycle mechanics | motom:uk-next, motom:es-jobs, motom:uk-route
+@sec Related careers
+R Car mechanic (\cref{ch:car-mechanic}): two wheels more, and a roof.
+R Vehicle electrician (\cref{ch:vehicle-electrician}): follows the current when the engine stays silent.
+R Bicycle mechanic (\cref{ch:bicycle-mechanic}): the same chain and brakes, without the petrol.
+R Machine operator (\cref{ch:machine-operator}): makes the parts that the mechanic replaces.

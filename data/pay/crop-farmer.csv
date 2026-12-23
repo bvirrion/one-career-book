@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,13.37,13.99,hour,1820,2026,E,base,cropf:fr-est-0 farmp:fr-pay farmp:fr-steps farmp:fr-guide,"Farm agreement of July 2026, 35 hours a week, for an employee who runs the crop.",steps 5 and 6 assumed
+fr,2-3,14.79,14.79,hour,1820,2026,E,base,cropf:fr-est-2-3 farmp:fr-pay farmp:fr-steps farmp:fr-guide,,step 7 assumed
+fr,5,15.79,15.79,hour,1820,2026,E,base,cropf:fr-est-5 farmp:fr-pay farmp:fr-steps farmp:fr-guide,,step 8 assumed
+fr,10,17.07,17.07,hour,1820,2026,E,base,cropf:fr-est-10 farmp:fr-pay farmp:fr-steps farmp:fr-guide,,step 9 assumed
+nl,0,2712.57,2712.57,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,"Agreement for open cultivation, all-round worker, one step a year up to the eighth; holiday allowance left out.",
+nl,2-3,2909.28,3008.46,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,,
+nl,5,3208.47,3208.47,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,,
+nl,10,3506.01,3506.01,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,,
+es,0,17399.2,17399.2,year,,2026,A,base,farmp:es-av,"Farm agreement of the province of Ávila, group of the drivers of tractors and combines, with 5 per cent more after each four years.",
+es,2-3,17399.2,17399.2,year,,2026,A,base,farmp:es-av,,
+es,5,18269.16,18269.16,year,,2026,A,base,farmp:es-avc,,
+es,10,19139.12,19139.12,year,,2026,A,base,farmp:es-avc,,
+pt,0,975,975,month,14,2026,A,base,farmp:pt-al,"Agreement of the farmers of the Baixo Alentejo, operator for crops; 14 payments, with 9.50 euros more after each five years; meal allowance left out.",
+pt,2-3,975,975,month,14,2026,A,base,farmp:pt-al,,
+pt,5,984.5,984.5,month,14,2026,A,base,farmp:pt-al,,
+pt,10,994,994,month,14,2026,A,base,farmp:pt-al,,
+br,0,2407.9,2407.9,month,13,2026,S,base,farmp:br-pr,Regional minimum of Paraná for technicians of middle level.,
+br,2-3,2407.9,2407.9,month,13,2026,S,base,farmp:br-pr,,
+br,5,2972,2972,month,13,2026,E,base,cropf:br-est-5 farmp:br-cna,,mean of the employees of agribusiness
+br,10,2972,8502,month,13,2026,E,base,cropf:br-est-10 farmp:br-cna,,from the mean of the employees to that of the employers of agribusiness
+in,0,13988,16562,month,12,2026,E,base,cropf:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",skilled class assumed
+in,2-3,13988,16562,month,12,2026,E,base,cropf:in-est-2-3 farmp:in-month minw:in-agri,,skilled class assumed
+in,5,15262,18330,month,12,2026,E,base,cropf:in-est-5 farmp:in-month minw:in-agri,,highly skilled class assumed
+in,10,15262,18330,month,12,2026,E,base,cropf:in-est-10 farmp:in-month minw:in-agri,,highly skilled class assumed
+id,0,3122805,3122805,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the district of Demak in Central Java, first year of work.",
+id,2-3,3221173,3221173,month,12,2026,E,base,cropf:id-est-2-3 cropf:id-dem,,minimum of Demak times the seniority of the civil service
+id,5,3322665,3322665,month,12,2026,E,base,cropf:id-est-5 cropf:id-dem,,minimum of Demak times the seniority of the civil service
+id,10,3646499,3646499,month,12,2026,E,base,cropf:id-est-10 cropf:id-dem,,minimum of Demak times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,"Pay table of government wage earners, farm worker with a school certificate, who moves up to class C after two years; for Saudi nationals only.",
+sa,2-3,4280,4280,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,,
+sa,5,4895,4895,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,,
+sa,10,5920,5920,month,12,2026,S,base,cropf:sa-c farmp:sa-ord,,
+us,0,36810,41730,year,,2025,E,base,cropf:us-est-0 farmp:us-w1,"National wages: operators of farm machines first, managers of farms later.",25th percentile to the median of machine operators
+us,2-3,41730,41730,year,,2025,E,base,cropf:us-est-2-3 farmp:us-w1,,median of machine operators
+us,5,66300,89900,year,,2025,E,base,cropf:us-est-5 farmp:us-w1,,25th percentile to the median of farm managers
+us,10,89900,89900,year,,2025,E,base,cropf:us-est-10 farmp:us-w1,,median of farm managers
+uk,0,25775.88,25775.88,year,,2026,S,base,minw:uk-nlw cropf:uk-basis,"Legal minimum for 39 hours a week, above the starting pay named by the careers service.",
+uk,2-3,25775.88,35004.4,year,,2026,E,base,cropf:uk-est-2-3 farmp:uk-ashe,,from the legal minimum to the median of farmers in employment
+uk,5,35004.4,35004.4,year,,2026,E,base,cropf:uk-est-5 farmp:uk-ashe,,median of farmers in employment
+uk,10,38716.7,50000,year,,2026,E,base,cropf:uk-est-10 farmp:uk-ashe farmst:uk-ncsfr,,from the median of farm managers to the careers service's figure for experienced farmers

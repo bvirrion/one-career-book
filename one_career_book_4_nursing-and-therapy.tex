@@ -1,0 +1,26 @@
+% ============================================================================
+% One Career Book 4: Nursing and Therapy
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH nice -n 19 latexmk -outdir=build/book4 one_career_book_4_nursing-and-therapy.tex
+% Gates:  tools/gates.sh book4 --log
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Book 4: Nursing and Therapy}
+\title{One Career Book 4: Nursing and Therapy}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/book4-preface}
+\tableofcontents
+\mainmatter
+\input{parts/book4/book}
+
+\end{document}

@@ -1,0 +1,106 @@
+@title Taxi and ride-hail driver
+@note Codes (not printed): ISCO-08 8322; UK SOC 2020 8213; US SOC 53-3054; CNO-11 8412; ROME N4102; KldB 52122.
+@note Scope: taxis, private hire cars booked by phone or app, and care transport by car. Buses have a chapter of their own.
+@note Pay: employed drivers only. FR S then E INSEE 642A; NL A taxi 2026; ES A national taxi 2025; PT S minimum wage; BR S+E IMBEL; IN S+E port authority; ID S/E Semarang; SA S class B; US E 53-3054; UK E/G careers service.
+@img 0.76 | The meter counts minutes and kilometres. The rest of the ride is up to the driver.
+@g The job | Takes people where they want to go, by car, day and night. | taxid:uk-tasks, taxid:us-tasks
+@g Route in | A driving licence of some years, then a check, a course and an examination. | taxid:fr-cond, taxid:uk-cond
+@g Licence | Nearly always: a driver's card from the city or the state, and one for the vehicle. | taxid:uk-law, taxid:nl-card, taxid:us-tlc
+@g Pay | PAYLINE | auto
+@g Hours | Variable, with evenings, nights and weekends. | taxid:uk-hrs, taxid:nl-duty
+@g Status | Mostly self-employed; some are employees of a taxi firm. | bls:taxi-drivers-and-chauffeurs-taxi, taxid:fr-rent
+@sec The job
+T A stranger gets in, names a place and leans back. From then on the driver answers for the road, the price and the mood. The work holds: | taxid:uk-tasks, taxid:us-tasks
+* taking orders by radio, phone or app; | taxid:uk-tasks, taxid:us-tasks
+* choosing the way, with an eye on the traffic; | taxid:uk-tasks
+* helping with bags, wheelchairs and doors; | taxid:uk-tasks, taxid:us-tlc
+* the fare: meter, card, receipt; | taxid:us-tasks
+* a clean car with good tyres and working lights; | taxid:us-tasks
+* accounts, because most drivers are a firm. | taxid:uk-tasks, bls:taxi-drivers-and-chauffeurs-taxi
+
+P Two trades that look alike. | A taxi may wait at a rank and be waved down in the street. A private hire car, the kind that comes through an app, may only be booked. In England and Wales the two need different licences, and so do they in France. | taxid:uk-law, taxid:fr-hail, taxid:fr-vtc
+P The Knowledge. | Anyone can stop a London taxi and ask for any street. So its drivers have to learn the city by heart and pass an examination that is simply called the Knowledge. | taxid:uk-know
+P Care on wheels. | Part of the Dutch work is done by contract: known passengers, on fixed routes, at fixed times. There is a smaller card for it. The driver handles no money. | taxid:nl-card, taxid:nl-tip
+P The price of standing at the rank. | In France only a taxi with a licence from the town may be hailed. Free ones are given by waiting list, others are sold from colleague to colleague. Whoever rents one in Paris, car included, pays about \eur{3500} a month before the first fare. | taxid:fr-hail, taxid:fr-rent
+P Half guide, half porter. | Where to eat, which entrance of the station, how long to the airport: passengers ask, and an answer belongs to the service. Luggage does too. | taxid:us-tasks
+P The car as a tool. | Before the shift the driver tests lights, brakes, horn and wipers. Tyres, oil and water follow, and then a vacuum cleaner. A dirty car loses customers before it moves. | taxid:us-tasks
+P Through the screen. | Platforms pass requests to private hire drivers. In France such a driver may sign up with several of them, needs the state's card all the same, and the firm must be on a register. | taxid:fr-app
+@people
+@sec A working day
+T This is a possible evening for a private hire driver in Lyon. | taxid:fr-app
+P Four o'clock. | Vacuum cleaner, windows, a bottle of water in each door. The left rear tyre gets some air. | taxid:us-tasks
+P The first call. | Two suitcases and a cello for the station. The cello gets the front seat and a belt. | taxid:uk-tasks
+P Half past six. | The tunnel is closed. The screen insists on it. The driver takes the bridge and says why, and the passenger stops looking at her watch. | taxid:uk-tasks
+P A quiet hour. | Coffee standing up, with three taxi drivers who have been waiting since five. They talk about the waiting list for licences. | taxid:fr-hail
+P Nine thirty. | An old man after an operation. Door, arm, seat, belt, and eight floors with the lift at the other end. Nothing of that is in the price. | taxid:uk-tasks
+P After midnight. | Four students sing. The fifth is pale. The window goes down and the car takes the smooth road along the river. | taxid:us-tasks
+P Two o'clock. | The takings are written down before bed, with the kilometres beside them. | taxid:uk-tasks
+@sec Routes in
+T A driving licence is only the ticket to the queue. What follows is a check of the person, a course or a book, and an examination. | taxid:fr-cond, taxid:uk-cond, taxid:us-tlc
+@line A car licence,\\held 1 to 3 years | Medical and\\background check | Course and\\examination | Driver's card\\or licence | Taxi or ride-hail\\driver | The order changes from city to city; the steps hardly do. | taxid:fr-cond, taxid:uk-cond, taxid:us-tlc
+@rt
+France & examination for taxi or private hire (\loc{VTC}), then a professional card & 50--300 h, optional & licence B for 3 years | taxid:fr-cond, taxid:fr-course, taxid:fr-vtc
+Netherlands & examinations for the \loc{chauffeurskaart}, full or limited & none found & driving licence; Dutch, the language of the examinations | taxid:nl-card
+Spain & professional certificate for cars and vans in urban transport & 280 h & none found | roadt:es-cert
+Portugal & course and examination for the taxi certificate, or the course for platform drivers & 125 h, or 50 h & licence B for more than 3 years on the platforms | taxid:pt-cmt, taxid:pt-tvdh
+Brazil & licence B with paid driving noted on it & none found & driving licence | roadt:br-paid, roadt:br-cat
+India & licence for transport vehicles & a year with a light vehicle first & 20 years | roadt:in-age
+Indonesia & licence SIM A for public transport & none found & 20 years | roadt:id-sima
+Saudi Arabia & driver's licence of the transport authority & none found & licence for road transport | roadt:sa-drv
+United States & licence of the city; in New York a course and an examination & 24 h, and 6 h of defensive driving & 19 years in New York | taxid:us-tlc
+United Kingdom & licence of the council, or of Transport for London & none found & licence held 12 months, 3 years in London | taxid:uk-cond, taxid:uk-law
+
+P France: two examinations, two cards. | Both test the rules on paper and the driving on the road. The taxi card holds in one department, and in four at the most after extra training. The private hire card holds in the whole country. | taxid:fr-course, taxid:fr-dep, taxid:fr-app
+P France: no short cut any more. | Until the summer of 2026, experience as a driver could replace the private hire examination. Since 12 August it no longer does. | taxid:fr-vtc
+P New York: from 19. | A licence of a chauffeur class, at most five points in fifteen months, a medical, a drug test, a 24-hour course with an examination, and training with cars that take a wheelchair. | taxid:us-tlc
+P England: fit and proper. | The council looks at the person before the driving: convictions, health, and often local knowledge. The minimum age is 18, in some areas 21. | taxid:uk-law, taxid:uk-cond
+P Netherlands: in Dutch. | The examinations are taken in Dutch. Whoever is still learning the language can start with regular rides on the limited card, which still asks for its own examinations. | taxid:nl-card
+P Spain: a certificate. | It takes 280 hours and covers urban transport with cars and vans, so it opens the door to delivery work as well. | roadt:es-cert
+P Portugal: 125 hours or 50. | The taxi certificate asks for a course of at least 125 hours and an examination, the certificate for platform drivers for a course of at least 50 hours. The second one is valid for five years. | taxid:pt-cmt, taxid:pt-tvdh, taxid:pt-tvde
+P Moving between countries. | Here a card stops at the border, and often at the city limits. Even inside England a driver, the car and the operator need licences from one and the same authority. | taxid:uk-law, taxid:fr-dep
+@sec How selective it is, and where to study
+T No school certificate is asked in France, whatever the level of the candidate. The filters are the record, the doctor and the examination. | taxid:fr-vtc, taxid:fr-cond
+@st
+France & approved training centres; examination at the chamber of trades & open to every level of schooling | taxid:fr-course, taxid:fr-vtc
+Netherlands & training firms; examinations at the CBR & by examination, in Dutch | taxid:nl-card
+Spain & training centres for the certificate & none found | roadt:es-cert
+Portugal & approved training centres & examination of the transport institute for taxis; course passed for the platforms | taxid:pt-cmt, taxid:pt-tvde
+Brazil & driving school & none found | roadt:br-paid
+India & driving school & a year of experience with a light vehicle | roadt:in-age
+Indonesia & driving test for public transport & 20 years | roadt:id-sima
+Saudi Arabia & approved training providers & licence of the transport authority | roadt:sa-drv
+United States & approved course, in New York 24 h & examination of the city | taxid:us-tlc
+United Kingdom & self-study for the Knowledge in London; elsewhere the council's tests & background check, medical, driving assessment | taxid:uk-know, taxid:uk-cond
+
+@sec Pay by experience
+M The figures are for employed drivers. The Netherlands and Spain are agreements of the trade (\textsf{A}). Portugal is the minimum wage, Indonesia the minimum of one city, Saudi Arabia a public scale, and Brazil and India the drivers of two public bodies (\textsf{S}, later years estimated). France, the United States and Britain rest on surveys and on the careers service (\textsf{E}, \textsf{G}). | minw:fr-smic, taxid:fr-bts, taxid:nl-tab, taxid:es-tab, minw:pt-rmmg, indpay:br-imb-aux, roadt:in-nmp, veh:id-sem, indpay:sa-b, taxid:us-oes, taxid:uk-pay
+@pay employed taxi drivers
+P United States: few wages, many owners. | \num{204200} taxi drivers are on a payroll. Counted with chauffeurs and shuttle drivers, 86\,\% of the trade work for themselves, and no wage survey sees them. | taxid:us-emp, bls:taxi-drivers-and-chauffeurs-taxi
+P Netherlands: tips are in the table. | A driver who only works from the rank or the street stops at step 8, \eur{2860.26} a month. The agreement gives the reason: tips. Colleagues with other work climb to step 12, \eur{3087.80}. | taxid:nl-tip, taxid:nl-tab
+P Netherlands: come back in time. | A year in the trade is a step. After three years away the steps are gone. | taxid:nl-year
+P Spain: a floor under the meter. | The national agreement guarantees \eur{17500} a year. Driver and firm may agree on a share of the takings on top. | taxid:es-tab, taxid:es-hours
+P Britain: five things decide. | Hours, place, length of the trips, the number of other taxis, and the contract. The careers service speaks of \gbp{35000} with experience. | taxid:uk-hrs, taxid:uk-pay
+@sec Working conditions
+T No survey of working conditions was found for this trade alone. What agreements and official pages say about the hours is clear enough. | taxid:nl-duty, taxid:es-hours, taxid:uk-hrs
+* \textbf{A break.} Dutch drivers get at least 15 minutes. | taxid:nl-duty
+* \textbf{A night's rest.} At least 10 hours in 24 in the Netherlands, 12 between two days in Spain. | taxid:nl-duty, taxid:es-hours
+* \textbf{Split days.} When two parts of a duty stretch over more than 12 hours, Dutch firms pay 10\,\% more for the time beyond. | taxid:nl-duty
+* \textbf{Evenings and weekends.} They belong to the job. | taxid:uk-hrs
+
+P The car has a day off too. | In Spanish towns that give each taxi a rest day, the driver rests on the same day. | taxid:es-hours
+P Waiting is work. | At the rank nothing is earned, and the driver cannot leave. The number of other taxis in the town decides how long it lasts. | taxid:uk-hrs, taxid:nl-tip
+P No safety net. | A Paris driver who rents licence and car has no unemployment insurance when the work stops. | taxid:fr-rent
+P Alone with strangers. | Patience and calm stand at the top of the British list of skills. Drivers' backgrounds are checked before they get the licence. | taxid:uk-cond, taxid:uk-tasks
+P How big is it? | England counted \num{381092} driver licences in April 2024 and \num{313008} vehicles. 82\,\% of these were private hire cars. | taxid:uk-num
+P What it takes. | A map in the head, a clean record, patience, and a feeling for who wants to talk. | taxid:uk-cond, taxid:uk-know
+@sec Where it leads
+P Control room. | Larger firms make experienced drivers supervisors of the dispatch. | taxid:uk-next
+P Operator. | One car becomes three, then ten, each with a driver. | taxid:uk-next
+P A licence of one's own. | French towns give priority on the waiting list to those who have driven as employee or tenant for two years. | taxid:fr-hail
+P The council's side of the desk. | Some move into the licensing office and check the next applicants. | taxid:uk-next
+P Bigger vehicles. | A bus needs another licence and more training, and brings a fixed roster. | roadt:eu-aged, roadt:uk-cpc
+@map Holder of a\\car licence | Taxi or ride-hail\\driver | Owner of a taxi\\licence and car | Operator with\\several cars | ~Delivery\\driver | ~Bus and coach\\driver | ~Chauffeur | ~Dispatcher | 1 y | 3 y | 5 y | 1 y | 2 y | 3 y | 3 y | taxi drivers | taxid:uk-next, taxid:fr-hail
+@sec Related careers
+R Bus and coach driver (\cref{ch:bus-and-coach-driver}): many passengers, one timetable.
+R Delivery driver (\cref{ch:delivery-driver}): the same streets, and the load stays silent.
+R Car mechanic (\cref{ch:car-mechanic}): looks after the one tool a taxi driver has.

@@ -1,0 +1,270 @@
+% Profile: DevOps and cloud engineer (Book 7, 2026-12-11). Facts: sources/ledger/devops-engineer.md (prefix devops);
+% route rows from study-short-it-diplomas.md (stitdip), software-developer.md (dev) and
+% network-systems-administrator.md (netadm).
+% Codes (not printed): no code of its own; ISCO-08 2512 Software developers or 2522 Systems administrators;
+% O*NET-SOC 15-1252 Software Developers or 15-1244 Network and Computer Systems Administrators; ROME M1801/M1805.
+\chapter{DevOps and cloud engineer}\label{ch:devops-engineer}
+\omimg{book7/ai/devops-engineer-pipeline.jpg}{0.72\linewidth}{A DevOps engineer watching the automated pipeline that
+builds, tests and releases the software, and the dashboards of the systems it runs on.}
+
+\begin{ataglance}
+\glance{The job}{Writes the code that builds, tests, releases and runs software on servers and in the cloud, so that
+new versions reach users often and safely; watches the running systems and automates what was done by hand.}% ledger: devops:uk-summary, devops:uk-duties
+\glance{Route in}{Usually a degree in computing, or experience as a developer or systems administrator; in the UK a
+two-year level 4 apprenticeship.}% ledger: devops:us-desc, devops:uk-appr
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{2422} (Indonesia, civil-service scale) to \usd{83429} (United States) a year; after 10 years from \usd{2862}--\usd{3273} (Indonesia) to \usd{151858} (United States). Cells marked E are estimates.}% ledger: devops:id-pns, devops:id-tf, devops:us-g-0, devops:us-g-10
+\glance{Hours}{Full time, in delivery teams, in the office or remote; 41\,\% of US systems engineers work more than 40
+hours a week.}% ledger: devops:uk-summary, devops:us-onet-week
+\glance{Status}{Employees of software firms, IT service firms and the IT departments of other firms.}% ledger: devops:uk-summary
+\end{ataglance}
+
+\section{The job}
+In many organisations two groups used to share the work on software: developers wrote it, and operations staff, the
+systems administrators (\cref{ch:network-systems-administrator}), installed it and kept it running. The DevOps
+engineer does both halves. The UK apprenticeship standard for the job describes the aim as getting working software
+in front of its users often and safely, and gives the engineer responsibility for designing, building, testing,
+releasing and improving the product, on cloud infrastructure that is itself written as code.% ledger: devops:uk-summary
+
+The duties listed in the standard show what that means. The engineer writes code that creates and configures servers,
+networks and storage in the cloud (``infrastructure as code''), rather than setting them up by hand; builds and runs
+\textbf{continuous integration}, where every change to the code is built and tested automatically; automates the
+release, so that a new version can go live quickly and safely; sets up the monitoring of metrics and logs so that
+alerts are clear and can be acted on; applies security practices at every step; and automates any task that is
+repeated by hand. A US salary-data firm adds backups and names the usual tools: a build server, configuration and
+version-control tools, Linux or Windows, a public cloud and scripting languages.% ledger: devops:uk-duties, devops:us-desc
+
+The job goes by several titles. The UK standard lists automation engineer, build and release engineer, deployment
+engineer, infrastructure engineer, platform engineer and site reliability engineer, besides DevOps engineer; a cloud
+engineer works on the same cloud infrastructure. No official classification has a code for the job: the US handbook,
+for instance, has no occupation of its own for it, and the nearest are software developers (median \usd{135980} in May
+2025) and network and computer systems administrators (\usd{99130}).% ledger: devops:uk-titles, devops:us-sd-pay, netadm:us-pay
+
+\paragraph{Site reliability engineering.} One branch of the job has its own name and method. Site reliability
+engineering began in 2003 with a production team of seven engineers at a web-search firm, and was described in a book
+its engineers published in 2016 and later put online for free: ``SRE is what happens when you ask a software engineer
+to design an operations team''. The site reliability engineer answers for how a service behaves once it is live, and
+works from a number: a reliability target agreed with the product team. A service meant to be available 99.99\,\% of
+the time may be down 0.01\,\% of the time, its ``error budget''; while the budget lasts, new features are released,
+and when failures have used it up the work turns to reliability, since roughly 70\,\% of outages come from changes to a
+live system. The book caps purely operational work (alerts, restarts, tickets) at 50\,\% of the time, the rest going
+to engineering that removes manual work, and sets the smallest team for a safe on-call rota at eight engineers at one
+site, or six at each of two sites. In the US salary data site reliability engineers earn \usd{79121} in the first year
+and \usd{163895} after 8 years; the Saudi staffing firm puts a senior one at 35,000--50,000 riyals a
+month.% ledger: sre:origin, sre:def, sre:resp, sre:budget, sre:changes, sre:cap, sre:rota, sre:us-g-0, sre:us-g-10, sre:sa-g-10
+
+\paragraph{How many.} Since no classification counts the job, the counts are of the groups that hold it. In the United
+States, 1,181,000 people worked in 2025 in ``computer occupations, all other'', the survey group where cloud and DevOps
+titles are coded: 26.0\,\% of them were women, and their median age was 43.3. Network and computer systems
+administrators numbered 154,000 in the same survey, 18.2\,\% of them women. % ledger: devops:us-cps-other, devops:us-cps-nsa
+In France, 1.3 million people, 4.6\,\% of those in work, held a digital occupation in 2021--2023 (2.7\,\% in 2009); 24\,\%
+of them were women, against 50\,\% in other occupations, and 23\,\% were under 30. % ledger: devops:fr-num-size, devops:fr-num-women, devops:fr-num-age
+In the Netherlands, 589,000 people worked in an ICT occupation, 41\,\% more than in 2020, and nearly one in five of them
+as an administrator or a security, database or network specialist; 71\,\% of Dutch firms used cloud services in
+2024.% ledger: devops:nl-ict-now, devops:nl-ict-size, devops:nl-ict-roles, devops:nl-cloud
+
+\input{parts/book7/people/devops-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The engineer works inside a delivery team, with the developers whose software is being released. A day mixes three
+kinds of work. Building: writing and testing the code that describes the infrastructure, often in pairs or as a group
+(``pair'' or ``mob'' programming). Improving: shortening the path from a developer's change to a release, or automating a
+task the team still does by hand. Running: reading the dashboards and the alerts, and finding out why a release or a
+server failed. The work is in an office or remote, and the standard expects the engineer to keep learning as the tools
+change.% ledger: devops:uk-duties, devops:uk-summary
+
+\paragraph{Hours, in the US survey.} O*NET's survey of computer systems engineers and architects, the occupation
+whose sample titles include infrastructure engineer and systems engineer, finds 59\,\% working 40 hours a week and
+41\,\% more; 82\,\% keep a regular schedule and 18\,\% an irregular one. Strict deadlines come every day for 14\,\% of
+them and at least weekly for 59\,\% more, and 45\,\% hold face-to-face discussions every day. Software developers, the
+O*NET occupation that lists DevOps engineer among its titles, report steadier weeks: 90\,\% work 40 hours and 98\,\% a
+regular schedule. The administrators' side brings the night: the US handbook notes that administrators may work
+evenings, nights or weekends to monitor, maintain or update systems.% ledger: devops:us-onet-titles, devops:us-onet-week, devops:us-onet-sched, devops:us-onet-time, devops:us-onet-f2f, devops:us-onet-sd-title, devops:us-onet-sd-ctx, devops:us-nsa-hours
+
+\paragraph{Status.} In France, 79\,\% of people in digital occupations hold an open-ended contract or are civil servants
+(73\,\% in other occupations), 11\,\% are self-employed and 6\,\% work part time, against 18\,\% in other occupations. In the
+Netherlands, 77\,\% of ICT workers work full time, against 52\,\% of all workers, and 15\,\% are self-employed. In the US,
+the largest employers of administrators are computer systems design firms (16\,\% of jobs), education (13\,\%) and
+finance and insurance (9\,\%).% ledger: devops:fr-num-cdi, devops:fr-num-pt, devops:nl-ict-ft, devops:nl-ict-size, devops:us-nsa-ind
+
+\paragraph{The week.} No source gives the hours of this job alone. Sector agreements and the law set the frame as for
+other IT staff: 35 hours as the standard week in French IT service firms (Syntec), at most 1,800 hours a year in
+Spain's IT agreement, an average of 48 hours over 17 weeks in the United Kingdom unless the worker opts out, 44 hours in
+Brazil (being cut to 40), 40 in Indonesia and 48 in Saudi Arabia; the Dutch recruiter's pay figures below assume 40
+hours.% ledger: dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week, devops:nl-g-0
+
+\section{Routes in}
+No country licenses the job. A US salary-data firm describes the first level as typically requiring a bachelor's
+degree; the school routes are a degree in computing or, more rarely, a two-year diploma in systems and networks, followed by experience. In the UK the level 4
+DevOps engineer apprenticeship takes 24 months, with entry criteria set by the employer: typically A levels, a level 3
+apprenticeship or other qualification, relevant experience or an aptitude test.% ledger: devops:us-desc, devops:uk-appr
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{licence}; \loc{BTS SIO} option SISR & 7; 6; 5 & 5; 3; 2 & none \\% ledger: quant:fr-ing, stitdip:fr-bts-options, dev:fr-bts-years
+Netherlands & HBO bachelor in ICT & 6 & 4 & none \\% ledger: dev:nl-hbo
+Spain & \loc{grado} in computer engineering; \loc{Técnico Superior} ASIR & 6; 5 & 4; 2 & none \\% ledger: dev:es-grado, stitdip:es-asir
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech & 6 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's degree & 6 & 4 & none \\% ledger: devops:us-desc, dev:us-bach-years
+United Kingdom & degree; level 4 DevOps engineer apprenticeship & 6; -- & 3; 2 & none \\% ledger: dev:uk-degree-years, devops:uk-appr
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (4.2,0.8) {Degree in computing\\3--5 years};
+\node[box] (app) at (4.2,-1.2) {UK: level 4\\apprenticeship, 2 years};
+\node[box] (dev) at (8.4,1.5) {Software developer};
+\node[box] (adm) at (8.4,0.1) {Systems administrator};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (12.6,0.1) {DevOps and\\cloud engineer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (app.west);
+\draw[->] (deg.east) -- (dev.west); \draw[->] (deg.east) -- (adm.west);
+\draw[->] (deg.north) -- (4.2,2.6) -| (job.north);
+\draw[->, dashed] (dev.east) -- (job.north west); \draw[->, dashed] (adm.east) -- (job.west);
+\draw[->] (app.east) -| (job.south);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: straight after a degree or the UK apprenticeship, or after experience (dashed) as
+a developer or administrator.}
+\end{omfigure}% ledger: devops:us-desc, devops:uk-appr, devops:uk-summary
+
+\paragraph{Moving between countries.} With no licence, the employer judges the experience; the major cloud platforms
+and their tools are the same everywhere.% ledger: dev:all-licence, devops:us-desc
+
+\section{How selective it is, and where to study}
+The degrees that lead here are those of the developer. The table gives, country by country, the schools and programmes of the usual routes, with their admission figures.
+
+\input{parts/book7/schools/computing}
+
+What is particular to this job is that it joins two others: the UK standard asks
+for both software engineering and the running of live systems, and it lists ``relevant experience'' among the usual
+entry criteria. The UK apprenticeship is the one route designed for the job from the start.% ledger: devops:uk-summary, devops:uk-appr
+
+\paragraph{Certifications.} Much of the selection is done by vendor and foundation exams, which anyone may sit. The
+Cloud Native Computing Foundation counts, for 2025, 291,000 enrollments in its Certified Kubernetes Administrator
+exam (16\,\% more than in 2024), 131,000 registrations for the application-developer exam, 75,000 for the security
+specialist and 31,000 for the associate level, while its free online Kubernetes course had 429,000 enrollments. Its
+monitoring exam (Prometheus) drew 4,400 registrations, and two platform-engineering exams launched in 2025 drew 720 and
+170. Over 3,000 people in more than 100 countries hold all five Kubernetes certifications.% ledger: devops:cert-cka, devops:cert-ckad, devops:cert-cks, devops:cert-kcna, devops:cert-mooc, devops:cert-pca, devops:cert-cnpe, devops:cert-kubestronaut
+
+\paragraph{What employers ask.} In O*NET's survey of computer systems engineers and architects, 41\,\% of respondents say
+new hires need a post-secondary certificate, 27\,\% an associate's degree and 23\,\% a bachelor's degree, and O*NET rates
+the occupation's preparation as ``medium''. On the employers' side the market is tight: in France, employers planned
+42,635 hires of IT engineers in 2023 and expected 67\,\% of them to be difficult; in the Netherlands, the
+labour-market tightness for network and database administrators has risen since 2022, while it eased for most other
+ICT occupations.% ledger: devops:us-onet-edu, devops:us-onet-zone, devops:fr-projets, devops:nl-cloud
+
+\needspace{0.45\textheight}% keeps the heading with the pay table
+\section{Pay by experience}
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/devops-engineer_pay.tex}
+\end{dated}
+
+\begin{measure}[What the pay figures measure]
+No classification has a code for this job, so no statistics office publishes its pay by experience. \textbf{O},
+Brazil: the average pay of software engineers, the occupation closest to DevOps engineers, in the official hiring
+records, placed at 5 years. \textbf{S}, Indonesia: the civil-service scale of government computer staff. \textbf{G},
+salary guides of recruiters, salary-data firms and a staffing firm: the UK figures are for London, the French ones for
+the Paris region, the Indian ones for cloud engineers, the Saudi ones for junior cloud engineers and then mid-level
+DevOps engineers. \textbf{R}, a survey of tech workers (Portugal). \textbf{E}, estimates: in Brazil the official average
+moved to the other points by the US growth of the career; in Saudi Arabia at 10 years the developer's pay at the same
+point (\cref{ch:software-developer}) times the ratio of DevOps to Java-developer pay in a Spanish recruiter's guide (1.23
+after 8 years).% ledger: devops:br-caged, devops:id-pns, devops:es-g-1, devops:es-g-4, devops:es-g-8, dev:es-g-2, dev:es-g-5, dev:es-g-10, devops:fr-g-0
+\end{measure}
+
+\paychart{devops-engineer}{Gross pay of DevOps and cloud engineers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} The job starts higher than most in computing: in Spain a recruiter gives
+\eur{45000}--\eur{60000} for a DevOps engineer with 1--3 years, against \eur{25000}--\eur{40000} for a Java developer,
+and in Portugal the survey average for DevOps under 3 years is \eur{48750}, against \eur{30714} for
+back-end developers. The cloud side
+pays most at the top: in London a recruiter gives \gbp{90000}--\gbp{135000} to cloud engineers with more than 5 years,
+against \gbp{80000}--\gbp{105000} for DevOps engineers.% ledger: devops:es-g-1, dev:es-g-2, devops:pt-r-0, devops:uk-g-10
+
+\paragraph{Official medians of the groups that hold the job.} No official table names DevOps, but the groups that
+contain it are published, all ages together. In the UK, IT professionals not classified elsewhere earned a median of
+\gbp{54525} in full-time jobs in 2025 (a quarter below \gbp{40554}, a quarter above \gbp{74871}); programmers and
+software development professionals \gbp{56770}. In Spain, IT professionals earned a mean of \eur{45094} in 2022 and a
+median of \eur{41846}. In the Netherlands, the median hourly pay in 2025 was \eur{34.9} for system administrators and
+network specialists and \eur{34.6} for software developers, without holiday pay. In France, IT study and development
+engineers in full-time jobs held all year had a median of \eur{40000}--\eur{49999} at ages 23--30 and of \eur{50000} or
+more from 31, in 2023. In the US, the survey group that holds cloud and DevOps titles had median full-time earnings of
+\usd{1742} a week in 2025, and O*NET gives \usd{116580} a year as the median of all ``other'' computer
+occupations.% ledger: devops:uk-ashe, devops:uk-ashe-2134, devops:es-ine, devops:nl-cbs, devops:fr-insee, devops:us-cps-earn, devops:us-onet-wage
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{At the screen.} The work is seated and on screens: 41\,\% of systems engineers and architects sit
+continually and 32\,\% more than half the time; 95\,\% of software developers sit continually.% ledger: devops:us-onet-sit, devops:us-onet-sd-ctx
+\item \textbf{Live systems.} The engineer answers for systems that users rely on, and handles the alerts the monitoring
+raises. In O*NET's survey, 38\,\% of systems engineers and architects rate the consequence of an error as extremely
+serious, and being exact is extremely important for 32\,\% and very important for 55\,\%.% ledger: devops:uk-duties, devops:us-onet-error, devops:us-onet-exact
+\item \textbf{Team and freedom.} Teamwork is at least important for all respondents (extremely for 30\,\%); 23\,\% have a
+lot of freedom to make decisions and 55\,\% some, against 41\,\% with a lot of freedom among software
+developers.% ledger: devops:us-onet-team, devops:us-onet-freedom, devops:us-onet-sd-free
+\item \textbf{Nights and weekends.} Updates and maintenance of live systems are often done out of hours, and US
+administrators may work evenings, nights or weekends.% ledger: devops:us-nsa-hours
+\item \textbf{Office or remote.} The UK standard names both.% ledger: devops:uk-summary
+\item \textbf{Keeping up.} Continual learning is one of the standard's duties.% ledger: devops:uk-duties
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior levels.} A US salary-data firm describes five levels of DevOps engineer; the fifth, with 7--10
+years, averages \usd{172219}. A Saudi staffing firm places
+senior site reliability engineers at \sar{35000}--\sar{50000} a month.% ledger: devops:us-g-10, devops:sa-g-5
+
+\paragraph{Network architecture.} US computer network architects, who design the networks and cloud systems that
+administrators and DevOps engineers run, earned a median of \usd{134050} in May 2025 (the lowest tenth under
+\usd{79900}, the highest over \usd{202680}); they held 181,800 jobs, and the handbook notes that they typically need
+several years of IT experience. Their median full-time earnings were \usd{2259} a week in 2025, against \usd{1763} for
+administrators; 8.0\,\% of them were women.% ledger: devops:us-arch-pay, devops:us-arch-jobs, devops:us-arch-exp, devops:us-cps-earn, devops:us-cps-arch
+
+\paragraph{Management.} Computer and information systems managers, who run IT departments or teams, earned a median of
+\usd{175140} in May 2025 (lowest tenth \usd{107550}, highest \usd{297510}) and held 685,800 jobs; most work full time and
+some more than 40 hours a week. In the 2025 survey, 25.1\,\% of them were women and their median age was
+46.4.% ledger: devops:us-mgr-pay, devops:us-mgr-jobs, devops:us-mgr-hours, devops:us-cps-mgr
+
+\paragraph{Architecture.} The UK careers service names cloud computing as a specialism of solutions architects, who
+design the systems an organisation needs, and software development as experience that leads there: \gbp{36000}
+(\usd{47400}) for a starter and \gbp{85000} (\usd{111900}) for an experienced architect, then enterprise
+architect.% ledger: devops:uk-sa, devops:uk-sa-usd
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!8] (d) at (0,0.9) {Software developer};
+\node[role=omGlance!8] (a) at (0,-0.9) {Systems administrator};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (o) at (4.2,0) {DevOps and\\cloud engineer};
+\node[role] (s) at (8.4,0.9) {Senior DevOps or site\\reliability engineer};
+\node[role] (sa) at (8.4,-0.9) {Solutions architect\\{\scriptsize UK: \gbp{85000}}};
+\node[role] (ea) at (12.6,-0.9) {Enterprise architect};
+\node[role] (m) at (12.6,0.9) {IT manager\\{\scriptsize US: \usd{175140}}};
+\draw[->, omCard, thick] (d.east) -- (o); \draw[->, omCard, thick] (a.east) -- (o);
+\draw[->, omCard, thick] (o.east) -- ++(0.5,0) |- (s.west);
+\draw[->, omCard, thick] (o.east) -- ++(0.5,0) |- (sa.west);
+\draw[->, omCard, thick] (sa) -- (ea); \draw[->, omCard, thick] (s) -- (m);
+\end{tikzpicture}
+\par\smallskip{\small Where the job comes from and leads. UK pay: an experienced solutions architect, careers
+service; US pay: median of computer and information systems managers, May 2025.}
+\end{omfigure}% ledger: devops:uk-sa, devops:us-g-10, devops:uk-titles, devops:us-mgr-pay
+
+\section{Related careers}
+The neighbours in this book are the network and systems administrator (\cref{ch:network-systems-administrator}) and the
+software developer (\cref{ch:software-developer}), the two jobs DevOps joins; the cybersecurity analyst
+(\cref{ch:cybersecurity-analyst}), since security is applied at every step; the data engineer
+(\cref{ch:data-engineer}), who builds pipelines for data rather than for code; and the software tester
+(\cref{ch:software-tester}), whose automated tests run in the pipeline.% ledger: devops:uk-duties, devops:uk-summary
+
+\label{ch:devops-engineer:end}

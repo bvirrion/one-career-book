@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,50000,50000,year,,2023,E,base,dent:fr-est-0 dent:fr-insee,"Salaried dentists' gross pay at entry and 2-3 years (the floor of the top band of the INSEE table), then at 10 years the average activity income of self-employed dentists in 2021, after practice expenses (DREES); 5 years between the two",INSEE-BTS2023 PCS 311C ages 23-26: the median is in the top band; its floor
+fr,2-3,50000,50000,year,,2023,E,base,dent:fr-est-2-3,,INSEE-BTS2023 PCS 311C ages 27-30: the floor of the top band
+fr,5,72700,72700,year,,2023,E,base,dent:fr-est-5,,Linear between the 2-3-year floor and the 10-year income
+fr,10,118100,118100,year,,2021,O,total,stdent:fr-income,,
+nl,0,33.1,33.1,hour,2080,2025,E,base,dent:nl-est-0 dent:nl-cbs dent:nl-brc,"No pay scale for dentists: the CBS occupation group of doctors, dentists, vets and pharmacists in employment (most dentists are self-employed), hourly pay times 40 hours x 52",CBS 86355 group 1011 p25
+nl,2-3,37.65,37.65,hour,2080,2025,E,base,dent:nl-est-2-3,,CBS 86355 group 1011 (p25 + median) / 2
+nl,5,42.2,42.2,hour,2080,2025,E,base,dent:nl-est-5,,CBS 86355 group 1011 median
+nl,10,52.65,52.65,hour,2080,2025,E,base,dent:nl-est-10,,CBS 86355 group 1011 (median + p75) / 2
+es,0,50398.06,50398.06,year,,2026,S,base,dent:es-odo,"Balearic health service, 14 payments: primary-care dentist covering two basic zones; seniority supplements every three years",
+es,2-3,50398.06,50398.06,year,,2026,S,base,dent:es-odo,,
+es,5,51104.66,51104.66,year,,2026,E,base,dent:es-est-5,,Primary-care dentist's pay plus one three-year seniority supplement
+es,10,52517.86,52517.86,year,,2026,E,base,dent:es-est-10,,Primary-care dentist's pay plus three seniority supplements
+pt,0,45888.25,45888.25,year,,2026,E,base,dent:pt-est-0 dent:pt-sns,"No pay scale yet for the national health service's new dentist career (2026): Spain's public dentist scaled by the two countries' hospital specialist pay",Spain's primary-care dentist x Portugal/Spain hospital specialist entry pay (0.9105)
+pt,2-3,45888.25,45888.25,year,,2026,E,base,dent:pt-est-2-3,,As at entry
+pt,5,46531.62,46531.62,year,,2026,E,base,dent:pt-est-5,,Spain's 5-year cell x 0.9105
+pt,10,47818.36,47818.36,year,,2026,E,base,dent:pt-est-10,,Spain's 10-year cell x 0.9105
+br,0,6955.58,6955.58,month,13,2024,S,base,dent:br-ebserh,"Federal university hospitals (Ebserh), general dentist, 30 hours a week",
+br,2-3,6955.58,6955.58,month,13,2024,S,base,dent:br-ebserh,,
+br,5,7053.10,7053.10,month,13,2024,E,base,dent:br-est-5,,Ebserh pay x the Spanish public dentist's growth over five years
+br,10,7248.14,7248.14,month,13,2024,E,base,dent:br-est-10,,Ebserh pay x the Spanish public dentist's growth over ten years
+in,0,56100,56100,month,12,2026,S,base,dent:in-gtbh,"Government hospitals, basic pay: a dental junior resident at pay level 10 (Delhi), then level 10 with yearly increments; non-practising and other allowances not included",
+in,2-3,61300,61300,month,12,2026,E,base,dent:in-est-2-3,,Pay level 10 cell 4
+in,5,65000,65000,month,12,2026,E,base,dent:in-est-5,,Pay level 10 cell 6
+in,10,75400,75400,month,12,2026,E,base,dent:in-est-10,,Pay level 10 cell 11
+id,0,2903600,2903600,month,12,2024,S,base,stmed:id-grade stmed:id-3b,"Civil-service dentist, grade III/b, basic pay at 0, 2, 4 and 10 years in grade; allowances not included",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,9200,9200,month,12,2025,S,base,dent:sa-res stdent:sa-group,"Health jobs scale, basic pay a month: dentists without a specialty are in the resident category, one step a year",
+sa,2-3,10190,10685,month,12,2025,S,base,dent:sa-res,,
+sa,5,11735,11735,month,12,2025,E,base,dent:sa-est-5,,Resident level 2 step 2 (one step a year through the levels)
+sa,10,14640,14640,month,12,2025,E,base,dent:sa-est-10,,Resident level 3 step 3
+us,0,124308,124308,year,,2026,S,base,dent:us-va,"Veterans Health Administration staff dentist (tier 1 minimum, grown as the federal General Schedule), then at 10 years the May 2025 median of general dentists",
+us,2-3,133000,133000,year,,2026,E,base,dent:us-est-2-3,,VA minimum x GS-12 step 3 / step 1
+us,5,141000,141000,year,,2026,E,base,dent:us-est-5,,VA minimum x GS-12 step 5 / step 1
+us,10,170950,170950,year,,2025,O,base,stdent:us-bls,,
+uk,0,43893,43893,year,,2026,S,base,stdent:uk-pay stdent:uk-dft,"England: dental foundation training, then the salaried primary care dentist's band A (one point a year assumed)",
+uk,2-3,60558,69641,year,,2026,E,base,dent:uk-est-2-3,,Band A points 2 and 3
+uk,5,78725,78725,year,,2026,E,base,dent:uk-est-5,,Band A point 5
+uk,10,81753,81753,year,,2026,E,base,dent:uk-est-10,,Band A top point

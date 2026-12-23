@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,22768,23999,year,,2023,E,base,plineop:fr-est-0 plineop:fr-bts minw:fr-smic,,"INSEE 2023, unit 673C, median band of ages 19--22; the legal minimum as the lower end"
+fr,2-3,28000,29999,year,,2023,E,base,plineop:fr-est-2-3 plineop:fr-bts,,"INSEE 2023, unit 673C, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,plineop:fr-est-5 plineop:fr-bts,,"INSEE 2023, unit 673C, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,plineop:fr-est-10 plineop:fr-bts,,"INSEE 2023, unit 673C, median band of ages 27--30"
+nl,0,2750,2750,month,12,2026,A,base,indpay:nl-mt-b plineop:nl-place,"Metal and engineering agreement, March 2026, group B, a step a year to the seventh, placing assumed; 8\,\% holiday allowance and 14\,\% for shift work on top.",group B assumed
+nl,2-3,2854,2874,month,12,2026,A,base,indpay:nl-mt-b plineop:nl-place plineop:nl-mt-b3,,"group B, 2--3 years"
+nl,5,2922,2922,month,12,2026,A,base,indpay:nl-mt-b plineop:nl-place,,"group B, 5 years"
+nl,10,2975,2975,month,12,2026,A,base,indpay:nl-mt-b plineop:nl-place,,"group B, top step"
+es,0,20311.46,20311.46,year,,2026,A,base,indpay:es-qui-1 indpay:es-qui-def plineop:es-place,"Yearly minimum of the national chemical-industry agreement, 2026: group 1 at entry, group 2 (watching machines, packing) after, placing assumed; shift and night pay on top.",group 1
+es,2-3,21733.25,21733.25,year,,2026,A,base,indpay:es-qui-1 indpay:es-qui-def plineop:es-place,,group 2
+es,5,21733.25,21733.25,year,,2026,A,base,indpay:es-qui-1 indpay:es-qui-def plineop:es-place,,group 2
+es,10,23561.31,23561.31,year,,2026,A,base,indpay:es-qui-3 indpay:es-qui-def plineop:es-place,,group 3 assumed
+pt,0,960,960,month,14,2026,A,base,indpay:pt-ani-op indpay:pt-ani-def elec:pt-14,"Agreement of the electrical and electronic goods industry, April 2026, specialised operator (production): third, second and first class, with automatic steps, in 14 payments.",
+pt,2-3,988,988,month,14,2026,A,base,indpay:pt-ani-op indpay:pt-ani-def elec:pt-14,,
+pt,5,988,988,month,14,2026,A,base,indpay:pt-ani-op indpay:pt-ani-def elec:pt-14,,
+pt,10,1035,1035,month,14,2026,A,base,indpay:pt-ani-op indpay:pt-ani-def elec:pt-14,,
+br,0,2096.15,2250.04,month,13,2026,S,base,indpay:br-imb-op indpay:br-pr-3 elec:br-13,"From the first pay step of an industrial production worker at the federal company IMBEL to the 2026 regional floor of the state of Paraná for industrial production workers; 13 payments; later points add the company's 3\,\% a grade every five years.",
+br,2-3,2096.15,2250.04,month,13,2026,S,base,indpay:br-imb-op indpay:br-pr-3 indpay:br-imb-step elec:br-13,,
+br,5,2159.03,2317.54,month,13,2026,E,base,plineop:br-est-5 indpay:br-imb-op indpay:br-pr-3 indpay:br-imb-step,,"the entry range raised by one grade of 3\,\%"
+br,10,2223.81,2387.07,month,13,2026,E,base,plineop:br-est-10 indpay:br-imb-op indpay:br-pr-3 indpay:br-imb-step,,"the entry range raised by two grades of 3\,\%"
+in,0,196700,196700,year,,2024,E,base,indpay:in-est-0 indpay:in-asi,"Mean wage per factory worker of the Annual Survey of Industries 2024--25, taken as the pay after five years.","the survey mean moved by 3\,\% a year of service"
+in,2-3,211800,211800,year,,2024,E,base,indpay:in-est-2-3 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,5,228000,228000,year,,2024,E,base,indpay:in-est-5 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,10,264400,264400,year,,2024,E,base,indpay:in-est-10 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; industrial districts set their own.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician, a group that includes factory workers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,33280,33280,year,,2025,E,base,plineop:us-est-0 plineop:us-oes,,the 10th percentile
+us,2-3,37380,37380,year,,2025,E,base,plineop:us-est-2-3 plineop:us-oes,,the 25th percentile
+us,5,41020,41020,year,,2025,E,base,plineop:us-est-5 plineop:us-oes,,half-way from the 25th percentile to the median
+us,10,44650,44650,year,,2025,E,base,plineop:us-est-10 plineop:us-oes,,the median
+uk,0,24780,24780,year,,2025,E,base,plineop:uk-est-0 plineop:uk-ashe indpay:uk-floor,,the legal minimum for a full-time year
+uk,2-3,24840,24840,year,,2025,E,base,plineop:uk-est-2-3 plineop:uk-ashe,,the 25th percentile
+uk,5,26470,26470,year,,2025,E,base,plineop:uk-est-5 plineop:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,28110,28110,year,,2025,E,base,plineop:uk-est-10 plineop:uk-ashe,,the median

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,avion:fr-est-0 avion:fr-bts,,"INSEE 2023, unit 477C, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,avion:fr-est-2-3 avion:fr-bts,,"INSEE 2023, unit 477C, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,avion:fr-est-5 avion:fr-bts,,"INSEE 2023, unit 477C, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,avion:fr-est-10 avion:fr-bts,,"INSEE 2023, unit 477C, median band of ages 27--30"
+nl,0,2913.91,2913.91,month,12,2026,A,base,airme:nl-klm avion:nl-place,"Agreement of a large airline's ground staff, scales from July 2026; the groups are assumed and the first amount of each is shown; licence, shift and holiday pay come on top.","group G, first amount"
+nl,2-3,3099.47,3099.47,month,12,2026,A,base,airme:nl-klm avion:nl-place,,"group H, first amount"
+nl,5,3299.0,3299.0,month,12,2026,A,base,airme:nl-klm avion:nl-place,,"group I, first amount"
+nl,10,3791.96,3791.96,month,12,2026,A,base,airme:nl-klm avion:nl-place,,"group K, first amount"
+es,0,22982.37,22982.37,year,,2025,A,base,avion:es-aen avion:es-place,"Agreement of a regional airline's maintenance company, table for 2025, yearly total with its fixed allowances; the levels are assumed within the times it sets.",assistant 2
+es,2-3,25191.76,29076.43,year,,2025,A,base,avion:es-aen avion:es-place,,assistant 1 to the first grade of craftsman
+es,5,35356.83,38009.44,year,,2025,A,base,avion:es-aen avion:es-place,,"third-class craftsman, B and A"
+es,10,41739.1,47728.26,year,,2025,A,base,avion:es-aen avion:es-place,,"second-class craftsman, C to A"
+pt,0,1150.5,1150.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,"Agreement of a large aircraft maintenance company, July 2025; the higher amounts at five and ten years are for holders of a B or C licence; 14 payments; certificates and shifts are paid on top.",level 14
+pt,2-3,1270.5,1334.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,,levels 16 and 17
+pt,5,1404.5,1581.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,,levels 18 and 20
+pt,10,1581.5,1795.5,month,14,2025,A,base,airme:pt-ogma airme:pt-prog elec:pt-14,,levels 20 and 22
+br,0,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,"Basic pay of a technician in electronics at INB, the federal maker of nuclear fuel, notice of 2026, in place of the pay of aircraft electronics, which was not found; 13 payments.",
+br,2-3,3452,3452,month,13,2026,S,base,indpay:br-inb elec:br-13,,
+br,5,3555.56,3555.56,month,13,2026,E,base,avion:br-est-5 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by one grade of 3\,\%"
+br,10,3662.23,3662.23,month,13,2026,E,base,avion:br-est-10 indpay:br-inb elec:br-13 indpay:br-imb-step,,"the first pay raised by two grades of 3\,\%"
+in,0,36593,36593,month,12,2026,S,base,airme:in-hal avion:in-calc indpay:in-ida,"Public aircraft maker, diploma technicians, February 2026: basic pay of 23,000 with 59.1\,\% dearness allowance and 3\,\% more a year; the posts are for four years and may be extended; house rent and other allowances not counted.","diploma technician, scale D-6"
+in,2-3,38822,39986,month,12,2026,S,base,airme:in-hal avion:in-calc indpay:in-ida,,two to three increments
+in,5,42421,42421,month,12,2026,E,base,airme:in-hal avion:in-calc indpay:in-ida avion:in-est-5,,five increments
+in,10,49178,49178,month,12,2026,E,base,airme:in-hal avion:in-calc indpay:in-ida avion:in-est-10,,ten increments
+id,0,5399405.69,5399405.69,month,12,2026,S,base,avion:id-tng,"Minimum wage of 2026 of the city of Tangerang, west of Jakarta, at entry; no scale of an airline or repair firm was found.",
+id,2-3,5569000.0,5569000.0,month,12,2026,E,base,avion:id-est-2-3 avion:id-tng indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,5745000.0,5745000.0,month,12,2026,E,base,avion:id-est-5 avion:id-tng indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,6305000.0,6305000.0,month,12,2026,E,base,avion:id-est-10 avion:id-tng indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,5150,5150,month,12,2026,S,base,indpay:sa-d indpay:sa-def,"Basic pay of a Saudi government wage earner of class D (a technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,5640,5885,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,5,6375,6375,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+sa,10,7600,7600,month,12,2026,S,base,indpay:sa-d indpay:sa-def,,
+us,0,49410,49410,year,,2025,E,base,avion:us-est-0 avion:us-oes,,the 10th percentile
+us,2-3,63900,63900,year,,2025,E,base,avion:us-est-2-3 avion:us-oes,,the 25th percentile
+us,5,73090,73090,year,,2025,E,base,avion:us-est-5 avion:us-oes,,half-way from the 25th percentile to the median
+us,10,82280,82280,year,,2025,E,base,avion:us-est-10 avion:us-oes,,the median
+uk,0,34205,34205,year,,2025,E,base,avion:uk-est-0 airme:uk-ashe,"Earnings survey of 2025, full-time aircraft maintenance and related trades, one group with the mechanics; the years are placed by assumption.",twentieth percentile
+uk,2-3,36353,36353,year,,2025,E,base,avion:uk-est-2-3 airme:uk-ashe,,lower quarter
+uk,5,43042,43042,year,,2025,E,base,avion:uk-est-5 airme:uk-ashe,,fortieth percentile
+uk,10,46052,46052,year,,2025,E,base,avion:uk-est-10 airme:uk-ashe,,median

@@ -1,0 +1,250 @@
+% ============================================================================
+% Profile: sheet metal worker (slug sheet-metal-worker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7213; UK SOC 2020 5211; US SOC 47-2211; PCS-ESE 623A; CNO-11 7313.
+% Scope: thin metal (a few millimetres): ducts, enclosures, panels, gutters. Plate and structures are the metal fabricator's, tanks
+% and boilers the boilermaker's, car bodies the body repairer's.
+% Pay: the basis of every row is in data/pay/sheet-metal-worker.csv and in the measure box.
+\chapter{Sheet metal worker}\label{ch:sheet-metal-worker}
+
+\omimg{book2/ai/sheet-metal-worker-main.jpg}{0.76\linewidth}{A sheet metal worker folds one half of an air duct on a bending
+press.}
+
+\begin{ataglance}
+\glance{The job}{Cuts, folds and joins thin sheets of metal into ducts, covers, cabinets and panels.} % ledger: sheetm:fr-cqp, sheetm:us-tasks
+\glance{Route in}{A course of one to three years, or an apprenticeship of up to three and a half.} % ledger: sheetm:in-ctsm, sheetm:fr-cidj-study, sheetm:uk-app
+\glance{Licence}{None found for the workshop; extra authorisations for some welding, for example in nuclear plants.} % ledger: sheetm:fr-cidj-study
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from between \usd{3702} and \usd{6462} (India, a public company) to \usd{39513} (the Netherlands); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{61800} (the United States, estimate).} % ledger: indpay:in-psu, indpay:nl-mt-d, indpay:id-est-10, sheetm:us-est-10
+\glance{Hours}{40 hours a week for 72\,\% of US workers, more for the others; shifts in some French workshops.} % ledger: sheetm:us-week, sheetm:fr-cidj-where
+\glance{Status}{Employee; in the US 8\,\% work for themselves.} % ledger: bls:sheet-metal-workers
+\end{ataglance}
+
+\section{The job}
+
+A flat sheet, often thinner than three millimetres, becomes a box, a tube or a funnel. Unlike on a milling machine, nothing is cut out of the inside: the metal is folded. % ledger: sheetm:fr-cqp, sheetm:fr-cidj
+
+\needspace{4\baselineskip}
+\noindent The work has four steps: % ledger: sheetm:fr-cqp, sheetm:fr-cidj
+\begin{itemize}[nosep]
+\item draw the flat shape on the sheet;
+\item cut it out;
+\item bend or roll it;
+\item join the edges by folding, riveting, screwing, soldering or welding.
+\end{itemize}
+
+\paragraph{The flat shape.} A cone, a bend in a pipe or a square that turns into a circle has to be unrolled in the mind first. Lines, radii and triangles give the
+pattern. % ledger: sheetm:us-pattern, sheetm:fr-cidj
+
+\paragraph{What is made.} Ducts for heating and air conditioning, covers and cabinets for machines, metal furniture, gutters, panels of aircraft and trains. % ledger: sheetm:us-tasks, sheetm:fr-cqp, sheetm:us-fws, sheetm:us-seam, sheetm:fr-cidj-where
+
+\paragraph{Many sheets.} Steel, copper, tin, brass, aluminium, zinc and galvanised iron are all part of the Indian course. % ledger: sheetm:in-metals
+
+\paragraph{Three kinds of machine.} The French certificate starts with manual and half-automatic machines, on which the worker follows the lines drawn on the sheet. Automatic ones are part of the job as well. % ledger: sheetm:fr-cqp-auto
+
+\paragraph{Workshop or site.} Some people stay at the machines. Others load the finished ducts on a lorry and fix them in a building, or work on parked aircraft. % ledger: sheetm:us-tasks, sheetm:us-air
+
+\input{parts/book2/people/sheet-metal-worker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The drawing.} The order asks for ducts for a kitchen, a few straight pieces and one that changes from square to round. The worker picks the metal and its
+thickness. % ledger: sheetm:in-metals, sheetm:us-fws, sheetm:us-tasks
+
+\paragraph{Marking.} The flat shapes are scratched on the sheet with a scriber, a square and a pair of dividers. Bigger workshops do it by computer. % ledger: sheetm:us-tasks, sheetm:fr-cidj
+
+\paragraph{Cutting.} Straight lines go under the guillotine shear. Curves are cut with a nibbler, which bites its way along the line, or with hand snips. % ledger: sheetm:fr-cqp
+
+\paragraph{Bending.} The sheet is pressed between a punch and a V-shaped die. A chart gives the force. With several folds the order counts: one fold too early, and the part hits the
+machine. % ledger: sheetm:fr-cqp-bend
+
+\paragraph{Joining.} The edges are folded into each other to make a seam, then riveted, screwed or welded at a few points. % ledger: sheetm:us-seam
+
+\paragraph{Fitting.} The finished pieces go to the building site. Up a ladder, in a narrow space, they are joined to the pieces already there. % ledger: sheetm:us-tasks, sheetm:us-risk
+
+\section{Routes in}
+
+India trains sheet metal workers in one year. France and Spain teach the trade together with heavier metalwork, and Britain does so in a metal fabricator's apprenticeship of
+42 months. % ledger: sheetm:in-ctsm, sheetm:fr-cidj-study, sheetm:uk-app, indrt:es-sold
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Helper in\\a workshop};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Simple parts with\\straight edges};
+\node[box] (sch) at (4.6,1.1) {Course or\\apprenticeship\\(1--3.5 years)};
+\node[box] (op) at (9.2,0) {Sheet metal\\worker};
+\node[box] (al) at (13.5,1.1) {Prototypes,\\aircraft work};
+\node[box] (sv) at (13.5,-1.1) {Workshop or site\\team leader};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in. The lower one follows the grades of the US government's workshops.}
+\end{omfigure}
+% ledger: sheetm:in-ctsm, sheetm:uk-app, sheetm:us-fws, sheetm:fr-metal
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Technicien en chaudronnerie industrielle}, or \loc{CQP opérateur en tôlerie} & 3 y (\loc{bac pro}) & end of lower secondary \\ % ledger: sheetm:fr-cidj-study, sheetm:fr-cqp, shoe:fr-dip
+Netherlands & \loc{Allround constructiewerker} (mbo level 3) & 3 y & lower secondary diploma (vmbo) \\ % ledger: indrt:nl-cons
+Spain & \loc{Técnico en Soldadura y Calderería} (grado medio) & \num{2000} h & lower secondary certificate \\ % ledger: indrt:es-sold, elec:es-title
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & short course for metal structures or furniture & 160--200 h & none found \\ % ledger: indrt:br-fic-montestr, indrt:br-fic-moveismet
+India & ITI trade \loc{Sheet Metal Worker} & 1 y & class 10 \\ % ledger: sheetm:in-ctsm
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & apprenticeship, or learning on the job & --- & high-school diploma \\ % ledger: bls:sheet-metal-workers
+United Kingdom & \loc{Metal fabricator} apprenticeship (level 3), or college & 42 months & employer's own hiring \\ % ledger: sheetm:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a year at the bench.} The trainees mark, shear, bend, rivet and solder, then learn arc, gas, spot, TIG and MIG welding on thin metal. % ledger: sheetm:in-ctsm
+
+\paragraph{France: a certificate for the trade alone.} The \loc{CQP opérateur en tôlerie} covers cutting and bending by machine, without the welding. The \loc{bac pro} is wider and includes plate and
+pipes. % ledger: sheetm:fr-cqp, sheetm:fr-cidj-study
+
+\paragraph{The United States: from straight edges to curves.} A federal grade 8 worker makes pans, boxes and simple flaps, and helps the others. At grade 10 the worker draws the patterns for ducts and
+aircraft parts whose angles and curves change along the piece. % ledger: sheetm:us-fws
+
+\paragraph{The Netherlands: with the metal fabricators.} There is one course for both trades, at school or, four days a week, in a firm. Sheet work is a specialisation after the general metal course. % ledger: indrt:nl-cons-paths, indrt:nl-cons-next
+
+\paragraph{Spain: with welders and boilermakers.} One diploma of \num{2000} hours leads to all these trades: welding, sheet work, boilers, metal structures and heavy pipes. % ledger: indrt:es-sold
+
+\paragraph{Moving between countries.} No licence for the workshop was found. Welding is different: a certificate may be asked for some work, such as nuclear
+plants in France. % ledger: sheetm:fr-cidj-study
+
+\section{How selective it is, and where to study}
+
+The Indian class is small, with 20 trainees, and Brazil's SENAI schools choose by a test. % ledger: sheetm:in-ctsm, indrt:br-senai-mg-test
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées} and apprentice centres & points from the marks of the last year of lower secondary \\ % ledger: sheetm:fr-cidj-study, elec:fr-affelnet
+Netherlands & mbo colleges and training firms & right to a place for those registered by 1 April \\ % ledger: indrt:nl-cons-paths, elec:nl-toelating
+Spain & vocational schools & none found \\ % ledger: indrt:es-sold
+Portugal & vocational schools and training centres & none found \\ % ledger: elec:pt-cp
+Brazil & SENAI schools, for example & Minas Gerais: two tests of 10 questions each, and a rank order \\ % ledger: indrt:br-senai-mg-test
+India & industrial training institutes (ITI) & 20 trainees a class; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: sheetm:in-ctsm, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & institutes of the training corporation (TVTC) & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & firms and joint apprenticeships & employer's own hiring \\ % ledger: bls:sheet-metal-workers
+United Kingdom & firms and colleges & employer's own hiring for the apprenticeship \\ % ledger: sheetm:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}); this book assumes the group and the years. In Britain the agreement is that of heating,
+ventilating and air-conditioning firms, which fit the ducts (\textsf{A}). Three countries have public scales (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment; private firms may pay less.
+India shows two public engineering companies, which hire fitters and welders and name no sheet metal worker. Saudi Arabia is a public scale for Saudi nationals. The US figures are percentiles of all sheet metal workers, those who fit ducts on building sites among them, read as years (\textsf{E}). Indonesia is an estimate from the minimum wage of Jakarta (\textsf{E}). France is the median pay band by age, in 2023, of industrial boilermakers, sheet metal workers and forge operators taken together (\textsf{E}); the minimum rates of its metal agreement are lower, about \eur{22700} to \eur{26700} a year. % ledger: indpay:fr-met-1, indpay:fr-met-5, sheetm:fr-place, indpay:nl-mt-d, sheetm:nl-place, indpay:es-met-g4, sheetm:es-place, indpay:pt-aim, sheetm:pt-place, indpay:uk-besa, sheetm:uk-place, indpay:br-nuc, sheetm:br-place, indpay:in-psu, sheetm:in-place, indpay:sa-b, indpay:sa-def, sheetm:us-oes, sheetm:us-tasks, indpay:id-est-0, sheetm:fr-bts, sheetm:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/sheet-metal-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{sheet-metal-worker}{Gross pay of sheet metal workers by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a range is shown. The table above gives local currency and US
+dollars at market exchange rates.}
+
+\paragraph{The United States: a very wide range.} Half of the sheet metal workers earned between \usd{47830} and \usd{81610} in 2025, and a tenth more than \usd{105650}. The government paid a median of
+\usd{70640}. % ledger: sheetm:us-oes, bls:sheet-metal-workers
+
+\paragraph{Britain: the agreement and the market agree.} A craftsperson on \gbp{16.50} an hour makes about \gbp{32200} a year. The median of all full-time sheet metal workers was \gbp{32276} in
+2025. % ledger: indpay:uk-besa, sheetm:uk-place, sheetm:uk-ashe
+
+\paragraph{Britain: four grades.} The agreement goes from \gbp{13.04} an hour for a mate or an adult trainee to \gbp{17.92} for a senior craftsperson. Apprentices start at \gbp{8.14} and reach
+\gbp{14.90} before they qualify. % ledger: indpay:uk-besa
+
+\paragraph{The Netherlands: a step a year.} In the group this book assumes, pay rises from \eur{2914} to \eur{3144} a month over seven years, before the holiday allowance of 8\,\%. % ledger: indpay:nl-mt-d, sheetm:nl-place
+
+\paragraph{France: two starts.} The careers service CIDJ puts a new worker at the legal minimum, \eur{22768} a year, and a new technician at about \eur{2000} a month. The survey in the table is higher: it counts jobs held all year. % ledger: sheetm:fr-cidj-pay, minw:fr-smic, sheetm:fr-bts
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{On one's feet.} 89\,\% of US workers stand almost all the time, with their hands at work. % ledger: sheetm:us-ctx
+\item \textbf{Sharp edges.} 55\,\% have small cuts or burns every day. Cuts and bruises come first among the risks. % ledger: sheetm:us-ctx, sheetm:us-risk
+\item \textbf{Awkward places.} On sites and in aircraft people climb, bend and crawl, at times for hours. % ledger: sheetm:us-risk, sheetm:us-air
+\item \textbf{Weight.} Up to 9 kilograms often, up to 23 with help. % ledger: sheetm:us-risk
+\end{itemize}
+
+\paragraph{Noise, dust and safety.} The French sheet describes a noisy workshop and strict safety rules. In the US 73\,\% meet dust, fumes or other contaminants every day, and half work close to dangerous
+machines. % ledger: sheetm:fr-cidj-where, sheetm:us-ctx
+
+\paragraph{Hours.} Most US workers have a week of 40 hours. In France the workshop may run in rotating shifts. Fitting ducts follows the timetable of the building site. % ledger: sheetm:us-week, sheetm:fr-cidj-where, sheetm:us-tasks
+
+\paragraph{New machines.} Bending presses set by computer, laser welding and cutting from a scan are now part of the French trade. The welds that repeat can be left to a robot. % ledger: sheetm:fr-cidj, indrt:es-sold-robot
+
+\paragraph{What is hard.} The same movements come back all day for many: 44\,\% say almost all the time. The pattern has to be right before the first cut, because a sheet that is cut wrong is
+scrap. % ledger: sheetm:us-week, sheetm:us-pattern
+
+\paragraph{Accidents in figures.} US makers of metal products recorded 3.2 injuries and illnesses for 100 full-time workers in 2024. In 1.8 of them the worker had to stay away or change
+task. % ledger: indrt:us-inj-fabmetal
+
+\paragraph{Jobs.} The US had \num{131100} sheet metal workers in 2025. Specialty contractors, building firms and the government are among their employers. % ledger: bls:sheet-metal-workers
+
+\section{Where it leads}
+
+\paragraph{Harder shapes.} In US federal workshops grade 10 makes irregular shapes and grade 11 single pieces and prototypes for ships and aircraft. % ledger: sheetm:us-fws
+
+\paragraph{Team leader or owner.} In France a further certificate opens the post of team or workshop leader. In small craft firms a metalworker can also start a
+business. % ledger: sheetm:fr-metal
+
+\paragraph{Neighbouring trades.} The French course prepares for plate, pipes and welding as well, so a change of workshop is possible without starting again. % ledger: sheetm:fr-cidj-study
+
+\needspace{20\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Workshop helper};
+\node[role] (op) at (4.7,0) {Sheet metal\\worker};
+\node[role] (st) at (9.4,0) {Prototype or\\aircraft worker};
+\node[role] (sv) at (13.6,0) {Workshop manager};
+\node[lat] (sm) at (0,-1.6) {Welder};
+\node[role] (qc) at (4.7,-1.6) {Team leader,\\workshop or site};
+\node[lat] (sa) at (9.4,-1.6) {Metal fabricator};
+\node[role] (ow) at (13.6,-1.6) {Own business};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {4--6 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sa);
+\draw[->, omCard, thick] (qc.south) -- ++(0,-0.45) -| node[yrs, pos=0.25] {5--10 y} (ow.south);
+\end{tikzpicture}
+\par\smallskip{\small Where sheet metal workers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: sheetm:us-fws, sheetm:fr-metal, sheetm:fr-cidj-study
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item CNC machinist (\cref{ch:cnc-machinist}): cuts metal away instead of folding it.
+\item Toolmaker (\cref{ch:toolmaker}): makes the punches and dies that press sheets into shape.
+\item Metal fabricator (\cref{ch:metal-fabricator}): the same steps with plates and beams.
+\item Heating and air-conditioning installer (Book~1): fits the ducts in the building.
+\end{itemize}
+\label{ch:sheet-metal-worker:end}

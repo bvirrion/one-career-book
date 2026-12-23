@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.84,12.84,hour,1820,2026,E,base,beek:fr-est-0 farmp:fr-pay farmp:fr-steps,"National agreement for farm work, 35 hours a week.",step 4 assumed
+fr,2-3,13.37,13.99,hour,1820,2026,E,base,beek:fr-est-2-3 farmp:fr-pay farmp:fr-steps,,steps 5 and 6 assumed
+fr,5,14.79,14.79,hour,1820,2026,E,base,beek:fr-est-5 farmp:fr-pay farmp:fr-steps,,step 7 assumed
+fr,10,15.79,15.79,hour,1820,2026,E,base,beek:fr-est-10 farmp:fr-pay farmp:fr-steps,,step 8 assumed
+nl,0,16.08,16.08,hour,1976,2026,E,base,beek:nl-est-0 farmp:nl-gt farmp:nl-gtf,"Agreement for greenhouses, whose crops need pollination; 38 hours a week.",group E assumed
+nl,2-3,17.19,17.77,hour,1976,2026,E,base,beek:nl-est-2-3 farmp:nl-gt farmp:nl-gtf,,group E assumed
+nl,5,18.99,18.99,hour,1976,2026,E,base,beek:nl-est-5 farmp:nl-gt farmp:nl-gtf,,group E assumed
+nl,10,19.65,19.65,hour,1976,2026,E,base,beek:nl-est-10 farmp:nl-gt farmp:nl-gtf,,group E assumed
+es,0,17094,17094,year,,2026,S,base,farmp:es-sal minw:es-smi,Farm agreement of the province of Salamanca: beekeepers with two years of experience count as qualified workers.,
+es,2-3,17590.35,17590.35,year,,2026,A,base,farmp:es-salc,,
+es,5,17590.35,17590.35,year,,2026,A,base,farmp:es-salc,,
+es,10,17590.35,19260.3,year,,2026,E,base,beek:es-est-10 farmp:es-salc,,qualified worker to foreman assumed
+pt,0,959,959,month,14,2026,A,base,farmp:pt-anefa beek:pt-op,"Agreement of the contractors for forestry, farming and environment, beekeeping operator, one rate; 14 payments, meal allowance left out.",
+pt,2-3,959,959,month,14,2026,A,base,farmp:pt-anefa beek:pt-op,,
+pt,5,959,959,month,14,2026,A,base,farmp:pt-anefa beek:pt-op,,
+pt,10,959,959,month,14,2026,A,base,farmp:pt-anefa beek:pt-op,,
+br,0,1842,1842,month,13,2026,S,base,farmp:br-sc,Regional minimum of Santa Catarina for farm workers.,
+br,2-3,1842,1842,month,13,2026,S,base,farmp:br-sc,,
+br,5,2443,2443,month,13,2026,E,base,beek:br-est-5 farmp:br-cna,,mean of the self-employed in agribusiness
+br,10,2443,2972,month,13,2026,E,base,beek:br-est-10 farmp:br-cna,,from the mean of the self-employed to that of employees
+in,0,12896,15262,month,12,2026,E,base,beek:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",semi-skilled class assumed
+in,2-3,12896,15262,month,12,2026,E,base,beek:in-est-2-3 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,beek:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,13988,16562,month,12,2026,E,base,beek:in-est-10 farmp:in-month minw:in-agri,,skilled class assumed
+id,0,2756501,2756501,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the district of Jepara in Central Java, first year of work.",
+id,2-3,2843331,2843331,month,12,2026,E,base,beek:id-est-2-3 beek:id-jep,,minimum of the district times the seniority of the civil service
+id,5,2932917,2932917,month,12,2026,E,base,beek:id-est-5 beek:id-jep,,minimum of the district times the seniority of the civil service
+id,10,3218766,3218766,month,12,2026,E,base,beek:id-est-10 beek:id-jep,,minimum of the district times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,"Pay table of government wage earners, group of workers with animals; for Saudi nationals only.",
+sa,2-3,3250,3560,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,5,3560,3890,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,10,4280,5100,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+us,0,15.06,15.06,hour,2080,2026,E,base,beek:us-est-0 beek:us-fl,"Seasonal posts published by the Department of Labor, counted as a full year.",one post in Florida
+us,2-3,15.06,19.33,hour,2080,2026,E,base,beek:us-est-2-3 beek:us-fl beek:us-mn,,Florida to Minnesota
+us,5,19.33,19.33,hour,2080,2026,E,base,beek:us-est-5 beek:us-mn,,one post in Minnesota
+us,10,19.33,21.97,hour,2080,2026,E,base,beek:us-est-10 beek:us-mn farmp:us-anim,,Minnesota to the 75th percentile of farm animal workers
+uk,0,25775.88,25775.88,year,,2026,S,base,minw:uk-nlw cropf:uk-basis,Legal minimum for 39 hours a week.,
+uk,2-3,29964,29964,year,,2026,E,base,beek:uk-est-2-3 farmp:uk-ashe,,"median of farm workers, 2025"
+uk,5,29964,29964,year,,2026,E,base,beek:uk-est-5 farmp:uk-ashe,,"median of farm workers, 2025"
+uk,10,35004.4,35004.4,year,,2026,E,base,beek:uk-est-10 farmp:uk-ashe,,"median of farmers in employment, 2025"

@@ -1,0 +1,107 @@
+@title Offshore oil and gas technician
+@note Codes (not printed): ISCO-08 8113, 3133; UK SOC 2020 8132; US SOC 47-5013, 47-5071; CNO-11 8112; ROME I1503.
+@note Scope: producing, drilling and maintaining at sea. The refinery on land and the offshore wind turbine are neighbours.
+@note Pay: FR and PT none (no production at sea); NL A NAM; ES A Enagás (Gaviota); BR A Petrobras offshore table; IN E Oil India VII; ID S/E East Kalimantan oil and gas; SA S class D; US E four oil-field groups; UK A Energy Services Agreement 2022.
+@img 0.76 | The sea is the only neighbour of a production platform.
+@g The job | Keeps oil or gas flowing from wells under the sea, on a platform or a drilling rig. | ofs:uk-work, ofs:uk-grades
+@g Route in | A technical course of two to four years, or a start as deck hand; then a safety course for the sea. | ofs:uk-start, ofs:uk-ncs, ofs:br-ballast
+@g Licence | No licence for the trade, but a sea-survival course and a medical certificate before the first flight. | ofs:uk-ncs, ofs:uk-bosiet
+@g Pay | PAYLINE | auto
+@g Hours | About 12 hours a day for two weeks at sea, then two weeks at home. | ofs:nl-rota, ofs:uk-ncs
+@g Status | Employee of an oil company or of a service company. | ofs:uk-work, ofs:nl-rota
+@sec The job
+T A platform is a small factory on legs, with a hotel on top and the sea below. Oil, gas, water and sand come up together, and the crew separates them and sends the oil and gas ashore. The work includes: | ofs:uk-grades, ofs:us-tasks
+* watching pressure and flow, in the control room and outside; | ofs:uk-grades, ofs:us-tasks
+* checking the safety of machines and tools; | ofs:us-tasks
+* fitting devices that control the pressure on a well; | ofs:us-tasks
+* pumping sand out of a well; | ofs:us-tasks
+* repairing pumps, meters and valves; | ofs:uk-grades, ofs:us-roust
+* guiding loads from the supply ship on to the deck. | ofs:us-roust, ofs:uk-grades
+
+P One crew, many trades. | Process technicians, electricians, crane drivers, scaffolders, welders and cooks live side by side. The British agreement sorts the technical trades alone into five grades. | ofs:uk-grades
+P Two kinds of place. | A drilling rig makes the hole and moves on. A production platform stays for decades and draws from it. Drill crews and process technicians rarely swap jobs. | ofs:uk-next, ofs:uk-grades
+P Listening to a well. | A change in the sound of an engine or a chain can be the first sign that something is wrong deep below. Instruments then show how far down it is. | ofs:us-tasks
+P Floating platforms. | Some platforms float, and tanks of sea water keep them level. In Brazil a technician of their own looks after ballast, moorings and the shifting of cargo. | ofs:br-ballast
+P Stores, not only wells. | Off the coast of Biscay a platform puts natural gas into an old field under the sea and takes it out again when people need it. | ofs:es-store, ofs:es-fly
+P Taking it all away. | Dutch law makes companies remove platforms they no longer use, and in Spain the wells of the last oil platform are being sealed. That work needs the same people. | ofs:nl-fields, ofs:es-casa, ofs:uk-work
+@people
+@sec A working day
+T This is a possible day shift on a gas platform in the North Sea, in the second week of a stay. | ofs:nl-rota, ofs:nl-fields
+P Quarter to seven. | The night crew hands over in the control room: one compressor stopped at three, one permit still open, wind rising. | ofs:nl-rota
+P The round. | The technician walks the platform with a radio, reads meters, and sniffs and listens at every pump. A detector is held along the pipes to find leaks. | ofs:us-roust, ofs:us-tasks
+P The permit. | Two mechanics want to open a pump. The technician closes the valves, locks them, tests for gas, and only then signs. | ofs:us-tasks, ofs:uk-leak
+P The supply ship. | Food, chemicals and spare parts swing up from a deck that never keeps still. One person guides the crane, and everybody else stays out from under the load. | ofs:us-roust, ofs:uk-grades
+P Sand in the well. | One well gives less gas than yesterday. The technicians pump water through it, watch the pressure, and bring it back slowly. | ofs:us-tasks
+P Quarter to seven again. | Hand-over, a hot meal, a call home, the gym or a film. The cabin is shared and the sea is black. | ofs:nl-rota
+P Six days to go. | On the fifteenth day a helicopter brings the other crew and takes this one ashore, if the fog allows. | ofs:nl-rota, ofs:es-fly
+@sec Routes in
+T Few schools train for the sea alone. People learn a trade on land first, and the platform adds the rest. | ofs:uk-start, ofs:br-ballast
+@route Work on deck\\or a drill floor | Secondary\\school | Roustabout or\\deck operator | Technical course:\\mechanics, process | Offshore\\technician | Control room\\operator | Rig manager\\or supervisor | One way starts with a trade, the other on the deck; both pass through the safety course. | ofs:uk-start, ofs:uk-grades, ofs:uk-next
+@rt
+France & \textit{no production at sea} & --- & --- | ofs:fr-none
+Netherlands & \loc{Procesoperator B} (mbo level 3) or a technical trade & 3 y & vmbo or mbo level 2 diploma | plineop:nl-pb, ofs:nl-tab
+Spain & \loc{Técnico en Planta Química} or another vocational title & \num{2000} h & lower-secondary certificate | cheop:es-tit, elec:es-title, ofs:es-spec
+Portugal & \textit{no production of oil or gas} & --- & --- | ofs:pt-none
+Brazil & \loc{Técnico em Petróleo e Gás}, or mechanics or electrics & 2 y (\num{1715} h) & secondary school | ofs:br-ifrn, ofs:br-ballast
+India & diploma in mechanical, instrumentation or another engineering & 3 y & tenth class | ofs:in-oil
+Indonesia & vocational secondary school (SMK), oil and gas production, or drilling & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & diploma of drilling or well service operator & \nodata & high-school average of 70\,\%, English, age 18 to 24 | ofs:sa-sada
+United States & hire as roustabout and training on the job & some months & no formal credential | bls:oil-and-gas-workers, ofs:us-roust
+United Kingdom & apprenticeship in maintenance and operations (level 3), or work on deck & 3--3.5 y & three GCSEs; age 18 for the sea | ppop:uk-app, ofs:uk-ncs
+
+P Upside down under water. | Before the first flight everyone learns to leave a helicopter that has come down in the sea. The course also covers a breathing device, life on board, and finding the way through smoke. | ofs:uk-bosiet
+P Fit for the sea. | A doctor must certify that a person can work offshore. Without the paper nobody boards. | ofs:uk-ncs, ofs:uk-bosiet
+P Brazil: two years after school. | A federal institute teaches oil and gas in \num{1715} hours. The state company also takes mechanics, electricians and shipbuilders, who sit an examination. | ofs:br-ifrn, ofs:br-ballast
+P Saudi Arabia: paid to learn. | A drilling academy pays its students each month. It looks at the school average, a national aptitude test and English. | ofs:sa-sada
+P Indonesia: wells as a school subject. | Vocational schools have one programme for producing oil and gas and another for drilling. | indrt:id-smk-3y
+P Britain: from the bottom. | A roustabout moves pipes, cleans and helps the crane. Many drillers began this way, without a diploma. | ofs:uk-start, ofs:us-roust
+@sec How selective it is, and where to study
+T Companies can choose, because the pay is high and the places are few. Fitness and calm count as much as marks. | ofs:uk-ncs, ofs:uk-tab
+@st
+France & \textit{no production at sea} & --- | ofs:fr-none
+Netherlands & mbo colleges, then the gas companies & right to a place for those registered by 1 April | elec:nl-toelating
+Spain & vocational training centres; one gas platform & for those who finished compulsory school | elec:es-title, ofs:es-store
+Portugal & \textit{no production of oil or gas} & --- | ofs:pt-none
+Brazil & federal institutes; then the state company & written examination | ofs:br-ifrn, refop:br-exam
+India & polytechnics; state oil companies & three-year diploma after tenth class | ofs:in-oil
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & drilling academy & aptitude test of 60\,\%, English at level A2 | ofs:sa-sada
+United States & drilling and service companies & no formal credential | bls:oil-and-gas-workers
+United Kingdom & employers with a training provider & GCSEs, medical certificate | ppop:uk-app, ofs:uk-ncs
+
+@sec Pay by experience
+M France and Portugal have no figure, because neither produces oil or gas at sea. The Netherlands, Spain and Brazil are company agreements, with the levels for the years assumed (\textsf{A}); the Brazilian figure already holds the supplements for work on board, the Dutch and Spanish ones do not. Britain is the lowest pay of an agreement for 2022, the latest found. India is the scale of a state company at its wells on land. Indonesia is the legal minimum for oil and gas in one province, and Saudi Arabia is a public scale (\textsf{S}). The United States is an estimate from four groups of oil workers, most of them on land (\textsf{E}). | ofs:fr-none, ofs:pt-none, ofs:nl-tab, ofs:es-tab, ofs:br-tab, ofs:uk-tab, ofs:in-oil, ofs:id-prov, ofs:id-bont, indpay:sa-d, ofs:us-oes
+@pay offshore technicians
+P Paid for being there. | A Dutch technician on two weeks out and two weeks home has 25\,\% on top of the base, and 2.5\,\% of a month's pay for every night at sea. The nights of one stay alone are thus worth a third of a month's pay. | ofs:nl-extra, ofs:nl-tab
+P Brazil: confined. | The state company pays a supplement of 10 to 30\,\% for living on board, from the first day. With the other supplements a new technician had at least \num{8729} reais a month, on a base of \num{3446}. | ofs:br-conf, ofs:br-tab
+P Spain: the crane counts. | At the gas platform each day and each night at sea brought \eur{33.70} in 2026. A day in charge of the crane brought \eur{99.56} more. | ofs:es-plus
+P Britain: the lowest rate. | In 2022 no signatory could pay a production technician less than about \gbp{60000} a year, or a general assistant less than \gbp{37000}. | ofs:uk-tab
+P America: with the drill. | Half of the drill operators earned more than \usd{67890} in 2025, and one in ten more than \usd{101860}. | ofs:us-oes
+@sec Working conditions
+T The figures are those of US crews who service wells, on land and at sea. | ofs:us-ctx
+* \textbf{Weather.} All of them work outdoors in any weather every day. | ofs:us-ctx
+* \textbf{Protection.} 97\,\% wear helmet, boots, glasses or a life jacket daily. | ofs:us-ctx
+* \textbf{Hours.} 86\,\% work more than 40 hours a week. | ofs:us-ctx
+* \textbf{Dangerous machines.} 87\,\% are near them every day. | ofs:us-ctx
+* \textbf{Noise.} 76\,\% have it every day. | ofs:us-ctx
+
+P Half the year away. | Two weeks out and two weeks home sounds simple. It also means every second birthday, storm and school play missed. British stays may last up to 21 days. | ofs:nl-rota, ofs:uk-trip
+P Gas is the great fear. | British crews reported 67 leaks of oil or gas in 2025. On a platform nobody can run away from a fire, so detectors, valves and drills come before output. | ofs:uk-leak
+P Injuries. | One person died in the British sector in 2025, three in ten years. Another 98 were hurt, most often by a slip, a fall or a heavy load. Almost a third of the injuries were broken bones. | ofs:uk-inj
+P Cold, wind, and heat. | Three out of four US crew members work in very hot or very cold places every day. At sea there is wind and spray as well. | ofs:us-ctx
+P Special gear. | 73\,\% of the US crews use a harness, a breathing set or a full suit every day. 77\,\% are exposed to gases, dust or other pollutants every day. | ofs:us-ctx
+P Weather decides. | Fog and wind stop helicopters. In Spain the extra days on board are paid as overtime. | ofs:es-fly
+P How many people. | About \num{24000} full-time jobs were at sea around Britain in 2025, counted in days on board. | ofs:uk-fte
+P Jobs. | The number of US well crews should grow by 1 to 2\,\% by 2035. In Portugal the law forbids new concessions, and French output on land is small. | ofs:us-emp, ofs:pt-ban, ofs:fr-none
+P What it takes. | Patience with the same faces, a head for heights, respect for rules, and a family that can live with the calendar. | ofs:us-ctx, ofs:nl-rota
+@sec Where it leads
+P Control room operator. | From the deck to the screens: this person sees every valve of the platform. The British agreement puts the post in the highest grade. | ofs:uk-grades
+P Driller, then rig manager. | On drilling rigs people rise from labourer to driller, then to the head of the crew and of the rig. | ofs:uk-start, ofs:uk-next
+P Back on land. | Refineries, chemical plants and gas stores want people who know pressure. The bed is one's own, and the pay lower. | cheop:es-tit, ofs:es-store
+P Closing down. | Sealing wells and taking platforms away is a growing part of the work in the North Sea and off Spain. | ofs:nl-fields, ofs:es-casa, ofs:uk-work
+@map Roustabout,\\deck operator | Offshore\\technician | Control room\\operator | Offshore\\supervisor | ~Refinery\\operator | ~Wind turbine\\technician | ~Industrial\\maintenance | ~Safety\\adviser | 2 y | 5 y | 6 y | 1 y | 1 y | 1 y | 3 y | offshore technicians | ofs:uk-grades, ofs:uk-next, ofs:uk-start
+@sec Related careers
+R Refinery operator (\cref{ch:refinery-operator}): receives what the platform sends, and sleeps at home.
+R Chemical plant operator (\cref{ch:chemical-plant-operator}): pumps, valves and permits again, on firm ground.
+R Wind turbine technician, in the book of building trades: also flies or sails to work at sea, and climbs.
+R Instrumentation technician (\cref{ch:instrumentation-technician}): keeps the detectors and meters exact, at sea too.

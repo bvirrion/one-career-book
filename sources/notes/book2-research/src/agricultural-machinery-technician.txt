@@ -1,0 +1,113 @@
+@title Agricultural machinery technician
+@note Codes (not printed): ISCO-08 7233; UK SOC 2020 5223; US SOC 49-3041; CNO-11 7403; ROME I1603; KldB 25222.
+@note Scope: tractors, harvesters and the implements behind them, irrigation, forestry and garden machines. Building machines have a chapter of their own.
+@note Pay: FR A SDLM 2026; NL A metal group E assumed; ES A Madrid metal 2026; PT S+A legal minimum, LACTICOOP; BR S+E town in Goiás; IN S+E Puducherry workshops; ID S/E Cilacap; SA S class C; US E 49-3041; UK E+G NCS.
+@img 0.76 | The harvest does not wait, so the workshop drives to the field.
+@g The job | Services and repairs tractors, harvesters and other farm machines. | agmac:us-tasks, agmac:uk-tasks
+@g Route in | An apprenticeship or a vocational course of one to two years. | agmac:uk-route, agmac:in-iti, agmac:in-trac, veh:fr-mat
+@g Licence | A driving licence; none for the trade itself. | agmac:uk-route
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 42 a week, and longer in the busy seasons. | agmac:uk-hours
+@g Status | Employee of a dealer, a maker, a hire firm or a public body; later often self-employed. | veh:fr-mat, agmac:uk-next
+@sec The job
+T At harvest time a machine that stands still cannot wait, and the technician's hours grow longer. The work is service, repair and advice: | agmac:uk-hours, agmac:uk-tasks
+* tractors and harvesters taken apart, repaired and rebuilt; | agmac:us-tasks
+* call-outs to machines that have stopped in a field; | agmac:uk-tasks
+* diagnosis with a computer, a meter and an ear; | agmac:uk-tasks, agmac:us-tasks
+* welding, turning and making parts; | agmac:us-tasks
+* pumps, pipes and sprinklers; | agmac:us-tasks
+* new machines, set up and explained to the farmer. | agmac:uk-tasks
+
+P One trade, many machines. | Behind a tractor hang ploughs, harrows, seed drills, planters, sprayers and mowers. Indian trainees meet them one after the other in their second year, with threshers and combine harvesters at the end. | agmac:in-cont
+P The shaft in the middle. | A tractor drives its implements through a turning shaft, the power take-off. It is overhauled like a gearbox. Among the British accident reports is that of a contractor who lost an arm in one. | agmac:in-cont, agmac:uk-hsec
+P Lasers over the furrows. | The list of machines also holds laser levellers, which make a field flat. Spanish training rules expect electronics and computers to replace more and more mechanical parts. | agmac:in-cont, agmac:es-elec
+P The workshop on wheels. | When a machine is too large to move, the technician loads the tools on a truck and goes to it. | agmac:us-tasks
+P Making what is missing. | For some repairs a new metal part is cut on a lathe or a drill press, and bent sheet metal is beaten straight. | agmac:us-tasks
+P Not only farms. | The same people look after machines for forests, parks, sports grounds and nurseries. In France the diploma has an option for green spaces, with mowers instead of ploughs. | agmac:uk-field, veh:fr-mat
+P The bill as well. | In the United States the list of tasks ends with the bill: hours worked and parts used. Records follow each machine. | agmac:us-tasks, agmac:uk-tasks
+@people
+@sec A working day
+T This is a possible Thursday in July at a dealer in Castile, in the third week of the cereal harvest. | agmac:uk-hours
+P Seven o'clock. | Three messages on the phone, all from fields, all beginning with the same word: stopped. | agmac:uk-tasks
+P Dust. | The first combine stands in the middle of a barley field like a ship. The grain goes in, but no straw comes out. The technician walks round it once before touching anything. | agmac:us-tasks
+P Key in the pocket. | Engine off, key out, and a wait until the last belt has stopped. Then an arm goes in and comes back with a broken chain link and a stone. | agmac:uk-hse
+P Lunch on a wheel. | Bread, tomatoes, and advice from the farmer's father, who had horses. | agmac:us-cont
+P The second. | A tractor pulls well but will not lift the plough. The pressure gauge says that the pump is healthy. A hose has rubbed itself thin behind a bracket. | agmac:in-cont
+P Half past eight in the evening. | The third job is in the workshop, in the shade at last: a shaft to be welded for the night shift of the harvest. | agmac:us-tasks, agmac:uk-hours
+P Last call. | The barley field again. No complaint this time, only the noise of the engine held out of a cab window. | agmac:uk-tasks
+@sec Routes in
+T France, Spain and India have a diploma for these machines beside the one for cars. In the Netherlands one course covers both. | veh:fr-mat, veh:es-mqj, agmac:in-iti
+@route Farm work or\\hire as a helper | Secondary\\school | Vocational\\course | Seasons in\\a workshop | Machinery\\technician | Senior or field\\technician | Workshop head\\or contractor | One way starts at school, the other with a machine that broke down at home. | agmac:uk-route, agmac:uk-next
+@rt
+France & \loc{CAP Maintenance des matériels}, option farm machines & 2 y & lower secondary school | veh:fr-mat, stappr:fr-pfmp-cap
+Netherlands & \loc{mbo}, basic then all-round technician of vehicles and mobile machines & 1--2 y, then 2--3 y & \loc{vmbo} diploma for the second level | veh:nl-bas, veh:nl-all
+Spain & \loc{Técnico en Electromecánica de Maquinaria} & \num{2000} h & lower secondary certificate | veh:es-mq, elec:es-cut-and25
+Portugal & car mechatronics technician, level 4, for light vehicles; then in the firm & 180 credit points & \nodata | veh:pt-tma
+Brazil & short course for farm machines, or apprenticeship for tractors & 160 h, or 960--\num{1600} h & some years of primary school; 18 to 24 years for the apprenticeship | agmac:br-fic, veh:br-app
+India & trade certificate Mechanic Agricultural Machinery, or Mechanic Tractor (ITI) & 2 y, or 1 y & tenth class with science and mathematics | agmac:in-iti, agmac:in-trac
+Indonesia & vocational secondary school (SMK), heavy equipment & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & industrial secondary institute, or technical college & 3 y, or 2.5 y & intermediate school, or high school | elec:sa-tvtc-inst, elec:sa-tvtc-col
+United States & hire and training on the job & long training & high-school diploma as a rule | bls:heavy-vehicle-and-mobile-equipment-service-technicians
+United Kingdom & apprenticeship (level 2 or 3) & about 2 y & some GCSEs, or 5 for level 3 | agmac:uk-route
+
+P India: two years, one field. | In the first year trainees strip a tractor: engine, clutch, gearbox, brakes. In the second they work through everything that a tractor pulls, and pumps and irrigation valves too. The shorter tractor course takes one year, with 20 to a class. | agmac:in-cont, agmac:in-iti, agmac:in-trac
+P France: three options. | The \loc{CAP} for machines is split in three: farm, building and handling, green spaces. Holders always work under a superior, find the first signs of a fault, and talk to customers. | veh:fr-mat
+P France: who takes them. | Dealers, makers, hire firms, rural craftsmen, and the workshops of towns and public bodies. | veh:fr-mat
+P Spain: from tractors to quarries. | The Spanish title covers farm, mining and building machines. Among its posts are the fitter of diesel injection equipment and the tester of farm machines. | veh:es-mqj
+P Britain: land-based engineers. | Apprentices sign on with a maker, a repair firm or a farming college for around two years. Higher courses exist for those who have A levels. | agmac:uk-route
+P Brazil: 160 hours. | The federal short course covers mechanical, hydraulic, pneumatic and cooling systems. It asks for a few years of primary school. | agmac:br-fic
+P Learning beside a senior. | In Britain guiding trainees is one of the tasks of the technicians. | agmac:uk-tasks
+P Moving between countries. | Employers ask for experience and a driving licence. The diplomas are national. | agmac:uk-route, veh:fr-mat
+@sec How selective it is, and where to study
+T The schools ask for little. British employers also ask for a driving licence, because many repairs are done on the farm. | agmac:uk-route, agmac:uk-tasks
+@st
+France & vocational schools and apprentice centres & lower secondary school | veh:fr-mat, stappr:fr-app-age
+Netherlands & \loc{mbo} schools, or four days a week in a firm & \loc{vmbo} diploma for the second level | veh:nl-all, veh:nl-bbl
+Spain & vocational schools & lower secondary certificate | veh:es-mq, elec:es-cut-and25
+Portugal & training centres of the car industry, then dealers & \nodata | veh:pt-tma
+Brazil & technical institutes, and firms with apprentices & 18 to 24 years for the apprenticeship | agmac:br-fic, veh:br-app
+India & industrial training institutes, 20 or 24 to a class & tenth class with science and mathematics | agmac:in-iti, agmac:in-trac
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges and industrial institutes & high school, or intermediate school | elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & dealers and repair firms & high-school diploma as a rule | bls:heavy-vehicle-and-mobile-equipment-service-technicians
+United Kingdom & farming colleges, makers and repair firms & some GCSEs, or 5 for level 3; a driving licence | agmac:uk-route
+
+@sec Pay by experience
+M France is the agreement of the firms that sell, hire and repair such machines; the Netherlands the agreement of metal and engineering firms; Spain the metal agreement of Madrid; Portugal, after the entry step, that of a group of milk co-operatives which also repairs farm equipment (\textsf{A}). Brazil is a town's own mechanic, India the legal minimum for vehicle workshops in Puducherry, Indonesia the minimum wage of one district, and Saudi Arabia a public scale (\textsf{S}). The United States and Britain are estimates (\textsf{E}), but the last British step is the figure of the careers service (\textsf{G}). | veh:fr-sdlm, indpay:nl-mt-e, indpay:es-met-g4, veh:pt-lac, veh:br-sma, veh:in-py, veh:id-cil, indpay:sa-c, agmac:us-oes, agmac:uk-hours
+@pay agricultural machinery technicians
+P France: a ladder of its own. | The branch has its own agreement for farm, building and handling machines. Its grade A30 pays at least \eur{1907.42} a month, and its first grade for technicians, B20, \eur{2297.75}. | veh:fr-sdlm
+P United States: between car and lorry. | Half of these mechanics earned more than \usd{56550} in 2025. For car mechanics the middle was \usd{50620}, for lorry mechanics \usd{61770}. | agmac:us-oes, bls:automotive-service-technicians-and-mechanics, bls:diesel-service-technicians-and-mechanics
+P Portugal: a small agreement. | In the milk co-operatives a second-class mechanic has at least \eur{960} a month and a first-class one \eur{998}. A study of 2023 pay found that most workers there got less than the new table asked. | veh:pt-lac, veh:pt-lacx
+P Britain: from 24 to 38 thousand. | That is the range the careers service gives. The lower figure is now below the legal minimum for 41 hours a week. | agmac:uk-hours, minw:uk-nlw
+P Brazil: light and heavy. | The mechanic of a small town in Goiás looks after light and heavy machines and their hydraulics, for \num{4200} reais a month. | veh:br-sma, veh:br-smam
+P Extra hours. | At harvest time the weeks get longer. British notices speak of evenings, weekends and bank holidays. | agmac:uk-hours
+@sec Working conditions
+T The figures come from US mechanics of farm equipment who were asked about their work. | agmac:us-ctx
+* \textbf{Protection.} 92\,\% wear it every day. | agmac:us-ctx
+* \textbf{Dust, oil and fumes.} 70\,\% meet them daily. | agmac:us-ctx
+* \textbf{Noise.} 57\,\% have it daily. | agmac:us-ctx
+* \textbf{Dangerous machines.} 47\,\% are near them daily. | agmac:us-ctx
+* \textbf{Tight corners.} 41\,\% work in cramped positions daily. | agmac:us-ctx
+
+P Machines that still turn. | In one year six people were killed on British farms after contact with unguarded machinery, or while clearing a blockage or working on a machine that was still running. | agmac:uk-hse
+P Standing still is not safe either. | A worker of nineteen was hurt while clearing a blockage in a harvester that was not moving. In another case two people died in a rope winder on a tractor; training and an assessment of the risks were missing. | agmac:uk-hsec
+P One pipe forgotten. | A telescopic handler came back from a brake service with one pipe unconnected. The farmer who borrowed it died on a slope. | agmac:uk-hseb
+P In the open. | About a quarter of the US mechanics are outdoors every day, and half work in halls without heating or cooling. British pages add: in all weathers. | agmac:us-ctx, agmac:uk-field
+P The body. | 79\,\% use their hands almost all the time, and 43\,\% bend almost all the time. 39\,\% are on an open vehicle or machine every day. | agmac:us-ctx
+P Exact work. | 59\,\% call exactness extremely important, and two out of three make decisions every day. | agmac:us-cont
+P People. | 63\,\% are in constant contact with others. Talking with the customer is part of finding the fault. | agmac:us-cont, agmac:us-tasks
+P Less hurry than on the road. | 28\,\% feel time pressure daily, against 40\,\% of lorry mechanics and 52\,\% of car mechanics. | agmac:us-ctx, trubu:us-ctx, carme:us-ctx
+P Jobs. | The United States had \num{41900} of these mechanics in 2025. Growth of at least 7\,\% is expected by 2035, with \num{3700} openings a year. | agmac:us-emp
+P What it takes. | Patience with mud, a good ear, some mathematics, and calm when three farmers call at once. | agmac:uk-route, agmac:uk-tasks
+@sec Where it leads
+P Field or senior technician. | Takes the difficult calls and guides the trainees. | agmac:uk-next, agmac:uk-tasks
+P Workshop manager. | Shares out the van, the ramp and the days of the harvest. | agmac:uk-next
+P Sales and demonstration. | New machines are installed and shown to customers, and some technicians move over to selling them. | agmac:uk-next, agmac:uk-tasks
+P Engineer. | More study leads to designing the machines instead of repairing them. | agmac:uk-next
+P Own business. | Some become self-employed contractors. | agmac:uk-next, agmac:us-tasks
+@map Farm hand\\or trainee | Machinery\\technician | Senior\\technician | Workshop\\manager | ~Heavy equipment\\mechanic | ~Truck and bus\\mechanic | ~Machine\\sales | ~Trainer | 2 y | 5 y | 5 y | 1 y | 1 y | 2 y | 3 y | agricultural machinery technicians | agmac:uk-next, agmac:uk-route
+@sec Related careers
+R Truck and bus mechanic (\cref{ch:truck-and-bus-mechanic}): the same diesel engines, but on asphalt.
+R Welder: joins what the stones have broken.
+R Heavy equipment mechanic (\cref{ch:heavy-equipment-mechanic}): the same hydraulics, on building sites and in quarries.
+R Farmer: the customer, and often a mechanic too.

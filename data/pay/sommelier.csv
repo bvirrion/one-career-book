@@ -1,0 +1,38 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2036.93,2036.93,month,12,2026,A,base,somm:fr-place hosp:fr-hcr-month,"Hotels, cafés and restaurants agreement, November 2026: sommelier, from level II, step 3; the grade runs to level V, step 3.",
+fr,2-3,2061.20,2061.20,month,12,2026,A,base,somm:fr-place hosp:fr-hcr-month,,
+fr,5,2165.85,2165.85,month,12,2026,A,base,somm:fr-place hosp:fr-hcr-month,,
+fr,10,2285.67,2285.67,month,12,2026,A,base,somm:fr-place hosp:fr-hcr-month,,
+nl,0,2505.05,2505.05,month,12,2026,A,base,somm:nl-place hosp:nl-loon hosp:nl-jobs,"Horeca-cao, July 2026, 38 hours a week: sommelier II, group V, without the 8\,\% holiday allowance.",
+nl,2-3,2606.26,2606.26,month,12,2026,E,base,somm:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 2 of group V
+nl,5,2765.78,2765.78,month,12,2026,E,base,somm:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 5 of group V
+nl,10,3032.79,3032.79,month,12,2026,A,base,somm:nl-place hosp:nl-loon hosp:nl-jobs,,
+es,0,1364.86,1364.86,month,14,2026,A,base,somm:es-place hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: sommelier, with the seniority supplement, in 14 payments.",
+es,2-3,1364.86,1364.86,month,14,2026,A,base,somm:es-place hosp:es-soria,,
+es,5,1405.81,1405.81,month,14,2026,A,base,somm:es-place hosp:es-soria hosp:es-soria-sen,,
+es,10,1583.24,1583.24,month,14,2026,A,base,somm:es-place hosp:es-soria hosp:es-soria-sen,,
+pt,0,969,969,month,14,2026,A,base,somm:pt-place hosp:pt-hotel,"Hotel agreement 2026, group A: \emph{escanção}, at 10 years principal \emph{escanção}, in 14 payments.",
+pt,2-3,969,969,month,14,2026,A,base,somm:pt-place hosp:pt-hotel,,
+pt,5,969,969,month,14,2026,A,base,somm:pt-place hosp:pt-hotel,,
+pt,10,1044,1044,month,14,2026,A,base,somm:pt-place hosp:pt-hotel,,
+br,0,2502,2502,month,13,2025,E,base,somm:br-est hosp:br-serv,"City of Rio de Janeiro, from the floor of waiters of March 2025.",the waiter's floor times the Dutch ratio of a sommelier's group to the group below
+br,2-3,2508,2508,month,13,2025,E,base,somm:br-est hosp:br-serv,,same method
+br,5,2508,2508,month,13,2025,E,base,somm:br-est hosp:br-serv,,same method
+br,10,2692,2692,month,13,2025,E,base,somm:br-est hosp:br-serv,,same method
+in,0,22411,22411,month,12,2025,E,base,somm:in-est hosp:in-delhi,"Delhi's legal minimum wages.",Delhi minimum wage of a skilled worker
+in,2-3,22411,22411,month,12,2025,E,base,somm:in-est hosp:in-delhi,,same method
+in,5,24356,24356,month,12,2025,E,base,somm:in-est hosp:in-delhi,,Delhi minimum wage of supervisory staff with a degree
+in,10,24356,24356,month,12,2025,E,base,somm:in-est hosp:in-delhi,,same method
+id,0,3316300,3316300,month,12,2026,E,base,somm:id-est hosp:id-bali,"From the 2026 minimum wage of Bali's star hotels and food service, without the yearly holiday allowance.",the Bali minimum times the Dutch ratio of a sommelier's group to the group below
+id,2-3,3428700,3428700,month,12,2026,E,base,somm:id-est indpay:id-sen,,the same times the seniority steps of the civil service
+id,5,3536700,3536700,month,12,2026,E,base,somm:id-est indpay:id-sen,,same method
+id,10,4165700,4165700,month,12,2026,E,base,somm:id-est indpay:id-sen,,same method
+sa,none,,,,,,,,barten:sa-ban,,
+us,0,35230,35230,year,,2025,E,base,somm:us-est waiter:us-pay,"From the national wages of waiters, 2025, tips included, at full-time hours.",the median of waiters taken as the entry of a wine specialist
+us,2-3,41240,41240,year,,2025,E,base,somm:us-est waiter:us-pay hosp:us-years,,halfway from the median to the 75th percentile (Dutch scale)
+us,5,47110,47110,year,,2025,E,base,somm:us-est waiter:us-pay,,the 75th percentile of waiters
+us,10,50620,50620,year,,2025,E,base,somm:us-est waiter:us-pay hosp:us-years,,the 75th percentile times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; then supervisors of bar and catering staff, 2025; tips not included.",
+uk,2-3,25440,25440,year,,2026,E,base,somm:uk-est hosp:uk-nlw-year,,halfway from the minimum to the pay at 5 years
+uk,5,26100,26100,year,,2025,E,base,somm:uk-est somm:uk-ashe,,median of full-time bar and catering supervisors
+uk,10,27130,27130,year,,2025,E,base,somm:uk-est hosp:uk-age54,,the same times the pay at 30--39 over all ages

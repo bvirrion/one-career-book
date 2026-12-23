@@ -1,0 +1,247 @@
+% ============================================================================
+% Profile: foundry worker (slug foundry-worker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7211/8121; UK SOC 2020 5212, 8120; US SOC 51-4071 (with 51-4052); PCS-ESE 623G; CNO-11 7311.
+% Scope: metal cast in moulds: moulder, core maker, melter, pourer, casting cleaner. The solid metal under the hammer is the forge
+% worker's; the steel works (converter, rolling) is the steel production operator's.
+% Pay: the basis of every row is in data/pay/foundry-worker.csv and in the measure box.
+\chapter{Foundry worker}\label{ch:foundry-worker}
+
+\omimg{book2/ai/foundry-worker-main.jpg}{0.76\linewidth}{Molten iron runs from the ladle into a sand mould. The colour tells how hot it is.}
+
+\begin{ataglance}
+\glance{The job}{Makes moulds, melts metal and pours it, then frees and cleans the cast part.} % ledger: foundw:in-tasks, foundw:uk-ncs-tasks
+\glance{Route in}{A course of one to three years, an apprenticeship of about two, or straight in after other factory work.} % ledger: foundw:in-cts, foundw:fr-cidj-study, foundw:uk-app, foundw:uk-ncs-routes
+\glance{Licence}{None found in the ten countries.} % ledger: foundw:uk-ncs-routes, foundw:fr-cidj-study
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1849} (Indonesia, legal minimum of a foundry district) to \usd{39513} (the Netherlands); after 10 years from \usd{2159} (Indonesia, estimate) to between \usd{39501} and \usd{48310} (the United Kingdom, estimate).} % ledger: foundw:id-klaten, indpay:nl-mt-d, foundw:id-est-10, foundw:us-oes
+\glance{Hours}{38 to 40 hours a week in Britain, on shifts; 81\,\% of US mould makers work more than 40.} % ledger: foundw:uk-ncs-pay, foundw:us-ctx
+\glance{Status}{Employee of a foundry.} % ledger: foundw:uk-ncs-routes
+\end{ataglance}
+
+\section{The job}
+
+Parts of cars, trains and aircraft have something in common: many of them were once liquid. A foundry melts metal and pours it into a hollow shape, the mould. When the metal is solid again, the part comes out almost finished. % ledger: foundw:in-tasks, foundw:us-pour, foundw:us-team, foundw:fr-cidj-where
+
+\needspace{4\baselineskip}
+\noindent The work has stages, often shared out in a team: % ledger: foundw:in-tasks, foundw:us-pour, foundw:us-team, foundw:fr-cidj-where
+\begin{itemize}[nosep]
+\item prepare the sand and press it around a model of the part;
+\item set cores where the part must stay hollow;
+\item melt the metal, take samples and correct the mixture;
+\item pour;
+\item break the mould open, clean the casting and look for faults.
+\end{itemize}
+
+\paragraph{Sand, wax or steel.} A sand mould serves once. For fine parts a copy in wax gives the shape. For long series the metal goes into a steel die that is used again and again. % ledger: foundw:in-moulds, foundw:uk-ncs-tasks, foundw:es-jobs
+
+\paragraph{The hollow inside.} A core is a block of hardened sand placed in the mould. The metal flows around it, and a hole remains. % ledger: foundw:in-tasks
+
+\paragraph{At the screen as well.} French foundry operators use software that plans the production, and they read technical drawings. Simple maintenance is part of the post. % ledger: foundw:fr-cidj-skill, foundw:fr-cidj
+
+\paragraph{Reading the colour.} The pourer watches gauges and also the colour of the metal. Both tell whether it is hot enough. % ledger: foundw:us-pour
+
+\paragraph{Seven specialities.} The English apprenticeship separates pattern making, methods, materials, production, furnace and ladle, finishing, and inspection. The Indian course puts most of them into one. % ledger: foundw:uk-app-opt, foundw:in-tasks
+
+\input{parts/book2/people/foundry-worker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The sand.} It is sieved, mixed with clay and tested before it is used. % ledger: foundw:in-tasks, foundw:uk-ncs-tasks
+
+\paragraph{Ramming.} The model of the part lies in a frame. Sand is packed around it by hand or with an air hammer, in two halves. % ledger: foundw:us-tasks
+
+\paragraph{Channels.} Paths are cut in the sand for the metal to enter. The model comes out, the cores go in, and the halves are clamped together. % ledger: foundw:in-tasks, foundw:us-tasks
+
+\paragraph{The melt.} Metal and flux are loaded into the furnace. A sample goes for analysis. % ledger: foundw:us-pour
+
+\paragraph{The pour.} The ladle tilts, and the flow is kept even. Slag that blocks the nozzle is cleared with a long bar. % ledger: foundw:us-pour
+
+\paragraph{Knocking out.} Once cold, the sand is broken away. The casting is blasted, ground and inspected, and faulty ones are set aside. % ledger: foundw:in-tasks, foundw:uk-ncs-tasks
+
+\section{Routes in}
+
+India teaches the trade in one year, England in 27 months. France has foundry diplomas up to the \loc{BTS}. % ledger: foundw:in-cts, foundw:uk-app, foundw:fr-cidj-study
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Other factory\\work};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Direct\\application};
+\node[box] (sch) at (4.6,1.1) {Foundry course or\\apprenticeship\\(1--3 years)};
+\node[box] (op) at (9.2,0) {Foundry worker};
+\node[box] (al) at (13.5,1.1) {Technician:\\\loc{BTS Fonderie}};
+\node[box] (sv) at (13.5,-1.1) {Team leader,\\quality control};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in: through a course, or from another factory job, as the British careers service describes it.}
+\end{omfigure}
+% ledger: foundw:uk-ncs-routes, foundw:in-cts, foundw:uk-app, foundw:fr-cidj-study, foundw:uk-ncs-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Fonderie} & 3 y & end of lower secondary \\ % ledger: foundw:fr-cidj-study, shoe:fr-dip
+Netherlands & \loc{Mechanisch operator B} (mbo level 3), or learning on the job & 3 y & lower secondary diploma (vmbo) \\ % ledger: machop:nl-mb, indrt:nl-cons
+Spain & \loc{Técnico en Conformado por Moldeo de Metales y Polímeros} (grado medio) & \num{2000} h & lower secondary certificate \\ % ledger: foundw:es-title, elec:es-title
+Portugal & \loc{Operador/a de Fundição} (level 2), or \loc{cursos profissionais} in metalworking & 3 y (\loc{cursos}) & 9 years of school \\ % ledger: indrt:pt-cnq-foundry, elec:pt-cp
+Brazil & short courses \loc{Modelador de Fundição}; \loc{Operador de Forno de Fundição} & 200 h; 160 h & none found \\ % ledger: indrt:br-fic-modfund, indrt:br-fic-fornofund
+India & ITI trade \loc{Foundryman} & 1 y & class 10 \\ % ledger: foundw:in-cts
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & learning on the job & --- & employer's choice \\ % ledger: foundw:us-tasks
+United Kingdom & apprenticeship (level 3) & 27 months & 5 GCSEs at grades 9 to 4 \\ % ledger: foundw:uk-app, foundw:uk-ncs-routes
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: from sand to furnace.} The \loc{Foundryman} course starts with sieving and testing sand. It goes on to moulds of several kinds, cores, the lining of furnaces and ladles, and the pouring of iron and
+aluminium. It lasts \num{1200} hours, with 150 more in a firm or on a project. % ledger: foundw:in-cts, foundw:in-tasks, foundw:in-moulds
+
+\paragraph{England: seven doors.} The apprentice chooses an option. The furnace technician learns to melt, carry and pour the metal and to save energy. The production technician learns moulding, cores, die casting and wax
+casting. The finishing one learns to repair, heat-treat and machine the castings. The standard is under revision. % ledger: foundw:uk-app, foundw:uk-app-opt, foundw:uk-app-more
+
+\paragraph{France: up to the licence.} After the \loc{bac pro} comes the \loc{BTS Fonderie}, and then a \loc{licence professionnelle} in metallurgy and the shaping of materials. % ledger: foundw:fr-cidj-study
+
+\paragraph{Britain: easier doors.} An intermediate apprenticeship of level 2 asks for some GCSEs. The foundation apprenticeship asks for nothing and is meant for people of 16 to 21. A college course in engineering can also
+lead to a trainee's post in a foundry. % ledger: foundw:uk-ncs-found, foundw:uk-ncs-routes
+
+\paragraph{Spain: metal, plastic and rubber together.} One diploma leads to the furnace, the moulding shop and the die-casting machine, and also to machines for plastics and rubber. % ledger: foundw:es-title, foundw:es-jobs
+
+\paragraph{Moving between countries.} No licence for the trade was found in the ten countries. Moulds and cores appear in the courses of India, Spain and England alike. % ledger: foundw:in-tasks, foundw:es-tasks, foundw:uk-app-opt
+
+\section{How selective it is, and where to study}
+
+Foundries take people from other factories, and the Indian class has 24 places. A British advanced apprenticeship asks for more: five GCSEs with English and mathematics. % ledger: foundw:uk-ncs-routes, foundw:in-cts
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées} & points from the marks of the last year of lower secondary \\ % ledger: foundw:fr-cidj-study, elec:fr-affelnet
+Netherlands & mbo colleges; the foundry & right to a place for those registered by 1 April \\ % ledger: machop:nl-mb, elec:nl-toelating
+Spain & vocational schools & none found \\ % ledger: foundw:es-title
+Portugal & vocational schools and training centres & none found \\ % ledger: indrt:pt-cnq-foundry
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-modfund
+India & industrial training institutes (ITI) & 24 trainees a unit; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: foundw:in-cts, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & institutes of the training corporation (TVTC) & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & the foundry & employer's own hiring \\ % ledger: foundw:us-tasks
+United Kingdom & foundries and training providers & employer's own hiring for the apprenticeship \\ % ledger: foundw:uk-ncs-routes
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). Portugal names the foundry operator, in four grades; elsewhere this book assumes the group, and everywhere the years. Brazil is the floor of the
+foundry convention in the industrial belt of São Paulo (\textsf{A}); its later years are estimates. India shows two public engineering companies and Saudi Arabia a public scale for Saudi nationals (\textsf{S}). No agreement or scale
+of a foundry was found in the US or in Britain. The US figures are the lowest tenth, the first quarter and the median of all mould and core makers, read as years; the British ones join the legal minimum, the careers service and the
+national pay survey (\textsf{E}). Indonesia starts from the legal minimum of Klaten, a foundry district of Central Java (\textsf{S}); the later points are estimates. France is the median pay band by age, in 2023, of the skilled operators who make metal, glass and building materials, foundry workers included (\textsf{E}); the metal agreement's minimum rates in the classes that suit the post end at \eur{25780} a year. % ledger: indpay:fr-met-1, indpay:fr-met-5, foundw:fr-place, indpay:nl-mt-d, foundw:nl-place, indpay:es-met-g4, foundw:es-place, indpay:pt-aim, foundw:pt-post, foundw:br-sp, foundw:br-est-5, indpay:in-psu, foundw:in-place, indpay:sa-c, indpay:sa-def, foundw:us-oes, indpay:uk-floor, foundw:uk-ncs-pay, forgew:uk-ashe, foundw:id-klaten, foundw:id-ceper, foundw:fr-bts, foundw:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/foundry-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{foundry-worker}{Gross pay of foundry workers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{Portugal: four grades for one post.} The metal agreement puts the foundry operator in grades 7 to 10, with painters and polishers. Between the lowest and the highest there are only about
+\eur{35} a month. % ledger: foundw:pt-post, indpay:pt-aim, indpay:pt-aim-posts
+
+\paragraph{The United States: the pourer earns more.} The median mould maker had \usd{48110} in 2025, the median pourer \usd{51810}. A tenth of the pourers had more than \usd{72040}. % ledger: foundw:us-oes, foundw:us-pour-pay
+
+\paragraph{Brazil: the size of the firm counts.} From January 2025 the floor was \brl{2101} a month in foundries of up to 350 employees and \brl{2452} in larger ones. Night work added 35\,\%. % ledger: foundw:br-sp
+
+\paragraph{Britain: from the minimum to thirty thousand.} The careers service gives \gbp{23000} for a starter, less than a full-time year at the legal minimum of 2026, and \gbp{30000} with experience. % ledger: foundw:uk-ncs-pay, indpay:uk-floor
+
+\paragraph{Indonesia: a district of foundries.} In Ceper, in the district of Klaten, 300 small firms cast metal with \num{3200} workers. They make manhole covers, hydrants and parts for trains, ships and cars. The legal minimum there is less than half
+that of Jakarta. % ledger: foundw:id-ceper, foundw:id-klaten, minw:id-ump
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Heat.} 80\,\% of US mould makers are in great heat or cold every day. % ledger: foundw:us-ctx
+\item \textbf{Dust and fumes.} 97\,\% meet contaminants every day; the sand is packed into the moulds by hand or with a pneumatic rammer. % ledger: foundw:us-ctx, foundw:us-tasks
+\item \textbf{Noise.} 74\,\% have disturbing noise every day. % ledger: foundw:us-ctx
+\item \textbf{Small injuries.} 76\,\% of pourers have small burns or cuts every day. % ledger: foundw:us-pour-ctx
+\end{itemize}
+
+\paragraph{Accidents in figures.} US foundries recorded 5.1 injuries and illnesses for 100 full-time workers in 2024, against 3.2 in all metal products. In 2.9 of them the worker had to stay away or change task. % ledger: indrt:us-inj-foundry, indrt:us-inj-fabmetal
+
+\paragraph{Together.} 77\,\% call teamwork very or extremely important. Heavy moulds move by crane, with signals between colleagues, and the ladle needs others to put it in place. % ledger: foundw:us-team, foundw:us-tasks, foundw:us-pour-team
+
+\paragraph{From the cabin.} French operators sometimes work from an isolated cabin. % ledger: foundw:fr-cidj-cond
+
+\paragraph{Clothing.} All the US mould makers and pourers asked wear protective equipment every day. In Britain the workplace is described as hot and physically demanding, with protective clothing. % ledger: foundw:us-ctx, foundw:us-pour-gear, foundw:uk-ncs-tasks
+
+\paragraph{Shifts.} A British moulder's week has 38 to 40 hours, on shifts. In France the operator watches every phase of the melt and corrects what goes wrong. % ledger: foundw:uk-ncs-pay, foundw:fr-cidj
+
+\paragraph{What is hard.} The work is exact as well as heavy. For 85\,\% exactness is very or extremely important, and 79\,\% stand almost all day. % ledger: foundw:us-team, foundw:us-ctx
+
+\paragraph{New tools.} Patterns can be printed layer by layer, and software shows how the metal will fill the mould before anyone pours it. The English apprentice also learns to look after automated plant. % ledger: foundw:uk-app-new, foundw:es-tasks
+
+\paragraph{Customers.} Cars, aircraft, trains and machines all use castings, and so do sports and leisure goods. % ledger: foundw:fr-cidj-where
+
+\section{Where it leads}
+
+\paragraph{In the foundry.} The British careers service names team leader, supervisor and quality control. The French one names the team leader. % ledger: foundw:uk-ncs-next, foundw:fr-cidj-study
+
+\paragraph{To the drawing.} Methods and pattern making are specialities of the English apprenticeship. Patterns are made there in wood, resin or metal, and the filling is tried on a screen first. % ledger: foundw:uk-app-opt, foundw:uk-app-new
+
+\paragraph{Out of the foundry.} With further training, welding, metal fabrication and industrial design are open. % ledger: foundw:uk-ncs-next
+
+\needspace{20\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Casting cleaner};
+\node[role] (op) at (4.7,0) {Moulder or\\pourer};
+\node[role] (st) at (9.4,0) {Furnace or\\methods work};
+\node[role] (sv) at (13.6,0) {Foundry manager};
+\node[lat] (sm) at (0,-1.6) {Forge worker};
+\node[role] (qc) at (4.7,-1.6) {Team leader};
+\node[lat] (sa) at (9.4,-1.6) {Pattern maker};
+\node[lat] (ow) at (13.6,-1.6) {Quality inspector};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {4--6 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (qc.south) -- ++(0,-0.4) -| node[yrs, pos=0.25] {2 y} (ow.south);
+\end{tikzpicture}
+\par\smallskip{\small Where foundry workers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: foundw:uk-ncs-next, foundw:uk-app-opt, foundw:fr-cidj-study
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Forge worker (\cref{ch:forge-worker}): hot metal that stays solid.
+\item Glass production operator (\cref{ch:glass-production-operator}): another material that is melted and moulded.
+\item Plastics moulding technician (\cref{ch:plastics-moulding-technician}): moulds and machines for a cooler material.
+\item Steel production operator (\cref{ch:steel-production-operator}): makes the metal in far larger quantities.
+\end{itemize}
+\label{ch:foundry-worker:end}

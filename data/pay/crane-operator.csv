@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2146,2829,month,12,2026,R,base,crane:fr-wi-start,"WageIndicator survey, month times 12.",
+fr,2-3,30000,34999,year,,2023,E,base,crane:fr-est-bts crane:fr-bts,,"BTS 2023 PCS 651A, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,crane:fr-est-bts crane:fr-bts,,"BTS 2023 PCS 651A, ages 23-26"
+fr,10,35000,39999,year,,2023,E,base,crane:fr-est-bts crane:fr-bts,,"BTS 2023 PCS 651A, ages 27-30"
+nl,0,22.68,22.68,hour,2080,2026,A,base,ststfi:nl-bi-d ststfi:nl-bi-crane ststfi:nl-bi-week,"Guaranteed wage of the construction agreement (cao Bouw & Infra), January 2026, group D (tower-crane or mobile-crane operator), times 2,080 hours (40 a week); 8 % holiday allowance on top.",
+nl,2-3,22.68,23.78,hour,2080,2026,E,base,crane:nl-est ststfi:nl-bi-d ststfi:nl-bi-e,,from group D to group E (operator with the diploma)
+nl,5,23.78,23.78,hour,2080,2026,E,base,crane:nl-est ststfi:nl-bi-e,,group E (operator with the diploma) assumed
+nl,10,23.8,23.8,hour,2080,2025,E,base,crane:nl-est-cbs crane:nl-cbs,,"CBS 86355 1215 median, all ages, for 10 years"
+es,0,16200,16200,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 20"
+es,2-3,16550,16550,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 22.5"
+es,5,18320,18320,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 25"
+es,10,21860,21860,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 30"
+pt,0,1066,1838,month,14,2026,R,base,crane:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
+pt,2-3,1070,1870,month,14,2026,E,base,crane:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+pt,5,1076,1905,month,14,2026,R,base,crane:pt-wi-5y elec:pt-14,,
+pt,10,1160,2050,month,14,2026,E,base,crane:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+br,0,2677.4,3302.2,month,13,2024,A,base,elec:br-cct-q1 ststfi:br-cct-q2 ststfi:br-cct-q1-list ststfi:br-cct-q2-list elec:br-13,"Minimum of one regional construction agreement (Maranhão, 2024), Qualificado I (tower-crane operator) to Qualificado II (mobile-crane operator); 13 payments.",
+br,2-3,2820,3560,month,13,2024,E,base,crane:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+br,5,2960,3820,month,13,2024,E,base,crane:br-est-5 crane:br-wi-start crane:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
+br,10,3180,4100,month,13,2024,E,base,crane:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+in,0,19500,59700,month,12,2026,E,base,crane:in-est-0 crane:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,2-3,20400,64700,month,12,2026,E,base,crane:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+in,5,21200,69500,month,12,2026,E,base,crane:in-est-5 crane:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
+in,10,22800,74600,month,12,2026,E,base,crane:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+id,0,3920000,8550000,month,12,2026,E,base,crane:id-est-0 crane:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,2-3,4140000,8570000,month,12,2026,E,base,crane:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+id,5,4360000,8590000,month,12,2026,E,base,crane:id-est-5 crane:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,10,4690000,9230000,month,12,2026,E,base,crane:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+sa,0,1700,3580,month,12,2025,E,base,crane:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean crane:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,1600,3550,month,12,2025,E,base,crane:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,1500,3530,month,12,2025,E,base,crane:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean crane:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,1610,3790,month,12,2025,E,base,crane:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,2510,5289,month,12,2026,R,base,crane:us-wi-start,"WageIndicator survey, month times 12.",
+us,2-3,2360,5250,month,12,2026,E,base,crane:us-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+us,5,2217,5217,month,12,2026,R,base,crane:us-wi-5y,,
+us,10,2380,5610,month,12,2026,E,base,crane:us-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+uk,0,41710,41710,year,,2025,E,base,crane:uk-est-ashe crane:uk-ashe crane:uk-ashe-age,,"ASHE 2025 SOC 8221 median x group 82 age profile, age 22"
+uk,2-3,41710,41710,year,,2025,E,base,crane:uk-est-ashe crane:uk-ashe crane:uk-ashe-age,,"ASHE 2025 SOC 8221 median x group 82 age profile, age 24.5"
+uk,5,42360,42360,year,,2025,E,base,crane:uk-est-ashe crane:uk-ashe crane:uk-ashe-age,,"ASHE 2025 SOC 8221 median x group 82 age profile, age 27"
+uk,10,45610,45610,year,,2025,E,base,crane:uk-est-ashe crane:uk-ashe crane:uk-ashe-age,,"ASHE 2025 SOC 8221 median x group 82 age profile, age 32"

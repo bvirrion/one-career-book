@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000.0,27999.0,year,,2023,E,base,engaa:fr-est-0 engaa:fr-band0,,"Assume entry at 20, use age band if available, lower bound for open band"
+fr,2-3,30000.0,34999.0,year,,2023,E,base,engaa:fr-est-2-3 engaa:fr-band1,,"Assume entry at 20, use age band if available, lower bound for open band"
+fr,5,30000.0,34999.0,year,,2023,E,base,engaa:fr-est-5 engaa:fr-band2,,"Assume entry at 20, use age band if available, lower bound for open band"
+fr,10,35000.0,39999.0,year,,2023,E,base,engaa:fr-est-10 engaa:fr-band3,,"Assume entry at 20, use age band if available, lower bound for open band"
+nl,0,49296.0,49296.0,year,,2025,E,base,engaa:nl-est-0 engaa:nl-p25 ststfi:nl-bi-week,,"CBS 0721 p25 times 40 x 52, no holiday allowance or special payments"
+nl,2-3,55536.0,55536.0,year,,2025,E,base,engaa:nl-est-2-3 engaa:nl-p25 engaa:nl-median ststfi:nl-bi-week,,"CBS 0721 (P25 + median)/2 times 40 x 52, no holiday allowance or special payments"
+nl,5,61776.0,61776.0,year,,2025,E,base,engaa:nl-est-5 engaa:nl-median ststfi:nl-bi-week,,"CBS 0721 median times 40 x 52, no holiday allowance or special payments"
+nl,10,75920.0,75920.0,year,,2025,E,base,engaa:nl-est-10 engaa:nl-p75 ststfi:nl-bi-week,,"CBS 0721 p75 times 40 x 52, no holiday allowance or special payments"
+es,0,17353.0,17353.0,year,,2022,E,base,engaa:es-est-0 engaa:es-sub engaa:es-age1 engaa:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+es,2-3,17353.0,17353.0,year,,2022,E,base,engaa:es-est-2-3 engaa:es-sub engaa:es-age1 engaa:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+es,5,27587.0,27587.0,year,,2022,E,base,engaa:es-est-5 engaa:es-sub engaa:es-age2 engaa:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+es,10,27587.0,27587.0,year,,2022,E,base,engaa:es-est-10 engaa:es-sub engaa:es-age2 engaa:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+pt,0,15260.0,22386.0,year,,2026,R,base,engaa:pt-pay-0 engaa:pt-entry elec:pt-14,,
+pt,2-3,15554.0,23590.0,year,,2026,E,base,engaa:pt-est-2-3 engaa:pt-entry engaa:pt-five elec:pt-14,,"civil engineering technicians, (entry + five-year) / 2 x 14"
+pt,5,15848.0,24794.0,year,,2026,R,base,engaa:pt-pay-5 engaa:pt-five elec:pt-14,,
+pt,10,21314.0,33345.0,year,,2026,E,base,engaa:pt-est-10 engaa:pt-five elec:pt-14 engaa:growth,,"civil engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14"
+br,0,33006.0,33006.0,year,,2026,E,base,engaa:br-est-0 engaa:br-mean elec:br-13 engaa:us-lo engaa:us-med engaa:us-hi engaa:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,2-3,40742.0,40742.0,year,,2026,E,base,engaa:br-est-2-3 engaa:br-mean elec:br-13 engaa:us-lo engaa:us-med engaa:us-hi engaa:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,5,48478.0,48478.0,year,,2026,E,base,engaa:br-est-5 engaa:br-mean elec:br-13 engaa:us-lo engaa:us-med engaa:us-hi engaa:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,10,61178.0,61178.0,year,,2026,E,base,engaa:br-est-10 engaa:br-mean elec:br-13 engaa:us-lo engaa:us-med engaa:us-hi engaa:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+in,0,237780.0,527544.0,year,,2026,E,base,engaa:in-est-0 engaa:in-entry engaa:in-model,,"civil engineering technicians, entry x 12, plus INR 21600 model member contribution, omitting income tax"
+in,2-3,293178.0,695238.0,year,,2026,E,base,engaa:in-est-2-3 engaa:in-entry engaa:in-five engaa:in-model,,"civil engineering technicians, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax"
+in,5,348576.0,862932.0,year,,2026,E,base,engaa:in-est-5 engaa:in-five engaa:in-model,,"civil engineering technicians, five-year x 12, plus INR 21600 model member contribution, omitting income tax"
+in,10,468792.0,1160538.0,year,,2026,E,base,engaa:in-est-10 engaa:in-five engaa:in-model engaa:growth,,"civil engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax"
+id,0,44601427.0,99823435.0,year,,2026,E,base,engaa:id-est-0 engaa:id-entry elec:id-jht elec:id-jp,,"civil engineering technicians, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,2-3,50176893.0,122939542.0,year,,2026,E,base,engaa:id-est-2-3 engaa:id-entry engaa:id-five elec:id-jht elec:id-jp,,"civil engineering technicians, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,5,55752359.0,146055649.0,year,,2026,E,base,engaa:id-est-5 engaa:id-five elec:id-jht elec:id-jp,,"civil engineering technicians, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,10,74980085.0,196426936.0,year,,2026,E,base,engaa:id-est-10 engaa:id-five elec:id-jht elec:id-jp engaa:growth,,"civil engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+sa,0,51600.0,51600.0,year,,2026,E,base,engaa:sa-est-0 engaa:sa-band0,,Naukrigulf electrical engineering technician monthly average for 0-1 years x 12
+sa,2-3,78708.0,78708.0,year,,2026,R,base,engaa:sa-pay-2-3 engaa:sa-band1,,
+sa,5,59040.0,59040.0,year,,2026,R,base,engaa:sa-pay-5 engaa:sa-band2,,
+sa,10,88884.0,88884.0,year,,2026,R,base,engaa:sa-pay-10 engaa:sa-band3,,
+us,0,44220.0,44220.0,year,,2025,E,base,engaa:us-est-0 engaa:us-lo engaa:us-med engaa:us-hi,,"US distribution proxy, P10"
+us,2-3,54585.0,54585.0,year,,2025,E,base,engaa:us-est-2-3 engaa:us-lo engaa:us-med engaa:us-hi,,"US distribution proxy, (P10 + median) / 2"
+us,5,64950.0,64950.0,year,,2025,E,base,engaa:us-est-5 engaa:us-lo engaa:us-med engaa:us-hi,,"US distribution proxy, median"
+us,10,81965.0,81965.0,year,,2025,E,base,engaa:us-est-10 engaa:us-lo engaa:us-med engaa:us-hi,,"US distribution proxy, (median + P90) / 2"
+uk,0,26000.0,26000.0,year,,2026,G,base,engaa:uk-pay-0 engaa:uk-start,,
+uk,2-3,32051.0,32051.0,year,,2025,E,base,engaa:uk-est-2-3 engaa:uk-median engaa:uk-age22-29 engaa:uk-all,,"ASHE 3114 median times 31 ages 22-29 median / all ages median, assumed start at 22"
+uk,5,32051.0,32051.0,year,,2025,E,base,engaa:uk-est-5 engaa:uk-median engaa:uk-age22-29 engaa:uk-all,,"ASHE 3114 median times 31 ages 22-29 median / all ages median, assumed start at 22"
+uk,10,37813.0,37813.0,year,,2025,E,base,engaa:uk-est-10 engaa:uk-median engaa:uk-age30-39 engaa:uk-all,,"ASHE 3114 median times 31 ages 30-39 median / all ages median, assumed start at 22"

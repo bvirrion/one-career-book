@@ -1,0 +1,113 @@
+@title Quarry worker
+@note Codes (not printed): ISCO-08 8111, 8112, 7542; UK SOC 2020 8132; US SOC 47-5051, 47-5022, 47-5032; CNO-11 8111; ROME F1402, F1302.
+@note Scope: digging and splitting stone, sand, gravel and clay in the open, up to the crusher. Mines below ground are the chapter before; stone masons are in Book 1.
+@note Pay: FR E INSEE 626B; NL A Sibelco 2026; ES A extractive industries 2026; PT A ASSIMAGRA 2023 with minimum wage; BR A+E Santa Catarina; IN S+E legal minimum above ground; ID S/E Lebak; SA S class B; US E 47-5051; UK E/G minimum wage and careers service.
+@img 0.76 | A row of holes tells the block where to break.
+@g The job | Gets stone, sand, gravel or clay out of the ground in the open air. | quarry:uk-tasks, quarry:pt-task
+@g Route in | Hire and training on the job, or a course of one to two years for the machines. | quarry:uk-route, quarry:in-iti, quarry:fr-cap
+@g Licence | A licence for explosives; often a card or certificate for each heavy machine. | miner:pt-explo, quarry:uk-route
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 48 a week, by day, sometimes at weekends. | quarry:uk-hours, quarry:us-ctx
+@g Status | Employee of a stone, sand or cement company. | quarry:nl-tab, quarry:br-cct, quarry:us-46
+@sec The job
+T Every road, wall and kitchen top began as a hole in a hill. A quarry makes two kinds of stone: broken stone by the lorry load, and whole blocks for floors and monuments. The work includes: | quarry:uk-tasks, quarry:us-split
+* clearing soil and bushes from the top of the rock; | quarry:in-iti
+* drilling rows of holes; | quarry:uk-tasks, quarry:pt-task
+* preparing a blast, with a licence; | quarry:us-blast
+* sawing blocks out of the wall with a steel wire set with diamonds; | quarry:pt-task
+* loading and driving trucks; | quarry:uk-tasks
+* running the crusher and the sieves. | quarry:uk-tasks, quarry:es-place
+
+P Blast or saw. | For gravel, explosives bring down a whole slice of the hill in a second. For marble that would be a waste, so a wire saw cuts for hours and leaves smooth sides. | quarry:pt-task, quarry:us-blast
+P Reading the grain. | Stone has directions, like wood. The splitter looks for the grain, drills a line of holes, and drives wedges into them until the block opens along the line. | quarry:us-split
+P A soft landing. | A cut slice of the wall is as heavy as several trucks. Jacks or air bags push it slowly away from the hill until it tips over, and it must not break. | quarry:in-iti, quarry:pt-task
+P Steps in the hill. | A quarry goes down in steps called benches. Each has a wall to work on and a floor wide enough for the machines. | quarry:in-iti, quarry:pt-task
+P Jaws and sieves. | Blasted stone falls into a crusher with steel jaws and then runs over shaking sieves, which sort it by size. The operator listens for the block that jams. | quarry:uk-tasks, quarry:es-place
+P Not only rock. | Sand and clay are dug as well. The sand dug near Heerlen is so pure that it is almost all quartz, and at Winterswijk the limestone kept the footprints of reptiles. | quarry:nl-sand, quarry:nl-lime
+P Stone that travels. | Brazil sells polished slabs to the United States and raw blocks to China. A crack found too late means a block that nobody buys. | quarry:br-diamond
+P Many jobs, small crews. | One person drills, one loads, two drive, one minds the crusher. When somebody is ill, the others can take over. | quarry:es-place, quarry:uk-tasks
+@people
+@sec A working day
+T This is a possible summer day in a granite quarry in northern Portugal that sells blocks. | quarry:pt-task
+P Seven o'clock. | Cool air and long shadows. The foreman walks along the foot of the wall and looks for new cracks after the rain. | quarry:uk-reg
+P The wire. | It ran through the evening and stopped short of the end. The worker changes a worn length, wets the cut, and starts it again from a distance. | quarry:pt-task
+P Drilling. | Down on the floor lies yesterday's slice. The drill makes a hole every hand's width along a chalk line. | quarry:us-split
+P Wedges. | Blow after blow, one wedge after the other. The sound climbs, and then the stone opens with a dry crack. | quarry:us-split
+P Lunch in the shade. | The rock gives back the heat like an oven. The water can goes round. | quarry:us-ctx
+P Lifting. | The loader takes a block of many tonnes and carries it low and slowly. Nobody walks beside it. | quarry:pt-task, quarry:uk-reg
+P Four o'clock. | A number is painted on each block. The wire goes on sawing for another hour with one person beside it. | quarry:pt-task
+@sec Routes in
+T The quarry is still a place where people start without a diploma. The papers come one by one: loader, digger, drill, explosives. | quarry:uk-route, quarry:us-emp
+@route Hire without\\a course | Secondary\\school | Labourer in\\the quarry | Course for\\machine drivers | Quarry\\worker | Shotfirer | Site supervisor\\or manager | One way begins with a machine course, the other with a shovel. | quarry:uk-route, quarry:uk-next, quarry:fr-cap
+@rt
+France & \loc{CAP Conducteur d'engins de travaux publics et carrières}, or hire & 2 y & lower secondary school | quarry:fr-cap, stappr:fr-pfmp-cap
+Netherlands & hire and training in the pit & \nodata & the employer's choice | quarry:nl-tab
+Spain & hire, or a certificate in excavation with explosives & 640 h & the employer's choice | miner:es-cert, quarry:es-place
+Portugal & hire as extraction operator III, then II and I & \nodata & age over 21 for explosives | quarry:pt-tab, miner:pt-explo
+Brazil & hire with safety training & 52 h, then 20 days beside a colleague & the employer's choice | quarry:br-train
+India & trade certificate for stone mining machines (ITI) & 1 y & tenth class with science and mathematics | quarry:in-iti
+Indonesia & vocational secondary school (SMK), geology and mining, or hire & 4 y & lower-secondary school | indrt:id-smk-4y
+Saudi Arabia & intermediate diploma in mining, or hire & 2 y & \nodata | miner:sa-nbu
+United States & hire, then training for new miners & 24 h, then on the job & half the jobs ask for no diploma | quarry:us-24, quarry:us-emp
+United Kingdom & apprenticeship for plant operators (level 2), or hire & up to 2 y & some GCSEs | quarry:uk-route, quarry:uk-app
+
+P India: a school for stone. | Trainees learn to tell marble from granite and slate, then to drill, saw with the wire, and turn over a block with air bags. They have 150 hours at work. | quarry:in-iti
+P France: one diploma, two worlds. | The machine drivers' CAP is shared with road building. It covers diggers, loaders, bulldozers and rollers. | quarry:fr-cap
+P Britain: one machine well. | An apprentice masters one machine, such as a digger, a dumper or a crusher. Others follow later, each with its own test. | quarry:uk-app, quarry:uk-route
+P Brazil: twelve hours, then forty. | Quarries need less classroom time than mines below ground. After it, at least 20 days are worked beside a trained colleague. | quarry:br-train
+P United States: a lighter rule. | New workers in stone, sand and gravel get 24 hours of safety training, against 40 below ground. | quarry:us-24, quarry:us-46, miner:us-40
+P Explosives need age. | In Portugal the licence starts after 21 and needs an examination. In Spain the keeper of the explosives store is paid like a first-class driller. | miner:pt-explo, quarry:es-place
+P Moving between countries. | A loader works the same way everywhere, and so does a wire saw. Machine cards and licences for explosives are national and have to be passed again. | miner:pt-explo, quarry:uk-route
+P The first months. | A shovel, a broom, a grease gun, and the signals for the truck drivers. The machines come when the foreman trusts the newcomer. | quarry:us-load, quarry:uk-tasks
+@sec How selective it is, and where to study
+T School marks hardly count here. Quarries lie far from towns, so a driving licence and a car can matter as much as a certificate. | quarry:uk-hours, quarry:uk-route
+@st
+France & vocational schools and apprentice centres & lower secondary school | quarry:fr-cap
+Netherlands & sand and limestone pits, many of them in Limburg & the employer's choice | quarry:nl-sand, quarry:nl-lime
+Spain & quarries; training centres for explosives & the employer's choice | quarry:es-place, miner:es-cert
+Portugal & \num{220} employers in mines and quarries & hired by the company | miner:pt-scope
+Brazil & the quarries themselves & hired by the company | quarry:br-train
+India & industrial training institutes & tenth class with science and mathematics | quarry:in-iti
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-4y
+Saudi Arabia & applied college in Arar & \nodata | miner:sa-nbu
+United States & the quarries themselves & \num{3500} rock splitters in the country | quarry:us-emp
+United Kingdom & quarry companies with a training provider & some GCSEs, or experience with machines | quarry:uk-route
+
+@sec Pay by experience
+M The Netherlands is the agreement of one company for its sand and limestone pits, Spain that of the pits that serve glass and ceramics. Portugal is a table of 2023 whose lower groups have since been overtaken by the minimum wage. Brazil begins with the floor of one state (\textsf{A}). India and Indonesia begin with a legal minimum, and Saudi Arabia is a public scale (\textsf{S}). Britain runs from the legal minimum to the figure of the careers service (\textsf{G}). France and the United States are estimates from surveys (\textsf{E}). | quarry:nl-tab, quarry:es-place, quarry:pt-tab, quarry:br-cct, minw:in-mines, quarry:id-lebak, indpay:sa-b, quarry:uk-pay, quarry:us-oes
+@pay quarry workers
+P The minimum caught up. | In Portugal the agreement of 2023 gave \eur{850} to a second-class operator. The minimum wage of 2026 is \eur{920}, so operators of the second and the third class now start at the same pay. | quarry:pt-tab, minw:pt-rmmg
+P More for the licence. | Half of the US blasters earned more than \usd{61390} in 2025, and rock splitters \usd{48740}. One blaster in ten had more than \usd{99360}. | quarry:us-blast, quarry:us-oes
+P Drivers do well. | Half of the drivers of loaders and diggers in US surface mines earned more than \usd{57430}. Four out of five of them work more than 40 hours a week. | quarry:us-load
+P India: four classes. | The legal minimum in a quarry is 565 rupees a day for an unskilled worker and 979 for a highly skilled one. A skilled one has 840. | minw:in-mines
+P Spain: small steps. | From loader to first-class driller the yearly minimum rises by only \eur{1306}. Three supplements for years of service add another \eur{1479}. | quarry:es-place, glasop:es-grid, glasop:es-seniority
+P The Netherlands: six steps. | A loader driver near Heerlen starts at \eur{2626} a month and has \eur{3164} after six years. Holiday and end-of-year pay come to about two more months. | quarry:nl-tab, quarry:nl-extra
+P Brazil: nights. | In the quarries of Santa Catarina an hour between ten at night and five in the morning is paid 30\,\% more. | quarry:br-night
+@sec Working conditions
+T The figures are those of US rock splitters. | quarry:us-ctx
+* \textbf{Weather.} 92\,\% are out in it every day. | quarry:us-ctx
+* \textbf{Dust.} 71\,\% have dust or fumes in the air daily. | quarry:us-ctx
+* \textbf{Noise.} 57\,\% have it every day. | quarry:us-ctx
+* \textbf{Heat and cold.} Almost half meet extremes daily. | quarry:us-ctx
+* \textbf{Shaking.} 48\,\% feel the vibration of a machine all through the body. | quarry:us-ctx
+
+P The fine dust. | Granite and sandstone contain quartz, and its finest dust scars the lungs. Water on the drill and on the roads keeps it down, and a mask does the rest. | quarry:br-wet, quarry:br-train
+P Walls that move. | British law wants a specialist to assess high faces and tips, and barriers around the danger areas. A crack after rain is reported at once. | quarry:uk-reg
+P Big and small. | From the cab of a loaded truck the driver may not see a person beside the wheels. Drivers and walkers use signals and separate paths. | quarry:us-load, quarry:uk-reg
+P Accidents. | In US stone, sand, gravel and metal mines 25 people died in 2025, seven more than the year before, among some \num{266000} workers. | quarry:us-dead
+P The blast. | Cones, a signal, a last look round, and nobody left on the quarry floor. Only the shotfirer may start it. | quarry:us-blast, quarry:uk-reg
+P Home in the evening. | Unlike miners and platform crews, most quarry workers have the day shift and sleep at home. | quarry:us-ctx, quarry:uk-hours
+P A quarry has neighbours. | Trucks, dust and tremors can bother a village. Trainees in India learn how to keep air and water clean before they learn to blast. | quarry:in-iti
+P Jobs. | The United States had \num{3500} rock splitters in 2025, and \num{34700} drivers of digging and loading machines in surface mines. The splitters should grow by 5 to 6\,\% by 2035. | quarry:us-emp, quarry:us-load
+P What it takes. | Strength, an eye for stone and for cracks, care near big machines, and no dislike of rain. | quarry:uk-tasks, quarry:us-split
+@sec Where it leads
+P Shotfirer. | Often the best-paid pair of hands in the quarry, this person plans the holes, loads them, and answers for everybody's safety. | quarry:us-blast, quarry:uk-next
+P Supervisor, then manager. | A site supervisor leads the crew. A quarry manager answers for the hill, the machines and the neighbours. | quarry:uk-next
+P Quality and laboratory. | Gravel has to have the right size and strength. Some workers move to sampling and testing. | quarry:uk-next
+P Machines elsewhere. | Whoever drives a loader or a digger is wanted on every building site. | quarry:fr-cap
+@map Quarry\\labourer | Quarry\\worker | Shotfirer or\\supervisor | Quarry\\manager | ~Miner | ~Digger driver\\on sites | ~Stonemason | ~Quality\\control | 1 y | 4 y | 6 y | 1 y | 1 y | 2 y | 2 y | quarry workers | quarry:uk-next, quarry:fr-cap, quarry:pt-tab
+@sec Related careers
+R Miner (\cref{ch:miner}): the same rock, without the sky.
+R Plant operator and stonemason, in the book of building trades: one moves the stone, the other shapes it.
+R Glass production operator (\cref{ch:glass-production-operator}): melts the purest of the sand.
+R Offshore oil and gas technician (\cref{ch:offshore-technician}): drills too, for something that flows.

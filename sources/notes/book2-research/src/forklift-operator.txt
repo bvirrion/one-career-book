@@ -1,0 +1,111 @@
+@title Forklift operator
+@note Codes (not printed): ISCO-08 8344; UK SOC 2020 8222; US SOC 53-7051; CNO-11 8333; ROME N1101; KldB 52532.
+@note Scope: counterbalance and reach trucks in warehouses, factories and yards. Cranes and building machines are in other parts of this book.
+@note Pay: FR E INSEE 652A; NL A haulage scale C; ES A Guadalajara; PT A ANTRAM; BR A Guarulhos; IN S+E central minimum semi-skilled A; ID S/E city of Tangerang; SA S class B; US E 53-7051; UK E ASHE 8222.
+@img 0.76 | The forks go in level, or the pallet comes down by itself.
+@g The job | Lifts, moves and stacks pallets with a truck, up to the top shelf. | forkl:fr-tp, forkl:us-tasks
+@g Route in | Trained by the employer, or a course with a certificate. | forkl:uk-route, forkl:br-nr11, forkl:fr-tp
+@g Licence | A training certificate, checked or renewed by the employer; no driving licence as such. | forkl:uk-route, forkl:us-178, forkl:br-nr11
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 48 a week in Britain, often in shifts. | forkl:uk-ncs, forkl:fr-cond
+@g Status | Employee of a warehouse, a factory, a port or a haulage firm. | forkl:uk-ncs
+@sec The job
+T Seen from the cab, a warehouse is a street plan with a third dimension. The operator of the truck moves in it all day: | forkl:fr-tp, forkl:nl-reach
+* a check of forks, brakes, horn and battery; | forkl:uk-tasks, forkl:br-nr11
+* lorries to unload, from behind or from the side; | forkl:fr-test, forkl:uk-tasks
+* a look at every pallet: number, damage, temperature; | forkl:nl-reach
+* storing it where the system says; | forkl:nl-reach
+* bringing goods down for those who pack orders; | forkl:fr-test
+* delivery notes, scans and stock entries. | forkl:uk-tasks, forkl:nl-reach
+
+P Two kinds of truck. | One carries the load in front and a counterweight behind. It empties lorries and works in the yard. The other is narrow, reaches between the racks and lifts higher. The French examination asks for both: 3.30 metres on the first, six on the second. | forkl:fr-test
+P Under, up, back. | The forks go under the pallet, level and deep enough. The mast lifts a little and tilts back. Only then does the truck move. | forkl:us-tasks
+P A screen beside the mast. | The warehouse system sends the next order to the truck: from here, to there. The operator scans, drives, puts down and confirms. Two codes may differ by a single digit, and a pallet in the wrong place costs time and customers. | forkl:nl-reach, forkl:nl-err
+P Saying no to a pallet. | Broken wood, a leaking box, goods too warm for the cold store: the operator reports it before it is stored. | forkl:nl-reach
+P People on foot. | British halls keep them apart from the trucks with separate paths, doors and barriers. Where the paths cross, the operator slows down and sounds the horn. Nobody walks or stands under raised forks, loaded or empty. | forkl:uk-sep, forkl:us-rules
+P When the load hides the view. | The truck then drives backwards, with the load behind. On a slope the load stays on the upper side. | forkl:us-rules
+P Across the gap. | Between the hall and the lorry lies a steel plate. It has to be fixed before the first crossing, and it has a limit of its own. | forkl:us-plate
+P Getting off. | More than 7.6 metres away, or out of sight, and the truck counts as left alone. Before that the forks go down to the floor, the power off and the brake on. | forkl:us-park
+P Charging. | At the end of the shift the truck goes to the charger, or gets a new gas cylinder. Cleaning and greasing are part of it. | forkl:us-tasks, forkl:nl-side
+P Where the trucks are. | Warehouses, factories, building sites, ports and airports. The load may be flour, engines or flowers. | forkl:uk-ncs
+@people
+@sec A working day
+T This is a possible late shift in a cold store near Lyon. | forkl:fr-cond, forkl:fr-tp
+P One o'clock. | Thick gloves, thick jacket, a cap under the hood. The colleague from the early shift says that truck six pulls to the left. | forkl:uk-tasks
+P The round. | Forks, chains, horn, brakes. Truck six does pull to the left. It gets a red tag, and truck four a driver. | forkl:fr-tp
+P First lorry. | Thirty-three pallets of peas. Between lorry and hall lies a steel plate; it rings every time. | forkl:fr-test
+P Minus twenty-two. | The breath stands still in the lamplight. Forty minutes inside, then a break with tea. | forkl:fr-cond
+P Top shelf. | The pallet goes up past five others. The operator leans the head back, waits until the mast stops swaying, and pushes in the last hand's breadth. | forkl:fr-test
+P A pair of boots. | They stick out behind a rack. The truck stops, the horn sounds, a technician waves. | forkl:fr-tp
+P A code that does not fit. | The label ends in 8, the screen says 3. A call, a laugh, a new label. | forkl:nl-reach
+P Nine in the evening. | Truck four hangs on the cable. Outside it is six degrees and feels like spring. | forkl:nl-side
+@sec Routes in
+T Driving a truck can be learnt in little time. Driving it well among people takes longer, and employers know the difference. Many train their own staff. | forkl:uk-route, forkl:uk-hse
+@route A warehouse\\job | Secondary\\school | Training by\\the employer | Course and\\examination | Forklift\\operator | Team\\leader | Warehouse\\manager | Some come from the floor of the warehouse, others with a certificate. | forkl:uk-route, forkl:uk-next, forkl:fr-tp
+@rt
+France & professional title \loc{Cariste d'entrepôt}, level 3 & none found & none found | forkl:fr-tp
+Netherlands & hired as a warehouse worker, then the reach truck & none found & none found | forkl:nl-side
+Spain & professional certificate for auxiliary warehouse work & 210 h, 50 of them on forklifts & none found | roadt:es-cert
+Portugal & hired by a haulage or logistics firm & none found & none found | roadt:pt-tab
+Brazil & federal short course for operators who move loads, then training by the firm & 260 h & card of the firm, valid for a year | indrt:br-fic-movcarga, forkl:br-nr11
+India & trade certificate Warehouse Technician (ITI) & 1 y & tenth class | indrt:in-cts-wareh
+Indonesia & hired and trained in the firm & none found & none found | avion:id-tng
+Saudi Arabia & hired and trained in the firm & none found & none found | indpay:sa-b
+United States & instruction, exercises and evaluation by the employer & under a month as a rule & evaluation at the workplace | forkl:us-178, bls:material-moving-machine-operators
+United Kingdom & trained by the employer, or a level 2 apprenticeship as warehouse operative & none found & some employers ask for GCSEs | forkl:uk-route
+
+P United States: three parts. | Formal instruction, practical exercises, and an evaluation on the spot. Until all three are done, a trainee drives only under direct supervision. The evaluation is repeated at least every three years, and sooner after an accident or a near miss. | forkl:us-178
+P Brazil: a card for a year. | The firm trains the operator, who wears a card with name and photograph. To renew it, the employer pays for a complete health examination. | forkl:br-nr11
+P Britain: a certificate, not a licence. | The word forklift licence is common in advertisements, although no such licence exists. What counts is the certificate of training, and the employer may still ask for a test on the site. | forkl:uk-route, forkl:uk-hse
+P France: two trucks, one title. | Candidates load a lorry, store pallets on two kinds of truck and keep the records on a terminal. | forkl:fr-test
+P Spain: fifty hours at the forks. | They are part of the certificate for auxiliary warehouse work, which takes 210 hours in all. | roadt:es-cert
+P India: a year in the workshop. | The trade certificate for warehouse technicians follows the tenth class. The trade is longer than any other course in the table, and it is about the whole warehouse, not only the truck. | indrt:in-cts-wareh
+P Moving between countries. | Trucks and pallets look alike everywhere. The certificate has to be shown again, and a new employer trains for the new site. | forkl:uk-hse, forkl:us-178
+@sec How selective it is, and where to study
+T Firms train their own operators. Whoever then drives unsafely is trained and tested again. | forkl:uk-route, forkl:us-178
+@st
+France & training centres for the title & practical examination on two trucks | forkl:fr-test
+Netherlands & in the firm & none found | forkl:nl-reach
+Spain & training centres for the certificate & none found | roadt:es-cert
+Portugal & in the firm & none found | roadt:pt-tab
+Brazil & federal institutes; the firm & health examination every year for the card | indrt:br-fic-movcarga, forkl:br-nr11
+India & industrial training institutes & tenth class | indrt:in-cts-wareh
+Indonesia & in the firm & none found | avion:id-tng
+Saudi Arabia & in the firm & none found | indpay:sa-b
+United States & the employer's own training & evaluation before driving alone | forkl:us-178
+United Kingdom & employers; approved training providers & test on the site possible | forkl:uk-route, forkl:uk-hse
+
+@sec Pay by experience
+M France, the United States and Britain are estimated from surveys (\textsf{E}). The Netherlands, Spain, Portugal and Brazil print what agreements of the haulage trade grant (\textsf{A}); in two of them the sum does not grow with the years. India and Indonesia start from legal minimums and are raised by estimate, and Saudi Arabia is a public scale (\textsf{S}). | forkl:fr-bts, roadt:nl-c, lorry:es-gua, roadt:pt-tab, roadt:br-gua, minw:in-constr, avion:id-tng, indpay:sa-b, forkl:us-oes, forkl:uk-ashe
+@pay forklift operators
+P Brazil: as much as a lorry driver. | The haulage agreement near São Paulo gives forklift operators the same floor as drivers of rigid lorries, \num{2956.92} reais a month. A helper gets \num{2108.03}. | roadt:br-gua
+P Spain: a small step. | In the province of Guadalajara the hand on the forklift earns about 160 euros a year more than the one without. | lorry:es-gua
+P United States: a wide spread. | The median is \usd{46420}. One operator in ten earns more than \usd{62520}, one in ten less than \usd{36840}. | forkl:us-oes
+P Britain: from 23 to 32. | These are the thousands of pounds a year that the careers service gives for starters and for experienced drivers. | forkl:uk-ncs
+@sec Working conditions
+T US operators of industrial trucks report: | forkl:us-ctx
+* \textbf{In the open cab.} 85\,\% drive an open vehicle every day. | forkl:us-ctx
+* \textbf{Hot or cold.} 68\,\% work in extreme temperatures daily. | forkl:us-ctx
+* \textbf{Under pressure.} 75\,\% feel it every day. | forkl:us-ctx
+* \textbf{No room for error.} 63\,\% call a mistake extremely serious. | forkl:us-ctx
+* \textbf{Protected.} All of them wear safety equipment daily. | forkl:us-ctx
+
+P Neck and shoulders. | On a reach truck the driver sits across the direction of travel and looks sideways again and again. | forkl:nl-side
+P Draughts and din. | Doors stand open for the lorries, and trucks hum and beep. Some goods are stored below zero. | forkl:nl-hard, forkl:fr-cond
+P Not only driving. | Some hours of a shift pass on foot, and now and then a pallet is built by hand, box by box, up to 15 kilos each. | forkl:nl-hard
+P Why everybody insists on rules. | In Britain a moving vehicle kills 22 workers a year on average. In transport and storage that is almost every third death at work. | forkl:uk-fat
+P The roof over the seat. | A steel guard protects the driver from a falling box. It is not made for a whole pallet, which is why the load is lifted no higher and no faster than it has to be. | forkl:us-plate
+P Shifts. | Early, late or in turns, according to when the lorries come. | forkl:fr-cond
+P How big is it? | The United States has \num{765200} employed operators of industrial trucks. | forkl:us-emp
+P What it takes. | An eye for distance, slow hands, and no wish to impress anybody with speed. | forkl:us-ctx, forkl:uk-hse
+@sec Where it leads
+P Other machines. | Telescopic handlers first, then the plant of a building site. | forkl:uk-next
+P Team leader. | Gives out the orders of a shift and stands in for whoever is missing. | forkl:uk-next
+P Warehouse manager. | Answers for stock, staff and building. | forkl:uk-next
+P Lorry driver. | The one on the other side of the loading bay. | forkl:uk-next
+P Trainer. | Trucks are taught by people with experience on them; the American rule asks for it. | forkl:us-178
+@map Warehouse\\operative | Forklift\\operator | Team\\leader | Warehouse\\manager | ~Plant\\operator | ~Lorry\\driver | ~Crane\\operator | ~Forklift\\trainer | 1 y | 4 y | 4 y | 2 y | 2 y | 3 y | 5 y | forklift operators | forkl:uk-next, forkl:uk-route
+@sec Related careers
+R Warehouse operative (\cref{ch:warehouse-operative}): packs what the truck brings down.
+R Dock worker (\cref{ch:dock-worker}): the same machines, only larger, and beside the water.
+R Lorry driver (\cref{ch:lorry-driver}): waits for the forks at the ramp.

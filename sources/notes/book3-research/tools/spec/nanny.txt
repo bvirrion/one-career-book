@@ -1,0 +1,194 @@
+@@slug nanny
+@@title Nanny
+@@prefix nannies
+@@job_en a nanny
+@@paywho an employed nanny
+@@codes ISCO-08 5311 Child care workers; SOC 2020 6114 Childminders and nannies; RNCP37715, RNCP38565; SOC 39-9011.01
+@@shared `study-care-pay.md` (`carpay`), `home-care-worker.md` (`homec`), `childcare-worker.md` (`childc`), `study-ny-state-pay.md` (`nyst`), `indpay`, `minw`, `hosp`, `hairb`
+@@sources
+UK-NCS-NANNY | National Careers Service, nanny | https://nationalcareers.service.gov.uk/job-profiles/nanny
+US-ONET-NANNY | O*NET OnLine, 39-9011.01 Nannies (updated 2026) | https://www.onetonline.org/link/details/39-9011.01
+FR-RNCP-ADVF | France compétences, RNCP37715, professional title assistant de vie aux familles | https://www.francecompetences.fr/recherche/rncp/37715/
+FR-RNCP-AEPE | France compétences, RNCP38565, CAP Accompagnant éducatif petite enfance | https://www.francecompetences.fr/recherche/rncp/38565/
+NL-CAO-KIN | Staatscourant 2025 nr. 18375, cao Kinderopvang 2025/2026 | https://zoek.officielebekendmakingen.nl/stcrt-2025-18375.pdf
+@@rows
+uk-tasks | United Kingdom, tasks: feed, bath and dress children, change babies; teach social skills and hygiene; learning through play; outings; nursery and school runs; play with other children; healthy meals; tidy the children's rooms; record progress for the family | text | text | UK-NCS-NANNY
+uk-hours | United Kingdom: 15 to 40 hours a week, variable, evenings, weekends and holidays possible, flexible; pay variable, board and lodging may be part of it for those who live in | 15--40 | hours | UK-NCS-NANNY
+uk-route | United Kingdom: no qualification needed to apply, though families and agencies prefer some training; level-2 apprenticeship of about a year; courses in childcare at home | 2; 1 | level; year | UK-NCS-NANNY
+uk-rule | United Kingdom: at least 18 years old, enhanced background checks, paediatric first aid for most jobs; registration with Ofsted is voluntary and may bring more work | 18 | years | UK-NCS-NANNY
+uk-up | United Kingdom: childminder, nursery officer, teaching assistant; au pair abroad; with further training children's nurse or early years teacher | text | text | UK-NCS-NANNY
+uk-skill | United Kingdom, qualities: working on one's own, patience, calm, flexibility, understanding people's reactions | text | text | UK-NCS-NANNY
+us-tasks | United States, tasks: safe behaviour in the street, removing hazards, first aid, health and personal habits, naps, reading and crafts, meals, model social behaviour, outings and play dates, small chores and praise, temperature, doctor and medicines, common rules with the parents | text | text | US-ONET-NANNY
+us-week | United States: more than 40 hours a week 80 %; regular schedule 92 % | 80; 92 | % | US-ONET-NANNY
+us-free | United States: a lot of freedom in decisions 60 %, some 28 %; a mistake would be extremely serious 44 % | 60; 28; 44 | % | US-ONET-NANNY
+us-out | United States: outdoors in all weather every day 32 %, weekly 40 % | 32; 40 | % | US-ONET-NANNY
+us-conf | United States: conflicts every day 12 %, weekly 28 %; very close to others 84 % | 12; 28; 84 | % | US-ONET-NANNY
+us-edu | United States, education asked of a new hire: high school diploma 60 %, some college 16 % | 60; 16 | % | US-ONET-NANNY
+us-jobs | United States 2025, childcare workers with nannies: 1,010,300 employees, median 34,980 dollars a year; nannies are not counted apart | 1010300; 34980 | jobs; USD a year | US-ONET-NANNY
+fr-advf | France, title of level 3: care of a child at home is one of three blocks: learns the parents' expectations and principles and the child's habits, agrees the organisation with them, encourages the child's autonomy, washing, dressing, bedtimes, simple meals and snacks | 3 | level | FR-RNCP-ADVF
+fr-cap | France, CAP Accompagnant éducatif petite enfance: also covers work in the parents' home, with the working relation to the parent as employer, care of the rooms and meals | text | text | FR-RNCP-AEPE
+nl-scale | Netherlands, employed childminder (gastouder in loondienst), scale 5, numbers 8, 10, 13, 18 after 0, 2, 5 and 10 years: 2,555; 2,681; 2,889; 3,261 | 2555; 2681; 2889; 3261 | EUR a month | NL-CAO-KIN
+fr-est | Estimate, France: levels III and IV of the household agreement (carpay:fr-pe) assumed for childcare in the parents' home; with a certificate of the branch 4 % more: 2,347.05 and 2,381.43 | 2256.78--2289.84; 2347.05--2381.43 | EUR a month | FR-RNCP-ADVF
+us-est | Estimate, United States: the minimum wages of New York State (minw:us-states, 16 and 17 dollars) raised like grade 5 of the state's scale (nyst:scale: 38,320, 42,016 and 44,480 over 35,856) | 17.10--18.17; 18.75--19.92; 19.85--21.09 | USD an hour | US-ONET-NANNY
+uk-est | Estimate, United Kingdom: from the legal minimum at entry to 28,000 pounds, the pay of an experienced nursery worker (childc:uk-pay), after ten years, in even steps | 25750; 26700; 28000 | GBP a year | UK-NCS-NANNY
+uk-more | United Kingdom: courses in safeguarding, in health, social care and children's settings and in home-based childcare, many with a placement; paid or voluntary work with children in an after-school club or holiday play scheme helps; accommodation and meals may form part of the salary of live-in nannies, so the contract should make clear what is included; careers service lists childcare as learning through play, outings and mixing with other children | text | text | UK-NCS-NANNY
+us-body | United States: standing about half the time or more 96 %; bending or twisting about half the time or more 56 %; distracting noise every day 40 %; in a vehicle every day 50 %, weekly 42 %; time pressure every day 24 % or never 20 %; exposed to infections every day 24 % | 96; 56; 40; 50; 42; 24; 20; 24 | % | US-ONET-NANNY
+us-resp | United States: very high responsibility for the health and safety of others 40 %; decisions with very important results 40 %; talks face to face every day 81 %; freedom to set the own tasks a lot 40 %, some 48 %; unpleasant or angry people every week or more 42 % | 40; 40; 81; 40; 48; 42 | % | US-ONET-NANNY
+us-names | United States, reported titles: family assistant, family manager, governess, household manager, nanny, special needs nanny, travel nanny | text | text | US-ONET-NANNY
+@@pay
+@fr|month|12|2026|Agreement of private households, minimum for 174 hours a month; levels III and IV are assumed for childcare.
+0 2256.78,2289.84 E carpay:fr-pe fr-est|levels III and IV of the grid
+2-3 2347.05,2381.43 E carpay:fr-pe fr-est|the same with the certificate of the branch, 4\,\% more
+5 2347.05,2381.43 E carpay:fr-pe fr-est|the same with the certificate of the branch, 4\,\% more
+10 2347.05,2381.43 E carpay:fr-pe fr-est|the same with the certificate of the branch, 4\,\% more
+@nl|month|12|2026|Agreement of childcare, September 2026, scale 5 of the employed childminder; nannies hired by families have no agreement.
+0 2555 A carpay:nl-kin nl-scale
+2-3 2681 A carpay:nl-kin nl-scale
+5 2889 A carpay:nl-kin nl-scale
+10 3261 A carpay:nl-kin nl-scale
+@es|month|14|2026|Legal minimum, which applies to household employees; there is no scale by years.
+0 1221 S minw:es-smi carpay:es-dom
+2-3 1221 S minw:es-smi carpay:es-dom
+5 1221 S minw:es-smi carpay:es-dom
+10 1221 S minw:es-smi carpay:es-dom
+@pt|month|14|2026|Legal minimum wage; no agreement for private households was found.
+0 920 S minw:pt-rmmg minw:pt-extra
+2-3 920 S minw:pt-rmmg minw:pt-extra
+5 920 S minw:pt-rmmg minw:pt-extra
+10 920 S minw:pt-rmmg minw:pt-extra
+@br|month|13|2026|From the national minimum wage to the regional minimum of Paraná for services.
+0 1621,2181.63 S minw:br-sm hairb:br-pr
+2-3 1621,2181.63 S minw:br-sm hairb:br-pr
+5 1669.63,2247.08 E carpay:br-dom-est|the same range and one step of 3\,\%
+10 1719.72,2314.49 E carpay:br-dom-est|the same range and two steps of 3\,\%
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, list of unskilled work, which names the child-minder; zone 3 to zone 1.
+0 19319.36,23376.43 S carpay:in-ayah
+2-3 19319.36,23376.43 S carpay:in-ayah
+5 21251.30,25714.07 E homec:in-est|the semi-skilled rates
+10 21251.30,25714.07 E homec:in-est|the semi-skilled rates
+@id|month|12|2026|From the minimum wage of Jakarta, 2026, which private households are not known to follow.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|An upper mark, class A of the government's wages scale; the law leaves household pay to the contract.
+0 3000 E carpay:sa-dom-est hosp:sa-cells|class A, step 1
+2-3 3250 E carpay:sa-dom-est hosp:sa-cells|class A, step 3
+5 3625 E carpay:sa-dom-est hosp:sa-cells|class A, step 6
+10 4250 E carpay:sa-dom-est hosp:sa-cells|class A, step 11
+@us|hour|2080|2026|Minimum wage of New York State, outside and inside New York City, which applies to nannies; 2,080 hours a year.
+0 16.00,17.00 S minw:us-states carpay:us-ny-dom
+2-3 17.10,18.17 E us-est|raised like grade 5 of the state's own scale
+5 18.75,19.92 E us-est|raised like grade 5 of the state's own scale
+10 19.85,21.09 E us-est|raised like grade 5 of the state's own scale
+@uk|year||2026|Legal minimum for a 37.5-hour week, then towards the pay of an experienced nursery worker.
+0 24784.50 S hosp:uk-nlw-year minw:uk-nlw
+2-3 25750 E uk-est|a third of the way
+5 26700 E uk-est|two thirds of the way
+10 28000 E uk-est childc:uk-pay|the pay of an experienced nursery worker
+@@people
+nannies
+45/84/64, 38/80/59, 38/80/60, 55/91/73, 27/69/47
+{97}{12}{102}{12}
+like childcare workers, a little less extraverted (one family, much time alone with children) and more self-directed.
+@@img
+nanny-park
+A nanny and two children on the way home from school.
+On a leafy pavement beside a park railing in autumn, a nanny, a woman in her forties of Southeast Asian origin in a beige raincoat, walks with a girl of about seven in a school coat who jumps over a puddle, and pushes a buggy with a sleeping toddler; a small rucksack hangs on the buggy; golden leaves, soft afternoon light.
+@@glance
+The job: Looks after the children of one family in their own home. {{uk-tasks, us-tasks}}
+Route in: No set qualification; a childcare course, first aid and good references open doors. {{uk-route, uk-rule}}
+Licence: None in the sources read; background checks in the UK, where registration is voluntary. {{uk-rule}}
+Hours: 15 to 40 a week in the UK; more than 40 for most US nannies. {{uk-hours, us-week}}
+Status: Employee of a private family; in the Netherlands often not employed at all. {{carpay:nl-dom, fr-cap, carpay:us-ny-dom}}
+@@job
+A nanny looks after the children of one family in the family's own home. The British careers service lists care, meals, play, outings and a record of the children's progress for the parents. {{uk-tasks, uk-more}}
+- Everyday care: feeding, bathing, dressing, nappies, naps, bedtimes. {{uk-tasks, fr-advf, us-tasks}}
+- The road: nursery and school runs, outings, play dates. {{uk-tasks, us-tasks}}
+- Play and learning: reading, crafts, social skills, hygiene. {{uk-tasks, us-tasks}}
+- Health: first aid, temperature, medicines, visits to the doctor. {{us-tasks}}
+- Order: the children's rooms, meals and snacks. {{uk-tasks, fr-cap}}
+- Parents: progress recorded, rules agreed. {{uk-tasks, us-tasks}}
+P One family. :: A childcare worker looks after a group with colleagues in a centre (\cref{ch:childcare-worker}); a nanny works alone with the children of one home. The British careers service puts the ability to work on one's own among the first skills. {{uk-tasks, uk-skill, childc:uk-tasks}}
+P The parents' principles. :: The French title treats this as a skill of its own. The holder learns the parents' expectations and principles of upbringing and the child's habits, agrees the organisation of the day with the parent, and encourages the child to do things alone. American nannies set common rules for behaviour with the parents. {{fr-advf, us-tasks}}
+P Safety in detail. :: The American list of tasks includes teaching safe behaviour in the street, removing hazards from the home, giving first aid, and praising or correcting children in the way agreed. {{us-tasks}}
+P Live in or live out. :: Accommodation and meals may form part of a live-in nanny's pay. New York counts overtime for live-in staff after 44 hours a week and for others after 40. In Spain at least twelve hours must lie between two working days, ten for those who live in. {{uk-hours, uk-more, carpay:us-ny-dom, carpay:es-dom}}
+P Other names. :: American nannies also work as family assistants, governesses, household managers, special needs nannies and travel nannies. An au pair lives with a family, in the home country or abroad, and the British careers service names it among the later moves. {{us-names, uk-up}}
+P How big is it? :: US statistics count nannies together with all childcare workers, 1,010,300 employees, so their own number is not known. {{us-jobs}}
+@@day
+P Half past seven. :: The nanny rings, the parents are already in their coats. The baby has slept badly, the elder one has a swimming lesson and refuses the blue trousers. Thirty seconds of handover, a kiss, the door. {{uk-tasks, fr-advf}}
+P Half past eight: school run. :: Buggy, scooter, lunch box. At the kerb the girl has to say herself when it is safe to cross. She takes it very seriously. {{us-tasks, uk-tasks}}
+P Ten o'clock: the baby's morning. :: Porridge, a bath, a walk whatever the weather. Then sleep, and with it an hour for soup and small washing. The mobile phone stays in the kitchen, except for one photograph for the parents. {{uk-tasks, us-out, fr-advf}}
+P Half past three. :: From now on there are two of them. A friend comes to play, and three children build a hospital for bears. Somebody cries. The nanny waits a moment, because they may solve it alone. {{uk-tasks, us-tasks, us-conf}}
+P Six o'clock: handover. :: What the children ate, how they slept, a fall from the scooter, a new word. The parent is late, and the extra time goes into the record of hours. {{uk-tasks, carpay:us-ny-dom}}
+@@routes
+In the UK a nanny needs no qualification to apply, though families and agencies prefer some training in childcare. {{uk-route}}
+@@fig
+Babysitting,/younger/siblings, club
+Childcare/certificate
+First family,/with references
+Nanny
+Childminder or/nursery work
+Two ways into the work: with a childcare certificate, or directly with a first family.
+uk-route, uk-up
+@@table
+fr | \loc{CAP Accompagnant éducatif petite enfance} (childcare certificate) or \loc{Assistant de vie aux familles} (family life assistant) | \nodata | not compulsory to be hired by a family; grid of levels | fr-cap, fr-advf, carpay:fr-pe
+nl | none for private hire; childminders of an agency are under the agreement | -- | fewer than 4 days a week: not employed | carpay:nl-dom, nl-scale
+es | none named | -- | household service decree | carpay:es-dom
+pt | none found | -- | 40 hours a week at most | minw:pt-hours
+br | none named | -- | rules for household workers | carpay:br-dom
+in | none named | -- | on Karnataka's list of legal minimums | carpay:in-ayah
+id | training foreseen by the law of 2026 | \nodata | law on household workers | carpay:id-dom
+sa | none named | -- | from 21 years; contract of fixed length | carpay:sa-dom
+us | high school diploma, most often | -- | rights of domestic workers in New York | us-edu, carpay:us-ny-dom
+uk | none required; level 2 useful | 0--1 | 18 years old; background check | uk-route, uk-rule
+@@move
+P Moving between countries. :: The rules for private households differ from state to state: who counts as employed, how long the week is, what a room may cost. In Saudi Arabia a household worker's contract is of fixed length, with one full paid day off a week and, after two years, 30 days of leave and a return ticket. British nannies need enhanced background checks. {{carpay:sa-dom, carpay:nl-dom, carpay:es-dom, uk-rule}}
+@@select
+Families choose for themselves; first aid, background checks and some experience with children are what the sources name. {{uk-route, uk-rule, uk-more}}
+P United Kingdom. :: A nanny has to be 18 or older, passes enhanced background checks and needs a certificate in paediatric first aid for most jobs. A level-2 apprenticeship as an early years practitioner takes about a year and usually needs some GCSEs. Short courses cover safeguarding and childcare at home, many with a placement. Work in an after-school club or a holiday scheme counts as experience. Registration with the inspectorate Ofsted is voluntary and may bring more work. {{uk-rule, uk-route, uk-more}}
+P France. :: Two diplomas lead here. The CAP for early childhood covers nursery school, childcare centres and the parents' home, with the working relation to the parent as employer. The title of level 3 for family life assistants has the care of a child at home as one of three blocks (\cref{ch:home-care-worker}). {{fr-cap, fr-advf}}
+P United States. :: Of the employers asked, 60\,\% want a high school diploma and 16\,\% some college. {{us-edu}}
+P Netherlands. :: No course for nannies was found. The agreement for childcare has a scale for childminders in paid employment, which the table uses. {{nl-scale}}
+@@measure
+Base pay of \textbf{employees}, full-time. No pay scale of its own for nannies was found. France shows the grid of private households with assumed levels, the Netherlands the agreement for employed childminders. In Spain, Portugal, Brazil, India, the US and the UK the figures start from legal minimums. Indonesia is built on a minimum wage, Saudi Arabia on an upper mark. Board and lodging are not counted, and no official figure for the pay agreed in private households was found. Figures marked \textsf{E} are estimates. {{carpay:fr-pe, nl-scale, minw:es-smi, minw:pt-rmmg, minw:br-sm, carpay:in-ayah, minw:us-states, hosp:uk-nlw-year, indpay:id-est-0, carpay:sa-dom-est}}
+@@paytext
+P No list of prices. :: The British careers service prints the word variable where other jobs have two figures, and advises checking what the contract includes, for example accommodation and meals. {{uk-hours, uk-more}}
+P Levels in France. :: The agreement for private households starts at \eur{12.68} an hour on level I. For 174 hours a month it gives \eur{2257} on level III, \eur{2325} on level V and \eur{2469} on level VII. A certificate of the branch adds 4 or 5\,\%. A meal is counted at \eur{4.70}, lodging at \eur{71} a month. The level of a nanny is not named in the texts read, so the table assumes levels III and IV. {{carpay:fr-pe, fr-est}}
+P Board and lodging. :: In Spain they may make up at most 30\,\% of the wage, and the legal minimum has to be paid in money in any case. {{carpay:es-dom}}
+P Overtime and leave. :: In Brazil the hours are kept in writing. Overtime costs at least 50\,\% more, night work from ten in the evening 20\,\% more, an hour on a journey with the family 25\,\% more, and thirty days of leave are paid with a third on top. New York asks for one and a half times the pay after the weekly limit and for three paid days off after a year. {{carpay:br-dom, domw:br-rest, carpay:us-ny-dom}}
+P Not employed. :: In the Netherlands somebody who minds children for a private family on fewer than four days a week counts as not employed, and no payroll tax or contributions are withheld. {{carpay:nl-dom}}
+@@cond
+- Long weeks: 80\,\% of US nannies work more than 40 hours, and 92\,\% have a regular schedule. {{us-week}}
+- Freedom: 60\,\% have a lot of freedom in their decisions. {{us-free}}
+- Responsibility: 44\,\% say that a mistake would be extremely serious. {{us-free}}
+- Outdoors: 72\,\% are outside in all weather at least every week, 32\,\% every day. {{us-out}}
+- On the road: 50\,\% are in a vehicle every day, 42\,\% every week. {{us-body}}
+P Hours. :: The British range is wide, 15 to 40 hours a week, with evenings, weekends and holidays possible. Brazil's law gives household workers one day of rest a week and a break of one to two hours in an eight-hour day; Spain gives 36 hours of rest in a row each week. {{uk-hours, carpay:br-dom, carpay:es-dom}}
+P Body and noise. :: Standing takes half of the time or more for 96\,\% of US nannies, bending or twisting for 56\,\%. Distracting noise is part of every day for 40\,\%. Infections are met every day by 24\,\%, fewer than in childcare centres. {{us-body, childc:us-cond}}
+P Conflict and pressure. :: Conflicts come up every day for 12\,\% and weekly for 28\,\%. Unpleasant or angry people are met at least weekly by 42\,\%. Time pressure is daily for 24\,\%, and 20\,\% never feel it. {{us-conf, us-resp, us-body}}
+P Responsibility. :: For the health and safety of others 40\,\% have a very high one. The same share say that their decisions have very important results. {{us-resp}}
+P Law in the household. :: Indonesia's parliament passed a law on the protection of household workers in April 2026. It covers recruitment, employment by agreement or contract, rights and duties, training and the settlement of disputes. {{carpay:id-dom}}
+P What is asked of the person. :: The British list names sensitivity, working on one's own, patience, calm in stressful situations, flexibility, listening and understanding people's reactions. {{uk-skill, uk-more}}
+@@lead
+The next steps that the British careers service names lie outside the family home. {{uk-up}}
+@@map
+Babysitter,/helper
+Nanny
+Nanny with/special skills,/several children
+Childminder/at home
+Nursery worker
+Teaching/assistant
+Children's nurse
+Early years/teacher
+uk-up, uk-route
+@@leadtext
+P Childminder. :: The childminder receives children of several families in a home of his or her own, a separate career in this book (\cref{ch:childminder}). {{uk-up}}
+P Nursery and school. :: With qualifications and experience a nanny can become a nursery officer or a teaching assistant. Further training leads to children's nursing or to teaching in the early years. {{uk-up}}
+P Special posts. :: Titles such as special needs nanny, travel nanny and household manager show specialisations in the US. No source read gives their pay. {{us-names}}
+@@related
+Childcare worker | childcare-worker | a group, colleagues, fixed hours
+Childminder | childminder | several children in the worker's own home
+Domestic worker | domestic-worker | cleaning, laundry and cooking in private homes
+Home care worker | home-care-worker | help for older or ill people at home
+uk-up, fr-advf, carpay:nl-dom

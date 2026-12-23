@@ -1,0 +1,38 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,miner:fr-est-0 miner:fr-bts,,"INSEE 2023, unit 621G, median band of ages 23--26"
+fr,2-3,30000,34999,year,,2023,E,base,miner:fr-est-2-3 miner:fr-bts,,"INSEE 2023, unit 621G, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,miner:fr-est-5 miner:fr-bts,,"INSEE 2023, unit 621G, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,miner:fr-est-10 miner:fr-bts,,"INSEE 2023, unit 621G, median band of ages 27--30"
+nl,none,,,,,,,,miner:nl-none,,
+es,0,23076.92,23919.96,year,,2026,A,base,miner:es-base miner:es-inc miner:es-extra,"Company agreement of two fluorspar mines in Asturias, 2026: base pay for 455 days, the lowest output bonus for 225 days of work (assumed) and seniority; the posts for the years are assumed.",miner's helper
+es,2-3,26634.46,26634.46,year,,2026,A,base,miner:es-base miner:es-inc miner:es-extra,,driller's helper
+es,5,31587.83,31587.83,year,,2026,A,base,miner:es-base miner:es-inc miner:es-extra miner:es-sen,,"driller, with the first seniority step"
+es,10,32185.71,32185.71,year,,2026,A,base,miner:es-base miner:es-inc miner:es-extra miner:es-sen,,"driller, with the second seniority step"
+pt,0,925,925,month,14,2026,A,base,miner:pt-tab elec:pt-14,"Agreement of the extractive industry, 2026, 14 payments; the groups for the years are assumed; the supplement for work below ground, set by each company, is not in it.","group VIII, helper"
+pt,2-3,1010,1010,month,14,2026,A,base,miner:pt-tab elec:pt-14,,"group V, hammer operator"
+pt,5,1010,1010,month,14,2026,A,base,miner:pt-tab elec:pt-14,,"group V, operator of explosives"
+pt,10,1180,1180,month,14,2026,A,base,miner:pt-tab elec:pt-14,,"group IV, team leader"
+br,0,2225,2330,month,13,2025,A,base,miner:br-vale elec:br-13,"Agreement 2025--2026 of the largest mining company, Vale: lowest pay of trainees and of all other posts, 13 payments.",wage floors
+br,2-3,2364.95,2364.95,month,13,2025,E,base,miner:br-est-2-3 miner:br-vale indpay:br-imb-step,,"the floor raised by half a grade of 3\,\%"
+br,5,2399.9,2399.9,month,13,2025,E,base,miner:br-est-5 miner:br-vale indpay:br-imb-step,,"the floor raised by one grade of 3\,\%"
+br,10,2471.9,2471.9,month,13,2025,E,base,miner:br-est-10 miner:br-vale indpay:br-imb-step,,"the floor raised by two grades of 3\,\%"
+in,0,18304,18304,month,12,2026,S,base,minw:in-mines,"Legal minimum of October 2026 for work below ground in mines other than coal, 26 days a month assumed: unskilled, semi-skilled, skilled; then the first basic pay of a mining sirdar in a state coal company; the steps are assumed.","unskilled, below ground"
+in,2-3,21840,21840,month,12,2026,E,base,miner:in-est-2-3 minw:in-mines,,"the legal minimum for the class semi-skilled, below ground"
+in,5,25454,25454,month,12,2026,E,base,miner:in-est-5 minw:in-mines,,"the legal minimum for the class skilled, below ground"
+in,10,47330.25,47330.25,month,12,2026,E,base,miner:in-sirdar,,"first basic pay of a mining sirdar, a post that needs three years below ground, taken as the pay after ten years"
+id,0,4082582,4269679,month,12,2026,S,base,miner:id-kukar miner:id-kutim,"Legal minimum of 2026 for coal mining in two districts of East Kalimantan, Kutai Kartanegara and East Kutai.",
+id,2-3,4211000.0,4404000.0,month,12,2026,E,base,miner:id-est-2-3 miner:id-kukar indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,4344000.0,4543000.0,month,12,2026,E,base,miner:id-est-5 miner:id-kukar indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,4767000.0,4986000.0,month,12,2026,E,base,miner:id-est-10 miner:id-kukar indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,46770,46770,year,,2025,E,base,miner:us-est-0 miner:us-oes,,the 10th percentile
+us,2-3,51610,51610,year,,2025,E,base,miner:us-est-2-3 miner:us-oes,,the 25th percentile
+us,5,56710,56710,year,,2025,E,base,miner:us-est-5 miner:us-oes,,half-way from the 25th percentile to the median
+us,10,61810,61810,year,,2025,E,base,miner:us-est-10 miner:us-oes,,the median
+uk,0,33098.1,33098.1,year,,2025,E,base,miner:uk-est-0 miner:uk-ashe,"Survey of all mining and quarry workers, above and below ground, by the few points that are published, from the 30th to the 60th percentile; the years are assumed.",the 30th percentile
+uk,2-3,38257.2,38257.2,year,,2025,E,base,miner:uk-est-2-3 miner:uk-ashe,,the 40th percentile
+uk,5,38443.7,38443.7,year,,2025,E,base,miner:uk-est-5 miner:uk-ashe,,the median
+uk,10,41127.9,41127.9,year,,2025,E,base,miner:uk-est-10 miner:uk-ashe,,the 60th percentile

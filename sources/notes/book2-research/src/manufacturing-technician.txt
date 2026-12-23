@@ -1,0 +1,112 @@
+@title Manufacturing technician
+@note Codes (not printed): ISCO-08 3119/3115; UK SOC 2020 3116; US SOC 17-3026, GS 0895; PCS-ESE 477A/475B; CNO-11 3126; ROME H1404.
+@note Scope: the methods technician (technicien méthodes): steps, times, tools and layout of production. The production supervisor and the maintenance planner have their own chapters.
+@note Pay: FR, NL, ES, PT A metal agreements (PT names the post); BR S INB then Nuclep; IN S/E HAL diploma technician; ID E Jakarta minimum wage; SA S class D; US S General Schedule 0895; UK E ASHE 3116.
+@img 0.76 | How long does one cover take? The time of each step is measured.
+@g The job | Decides how a product is made: the steps, the tools, the times and the place of every machine. | mfgt:fr-job, mfgt:us-def
+@g Route in | A technical course of two or three years after school, or an apprenticeship. | mfgt:fr-start, mfgt:uk-se
+@g Licence | None found, except that a technician at INB in Brazil needs a registration with a professional council. | mfgt:br-inb
+@g Pay | PAYLINE | auto
+@g Hours | Regular; 37 to 41 a week in Britain, on call at times in France. | mfgt:uk-ncs, mfgt:fr-where, mfgt:us-ctx
+@g Status | Employee of a factory, in the methods or quality department. | mfgt:fr-where
+@sec The job
+T The design office draws a part. The workshop has to make ten thousand of them. Between the two stands the manufacturing technician, also called methods technician, who works out how. The technician: | mfgt:fr-job
+* splits the work into steps; | mfgt:fr-job, mfgt:us-time
+* chooses the machines, tools and materials; | mfgt:fr-job, mfgt:br-nuc
+* sets the time for each step; | mfgt:us-time
+* arranges the work stations; | mfgt:us-layout, mfgt:fr-but
+* writes the instructions for the operators; | mfgt:fr-job, mfgt:uk-se
+* follows the production and improves it. | mfgt:fr-job2
+
+P What a time standard is. | It is the time a trained worker needs at a normal pace, by a fixed method, with breaks counted in. It is not a record to be beaten. | mfgt:us-time
+P Fewer movements. | Every element of the task is looked at. Is this step needed? Can the part come from the other side? Unnecessary motions are taken out. | mfgt:us-method
+P The person at the station. | A good layout starts from the worker's comfort and safety. Machines are changed so that parts move easily. | mfgt:us-layout
+P What it costs. | The technician estimates the cost of a new part, asks suppliers for prices and argues for a new machine. | mfgt:uk-se
+P On screen first. | Whole production lines can be simulated before anything is bought. The digital copy of a process is called a digital twin. | mfgt:fr-but
+P Every industry. | In France methods technicians work on aircraft, cars, food, medicines, cosmetics, textiles and water. | mfgt:fr-where
+P New machines. | English technicians follow new equipment from the purchase to the first day in service. They also bring new products into production. | mfgt:uk-se
+P How many people? | In a US shipyard the technician also studies how many workers a task needs and how to share them out. | mfgt:us-yard
+P Many names. | English firms call the same people process engineer, costing engineer or production support engineer. | mfgt:uk-titles
+@people
+@sec A working day
+P The figures of yesterday. | One machine made more scrap than usual. The technician looks at the statistics and goes to see. | mfgt:us-tasks, mfgt:fr-job2
+P On the floor. | The operator and the team leader explain what happened. The cause is a worn holding device. A quick fix comes today, a better device later. | mfgt:uk-se, mfgt:uk-titles, mfgt:br-nuc
+P With a stopwatch. | A new assembly step has to be timed. The technician watches several rounds and writes down each element. | mfgt:us-time, mfgt:uk-se
+P The slow station. | The line can only be as fast as its slowest point. Some work is moved to the next station, so that all of them take about the same time. | mfgt:uk-se
+P A drawing arrives. | The design office sends a new part. Which machine, which tool, in which order? The technician prepares the production file. | mfgt:fr-job, mfgt:fr-but
+P Between two sides. | The design office and the workshop see the part differently. Both talk to the technician, and sometimes the customer or an auditor does too. | mfgt:fr-job, mfgt:uk-titles
+P Instructions. | The production sheets are written, with the tasks, the times and the materials. The database gets the same data. | mfgt:fr-job
+P The first run. | The new part is made for the first time. The technician checks it at each stage. | mfgt:us-tasks, mfgt:uk-se
+P The report. | It gives the data and a recommendation. Then the management has to be won over. | mfgt:us-report
+P Half and half. | In the US 37\,\% sit for about half of the day and 33\,\% for almost all of it. | mfgt:us-ctx
+P The week. | 97\,\% have a regular schedule. For 54\,\% the week has 40 hours, for 43\,\% more. | mfgt:us-ctx
+@sec Routes in
+T The usual start is a technical course after secondary school. Skilled workers with long experience also grow into it. | mfgt:fr-start, mfgt:br-nuc, mfgt:us-qual
+@route Machinist\\or fitter | Secondary\\school | Years in the\\workshop | Two or three years\\of mechanics\\or production | Manufacturing\\technician | Head of methods | Methods\\engineer | A technical course is the main way; the workshop is the other. | mfgt:fr-start, mfgt:fr-next, mfgt:br-nuc
+@rt
+France | \loc{BTS}, or \loc{BUT Génie mécanique et productique} & 2--3 y & baccalaureate | mfgt:fr-start, mfgt:fr-but, dev:fr-but-years
+Netherlands | \loc{Technicus engineering} (mbo level 4) & 4 y & lower secondary diploma (vmbo) | indrt:nl-te, indrt:nl-te-y
+Spain | \loc{Técnico Superior en Programación de la Producción en Fabricación Mecánica} & \num{2000} h & \nodata | prsup:es-ts
+Portugal | \loc{cursos profissionais} (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | \loc{Técnico em Fabricação Mecânica} & \num{1200} h & \nodata | mfgt:br-senai
+India | polytechnic diploma in mechanical engineering & 3 y & class 10, entrance test | stitdip:in-diploma, mfgt:in-hal
+Indonesia | diploma (D3) in manufacturing technology & 3 y & upper secondary, test; at most 21 years old | mfgt:id-polman
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | two-year degree or bachelor's degree & 2--4 y & \nodata | mfgt:us-edu, mfgt:us-qual
+United Kingdom | apprenticeship \loc{Engineering manufacturing technician} (level 4) & 3.5 y & GCSEs, usually A levels | mfgt:uk-se, mfgt:uk-ncs
+
+P France: two years are enough. | The job opens with the two-year \loc{BTS}. The three-year \loc{BUT} adds simulation, line layout and continuous improvement. | mfgt:fr-start, mfgt:fr-but
+P The United States: a degree more and more. | 53\,\% of firms want a bachelor's degree from a new hire, 29\,\% a two-year degree. The federal service also counts experience, for example in work measurement. | mfgt:us-edu, mfgt:us-qual
+P England: a long apprenticeship. | It takes about 42 months and includes a higher national certificate. The apprentice learns 14 duties, from line balancing to buying equipment. | mfgt:uk-se
+P Indonesia: a school for manufacturing. | A state polytechnic in Bandung teaches nothing else. Besides manufacturing technology it has diplomas in tool making, tool design and metal casting. | mfgt:id-polman
+P India: the diploma counts. | HAL, which builds aircraft, hires diploma technicians. A candidate needs 60\,\% of the marks, or 50\,\% in the reserved groups. | mfgt:in-hal
+P India: school again at the start. | New technicians at HAL first pass a written test of two and a half hours. Then they train for eight weeks. | mfgt:in-hal-test
+P From the machine to the desk. | At the Brazilian maker Nuclep the higher classes of workers plan operations, draw sketches and develop tools. Methods and processes come with class nine. | mfgt:br-nuc
+P Moving between countries. | No licence was found that would stop a move. The software and technical English are common ground. | mfgt:fr-job2, mfgt:br-inb
+
+@sec How selective it is, and where to study
+T Technical schools are open to most pupils with a secondary diploma. Some public employers choose by a test. | mfgt:fr-start, mfgt:id-polman, mfgt:in-hal-test
+@st
+France | \loc{lycées} for the \loc{BTS}, universities for the \loc{BUT} & \nodata | mfgt:fr-start, mfgt:fr-but
+Netherlands | mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain | vocational training centres & \nodata | prsup:es-ts
+Portugal | vocational schools & diploma of the 9th year | elec:pt-cp
+Brazil | SENAI schools & \nodata | mfgt:br-senai
+India | polytechnics; HAL, Bangalore & entrance test; HAL: 160 questions for 22 posts | stitdip:in-diploma, mfgt:in-hal, mfgt:in-hal-test
+Indonesia | Politeknik Manufaktur Bandung & national test score or own test | mfgt:id-polman
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | colleges and universities; the employer & employer's own hiring | mfgt:us-edu, mfgt:us-yard
+United Kingdom | the firm, with a training provider & employer's choice of the apprentice | mfgt:uk-se
+
+@sec Pay by experience
+M The Portuguese metal agreement names a technician for planning and production, with three grades (\textsf{A}). The agreements of France, the Netherlands and the Madrid region do not name the job, so this book assumes the class. Brazil joins two federal companies: the first pay at INB, then the scale of Nuclep, which asks for the same number of years (\textsf{S}). India is the first pay of a diploma technician at HAL; the contract ends after four years, and the later figures are estimates (\textsf{E}). The US is the federal pay table with the grades of industrial engineering technicians, Saudi Arabia a public scale for Saudi nationals (\textsf{S}); the years are assumed. Britain is estimated from the pay survey, Indonesia from the minimum wage of Jakarta (\textsf{E}). | indpay:pt-aim, mfgt:pt-post, indpay:fr-met-1, indpay:fr-met-5, mfgt:fr-place, indpay:nl-mt-f, indpay:nl-mt-g, mfgt:nl-place, indpay:es-met-g4, mfgt:es-place, indpay:br-inb, mfgt:br-inb, indpay:br-nuc, indpay:br-nuc-exp, mfgt:br-nuc, mfgt:in-hal, qtech:in-hal-y, mfgt:us-place, indpay:sa-d, indpay:sa-def, mfgt:uk-ashe
+@pay manufacturing technicians
+P The United States: a shipyard. | Portsmouth Naval Shipyard looked for an industrial engineering technician in 2026. The two grades run from \usd{84579} to \usd{131790}, with the supplement for the area. | mfgt:us-yard
+P The whole US market. | The median was \usd{66120} in 2025. A quarter earned less than \usd{55760}, and one in ten more than \usd{99150}. | mfgt:us-oes
+P France: a beginner. | The Paris youth information centre gives \eur{2200} a month. That is a little above the lowest classes of the metal agreement. | mfgt:fr-start, indpay:fr-met-1
+P Britain: planners together. | The survey puts planning, process and production technicians in one group. Its median was \gbp{36911} for full-time work in 2025. | mfgt:uk-ashe
+P Brazil: experience pays. | At Nuclep the category asked with nine years of experience starts at \brl{9499} a month. The category asked with two years starts at \brl{4395}. | indpay:br-nuc, indpay:br-nuc-exp
+P India: four years, then out. | HAL pays \inr{23000} of basic pay, with allowances on top and 3\,\% more a year. | mfgt:in-hal
+@sec Working conditions
+* \textbf{Between desk and workshop.} Some posts are in the office, some in the plant, most in both. | mfgt:uk-titles
+* \textbf{Noise.} 46\,\% of US technicians have distracting noise every day. | mfgt:us-ctx
+* \textbf{Protection.} 65\,\% wear safety equipment every day. In the shipyard it means helmet, gloves, glasses and safety shoes. | mfgt:us-ctx, mfgt:us-yard
+* \textbf{Dust, fumes and the like.} 36\,\% meet them every day. | mfgt:us-ctx
+
+P What is hard. | Quality, cost and time pull in different directions. A cheaper way that harms the quality is no solution. | mfgt:fr-job
+P Winning people over. | A new method works only if the workshop and the management accept it. Good relations are part of the job, and 55\,\% are in constant contact with others. | mfgt:us-ctx, mfgt:fr-job2, mfgt:us-report
+P Pressure. | 61\,\% work against the clock at least once a week. | mfgt:us-ctx
+P What the work gives. | A station becomes easier and safer to work at, or a product costs less to make. Such results can be measured. | mfgt:us-layout, mfgt:fr-but, mfgt:fr-job2
+P On call. | In France technicians may have to be reachable at times outside their hours. | mfgt:fr-where
+P Job security. | The US group has \num{76700} people. The number is expected to grow at an average pace until 2035, with \num{6600} openings a year. | mfgt:us-emp
+@sec Where it leads
+P Head of methods. | After several years French technicians lead a methods or quality department, or a workshop. | mfgt:fr-next
+P Engineer. | With further study the next step is methods engineer or lean engineer. British engineers can register with a professional body. | mfgt:fr-next, mfgt:uk-ncs
+P Projects. | In the US the largest tasks include the methods for a prototype, before series production begins. | mfgt:us-report
+@map Machinist\\or operator | Manufacturing\\technician | Head of\\methods | Production\\manager | ~Quality\\technician | Production\\supervisor | ~Maintenance\\planner | ~Methods or\\lean engineer | 3--5 y | 5 y | 5--10 y | 2 y | 3--5 y | 3 y | 3--5 y | manufacturing technicians | mfgt:fr-next, mfgt:br-nuc
+@sec Related careers
+R Quality technician (\cref{ch:quality-technician}): asks why parts fail, while the manufacturing technician asks how they are made.
+R Production supervisor (\cref{ch:production-supervisor}): runs the line with the people on it.
+R CNC machinist (\cref{ch:cnc-machinist}): makes the parts by the steps the technician has planned.
+R Toolmaker (\cref{ch:toolmaker}): builds the holding devices and tools.
+R Mechanical draughtsperson (\cref{ch:mechanical-draughtsperson}): draws the part before the technician plans it.

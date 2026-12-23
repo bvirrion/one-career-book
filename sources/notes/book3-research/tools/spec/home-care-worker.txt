@@ -1,0 +1,205 @@
+@@slug home-care-worker
+@@title Home care worker
+@@prefix homec
+@@job_en a home care worker
+@@paywho an employed home care worker
+@@codes ISCO-08 5322 Home-based personal care workers; SOC 2020 6135 Care workers and home carers; RNCP37715; SSCS0108; SOC 31-1121
+@@shared `study-care-pay.md` (`carpay`), `care-assistant.md` (`carea`), `indpay`, `minw`, `hrec`, `hairb`
+@@sources
+UK-NCS-CARE | National Careers Service, care worker | https://nationalcareers.service.gov.uk/job-profiles/care-worker
+UK-WDC-HC | West Dunbartonshire Council, home carers, Clydebank, notice WDN06519 of 2026 | https://myjobscotland.gov.uk/councils/west-dunbartonshire-council/jobs/home-carers-various-posts-and-hours-clydebank-470882
+US-ONET-HHA | O*NET OnLine, 31-1121.00 Home Health Aides (updated 2026) | https://www.onetonline.org/link/details/31-1121.00
+US-WA-DOH | Washington State Department of Health, home care aide, frequently asked questions | https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/home-care-aide/frequently-asked-questions
+US-WA-DSHS | Washington State, Department of Social and Health Services, home care aide career path, publication 22-1733 | https://www.dshs.wa.gov/sites/default/files/2026-09/22-1733.pdf
+US-CDWA | SEIU 775 and Consumer Direct Care Network Washington, agreement in force from 1 July 2025 | https://seiu775.org/cdwata2025/
+FR-RNCP-ADVF | France compétences, RNCP37715, professional title assistant de vie aux familles | https://www.francecompetences.fr/recherche/rncp/37715/
+ES-SSCS0108 | Lanbide (Basque employment service), certificate SSCS0108, sheet | https://web.lanbide.eus/descargas/egailancas/certificados/ficha/SSCS0108_FIR.pdf
+ES-DEP-VIII | BOE-A-2023-13742, VIII national agreement for the care of dependent people | https://www.boe.es/boe/dias/2023/06/09/pdfs/BOE-A-2023-13742.pdf
+PT-CNIS-25 | Boletim do Trabalho e Emprego 30 of 15 August 2025, agreement CNIS--FNE | https://bte.dgcp.mtsss.gov.pt/completos/2025/bte30_2025.pdf
+@@rows
+uk-tasks | United Kingdom, West Dunbartonshire: personal care in people's own homes by an individual care plan; report changes to the organiser; support after hospital; prompt, assist with or give medication; moving and handling equipment, sometimes in awkward positions | text | text | UK-WDC-HC
+uk-shifts | United Kingdom, the same notice: evening posts 4 pm to 9 pm, 17.5 hours a week; day posts 8 am to 1 pm, 17.5 hours; split shifts 8 am to 1 pm and 4 pm to 9 pm, 35 hours; five shifts one week, two the next, every second weekend | 17.5; 17.5; 35 | hours a week | UK-WDC-HC
+uk-reg | United Kingdom, Scotland: membership of the scheme for protecting vulnerable groups; registration with the social services council within three months; qualifications may be completed in the first registration period | 3 | months | UK-WDC-HC
+uk-leave | United Kingdom, the same notice: 25 days of leave rising by one a year to 35, and 8 public holidays; employer's pension contribution at least 19.3 % | 25; 35; 8; 19.3 | days; % | UK-WDC-HC
+uk-route | United Kingdom, care workers: no set qualification for a first post, apprenticeships at level 2 and 3, driving licence useful, overnight stays possible | 2; 3 | level | UK-NCS-CARE
+us-tasks | United States, tasks of home health aides, by importance: plan, buy, prepare or serve meals, by diet; bed linen, laundry, cleaning; bathing; records for the supervisor; moving in and out of beds, baths, wheelchairs and cars; pulse, temperature and breathing; talk or read aloud | text | text | US-ONET-HHA
+us-angry | United States: unpleasant or angry people every day 46 %; aggressive people every day 38 % | 46; 38 | % | US-ONET-HHA
+us-body | United States: standing continually 59 %, walking continually 56 %, bending or twisting continually 54 % | 59; 56; 54 | % | US-ONET-HHA
+us-near | United States: very close to others 77 %; exposed to infections every day 56 % | 77; 56 | % | US-ONET-HHA
+us-week | United States: 40 hours a week 53 %, more 26 %, fewer 21 %; regular schedule 81 % | 53; 26; 21; 81 | % | US-ONET-HHA
+us-out | United States: outdoors in all weather every day 13 %, never 81 % | 13; 81 | % | US-ONET-HHA
+us-wa | United States, Washington State: 18 years old, background checks, 75 hours of training within 120 days of being hired, or the person must stop working; certificate within 200 days after a knowledge and skills exam; 12 hours of further training a year | 18; 75; 120; 200; 12 | years; hours; days; days; hours | US-WA-DOH
+us-wa-lang | United States, Washington State: the exam is offered in 13 other languages, among them Spanish, Korean, Russian and Somali; workers with limited English may get more time | 13 | languages | US-WA-DOH
+us-wa-place | United States, Washington State: works in private homes, family homes with a few residents and assisted-living houses; can be paid during the training | text | text | US-WA-DSHS
+us-wa-year | Derived: the hourly rates of carpay:us-wash times 2,080 hours: 48,963; 49,733; 51,334; 55,058 dollars a year; the agreement also pays mileage up to 130 miles from July 2026 | 48963; 49733; 51334; 55058 | USD a year | US-CDWA
+fr-title | France, title of level 3 with three blocks: care of the home and the linen; support in the essential acts of daily life; taking over from parents in the care of a child at home | 3; 3 | level; blocks | FR-RNCP-ADVF
+fr-work | France: one employer or several, hired by the person cared for or by a service; full-time or part-time; hours with gaps, by day, sometimes at night, weekends included; driving licence and car often necessary | text | text | FR-RNCP-ADVF
+fr-exam | France: the candidate draws a case by lot with what is needed for a first visit to a person's home; first-aid certificate of the sector | text | text | FR-RNCP-ADVF
+fr-tasks | France: prepares simple dishes, helps with washing, dressing and moving, works so that the person keeps the own projects and social life; sorts, washes and irons linen; reads the schedule and the visit sheets on a phone or computer | text | text | FR-RNCP-ADVF
+es-cert | Spain, certificate SSCS0108, level 2: 600 hours: hygiene and health at home 170, psychosocial support 210, household and cooking 100, placement 120 | 600; 170; 210; 100; 120 | hours | ES-SSCS0108
+es-travel | Spain, home help: travelling between two visits in a row counts as working time; visits by day, between 7 and 22 hours; the agreement notes a high share of part-time contracts and asks firms to lengthen them | 7; 22 | hour | ES-DEP-VIII
+pt-home | Portugal: in home support the helper also sees to the hygiene of the home; the institution may excuse the worker from a home when the person cared for gives a good reason | text | text | PT-CNIS-25
+nl-est | Netherlands, reading of the two scales: household help at the lower end, group 25 of nursing homes and home care at the upper end; the group of a carer at home is assumed | text | text | UK-NCS-CARE
+br-est | Estimate, Brazil: the range of the first years with one and two steps of 3 % (skii:br-est) | 1669.63--2247.08; 1719.72--2314.49 | BRL a month | UK-NCS-CARE
+in-est | Estimate, India: the semi-skilled rate of Karnataka (leis:in-kar), zone 3 to zone 1, from five years on | 21251.30--25714.07 | INR a month | UK-NCS-CARE
+uk-posts | United Kingdom, the same notice: 11 evening posts of 17.5 hours, one of 21 (4 pm to 10 pm), 9 day posts of 17.5 hours, 2 split-shift posts of 35 hours; training in three weeks of July after interviews in June; wants a caring, compassionate, professional approach, care plans followed exactly, willingness to work evenings and weekends | 11; 1; 9; 2; 3 | posts; weeks | UK-WDC-HC
+fr-more | France: before the work the assistant learns the person's expectations, needs and habits and adapts to the equipment of each home; wears suitable protective equipment and follows the rules against accidents at work; works most often in private homes, sometimes in the private rooms of collective houses; employed by the person helped or by an association or firm that provides the service | text | text | FR-RNCP-ADVF
+fr-exam2 | France, examination: 1 hour 15 minutes in a staged intervention (5 minutes to read, 60 to work, 10 to comment) and a technical interview of 50 minutes, half on disability, half on children | 75; 5; 60; 10; 50 | minutes | FR-RNCP-ADVF
+us-hand | United States: kneeling or crouching continually 43 %; repetitive movements continually 56 %; constant contact 79 %; time pressure every day 22 %; an error extremely serious 27 %; limited freedom to set the own tasks 41 % | 43; 56; 79; 22; 27; 41 | % | US-ONET-HHA
+@@pay
+@fr|month|12|2026|Agreement of home care, employee of grade 1 and, from two to three years, grade 2; the first two steps of grade 1 lie under the legal minimum.
+0 1897.35 S carpay:fr-aes carpay:fr-bad
+2-3 2048.35 A carpay:fr-bad
+5 2134.90 A carpay:fr-bad
+10 2273.38 A carpay:fr-bad
+@nl|month|12|2026|Agreement of home care, July 2026: from the scale of household help to group 25, steps by year.
+0 2358.95,2599.21 E carpay:nl-hbh carpay:nl-vvt25 nl-est|household help step 0 to group 25 step 1
+2-3 2558.00,2811.51 E carpay:nl-hbh carpay:nl-vvt25 nl-est|household help step 2 to group 25 step 4
+5 2859.24,2981.98 E carpay:nl-hbh carpay:nl-vvt25 nl-est|household help step 5 to group 25 step 6
+10 2859.24,3233.35 E carpay:nl-hbh carpay:nl-vvt25 nl-est|the last step of both scales
+@es|month|14|2026|Agreement of home help; its base of 2025 with seniority pay stays under the legal minimum, which applies.
+0 1221 S minw:es-smi carpay:es-home
+2-3 1221 S minw:es-smi carpay:es-home
+5 1221 S minw:es-smi carpay:es-home
+10 1221 S minw:es-smi carpay:es-home
+@pt|month|14|2026|Agreement of solidarity institutions, helper in direct care, who also does home support.
+0 942 A carpay:pt-scale carpay:pt-levels
+2-3 942 A carpay:pt-scale carpay:pt-levels
+5 974 A carpay:pt-scale carpay:pt-career
+10 1006 A carpay:pt-scale carpay:pt-career
+@br|month|13|2026|From the national minimum wage to the regional minimum of Paraná for services.
+0 1621,2181.63 S minw:br-sm hairb:br-pr
+2-3 1621,2181.63 S minw:br-sm hairb:br-pr
+5 1669.63,2247.08 E br-est|the same range and one step of 3\,\%
+10 1719.72,2314.49 E br-est|the same range and two steps of 3\,\%
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, list of unskilled work, which names the ayah; zone 3 to zone 1.
+0 19319.36,23376.43 S carpay:in-ayah
+2-3 19319.36,23376.43 S carpay:in-ayah
+5 21251.30,25714.07 E in-est|the semi-skilled rates
+10 21251.30,25714.07 E in-est|the semi-skilled rates
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Pay at which a Saudi counts in full for the quota of private employers; no scale of home care was found.
+0 4000 E hrec:sa-est|the quota wage
+2-3 4370 E hrec:sa-est|raised like class B of the government scale
+5 4930 E hrec:sa-est|raised like class B of the government scale
+10 5850 E hrec:sa-est|raised like class B of the government scale
+@us|hour|2080|2026|Washington State, carers of the consumer-directed programme, agreement from 1 July 2026, 2,080 hours a year.
+0 23.54 A carpay:us-wash us-wa-year
+2-3 23.91 A carpay:us-wash us-wa-year
+5 24.68 A carpay:us-wash us-wa-year
+10 26.47 A carpay:us-wash us-wa-year
+@uk|year||2026|Home carers of West Dunbartonshire Council, band of the notice, 35 hours.
+0 28358.95 S carpay:uk-wdc
+2-3 28358.95,30475.83 S carpay:uk-wdc
+5 30475.83 E carpay:uk-wdc|the top of the band
+10 30475.83 E carpay:uk-wdc|the top of the band
+@@people
+home care workers
+32/72/52, 48/85/67, 32/72/52, 57/91/75, 27/69/47
+{96}{12}{98}{12}
+like care assistants, with more self-direction (conscientiousness a little higher) and less need of company at work (extraversion a little lower).
+@@img
+home-care-worker-door
+A home care worker arrives for the first visit of the evening.
+At dusk in a small street of terraced houses, a home care worker, a man of about fifty of West African origin in a navy fleece jacket with a rucksack over one shoulder and a small electric car parked behind him, stands at an open front door; an elderly woman with a walking stick greets him from the lit hallway with a smile; wet pavement, warm light from the house.
+@@glance
+The job: Goes from home to home to help people wash, eat, take their medicines and go on living at home. {{uk-tasks, us-tasks}}
+Route in: Hired first and trained in the first months, in the UK and in Washington State; certificates of 600 hours in Spain, a title in France. {{uk-reg, us-wa, es-cert, fr-title}}
+Licence: State certificate within 200 days in Washington; registration within three months in Scotland; none found elsewhere. {{us-wa, uk-reg}}
+Hours: Mornings and evenings, often as part-time or split shifts, weekends in turn. {{uk-shifts, fr-work, es-travel}}
+Status: Employee of a town, a firm or a charity, or hired by the person cared for. {{fr-work, carpay:uk-wdc}}
+@@job
+Home care workers do in private homes what care assistants do in care homes (\cref{ch:care-assistant}). A Scottish council states the purpose: to help people live independently, safely and with dignity in their own homes, also after a stay in hospital. {{uk-tasks}}
+- Personal care: washing, dressing, moving in and out of bed, bath, wheelchair or car. {{uk-tasks, us-tasks, fr-tasks}}
+- Food: shopping and simple dishes, adapted to a diet. {{us-tasks, fr-tasks}}
+- Medicines: prompting, assisting or giving them, as the policy and the plan say. {{uk-tasks}}
+- The home: bed linen, laundry, cleaning. {{fr-tasks, pt-home, us-tasks}}
+- Health checks: pulse, temperature and breathing, for US home health aides. {{us-tasks}}
+- Reports: changes in the person's condition go to the organiser or supervisor. {{uk-tasks, us-tasks}}
+P A plan for each home. :: The work follows an individual care plan. The French assistant learns before the visit what the person expects, needs and is used to, and adapts to the equipment that is there, since every home has its own. Schedule and visit sheets are read on a phone or computer, and instructions come from a manager in the service. {{uk-tasks, fr-tasks, fr-more}}
+P Three degrees of help with medicine. :: The Scottish notice separates prompting, assisting and administering, and binds all three to the council's policy on medication. {{uk-tasks}}
+P Between housework and care. :: Countries cut this line in different ways. The Dutch agreement has a pay scale of its own for household help. In Portugal the helper who washes the person also sees to the hygiene of the home. The French title covers the home, the linen, help with daily life and, as a third part, the care of children at home. {{carpay:nl-hbh, pt-home, fr-title}}
+P Who is the employer? :: In France it may be the person cared for, several of them, or an association or firm that provides the service. In Scotland it is often the council. In Washington State the carers of the public programme are employed through one organisation, while clients direct their own care. {{fr-more, carpay:us-wash, carpay:uk-wdc}}
+P Where else. :: The same French title is sometimes used in the private rooms of collective houses. Washington's home care aides also work in family homes with a few residents and in assisted-living houses. {{fr-more, us-wa-place}}
+P How big is it? :: US statistics put aides at home and personal care aides into one group: 4.7~million employees, with growth much faster than the average. {{carea:us-jobs}}
+@@day
+A split shift of a town in Scotland runs from eight to one and again from four to nine. A day of that kind could look like this. {{uk-shifts}}
+P Eight o'clock, first door. :: A key from the key safe, a call up the stairs. Out of bed with a sliding sheet, to the bathroom on the frame, a wash, compression stockings, porridge. The tablets lie in a box with the days of the week. A line in the book, the lid back on the jam, and out. {{uk-tasks, us-tasks}}
+P Between two homes. :: The carer drives, takes the bus or walks to the next address. In the Spanish agreement this time counts as work when one visit follows the other, and the French sheet says that a licence and a car are often necessary. {{es-travel, fr-work}}
+P Late morning. :: A man who came out of hospital on Friday. He was mobile there and is afraid here. The carer walks behind him to the window and back and notes that he was out of breath. Then shopping for a woman who insists on writing the list herself. {{uk-tasks, fr-tasks}}
+P The hole in the day. :: From one to four nobody needs help with getting up or going to bed. Some carers go home, some sit in the car. {{uk-shifts, fr-work}}
+P Evening round. :: Supper, medicine, night clothes, the curtain half open as always. The last client does not want to go to bed at half past eight, and the carer, who has one more stop, takes a chair for three minutes all the same. {{uk-shifts, us-tasks}}
+@@routes
+In Scotland and in Washington State a carer may start work and complete the training or the qualification within a set time. Spain and France have a certificate or title that is normally earned first. {{us-wa, uk-reg, es-cert, fr-title}}
+@@fig
+School, or/years of care/in the family
+Certificate or/title first
+Hired first,/training within/months
+Home care/worker
+Coordinator of/home care
+Two ways into home care: a certificate or title first, or a post first and training within months.
+es-cert, fr-title, us-wa, uk-reg, carpay:es-home
+@@table
+fr | \loc{Titre professionnel assistant de vie aux familles} (family life assistant), level 3 | \nodata | three blocks; first-aid certificate of the sector | fr-title, fr-exam
+nl | household help, for which no diploma is named; \loc{Verzorgende IG} (individual health carer) for care | 0--3 | two pay scales in one agreement | carpay:nl-hbh, hca:nl-vig
+es | \loc{Atención sociosanitaria a personas en el domicilio} (care at home), level 2 | 600 h | 120 hours on placement | es-cert
+pt | none named for the first class of helper in direct care | -- | five years in each class | carpay:pt-career
+br | secondary school, for carers of the town read in Santos, who also go to homes | -- | competition of the town | carpay:br-santos
+in | certificate of the Rehabilitation Council or the National Trust, for a trained caregiver | \nodata | or three years of experience | carpay:in-nild
+id | national competency standard for caregivers of older people | \nodata | standard of 2021 | carea:id-std
+sa | \nodata | \nodata | contract rules for domestic staff | carpay:sa-dom
+us | 75 hours of approved training and an exam, in Washington State | 0 | certificate within 200 days; 18 years old | us-wa
+uk | none at the start; qualification during the first registration period in Scotland | 0 | registration within three months | uk-reg, uk-route
+@@move
+P Moving between countries. :: The entrance is often a job and not a diploma, but each country has its own checks. Scotland asks for membership of its scheme for protecting vulnerable groups and for registration, Washington State for background checks and its own exam. That exam is offered in thirteen languages besides English, among them Spanish, Korean, Russian and Somali, and workers with limited English may get more time. {{uk-reg, us-wa, us-wa-lang}}
+@@select
+Public employers name personal qualities first and set deadlines for training and registration. {{us-wa, uk-reg, uk-posts}}
+P United States. :: The rules are made by each state. Washington asks for 18 years of age, background checks and 75 hours of training within 120 days of being hired; without it the carer must stop working. The certificate follows within 200 days, after an exam of knowledge and of skills, and 12 hours of further training are due every year. Carers can be paid during the training. {{us-wa, us-wa-place}}
+P Spain. :: The certificate for care at home, of level 2, is longer than the one for institutions: 600 hours. Psychosocial support takes 210 hours, hygiene and health at home 170, the household and cooking 100, and a placement 120. {{es-cert}}
+P France. :: The title of level 3 has three blocks: home and linen, support in the essential acts of daily life, and care of a child at home. In the examination the candidate draws a case with the information needed for a first visit, reads it for 5 minutes, works for 60 and comments for 10. An interview of 50 minutes follows, half about disability and half about children. A first-aid certificate of the sector is part of the proof. {{fr-title, fr-exam, fr-exam2}}
+P United Kingdom. :: No set qualification is asked for a first post as a care worker, and there are apprenticeships at levels 2 and 3. Scotland registers carers: a newcomer registers within three months and may complete the qualification during the first registration period. A notice of West Dunbartonshire in May 2026 offered 23 posts, with three weeks of training in July before the first rounds. {{uk-route, uk-reg, uk-posts}}
+@@measure
+Base pay of \textbf{employees}, full-time, although many contracts in this work are shorter. Nights, Sundays and mileage are left out. France, Spain, Portugal and the US show agreements, the last one that of a public programme in Washington State. The Netherlands show a span between two scales of the same agreement, the UK the band of one Scottish council for 35 hours. Brazil runs from the national to a regional minimum, India gives a state's legal minimum. Indonesia and Saudi Arabia rest on a minimum wage and a quota wage. Figures marked \textsf{E} are estimates. {{carpay:fr-bad, carpay:es-home, carpay:pt-scale, carpay:us-wash, carpay:nl-hbh, carpay:nl-vvt25, carpay:uk-wdc, minw:br-sm, hairb:br-pr, carpay:in-ayah, indpay:id-est-0, hrec:sa-est}}
+@@paytext
+P Counted in hours worked. :: Washington State's rate rises with the hours a carer has worked, not with the years. It starts at \usd{23.54} an hour and stands at \usd{26.47} after the hours of ten full-time years; part-time carers need longer for each step. The agreement also pays mileage. {{carpay:us-wash, us-wa-year}}
+P Two agreements below the legal minimum. :: In Spain the base pay of 2025 for home help, \eur{1146} a month, is lower than the legal minimum of 2026, and three seniority steps do not lift it above. In France the first two steps of the first grade are below the minimum too, while the second grade starts at \eur{2048}. {{carpay:es-home, minw:es-smi, carpay:fr-bad}}
+P The hours decide. :: The table shows full-time pay. In the Scottish notice 20 of 23 posts have 17.5 hours a week, and only two have 35. The Spanish agreement notes a high share of part-time contracts and asks firms to lengthen them. {{uk-shifts, uk-posts, es-travel}}
+P Leave and pension. :: West Dunbartonshire gives 25 days of leave, rising by one a year to 35, eight public holidays, and an employer's pension contribution of at least 19.3\,\%. {{uk-leave}}
+@@cond
+- On the feet: 59\,\% of US home health aides stand nearly all the time, 56\,\% walk nearly all the time. {{us-body}}
+- The back and knees: 54\,\% bend or twist and 43\,\% kneel or crouch nearly all the time. {{us-body, us-hand}}
+- Anger: 46\,\% deal with unpleasant or angry people every day. {{us-angry}}
+- Infections: 56\,\% are exposed to them every day. {{us-near}}
+- Weather: 13\,\% are outdoors in all weather every day, 81\,\% never. {{us-out}}
+P Lifting in private homes. :: The Scottish notice warns of awkward positions and of moving and handling equipment that has to be used by the rules. The French assistant wears protective equipment and applies the measures against accidents at work. {{uk-tasks, fr-more}}
+P Aggression. :: Physically aggressive people are part of every day for 38\,\% of US home health aides. Among personal care aides, who are counted apart, 14\,\% meet them every week. {{us-angry, carea:us-angry}}
+P Hours and shifts. :: In West Dunbartonshire carers work five shifts one week and two the next, with every second weekend. The French sheet speaks of hours with gaps and variable schedules, by day, sometimes at night, and at weekends. In Spain visits are made by day, between 7 and 22 hours. In the US 53\,\% work 40 hours a week and 26\,\% more; 81\,\% have a regular schedule. {{uk-shifts, fr-work, es-travel, us-week}}
+P What is asked of the person. :: The Scottish council looks for a caring and professional manner, care plans followed exactly, and willingness to work evenings and weekends. A driving licence is useful in Britain and often necessary in France. The French title adds respect for the habits, choices and wishes of the person. {{uk-posts, uk-route, fr-work, fr-more}}
+P Contact and freedom. :: Constant contact with others is reported by 79\,\% of US aides. Their tasks are largely set by others: 41\,\% have limited freedom in deciding tasks and priorities, and 22\,\% feel time pressure every day. {{us-hand}}
+P Changing a home. :: Portuguese institutions may excuse a helper from going to a home when the person cared for gives a good reason. {{pt-home}}
+@@lead
+The Spanish agreement has posts in the organisation of home help above the carer; British care workers can become senior care workers. {{carpay:es-home, carea:uk-up}}
+@@map
+Home care worker,/first months
+Home care/worker
+Coordinator of/home care
+Head of/coordination
+Care assistant/in a home
+Nurse or health/carer
+Childcare at/home
+Trainer in/social care
+carpay:es-home, carea:uk-up, carea:uk-senior, fr-title, hca:nl-vig
+@@leadtext
+P Coordinator. :: In Spain's home-help services a coordinator is paid \eur{1660} a month and a head of coordination \eur{2348}, against \eur{1146} for the assistant, in fourteen payments. In Scotland carers report to a care-at-home organiser. {{carpay:es-home, uk-tasks}}
+P Towards nursing. :: In the Netherlands the level-3 diploma leads to a job with some nursing tasks. British senior care workers may go on to nursing, a career of Book 4. {{hca:nl-vig, carea:uk-senior}}
+P To children or households. :: The French title covers the care of a child at home and the care of house and linen, so its holders can also work for families (\cref{ch:nanny,ch:domestic-worker}). {{fr-title, fr-more}}
+@@related
+Care assistant | care-assistant | the same help in a care home
+Domestic worker | domestic-worker | cleaning, laundry and cooking in private homes
+Nanny | nanny | the children of one family, in their home
+Disability support worker | disability-support-worker | support for people with disabilities
+uk-tasks, fr-title, carpay:nl-hbh

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,45000,45000,year,,2023,E,base,cphar:fr-est-0 cphar:fr-insee,"Salaried pharmacists' gross pay by age (national table, pay bands): the middle of the median band at ages 23-26, then the floor of the top band, 50,000 or more",INSEE-BTS2023 PCS 344D ages 23-26: middle of the median band
+fr,2-3,50000,50000,year,,2023,E,base,cphar:fr-est-2-3,,INSEE-BTS2023 PCS 344D ages 27-30: floor of the top band
+fr,5,50000,50000,year,,2023,E,base,cphar:fr-est-5,,INSEE-BTS2023 PCS 344D ages 27-30: floor of the top band
+fr,10,50000,50000,year,,2023,E,base,cphar:fr-est-10,,INSEE-BTS2023 PCS 344D ages 31-34: floor of the top band
+nl,0,3742.34,3742.34,month,12,2026,A,base,cphar:nl-cao,"Community-pharmacy agreement: second pharmacist, 38 hours, one step a year; holiday allowance (8 %) and year-end payment (5 %) not included",
+nl,2-3,4125.93,4332.22,month,12,2026,A,base,cphar:nl-cao,,
+nl,5,4776.28,4776.28,month,12,2026,A,base,cphar:nl-cao,,
+nl,10,6095.86,6095.86,month,12,2026,A,base,cphar:nl-cao,,
+es,0,2223.37,2223.37,month,14,2026,A,base,cphar:es-conv cphar:es-groups,"State community-pharmacy agreement, graduate staff base pay, 14 payments; the assistant pharmacist's supplement not included; no seniority step in the agreement",
+es,2-3,31127.18,31127.18,year,,2026,E,base,cphar:es-est-2-3,,Entry base pay held: no seniority step in the agreement
+es,5,31127.18,31127.18,year,,2026,E,base,cphar:es-est-5,,Entry base pay held: no seniority step in the agreement
+es,10,31127.18,31127.18,year,,2026,E,base,cphar:es-est-10,,Entry base pay held: no seniority step in the agreement
+pt,0,1200,1200,month,14,2026,A,base,cphar:pt-pay elec:pt-14,"Community-pharmacy agreement for pharmacists: minimum pay of the category, 14 payments; categories reached at the minimum times",
+pt,2-3,1200,1200,month,14,2026,A,base,cphar:pt-pay cphar:pt-cct,,
+pt,5,18183.62,18183.62,year,,2026,E,base,cphar:pt-est-5,,Junior minimum x 14 (four years to junior)
+pt,10,19338.2,19338.2,year,,2026,E,base,cphar:pt-est-10,,Assistant minimum x 14 (nine years to assistant)
+br,0,8721.84,8721.84,month,13,2026,S,base,cphar:br-ebserh,"No community-pharmacy scale: federal university hospitals (Ebserh), pharmacist, 40 hours a week",
+br,2-3,124000,124000,year,,2026,E,base,cphar:br-est-2-3,,Ebserh pay x 13 x Indian pay matrix growth over three steps (as diet:br-est-2-3)
+br,5,132000,132000,year,,2026,E,base,cphar:br-est-5,,As diet:br-est-5
+br,10,152000,152000,year,,2026,E,base,cphar:br-est-10,,As diet:br-est-10
+in,0,29200,29200,month,12,2026,S,base,phtech:in-post bmls:in-cells,"No community-pharmacy scale: a government hospital pharmacist (AIIMS), pay level 5, one increment a year; allowances not included",
+in,2-3,31900,31900,month,12,2026,E,base,cphar:in-est-2-3,,Pay level 5 cell 4
+in,5,33900,33900,month,12,2026,E,base,cphar:in-est-5,,Pay level 5 cell 6
+in,10,39200,39200,month,12,2026,E,base,cphar:in-est-10,,Pay level 5 cell 11
+id,0,2903600,2903600,month,12,2024,S,base,stmed:id-grade stmed:id-3b,"No community-pharmacy scale: civil-service pharmacist (apoteker), grade III/b, basic pay at 0, 2, 4 and 10 years in grade; allowances not included",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,7420,7420,month,12,2025,S,base,cphar:sa-scale,"No community-pharmacy scale: health jobs scale, pharmacist, basic pay, one step a year",
+sa,2-3,8300,8740,month,12,2025,S,base,cphar:sa-scale,,
+sa,5,9655,9655,month,12,2025,E,base,cphar:sa-est-5,,Pharmacist level 2 step 2 (one step a year through the levels)
+sa,10,12090,12090,month,12,2025,E,base,cphar:sa-est-10,,Pharmacist level 3 step 3
+us,0,99290,99290,year,,2025,E,base,cphar:us-est-0 stpharm:us-bls,"May 2025: the 10th percentile of all pharmacists at entry, the median of pharmacists in pharmacies and drug retailers at 10 years, linear between",10th percentile of all pharmacists
+us,2-3,107700,107700,year,,2025,E,base,cphar:us-est-2-3,,Linear between entry and 10 years
+us,5,116100,116100,year,,2025,E,base,cphar:us-est-5,,Linear between entry and 10 years
+us,10,132940,132940,year,,2025,O,base,stpharm:us-bls,,
+uk,0,44793,44793,year,,2025,E,base,cphar:uk-est-0 cphar:uk-ashe,"No community-pharmacy scale: pay of full-time employed pharmacists (all settings), percentiles mapped to experience",ASHE 2251 full-time 25th percentile
+uk,2-3,49096,49096,year,,2025,E,base,cphar:uk-est-2-3,,ASHE 2251 (25th percentile + median) / 2
+uk,5,53399,53399,year,,2025,E,base,cphar:uk-est-5,,ASHE 2251 median
+uk,10,57645,57645,year,,2025,E,base,cphar:uk-est-10,,ASHE 2251 (median + 75th percentile) / 2

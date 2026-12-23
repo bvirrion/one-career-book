@@ -1,0 +1,233 @@
+% Profile: site reliability engineer (Book 7, 2026-12-12). Facts: sources/ledger/site-reliability-engineer.md (prefix
+% sre); context rows from devops-engineer.md (devops), software-developer.md (dev) and the study ledgers.
+% Codes (not printed): no occupation of its own in any classification; ISCO-08 2522/2523/2512 by employer; O*NET-SOC
+% 15-1299.08 or 15-1252; UK SOC 2020 2139; the French recruiters' grids join it with DevOps (DevOps/SRE).
+\chapter{Site reliability engineer}\label{ch:site-reliability-engineer}
+\omimg{book7/ai/site-reliability-engineer-oncall.jpg}{0.72\linewidth}{A site reliability engineer on call in the
+evening: when a service the engineer looks after slows down or fails, the phone rings, and the first answer is due
+within minutes.}
+
+\begin{ataglance}
+\glance{The job}{Keeps large online services running: sets their reliability targets, watches them, answers when they
+fail, finds the causes, and writes the software that removes repeated manual work.}% ledger: sre:def, sre:resp
+\glance{Route in}{A degree in computing, then usually experience as a software developer, a systems administrator or
+a DevOps engineer; some employers hire graduates.}% ledger: sre:team, devops:us-desc
+\glance{Licence}{None in the ten countries.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{2422} (Indonesia, civil-service scale) to \usd{79121} (United States) a
+year, and up to \usd{81109} in an estimate for London; after 10 years from \usd{2862}--\usd{3273} (Indonesia) to
+\usd{163895} (United States). Many cells are estimates (E).}% ledger: devops:id-pns, devops:id-tf, sre:us-g-0, sre:uk-est-0, sre:us-g-10
+\glance{Hours}{Full time, with an on-call rota: in the book that defined the job, on-call work takes at most a quarter
+of the engineer's time.}% ledger: sre:cap, sre:rota
+\glance{Status}{Employees of internet firms, banks, cloud providers and large organisations with online
+services.}% ledger: sre:us-city, devops:uk-titles
+\end{ataglance}
+
+\section{The job}
+Site reliability engineering began in 2003 with a production team of seven engineers at a web-search firm, and was
+described in a book that its engineers published in 2016 and later put online for free. Its one-line definition is ``SRE is what happens when you
+ask a software engineer to design an operations team''. The team looks after the availability, latency, performance,
+efficiency, change management, monitoring, emergency response and capacity planning of its services, and it does so
+mostly by writing software rather than by doing the work by hand.% ledger: sre:origin, sre:def, sre:resp
+
+\paragraph{Targets and error budgets.} The engineer's first tool is a number: a reliability target agreed with the
+product team. A service meant to be available 99.99\,\% of the time may be down 0.01\,\% of the time, and that 0.01\,\%
+is its ``error budget''. While the budget lasts, the developers release new features; when failures have used it up,
+releases slow down and the work turns to reliability. The budget matters because roughly 70\,\% of outages come from
+changes to a live system.% ledger: sre:budget, sre:changes
+
+\paragraph{Half engineering, half operations.} The book caps the time spent on purely operational work, such as
+answering alerts, restarting systems or handling tickets, at 50\,\%; the other half or more goes to engineering
+projects that make the service more reliable or remove manual work. When the operational load grows past the cap, the
+extra work goes back to the developers of the service.% ledger: sre:cap
+
+\paragraph{Site reliability, DevOps and platform engineering.} The three titles overlap. A UK apprenticeship standard
+lists site reliability engineer and reliability engineer among the job titles of its DevOps engineer, and French
+recruiters' salary grids join them in one ``DevOps/SRE'' row. Where a firm has both, the DevOps engineer
+(\cref{ch:devops-engineer}) mostly builds the path from code to production, and the site reliability engineer answers
+for how the service behaves once it is there.% ledger: devops:uk-titles, devops:fr-g-0
+
+\paragraph{Who does it.} The job has no category of its own in any official classification, so no country counts its
+workers. In the US group that holds DevOps and cloud titles, ``computer occupations, all other'', 26.0\,\% of the
+1.18 million workers of 2025 were women and the median age was 43.3; in France women held 24\,\% of digital jobs in
+2023.% ledger: devops:us-cps-other, devops:fr-num-women
+
+\input{parts/book7/people/site-reliability-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+On an ordinary day the engineer works on a project: automating a task the team still does by hand, adding monitoring
+to a service, testing how the system behaves when a data centre fails, planning the machines a launch will need, or
+reviewing the design of a new service before it goes live. Dashboards on a screen show the service's latency, error
+rate and traffic against its targets.% ledger: sre:resp, sre:cap
+
+When the engineer is on call, the day can change in a minute. An alert pages the phone, and the book gives typical
+response times of 5 minutes for user-facing services and 30 minutes for less urgent systems. The engineer finds what
+is failing, limits the damage (often by rolling back the last change), and restores the service; later comes the
+``postmortem'', a written account of what happened and why, written without blame, with the fixes that will stop it
+happening again.% ledger: sre:postmortem
+The book counts about 6 hours of work for one incident with its analysis and follow-up, and plans for
+at most 2 incidents in a 12-hour shift.% ledger: sre:response, sre:incidents, sre:changes
+
+\paragraph{The rota.} On-call duty is shared in a rota. The book sets the smallest team for a safe rota at eight
+engineers at one site, or six at each of two sites. On-call work is paid, as time
+off or as extra pay up to a cap.% ledger: sre:rota, sre:comp
+
+\paragraph{The week.} The week is full time. In the US group closest to the job in the occupational survey, 41\,\% of
+workers usually work more than 40 hours a week and 18\,\% have an irregular schedule. Where the employer is an IT
+service firm, its sector agreement sets the frame: a 35-hour standard week in France (Syntec), at most 1,800 hours a
+year in Spain. The law caps the week elsewhere: 48 hours on average in the United Kingdom unless the worker opts out;
+44 hours in Brazil, cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi
+Arabia.% ledger: devops:us-onet-week, devops:us-onet-sched, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Where the work is done.} At a desk, in an office or at home: the systems live in data centres the engineer
+may never visit. 63.0\,\% of US workers in computer and mathematical occupations teleworked in November 2026, and in
+the US group closest to the job 41\,\% sit almost all day.% ledger: netadm:us-telework, devops:us-onet-sit
+
+\section{Routes in}
+No country of the ten licenses the job. In the first SRE teams, 50--60\,\% were hired to the same standard as the
+firm's software engineers, and the rest were close to it with skills most software engineers lack, most often the
+internals of UNIX systems and networking. The usual school route is therefore a degree in computing; most
+engineers then come from software development, systems administration or DevOps work. In the UK the level 4 DevOps
+engineer apprenticeship, 24 months long, names site reliability engineer among its job titles.% ledger: sre:team, sre:skills, devops:us-desc, devops:uk-appr, devops:uk-titles
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss), then experience & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master}; \loc{licence} & 7; 6 & 5; 3 & none \\% ledger: quant:fr-ing, stitdip:fr-bts-options
+Netherlands & HBO bachelor in ICT; university bachelor in computer science & 6; 6 & 4; 3 & none \\% ledger: dev:nl-hbo
+Spain & \loc{grado} in computer engineering & 6 & 4 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech & 6 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science & 6 & 4 & none \\% ledger: devops:us-desc, dev:us-bach-years
+United Kingdom & degree; level 4 DevOps engineer apprenticeship & 6; -- & 3; 2 & none \\% ledger: dev:uk-degree-years, devops:uk-appr
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (3.9,0.6) {Degree in computing\\3--5 years};
+\node[box] (app) at (3.9,-1.0) {UK: DevOps\\apprenticeship, 2 years};
+\node[box] (dev) at (7.8,1.4) {Software developer};
+\node[box] (ops) at (7.8,0.0) {Systems administrator\\or DevOps engineer};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (11.7,0.6) {Site reliability\\engineer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (app.west);
+\draw[->] (deg.east) -- (dev.west); \draw[->] (deg.east) -- (ops.west); \draw[->] (app.east) -- (ops.west);
+\draw[->, dashed] (dev.east) -- (job.west); \draw[->, dashed] (ops.east) -- (job.west);
+\draw[->] (deg.north) -- (3.9,2.4) -| node[pos=0.25, above, font=\scriptsize] {graduate post} (job.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: most engineers come after experience (dashed) as a developer, an administrator or
+a DevOps engineer; some firms hire graduates directly.}
+\end{omfigure}% ledger: sre:team, devops:uk-appr
+
+\paragraph{Moving between countries.} With no licence, the employer judges the experience; the cloud platforms and
+monitoring tools are the same everywhere.% ledger: dev:all-licence
+
+\section{How selective it is, and where to study}
+The degrees that lead here are the computing degrees of the developer, which range from open to very selective; the
+table gives their schools and admission figures country by country.
+
+\input{parts/book7/schools/computing}
+
+What is particular to this job is that the selection comes later. The first SRE teams hired mostly at the level of the
+firm's software engineers, the others for a rarer skill such as the internals of operating systems or networking.
+In most firms the job is reached after experience in development or operations.% ledger: sre:team, sre:skills, devops:us-desc
+
+\paragraph{The job's own training and tests.}
+\begin{itemize}
+\item \textbf{No diploma or exam of its own:} no country of the ten has a qualification named site reliability
+engineer.% ledger: dev:all-licence
+\item \textbf{Cloud and monitoring certifications:} the Kubernetes administrator exam of the Linux Foundation had
+291,000 enrolments in 2025, and its Prometheus monitoring exam 4,400 registrations.% ledger: devops:cert-cka, devops:cert-pca
+\item \textbf{UK apprenticeship:} the level 4 DevOps engineer standard lasts 24 months; the employer sets the entry
+requirements, typically A levels, a level 3 apprenticeship, relevant experience or an aptitude test.% ledger: devops:uk-appr
+\end{itemize}
+
+\needspace{0.2\textheight}% keeps the heading with the measure box
+\section{Pay by experience}
+\begin{measure}[What the pay figures measure]
+The job has no row in any official pay table, and few guides list it on its own. \textbf{G}: in the United States a
+salary-data firm's averages for site reliability engineers by years of experience; in France a recruiter's bands for
+its joint DevOps/SRE row (Paris region); in Saudi Arabia, at 10 years, a staffing firm's figure for senior site
+reliability engineers. \textbf{S}: in Indonesia the civil-service scale of government computer staff. \textbf{E},
+everywhere else: the DevOps engineer's pay at the same point (\cref{ch:devops-engineer}), times the ratio of site
+reliability to DevOps pay in the US salary data at that point (0.95 at entry, 1.13 at 2--3 years, 1.02 at 5 years,
+1.08 at 10). In Brazil the DevOps cells are themselves estimates, so these are estimates built on estimates. All
+figures are gross base pay.% ledger: sre:us-g-0, devops:fr-g-0, sre:sa-g-10, devops:id-pns, sre:nl-est-0, sre:uk-est-10, sre:br-est-0
+\end{measure}
+
+\begin{dated}{2026}
+\input{figdata/out/site-reliability-engineer_pay.tex}
+\end{dated}
+
+\paychart{site-reliability-engineer}{Gross pay of site reliability engineers by years of experience, at
+purchasing-power parity, thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What official statistics give.} Nothing for the job itself. The nearest groups give the scale: in the
+United States the median of software developers was \usd{135980} in May 2025, and the full-time median of
+``computer occupations, all other'' \usd{1742} a week in 2025; in the United Kingdom the full-time median of IT
+professionals not counted elsewhere, the group closest to the title, was \gbp{54525} in 2025.% ledger: devops:us-sd-pay, devops:us-cps-earn, devops:uk-ashe
+
+\paragraph{What makes pay grow.} In the US salary data, pay doubles over the career: \usd{79121} in the first year,
+\usd{114093} at 2--4 years, \usd{138920} at 5--8 and \usd{163895} after 8 years. Place adds to it: San Jose
+averages \usd{118688} across all levels against \usd{94100} for the country. The Saudi staffing firm puts a senior
+site reliability engineer at 35,000--50,000 riyals a month, against 20,000--32,000 for a mid-level DevOps
+engineer.% ledger: sre:us-g-0, sre:us-g-2, sre:us-g-5, sre:us-g-10, sre:us-city, sre:us-avg, sre:sa-g-10
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{On call.} Pages can come at night or at the weekend; the book plans for at most 2 incidents per 12-hour
+shift and a response within 5 to 30 minutes.% ledger: sre:incidents, sre:response
+\item \textbf{Errors are costly.} In the US group closest to the job, 38\,\% rate the consequence of an error as
+extremely serious; one bad change can stop a service used by millions.% ledger: devops:us-onet-error, sre:changes
+\item \textbf{Stress and its limits.} The cap on operational work (50\,\%) and the minimum rota size exist to keep the
+load bearable.% ledger: sre:cap, sre:rota
+\item \textbf{Blame-free reviews.} Incidents are written up to fix the system, not to blame the engineer.% ledger: sre:postmortem
+\item \textbf{At a desk.} 41\,\% of the US group sit almost all day; work from home is common.% ledger: devops:us-onet-sit, netadm:us-telework
+\item \textbf{Freedom.} 23\,\% of the US group have a lot of freedom to make decisions, 55\,\% some.% ledger: devops:us-onet-freedom
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and staff engineer.} The technical ladder runs to senior, staff and principal engineers, who set the
+reliability practice of several teams; the US salary data put the over-8-years average at
+\usd{163895}.% ledger: sre:us-g-10
+
+\paragraph{Management.} Engineering manager of an SRE team, then head of infrastructure; the US median of computer and
+information systems managers was \usd{175140} in May 2025.% ledger: neteng:us-adv
+
+\paragraph{Side moves.} The skills fit platform and DevOps engineering (\cref{ch:devops-engineer}), cloud
+architecture, security work (\cref{ch:cybersecurity-analyst}) and back-end software development
+(\cref{ch:software-developer}).% ledger: devops:uk-titles
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {Site reliability\\engineer};
+\node[role] (sen) at (4.2,0) {Senior, staff or\\principal engineer};
+\node[role] (mgr) at (8.4,0) {SRE manager, head of\\infrastructure};
+\node[side] (dev) at (2.1,-2.4) {DevOps and\\platform engineer};
+\node[side] (cloud) at (6.3,-2.4) {Cloud and solutions\\architect};
+\node[side] (sec) at (10.5,-2.4) {Security\\work};
+\draw[->, omCard, thick] (t) -- node[below, font=\scriptsize] {5--8 y} (sen);
+\draw[->, omCard, thick] (sen) -- (mgr);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (10.5,-1.3);
+\foreach \n/\x in {dev/2.1,cloud/6.3,sec/10.5} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up, with the years of the US salary-data levels; dashed:
+moves to a neighbouring career.}
+\end{omfigure}% ledger: sre:us-g-5, neteng:us-adv, devops:uk-titles
+
+\section{Related careers}
+Next to the site reliability engineer in this book are the DevOps and cloud engineer (\cref{ch:devops-engineer}), the
+network and systems administrator (\cref{ch:network-systems-administrator}), the network engineer
+(\cref{ch:network-engineer}) and the software developer (\cref{ch:software-developer}).% ledger: devops:uk-titles
+
+\label{ch:site-reliability-engineer:end}

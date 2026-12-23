@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1944.50,1944.50,month,12,2026,S,base,otech:fr-law nurse:fr-grades nurse:fr-dur nurse:fr-s1 nurse:fr-point,"No post of the job's own: in France only doctors and nurses may apply an immobilisation; the public hospital nurse, grade 1, steps 1/3/4/6, the nearest regulated post.",
+fr,2-3,2200.48,2200.48,month,12,2026,S,base,nurse:fr-dur nurse:fr-s3 nurse:fr-point,,
+fr,5,2303.86,2303.86,month,12,2026,S,base,nurse:fr-dur nurse:fr-s4 nurse:fr-point,,
+fr,10,2550.00,2550.00,month,12,2026,S,base,nurse:fr-dur nurse:fr-s6 nurse:fr-point,,
+nl,0,3903,3903,month,12,2026,E,base,otech:nl-est-0 param:nl-fwg55 nurse:nl-periodiek,"Hospital agreement, group 55 assumed for the gipsverbandmeester (no readable source places the post), one step a year, August 2026; holiday and year-end payments excluded.",group 55 assumed; one step a year
+nl,2-3,4444,4444,month,12,2026,E,base,otech:nl-est-2-3 param:nl-fwg55 nurse:nl-periodiek,,same group and path
+nl,5,4824,4824,month,12,2026,E,base,otech:nl-est-5 param:nl-fwg55,,same group and path
+nl,10,5313,5313,month,12,2026,E,base,otech:nl-est-10 param:nl-fwg55,,same group and path
+es,0,24049.00,24049.00,year,,2026,S,base,hca:es-tcae,"No post of the job's own: the Balearic Islands health service's nursing care technician (TCAE, C2), the nearest regulated post, with automatic three-yearly increments, 2026.",
+es,2-3,24400,24400,year,,2026,S,base,phtech:es-est-2-3,,
+es,5,24400,24400,year,,2026,S,base,phtech:es-est-5,,
+es,10,25000,25000,year,,2026,S,base,phtech:es-est-10,,
+pt,0,983.00,983.00,month,14,2026,S,base,hca:pt-tas nurse:pt-14,"No post of the job's own: the public career of técnico auxiliar de saúde, first position, 14 payments, the nearest regulated post.",
+pt,2-3,983.00,983.00,month,14,2026,S,base,hca:pt-tas occth:pt-pos1 nurse:pt-14,,
+pt,5,13762,13762,year,,2026,E,base,hca:pt-est-5 occth:pt-appraisal,,still the first position: a move needs 8 appraisal points
+pt,10,14500,14500,year,,2026,E,base,hca:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,3844.23,3844.23,month,13,2026,S,base,otech:br-pay otech:br-post occth:br-13,"Mato Grosso state health secretariat, técnico em imobilização ortopédica (mid-level technical career, level 1 class A, 40 hours), from the 2023 recruitment notice; later points grown like the federal technical career (class D); 13 payments.",
+br,2-3,56377,56377,year,,2026,E,base,otech:br-est-2-3 lpn:br-pcctae-d,,entry pay x the federal class D growth from step 1 to step 4
+br,5,61095,61095,year,,2026,E,base,otech:br-est-5 lpn:br-pcctae-d,,same growth to step 6
+br,10,74690,74690,year,,2026,E,base,otech:br-est-10 lpn:br-pcctae-d,,same growth to step 11
+in,0,306000,306000,year,,2025,E,base,otech:in-est param:in-l4,"No readable rule for plaster technicians found: pay matrix level 4 assumed, basic pay before allowances.",pay matrix level 4 x 12
+in,2-3,334800,334800,year,,2025,E,base,otech:in-est param:in-l4,,same
+in,5,355200,355200,year,,2025,E,base,otech:in-est param:in-l4,,same
+in,10,411600,411600,year,,2025,E,base,otech:in-est param:in-l4,,same
+id,0,2485900,2485900,month,12,2024,S,base,occth:id-2c,"No post of the job's own: civil-service basic pay, grade II/c (the first grade of a Diploma III nurse), the nearest regulated post, no promotion.",
+id,2-3,2564200,2564200,month,12,2024,S,base,occth:id-2c,,
+id,5,2645000,2645000,month,12,2024,S,base,occth:id-2c,,
+id,10,2902800,2902800,month,12,2024,S,base,occth:id-2c,,
+sa,0,69000,69000,year,,2025,E,base,phtech:sa-est-0 phtech:sa-group,"No public rule for the post found: the technicians' column of the health-jobs scale of 2011 (read from the table), entry with a two-year programme, the nearest regulated post.",technicians' column of the public scale
+sa,2-3,77900,77900,year,,2025,E,base,phtech:sa-est-2-3,,"same column, promoted at the earliest date the rules allow"
+sa,5,91600,91600,year,,2025,E,base,phtech:sa-est-5,,same path
+sa,10,116500,116500,year,,2025,E,base,phtech:sa-est-10,,same path
+us,0,45409,45409,year,,2026,S,base,otech:us-carson otech:us-gs6,"Defense Health Agency orthopedic health technician, General Schedule outside the high-cost areas (2026): GS-6 after a year of experience at the GS-5 level, then the within-grade steps; GS-7 posts exist.",
+us,2-3,49950,49950,year,,2026,S,base,otech:us-gs6,,
+us,5,51463,51463,year,,2026,S,base,otech:us-gs6,,
+us,10,54490,54490,year,,2026,S,base,otech:us-gs6,,
+uk,0,25760,25760,year,,2026,S,base,otech:uk-bands otech:uk-b3,"NHS England, band 3 (the usual start), then band 4 after the British Casting Certificate, April 2026.",
+uk,2-3,27476,27476,year,,2026,S,base,otech:uk-b3,,
+uk,5,28392,28392,year,,2026,E,base,otech:uk-est-5 otech:uk-b4,,band 4 assumed after the casting certificate
+uk,10,31157,31157,year,,2026,E,base,otech:uk-est-10 otech:uk-b4,,same

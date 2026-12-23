@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2162.07,2162.07,month,12,2025,A,base,trav:fr-jobs trav:fr-scale trav:fr-sen-e,"Tour operators and guides agreement, January 2025: guide-lecturer, group E, with the seniority premium.",
+fr,2-3,2162.07,2226.93,month,12,2025,A,base,trav:fr-jobs trav:fr-sen-e,,
+fr,5,2270.17,2270.17,month,12,2025,A,base,trav:fr-jobs trav:fr-sen-e,,
+fr,10,2378.28,2378.28,month,12,2025,A,base,trav:fr-jobs trav:fr-sen-e,,
+nl,0,2543.05,2543.05,month,12,2026,S,base,trav:nl-guide trav:nl-floor,"Travel trade agreement, September 2026: tour leader, group 6, without the 8\,\% holiday allowance; the legal minimum at entry.",
+nl,2-3,2622.26,2760.28,month,12,2026,A,base,trav:nl-guide trav:nl-scale,,
+nl,5,2843.92,2843.92,month,12,2026,E,base,trav:nl-guide-est trav:nl-steps,,one per cent a year above the group's minimum
+nl,10,2988.98,2988.98,month,12,2026,E,base,trav:nl-guide-est trav:nl-steps,,same method
+es,0,1394.97,1394.97,month,16,2025,A,base,trav:es-guide trav:es-scale trav:es-steps,"State agreement of travel agencies, 2025: guide with an employment contract, from level 5, in 16 payments.",
+es,2-3,1394.97,1464.72,month,16,2025,A,base,trav:es-guide trav:es-scale trav:es-steps,,
+es,5,1464.72,1464.72,month,16,2025,A,base,trav:es-guide trav:es-scale trav:es-steps,,
+es,10,1676.36,1676.36,month,16,2025,A,base,trav:es-guide trav:es-scale trav:es-steps,,
+pt,0,938.40,938.40,month,14,2026,E,base,trav:pt-scale trav:pt-rule,"No agreement names the guide.","the tourism technician of travel agencies, beginner"
+pt,2-3,979.35,979.35,month,14,2026,E,base,trav:pt-scale trav:pt-rule,,"the same, third grade"
+pt,5,1027.95,1027.95,month,14,2026,E,base,trav:pt-scale,,"the same, second grade"
+pt,10,1087.49,1087.49,month,14,2026,E,base,trav:pt-scale,,"the same, first grade"
+br,0,2981.16,4834.10,month,13,2026,S,base,tourg:br-santos,"City of Santos 2026: band of the posts at secondary-school level, five of them for guides; food allowance not included.",
+br,2-3,2981.16,4834.10,month,13,2026,E,base,tourg:br-est,,the band of recruitment kept; no steps are published
+br,5,2981.16,4834.10,month,13,2026,E,base,tourg:br-est,,same method
+br,10,2981.16,4834.10,month,13,2026,E,base,tourg:br-est,,same method
+in,0,22411,22411,month,12,2025,E,base,tourg:in-est hosp:in-delhi,"No published figure for guides.",Delhi's legal minimum wage for skilled workers
+in,2-3,22411,22411,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,same method
+in,5,24356,24356,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,Delhi's legal minimum wage for supervisory staff and graduates
+in,10,24356,24356,month,12,2025,E,base,tourg:in-est hosp:in-delhi,,same method
+id,0,3207459,3207459,month,12,2026,S,base,tourg:id-est hosp:id-bali,"Minimum wage of Bali 2026, without the yearly holiday allowance.",
+id,2-3,3308500,3308500,month,12,2026,E,base,tourg:id-est indpay:id-sen,,the minimum of Bali times the seniority steps of the civil service
+id,5,3412700,3412700,month,12,2026,E,base,tourg:id-est indpay:id-sen,,same method
+id,10,3745300,3745300,month,12,2026,E,base,tourg:id-est indpay:id-sen,,same method
+sa,0,4000,4000,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,"A Saudi employee, as the licence requires.",the pay at which a Saudi counts fully in the employment quota
+sa,2-3,4370,4370,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,the same with the steps of the government scale
+sa,5,4930,4930,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,same method
+sa,10,5850,5850,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,same method
+us,0,28520,28520,year,,2025,E,base,tourg:us-est tourg:us-pay hosp:us-years,"National wages of tour guides and escorts, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,33370,33370,year,,2025,E,base,tourg:us-est tourg:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,38120,38120,year,,2025,E,base,tourg:us-est tourg:us-pay hosp:us-years,,the median annual wage
+us,10,40960,40960,year,,2025,E,base,tourg:us-est tourg:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; then leisure and travel occupations.",
+uk,2-3,25350,25350,year,,2025,E,base,tourg:uk-est trav:uk-ashe hosp:uk-trade,,halfway from the legal minimum to the 5-year figure
+uk,5,25920,25920,year,,2025,E,base,tourg:uk-est trav:uk-ashe hosp:uk-trade,,the occupation's full-time median times the ratio of ages 22--29
+uk,10,27530,27530,year,,2025,E,base,tourg:uk-est trav:uk-ashe hosp:uk-trade,,the same with the ratio of ages 30--39

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,36000,36000,year,,2026,G,base,flvr:fr-pay,"Start: usual pay of an engineer in flavour creation, 3,000 a month; then development engineers of the processing industries, by age (2023).",
+fr,2-3,40000,49999,year,,2026,O,base,scipay:fr-385a,,
+fr,5,50000,50000,year,,2026,E,base,flvr:fr-est-5 scipay:fr-385a,,"lower edge of the open band above 50,000"
+fr,10,50000,50000,year,,2026,E,base,flvr:fr-est-10 scipay:fr-385a,,"lower edge of the open band above 50,000"
+nl,0,43680,43680,year,,2026,E,base,flvr:nl-est-0 scipay:nl-wr26 fmul:nl-est-0,"Food company in Wageningen, flavour technologist, 2026.","Wageningen Research, scale 9, first step, assumed"
+nl,2-3,44000,55000,year,,2026,S,base,flvr:nl-uni,,
+nl,5,55000,55000,year,,2026,E,base,flvr:nl-est-5 flvr:nl-uni,,top of the advertised range assumed
+nl,10,68376,68376,year,,2026,E,base,flvr:nl-est-10 scipay:nl-wr26,,"Wageningen Research, scale 10, tenth step, assumed"
+es,0,24209.45,24209.45,year,,2025,A,base,flvr:es-pay flvr:es-scope,"Perfumery agreement, which covers makers of flavours, lowest pay of 2025: laboratory analyst, then technical work at degree level, then the technician who composes flavours.",
+es,2-3,24209.45,24209.45,year,,2025,A,base,flvr:es-pay flvr:es-scope,,
+es,5,32279.21,32279.21,year,,2025,A,base,flvr:es-pay flvr:es-scope,,
+es,10,39223.04,39223.04,year,,2025,A,base,flvr:es-pay flvr:es-scope,,
+pt,0,1499.15,1499.15,month,14,2026,E,base,flvr:pt-est-0  scipay:pt-ts occth:pt-14,"No pay of the job found: public service, degree career, basic pay.","degree career, first position assumed"
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,flvr:pt-est-2-3  scipay:pt-ts occth:pt-14,,"degree career, first position assumed"
+pt,5,1499.15,1499.15,month,14,2026,E,base,flvr:pt-est-5  scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,flvr:pt-est-10  scipay:pt-ts occth:pt-14,,second position assumed
+br,0,5215.39,5215.39,month,13,2026,E,base,flvr:br-est-0 chms:br-ufam qca:br-qa virol:br-scale,"No pay of the job found: university chemist, then analyst of a public laboratory.",pay of a federal university chemist assumed
+br,2-3,8082.55,8082.55,month,13,2026,E,base,flvr:br-est-2-3 chms:br-ufam qca:br-qa virol:br-scale,,pay of a middle-level laboratory analyst assumed
+br,5,8082.55,8082.55,month,13,2026,E,base,flvr:br-est-5 chms:br-ufam qca:br-qa virol:br-scale,,pay of a middle-level laboratory analyst assumed
+br,10,9434,9434,month,13,2026,E,base,flvr:br-est-10 chms:br-ufam qca:br-qa virol:br-scale,,"the same, grown as a public research scale"
+in,0,25000,25000,month,12,2026,E,base,flvr:in-est-0 fdsc:in-yp,No pay of the job found: posts of public institutes for food technology and aromatic plants.,young professional in food technology assumed
+in,2-3,28000,28000,month,12,2026,E,base,flvr:in-est-2-3 fmul:in-cimap,,associate at the institute of aromatic plants assumed
+in,5,37000,42000,month,12,2026,E,base,flvr:in-est-5 fdsc:in-srf fdsc:in-jrf,,research fellow in food technology assumed
+in,10,67700,67700,month,12,2026,E,base,flvr:in-est-10 scipay:in-l11,,start of a senior scale assumed
+id,0,5730000,5730000,month,12,2026,E,base,flvr:id-est-0 indpay:id-est-0 minw:id-ump,"No pay of the job found: the Jakarta minimum wage of 2026, raised by the steps of the civil service; a graduate probably earns more.",the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,flvr:id-est-2-3 indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,flvr:id-est-5 indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,flvr:id-est-10 indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,6065,6065,month,12,2024,E,base,flvr:sa-est-0 scipay:sa-g6,"No published pay found: general civil-service scale, grade 6, basic pay.",grade 6 of the general scale assumed
+sa,2-3,6675,6980,month,12,2024,E,base,flvr:sa-est-2-3 scipay:sa-g6,,grade 6 of the general scale assumed
+sa,5,7590,7590,month,12,2024,E,base,flvr:sa-est-5 scipay:sa-g6,,grade 6 of the general scale assumed
+sa,10,9115,9115,month,12,2024,E,base,flvr:sa-est-10 scipay:sa-g6,,grade 6 of the general scale assumed
+us,0,52920,52920,year,,2025,E,base,flvr:us-est-0 scipay:us-191012,All food scientists and technologists: between the 10th percentile and the median.,10th percentile of all food scientists
+us,2-3,61870,61870,year,,2025,E,base,flvr:us-est-2-3 scipay:us-191012,,a quarter of the way to the median
+us,5,70820,70820,year,,2025,E,base,flvr:us-est-5 scipay:us-191012,,half way to the median
+us,10,88720,88720,year,,2025,E,base,flvr:us-est-10 scipay:us-191012,,median of all food scientists
+uk,0,25000,32000,year,,2026,E,base,flvr:uk-est-0 fmul:uk-pay fdsc:uk-pay,No pay of the job found: scientists who develop products in the food and other industries.,product development scientist at the start assumed
+uk,2-3,28000,35000,year,,2026,E,base,flvr:uk-est-2-3 fmul:uk-pay fdsc:uk-pay,,between start and experience
+uk,5,35000,45000,year,,2026,E,base,flvr:uk-est-5 fmul:uk-pay fdsc:uk-pay,,product development scientist with experience assumed
+uk,10,50000,70000,year,,2026,E,base,flvr:uk-est-10 fmul:uk-pay fdsc:uk-pay,,senior product development scientist assumed

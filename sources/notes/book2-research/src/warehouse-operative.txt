@@ -1,0 +1,115 @@
+@title Warehouse operative
+@note Codes (not printed): ISCO-08 9333 and 4321; UK SOC 2020 9252; US SOC 53-7065; CNO-11 9811; ROME N1103; KldB 51311.
+@note Scope: receiving, storing, picking, packing and sending. The forklift has a chapter of its own; so have docks and removals.
+@note Pay: FR E INSEE 653A; NL A haulage scale B; ES A Madrid logistics hand; PT A ANTRAM checker; BR A Guarulhos; IN S+E central minimum loading area B; ID S/E Cilegon; SA S class A; US E 53-7065; UK E ASHE 9252.
+@img 0.76 | One of these, two of those, and the heavy box at the bottom.
+@g The job | Receives goods, stores them, collects orders and packs them for the road. | wareh:uk-tasks, wareh:nl-mbo
+@g Route in | Often hired without a certificate; apprenticeships of about a year. | wareh:uk-route
+@g Licence | None. Trucks ask for training of their own. | wareh:uk-route, forkl:us-178
+@g Pay | PAYLINE | auto
+@g Hours | 40 to 48 a week in Britain, often in shifts. | wareh:uk-ncs, wareh:fr-cond
+@g Status | Employee, sometimes temporary or for a season. | wareh:uk-ncs
+@sec The job
+T Between the click on a screen and the bell at the door stands somebody with a scanner. In a warehouse the day has a direction, from the entrance to the exit: | wareh:uk-tasks
+* unloading, counting, looking for damage; | wareh:uk-tasks, wareh:us-tasks
+* comparing the goods with the papers; | wareh:us-tasks
+* labels, and a place in the racks; | wareh:us-tasks
+* collecting orders, item by item; | wareh:fr-tp, wareh:us-tasks
+* packing, wrapping, a pallet that stands; | wareh:fr-tp
+* loading the lorry; | wareh:uk-tasks
+* counting the stock. | wareh:us-tasks
+
+P Goods in. | The papers say forty boxes, and there are thirty-nine. The time to find that out is now, while the lorry is still at the door. | wareh:us-tasks, wareh:uk-tasks
+P A voice in the ear. | In some halls a headset gives the orders: aisle, shelf, number. The picker reads the code back aloud, takes the items and hears the next one. Hands and eyes stay free. | wareh:nl-voice
+P Or a screen on the wrist. | Elsewhere the order appears on a terminal. Every item is scanned, and the system knows at once what has left the shelf. | wareh:fr-tp
+P Building a pallet. | Heavy below, light above, corners flush, labels outward. Then the film goes round. The French examination asks for exactly this: a mixed pallet, built, wrapped and labelled. | wareh:fr-test, wareh:fr-tp
+P More than boxes. | Many warehouses finish products as well. Parts are clicked or screwed together, instructions added, sets packed. It takes nimble fingers, and patience when the series is long. | wareh:nl-log
+P Codes that look alike. | A mistake here seldom shows on the same day. It shows when a customer opens the parcel. | wareh:nl-err
+P Where does it go? | Broken and outdated goods are sorted out. Differences between the screen and the shelf are looked into, one by one. | wareh:us-tasks, wareh:nl-rack
+P The low truck. | For whole pallets there are electric trucks to stand on, whose forks hardly leave the ground. The French title includes two kinds of them. | wareh:fr-tp, wareh:fr-test
+P A roll cage and a scanner. | In other halls an order fills a whole cage. The picker rides an electric pallet truck along a fixed path, compares label and goods, and reports what is broken or running low. | wareh:nl-scan
+P Several customers under one roof. | A logistics firm may store tyres for one customer and baby food for another. Each has rules of its own about how goods are stacked, dated and wrapped, and the operative keeps them apart. | wareh:nl-mbod
+P Shops too. | In the United States the same trade fills the shelves of supermarkets and shops. There the work includes customers, who ask where the sugar is. | wareh:us-tasks
+P Rush hour. | An urgent order pushes the others aside, and everybody goes where hands are missing. | wareh:nl-log
+@people
+@sec A working day
+T This is a possible early shift in a shoe warehouse near Tilburg. | wareh:nl-voice, wareh:nl-log
+P Six o'clock. | Lights go on aisle by aisle. The headset still has the voice settings of the night shift, and speaks much too fast. | wareh:nl-voice
+P First hour. | Aisle 12, shelf 40, two pairs. The operative reads the last three digits back. A small tone: right. | wareh:nl-voice
+P A lorry from Portugal. | Six people make a chain. Somebody hums. After half an hour the lorry is empty and four boxes stand aside with a dent. | wareh:nl-log, wareh:uk-tasks
+P Two left shoes. | They lie in one box. The operative looks into the next box and finds the two right ones. | wareh:nl-err
+P Half past eleven. | Bread, cheese, feet on a second chair. The counter on the wrist says eleven kilometres. | wareh:us-ctx
+P Laces. | For an hour, a sticker and a pair of red laces go into each of three hundred boxes. The talk at the table is about football. | wareh:nl-log
+P Last pallet. | Film round, label on, gone. The two pairs from aisle 12 are somewhere in it. | wareh:fr-test
+@sec Routes in
+T Many people start without a diploma. A certificate helps later, on the way to the truck or to a team. | wareh:uk-route, wareh:uk-next
+@route No certificate\\needed | Secondary\\school | Hired and shown\\the work | Course or\\apprenticeship | Warehouse\\operative | Forklift or\\team leader | Warehouse\\manager | Direct hiring is common; a course makes the next step easier. | wareh:uk-route, wareh:uk-next, wareh:nl-mbo
+@rt
+France & professional title \loc{Préparateur de commandes en entrepôt}, level 3, or direct hiring & none found & none found | wareh:fr-tp
+Netherlands & vocational course Logistiek medewerker, level 2, or direct hiring & none found & none found | wareh:nl-mbo
+Spain & professional certificate for auxiliary warehouse work & 210 h & none found | roadt:es-cert
+Portugal & hired by a haulage or logistics firm & none found & none found | roadt:pt-tab
+Brazil & hired as an assistant; federal short course for storekeepers & 160 h & none found | roadt:br-gua, indrt:br-fic-almox
+India & trade certificate Warehouse Technician (ITI) & 1 y & tenth class | indrt:in-cts-wareh
+Indonesia & hired and shown the work & none found & none found | roadt:id-cil2
+Saudi Arabia & hired and shown the work & none found & none found | indpay:sa-a
+United States & hired and trained on the job & short & none as a rule | bls:hand-laborers-and-material-movers
+United Kingdom & level 2 apprenticeship as warehouse or sorting hub operative, or direct hiring & about 1 y & some employers ask for GCSEs in English and maths | wareh:uk-route
+
+P Britain: a year between two halls. | Apprentices choose between the warehouse and the sorting hub of the parcel firms. Those who apply directly learn the forklift after their probation. | wareh:uk-route
+P Netherlands: level 2. | The vocational course follows the goods: receiving and storing, collecting, sending. | wareh:nl-mbo
+P India: after the tenth class. | A year at an industrial training institute makes a warehouse technician. | indrt:in-cts-wareh
+P Spain: 210 hours. | The warehouse certificate is as long as the one for home delivery and much shorter than any for drivers of heavy vehicles. | roadt:es-cert
+P Brazil: a ladder of posts. | The haulage agreement near São Paulo names a stockroom assistant, a dispatch assistant, a stower and a checker, each with a higher floor than the one before. | roadt:br-gua
+P United States: straight in. | Workers who move goods by hand are usually hired without a certificate and learn within a short time on the job. | bls:hand-laborers-and-material-movers
+P France: a title with a truck. | Order pickers are examined on foot and on the low truck, and leave with a title of the same level as a first trade diploma. | wareh:fr-tp, wareh:fr-test
+P Moving between countries. | The systems speak many languages, and in some halls so do the headsets. What a newcomer needs is to read codes and to understand safety rules. | wareh:nl-voice, wareh:uk-mh
+@sec How selective it is, and where to study
+T The door is open. Often no qualification is asked for. The work itself asks for legs that can stand and walk all day. | wareh:uk-route, wareh:us-ctx
+@st
+France & training centres for the title; logistics firms & practical examination | wareh:fr-test
+Netherlands & vocational schools; logistics firms & none found | wareh:nl-mbo
+Spain & training centres for the certificate & none found | roadt:es-cert
+Portugal & in the firm & none found | roadt:pt-tab
+Brazil & federal institutes; in the firm & none found | indrt:br-fic-almox
+India & industrial training institutes & tenth class | indrt:in-cts-wareh
+Indonesia & in the firm & none found | roadt:id-cil2
+Saudi Arabia & in the firm & none found | indpay:sa-a
+United States & on the job & none as a rule | bls:hand-laborers-and-material-movers
+United Kingdom & warehouses and depots with a training provider & qualifications may not be needed for a direct application | wareh:uk-route
+
+@sec Pay by experience
+M France, the United States and Britain are estimated from surveys (\textsf{E}). The Netherlands, Spain, Portugal and Brazil print what agreements of the haulage trade grant (\textsf{A}). India is the legal minimum for loading and unloading, Indonesia the minimum of a port city for warehouses, both raised by estimate in the later years. Saudi Arabia is the lowest class of a public scale (\textsf{S}). | wareh:fr-bts, roadt:nl-ab, roadt:es-mhan, roadt:pt-tab, roadt:br-gua, minw:in-clean, roadt:id-cil2, indpay:sa-a, wareh:us-oes, wareh:uk-ashe
+@pay warehouse operatives
+P Netherlands: a letter for each task. | Picking by voice stands in scale A, sorting and assembling in B, the reach truck in C, leading ten people in D. Between the first and the last lie about 330 euros a month at the start. | wareh:nl-voice, wareh:nl-log, wareh:nl-rack, wareh:nl-lead, roadt:nl-ab, roadt:nl-d
+P Brazil: from assistant to checker. | The floor goes from \num{1870.20} to \num{2625.59} reais a month over four posts. | roadt:br-gua
+P United States: the middle and the top. | Half earn more than \usd{37330} a year, one in ten more than \usd{49260}. | wareh:us-oes
+P Britain: seasons. | Starters get about \gbp{21000}, experienced workers \gbp{30000}. Some of the jobs last only for a season. | wareh:uk-ncs
+@sec Working conditions
+T US stockers and order fillers answered like this. | wareh:us-ctx
+* \textbf{Standing.} 68\,\% stand almost all the time. | wareh:us-ctx
+* \textbf{Walking.} 77\,\% walk for more than half of their day. | wareh:us-ctx
+* \textbf{Bending.} 72\,\% bend or twist for more than half of it. | wareh:us-ctx
+* \textbf{Indoors.} 82\,\% work in heated or cooled rooms daily. | wareh:us-ctx
+* \textbf{Repeating.} 43\,\% make the same movements nearly all the time. | wareh:us-ctx
+
+P Ten, fifteen, twenty kilos. | The Dutch descriptions give the weights: up to 10 kilos for the picker, 15 for the sorter, 20 at the racks. Heavier goods go on a trolley or a truck. | wareh:nl-voice, wareh:nl-log, wareh:nl-rack
+P How to lift. | Plan first. Feet apart, the load close to the waist, its heavy side to the body. Turn with the feet and never with the back. Put it down, and only then push it into place. | wareh:uk-lift
+P Why it matters. | Painful backs, shoulders and wrists caused by work are clearly more common in transport and storage than elsewhere: \num{1890} cases for every \num{100000} British workers, against \num{1180} in all industries. | wareh:uk-msd
+P No legal limit. | British law names no maximum weight. It asks the employer to avoid dangerous lifting, and to provide aids for what is left. | wareh:uk-mh
+P Cold, dust and noise. | It depends on the goods. Some halls are kept below zero, others are dusty or loud, and protective equipment changes with them. | wareh:fr-cond
+P Heavy all the same. | Conveyor belts, trucks and lifting aids are everywhere, and the Dutch schools still tell their pupils that the work is heavy. | wareh:nl-mbod
+P Shifts. | Early, late, in turns. The lorries set the timetable. | wareh:fr-cond
+P How big is it? | The United States has \num{2804300} employed stockers and order fillers, shops included. | wareh:us-emp, wareh:us-tasks
+P What it takes. | Good shoes, an orderly mind, and pleasure in an empty list. | wareh:us-ctx, wareh:us-tasks
+@sec Where it leads
+P Forklift operator. | The usual first step up, often paid for by the firm. | wareh:uk-route
+P Team leader. | Divides the work of about ten people so that nobody stands in anybody's way, checks the lists, and still packs when time is short. | wareh:nl-lead, wareh:nl-lead2, wareh:uk-next
+P Shift supervisor and warehouse manager. | From the pallet to the whole hall. | wareh:uk-next
+P Delivery. | Some prefer to go along with the parcels. | wareh:uk-next
+@map First job | Warehouse\\operative | Team\\leader | Warehouse\\manager | ~Forklift\\operator | ~Delivery\\driver | ~Stock\\controller | ~Removals\\operative | 1 y | 3 y | 5 y | 1 y | 2 y | 3 y | 1 y | warehouse operatives | wareh:uk-next, wareh:uk-route
+@sec Related careers
+R Forklift operator (\cref{ch:forklift-operator}): the same hall, one shelf higher.
+R Packaging technician (\cref{ch:packaging-technician}): where many of the boxes are filled.
+R Delivery driver (\cref{ch:delivery-driver}): takes over at the ramp.
+R Removals operative (\cref{ch:removals-operative}): packs whole households.

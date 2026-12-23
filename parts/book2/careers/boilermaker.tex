@@ -1,0 +1,243 @@
+% ============================================================================
+% Profile: boilermaker (slug boilermaker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7213/7214; UK SOC 2020 5212; US SOC 47-2011; PCS-ESE 623A; CNO-11 7313.
+% Scope: vessels that must be tight: boilers, tanks, heat exchangers, in heavy plate and tube; making, fitting on site and repair.
+% Open structures are the metal fabricator's.
+% Pay: the basis of every row is in data/pay/boilermaker.csv and in the measure box.
+\chapter{Boilermaker}\label{ch:boilermaker}
+
+\omimg{book2/ai/boilermaker-main.jpg}{0.76\linewidth}{Two boilermakers look into a pressure vessel. Every tube has to be tight before
+it goes back into service.}
+
+\begin{ataglance}
+\glance{The job}{Builds, fits and repairs boilers, tanks and other vessels of heavy steel that must not leak.} % ledger: boilm:us-fws, boilm:fr-cidj-made
+\glance{Route in}{A course of eight months to three years, or an apprenticeship of three and a half to four.} % ledger: indrt:fr-afpa-chaud, indrt:nl-cons, boilm:uk-app, bls:boilermakers
+\glance{Licence}{None found for the trade; extra authorisations for some work, for example in nuclear plants.} % ledger: boilm:fr-cidj-cond
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{3903} (Indonesia, estimate) to \usd{50490} (the United States, estimate); after 10 years from \usd{4559} (Indonesia, estimate) to \usd{76410} (the United States, estimate).} % ledger: chipfab:id-est-0, boilm:us-est-0, chipfab:id-est-10, boilm:us-est-10
+\glance{Hours}{Long: 80\,\% of US boilermakers work more than 40 hours a week.} % ledger: boilm:us-ctx
+\glance{Status}{Employee, in a workshop or sent from site to site.} % ledger: boilm:fr-cidj-cond, bls:boilermakers
+\end{ataglance}
+
+\section{The job}
+
+A boiler holds water and steam under pressure. A storage tank holds oil or chemicals. If a joint gives way, people can be hurt. The boilermaker: % ledger: boilm:us-fws, boilm:fr-cidj-made, boilm:uk-hse
+\begin{itemize}[nosep]
+\item traces the shape in full size on thick plates;
+\item cuts, bends and rolls them, cold or hot;
+\item joins them with the others by welding or riveting;
+\item cuts and bends the tubes and makes their ends steam-tight;
+\item tests the finished vessel, and later repairs it.
+\end{itemize}
+
+\paragraph{Small and large.} The French trade makes parts of household appliances and heating boilers. It also makes heat exchangers, bodies of trains and the tanks of
+refineries. % ledger: boilm:fr-cidj-made
+
+\paragraph{Three places of work.} In the workshop the parts are made. On the site they are lifted onto the foundations and joined. In a running plant or on a ship, old vessels are opened and
+repaired. % ledger: boilm:us-fws, boilm:us-tasks, boilm:us-repair
+
+\paragraph{Many metals.} Steel first, but also copper, brass and light alloys such as those of aluminium. % ledger: boilm:fr-cidj
+
+\paragraph{Hammer and computer.} Folding machines, laser welding and cutting are set by computer in many French workshops. The boilermaker still has to see the finished volume in the flat drawing, and needs the
+strength to handle heavy pieces. % ledger: boilm:fr-cidj-skill
+
+\input{parts/book2/people/boilermaker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{Before entering.} A boiler has been stopped for repair. The boilermaker puts on helmet, overalls, gloves and glasses, and a respirator where the air is bad. % ledger: boilm:us-gear, boilm:us-risk
+
+\paragraph{Through the manhole.} The way in is a narrow opening. Inside the drum or the furnace the work is done kneeling, stooping or crawling. % ledger: boilm:us-risk
+
+\paragraph{Reading the metal.} A tube is taken out, split and examined. Scale and thin spots tell what has happened, and a report says which tubes must go. % ledger: boilm:us-repair, boilm:us-tasks
+
+\paragraph{New tubes.} The replacements are cut and bent. Their ends are widened inside the holes of the drum until the joint is steam-tight. % ledger: boilm:us-fws
+
+\paragraph{Brick and lining.} Damaged firebrick around the burner is broken out and laid again. % ledger: boilm:us-repair
+
+\paragraph{The test.} The vessel is filled with water under pressure. Everyone looks for a drop. No drop: the repair is good. % ledger: boilm:us-repair, boilm:us-tasks
+
+\section{Routes in}
+
+French adults can learn the trade in about eight and a half months. The usual course takes three years, and US apprentices learn for about
+four. % ledger: indrt:fr-afpa-chaud, indrt:nl-cons, bls:boilermakers
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Another trade};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Course for adults\\(\num{1050} hours\\in France)};
+\node[box] (sch) at (4.6,1.1) {Course or\\apprenticeship\\(3--4 years)};
+\node[box] (op) at (9.2,0) {Boilermaker};
+\node[box] (al) at (13.5,1.1) {Work planner or\\technician};
+\node[box] (sv) at (13.5,-1.1) {Working team\\leader};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in: the long one from school, the short one for adults.}
+\end{omfigure}
+% ledger: indrt:fr-afpa-chaud, indrt:nl-cons, bls:boilermakers, indrt:nl-cons-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Technicien en chaudronnerie industrielle}; adult course & 3 y; \num{1050} h & end of lower secondary; arithmetic and geometry \\ % ledger: boilm:fr-cidj-study, shoe:fr-dip, indrt:fr-afpa-chaud, boilm:fr-afpa-entry
+Netherlands & \loc{Allround constructiewerker} (mbo level 3) & 3 y & lower secondary diploma (vmbo) \\ % ledger: indrt:nl-cons
+Spain & \loc{Técnico en Soldadura y Calderería} (grado medio) & \num{2000} h & lower secondary certificate \\ % ledger: indrt:es-sold, elec:es-title
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & \loc{Caldeireiro} short course, or SENAI apprenticeship & 160 h; 911 h & a test for SENAI \\ % ledger: indrt:br-fic-cald, indrt:br-senai-mg-cald, indrt:br-senai-mg-test
+India & ITI trade \loc{Welder (Structural)} & 1 y & class 8 \\ % ledger: metfab:in-weld
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & apprenticeship & about 4 y & high-school diploma \\ % ledger: bls:boilermakers
+United Kingdom & \loc{Metal fabricator} apprenticeship (level 3) & 42 months & employer's own hiring \\ % ledger: boilm:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{France: figures for adults.} At Afpa, the public training body, 88.9\,\% of the trainees passed the title in 2025, and 70.8\,\% found work within six months. The course asks for fractions, areas and volumes at the
+start. % ledger: indrt:fr-afpa-chaud-res, boilm:fr-afpa-entry
+
+\paragraph{Inside the French course.} Ten weeks go to common assemblies with bent and rolled parts, five to the preparation of complex jobs. Four weeks in a firm follow. The last nine are for difficult pieces, such as a welded
+structure that the heat tries to pull out of shape. % ledger: boilm:fr-afpa-prog
+
+\paragraph{Spain and Britain: one course for several trades.} The Spanish diploma names boilermakers next to welders, sheet workers and pipe fitters. In England the metal fabricator's apprenticeship covers petrochemical plants and
+ships; none is named after the boilermaker. % ledger: indrt:es-sold, boilm:uk-app
+
+\paragraph{The United States: four years as an apprentice.} The usual start is an apprenticeship of about four years after high school. In the workshops of the government helpers have lower grades, and grade 10 is the
+level of someone who carries out standard work alone. The boilermaker there also works out how much material the job needs and in what order the steps come. % ledger: bls:boilermakers, boilm:us-fws, boilm:us-alone
+
+\paragraph{Moving between countries.} Tracing, cutting, bending and rolling appear in the French and the US description alike. What changes is the approval for special work: France may ask for an extra authorisation in nuclear plants, and Spain for approved welders on nuclear
+equipment. % ledger: boilm:fr-cidj-cond, indrt:es-sold-robot
+
+\section{How selective it is, and where to study}
+
+The trade is small. The US had only \num{10200} boilermakers in 2025, and one SENAI class for the trade opens in the 2026 selection of Minas
+Gerais. % ledger: bls:boilermakers, indrt:br-senai-mg-cald
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées}, apprentice centres, Afpa & points from the marks of the last year of lower secondary; Afpa: a talk and a test of level \\ % ledger: boilm:fr-cidj-study, elec:fr-affelnet, boilm:fr-afpa-entry
+Netherlands & mbo colleges and training firms & right to a place for those registered by 1 April \\ % ledger: indrt:nl-cons-paths, elec:nl-toelating
+Spain & vocational schools & none found \\ % ledger: indrt:es-sold
+Portugal & vocational schools and training centres & none found \\ % ledger: elec:pt-cp
+Brazil & SENAI schools & Minas Gerais: 24 places in Contagem, by tests and rank order \\ % ledger: indrt:br-senai-mg-cald, indrt:br-senai-mg-test
+India & industrial training institutes (ITI) & 20 trainees a class; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: metfab:in-weld, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & institutes of the training corporation (TVTC) & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & apprenticeships with employers & none found \\ % ledger: bls:boilermakers
+United Kingdom & firms and colleges & employer's own hiring for the apprenticeship \\ % ledger: boilm:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Brazil: a class of 24.} Applicants for the SENAI class in Contagem are 16 to 22 years old. They sit ten questions of Portuguese and ten of mathematics. The course lasts 911 hours and is
+free. % ledger: indrt:br-senai-mg-cald, indrt:br-senai-mg-test
+
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}); this book assumes the group and the years. Britain is the agreement of engineering construction, for work on
+large industrial sites (\textsf{A}). The US figures are percentiles of all
+boilermakers, read as years (\textsf{E}). Three countries have public scales (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment with a boiler shop. India is the
+artisan scale of BHEL, a public engineering company; no post with the name boilermaker was found. Saudi Arabia is a public scale for Saudi nationals. Indonesia is an estimate from the minimum wage of Batam (\textsf{E}). France is the median pay band by age, in 2023, of the group that its statistics name after this trade, with sheet metal workers and forge operators in it (\textsf{E}). % ledger: indpay:fr-met-1, indpay:fr-met-5, boilm:fr-place, indpay:nl-mt-e, boilm:nl-place, indpay:es-met-g4, boilm:es-place, indpay:pt-aim, indpay:pt-aim-posts, boilm:pt-place, indpay:uk-naeci, indpay:uk-naeci-grades, boilm:uk-place, boilm:us-oes, indpay:br-nuc, boilm:br-place, indpay:in-psu, boilm:in-place, indpay:sa-b, indpay:sa-def, chipfab:id-btm, boilm:fr-bts, boilm:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/boilermaker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{boilermaker}{Gross pay of boilermakers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: well paid for a manual trade.} The median boilermaker earned \usd{76410} in 2025, and a tenth more than \usd{110370}. The median metal fabricator had \usd{51330}. Four in five work more than 40 hours a
+week. The agreement for building work on the federal Hanford site, in Washington State, gives a journeyman \usd{45.33} an hour, about \usd{94290} a year without overtime, which is above the median of the trade. % ledger: bls:boilermakers, metfab:us-oes, boilm:us-ctx, indpay:us-han-boil
+
+\paragraph{The United States: the apprentice's ladder.} At Hanford six steps of \num{1000} hours lead to the full rate, from 70\,\% to 95\,\% of it. A foreman has \usd{49.86} an hour. % ledger: indpay:us-han-boil
+
+\paragraph{France: worker or technician.} The careers service CIDJ puts a new worker at the legal minimum and a new technician at about \eur{2000} a month. In the metal agreement class 7, reached after some ten years, has a minimum rate of \eur{26680} a year, \eur{3300} less than the lower end of the band that the survey found at that age. % ledger: boilm:fr-cidj-pay, indpay:fr-met-5, boilm:fr-place, boilm:fr-bts
+
+\paragraph{Brazil: from the broom to the plan.} Nuclep takes beginners for cleaning and support at \brl{2033} a month. Boiler work under guidance needs two years of experience and starts at \brl{4395}. Those who plan
+the work and guide others, after six years, start at \brl{7834}. % ledger: indpay:br-nuc, indpay:br-nuc-exp, indpay:br-nuc-posts, boilm:br-place
+
+\paragraph{Britain: the welder's supplement.} On large sites the craft grades pay \gbp{22.50} to \gbp{24.43} an hour. Workers with proven welding skills receive up to \gbp{0.47} an hour more. % ledger: indpay:uk-naeci, boilm:uk-weld
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Narrow places.} Kneeling, stooping and crawling in drums and furnaces, with little air. % ledger: boilm:us-risk
+\item \textbf{Weight.} 23 kilograms are lifted often, and up to 45 pushed or pulled. % ledger: boilm:us-risk
+\item \textbf{Height.} Vertical ladders, sometimes with the tools in one hand. % ledger: boilm:us-risk
+\item \textbf{Noise, fumes, acid.} Ear plugs, face shield and respirator belong to the outfit. % ledger: boilm:us-risk, boilm:us-gear
+\end{itemize}
+
+\paragraph{Pressure.} Steam that escapes burns, and a vessel that bursts can throw metal. In Britain those who install, repair or test pressure systems must be trained for the task. % ledger: boilm:uk-hse
+
+\paragraph{Hours and travel.} The British careers service describes site work with evenings, weekends and periods away from home. In a French workshop there may be shifts. % ledger: boilm:uk-away, boilm:fr-cidj-cond
+
+\paragraph{What is hard.} Of the US workers, 73\,\% have time pressure every week, and nearly all call exactness very or extremely important. The job is often done inside
+a closed space. % ledger: boilm:us-ctx, boilm:us-risk
+
+\paragraph{Jobs.} Power plants, ships, chemical works and refineries use the vessels they make, and boilermakers repair as well as build. % ledger: boilm:us-fws, boilm:fr-cidj-made
+
+\section{Where it leads}
+
+\paragraph{Planning.} The French adult course has a module on preparing complex jobs and following each step, and the Dutch one leads to work planner. % ledger: boilm:fr-afpa-prog, indrt:nl-cons-next
+
+\paragraph{Leading.} On British sites the working chargehand is chosen among the advanced craft. At Nuclep the upper categories plan the work and guide others. % ledger: indpay:uk-naeci-grades, indpay:br-nuc-posts
+
+\paragraph{Inspecting.} In Britain most pressure systems must have a written plan of examination, made by a competent person. % ledger: boilm:uk-hse
+
+\needspace{20\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Helper};
+\node[role] (op) at (4.7,0) {Boilermaker};
+\node[role] (st) at (9.4,0) {Work planner};
+\node[role] (sv) at (13.6,0) {Workshop or\\site manager};
+\node[lat] (sm) at (0,-1.6) {Welder or\\pipe fitter};
+\node[role] (qc) at (4.7,-1.6) {Working team\\leader};
+\node[lat] (sa) at (9.4,-1.6) {Vessel inspector};
+\node[role] (ow) at (13.6,-1.6) {Own repair firm};
+\draw[->, omCard, thick] (g) -- node[yrs] {3--4 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {4--6 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (sa);
+\draw[->, omCard, thick] (qc.south) -- ++(0,-0.45) -| node[yrs, pos=0.25] {5--10 y} (ow.south);
+\end{tikzpicture}
+\par\smallskip{\small Where boilermakers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: indrt:nl-cons-next, indpay:uk-naeci-grades, indrt:es-sold
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Metal fabricator (\cref{ch:metal-fabricator}): the same steps for open structures.
+\item Sheet metal worker (\cref{ch:sheet-metal-worker}): thin metal, folded instead of rolled.
+\item Non-destructive testing inspector (\cref{ch:non-destructive-testing-inspector}): looks inside the welds of the vessel.
+\item Welder and pipefitter (Book~1): join the plates, and lead the pipes to the vessel.
+\end{itemize}
+\label{ch:boilermaker:end}

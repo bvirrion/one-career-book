@@ -1,0 +1,12 @@
+{"slug": "water-well-driller", "p": "wwdri", "uk": {"soc": "8132", "title": "Mining and quarry workers and related operatives", "grp": "81"}, "es": {"sub": "81"}, "fr": {"pcs": "621G"},
+ "us": {"p10": 44900, "p50": 60190, "ids": ["wwdri:us-p10", "wwdri:us-pay"], "src": "ONET-DRILL"},
+ "proxy": {"slug": "groundworker", "name": "groundworker", "ratio": 1.0109, "ratio_id": "wwdri:all-ratio", "src": "BOOK1-GRNDW", "how": "British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay", "ccs": ["br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b wwdri:nl-func wwdri:nl-est ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: drilling assistant (group B), driller II (group C, at five years by assumption), driller I (group D, at ten years by assumption), times 2,080 hours (40 a week); one wage per group; 8 % holiday allowance on top.","group B"],
+        ["2-3","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b wwdri:nl-func wwdri:nl-est","","group B"],
+        ["5","21.24","21.24","hour","2080","2026","A","base","ststfi:nl-bi-c wwdri:nl-func wwdri:nl-est","","Boormeester II, group C, assumed"],
+        ["10","22.68","22.68","hour","2080","2026","A","base","ststfi:nl-bi-d wwdri:nl-func wwdri:nl-est","","Boormeester I, group D, assumed"]],
+ "pt": [["0","980","980","month","14","2026","A","base","wwdri:pt-cct elec:pt-14","Madeira construction agreement (regional), 2026: the driller's learner, then the driller (\\\\loc{sondador}), placed on the points by assumption; month times 14.","learner"],
+        ["2-3","1046.08","1046.08","month","14","2026","A","base","wwdri:pt-cct elec:pt-14","","sondador, placing assumed"],
+        ["5","1046.08","1046.08","month","14","2026","A","base","wwdri:pt-cct elec:pt-14","","sondador"],
+        ["10","1046.08","1046.08","month","14","2026","A","base","wwdri:pt-cct elec:pt-14","","sondador"]]}}

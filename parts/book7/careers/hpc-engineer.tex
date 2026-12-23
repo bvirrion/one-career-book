@@ -1,0 +1,255 @@
+% Profile: high-performance computing engineer (Book 7, 2026-12-12). Facts: sources/ledger/hpc-engineer.md (prefix
+% hpc); context rows from software-developer.md (dev), quant.md (quant), data-engineer.md (deng).
+% Codes (not printed): no ISCO-08 or O*NET-SOC code of its own (ISCO-08 2511/2512; O*NET 15-1299.08 Computer Systems
+% Engineers/Architects is the nearest US group); French public research: REFERENS III E1E45 (IR), E2E47 (IE).
+\chapter{High-performance computing engineer}\label{ch:hpc-engineer}
+\omimg{book7/ai/hpc-engineer-machine-room.jpg}{0.72\linewidth}{Two engineers in the aisle of a supercomputer machine
+room: one reseats a cable in an open rack, the other watches a heat map of the machine on a tablet.}
+
+\begin{ataglance}
+\glance{The job}{Builds, runs and tunes supercomputers and the programs that run on them: chooses the methods and
+tools for a simulation, makes its code run fast on thousands of processors, and helps the scientists and engineers
+who use the machine.}% ledger: hpc:fr-referens, hpc:fr-referens-act
+\glance{Route in}{A degree in computing, mathematics or physics, often a master's or an engineering degree; for the
+expert posts of public research in France, a doctorate or an engineering degree.}% ledger: hpc:us-edu, hpc:fr-referens-dip
+\glance{Licence}{None.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{3182}--\usd{5090} (Indonesia, estimate) to \usd{71348} (United States);
+after 10 years from \usd{10924}--\usd{21338} (Indonesia, estimate) to \usd{104546}--\usd{154054} (United Kingdom,
+estimate). Cells marked E are estimates.}% ledger: hpc:id-est-0, hpc:us-g-0, hpc:id-est-10, hpc:uk-est-10
+\glance{Hours}{Full time; in the closest US group, computer systems engineers, 41\,\% work more than 40 hours a
+week.}% ledger: hpc:us-week
+\glance{Status}{Employees, of national computing centres, research bodies and universities, and of firms that run
+their own supercomputers, from energy companies to cloud providers.}% ledger: hpc:eu-eurohpc, hpc:all-top-eu
+\end{ataglance}
+
+\section{The job}
+A supercomputer is many thousands of ordinary processors and graphics chips, joined by a very fast network and made
+to work on one problem at once: a weather forecast, the airflow over a wing, the folding of a protein, the training
+of a large AI model. The machine is fast only if the program is written for it. The high-performance computing (HPC)
+engineer stands between the machine and its users. The French ministry of research, which describes the job for its
+universities and laboratories, gives the mission in one sentence: use mathematical and computing methods to solve a
+problem of simulating a model, optimise its programming on the target machine, and propose the tools that suit
+it.% ledger: hpc:fr-referens
+
+\paragraph{Three kinds of post.} Some HPC engineers run the machine: they install the system, the job scheduler, the
+storage and the libraries, watch the load and fix failures, and the US salary-data firm lists an HPC system
+administrator beside the engineer. Others work on codes: they measure where a simulation loses time, rewrite the slow
+parts so that they use every core and every graphics chip, and check that the faster code still gives the same
+answer. Others again support users: they help a physicist or a climate scientist choose a method, port a code to a
+new machine, and teach courses. In large centres the three are separate teams; in a small university centre one
+engineer does all three.% ledger: hpc:us-g-all, hpc:fr-referens-act
+
+\paragraph{What the job asks.} The French job sheet lists, among the main activities: leading technical projects,
+supervising the engineers and technicians who support the users, advising researchers on methods and tools for the
+architecture of the machines, evaluating the quality of codes and of their results, managing the life cycle of the
+computed data, training, and taking part in choosing, buying and running the computers. It asks for mathematics,
+mathematical libraries, algorithms, numerical modelling and simulation, programming languages, and English at
+level B2 to C1.% ledger: hpc:fr-referens-act
+
+\paragraph{The machines.} The TOP500 list ranks the world's fastest computers twice a year by a standard benchmark.
+In November 2026, five systems passed the exascale mark, a billion billion operations a second; the first was in
+China, the next three in US Department of Energy laboratories. In Europe, the EuroHPC Joint Undertaking had procured
+twelve supercomputers, among them MareNostrum~5 in Barcelona and Deucalion in Guimarães, with a thirteenth, Alice
+Recoque, under construction in France. Firms run their own: an Italian energy company had two of the ten fastest
+machines in the world, and a cloud provider another.% ledger: hpc:all-top1, hpc:all-top-us, hpc:eu-eurohpc, hpc:all-top-eu
+
+\begin{table}[!htbp]
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}r>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.6cm}rr@{}}
+\toprule
+Rank & System and site & Country & PFlop/s & Power, kW \\
+\midrule
+1 & LineShine, National Supercomputing Centre in Shenzhen & China & 2,198 & 42,220 \\% ledger: hpc:all-top1
+2 & El Capitan, Lawrence Livermore National Laboratory & United States & 1,809 & 29,685 \\% ledger: hpc:all-top-us
+3 & Frontier, Oak Ridge National Laboratory & United States & 1,353 & 24,607 \\% ledger: hpc:all-top-us
+4 & Aurora, Argonne National Laboratory & United States & 1,012 & 38,698 \\% ledger: hpc:all-top-us
+5 & JUPITER Booster, EuroHPC and Jülich & Germany & 1,000 & 15,794 \\% ledger: hpc:all-top-eu
+6 & HPC7, Eni (energy company) & Italy & 572 & 8,735 \\% ledger: hpc:all-top-eu
+7 & Eagle, Microsoft Azure (cloud) & United States & 561 & \nodata \\% ledger: hpc:all-top-eu
+\bottomrule
+\end{tabularx}}
+\par\smallskip{\footnotesize PFlop/s: thousand million million operations a second on the list's benchmark;
+1,000 PFlop/s is one exaflop. Power: the list gives none for Eagle.}
+\end{dated}
+\caption{The seven fastest computers of the TOP500 list, November 2026.}
+\end{table}
+
+\paragraph{How many.} No country counts HPC engineers apart. The US salary-data firm prices the job on its own; the
+official statistics file it with the computer systems engineers, the systems administrators or the software
+developers.% ledger: hpc:us-g-all, hpc:us-week
+
+\input{parts/book7/people/hpc-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+No source gives the engineer's hours by the clock; the job sheets give the parts of the day. An engineer on the
+operations side starts with the state of the machine: nodes that failed overnight, jobs stuck in the queue, a
+storage system filling up. An engineer on the code side spends hours on one program: running it at small and large
+size, reading the profiler's report of where the time goes, changing a loop or the way data moves between
+processors, then running it again. Support takes the rest: answering users' tickets, a meeting with a research team
+about the next version of their code, a training course on parallel programming. Every few years comes the biggest
+project, the choice and installation of a new machine, which the French job sheet counts among the
+activities.% ledger: hpc:fr-referens-act
+
+\paragraph{The week.} In the closest US group, computer systems engineers, 59\,\% work 40 hours a week and 41\,\%
+more. The law caps the week: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil,
+cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi Arabia. The
+Spanish IT agreement caps the year at 1,800 hours; in a French private firm under the IT agreement an engineer at
+manager level may be on at most 218 days a year.% ledger: hpc:us-week, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week, dev:es-1800, dev:fr-35h
+
+\paragraph{Remote work.} The machine is reached over the network, so most of the work can be done from anywhere;
+installing hardware and replacing failed parts needs the machine room. 63.0\,\% of the US computer and mathematical
+occupations teleworked at least part of their hours in November 2026.% ledger: deng:us-telework
+
+\paragraph{Travel.} The French job sheet names possible travel: to partner centres, to the meetings of national and
+international projects, and to conferences.% ledger: hpc:fr-referens-act
+
+\section{Routes in}
+No country licenses the job. In the United States, 61.0\,\% of HPC engineers hold a bachelor's degree as their
+highest degree, 21.6\,\% a master's and 9.2\,\% an associate degree. In French public research the expert post in
+scientific computing asks for a doctorate or an engineering degree, in mathematics, scientific computing, modelling,
+numerical simulation or high-performance computing.% ledger: dev:all-licence, hpc:us-edu, hpc:fr-referens-dip
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (deg) at (0,0) {Degree in computing,\\mathematics or physics};
+\node[box] (mas) at (3.9,0.7) {Master's or\\engineering degree};
+\node[box] (phd) at (7.8,1.4) {Doctorate with\\simulation codes};
+\node[box] (jun) at (5.85,-1.0) {Systems administrator\\or developer};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (hpc) at (11.7,0) {HPC engineer};
+\draw[->] (deg.east) -- (mas.west); \draw[->] (deg.east) -- (jun.west);
+\draw[->] (mas.east) -- (phd.west); \draw[->] (mas.east) -- (hpc.west);
+\draw[->] (jun.east) -- (hpc.west); \draw[->] (phd.east) -| (hpc.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree, often a master's or an engineering degree, sometimes a doctorate, or a
+first post running systems or writing code.}
+\end{omfigure}% ledger: hpc:us-edu, hpc:fr-referens-dip
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing or scientific computing; some a doctorate & 7; 8 & 5 & none \\% ledger: quant:fr-ing, quant:fr-master, hpc:fr-referens-dip
+Netherlands & WO bachelor and master in computing, mathematics or physics & 6; 7 & 3+1 & none \\% ledger: quant:nl-bachelor, quant:nl-master
+Spain & \loc{grado} in computer engineering; \loc{máster} & 6; 7 & 4+1 & none \\% ledger: dev:es-grado, stcomp:es-nc-data
+Portugal & \loc{licenciatura} in computer engineering; \loc{mestrado} & 6; 7 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech; some an M.Tech & 6; 7 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's degree; some a master's & 6; 7 & 4; 6 & none \\% ledger: hpc:us-edu, dev:us-bach-years
+United Kingdom & degree in computing, mathematics or physics; some a master's & 6; 7 & 3; 4 & none \\% ledger: dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} With no licence, the employer judges the codes and the systems a candidate has
+worked on.% ledger: dev:all-licence
+
+\section{How selective it is, and where to study}
+The first degrees are those of the developer, from open universities to very selective engineering schools; the
+table of computing degrees gives their schools and admission figures. Physics and mathematics degrees lead to the
+job as well, through simulation.% ledger: hpc:fr-referens-dip
+
+\input{parts/book7/schools/computing}
+
+\paragraph{A European master's in HPC.} The EuroHPC Joint Undertaking funds a pan-European master's programme,
+EUMaster4HPC, with about 10 million euros. It is run by 11 universities, among them Sorbonne Université in France
+and the Universitat Politècnica de Catalunya in Spain. The first cohort had 50 students, in September 2022, and the
+second 100; the second phase aims at 400 students. Students from the participating countries may receive European
+funds.% ledger: hpc:eu-master
+
+\paragraph{Where employers recruit.} The national computing centres and the research bodies recruit engineers with a
+degree in computing or a doctorate with simulation work; in France the public research bodies recruit into the corps of study
+engineers and research engineers, whose pay grid is below.% ledger: hpc:fr-ir, hpc:fr-referens
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} No country publishes the pay of HPC engineers apart. In French public
+research, the national grid fixes the base pay of the study and research engineers by step: a research engineer
+starts at \eur{2289.09} a month gross and reaches \eur{3372.10} after 10 years and \eur{4110.52} at the top of the
+normal class, after 18; premiums come on top.% ledger: hpc:fr-ir
+
+\begin{measure}[What the pay figures measure]
+\textbf{S}, public pay scale: France, the national grid of the public research bodies' engineers, from the study
+engineer (low) to the research engineer (high), base pay without premiums, at the step reached after the years
+shown; private employers are not bound by this grid. \textbf{G}, salary guide: a salary-data firm's averages
+by years of experience in the United States (under 1, 2--4, 5--8, over 8). \textbf{E}, estimates: no guide in the
+other eight countries has an HPC row, so a ratio is used: the software developer's pay
+(\cref{ch:software-developer}) times the US ratio of the HPC engineer to the developer at the same point (0.87 at
+entry, 1.02 at 2--4 years, 0.95 at 5--8, 0.84 after 8). In the United Kingdom the developer's figures after entry are
+a recruiter's London bands, so the estimates there are London figures. All figures are gross base
+pay.% ledger: hpc:fr-ie, hpc:fr-ir, hpc:us-g-0, hpc:nl-est-0, hpc:uk-est-2-3, hpc:uk-est-10
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/hpc-engineer_pay.tex}
+\end{dated}
+
+\paychart{hpc-engineer}{Gross pay of HPC engineers by years of experience, at purchasing-power parity, thousands of
+international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} In French public research, the steps: one every one to three years, then promotion
+to the research engineers' upper class, whose base pay runs from \eur{3017.66} to \eur{5277.22} a month at its
+special step. In the US salary-data firm's table the average rises from \usd{71348} under 1 year to \usd{109342} at
+2--4 years and \usd{143086} after 8; the middle half of all HPC engineers earn \usd{97221}--\usd{116184}.% ledger: hpc:fr-ir, hpc:fr-irhc, hpc:us-g-0, hpc:us-g-2, hpc:us-g-10, hpc:us-g-all
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Deadlines.} In the closest US group, computer systems engineers, 59\,\% face strict deadlines at least
+once a week and 14\,\% every day.% ledger: hpc:us-press
+\item \textbf{Screen.} 41\,\% sit continually or almost continually, 32\,\% more than half the time.% ledger: hpc:us-sit
+\item \textbf{The machine room.} The machines draw large amounts of power: El Capitan, the second
+machine of the November 2026 list, draws 29,685 kW, and the first 42,220 kW.% ledger: hpc:all-top-us, hpc:all-top1
+\item \textbf{A moving target.} The French job sheet expects steady change: more computing power and exponentially
+more data, new programming models, larger problems, codes coupled together.% ledger: hpc:fr-referens
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Expert and project lead.} The French job sheet places the expert in scientific computing at research
+engineer level, leading projects and supervising a team of engineers and technicians. In the grid, the research
+engineer moves through ten steps in 18 years, then by promotion to the upper class.% ledger: hpc:fr-referens-act, hpc:fr-ir, hpc:fr-irhc
+
+\paragraph{Head of a computing centre.} The engineers who take part in choosing and buying machines, and who manage
+a team, can go on to run a centre's operations or a whole centre.% ledger: hpc:fr-referens-act
+
+\paragraph{Lateral moves.} The same skills serve other large systems: cloud platforms
+(\cref{ch:devops-engineer}, \cref{ch:cloud-solutions-architect}), the training of large AI models
+(\cref{ch:machine-learning-engineer}), compilers and the lower layers of software (\cref{ch:compiler-engineer},
+\cref{ch:systems-software-engineer}), and, in finance, the low-latency systems of trading firms
+(\cref{ch:quant}).% ledger: hpc:all-top-eu, hpc:fr-referens
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role] (adm) at (0,0) {Systems administrator\\or developer};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (4.2,0) {HPC engineer};
+\node[role] (exp) at (8.4,0) {Expert or\\project lead};
+\node[role] (head) at (12.6,0) {Head of operations\\or of a centre};
+\node[side] (cl) at (2.6,-2.4) {Cloud or AI\\infrastructure};
+\node[side] (cmp) at (6.2,-2.4) {Compilers or\\systems software};
+\node[side] (fin) at (9.8,-2.4) {Low-latency\\finance};
+\draw[->, omCard, thick] (adm) -- (t);
+\draw[->, omCard, thick] (t) -- (exp);
+\draw[->, omCard, thick] (exp) -- (head);
+\draw[omCard!70, dashed] (t.south) -- (4.2,-1.3) -- (9.8,-1.3);
+\draw[omCard!70, dashed] (4.2,-1.3) -- (2.6,-1.3);
+\foreach \n/\x in {cl/2.6,cmp/6.2,fin/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up in a computing centre; dashed: moves to cloud and AI
+infrastructure, to compilers and systems software, or to finance.}
+\end{omfigure}% ledger: hpc:fr-referens-act, hpc:all-top-eu
+
+\section{Related careers}
+Next to the HPC engineer in this book are the network and systems administrator
+(\cref{ch:network-systems-administrator}), who runs smaller systems, the DevOps and cloud engineer
+(\cref{ch:devops-engineer}), the compiler engineer (\cref{ch:compiler-engineer}), the machine-learning engineer
+(\cref{ch:machine-learning-engineer}), whose largest models train on these machines, and the physicist
+(\cref{ch:physicist}), one of the machines' main users.% ledger: hpc:fr-referens, hpc:all-top-eu
+
+\label{ch:hpc-engineer:end}

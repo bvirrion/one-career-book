@@ -1,0 +1,260 @@
+% Profile: internal medicine physician (Book 5, written 2026-12-18, stint 2). Facts:
+% sources/ledger/internal-medicine-physician.md; shared rows from study-medicine.md (stmed), general-practitioner.md
+% (gp) and emergency-physician.md (em). Codes (not printed): O*NET-SOC 29-1216.00 General Internal Medicine
+% Physicians; ISCO-08 2212 specialist medical practitioners (no ledger row: not printed). ledger: im:all-codes
+\chapter{Internal medicine physician}\label{ch:internal-medicine-physician}
+\omimg{book5/ai/internal-medicine-physician-ward.jpg}{0.72\linewidth}{An internal medicine physician explains a
+result to a patient on a hospital ward, two junior doctors beside him.}
+
+\begin{ataglance}
+\glance{The job}{The hospital specialist of adult medical illness without surgery: diagnoses unclear and combined
+illnesses, treats heart, lung, kidney, digestive and hormonal diseases, and follows complex patients on the ward and
+in clinic.}% ledger: im:us-tasks
+\glance{Route in}{A medical degree, then specialty training in internal medicine: two years in Brazil, three in
+India and the United States, three of core training in the UK before higher training, four in Saudi Arabia, five in
+France and Spain.}% ledger: im:br-res, im:in-md, im:us-acgme, im:uk-route, im:sa-res, im:fr-des, im:es-prog
+\glance{Licence}{Registration as a doctor, then the specialist title in internal medicine; in the UK the full MRCP
+diploma before higher training.}% ledger: im:uk-imt, gp:all-eu
+\glance{Pay}{At entry from \usd{2330} a year (Indonesia, the internship allowance) to \usd{95772} (a US resident); at
+10 years from \usd{2469} (Indonesia, civil-service basic pay) to \usd{256560} (the US median).}% ledger: gp:id-bbh, stmed:us-res, stmed:id-3b, im:us-pay
+\glance{Hours}{Mostly regular day work on wards and in clinics, with on-call nights and weekends; 59\,\% of US
+general internists work more than 40 hours a week.}% ledger: im:us-ctx
+\glance{Status}{Employed by a hospital, on the public hospital doctors' scales in most of the ten countries; French
+hospital practitioners may add private consultations within the hospital.}% ledger: stmed:fr-ph, stmed:es-fea, stmed:br-ebserh, stmed:uk-cons, stmed:fr-ph-hours
+\end{ataglance}
+
+\section{The job}
+Internal medicine is the medicine of adults' internal organs treated without an operation: the heart and blood
+vessels, the lungs, the kidneys, the digestive system, the glands that make hormones, the blood and the immune
+system. The internist (in the UK, the physician in general internal medicine) looks after the whole patient, often an
+older person with several of these illnesses at once, and is the doctor other specialists call on when a diagnosis
+is unclear. % ledger: im:us-tasks
+
+\paragraph{Diagnosis.} The core of the work is the diagnosis that is not obvious: fever without a cause, weight loss,
+anaemia, symptoms that do not fit one organ. The internist takes a long history, examines, orders and reads blood
+tests and imaging, and weighs results that point in different directions; O*NET lists the diagnosis of cases where
+several illnesses overlap or the cause is unclear among the main tasks. % ledger: im:us-tasks
+
+\paragraph{Treatment.} The internist treats high blood pressure, heart failure, diabetes, lung, kidney and digestive
+diseases, prescribes medicines and other treatment, and adjusts them as the patient's condition changes. % ledger: im:us-tasks
+
+\paragraph{Long care.} Many patients have chronic, complex conditions; the internist follows them for years in the
+outpatient clinic, explains tests and treatments, and advises on prevention. % ledger: im:us-tasks
+
+\paragraph{The base of the medical specialties.} In several countries internal medicine is also the first stage of the
+other medical specialties. In Brazil its two-year residency is the prerequisite of cardiology, endocrinology,
+gastroenterology, nephrology, pulmonology and rheumatology; in the UK the three years of Internal Medicine Training
+come before the group 1 medical specialties, which keep about a year of internal medicine within their own
+training. % ledger: im:br-res, im:uk-route
+
+\input{parts/book5/people/internal-medicine-physician} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{The ward.} On the ward the internist sees each inpatient, reviews the new results, examines, and adjusts
+the treatment; the Dutch training spends at least twelve months on such a general internal medicine ward.
+% ledger: im:us-tasks, im:nl-train
+
+\paragraph{Clinic and consultations.} Part of the week is spent in the outpatient clinic, seeing patients referred by
+family doctors or followed after a stay; another part answering calls from other wards about the medical problems of their patients. The Dutch training reserves at least eight months for
+outpatient work and four to six for this consultation work. % ledger: im:nl-train
+
+\paragraph{The acute take.} Hospital internists also receive the patients admitted as medical emergencies, the
+acute medical take; the UK's three-year Internal Medicine Training prepares trainees to lead it at a senior level.
+21\,\% of US general internists describe an irregular schedule. % ledger: im:uk-imt, im:us-ctx
+
+\paragraph{Hours.} In the United States 59\,\% of general internists work more than 40 hours a week and 27\,\% exactly
+40; 79\,\% describe a regular schedule. % ledger: im:us-ctx
+
+\section{Routes in}
+The route is the medical degree, described with the general practitioner (\cref{ch:general-practitioner}), then
+specialty training in internal medicine. Its length varies from two to six years, and in several countries it is the
+common trunk of the medical specialties. % ledger: im:br-res, im:nl-years, im:uk-route
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=3.0cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (sec) at (0,0) {Upper secondary\\ school};
+\node[box] (deg) at (3.7,1.2) {Medical degree,\\ 4\textonehalf{} to 6 years};
+\node[box] (fnd) at (7.4,1.2) {Internship or\\ foundation, 1--2 years};
+\node[box] (trn) at (11.1,1.2) {Internal medicine\\ training, 2 to 6 years};
+\node[box] (bac) at (3.7,-1.2) {Bachelor's degree\\ (US), 4 years};
+\node[box] (job) at (11.1,-1.2) {Internal medicine\\ physician};
+\node[box] (sub) at (7.4,-1.2) {Medical sub-specialty\\ (cardiology \ldots)};
+\draw[->, omCard] (sec) -- (deg); \draw[->, omCard] (deg) -- (fnd); \draw[->, omCard] (fnd) -- (trn);
+\draw[->, omCard] (trn) -- (job); \draw[->, omCard] (sec) -- (bac); \draw[->, omCard] (bac) -- (deg);
+\draw[->, omCard, dashed] (trn.south west) -- (sub.north east);
+\end{tikzpicture}% ledger: gp:in-mbbs, stmed:us-route, gp:uk-route, im:uk-route, im:br-res, im:nl-years
+\par\smallskip{\small The usual route to internal medicine; dashed: internal medicine as the first stage of another
+medical specialty.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual route (local name) & Training & Entry to the training \\
+\midrule
+France & Six years of medical studies, then the \loc{DES de médecine interne et immunologie clinique} & 5 years & national exams and rank \\% ledger: stmed:fr-cycles, im:fr-des
+Netherlands & \loc{Geneeskunde} (six years), then training as \loc{internist} & 6 years & \nodata \\% ledger: gp:nl-degree, im:nl-years
+Spain & \loc{Grado en Medicina}, then residency in \loc{Medicina Interna} & 5 years & national MIR exam \\% ledger: im:es-prog, im:es-places
+Portugal & \loc{Mestrado integrado em Medicina}, a general training year, then \loc{Medicina Interna} & \nodata & national map of places \\% ledger: stmed:pt-int, im:pt-places
+Brazil & \loc{Graduação em Medicina}, then residency in \loc{Clínica Médica} (direct access) & 2 years & residency selection \\% ledger: gp:br-degree, im:br-res
+India & MBBS and internship, then \loc{MD (General Medicine)} & 3 years & NEET-PG \\% ledger: gp:in-mbbs, im:in-md, em:in-md
+Indonesia & Medical degree and the one-year internship (PIDI) & \nodata & \nodata \\% ledger: gp:id-int
+Saudi Arabia & Medical degree and internship year, then the internal medicine residency & 4 years & \nodata \\% ledger: stmed:sa-kau, im:sa-res
+United States & Bachelor's degree, MD or DO, then internal medicine residency & 3 years & the Match \\% ledger: stmed:us-route, im:us-acgme
+United Kingdom & Medical degree, two-year foundation programme, Internal Medicine Training, then higher training & 3 years + higher & national recruitment \\% ledger: gp:uk-route, im:uk-route, im:uk-ratio
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{The training itself.} In France the five years run from a core phase in internal medicine and in infectious
+and tropical diseases, through six placements that include intensive care and four free choices, to a year of
+consolidation in internal medicine. The Dutch training has a base part (at least twelve months on a general internal
+medicine ward, eight in outpatient clinics, four to six each in consultation work and intensive care, and elective
+placements in cardiology, lung diseases, haematology, oncology or infectious diseases) and a differentiation of 24
+months in years 5 and 6, in one field or several. The Riyadh programme of King Faisal Specialist Hospital and
+Research Centre rotates residents through the medical specialties for four years under the rules of the Saudi
+Commission for Health Specialties. % ledger: im:fr-des, im:nl-train, im:nl-years, im:sa-res
+
+\paragraph{The UK route.} After foundation, Internal Medicine Training lasts three years, and the full MRCP(UK)
+diploma is needed to enter specialty training at ST4. The group 1 specialties integrate about a year of internal
+medicine with their own training; group 2 specialties recruit after two years of
+Internal Medicine Training. % ledger: im:uk-route, im:uk-imt
+
+\paragraph{India.} The MD in general medicine is a three-year broad-specialty degree entered through NEET-PG; its
+students work as full-time resident doctors, spend three months in a district hospital, and receive a stipend at the
+rate of the government medical colleges of their state. % ledger: im:in-md, em:in-md
+
+\paragraph{Moving between countries.} The basic medical degree is recognised automatically throughout the European
+Union; specialist titles are recognised automatically where the specialty figures for both countries in the EU
+directive's list of 56 specialist qualifications. Outside the EU, a doctor trained abroad passes the host country's
+exams and often repeats part of the training. % ledger: gp:all-eu
+
+\section{How selective it is, and where to study}
+\paragraph{The medical degree.} Entry to medicine is selective in all ten countries; the named schools and their
+figures are given with the general practitioner (\cref{ch:general-practitioner}). % ledger: stmed:fr-cycles
+
+\paragraph{The specialty.} Internal medicine is one of the largest specialties, with many training posts.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Programme or place & Places and selectivity \\
+\midrule
+France & DES de médecine interne et immunologie clinique, Université Côte d'Azur (Nice) and the other faculties & posts taken by national rank after the second cycle \\% ledger: im:fr-des
+Spain & MIR residency in internal medicine & 442 places out of 9,276 MIR places (2026) \\% ledger: im:es-places
+Portugal & Internship in internal medicine & 216 places out of 2,338 (2026) \\% ledger: im:pt-places
+Brazil & Hospital de Urgências de Goiás (HUGO), state selection of Goiás & 9 places in the two-year residency (2026) \\% ledger: im:br-res
+India & MD (General Medicine) in medical colleges & entry by NEET-PG \\% ledger: im:in-md, em:in-md
+Saudi Arabia & King Faisal Specialist Hospital and Research Centre, Riyadh & four-year programme \\% ledger: im:sa-res
+United States & Internal medicine residencies (ACGME, 2024--25) & 688 programmes, 34,086 residents in training \\% ledger: stmed:us-gme-im
+United Kingdom & Internal Medicine Training, 2025 & 8,841 applications for 1,678 posts (5.27 per post); general internal medicine ST4 191 for 17 \\% ledger: im:uk-ratio
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{What the figures mean.} Internal medicine offers more posts than almost any other medical specialty: in the
+United States 34,086 of the 167,083 residents and fellows in accredited training in 2024--25, about a fifth; in Spain 442 places, the third
+largest number after family medicine's 2,544 and paediatrics' 530; in Portugal 216, the largest after family
+medicine's 675. Entry at the start of
+UK training was 5.27 applications a post in 2025, much less than emergency medicine's 14.23
+(\cref{ch:emergency-physician}); general internal medicine at ST4 was more contested, 11.24 a post.
+% ledger: stmed:us-gme-im, stmed:us-gme-all, im:es-places, gp:es-places, im:pt-places, gp:pt-places, im:uk-ratio, em:uk-ratio
+
+\section{Pay by experience}
+\begin{measure}
+Base pay. Experience counts from the first paid post after the medical degree, so the early points are training
+posts: France \loc{interne} years 1 and 3; the Netherlands the university hospitals' scale for doctors in training;
+Spain resident years 1 and 3; Portugal the general training year and the specialty years; Brazil the resident's grant;
+India the junior resident; Saudi Arabia the resident; the United States UC San Diego's residents; the UK foundation
+year 1 and Internal Medicine Training year 1. Later points are the hospital doctor's public scales (France
+\loc{assistant} then \loc{praticien hospitalier} step 2; Netherlands academic specialist step 2; Spain hospital
+specialist; Portugal \loc{assistente}; Brazil Ebserh's 24-hour post; India level 11; Saudi registrar; UK consultant,
+assuming four years of higher training) or, in the US, the May 2025 median of all general internists whatever their
+seniority. Indian, Indonesian and Saudi figures are basic pay, without the allowances that make up much of the total.
+On-call payments are excluded everywhere. Four cells (\textsf{E}) are estimates: Spain adds one seniority
+supplement; India assumes a post at level 11 with five increments; Brazil and the US apply the Dutch academic
+specialist's growth over five steps. % ledger: stmed:fr-int-1, stmed:fr-int-3, stmed:fr-ast, stmed:fr-ph, stmed:nl-aios, stmed:nl-ums, stmed:es-res, stmed:es-fea, stmed:pt-int, stmed:pt-car, stmed:br-bolsa, stmed:br-ebserh, em:in-jr, stmed:in-sr, stmed:sa-res, stmed:sa-reg, stmed:us-res, im:us-pay, stmed:uk-fy, stmed:uk-cons, im:es-est-10, im:in-est-10, im:br-est-10, im:us-est-5
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/internal-medicine-physician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{internal-medicine-physician}{Base pay of an internal medicine physician (training posts first) at entry and
+after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{What makes pay grow.} During training, the move from one year to the next: in France from \eur{19406} in
+the first year of internship to \eur{28408} in the third; in Spain from \eur{20301} for a first-year resident to
+\eur{28070} in the fifth. After training, the public scales: the French hospital practitioner climbs 13 steps from
+\eur{55608} to \eur{112417}; the English consultant goes from \gbp{113565} to \gbp{150569} after 14 years; the Dutch
+academic specialist from \eur{10032} to \eur{14265} a month over eight steps. % ledger: stmed:fr-int-1, stmed:fr-int-3, stmed:es-res, stmed:fr-ph, stmed:uk-cons, stmed:nl-ums
+
+\paragraph{On call and private work.} Night and weekend duty is paid on top: a French hospital night or Sunday on
+call pays \eur{422.03}. French hospital practitioners may also give up to two half-days a week of private
+consultations within the hospital, under conditions. % ledger: stmed:fr-garde, stmed:fr-ph-hours
+
+\paragraph{The US difference.} US general internists had a median pay of \usd{256560} in May 2025, a little above
+family physicians (\usd{244180}) and below the \usd{275930} of all physicians and surgeons. % ledger: im:us-pay
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Infection.} All US general internists are exposed to disease or infection every day. % ledger: im:us-ctx
+\item \textbf{Errors are grave.} 58\,\% rate the consequence of an error as extremely serious and 33\,\% as very
+serious. % ledger: im:us-ctx
+\item \textbf{Deadlines.} 45\,\% face strict deadlines every day and 35\,\% at least once a week. % ledger: im:us-ctx
+\item \textbf{People.} 86\,\% are in constant contact with others; 30\,\% deal with angry or unpleasant people at least
+once a week. % ledger: im:us-ctx
+\item \textbf{Long weeks.} 59\,\% work more than 40 hours a week; 79\,\% on a regular schedule.
+% ledger: im:us-ctx
+\end{itemize}
+
+\section{Where it leads}
+The internist moves up the senior grades of the hospital scales, into a medical sub-specialty after further training,
+or into the acute medicine of the hospital's front door; across, into geriatrics, intensive care or general practice
+after a new training. % ledger: im:uk-route, im:uk-ratio, im:br-res, stmed:fr-ph
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (im) at (0,0) {Internal medicine\\ physician};
+\node[role] (sr) at (5.2,1.6) {Consultant or\\ senior practitioner};
+\node[role] (sb) at (5.2,0) {Medical\\ sub-specialty};
+\node[role] (am) at (5.2,-1.6) {Acute internal\\ medicine (UK)};
+\node[role] (hd) at (10.4,1.6) {Higher steps\\ of the senior scale};
+\node[lat] (ge) at (0,-3.8) {Geriatrician};
+\node[lat] (ic) at (5.2,-3.8) {Intensive care\\ physician};
+\node[lat] (gp) at (10.4,-3.8) {General practitioner\\ (new training)};
+\draw[->, omCard] (im.east) -- node[yrs, above, sloped] {title} (sr.west);
+\draw[->, omCard] (im.east) -- node[yrs, above] {training} (sb.west);
+\draw[->, omCard] (im.east) -- node[yrs, below, sloped] {ST4} (am.west);
+\draw[->, omCard] (sr.east) -- node[yrs, above] {years} (hd.west);
+\draw[omCard, dashed] (im.south) -- (0,-2.8) -- (10.4,-2.8);
+\draw[->, omCard, dashed] (0,-2.8) -- (ge.north);
+\draw[->, omCard, dashed] (5.2,-2.8) -- (ic.north);
+\draw[->, omCard, dashed] (10.4,-2.8) -- (gp.north);
+\end{tikzpicture}% ledger: im:uk-route, im:uk-ratio, im:br-res, stmed:fr-ph, stmed:uk-cons
+\par\smallskip{\small The usual moves from internal medicine; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Sub-specialties.} In Brazil cardiology, endocrinology, gastroenterology, nephrology, pulmonology and
+rheumatology each add two years of residency after internal medicine. In the UK the medical specialties recruit after
+Internal Medicine Training; in 2025 acute internal medicine offered 100 posts at ST4 for 443 applications, general
+internal medicine 17 for 191. The Dutch differentiations of years 5 and 6 let an internist focus on one field within
+the training itself. % ledger: im:br-res, im:uk-route, im:uk-ratio, im:nl-years
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{General practitioner} (\cref{ch:general-practitioner}): the same breadth of adult illness, outside the
+hospital.
+\item \textbf{Emergency physician} (\cref{ch:emergency-physician}): the first hours of the medical patients the
+internist takes over.
+\item \textbf{Geriatrician} (\cref{ch:geriatrician}), \textbf{cardiologist} (\cref{ch:cardiologist}),
+\textbf{nephrologist} (\cref{ch:nephrologist}), \textbf{intensive care physician} (\cref{ch:intensive-care-physician}): the medical specialties closest to internal medicine.
+\end{itemize}
+\label{ch:internal-medicine-physician:end}

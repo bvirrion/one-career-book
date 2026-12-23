@@ -1,0 +1,114 @@
+@title Electronics technician
+@note Codes (not printed): ISCO-08 3114/7421; UK SOC 2020 3112; US SOC 17-3023, WG-2604; PCS-ESE 473C; CNO-11 3124; ROME I1305/H1209.
+@note Scope: tests, builds and repairs circuits and electronic equipment. Series assembly is the electronics assembler; aircraft electronics as a licensed trade, telecom networks and medical devices have their own chapters.
+@note Pay: FR E INSEE 473C; NL, ES A metal; PT A electrical goods; BR S/E INB; IN S CSIR-CMERI level 2; ID E Jakarta minimum; SA S class C; US S FWS 2604; UK E ASHE 3112.
+@img 0.76 | The fault is somewhere on this board, and it is smaller than a grain of rice.
+@g The job | Builds, tests and repairs circuits and electronic equipment. | eltech:us-tasks, eltech:us-2604, eltech:fr-jobs
+@g Route in | A technical course of two to four years after school. | eltech:fr-study, eltech:nl-km, eltech:in-dgt
+@g Licence | None found for work on electronic equipment. | eltech:us-edu, eltech:uk-ncs2
+@g Pay | PAYLINE | auto
+@g Hours | 40 a week for 85\,\% in the US, with a regular schedule. | eltech:us-ctx
+@g Status | Employee of a maker, a repair workshop, a laboratory or the armed forces. | eltech:fr-qual, eltech:uk-ncs, eltech:in-cmeri
+@sec The job
+T Inside every telephone, radar set and washing machine lies a green board with small dark parts on it. The electronics technician can read that board. The work includes: | eltech:fr-jobs, eltech:us-tasks
+* reading wiring diagrams; | eltech:us-tasks
+* building the first model of a circuit; | eltech:fr-jobs, eltech:us-tasks
+* measuring voltages and signals; | eltech:us-2604-8, eltech:in-dgt2
+* finding the faulty part; | eltech:us-2604-8, eltech:in-cmeri
+* replacing it with a soldering iron; | eltech:us-2604-8, eltech:in-dgt2
+* testing the equipment and keeping records. | eltech:us-tasks
+
+P Seeing a signal. | Nobody can see a current that changes a million times a second. An oscilloscope draws it as a line on a screen. The technician compares that line with the one in the manual, and follows it from part to part until the two differ. | eltech:us-2604-8, eltech:in-dgt2
+P Parts without legs. | Modern parts sit flat on the board and are as small as crumbs. They are changed under a magnifying glass or a microscope, with a fine iron. | eltech:us-2604-cond, eltech:in-dgt2
+P Six jobs with one name. | French guidance lists them. In the design office the technician draws the circuit with the engineer. In the test room the technician shakes and heats a prototype to see what fails. Others improve production, repair, fit out houses, or sell. | eltech:fr-jobs
+P The large systems. | Electronics mechanics of the US government look after radar, sonar, satellite links and the navigation of aircraft. They read what the pilot wrote about the trouble. | eltech:us-2604, eltech:us-2604-11
+P Hardware first, but not only. | Small computers sit in most equipment. So technicians also load programs into them. | eltech:fr-jobs, eltech:in-cmeri
+P Helping by numbers. | Workshops with many boards of one kind use automatic testers. The machine points to the area of the fault; the technician still has to find the part and to change it. | eltech:us-2604-8
+P Where they work. | With makers of components and boards, of cars and aircraft; in defence, transport, broadcasting, research, and in repair workshops. | eltech:fr-qual, eltech:es-tsme, eltech:in-cmeri
+@people
+@sec A working day
+T This is a possible day in a repair workshop for industrial electronics. | eltech:es-tsme
+P Opening the parcel. | A control board from a machine has come back with a note: works for an hour, then stops. | eltech:es-tsme, eltech:us-tasks
+P Looking. | Before any measuring comes the eye. Is there a brown spot, a swollen part, a crack in the solder? There is nothing to see. | eltech:us-2604-8, eltech:us-2604-cond
+P Warming it up. | On the bench the board works well. So the technician warms it with hot air, and after ten minutes one voltage begins to fall. | eltech:fr-jobs, eltech:us-2604-8
+P The search. | From the power supply to the output, point after point. One small part gives too little when it is warm. | eltech:us-2604-8, eltech:in-dgt2
+P The change. | The old part comes off, the place is cleaned, the new one goes on. It takes five minutes, after two hours of searching. | eltech:us-2604-8, eltech:in-dgt2
+P A question by telephone. | A customer asks whether an old display can still be repaired. The part is no longer made, but another type fits after a small change. | eltech:us-tasks, eltech:es-waste
+P The long test. | The board runs warm until the evening. Meanwhile a power supply from another customer is opened. | eltech:in-dgt2, eltech:us-tasks
+P An old friend. | The third item is a type that has come in nine times this year, always with the same fault. The technician writes to the maker. | eltech:fr-jobs, eltech:us-tasks
+P The record. | Fault, part, values, time. The next colleague with this type of board will start there. | eltech:us-tasks
+@sec Routes in
+T Electronics needs more theory than most trades. The usual way is a technical course after school, or an apprenticeship with lessons. | eltech:fr-study, eltech:nl-km, eltech:uk-ncs2
+@route Electronics\\assembler | Secondary\\school | Apprenticeship\\with lessons | Course in\\electronics | Electronics\\technician | Senior\\technician | Electronics\\engineer | Theory and the soldering iron are learnt side by side. | eltech:fr-study, eltech:uk-ncs2, eltech:uk-ncs
+@rt
+France | BTS or BUT in electronics & 2--3 y & technological or vocational baccalaureate of the field | eltech:fr-study
+Netherlands | \loc{Technicus elektrotechnische industriële systemen en installaties} (mbo level 4) & 3--4 y & vmbo or mbo level 2 or 3 diploma | eltech:nl-km
+Spain | \loc{Técnico Superior en Mantenimiento Electrónico} & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses | eltech:es-tsme, ltec:es-lacc
+Portugal | \loc{cursos profissionais} (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | \loc{Técnico em Eletroeletrônica} & \num{1200} h & beside upper secondary school, in Santa Catarina | eltech:br-senai, indrt:br-senai-sc
+India | ITI trade \loc{Electronics Mechanic} & 2 y & class 10 with science and mathematics | eltech:in-dgt
+Indonesia | vocational school (SMK), industrial electronics & 3 y & selection by school marks or a test | indrt:id-smk-3y, elec:id-smk-sel
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | associate degree, some college, or training in the firm & 2 y (degree) & high-school diploma | eltech:us-edu
+United Kingdom | college, higher national diploma or apprenticeship (level 3) & \nodata & 5 GCSEs for the apprenticeship | eltech:uk-ncs2
+
+P India: from the file to the telephone. | In the first year trainees file, drill, and make their own printed circuit boards. In the second they repair power supplies, television sets and mobile telephones, and connect sensors to the internet. | eltech:in-dgt2
+P The Netherlands: mathematics counts. | The level 4 course is full of drives, controls and calculations. Last year 43\,\% passed. | eltech:nl-km
+P Spain: the widest field. | The course covers radio, sound and picture, networks, security systems and industrial equipment. It also teaches how to plan the work of a workshop. | eltech:es-tsme
+P Britain: several doors. | College, a higher diploma, an apprenticeship or the Army: the careers service names them all. | eltech:uk-ncs2
+P France: with room upwards. | A technician may stop at two years, or go on to a vocational bachelor. Engineers study for five. | eltech:fr-study
+P The first year. | The beginner works on boards that a machine has already tested, and changes parts that others have found. Each step is written down. | eltech:us-2604-8
+P Moving between countries. | Circuit symbols and components are the same all over the world. Courses in India and Spain treat the same kinds of equipment. What differs is the school certificate that an employer knows. | eltech:in-dgt2, eltech:es-tsme, eltech:uk-ncs2
+
+@sec How selective it is, and where to study
+T The courses ask for some mathematics and physics. Good posts with a public employer have many conditions. | eltech:nl-km, eltech:in-cmeri
+@st
+France | \loc{lycées}, universities, apprentice centres & \nodata | eltech:fr-study
+Netherlands | mbo colleges with a firm & right to a place for those registered by 1 April; 43\,\% of the students passed | elec:nl-toelating, eltech:nl-km
+Spain | vocational training centres & \nodata | eltech:es-tsme
+Portugal | vocational schools & diploma of the 9th year | elec:pt-cp
+Brazil | SENAI schools & classes of mostly 35 places in Santa Catarina | indrt:br-senai-sc
+India | industrial training institutes & 24 places in each class; 4 posts in one research institute in 2026 | eltech:in-dgt, eltech:in-cmeri
+Indonesia | vocational schools (SMK) & marks of five half-years, or a test | elec:id-smk-sel
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | community colleges & \nodata | eltech:us-edu
+United Kingdom | colleges; the firm, with a training provider & employer's choice of the apprentice | eltech:uk-ncs2
+
+@sec Pay by experience
+M France is the median pay band, by age, of technicians for production and quality control in electricity and electronics, and Britain the pay survey for electrical and electronics technicians (\textsf{E}). The Netherlands, the Madrid region and Portugal are agreements, with grades assumed by this book (\textsf{A}). Brazil is a technician in electronics at the federal company INB; later years are estimates (\textsf{S}, \textsf{E}). India is an electronics mechanic at a public research institute, without housing and transport money (\textsf{S}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}), and Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). The United States is the federal scale for electronics mechanics in the Norfolk area (\textsf{S}). | eltech:nl-place, indpay:nl-mt-e, eltech:es-place, indpay:es-met-g4, eltech:pt-place, indpay:pt-ani-to, indpay:br-inb, eltech:in-cmeri, indpay:in-l2, indpay:sa-c, indpay:sa-def, eltech:us-place, indpay:us-fws-nor, eltech:us-2604
+@pay electronics technicians
+P The United States: a good median. | It was \usd{78190} in 2025 for technicians who work with engineers. One in ten earned more than \usd{115700}, and one in ten less than \usd{49510}. | eltech:us-oes
+P Britain. | The careers service gives \gbp{26000} for a starter and \gbp{42000} with experience. | eltech:uk-ncs
+P India: the allowances matter. | The post at the research institute begins at \inr{19900} a month. With the allowances it comes to about \inr{39000}. | eltech:in-cmeri
+P What experience changes. | The pay follows the size of the thing to repair. A grade 8 worker repairs a card, and a grade 11 mechanic a whole radar system. | eltech:us-2604-8, eltech:us-2604-11
+P Who pays more? | In the United States electronics technicians have a median \usd{4100} above that of the repairers of industrial electronics. Both are far above the median of industrial machinery mechanics. | eltech:us-oes, autotec:us-oes, indmaint:us-oes
+P Portugal: steps by years. | In the agreement for electrical goods the monthly pay goes from \eur{1108} to \eur{1373} after more than six years. | indpay:pt-ani-to
+@sec Working conditions
+* \textbf{Regular.} 85\,\% of the US group have a 40-hour week, and as many a fixed schedule. | eltech:us-ctx
+* \textbf{Indoors.} 71\,\% work in heated or cooled rooms every day. | eltech:us-ctx
+* \textbf{Quiet.} Only 22\,\% have distracting noise every day. | eltech:us-ctx
+* \textbf{Fine work.} The hands and the eyes are busy with very small things. | eltech:us-2604-cond, eltech:us-ctx
+* \textbf{In a team.} 69\,\% call teamwork extremely important. | eltech:us-ctx
+
+P Not always at the bench. | Equipment in aircraft and ships is repaired where it is: in narrow places, high up, in heat, cold and rain. Items of up to 18 kilograms are lifted often. | eltech:us-2604-cond
+P What is hard. | Faults that come and go. A board that works on the bench and fails in the machine can take days, and in the end the cause is a joint thinner than a hair. | eltech:us-2604-11, eltech:us-2604-8
+P Small dangers. | The iron burns, and lifting equipment is heavy work for people who otherwise sit. 26\,\% of the US group say that a mistake could be extremely serious. | eltech:us-ctx, eltech:us-2604-cond
+P Repair or replace? | Whole boards are often cheaper than hours of searching. But rules on waste push the other way, and Spanish planners expect more parts and materials to be used again. | eltech:es-waste
+P Always learning. | Radio, chips, sensors, solar panels: the list in the Indian course is long, and it was revised in 2025. | eltech:in-dgt2, eltech:in-dgt
+P The hours. | In Britain evenings, weekends and public holidays are possible, depending on the employer. | eltech:uk-ncs
+P Laboratory, factory or field? | In a laboratory every day brings another prototype. In a factory the same product passes a thousand times. In the field the technician travels with the instruments, and nobody else there knows the circuit. | eltech:fr-jobs, eltech:uk-ncs, eltech:in-cmeri
+P What it takes. | Initiative, curiosity and care for detail, says the French guidance. Good eyes and steady hands come with them. | eltech:fr-qual, eltech:us-2604-cond
+P Jobs. | The US group has \num{96900} people. It should grow by only 1 to 2\,\% until 2035, but \num{8100} posts open every year. | eltech:us-emp
+@sec Where it leads
+P Project or maintenance manager. | The British careers service names both, and the engineer as a third way. | eltech:uk-ncs
+P Closer to design. | A technician who tests prototypes knows where designs fail. Some move over to drawing circuits. | eltech:fr-jobs
+P Sales. | Makers of components, networks and computers employ technicians as sellers. Their customers are shops, factories and public offices. | eltech:fr-jobs
+P Harder systems. | Radar, satellites and aircraft navigation stand at the top of the federal grades. | eltech:us-2604-11
+P More study. | The Dutch diploma opens the universities of applied sciences. | eltech:nl-km
+@map Electronics\\assembler | Electronics\\technician | Senior\\technician | Electronics\\engineer | ~Automation\\technician | ~Biomedical\\technician | ~Technical\\sales | ~Maintenance\\manager | 3 y | 5 y | 5 y | 3 y | 2 y | 4 y | 5 y | electronics technicians | eltech:uk-ncs, eltech:fr-jobs, eltech:fr-study
+@sec Related careers
+R Mechatronics and robotics technician (\cref{ch:mechatronics-technician}): has the same boards, with motors and gears around them.
+R Instrumentation technician (\cref{ch:instrumentation-technician}): works with electronics that measure pressure and flow.
+R Industrial electrician (\cref{ch:industrial-electrician}): changes the bad board, and sends it to the electronics workshop.
+R Quality technician (\cref{ch:quality-technician}): asks why so many boards of one type come back.
+R Biomedical equipment technician (\cref{ch:biomedical-equipment-technician}): repairs circuits on which patients depend.

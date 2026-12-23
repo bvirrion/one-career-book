@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,15.79,15.79,hour,1820,2026,A,base,farmp:fr-pay farmp:fr-guide,"Farm agreement of July 2026, 35 hours a week; its guide places the head of an orchard on step 8.",
+fr,2-3,15.79,15.79,hour,1820,2026,A,base,farmp:fr-pay farmp:fr-guide,,
+fr,5,17.07,17.07,hour,1820,2026,E,base,farmm:fr-est-5 farmp:fr-pay farmp:fr-steps,,step 9 assumed
+fr,10,18.87,18.87,hour,1820,2026,E,base,farmm:fr-est-10 farmp:fr-pay farmp:fr-steps,,step 10 assumed
+nl,0,3096.07,3096.07,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf farmm:nl-hb,"Agreement for open cultivation, group H, head of a farm; holiday allowance left out.",
+nl,2-3,3362.2,3496.1,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf farmm:nl-hb,,
+nl,5,3762.23,3762.23,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf farmm:nl-hb,,
+nl,10,4428.39,4428.39,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf farmm:nl-hb,,
+es,0,19260.3,19260.3,year,,2026,A,base,farmm:es-sal farmp:es-sal,"Farm agreement of Salamanca: foreman, then the two classes of graduates.",
+es,2-3,19260.3,19260.3,year,,2026,A,base,farmm:es-sal farmp:es-sal,,
+es,5,26621.1,26621.1,year,,2026,E,base,farmm:es-est-5 farmm:es-sal farmp:es-sal,,shorter degree assumed
+es,10,34831.2,34831.2,year,,2026,E,base,farmm:es-est-10 farmm:es-sal farmp:es-sal,,long degree assumed
+pt,0,1023,1023,month,14,2026,A,base,farmp:pt-al,"Agreement of the farmers of Baixo Alentejo: farm supervisor, then a graduate.",
+pt,2-3,1023,1023,month,14,2026,A,base,farmp:pt-al,,
+pt,5,1086.5,1086.5,month,14,2026,E,base,farmm:pt-est-5 farmp:pt-al,,graduate with one supplement assumed
+pt,10,1096,1096,month,14,2026,E,base,farmm:pt-est-10 farmp:pt-al,,graduate with two supplements assumed
+br,0,3181.39,3181.39,month,13,2026,E,base,farmm:br-est-0 farmp:br-tae,"No pay of farm managers published; farm technicians of the federal universities, then the mean of employers in agribusiness.","farm technician, step 1, assumed"
+br,2-3,3447.61,3588.97,month,13,2026,E,base,farmm:br-est-2-3 farmp:br-tae,,"farm technician, steps 3 and 4, assumed"
+br,5,3889.29,3889.29,month,13,2026,E,base,farmm:br-est-5 farmp:br-tae,,"farm technician, step 6, assumed"
+br,10,8502,8502,month,13,2026,E,base,farmm:br-est-10 farmp:br-cna,,mean of employers in agribusiness assumed
+in,0,35400,35400,month,12,2026,S,base,farmp:in-kvk scipay:in-l6,"Farm manager of a farm science centre, level 6, basic pay, one cell a year.",
+in,2-3,36500,37600,month,12,2026,S,base,farmp:in-kvk scipay:in-l6,,
+in,5,41100,41100,month,12,2026,S,base,farmp:in-kvk scipay:in-l6,,
+in,10,47600,47600,month,12,2026,S,base,farmp:in-kvk scipay:in-l6,,
+id,0,3203600,3203600,month,12,2024,E,base,farmm:id-est-0 agadv:id-ix,"No pay of farm managers published; contract staff of the state, class for a degree.",class IX assumed
+id,2-3,3304500.0,3304500.0,month,12,2024,E,base,farmm:id-est-2-3 agadv:id-yr indpay:id-sen,,class IX with the seniority of the civil service
+id,5,3408600.0,3408600.0,month,12,2024,E,base,farmm:id-est-5 agadv:id-yr indpay:id-sen,,class IX with the seniority of the civil service
+id,10,3740800.0,3740800.0,month,12,2024,E,base,farmm:id-est-10 agadv:id-yr indpay:id-sen,,class IX with the seniority of the civil service
+sa,0,5150,5150,month,12,2026,E,base,farmm:sa-est-0 farmm:sa-d indpay:sa-d,"No pay of farm managers published; government wage earners, highest class.",class D assumed
+sa,2-3,5640,5885,month,12,2026,E,base,farmm:sa-est-2-3 farmm:sa-d indpay:sa-d,,class D assumed
+sa,5,6375,6375,month,12,2026,E,base,farmm:sa-est-5 farmm:sa-d indpay:sa-d,,class D assumed
+sa,10,7600,7600,month,12,2026,E,base,farmm:sa-est-10 farmm:sa-d indpay:sa-d,,class D assumed
+us,0,46670,54320,year,,2025,E,base,farmm:us-est-0 farmp:us-w1,"National pay survey of May 2025: supervisors of farm workers, then farm managers.",lower quarter of supervisors to lowest tenth of managers
+us,2-3,59320,66300,year,,2025,E,base,farmm:us-est-2-3 farmp:us-w1,,median of supervisors to lower quarter of managers
+us,5,89900,89900,year,,2025,E,base,farmm:us-est-5 farmp:us-w1,,median of managers
+us,10,118860,118860,year,,2025,E,base,farmm:us-est-10 farmp:us-w1,,upper quarter of managers
+uk,0,32914.44,32914.44,year,,2026,S,base,farmm:uk-wal farmp:uk-wal,"Legal farm wage of Wales, manager, 39 hours a week; then the national earnings survey of 2025.",
+uk,2-3,32914.44,32914.44,year,,2026,S,base,farmm:uk-wal farmp:uk-wal,,
+uk,5,38716.7,38716.7,year,,2026,E,base,farmm:uk-est-5 farmp:uk-ashe,,median of farm managers
+uk,10,46537,46537,year,,2026,E,base,farmm:uk-est-10 farmm:uk-up,,median grown like the upper quarter of farm workers

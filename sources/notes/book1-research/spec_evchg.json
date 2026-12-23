@@ -1,0 +1,14 @@
+{"slug": "electric-vehicle-charger-installer", "p": "evchg",
+ "uk": {"soc": "5241", "title": "Electricians and electrical fitters", "grp": "52"},
+ "fr": {"pcs": "633A"},
+ "us": {"p10": 42640, "p50": 63190, "ids": ["elec:us-pay-p10", "elec:us-pay-p50"], "src": "BLS-OOH"},
+ "proxy": {"slug": "electrician", "name": "electrician", "ratio": 1, "ratio_id": "evchg:all-ratio", "src": "BOOK1-ELEC", "how": "ratio 1 (no source separates the trade's pay)", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","3002","3002","month","12","2026","A","base","elec:nl-pay-e0 evchg:nl-place","Cao TI minimum, March 2026, the electrician's group E (placing assumed): a step a year to year 7; 8\\,\\% holiday allowance on top.","group E assumed, 0 function years"],
+        ["2-3","3111","3154","month","12","2026","A","base","elec:nl-pay-e2 elec:nl-pay-e3 evchg:nl-place","","group E, 2-3 function years"],
+        ["5","3263","3263","month","12","2026","A","base","elec:nl-pay-e5 evchg:nl-place","","group E, 5 function years"],
+        ["10","3411","3411","month","12","2026","A","base","elec:nl-pay-e7 elec:nl-fj evchg:nl-place","","group E, 7 function years (top)"]],
+ "es": [["0","20687.47","20687.47","year","","2026","A","base","gaseng:es-met-g7 gaseng:es-met-map gaseng:es-scope evchg:es-place","Minimum of the Madrid metal-industry agreement, 2026, in 14 payments: group 7 at entry, group 5 after, placing assumed; five-yearly seniority additions on top.","group 7 assumed"],
+        ["2-3","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map evchg:es-place","","group 5 assumed"],
+        ["5","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map evchg:es-place","","group 5 assumed"],
+        ["10","22263.68","22263.68","year","","2026","A","base","gaseng:es-met-g5 gaseng:es-met-map evchg:es-place","","group 5 assumed"]]}}

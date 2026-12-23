@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,lsurv:fr-est-insee lsurv:fr-insee,,"BTS 2023 PCS 472B, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,lsurv:fr-est-insee lsurv:fr-insee,,"BTS 2023 PCS 472B, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,lsurv:fr-est-insee lsurv:fr-insee,,"BTS 2023 PCS 472B, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,lsurv:fr-est-insee lsurv:fr-insee,,"BTS 2023 PCS 472B, ages 27-30"
+nl,0,21.7,21.7,hour,2080,2026,A,base,lsurv:nl-est stctec:nl-uta-4 stctec:nl-uta-maat stctec:nl-uta-week,,"staff salary minimum of the construction agreement, level 4 (setting out)"
+nl,2-3,22.57,22.57,hour,2080,2026,E,base,lsurv:nl-est stctec:nl-uta-grow,,104 % of the level minimum
+nl,5,23.87,23.87,hour,2080,2026,E,base,lsurv:nl-est stctec:nl-uta-grow,,110 % of the level minimum
+nl,10,29.7,29.7,hour,2080,2025,E,base,lsurv:nl-est-cbs lsurv:nl-cbs,,"CBS 86355 0721 median, all ages, for 10 years"
+es,0,15420,15420,year,,2022,E,base,lsurv:es-est-ees lsurv:es-ees lsurv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 20"
+es,2-3,15990,15990,year,,2022,E,base,lsurv:es-est-ees lsurv:es-ees lsurv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 22.5"
+es,5,18830,18830,year,,2022,E,base,lsurv:es-est-ees lsurv:es-ees lsurv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 25"
+es,10,24520,24520,year,,2022,E,base,lsurv:es-est-ees lsurv:es-ees lsurv:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 30"
+pt,0,909,1383,month,14,2026,R,base,lsurv:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
+pt,2-3,967,1500,month,14,2026,E,base,lsurv:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+pt,5,1023,1622,month,14,2026,R,base,lsurv:pt-wi-5y elec:pt-14,,
+pt,10,1100,1740,month,14,2026,E,base,lsurv:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+br,0,1970,2720,month,13,2024,E,base,lsurv:br-est-0 elec:br-cct-meio elec:br-cct-oficial elec:br-wi-start elec:br-13,,agreement floors times the WageIndicator ratio of cartographers and surveyors to electricians
+br,2-3,2390,3260,month,13,2024,E,base,lsurv:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+br,5,2790,3800,month,13,2024,E,base,lsurv:br-est-5 lsurv:br-wi-start lsurv:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
+br,10,3000,4080,month,13,2024,E,base,lsurv:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+in,0,25900,65300,month,12,2026,E,base,lsurv:in-est-0 lsurv:in-wi-start elec:in-87a,,"WageIndicator take-home pay, grossed up for income tax (new regime) above INR 12 lakh"
+in,2-3,36900,90700,month,12,2026,E,base,lsurv:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+in,5,47600,116000,month,12,2026,E,base,lsurv:in-est-5 lsurv:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, grossed up for income tax (new regime) above INR 12 lakh"
+in,10,51100,124000,month,12,2026,E,base,lsurv:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+id,0,4190000,7920000,month,12,2026,E,base,lsurv:id-est-0 lsurv:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,2-3,4560000,10300000,month,12,2026,E,base,lsurv:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+id,5,4930000,12600000,month,12,2026,E,base,lsurv:id-est-5 lsurv:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
+id,10,5300000,13500000,month,12,2026,E,base,lsurv:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+sa,0,2120,2120,month,12,2025,E,base,lsurv:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean lsurv:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,2590,2590,month,12,2025,E,base,lsurv:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean lsurv:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,3060,3060,month,12,2025,E,base,lsurv:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean lsurv:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,3290,3290,month,12,2025,E,base,lsurv:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean lsurv:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,37520,37520,year,,2025,E,base,lsurv:us-est-0 lsurv:us-pay-p10,,"the US 10th percentile of annual wages, taken as entry pay"
+us,2-3,46000,46000,year,,2025,E,base,lsurv:us-est-2-3 lsurv:us-pay-p10 lsurv:us-pay-p50 ststfi:nl-share,,share of the way from the 10th percentile to the median (Dutch scale)
+us,5,54240,54240,year,,2025,E,base,lsurv:us-est-5 lsurv:us-pay-p50,,"the US median annual wage, taken as pay after 5 years"
+us,10,58300,58300,year,,2025,E,base,lsurv:us-est-10 lsurv:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,2279,2889,month,12,2026,R,base,lsurv:uk-wi-start,"WageIndicator survey, month times 12.",
+uk,2-3,2470,3170,month,12,2026,E,base,lsurv:uk-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
+uk,5,2657,3454,month,12,2026,R,base,lsurv:uk-wi-5y,,
+uk,10,2850,3710,month,12,2026,E,base,lsurv:uk-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise

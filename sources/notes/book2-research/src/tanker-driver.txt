@@ -1,0 +1,107 @@
+@title Tanker and hazardous goods driver
+@note Codes (not printed): ISCO-08 8332; UK SOC 2020 8211; US SOC 53-3032; CNO-11 8432; ROME N4101; KldB 52122.
+@note Scope: petrol, gas, chemicals and other dangerous goods by road, in tanks or packages; food tankers in passing. General lorry driving is in the chapter before.
+@note Pay: FR E INSEE 641A; NL A haulage scale E; ES A Exolum; PT A ANTRAM plus allowances; BR A Guarulhos x 1.30; IN S+E central minimum highly skilled A; ID S/E Cilegon; SA S class C (assumed); US S federal schedule; UK E+G NCS.
+@img 0.76 | The right hose on the right pipe, and only then the valve.
+@g The job | Carries fuel, gas or chemicals, and pumps them in and out. | tankd:nl-petrol, tankd:nl-chem
+@g Route in | Lorry driver first, then a course of a few days for dangerous goods. | tankd:uk-adr, tankd:in-rule, roadt:br-spec
+@g Licence | Lorry licence and a certificate for dangerous goods, to be renewed. | tankd:uk-stay, roadt:us-end, tankd:in-rule
+@g Pay | PAYLINE | auto
+@g Hours | Those of lorry drivers, with the same limits at the wheel. | tankd:uk-ncs, roadt:uk-hrs
+@g Status | Employee of a haulage firm or a fuel company. | tankd:nl-petrol, tankd:es-exo
+@sec The job
+T A tanker driver is half driver and half plant operator. The lorry brings the liquid; the driver also has to get it out again, into the right tank, without a spark or a spill: | tankd:nl-petrol, tankd:nl-chem
+* checks of tank, valves, extinguishers and papers; | tankd:uk-sylt
+* loading at the depot, compartment by compartment; | tankd:nl-petrol, tankd:nl-chem
+* the prescribed route, and no other; | tankd:nl-chem, tankd:in-haz
+* earthing the lorry, then coupling the hoses; | tankd:nl-petrol
+* pumping, with an eye on every joint; | tankd:nl-chem
+* having the tank cleaned, and keeping the proof. | tankd:nl-chem
+
+P Petrol, station by station. | A Dutch petrol driver loads at the depot and fills the underground tanks of filling stations, garages, factories and farms. The places are familiar, about \num{60000} kilometres a year. | tankd:nl-petrol
+P Never the wrong pipe. | Products must not mix. So the driver matches hose, pipe and product before the pump starts, each time. | tankd:nl-petrol
+P Earth first. | Flammable vapours need only a spark. A cable to the ground takes away the charge before anything is opened. | tankd:nl-petrol, tankd:nl-chem
+P Chemicals across Europe. | Here the tank holds \num{25000} litres in several compartments. One product travels below freezing point, the next at 150 degrees. Some are toxic. The couplings differ, and the driver looks for leaks as long as the pump runs. | tankd:nl-chem
+P Clean means certified. | After unloading, a specialist washes the tank. The driver checks the work, sends the lorry back into the wash if need be, and takes the certificate along. | tankd:nl-chem
+P Orange plates and paper. | Labels on the vehicle tell a fire crew what is inside. Written instructions, transport papers and the driver's own certificate travel in the cab. | tankd:uk-sylt, tankd:in-haz
+P When something goes wrong. | The driver acts by the instructions for the load. In India an accident is reported at once to the nearest police station and to the owner of the vehicle. | tankd:nl-petrol, tankd:in-haz
+P Aircraft too. | At airports, the fuel company's people drive tankers and refuelling vehicles on the apron, beside the wings. | tankd:es-exo
+@people
+@sec A working day
+T This is a possible night shift with a petrol tanker near Eindhoven. | tankd:nl-petrol
+P Nine in the evening. | The depot smells of petrol and wet concrete. The driver leaves phone and lighter in a box and reads the loading order twice. | tankd:nl-petrol
+P Under the arm. | Five compartments, three products. The hoses hum, the counter runs, somebody from the depot stands by. | tankd:nl-petrol
+P First station. | Closed, only the sign is lit. Cones around the lids, cable to the ground, extinguisher within reach. | tankd:nl-petrol, tankd:uk-sylt
+P Three lids. | The driver reads each colour mark aloud, although nobody is there. Then the first coupling clicks. | tankd:nl-petrol
+P Half an hour outside. | Fourteen minutes per compartment, hands in the pockets of a jacket that does not crackle. A fox crosses the forecourt and does not care about the rules. | tankd:nl-hand
+P Second station. | A van is parked over the filling point. The driver calls the planner, turns the round about and comes back at two. | tankd:nl-petrol
+P A loose cover. | One lid does not close properly. It goes into the report, with a photograph. | tankd:nl-petrol
+P Four o'clock. | Tank empty, papers signed, hands washed twice. | tankd:nl-petrol
+@sec Routes in
+T Nobody starts here. First comes the lorry licence, then the certificate for dangerous goods, and then the weeks with a colleague and the firm's own vehicles. | tankd:uk-adr, tankd:uk-syl, tankd:us-hm
+@line Lorry\\licence | Dangerous goods\\course and tests | Training on the\\firm's vehicle | Tanker\\driver | Instructor or\\transport manager | The certificate has to be renewed for as long as the driver carries dangerous goods. | tankd:uk-adr, tankd:uk-syl, tankd:uk-stay, lorry:uk-next
+@rt
+France & lorry licence and professional title, then the certificate for dangerous goods & 280 h, or 140 h & 18 or 21 years by length above 7.5 tonnes | lorry:fr-tp, roadt:eu-cpc, roadt:eu-agec
+Netherlands & lorry licence with code 95, then the rules for dangerous goods & 280 h, or 140 h & 18 or 21 years by length above 7.5 tonnes | roadt:nl-c95, tankd:nl-petrol, roadt:eu-cpc, roadt:eu-agec
+Spain & professional certificate for heavy lorries, then the permit for dangerous goods & 390 h & 18 or 21 years by length above 7.5 tonnes | roadt:es-cert, tankd:es-exol, roadt:eu-agec
+Portugal & lorry licence and qualification, then the training certificate for dangerous goods & 280 h, or 140 h & 18 or 21 years by length above 7.5 tonnes | tankd:pt-cert, roadt:eu-cpc, roadt:eu-agec
+Brazil & lorry licence, then the special course for dangerous goods & 280 h & over 21 | roadt:br-spec, indrt:br-fic-cargaperig
+India & licence for a transport vehicle, then a course at a recognised institute & 3 days & reads and writes an Indian language and English | tankd:in-rule, roadt:in-age
+Indonesia & licence SIM B I or B II for the vehicle & 12 months with the licence below & 20 years, 21 for B II | roadt:id-simb
+Saudi Arabia & training with an approved provider, then the driver's licence of the transport authority & none found & licence for road transport | roadt:sa-drv
+United States & commercial licence with the endorsements for tanks and hazardous materials, then training by the employer & within 90 days & listed training provider and separate tests | roadt:us-end, roadt:us-eld, tankd:us-hm
+United Kingdom & lorry licence, then the dangerous goods course for tanks & up to 7 days & professional driver's card or other proof of identity | tankd:uk-adr, tankd:uk-ncs
+
+P Britain: 24 short lessons. | The core course has twelve units of 45 minutes, five of them practical. Tanks add ten. Two more take place with the employer, on the vehicle the driver will use. | tankd:uk-syl
+P What is taught about tanks. | How they are built and tested, how full they may be, how much pressure they stand, what has to be written on them. A tank is never filled to the brim, because liquids need room to expand. | tankd:uk-sylt
+P India: the third day. | Two days of the course go to careful driving, the third to the products: labels, toxicity, flammability. The driver has to read English, the language of many safety sheets. | tankd:in-rule
+P United States: ninety days. | A new worker may handle hazardous materials under supervision at first. The training has to be complete within 90 days and is repeated every three years. | tankd:us-hm
+P Brazil: over 21. | The law sets the age and asks for a special course. The federal guide for short courses gives it 280 hours. | roadt:br-spec, indrt:br-fic-cargaperig
+P Five years, then again. | The British card expires after five years. The refresher course is half as long as the first one and ends with an examination. | tankd:uk-stay, tankd:uk-syl
+P Moving between countries. | The lorry qualification holds in the whole European Union, and the training for dangerous goods follows one European agreement, ADR, on which the British course is built as well. India and the United States have rules of their own. | roadt:eu-scope, tankd:uk-syl, tankd:in-rule, tankd:us-hm
+@sec How selective it is, and where to study
+T Every module ends with an examination. After that, a firm hands one driver a lorry with up to \num{25000} litres in the tank. | tankd:uk-adr, tankd:nl-chem
+@st
+France & training centres for lorry drivers and dangerous goods & lorry qualification first | lorry:fr-tp
+Netherlands & training firms; examinations for code 95 at the CBR & lorry qualification first | roadt:nl-c95
+Spain & training centres; fuel companies & lorry licence and permit | roadt:es-cert, tankd:es-exol
+Portugal & approved training centres & valid certificate for dangerous goods | tankd:pt-cert
+Brazil & driving schools and training centres & over 21; negative drug test | roadt:br-spec, roadt:br-paid
+India & institutes recognised by the state governments & course of 3 days, passed | tankd:in-rule
+Indonesia & driving schools and firms & the licence below for 12 months | roadt:id-simb
+Saudi Arabia & approved training providers & licence of the transport authority | roadt:sa-drv
+United States & providers in the federal registry; the employer & two endorsements with tests | roadt:us-eld, roadt:us-end
+United Kingdom & approved training providers & examination for every module | tankd:uk-adr
+
+@sec Pay by experience
+M The Netherlands, Spain, Portugal and Brazil print what agreements grant (\textsf{A}); the Spanish one belongs to a single fuel company, and the Portuguese and Brazilian figures contain the extra pay for danger. France counts tanker drivers with all other lorry drivers (\textsf{E}). India and Indonesia start from legal minimums, Saudi Arabia and the United States from public scales (\textsf{S}). Britain goes from the legal minimum to the figure of the careers service (\textsf{G}). | tankd:fr-bts, roadt:nl-e, tankd:es-exo, tankd:pt-year, tankd:br-year, minw:in-constr, roadt:id-cil1, indpay:sa-c, indpay:us-fws-nor, tankd:uk-ncs
+@pay tanker drivers
+P What danger is worth in Portugal. | \eur{7.50} for every day with dangerous goods, and \eur{125} a month for those who load and unload tanks as a rule. The printed example, with nights and two rest days worked, comes to \eur{2258.76} a month. | tankd:pt-risk, tankd:pt-ex
+P Brazil: thirty per cent. | Work with flammables adds 30\,\% to the salary. On the floor for an articulated lorry this makes \num{4219.75} reais a month. | tankd:br-nr16, tankd:br-year
+P Spain: three years to the next level. | Skilled workers of the fuel company start at \eur{23430.93} a year and reach \eur{27281.51} after three. Further levels go up to \eur{34094.53}. | tankd:es-exo
+P Netherlands: the top scale for drivers. | Petrol and chemicals stand in scale E, one above the driver of containers. | tankd:nl-petrol, tankd:nl-chem, roadt:nl-chf
+@sec Working conditions
+T The Dutch descriptions list what is hard about the work. | tankd:nl-hand, tankd:nl-suit
+* \textbf{Hoses.} Coupled and uncoupled many times a week, bending and lifting. | tankd:nl-hand, tankd:nl-chem
+* \textbf{Vapours.} Petrol and gas can be smelt while loading and unloading. | tankd:nl-hand
+* \textbf{Outdoors.} The driver stays beside the lorry as long as the pump runs. | tankd:nl-hand
+* \textbf{Climbing.} Work on the narrow platform of the trailer. | tankd:nl-suit
+* \textbf{Mask and suit.} Worn where the product asks for it. | tankd:nl-suit
+
+P Attention without a pause. | Many jobs forgive a lapse. Here, constant care with liquids that can burn or poison is written into the description of the post. | tankd:nl-chem, tankd:nl-petrol
+P The same clock. | The limits for driving and rest are those of all lorry drivers: nine hours a day at the wheel, ten twice a week. | roadt:uk-hrs
+P If the licence is lost. | Without a licence there is no work. The Spanish fuel company guarantees its drivers another post under certain conditions. | tankd:es-exol
+P Languages. | A driver of chemicals in Europe gets along with a little German, English and French, mostly at gates and washing plants. | tankd:nl-suit
+P How big is it? | Tanker drivers are counted with the other lorry drivers, and the count of the United States comes to \num{2221200} jobs for all of them together. | bls:heavy-and-tractor-trailer-truck-drivers
+P What it takes. | Doing the same ten steps in the same order at three in the morning, and being glad that nothing happens. | tankd:nl-petrol
+@sec Where it leads
+P From petrol to chemicals. | More products, more couplings, more countries. | tankd:nl-chem
+P Trainer. | Experienced drivers show new ones the firm's own vehicles, which is a part of the British course, or become driving instructors. | tankd:uk-syl, lorry:uk-next
+P Transport manager. | The road leads from the cab to the planning desk, as for other lorry drivers. | lorry:uk-next
+P Safety adviser. | British law asks for one, with some exceptions, wherever dangerous goods are moved. It can be a member of staff who has been trained for it. | tankd:uk-dgsa
+P Process or terminal operator. | Pumps, valves and tanks stay the same, only the wheels are gone.  | tankd:nl-petrol
+@map Lorry\\driver | Tanker\\driver | Driver\\trainer | Transport\\manager | ~Dangerous goods\\adviser | ~Terminal\\operator | ~Aircraft\\refueller | ~Bus and coach\\driver | 2 y | 5 y | 4 y | 5 y | 3 y | 2 y | 1 y | tanker drivers | tankd:uk-syl, lorry:uk-next
+@sec Related careers
+R Lorry driver (\cref{ch:lorry-driver}): where the way begins.
+R Bus and coach driver (\cref{ch:bus-and-coach-driver}): another extra licence on the same base.
+R Refinery operator (\cref{ch:refinery-operator}): fills the depots that fill the tankers.

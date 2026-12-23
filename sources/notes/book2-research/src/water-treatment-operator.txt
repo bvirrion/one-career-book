@@ -1,0 +1,111 @@
+@title Water and wastewater treatment operator
+@note Codes (not printed): ISCO-08 3132; UK SOC 2020 8134; US SOC 51-8031, WG-5408/5409; CNO-11 3132; ROME F1704/H2301.
+@note Scope: running drinking-water, desalination and sewage plants. Laying and mending the pipes is Book 1; design is the water engineer (Book 6).
+@note Pay: FR A water companies 2025; NL A water companies; ES A water cycle; PT S ARM Madeira; BR S/E Caesb; IN E level 2; ID E Jakarta; SA S class C; US S FWS 5408/5409; UK E ASHE 8134.
+@img 0.76 | The tanks look still, but air and bacteria are at work in them.
+@g The job | Runs a plant that cleans water, for the tap or for the river. | watop:us-tasks, watop:es-tit
+@g Route in | A one- or two-year course, or training in the plant after school. | watop:in-dgt, watop:es-tit, watop:us-edu
+@g Licence | A state certificate in the US; in Spain a minimum qualification for drinking water. | watop:us-cert, watop:es-art48
+@g Pay | PAYLINE | auto
+@g Hours | 40 a week for 67\,\% in the US, 42 to 44 in Britain; shifts and on-call duty. | watop:us-ctx, watop:uk-ncs, watop:es-extra
+@g Status | Employee of a municipality, a water company or a factory. | watop:fr-sect, watop:fr-serv
+@sec The job
+T Water comes to a plant from a river, a well, the sea or the sewers. It leaves it clean enough for a glass, or for the river. The operator runs what lies between. The work includes: | watop:es-tit, watop:pt-posts, watop:us-visit
+* taking samples and testing them; | watop:us-tasks, watop:br-caesb
+* setting pumps, valves and air; | watop:us-tasks, watop:es-cont, watop:br-caesb
+* dosing chlorine and other chemicals; | watop:br-caesb, watop:us-tasks
+* reading meters and writing the results down; | watop:us-tasks, watop:br-caesb
+* finding faults and doing small repairs; | watop:pt-iefp, watop:us-5409
+* cleaning screens, tanks and machines. | watop:uk-ncs, watop:br-caesb, watop:es-cont
+
+P Two kinds of plant. | A waterworks makes drinking water. A sewage works cleans what comes back. In some countries they are two posts, in others the same course leads to both. | watop:pt-iefp, watop:es-tit, watop:us-5408, watop:us-5409
+P Drinking water. | Clean water from a deep well may need one or two simple steps. River water needs more. Chemicals make the fine dirt stick together, so that it sinks or stays in a filter, and chlorine kills the germs. | watop:us-5409, watop:es-cont
+P Sewage, step by step. | First come the screens, which hold back wood, stones and now and then a dead animal. Then the water slows down, and sand and coffee grounds fall to the bottom. | watop:us-visit
+P Millions of helpers. | The middle of a sewage works is alive. Air is blown through the tanks, and bacteria eat what is dissolved in the water. The operator keeps them alive: not too little air, not too much sludge. | watop:us-visit, watop:es-cont, watop:us-5408
+P What sinks and what floats. | The sludge sinks, and the grease is raked off the top. The sludge then stays 20 to 30 days in heated tanks, where other bacteria digest it and make gas. | watop:us-visit, watop:es-cont
+P Fresh water from the sea. | A third kind is the desalination plant. Madeira's public company has its own post for it, and Saudi Arabia has trained operators since 1982. | watop:pt-posts, watop:sa-swa
+P Who owns the plant. | In France water is the business of the municipality. It runs the service itself or hands it to a company, and there are nearly \num{25000} such services. Factories also have plants of their own. | watop:fr-serv, watop:fr-sect
+@people
+@sec A working day
+T This is a possible day at a sewage works for a town. | watop:us-5408, watop:uk-ncs
+P The night in numbers. | The operator reads the log: flow, oxygen, the pumps that ran, one alarm. Rain has fallen, and more water than usual is coming in. | watop:us-tasks, watop:es-cont, watop:br-caesb
+P The round. | Then on foot along the tanks, up the steps and across the grating. Is a pump louder than yesterday? Is the foam brown or white? What the screens have caught is taken away. | watop:us-phys, watop:es-cont, watop:us-5408
+P Samples. | A bottle is filled at each of several points, from the inlet to the river. In the small laboratory the operator tests for acidity, solids and oxygen. | watop:us-5408, watop:br-caesb
+P A change. | The oxygen is low. The operator gives more air to one tank, writes it down and will measure again later in the shift. | watop:us-5408, watop:es-cont
+P A blocked pump. | After lunch a pump stops. The operator switches to the other one, locks the first out and calls the mechanic. Small jobs, such as a new seal or some grease, need no call. | watop:us-5409, watop:uk-ncs, watop:pt-iefp
+P The lorry. | A tanker brings chemicals. Gloves, face shield, the right pipe on the right tank, and nobody else near. | watop:br-caesb, watop:us-phys
+P The report. | The last half hour goes to paper: what came in, what went out, what was added. The authorities may ask for it. | watop:us-5408, watop:us-tasks
+P At night. | Large plants have a crew at all hours. Small ones run alone, and an alarm calls the person on duty at home. | watop:es-extra, watop:fr-oncall, watop:es-cont
+@sec Routes in
+T Many operators learn the job in the plant itself, after school or beside a course. | watop:us-edu, watop:uk-ncs
+@route Work in\\another plant | Secondary\\school | Apprenticeship\\in the plant | Course in\\water treatment | Water treatment\\operator | Shift\\leader | Technician or\\water engineer | A short course or the plant itself, and then every season once. | watop:es-tit, watop:uk-app, watop:uk-ncs
+@rt
+France & \loc{BTS Métiers de l'eau} & 2 y & baccalaureate | watop:fr-bts, instec:fr-cidj
+Netherlands & \loc{Procesoperator B} (mbo level 3) or a course in water management beside the job & 3 y & vmbo or mbo level 2 diploma | plineop:nl-pb, watop:nl-civ, instec:nl-km
+Spain & \loc{Técnico en Redes y Estaciones de Tratamiento de Aguas} & \num{2000} h & end of compulsory school, as for other middle grades | watop:es-tit, elec:es-title
+Portugal & \loc{Operador/a de Sistemas de Tratamento de Águas} (level 2) & \nodata & \nodata | watop:pt-iefp
+Brazil & \loc{Técnico em Saneamento}, or hire after secondary school & \num{1200} h & secondary school | watop:br-ifsc, watop:br-caesb
+India & ITI trade \loc{Pump Operator cum Mechanic} & 1 y & class 10 with science and mathematics | watop:in-dgt
+Indonesia & vocational school (SMK), then the national competence standard for operators & 3 y & selection by school marks or a test | watop:id-std, indrt:id-smk-3y, elec:id-smk-sel
+Saudi Arabia & diploma of a technical college, then a programme for operators & 2.5 y & secondary school | elec:sa-tvtc-col, watop:sa-swa, watop:sa-ewa
+United States & high school or a certificate after it, training in the plant, state certificate & \nodata & high-school diploma 50\,\%, certificate 38\,\% | watop:us-edu, watop:us-cert
+United Kingdom & apprenticeship in water treatment (level 2 or 3) & 1.5--4 y & 5 GCSEs for level 3 | watop:uk-app
+
+P France: a wide diploma. | The two-year course covers wells, networks and plants, and also the supervision of a building site. Its graduates run drinking water, sewage or the water of a factory. | watop:fr-bts
+P Spain: a rule with a date. | Since 2023 everybody whose work can touch the quality of drinking water needs a minimum qualification. The water companies have agreed to help their workers to get it recognised before 2030. | watop:es-art48, watop:es-2030
+P Portugal: two plants in one course. | The first 815 hours are the same for all. Then the trainee chooses drinking water, sewage or solid waste. | watop:pt-iefp
+P The Netherlands: lessons in the plant. | The water authorities built an extra subject on waste water together with the schools. Students spend part of it in a treatment plant. | watop:nl-civ
+P India: pumps first. | The one-year course is about pumps, but its graduates may also treat water and test it for chlorine. | watop:in-dgt
+P The United States: the certificate. | Each state certifies the people who run public water systems, with its own requirements. | watop:us-cert
+P Moving between countries. | Bacteria behave in the same way everywhere. Limits, forms and certificates do not: even two American states ask for different things. | watop:us-cert, watop:es-art48
+@sec How selective it is, and where to study
+T The courses are small, and a public employer adds a test of its own. | watop:br-ifsc, watop:br-test, watop:in-dgt
+@st
+France & \loc{lycées}, apprentice centres & application through Parcoursup | instec:fr-cidj, watop:fr-bts
+Netherlands & mbo colleges, the water authorities & right to a place for those registered by 1 April | elec:nl-toelating, watop:nl-civ
+Spain & vocational training centres & for those who finished compulsory school | elec:es-title, watop:es-tit
+Portugal & centres of the public training service & \nodata | watop:pt-iefp
+Brazil & federal institute of Santa Catarina; public water companies & 60 places a year; at Caesb a test of 70 questions and a fitness test | watop:br-ifsc, watop:br-test
+India & industrial training institutes & 20 places in each class | watop:in-dgt
+Indonesia & vocational schools (SMK) & marks of five half-years, or a test | elec:id-smk-sel
+Saudi Arabia & Saudi Water Academy; Energy and Water Academy & diploma of a technical or industrial college | watop:sa-swa, watop:sa-ewa
+United States & the plant; community colleges & employer's own hiring, then the examination of the state | watop:us-edu, watop:us-cert
+United Kingdom & the water company, with a training provider & GCSEs in English, mathematics and a science for some firms; medical check | watop:uk-ncs, watop:uk-app
+
+@sec Pay by experience
+M France, the Netherlands and Spain are agreements of the water companies; none of them names the operator's group in its pay table, so this book assumes it (\textsf{A}). Portugal is the pay table of the public water company of Madeira, which names both operators of sewage works and of desalination plants, and Brazil the public company Caesb in Brasília (\textsf{S}); its later years are estimates (\textsf{E}). India is the central government's level for technicians, taken for the operator (\textsf{E}). Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). Saudi Arabia is a public scale for Saudi nationals and the United States the federal scale for water plant operators in the Norfolk area (\textsf{S}). Britain is the pay survey of water and sewerage plant operatives (\textsf{E}). | watop:fr-min, watop:fr-place, watop:nl-scale, watop:nl-place, watop:es-tab, watop:es-place, watop:pt-arm, watop:pt-posts, watop:br-caesb, watop:in-place, indpay:id-est-0, indpay:sa-c, indpay:sa-def, indpay:us-fws-nor, watop:us-5408, watop:us-place, watop:uk-ashe
+@pay water treatment operators
+P The United States: a wide range. | Half of all operators earned less than \usd{60020} in 2025. One in ten earned more than \usd{91060}, and one in ten less than \usd{39110}. | watop:us-oes
+P Where the certificate shows. | A water district west of Los Angeles pays a trainee \usd{63188} a year at the first step. An operator with the third grade can reach \usd{132329}. | watop:us-lv
+P The Netherlands: appraisal. | Nobody rises by age alone. A good year brings 2.5\,\% more and an excellent one 5\,\%, up to the top of the group. | watop:nl-step
+P Extras for the clock. | In Spain a day in shifts round the clock adds \eur{4.94}, an hour at night \eur{1.98}, and a day on call \eur{22}. In France a day on call is worth at least \eur{15.36}. | watop:es-extra, watop:fr-oncall
+P Brazil: a jump after the trial. | Caesb raises the pay by a tenth once the probation is over. | watop:br-caesb
+P Portugal: the sea pays more. | At the Madeira company the operator of a desalination plant starts two levels above the operator of a sewage works. | watop:pt-posts, watop:pt-arm
+@sec Working conditions
+* \textbf{Outdoors.} 70\,\% of US operators work outside in all weather every day. | watop:us-ctx
+* \textbf{Between sites.} 67\,\% drive every day, since one crew looks after several plants, wells or tanks. | watop:us-ctx, watop:us-5409
+* \textbf{Contaminants.} 50\,\% meet them every day. | watop:us-ctx
+* \textbf{Noise.} 42\,\% have it every day, from pumps and blowers. | watop:us-ctx, watop:us-phys
+* \textbf{The body.} Stairs, ladders, concrete floors, stiff valves and loads of up to 18 kilograms. | watop:us-phys
+
+P The smell. | Fresh sewage smells of rotten eggs. Some plants have a treatment for the air as well. | watop:us-visit, watop:es-cont
+P Germs. | Most illnesses from sewage are a bad stomach for a few days. Rarer ones are serious: a disease carried by the urine of rats can damage liver and kidneys. | watop:uk-hse
+P Clean hands. | The usual way into the body is from hand to mouth. So nobody eats, drinks or smokes near the tanks, and a glove never wipes a face. | watop:uk-hse
+P Chemicals. | Chlorine protects the town and can harm the one who handles it. A face shield, gloves and at times a breathing mask belong to the job. | watop:us-phys, watop:br-caesb
+P What is hard. | The water must be right at every hour. Too little chlorine leaves germs in it, and too much harms the fish in the river. | watop:us-visit, watop:es-art48
+P The hours. | 33\,\% of US operators work more than 40 hours a week, and 43\,\% have irregular hours. British workers have evenings, weekends and public holidays in their plan. | watop:us-ctx, watop:uk-ncs
+P The year in Spain and Madeira. | The Spanish agreement counts \num{1712} hours of work in 2026 and \num{1700} from 2027. The company of Madeira has a week of 35 hours. | watop:es-hours, watop:pt-hours
+P Machines that watch. | 67\,\% of US operators call their job moderately automated. The computer reads the meters, but somebody still has to look, listen and smell. | watop:us-ctx, watop:us-5408
+P Jobs. | The US has \num{131000} operators. Their number should fall a little by 2035, but \num{10000} places open each year. | watop:us-emp
+P What it takes. | Exactness with small numbers, patience with slow processes, and no fear of dirt or of being alone on a site. | watop:us-ctx, watop:uk-ncs, watop:es-cont
+@sec Where it leads
+P Operator in charge. | The higher US grades take on more sampling points, more chemicals and harder water. At large plants one operator checks the work of the others. | watop:us-5408, watop:us-5409
+P Team leader. | British operators become leaders of a team, and Spanish ones reach group 3, where others are coordinated. | watop:uk-ncs, watop:es-def
+P Technician or engineer. | With more study the way leads to engineering technician or water engineer. | watop:uk-ncs
+P Other plants. | Pumps, valves, samples and a control room are also the daily work of chemical and food plants. | watop:in-dgt, watop:fr-sect
+@map Pump\\operator | Water treatment\\operator | Shift\\leader | Plant\\manager | ~Chemical plant\\operator | ~Network\\technician | ~Laboratory\\technician | ~Instrumentation\\technician | 1 y | 5 y | 6 y | 3 y | 2 y | 3 y | 3 y | water treatment operators | watop:uk-ncs, watop:in-dgt, watop:es-tit
+@sec Related careers
+R Chemical plant operator (\cref{ch:chemical-plant-operator}): the same valves and samples, with a product to sell at the end.
+R Power plant operator (\cref{ch:power-plant-operator}): also needs very pure water, for its boilers.
+R Instrumentation technician (\cref{ch:instrumentation-technician}): keeps the meters of the plant honest.
+R Water engineer: designs the plants and networks, and has a chapter in the book of engineering.

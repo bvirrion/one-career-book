@@ -1,0 +1,235 @@
+% Profile: operating theatre nurse (Book 4, rulings 13-14, written 2026-12-12). Facts:
+% sources/ledger/operating-theatre-nurse.md; shared rows from nurse.md, physiotherapist.md, paramedic.md,
+% critical-care-nurse.md, mental-health-nurse.md, occupational-therapist.md, study-nursing-midwifery.md.
+% Codes (not printed): ISCO-08 2221 Nursing professionals; O*NET-SOC 29-1141.00 Registered Nurses (no separate
+% code); ROME J1503 Soins infirmiers spécialisés en bloc opératoire.
+% ledger: nurse:all-isco
+\chapter{Operating theatre nurse}\label{ch:operating-theatre-nurse}
+\omimg{book4/ai/operating-theatre-nurse-scrub.jpg}{0.85\linewidth}{A scrub nurse hands an instrument to the surgeon
+during an operation.}
+
+\begin{ataglance}
+\glance{The job}{Nurses the patient through an operation: assesses before surgery, helps the anaesthetist, prepares
+and passes the instruments and answers for every instrument and swab, cares for the patient in recovery.}% ledger: otn:uk-phases
+\glance{Route in}{The nurse's degree, then training in theatre: courses after an induction in the UK, a two-year
+state diploma in France (IBODE), a three-year course for the operating assistant in the Netherlands.}% ledger: otn:uk-route, otn:fr-texts, otn:fr-mil, otn:nl-moo
+\glance{Licence}{The nurse's registration; in France the operating theatre nurse's state diploma.}% ledger: nurse:uk-nmc, otn:fr-texts
+\glance{Pay}{Entry from \usd{2029} a year (Indonesia) to \usd{52924} (Netherlands) and \usd{126408} (one Californian
+employer); at 10 years \usd{2369} to \usd{72043} and \usd{160170}.}% ledger: nurse:id-3a-0, param:nl-fwg55, nurse:us-uc-0, nurse:id-3a-10, nurse:us-uc-10
+\glance{Hours}{About 37.5 hours a week in the UK; days on the operating list, with late shifts, nights and on-call
+for emergencies.}% ledger: otn:uk-band, otn:nl-amphia
+\glance{Status}{Employed by hospitals and surgical clinics.}% ledger: otn:uk-where
+\end{ataglance}
+
+\section{The job}
+The operating theatre nurse cares for the patient before, during and after an operation, until the return to
+the ward. The work has four phases, and a nurse may specialise in one of them or rotate between them.
+% ledger: otn:uk-phases, otn:uk-where
+\begin{itemize}[nosep]
+\item \textbf{Before surgery:} assess the patient, check that the patient understands the risks and benefits and is
+fit for surgery. % ledger: otn:uk-phases
+\item \textbf{Anaesthesia:} support the anaesthetist, prepare the equipment, devices and drugs, assess the patient
+just before the operation. % ledger: otn:uk-phases
+\item \textbf{Surgery:} as the scrub nurse, prepare the instruments and equipment (microscopes, lasers, endoscopes),
+pass the instruments and swabs to the surgeon and answer for all of them; as the circulating nurse, link the sterile
+team with the rest of the theatre and of the hospital. % ledger: otn:uk-phases
+\item \textbf{Recovery:} care for the patient in the post-anaesthetic care unit, monitor and decide when the patient
+can return to the ward. % ledger: otn:uk-phases
+\end{itemize}
+
+\paragraph{Where the work is done.} In hospital operating theatres, anaesthetic rooms and recovery areas; some work is
+on wards, in clinics and in specialist areas such as cardiac catheterisation units. Rotation between areas is more
+common in day surgery. % ledger: otn:uk-where
+
+\paragraph{Who does it, country by country.} In France the operating theatre nurse holds a state diploma of its own,
+the IBODE, taken after the nurse's diploma. In the Netherlands the instruments are passed by the
+\loc{operatieassistent}, a profession of its own, trained in a three-year hospital course with a CZO diploma. In the UK the theatre nurse works next to the operating department practitioner, a separate profession 
+(\cref{ch:operating-department-practitioner}). Elsewhere it is the registered nurse, trained in theatre after qualifying.
+% ledger: otn:fr-texts, otn:nl-moo, otn:nl-amphia, otn:uk-moves, otn:uk-route
+
+\input{parts/book4/people/operating-theatre-nurse} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{The list.} Each patient on the day's list is assessed, anaesthetised, operated on and taken to recovery.
+The nurse at the table prepares the instruments and equipment and passes them to the surgeon, and answers for every
+instrument and swab; another nurse links the team with the rest of the hospital. % ledger: otn:uk-phases
+
+\paragraph{Hours.} In the UK the standard week is about 37.5 hours, on shifts that can include nights, early starts,
+evenings, weekends and bank holidays. A Dutch hospital's advert for an \loc{operatieassistent} in 2026 gave 9-hour
+shifts starting at 07:30, 08:30, 13:30 or 22:30, and on-call duty in the evening, at night and at weekends, for 36
+hours a week. % ledger: otn:uk-band, otn:nl-amphia
+
+\paragraph{The week.} The French public hospital counts at most 1,607 hours a year; the Dutch hospital agreement 36
+hours a week on average; 27 days of leave at least plus bank holidays in the NHS. % ledger: nurse:fr-hours-year, nurse:nl-hours, otn:uk-band
+
+\paragraph{Status.} The operating theatre nurse is employed by a hospital or a surgical clinic; no source gives a
+share of self-employed theatre nurses. % ledger: otn:uk-where
+
+\section{Routes in}
+Everywhere but the Netherlands the route is the nurse's degree, then training in theatre: a state diploma in France,
+in-service training elsewhere. % ledger: otn:uk-route, otn:fr-texts, otn:nl-moo
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=3.2cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (sec) at (0,0) {Upper secondary\\ school};
+\node[box] (deg) at (3.8,0.8) {Nursing degree,\\ 3 to 5 years};
+\node[box] (oa) at (3.8,-1.6) {Operating assistant\\ course (NL), 3 years};
+\node[box] (ibode) at (7.6,1.6) {IBODE state\\ diploma (FR), 2 years};
+\node[box] (ind) at (7.6,0) {Induction and\\ theatre courses};
+\node[box] (otn) at (11.4,0) {Operating theatre\\ nurse};
+\draw[->, omCard] (sec) -- (deg); \draw[->, omCard] (sec) -- (oa);
+\draw[->, omCard] (deg) -- (ibode); \draw[->, omCard] (deg) -- (ind);
+\draw[->, omCard] (ibode) -- (otn); \draw[->, omCard] (ind) -- (otn); \draw[->, omCard] (oa.east) -| (otn.south);
+\end{tikzpicture}% ledger: otn:uk-route, otn:fr-texts, otn:fr-mil, otn:nl-moo
+\par\smallskip{\small The usual routes to an operating theatre post; in the Netherlands the post is the operating
+assistant's.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Licence or registration \\
+\midrule
+France & \loc{Diplôme d'État d'infirmier}, then \loc{diplôme d'État d'infirmier de bloc opératoire} (IBODE) & 3+2 & Ordre des infirmiers \\% ledger: nurse:fr-de, otn:fr-texts, otn:fr-mil, nurse:fr-ordre
+Netherlands & \loc{operatieassistent}, hospital course with a CZO diploma & 3 & CZO diploma \\% ledger: otn:nl-moo, otn:nl-amphia
+Spain & \loc{Grado en Enfermería} & 4 & \loc{colegio} of nurses \\% ledger: nurse:es-grado, nurse:es-coleg
+Portugal & \loc{Licenciatura em Enfermagem} & 4 & Ordem dos Enfermeiros \\% ledger: nurse:pt-lic, nurse:pt-ordem
+Brazil & \loc{Bacharelado em Enfermagem} & 5 & regional nursing council \\% ledger: nurse:br-grad, nurse:br-coren
+India & B.Sc.\ Nursing, then a post basic diploma in operation room nursing & 4+1 & State Nursing Council \\% ledger: nurse:in-bsc, otn:in-pbd, ccn:in-goa, nurse:in-qual
+Indonesia & \loc{Ners} (bachelor and professional year) & 4 & registration, practice permit \\% ledger: nurse:id-years, nurse:id-sip
+Saudi Arabia & Bachelor of Science in Nursing with an internship year & 5 & SCFHS classification \\% ledger: nurse:sa-nursing, nurse:sa-sel-kau
+United States & BSN or ADN, then the NCLEX; CNOR after 2 years & 2--4 & state RN licence \\% ledger: nurse:us-route, nurse:us-bsn, nurse:us-licence, otn:us-cnor
+United Kingdom & BSc in nursing, then theatre training & 3 & NMC register \\% ledger: nurse:uk-route, otn:uk-route, nurse:uk-nmc
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} The general-care nurse is recognised automatically in the European Union; the
+French IBODE diploma and the Dutch operating assistant's diploma are national, and are assessed case by case.
+% ledger: nurse:all-eu-auto, nurse:fr-eu
+
+\section{How selective it is, and where to study}
+\paragraph{The nursing degree.} In France 116,000 candidates chose the nursing course on Parcoursup in 2025 for about
+25,000 places; in Spain most nursing faculties asked between 11 and 12 in 2026; in Brazil the federal universities
+admit by the national exam (SiSU cut-offs in 2025: 749.72 at UNIFESP São Paulo, 731.91 at UFRJ); in India 507
+B.Sc.\ Nursing seats in nine central institutes were allotted by NEET-UG rank in 2025; at Universitas Indonesia
+7.14\,\% of 616 applicants were admitted to nursing through the school-record route in 2024; King Saud University
+admits to its health colleges on the school grade and two national tests; in the UK 26,315 of 47,660 nursing
+applicants were accepted in 2025. % ledger: nurse:fr-sel-cands, nurse:es-sel-most, nurse:br-sel-sisu, nurse:in-sel-neet, nurse:id-sel-ui, stnurs:sa-ksu-adm, nurse:uk-sel-ucas
+
+\paragraph{France: the IBODE schools.} The state diploma is prepared in schools attached to university hospitals, under
+the rules of 27 April 2022; it can also be obtained by validation of experience. Each school selects. At Grenoble's
+school, for the year starting on 1 September 2026, candidates registered online from 5 January to 23 February 2026; a
+file marked out of 20 decided admissibility (10 needed), then a 20-minute oral marked out of 20, any mark below 10
+being eliminatory; the best-ranked were admitted within the school's authorised places. The armed forces' health
+service offered 25 places in its 2026 selection, for the cycle 2027 to 2029, and 5 by validation of experience.
+% ledger: otn:fr-texts, otn:fr-gre, otn:fr-mil
+
+\paragraph{Netherlands: the operating assistant's course.} The course is given by hospitals, with a CZO diploma. At
+Amsterdam UMC the 2027 prices are \eur{12050} for the first year, \eur{7800} for the second and \eur{4700} for the
+third, \eur{24550} in all, and \eur{3700} for a bridging route after the course of operating care assistant; the
+anaesthesia assistant's course, its neighbour, costs \eur{12050}, \eur{8720} and \eur{3500}. % ledger: otn:nl-moo, otn:nl-moo-tot, otn:nl-am
+
+\paragraph{India.} A post basic diploma in operation room nursing may only be given in a hospital of 250 to 500 beds
+with general, paediatric, cardiothoracic, gynaecological, orthopaedic, ophthalmic, ear-nose-throat and neuro surgery.
+% ledger: otn:in-pbd
+
+\paragraph{United States.} The CNOR certification asks for an unrestricted registered nurse's licence and at least two
+years and 2,400 hours of perioperative experience, 1,200 of them in the operating room; the exam has 200 questions in
+3 hours 45 minutes, the fee is \usd{475}, the credential lasts five years, and more than 40,000 nurses hold it.
+% ledger: otn:us-cnor
+
+\paragraph{United Kingdom.} The theatre nurse is a registered nurse who, after an induction, takes specialist training
+and theatre courses in post. % ledger: otn:uk-route
+
+\Needspace*{0.45\textheight}
+\section{Pay by experience}
+\begin{dated}{2026}
+\input{figdata/out/operating-theatre-nurse_pay.tex}
+\end{dated}
+
+\begin{measure}[what the figures measure]
+Base pay. In France, the public hospital grid of the state-registered operating theatre nurse, above the nurse's; in
+the Netherlands, group 55 of the hospital agreement, where a hospital's 2026 advert places the operating assistant;
+everywhere else the general nurse's scale: the Balearic health service in Spain, the public career in Portugal, the
+federal universities' career in Brazil, the central nursing officer in India, the civil-service grade in Indonesia,
+the health-jobs scale in Saudi Arabia, NHS band 5 in the UK, one employer's agreement in the US (a public university
+hospital in California). On-call and night allowances are left out. Portugal's and Saudi Arabia's later points
+(\textsf{E}) assume a promotion. % ledger: otn:fr-grid, physio:fr-s1, otn:nl-amphia, param:nl-fwg55, nurse:es-ib-entry, nurse:pt-tru-19, occth:br-pcctae-e, nurse:in-cells, nurse:id-3a-0, nurse:sa-spec-1, nurse:uk-b5-1, nurse:us-uc-0, nurse:pt-est-5, nurse:sa-est-5
+\end{measure}
+
+\paychart{operating-theatre-nurse}{Base pay of an operating theatre nurse at entry and after 2--3, 5 and 10 years,
+thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Pay in national statistics.} In the US the median registered nurse earned \usd{97550} in May 2025; no
+separate figure is published for theatre nurses, and none was found for the other countries.
+% ledger: nurse:us-pay-p50
+
+\paragraph{What makes pay grow.} The specialist diploma pays where it has its own grid: in France the IBODE starts at
+\eur{2102.03} a month against \eur{1944.50} for the nurse, and reaches \eur{2771.53} at step 6 against \eur{2550.00}.
+In the Netherlands the advert's group 55 starts at \eur{3903} a month in August 2026, against \eur{3228} for a
+starting hospital nurse in group 45. Then steps with service, on-call payments, and promotion: band 6 in the NHS
+starts at \gbp{39959}. % ledger: physio:fr-s1, nurse:fr-s1, physio:fr-s6, nurse:fr-s6, param:nl-fwg55, nurse:nl-fwg45-0, otn:nl-amphia, nurse:uk-b6-1
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Responsibility.} The theatre nurse answers for every instrument and swab used in the operation.
+% ledger: otn:uk-phases
+\item \textbf{Infection and injuries.} 61\,\% of US registered nurses are exposed to disease or infection every day,
+and they are vulnerable to back injuries from lifting and moving patients. % ledger: nurse:us-disease, nurse:us-back
+\item \textbf{Hours.} Planned lists by day; late shifts, nights and on-call duty for emergency surgery.
+% ledger: otn:uk-band, otn:nl-amphia
+\end{itemize}
+
+\section{Where it leads}
+The theatre nurse moves up into theatre management, into education and research, or on to surgical care practitioner;
+across, to anaesthesia, recovery or critical care. % ledger: otn:uk-moves, nurse:fr-mobility
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (otn) at (0,0) {Operating theatre\\ nurse};
+\node[role] (lead) at (5.2,1.4) {Team leader,\\ theatre manager};
+\node[role] (scp) at (5.2,0) {Surgical care\\ practitioner};
+\node[role] (edu) at (5.2,-1.4) {Education,\\ research};
+\node[role] (dir) at (10.4,1.4) {Head of\\ theatres};
+\node[lat] (an) at (0,-3.6) {Anaesthesia\\ nursing};
+\node[lat] (rec) at (5.2,-3.6) {Recovery};
+\node[lat] (cc) at (10.4,-3.6) {Critical care\\ nurse};
+\draw[->, omCard] (otn.east) -- node[yrs, above, sloped] {experience} (lead.west);
+\draw[->, omCard] (otn.east) -- node[yrs, above] {training} (scp.west);
+\draw[->, omCard] (otn.east) -- (edu.west);
+\draw[->, omCard] (lead) -- (dir);
+\draw[omCard, dashed] (otn.south) -- (0,-2.6) -- (10.4,-2.6);
+\draw[->, omCard, dashed] (0,-2.6) -- (an.north);
+\draw[->, omCard, dashed] (5.2,-2.6) -- (rec.north);
+\draw[->, omCard, dashed] (10.4,-2.6) -- (cc.north);
+\end{tikzpicture}% ledger: otn:uk-moves, nurse:fr-mobility, otn:uk-phases
+\par\smallskip{\small The usual moves from an operating theatre nurse's post; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Management.} With experience the theatre nurse leads a team and then a theatre suite; in the NHS band 6
+starts at \gbp{39959} and band 7 at \gbp{49387}. % ledger: otn:uk-moves, nurse:uk-b6-1, nurse:uk-b7-1
+
+\paragraph{Surgical care practitioner.} In the NHS further training leads to the post of surgical care
+practitioner. % ledger: otn:uk-moves
+
+\paragraph{Anaesthesia.} In France anaesthesia nursing is one of the moves open to a nurse with further training 
+(\cref{ch:nurse-anaesthetist}). % ledger: nurse:fr-mobility
+
+\paragraph{Education and research.} Teaching in nursing and theatre schools, and research. % ledger: otn:uk-moves
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Nurse} (\cref{ch:nurse}): the general registered nurse.
+\item \textbf{Critical care nurse} (\cref{ch:critical-care-nurse}): the other high-technology unit of the hospital.
+\item \textbf{Operating department practitioner} (\cref{ch:operating-department-practitioner}): in the theatre
+team.
+\item \textbf{Surgical technologist} (\cref{ch:surgical-technologist}) and \textbf{sterile services technician}
+(\cref{ch:sterile-services-technician}): in the theatre team and the sterilisation department.
+\item \textbf{Nurse anaesthetist} (\cref{ch:nurse-anaesthetist}): anaesthesia, one of the theatre nurse's moves.
+\end{itemize}
+\label{ch:operating-theatre-nurse:end}

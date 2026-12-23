@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1944.50,1944.50,month,12,2026,S,base,occth:fr-grid occth:fr-dur occth:fr-s1 occth:fr-point pmt:fr-g1,"Public hospitals, the psychomotriciens' grid (G1, shared with occupational therapists and nurses), steps 1/3/4/6, no promotion.",
+fr,2-3,2200.48,2200.48,month,12,2026,S,base,occth:fr-dur occth:fr-s3,,
+fr,5,2303.86,2303.86,month,12,2026,S,base,occth:fr-dur occth:fr-s4,,
+fr,10,2550.00,2550.00,month,12,2026,S,base,occth:fr-dur occth:fr-s6,,
+nl,0,3999.49,3999.49,month,12,2026,E,base,pmt:nl-est-0 pmt:nl-ggz-55 mhn:nl-ggz-rules,"Mental health care agreement (cao GGZ), July 2026; holiday and year-end payments on top.",group 55 assumed (the hospital group of hbo therapists); one step a year
+nl,2-3,4544.36,4544.36,month,12,2026,E,base,pmt:nl-est-2-3,,same group and path
+nl,5,4716.37,4716.37,month,12,2026,E,base,pmt:nl-est-5,,same group and path
+nl,10,5198.41,5198.41,month,12,2026,E,base,pmt:nl-est-10,,same group and path
+es,0,34602.86,34602.86,year,,2026,S,base,occth:es-ib-entry,"No psychomotor therapist post: occupational therapist, Balearic Islands health service, 2026.",
+es,2-3,35200,35200,year,,2026,S,base,occth:es-est-2-3,,
+es,5,35200,35200,year,,2026,S,base,occth:es-est-5,,
+es,10,36400,36400,year,,2026,S,base,occth:es-est-10,,
+pt,0,1446.51,1446.51,month,14,2026,S,base,occth:pt-levels occth:pt-tru-15 occth:pt-14 occth:pt-appraisal,"No psychomotor therapist post found: occupational therapist, public career of therapists and technicians, first position, 14 payments.",
+pt,2-3,1446.51,1446.51,month,14,2026,S,base,occth:pt-levels occth:pt-pos1 occth:pt-tru-15 occth:pt-14,,
+pt,5,20300,20300,year,,2026,E,base,occth:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,23200,23200,year,,2026,E,base,occth:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,5215.39,5215.39,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,"No psychomotor therapist post found: occupational therapist, federal universities' career (PCCTAE), class E.",
+br,2-3,5883.55,5883.55,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,5,6375.89,6375.89,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+br,10,7794.61,7794.61,month,13,2026,S,base,occth:br-pcctae-e occth:br-pcctae-step occth:br-pcctae-cargos occth:br-13,,
+in,0,35400,35400,month,12,2025,S,base,occth:in-level6 occth:in-cells occth:in-incr,"No psychomotor therapist post: occupational therapist at a new AIIMS, level 6, cells 1/4/6/11.",
+in,2-3,38700,38700,month,12,2025,S,base,occth:in-cells,,
+in,5,41100,41100,month,12,2025,S,base,occth:in-cells,,
+in,10,47600,47600,month,12,2025,S,base,occth:in-cells,,
+id,0,2485900,2485900,month,12,2024,S,base,occth:id-post occth:id-grade occth:id-2c,"No psychomotor therapist post: occupational therapist, civil-service grade II/c.",
+id,2-3,2564200,2564200,month,12,2024,S,base,occth:id-2c,,
+id,5,2645000,2645000,month,12,2024,S,base,occth:id-2c,,
+id,10,2902800,2902800,month,12,2024,S,base,occth:id-2c,,
+sa,0,7130,7130,month,12,2025,S,base,occth:sa-spec-1,"No psychomotor therapist post: occupational therapist, health-jobs scale, specialist level 1.",
+sa,2-3,8360,8360,month,12,2025,S,base,occth:sa-spec-4,,
+sa,5,111000,111000,year,,2025,E,base,occth:sa-est-5,,"along the scale, promoted at the earliest date the rules allow"
+sa,10,138000,138000,year,,2025,E,base,occth:sa-est-10,,same path
+us,0,61722,61722,year,,2026,S,base,occth:us-gs occth:us-gs9-1,"No psychomotor therapist post: occupational therapist, federal General Schedule (Veterans Affairs), 2026.",
+us,2-3,89508,89508,year,,2026,S,base,occth:us-gs occth:us-gs12,,
+us,5,98459,98459,year,,2026,S,base,occth:us-gs12 occth:us-wgi,,
+us,10,104427,104427,year,,2026,S,base,occth:us-gs12 occth:us-wgi,,
+uk,0,32073,32073,year,,2026,S,base,occth:uk-b5,"No psychomotor therapist post: occupational therapist, NHS England band 5, April 2026.",
+uk,2-3,34592,34592,year,,2026,S,base,occth:uk-b5,,
+uk,5,39043,39043,year,,2026,S,base,occth:uk-b5,,
+uk,10,39043,39043,year,,2026,S,base,occth:uk-b5,,

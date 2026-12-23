@@ -1,0 +1,114 @@
+@title Avionics technician
+@note Codes (not printed): ISCO-08 7421 / 3115; UK SOC 2020 5234; US SOC 49-2091; CNO-11 7533; ROME I1602; KldB 26332.
+@note Scope: electrical, electronic and navigation systems of aircraft, on the line, in the hangar and in the workshop. Structure and engines belong to the aircraft maintenance engineer; design does not belong here.
+@note Pay: FR A metalworking classes assumed; NL A KLM groups assumed; ES A Air Nostrum Engineering 2025; PT A OGMA July 2025; BR S+E INB as a substitute; IN S+E HAL diploma technician; ID S/E Tangerang minimum; SA S class D; US E 49-2091; UK G+E NCS.
+@img 0.76 | A circuit tester finds faults that no eye can see.
+@g The job | Installs, tests and repairs the electronics of aircraft. | avion:us-tasks, avion:es-title
+@g Route in | A course in electronics or avionics of two to four years, then experience for a licence. | airme:uk-route, airme:in-hal, airme:br-lic, airme:eu-valid
+@g Licence | Needed to certify work on avionics; not to work under supervision. | avion:eu-b2, airme:es-prog, airme:br-lic
+@g Pay | PAYLINE | auto
+@g Hours | About 40 a week, with shifts at the airports. | airme:uk-hours, airme:pt-ogma
+@g Status | Employee of an airline, a repair company, an aircraft maker or the armed forces. | airme:nl-klm, airme:pt-ogma, airme:in-hal, airme:uk-route
+@sec The job
+T Radio, navigation, instruments, autopilot: the pilot sees screens, and the technician sees what lies behind them. The work covers: | avion:eu-b2, avion:us-tasks
+* instruments and units tested with oscilloscopes and voltmeters; | avion:us-tasks
+* faults traced along wiring diagrams; | avion:us-tasks
+* parts adjusted, soldered or replaced; | avion:us-tasks
+* new systems planned, wired and connected; | avion:us-tasks
+* ground tests of everything that must work in flight; | avion:us-tasks
+* a record of every step. | avion:us-tasks
+
+P Three workplaces. | Systems are looked after on the line, in the hangar and in the workshop. The Spanish course prepares for all three. | avion:es-title
+P A cable is a system. | Switches, junction boxes and controls are assembled by hand, with small tools and a soldering iron. | avion:us-tasks
+P Data from the air. | After a test flight the technician reads the recorded data to find out what failed, and when. | avion:us-tasks
+P Improving an old aircraft. | A change to the systems of an aircraft needs a drawing first. Technicians make it on the computer and build models of the circuits. | avion:us-tasks
+P Without a pilot. | Fitting and testing the electronics of drones has joined the list of tasks. | avion:us-tasks
+P Tools for the invisible. | Circuit testers, oscilloscopes and voltmeters are used to test a unit and to trace its fault. Parts that are missing for a test are made in the workshop. | avion:us-tasks
+P Tests on the ground. | The technician sets up test equipment beside the aircraft and runs functional tests of its electrical and electronic systems. | avion:us-tasks
+P A border in the licence. | The European B2 licence is for electronics and wiring, with simple mechanical tasks. A smaller version, B2L, is limited to the systems written on it, such as radio and navigation or the autopilot. | avion:eu-b2
+@people
+@sec A working day
+T This is a possible day in an avionics workshop in Hyderabad. | avion:in-hyd
+P Eight o'clock. | A grey box on the bench, back from an air base with a note: works in the morning, fails in the afternoon. | avion:in-hyd
+P Cold and patient. | At eight it works, of course. The technician connects it, writes down six voltages and lets it get warm. | avion:us-tasks
+P Eleven o'clock. | The fourth voltage begins to wander. Nobody cheers, but two colleagues come over to look. | avion:us-tasks
+P Lunch. | Lemon rice, and the question whether a fault that hides is worse than a fault that smokes. | avion:us-ctx
+P The joint. | Under the magnifier there is a hairline in the solder, finer than an eyelash. Thirty seconds with the iron, after five hours of looking. | avion:us-tasks
+P Warm again. | Another two hours on the bench, six voltages every fifteen minutes. All of them stay. | avion:us-tasks
+P Half past four. | The record is longer than the repair: what was seen, measured, changed and measured again. | avion:us-tasks
+@sec Routes in
+T Two doors lead here. One is a course in the electronics of aircraft, the other a general course in electronics followed by an aircraft company. | avion:es-title, avion:in-hyd, airme:in-hal
+@route Electronics\\technician | Secondary\\school | Course in electronics\\or avionics | Assistant under\\supervision | Avionics\\technician | Senior technician\\or supervisor | Quality or\\design | One way starts in a course, the other in electronics outside aviation. | avion:es-place, airme:uk-next, avion:in-hyd
+@rt
+France & \loc{BTS} in the field of systems and maintenance; the European licence later & 1--2 y after the baccalaureate & baccalaureate | mectro:fr-study, avion:eu-b2
+Netherlands & technical course (mbo level 3); the European licence later & 2--3 y & vmbo or mbo level 2 diploma | indmaint:nl-km, avion:eu-b2
+Spain & \loc{Técnico Superior en mantenimiento de sistemas electrónicos y aviónicos en aeronaves} & \num{2540} h & \nodata | avion:es-title
+Portugal & basic training for the licence, then a repair company & \nodata & \nodata | airme:pt-prog
+Brazil & approved course for the avionics rating, theory and practical examinations & 18 months of practice & 18 years old, secondary school | airme:br-lic
+India & diploma in electronics, then a post with the aircraft maker & 4 y in the post & marks of at least 60\,\% | airme:in-hal, avion:in-hyd
+Indonesia & vocational secondary school (SMK), aircraft or industrial electronics & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & certificate after high school, or an associate's degree & \nodata & high school | avion:us-edu
+United Kingdom & apprenticeship (level 3) & 3--4 y & 4 or 5 GCSEs with English, mathematics and science | airme:uk-route
+
+P Spain: electronics with a wing. | The higher course lasts \num{2540} hours. Its core is electrics, electronics and avionics, and it includes line work on engines, airframe and hydraulics. | avion:es-title
+P Spain: from assistant to craftsman. | In the maintenance company of a regional airline assistants spend two years in a grade, or move up with a licence. Craftsmen usually need three years for each grade. | avion:es-place
+P India: a hundred questions on the subject. | The avionics division of the public aircraft maker in Hyderabad tests with 160 questions, 100 of them on the candidate's discipline. In 2024 it offered 35 posts for technicians in electronics, 14 of them at the bases of its customers. | avion:in-hyd
+P Brazil: a rating of its own. | Avionics is one of the three ratings of an aircraft mechanic, beside airframe and engines. One rating takes 18 months of practice. | airme:br-lic
+P Moving up depends on the year. | In the Spanish company a certifying technician at the top of the third class reaches the second after three years, and only if the company made a profit the year before. | avion:es-profit
+P United States: a certificate first. | Half of those asked say that a new colleague needs a certificate after high school. For 18\,\% a high-school diploma is enough, and 16\,\% name a degree of two years. | avion:us-edu
+P Britain: in uniform or not. | The apprenticeship lasts three to four years. The air force, the navy and the army train technicians too. | airme:uk-route
+P The first years. | At a Spanish cargo airline mechanics without a B licence work under supervision. | airme:es-prog
+@sec How selective it is, and where to study
+T A course asks for mathematics and science. The licence asks for more: experience in aircraft, and proof that it is recent. | airme:uk-route, airme:eu-valid
+@st
+France & \loc{lycées} with a \loc{BTS} course & baccalaureate | mectro:fr-study
+Netherlands & mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain & vocational training centres & \nodata | avion:es-title
+Portugal & repair companies and their training & an appraisal for every step | airme:pt-prog
+Brazil & schools approved by the aviation authority & theory and practical examinations | airme:br-lic
+India & polytechnics, then the aircraft maker & marks of 60\,\% and a test of 160 questions | airme:in-hal, avion:in-hyd
+Indonesia & vocational secondary schools & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States & vocational schools and colleges & high school | avion:us-edu
+United Kingdom & airlines, aerospace firms, colleges, armed forces & 4 or 5 GCSEs with English, mathematics and science | airme:uk-route
+
+@sec Pay by experience
+M France is the metalworking agreement, the Netherlands that of a large airline, Spain that of a regional airline's maintenance company, and Portugal that of a repair company (\textsf{A}). India and Brazil start from public companies, the Brazilian one outside aviation, and are extended by this book. Saudi Arabia is a public scale (\textsf{S}). Indonesia is a legal minimum, the United States a national survey (\textsf{E}), and Britain rests on the careers service (\textsf{G}). | indpay:fr-met-1, airme:nl-klm, avion:es-aen, airme:pt-ogma, airme:in-hal, indpay:br-inb, indpay:sa-d, avion:id-tng, avion:us-oes, airme:uk-hours
+@pay avionics technicians
+P United States: slightly above the mechanics. | Half of the avionics technicians earned more than \usd{82280} in 2025, against \usd{79870} for aircraft mechanics. At the top the mechanics are ahead. | bls:aircraft-and-avionics-equipment-mechanics-and-technicians-avi, bls:aircraft-and-avionics-equipment-mechanics-and-technicians-air
+P Spain: from assistant to first class. | The table for 2025 goes from \eur{22982} a year for an assistant to \eur{56799} for a first-class craftsman, fixed allowances included. | avion:es-aen
+P India: a diploma is worth a step. | Diploma technicians of the public aircraft maker have a basic pay of \num{23000} rupees a month, and those with a trade certificate \num{22000}. | airme:in-hal
+P Portugal: the licence jumps. | It lifts a technician from the first levels straight to level 20, \eur{1581.50} a month. | airme:pt-prog, airme:pt-ogma
+P Netherlands: paid per type. | Licensed staff of the largest airline have an allowance for each kind of aircraft, up to three. | airme:nl-cert
+P Netherlands: scales without a leap. | From the first amount of group G to that of group K is \eur{878} a month. Within each group the pay goes on rising. | airme:nl-klm, avion:nl-place
+P Britain: one figure for the family. | The careers service gives \gbp{27000} for starters and \gbp{50000} for experienced technicians, for all aerospace technicians together. | airme:uk-hours
+@sec Working conditions
+T The figures come from US avionics technicians who were asked about their work. | avion:us-ctx
+* \textbf{Hands.} 66\,\% use them almost all the time. | avion:us-ctx
+* \textbf{Indoors.} 62\,\% have heating or cooling daily; 40\,\% are in unheated halls every day. | avion:us-ctx
+* \textbf{Fumes, dust and solvents.} 64\,\% meet contaminants daily. | avion:us-ctx
+* \textbf{Noise.} 34\,\% have it daily. | avion:us-ctx
+* \textbf{Time pressure.} 20\,\% feel it every day. | avion:us-ctx
+
+P Quieter than the hangar floor. | Of aircraft mechanics 76\,\% have noise every day and 39\,\% feel time pressure. | airme:us-ctx
+P Exactness. | 61\,\% call it extremely important, and for 32\,\% a mistake would be extremely serious. | avion:us-ctx
+P Bent and cramped. | 20\,\% work in cramped or awkward positions every day. 30\,\% are outdoors in all weather every week, though not every day. | avion:us-ctx2
+P Freedom. | 45\,\% have a lot of freedom to decide how to do the work. | avion:us-ctx
+P Current. | 31\,\% face dangerous conditions daily. | avion:us-ctx
+P The hours. | British technicians work 40 to 42 hours a week, with evenings and weekends on shifts. At the Spanish company the year has at most \num{1744} hours, and the Portuguese one pays \eur{348.40} more a month for three shifts. | airme:uk-hours, avion:es-place, airme:pt-ogma
+P Never alone. | 69\,\% are in contact with others all the time. The work is coordinated with engineers and mechanics. | avion:us-ctx, avion:us-team
+P Jobs. | The United States had \num{19800} of these technicians in 2025, a small trade. Growth of at least 7\,\% is expected by 2035, with \num{1700} openings a year. | avion:us-emp
+P What it takes. | A clear head for diagrams, a calm hand with the iron, and the patience to wait until a fault shows itself. | avion:us-tasks
+@sec Where it leads
+P Senior technician or supervisor. | Difficult faults, and the work of others. | airme:uk-next
+P Mechanics as well. | A second licence or rating covers engines and airframe. In Brazil 30 months of practice are enough for more than one rating. | airme:br-lic, airme:eu-cat
+P Flight simulators. | The Spanish title leads to their upkeep, too. | avion:es-title
+P Design. | Those who like drawing the changes more than making them can train further and become aerospace engineers. | airme:uk-next, avion:us-tasks
+P Making parts. | The Spanish title also names the manufacture and assembly of components. | avion:es-title
+@map Assistant or\\trainee | Avionics\\technician | Senior technician\\or supervisor | Quality or\\production manager | ~Electronics\\technician | ~Aircraft\\mechanic | ~Simulator\\technician | ~Aerospace\\engineer | 3 y | 6 y | 5 y | 1 y | 2 y | 1 y | 4 y | avionics technicians | airme:uk-next, avion:es-title, airme:br-lic
+@sec Related careers
+R Aircraft maintenance engineer (\cref{ch:aircraft-maintenance-engineer}): the structure and the engines of the same aircraft.
+R Electronics technician (\cref{ch:electronics-technician}): the same instruments, on the ground.
+R Instrumentation technician (\cref{ch:instrumentation-technician}): measuring devices in plants and refineries.
+R Vehicle electrician (\cref{ch:vehicle-electrician}): wiring and control units on wheels.

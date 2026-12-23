@@ -1,0 +1,247 @@
+% Profile: network engineer (Book 7, 2026-12-12). Facts: sources/ledger/network-engineer.md (prefix neteng); many
+% context rows from network-systems-administrator.md (netadm), software-developer.md (dev) and the study ledgers.
+% Codes (not printed): ISCO-08 2523 Computer network professionals; O*NET-SOC 15-1241 Computer Network Architects
+% (BLS: ``also called network engineers''); ROME M1801/M1804; UK SOC 2020 2137; CBO 2124-10.
+\chapter{Network engineer}\label{ch:network-engineer}
+\omimg{book7/ai/network-engineer-racks.jpg}{0.72\linewidth}{A network engineer checking the cabling of a switch in a
+server room: the networks the engineer designs end in racks of equipment like these.}
+
+\begin{ataglance}
+\glance{The job}{Designs, builds and keeps working the networks that link an organisation's computers, offices and
+data centres: plans their layout, chooses and sets up the equipment, secures them, and plans for failures.}% ledger: neteng:us-tasks, neteng:us-onet-tasks
+\glance{Route in}{Usually a bachelor's degree in computing or engineering, then several years as a network or
+systems administrator; vendor certifications are common.}% ledger: neteng:us-edu, netadm:us-ccna
+\glance{Licence}{None in the ten countries.}% ledger: neteng:us-edu
+\glance{Pay}{In US dollars, entry from \usd{2422} (Indonesia, civil-service scale) to \usd{78886} (United States) a
+year; after 10 years from \usd{2862}--\usd{3273} (Indonesia) to \usd{133816}--\usd{153207} (United States). Cells
+marked E are estimates.}% ledger: netadm:id-pns, netadm:id-tf, neteng:us-g-0, neteng:us-g-10
+\glance{Hours}{Full time, often more: 60\,\% of US network architects usually work over 40 hours a week; changes are
+made outside office hours and some posts are on call.}% ledger: neteng:us-onet-week, netadm:uk-hours, netadm:uk-pros-work
+\glance{Status}{Employees of IT service firms, banks, telecoms operators and large organisations; some work as
+contractors.}% ledger: neteng:us-ind, netadm:uk-pros-contract
+\end{ataglance}
+
+\section{The job}
+A network engineer builds the roads that data travels on: the local networks of an office or a factory, the wide-area
+links between sites, the wireless networks, the connections to the internet and to cloud data centres. The US
+handbook, which counts network engineers with network architects, lists the core: planning and laying out data
+networks, presenting the designs to the organisation, deploying and testing them, documenting the work, upgrading
+hardware and software, and following new technologies.% ledger: neteng:us-also, neteng:us-tasks
+
+The US occupational database ranks the tasks by importance, and the first two are about failure and attack:
+developing disaster-recovery plans (86 out of 100) and recommending network security measures (84); then solving
+network problems (80), maintaining the networks (79), coordinating operations, repairs and upgrades (79) and the
+installation of new equipment (74). The job titles show the range: network analyst, network consultant, WAN engineer,
+wireless network engineer, systems engineer, solutions architect.% ledger: neteng:us-onet-tasks, neteng:us-titles
+
+\paragraph{Engineer and administrator.} The line between the two jobs varies by employer. The administrator
+(\cref{ch:network-systems-administrator}) keeps existing networks and systems running day to day; the engineer
+designs and changes them, and is usually hired after several years as an administrator, database administrator or
+systems analyst. In the UK pay ladder of a graduate careers service, network engineers stand above network analysts
+and below senior engineers and network managers.% ledger: neteng:us-edu, netadm:uk-pros-ladder
+
+\paragraph{Where the work is.} In the United States a quarter of the 181,800 jobs of 2025 were in computer systems
+design firms, which build and run networks for others; 11\,\% were in finance and insurance, 9\,\% in
+telecommunications and 9\,\% in the head offices of companies. In France the managers of IT production, operations
+and maintenance, the group that counts network engineers, held 77,000 jobs over 2021--2023, 41\,\% of them in the
+digital sectors and 4\,\% self-employed.% ledger: neteng:us-jobs, neteng:us-ind, netadm:fr-ft-cadres
+
+\paragraph{Who does it.} Networks are a male field: in Brazil women were 24.1\,\% of the network and
+data-communication analysts hired under contract in the year to November 2026, whose average age was 31.4; in France
+22\,\% of recent hires in the managers' group above were women, and 55\,\% held at least a five-year degree.% ledger: neteng:br-people, netadm:fr-ft-cadres-hires
+
+\input{parts/book7/people/network-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+Much of the engineer's day is at a desk. A project may be a new office to connect, a data-centre network to rebuild,
+a move to a cloud provider or a security change; the engineer draws the design, writes the configuration, tests it in
+a lab or a small part of the network, and plans the change. The change itself is often made in a maintenance window,
+at night or at the weekend, when few people use the network. Between projects come the incidents passed up by the
+support teams, the monitoring of traffic and the documentation that the next engineer will need.% ledger: neteng:us-tasks, neteng:us-onet-tasks, netadm:uk-pros-work
+
+The US survey describes the work: every network architect uses e-mail every day, 60\,\% the telephone and 50\,\%
+face-to-face meetings; 55\,\% sit almost all day. Time pressure is real but not constant: 15\,\% meet strict
+deadlines every day, 30\,\% every week. 25\,\% carry a high responsibility for the work of others, and 15\,\% have a
+lot of freedom to make decisions, 55\,\% some.% ledger: neteng:us-onet-comm, neteng:us-onet-sit, neteng:us-onet-time, neteng:us-onet-resp, neteng:us-onet-freedom
+
+\paragraph{The week.} The week is full time and often longer: 60\,\% of US network architects usually work more than
+40 hours, and 20\,\% have an irregular schedule. The UK careers service gives 37 to 42 hours a week and on-call duty;
+a UK graduate careers service describes on-call work in the evenings and at weekends. Brazilian contracts for network
+analysts average 42 hours a week. Where the employer is an IT service firm, its sector agreement sets the frame: a
+35-hour standard week in France (Syntec), at most 1,800 hours a year in Spain. The law caps the week elsewhere: 48
+hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil, cut by a constitutional
+amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi Arabia.% ledger: neteng:us-onet-week, neteng:us-onet-sched, netadm:uk-hours, netadm:uk-pros-work, neteng:br-flow, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Where the work is done.} Mostly in offices, with time in server rooms and at the sites being connected.
+Remote work is common in the field: 63.0\,\% of US workers in computer and mathematical occupations teleworked in
+November 2026, and 74\,\% of people in digital occupations in France had worked from home in the previous four weeks
+in 2023. Changes to equipment still need someone on site.% ledger: neteng:us-hours, netadm:us-telework, netadm:fr-num-tele
+
+\section{Routes in}
+No country of the ten licenses the job. The usual route is a bachelor's degree in a computer-related field or in
+engineering, then several years in a related job, most often network or systems administration; the US handbook notes
+that some employers hire without a degree and others prefer a master's, and the US database places the job in its
+fourth preparation zone of five. Vendor certifications are part of the route: Cisco's CCNA (one exam of 120 minutes,
+valid three years) and CompTIA Network+ are common first steps, the expert-level CCIE the top
+one.% ledger: neteng:us-edu, neteng:us-onet-jz, netadm:us-ccna, netadm:us-netplus, netadm:uk-pros-contract
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss), then experience & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master}; or BTS SIO (SISR option) and experience & 7; 5 & 5; 2 & none \\% ledger: quant:fr-ing, stitdip:fr-bts-options, dev:fr-bts-years
+Netherlands & HBO bachelor in ICT; or MBO level 4 and experience & 6; 3 & 4; 4 & none \\% ledger: dev:nl-hbo, dev:nl-mbo
+Spain & \loc{grado} in computer or telecommunications engineering; or ASIR and experience & 6; 5 & 4; 2 & none \\% ledger: dev:es-grado, stitdip:es-asir
+Portugal & \loc{licenciatura} in computer engineering; or a CTeSP & 6; 5 & 3--4; 2 & none \\% ledger: dev:pt-lic, dev:pt-ctesp
+Brazil & \loc{bacharelado} in computer science or engineering; or a \loc{tecnólogo} in networks & 6; -- & 3,200 h; 2,000 h & none \\% ledger: dev:br-bach, dev:br-tec
+India & B.Tech in computer science or electronics & 6 & 4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics; or a D3 & 6; 5 & 4; 3 & none \\% ledger: dev:id-s1, stitdip:id-d3
+Saudi Arabia & bachelor's in computing; or a TVTC diploma in networks & 6; 5 & 3--4; 2.5 & none \\% ledger: dev:sa-bach, stitdip:sa-tvtc-dip
+United States & bachelor's in a computer-related field or engineering, then several years as an administrator & 6 & 4 & none \\% ledger: neteng:us-edu, dev:us-bach-years
+United Kingdom & degree, HND or foundation degree; level 4 network engineer apprenticeship & 6; 5 & 3; 2 & none \\% ledger: netadm:uk-routes, dev:uk-degree-years, stitdip:uk-hnd
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=3.1cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (3.9,0.8) {Bachelor's in computing\\or engineering};
+\node[box] (dip) at (3.9,-0.8) {Technician diploma\\or apprenticeship};
+\node[box] (adm) at (7.8,0) {Network or systems\\administrator, several years};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (11.5,0) {Network\\engineer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (dip.west);
+\draw[->] (deg.east) -- (adm.west); \draw[->] (dip.east) -- (adm.west);
+\draw[->] (adm.east) -- (job.west);
+\draw[->, dashed] (deg.north) to[bend left=20] node[above, font=\scriptsize] {graduate post} (job.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in. Most engineers come from network or systems administration; some employers
+recruit graduates directly. Certifications are taken along the way.}
+\end{omfigure}% ledger: neteng:us-edu, netadm:uk-routes
+
+\paragraph{Moving between countries.} With no licence, the employer judges the degree and the experience; the
+vendors' certifications are the same in every country.% ledger: neteng:us-edu, netadm:us-ccna
+
+\section{How selective it is, and where to study}
+The degrees that lead here are those of the developer and the administrator, and the computing degrees range from open
+to very selective; the table gives their schools and admission figures country by country.
+
+\input{parts/book7/schools/computing}
+
+What is particular to this job is that the selection comes after the degree: employers ask for several years in a
+related job and for certifications, and the UK careers service also names a level 4 network engineer
+apprenticeship, in which the employer selects.% ledger: neteng:us-edu, netadm:uk-routes
+
+\paragraph{The job's own training and tests.}
+\begin{itemize}
+\item \textbf{Certification:} Cisco's CCNA has no prerequisite, one exam of 120 minutes, a fee of \usd{300}, and lasts
+three years; CompTIA Network+ has at most 90 questions in 90 minutes, a pass mark of 720 on a scale of 100 to 900, and
+recommends 9 to 12 months as a junior administrator.% ledger: netadm:us-ccna, netadm:us-netplus
+\item \textbf{France:} the Ministry of Labour's title of secure infrastructure administrator (level 6) certified 250
+people in 2021; 67\,\% were in work six months later and 80\,\% in the job it trains for after two years. Employers
+judged 36\,\% of their planned hires of IT production managers difficult in 2025.% ledger: netadm:fr-tp-ais, netadm:fr-ft-cadres-diff
+\item \textbf{Netherlands:} demand for network specialists has risen since 2022, unlike most ICT jobs.% ledger: netadm:nl-tight
+\item \textbf{Spain:} the central government's call of December 2025 offered 680 open places in its corps of systems
+and IT managers (group A2), by competitive exam.% ledger: netadm:es-oep
+\end{itemize}
+
+\needspace{0.2\textheight}% keeps the heading with the measure box
+\section{Pay by experience}
+\begin{measure}[What the pay figures measure]
+The table uses published sources of several kinds. \textbf{G}, salary guides: in the United States a salary-data
+firm's averages for network engineers by level; in France, Spain and the United Kingdom recruiters' bands for network
+engineers (Paris region; Spain; London after entry, the UK entry being the national careers service's starter
+figure). \textbf{R}, self-reported pay: network specialists in the Netherlands at entry and 5 years; in Portugal a
+survey of systems and infrastructure engineers, a wider group. \textbf{O}, official statistics without years: the
+Dutch median of system administrators and network specialists, placed at 10 years, and the Brazilian average of
+network analysts hired under contract, placed at 5. \textbf{S}, Indonesia: the civil-service scale of government
+computer staff. \textbf{E}, estimates: in Brazil the official average moved by the US growth of the career; in the
+Netherlands at 2--3 years, between the entry and 5-year figures; in India and Saudi Arabia, the developer's pay at the
+same point (\cref{ch:software-developer}) times the ratio of network engineer to Java developer pay in a Spanish
+recruiter's guide (1.15 up to 3 years, 0.90 at 4--7, 0.88 after 8). All figures are gross base pay.% ledger: neteng:us-g-0, neteng:fr-g-0, neteng:es-g-1, neteng:uk-g-3, netadm:uk-pay, neteng:nl-wi, neteng:pt-r-0, netadm:nl-cbs, neteng:br-caged, netadm:id-pns, neteng:br-est-0, neteng:in-est-0, neteng:in-est-10
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/network-engineer_pay.tex}
+\end{dated}
+
+\paychart{network-engineer}{Gross pay of network engineers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What official statistics give.} The US median of network architects was \usd{134050} in May 2025: under
+\usd{79900} for the lowest tenth and over \usd{202680} for the highest. By industry it ran from \usd{111690} in
+telecommunications to \usd{139820} in company head offices. In the United Kingdom the full-time median of IT network
+professionals was \gbp{48521} in 2025. In France a survey of managers gave a median of \eur{51000} (fixed plus
+variable) for network and telecoms managers in 2025, 80\,\% between \eur{38000} and \eur{76000}; a third had a
+variable part. Brazil's network analysts were hired at a median of \brl{4354} a month.% ledger: neteng:us-pay, neteng:us-ind-pay, netadm:uk-ashe-median, netadm:fr-apec-net, neteng:br-caged
+
+\paragraph{What makes pay grow.} Pay rises steadily with the level of the work: in the US salary data an engineer at
+4--7 years earns \usd{113855}, 44\,\% more than at entry, and the two top levels \usd{133816}--\usd{153207}. The
+Spanish guide puts a network architect at \eur{75000}--\eur{90000} after 8 years, against \eur{50000}--\eur{65000} for
+an engineer. UK contractors with the CCIE certification are paid \gbp{500}--\gbp{900} a day.% ledger: neteng:us-g-5, neteng:us-g-0, neteng:us-g-10, neteng:es-g-8, netadm:uk-pros-contract
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Errors are costly.} 30\,\% of US network architects rate the consequence of an error as extremely
+serious and 25\,\% as very serious: a wrong change can cut a whole organisation off.% ledger: neteng:us-onet-error
+\item \textbf{Night and weekend changes.} Maintenance windows and on-call duty put part of the work outside office
+hours.% ledger: netadm:uk-hours, netadm:uk-pros-work
+\item \textbf{Long weeks.} 60\,\% work more than 40 hours a week.% ledger: neteng:us-onet-week
+\item \textbf{At a desk.} 55\,\% sit almost all day; time in server rooms adds noise and cold air.% ledger: neteng:us-onet-sit, neteng:us-hours
+\item \textbf{Keeping up.} Certifications expire (the CCNA after three years), and the equipment and the cloud
+services change.% ledger: netadm:us-ccna
+\item \textbf{Contracts.} In France 79\,\% of people in digital occupations held a permanent post in 2023 and 3\,\% a
+fixed-term one. In Brazil the hiring records count 12,339 hires and 13,875 departures of network analysts in a
+year.% ledger: netadm:fr-num-contract, neteng:br-flow
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior engineer and architect.} The usual ladder runs from engineer to senior engineer and network
+architect, who designs the whole network rather than its parts; the US salary data put the two top levels at
+\usd{133816}--\usd{153207}, and a UK graduate careers service puts senior network engineers at
+\gbp{55000}--\gbp{75000}.% ledger: neteng:us-g-10, netadm:uk-pros-ladder
+
+\paragraph{Management.} The US handbook names computer and information systems manager, sometimes called chief
+technology officer, as the next step, at a median of \usd{175140}; the UK ladder puts network managers at
+\gbp{65000}--\gbp{85000}. In France the median of IT managers was \eur{77000} in 2025.% ledger: neteng:us-adv, netadm:uk-pros-ladder, netadm:fr-apec-dsi
+
+\paragraph{Consultant and contractor.} Experienced engineers work as consultants; the most skilled UK consultants
+earn \gbp{100000}--\gbp{135000} basic.% ledger: netadm:uk-pros-ladder, netadm:uk-pros-contract
+
+\paragraph{Side moves.} The UK careers service names cyber security, data analysis and software development; the
+network is also the way into cloud engineering (\cref{ch:devops-engineer}) and security work
+(\cref{ch:cybersecurity-analyst}). US medians in May 2025 were \usd{129180} for information security analysts and
+\usd{105850} for systems analysts.% ledger: netadm:uk-prog, neteng:us-similar
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {Network\\engineer};
+\node[role] (sen) at (4.2,0) {Senior engineer,\\network architect};
+\node[role] (mgr) at (8.4,0) {IT manager,\\CTO};
+\node[side] (con) at (12.6,0) {Consultant or\\contractor};
+\node[side] (cloud) at (2.1,-2.4) {DevOps and\\cloud engineer};
+\node[side] (sec) at (6.3,-2.4) {Cybersecurity\\analyst};
+\node[side] (sol) at (10.5,-2.4) {Cloud and solutions\\architect};
+\draw[->, omCard, thick] (t) -- node[below, font=\scriptsize] {7+ y} (sen);
+\draw[->, omCard, thick] (sen) -- (mgr);
+\draw[->, omCard!70, dashed] (mgr) -- (con);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (10.5,-1.3);
+\foreach \n/\x in {cloud/2.1,sec/6.3,sol/10.5} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up, with the years of the US salary-data levels;
+dashed: moves to a neighbouring career.}
+\end{omfigure}% ledger: neteng:us-g-10, neteng:us-adv, netadm:uk-prog
+
+\section{Related careers}
+Next to the network engineer in this book are the network and systems administrator
+(\cref{ch:network-systems-administrator}), the DevOps and cloud engineer (\cref{ch:devops-engineer}), the
+cybersecurity analyst (\cref{ch:cybersecurity-analyst}) and the IT support technician (\cref{ch:it-support-technician}).
+The telecommunications engineer who designs operators' radio and fibre networks belongs to the engineering book of the
+series.% ledger: neteng:us-titles, netadm:uk-prog
+
+\label{ch:network-engineer:end}

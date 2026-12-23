@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000.0,27999.0,year,,2023,E,base,engbr:fr-est-0 engbr:fr-band0,,"Assume entry at 20, use age band if available, lower bound for open band"
+fr,2-3,35000.0,39999.0,year,,2023,E,base,engbr:fr-est-2-3 engbr:fr-band1,,"Assume entry at 20, use age band if available, lower bound for open band"
+fr,5,35000.0,39999.0,year,,2023,E,base,engbr:fr-est-5 engbr:fr-band2,,"Assume entry at 20, use age band if available, lower bound for open band"
+fr,10,35000.0,39999.0,year,,2023,E,base,engbr:fr-est-10 engbr:fr-band3,,"Assume entry at 20, use age band if available, lower bound for open band"
+nl,0,49296.0,49296.0,year,,2025,E,base,engbr:nl-est-0 engbr:nl-p25 ststfi:nl-bi-week,,"CBS 0721 p25 times 40 x 52, no holiday allowance or special payments"
+nl,2-3,55536.0,55536.0,year,,2025,E,base,engbr:nl-est-2-3 engbr:nl-p25 engbr:nl-median ststfi:nl-bi-week,,"CBS 0721 (P25 + median)/2 times 40 x 52, no holiday allowance or special payments"
+nl,5,61776.0,61776.0,year,,2025,E,base,engbr:nl-est-5 engbr:nl-median ststfi:nl-bi-week,,"CBS 0721 median times 40 x 52, no holiday allowance or special payments"
+nl,10,75920.0,75920.0,year,,2025,E,base,engbr:nl-est-10 engbr:nl-p75 ststfi:nl-bi-week,,"CBS 0721 p75 times 40 x 52, no holiday allowance or special payments"
+es,0,17353.0,17353.0,year,,2022,E,base,engbr:es-est-0 engbr:es-sub engbr:es-age1 engbr:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+es,2-3,17353.0,17353.0,year,,2022,E,base,engbr:es-est-2-3 engbr:es-sub engbr:es-age1 engbr:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+es,5,27587.0,27587.0,year,,2022,E,base,engbr:es-est-5 engbr:es-sub engbr:es-age2 engbr:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+es,10,27587.0,27587.0,year,,2022,E,base,engbr:es-est-10 engbr:es-sub engbr:es-age2 engbr:es-age0,,"INE 31 mean times 3 age mean / overall mean, starting age 20"
+pt,0,14280.0,23254.0,year,,2026,R,base,engbr:pt-pay-0 engbr:pt-entry elec:pt-14,,
+pt,2-3,14567.0,24549.0,year,,2026,E,base,engbr:pt-est-2-3 engbr:pt-entry engbr:pt-five elec:pt-14,,"electrical engineering technicians, (entry + five-year) / 2 x 14"
+pt,5,14854.0,25844.0,year,,2026,R,base,engbr:pt-pay-5 engbr:pt-five elec:pt-14,,
+pt,10,19977.0,34757.0,year,,2026,E,base,engbr:pt-est-10 engbr:pt-five elec:pt-14 engbr:growth,,"electrical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14"
+br,0,30953.0,30953.0,year,,2026,E,base,engbr:br-est-0 engbr:br-mean elec:br-13 engbr:us-lo engbr:us-med engbr:us-hi engbr:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,2-3,39918.0,39918.0,year,,2026,E,base,engbr:br-est-2-3 engbr:br-mean elec:br-13 engbr:us-lo engbr:us-med engbr:us-hi engbr:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,5,48884.0,48884.0,year,,2026,E,base,engbr:br-est-5 engbr:br-mean elec:br-13 engbr:us-lo engbr:us-med engbr:us-hi engbr:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+br,10,60609.0,60609.0,year,,2026,E,base,engbr:br-est-10 engbr:br-mean elec:br-13 engbr:us-lo engbr:us-med engbr:us-hi engbr:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
+in,0,220944.0,488544.0,year,,2026,E,base,engbr:in-est-0 engbr:in-entry engbr:in-model,,"electrical engineering technicians, entry x 12, plus INR 21600 model member contribution, omitting income tax"
+in,2-3,279030.0,662274.0,year,,2026,E,base,engbr:in-est-2-3 engbr:in-entry engbr:in-five engbr:in-model,,"electrical engineering technicians, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax"
+in,5,337116.0,836004.0,year,,2026,E,base,engbr:in-est-5 engbr:in-five engbr:in-model,,"electrical engineering technicians, five-year x 12, plus INR 21600 model member contribution, omitting income tax"
+in,10,453380.0,1124323.0,year,,2026,E,base,engbr:in-est-10 engbr:in-five engbr:in-model engbr:growth,,"electrical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax"
+id,0,48838404.0,81918099.0,year,,2026,E,base,engbr:id-est-0 engbr:id-entry elec:id-jht elec:id-jp,,"electrical engineering technicians, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,2-3,53159957.0,95401404.0,year,,2026,E,base,engbr:id-est-2-3 engbr:id-entry engbr:id-five elec:id-jht elec:id-jp,,"electrical engineering technicians, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,5,57481509.0,108884709.0,year,,2026,E,base,engbr:id-est-5 engbr:id-five elec:id-jht elec:id-jp,,"electrical engineering technicians, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+id,10,77305580.0,146436580.0,year,,2026,E,base,engbr:id-est-10 engbr:id-five elec:id-jht elec:id-jp engbr:growth,,"electrical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
+sa,0,51600.0,51600.0,year,,2026,R,base,engbr:sa-pay-0 engbr:sa-band0,,
+sa,2-3,47196.0,47196.0,year,,2026,R,base,engbr:sa-pay-2-3 engbr:sa-band1,,
+sa,5,49308.0,49308.0,year,,2026,R,base,engbr:sa-pay-5 engbr:sa-band2,,
+sa,10,68580.0,68580.0,year,,2026,R,base,engbr:sa-pay-10 engbr:sa-band3,,
+us,0,49510.0,49510.0,year,,2025,E,base,engbr:us-est-0 engbr:us-lo engbr:us-med engbr:us-hi,,"US distribution proxy, P10"
+us,2-3,63850.0,63850.0,year,,2025,E,base,engbr:us-est-2-3 engbr:us-lo engbr:us-med engbr:us-hi,,"US distribution proxy, (P10 + median) / 2"
+us,5,78190.0,78190.0,year,,2025,E,base,engbr:us-est-5 engbr:us-lo engbr:us-med engbr:us-hi,,"US distribution proxy, median"
+us,10,96945.0,96945.0,year,,2025,E,base,engbr:us-est-10 engbr:us-lo engbr:us-med engbr:us-hi,,"US distribution proxy, (median + P90) / 2"
+uk,0,24000.0,24000.0,year,,2026,G,base,engbr:uk-pay-0 engbr:uk-start,,
+uk,2-3,38642.0,38642.0,year,,2025,E,base,engbr:uk-est-2-3 engbr:uk-median engbr:uk-age22-29 engbr:uk-all,,"ASHE 3113 median times 31 ages 22-29 median / all ages median, assumed start at 22"
+uk,5,38642.0,38642.0,year,,2025,E,base,engbr:uk-est-5 engbr:uk-median engbr:uk-age22-29 engbr:uk-all,,"ASHE 3113 median times 31 ages 22-29 median / all ages median, assumed start at 22"
+uk,10,45588.0,45588.0,year,,2025,E,base,engbr:uk-est-10 engbr:uk-median engbr:uk-age30-39 engbr:uk-all,,"ASHE 3113 median times 31 ages 30-39 median / all ages median, assumed start at 22"

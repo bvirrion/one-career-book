@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,30000,year,,2026,G,base,hydgo:fr-pay,"Start: from 2,500 a month; then the median band of all environmental engineers of that age in 2023, from 50,000 at ten years.",
+fr,2-3,35000,39999,year,,2026,E,base,hydgo:fr-est-2-3 scipay:fr-387f,,"median band, environmental engineers aged 23--26"
+fr,5,40000,49999,year,,2026,E,base,hydgo:fr-est-5 scipay:fr-387f,,"median band, environmental engineers aged 27--30"
+fr,10,50000,50000,year,,2026,E,base,hydgo:fr-est-10 scipay:fr-387f,,"median band, environmental engineers aged 31--34, lower limit"
+nl,0,3893,3893,month,12,2026,E,base,hydgo:nl-est-0 hydgo:nl-ws,Scales of the water authorities assumed; ten years: a post at an engineering consultancy; without extra budget.,"water authorities, scale 9, lowest salary"
+nl,2-3,4313,4313,month,12,2026,E,base,hydgo:nl-est-2-3 hydgo:nl-ws,,"water authorities, scale 10, lowest salary"
+nl,5,4780,6583,month,12,2026,E,base,hydgo:nl-est-5 hydgo:nl-ws hydgo:nl-evi,,"water authorities, scale 11, as at a water company"
+nl,10,5500,7500,month,12,2026,S,base,hydgo:nl-mov,,
+es,0,28664.12,28664.12,year,,2026,A,base,engcu:es-min,"First the lowest pay for a degree holder in an engineering office (agreement, 2024); from five years a technical researcher of the council to which the geological institute belongs.",
+es,2-3,28664.12,28664.12,year,,2026,A,base,engcu:es-min,,
+es,5,37382.34,37382.34,year,,2026,S,base,scipay:es-csic geolo:es-igme,,
+es,10,38795.54,38795.54,year,,2026,S,base,scipay:es-csic geolo:es-igme,,
+pt,0,1499.15,1499.15,month,14,2026,S,base,hydgo:pt-dgeg scipay:pt-ts occth:pt-14,"Degree career of the public service, in which the state directorate places its groundwater posts; 14 payments.",
+pt,2-3,1499.15,1499.15,month,14,2026,S,base,hydgo:pt-dgeg scipay:pt-ts occth:pt-14,,
+pt,5,1499.15,1499.15,month,14,2026,S,base,hydgo:pt-dgeg scipay:pt-ts occth:pt-14,,
+pt,10,1762.31,1762.31,month,14,2026,E,base,hydgo:pt-est-10 hydgo:pt-dgeg scipay:pt-ts occth:pt-14,,second position assumed
+br,0,10577.48,12070,month,13,2026,S,base,hydgo:br-sgb hydgo:br-spag occth:br-13,"Geological survey (2025) and water agency of São Paulo (2026), starting pay; later points within the scale of the agency; 13 payments.",
+br,2-3,12070,13140,month,13,2026,E,base,hydgo:br-est-2-3 hydgo:br-spag occth:br-13,,one eighth of the way through the scale at most
+br,5,12070,14210,month,13,2026,E,base,hydgo:br-est-5 hydgo:br-spag occth:br-13,,a quarter of the way through the scale at most
+br,10,12070,16349,month,13,2026,E,base,hydgo:br-est-10 hydgo:br-spag occth:br-13,,half way through the scale at most
+in,0,56100,56100,month,12,2026,S,base,scipay:in-l10 hydgo:in-rule,"Central Ground Water Board, scientist, pay level 10; allowances for rent and prices come on top.",
+in,2-3,59500,59500,month,12,2026,S,base,scipay:in-l10 hydgo:in-rule,,
+in,5,67700,67700,month,12,2026,E,base,hydgo:in-est-5 scipay:in-l11,,promotion to level 11 assumed
+in,10,78800,78800,month,12,2026,E,base,hydgo:in-est-10 scipay:in-l12,,promotion to level 12 assumed
+id,0,5730000,5730000,month,12,2026,E,base,hydgo:id-est-0 indpay:id-est-0,"No published pay found: minimum wage of Jakarta, then the usual steps above it.",minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,hydgo:id-est-2-3 indpay:id-est-2-3,,minimum wage of Jakarta with usual steps
+id,5,6100000,6100000,month,12,2026,E,base,hydgo:id-est-5 indpay:id-est-5,,minimum wage of Jakarta with usual steps
+id,10,6690000,6690000,month,12,2026,E,base,hydgo:id-est-10 indpay:id-est-10,,minimum wage of Jakarta with usual steps
+sa,0,7010,7010,month,12,2024,E,base,hydgo:sa-est-0 scipay:sa-g7,"No published pay found: general civil-service scale, grade 7, basic pay.",grade 7 of the general scale assumed
+sa,2-3,7740,8105,month,12,2024,E,base,hydgo:sa-est-2-3 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,5,8835,8835,month,12,2024,E,base,hydgo:sa-est-5 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,10,10660,10660,month,12,2024,E,base,hydgo:sa-est-10 scipay:sa-g7,,grade 7 of the general scale assumed
+us,0,64020,64020,year,,2025,E,base,hydgo:us-est-0 scipay:us-192043,All hydrologists: from the lowest tenth to the median.,10th percentile of all hydrologists
+us,2-3,72165,72165,year,,2025,E,base,hydgo:us-est-2-3 scipay:us-192043,,a quarter of the way to the median
+us,5,80310,80310,year,,2025,E,base,hydgo:us-est-5 scipay:us-192043,,half way to the median
+us,10,96600,96600,year,,2025,E,base,hydgo:us-est-10 scipay:us-192043,,median of all hydrologists
+uk,0,30000,35000,year,,2026,G,base,hydgo:uk-pay,"Careers service, start with a master's; five years: the environment agency of Wales.",
+uk,2-3,35000,35000,year,,2026,E,base,hydgo:uk-est-2-3 hydgo:uk-pay,,lower end of the pay named for about five years
+uk,5,44155,48295,year,,2026,S,base,hydgo:uk-nrw,,
+uk,10,55000,55000,year,,2026,E,base,hydgo:uk-est-10 hydgo:uk-pay,,lower end of the pay named for a principal

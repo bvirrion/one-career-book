@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,ppop:fr-est-0 ppop:fr-bts,,"INSEE 2023, unit 625H, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,ppop:fr-est-2-3 ppop:fr-bts,,"INSEE 2023, unit 625H, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,ppop:fr-est-5 ppop:fr-bts,,"INSEE 2023, unit 625H, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,ppop:fr-est-10 ppop:fr-bts,,"INSEE 2023, unit 625H, median band of ages 27--30"
+nl,0,2926,2926,month,12,2026,A,base,ppop:nl-scale ppop:nl-step ppop:nl-place,"Agreement of ENGIE Energie, January 2026, scale A7 assumed from the sector's list of posts; shift pay and holiday allowance come on top.","scale A7, minimum"
+nl,2-3,3195,3339,month,12,2026,A,base,ppop:nl-scale ppop:nl-step ppop:nl-place,,two to three yearly rises
+nl,5,3611,3611,month,12,2026,A,base,ppop:nl-scale ppop:nl-step ppop:nl-place,,five rises
+nl,10,4227,4227,month,12,2026,A,base,ppop:nl-scale ppop:nl-step ppop:nl-place,,ten rises
+es,0,26535.95,26535.95,year,,2026,A,base,ppop:es-tab ppop:es-step ppop:es-place,"Agreement of the energy group Naturgy, table of 2026, technical-operative group: a level a year up to the fourth; the later levels are assumed.",level 1
+es,2-3,29216.75,30288.47,year,,2026,A,base,ppop:es-tab ppop:es-step ppop:es-place,,levels 3 and 4
+es,5,30288.47,31899.17,year,,2026,A,base,ppop:es-tab ppop:es-step ppop:es-place,,levels 4 and 5
+es,10,31899.17,34042.03,year,,2026,A,base,ppop:es-tab ppop:es-step ppop:es-place,,levels 5 and 6
+pt,0,1187,1187,month,14,2025,A,base,ppop:pt-tab ppop:pt-place elec:pt-14,"Company agreement of Empresa de Eletricidade da Madeira, 2025; the pay bases are assumed; 14 payments, shift pay on top.",base 13
+pt,2-3,1251,1251,month,14,2025,A,base,ppop:pt-tab ppop:pt-place elec:pt-14,,base 14
+pt,5,1323,1403,month,14,2025,A,base,ppop:pt-tab ppop:pt-place elec:pt-14,,bases 15 and 16
+pt,10,1453,1527,month,14,2025,A,base,ppop:pt-tab ppop:pt-place elec:pt-14,,bases 17 and 18
+br,0,5071.34,5071.34,month,13,2023,S,base,ppop:br-itaipu elec:br-13,"Plant operator at Itaipu Binacional, the dam on the border with Paraguay, notice of October 2023; 13 payments.",on admission
+br,2-3,5147.41,5147.41,month,13,2023,E,base,ppop:br-est-2-3 ppop:br-itaipu indpay:br-imb-step,,"the pay on admission raised by half a grade of 3\,\%"
+br,5,5223.48,5223.48,month,13,2023,E,base,ppop:br-est-5 ppop:br-itaipu indpay:br-imb-step,,"the pay on admission raised by one grade of 3\,\%"
+br,10,5380.18,5380.18,month,13,2023,E,base,ppop:br-est-10 ppop:br-itaipu indpay:br-imb-step,,"the pay on admission raised by two grades of 3\,\%"
+in,0,17000,17000,month,12,2025,S,base,ppop:in-optcl,"Junior maintenance and operator trainee at the public grid company of Odisha, 2025: stipend of the training year, then the basic pay of the post with the central dearness allowance of 63\,\%, 3\,\% more a year.",training year
+in,2-3,43000.0,44300.0,month,12,2025,E,base,ppop:in-est-2-3 ppop:in-optcl,,"basic pay of 25,600 with 3\,\% a year and the central dearness allowance"
+in,5,47000.0,47000.0,month,12,2025,E,base,ppop:in-est-5 ppop:in-optcl,,"basic pay of 25,600 with 3\,\% a year and the central dearness allowance"
+in,10,54400.0,54400.0,month,12,2025,E,base,ppop:in-est-10 ppop:in-optcl,,"basic pay of 25,600 with 3\,\% a year and the central dearness allowance"
+id,0,2756501,3701709,month,12,2026,S,base,indpay:id-jt-dist,"District minimum wages of 2026 on the north coast of Central Java, from Jepara to the city of Semarang; the pay of the state power company was not found.",
+id,2-3,2843000.0,3818000.0,month,12,2026,E,base,ppop:id-est-2-3 indpay:id-jt-dist indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,2933000.0,3939000.0,month,12,2026,E,base,ppop:id-est-5 indpay:id-jt-dist indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,3219000.0,4322000.0,month,12,2026,E,base,ppop:id-est-10 indpay:id-jt-dist indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technicians, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,61790,61790,year,,2025,E,base,ppop:us-est-0 ppop:us-oes,,the 10th percentile
+us,2-3,79690,79690,year,,2025,E,base,ppop:us-est-2-3 ppop:us-oes,,the 25th percentile
+us,5,90860,90860,year,,2025,E,base,ppop:us-est-5 ppop:us-oes,,half-way from the 25th percentile to the median
+us,10,102040,102040,year,,2025,E,base,ppop:us-est-10 ppop:us-oes,,the median
+uk,0,37920.0,37920.0,year,,2025,E,base,ppop:uk-est-0 ppop:uk-ashe ppop:uk-ratio,"Mean pay of full-time energy plant operatives in the survey of 2025, spread as among water plant operatives, for whom percentiles exist.",mean of the group times 0.73
+uk,2-3,39990.0,39990.0,year,,2025,E,base,ppop:uk-est-2-3 ppop:uk-ashe ppop:uk-ratio,,mean of the group times 0.77
+uk,5,45190.0,45190.0,year,,2025,E,base,ppop:uk-est-5 ppop:uk-ashe ppop:uk-ratio,,mean of the group times 0.87
+uk,10,50900.0,50900.0,year,,2025,E,base,ppop:uk-est-10 ppop:uk-ashe ppop:uk-ratio,,mean of the group times 0.98

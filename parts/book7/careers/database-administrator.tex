@@ -1,0 +1,242 @@
+% Profile: database administrator (Book 7, 2026-12-11). Facts: sources/ledger/database-administrator.md (prefix dba);
+% route rows from study-short-it-diplomas.md (stitdip) and software-developer.md (dev).
+% Codes (not printed): ISCO-08 2521 Database designers and administrators; O*NET-SOC 15-1242 Database Administrators,
+% 15-1243 Database Architects; ROME M1801 (administrateur de bases de données).
+\chapter{Database administrator}\label{ch:database-administrator}
+\omimg{book7/ai/database-administrator-schema.jpg}{0.72\linewidth}{A database administrator checking the structure of a
+database and its performance: the organisation's data must be safe, correct and quick to reach.}
+
+\begin{ataglance}
+\glance{The job}{Runs the databases where an organisation keeps its data: designs their structure, keeps them fast and
+secure, gives users their access, backs them up and restores them when something fails.}% ledger: dba:us-tasks, dba:uk-tasks
+\glance{Route in}{A bachelor's degree in computing or a related field is typical; in the UK also an HND,
+apprenticeships at levels 5 to 7 or a graduate training scheme.}% ledger: dba:us-edu, dba:uk-routes
+\glance{Licence}{None; employers may require a certification in the database products they use.}% ledger: dba:us-edu
+\glance{Pay}{In US dollars, entry from \usd{2422} (Indonesia, civil-service scale) to \usd{72116} (United States) a year; after 10 years from \usd{2862}--\usd{3273} (Indonesia) to \usd{136916} (United States). Cells marked E are estimates.}% ledger: dba:id-pns, dba:id-tf, dba:us-g-0, dba:us-g-10
+\glance{Hours}{Full time, 37 to 39 a week in the UK, with on-call duty.}% ledger: dba:uk-hours, dba:us-hours
+\glance{Status}{Employees of IT service firms, banks and insurers, universities and governments; some consultants and
+self-employed.}% ledger: dba:us-ind, dba:uk-prog
+\end{ataglance}
+
+\section{The job}
+A bank's accounts, a hospital's patient records and a shop's orders all live in databases: organised collections of
+data that many programs and people read and change at once. The database administrator, or DBA, keeps them working.
+The US handbook lists the work: make sure the databases run efficiently, back up the data and restore it after a
+failure, keep it secure, watch performance and give each user the right permissions. Some DBAs look after the
+database systems themselves (system DBAs), others the database of one application (application
+DBAs).% ledger: dba:us-tasks
+
+The UK careers service adds the design side: consult the users on what they need and work with the developers on the
+design, decide what data to keep and how to structure it, test prototypes for faults, and make sure the systems meet
+storage and security standards. The work uses a database language, SQL, and often the programming language of the
+employer. Designing new databases is, in the US classification, a job of its own: database architects, who build the
+data models and join existing databases together.% ledger: dba:uk-tasks, dba:us-edu, dba:us-tasks
+
+In the United States there were 75,000 database administrators and 69,500 database architects in 2025. The largest
+employers of administrators were computer systems design firms (14\,\%), finance and insurance (12\,\%), education
+(11\,\%), state and local government (9\,\%) and the information industries (8\,\%).% ledger: dba:us-jobs, dba:us-ind
+
+\paragraph{Who does it.} The US population survey counted 148,000 database administrators and architects in 2025, an
+older group than most in computing: 36.3\,\% were women and their median age was 44.1; 35,000 were aged 55 to 64,
+against 44,000 aged 25 to 34. In Brazil, women made 18.6\,\% of the database administrators hired with a formal contract
+in the twelve months to November 2026, when 2,774 were hired and 2,552 left their jobs. In France, the 1.3 million
+people in digital occupations are 24\,\% women, and 79\,\% of them hold an open-ended contract or are civil servants. In
+the Netherlands, nearly one in five of the 589,000 people in ICT occupations is an administrator or a security,
+database or network specialist.% ledger: dba:us-cps, dba:us-cps-age, dba:br-women, dba:br-flows, dba:fr-num, dba:nl-share, dba:nl-ict
+
+\input{parts/book7/people/database-administrator} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The day is shared between watching, changing and helping. Watching: the backups of the night, the space left on the
+disks, the queries that have become slow. Changing: a new table for a developer's project, a new user's permissions,
+an update of the database software, tested before it reaches the live system. Helping: answering the users and the
+developers who cannot get the data they need. The UK careers service lists on-call duty. The place is an office or a client's business.% ledger: dba:us-tasks, dba:uk-tasks, dba:uk-hours, dba:uk-env
+
+\paragraph{Hours, in numbers.} In O*NET's survey of US database administrators, 68\,\% work 40 hours a week, 16\,\% more
+and 15\,\% less, and 93\,\% keep a regular schedule; 92\,\% use e-mail every day and 90\,\% work indoors every day. The
+contact with others is constant for 23\,\% and most of the time for 71\,\%; 17\,\% make decisions every day and 70\,\%
+weekly. Prospects, a UK graduate careers service, gives 37 to 40 hours a week, Monday to Friday, with regular
+unsocial hours: maintenance done overnight and at weekends, when the database is least used, and on-call duty for a
+critical problem. In Brazil the contract week of DBAs hired formally is 42 hours.% ledger: dba:us-onet-week, dba:us-onet-sched, dba:us-onet-contact, dba:us-onet-decide, dba:uk-p-hours, dba:br-hours
+
+\paragraph{The week.} The UK careers service gives 37 to 39 hours a week; in the United States most DBAs work full
+time. The frame of the week is the same as for other IT staff: 35 hours as the standard week in French IT service
+firms (Syntec), at most 1,800 hours a year in Spain's IT agreement, an average of 48 hours over 17 weeks in the United
+Kingdom unless the worker opts out, 44 hours in Brazil (being cut to 40), 40 in Indonesia and 48 in Saudi
+Arabia.% ledger: dba:uk-hours, dba:us-hours, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\section{Routes in}
+No country licenses the job. In the United States a bachelor's degree in computer and information technology, or a
+related field such as engineering, is typical; some DBAs studied business, and some employers prefer a master's in data
+or database management. The UK careers service names computer science, business information systems, software
+engineering, IT management and mathematics, an HND as well as a degree, and apprenticeships: data engineer at level 5,
+digital and technology solutions at levels 6 and 7, and a level 2 foundation apprenticeship to start as an assistant.
+The database vendors and independent bodies offer certifications. The school routes are a degree in computing or mathematics, or a short IT diploma; their schools are named in the next section.% ledger: dba:us-edu, dba:uk-routes
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & \loc{BUT Informatique}; engineering degree; \loc{BTS SIO} & 6; 7; 5 & 3; 5; 2 & none \\% ledger: dev:fr-but-years, quant:fr-ing, stitdip:fr-bts-options, dev:fr-bts-years
+Netherlands & HBO bachelor in ICT & 6 & 4 & none \\% ledger: dev:nl-hbo
+Spain & \loc{grado} in computer engineering; \loc{Técnico Superior} ASIR & 6; 5 & 4; 2 & none \\% ledger: dev:es-grado, stitdip:es-asir
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science; \loc{tecnólogo} & 6; -- & 3,200 h; 2,000 h & none \\% ledger: dev:br-bach, dev:br-tec
+India & B.Tech or BCA & 6 & 3--4 & none \\% ledger: dev:in-ug
+Indonesia & \loc{sarjana} (S1) in informatics; \loc{diploma tiga} (D3) & 6; 5 & 4; 3 & none \\% ledger: dev:id-s1, stitdip:id-d3
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer and information technology & 6 & 4 & none \\% ledger: dba:us-edu, dev:us-bach-years
+United Kingdom & degree or HND; apprenticeship (level 5 to 7) & 6; 5; -- & 3; 2 & none \\% ledger: dba:uk-routes, dev:uk-degree-years, stitdip:uk-hnd
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (4.2,0.8) {Degree in computing\\or mathematics};
+\node[box] (app) at (4.2,-0.8) {HND or\\apprenticeship};
+\node[box] (tr) at (8.4,0) {Training scheme or\\junior post};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (12.6,0) {Database\\administrator};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (sec.east) -- (app.west);
+\draw[->] (deg.east) -- (tr.west); \draw[->] (app.east) -- (tr.west);
+\draw[->] (tr.east) -- (job.west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree or a shorter diploma, then a company's training scheme or a junior post.}
+\end{omfigure}% ledger: dba:uk-routes, dba:us-edu
+
+\paragraph{Moving between countries.} With no licence, the employer judges the experience; the vendors' certifications
+are the same in every country.% ledger: dba:us-edu
+
+\section{How selective it is, and where to study}
+The degrees that lead here are those of the developer. The tables give, country by country, the schools and programmes of the usual routes, with their admission figures.
+
+\input{parts/book7/schools/computing}
+\input{parts/book7/schools/short-it}
+
+What is particular to this job is the first post: the UK careers service describes
+entry through a company's graduate training scheme, usually for computing graduates though other subjects may be
+accepted, and a start as a junior or assistant through a foundation apprenticeship.% ledger: dba:uk-routes
+
+\paragraph{What employers ask.} The job is one of the most degree-bound in IT: in O*NET's survey 89\,\% of
+respondents say new hires need a bachelor's degree, 4\,\% a post-graduate certificate and 3\,\% an associate's degree, and
+O*NET rates the preparation as ``considerable''. The US handbook adds that some employers prefer a master's degree
+focused on data or database management.% ledger: dba:us-onet-edu, dba:us-onet-zone, dba:us-masters
+
+\paragraph{Certifications.} The certifications are the vendors' own, or vendor-neutral, as the US handbook notes. % ledger: dba:us-cert
+The UK profile of Prospects names three: Microsoft's Azure Database Administrator Associate, % ledger: dba:uk-p-cert
+Oracle's database certifications and SAP's certified associate in database administration. % ledger: dba:uk-p-cert
+No vendor publishes the number of holders.% ledger: dba:uk-p-cert
+
+\paragraph{Demand.} In the Netherlands the labour-market tightness for network and database specialists stays high,
+and has risen since 2022 while it eased for most ICT occupations.% ledger: dba:nl-tight
+
+\FloatBarrier
+\needspace{0.45\textheight}% keeps the heading with the pay table
+\section{Pay by experience}
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/database-administrator_pay.tex}
+\end{dated}
+
+\begin{measure}[What the pay figures measure]
+No statistics office of the ten countries publishes DBAs' pay by years of experience. \textbf{O}, Brazil: the average
+pay of database administrators in the official hiring records, placed at 5 years. \textbf{S}, Indonesia: the
+civil-service scale of government computer staff. \textbf{G}, salary guides of recruiters, salary-data firms and a
+careers service; the UK bands after entry are for London, the French ones for the Paris region, the Spanish ones run
+from the lowest-paid to the best-paid city. \textbf{R}, the Netherlands at entry and 5 years: self-reported pay.
+\textbf{E}, estimates: in Brazil the official average moved to the other points by the US growth of the career; in the
+Netherlands at 2--3 years between the entry and 5-year figures, and at 10 years the official median hourly pay of all
+ICT occupations; in Portugal, India and Saudi Arabia, where no gross figure by experience was found, the developer's pay
+at the same point (\cref{ch:software-developer}) times the ratio of DBA to developer pay in the French guide (1.00 up to
+2 years, 1.03 at 2--5, 1.00 at 5--10, used again in France at 10 years, where the guide gives only a floor of
+\eur{75000}). Medians without years: \usd{104620} in the US official statistics (May 2025), \gbp{37482} for UK database
+administrators and web content technicians working full time (2025), and \eur{56000} (\usd{63300}) in a French survey,
+fixed and variable pay.% ledger: dba:br-caged, dba:id-pns, dba:es-hays, dba:nl-wi, dba:nl-cbs, dba:fr-g-0, dba:fr-dev-0, dba:fr-g-2, dba:fr-dev-2, dba:fr-g-5, dba:fr-g-dev, dba:fr-g-10, dba:fr-r-all, dba:fr-r-usd, dba:us-pay, dba:uk-ashe-median
+\end{measure}
+
+\paychart{database-administrator}{Gross pay of database administrators by years of experience, at purchasing-power
+parity, thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} In the United States the largest step comes early: the average rises
+from \usd{72116} at level I (0--2 years) to \usd{104490} at level II (2--4 years). The UK careers service gives
+\gbp{28000} (\usd{36900}) for a starter and \gbp{62000} (\usd{81600}) for an experienced DBA. Design pays more than
+administration: the US median of database architects was \usd{139500}, against \usd{104620} for
+administrators.% ledger: dba:us-g-0, dba:us-g-2, dba:uk-pay, dba:uk-pay-usd, dba:us-pay
+
+Prospects gives about \gbp{28000} for a graduate starter, \gbp{35000}--\gbp{45000} in a junior post with some experience,
+up to about \gbp{62000} for a senior DBA, and up to \gbp{550} a day for contractors. The industry matters as much as the
+years: in May 2025 US administrators earned a median of \usd{124130} in computer systems design and \usd{123280} in
+finance and insurance, against \usd{103760} in state and local government and \usd{86330} in education. The lowest
+tenth earned under \usd{60230} and the highest over \usd{163320}; median full-time earnings in the population survey
+were \usd{2405} a week.% ledger: dba:uk-p-0, dba:uk-p-jr, dba:uk-p-sr, dba:uk-p-day, dba:us-ind-pay, dba:us-pct, dba:us-cps-earn
+
+\paragraph{Official medians without years.} In the UK, database administrators and web content technicians earned a
+median of \gbp{37482} in full-time jobs in 2025 (a quarter below \gbp{30336}, a quarter above \gbp{47842}). In Spain, the
+mean of IT professionals was \eur{45094} in 2022 and that of ICT technicians \eur{33909}. In the Netherlands, system
+administrators and network specialists earned a median of \eur{34.9} an hour in 2025, without holiday pay. In France,
+IT study and development engineers in full-time jobs had a median of \eur{40000}--\eur{49999} at ages 23--26 and of
+\eur{50000} or more at 31--34, while IT production and operations technicians stayed at \eur{30000}--\eur{34999}
+through their twenties (2023). In Brazil, formal hires ranged from \brl{6367} to \brl{15959.50} a
+month.% ledger: dba:uk-ashe, dba:es-ine, dba:nl-cbs-0812, dba:fr-insee, dba:br-range
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{On call and out of hours.} The UK careers service lists on-call duty with the job; Prospects adds
+overnight and weekend work for maintenance, when the systems are least used.% ledger: dba:uk-hours, dba:uk-p-hours
+\item \textbf{Freedom.} In O*NET's survey 56\,\% of DBAs have a lot of freedom to make decisions and 38\,\% some, more than
+most IT occupations.% ledger: dba:us-onet-freedom
+\item \textbf{Full time, mostly.} Most US database administrators and architects work full time, many of them in
+computer design service firms.% ledger: dba:us-ft
+\item \textbf{Responsibility.} The data of the whole organisation, and its security, depend on the DBA's
+work.% ledger: dba:us-tasks, dba:uk-tasks
+\item \textbf{At the screen.} The work is seated and on screens, as for developers.% ledger: dev:us-sitting
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Architect and manager.} In the United States experienced DBAs may become database architects, and both may
+become computer and information systems managers. A US database administration manager averages \usd{153580}, against
+\usd{136916} for a DBA at the same level of experience (7 years or more). Database architects held 69,500 jobs in 2025
+and earned from \usd{130690} (consulting) to \usd{148680} (computer systems design) by industry, with the lowest tenth
+under \usd{86240} and the highest over \usd{204000}; nearly a quarter of their jobs (23\,\%) are in computer systems design and
+15\,\% each in finance and in publishing and broadcasting. Computer and information systems managers earned a median of
+\usd{175140} (lowest tenth \usd{107550}, highest \usd{297510}); in the 2025 survey their median age was 46.4 and 25.1\,\%
+were women. Prospects adds that larger organisations offer structured paths to lead or senior
+DBA.% ledger: dba:us-adv, dba:us-g-10, dba:us-pay, dba:us-jobs, dba:us-arch-ind-pay, dba:us-pct, dba:us-arch-ind, dba:us-mgr, dba:us-cps-mgr, dba:uk-p-prog
+
+\paragraph{Neighbouring jobs.} The US handbook lists, among similar occupations, computer systems analysts (median
+\usd{105850} in 2025), computer programmers (\usd{100390}), information security analysts (\usd{129180}) and computer
+network architects (\usd{134050}).% ledger: dba:us-sim-analyst, dba:us-sim-prog, dba:us-sim-sec, dba:us-sim-netarch
+
+\paragraph{Side moves.} The UK careers service names systems analyst, IT project manager, web developer and network
+manager, and consultancy or self-employment.% ledger: dba:uk-prog
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (d) at (0,0) {Database\\administrator};
+\node[role] (a) at (4.2,0.9) {Database architect\\{\scriptsize US: \usd{139500}}};
+\node[role] (m) at (4.2,-0.9) {IT manager\\{\scriptsize US: \usd{175140}}};
+\node[side] (sa) at (0,-2.8) {Systems analyst};
+\node[side] (pm) at (4.2,-2.8) {IT project manager};
+\node[side] (w) at (8.4,-2.8) {Web developer};
+\node[side] (c) at (12.6,-2.8) {Consultant or\\self-employed};
+\draw[->, omCard, thick] (d.east) -- ++(0.5,0) |- (a.west);
+\draw[->, omCard, thick] (d.east) -- ++(0.5,0) |- (m.west);
+\draw[omCard!70, dashed] (d.south) -- (0,-1.9) -- (12.6,-1.9);
+\foreach \n/\x in {sa/0,pm/4.2,w/8.4,c/12.6} \draw[->, omCard!70, dashed] (\x,-1.9) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads: solid arrows, the US steps (median pay of May 2025); dashed, the moves named
+by the UK careers service.}
+\end{omfigure}% ledger: dba:us-adv, dba:us-pay, netadm:us-adv, dba:uk-prog
+
+\section{Related careers}
+The neighbours in this book are the network and systems administrator (\cref{ch:network-systems-administrator}), who
+runs the servers the databases sit on; the data engineer (\cref{ch:data-engineer}), who builds the pipelines that fill
+data stores for analysis; the data analyst (\cref{ch:data-analyst}), who queries them; and the software developer
+(\cref{ch:software-developer}), whose programs use them.% ledger: dba:uk-tasks, dba:us-tasks
+
+\label{ch:database-administrator:end}

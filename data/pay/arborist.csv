@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,arbor:fr-pay minw:fr-smic,"Agreement of landscape firms; at the start the legal minimum, above levels O1 to O3.",
+fr,2-3,12.59,12.59,hour,1820,2026,E,base,arbor:fr-est-2-3 arbor:fr-pay,,level O4 assumed
+fr,5,12.95,12.95,hour,1820,2026,E,base,arbor:fr-est-5 arbor:fr-pay,,level O5 assumed
+fr,10,13.56,13.56,hour,1820,2026,E,base,arbor:fr-est-10 arbor:fr-pay,,level O6 assumed
+nl,0,2616.76,2616.76,month,12,2026,A,base,arbor:nl-pay arbor:nl-def,"Landscape agreement, assistant at the start, then tree worker, group III; holiday allowance left out.",
+nl,2-3,2870.88,2923.95,month,12,2026,A,base,arbor:nl-pay arbor:nl-def,,
+nl,5,3034.93,3034.93,month,12,2026,A,base,arbor:nl-pay arbor:nl-def,,
+nl,10,3268.13,3268.13,month,12,2026,A,base,arbor:nl-pay arbor:nl-def,,
+es,0,18742.2,18742.2,year,,2026,A,base,arbor:es-yr arbor:es-pay,"State gardening agreement, assistant at the start, then skilled gardener; danger bonus left out.",
+es,2-3,20566.8,20566.8,year,,2026,A,base,arbor:es-yr arbor:es-pay,,
+es,5,20969.7,20969.7,year,,2026,A,base,arbor:es-yr arbor:es-pay,,
+es,10,22521.45,22521.45,year,,2026,A,base,arbor:es-yr arbor:es-pay,,
+pt,0,938,938,month,14,2026,A,base,arbor:pt-pay farmp:pt-anefa,"Agreement of forest and farm contractors, gardeners and tree pruners; 14 payments, meal allowance left out.",
+pt,2-3,938,938,month,14,2026,A,base,arbor:pt-pay farmp:pt-anefa,,
+pt,5,938,938,month,14,2026,A,base,arbor:pt-pay farmp:pt-anefa,,
+pt,10,938,938,month,14,2026,A,base,arbor:pt-pay farmp:pt-anefa,,
+br,0,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,Regional minimum of Paraná for forestry workers.,
+br,2-3,2105.34,2105.34,month,13,2026,S,base,farmp:br-pr,,
+br,5,2181.63,2443,month,13,2026,E,base,arbor:br-est-5 farmp:br-pr farmp:br-cna,,from the services minimum to the self-employed in agribusiness
+br,10,2972,2972,month,13,2026,E,base,arbor:br-est-10 farmp:br-cna,,mean of employees in agribusiness
+in,0,12636,13962,month,12,2026,E,base,arbor:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",unskilled class assumed
+in,2-3,12896,15262,month,12,2026,E,base,arbor:in-est-2-3 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,arbor:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,15262,18330,month,12,2026,E,base,arbor:in-est-10 farmp:in-month minw:in-agri,,highly skilled class assumed
+id,0,3701709,3701709,month,12,2026,S,base,veh:id-sem,"Legal minimum of the city of Semarang, first year of work.",
+id,2-3,3818313,3818313,month,12,2026,E,base,arbor:id-est-2-3 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+id,5,3938618,3938618,month,12,2026,E,base,arbor:id-est-5 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+id,10,4322486,4322486,month,12,2026,E,base,arbor:id-est-10 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,E,base,arbor:sa-est-0 farmp:sa-ordp farmp:sa-ord,"Pay table of government wage earners, ordinary group; for Saudi nationals only.",class A assumed
+sa,2-3,3250,3250,month,12,2026,E,base,arbor:sa-est-2-3 farmp:sa-ordp farmp:sa-ord,,"class A after two years, assumed"
+sa,5,3560,3890,month,12,2026,E,base,arbor:sa-est-5 farmp:sa-ordp farmp:sa-ord,,class B assumed
+sa,10,4280,4280,month,12,2026,E,base,arbor:sa-est-10 farmp:sa-ordp farmp:sa-ord,,class C assumed
+us,0,37940,37940,year,,2025,E,base,arbor:us-est-0 farmp:us-w3,National wages of tree trimmers and pruners.,10th percentile
+us,2-3,44840,44840,year,,2025,E,base,arbor:us-est-2-3 farmp:us-w3,,25th percentile
+us,5,50960,50960,year,,2025,E,base,arbor:us-est-5 farmp:us-w3,,median
+us,10,63900,63900,year,,2025,E,base,arbor:us-est-10 farmp:us-w3,,75th percentile
+uk,0,26436.8,26436.8,year,,2026,S,base,arbor:uk-min minw:uk-nlw,"Legal minimum for 40 hours a week, then the careers service.",
+uk,2-3,26436.8,31000,year,,2026,E,base,arbor:uk-est-2-3 arbor:uk-min arbor:uk-ncs,,from the legal minimum to the middle of the careers service range
+uk,5,31000,37000,year,,2026,E,base,arbor:uk-est-5 arbor:uk-ncs,,upper half of the careers service range
+uk,10,37000,37000,year,,2026,E,base,arbor:uk-est-10 arbor:uk-ncs,,"experienced, careers service"

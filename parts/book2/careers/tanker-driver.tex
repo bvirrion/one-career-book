@@ -1,0 +1,247 @@
+% ============================================================================
+% Profile: tanker and hazardous goods driver (slug tanker-driver), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 8332; UK SOC 2020 8211; US SOC 53-3032; CNO-11 8432; ROME N4101; KldB 52122.
+% Scope: petrol, gas, chemicals and other dangerous goods by road, in tanks or packages; food tankers in passing. General lorry driving is in the chapter before.
+% Pay: the basis of every row is in data/pay/tanker-driver.csv and in the measure box.
+\chapter{Tanker and hazardous goods driver}\label{ch:tanker-driver}
+
+\omimg{book2/ai/tanker-driver-main.jpg}{0.76\linewidth}{The right hose on the right pipe, and only then the valve.}
+
+\begin{ataglance}
+\glance{The job}{Carries fuel, gas or chemicals, and pumps them in and out.} % ledger: tankd:nl-petrol, tankd:nl-chem
+\glance{Route in}{Lorry driver first, then a course for dangerous goods, often of a few days.} % ledger: tankd:uk-adr, tankd:in-rule, roadt:br-spec
+\glance{Licence}{Lorry licence and a certificate for dangerous goods, to be renewed.} % ledger: tankd:uk-stay, roadt:us-end, tankd:in-rule
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{3977} (India) to \usd{47960} (the United States, estimate); after 10 years from \usd{4768} (Indonesia, estimate) to \usd{69120} (the United States, estimate).} % ledger: minw:in-constr, tankd:us-est-0, tankd:id-est-10, tankd:us-est-10
+\glance{Hours}{Those of lorry drivers, with the same limits at the wheel.} % ledger: tankd:uk-ncs, roadt:uk-hrs
+\glance{Status}{Employee of a haulage firm or a fuel company.} % ledger: tankd:nl-petrol, tankd:es-exo
+\end{ataglance}
+
+\section{The job}
+
+A tanker driver is half driver and half plant operator. The lorry brings the liquid; the driver also has to get it out again, into the right tank, without a spark or a spill: % ledger: tankd:nl-petrol, tankd:nl-chem
+
+\begin{itemize}[nosep]
+\item checks of tank, valves, extinguishers and papers; % ledger: tankd:uk-sylt
+\item loading at the depot, compartment by compartment; % ledger: tankd:nl-petrol, tankd:nl-chem
+\item the prescribed route, and no other; % ledger: tankd:nl-chem, tankd:in-haz
+\item earthing the lorry, then coupling the hoses; % ledger: tankd:nl-petrol
+\item pumping, with an eye on every joint; % ledger: tankd:nl-chem
+\item having the tank cleaned, and keeping the proof. % ledger: tankd:nl-chem
+\end{itemize}
+
+\paragraph{Petrol, station by station.} A Dutch petrol driver loads at the depot and fills the underground tanks of filling stations, garages, factories and farms. That makes about \num{60000} kilometres a year. % ledger: tankd:nl-petrol
+
+\paragraph{Never the wrong pipe.} Products must not mix. So the driver matches hose, pipe and product before the pump starts, each time. % ledger: tankd:nl-petrol
+
+\paragraph{Earth first.} Flammable vapours need only a spark. A cable to the ground takes away the charge before anything is opened. % ledger: tankd:nl-petrol, tankd:nl-chem
+
+\paragraph{Chemicals across Europe.} Here the tank holds \num{25000} litres in several compartments. One product travels below freezing point, the next at 150 degrees. Some are toxic. The couplings differ, and the driver looks for leaks as long as the pump runs. % ledger: tankd:nl-chem
+
+\paragraph{Clean means certified.} After unloading, a specialist washes the tank. The driver checks the work, sends the lorry back into the wash if need be, and takes the certificate along. % ledger: tankd:nl-chem
+
+\paragraph{Orange plates and paper.} Labels on the vehicle tell a fire crew what is inside. Written instructions, transport papers and the driver's own certificate travel in the cab. % ledger: tankd:uk-sylt, tankd:in-haz
+
+\paragraph{When something goes wrong.} The driver acts by the instructions for the load. In India an accident is reported at once to the nearest police station and to the owner of the vehicle. % ledger: tankd:nl-petrol, tankd:in-haz
+
+\paragraph{Aircraft too.} At airports, the fuel company's people drive tankers and refuelling vehicles on the apron, beside the wings. % ledger: tankd:es-exo
+
+\input{parts/book2/people/tanker-driver} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible night shift with a petrol tanker near Eindhoven. % ledger: tankd:nl-petrol
+
+\paragraph{Nine in the evening.} The depot smells of petrol and wet concrete. The driver leaves phone and lighter in a box and reads the loading order twice. % ledger: tankd:nl-petrol
+
+\paragraph{Under the arm.} Five compartments, three products. The hoses hum, the counter runs, somebody from the depot stands by. % ledger: tankd:nl-petrol
+
+\paragraph{First station.} Closed, only the sign is lit. Cones around the lids, cable to the ground, extinguisher within reach. % ledger: tankd:nl-petrol, tankd:uk-sylt
+
+\paragraph{Three lids.} The driver reads each colour mark aloud, although nobody is there. Then the first coupling clicks. % ledger: tankd:nl-petrol
+
+\paragraph{Forty minutes outside.} Fourteen minutes per compartment, hands in the pockets of a jacket that does not crackle. A fox crosses the forecourt and does not care about the rules. % ledger: tankd:nl-hand
+
+\paragraph{Second station.} A van is parked over the filling point. The driver calls the planner, turns the round about and comes back at two. % ledger: tankd:nl-petrol
+
+\paragraph{A loose cover.} One lid does not close properly. It goes into the report, with a photograph. % ledger: tankd:nl-petrol
+
+\paragraph{Four o'clock.} Tank empty, papers signed, hands washed twice. % ledger: tankd:nl-petrol
+
+\section{Routes in}
+
+The way here leads through lorry driving. After the lorry licence comes the certificate for dangerous goods, and then the training on the firm's own vehicle. % ledger: tankd:uk-adr, tankd:uk-syl, tankd:us-hm
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.5cm, align=center, minimum height=1.15cm, inner sep=3pt}, >=Stealth]
+\node[box] (s0) at (0,0) {Lorry\\licence};
+\node[box] (s1) at (3.4,0) {Dangerous goods\\course and tests};
+\node[box] (s2) at (6.8,0) {Training on the\\firm's vehicle};
+\node[box] (s3) at (10.2,0) {Tanker\\driver};
+\node[box] (s4) at (13.6,0) {Instructor or\\transport manager};
+\draw[->, omCard, thick] (s0.east) -- (s1.west);
+\draw[->, omCard, thick] (s1.east) -- (s2.west);
+\draw[->, omCard, thick] (s2.east) -- (s3.west);
+\draw[->, omCard, thick] (s3.east) -- (s4.west);
+\end{tikzpicture}
+\par\smallskip{\small The certificate has to be renewed for as long as the driver carries dangerous goods.}
+\end{omfigure}
+% ledger: tankd:uk-adr, tankd:uk-syl, tankd:uk-stay, lorry:uk-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & lorry licence and professional title, then the certificate for dangerous goods & 280 h, or 140 h, then a short course & 18 or 21 years by length above 7.5 tonnes \\ % ledger: lorry:fr-tp, roadt:eu-cpc, roadt:eu-agec
+Netherlands & lorry licence with code 95, then the rules for dangerous goods & 280 h, or 140 h, then a short course & 18 or 21 years by length above 7.5 tonnes \\ % ledger: roadt:nl-c95, tankd:nl-petrol, roadt:eu-cpc, roadt:eu-agec
+Spain & professional certificate for heavy lorries, then the permit for dangerous goods & 390 h, then a short course & 18 or 21 years by length above 7.5 tonnes \\ % ledger: roadt:es-cert, tankd:es-exol, roadt:eu-agec
+Portugal & lorry licence and qualification, then the training certificate for dangerous goods & 280 h, or 140 h, then a short course & 18 or 21 years by length above 7.5 tonnes \\ % ledger: tankd:pt-cert, roadt:eu-cpc, roadt:eu-agec
+Brazil & lorry licence, then the special course for dangerous goods & the course: 280 h & over 21 \\ % ledger: roadt:br-spec, indrt:br-fic-cargaperig
+India & licence for a transport vehicle, then a course at a recognised institute & the course: 3 days & reads and writes an Indian language and English \\ % ledger: tankd:in-rule, roadt:in-age
+Indonesia & licence SIM B I or B II for the vehicle & --- & 20 years, 21 for B II; the licence below held for 12 months \\ % ledger: roadt:id-simb
+Saudi Arabia & training with an approved provider, then the driver's licence of the transport authority & --- & licence for road transport \\ % ledger: roadt:sa-drv
+United States & commercial licence with the endorsements for tanks and hazardous materials, then training by the employer & within 90 days & listed training provider and separate tests \\ % ledger: roadt:us-end, roadt:us-eld, tankd:us-hm
+United Kingdom & lorry licence, then the dangerous goods course for tanks & the course: up to 7 days & professional driver's card or other proof of identity \\ % ledger: tankd:uk-adr, tankd:uk-ncs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Britain: 24 short lessons.} The core course has twelve units of 45 minutes, five of them practical. Tanks add ten. Two more take place with the employer, on the vehicle the driver will use. % ledger: tankd:uk-syl
+
+\paragraph{What is taught about tanks.} How they are built and tested, how full they may be, how much pressure they stand, what has to be written on them. A tank is never filled to the brim, because liquids need room to expand. % ledger: tankd:uk-sylt
+
+\paragraph{India: the third day.} Two days of the course go to careful driving, the third to the products: labels, toxicity, flammability. % ledger: tankd:in-rule
+
+\paragraph{United States: ninety days.} A new worker may handle hazardous materials under supervision at first. The training has to be complete within 90 days and is repeated every three years. % ledger: tankd:us-hm
+
+\paragraph{Brazil: over 21.} The law sets the age and asks for a special course. The federal guide for short courses gives it 280 hours. % ledger: roadt:br-spec, indrt:br-fic-cargaperig
+
+\paragraph{Five years, then again.} The British card expires after five years. The refresher course is half as long as the first one. % ledger: tankd:uk-stay, tankd:uk-syl
+
+\paragraph{Moving between countries.} The lorry qualification holds in the whole European Union, and the training for dangerous goods follows one European agreement, ADR, on which the British course is built as well. India and the United States have rules of their own. % ledger: roadt:eu-scope, tankd:uk-syl, tankd:in-rule, tankd:us-hm
+
+\section{How selective it is, and where to study}
+
+Every module of the British course ends with an examination, and the refresher course does too. % ledger: tankd:uk-adr, tankd:uk-syl
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & training centres for lorry drivers and dangerous goods & lorry qualification first \\ % ledger: lorry:fr-tp
+Netherlands & training firms; examinations for code 95 at the CBR & lorry qualification first \\ % ledger: roadt:nl-c95
+Spain & training centres; fuel companies & lorry licence and permit \\ % ledger: roadt:es-cert, tankd:es-exol
+Portugal & approved training centres & valid certificate for dangerous goods \\ % ledger: tankd:pt-cert
+Brazil & driving schools and training centres & over 21; negative drug test \\ % ledger: roadt:br-spec, roadt:br-paid
+India & institutes recognised by the state governments & course of 3 days, passed \\ % ledger: tankd:in-rule
+Indonesia & driving schools and firms & the licence below for 12 months \\ % ledger: roadt:id-simb
+Saudi Arabia & approved training providers & licence of the transport authority \\ % ledger: roadt:sa-drv
+United States & providers in the federal registry; the employer & two endorsements with tests \\ % ledger: roadt:us-eld, roadt:us-end
+United Kingdom & approved training providers & examination for every module \\ % ledger: tankd:uk-adr
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, Spain, Portugal and Brazil print what agreements grant (\textsf{A}); the Spanish one belongs to a single fuel company, and the Portuguese and Brazilian figures contain the extra pay for danger. France counts tanker drivers with all other lorry drivers, in one band for every age in the table (\textsf{E}). India and Indonesia start from legal minimums, Saudi Arabia from a public scale (\textsf{S}). Britain and the United States have no figure for tankers alone: this book reads their surveys of all lorry drivers one step higher at each point than in \cref{ch:lorry-driver}, from the first quartile at entry to the third at ten years (\textsf{E}). % ledger: tankd:fr-bts, roadt:nl-e, tankd:es-exo, tankd:pt-year, tankd:br-year, minw:in-constr, roadt:id-cil1, indpay:sa-c, tankd:us-oes, lorry:uk-ashe
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/tanker-driver_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{tanker-driver}{Gross pay of tanker drivers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{What danger is worth in Portugal.} \eur{7.50} for every day with dangerous goods, and \eur{125} a month for those who load and unload tanks as a rule. The printed example, with nights and two rest days worked, comes to \eur{2258.76} a month. % ledger: tankd:pt-risk, tankd:pt-ex
+
+\paragraph{Brazil: thirty per cent.} Work with flammables adds 30\,\% to the salary. On the floor for an articulated lorry this makes \num{4219.75} reais a month. % ledger: tankd:br-nr16, tankd:br-year
+
+\paragraph{Spain: three years to the next level.} Skilled workers of the fuel company start at \eur{23430.93} a year and reach \eur{27281.51} after three. Further levels go up to \eur{34094.53}. % ledger: tankd:es-exo
+
+\paragraph{Netherlands: the top scale for drivers.} Petrol and chemicals stand in scale E, one above the driver of containers. % ledger: tankd:nl-petrol, tankd:nl-chem, roadt:nl-chf
+
+\needspace{8\baselineskip}
+\section{Working conditions}
+
+The Dutch descriptions list what is hard about the work. % ledger: tankd:nl-hand, tankd:nl-suit
+
+\begin{itemize}[nosep]
+\item \textbf{Hoses.} Coupled and uncoupled many times a week, bending and lifting. % ledger: tankd:nl-hand, tankd:nl-chem
+\item \textbf{Vapours.} Petrol and gas can be smelt while loading and unloading. % ledger: tankd:nl-hand
+\item \textbf{Outdoors.} The driver stays beside the lorry as long as the pump runs. % ledger: tankd:nl-hand
+\item \textbf{Climbing.} Work on the narrow platform of the trailer. % ledger: tankd:nl-suit
+\item \textbf{Mask and suit.} Worn where the product asks for it. % ledger: tankd:nl-suit
+\end{itemize}
+
+\paragraph{Attention without a pause.} Constant care with liquids that can burn or poison is written into the description of the post. % ledger: tankd:nl-chem, tankd:nl-petrol
+
+\paragraph{The same clock.} The limits for driving and rest are those of all lorry drivers (\cref{ch:lorry-driver}). % ledger: roadt:uk-hrs
+
+\paragraph{If the licence is lost.} Without a licence there is no work. The Spanish fuel company guarantees its drivers another post under certain conditions. % ledger: tankd:es-exol
+
+\paragraph{Languages.} A driver of chemicals in Europe gets along with a little German, English and French, mostly at gates and washing plants. % ledger: tankd:nl-suit
+
+\paragraph{How big is it?} Tanker drivers are counted with the other lorry drivers, and the count of the United States comes to \num{2221200} jobs for all of them together. % ledger: bls:heavy-and-tractor-trailer-truck-drivers
+
+\section{Where it leads}
+
+\paragraph{From petrol to chemicals.} More products, more couplings, more countries. % ledger: tankd:nl-chem
+
+\paragraph{Trainer.} Two units of the British course take place at the employer's, on the vehicle that will be driven, so firms need people who can teach. Lorry drivers can also become driving instructors. % ledger: tankd:uk-syl, lorry:uk-next
+
+\paragraph{Transport manager.} Tanker drivers have this next step in common with other lorry drivers. % ledger: lorry:uk-next
+
+\paragraph{Safety adviser.} British law asks for one, with some exceptions, wherever dangerous goods are moved. It can be a member of staff who has been trained for it. % ledger: tankd:uk-dgsa
+
+\paragraph{Process or terminal operator.} Pumps, valves and tanks belong to both trades. % ledger: tankd:nl-petrol
+
+\needspace{17\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Lorry\\driver};
+\node[role] (op) at (4.7,0) {Tanker\\driver};
+\node[role] (st) at (9.4,0) {Driver\\trainer};
+\node[role] (sv) at (13.6,0) {Transport\\manager};
+\node[lat] (sm) at (0,-1.6) {Bus and coach\\driver};
+\node[lat] (qc) at (4.7,-1.6) {Terminal\\operator};
+\node[lat] (sa) at (9.4,-1.6) {Aircraft\\refueller};
+\node[lat] (ow) at (13.6,-1.6) {Dangerous goods\\adviser};
+\draw[->, omCard, thick] (g) -- node[yrs] {2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {1 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where tanker drivers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: tankd:uk-syl, lorry:uk-next
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Lorry driver (\cref{ch:lorry-driver}): where the way begins.
+\item Dock worker (\cref{ch:dock-worker}): keeps dangerous goods apart too, on the quay.
+\item Bus and coach driver (\cref{ch:bus-and-coach-driver}): another extra licence on the same base.
+\item Refinery operator (\cref{ch:refinery-operator}): fills the depots that fill the tankers.
+\end{itemize}
+\label{ch:tanker-driver:end}

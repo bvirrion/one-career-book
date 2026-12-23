@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,rolst:fr-est-0 rolst:fr-bts,,"INSEE 2023, unit 628A, median band of ages 19--22"
+fr,2-3,35000,39999,year,,2023,E,base,rolst:fr-est-2-3 rolst:fr-bts,,"INSEE 2023, unit 628A, median band of ages 23--26"
+fr,5,35000,39999,year,,2023,E,base,rolst:fr-est-5 rolst:fr-bts,,"INSEE 2023, unit 628A, median band of ages 23--26"
+fr,10,35000,39999,year,,2023,E,base,rolst:fr-est-10 rolst:fr-bts,,"INSEE 2023, unit 628A, median band of ages 27--30"
+nl,0,2725.56,2725.56,month,12,2026,A,base,rolst:nl-ns rolst:nl-place,"Agreement of the Dutch railways, pay from March 2026 for 36 hours a week: scale 54, assumed, one step a year; 8\,\% holiday allowance and shift allowances on top.","scale 54, step 7"
+nl,2-3,2920.68,3018.6,month,12,2026,A,base,rolst:nl-ns rolst:nl-place,,"scale 54, steps 9 and 10"
+nl,5,3186.0,3186.0,month,12,2026,A,base,rolst:nl-ns rolst:nl-place,,"scale 54, step 12"
+nl,10,3307.32,3307.32,month,12,2026,A,base,rolst:nl-ns rolst:nl-place,,"scale 54, step 17"
+es,0,28288.4,28288.4,year,,2026,A,base,rolst:es-alst rolst:es-place,"Agreement of a train maker's site in Madrid, provisional table of 2026, yearly total; the groups are assumed.",group E
+es,2-3,32618.39,32618.39,year,,2026,A,base,rolst:es-alst rolst:es-place,,group D
+es,5,34833.91,34833.91,year,,2026,A,base,rolst:es-alst rolst:es-place,,group C1
+es,10,36807.76,36807.76,year,,2026,A,base,rolst:es-alst rolst:es-place,,group C
+pt,0,1210.38,1210.38,month,14,2026,A,base,rolst:pt-metro rolst:pt-prog elec:pt-14,"Agreement of the Lisbon metro, published in February 2026, skilled worker in maintenance, steps B1 to B3; each step lasts six years at most; 14 payments; allowances on top.",step B1
+pt,2-3,1210.38,1210.38,month,14,2026,A,base,rolst:pt-metro rolst:pt-prog elec:pt-14,,step B1
+pt,5,1210.38,1243.07,month,14,2026,A,base,rolst:pt-metro rolst:pt-prog elec:pt-14,,steps B1 and B2
+pt,10,1243.07,1290.22,month,14,2026,A,base,rolst:pt-metro rolst:pt-prog elec:pt-14,,steps B2 and B3
+br,0,3020.04,3020.04,month,13,2026,S,base,rolst:br-cbtu rolst:br-place elec:br-13,"Pay table of the federal urban-train company, May 2026, technical level; the step reached in a given year is assumed; 13 payments; private repair firms pay less.",level 201
+br,2-3,3081.66,3144.74,month,13,2026,S,base,rolst:br-cbtu rolst:br-place elec:br-13,,levels 202 and 203
+br,5,3275.44,3275.44,month,13,2026,S,base,rolst:br-cbtu rolst:br-place elec:br-13,,level 205
+br,10,3630.72,3630.72,month,13,2026,S,base,rolst:br-cbtu rolst:br-place elec:br-13,,level 210
+in,0,14000,14000,month,12,2026,S,base,rolst:in-gmrc,"Metro company of Gujarat, notice of April 2026: training pay for two years, then a contract of five years on a scale of 20,000 to 60,000 with 59.1\,\% dearness allowance and 3\,\% more a year; house rent allowance not counted.",training pay
+in,2-3,31820,31820,month,12,2026,S,base,rolst:in-gmrc rolst:in-calc indpay:in-ida,,first step of the scale after training
+in,5,33758,33758,month,12,2026,S,base,rolst:in-gmrc rolst:in-calc indpay:in-ida indpay:in-bhel,,two increments later
+in,10,39135,39135,month,12,2026,S,base,rolst:in-gmrc rolst:in-calc indpay:in-ida indpay:in-bhel,,seven increments later
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; the railway companies publish no scale that this book could find.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (a skilled worker, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,46800,46800,year,,2025,E,base,rolst:us-est-0 rolst:us-oes,,the 10th percentile
+us,2-3,54520,54520,year,,2025,E,base,rolst:us-est-2-3 rolst:us-oes,,the 25th percentile
+us,5,61020,61020,year,,2025,E,base,rolst:us-est-5 rolst:us-oes,,half-way from the 25th percentile to the median
+us,10,67530,67530,year,,2025,E,base,rolst:us-est-10 rolst:us-oes,,the median
+uk,0,30000,30000,year,,2026,G,base,rolst:uk-ncs,"The careers service's figures for starters and for experienced workers, then the earnings survey of 2025 for full-time workers of the group, whose median is \gbp{64644}.","the careers service, starter"
+uk,2-3,37500,37500,year,,2026,E,base,rolst:uk-est-2-3 rolst:uk-ncs,,half-way between the two figures of the careers service
+uk,5,45000,45000,year,,2026,G,base,rolst:uk-ncs,,"the careers service, experienced"
+uk,10,57575,57575,year,,2025,E,base,rolst:uk-est-10 rolst:uk-ashe,,the thirtieth percentile of the survey

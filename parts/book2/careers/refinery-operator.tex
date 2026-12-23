@@ -1,0 +1,252 @@
+% ============================================================================
+% Profile: refinery operator (slug refinery-operator), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3134; UK SOC 2020 8113; US SOC 51-8093; CNO-11 3134; ROME H2701.
+% Scope: oil refineries, field and control room. Chemical plants (53) and offshore platforms (57) have their own chapters.
+% Pay: the basis of every row is in data/pay/refinery-operator.csv and in the measure box.
+\chapter{Refinery operator}\label{ch:refinery-operator}
+
+\omimg{book2/ai/refinery-operator-main.jpg}{0.76\linewidth}{Evening among the columns: the field operator reports to the control room by radio.}
+
+\begin{ataglance}
+\glance{The job}{Keeps the units running that turn crude oil into petrol, diesel and gas.} % ledger: refop:fr-job, refop:us-tasks
+\glance{Route in}{A technical diploma, then one or two years as a learner in the refinery.} % ledger: refop:fr-route, refop:br-route, refop:nl-shift
+\glance{Licence}{None in most countries; Brazil asks for entry in the technicians' register.} % ledger: refop:br-route, plineop:nl-pb
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2931} (Indonesia) to \usd{57110} (the United States, estimate); after 10 years from \usd{3423} (Indonesia, estimate) to \usd{96710} (the United States, estimate).} % ledger: refop:id-bpp, refop:us-est-0, refop:id-est-10, refop:us-est-10
+\glance{Hours}{Shifts round the clock, weekends and holidays included.} % ledger: refop:fr-cond, refop:nl-shift, refop:es-relief
+\glance{Status}{Employee of an oil company, private or state-owned.} % ledger: refop:nl-tab, refop:in-bpcl, refop:id-kpi
+\end{ataglance}
+
+\section{The job}
+
+Crude oil is a mixture. A refinery heats it, splits it by boiling point and rebuilds the parts. The operator looks after one unit of this chain, outside among the pipes or inside at the screens. The work includes: % ledger: refop:es-post, refop:us-tasks
+
+\begin{itemize}[nosep]
+\item opening and closing valves; % ledger: refop:fr-job, refop:us-tasks
+\item reading gauges and checking pressure; % ledger: refop:fr-job, refop:us-tasks
+\item starting pumps and steering the flow between tanks; % ledger: refop:us-tasks
+\item taking samples and making simple tests; % ledger: refop:fr-job
+
+\item seeing that nothing escapes into air, soil or water. % ledger: refop:fr-job
+\end{itemize}
+
+\paragraph{Eyes, ears, nose.} A French job sheet asks for all three. Noise, gases and chemicals are part of the place. % ledger: refop:fr-cond
+
+\paragraph{Outside and inside.} The field operator walks and climbs, and the console operator directs by radio. The second post usually comes after years in the first. % ledger: refop:fr-cond, refop:fr-next, refop:us-tasks
+
+\paragraph{Pumps, towers, reactors.} At the Spanish refineries of Moeve the field operator runs pumps, compressors, towers and reactors, and keeps them safe during the whole shift. % ledger: refop:es-post
+
+\paragraph{Nobody leaves the post.} The process never stops, so a Spanish operator may go home only when the next one has arrived. % ledger: refop:es-relief
+
+\paragraph{What comes out.} Petrol and diesel are the best known. The state refineries of Indonesia also sell heavy fuel oil, coke and raw materials for the chemical industry. % ledger: refop:id-out
+
+\paragraph{Repairs.} The operator reports equipment that needs repair, and watches over the outside firms that come to work on the unit. % ledger: refop:fr-job, refop:us-tasks
+
+\input{parts/book2/people/refinery-operator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible night shift in the field of a distillation unit. % ledger: refop:fr-cond, refop:us-tasks
+
+\paragraph{Relief.} The evening team explains in ten minutes what has changed. One pump runs hot, and a tank is being filled until two o'clock. % ledger: refop:es-relief, refop:us-tasks
+
+\paragraph{The first round.} Overalls, helmet, ear protection, gas detector, torch. The operator climbs the column, checks levels, and listens at each pump. % ledger: refop:fr-cond, refop:us-ctx
+
+\paragraph{Changing the tank.} The console operator calls: the tank is nearly full. Two valves are opened, one is closed, and both people read the number back to each other. % ledger: refop:us-tasks
+
+\paragraph{A smell.} Near a flange there is a hint of gas. The detector confirms it. The area is closed off, and the leak is reported and tightened by those who may do it. % ledger: refop:fr-cond, refop:fr-job
+
+\paragraph{Samples.} At four o'clock small bottles are filled at three points and brought to the laboratory. % ledger: refop:fr-job
+
+\paragraph{Rain.} It is pouring now. The round is walked all the same, with a hand on the rail. % ledger: refop:us-ctx
+
+\paragraph{Morning.} A firm arrives to insulate a pipe. The operator shows where, says what is hot, and signs the permit. Then the relief comes through the gate. % ledger: refop:fr-job, refop:es-permit
+
+\section{Routes in}
+
+Refineries prefer people with a technical diploma, and then teach them their own units. % ledger: refop:br-route, refop:in-entry, refop:nl-shift
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Chemical plant\\operator};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Learner\\operator};
+\node[box] (sch) at (4.6,1.1) {Technical diploma:\\chemistry, processes};
+\node[box] (op) at (9.2,0) {Refinery\\operator};
+\node[box] (al) at (13.5,1.1) {Permit and safety\\coordinator};
+\node[box] (sv) at (13.5,-1.1) {Console\\operator};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small The diploma opens the gate; the units are learnt one by one inside it.}
+\end{omfigure}
+% ledger: refop:fr-route, refop:nl-post, refop:fr-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{Bac pro Procédés de la chimie, de l'eau et des papiers-cartons}, or a BUT in energy & 3 y; 3 y after & lower secondary; baccalaureate for the BUT \\ % ledger: refop:fr-route
+Netherlands & \loc{Procesoperator B} (mbo level 3), then learner in the refinery & 3 y + 1--2 y & vmbo or mbo level 2 diploma \\ % ledger: plineop:nl-pb, refop:nl-shift
+Spain & \loc{Técnico en Planta Química} & \num{2000} h & end of compulsory school, as for other middle grades \\ % ledger: cheop:es-tit, elec:es-title
+Portugal & technical course, then hire as production technician I & --- & none found \\ % ledger: refop:pt-post
+Brazil & technical course (chemistry, oil and gas, mechanics and others), then a public competition & --- & register of the technicians' council \\ % ledger: refop:br-route
+India & diploma in chemical engineering, then a year of work or apprenticeship & 3 y, then 1 y & 60\,\% of marks; age 18 to 25 \\ % ledger: refop:in-entry, stitdip:in-diploma
+Indonesia & vocational secondary school (SMK), refining and petrochemistry & 3 y & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & technical diploma & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & hire, then training at the refinery & --- & high-school diploma asked by 97\,\% \\ % ledger: refop:us-edu
+United Kingdom & process technician apprenticeship (level 3) & 2--3 y & five GCSEs with English and mathematics \\ % ledger: cheop:uk-route, refop:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The Netherlands: two years to prove it.} A learner gets a contract of at most two years. After the first a better grade is possible. % ledger: refop:nl-shift, refop:nl-post
+
+\paragraph{Brazil: chemistry first.} The state company takes diplomas from 26 technical courses, from aircraft maintenance to welding. The test for operation begins with acids, bases and salts. % ledger: refop:br-route, refop:br-exam
+
+\paragraph{India: young and qualified.} One state refiner takes people from 18 to 25 with a diploma in chemical engineering and a year of practice. % ledger: refop:in-entry
+
+\paragraph{Spain: more units, more pay.} A field operator who is certified on several units and signs simple work permits climbs to the next level. % ledger: refop:es-post, refop:es-permit
+
+\paragraph{France: a diploma from next door.} The job has no school diploma of its own. The usual one is shared with waterworks and paper mills, and another with the makers of medicines and food. % ledger: refop:fr-route
+
+\paragraph{Portugal: grades instead of titles.} The refiner speaks of technicians for production, in three grades. New people begin in the lowest, and its eight pay steps leave room for many years. % ledger: refop:pt-post, refop:pt-tab
+
+\paragraph{From one plant to another.} People from chemical plants bring most of the knowledge with them. The certificates for the units have to be earned again. % ledger: cheop:es-tit, refop:es-post
+
+\section{How selective it is, and where to study}
+
+There is often a test. In India it has 100 questions, and a test of skill and a medical examination follow. % ledger: refop:in-test, refop:br-route, refop:es-exam
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational schools, university institutes of technology & a vocational diploma or, for the BUT, the baccalaureate \\ % ledger: refop:fr-route
+Netherlands & mbo colleges and the refineries & right to a place in mbo for those registered by 1 April \\ % ledger: elec:nl-toelating, refop:nl-shift
+Spain & vocational centres; the refineries & examination, also for a move up inside the firm \\ % ledger: refop:es-exam, elec:es-title
+Portugal & the refiner itself & hire into the first of three grades \\ % ledger: refop:pt-post
+Brazil & federal institutes and technical schools & national public competition \\ % ledger: refop:br-route
+India & polytechnics, then the state refiners & test of 100 questions in 120 minutes, skill test, medical examination \\ % ledger: refop:in-test
+Indonesia & vocational secondary schools; six state refineries & lower-secondary school \\ % ledger: indrt:id-smk-3y, refop:id-kpi
+Saudi Arabia & technical colleges & high-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & the refineries themselves & high-school diploma \\ % ledger: refop:us-edu
+United Kingdom & refineries, with a training provider & one refinery in Cheshire sought apprentices in spring 2026 \\ % ledger: refop:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+Three figures come from the agreements of refineries: Zeeland in the Netherlands, Moeve in Spain, with values of 2023, and Petrogal in Portugal. This book assumed the grades for the years (\textsf{A}). Brazil is the guaranteed pay in a notice of the state company in 2023, and India is the basic pay alone of a state refiner (\textsf{S}). Indonesia is the legal minimum for oil refining in the city of Balikpapan, and Saudi Arabia is a public scale. France and the United States are estimates from pay surveys. The French one is that of all operators in charge of large plants, by age, in 2023. Britain has no survey of refineries alone, so its figures are the weakest (\textsf{E}). % ledger: refop:nl-tab, refop:es-tab, refop:pt-tab, refop:br-petro, refop:in-bpcl, refop:id-bpp, refop:id-kpi, indpay:sa-d, refop:fr-bts, refop:us-oes, refop:uk-ashe
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/refinery-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{refinery-operator}{Gross pay of refinery operators by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The Netherlands: step by step.} A learner starts at \eur{2589} a month. A control-room operator has \eur{3592} on the first step and \eur{4827} on the last. % ledger: refop:nl-tab, refop:nl-post
+
+\paragraph{The price of the night.} Work round the clock adds 30\,\% at the same refinery, and the holiday pay and the thirteenth month rise with it. % ledger: refop:nl-shift
+
+\paragraph{Spain: a slow ramp.} A field operator at level 5 had \eur{24334} in the first year and \eur{41895} from the fourth, before shift pay. % ledger: refop:es-tab
+
+\paragraph{Portugal: eight steps.} The first grade alone runs from \eur{1199} to \eur{2106} a month. % ledger: refop:pt-tab
+
+\paragraph{India: only a part.} A new process technician at one state refiner has a basic pay of \num{26500} rupees a month. Allowances come on top, and the notice does not give their sum. % ledger: refop:in-bpcl
+
+\paragraph{Brazil: a floor under the pay.} The state company guarantees new technicians \num{5879} reais a month in all, far above the basic pay of \num{3446}. % ledger: refop:br-petro
+
+\paragraph{The United States.} Half of the operators earned more than \usd{96710} in 2025. The lowest tenth stayed below \usd{57110}. % ledger: refop:us-oes
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Outdoors.} 87\,\% of US operators are out in all weathers every day. % ledger: refop:us-ctx
+\item \textbf{Protective clothing.} All of those asked wear it daily. % ledger: refop:us-ctx
+\item \textbf{Contaminants.} 77\,\% are exposed every day. % ledger: refop:us-ctx
+\item \textbf{Heat and cold.} 76\,\% meet extremes every day. % ledger: refop:us-ctx
+\item \textbf{Heights.} 56\,\% are high up every day. % ledger: refop:us-ctx
+\end{itemize}
+
+\paragraph{Danger under control.} Gas, heat and pressure are always there, and 51\,\% say that an error could be extremely serious. Yet US refineries recorded only 0.4 injuries and illnesses per 100 full-time workers in 2024. % ledger: refop:us-ctx, indrt:us-inj-refin
+
+\paragraph{Shifts.} Three shifts, weekends and holidays are the rule in France. 62\,\% in the US work more than 40 hours a week. % ledger: refop:fr-cond, refop:us-ctx
+
+\paragraph{On the feet.} Two out of three stand for about half of the shift. The rest is walking, ladders and time at the panel. % ledger: refop:us-ctx
+
+\paragraph{Machines that steer themselves.} Half of US operators call their work highly automated. 35\,\% feel time pressure every day. % ledger: refop:us-auto
+
+\paragraph{On the radio.} Signals to open or close a valve go from one colleague to another by radio. % ledger: refop:us-tasks
+
+\paragraph{The year in hours.} The Spanish agreement counts \num{1680} hours a year. % ledger: refop:es-relief
+
+\paragraph{Jobs.} The US had \num{32900} refinery operators in 2025. % ledger: refop:us-emp
+
+\section{Where it leads}
+
+\paragraph{The console.} After some years outside, many move to the control room and direct the others. % ledger: refop:fr-next, refop:nl-post
+
+\paragraph{Head operator.} In Zeeland the grade above the control room is the head operator, who earns up to \eur{5550} a month. % ledger: refop:nl-tab, refop:nl-post
+
+\paragraph{Between field and console.} At the refinery in Zeeland five steps of process operator lie between the learner and the control room. An extra certificate opens a grade in between. % ledger: refop:nl-post
+
+\paragraph{The next grade.} Portuguese technicians climb from production I to III, and Spanish firms hold competitions for the higher levels. % ledger: refop:pt-post, refop:es-exam
+
+\paragraph{Out of oil.} The same skills serve in chemical plants, power plants and biofuel plants.  % ledger: cheop:es-tit
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Learner\\operator};
+\node[role] (op) at (4.7,0) {Refinery\\operator};
+\node[role] (st) at (9.4,0) {Console\\operator};
+\node[role] (sv) at (13.6,0) {Head\\operator};
+\node[lat] (sm) at (0,-1.6) {Chemical plant\\operator};
+\node[lat] (qc) at (4.7,-1.6) {Offshore\\operator};
+\node[lat] (sa) at (9.4,-1.6) {Permit and safety\\coordinator};
+\node[lat] (ow) at (13.6,-1.6) {Power plant\\operator};
+\draw[->, omCard, thick] (g) -- node[yrs] {2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {6 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {1 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where refinery operators come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: refop:nl-post, refop:fr-next, cheop:es-tit
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Chemical plant operator (\cref{ch:chemical-plant-operator}): the same work with other substances, often in smaller plants.
+\item Power plant operator (\cref{ch:power-plant-operator}): boilers, turbines and a control room, with electricity at the end.
+\item Offshore technician (\cref{ch:offshore-technician}): pumps and valves at sea, for weeks at a time.
+\item Instrumentation technician (\cref{ch:instrumentation-technician}): keeps the meters and valves of the refinery exact.
+\end{itemize}
+\label{ch:refinery-operator:end}

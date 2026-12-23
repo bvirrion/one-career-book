@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.57,12.57,hour,1820,2026,E,base,poult:fr-est-0 farmp:fr-pay farmp:fr-steps,"Farm agreement of July 2026, 35 hours a week; it grades each post by points, none for poultry read.",step 3 assumed
+fr,2-3,12.84,12.84,hour,1820,2026,E,base,poult:fr-est-2-3 farmp:fr-pay farmp:fr-steps,,step 4 assumed
+fr,5,13.37,13.37,hour,1820,2026,E,base,poult:fr-est-5 farmp:fr-pay farmp:fr-steps,,step 5 assumed
+fr,10,14.79,14.79,hour,1820,2026,E,base,poult:fr-est-10 farmp:fr-pay farmp:fr-steps,,"step 7, head of a unit, assumed"
+nl,0,2431.56,2431.56,month,12,2026,A,base,farmp:nl-pd farmp:nl-pdf,"Agreement for livestock farms, assistant stockperson II, after ten years stockperson II, 38 hours a week.",
+nl,2-3,2585.9,2674.2,month,12,2026,A,base,farmp:nl-pd farmp:nl-pdf,,
+nl,5,2852.7,2852.7,month,12,2026,A,base,farmp:nl-pd farmp:nl-pdf,,
+nl,10,3150.5,3150.5,month,12,2026,A,base,farmp:nl-pd farmp:nl-pdf,,
+es,0,19032.65,19032.65,year,,2026,A,base,poult:es-tab,"National agreement for poultry farms, provisional table of 2026: helper, specialist, skilled poultry worker, foreman.",
+es,2-3,19601.4,19601.4,year,,2026,A,base,poult:es-tab,,
+es,5,20543.25,20543.25,year,,2026,A,base,poult:es-tab,,
+es,10,22932,22932,year,,2026,E,base,poult:es-est-10 poult:es-tab,,foreman assumed
+pt,0,920,920,month,14,2026,A,base,farmp:pt-al,"Agreement of the farmers of Baixo Alentejo, which names the poultry worker; 9.50 more after each five years.",
+pt,2-3,920,920,month,14,2026,A,base,farmp:pt-al,,
+pt,5,929.5,929.5,month,14,2026,A,base,farmp:pt-al,,
+pt,10,939,939,month,14,2026,A,base,farmp:pt-al,,
+br,0,1842,1842,month,13,2026,S,base,farmp:br-sc,Regional minimum of Santa Catarina for farming and livestock; then the mean of employees in agribusiness.,
+br,2-3,1842,1842,month,13,2026,S,base,farmp:br-sc,,
+br,5,1842,2972,month,13,2026,E,base,poult:br-est-5 farmp:br-sc farmp:br-cna,,minimum to mean of employees in agribusiness
+br,10,2972,2972,month,13,2026,E,base,poult:br-est-10 farmp:br-cna,,mean of employees in agribusiness assumed
+in,0,12636,13962,month,12,2026,S,base,farmp:in-month minw:in-agri,"Legal minimum for farm work in the national sphere, 26 days a month, by class of skill.",
+in,2-3,12896,15262,month,12,2026,E,base,poult:in-est-2-3 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,poult:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,15262,18330,month,12,2026,E,base,poult:in-est-10 farmp:in-month minw:in-agri,,highly skilled class assumed
+id,0,3487636.85,3487636.85,month,12,2026,S,base,farmp:id-leb,Legal minimum of the district of Lebak for poultry farms; it holds for the first year.,
+id,2-3,3597497,3597497,month,12,2026,E,base,poult:id-est-2-3 farmp:id-leb indpay:id-sen,,minimum of Lebak with the seniority of the civil service
+id,5,3710846,3710846,month,12,2026,E,base,poult:id-est-5 farmp:id-leb indpay:id-sen,,minimum of Lebak with the seniority of the civil service
+id,10,4072514,4072514,month,12,2026,E,base,poult:id-est-10 farmp:id-leb indpay:id-sen,,minimum of Lebak with the seniority of the civil service
+sa,0,3000,3000,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,"Pay table of government wage earners, which names keepers of animals; Saudi nationals only.",
+sa,2-3,3250,3560,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,5,3560,3890,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,10,4280,5100,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+us,0,27360,31020,year,,2025,E,base,poult:us-est-0 farmp:us-anim,"National pay survey of farm animal workers, May 2025.",lowest tenth to lower quarter
+us,2-3,31020,36670,year,,2025,E,base,poult:us-est-2-3 farmp:us-anim,,lower quarter to median
+us,5,36670,45700,year,,2025,E,base,poult:us-est-5 farmp:us-anim,,median to upper quarter
+us,10,45700,45700,year,,2025,E,base,poult:us-est-10 farmp:us-anim,,upper quarter assumed
+uk,0,12.71,12.71,hour,2028,2026,S,base,farmp:uk-wal,"Legal farm wages of Wales by grade, 39 hours a week.",
+uk,2-3,13.48,13.48,hour,2028,2026,E,base,poult:uk-est-2-3 farmp:uk-wal,,grade C assumed
+uk,5,14.79,14.79,hour,2028,2026,E,base,poult:uk-est-5 farmp:uk-wal,,grade D assumed
+uk,10,16.23,16.23,hour,2028,2026,E,base,poult:uk-est-10 farmp:uk-wal,,"grade E, manager, assumed"

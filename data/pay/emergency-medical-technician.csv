@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,24000,25999,year,,2023,E,base,param:fr-age-est-0 param:fr-insee-0 stpara:fr-dea,"Ambulancier (state diploma): INSEE median pay band by age of salaried ambulance drivers, 2023, full-time jobs held all year; entry at about 21.","INSEE-BTS2023 PCS 526E, ages 19--22, route entry at 21"
+fr,2-3,26000,27999,year,,2023,E,base,param:fr-age-est-2-3 param:fr-insee-2-3,,"INSEE-BTS2023 PCS 526E, ages 23--26, route entry at 21"
+fr,5,26000,27999,year,,2023,E,base,param:fr-age-est-5 param:fr-insee-5,,"INSEE-BTS2023 PCS 526E, ages 23--26, route entry at 21"
+fr,10,28000,29999,year,,2023,E,base,param:fr-age-est-10 param:fr-insee-10,,"INSEE-BTS2023 PCS 526E, ages 31--34, route entry at 21"
+nl,0,3228,3228,month,12,2026,A,base,param:nl-fb param:nl-crew param:nl-tables nurse:nl-fwg45-0,"Ambulance driver (ambulancechauffeur), the crew's non-nurse member: ambulance function book, group 45; hospital tables, August 2026, one step a year.",
+nl,2-3,3548,3548,month,12,2026,A,base,nurse:nl-fwg45-3,,
+nl,5,3724,3724,month,12,2026,A,base,nurse:nl-fwg45-5,,
+nl,10,4158,4158,month,12,2026,A,base,nurse:nl-fwg45-10,,
+es,0,30743.94,30743.94,year,,2026,A,base,param:es-ts-tables param:es-ts-senior param:es-tes,"Emergency technician (TES), ambulance transport agreement of the Basque Country, 2026, with its seniority complement.",
+es,2-3,31666.26,31666.26,year,,2026,A,base,param:es-ts-pts param:es-ts-senior,,
+es,5,32281.14,32281.14,year,,2026,A,base,param:es-ts-pts param:es-ts-senior,,
+es,10,33818.33,33818.33,year,,2026,A,base,param:es-ts-pts param:es-ts-senior,,
+pt,0,983.00,983.00,month,14,2026,S,base,param:pt-teph param:pt-l6 occth:pt-14,"Pre-hospital emergency technician (INEM), first position, level 6, 14 payments.",
+pt,2-3,983.00,983.00,month,14,2026,S,base,param:pt-teph occth:pt-pos1 param:pt-l6 occth:pt-14,,
+pt,5,13800,13800,year,,2026,E,base,param:pt-est-5,,still the first position: a move needs 8 appraisal points
+pt,10,14500,14500,year,,2026,E,base,param:pt-est-10,,"second position, assumed reached by 10 years"
+br,0,58600,58600,year,,2026,E,base,param:br-est-0 param:br-samu,"SAMU basic ambulances are crewed by a driver and a nursing technician: Ebserh technical level, 36-hour week (estimate).",technical level of a public hospital company
+br,2-3,66100,66100,year,,2026,E,base,param:br-est-2-3,,entry grown as the federal universities' technician scale grows (one step a year)
+br,5,71600,71600,year,,2026,E,base,param:br-est-5,,same method
+br,10,87600,87600,year,,2026,E,base,param:br-est-10,,same method
+in,0,306000,306000,year,,2025,E,base,param:in-l4 emt:in-kaniv,"108 EMTs are employed by private operators; no public scale found: pay matrix level 4, basic pay before allowances.",pay matrix level 4 x 12
+in,2-3,334800,334800,year,,2025,E,base,param:in-l4,,same
+in,5,355200,355200,year,,2025,E,base,param:in-l4,,same
+in,10,411600,411600,year,,2025,E,base,param:in-l4,,same
+id,0,2485900,2485900,month,12,2024,S,base,param:id-est occth:id-2c,"No EMT post in the civil service: a Diploma III nurse's grade II/c, the nearest regulated post, by years in grade.",
+id,2-3,2564200,2564200,month,12,2024,S,base,occth:id-2c,,
+id,5,2645000,2645000,month,12,2024,S,base,occth:id-2c,,
+id,10,2902800,2902800,month,12,2024,S,base,occth:id-2c,,
+sa,0,69000,69000,year,,2025,E,base,param:sa-tech phtech:sa-est-0 phtech:sa-group,"Ambulance and emergency medicine technician: health-jobs scale of 2011, technicians, entry after a two-year diploma.",technicians' column of the public scale; level 1 step 4
+sa,2-3,77900,77900,year,,2025,E,base,phtech:sa-est-2-3,,promoted at the earliest date the rules allow
+sa,5,91600,91600,year,,2025,E,base,phtech:sa-est-5,,same path
+sa,10,116500,116500,year,,2025,E,base,phtech:sa-est-10,,same path
+us,0,40736,40736,year,,2026,S,base,emt:us-va stech:us-gs stech:us-path,"Federal General Schedule (Veterans Affairs EMT, medical care transportation technician): GS-5 at entry to the full-performance GS-7, Rest of U.S.",
+us,2-3,50460,50460,year,,2026,S,base,stech:us-gs stech:us-path,,
+us,5,55506,55506,year,,2026,S,base,stech:us-gs stech:us-path,,
+us,10,58871,58871,year,,2026,S,base,stech:us-gs stech:us-path,,
+uk,0,25760,25760,year,,2026,S,base,emt:uk-eca hca:uk-b3,"NHS England, emergency care assistant at band 3, then band 4 (associate ambulance practitioner), April 2026.",
+uk,2-3,28392,28392,year,,2026,E,base,emt:uk-est-2-3 emt:uk-aap otech:uk-b4,,band 4 after the 18-month apprenticeship (assumed)
+uk,5,31157,31157,year,,2026,E,base,emt:uk-est-5 otech:uk-b4,,same path
+uk,10,31157,31157,year,,2026,E,base,emt:uk-est-10 otech:uk-b4,,same path

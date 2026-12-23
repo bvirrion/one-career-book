@@ -1,0 +1,244 @@
+% ============================================================================
+% Profile: nuclear reactor operator (slug nuclear-reactor-operator), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3131; UK SOC 2020 8133; US SOC 51-8011; CNO-11 3131; ROME H2701.
+% Scope: control rooms of nuclear power plants and research reactors. Radiation protection officers and nuclear engineers are other careers.
+% Pay: the basis of every row is in data/pay/nuclear-reactor-operator.csv and in the measure box.
+\chapter{Nuclear reactor operator}\label{ch:nuclear-reactor-operator}
+
+\omimg{book2/ai/nuclear-reactor-operator-main.jpg}{0.76\linewidth}{The control room of a reactor is quiet, and it is meant to stay so.}
+
+\begin{ataglance}
+\glance{The job}{Steers a nuclear reactor from the control room, by day and by night.} % ledger: nucop:fr-job, nucop:us-tasks
+\glance{Route in}{Technical study, then one or two years or more of training for one plant.} % ledger: nucop:fr-route, nucop:id-lic
+\glance{Licence}{Personal licence, for one plant; in the US it runs out after six years.} % ledger: nucop:us-lic, nucop:es-keep
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1810} (Indonesia) to \usd{98640} (the United States, estimate); after 10 years from \usd{2114} (Indonesia) to \usd{122890} (the United States, estimate).} % ledger: occth:id-2c, nucop:us-est-0, nucop:us-est-10
+\glance{Hours}{Shifts round the clock; more than 40 a week for 70\,\% in the US.} % ledger: nucop:fr-where, nucop:us-ctx, nucop:es-shift
+\glance{Status}{Employee of the company or the state institute that runs the reactor.} % ledger: nucop:nl-epz, nucop:id-job, nucop:br-cnen
+\end{ataglance}
+
+\section{The job}
+
+A nuclear power plant boils water with the heat of splitting atoms. The operator sits in the control room and decides, within strict rules, how much heat there is. The work includes: % ledger: nucop:fr-job, nucop:us-tasks
+
+\begin{itemize}[nosep]
+\item raising and lowering the power by the plan; % ledger: nucop:fr-job
+\item moving the rods that slow the reaction down; % ledger: nucop:us-tasks
+\item watching temperature, pressure and neutrons; % ledger: nucop:us-tasks
+\item directing the technicians in the field; % ledger: nucop:fr-job
+\item finding the cause of anything unusual; % ledger: nucop:us-tasks
+\item releasing machines for repair, and testing them after it. % ledger: nucop:us-tasks, nucop:fr-job
+\end{itemize}
+
+\paragraph{Two desks.} In a Spanish control room one operator has the reactor and another has the turbine. A supervisor stands behind both. Each of the three posts has a licence of its own. % ledger: nucop:es-shift, nucop:es-lic
+
+\paragraph{Steering a chain reaction.} Each split atom frees neutrons that split the next one. The operator keeps this in balance with rods and with the temperature of the water. Most changes are planned hours or days before. % ledger: nucop:us-tasks, nucop:br-test, nucop:fr-job
+
+\paragraph{Nothing by heart.} Every step stands in a procedure, for normal days and for accidents. The operator reads it, does it, checks it and ticks it off. % ledger: nucop:us-tasks, nucop:fr-job
+
+\paragraph{Safety before power.} An operator who doubts may lower the power or stop the unit. The plan for electricity comes second. % ledger: nucop:fr-job, nucop:us-tasks
+
+\paragraph{Reactor and field.} French operators also lead the technicians outside the control room. They check every request for work, write the reports, and look for ways to run the unit better. % ledger: nucop:fr-job
+
+\paragraph{Small reactors too.} Research reactors make no electricity. Petten in the Netherlands makes isotopes for medicine, and Delft serves the university. Indonesia has three of this kind and no power plant. % ledger: nucop:nl-plants, nucop:id-job
+
+\paragraph{Where the job is missing.} Portugal had one research reactor. Its fuel left in 2019, and nothing new is planned. % ledger: nucop:pt-none
+
+\input{parts/book2/people/nuclear-reactor-operator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible morning shift in the control room of one unit. % ledger: nucop:fr-relay, nucop:es-shift
+
+\paragraph{The relay.} The night team reports the state of the unit, what happened, and what is still open. The new operator walks along the panels and compares them with the words. % ledger: nucop:fr-relay
+
+\paragraph{The plan of the day.} A pump has to be tested, two repairs are waiting, and at noon the power goes down a little. The team talks through each step. % ledger: nucop:fr-relay, nucop:fr-job
+
+\paragraph{The test.} The operator reads the first line aloud, and the colleague repeats it. The pump starts. Pressure, flow and time are noted. % ledger: nucop:fr-job, nucop:us-tasks
+
+\paragraph{Releasing a valve.} Mechanics want to open a valve. The operator checks which others must be closed first, has them locked, and signs. % ledger: nucop:us-tasks, nucop:fr-job
+
+\paragraph{An unexpected light.} A temperature is two degrees higher than an hour ago. That is allowed, but it has a cause. A technician is sent to look, and finds a fan that has stopped. % ledger: nucop:us-tasks, nucop:fr-job
+
+\paragraph{Lowering the power.} At noon the output falls slowly over an hour. The operator watches the rods and the water, and speaks only about this. % ledger: nucop:fr-job, nucop:us-tasks
+
+\paragraph{The next relay.} The log is read once more, and the afternoon team takes the chairs. % ledger: nucop:fr-relay
+
+\paragraph{Another week: the simulator.} From time to time the whole team sits in a copy of the control room. There the trainer lets pipes break and pumps fail, one after another. % ledger: nucop:us-keep
+
+\section{Routes in}
+
+Nobody starts at the desk of a reactor. The way leads through a technical diploma, work in the plant and an examination before the authority. % ledger: nucop:fr-route, nucop:id-lic, nucop:us-lic
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.3cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {Secondary\\school};
+\node[box] (sch) at (3.35,0) {Technical\\diploma or\\degree};
+\node[box] (tr) at (6.7,0) {Technician in\\the plant, then\\the simulator};
+\node[box] (op) at (10.05,0) {Licence:\\reactor\\operator};
+\node[box] (any) at (6.7,-1.9) {Power plant\\operator};
+\node[box] (al) at (13.4,0.8) {Simulator\\trainer};
+\node[box] (sv) at (13.4,-0.8) {Control room\\supervisor};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sch.east) -- (tr.west);
+\draw[->, omCard, thick] (tr.east) -- (op.west);
+\draw[->, omCard, thick] (any.north) -- (tr.south);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small The licence comes last, after study, field work and the simulator.}
+\end{omfigure}
+% ledger: nucop:fr-route, nucop:id-lic, nucop:es-lic
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & engineer or master's, or three years of study with experience; then training at EDF & 3--5 y + 2 y & baccalaureate \\ % ledger: nucop:fr-route
+Netherlands & \loc{Procesoperator B} (mbo level 3) or higher, then training at the plant & 3 y & vmbo or mbo level 2 diploma \\ % ledger: plineop:nl-pb, nucop:nl-epz
+Spain & \loc{Técnico Superior en Centrales Eléctricas} or a degree, then the licence of the safety council & \num{2000} h & \loc{Bachillerato} or a middle-grade title, as for other higher courses \\ % ledger: ppop:es-tit, nucop:es-keep, ltec:es-lacc
+Portugal & \textit{the job does not exist here} & --- & --- \\ % ledger: nucop:pt-none
+Brazil & degree for the research reactor & --- & a public competition \\ % ledger: nucop:br-cnen, nucop:br-test
+India & training scheme of the atomic research centre & 1--2 y & science in class 12, a trade certificate, or a diploma \\ % ledger: chemt:in-barc
+Indonesia & three-year diploma in engineering, physics or chemistry, then work under a supervisor & 4--5 y & secondary school \\ % ledger: nucop:id-lic
+Saudi Arabia & technical diploma or degree & 2.5 y or more & secondary school \\ % ledger: elec:sa-tvtc-col, nucop:sa-reactor
+United States & training at the plant, then the federal licence & --- & high-school diploma asked by 50\,\% \\ % ledger: nucop:us-lic, nucop:us-edu
+United Kingdom & nuclear technician higher apprenticeship (level 5), or maintenance and operations (level 3) & --- & 4 or 5 GCSEs with English, mathematics and a science \\ % ledger: nucop:uk-ncs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{France: engineers at the desk.} The name sounds modest, but most operators there hold an engineer's diploma. After hiring come about two years of training before they are on their own. % ledger: nucop:fr-route
+
+\paragraph{The United States: the examination.} Candidates sit a written paper and an operating test, and a doctor examines them. The licence is good for one plant. A move to another plant means a new one. % ledger: nucop:us-lic
+
+\paragraph{Indonesia: a permit for three years.} One year under a supervisor is the minimum, and two at a larger research reactor. After three years the permit has to be renewed. % ledger: nucop:id-lic, nucop:id-term
+
+\paragraph{India: paid to learn.} The atomic research centre trains its own people. Graduates and diploma holders need one year, and those with class 12 or a trade certificate two. % ledger: chemt:in-barc
+
+\paragraph{Moving between countries.} Every licence belongs to one plant and one authority. The knowledge travels, the paper does not. % ledger: nucop:us-lic, nucop:id-lic, nucop:es-keep
+
+\section{How selective it is, and where to study}
+
+The places are few. The US has \num{5200} operators, and the whole of the Netherlands one nuclear power plant. % ledger: nucop:us-emp, nucop:nl-plants
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & engineering schools, universities; then EDF & a diploma of three to five years, then the company's selection \\ % ledger: nucop:fr-route
+Netherlands & mbo colleges and universities of applied sciences; the plant at Borssele & right to a place in mbo for those registered by 1 April \\ % ledger: elec:nl-toelating, nucop:nl-plants
+Spain & vocational centres and universities; the plants & examination of the nuclear safety council \\ % ledger: nucop:es-keep, ppop:es-tit
+Portugal & \textit{no reactor in use} & --- \\ % ledger: nucop:pt-none
+Brazil & institutes of the nuclear energy commission & one place for the research reactor in 2025; written test, essay, titles \\ % ledger: nucop:br-cnen, nucop:br-test
+India & training schools of the atomic energy service & upper age for direct entry 25 or 30 \\ % ledger: chemt:in-barc
+Indonesia & the research agency BRIN & diploma, supervised work, permit of the regulator \\ % ledger: nucop:id-lic, nucop:id-job
+Saudi Arabia & the first research reactor of the country & none found \\ % ledger: nucop:sa-reactor
+United States & the power companies, on their own simulators & written, practical and medical examination \\ % ledger: nucop:us-lic, nucop:us-keep
+United Kingdom & operators of nuclear sites, with a training provider & GCSEs, or A levels for the higher apprenticeship \\ % ledger: nucop:uk-ncs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+France is the median pay band by age, in 2023, of supervisors and technicians in the production of energy and water (\textsf{E}). The Netherlands has the lowest pay of the scales, and the real pay is higher. Spain is the table of the Almaraz and Trillo plants for 2021, the latest found, with the licence supplement. This book assumed the groups in both (\textsf{A}). Brazil is a degree-level post at a research reactor (\textsf{S}), with estimates for later years. India is estimated from the central government's level for technicians. Indonesia and Saudi Arabia are public scales for people at research reactors (\textsf{S}). The United States and Britain are estimates, from a pay survey and from the career service, the British one with the legal minimum of a full-time year at entry (\textsf{E}). % ledger: nucop:nl-scale, nucop:nl-place, nucop:es-tab, nucop:es-place, nucop:br-cnen, nucop:in-place, nucop:id-job, occth:id-2c, indpay:sa-d, nucop:sa-reactor, nucop:us-oes, nucop:uk-ncs, nucop:fr-bts, nucop:fr-pcs, indpay:uk-floor
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/nuclear-reactor-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{nuclear-reactor-operator}{Gross pay of nuclear reactor operators by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The price of the licence.} At the two Spanish plants the licence for the reactor was worth \eur{17620} a year in 2021. For the turbine it was \eur{14264}, and for a supervisor \eur{21816}. % ledger: nucop:es-lic
+
+\paragraph{Paid in quarters.} A new licence holder gets a quarter of that sum in the first year, half in the second, three quarters in the third, and then all of it. % ledger: nucop:es-lic
+
+\paragraph{It stays.} After ten years with the licence half of the supplement is safe, even without the desk. After twenty years all of it is. % ledger: nucop:es-keep
+
+\paragraph{The United States: the best paid operators.} Half of them earned more than \usd{122890} in 2025. The lowest tenth stayed below \usd{98640}, and the highest tenth passed \usd{149310}. % ledger: nucop:us-oes
+
+\paragraph{France: with everything.} The career service names \eur{35000} to \eur{45000} a year, citing EDF. The survey in the table comes to nearly the same. % ledger: nucop:fr-pay
+
+\paragraph{Britain: technicians.} The range of \gbp{24000} to \gbp{43000} is for nuclear technicians in general; the table starts at the legal minimum, which is a little above its lower end. No public figure for the control room was found. % ledger: nucop:uk-ncs, indpay:uk-floor
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Indoors.} 99\,\% of US operators work every day in a room with a controlled climate. % ledger: nucop:us-ctx
+\item \textbf{Seated.} 65\,\% sit for more than half of the time. % ledger: nucop:us-ctx
+\item \textbf{Exactness.} 91\,\% call it extremely important. % ledger: nucop:us-ctx
+\item \textbf{Time pressure.} 61\,\% feel it every day. % ledger: nucop:us-ctx
+\item \textbf{Radiation.} 38\,\% are exposed to some every day. % ledger: nucop:us-ctx
+\end{itemize}
+
+\paragraph{The weight of a mistake.} 82\,\% of US operators say that an error could be extremely serious. 66\,\% carry a very high responsibility for the safety of others. % ledger: nucop:us-ctx
+
+\paragraph{A year of shifts.} At the Spanish plants at least seven teams take turns. A year has 106 shifts on working days, 50 on weekends and holidays, and 52 nights. % ledger: nucop:es-shift
+
+\paragraph{Always a pupil.} US operators must work at least seven shifts of 8 hours, or five of 12, in every quarter of the year, or they may not go on. They sit an operating test each year. % ledger: nucop:us-keep
+
+\paragraph{The body.} The work itself is light, but a health problem can cost the licence. The Spanish agreement has an article of its own for those who lose it that way. % ledger: nucop:us-lic, nucop:es-health, nucop:fr-where
+
+\paragraph{What is hard.} Teams in three shifts keep watch round the clock. The French sheet asks for calm under stress and for a healthy way of life. % ledger: nucop:fr-where
+
+\section{Where it leads}
+
+\paragraph{Supervisor.} With a further licence an operator leads the control room. % ledger: nucop:es-lic
+
+\paragraph{Off the shifts.} Some move to day work after years: training on the simulator, planning of outages, procedures. At the Spanish plants such moves are written into the agreement. % ledger: nucop:es-off
+
+\paragraph{Neighbouring fields.} British technicians go on to lead maintenance shifts, to advise on radiation or to become nuclear engineers. % ledger: nucop:uk-next
+
+\paragraph{Other plants.} British nuclear technicians can use their skills in other engineering and power industries. % ledger: nucop:uk-other
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Technician\\in the plant};
+\node[role] (op) at (4.7,0) {Nuclear reactor\\operator};
+\node[role] (st) at (9.4,0) {Control room\\supervisor};
+\node[role] (sv) at (13.6,0) {Head of\\operations};
+\node[lat] (sm) at (0,-1.6) {Power plant\\operator};
+\node[lat] (qc) at (4.7,-1.6) {Simulator\\trainer};
+\node[lat] (sa) at (9.4,-1.6) {Radiation safety\\adviser};
+\node[lat] (ow) at (13.6,-1.6) {Nuclear\\engineer};
+\draw[->, omCard, thick] (g) -- node[yrs] {3 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {6 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {2 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where nuclear reactor operators come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: nucop:es-lic, nucop:uk-next, nucop:es-off
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Power plant operator (\cref{ch:power-plant-operator}): the same turbine and generator, without the reactor and the licence.
+\item Chemical plant operator (\cref{ch:chemical-plant-operator}): also steers from a control room, with more walking and more variety.
+\item Instrumentation technician (\cref{ch:instrumentation-technician}): keeps the meters right on which the operator depends.
+\item Nuclear engineer (Book~6): calculates and designs what the operator runs.
+\end{itemize}
+\label{ch:nuclear-reactor-operator:end}

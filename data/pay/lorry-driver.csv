@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,lorry:fr-est-0 lorry:fr-bts,,"INSEE 2023, unit 641A, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,lorry:fr-est-2-3 lorry:fr-bts,,"INSEE 2023, unit 641A, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,lorry:fr-est-5 lorry:fr-bts,,"INSEE 2023, unit 641A, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,lorry:fr-est-10 lorry:fr-bts,,"INSEE 2023, unit 641A, median band of ages 27--30"
+nl,0,2893.55,2893.55,month,12,2026,A,base,roadt:nl-d roadt:nl-chf,"Road haulage agreement, January 2026; the sector's reference functions put drivers of containers and international general cargo in scale D; one step a year is assumed.","scale D, step 1"
+nl,2-3,3129.65,3254.83,month,12,2026,A,base,roadt:nl-d roadt:nl-chf,,"scale D, steps 3 to 4"
+nl,5,3520.4,3520.4,month,12,2026,A,base,roadt:nl-d roadt:nl-chf,,"scale D, step 6"
+nl,10,3520.4,3520.4,month,12,2026,A,base,roadt:nl-d roadt:nl-chf,,"scale D, step 6"
+es,0,24782,24782,year,,2026,A,base,roadt:es-mdrv,"Agreement for logistics and parcels in the Madrid region, 2026, driver-mechanic, a year with the three extra payments; seniority as the agreement grants it; meals and nights away are paid apart.",without seniority
+es,2-3,25438,25438,year,,2026,A,base,roadt:es-mdrv,,after two years
+es,5,26095,26095,year,,2026,A,base,roadt:es-mdrv,,after four years
+es,10,27409,27409,year,,2026,A,base,roadt:es-mdrv,,after nine years
+pt,0,20914,20914,year,,2026,A,base,lorry:pt-year roadt:pt-tab roadt:pt-diu,"Road haulage agreement of 2026, driver of a lorry of 7.5 to 44 tonnes inside Portugal, with the supplement and the 48\,\% for work away from the firm, and seniority.",national driver
+pt,2-3,20914,20914,year,,2026,A,base,lorry:pt-year roadt:pt-tab roadt:pt-diu,,national driver
+pt,5,21412,21412,year,,2026,A,base,lorry:pt-year roadt:pt-tab roadt:pt-diu,,with one seniority payment
+pt,10,22409,22409,year,,2026,A,base,lorry:pt-year roadt:pt-tab roadt:pt-diu,,with three seniority payments
+br,0,2956.92,2956.92,month,13,2026,A,base,roadt:br-gua elec:br-13,"Floors of the road haulage agreement for Guarulhos and Arujá, May 2026; the larger vehicle for the later years is assumed; 13 payments.",licence C or D
+br,2-3,3245.96,3245.96,month,13,2026,A,base,roadt:br-gua elec:br-13,,"articulated lorry, licence E"
+br,5,3245.96,3245.96,month,13,2026,A,base,roadt:br-gua elec:br-13,,"articulated lorry, licence E"
+br,10,3732.81,3732.81,month,13,2026,A,base,roadt:br-gua elec:br-13,,combination with 7 axles or more
+in,0,26624,26624,month,12,2026,S,base,minw:in-constr,"Legal minimum in the central government's sphere for skilled work in the largest cities, October 2026; the grade is assumed, no pay table for lorry drivers was found.","1024 rupees a day, 26 days"
+in,2-3,26624,26624,month,12,2026,S,base,minw:in-constr,,the same minimum
+in,5,28245,28245,month,12,2026,E,base,lorry:in-est-5 minw:in-constr indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,32745,32745,month,12,2026,E,base,lorry:in-est-10 minw:in-constr indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,5606670.54,5606670.54,month,12,2026,S,base,roadt:id-cil1,"Sector minimum of 2026 of the port city of Cilegon for goods transport by road, at entry.",
+id,2-3,5783000.0,5783000.0,month,12,2026,E,base,lorry:id-est-2-3 roadt:id-cil1 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,5965000.0,5965000.0,month,12,2026,E,base,lorry:id-est-5 roadt:id-cil1 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,6547000.0,6547000.0,month,12,2026,E,base,lorry:id-est-10 roadt:id-cil1 indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3560,3560,month,12,2026,S,base,indpay:sa-b indpay:sa-def,"Basic pay of a Saudi government wage earner of class B (a craftsman, the group of drivers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3890,4055,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,5,4385,4385,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,10,5210,5210,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+us,0,40140,40140,year,,2025,E,base,lorry:us-est-0 lorry:us-oes,,the 10th percentile
+us,2-3,47960,47960,year,,2025,E,base,lorry:us-est-2-3 lorry:us-oes,,the 25th percentile
+us,5,53300,53300,year,,2025,E,base,lorry:us-est-5 lorry:us-oes,,half-way from the 25th percentile to the median
+us,10,58640,58640,year,,2025,E,base,lorry:us-est-10 lorry:us-oes,,the median
+uk,0,28190,28190,year,,2025,E,base,lorry:uk-est-0 lorry:uk-ashe,,the 10th percentile
+uk,2-3,33660,33660,year,,2025,E,base,lorry:uk-est-2-3 lorry:uk-ashe,,the 25th percentile
+uk,5,36760,36760,year,,2025,E,base,lorry:uk-est-5 lorry:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,39850,39850,year,,2025,E,base,lorry:uk-est-10 lorry:uk-ashe,,the median

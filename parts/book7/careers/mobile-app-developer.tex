@@ -1,0 +1,253 @@
+% Profile: mobile app developer (Book 7, 2026-12-12). Facts: sources/ledger/mobile-app-developer.md (prefix mobdev);
+% context rows from software-developer.md (dev), devops-engineer.md (devops), web-developer.md (webdev) and the study
+% ledgers.
+% Codes (not printed): ISCO-08 2514 Applications programmers (or 2512 Software developers); O*NET-SOC 15-1252.00
+% Software Developers (no separate mobile code); UK SOC 2020 2134; ROME M1805 (appellation développeur web mobile).
+\chapter{Mobile app developer}\label{ch:mobile-app-developer}
+\omimg{book7/ai/mobile-app-developer-testing.jpg}{0.72\linewidth}{A mobile developer trying a new screen on several
+phones at once: an app must work on many sizes of screen and versions of the system.}
+
+\begin{ataglance}
+\glance{The job}{Builds the applications that run on phones and tablets: designs and codes their screens and
+features with designers and other developers, tests them on real devices, fixes faults, and publishes them through
+the platforms' app stores.}% ledger: mobdev:uk-tasks, mobdev:apple-review
+\glance{Route in}{Usually a degree or a higher technician diploma in computing; apprenticeships and graduate schemes in
+the UK; a portfolio of published apps counts with employers.}% ledger: mobdev:uk-routes, mobdev:uk-app, dev:es-fp
+\glance{Licence}{None in the ten countries; publishing on the two main app stores needs a developer account.}% ledger: dev:all-licence, mobdev:apple-fee, mobdev:gplay-fee
+\glance{Pay}{In US dollars, entry from \usd{2422} (Indonesia, civil-service scale) to \usd{80600} (United States,
+estimate) and \usd{72419}--\usd{85586} (London, recruiter's band); after 10 years from \usd{2862}--\usd{3273}
+(Indonesia) to \usd{171200} (United States, estimate). Cells marked E are estimates.}% ledger: devops:id-pns, devops:id-tf, mobdev:us-est-0, mobdev:uk-g-3, mobdev:us-est-10
+\glance{Hours}{Full time, 37 to 42 hours a week in the UK careers service's profile, usually 9 a.m. to 5 p.m.; longer
+before a release.}% ledger: mobdev:uk-hours
+\glance{Status}{Mostly employees of IT service firms and of the firms that use the apps (finance, telecommunications,
+healthcare); some work as self-employed contractors.}% ledger: mobdev:uk-prog, dev:fr-conditions, mobdev:pt-contract
+\end{ataglance}
+
+\section{The job}
+A mobile app developer writes the programs that people carry in their pocket: the bank's app, the train timetable,
+the delivery tracker, a game, the tool a nurse uses on a ward round. The UK careers service lists the tasks: develop
+new apps or ``mobile-friendly'' versions of websites; work with other developers, user-experience designers and
+project managers; design prototypes and features from the client's requirements; write or amend the code; test the
+prototypes, find faults and fix them; keep records of the development; and keep up with the technology and the
+tools.% ledger: mobdev:uk-tasks
+
+\paragraph{Two platforms.} Almost every phone runs one of two systems, and each has its own language and tools.
+Apple's platforms are programmed in Swift, which Apple calls ``a powerful and intuitive programming language for all % ledger: mobdev:all-swift
+Apple platforms''; Android development has been ``Kotlin-first'' since 2019, with Google's libraries, samples and % ledger: mobdev:all-swift, mobdev:all-kotlin
+documentation designed for Kotlin and new projects created in it by default, while Java is still supported. Many
+developers specialise in one platform; others use tools that build both apps from one code base.% ledger: mobdev:all-swift, mobdev:all-kotlin
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+ & Apple (iPhone, iPad) & Android \\% ledger: mobdev:apple-fee, mobdev:gplay-fee
+\midrule
+Main language & Swift & Kotlin (Java still supported) \\
+Fee to publish & \usd{99} a year (developer programme) & \usd{25} once (registration) \\
+Before release & review by the store: half of submissions in under 24 hours, 90\,\% in under 48 &
+new personal accounts: a closed test with at least 12 testers for 14 days \\
+\bottomrule
+\end{tabularx}}
+\par\smallskip{\small The two platforms side by side: languages, fees and the checks before an app reaches users.}
+\end{dated}% ledger: mobdev:all-swift, mobdev:all-kotlin, mobdev:apple-fee, mobdev:gplay-fee, mobdev:apple-review, mobdev:gplay-test
+
+\paragraph{Where the work is done.} The UK careers service names the sectors business, finance, cyber security,
+telecommunications and healthcare. In France the job is one of the titles of the national job register's software
+development entry (``web and mobile web developer''), and its developers work in service firms or in the firms that
+use the software, often for clients.% ledger: mobdev:uk-prog, dev:fr-appellations, dev:fr-conditions
+
+\paragraph{The skills.} The UK careers service names the ability to write programs, maths for programming, complex
+problem-solving, thoroughness and attention to detail, new ways of doing things, design skills, clear speaking,
+initiative, and an understanding of computer systems.% ledger: mobdev:uk-skills
+
+\input{parts/book7/people/mobile-app-developer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The mobile developer's day is a developer's day with phones on the desk. It usually starts at about 9 a.m. with a
+short team meeting on yesterday's work and today's. Most of the day goes to writing code for a new screen or feature,
+from a designer's mock-up and the client's requirements, and to running it on a simulator and on real phones of
+several sizes and system versions. Part of the afternoon may go to faults reported by testers or users: a crash on one
+model of phone, a button hidden under the keyboard, a screen too slow on an old device. Near a release, the work turns
+to the store: the build is sent to testers, then submitted for review; Apple's review takes under 24 hours for half the % ledger: mobdev:apple-review
+submissions and under 48 for 90\,\%, and over 40\,\% of the issues left unresolved concern apps that crash, show
+placeholder content or give incomplete information. The day ends at about 5 p.m.% ledger: mobdev:uk-tasks, mobdev:uk-hours, mobdev:apple-review, mobdev:gplay-test
+
+\paragraph{The week.} The UK careers service gives 37 to 42 hours a week, 9 a.m. to 5 p.m.; the nearest US group, the
+software developers, has a typical 40-hour week on a regular schedule. Where the employer is an IT service firm, its
+sector agreement sets the frame: a 35-hour standard week in France (Syntec), at most 1,800 hours a year in Spain. The
+law caps the week elsewhere: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil,
+cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi Arabia. Dutch ICT
+workers surveyed by their union had contracts of 38.1 hours and worked 40.1.% ledger: mobdev:uk-hours, dev:us-week40, dev:us-regular, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week, dev:nl-hours
+
+\paragraph{Employed or self-employed.} Most are employees. The share of self-employed is published only for wider
+groups: 1.5\,\% of US software developers, 11\,\% of people in France's digital occupations (self-employed or company
+heads), and 14\,\% of those in Dutch ICT occupations (self-employed without staff). In Portugal 9\,\% of a tech survey's
+respondents were contractors or freelancers in 2025, and mobile developers working as contractors averaged
+\eur{78125} a year, against \eur{60909} for employees with over 6 years. Some developers publish their own apps, which
+needs only the store's developer account.% ledger: dev:us-selfemp, dev:fr-num-indep, dev:nl-zzp, dev:pt-freelance, mobdev:pt-contract, mobdev:pt-r-10, mobdev:apple-fee
+
+\paragraph{Remote work.} The work is done on a computer and a few test phones, and much of it can be done from home:
+74\,\% of France's digital workers had teleworked at least once in four weeks in 2023, and 63.0\,\% of US workers in
+computer and mathematical occupations teleworked in November 2026.% ledger: dev:fr-num-telework, dev:us-telework
+
+\section{Routes in}
+No country of the ten licenses the job. The UK careers service names a foundation degree, HND or degree in computer
+science, software engineering, computer applications development, mathematics or financial technology (one or two
+A levels for the first two, two or three for a degree); a level 4 software developer apprenticeship, or a level 6
+degree apprenticeship in creative digital design or in user experience; college courses in app development; and
+graduate schemes that start as junior developer and train on the job. Spain's two-year higher technician diploma in
+multi-platform application development (2,000 hours) is the country's diploma that names the work.% ledger: mobdev:uk-routes, mobdev:uk-app, mobdev:uk-college, dev:es-fp, dev:all-licence
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & BTS SIO (IT services), software option; or a \loc{master} or engineering degree & 5; 7 & 2; 5 & none \\% ledger: dev:fr-bts, dev:fr-bts-years, quant:fr-ing
+Netherlands & MBO software developer (level 4); HBO bachelor in ICT & 3; 6 & 4; 4 & none \\% ledger: dev:nl-mbo, dev:nl-hbo
+Spain & \loc{técnico superior} in multi-platform applications; \loc{grado} in computing & 5; 6 & 2; 4 & none \\% ledger: dev:es-fp, dev:es-grado
+Portugal & CTeSP (higher technical course); \loc{licenciatura} in computing & 5; 6 & 2; 3--4 & none \\% ledger: dev:pt-ctesp, dev:pt-lic
+Brazil & \loc{tecnólogo} in systems analysis and development; \loc{bacharelado} & 5; 6 & 2,000 h; 3,200 h & none \\% ledger: dev:br-tec, dev:br-bach
+India & B.Tech; or BCA then MCA & 6; 7 & 4; 3+2 & none \\% ledger: dev:in-ug, dev:in-mca
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science & 6 & 4 & none \\% ledger: dev:us-bach-years
+United Kingdom & degree in computing; level 4 or 6 apprenticeship & 6; 4--6 & 3; 2--4 & none \\% ledger: mobdev:uk-routes, mobdev:uk-app, dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (tech) at (3.9,1.2) {Higher technician\\diploma, 2 years};
+\node[box] (deg) at (3.9,0) {Degree in computing\\3--5 years};
+\node[box] (app) at (3.9,-1.2) {UK: apprenticeship\\level 4 or 6};
+\node[box] (jun) at (7.8,0) {Junior developer,\\own published apps};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (11.7,0) {Mobile app\\developer};
+\foreach \n in {tech,deg,app} {\draw[->] (sec.east) -- (\n.west); \draw[->] (\n.east) -- (jun.west);}
+\draw[->] (jun.east) -- (job.west);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a technician diploma, a degree or an apprenticeship, then a first post where the
+developer learns one platform on the job.}
+\end{omfigure}% ledger: mobdev:uk-routes, mobdev:uk-app, dev:es-fp
+\input{parts/book7/schools/short-it}
+\input{parts/book7/schools/computing}
+
+\paragraph{Moving between countries.} With no licence, the employer judges the skills, and the platforms are the same
+everywhere: an app is written in the same languages and submitted to the same stores in all ten countries.% ledger: mobdev:all-swift, mobdev:all-kotlin, dev:all-licence
+
+\section{How selective it is, and where to study}
+The schools that lead here are those of the developer: technician diplomas that are mostly open, and degrees in
+computing that range from open to very selective; the two tables give them country by country.
+
+
+\paragraph{Training made for apps.} The maker of one of the two platforms runs developer academies: ten in Brazil
+(Brasília, Campinas, Curitiba, Fortaleza, Manaus, Porto Alegre, Recife, Rio de Janeiro and two in São Paulo), five in
+Indonesia (Bali, Batam, Central Jakarta, Surabaya, Tangerang), one in Riyadh with Saudi Arabia's Tuwaiq Academy, and
+one in Detroit with Michigan State University. Its programmes last from 30 days to two years, on a free curriculum; in
+Brazil, students must be enrolled in a university or technical school. At the São Paulo academy of Mackenzie
+University the course takes two years, Monday to Friday from 1.30 to 6 p.m.; applicants of any field may apply after
+two online courses, and are selected by an exam on site, group activities and two exercises with mentors.% ledger: mobdev:acad-loc, mobdev:br-mack
+
+\paragraph{Diplomas that name the job.} Besides Spain's diploma in multi-platform applications, in France the Ministry of Labour's
+professional title of web and mobile web developer (level 5) was awarded to 3,899 people in 2021, of whom 60\,\% were
+in work six months later. In England, the college courses named by the careers service include a level 2 course in
+app development and a vocational certificate in computing with an app development option.% ledger: dev:es-fp, webdev:fr-tp-dwwm, mobdev:uk-college
+
+\paragraph{What employers look at.} The real test is the first job. As for web developers, the US handbook says
+candidates may need no specific credentials if they show their abilities through prior work or projects; for a
+mobile developer that work can be an app published on a store, which costs \usd{99} a year on one platform and
+\usd{25} once on the other.% ledger: webdev:us-edu, mobdev:apple-fee, mobdev:gplay-fee
+
+\FloatBarrier
+\needspace{0.2\textheight}% keeps the heading with the measure box
+\section{Pay by experience}
+\begin{measure}[What the pay figures measure]
+\textbf{G}, salary guides: in the United Kingdom a recruiter's London bands for Android and iOS developers (the
+same); in the United States a salary-data firm's averages for mobile applications developers at 2--4 and 4--7 years.
+\textbf{R}: in Portugal a survey's averages for mobile developers. \textbf{S}: in Indonesia the civil-service scale
+of government computer staff. \textbf{E}, estimates: in France, the Netherlands, Spain, Brazil, India and Saudi
+Arabia, the software developer's pay at the same point (\cref{ch:software-developer}) times the Portuguese survey's
+ratio of mobile to back-end developer pay (0.90 under 3 years, 1.06 at 3--6, 1.07 over 6); in the United States at
+entry and 10 years, the mobile figures moved by the developer's growth in the same source. In France the estimates at
+5 and 10 years are above the recruiter's all-levels medians for iOS and Android developers (\eur{55000} and
+\eur{54000}), so they may run high. All figures are gross base pay.% ledger: mobdev:uk-g-3, mobdev:us-g-2, mobdev:us-g-5, mobdev:pt-r-0, devops:id-pns, mobdev:fr-est-0, mobdev:us-est-0, mobdev:us-est-10, mobdev:fr-ios, mobdev:fr-android
+\end{measure}
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/mobile-app-developer_pay.tex}
+\end{dated}
+
+\paychart{mobile-app-developer}{Gross pay of mobile app developers by years of experience, at purchasing-power parity,
+thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What official statistics give.} No country counts mobile developers on their own: they are inside the
+software developers. In the United States the median of that group was \usd{135980} in May 2025; in the United
+Kingdom the going rate of programmers and software developers from the official survey's median was \gbp{54700}
+(a 37.5-hour week). The UK careers service gives \gbp{31000} for a starting app developer and \gbp{65000} for an
+experienced one across the whole country, below the London bands in the table.% ledger: dev:us-pay-p50, dev:uk-pay-p50, mobdev:uk-pay
+
+\paragraph{What makes pay grow.} Experience: the US averages go from \usd{105999} at 2--4 years to \usd{128690} for a
+senior at 4--7 years and \usd{156621} for a mobile development manager after 7; London bands go from
+\gbp{55000}--\gbp{65000} to \gbp{75000}--\gbp{85000}, and Portuguese averages from \eur{27500} to \eur{60909}. Place:
+the French recruiter's survey gives a gap of 8 to 12\,\% between Paris and the regions. Status: Portugal's mobile
+contractors averaged \eur{78125}. Moving into lead and management posts (below).% ledger: mobdev:us-g-2, mobdev:us-g-5, mobdev:us-mgr, mobdev:uk-g-3, mobdev:uk-g-10, mobdev:pt-r-0, mobdev:pt-r-10, mobdev:fr-ios, mobdev:pt-contract
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Desk work.} 95\,\% of US software developers sit continually or almost continually; the work is done
+on a computer and test devices.% ledger: dev:us-sitting
+\item \textbf{Deadlines.} In the same group, 13\,\% face time pressure every day and 40\,\% at least once a week; a
+release date or a store review can bring long days.% ledger: dev:us-pressure, mobdev:apple-review
+\item \textbf{Regular hours.} 37 to 42 hours in the UK profile, 9 a.m. to 5 p.m.% ledger: mobdev:uk-hours
+\item \textbf{Keeping up.} The two platforms change every year, and the UK careers service names staying up to date
+with technology trends and tools as part of the job.% ledger: mobdev:uk-tasks
+\item \textbf{Team work.} The developer works with designers, other developers and project managers.% ledger: mobdev:uk-tasks
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and lead developer.} The UK careers service names promotion to senior app developer; in the United
+States the senior mobile developer's average was \usd{128690} at 4--7 years. A London development lead or manager is
+placed at \gbp{80000}--\gbp{105000} in the first three years of the post.% ledger: mobdev:uk-prog, mobdev:us-g-5, dev:uk-lead-pay
+
+\paragraph{Management.} Project delivery manager in the UK careers service's list; the US average of mobile
+applications development managers was \usd{156621} after 7 years, and the median of all computer and information
+systems managers \usd{175140} in May 2025.% ledger: mobdev:uk-prog, mobdev:us-mgr, dev:us-mgr-pay
+
+\paragraph{Other IT work.} Systems analysis and AI engineering are the careers service's examples; front-end and
+back-end development, which share much of the work, are open moves.% ledger: mobdev:uk-prog
+
+\paragraph{Self-employment.} Contract work for several clients, or the developer's own apps sold through the stores.% ledger: mobdev:uk-prog, mobdev:pt-contract
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {Mobile app\\developer};
+\node[role] (sen) at (4.2,0) {Senior app\\developer};
+\node[role] (lead) at (8.4,0) {Lead developer};
+\node[role] (mgr) at (12.6,0) {Development or\\delivery manager};
+\node[side] (con) at (2.1,-2.4) {Contractor or own\\apps};
+\node[side] (an) at (6.3,-2.4) {Systems analyst};
+\node[side] (ai) at (10.5,-2.4) {AI engineer};
+\draw[->, omCard, thick] (t) -- node[below, font=\scriptsize] {4+ y} (sen);
+\draw[->, omCard, thick] (sen) -- (lead);
+\draw[->, omCard, thick] (lead) -- node[below, font=\scriptsize] {7+ y} (mgr);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (10.5,-1.3);
+\foreach \n/\x in {con/2.1,an/6.3,ai/10.5} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up, with the years of the US salary levels; dashed:
+moves to a neighbouring career.}
+\end{omfigure}% ledger: mobdev:uk-prog, mobdev:us-g-5, mobdev:us-mgr
+
+\section{Related careers}
+Next to the mobile developer in this book are the web developer (\cref{ch:web-developer}), the software developer
+(\cref{ch:software-developer}), the software tester (\cref{ch:software-tester}) and the game programmer
+(\cref{ch:game-programmer}); the user-experience designer who draws the screens has a profile in the book of art and
+design careers.% ledger: mobdev:uk-tasks, mobdev:uk-prog
+
+\label{ch:mobile-app-developer:end}

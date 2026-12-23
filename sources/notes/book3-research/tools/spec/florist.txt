@@ -1,0 +1,226 @@
+@@slug florist
+@@title Florist
+@@prefix flori
+@@job_en a florist
+@@paywho an employed florist
+@@codes ISCO-08 7549 Craft and related workers not elsewhere classified; SOC 2020 5443 Florists; RNCP38400; SOC 27-1023 Floral Designers; NCO-2015 3435.0500
+@@shared `study-retail-pay.md` (`retpay`), `dogg`, `bls`, `leis`, `indpay`, `hrec`, `hosp`, `minw`
+@@sources
+US-ONET-FL | O*NET OnLine, 27-1023.00 Floral Designers (updated 2026) | https://www.onetonline.org/link/details/27-1023.00
+UK-NCS-FL | National Careers Service, florist | https://nationalcareers.service.gov.uk/job-profiles/florist
+ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025 (revised), table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+FR-RNCP-FL | France compétences, RNCP38400, CAP Fleuriste | https://www.francecompetences.fr/recherche/rncp/38400/
+FR-1978-CLF | Branch of florists, pet sale and pet services (France), agreement on job classification of 23 April 2025, florist column | https://presse.tripalio.fr/wp-content/uploads/2025/06/IDCC-1978-Accord-collectif-national-classifications-professionnelles.pdf
+NL-CAO-BP | Staatscourant 2025 nr. 20199, cao Gespecialiseerde Detailhandel in Bloemen en Planten 2025/2026 | https://zoek.officielebekendmakingen.nl/stcrt-2025-20199.html
+NL-CBS-CPI | CBS (Statistics Netherlands), Statistisch Bulletin 2025-12, consumer prices, all households | https://www.cbs.nl/nl-nl/longread/statistisch-bulletin/2025/statistisch-bulletin-2025-12/6-prijzen
+ES-FLOR-18 | BOE-A-2025-21424, XVIII national agreement of the trade in flowers and plants (Spain) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21424
+ES-FLOR-26 | BOE-A-2026-10861, the same agreement, pay of 2026 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10861
+ES-TODOFP-JF | TodoFP (Ministry of Education, Spain), Técnico en Jardinería y Floristería | https://www.todofp.es/que-estudiar/familias-profesionales/agraria/jardineria-floristeria.html
+PT-PORTO | Boletim do Trabalho e Emprego 27 of 2026, agreement of shops and services of Porto | https://bte.dgcp.mtsss.gov.pt/completos/2026/bte27_2026.pdf
+IN-ASCI-FL | Agriculture Skill Council of India, Florist, AGR/Q0703, version 4.0 | https://asci-india.com/QP_MC/QP/Production%20Horticulture/Florist/AGR_Q0703_v4.0%20Florist.pdf
+IN-ASCI-FLC | Agriculture Skill Council of India, Florist, model curriculum | https://asci-india.com/QP_MC/MC/Production%20Horticulture/Florist/MC_Florist.pdf_.pdf
+ID-SKL-FL | Ministry of National Education (Indonesia), regulation 47 of 2010, standards for course graduates, flower arranging and floral design | https://peraturan.bpk.go.id/Download/156699/Permendiknas%20Nomor%2047%20Tahun%202010.pdf
+@@rows
+us-tasks | United States, tasks: plan by the client's wishes; trim and arrange bouquets, wreaths, terrariums with trimmers, wire, pins, tape, foam; agree type, price, date, time and place of delivery; records, telephone, gifts, payment; wrap and price; deliver; water plants, cut, condition and clean flowers; order from wholesalers and growers; clean the shop; decorate halls and churches for weddings and parties; explain care; unpack stock; windows; classes | text | text | US-ONET-FL
+us-body | United States: standing continually 73 %, more than half the time 27 %; hands continually 86 %; repeated motions continually 55 %, more than half the time 18 %; walking half the time or more 68 % | 73; 27; 86; 55; 18; 68 | % | US-ONET-FL
+us-work | United States: time pressure every day 86 %; indoors, heated or cooled, every day 91 %; in a vehicle every day 50 %; outdoors every week 23 %; small cuts, burns or stings at least every month 28 %; competition moderate 68 %; not automated at all 64 % | 86; 91; 50; 23; 28; 68; 64 | % | US-ONET-FL
+us-people | United States: customers extremely or very important 78 %; team work extremely or very important 91 %; talks face to face every day 100 %; angry people every month 45 %; a lot or some freedom of decision 82 %; regular schedule 64 %, irregular 32 % | 78; 91; 100; 45; 82; 64; 32 | % | US-ONET-FL
+us-edu | United States, education asked of a new hire: high school diploma 71 %, less 24 %, certificate 5 % | 71; 24; 5 | % | US-ONET-FL
+uk-tasks | United Kingdom: orders in person, by phone and online; helps to choose; displays for weddings, celebrations and funerals; flowers and plants in show condition at the right time; designs for events, shows and competitions; relations with wholesalers; new techniques and trends; in a shop, on a market stall or in a workshop; may be cool | text | text | UK-NCS-FL
+uk-pay | United Kingdom, careers service: 22,000 at the start, 28,000 with experience; 24 to 42 hours a week; weekends, events | 22000; 28000; 24--42 | GBP a year; hours | UK-NCS-FL
+uk-route | United Kingdom: college courses in floristry; apprenticeship of level 2 (florist) or 3 (senior florist), about 2 years; from assistant in a shop; a driving licence may be needed for stock and deliveries | 2; 3; 2 | level; level; years | UK-NCS-FL
+uk-skill | United Kingdom, asked for: attention to detail, design, good hands, customer service, team work, speech, new ideas, selling, a computer; employers may want school certificates with maths and English, creative flair | text | text | UK-NCS-FL
+uk-up | United Kingdom: senior florist, own business; freelance event designer, exhibitions, demonstrations and workshops | text | text | UK-NCS-FL
+uk-ashe | United Kingdom, florists, full-time, mean 2025 | 24688 | GBP a year | ONS-ASHE-T14
+fr-cap | France, CAP Fleuriste, level 3: a craft and artistic activity; checks quantity and quality on arrival, prepares, stores, keeps plants and storage places in good state, inventory; makes every usual arrangement and checks it against the order; receives, advises, sells, records routine complaints, delivers; displays | 3 | level | FR-RNCP-FL
+fr-class | France, classification: assistant florist in level I; florist with a CAP in level II (coefficients 210 to 230); qualified florist in level III (310 to 330); florist with a professional certificate (BP) or experienced in level IV (410 to 430), with head of department and assistant shop manager of small shops | 130; 210--230; 310--330; 410--430 | coefficients | FR-1978-CLF
+nl-jobs | Netherlands, jobs of flower shops: seller and flower arranger (scale C), skilled seller and arranger (D), all-round or coordinating worker and specialist (E), manager (F) | text | text | NL-CAO-BP
+nl-tasks | Netherlands, the same: C takes orders, advises by price, taste and occasion, makes bouquets with an eye to season, keeping time and price, calculates the price, receives and checks goods, runs the till; D works also out of doors, judges freshness, removes goods, guides new colleagues, settles harder complaints; E divides the work, coaches, writes offers, administration; specialist follows trends, visits fairs, designs new products | text | text | NL-CAO-BP
+nl-compl | Netherlands, the same: C handles standard complaints and refers harder ones; D handles complex complaints, judges their kind and cause, reports back to the customer | text | text | NL-CAO-BP
+nl-cond | Netherlands, the same, burdens named: lifting and moving material of varied weight, one-sided posture and repeated movements, cold and draught, hand injuries from cutting | text | text | NL-CAO-BP
+nl-time | Netherlands, the same: full-time 40 hours; at most 45 hours in an exceptional week, 60 hours in December and in the week before special flower days such as Mother's Day, Valentine's Day, Easter; Sunday work only by consent, 30 % more; public holidays 100 % more | 40; 45; 60; 30; 100 | hours; hours; hours; %; % | NL-CAO-BP
+nl-scale | Netherlands, the same, table of 1 January 2025, an hour: C 14.44 to 15.31 (3 steps of 2 %), D 14.80 to 16.23 (4 of 2.4 %), E 15.17 to 17.93 (7 of 2.6 %), F 16.25 to 19.89 (8 of 2.8 %); on 1 January 2026 raised by the inflation of September 2025, between 2.5 and 4 %; lowest pay = legal minimum + 1.52 % | 14.44--19.89 | EUR an hour | NL-CAO-BP
+nl-cpi | Netherlands, consumer prices, all households: September 2024 131.61, September 2025 135.92, so 3.3 % | 131.61; 135.92; 3.3 | index; index; % | NL-CBS-CPI
+nl-calc | Derived, Netherlands, July 2026: lowest pay 14.99 (minw:nl-hour) x 1.0152 = 15.22; scale D x 1.033 from 15.29, second step 16.02, top 16.77; scale E x 1.033 top 18.52 | 15.22; 16.02; 16.77; 18.52 | EUR an hour | NL-CAO-BP
+es-jobs | Spain, national agreement, jobs: assistant prepares and waters flowers, charges, loads, helps with deliveries and windows; florist (oficial) makes bouquets, baskets and wreaths, decorates rooms, knows 200 varieties of plants and flowers, serves, takes part in deliveries and buying; senior florist does all work to perfection, estimates costs, coordinates the staff; master trains and leads, with at least 500 hours of training in floral art | 200; 500 | varieties; hours | ES-FLOR-18
+es-time | Spain, the same: 1,788 hours a year; the working day may be made longer on 14 February, 19 March, Mother's Day, 12 October, 1 November and two more days; Sundays and holidays 40 % more; at least six free Sundays a year; night work 25 % more | 1788; 2; 40; 6; 25 | hours; days; %; Sundays; % | ES-FLOR-18
+es-leave | Spain, the same: unpaid leave cannot be asked for from 1 to 14 February, in the two weeks before Mother's Day, from 16 October to 1 November, in Holy Week and the week before | text | text | ES-FLOR-18
+es-up | Spain, the same: an assistant becomes a florist by a test of ability in the firm; three extra payments a year (July, Christmas, a share of profits) | 3 | payments | ES-FLOR-18
+es-pay | Spain, the same, 2026, a month: assistant 1,138.84; florist 1,150.55 in the first two years, 1,152.49 from two years, 1,197.68 from six; senior florist 1,222.71, 1,224.04, 1,270.06; master 1,351.99, 1,341.16, 1,407.07 | 1138.84; 1150.55; 1152.49; 1197.68; 1222.71; 1351.99 | EUR a month | ES-FLOR-26
+es-calc | Derived, Spain, 15 payments: florist 1,150.55 x 15 = 17,258.25; 1,152.49 x 15 = 17,287.35; 1,197.68 x 15 = 17,965.20; an assistant's 1,138.84 x 15 = 17,082.60 is below the legal minimum (minw:es-smi) | 17258.25; 17287.35; 17965.20; 17082.60 | EUR a year | ES-FLOR-26
+es-fp | Spain, technician in gardening and floristry: 2,000 hours, middle grade, after compulsory school; jobs: florist employed or self-employed, skilled worker or seller in a flower shop, gardener, nursery worker | 2000 | hours | ES-TODOFP-JF
+pt-def | Portugal, definition of the florist: after choosing natural or artificial flowers and plants, composes various arrangements and promotes their sale; after three years in the third class comes the second, after three more the first | 3; 3 | years | PT-PORTO
+in-qp | India, qualification Florist, level 2.5: from 18 years with nine years of school, or less with experience; buys by season and demand, chooses suppliers by quality and price, looks for pests and disease, takes the field heat out by air or water, sorts, grades by stem, bud and damage, cuts, hydrates; suggests designs, measures the venue, estimates the need of flowers; packs and ships | 2.5; 18; 9 | level; years; years | IN-ASCI-FL
+in-event | India, the same: surveys the venue, measures the space, estimates flowers, foliage and material, applies a solution against wilting; sorts waste for recycling | text | text | IN-ASCI-FL
+in-know | India, the same, knowledge: botanical and common names, seasons, pests, flowers that cause allergies, effects of heat, humidity and sun | text | text | IN-ASCI-FL
+in-hours | India, model curriculum: 270 hours, of them 60 on the job | 270; 60 | hours | IN-ASCI-FLC
+id-skl | Indonesia, standard for courses in flower arranging and floral design, three levels: colours and their symbols, 15 basic forms, containers, tools; free forms; mourning designs, wedding and hand bouquets; can be a livelihood | 3; 15 | levels; forms | ID-SKL-FL
+fr-est | Placed by this book, France, amounts of the agreement of March 2026 (dogg:fr-pay): coefficient 210 with a CAP, 310 after two years, 330 at five, 410 at ten | 1913.55; 1944.91; 1965.83; 1976.29 | EUR a month | FR-1978-CLF
+us-est | Derived, United States: midway between the lowest tenth and the median, and between the median and the highest tenth (bls:floral-designers) | 32980; 44180 | USD a year | US-ONET-FL
+uk-est | Estimate, United Kingdom: midway between the legal minimum of 2026 and the careers service's 28,000 | 26392 | GBP a year | UK-NCS-FL
+br-est | Brazil: no floor for florists read; the general floors of retail (retpay:br-ceara, retpay:br-itajai) hold for shops | 1702.27; 2380 | BRL a month | PT-PORTO
+@@pay
+@fr|month|12|2026|Agreement of florists, March 2026: florist with a certificate, then qualified, then experienced.
+0 1913.55 A dogg:fr-pay fr-est
+2-3 1944.91 A dogg:fr-pay fr-est
+5 1965.83 A dogg:fr-pay fr-est
+10 1976.29 A dogg:fr-pay fr-est
+@nl|hour|2080|2026|Agreement of flower shops, calculated for July 2026: lowest pay, skilled florist, all-round worker; 40 hours a week.
+0 15.22 A nl-calc nl-scale
+2-3 16.02 A nl-calc nl-scale
+5 16.77 A nl-calc nl-scale
+10 18.52 A nl-calc nl-scale
+@es|month|15|2026|National agreement of the flower trade, florist (oficial), seniority included; assistants stand at the legal minimum.
+0 1150.55 A es-pay es-calc
+2-3 1152.49 A es-pay es-calc
+5 1152.49 A es-pay es-calc
+10 1197.68 A es-pay es-calc
+@pt|month|14|2026|Agreement of shops of Porto, florist, from the third to the first class.
+0 950 A retpay:pt-porto pt-def
+2-3 950,960 A retpay:pt-porto pt-def
+5 960 A retpay:pt-porto pt-def
+10 990 A retpay:pt-porto pt-def
+@br|month|13|2026|General floors of retail, from Baturité (Ceará) to Itajaí (Santa Catarina); florists are not named.
+0 1702.27,2155 A retpay:br-ceara retpay:br-itajai br-est
+2-3 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+5 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+10 1702.27,2380 A retpay:br-ceara retpay:br-itajai br-est
+@in|month|12|2026|Legal minimum in Karnataka, May 2026, shop assistant (unskilled), then decorator (semi-skilled); zone 3 to zone 1.
+0 19319.36,23376.43 S leis:in-kar retpay:in-kar-jobs
+2-3 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+5 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+10 21251.30,25714.07 S leis:in-kar retpay:in-kar-jobs
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|The pay at which a Saudi counts fully in a private firm's quota, raised by the steps of a government scale.
+0 4000 E hrec:sa-est|the threshold itself
+2-3 4370 E hrec:sa-est|the threshold raised by the steps of class B
+5 4930 E hrec:sa-est|the threshold raised by the steps of class B
+10 5850 E hrec:sa-est|the threshold raised by the steps of class B
+@us|year||2025|National figures for floral designers: lowest tenth, median, and points between.
+0 28600 R bls:floral-designers
+2-3 32980 E us-est|midway between the lowest tenth and the median
+5 37360 R bls:floral-designers
+10 44180 E us-est|midway between the median and the highest tenth
+@uk|year||2026|Legal minimum of April 2026 at 37.5 hours a week; careers service for ten years.
+0 24784.50 S hosp:uk-nlw-year
+2-3 24784.50 S hosp:uk-nlw-year uk-ashe
+5 26392 E uk-est|midway between the two neighbouring points
+10 28000 G uk-pay
+@@people
+florists
+50/93/76, 30/80/56, 25/76/50, 38/85/64, 28/80/54
+{96}{12}{98}{12}
+design raises openness; customers, some of them in mourning, ask for warmth.
+@@img
+florist-workbench
+A florist ties a bouquet at the workbench.
+Behind the counter of a small flower shop, a florist, a man in his fifties of West African origin in a dark green apron over a rolled-up shirt, turns a loose spiral bouquet of ranunculus, eucalyptus and tulips in one hand and adds a stem with the other; cut stems and leaves on a wet wooden workbench, secateurs, a reel of twine, zinc buckets of flowers on the tiled floor, cool morning light from the shop door.
+@@glance
+The job: Arranges flowers and plants, sells them and looks after them. {{us-tasks, nl-tasks}}
+Route in: A certificate or an apprenticeship, or as an assistant. {{fr-cap, uk-route}}
+Licence: None in the sources read; a driving licence can help. {{uk-route, in-qp}}
+Hours: 24 to 42 a week in the UK; peaks before flower days. {{uk-pay, nl-time}}
+Status: Employee, self-employed or owner of a shop. {{es-fp, bls:floral-designers}}
+@@job
+A florist makes bouquets, baskets and wreaths, advises the people who order them and keeps the flowers fresh until they leave. The French certificate calls it a craft and an artistic activity. {{us-tasks, fr-cap, nl-tasks}}
+- Goods in: check number and quality, cut, clean, water, store. {{fr-cap, in-qp}}
+- Making: bouquets, wreaths, plant arrangements, with wire, tape and pins. {{us-tasks}}
+- Selling: advice by price, taste and occasion; till, telephone, online orders. {{nl-tasks, uk-tasks}}
+- Events: weddings, funerals, parties, halls and churches. {{us-tasks, uk-tasks}}
+- Delivery: on the agreed day, at the agreed time and place. {{us-tasks}}
+- Shop: windows, prices, stock, cleaning. {{us-tasks, fr-cap}}
+P Fresh or not. :: Flowers arrive warm from the field and are cooled with air or water. They are graded by length of stem, opening of the bud and damage, then cut and put into a solution. Wilted and sick ones are taken out. {{in-qp}}
+P The price of a bouquet. :: The florist calculates it from the flowers, the size of the order and the margin, and keeps in mind the season and how long the bouquet will last. {{nl-tasks}}
+P Two hundred names. :: The Spanish agreement expects a florist to recognise 200 varieties of plants and of fresh and dried flowers, and to know how each is handled and kept. {{es-jobs}}
+P An event. :: For a wedding or a party the florist surveys the place, measures the space to be covered and estimates the flowers, leaves and other material. The arrangement gets a solution that keeps it from wilting. {{in-qp, in-event}}
+P Buying. :: Wholesalers and growers supply the shop. The Indian standard compares suppliers by quality and price, buys by season and demand and looks for pests and disease before anything goes into the store. {{us-tasks, in-qp}}
+P Mourning and weddings. :: The highest of Indonesia's three course levels covers designs for mourning and hand bouquets for weddings. The British careers service names weddings, celebrations and funerals together. {{id-skl, uk-tasks}}
+P How big is it? :: The US counted 45,200 jobs for floral designers in 2025. Of these, 14\,\% were self-employed. {{bls:floral-designers}}
+@@day
+P Half past seven. :: Boxes from the wholesaler stand in the back. The florist counts, checks for brown edges, cuts the stems and fills the buckets. Two bunches of roses go back on the list. {{fr-cap, in-qp, nl-tasks}}
+P Nine o'clock. :: A funeral wreath for eleven. The family chose white and green. The order is checked once more against the ribbon and the address. {{uk-tasks, fr-cap}}
+P Noon. :: A customer wants something for a colleague and does not know what. Price first, then the colour, then the occasion. The bouquet is tied, wrapped and paid. {{nl-tasks, us-tasks}}
+P Three o'clock. :: A hall for Saturday. The florist measures the tables and estimates how many stems it takes. {{in-qp, us-tasks}}
+P Five o'clock. :: The plants get water, the floor gets a broom, the window gets the tulips that are open today. {{us-tasks}}
+@@routes
+In the US 71\,\% of employers ask for a high school diploma and 24\,\% for less. {{us-edu}}
+@@fig
+Secondary/school
+Certificate or/apprenticeship
+Assistant/in a shop
+Florist
+Senior/florist
+Two ways into the shop: a certificate or apprenticeship, or work as an assistant.
+uk-route, uk-up, fr-cap, es-up
+@@table
+fr | \loc{CAP Fleuriste} (florist certificate), level 3 | \nodata | none named | fr-cap
+nl | agreement names no diploma for the entry job | -- | none named | nl-jobs
+es | \loc{Técnico en Jardinería y Floristería} (gardening and floristry) | 2,000 hours | none named | es-fp
+pt | none named | 3 years a class | function defined in the agreement of Porto | pt-def
+br | none found | -- | \nodata | br-est
+in | qualification Florist, level 2.5 | 270 hours | none named | in-qp, in-hours
+id | course in flower arranging, three levels | \nodata | state standard for courses | id-skl
+sa | none found | -- | \nodata | hrec:sa-est
+us | high school diploma, training on the job | -- | none named | us-edu, bls:floral-designers
+uk | apprenticeship, level 2 or 3 | about 2 years | none named | uk-route
+@@move
+P Moving between countries. :: The sources read name no licence for florists. Names of plants, methods of keeping them fresh and forms of arrangements are taught in India and Indonesia as in Europe. {{in-know, id-skl, fr-cap}}
+@@select
+The British careers service lists attention to detail, design, good hands, customer service, team work, clear speech and new ideas. {{uk-skill}}
+P United Kingdom. :: Colleges teach floristry, and an apprenticeship leads to florist at level 2 or senior florist at level 3 in about two years. Another way is to start as an assistant and learn in the shop. Employers may want school certificates with maths and English, and creative flair. {{uk-route, uk-skill}}
+P France. :: The CAP covers two fields: preparing and making, then selling, advising and displaying. A candidate analyses an order, organises the work, applies the techniques and compares the result with the order. {{fr-cap}}
+P Spain. :: The middle-grade diploma joins gardening and floristry in 2,000 hours. In the shops an assistant becomes a florist by a test of ability in the firm. {{es-fp, es-up}}
+P India. :: The qualification asks for nine years of school at the age of 18, or for less school and more experience. The course has 270 hours, 60 of them on the job, and teaches buying, storing, preparing, designing, packing and shipping. {{in-qp, in-hours}}
+P Portugal. :: The agreement of Porto moves a florist up by time: after three years in the third class to the second, after three more to the first. {{pt-def}}
+P Netherlands. :: Beginners take orders, tie bouquets and run the till under supervision. Skilled sellers judge freshness themselves, advise on plants for indoors and outdoors and guide new colleagues and trainees. {{nl-tasks}}
+P Indonesia. :: The state standard for private courses has three levels. The first deals with colours and their meaning, containers, tools and 15 basic forms; the later ones with free forms, mourning designs and hand bouquets. {{id-skl}}
+@@measure
+Base pay of \textbf{employees}, full-time. France, the Netherlands, Spain and Portugal show agreements that name florists; this book places the years in the French and Dutch grades, and the Dutch table of 2025 is raised by the agreement's own rule. Spain pays 15 times a year. Brazil shows the general floors of two retail agreements, India a legal minimum for shops, by zone. The US row runs from the lowest tenth to beyond the median. The UK row starts at the legal minimum and ends with the careers service's figure. Indonesia starts from the minimum wage, Saudi Arabia from the pay that counts for the quota. Figures marked \textsf{E} are estimates. {{fr-est, nl-calc, nl-cpi, es-calc, retpay:pt-porto, br-est, leis:in-kar, us-est, uk-est, indpay:id-est-0, hrec:sa-est}}
+@@paytext
+P Four steps in France. :: The agreement places an assistant florist in the first level, a florist with the CAP in the second and a qualified florist in the third. The professional certificate or experience opens the fourth. {{fr-class}}
+P Close to the minimum. :: In Spain an assistant's pay in the agreement, counted over the year, falls below the legal minimum, which then applies. A florist has \eur{1150.55} fifteen times a year, a master florist \eur{1351.99}. {{es-calc, es-pay}}
+P Dutch steps. :: The seller who also ties bouquets starts at the lowest pay of the agreement, 1.52\,\% above the legal minimum. The skilled florist reaches the top of the scale after four yearly steps, the all-round worker after seven. {{nl-scale, nl-jobs}}
+P Where American florists earn more. :: The median was \usd{40530} a year at wholesalers, \usd{38760} in food shops and \usd{36870} at florists' shops. {{bls:floral-designers}}
+P Sundays and holidays. :: Dutch flower shops pay 30\,\% more on Sundays and 100\,\% more on public holidays. The Spanish agreement gives 40\,\% more for both. {{nl-time, es-time}}
+@@cond
+- On the feet: All US floral designers asked stand for more than half of the time. {{us-body}}
+- Hands: 86\,\% use them nearly all the time. {{us-body}}
+- Time pressure: 86\,\% have it every day. {{us-work}}
+- Repeated movements: 73\,\% for more than half of the time. {{us-body}}
+- On the road: 50\,\% are in a vehicle every day. {{us-work}}
+P Cold hands. :: The Dutch agreement names four burdens: lifting and moving material, a one-sided posture with repeated movements, cold and draught, and hand injuries from cutting. In the US 28\,\% have small cuts, burns or stings at least once a month. {{nl-cond, us-work}}
+P The calendar of flowers. :: In December, and in the week before Mother's Day, Valentine's Day or Easter, a Dutch florist may be asked to work up to 60 hours. Spanish shops may lengthen the day on 14 February, 19 March, Mother's Day, 12 October and 1 November. {{nl-time, es-time}}
+P Leave. :: Spanish staff cannot take unpaid leave from 1 to 14 February, in the two weeks before Mother's Day or from 16 October to 1 November unless the firm agrees. The agreement also secures at least six free Sundays a year. {{es-leave, es-time}}
+P Customers. :: For 78\,\% of US floral designers dealing with customers is very or extremely important. Angry or unpleasant people come at least once a month for 45\,\%. {{us-people}}
+P Freedom. :: 82\,\% have some or a lot of freedom in their decisions, and for 64\,\% nothing in the work is automated. {{us-people, us-work}}
+P Among people. :: Every US floral designer asked talks with others face to face every day, and team work is very or extremely important for 91\,\%. The schedule is regular for 64\,\% and irregular for 32\,\%. {{us-people}}
+P Complaints. :: A Dutch seller deals with standard complaints in the usual way and passes on the harder ones. A skilled colleague judges what went wrong, settles the matter and tells the customer the result. In France routine complaints are noted and passed to the manager. {{nl-tasks, nl-compl, fr-cap}}
+P Cool rooms, vans, open air. :: British florists may work in a shop, on a market stall or in a workshop, and it may be cool there. In the US 91\,\% are in heated or cooled rooms every day, and 23\,\% are outdoors at least every week. {{uk-tasks, us-work}}
+P Allergies. :: The Indian standard includes the safe handling of flowers that cause allergies. {{in-know}}
+@@lead
+The British careers service sees two next steps: senior florist, or a business of one's own. {{uk-up}}
+@@map
+Assistant
+Florist
+Senior or/master florist
+Shop/owner
+Freelance/event designer
+Workshops and/demonstrations
+Wholesale
+Gardener or/nursery worker
+uk-up, es-jobs, es-fp, bls:floral-designers
+@@leadtext
+P Senior and master. :: In Spain a senior florist estimates the cost of a decoration, orders stock when the master is away and coordinates the staff. A master florist trains and leads them and has at least 500 hours of training in floral art. {{es-jobs}}
+P Coordinator, specialist, manager. :: Dutch shops know two jobs above the skilled florist: one divides the work, coaches and keeps the records, the other follows trends, visits fairs and designs new products. The manager stands one scale higher. {{nl-jobs, nl-tasks}}
+P The certificate and after. :: In France the professional certificate BP counts for the fourth level of the pay scale. Heads of department and assistant managers of small shops stand there too. {{fr-class}}
+P On one's own. :: Freelance florists design for events, work at exhibitions and give demonstrations and workshops. {{uk-up}}
+@@related
+Visual merchandiser | visual-merchandiser | arranges shop windows and displays
+Event planner | event-planner | plans weddings and celebrations as a whole
+Sales assistant | sales-assistant | advises and sells in all kinds of shops
+Gardener | - | grows and tends plants outdoors; Book 8 of this series
+uk-up, es-fp, uk-tasks

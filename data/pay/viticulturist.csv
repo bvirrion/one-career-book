@@ -1,0 +1,38 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,minw:fr-smic,Legal minimum at the start; 35 hours a week.,
+fr,2-3,16.48,16.48,hour,1820,2026,E,base,vitic:fr-est-2-3 farmp:fr-insee,,lower end of the most frequent pay band of vine and fruit workers
+fr,5,16.48,19.23,hour,1820,2026,E,base,vitic:fr-est-5 farmp:fr-insee,,the most frequent pay band of vine and fruit workers
+fr,10,19.23,19.23,hour,1820,2026,E,base,vitic:fr-est-10 farmp:fr-insee,,upper end of the band
+nl,0,2636.54,2636.54,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,"Agreement for open cultivation, worker II, one step a year; holiday allowance left out.",
+nl,2-3,2788.61,2864.65,month,12,2026,A,base,farmp:nl-ot farmp:nl-otf,,
+nl,5,3208.47,3208.47,month,12,2026,E,base,vitic:nl-est-5 farmp:nl-ot farmp:nl-otf,,all-round worker assumed
+nl,10,3924.22,3924.22,month,12,2026,E,base,vitic:nl-est-10 farmp:nl-ot farmp:nl-otf,,top of the working foreman assumed
+es,0,17094,17094,year,,2026,S,base,farmp:es-cadc minw:es-smi,"Agreement of the vineyards of Cádiz: specialist of the second class, raised to the legal minimum, then of the first.",
+es,2-3,17440,17440,year,,2026,A,base,farmp:es-cadc,,
+es,5,17440,17440,year,,2026,A,base,farmp:es-cadc,,
+es,10,18054.76,18054.76,year,,2026,E,base,vitic:es-est-10 farmp:es-cadc,,foreman assumed
+pt,0,1023,1023,month,14,2026,A,base,farmp:pt-al vitic:pt-tec,"Agreement of the farmers of Baixo Alentejo, vine and wine technician; 14 payments, meal allowance left out.",
+pt,2-3,1023,1023,month,14,2026,A,base,farmp:pt-al vitic:pt-tec,,
+pt,5,1032.5,1032.5,month,14,2026,A,base,farmp:pt-al vitic:pt-tec,,
+pt,10,1042,1042,month,14,2026,A,base,farmp:pt-al vitic:pt-tec,,
+br,0,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,Regional minimum of Rio Grande do Sul for farm workers.,
+br,2-3,1884.75,1884.75,month,13,2026,S,base,farmp:br-rs,,
+br,5,2443,2972,month,13,2026,E,base,vitic:br-est-5 farmp:br-cna,,from the mean of the self-employed to that of employees
+br,10,2972,2972,month,13,2026,E,base,vitic:br-est-10 farmp:br-cna,,mean of employees in agribusiness
+in,0,12896,15262,month,12,2026,E,base,vitic:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",semi-skilled class assumed
+in,2-3,13988,16562,month,12,2026,E,base,vitic:in-est-2-3 farmp:in-month minw:in-agri,,skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,vitic:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,15262,18330,month,12,2026,E,base,vitic:in-est-10 farmp:in-month minw:in-agri,,highly skilled class assumed
+id,0,2633700,2633700,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the district of Pekalongan in Central Java, first year of work.",
+id,2-3,2716662,2716662,month,12,2026,E,base,vitic:id-est-2-3 vitic:id-pek,,minimum of the district times the seniority of the civil service
+id,5,2802257,2802257,month,12,2026,E,base,vitic:id-est-5 vitic:id-pek,,minimum of the district times the seniority of the civil service
+id,10,3075371,3075371,month,12,2026,E,base,vitic:id-est-10 vitic:id-pek,,minimum of the district times the seniority of the civil service
+sa,none,,,,,,,,barten:sa-ban,,
+us,0,38916.8,38916.8,year,,2025,E,base,vitic:us-est-0 vitic:us-napac,Then national wages of supervisors of farm crews.,"one seasonal post in Napa, 2026"
+us,2-3,46670,46670,year,,2025,E,base,vitic:us-est-2-3 farmp:us-w1,,25th percentile
+us,5,59320,59320,year,,2025,E,base,vitic:us-est-5 farmp:us-w1,,median
+us,10,75290,75290,year,,2025,E,base,vitic:us-est-10 farmp:us-w1,,75th percentile
+uk,0,25775.88,25775.88,year,,2026,S,base,minw:uk-nlw cropf:uk-basis,Legal minimum for 39 hours a week.,
+uk,2-3,29964,29964,year,,2026,E,base,vitic:uk-est-2-3 farmp:uk-ashe,,"median of farm workers, 2025"
+uk,5,35004.4,36016.7,year,,2026,E,base,vitic:uk-est-5 farmp:uk-ashe,,median of farmers in employment to the upper quarter of farm workers
+uk,10,38716.7,38716.7,year,,2026,E,base,vitic:uk-est-10 farmp:uk-ashe,,median of farm managers

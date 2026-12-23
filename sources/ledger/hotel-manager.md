@@ -1,0 +1,66 @@
+# Ledger --- hotel manager (prefix `hman`), Book 3, written 2026-12-22
+
+Facts printed in `parts/book3/careers/hotel-manager.tex`. Shared rows: `study-hospitality-pay.md` (`hosp`), `restaurant-manager.md` (`restm`),
+`hotel-receptionist.md` (`hrec`), `concierge.md` (`concg`), `barista.md` (`barista`), `study-food-rules.md` (`foodr`), `study-minimum-wage.md`
+(`minw`). Pages read on 2026-12-22.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-NCS-HM | National Careers Service, Hotel manager | https://nationalcareers.service.gov.uk/job-profiles/hotel-manager |
+| UK-GOV-FIRE | GOV.UK, Fire safety in the workplace: who's responsible | https://www.gov.uk/workplace-fire-safety-your-responsibilities |
+| US-ONET-9081 | O*NET OnLine, 11-9081.00 Lodging Managers | https://www.onetonline.org/link/details/11-9081.00 |
+| US-ONET-9081-LW | O*NET OnLine, local wages of 11-9081.00, United States row, 2025 | https://www.onetonline.org/link/localwages/11-9081.00 |
+| NL-REF-BL | Referentiefuncties horeca, Bedrijfsleider II, with the table of levels | https://www.referentiefunctieshoreca.nl/referentiefuncties/bedrijfsleider-ii |
+| NL-REF-RD | Referentiefuncties horeca, Manager rooms division II, with the table of levels | https://www.referentiefunctieshoreca.nl/referentiefuncties/manager-rooms-division-ii |
+| FR-BPI-HOTEL | Bpifrance Création, Hôtel, réglementation | https://bpifrance-creation.fr/activites-reglementees/hotel |
+| FR-SP-F2050 | Service-public.gouv.fr, classification of tourist hotels | https://www.service-public.gouv.fr/particuliers/vosdroits/F2050 |
+| ES-TFP-GAT | TodoFP, Spanish Ministry of Education, Técnico Superior en Gestión de Alojamientos Turísticos | https://www.todofp.es/que-estudiar/familias-profesionales/hosteleria-turismo/gestion-alojamientos-turisticos.html |
+| PT-BTE6-DIR | Boletim do Trabalho e Emprego n.º 6, 15 February 2026: contrato coletivo AHRESP, hotels, definitions of the management posts, levels | http://bte.gep.msess.gov.pt/completos/2026/bte6_2026.pdf |
+| ONS-ASHE-T14 | Office for National Statistics, Annual Survey of Hours and Earnings 2025 revised, Table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md |
+| B3-SHARED | shared scales and method rows named in the text of the row | sources/ledger/study-hospitality-pay.md |
+
+## Rows
+
+| id | claim | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| hman:uk-tasks | United Kingdom: leads the teams; promotes the hotel; rotas, cleaning and catering; budgets, sales targets, forecasts; licensing, health and safety; fire safety, security, maintenance; corporate bookings and events; recruits and trains; greets customers, deals with complaints; runs everything in a small hotel, one area such as reservations or revenue in a large one | text | text | UK-NCS-HM | 2026-12-22 |
+| hman:uk-work | United Kingdom: 40 to 45 hours a week, evenings, weekends, bank holidays; hotel or conference centre; some hotels offer to live in | 40--45 | hours | UK-NCS-HM | 2026-12-22 |
+| hman:uk-pay | United Kingdom, careers service: starter; experienced | 30000; 60000 | GBP a year | UK-NCS-HM | 2026-12-22 |
+| hman:uk-routes | United Kingdom: foundation degree, higher national diploma or degree, any subject, then a management trainee scheme; level 3 supervisor and level 4 manager apprenticeships; experience as deputy manager in front of house, guest services or catering | 3; 4 | level | UK-NCS-HM | 2026-12-22 |
+| hman:uk-skills | United Kingdom, skills: customer service, motivating and managing staff, attention to detail, openness to change, initiative, patience and calm, business management | text | text | UK-NCS-HM | 2026-12-22 |
+| hman:uk-dev | United Kingdom, progression: depends on the size of the business, experience and willingness to move; regional management, corporate finance or training in chains; work overseas with an international group | text | text | UK-NCS-HM | 2026-12-22 |
+| hman:uk-fire | United Kingdom (England and Wales): the responsible person, also where there are paying guests, assesses the fire risk and reviews it, tells the staff, puts in and maintains safety measures, plans for an emergency, informs and trains the staff | text | text | UK-GOV-FIRE | 2026-12-22 |
+| hman:uk-ashe | United Kingdom, SOC 1221 hotel and accommodation managers and proprietors, employee jobs 2025, all and full time (thousand); full time: 20th percentile, 30th, median, 60th; mean | 17; 15; 27526; 31001; 37266; 38971; 42115 | thousand; GBP a year | ONS-ASHE-T14 | 2026-12-22 |
+| hman:uk-est | Estimate, United Kingdom (hman:uk-ashe): entry the 20th percentile 27,530; 2--3 years the 30th 31,000; 5 years the median 37,270; 10 years the median x 1.0745 (ststfi:nl-r) = 40,040, the upper percentiles not being published | 27530; 31000; 37270; 40040 | GBP a year | ONS-ASHE-T14 | 2026-12-22 |
+| hman:us-tasks | United States, tasks by importance: answers questions on services and settles complaints (88); room rates, budgets, funds of departments (88); works with other managers (87); greets and registers guests (87); follows the revenue (87); keeps the building in order (86); trains (85); watches staff performance (85); front office (84); inspects rooms, public areas and grounds (83); duties and shifts (81); hires (79); buys supplies, laundry, repairs (78) | 88--78 | importance | US-ONET-9081 | 2026-12-22 |
+| hman:us-work | United States: more than 40 hours a week; 40 hours; regular schedule; a lot of freedom to decide; some; time pressure every day; sitting about half of the time; standing about half | 59; 41; 81; 60; 32; 58; 45; 42 | % | US-ONET-9081 | 2026-12-22 |
+| hman:us-people | United States: constant contact with others; unpleasant or angry people every day; once a week or more; conflicts every day; once a week or more; high responsibility for the health and safety of others; very high | 89; 19; 32; 17; 46; 80; 20 | % | US-ONET-9081 | 2026-12-22 |
+| hman:us-edu | United States, education needed by a new hire: bachelor's degree | 72 | % | US-ONET-9081 | 2026-12-22 |
+| hman:us-jobs | United States, lodging managers, employment 2025; growth 2025--2035 of 3 to 4 % | 54800; 3--4 | jobs; % | US-ONET-9081 | 2026-12-22 |
+| hman:us-pay | United States, lodging managers, annual wages 2025: 10th percentile, 25th, median, 75th, 90th | 40070; 49530; 69250; 94030; 128880 | USD a year | US-ONET-9081-LW | 2026-12-22 |
+| hman:us-est | Estimate, United States (hosp:us-years): 40,070; 40,070 + 0.5056 x 29,180 = 54,820; 69,250; 69,250 x 1.0745 = 74,410 | 40070; 54820; 69250; 74410 | USD a year | US-ONET-9081-LW | 2026-12-22 |
+| hman:nl-job | Netherlands, bedrijfsleider II: answers for a whole house; yearly plan, commercial, operational and financial goals, correction in time; staff in number and quality; network; procedures and materials; improvements; reports with the causes of deviations; central services of a group may do purchasing, administration, staff, sales | text | text | NL-REF-BL | 2026-12-22 |
+| hman:nl-levels | Netherlands: I (group 9), stand-in of the manager during long opening hours, 50 to 75 workers, higher vocational level; II (group 10), carries out changes designed elsewhere, 100 to 200 workers through heads of departments; III (group 11), designs strategic change with a long view, 200 to 300 workers, university level and wide experience of running a house | 9; 10; 11; 50--75; 100--200; 200--300 | group; workers | NL-REF-BL | 2026-12-22 |
+| hman:nl-rooms | Netherlands, manager rooms division II (group 8): the hotel part of a house of about 200 rooms through heads of departments, front office, technical service, housekeeping, wellness; 40 to 80 workers; the largest variant above 250 rooms and 80 workers; higher vocational level, one foreign language | 200; 40--80; 250 | rooms; workers | NL-REF-RD | 2026-12-22 |
+| hman:nl-place | Netherlands, placing by this book (hosp:nl-loon): manager of a rooms division, group VIII, at the base 3,176.01; indicative step 2, 3,304.33; at 5 years base of group X 3,773.21; at 10 years the end of group X 4,881.05; end of group XI 5,320.39 | 3176.01; 3304.33; 3773.21; 4881.05; 5320.39 | EUR a month | B3-SHARED | 2026-12-22 |
+| hman:nl-growth | Growth of the Dutch row over its entry figure: 3,304.33, 3,773.21 and 4,881.05 over 3,176.01 | 1.0404; 1.1880; 1.5368 | ratio | B3-SHARED | 2026-12-22 |
+| hman:fr-place | France, managerial staff at level V (hosp:fr-hcr-month); director of accommodation and restaurant director V.1 to V.3 (hosp:fr-hcr-hotel, hosp:fr-hcr-jobs); placing by this book: V.1, V.1, V.2, V.3 | 2851.40; 3370.11; 4349.90 | EUR a month | B3-SHARED | 2026-12-22 |
+| hman:fr-rules | France, rules of a hotel: rules of fire safety and access for buildings open to the public; prices with tax shown outside and at the reception; licence for alcohol; a visitor's tax where the town has one; a police form signed by each foreign guest on arrival, kept six months | 6 | months | FR-BPI-HOTEL | 2026-12-22 |
+| hman:fr-stars | France: classification in one to five stars is voluntary, asked by the operator, made on equipment, services, environment and access; valid five years; five-star hotels can ask for the distinction Palace, three years | 1--5; 5; 3 | stars; years | FR-SP-F2050 | 2026-12-22 |
+| hman:fr-bts | France, BTS, accommodation option (hrec:fr-bts-c): after some years head of reception, general housekeeper, director of accommodation, deputy director, director; two years after the baccalauréat | 2 | years | B3-SHARED | 2026-12-22 |
+| hman:es-ts | Spain, Técnico Superior en Gestión de Alojamientos Turísticos, 2,000 hours: running accommodation, housekeeping department, reception and bookings, tourism marketing, staff, events, professional English and a second foreign language; time in a company; jobs: deputy director of accommodation, head of reception, head of bookings, head housekeeper, manager of rural houses or residences, event coordinator, head of sales | 2000 | hours | ES-TFP-GAT | 2026-12-22 |
+| hman:pt-job | Portugal, diretor de hotel: directs and inspects all sections; advises the owners on investment and on financial, economic and commercial policy; decides on the organisation; answers for the staff; subdiretor: assists, runs one or several sections, replaces the director | text | text | PT-BTE6-DIR | 2026-12-22 |
+| hman:pt-place | Portugal, hotels 2026 (hosp:pt-hotel): deputy director IX 1,483 in group A; director X 1,639 in group B, 2,532 in group A; placing by this book in that order | 1483; 1639; 2532 | EUR a month | PT-BTE6-DIR | 2026-12-22 |
+| hman:pt-ratio | Portugal, the same over a first-grade receptionist (969): deputy director 1.5304, director of group B 1.6914, of group A 2.6130 | 1.5304; 1.6914; 2.6130 | ratio | B3-SHARED | 2026-12-22 |
+| hman:es-est | Estimate, Spain: Soria's receptionist (hosp:es-soria, 1,364.86) times hman:pt-ratio of the deputy director (entry, 2--3 years) and of the director of group B (5 years), in 14 payments; 10 years = 2,308.60 times the Dutch rise from 5 to 10 years (hman:nl-place, 4,881.05 / 3,773.21 = 1.2936), because the ratio of the group A director (3,566.40) would put Spain above every other country; the agreement read names no hotel director | 2088.80; 2308.60; 2986.40 | EUR a month | B3-SHARED | 2026-12-22 |
+| hman:br-est | Estimate, Brazil: the hotel floor of Erechim (barista:br-erechim, 1,890.36) times hman:pt-ratio | 2893.10; 3197.40; 4939.50 | BRL a month | B3-SHARED | 2026-12-22 |
+| hman:in-est | Estimate, India: Delhi's legal minimum for supervisory staff with a degree (hosp:in-delhi, 24,356) times hman:nl-growth | 24356; 25340; 28940; 37430 | INR a month | B3-SHARED | 2026-12-22 |
+| hman:id-est | Estimate, Indonesia: Bali's minimum for star hotels (hosp:id-bali, 3,267,693) times the deputy director's ratio (1.5304), then hman:nl-growth | 5001000; 5203100; 5941400; 7685800 | IDR a month | B3-SHARED | 2026-12-22 |
+| hman:sa-est | Estimate, Saudi Arabia: the full-quota pay raised to class D (restm:sa-est, 6,867), then hman:nl-growth | 6867; 7144; 8158; 10554 | SAR a month | B3-SHARED | 2026-12-22 |
+| hman:us-zone | United States: most of these jobs require a four-year bachelor's degree, and a considerable amount of related experience | 4 | years | US-ONET-9081 | 2026-12-22 |
+| hman:nl-know | Netherlands, bedrijfsleider II: knows the rules of the business and the law, its figures, and the whole running of a house: finance, planning, budgets, sales and marketing | text | text | NL-REF-BL | 2026-12-22 |
+| hman:nl-example | Netherlands, bedrijfsleider III: overcomes differences of interest and opinion and is an example for the management of other houses | text | text | NL-REF-BL | 2026-12-22 |
+| hman:nl-rooms2 | Netherlands, manager rooms division I: a hotel with a small number of rooms where housekeeping, coordination included, is contracted out | text | text | NL-REF-RD | 2026-12-22 |
+| hman:fr-price | France: the final price is given at every moment of a booking, with whether breakfast and an internet connection are included; outside, near the entrance: the price of a double room for the next night, or the highest price over a chosen period that includes it | text | text | FR-BPI-HOTEL | 2026-12-22 |

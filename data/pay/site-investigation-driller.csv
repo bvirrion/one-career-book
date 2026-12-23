@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,sidri:fr-est-bts sidri:fr-bts,,"BTS 2023 PCS 621G, ages 23-26"
+fr,2-3,30000,34999,year,,2023,E,base,sidri:fr-est-bts sidri:fr-bts,,"BTS 2023 PCS 621G, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,sidri:fr-est-bts sidri:fr-bts,,"BTS 2023 PCS 621G, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,sidri:fr-est-bts sidri:fr-bts,,"BTS 2023 PCS 621G, ages 27-30"
+nl,0,18.95,18.95,hour,2080,2026,A,base,ststfi:nl-bi-a sidri:nl-func sidri:nl-est ststfi:nl-bi-week,"Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: probing assistant II (group A) and I (group B), probing master II (group C) and I (group D), placed on the points by assumption, times 2,080 hours (40 a week); 8 % holiday allowance on top.",group A
+nl,2-3,20.02,20.02,hour,2080,2026,A,base,ststfi:nl-bi-b sidri:nl-func sidri:nl-est,,"group B, assumed"
+nl,5,21.24,21.24,hour,2080,2026,A,base,ststfi:nl-bi-c sidri:nl-func sidri:nl-est,,"Sondeermeester II, group C, assumed"
+nl,10,22.68,22.68,hour,2080,2026,A,base,ststfi:nl-bi-d sidri:nl-func sidri:nl-est,,"Sondeermeester I, group D, assumed"
+es,0,16190,16190,year,,2022,E,base,sidri:es-est-ees sidri:es-ees sidri:es-ees-age,,"EES 2022 subgroup 81 median x major group 8 age profile, age 20"
+es,2-3,16540,16540,year,,2022,E,base,sidri:es-est-ees sidri:es-ees sidri:es-ees-age,,"EES 2022 subgroup 81 median x major group 8 age profile, age 22.5"
+es,5,18310,18310,year,,2022,E,base,sidri:es-est-ees sidri:es-ees sidri:es-ees-age,,"EES 2022 subgroup 81 median x major group 8 age profile, age 25"
+es,10,21840,21840,year,,2022,E,base,sidri:es-est-ees sidri:es-ees sidri:es-ees-age,,"EES 2022 subgroup 81 median x major group 8 age profile, age 30"
+pt,0,980,980,month,14,2026,A,base,wwdri:pt-cct elec:pt-14,"Madeira construction agreement (regional), 2026: the driller's learner, then the driller (\\loc{sondador}), placed on the points by assumption; month times 14.",learner
+pt,2-3,1046.08,1046.08,month,14,2026,A,base,wwdri:pt-cct elec:pt-14,,"sondador, placing assumed"
+pt,5,1046.08,1046.08,month,14,2026,A,base,wwdri:pt-cct elec:pt-14,,sondador
+pt,10,1046.08,1046.08,month,14,2026,A,base,wwdri:pt-cct elec:pt-14,,sondador
+br,0,1970,1970,month,13,2024,E,base,sidri:br-est-0 grndw:br-est-0 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+br,2-3,1970,1970,month,13,2024,E,base,sidri:br-est-2-3 grndw:br-est-2-3 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+br,5,1970,1970,month,13,2024,E,base,sidri:br-est-5 grndw:br-est-5 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+br,10,1970,1970,month,13,2024,E,base,sidri:br-est-10 grndw:br-est-10 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+in,0,10800,27700,month,12,2026,E,base,sidri:in-est-0 grndw:in-est-0 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+in,2-3,13100,36900,month,12,2026,E,base,sidri:in-est-2-3 grndw:in-est-2-3 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+in,5,15300,45800,month,12,2026,E,base,sidri:in-est-5 grndw:in-est-5 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+in,10,16400,49200,month,12,2026,E,base,sidri:in-est-10 grndw:in-est-10 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+id,0,2980000,7050000,month,12,2026,E,base,sidri:id-est-0 grndw:id-est-0 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+id,2-3,3080000,7030000,month,12,2026,E,base,sidri:id-est-2-3 grndw:id-est-2-3 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+id,5,3170000,7010000,month,12,2026,E,base,sidri:id-est-5 grndw:id-est-5 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+id,10,3410000,7530000,month,12,2026,E,base,sidri:id-est-10 grndw:id-est-10 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+sa,0,1320,2230,month,12,2025,E,base,sidri:sa-est-0 grndw:sa-est-0 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+sa,2-3,1360,2420,month,12,2025,E,base,sidri:sa-est-2-3 grndw:sa-est-2-3 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+sa,5,1420,2580,month,12,2025,E,base,sidri:sa-est-5 grndw:sa-est-5 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+sa,10,1520,2780,month,12,2025,E,base,sidri:sa-est-10 grndw:sa-est-10 sidri:all-ratio,,the groundworker's pay in the same country times the British ratio of the drillers' unit (mining and quarry workers) to groundworkers' median pay
+us,0,44900,44900,year,,2025,E,base,sidri:us-est wwdri:us-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,52630,52630,year,,2025,E,base,sidri:us-est wwdri:us-p10 wwdri:us-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,60190,60190,year,,2025,E,base,sidri:us-est wwdri:us-pay,,the median annual wage
+us,10,64670,64670,year,,2025,E,base,sidri:us-est wwdri:us-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,37360,37360,year,,2025,E,base,sidri:uk-est-ashe sidri:uk-ashe sidri:uk-ashe-age,,"ASHE 2025 SOC 8132 median x group 81 age profile, age 22"
+uk,2-3,37360,37360,year,,2025,E,base,sidri:uk-est-ashe sidri:uk-ashe sidri:uk-ashe-age,,"ASHE 2025 SOC 8132 median x group 81 age profile, age 24.5"
+uk,5,37760,37760,year,,2025,E,base,sidri:uk-est-ashe sidri:uk-ashe sidri:uk-ashe-age,,"ASHE 2025 SOC 8132 median x group 81 age profile, age 27"
+uk,10,39780,39780,year,,2025,E,base,sidri:uk-est-ashe sidri:uk-ashe sidri:uk-ashe-age,,"ASHE 2025 SOC 8132 median x group 81 age profile, age 32"

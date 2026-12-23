@@ -1,0 +1,209 @@
+% Profile: systems software engineer (Book 7, 2026-12-12). Facts: sources/ledger/systems-software-engineer.md (prefix
+% syssw); context rows from software-developer.md (dev), embedded-software-developer.md (embed), devops-engineer.md
+% (devops) and the study ledgers (stcomp).
+% Codes (not printed): ISCO-08 2512 Software developers; O*NET-SOC 15-1252.00 Software Developers (the former
+% 15-1133 Software Developers, Systems Software was merged into it); UK SOC 2020 2134; ROME M1805.
+\chapter{Systems software engineer}\label{ch:systems-software-engineer}
+\omimg{book7/ai/systems-software-engineer-board.jpg}{0.72\linewidth}{A systems software engineer tracing a fault on a
+test board: the work sits between the hardware and the programs that people use.}
+
+\begin{ataglance}
+\glance{The job}{Writes the software that other software runs on: operating systems and their parts, device drivers,
+virtual machines, file systems, network stacks, compilers' runtimes and the tools that keep them fast and safe.}% ledger: embed:us-ooh-sw-embedded, dev:us-tasks
+\glance{Route in}{A degree in computer science or computer engineering, often a master's; strong programming in C,
+C++ or Rust and a knowledge of how machines and operating systems work.}% ledger: dev:us-route, stcomp:cs2023-core
+\glance{Licence}{None in the ten countries.}% ledger: dev:all-licence
+\glance{Pay}{In US dollars, entry from \usd{2422} (Indonesia, civil-service scale) to \usd{71766} (United States) and
+\usd{59252}--\usd{105336} (London, recruiter's band for C++ developers); after 10 years from \usd{2862}--\usd{3273}
+(Indonesia) to \usd{147871} (United States) and \usd{125087}--\usd{184338} (London). Cells marked E are
+estimates.}% ledger: devops:id-pns, devops:id-tf, syssw:us-g-0, syssw:uk-g-3, syssw:us-g-10, syssw:uk-g-10
+\glance{Hours}{Full time, about 40 hours a week; release deadlines and urgent security fixes bring longer days.}% ledger: dev:us-week40, syssw:kernel-release
+\glance{Status}{Nearly all employees: of software publishers, manufacturers and computer systems design firms; some
+are paid to work on open-source projects.}% ledger: dev:us-employers, dev:us-selfemp, syssw:kernel-release
+\end{ataglance}
+
+\section{The job}
+Most programmers write applications: the programs people see. The systems software engineer writes what lies
+underneath. The US handbook describes systems software as the operating systems that ``control most of the consumer
+electronics in use today, including those in cell phones and cars''; around them are the device drivers that let the
+system talk to a disk, a camera or a network card, the file systems that keep data safe when the power fails, the
+network stacks, the virtual machines and containers that run many systems on one computer, and the runtimes on which
+programs in other languages execute. A mistake here can stop every program above it, or open a door to attackers, so
+the work is slow, careful and measured.% ledger: embed:us-ooh-sw-embedded
+
+\paragraph{The tasks.} They are those of every developer, listed by the US occupational database (analyse needs,
+design, write, test, fix and document software, and confer with the engineers who use it), with three differences of
+weight. Performance: the code is measured in microseconds and bytes, because everything else waits on it.
+Concurrency: many processors and devices act at once, and their interactions are the hardest faults to find. And
+compatibility: an operating system or driver must keep working with programs and hardware written years
+earlier.% ledger: dev:us-tasks
+
+\paragraph{Open development.} Much systems software is written in the open. The Linux kernel publishes its own
+process: a major release every two or three months, opened by a merge window of about
+two weeks; a typical release carries about 13,000 changes, from some 2,000 developers over a year. The guide notes
+that companies often look to hire well-known developers of the project.% ledger: syssw:kernel-release
+
+\paragraph{Where the work is done.} In the United States 29\,\% of software developers work in computer systems design
+firms, 11\,\% in finance and insurance, 10\,\% in software publishing and 8\,\% in manufacturing; no country counts
+systems software engineers on their own. The neighbouring jobs in this book are the embedded software developer
+(\cref{ch:embedded-software-developer}), who writes the software inside a single device, and the compiler engineer,
+who writes the tools that turn programs into machine code.% ledger: dev:us-employers
+
+\input{parts/book7/people/systems-software-engineer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The day is long stretches of concentration. In the morning the engineer may read the overnight results of the
+automated tests, which run the system on many machines and configurations, and pick up a failure that appears once in
+a thousand runs. Hours go to reading code, adding measurements, reproducing the fault on a test machine and writing a
+fix of a few lines. Part of the day goes to review: in open projects, every change is sent to a mailing list or a
+review site and read by other developers before it is accepted, and the engineer both sends changes and reviews
+others'. Near a release, the work turns to fixes only; after a security flaw is reported, a fix may be needed within
+days, across several versions still in use.% ledger: syssw:kernel-release, dev:us-tasks
+
+\paragraph{The week.} The usual week is full time: the US database gives software developers a typical 40-hour week on
+a regular schedule, and the UK careers service 37 to 40 hours for developers. Where the employer is an IT service firm,
+its sector agreement sets the frame: a 35-hour standard week in France (Syntec), at most 1,800 hours a year in Spain.
+The law caps the week elsewhere: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in
+Brazil, cut by a constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi
+Arabia.% ledger: dev:us-week40, dev:us-regular, dev:uk-hours, dev:fr-35h, dev:es-1800, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{Employed or self-employed.} Nearly all are employees: self-employment is rare among software developers
+(1.5\,\% in the United States).% ledger: dev:us-selfemp
+
+\paragraph{Remote work.} Code, review and test farms are reached over the network, and many teams work across
+countries; 63.0\,\% of US workers in computer and mathematical occupations teleworked in November 2026. Work on new
+hardware may require the laboratory.% ledger: dev:us-telework
+
+\section{Routes in}
+No country of the ten licenses the job. The US handbook gives a bachelor's degree in computer and information
+technology or a related field, such as engineering or mathematics, as the usual entry, some employers preferring a
+master's. What sets systems work apart is the content: in the international curriculum of computer science, operating
+systems take only 8 of the 270 core hours, so systems engineers usually add the optional courses (operating systems,
+architecture, networks, compilers) and a project, an internship or open-source work close to the machine.% ledger: dev:us-route, stcomp:cs2023-core, dev:all-licence
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing & 7 & 5 & none \\% ledger: quant:fr-ing
+Netherlands & HBO bachelor in ICT; university bachelor and master & 6; 7 & 4; 3+2 & none \\% ledger: dev:nl-hbo
+Spain & \loc{grado} in computer engineering & 6 & 4 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3--4 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science or engineering & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech; M.Tech or MCA & 6; 7 & 4; 2 & none \\% ledger: dev:in-ug, dev:in-mca
+Indonesia & \loc{sarjana} (S1) in informatics or computer engineering & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science or engineering & 6 & 4 & none \\% ledger: dev:us-bach-years, dev:us-route
+United Kingdom & degree in computer science & 6 & 3 & none \\% ledger: dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (sec) at (0,0) {End of secondary\\school};
+\node[box] (deg) at (3.9,0) {Degree in computer\\science or engineering};
+\node[box] (ms) at (7.8,1.0) {Master's, systems\\courses};
+\node[box] (os) at (7.8,-1.0) {Internship or\\open-source work};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (job) at (11.7,0) {Systems software\\engineer};
+\draw[->] (sec.east) -- (deg.west); \draw[->] (deg.east) -- (ms.west); \draw[->] (deg.east) -- (os.west);
+\draw[->] (ms.east) -- (job.west); \draw[->] (os.east) -- (job.west); \draw[->] (deg.north) to[bend left=12] (job.north);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree, often a master's, with the optional systems courses and work close to
+the machine.}
+\end{omfigure}% ledger: dev:us-route, stcomp:cs2023-core
+\input{parts/book7/schools/computing}
+
+\paragraph{Moving between countries.} With no licence, the employer judges the degree and the work; contributions to
+open projects are public and can be read by any employer.% ledger: dev:all-licence, syssw:kernel-release
+
+\section{How selective it is, and where to study}
+The degrees are the computing degrees of the developer, which range from open to very selective; the table gives their
+schools and admission figures country by country.
+
+
+\paragraph{What is particular.} There is no certificate of the field. Employers judge what the candidate has built:
+the systems projects of a degree, an internship, or changes accepted into an open project, whose review by other
+developers is public.% ledger: syssw:kernel-release
+
+\FloatBarrier
+\needspace{0.2\textheight}% keeps the heading with the measure box
+\section{Pay by experience}
+\begin{measure}[What the pay figures measure]
+No source in the ten countries prices systems software engineers by experience except the US one. \textbf{G}, salary
+guides: in the United States a salary-data firm's averages for systems software developers by years; in Spain and the
+United Kingdom recruiters' bands for C/C++ developers, the language of most systems work (Spain; London).
+\textbf{S}: in Indonesia the civil-service scale of government computer staff. \textbf{E}, estimates: in France, the
+Netherlands, Portugal, Brazil, India and Saudi Arabia, the software developer's pay at the same point
+(\cref{ch:software-developer}) times the Spanish guide's ratio of C/C++ to Java developer pay (1.02 under 4 years,
+0.98 at 4--7, 1.04 after 8), so these cells are close to the developer's own. All figures are gross base pay.% ledger: syssw:us-g-0, embed:es-g-1, syssw:uk-g-3, devops:id-pns, syssw:fr-est-0, dev:es-g-2
+\end{measure}
+
+\paragraph{What official statistics give.} Systems engineers are counted with all software developers: the US median
+was \usd{135980} in May 2025, and the UK going rate from the official survey's median \gbp{54700} for a 37.5-hour
+week.% ledger: dev:us-pay-p50, dev:uk-pay-p50
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/systems-software-engineer_pay.tex}
+\end{dated}
+
+\paychart{systems-software-engineer}{Gross pay of systems software engineers by years of experience, at
+purchasing-power parity, thousands of international dollars a year (midpoint of a published range).}
+
+\paragraph{What makes pay grow.} The US averages rise fast in the first years, from \usd{71766} under one year to
+\usd{100317} at 1--2 years and \usd{115605} at 2--4, then more slowly, to \usd{136160} at 5--8 and \usd{147871} after
+8. In London the C++ bands go from \gbp{45000}--\gbp{80000} to \gbp{95000}--\gbp{140000}, a wide first band.% ledger: syssw:us-g-0, syssw:us-g-1, syssw:us-g-2, syssw:us-g-5, syssw:us-g-10, syssw:uk-g-3, syssw:uk-g-10
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Desk work and concentration.} 95\,\% of US software developers sit continually or almost continually.% ledger: dev:us-sitting
+\item \textbf{Deadlines.} 13\,\% of US developers face time pressure every day and 40\,\% at least once a week; for
+systems engineers the pressure peaks before a release and after a security flaw is reported.% ledger: dev:us-pressure, syssw:kernel-release
+\item \textbf{Public review.} In open projects every change is read and discussed in public before it is accepted.% ledger: syssw:kernel-release
+\item \textbf{Keeping up.} New processors and devices bring new code to write; the UK careers service notes that
+career breaks can be hard because of the need to keep technical knowledge up to date.% ledger: dev:uk-keepup
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior and principal engineer.} The technical ladder runs to senior and principal engineers, who answer for
+a whole subsystem (memory, scheduling, storage, networking) or a whole operating system; the US averages pass
+\usd{147871} after 8 years.% ledger: syssw:us-g-10
+
+\paragraph{Architecture and management.} Software architect (\cref{ch:software-architect}), or the management of a
+systems team; the US median of computer and information systems managers was \usd{175140} in May 2025.% ledger: dev:us-mgr-pay
+
+\paragraph{Side moves.} The same skills lead to embedded software (\cref{ch:embedded-software-developer}), to compiler
+and high-performance computing work, to security research, which studies the flaws of systems code, and to the
+infrastructure work of DevOps engineers (\cref{ch:devops-engineer}).% ledger: embed:us-ooh-sw-embedded
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role=omGlance!25, font=\footnotesize\bfseries] (t) at (0,0) {Systems software\\engineer};
+\node[role] (sen) at (4.2,0) {Senior\\engineer};
+\node[role] (pri) at (8.4,0) {Principal engineer\\or architect};
+\node[role] (mgr) at (12.6,0) {Engineering\\manager};
+\node[side] (emb) at (2.1,-2.4) {Embedded\\software};
+\node[side] (comp) at (6.3,-2.4) {Compiler or HPC\\engineer};
+\node[side] (sec) at (10.5,-2.4) {Security\\research};
+\draw[->, omCard, thick] (t) -- node[below, font=\scriptsize] {5+ y} (sen);
+\draw[->, omCard, thick] (sen) -- node[below, font=\scriptsize] {8+ y} (pri);
+\draw[->, omCard, thick] (pri) -- (mgr);
+\draw[omCard!70, dashed] (t.south) -- (0,-1.3) -- (10.5,-1.3);
+\foreach \n/\x in {emb/2.1,comp/6.3,sec/10.5} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up, with the years of the US salary bands; dashed:
+moves to a neighbouring career.}
+\end{omfigure}% ledger: syssw:us-g-5, syssw:us-g-10
+
+\section{Related careers}
+Next to the systems software engineer in this book are the software developer (\cref{ch:software-developer}), the
+embedded software developer (\cref{ch:embedded-software-developer}) and the software architect
+(\cref{ch:software-architect}); the compiler engineer and the high-performance computing engineer have their own
+profiles in this book.% ledger: dev:us-tasks
+
+\label{ch:systems-software-engineer:end}

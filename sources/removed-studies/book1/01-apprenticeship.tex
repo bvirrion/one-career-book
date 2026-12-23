@@ -1,0 +1,280 @@
+% ============================================================================
+% Study chapter 1 of Book 1: apprenticeship and vocational school in the building trades (CONTRIBUTING ruling 13).
+% Ledger: sources/ledger/study-apprenticeship.md (prefix stappr); elec: rows are cited from the electrician ledger.
+% ============================================================================
+\chapter{Apprenticeship and vocational school}\label{ch:study:apprenticeship}
+
+Most building trades are learned in upper-secondary vocational education, at the age when other students are in the
+last years of secondary school. This chapter describes how that education works in the ten countries; the next two
+chapters describe the trades themselves, and \cref{ch:study:construction-technician} the longer technician
+diplomas. % ledger: elec:all-isced
+
+\section{What you learn}
+
+\paragraph{Two routes.} Everywhere, a building trade is learned by one of two routes, or by a mix of both. In the
+\emph{school route} the student is a pupil of a vocational school, learns the trade in the school's workshops and
+spends some weeks in firms on placements. In the \emph{apprenticeship route} the learner is an employee, paid by a firm,
+who spends most of the time on its sites and part of it at a training centre. The rules fix the share of each. % ledger: elec:nl-bbl, stappr:fr-app-cfa, stappr:uk-app-otj
+
+\begin{itemize}
+\item \textbf{France.} A CAP prepared at school includes 12 to 14 weeks of placements in firms over its two years; a
+\loc{bac pro}, 16 to 20 weeks over three. An apprentice spends at least a quarter of the contract in an apprentice
+training centre (CFA) and the rest at work. % ledger: stappr:fr-pfmp-cap, stappr:fr-pfmp-bac, stappr:fr-app-cfa
+\item \textbf{Netherlands.} The school route (BOL) gives 20 to 60\,\% of its time to practice; the work route (BBL)
+four days a week in a training firm and one at school. % ledger: elec:nl-bbl
+\item \textbf{Spain.} Since the 2022 law, every vocational course is ``dual'': in the general regime the student spends
+25 to 35\,\% of the course in a firm, without a contract; in the intensive regime more than 35\,\%, paid under a
+training contract. % ledger: stappr:es-fp-gen, stappr:es-fp-int
+\item \textbf{Portugal.} The three-year \loc{cursos profissionais} total \num{3100} to \num{3440} hours, with periods of training
+in firms during or at the end of the course. % ledger: elec:pt-cp
+\item \textbf{Brazil.} An apprentice aged 14 to 24 works under a contract of at most two years and follows a
+registered course, usually of six hours a day (eight once lower secondary is complete, theory included). % ledger: stappr:br-apr-age, stappr:br-apr-len, stappr:br-apr-day
+\item \textbf{India.} An ITI trade is taught mostly in the institute's workshops: the two-year Electrician course has
+\num{2400} notional hours, of which 150 hours of on-the-job training. % ledger: elec:in-iti-hours, elec:in-iti-ojt
+\item \textbf{United States.} A registered apprenticeship counts at least \num{2000} hours of on-the-job learning, and the
+rules recommend at least 144 hours of related instruction for each year. % ledger: stappr:us-cfr-ojl, stappr:us-cfr-ri
+\item \textbf{United Kingdom.} An English apprentice spends at least 20\,\% of normal working hours on off-the-job
+training. % ledger: stappr:uk-app-otj
+\end{itemize}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.085cm, y=0.62cm]
+\foreach \p in {0,25,50,75,100} {
+  \draw[black!15] (\p,0.4) -- (\p,-5.6);
+  \node[font=\scriptsize, black!60] at (\p,0.75) {\p\,\%};
+}
+\foreach \i/\name/\lo/\hi/\lab in {
+  0/{India, ITI (Electrician)}/0/6/{150 of \num{2400} hours},
+  1/{Spain, general regime}/25/35/{25--35\,\%},
+  2/{Netherlands, BOL}/20/60/{20--60\,\%},
+  3/{France, apprenticeship}/0/75/{at most 75\,\%},
+  4/{United Kingdom, apprenticeship}/0/80/{at most 80\,\%},
+  5/{Netherlands, BBL}/0/80/{4 days of 5}} {
+  \node[font=\footnotesize, anchor=east] at (-2,-\i) {\name};
+  \fill[omGlance!45] (\lo,-\i-0.28) rectangle (\hi,-\i+0.28);
+  \node[font=\scriptsize, anchor=west, fill=white, inner sep=1pt] at (\hi+1.5,-\i) {\lab};
+}
+\end{tikzpicture}
+\par\smallskip{\small Share of the course spent working in a firm, from each country's rules. Where a rule gives only
+a bound (a French apprentice spends at least 25\,\% of the contract in a training centre, an English apprentice at least
+20\,\% of working hours in off-the-job training), the bar runs from zero to that bound.}
+\end{omfigure}
+% ledger: elec:in-iti-hours, elec:in-iti-ojt, stappr:es-fp-gen, elec:nl-bbl, stappr:fr-app-cfa, stappr:uk-app-otj
+
+\paragraph{The subjects.} The trade courses share a common core whatever the trade: reading plans, measuring and
+setting out, the materials and their uses, the tools and machines, health and safety on site, and the order of work
+with the other trades. Each trade adds its own techniques, described in
+\cref{ch:study:electrical-energy,ch:study:structural-finishing}. School routes add general subjects: the French CAP
+and \loc{bac pro} are taught with French, mathematics and the other general subjects of the vocational lycée, and the
+\loc{bac pro} also gives the secondary-school diploma. % ledger: elec:fr-rome-tasks, elec:fr-cap, elec:fr-bacpro, elec:pt-cp
+
+\paragraph{The final assessment.} The course ends with an assessment of the trade: the French CAP and \loc{bac pro} are national diplomas of the Ministry of Education; the
+Indian National Trade Certificate is awarded by the Directorate General of Training; the English apprentice passes an
+end-point assessment (for electricians, the AM2); the US apprentice completes the hours and, in licensed trades, sits
+the state licence exam. % ledger: elec:fr-cap, elec:fr-bacpro, elec:in-iti, elec:uk-am2, elec:us-licence
+
+\section{Names and lengths in ten countries}
+
+\paragraph{Ages and lengths.} A French apprenticeship contract runs from six months to three years and is open from
+16 to 29; a Brazilian one lasts at most two years, between 14 and 24; an English apprenticeship takes 8 months to 6
+years from the age of 16. The usual length of a building-trade qualification is two to three years at school, and up
+to four or five years for a US apprenticeship in the licensed trades. % ledger: stappr:fr-app-len, stappr:fr-app-age, stappr:br-apr-len, stappr:br-apr-age, stappr:uk-app-len, stappr:uk-app-age, elec:us-apprent
+
+\paragraph{Pay during training.} An apprentice is paid. The French minimum is a share of the national minimum wage
+(SMIC, \eur{1897.35} a month) that rises with age and with the year of the contract: for an apprentice aged 18 to 20,
+43\,\% in the first year and 67\,\% in the third, that is \eur{9790} (\usd{11063}) and \eur{15255} (\usd{17238}) a year.
+A Dutch BBL learner who starts at 18 earns \eur{17700} (\usd{20001}) a year in the first year under the installation
+agreement. The UK apprentice rate is \gbp{8.00} an hour from April 2026, for apprentices under 19 or in their first
+year; older apprentices get the rate for their age after the first year. A Brazilian apprentice gets at least the
+hourly minimum wage, and a US apprentice a wage that rises with the skill acquired. Saudi trainees at TVTC receive a
+stipend; in India, 65 to 72\,\% of the apprentices traced one year after an ITI received INR~\num{7000} to \num{10000} a month. % ledger: stappr:fr-app-smic, stappr:fr-app-1820, stappr:fr-app-1820-y1, stappr:fr-app-1820-y3, elec:nl-bbl18-y, stappr:uk-app-rate, stappr:br-apr-pay, stappr:us-cfr-wage, stappr:sa-tvtc-fund, stappr:in-tracer-stip, fx:fr-2025, fx:nl-2025
+
+\paragraph{How many learn this way.} The vocational systems are large. Spain counted \num{1211062} students in
+vocational training in 2025--26, a record, up 2.5\,\% in a year. England had \num{378420} apprenticeship starts in
+2025/26: \num{64870} at the intermediate level, \num{160580} at the advanced level and \num{152970} at the higher
+levels; more than half of the starters (\num{207480}) were 25 or older, and fewer than one in five (\num{70610}) was
+under 19. In the US, where the trades are also taught in two-year public colleges, published tuition and fees there
+averaged \usd{4210} a year in 2026--27 for students of the college's district, against \usd{12290} at a public
+four-year university for students of the state. % ledger: stappr:es-fp-total, stappr:uk-starts, stappr:uk-starts-level, stappr:uk-starts-age, stappr:us-cc-tuition
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
+\toprule
+Country & Course (English gloss) & Length & Entry & Cost \\
+\midrule
+France & \loc{CAP} (vocational certificate) or \loc{bac pro} (vocational baccalaureate), at school or as an apprentice; ISCED~3 & 2; 3 years & end of lower secondary (\loc{3e}) & free; nothing may be charged to an apprentice \\ % ledger: elec:fr-cap, elec:fr-cap-years, elec:fr-bacpro-years, elec:all-isced, stappr:fr-app-nofee
+Netherlands & \loc{mbo} level 2--4 (secondary vocational), school route BOL or work route BBL; ISCED~3 & 3 years (level 3) & \loc{vmbo} diploma & from 18: \eur{1511} a year (BOL), \eur{762} (BBL) \\ % ledger: elec:nl-mbo3, elec:nl-mbo3-years, elec:nl-entry, stappr:nl-lesgeld, stappr:nl-cursusgeld
+Spain & \loc{ciclo formativo de grado medio} (intermediate vocational course, title of \loc{Técnico}) & \num{2000}\,h (2 years) & ESO certificate & \nodata \\ % ledger: elec:es-title, elec:es-hours
+Portugal & \loc{curso profissional} (vocational course, level~4, with the secondary diploma) & 3 years & 9th grade & \nodata \\ % ledger: elec:pt-cp
+Brazil & \loc{aprendizagem profissional} (apprenticeship contract with a registered course) & up to 2 years & age 14--24 & paid at least the hourly minimum wage \\ % ledger: stappr:br-apr-age, stappr:br-apr-len, stappr:br-apr-pay
+India & ITI trade, National Trade Certificate (NSQF level 4 for Electrician) & 1 or 2 years & class~10 & \nodata \\ % ledger: elec:in-iti, stappr:in-iti-len
+Indonesia & SMK (vocational upper-secondary school), by field & \nodata & lower secondary (SMP) & \nodata \\ % ledger: elec:id-smk-sel
+Saudi Arabia & TVTC secondary industrial, architecture and construction institutes; technical-college diploma & 3 years; 2.5 years & intermediate school; high school & trainees receive a stipend \\ % ledger: stappr:sa-tvtc-ind, stappr:sa-tvtc-dip, stappr:sa-tvtc-fund
+United States & registered apprenticeship & at least \num{2000}\,h of work; 4--5 years for electricians & age 16; often a high-school diploma & paid on a rising wage schedule \\ % ledger: stappr:us-cfr-ojl, elec:us-apprent, stappr:us-cfr-wage, elec:us-entry
+United Kingdom & apprenticeship, level~2 (intermediate) or level~3 (advanced) & 8 months to 6 years & age 16, a job with an employer & paid; apprentice rate \gbp{8.00} an hour \\ % ledger: stappr:uk-app-levels, stappr:uk-app-len, stappr:uk-app-age, stappr:uk-app-rate
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+
+\section{How selective it is}
+
+No country read selects for the building trades by a national competitive exam. A place is given on school marks, on
+a short test, by right, or by an employer who signs an apprenticeship contract. % ledger: elec:fr-affelnet, elec:nl-toelating, elec:us-jatc-rank, stappr:uk-app-age
+
+\paragraph{France.} After year~9 a student lists up to ten wishes in Affelnet, the national allocation system, and
+each wish gets a points score from the year-9 marks, with coefficients set nationally for each speciality; vocational
+courses are not tied to the home area. An apprentice also needs an employer who signs the contract. Verdict: open at
+school for most building trades; for apprentices, the filter is the employer. % ledger: elec:fr-affelnet, elec:fr-cap
+
+\paragraph{Netherlands.} A student with a \loc{vmbo} diploma of the right track who registers by 1 April has a legal
+right to a place on the course. The BBL route also needs a contract with a firm recognised as a training firm.
+Verdict: open by right; the BBL filter is finding a training firm. % ledger: elec:nl-entry, elec:nl-toelating, elec:nl-bbl
+
+\paragraph{Spain.} Entry needs the lower-secondary certificate (ESO); centres with more applicants than places rank
+them by their ESO marks. At one public institute in Andalucía in 2025, the cut-off of an electrical course was 5.00 out
+of 10 in three of its four priority groups, meaning that everyone was admitted. Verdict: mostly open. % ledger: elec:es-cut-and25
+
+\begin{dated}{2026}
+{\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trades are taught & How places are given \\
+\midrule
+France & \loc{lycées professionnels}; apprentice training centres (CFA) & year-9 marks through Affelnet; for apprentices, an employer's contract \\
+Netherlands & mbo colleges (BOL or BBL) & a right to a place if registered by 1 April; BBL needs a training firm \\
+Spain & public secondary institutes (IES) and integrated FP centres & ESO certificate; busy centres rank by marks \\
+Portugal & public secondary and vocational schools & open after 9th grade \\
+Brazil & federal institutes; SENAI; firms that hire apprentices & entrance test where applicants outnumber places; firms' quota of apprentices \\
+India & government and private ITIs & state merit lists on class-10 marks \\
+Indonesia & public and private SMKs & report marks, achievements or a test \\
+Saudi Arabia & TVTC institutes and technical colleges & school certificate; no figures found \\
+United States & apprenticeship programmes of unions and contractors & test, interview, ranked list \\
+United Kingdom & an employer, with a college or training provider & the employer's recruitment \\
+\bottomrule
+\end{tabularx}\par}
+\end{dated}
+% ledger: elec:fr-affelnet, elec:nl-toelating, elec:nl-bbl, elec:es-cut-and25, elec:pt-cp, elec:br-ifsp-noexam, stappr:br-apr-quota, elec:in-merit, elec:id-smk-sel, stappr:sa-tvtc-inst, elec:us-jatc-rank, elec:uk-gcse
+
+\paragraph{Portugal.} The \loc{cursos profissionais} are open to students who finish the 9th grade; no national
+figures on applicants or places were found. Verdict: open. % ledger: elec:pt-cp
+
+\paragraph{Brazil.} Federal institutes hold an entrance test only where applicants outnumber places: in the Federal
+Institute of São Paulo's call for the second half of 2026, electrotechnics drew 1.25 to 1.65 applicants a place. An
+apprenticeship needs a firm; establishments must employ apprentices for 5 to 15\,\% of the jobs that need vocational
+training, which creates the places. Verdict: open to mildly selective. % ledger: elec:br-ifsp-sjc, elec:br-ifsp-sp, elec:br-ifsp-noexam, stappr:br-apr-quota
+
+\paragraph{India.} Government ITIs admit on state merit lists built from the class-10 percentage; Goa's 2025--26 list
+also keeps 30\,\% of the seats of each category for women. Trades are taught in units of about 20 seats. Verdict:
+selective on class-10 marks in government ITIs, open in many private ones. % ledger: elec:in-merit, elec:in-unit
+
+\paragraph{Indonesia.} A SMK selects on the report marks of the last five semesters of lower secondary, on
+achievements, and/or on an aptitude test for the field, and keeps at least 15\,\% of its places for pupils from poor
+families or with a disability. Verdict: selective at public SMKs, by marks. % ledger: elec:id-smk-sel, elec:id-smk-quota
+
+\paragraph{Saudi Arabia.} The Technical and Vocational Training Corporation (TVTC) ran 260 colleges and institutes in
+2020: industrial, architecture and construction institutes after intermediate school, and technical colleges after
+high school. No admission figures were found. Verdict: open to holders of the school certificate. % ledger: stappr:sa-tvtc-inst, stappr:sa-tvtc-ind, stappr:sa-tvtc-dip
+
+\paragraph{United States.} A union apprenticeship asks for a high-school diploma or equivalent, sometimes a year of
+algebra, an aptitude test and an interview; applicants are ranked and places go down the list. Verdict: selective by
+test and interview, places limited by the contractors' needs. % ledger: elec:us-jatc-req, elec:us-jatc-rank
+
+\paragraph{United Kingdom.} An apprentice is an employee from the first day, so the place is won from an employer.
+Colleges often recommend GCSE mathematics and English at grade~4; an apprentice without level-2 English and
+mathematics reaches it during the apprenticeship. Verdict: selective through the employer's recruitment. % ledger: elec:uk-gcse, stappr:uk-app-age
+
+\paragraph{France, apprenticeship after the baccalauréat.} The national admission platform for higher education,
+Parcoursup, offered \num{25000} courses in 2024, of which \num{11000} by apprenticeship (\num{3000} in 2018). Of about
+one million candidates, \num{264000} asked for at least one apprenticeship course and \num{46000} for apprenticeships
+only; 78\,\% of the apprenticeship applications were for a BTS. The candidates who asked only for apprenticeships
+were unlike the others: 47\,\% held a new vocational baccalauréat (4\,\% a general one), 38\,\% were changing course or
+returning to study, 59\,\% were men, and 43\,\% had passed the baccalauréat without honours, against 32\,\% of the
+candidates for courses at school. % ledger: stappr:fr-ps-app-form, stappr:fr-ps-app-cand, stappr:fr-ps-app-bts, stappr:fr-ps-app-prof, stappr:fr-ps-app-men, stappr:fr-ps-app-ment
+
+\paragraph{School or apprenticeship, the same diploma.} After the baccalauréat, French vocational students can take
+the same two-year higher diploma (BTS) at a lycée or as apprentices, and the two routes select differently. The BTS in
+public works (\loc{travaux publics}) shows it:
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+ & At school: Lycée & As an apprentice: \\
+ & Bâtiment-Saint-Lambert, Paris & FORMA BTP, Lyon \\
+\midrule
+Status and cost & public, no fees & private, paid by the employer \\ % ledger: stappr:fr-tp-paris, stappr:fr-tp-forma
+Places & 30 & 19 (2026) \\
+Applicants, 2025 & 785 & \nodata \\
+Ranked / offers / enrolled & 474 / 210 / 30 & \nodata \\ % ledger: stappr:fr-tp-paris, stappr:fr-tp-forma
+Weight of school results / motivation & 50 / 15\,\% & 40 / 30\,\% \\ % ledger: stappr:fr-tp-paris-crit, stappr:fr-tp-forma-crit
+Graduates in salaried work / studying / other & 20 / 75 / 5\,\% & 38 / 46 / 16\,\% \\ % ledger: stappr:fr-tp-paris-dest, stappr:fr-tp-forma-dest
+National median net pay a year after the diploma, by route & \eur{1750} a month & \eur{1990} a month \\ % ledger: stappr:fr-tp-pay-school, stappr:fr-tp-pay-app
+\bottomrule
+\end{tabularx}\par\smallskip
+Parcoursup, 2025 round; graduates of 2023 and 2024 of each school; pay of the graduates of 2022 in salaried work,
+over all of France.\par}
+\end{dated}
+
+The Paris lycée had 26 applicants for each place and refused 311 of the 785 without ranking them; nearly half of those
+admitted came from a vocational baccalauréat. For an apprentice, the employer's contract replaces most of that
+competition. One year after the diploma the national median pay of the apprenticeship route, \eur{23880} a year net,
+was 14\,\% above that of the school route, \eur{21000}. % ledger: stappr:fr-tp-paris, stappr:fr-tp-paris-bac, stappr:fr-tp-pay-app-y, stappr:fr-tp-pay-school-y, stappr:fr-tp-pay-gap
+
+\section{Where graduates go}
+
+\paragraph{France.} Of the apprentices who left a CAP-to-BTS course in 2024 and did not go on studying, 62\,\% were
+employees six months later: 56\,\% after a CAP, 64\,\% after a \loc{bac pro} and 71\,\% after a \loc{brevet
+professionnel} (BP), the two-year trade diploma that follows a CAP. Production specialities placed better than
+services (65 against 60\,\%). At school the figures are lower: 24\,\% of CAP leavers and 39\,\% of \loc{bac pro}
+leavers were employees six months later. Many go on studying instead: 39\,\% of final-year apprentices and 54\,\% of
+final-year pupils were still in education the following year. % ledger: stappr:fr-ij-app, stappr:fr-ij-app-cap, stappr:fr-ij-app-bac, stappr:fr-ij-app-bp, stappr:fr-ij-app-prod, stappr:fr-ij-lyc-cap, stappr:fr-ij-lyc-bac, stappr:fr-ij-app-cont, stappr:fr-ij-lyc-cont
+
+\paragraph{Netherlands.} One and a half years after graduating, 3.6\,\% of the mbo and hbo graduates of 2022--23 were
+unemployed. The work route pays off at once: level-3 BBL graduates earned on average \eur{18.70} an hour, worked 34.4
+hours a week and held a permanent contract in 91\,\% of cases; level-3 BOL graduates earned \eur{15.40}, worked 32.7
+hours and 81\,\% had a permanent contract. 89\,\% of level-3 BBL graduates worked at least at their own level, against
+77\,\% of BOL graduates. % ledger: stappr:nl-roa-unemp, stappr:nl-roa-bbl3-wage, stappr:nl-roa-bol3-wage, stappr:nl-roa-bbl3-hours, stappr:nl-roa-bbl3-perm, stappr:nl-roa-bbl3-level
+
+\paragraph{Spain.} Of the students who finished an intermediate vocational course in 2020--21, 36.2\,\% were in work
+one year later and 59.0\,\% three years later (many continue to a higher course in between). % ledger: stappr:es-ins-gm1, stappr:es-ins-gm3
+
+\paragraph{Portugal.} No destination survey of vocational graduates was found. Of the students who entered a
+\loc{curso profissional} in 2020/21, 70\,\% completed it in the expected three years; in the area of electricity and
+energy, 63\,\%. % ledger: stappr:pt-cp-cte, stappr:pt-cp-elec
+
+\paragraph{Brazil.} In SENAI's 2023--2025 survey of \num{213200} former students, 86.7\,\% had entered the labour market
+within a year of finishing; the survey is the training body's own. % ledger: stappr:br-senai-ins
+
+\paragraph{India.} A national tracer study of \num{11136} ITI pass-outs of August 2022, surveyed a year later, found that of
+those in the labour force 31.6\,\% were employees, 7.9\,\% self-employed and 9.5\,\% apprentices: 49\,\% in all. The
+other 51\,\% were looking for work. Of those in wage employment, 47.8\,\% earned more than INR~\num{10000} a month. % ledger: stappr:in-tracer-n, stappr:in-tracer-split, stappr:in-tracer-work, stappr:in-tracer-unemp, stappr:in-tracer-pay
+
+\paragraph{Indonesia, Saudi Arabia, United States.} \nodata: the national statistics offices' and the US registered
+apprenticeship data pages could not be read, and no other published destination figures were found.
+
+\paragraph{United Kingdom.} England had \num{378420} apprenticeship starts in 2025/26, of which \num{25810} in construction,
+planning and the built environment, and \num{221290} achievements. The construction sector has the lowest achievement
+rate of all: 58.3\,\% of the apprentices who ended in 2024/25 completed their apprenticeship, against 65.4\,\% across
+all sectors; \num{14800} construction apprentices achieved theirs in 2025/26. Those who finish do well: of the
+apprentices who achieved in 2023/24, 93\,\% were in sustained employment the next year (92\,\% after a level-2
+apprenticeship), against a sustained positive destination of 78\,\% for all further-education learners. Five years
+after finishing, the median apprentice of 2019/20 earned \gbp{28430} a year after a level-2 apprenticeship,
+\gbp{31850} after a level-3 and \gbp{42870} after a level-4 one. One year after an advanced apprenticeship in
+construction, planning and the built environment, the middle half of achievers of 2023/24 earned between \gbp{28650}
+and \gbp{43380}. % ledger: stappr:uk-spd-app, stappr:uk-spd-fe, stappr:uk-earn-app5, stappr:uk-earn-con3, stappr:uk-starts, stappr:uk-con-starts, stappr:uk-ach, stappr:uk-con-ach-rate, stappr:uk-ach-rate, stappr:uk-con-ach
+
+\section{The careers it leads to}
+
+The first qualification leads straight into a trade, and fifteen of Book~1's careers start here. The structural and
+finishing trades (\cref{ch:study:structural-finishing}): crane operator (\cref{ch:crane-operator}), construction plant
+operator (\cref{ch:plant-operator}), scaffolder (\cref{ch:scaffolder}), welder (\cref{ch:welder}), painter and
+decorator (\cref{ch:painter-decorator}), plasterer and drywall installer (\cref{ch:plasterer}), tiler (\cref{ch:tiler}),
+bricklayer and mason (\cref{ch:bricklayer}), roofer (\cref{ch:roofer}) and carpenter and joiner (\cref{ch:carpenter}).
+The electrical and energy trades (\cref{ch:study:electrical-energy}): plumber (\cref{ch:plumber}), heating and
+air-conditioning installer (\cref{ch:hvac-installer}), electrician (\cref{ch:electrician}), solar installer
+(\cref{ch:solar-installer}) and lift technician (\cref{ch:lift-technician}). After a few years of work, a qualified
+tradesperson may go on to a technician diploma (\cref{ch:study:construction-technician}) and to the jobs of site
+supervision (\cref{ch:site-manager}) and inspection (\cref{ch:building-surveyor}, \cref{ch:energy-auditor}).
+
+\label{ch:study:apprenticeship:end}

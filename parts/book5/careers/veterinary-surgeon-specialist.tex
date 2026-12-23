@@ -1,0 +1,180 @@
+% Profile: veterinary surgeon specialist (Book 5, written 2026-12-19, stint 20). Facts:
+% sources/ledger/veterinary-surgeon-specialist.md; shared rows from study-veterinary.md (stvet), the small-animal vet's
+% ledger (savet, whose pay inputs stand in where no specialist scale was read) and the public health officer's (vphoff).
+% Codes (not printed): O*NET-SOC 29-1131.00 Veterinarians; ISCO-08 2250 Veterinarians; SOC 2020 2240 Veterinarians;
+% CBO 2233-05 Médico veterinário.
+\chapter{Veterinary surgeon specialist}\label{ch:veterinary-surgeon-specialist}
+\omimg{book5/ai/veterinary-surgeon-specialist-referral-theatre.jpg}{0.72\linewidth}{In a referral hospital's theatre,
+before the first incision: the surgeon and a resident check the x-ray while the anaesthetist watches the draped,
+sleeping dog.}
+
+\begin{ataglance}
+\glance{The job}{Operates on, or treats in another specialty, the animals that primary-care and emergency vets refer:
+orthopaedic and soft-tissue surgery, neurosurgery, and the other colleges such as anaesthesia, imaging, cardiology,
+neurology, ophthalmology and oncology.}% ledger: vsspec:us-acvs, vsspec:us-csu
+\glance{Route in}{The veterinary degree, an internship of at least one year, a residency of at least three years under
+diplomates, research, then a college's certifying examination: at least four years after the degree.}% ledger: vsspec:all-ebvs, vsspec:us-acvs
+\glance{Licence}{The vet's registration, then the college's certification (EBVS European Veterinary Specialist,
+ACVS diplomate); in France the title of veterinary specialist is reserved to those granted it.}% ledger: vsspec:all-ebvs, vsspec:us-acvs, vsspec:fr-title
+\glance{Pay}{The table repeats the small-animal vet's figures except where a specialist or residency scale was read:
+a Brazilian residency grant of \usd{8819} a year; the Dutch specialised vet from \usd{93988} at 5 years.}% ledger: stvet:br-res, vsspec:nl-13
+\glance{Hours}{As other vets': 40 to 45 hours a week with on-call duty in the UK; more than 40 hours for 56~\% of US
+vets.}% ledger: stvet:uk-ncs, savet:us-ctx
+\glance{Status}{Clinicians of referral hospitals and university clinics, taking cases from other
+vets.}% ledger: vsspec:us-acvs, vsspec:us-csu
+\end{ataglance}
+
+\section{The job}
+The specialist is the vet other vets call. Primary-care or emergency vets refer the cases they cannot treat; the
+surgeon plans and operates with access to specialty equipment, other board-certified specialists (radiologists,
+anaesthesiologists, internists) and experienced technicians, then hands the animal back to the referring vet for
+follow-up. % ledger: vsspec:us-acvs
+
+\paragraph{Surgery and the other colleges.} The American college certifies surgeons in small-animal or large-animal
+surgery; a university hospital's residencies run from anaesthesia, cardiology, dermatology and emergency and critical
+care to neurology, oncology, ophthalmology, orthopaedic and soft-tissue surgery and neurosurgery. The European board's
+colleges cover clinical fields and others such as public health, microbiology, pathology and porcine health. % ledger: vsspec:us-acvs, vsspec:us-csu, vsspec:all-ebvs-col
+
+\paragraph{Teaching and research.} Residents are trained by diplomates, and surgery residents must publish research in
+a scientific journal before the board exam. % ledger: vsspec:all-ebvs, vsspec:us-acvs
+
+\input{parts/book5/people/veterinary-surgeon-specialist} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Consultations and theatre.} Referred cases are seen with their x-rays and records, scans and tests are
+added, and operations are planned; theatre days follow, with a veterinary nurse (\cref{ch:veterinary-nurse}) and an
+anaesthetist. % ledger: vsspec:us-acvs, vnur:uk-appr
+
+\paragraph{After surgery.} Patients are monitored after the operation, then sent back to the referring vet with a
+report. % ledger: vsspec:us-acvs
+
+\paragraph{Hours and risks.} UK vets work 40 to 45 hours a week with on-call duty, and more than 40 hours is the rule
+for 56~\% of US vets; bites and scratches are a daily exposure for 55~\%. % ledger: stvet:uk-ncs, savet:us-ctx
+
+\section{Routes in}
+The specialist route starts after the veterinary degree (\cref{ch:small-animal-veterinarian}). The European board asks
+at least four years: an internship of at least a year, then a residency of at least 36 months in a college-approved
+programme, or an alternate residency of three years' equivalent within six, with at least 24 months under a diplomate;
+the college then reviews the credentials and sets its certifying exam. The American surgeons' college asks a year of
+internship, a three-year residency, a published paper and the board exams. % ledger: vsspec:all-ebvs, vsspec:us-acvs
+
+\paragraph{Moving between countries.} The European title is the same in every country of the board, which also
+covers Switzerland and Norway; France reserves the title of veterinary specialist to those granted it; a US federal
+vet with board certification qualifies for grade GS-13. % ledger: vsspec:all-ebvs-col, vsspec:fr-title, vphoff:us-0701
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.5cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (deg) at (0,0) {Veterinary degree\\ (5--6 years)};
+\node[box] (int) at (3.1,0) {Internship\\ (1 year or more)};
+\node[box] (res) at (6.2,0) {Residency\\ (3 years)};
+\node[box] (exam) at (9.3,0) {Credentials,\\ certifying exam};
+\node[box] (job) at (12.4,0) {Specialist\\ (diplomate)};
+\draw[->, omCard] (deg) -- (int);
+\draw[->, omCard] (int) -- (res);
+\draw[->, omCard] (res) -- (exam);
+\draw[->, omCard] (exam) -- (job);
+\end{tikzpicture}% ledger: vsspec:all-ebvs, vsspec:us-acvs
+\par\smallskip{\small The route to a veterinary specialty: at least four years after the degree, then the college's
+exam.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Specialist route and recognition \\
+\midrule
+France & European college (EBVS); the title of veterinary specialist reserved to those granted it \\% ledger: vsspec:all-ebvs, vsspec:fr-title
+Netherlands & European college (EBVS); the practices' agreement pays a specialised vet in group 13 \\% ledger: vsspec:all-ebvs, vsspec:nl-13
+Spain & European college (EBVS) \\% ledger: vsspec:all-ebvs
+Portugal & European college (EBVS) \\% ledger: vsspec:all-ebvs
+Brazil & University residency of at least 2 years and 5,760 hours \\% ledger: stvet:br-res
+India & \nodata \\
+Indonesia & \nodata \\
+Saudi Arabia & \nodata \\
+United States & Internship, 3-year residency and board certification (ACVS for surgery) \\% ledger: vsspec:us-acvs
+United Kingdom & Residency to a specialty, or postgraduate certificates \\% ledger: stvet:uk-ncs
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{How selective it is, and where to study}
+\paragraph{Residencies.} Training places are few and attached to university and referral hospitals. Fluminense's
+2026 call offered three residency places in surgery and oncology, two in anaesthesiology and two in imaging; Colorado
+State fills most of its residencies through the national matching programme run by the clinicians' association, with
+applications closing in early January. % ledger: stvet:br-res, vsspec:us-csu
+
+\paragraph{The exam.} A residency alone does not make a specialist: the college checks the credentials and the
+candidate must pass its certifying examination. % ledger: vsspec:all-ebvs
+
+\section{Pay by experience}
+\begin{measure}
+Base pay from the first post as a qualified vet: the internship and residency years at entry and 2--3 years, the
+specialist from about five years. Specialist and residency scales were read only for Brazil (the residency grant at
+entry) and the Netherlands (the practices' specialised vet, group 13: its minimum at 5 years, and at 10 years the
+middle of its open scale, an estimate); the other cells repeat the
+small-animal vet's inputs (\cref{ch:small-animal-veterinarian}). Twenty-two
+cells (\textsf{E}) are estimates, the method of each in the ledger.
+% ledger: stvet:br-res, vsspec:nl-13, vsspec:nl-est-10, savet:nl-vet, savet:nl-est-2-3, stvet:es-conv, savet:in-post, stmed:in-l10, savet:id-mv, stmed:id-3b, savet:br-est-2-3, savet:fr-est-0, savet:uk-est-2-3, savet:us-est-0, savet:pt-est-0, savet:sa-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/veterinary-surgeon-specialist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{veterinary-surgeon-specialist}{Pay of a veterinary surgeon specialist at entry and after 2--3, 5 and 10
+years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{During training.} Brazil's residents receive a national grant of \brl{4106.09} a month for 24 months;
+Colorado State's residents receive a stipend and full tuition for a combined master's. % ledger: stvet:br-res, vsspec:us-csu
+
+\paragraph{After certification.} The Dutch agreement pays a specialised vet between \eur{6931.40} and
+\eur{9930.32} a month, against \eur{4235.14} to \eur{6173.88} for a starting vet; in the US federal service board
+certification qualifies a vet for GS-13, from \usd{106437} a year. % ledger: vsspec:nl-13, stvet:nl-cao, vphoff:us-0701, vphoff:us-gs
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Long training.} Four years or more after the degree on training pay, with research to publish. % ledger: vsspec:all-ebvs, vsspec:us-acvs, stvet:br-res
+\item \textbf{Theatre and on call.} Theatre lists, then on-call duty as for other vets. % ledger: stvet:uk-ncs, savet:us-ctx
+\item \textbf{Physical risk.} Bites and scratches, infections passed from animals. % ledger: savet:us-ctx
+\end{itemize}
+
+\section{Where it leads}
+Certification opens referral practice, university posts and leadership of a hospital's service. % ledger: vsspec:us-acvs, vsspec:us-csu
+
+\paragraph{Up.} From resident to diplomate, then senior clinician or head of a service in a referral or university
+hospital, where residents are trained under diplomates. % ledger: vsspec:all-ebvs, vsspec:us-csu
+
+\paragraph{Across.} Teaching and research, or federal service, where board certification qualifies for GS-13. % ledger: vphoff:us-0701
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (en) at (0,0) {Intern, then\\ resident};
+\node[role] (se) at (5.2,0) {Specialist\\ (diplomate)};
+\node[role] (pm) at (10.4,0) {Head of a\\ referral service};
+\node[lat] (uni) at (2.6,-2.1) {University\\ teaching, research};
+\node[lat] (gov) at (7.8,-2.1) {Public service\\ (GS-13 in the US)};
+\draw[->, omCard] (en) -- node[yrs, above] {4+ years} (se);
+\draw[->, omCard] (se) -- (pm);
+\draw[omCard, dashed] (se.south) -- (5.2,-1.35);
+\draw[omCard, dashed] (2.6,-1.35) -- (7.8,-1.35);
+\draw[->, omCard, dashed] (2.6,-1.35) -- (uni.north);
+\draw[->, omCard, dashed] (7.8,-1.35) -- (gov.north);
+\end{tikzpicture}% ledger: vsspec:all-ebvs, vsspec:us-csu, vphoff:us-0701
+\par\smallskip{\small The usual moves of a veterinary specialist; dashed: a move to another setting.}
+\end{omfigure}
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Small-animal veterinarian} (\cref{ch:small-animal-veterinarian}): the referring vet, and the starting
+point.
+\item \textbf{Equine veterinarian} (\cref{ch:equine-veterinarian}): horses, where large-animal surgery leads.
+\item \textbf{Veterinary nurse} (\cref{ch:veterinary-nurse}): the theatre and ward partner.
+\item \textbf{General surgeon} (\cref{ch:general-surgeon}): the same craft on people.
+\end{itemize}
+\label{ch:veterinary-surgeon-specialist:end}

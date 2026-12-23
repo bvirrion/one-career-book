@@ -1,0 +1,103 @@
+@title Industrial spray painter
+@note Codes (not printed): ISCO-08 7132; UK SOC 2020 5323/8115; US SOC 51-9124; PCS-ESE 623F/628F; CNO-11 7231.
+@note Scope: liquid and powder paint on made parts, structures, ships, aircraft and furniture. Car refinishing is the vehicle paint technician's; baths are the
+@note surface treatment operator's; walls are the painter and decorator's (Book 1).
+@note Pay: FR, NL, ES, PT A metal agreements; BR S Nuclep; IN S Cochin Shipyard; ID E; SA S class B; US S federal schedule, Norfolk; UK E careers service and ASHE 5323.
+@img 0.76 | Even strokes, from the same distance: the gun lays a thin, regular film on a steel frame.
+@g The job | Sprays paint or powder on machines, frames, boats and aircraft, so that they last and look right. | spray:fr-job, spray:nl-where
+@g Route in | A course of one or two years, an apprenticeship of two to three, or training at work. | spray:in-cts, spray:uk-app, spray:us-tasks
+@g Licence | None for the trade; in Britain special training is compulsory before some paints are sprayed. | spray:uk-iso-train, spray:fr-navy-study
+@g Pay | Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2257} (India, estimate) to between \usd{47070} and \usd{49026} (United States, federal workshops); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{73258} (United States). | indpay:in-est-0, indpay:us-fws-nor, indpay:id-est-10
+@g Hours | 40 to 48 a week in Britain, with some weekends and shifts; 40 for half of the US painters. | spray:uk-ncs, spray:us-week
+@g Status | Employee of a factory, a shipyard or a painting firm; some open their own. | spray:fr-jobs, spray:fr-navy-cond, spray:uk-next
+@sec The job
+T A crane, a garden chair, an aircraft wing: each leaves the factory with a coat that must hold for years. The industrial painter puts it on, most often with a spray gun in a ventilated booth. Paint is only a part of the work. The painter: | spray:fr-job, spray:nl-where, spray:fr-tasks
+* cleans, blasts or sands the surface; | spray:fr-tasks, spray:fr-navy
+* covers what must stay bare; | spray:fr-tasks, spray:uk-duties
+* mixes the paint, often from two components; | spray:fr-tasks
+* sprays liquid paint or powder; | spray:fr-tasks
+* lets it dry or cures it; | spray:fr-tasks
+* measures the film, finds the faults and corrects them. | spray:fr-tasks, spray:uk-duties
+
+P Many surfaces. | In France the same certificate covers metal, plastic, composites and wood. Dutch painters work on machines, bicycles and furniture, but also on bridges, pylons and containers. | spray:fr-job, spray:nl-where
+P Powder instead of liquid. | The gun may also spray a dry powder, which is then cured. Powder coater is a job title of its own, and powder coating is part of the Indian course. | spray:fr-tasks, spray:fr-jobs, spray:in-course
+P Ships. | The hull is blasted with sand, sanded and freed of grease. The paint guards it against rust. A smooth hull also burns less fuel. | spray:fr-navy
+P Aircraft and boats. | England trains surface finishers in three options: marine, aviation and automotive. Job titles run from marine sprayer to aviation paint technician. | spray:uk-std
+P Not walls, not repairs. | Houses belong to the painter and decorator of Book~1. Cars after an accident belong to the vehicle paint technician. | spray:fr-job, spray:uk-app
+@people
+@sec A working day
+P The sheet first. | The order, the instruction sheet and the technical sheet of the paint say what goes on, and how thick. The painter follows them and writes down what was done. | spray:fr-job, spray:uk-duties
+P The surface. | Rust, scale, dirt and old paint have to go, or the new coat will not hold. On ships it is done with a jet of sand. | spray:us-fws, spray:fr-navy
+P Masking. | What must stay bare is taped over or plugged. At the end all of it must come off again. | spray:uk-duties
+P Mixing. | Paint, hardener and thinner are measured in the right ratio. From then on the clock runs: the mixture has a limited life. | spray:in-course, spray:es-control
+P The booth. | Temperature and humidity are checked against the maker's sheet. Distance, pressure and nozzle are set. The plant is not started unless the protection against toxic air is on. | spray:uk-duties, spray:es-control
+P Spraying. | The gun is held at a set distance and angle, so that the layer is even. Hands are in use almost all the time for 87\,\% of US painters, and 70\,\% repeat the same movements almost without a break. | spray:fr-navy, spray:us-ctx, spray:us-exact
+P The check. | A gauge measures the film while it is wet and again when it is dry. Blisters and streaks are looked for. The cause is corrected first, then the fault itself. | spray:uk-duties, spray:us-tasks
+P Cleaning up. | The gun is taken apart and washed. Hazardous waste goes its own way. | spray:us-tasks
+P The week. | A British sprayer works 40 to 48 hours, at times on weekends or in shifts. In the US 77\,\% have a regular schedule, and 34\,\% work more than 40 hours. | spray:uk-ncs, spray:us-week
+@sec Routes in
+T India has a course of one year under the name of the trade. The Netherlands trains lacquer workers at the second level of vocational school. In France adults train for a certificate; the careers service names no first diploma made for ship painters. | spray:in-cts, spray:nl-sbb, spray:fr-stat, spray:fr-navy-study
+@route Any schooling | End of lower\\secondary | Blasting and\\cleaning parts\\(grade 5) | Course of\\1--2 years, or\\apprenticeship | Painter\\(grades 7 to 9) | Quality inspector,\\senior technician | Shift supervisor,\\own business | Two ways in. The grades are those of US federal workshops. | spray:us-blast, spray:us-fws, spray:in-cts, spray:uk-app, spray:uk-next
+@rt
+France | \loc{CQP Peintre industriel}, for adults & 595 h & reading, writing, counting; no allergy to dust or solvents | spray:fr-afpa, spray:fr-afpa-in
+Netherlands | \loc{Industrieel lakverwerker} (mbo level 2) & 2 y & lower secondary diploma (vmbo), basic path | spray:nl-len
+Spain | certificate \loc{Tratamientos Superficiales} (level 2), with a painting module of 170 hours & 530 h & \nodata | surft:es-cert, spray:es-mod
+Portugal | \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school | elec:pt-cp
+Brazil | short course \loc{Pintor Industrial} & 160 h & \nodata | indrt:br-fic-pintind
+India | ITI trade \loc{Industrial Painter} & 1 y & class 10 | spray:in-cts
+Indonesia | vocational school (SMK), then hire & 3 y & lower secondary, on report marks | elec:id-smk-sel
+Saudi Arabia | secondary industrial institute (TVTC), then hire & 3 y & intermediate school | indrt:sa-tvtc-inst
+United States | learning on the job & --- & high-school diploma usual, not always asked | spray:us-entry
+United Kingdom | apprenticeship \loc{Surface finisher} (level 3) & 2--3 y & usually 5 GCSEs at grades 9 to 4 | spray:uk-app
+
+P India: more than paint. | The trainees saw wood, solder sheet metal and weld a little before they paint. Then come pipes with their colour codes, the repair of paint guns, powder coating and tests of the film. The course has \num{1200} hours and 150 more in industry or on a project. | spray:in-cts, spray:in-course
+P France: a course for adults. | The training agency Afpa prepares people for the certificate in about four months, six weeks of them in a firm. In 2023, 165 people passed the neighbouring national certificate; six months later 82\,\% had work, 70\,\% in this very trade. | spray:fr-afpa, spray:fr-stat
+P The Netherlands: school or firm. | Two years, on one of two paths: mostly at school, with 20 to 60\,\% of practice, or four days a week in a firm and one at school. | spray:nl-len, spray:nl-paths
+P The United States: from the blasting cabinet to the gun. | At grade 5 a worker cleans parts in a machine that is already set. At grade 7 the painter uses materials that others have specified. At grade 9 the painter plans the work, matches colours and keeps to a set thickness, with little advice. | spray:us-blast, spray:us-fws
+P Moving between countries. | No source read for this chapter asks for a licence to paint. The rule on isocyanate paints is the exception: in Britain the employer must see that the sprayer has completed the training, and it is repeated at least every five years. | spray:uk-iso-train, spray:fr-navy-study
+
+@sec How selective it is, and where to study
+T The doors are open almost everywhere. French painting firms say that they are always looking for qualified people. A shipyard may ask for more: at Cochin in India the permanent painter needs a certificate, an apprenticeship and five years of work on ships or in an engineering company. | spray:fr-need, spray:in-csl-perm
+@st
+France | adult training centres (Afpa) & an information meeting, an application, an interview; seven sessions planned at the end of 2026; \eur{8855}, often paid by others | spray:fr-afpa, spray:fr-afpa-in
+Netherlands | mbo colleges; the firm & right to a place for those registered by 1 April | spray:nl-paths, elec:nl-toelating
+Spain | centres that give the certificate; the firm & \nodata | surft:es-cert
+Portugal | vocational schools and training centres & \nodata | elec:pt-cp
+Brazil | schools that offer the federal short courses & \nodata | indrt:br-fic-pintind
+India | industrial training institutes (ITI) & 24 trainees a unit; rank by the class-10 percentage in the ITIs of Goa | spray:in-cts, elec:in-merit
+Indonesia | state and private vocational schools & report marks of five semesters, aptitude test | elec:id-smk-sel
+Saudi Arabia | secondary industrial institutes & \nodata | indrt:sa-tvtc-inst
+United States | the paint shop & employer's own hiring | spray:us-entry
+United Kingdom | workshop, with a college; college courses in body and paint work & employer's choice of the apprentice | spray:uk-app
+
+@sec Pay by experience
+M France, the Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}). Portugal names the painter; elsewhere this book assumes the group, and everywhere the years. Four countries have public scales (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment, for workers who treat, blast and paint metal. India shows the painter posts of Cochin Shipyard, a public yard, after a first point estimated from the mean factory wage. Saudi Arabia is a public scale for Saudi nationals. The US is the federal wage schedule of the Norfolk area in Virginia, with the grades of the federal standard for painting. No British agreement was found: the figures join the legal minimum, the national pay survey for all painters and decorators and the careers service (\textsf{E}). Indonesia is an estimate from the minimum wage of Jakarta (\textsf{E}). | indpay:fr-met-1, indpay:fr-met-5, spray:fr-place, indpay:nl-mt-c, indpay:nl-mt-d, spray:nl-place, indpay:es-met-g4, spray:es-place, indpay:pt-aim, spray:pt-post, indpay:br-nuc, spray:br-place, spray:in-csl-con, spray:in-csl-perm, indpay:in-est-0, indpay:sa-b, indpay:sa-def, indpay:us-fws-nor, spray:us-fws, spray:us-place, indpay:uk-floor, spray:uk-ashe, spray:uk-pay, indpay:id-est-0
+@pay industrial spray painters
+P The United States: private factories pay less. | The median painting and spraying machine worker had \usd{48250} in 2025, and a tenth had more than \usd{74730}. A grade 9 painter in the federal workshops of Norfolk starts at \usd{30.19} an hour, about \usd{62800} a year. | spray:us-oes2, indpay:us-fws-nor
+P India: contract or permanent. | At Cochin Shipyard a painter on contract, with three years of experience, has \inr{23300} a month. The permanent post asks for five years and pays \inr{41795} at the start. In January 2026 there were 11 places of the first kind and 9 of the second. | spray:in-csl-con, spray:in-csl-perm
+P Portugal: four grades for one trade. | The metal agreement puts the painter in grades 7 to 10, with minimums of \eur{935} to \eur{970} a month, paid 14 times. | spray:pt-post, indpay:pt-aim
+P Britain: a wide range. | The careers service gives \gbp{23000} for a starter, less than a full-time year at the legal minimum of 2026, and \gbp{45000} with experience. | spray:uk-pay, indpay:uk-floor
+P France: ships start at the minimum. | The careers service CIDJ gives the legal minimum wage for a beginner in a yard. | spray:fr-navy-pay
+@sec Working conditions
+* \textbf{Spray and fumes.} 74\,\% of US painters are exposed to contaminants every day, and 55\,\% wear special protection such as breathing equipment. | spray:us-ctx
+* \textbf{Noise and heat.} 79\,\% have disturbing noise every day, 48\,\% great heat or cold. | spray:us-ctx
+* \textbf{On the feet.} 69\,\% stand almost all the time. | spray:us-ctx
+* \textbf{Ladders and corners.} Structures and ships are painted from scaffolds and in cramped places, at times in bad weather. | spray:us-phys, spray:fr-navy-cond
+
+P The invisible mist. | Paints that contain isocyanates are one of the main causes of asthma from work in Britain. Most of the vehicle sprayers who fall ill have to leave the industry. The painter breathes air from a hose, and the visor stays down until the booth has cleared, because the mist cannot be seen. | spray:uk-iso, spray:uk-booth, spray:uk-iso-check
+P Health checks. | British sprayers who use these paints give urine samples and have lung and skin tests. Nobody without training may enter the booth. | spray:uk-iso-check, spray:uk-booth
+P Accidents in figures. | US firms that coat, engrave and heat-treat metal recorded 4.0 injuries and illnesses for 100 full-time workers in 2024, against 2.7 in all manufacturing. | indrt:us-inj-coating, indrt:us-inj-manuf
+P What is hard. | The clock and the eye: 68\,\% of US painters have time pressure every day, and for 81\,\% exactness is very or extremely important. A run or a bare spot is seen at once. | spray:us-ctx, spray:us-exact, spray:us-fws
+P Robots. | 63\,\% of US painters say that their work is not automated at all. | spray:us-exact
+P With others. | In England the surface finisher works with welders, boat builders, electricians and the quality staff. In the US 69\,\% call teamwork very or extremely important. | spray:uk-std, spray:us-exact
+@sec Where it leads
+P One surface, better known. | The Dutch painter may specialise in aircraft, powder, metal protection, yachts or lacquer. The next step is skilled painter at level 3. | spray:nl-next
+P Leading and checking. | In Britain the experienced sprayer becomes senior technician, shift supervisor, quality control inspector or workshop manager. | spray:uk-next
+P On one's own. | Some set up a paint spraying business. | spray:uk-next
+P In the yard. | French ship painters learn a second finishing trade: laminating, or filling and smoothing hulls. | spray:fr-navy-study
+@map Blaster, cleaner\\of parts | Industrial spray\\painter | Senior painter,\\colour matcher | Workshop manager | ~Surface treatment\\operator | Shift supervisor | ~Laminator,\\boat yard | ~Quality inspector | 1--2 y | 3--5 y | 5 y | 1 y | 5 y | 1 y | 2 y | industrial spray painters | spray:uk-next, spray:nl-next, spray:fr-navy-study, spray:us-blast
+@sec Related careers
+R Surface treatment operator (\cref{ch:surface-treatment-operator}): protects metal in baths instead of with a gun.
+R Boat builder (\cref{ch:boat-builder}): builds and varnishes what the painter finishes.
+R Composites technician (\cref{ch:composites-technician}): resin, booths and masks, for parts of aircraft and boats.
+R Sheet metal worker (\cref{ch:sheet-metal-worker}): makes many of the parts that are sprayed.

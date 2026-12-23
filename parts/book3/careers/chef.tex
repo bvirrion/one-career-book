@@ -1,0 +1,252 @@
+% Profile: chef, the head of a professional kitchen (Book 3, rulings 13-14, written 2026-12-22). Facts:
+% sources/ledger/chef.md; shared rows from study-hospitality-pay.md, study-culinary-training.md, cook.md.
+% Codes (not printed): ISCO-08 3434 Chefs; O*NET-SOC 35-1011.00 Chefs and Head Cooks; ROME G1601 Management du personnel de
+% cuisine.
+% ledger: chef:all-isco, chef:all-onet
+\chapter{Chef}\label{ch:chef}
+\omimg{book3/ai/chef-pass-inspection.jpg}{0.82\linewidth}{A head chef checks the plates before they leave the kitchen.}
+
+\begin{ataglance}
+\glance{The job}{Runs a professional kitchen: writes the menu, leads the cooks, buys the food, and answers for quality,
+hygiene and cost.}% ledger: chef:us-tasks, chef:nl-job
+\glance{Route in}{Several years as a cook and a sous-chef, after a cooking certificate or a two- to four-year diploma.}% ledger: chef:us-edu, hosp:nl-jobs, culi:es-sup
+\glance{Licence}{None for the chef; the kitchen must follow the food-hygiene rules, and the chef answers for them.}% ledger: hosp:fr-hygiene, hosp:uk-hygiene, chef:us-tasks
+\glance{Pay}{In a first post as head chef, \usd{4874} a year (India) to \usd{62477} (New York State); after 10 years
+\usd{5969} (Brazil) to \usd{75686} (New York State).}% ledger: hosp:in-rb-kitchen, occth:in-cells, hosp:br-serv, nyst:scale, nyst:grades
+\glance{Hours}{Long: 79\,\% of US chefs work more than 40 hours a week; evenings and weekends.}% ledger: chef:us-week, cook:uk-hours
+\glance{Status}{Employed by a restaurant, a hotel, a caterer or an institution, or owner of the restaurant.}% ledger: chef:us-tasks, culi:fr-bts
+\end{ataglance}
+
+\section{The job}
+English uses the word chef for cooks of every grade. This profile takes the word in its first meaning, the
+\loc{chef de cuisine}: the person who leads the kitchen. The chef still cooks, regularly or for special guests, but the task is first to
+instruct and supervise the cooks, within a budget. % ledger: chef:us-tasks, chef:nl-job
+\begin{itemize}[nosep]
+\item \textbf{The menu:} choose the dishes, write the recipes, decide the presentation, and follow what guests order.
+% ledger: chef:us-tasks, chef:nl-job
+\item \textbf{The team:} hand out the work, show how a dish is prepared, draw up the rosters, train apprentices.
+\item \textbf{The service:} stand at the pass, call the orders, check the plates, take the complaints.
+\item \textbf{The buying:} choose suppliers, order, check the quantity and quality of what arrives.
+\item \textbf{The accounts:} estimate the cost of each dish, set its price from food, labour and overheads, limit the waste.
+\item \textbf{The rules:} hygiene, temperatures, allergens, the safety of the staff, the upkeep of the machines.
+% ledger: chef:us-tasks, chef:nl-job
+\end{itemize}
+
+\paragraph{Size of the kitchen.} The Dutch reference job describes a head chef with a crew of 5 to 15 people, part-timers
+included, split into stations. The same chef is judged on figures: the cost of the goods, the gross margin, the waste, the
+wages of the kitchen and the waiting time of the tables. % ledger: chef:nl-job
+
+\paragraph{How many.} The US counts 220,300 chefs and head cooks, for 1,417,500 restaurant cooks: about one for six. In the
+UK the statistics put all grades together, 156,000 posts of chefs in 2025.
+% ledger: chef:us-jobs, cook:us-jobs, cook:uk-jobs
+
+\paragraph{Levels.} Below the head chef, the \loc{sous-chef} replaces the chef when the chef is away, leads a station and
+trains the newcomers. In a chain, one chef may be responsible for several sites.
+% ledger: chef:nl-sous, chef:us-tasks
+
+\paragraph{Specialisations.} In the French agreement of hotels and restaurants the head pastry chef
+leads a separate team. In the UK chefs work in restaurants, hospitals, schools, colleges and on cruise ships.
+% ledger: hosp:fr-hcr-jobs, cook:uk-place
+
+\input{parts/book3/people/chef} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Late morning.} The chef checks the deliveries, their quantity and their quality, inspects the equipment and the work areas,
+plans the quantities to prepare, and tells each cook what to do. % ledger: chef:us-tasks, chef:nl-job
+
+\paragraph{The service.} The chef supervises the cooks, checks the look and the quality of the plates that go out, and answers the
+complaints. 88\,\% of US chefs work under time pressure every day. % ledger: chef:us-tasks, chef:nl-job, chef:us-press
+
+\paragraph{The afternoon.} Part of the work is on paper: rosters, orders, the cost of a dish and its price, the repair of a machine, the
+menu. New recipes are developed and explained to the cooks. % ledger: chef:us-tasks, chef:nl-job
+
+\paragraph{The evening.} Before the kitchen closes, the chef checks that it is clean, that the food is stored, and what must be
+ordered. % ledger: chef:us-tasks
+
+\paragraph{The week.} 79\,\% of US chefs work more than 40 hours, 21\,\% work 40, and none of those asked fewer. 54\,\% have a
+regular schedule and 42\,\% an irregular one. The careers service of the UK gives 40 to 45 hours for chefs of all grades.
+% ledger: chef:us-week, chef:us-sched, cook:uk-hours
+
+\section{Routes in}
+The post of head chef comes after others: the agreements place it above the commis, the cook and the sous-chef. Diplomas in
+kitchen management exist beside the climb. % ledger: hosp:nl-jobs, hosp:fr-hcr-jobs, hosp:pt-rest-jobs, chef:us-edu
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.75cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (cert) at (0,1.1) {Cooking certificate\\ or training at work};
+\node[box] (dip) at (0,-1.1) {Hotel or cookery\\ diploma or degree,\\ 2 to 4 years};
+\node[box] (cook) at (3.5,0) {Cook,\\ chef de partie};
+\node[box] (sous) at (7.0,0) {Sous-chef};
+\node[box] (head) at (10.5,0) {Head chef};
+\draw[->, omCard] (cert) -- (cook); \draw[->, omCard] (dip) -- (cook);
+\draw[->, omCard] (cook) -- (sous); \draw[->, omCard] (sous) -- (head);
+\end{tikzpicture}% ledger: hosp:nl-jobs, hosp:fr-hcr-jobs, culi:es-sup, culi:es-bcc, chef:us-edu
+\par\smallskip{\small The usual route to the post of head chef.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+Country & Diploma that shortens the climb (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{BTS} in hotel and restaurant management, kitchen option & 2 & one trained person per restaurant \\% ledger: culi:fr-bts, hosp:fr-hygiene, hman:fr-bts
+Netherlands & \loc{zelfstandig werkend kok}, mbo level 3 & 3 & hygiene training by the employer \\% ledger: culi:nl-kok3, foodop:eu-train
+Spain & \loc{Técnico Superior en Dirección de Cocina} (2,000 hours) & 2 & hygiene training by the employer \\% ledger: culi:es-sup, foodop:eu-train, foodr:es-two
+Portugal & level 5 course in kitchen management and production & -- & hygiene training by the employer \\% ledger: culi:pt-l5, culi:pt-l5-list, foodop:eu-train
+Brazil & \loc{Bacharelado em Gastronomia} (degree) & -- & no diploma in the agreements \\% ledger: culi:br-ufc, hosp:br-serv
+India & B.Sc. in Hospitality and Hotel Administration & 3 & medical examination once a year \\% ledger: culi:in-jee, foodr:in-med
+Indonesia & D3 \loc{Seni Kuliner} (culinary arts diploma) & 3 & half of the food handlers trained in food safety \\% ledger: culi:id-nhi, foodr:id-train
+Saudi Arabia & associate diploma in culinary arts & 1 & class D: nine years' experience \\% ledger: culi:sa-kau, hosp:sa-jobs
+United States & associate's degree in culinary arts & 2 & food handler card in some states \\% ledger: chef:us-edu, hosp:us-ca-card
+United Kingdom & senior culinary chef apprenticeship (Level 4) & 2 & food safety certificate \\% ledger: culi:uk-senior, culi:uk-hyg
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No source read for this book makes the post depend on a licence.  A work permit remains necessary outside one's own country or group of countries.
+
+\section{How selective it is, and where to study}
+The selection takes place at work: the statistics above leave about one post of chef for six cooks, and 67\,\% of US chefs
+call their work highly or extremely competitive. The schools below train for the post, and only some of them choose among many
+applicants. % ledger: chef:us-jobs, cook:us-jobs, chef:us-comp
+
+\paragraph{France.} The \loc{BTS} in hotel and restaurant management has an option in kitchen production, and its holder
+starts on level III, step 2, of the agreement, two levels below the head chef's highest. The Ferrandi schools give a
+three-year bachelor in culinary arts and business. Its Bordeaux campus had 157 applicants for 28 places in 2026, and
+Strasbourg 97 for 12, but only 2 of the 65 ranked there took their place; the fee is \eur{15100} a year in Bordeaux.
+% ledger: culi:fr-bts, hosp:fr-hcr-dipl, hosp:fr-hcr-jobs, culi:fr-fer-bdx, culi:fr-fer-str
+
+\paragraph{Netherlands.} Vocational schools train the independent cook in three years at mbo level 3, with a contract in a
+restaurant. The head chef's post is then a matter of years and results. % ledger: culi:nl-kok3, chef:nl-job
+
+\paragraph{Spain.} The \loc{Técnico Superior en Dirección de Cocina}, 2,000 hours, is open to holders of the baccalaureate or of
+the cook's title. The Basque Culinary Center, a faculty of the University of Mondragon in San Sebastián, takes 100
+students a year for a four-year degree, at \eur{11903} a year. % ledger: culi:es-sup, culi:es-bcc, culi:es-bcc-fee
+
+\paragraph{Portugal.} The public schools of Turismo de Portugal teach a level 5 course in kitchen management and production,
+after secondary school, with an interview. % ledger: culi:pt-l5, culi:pt-l5-list
+
+\paragraph{Brazil.} Federal universities teach gastronomy and recruit through the national selection: the
+Federal University of Ceará offered 30 places in 2026. % ledger: culi:br-ufc
+
+\paragraph{India.} The Institutes of Hotel Management recruit through a national examination, the NCHM JEE. The institute at
+Pusa, in Delhi, had no open seat left after the fourth round of August 2026, while others still had dozens.  At the
+President's House the head of the kitchen is not recruited from outside: the post goes by promotion to a cook or a baker of
+the house. % ledger: culi:in-jee, culi:in-pusa, culi:in-left, hosp:in-rb-kitchen
+
+\paragraph{Indonesia and Saudi Arabia.} The tourism polytechnic NHI in Bandung gives a three-year diploma in culinary arts,
+King Abdulaziz University in Jeddah a one-year evening diploma. % ledger: culi:id-nhi, culi:sa-kau
+
+\paragraph{United States.} 54\,\% of those asked say that a new chef needs a two-year degree, 17\,\% a post-secondary
+certificate. The Culinary Institute of America admits on school transcripts and an essay; test scores are optional.
+% ledger: chef:us-edu, culi:us-cia
+
+\paragraph{United Kingdom.} The apprenticeship of senior culinary chef, at Level 4, takes 24 months and is meant for cooks who
+develop dishes and menus. Universities teach foundation degrees and degrees in culinary arts.
+% ledger: culi:uk-senior, culi:uk-routes
+
+\Needspace*{0.15\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Experience is counted here from the first post as head chef, not from the first day in a kitchen. The French entry, the
+Dutch entry, and the Spanish, Portuguese and Brazilian figures are the minimums of collective agreements; the Indian ones
+are the government pay level of the chief cook of the President's House, the Saudi ones from the highest class of cooks in government bodies. The US row is the scale of head cooks in New York State's own institutions, not in restaurants.
+Figures marked \textsf{E} are estimates: France uses the median of kitchen supervisors by age, the United Kingdom the spread of all chefs' pay, and Indonesia the minimum wage of Jakarta
+raised by a head cook's advantage. Bonuses, meals, lodging and an owner's profit are left out.
+% ledger: hosp:fr-hcr-month, hosp:nl-loon, hosp:es-soria, hosp:pt-rest, hosp:br-serv, hosp:in-rb-kitchen, occth:in-cells, hosp:sa-jobs, chef:fr-est, nyst:scale, nyst:grades, chef:us-ny, chef:uk-est, chef:id-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/chef_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{chef}{Base pay of a head chef on appointment and after 2--3, 5 and 10 years in the post, thousands of
+international dollars a year at purchasing-power parity.}
+
+\paragraph{Pay in national statistics.} In the US the median chef earned \usd{62470} in 2025, a quarter less than
+\usd{48440}, a quarter more than \usd{78750} and a tenth more than \usd{98560}: the widest spread in the kitchen. In France
+the median of kitchen supervisors was between \eur{30000} and \eur{34999} in 2023, and between \eur{35000} and \eur{39999}
+from the age of 47. In the UK the median full-time chef of all grades earned \gbp{30179}, a quarter more than
+\gbp{36702}; the careers service puts experienced pay at \gbp{40000}.
+% ledger: chef:us-pay, chef:fr-insee, cook:uk-ashe, cook:uk-ncs-pay
+
+\paragraph{Where the pay differs.} The size of the kitchen decides. The Dutch agreement has three groups for the head chef:
+the lowest starts at \eur{2900.50} a month, the highest ends at \eur{4478.08}. In France the range runs from \eur{2228.03} a
+month on level IV to \eur{4349.90} on the last step of level V. In the Portuguese hotels' agreement the head chef is in
+group IX, \eur{1483} in the higher category and \eur{1258} in the lower. % ledger: hosp:nl-loon, hosp:nl-jobs, hosp:fr-hcr-month, hosp:fr-hcr-jobs, hosp:pt-hotel, hosp:pt-hotel-jobs
+
+\paragraph{What makes pay grow.} A larger house, more than years in the same one: in Portugal and Brazil the agreements give the
+head chef no seniority step at all. In the kitchen of India's President's House, by contrast, every year
+adds a step: \inr{35400} a month for a new chief cook, \inr{47600} after ten years. % ledger: hosp:pt-rest, hosp:br-serv, hosp:in-rb-kitchen, occth:in-cells
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Pressure.} 88\,\% of US chefs work under time pressure every day, against 30\,\% of restaurant cooks.
+% ledger: chef:us-press, cook:us-press
+\item \textbf{Hours.} 79\,\% work more than 40 hours a week, against 15\,\% of restaurant cooks. % ledger: chef:us-week, cook:us-week
+\item \textbf{Heat and burns.} 57\,\% are in very hot or cold temperatures every day, and 75\,\% are exposed to small burns and
+cuts every day. % ledger: chef:us-heat, chef:us-burn
+\item \textbf{Standing.} 67\,\% stand continually, 29\,\% more than half the time. % ledger: chef:us-stand
+\item \textbf{Conflicts.} 29\,\% meet an angry or rude person every day, 42\,\% every week; 17\,\% face a conflict every day.
+% ledger: chef:us-people, chef:us-conflict
+\item \textbf{Freedom.} 67\,\% say they have some freedom to make decisions, 21\,\% limited freedom. % ledger: chef:us-freedom
+\item \textbf{Teamwork.} 96\,\% call it very or extremely important. % ledger: chef:us-team
+\end{itemize}
+
+\section{Where it leads}
+From the head of one kitchen the paths go to larger kitchens, to several at once, to a restaurant of one's own, or out of
+the service. % ledger: chef:us-tasks, culi:fr-bts, culi:es-sup
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (sous) at (0,0) {Sous-chef};
+\node[role] (head) at (4.0,0) {Head chef};
+\node[role] (exec) at (8.0,0) {Executive chef,\\ large hotel};
+\node[role] (fb) at (12.0,0) {Food and beverage\\ manager};
+\node[lat] (own) at (0,-2.8) {Owner of a\\ restaurant};
+\node[lat] (cons) at (4.0,-2.8) {Recipe developer,\\ food company};
+\node[lat] (teach) at (8.0,-2.8) {Restaurant or\\ hotel manager};
+\node[lat] (priv) at (12.0,-2.8) {Catering\\ business};
+\draw[->, omCard] (sous) -- (head); \draw[->, omCard] (head) -- (exec); \draw[->, omCard] (exec) -- (fb);
+\draw[omCard, dashed] (head.south) -- (4.0,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12.0,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (own.north);
+\draw[->, omCard, dashed] (4.0,-1.6) -- (cons.north);
+\draw[->, omCard, dashed] (8.0,-1.6) -- (teach.north);
+\draw[->, omCard, dashed] (12.0,-1.6) -- (priv.north);
+\end{tikzpicture}% ledger: chef:us-tasks, chef:nl-sous, hosp:nl-jobs-hotel, culi:es-sup, culi:fr-bts
+\par\smallskip{\small The usual moves of a head chef; dashed: moves to another kind of work.}
+\end{omfigure}
+
+\paragraph{Executive chef.} In a chain one chef can be responsible for several sites. In the US a tenth of chefs and head cooks earn more than \usd{98560} a year.
+% ledger: chef:us-tasks, chef:us-pay
+
+\paragraph{Food and beverage manager.} A head chef can train to move into the management of a restaurant or a hotel. In Portuguese hotels the director of the restaurant stands on the same level as the head chef, the deputy director of the
+hotel too. % ledger: hosp:pt-hotel-jobs, hosp:nl-jobs-hotel
+
+\paragraph{Owner.} The French \loc{BTS} is written for people who will create or take over a business after a few years of
+work. The owner's income is what remains after the wages, the rent and the suppliers: no pay table gives it.
+% ledger: culi:fr-bts
+
+\paragraph{Product development.} A chef can also move to the development of recipes for a chain or a food manufacturer, which
+the British Level 4 apprenticeship makes its first duty.
+% ledger: culi:uk-duty, culi:uk-senior
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Cook} (\cref{ch:cook}): one station of the kitchen, and the way to this post.
+\item \textbf{Fast-food crew member} (\cref{ch:fast-food-crew-member}): the kitchen of the chains, where the menu is fixed.
+\item \textbf{Pastry chef} (\cref{ch:pastry-chef}): the head of the sweet side.
+\item \textbf{Catering manager} (\cref{ch:catering-manager}): the same accounts and rosters, without the stove.
+\item \textbf{Restaurant manager} (\cref{ch:restaurant-manager}): the other side of the pass, the dining room.
+\end{itemize}
+\label{ch:chef:end}

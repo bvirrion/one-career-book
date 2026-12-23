@@ -1,0 +1,226 @@
+% Profile: pharmacy technician (Book 4, ruling 14, written 2026-12-11). Facts: sources/ledger/pharmacy-technician.md;
+% shared scale rows from occupational-therapist.md, biomedical-scientist.md, dental-hygienist.md, nurse.md.
+% Codes (not printed): ISCO-08 3213 Pharmaceutical technicians and assistants; O*NET-SOC 29-2052.00 Pharmacy
+% Technicians; ROME J1307 Préparation en pharmacie.
+% ledger: phtech:all-isco, phtech:all-onet, phtech:all-rome
+\chapter{Pharmacy technician}\label{ch:pharmacy-technician}
+\omimg{book4/ai/pharmacy-technician-dispensary.jpg}{0.85\linewidth}{A pharmacy technician checks a prescription
+against the boxes on a hospital dispensary shelf.}
+
+\begin{ataglance}
+\glance{The job}{Prepares and gives out medicines on prescription, under a pharmacist's supervision: checks the
+prescription, prepares and labels, explains how to take the medicine, and keeps the stocks.}% ledger: phtech:us-tasks, phtech:fr-tasks, phtech:uk-route
+\glance{Route in}{A two-year vocational course in Spain and the UK, three years in the Netherlands, a diploma in
+France; in the US often a high school diploma and training on the job; a licenciatura in Portugal.}% ledger: phtech:es-tfp, phtech:uk-route, phtech:nl-aa, phtech:fr-access, phtech:us-route, phtech:pt-far
+\glance{Licence}{Registration in the UK (GPhC); regulated in most US states; a hospital diploma in France.}% ledger: phtech:uk-route, phtech:us-route, phtech:fr-access
+\glance{Pay}{Entry from \usd{1810} a year (Indonesia) to \usd{40736} (United States, federal scale); at 10 years
+\usd{2114} to \usd{58871}; the US median of all pharmacy technicians is \usd{45750}.}% ledger: occth:id-2c, phtech:us-gs, phtech:us-pay, fx:id-2025
+\glance{Hours}{Part time is common; nights, weekends and on-call duty where pharmacies never close.}% ledger: phtech:us-where, phtech:fr-tasks
+\glance{Status}{Employed: in the US 51\,\% work in pharmacies and drug stores, 18\,\% in hospitals and 17\,\% in other
+retailers.}% ledger: phtech:us-where
+\end{ataglance}
+
+\section{The job}
+Pharmacy technicians work beside the pharmacist, who supervises them. They receive the prescriptions, check that they
+are complete, prepare and give out the medicines, and explain to the patient how to take them.
+% ledger: phtech:uk-route, phtech:us-tasks, phtech:fr-tasks
+\begin{itemize}[nosep]
+\item \textbf{Check:} receive prescriptions and refill requests and check that they are complete and accurate.
+\item \textbf{Prepare:} weigh and mix preparations (ointments, eye drops, capsules), label them, record the batch.
+\item \textbf{Dispense:} give out prescription and over-the-counter medicines; explain side effects and how to take them.
+\item \textbf{Stock:} receive, store and secure medicines, check for outdated ones, keep the registers.
+\item \textbf{Records:} keep patient medication profiles and answer the telephone. % ledger: phtech:us-tasks, phtech:fr-tasks, phtech:uk-route
+\end{itemize}
+
+\paragraph{Where pharmacy technicians work.} In community pharmacies and hospital pharmacies: in the US 51\,\% work in
+pharmacies and drug stores and 18\,\% in hospitals. In the UK also in GP practices, care homes, prisons, the armed
+forces and the pharmaceutical industry. % ledger: phtech:us-where, phtech:uk-where, phtech:fr-tasks
+
+\paragraph{Who does the job.} The job's name and level differ by country. In India the public hospital post used here is
+the pharmacist's; in Indonesia the post is the pharmacist's assistant; in Portugal pharmacy is a licenciatura. % ledger: phtech:in-post, phtech:id-post, phtech:pt-far
+
+\paragraph{Specialisations.} In the UK: mental health, oncology or paediatrics. % ledger: phtech:uk-moves
+
+\input{parts/book4/people/pharmacy-technician} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Prescriptions.} The day is a flow of prescriptions and requests. Each prescription is checked, entered, prepared and labelled, then given out with
+an explanation. % ledger: phtech:us-tasks, phtech:fr-tasks, phtech:uk-route
+
+\paragraph{Precision.} 98\,\% of US pharmacy technicians say that being exact is extremely important, 100\,\% are on
+the telephone every day, and 74\,\% stand continually. % ledger: phtech:us-ctx
+\paragraph{The week.} In the UK the usual week is 37 to 40 hours, with evenings, weekends and bank holidays on a rota;
+in the US 57\,\% work 40 hours, 17\,\% more and 26\,\% less, and 81\,\% keep a regular schedule. Hospital pharmacies
+follow the hospital rules: at most 1,607 hours a year in French public hospitals, 36 hours a week on average under the
+Dutch hospital agreement, 35 hours a week in the Portuguese public service. The legal week is 40 hours in Indonesia
+and up to 48 in Saudi Arabia; Brazil's falls from 44 to 40 hours under an amendment of October 2026.
+% ledger: phtech:uk-ncs-hours, phtech:us-week, phtech:us-sched, nurse:fr-hours-year, nurse:nl-hours, occth:pt-week, dev:br-week, dev:id-week, dev:sa-week
+
+\paragraph{The counter.} 51\,\% of US pharmacy technicians deal with unpleasant or angry people every day, 69\,\% work
+under time pressure every day, and 72\,\% rate teamwork as extremely important.
+% ledger: phtech:us-angry, phtech:us-press, phtech:us-team
+
+
+\section{Routes in}
+The routes run from training on the job to a licenciatura; most are two- or three-year vocational courses.
+% ledger: phtech:us-route, phtech:pt-far, phtech:es-tfp, phtech:nl-aa
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.75cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (sec) at (0,0) {Secondary\\ school};
+\node[box] (voc) at (3.5,0.8) {Vocational course,\\ 2--3 years};
+\node[box] (job) at (3.5,-0.8) {Training\\ on the job (US)};
+\node[box] (reg) at (7.0,0) {Registration or\\ certification};
+\node[box] (pt) at (10.5,0) {Pharmacy\\ technician};
+\draw[->, omCard] (sec) -- (voc); \draw[->, omCard] (sec) -- (job);
+\draw[->, omCard] (voc) -- (reg); \draw[->, omCard] (job) -- (reg); \draw[->, omCard] (reg) -- (pt);
+\end{tikzpicture}% ledger: phtech:es-tfp, phtech:nl-aa, phtech:uk-route, phtech:us-route
+\par\smallskip{\small The usual routes to a pharmacy technician's first post.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcl@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Licence or registration \\
+\midrule
+France & \loc{brevet professionnel de préparateur en pharmacie}; hospital diploma & -- & hospital diploma \\% ledger: phtech:fr-access
+Netherlands & \loc{Apothekersassistent} (mbo level 4) & 3 & \nodata \\% ledger: phtech:nl-aa
+Spain & \loc{Técnico en Farmacia y Parafarmacia} (vocational) & 2 & \nodata \\% ledger: phtech:es-tfp
+Portugal & \loc{Licenciatura em Farmácia} (a diagnosis and therapy profession) & -- & \nodata \\% ledger: phtech:pt-far
+Brazil & \loc{Técnico em Farmácia} (secondary-level course) & -- & \nodata \\% ledger: phtech:br-post
+India & pharmacist's posts & -- & \nodata \\% ledger: phtech:in-post
+Indonesia & \loc{Diploma III} in pharmacy & -- & STR and practice permit \\% ledger: phtech:id-post, occth:id-str
+Saudi Arabia & technician's programme of two years or more & 2+ & SCFHS, MoH licence \\% ledger: phtech:sa-group, occth:sa-law
+United States & high school, then training; certification & -- & Most states regulate \\% ledger: phtech:us-route
+United Kingdom & two-year course as a pre-registration trainee & 2 & GPhC register \\% ledger: phtech:uk-route
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} Pharmacists are recognised automatically in the European Union, but pharmacy
+technicians are not, and the training ranges from on-the-job learning to a licenciatura, so a move usually means a
+recognition procedure. % ledger: phtech:all-eu, phtech:us-route, phtech:pt-far
+
+\section{How selective it is, and where to study}
+The pharmacy technician is trained in a vocational course in most of the ten countries and is not selected on an
+admission mark anywhere this book could find; the gate is often the trainee post.
+
+\paragraph{Europe.} France asks for the \loc{brevet professionnel} of pharmacy technician, and the hospital pharmacy
+technician's diploma to work in a hospital. The Dutch \loc{apothekersassistent} takes a three-year \loc{mbo}-4 course
+of 4,800 study hours. Spain's \loc{Técnico en Farmacia y Parafarmacia} is an intermediate vocational title of 2,000
+hours over two years. Portugal is the exception: \loc{Farmácia} is a first-cycle licenciatura among the health
+technologies. % ledger: phtech:fr-access, phtech:nl-aa, phtech:es-tfp, phtech:pt-far
+
+\paragraph{Brazil, India, Indonesia and Saudi Arabia.} Brazil's \loc{técnico em farmácia} takes the pharmacy technician
+course with or after secondary school. India's AIIMS posts are those of pharmacists, at pay level 5. Indonesia's
+civil-service pharmacist's assistant needs a Diploma III in pharmacy. In Saudi Arabia the pharmacist's assistant
+belongs to the technicians' group, placed on the scale by the length of the programme, at least two years after
+secondary school. % ledger: phtech:br-post, phtech:in-post, phtech:id-post, phtech:sa-group
+
+\paragraph{The UK and the US.} In the UK the usual entry is four GCSEs including mathematics, English and a
+science, and a job as a trainee. % ledger: phtech:uk-route
+Two routes lead to registration: a Level 3 advanced apprenticeship, which
+usually asks for five GCSEs at grades 9 to 4 including English and mathematics, and a trainee post with two years of
+training on the job towards a Level 3 diploma. Apprentices are paid while they train: the careers service listed
+apprenticeships at \gbp{15600} a year in London and \gbp{12480} in Weymouth. In the US 42\,\% of new hires hold a
+post-secondary certificate and 36\,\% a high school diploma only; most states regulate pharmacy technicians.
+% ledger: phtech:uk-ncs-app, phtech:uk-ncs-trainee, phtech:uk-ncs-appwage, phtech:us-edu, phtech:us-route
+
+
+\Needspace*{0.55\textheight}
+\section{Pay by experience}
+\begin{dated}{2026}
+\input{figdata/out/pharmacy-technician_pay.tex}
+\end{dated}
+
+\begin{measure}[what the figures measure]
+Every published figure is base pay from a public pay scale or a collective agreement, at the step that the years of
+service give, mostly for hospital posts. The US figures follow the federal ladder to the full-performance grade GS-7,
+with entry assumed at GS-5; across the whole of the United States the median of all pharmacy technicians is
+\usd{45750}, the 10th percentile \usd{36020} and the 90th \usd{61040}. India's figures are those of a public
+hospital's pharmacist. Saudi Arabia's are estimates on the technicians' column of the public scale, read from the
+table, with the earliest promotions. Figures marked \textsf{E} are estimates; their methods are in the table.
+% ledger: phtech:us-path, phtech:us-pay, phtech:in-post, phtech:sa-est-0
+\end{measure}
+
+\paychart{pharmacy-technician}{Base pay of a pharmacy technician at entry and after 2--3, 5 and 10 years, thousands of
+international dollars a year at purchasing-power parity.}
+\paragraph{Pay in national statistics.} The official surveys of pay by occupation give the spread around these
+scales. In the UK the median full-time pharmaceutical technician earned \gbp{30978} in 2025 (10th percentile
+\gbp{23029}, 75th \gbp{36602}; about 19,000 jobs); the careers service gives \gbp{28000} for a starter and
+\gbp{39000} for an experienced technician. In France the median of full-time pharmacy technicians lay between
+\eur{30000} and \eur{34999} in 2023, and between \eur{26000} and \eur{27999} at ages 23 to 26. In Spain the health
+technicians' subgroup, part time included, had a median of \eur{23987} in 2022.
+% ledger: phtech:uk-ashe-3212, phtech:uk-ncs-pay, phtech:fr-insee-all-433D, phtech:fr-insee-27-433D, phtech:es-ees-33
+\paragraph{Where the pay differs.} In the US half of all pharmacy technicians work in pharmacies and drug stores, 18\,\%
+in hospitals. The median differs by about \usd{11500} between the two: \usd{50760} in hospitals, \usd{48860} in
+ambulatory care and \usd{39240} in pharmacies and drug stores (May 2025). About 44,700 posts open each year.
+% ledger: phtech:us-ind-share, phtech:us-ind-pay, phtech:us-openings
+
+
+
+\paragraph{What makes pay grow.} Steps with years of service, and senior posts: in India a pharmacist with six years
+in the grade can become a senior pharmacist, one level up; in the UK a senior technician oversees others.
+% ledger: phtech:in-senior, phtech:uk-moves
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Standing.} 74\,\% stand continually. % ledger: phtech:us-ctx
+\item \textbf{Hours.} Part time is common; pharmacies open at all hours need nights and weekends, and French hospital
+pharmacies on-call duty. % ledger: phtech:us-where, phtech:fr-tasks
+\item \textbf{Precision.} 98\,\% rate being exact as extremely important.
+% ledger: phtech:us-ctx
+\item \textbf{The public.} 90\,\% are in constant contact with others; 37\,\% meet conflict every day and 15\,\%
+violent or aggressive people at least once a month. % ledger: phtech:us-ctx, phtech:us-conflict, phtech:us-violent
+\item \textbf{Repetition.} 51\,\% make repetitive motions continually and 42\,\% walk continually. % ledger: phtech:us-repet, phtech:us-walk
+\item \textbf{Exposure.} 49\,\% are exposed to disease and 44\,\% to contaminants every day; 34\,\% wear protective
+equipment every day. % ledger: phtech:us-disease, phtech:us-contam, phtech:us-ppe
+\item \textbf{Errors.} 44\,\% rate the consequence of an error as extremely serious and 34\,\% as very serious.
+% ledger: phtech:us-error
+\item \textbf{Decisions.} 37\,\% have some freedom to make decisions and 35\,\% limited freedom. % ledger: phtech:us-freedom
+\end{itemize}
+
+\section{Where it leads}
+Pharmacy technicians become senior technicians, specialise in a field, or move into management. % ledger: phtech:uk-moves, phtech:in-senior
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (pt) at (0,0) {Pharmacy\\ technician};
+\node[role] (spec) at (5.2,1.8) {Specialist (UK:\\ oncology, mental\\ health, children)};
+\node[role] (sen) at (5.2,0) {Senior\\ technician};
+\node[role] (man) at (10.4,0) {Management,\\ leadership};
+\node[lat] (ind) at (0,-2.6) {Pharmaceutical\\ industry};
+\node[lat] (gp) at (5.2,-2.6) {UK: GP practices,\\ care homes};
+\node[lat] (ph) at (10.4,-2.6) {Prisons,\\ armed forces};
+\draw[->, omCard] (pt.east) -- node[yrs, above, sloped] {training} (spec.west);
+\draw[->, omCard] (pt) -- node[yrs, below] {6 years (India)} (sen);
+\draw[->, omCard] (sen) -- node[yrs, below] {experience} (man);
+\draw[omCard, dashed] (pt.south) -- (0,-1.45) -- (10.4,-1.45);
+\draw[->, omCard, dashed] (0,-1.45) -- (ind.north);
+\draw[->, omCard, dashed] (5.2,-1.45) -- (gp.north);
+\draw[->, omCard, dashed] (10.4,-1.45) -- (ph.north);
+\end{tikzpicture}% ledger: phtech:uk-moves, phtech:in-senior, phtech:uk-where
+\par\smallskip{\small The usual moves from a pharmacy technician's first post; dashed: lateral moves.}
+\end{omfigure}
+
+\paragraph{Senior grades.} A senior pharmacy technician oversees other technicians and pharmacy assistants; in India
+the senior pharmacist's post is one pay level up. % ledger: phtech:uk-moves, phtech:in-senior
+
+\paragraph{Lateral moves.} The UK's careers service lists GP practices, care homes, prisons, the armed forces and the
+pharmaceutical industry, clinical trials and the post of pharmacy assessor; some technicians go on to train as
+pharmacists. % ledger: phtech:uk-where, phtech:uk-ncs-moves
+
+\paragraph{Pay of the next posts.} In the UK the careers service gives \gbp{39000} for an experienced technician
+against \gbp{28000} for a starter; in India a senior pharmacist is one pay level above the pharmacist (level 6
+against level 5); in the US federal post the grade rises to GS-7, \usd{50460} at its first step.
+% ledger: phtech:uk-ncs-pay, phtech:in-senior, phtech:in-post, phtech:us-path
+
+\section{Related careers}
+Pharmacist; biomedical laboratory scientist (\cref{ch:biomedical-scientist}); dental hygienist
+(\cref{ch:dental-hygienist}); nurse (\cref{ch:nurse}). % ledger: phtech:all-isco
+
+\label{ch:pharmacy-technician:end}

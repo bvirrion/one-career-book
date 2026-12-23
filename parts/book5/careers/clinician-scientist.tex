@@ -1,0 +1,233 @@
+% Profile: clinician scientist (Book 5, written 2026-12-18, stint 14). Facts: sources/ledger/clinician-scientist.md;
+% shared rows from study-medicine.md (stmed), radiologist.md (rad), general-practitioner.md (gp),
+% emergency-physician.md (em). The pay table follows the academic doctor's usual posts; research grants and
+% contracts are in the text. Employers are not named; research programmes are named with their selectivity.
+% Codes (not printed): ISCO-08 2211/2212 with 2310; O*NET-SOC 19-1042.00 Medical Scientists, Except Epidemiologists;
+% 25-1071.00 Health Specialties Teachers, Postsecondary.
+\chapter{Clinician scientist}\label{ch:clinician-scientist}
+\omimg{book5/ai/clinician-scientist-lab-meeting.jpg}{0.72\linewidth}{A research meeting at the end of a clinic:
+the clinician scientist brings questions from the patients to the laboratory and takes the answers back to the ward.}
+
+\begin{ataglance}
+\glance{The job}{A doctor who divides the working week between patients and research: clinical trials, laboratory
+studies or studies of patient records, carried out in a university hospital or a research institute.}% ledger: clsci:uk-iat, clsci:es-aes
+\glance{Route in}{A medical degree, specialty training and a doctorate, taken one after the other or in combined
+programmes: an MD-PhD (the US), academic training posts with protected research time (the UK), research contracts
+after the residency (Spain), a research year during the internship (France).}% ledger: clsci:us-mstp, clsci:uk-iat, clsci:es-aes, clsci:fr-rech
+\glance{Licence}{Registration as a doctor and, usually, the specialist title; a doctorate (PhD) for most academic
+posts.}% ledger: clsci:uk-iat, clsci:us-mstp
+\glance{Pay}{At entry from \usd{2330} a year (Indonesia, the internship allowance) to \usd{95772} (a US resident);
+at 10 years from \usd{2469} (Indonesia, civil-service basic pay) to \usd{275930} (the US median of all
+physicians).}% ledger: gp:id-bbh, stmed:us-res, stmed:id-3b, stmed:us-oes
+\glance{Hours}{The clinical week of the specialty, with research time protected in the timetable: a quarter of the
+week for an English academic clinical fellow.}% ledger: clsci:uk-iat
+\glance{Status}{Salaried, in university hospitals and research institutes, often on fixed-term contracts and
+grants.}% ledger: clsci:es-aes, clsci:uk-iat
+\end{ataglance}
+
+\section{The job}
+The clinician scientist is a doctor, often a specialist, who keeps a clinical practice and
+spends a fixed part of the week on research. Spain's research contracts state the aim plainly: a research training
+plan carried out while keeping clinical work in the specialty, or clinical work combined with research.
+% ledger: clsci:es-aes, clsci:uk-iat
+
+\paragraph{The research.} In the laboratory, with patients or on data from populations. Spain funds independent
+clinical research with medicines, not promoted by industry, in a call of its own (16 projects in 2026).
+% ledger: clsci:es-aes
+
+\paragraph{The clinic.} The clinical part of the week is the specialty's ordinary work: the ward, the clinic, the
+operating list, the on-call rota. Spain pays for other professionals to take over part of the clinical work of
+investigators (67 such contracts in 2026), so that the research time is real. % ledger: clsci:es-aes
+
+\paragraph{Teaching.} In university hospitals the clinician scientist also teaches: French hospital-university
+staff hold two posts at once, a university post and a hospital post, each paid separately. % ledger: clsci:fr-hu
+
+\paragraph{Funding.} Much of the career runs on competitive grants and fixed-term contracts: doctoral fellowships,
+research contracts, and later grants that pay for a team. % ledger: clsci:uk-iat, clsci:es-aes
+
+\input{parts/book5/people/clinician-scientist} % Who does this job: best-guess charts (user 2026-12-18)
+
+\section{A working day}
+\paragraph{Split weeks.} The week is divided, not the day: in England an academic clinical fellow has a quarter of
+the time protected for research and spends the rest in clinical training; in the specialised foundation programme
+the share is a fifth. % ledger: clsci:uk-iat
+
+\paragraph{Research days.} Work on the study in hand and on the next application: doctoral fellowships are won
+from funders (in England the Wellcome Trust, the Medical Research Council, the NIHR or charities), contracts and
+projects in national calls. % ledger: clsci:uk-iat, clsci:es-aes
+
+\paragraph{Clinical days.} The specialty's clinical work, which Spain's contracts require the researcher to keep
+up. % ledger: clsci:es-aes
+
+\paragraph{Hours.} Academic medical specialists in Dutch university hospitals work 40 to 48 hours a week, excluding
+on-call duties; the on-call rota of the specialty comes on top. % ledger: stmed:nl-extra
+
+\section{Routes in}
+The medical degree is described with the general practitioner (\cref{ch:general-practitioner}). The research training
+comes beside or after it: combined MD-PhD programmes (the US; the Netherlands' master for physician-researchers), a
+national pathway of academic training posts (the UK), research contracts after the residency (Spain), a research
+year during the internship and then hospital-university posts (France).
+% ledger: clsci:us-mstp, clsci:nl-ako, clsci:uk-iat, clsci:es-aes, clsci:fr-rech, clsci:fr-hu
+
+\paragraph{Moving between countries.} The basic medical degree is recognised automatically throughout the European
+Union; a specialist title is recognised automatically only where the specialty figures for both countries in the EU
+directive's list. % ledger: gp:all-eu
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.6cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (sec) at (0,0.9) {Upper secondary\\ school};
+\node[box] (med) at (3.3,1.8) {Medical degree};
+\node[box] (mdp) at (3.3,0) {MD-PhD or\\ research master};
+\node[box] (spe) at (6.6,0.9) {Specialty training\\ with research\\ time};
+\node[box] (phd) at (9.9,0.9) {Doctorate\\ (PhD)};
+\node[box] (job) at (13.2,0.9) {Clinician\\ scientist};
+\draw[->, omCard] (sec.east) -- (med.west); \draw[->, omCard] (sec.east) -- (mdp.west);
+\draw[->, omCard] (med.east) -- (spe.west); \draw[->, omCard] (mdp.east) -- (spe.west);
+\draw[->, omCard] (spe) -- (phd); \draw[->, omCard] (phd) -- (job);
+\end{tikzpicture}% ledger: clsci:us-mstp, clsci:nl-ako, clsci:uk-iat
+\par\smallskip{\small The usual route: a medical degree (or a combined MD-PhD or research master), specialty
+training with protected research time, and a doctorate, taken in sequence or woven together.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xll@{}}
+\toprule
+Country & Usual route (local name) & Research training & Then \\
+\midrule
+France & \loc{Internat} with an \loc{année recherche}, then \loc{chef de clinique} & 1 year + PhD & MCU-PH, PU-PH \\% ledger: clsci:fr-rech, clsci:fr-hu
+Netherlands & \loc{Geneeskunde} or a research master, PhD, specialty & PhD & academic specialist \\% ledger: clsci:nl-ako, stmed:nl-aios, stmed:nl-ums
+Spain & Residency, then a Río Hortega or Juan Rodés contract & contract & specialist \\% ledger: clsci:es-aes
+Portugal & \loc{Mestrado integrado}, then the specialty internship & \nodata & \loc{assistente} \\% ledger: stmed:pt-int
+Brazil & \loc{Graduação em Medicina}, then a residency & \nodata & specialist \\% ledger: gp:br-degree, stmed:br-bolsa
+India & MBBS and internship, MD, senior residency & \nodata & faculty \\% ledger: gp:in-mbbs, anae:in-md, stmed:in-sr
+Indonesia & Medical degree, internship, specialist programme & \nodata & specialist \\% ledger: gp:id-int
+Saudi Arabia & Medical degree, internship year, residency & \nodata & consultant \\% ledger: stmed:sa-kau
+United States & MD-PhD (MSTP) or MD, then residency and fellowship & PhD & faculty \\% ledger: clsci:us-mstp, stmed:us-route
+United Kingdom & Foundation, academic fellowship, PhD, lectureship & 3 + PhD + 4 years & senior lecturer \\% ledger: clsci:uk-iat
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{How selective it is, and where to study}
+\paragraph{The medical degree.} Entry to medicine is selective in all ten countries; the named schools and their
+figures are given with the general practitioner (\cref{ch:general-practitioner}). % ledger: stmed:us-aamc25, stmed:uk-ucas
+
+\paragraph{Combined programmes.} Maastricht University's master \loc{Arts-Klinisch Onderzoeker} admits at most 50
+students a year by competitive selection, 25 of the places reserved for its own bachelor's graduates; it trains
+doctors who are also clinical researchers. In the US the Medical Scientist Training Program, which pays the stipends
+and tuition of MD-PhD and DO-PhD students in one programme per institution, has supported more than 14,000 trainees
+since 1975; women were 47 \% of its trainees in 2020, against 36 \% in 2006. It is open to US citizens and permanent
+residents. % ledger: clsci:nl-ako, clsci:us-mstp, clsci:us-mstp-n
+
+\paragraph{Research contracts and posts.} Spain's 2026 health research calls funded 76 Río Hortega contracts for
+specialists who have just finished their residency and 25 Juan Rodés contracts for clinicians with a research
+record; 38 Sara Borrell and 25 Miguel Servet contracts went to researchers with an accredited record. The University
+of Bristol alone has about 120 resident doctors on academic clinical fellowships and clinical lectureships.
+% ledger: clsci:es-aes, clsci:uk-n
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Programme or post & Places and selectivity \\
+\midrule
+Netherlands & \loc{Arts-Klinisch Onderzoeker}, Maastricht & at most 50 a year, by selection; 25 for its own graduates \\% ledger: clsci:nl-ako
+Spain & Río Hortega; Juan Rodés; Miguel Servet; Sara Borrell & 76; 25; 25; 38 contracts in 2026 \\% ledger: clsci:es-aes
+United States & Medical Scientist Training Program & 14,000 trainees since 1975 \\% ledger: clsci:us-mstp, clsci:us-mstp-n
+United Kingdom & Academic posts, University of Bristol & about 120 resident doctors \\% ledger: clsci:uk-n
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{Pay by experience}
+\begin{measure}
+Base pay on the academic doctor's usual posts. Experience counts from the first paid post after the medical degree:
+France \loc{interne} years 1 and 3, then an \loc{interne}'s research year; the Netherlands the university hospitals'
+scale for doctors in training, on which research years as a doctor-researcher count, then the academic specialist;
+Spain resident years 1 and 3, then the hospital specialist; Portugal the common year and the internship years;
+Brazil the resident's grant, then the specialist; India the junior resident in the MD, then the senior resident;
+Saudi Arabia the resident, then the registrar; the US UC San Diego's residents in postgraduate years 1, 3 and 5,
+then the May 2025 median of all physicians, as no figure is published for physician-scientists; England the
+foundation year, the academic clinical fellow and two later resident pay points of the doctoral fellowship and the
+clinical lectureship. Indian, Indonesian and Saudi figures are basic pay, without the allowances. Four cells
+(\textsf{E}) are estimates: France uses the hospital practitioner's scale as a stand-in for the lecturer-hospital
+practitioner, whose university salary was not found; Spain adds one seniority supplement; India assumes a post at
+level 11 with five increments; Brazil applies the Dutch academic specialist's growth over five steps.
+% ledger: stmed:fr-int-1, stmed:fr-int-3, clsci:fr-rech, clsci:fr-est-10, stmed:nl-aios, stmed:nl-ums, stmed:es-res, stmed:es-fea, stmed:pt-int, stmed:pt-car, stmed:br-bolsa, stmed:br-ebserh, em:in-jr, stmed:in-sr, stmed:sa-res, stmed:sa-reg, stmed:us-res, stmed:us-oes, stmed:uk-fy, clsci:uk-iat, rad:es-est-10, rad:in-est-10, rad:br-est-10
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/clinician-scientist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{clinician-scientist}{Base pay of a clinician scientist on the academic doctor's usual posts (training posts
+first) at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power
+parity.}
+
+\paragraph{What the academic posts add.} English trainees on the academic pathway receive an academia premium of
+\gbp{5614} a year on top of the resident doctors' scale. French hospital-university staff draw two salaries; the
+hospital part alone is \eur{18659} to \eur{21728} a year for a \loc{chef de clinique}, \eur{34690} to \eur{50451}
+for a lecturer-hospital practitioner and \eur{40304} to \eur{60930} for a professor-hospital practitioner, with the
+university salary on top. Dutch university hospitals pay professor-specialists \eur{150372} to \eur{184716} a year
+before the holiday allowance and the year-end payment. % ledger: clsci:uk-prem, clsci:fr-hu, clsci:nl-hms
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Two jobs in one.} Clinical duties and research compete for the same week; protected research time is
+written into the posts (a quarter of the week for an English academic clinical fellow). % ledger: clsci:uk-iat
+\item \textbf{Fixed-term funding.} Doctoral fellowships, lectureships and research contracts run for a set number of
+years; Spain's most senior research contracts come with an aid towards a permanent post. % ledger: clsci:uk-iat, clsci:es-aes
+\item \textbf{Competition.} Grants and contracts are awarded by competition: Spain funded 76 Río Hortega and 25
+Juan Rodés contracts in 2026. % ledger: clsci:es-aes
+\item \textbf{Hours.} The specialty's clinical hours and on-call rota, with research on top or in the protected
+time. % ledger: stmed:nl-extra
+\end{itemize}
+
+\section{Where it leads}
+The clinician scientist moves from training posts to an independent research programme with a team and grants, and
+from lecturer to professor, while keeping the specialist's clinical work. % ledger: clsci:uk-iat, clsci:fr-hu
+
+\paragraph{Senior lecturer and professor.} In England the training pathway ends with a senior lectureship at
+consultant level; in France the hospital-university career runs from \loc{chef de clinique} to lecturer and then
+professor-hospital practitioner; Dutch university hospitals have a professor-specialist scale above the academic
+specialist's. % ledger: clsci:uk-iat, clsci:fr-hu, clsci:nl-hms
+
+\paragraph{Independent research posts.} Spain's Miguel Servet and Sara Borrell contracts go to researchers with an
+accredited record and come with an aid towards a permanent post. % ledger: clsci:es-aes
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (en) at (0,0) {Clinical lecturer\\ or fellow};
+\node[role] (sr) at (5.2,1.6) {Senior lecturer\\ (consultant level)};
+\node[role] (ir) at (5.2,-0.6) {Independent\\ research post};
+\node[role] (hd) at (10.4,1.6) {Professor};
+\node[lat] (ph) at (0,-3.4) {Pharmaceutical\\ physician};
+\node[lat] (pu) at (5.2,-3.4) {Public health\\ and regulators};
+\node[lat] (cl) at (10.4,-3.4) {Full-time\\ clinical post};
+\draw[->, omCard] (en.east) -- node[yrs, above, sloped] {PhD, CCT} (sr.west);
+\draw[->, omCard] (en.east) -- node[yrs, below, sloped] {grant} (ir.west);
+\draw[->, omCard] (sr.east) -- node[yrs, above] {years} (hd.west);
+\draw[omCard, dashed] (en.south) -- (0,-2.4) -- (10.4,-2.4);
+\draw[->, omCard, dashed] (0,-2.4) -- (ph.north);
+\draw[->, omCard, dashed] (5.2,-2.4) -- (pu.north);
+\draw[->, omCard, dashed] (10.4,-2.4) -- (cl.north);
+\end{tikzpicture}% ledger: clsci:uk-iat, clsci:fr-hu, clsci:es-aes
+\par\smallskip{\small The usual moves of a clinician scientist; dashed: neighbouring careers entered from it.}
+\end{omfigure}
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Pharmaceutical physician} (\cref{ch:pharmaceutical-physician}): medicines from trial to market.
+\item \textbf{Clinical geneticist} (\cref{ch:clinical-geneticist}): a specialty close to research.
+\item \textbf{Medical oncologist} (\cref{ch:medical-oncologist}): many patients treated within trials.
+\item \textbf{Public health physician} (\cref{ch:public-health-physician}): research on populations.
+\item \textbf{Clinical research associate} (Book~8): monitors clinical trials.
+\item \textbf{University lecturer} (Book~12): teaching and research in any field.
+\end{itemize}
+\label{ch:clinician-scientist:end}

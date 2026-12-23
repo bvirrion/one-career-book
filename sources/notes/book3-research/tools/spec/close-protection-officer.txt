@@ -1,0 +1,260 @@
+@@slug close-protection-officer
+@@title Close protection officer
+@@prefix clpro
+@@job_en a close protection officer (bodyguard)
+@@paywho an employed close protection officer
+@@codes ISCO-08 5414 Security guards; O*NET 33-9032.00; SOC 2020 3319; ROME K2503; RNCP38002
+@@shared `cleanpay`, `guard`, `minw`, `indpay`, `hosp`, `bls`
+@@sources
+UK-NCS | National Careers Service, bodyguard | https://nationalcareers.service.gov.uk/job-profiles/bodyguard
+UK-SPEC | Security Industry Authority, knowledge and skills specification, close protection, 2022 | https://assets.publishing.service.gov.uk/media/62389474e90e0779a0082628/sia-cp-specification-2022.pdf
+UK-REF | Security Industry Authority, new refresher training for close protection operatives, 27 August 2025 | https://www.gov.uk/government/news/sia-announces-new-refresher-training-for-close-protection-operatives
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+FR-RNCP | France compétences, RNCP38002, Agent de protection physique des personnes | https://www.francecompetences.fr/recherche/rncp/38002/
+NL-SBB | SBB, certificate supplement, Persoonsbeveiliger, 2014 | https://s-bb.nl/media/0fepmlcw/persoonsbeveiliger-90544-0809-nl-april2014.pdf
+ES-RD2364 | Spain, Real Decreto 2364/1994, rules on private security, current text | https://www.boe.es/buscar/act.php?id=BOE-A-1995-608
+ES-INT318 | Spain, Orden INT/318/2011 on private security staff, current text | https://www.boe.es/buscar/act.php?id=BOE-A-2011-3172
+PT-LEI34 | Portugal, Lei 34/2013, private security, current text (Procuradoria-Geral Distrital de Lisboa) | https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1924&tabela=leis
+BR-L14967 | Brazil, Lei 14.967 of 9 September 2024, statute of private security (Câmara dos Deputados) | https://www2.camara.leg.br/legin/fed/lei/2024/lei-14967-9-setembro-2024-796214-publicacaooriginal-172963-pl.html
+UK-PI | Security Industry Authority, knowledge and skills specification, physical intervention for close protection operatives, 2022 | https://assets.publishing.service.gov.uk/media/6238955a8fa8f540eb4c12f6/sia-cp-physical-intervention-specification-2022.pdf
+@@rows
+uk-tasks | United Kingdom, tasks: protects clients from terrorism, political opponents, stalkers and over-eager press and fans; checks and secures places before the client arrives; notices suspicious behaviour; calms situations; takes the client out of danger; drives or travels with the client | text | text | UK-NCS
+uk-hours | United Kingdom: 37 to 51 hours a week, variable; evenings, weekends, public holidays, nights away from home | 37--51 | hours a week | UK-NCS
+uk-place | United Kingdom: at the client's firm or home, partly outdoors; smart business clothes | text | text | UK-NCS
+uk-day | United Kingdom, careers service: 150 to over 300 pounds a day, by place, risk and threat; no yearly figure | 150--300 | GBP a day | UK-NCS
+uk-entry | United Kingdom: from 18; level-3 certificate for close protection, close-protection first aid, licence, driving licence, background checks; good fitness; experience in police, army or prisons useful | 3; 18 | level; age | UK-NCS
+uk-women | United Kingdom: growing demand for women in the job | text | text | UK-NCS
+uk-up | United Kingdom, next steps: surveillance, driving, residential security, advice on risks, training of bodyguards; work directly for an organisation or through an agency | text | text | UK-NCS
+uk-spec | United Kingdom, course: thirteen subjects: roles, law, threat and risk, personal skills, watching for surveillance, searches, moving on foot, security of a venue, routes, reconnaissance, journeys, a full assignment, terror threat | 13 | subjects | UK-SPEC
+uk-plan | United Kingdom, course: main and reserve routes, choice of transport, an advance party that visits the place first, briefing, handover and debriefing | text | text | UK-SPEC
+uk-foot | United Kingdom, course: positions of the team on foot, covering the protected person with the body, evacuation on foot | text | text | UK-SPEC
+uk-polite | United Kingdom, course: etiquette, dress and protocol with different clients; teamwork; radio and phonetic alphabet; notes after an attack or the use of force | text | text | UK-SPEC
+uk-watch | United Kingdom, course: how to notice that someone is following; unwanted attention from criminals, media, followers, stalkers | text | text | UK-SPEC
+uk-client | United Kingdom, course: the client, who pays, and the principal, who is protected, may be two different people | 2 | persons | UK-SPEC
+uk-ref | United Kingdom: since April 2026 refresher training before each renewal: physical intervention, searches, people in vulnerable situations, terror threat; the licence also covers door supervision and guarding | text | text | UK-REF
+uk-ashe | United Kingdom, protective service associate professionals not placed elsewhere, full-time, 2025: a tenth below 28,256.2, a quarter below 34,702.8, median 43,957.0, a quarter above 55,156.3 | 28256.2; 34702.8; 43957.0; 55156.3 | GBP a year | UK-ASHE-14
+fr-job | France: guards politicians, artists, athletes, senior officials and heads of firms on private and business journeys, looks after their safety and their private life, and drives if the contract says so; alone or in a team | text | text | FR-RNCP
+fr-gear | France: always in radio contact with the team; bulletproof vest or shielding briefcase on risky missions; without a weapon | text | text | FR-RNCP
+fr-spy | France, certificate: also protects confidential information against industrial spying | text | text | FR-RNCP
+fr-exam | France, certificate: the candidate prepares a mission file, defends it before three jury members and carries out at least one full mission in real conditions; French at level B1 | 3; 1 | members; mission | FR-RNCP
+fr-card | France: professional card valid 5 years after a check of police files; former police officers and soldiers may be exempt from the training; foreigners need five years of residence | 5; 5 | years | FR-RNCP
+fr-rate | France: 94 people obtained the certificate in 2022, 65 in 2021; six months later 78 % of those of 2022 had work, 43 % in the job; of those of 2021, 20 % were in the job after two years | 94; 65; 78; 43; 20 | persons; % | FR-RNCP
+nl-tasks | Netherlands, certificate: watches as a precaution, explores places beforehand, accompanies, drives and shields a protected person, acts under acute threat | 6 | tasks | NL-SBB
+nl-hours | Netherlands: irregular, at any hour of day or night; for one assignment or as the permanent guard of one person; at work and in private life | text | text | NL-SBB
+nl-train | Netherlands: diploma of level 2, 2 years on average, after lower vocational school; regulated job | 2; 2 | level; years | NL-SBB
+nl-up | Netherlands: on to a leading or coordinating post, depending on the size of the firm; firms use courses, often abroad | text | text | NL-SBB
+es-func | Spain: only bodyguards of licensed security firms may protect people; they accompany and defend persons who are not public authorities, their life, body and freedom | text | text | ES-RD2364
+es-permit | Spain: each contract needs its own permission from the police, with the risks set out; the firm reports the names of the team, every change, and the end within 48 hours | 48 | hours | ES-RD2364
+es-body | Spain: at least 1.70 metres tall for men and 1.65 for women, on top of the conditions for guards | 1.70; 1.65 | metres | ES-RD2364
+es-arm | Spain: weapon carried unseen and used only against an attack on life, body or freedom, in proportion; left in the armoury after the service; firearms licence C | text | text | ES-RD2364
+es-shoot | Spain: plain clothes, 9 millimetre pistol, shooting exercise every three months with at least 25 shots | 9; 3; 25 | mm; months; shots | ES-INT318
+es-mod | Spain: 60 hours of special modules on top of the guard's course | 60 | hours | ES-INT318
+es-sen | Derived, Spain: total a year of a bodyguard with one supplement for five years' service, then two, in 15 payments (23,118.21 + 45.86 x 15; x 30) | 23806.11; 24494.01 | EUR a year | ES-RD2364
+pt-func | Portugal, law: the guard for personal protection and accompaniment does personal protection only; one of nine specialities, each with its own card | 9 | specialities | PT-LEI34
+br-serv | Brazil, statute of 2024: personal security, to keep people unharmed, is a service of licensed firms and may be armed under the rules | text | text | BR-L14967
+fr-est | Estimate, France: no coefficient found for bodyguards; placed by this book at coefficients 150, 160 and 175 of operating staff, with the seniority bonus of 2 % after four years and 8 % after ten (cleanpay:fr-1351, cleanpay:fr-1351-sen) | 2039.33; 2152.09; 2195.13; 2513.20 | EUR a month | FR-RNCP
+nl-est | Estimate, Netherlands: bodyguards not named among the jobs of the agreement; placed by this book in scale 4, guard B (cleanpay:nl-pb), steps 2, 4, 6 and 12 | 2826; 2941; 3057; 3403 | EUR a month | NL-SBB
+in-est | Estimate, India: placed by this book at the legal minimum of armed guards in the central sphere (minw:in-watch), 26 days, areas C and A | 24258; 28886 | INR a month | UK-NCS
+sa-est | Estimate, Saudi Arabia: nothing found for the job; placed by this book in class B of the government's wage scale (hosp:sa-cells), steps 1, 3, 4, 6 and 11 | 3560; 3890; 4055; 4385; 5210 | SAR a month | UK-NCS
+us-est | Estimate, United States: no figure for bodyguards alone; the upper half of the pay of security guards (bls:security-guards-guard): the median, then a quarter and half of the way to the pay above which a tenth lie, then that pay | 38020; 43225; 48430; 58840 | USD a year | UK-NCS
+fr-pub | France: the protection of political figures and foreign heads of state is the task of a public service, the Service de la protection, staffed by police officers | text | text | FR-RNCP
+uk-code | United Kingdom, code of behaviour in the course: polite and fair to everyone, no bribe, no alcohol or drugs, alert at all times, no object that could look threatening, every incident reported | text | text | UK-SPEC
+uk-venue | United Kingdom, course on venues: search of the place, work with the house's own security staff, spots without radio contact, alarms, safe rooms, ways out | text | text | UK-SPEC
+uk-inc | United Kingdom, course on incidents: car accidents, sudden illness, quarrels in the team or with the protected person, attacks, lost property, breaches of security | text | text | UK-SPEC
+uk-car | United Kingdom, course on journeys: checks of the vehicle, other means of transport in reserve, getting in and out of the car | text | text | UK-SPEC
+uk-threat | United Kingdom, course: a threat assessment for the person and one for each place; the risk is weighed again while the work goes on | text | text | UK-SPEC
+fr-where | France: may be sent by an embassy, a prefecture, a local authority, an insurance firm, a bank or another company; in France and abroad | text | text | FR-RNCP
+es-limit | Spain: bodyguards may not check identities, arrest or stop people from moving, unless there is an attack or a clear attempt; anyone held goes to the police at once and is not questioned | text | text | ES-RD2364
+es-risk | Spain: the police weigh the kind of risk, its gravity and probability, and may decide that measures of self-protection are enough | text | text | ES-RD2364
+uk-rights | United Kingdom: as to the use of force a close protection operative has the same rights as any private person and no more | text | text | UK-PI
+uk-before | United Kingdom, units to pass before the special training in physical intervention: principles and practice of close protection, conflict management, door supervision for close protection, general physical intervention | 5 | units | UK-PI
+uk-map | United Kingdom, course on routes: a main and a reserve route planned with electronic tools and on paper maps, with the timing | 2 | routes | UK-SPEC
+uk-terror | United Kingdom, course: forms of attack with firearms, knives, vehicles, explosives and acid; behaviour that shows someone is exploring a place for an attack | text | text | UK-SPEC
+nl-from | Netherlands: entry with the lower secondary vocational certificate; in the work-based route four days a week in a firm and one at school | 4; 1 | days | NL-SBB
+uk-close | United Kingdom, course: freeing the protected person from unwelcome embraces and holds, protecting them from blows, keeping others away without causing pain, clear and short orders to the person and the team in an emergency, a tighter ring of protection under an immediate threat | text | text | UK-PI
+@@pay
+@fr|month|12|2026|Agreement of private security, coefficients placed by this book, with the seniority bonus.
+0 2039.33 E fr-est cleanpay:fr-1351|coefficient 150
+2-3 2152.09 E fr-est cleanpay:fr-1351|coefficient 160
+5 2195.13 E fr-est cleanpay:fr-1351-sen|coefficient 160 with the bonus after four years
+10 2513.20 E fr-est cleanpay:fr-1351-sen|coefficient 175 with the bonus after ten years
+@nl|month|12|2026|Agreement of private security, scale 4, placed by this book, 36 hours a week.
+0 2826 E nl-est cleanpay:nl-pb|scale 4, first step shown
+2-3 2941 E nl-est cleanpay:nl-pb|scale 4, two steps further
+5 3057 E nl-est cleanpay:nl-pb|scale 4, four steps further
+10 3403 E nl-est cleanpay:nl-pb|scale 4, last step
+@es|year||2026|State agreement of security companies, bodyguard, without the monthly supplement for the post.
+0 23118.21 A cleanpay:es-seg
+2-3 23118.21 A cleanpay:es-seg
+5 23806.11 A es-sen cleanpay:es-seg-sen
+10 24494.01 A es-sen cleanpay:es-seg-sen
+@pt|month|14|2026|Agreement of security companies, guard; no separate line for personal protection.
+0 1015.95 A cleanpay:pt-seg
+2-3 1015.95 A cleanpay:pt-seg
+5 1015.95 A cleanpay:pt-seg
+10 1015.95 A cleanpay:pt-seg
+@br|month|13|2026|Agreement of Rio Grande do Sul, personal protection, 220 hours a month; the supplement for danger is not included.
+0 2657.60 A cleanpay:br-vig
+2-3 2657.60 A cleanpay:br-vig
+5 2657.60 A cleanpay:br-vig
+10 2657.60 A cleanpay:br-vig
+@in|month|12|2026|Legal minimum of armed guards, central sphere, October 2026, 26 days a month, areas C to A.
+0 24258,28886 E in-est minw:in-watch|the legal minimum of armed guards
+2-3 24258,28886 E in-est minw:in-watch|the legal minimum of armed guards
+5 24258,28886 E in-est minw:in-watch|the legal minimum of armed guards
+10 24258,28886 E in-est minw:in-watch|the legal minimum of armed guards
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Government wages scale for Saudis, class B, placed by this book.
+0 3560 E sa-est hosp:sa-cells|class B, step 1
+2-3 3890,4055 E sa-est hosp:sa-cells|class B, steps 3 and 4
+5 4385 E sa-est hosp:sa-cells|class B, step 6
+10 5210 E sa-est hosp:sa-cells|class B, step 11
+@us|year||2025|Upper half of the pay of all security guards; no figure for bodyguards alone.
+0 38020 E us-est bls:security-guards-guard|the median of all security guards
+2-3 43225 E us-est bls:security-guards-guard|a quarter of the way from there to the highest tenth
+5 48430 E us-est bls:security-guards-guard|half of the way
+10 58840 E us-est bls:security-guards-guard|the pay above which a tenth of the guards lie
+@uk|year||2025|A wider group of security and protective specialists, full-time; many bodyguards are paid by the day.
+0 28256.2 E uk-ashe|the pay below which a tenth of the group lie
+2-3 34702.8 E uk-ashe|the pay below which a quarter of the group lie
+5 43957.0 E uk-ashe|the median of the group
+10 55156.3 E uk-ashe|the pay above which a quarter of the group lie
+@@people
+bodyguards
+14/58/33, 52/92/74, 26/80/54, 28/80/54, 8/52/27
+{100}{12}{103}{12}
+thinking three steps ahead: what could go wrong at the door, on the road and on the way out.
+@@img
+close-protection-officer-car
+A close protection officer looks along the street before the car door opens.
+Morning in front of an office building in Johannesburg, a close protection officer, a Black South African woman in her forties in a plain dark trouser suit with a small earpiece, stands beside a dark saloon car with one hand near the rear door and looks along the pavement; a second officer, a man in his thirties of Indian origin in a grey suit, waits by the building entrance; the passenger is only a shape behind the glass; no lettering, no logos, no visible number plate, no weapon.
+@@glance
+The job: Keeps one person safe, at work, on the road and at home. {{uk-tasks, fr-job, nl-hours}}
+Route in: A special course and a licence, often after the police or the army. {{uk-entry, fr-card}}
+Hours: 37 to 51 a week, irregular, with nights away from home. {{uk-hours, nl-hours}}
+Core skill: Planning: routes, places, exits. {{uk-plan, nl-tasks}}
+Status: Employee of a security firm, or paid by the day. {{es-func, uk-day}}
+@@job
+A close protection officer, or bodyguard, protects the life of one person and that person's privacy. {{fr-job, uk-tasks}}
+- Assess: who could threaten, where and how. {{uk-spec, uk-tasks}}
+- Explore: the hotel, the hall, the exits, before the visit. {{uk-plan, nl-tasks}}
+- Travel: main route, reserve route, driver. {{uk-plan}}
+- Accompany: on foot, close but discreet. {{uk-foot, es-shoot}}
+- React: cover, move, leave. {{uk-foot, uk-tasks}}
+- Report: briefing, handover, notes. {{uk-plan, uk-polite}}
+P Whom do they protect? :: Politicians, artists, athletes, senior officials and heads of firms, on private and on business journeys. {{fr-job}}
+P From what? :: Attacks, stalkers, political opponents, but also photographers and fans who come too close. {{uk-tasks}}
+P Client and principal. :: The client pays, the principal is protected. British courses teach the difference, because they may be two people. {{uk-client}}
+P Being followed. :: Officers learn to notice the same car or face twice, and to find out whether it is chance. {{uk-watch}}
+P Two assessments. :: One concerns the person, one the place. Both are weighed again while the work goes on. {{uk-threat}}
+P The place. :: Before a visit the officer searches the venue, meets its own security staff, and notes safe rooms, ways out and spots where the radio fails. {{uk-venue}}
+P The car. :: Vehicles are checked, another means of transport waits in reserve, and getting in and out is practised. {{uk-car}}
+P Not only attacks. :: Courses also prepare for road accidents, sudden illness, lost property, and quarrels with the protected person. {{uk-inc}}
+P Papers too. :: The French certificate includes the protection of confidential information against industrial spying. {{fr-spy}}
+P Weapons. :: Spanish bodyguards carry a 9 millimetre pistol out of sight, and may use it only against an attack on life, body or freedom. The French certificate prepares for work without a weapon, with a shielding briefcase or a vest when the risk is high. {{es-shoot, es-arm, fr-gear}}
+P Limits. :: A Spanish bodyguard may not check identities or hold anyone, except during an attack or a clear attempt. Whoever is held goes to the police at once and is not questioned. {{es-limit}}
+P Not for authorities. :: In Spain private bodyguards protect people who hold no public office. Every single contract needs permission from the police, who may answer that simpler measures are enough. {{es-func, es-permit, es-risk}}
+P No special powers. :: In the United Kingdom an officer may use force only as any private person may. {{uk-rights}}
+P Maps on paper. :: British courses teach route planning with a paper atlas as well as with electronic tools. {{uk-map}}
+P Under attack. :: Orders to the protected person are short and clear, and the ring around them tightens. Officers practise freeing a person from an unwelcome embrace and warding off blows, without causing pain. {{uk-close}}
+@@day
+P Six o'clock. :: She drives the route to the conference hall once, without the client. A road is closed; the reserve route becomes the main one. {{uk-plan}}
+P Half past eight. :: Two minutes from the car to the lift. A colleague walks ahead, she stays half a step behind and to the left. {{uk-foot}}
+P Eleven. :: The client speaks on stage. She does not listen; she watches hands. {{uk-tasks}}
+P Half past one. :: A man wants a photograph and does not let go of the client's sleeve. She steps between them and thanks him for his patience. {{uk-tasks, uk-polite}}
+P Nine in the evening. :: The hotel corridor is quiet. She hands over to the night colleague: times, faces, tomorrow's plan. {{uk-plan, uk-hours}}
+@@routes
+The course is short, but it comes on top of something: a guard's licence, or years in the police, the army or prisons. {{es-mod, fr-card, uk-entry}}
+@@fig
+Security guard,/police or/army
+Special/course
+Licence/or card
+Close/protection/officer
+Team leader,/adviser
+In Spain the guard's course comes first, then sixty more hours.
+es-mod, fr-card, uk-entry, uk-up
+@@table
+fr | title \loc{Agent de protection physique des personnes} (close protection agent) | \nodata | professional card for five years; French at level B1 | fr-exam, fr-card
+nl | diploma \loc{Persoonsbeveiliger} (close protection officer), level 2 | 2 | regulated job; the document dates from 2014 | nl-train
+es | guard's course, then 60 hours | 0.2 | licence, height, firearms licence, shooting every three months | es-mod, es-body, es-shoot
+pt | card for personal protection and accompaniment | \nodata | psychological assessment, criminal record | pt-func, guard:pt-card
+br | guard's course of at least 200 hours | 0.1 | from 21, no criminal record; service by a licensed firm | guard:br-req, br-serv
+in | guard's apprenticeship, after 10th grade | 1.3 | none found for bodyguards alone | guard:in-appr
+id | basic guard training \loc{Gada Pratama}, then special courses | 0.1 | police certificate of good conduct | guard:id-gada, guard:id-up
+sa | \nodata | \nodata | guards of security firms must be Saudis | guard:sa-law
+us | state registration as a guard, as in New York | 8 hours before, 16 on the job | training with firearms for armed work | guard:us-ny
+uk | level-3 certificate and first aid | \nodata | licence every three years, driving licence, from 18 | uk-entry, guard:uk-lic
+@@move
+P Moving between countries. :: French officers may work anywhere in the world, but licences are national. Dutch firms send staff to courses abroad. Spain opens its tests to citizens of the European Union and the European Economic Area; France asks other foreigners for five years of residence. {{nl-up, guard:es-req, fr-card, fr-where}}
+@@select
+Few people train for the job, and fewer still are in it two years later. A clean record is a condition in France and in the United Kingdom. {{fr-rate, fr-card, uk-entry}}
+P France. :: The certificate went to 94 people in 2022. Six months later 78\,\% of them had work, 43\,\% as bodyguards. Of the 65 of the year before, a fifth were in the job after two years. {{fr-rate}}
+P The French examination. :: The candidate plans a mission, defends the file before three jury members, and carries out at least one full mission in real conditions. {{fr-exam}}
+P Spain. :: The guards' test comes first: exercises, then a hundred questions. A bodyguard must also be at least 1.70 metres tall, or 1.65 for women. {{guard:es-test, es-body}}
+P United Kingdom. :: The course has thirteen subjects, from the law to a complete assignment. First aid and a driving licence are asked for as well. {{uk-spec, uk-entry}}
+P Papers for France. :: An inquiry looks into police files before the card is given. Former police officers and soldiers may be spared the training. {{fr-card}}
+P Portugal. :: Personal protection is one of nine specialities of private security, each with a card of its own. Its holder may do nothing else. {{pt-func}}
+P Netherlands. :: The diploma takes two years on average and covers six tasks, from watching to acting under acute threat. {{nl-train, nl-tasks}}
+P Women wanted. :: The British careers service speaks of growing demand for women. {{uk-women}}
+P Renewal. :: Since April 2026 a British licence is renewed only after a refresher in physical intervention, searching and the terror threat. {{uk-ref}}
+P Step by step. :: British candidates pass five units, conflict management and door supervision among them, before the special training in physical intervention. {{uk-before}}
+P Learning on the job. :: The Dutch diploma is open after lower secondary vocational school. In the work-based route four days a week are spent in a firm and one at school. {{nl-from}}
+P United States. :: New York State asks for eight hours of training before the application and sixteen on the job, and armed guards add 47 hours with firearms. {{guard:us-ny}}
+@@measure
+Base pay of \textbf{employees}, full-time, without daily fees, travel or supplements. Only Spain and Brazil have a line for bodyguards in their agreements; Portugal pays them as guards. France and the Netherlands are placed by this book in the agreements of private security. For the United States the upper half of all security guards is shown, for the United Kingdom a wider group of protective specialists. India, Indonesia and Saudi Arabia are estimates from legal minimums and the state's scale. Public officers who protect ministers are not included. Figures marked \textsf{E} are estimates. {{fr-est, nl-est, us-est, uk-ashe, in-est, sa-est}}
+@@paytext
+P Spain. :: The agreement gives a bodyguard \eur{23118} a year, some \eur{2300} more than a guard, and \eur{312.99} a month as a supplement for the post. {{cleanpay:es-seg, cleanpay:es-seg-extra}}
+P Brazil. :: Personal protection pays a fifth more than guarding a building. {{cleanpay:br-vig}}
+P Paid by the day. :: British daily rates run from \gbp{150} to more than \gbp{300}, by place, risk and threat. {{uk-day}}
+P Seniority. :: Spanish bodyguards receive \eur{45.86} a month for each five years of service. {{cleanpay:es-seg-sen}}
+P A wide spread. :: In the British group with which bodyguards are counted, a quarter earn less than \gbp{34703} and a quarter more than \gbp{55156}. {{uk-ashe}}
+P Night hours. :: In Spain an hour at night brings \eur{1.26} more. {{cleanpay:es-seg-extra}}
+P Training time. :: In Spain compulsory training, shooting included, counts as paid work. {{cleanpay:es-seg-train}}
+P Netherlands. :: Weekend hours in private security bring 35\,\% more, night hours on weekdays 20\,\%, overtime 50\,\%. {{cleanpay:nl-pb-extra}}
+P France. :: Night hours and Sundays add 10\,\% in private security, public holidays 100\,\%. {{cleanpay:fr-1351-sen}}
+@@cond
+- Hours: Irregular, day and night. {{nl-hours}}
+- Places: Offices, homes, hotels, streets. {{uk-place, nl-hours}}
+- Clothes: Smart, never a uniform in Spain. {{uk-place, es-shoot}}
+- Attention: Alert at all times, no alcohol. {{uk-code}}
+P Away from home. :: British officers work evenings, weekends and public holidays, and spend nights elsewhere. {{uk-hours}}
+P Someone else's life. :: The officer is there at work and in private life, for a single assignment or as the permanent guard of one person, and looks after that person's privacy as well. {{nl-hours, fr-job}}
+P Who sends them? :: In France the order may come from a private client, an embassy, a prefecture, a bank or an insurance firm. {{fr-where}}
+P Danger. :: The task itself is to stand between a person and an attack. Vests and shielding briefcases are used on risky missions. {{uk-foot, fr-gear}}
+P Fitness. :: The British service asks for a good level of fitness and endurance. In Spain shooting is trained every three months, with at least 25 shots. {{uk-entry, es-shoot}}
+P Conduct. :: The British course includes a code: polite and fair to everyone, no bribes, no alcohol, every incident reported. {{uk-code}}
+P Rules and reports. :: The Spanish firm tells the police who is in the team, reports every change, and announces the end of a service within 48 hours. {{es-permit}}
+P Alone or in a team. :: A small assignment has one officer. Larger ones have positions around the protected person, a driver and an advance party. {{fr-job, uk-foot, uk-plan}}
+P Terror. :: The British course goes through attacks with knives, vehicles, explosives and acid, and the behaviour of someone who explores a place beforehand. {{uk-terror}}
+P Working time in Spain. :: Security staff work 1{,}782 hours a year, with at least thirteen hours between two shifts and one free weekend a month; the agreement allows exceptions. {{cleanpay:es-seg-time}}
+P Attention to health. :: Spanish guards and bodyguards must pass a medical and psychological examination before the tests. {{guard:es-req}}
+@@lead
+Experience leads to leading a team, to planning, and to advice. {{uk-up, nl-up}}
+@@map
+Security guard,/door/supervisor
+Close/protection/officer
+Team/leader
+Head of/security/operations
+Security/driver
+Residential/security
+Risk/adviser
+Trainer of/bodyguards
+uk-up, nl-up, fr-job, uk-ref
+@@leadtext
+P Specialists. :: British officers turn to surveillance, security driving or the protection of homes. {{uk-up}}
+P Adviser or trainer. :: Others assess risks for firms or teach new bodyguards. {{uk-up}}
+P Coordination. :: In larger Dutch firms officers move up to a leading or coordinating post. {{nl-up}}
+P One licence, three jobs. :: The British licence for close protection also covers the door of a club and the guarding of a site. {{uk-ref}}
+P Public service. :: In France the protection of ministers and foreign heads of state belongs to a service of the national police. {{fr-pub}}
+P Permanent post. :: Some officers stay with one protected person for good, others move from assignment to assignment. {{nl-hours}}
+P Employers. :: In the United Kingdom officers work directly for an organisation or through an agency for close protection. {{uk-up}}
+@@related
+Security guard | security-guard | protects a place, not a person
+Door supervisor | door-supervisor | protects an evening and its guests
+Private investigator | private-investigator | finds out facts for a client
+Police officer | - | protects with public powers; another book of this series
+uk-ref, uk-tasks

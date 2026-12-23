@@ -1,0 +1,11 @@
+{"slug": "cable-jointer", "p": "cjoint",
+ "uk": {"soc": "5249", "title": "Electrical and electronic trades n.e.c.", "grp": "52"},
+ "es": {"sub": "75"},
+ "fr": {"pcs": "621D"},
+ "us": {"p10": 51470, "p50": 95320, "ids": ["ohline:us-p10", "ohline:us-pay"], "src": "BLS-OOH-LINE"},
+ "proxy": {"slug": "electrician", "name": "electrician", "ratio": 1.2124, "ratio_id": "cjoint:all-ratio", "src": "BOOK1-ELEC", "how": "British ratio of the cable jointers' unit median to electricians'", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b tline:nl-func cjoint:nl-place ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026, which covers making joints between the cables of cable networks: cable jointer II (group B) at entry and 2--3 years, cable jointer I (group C) from 5 years, placing assumed; times 2,080 hours (40 a week).","group B, cable jointer II, assumed"],
+        ["2-3","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b tline:nl-func cjoint:nl-place","","group B, cable jointer II"],
+        ["5","21.24","21.24","hour","2080","2026","A","base","ststfi:nl-bi-c tline:nl-func cjoint:nl-place","","group C, cable jointer I, assumed"],
+        ["10","21.24","21.24","hour","2080","2026","A","base","ststfi:nl-bi-c tline:nl-func cjoint:nl-place","","group C, cable jointer I"]]}}

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,O,base,scipay:fr-385a,"National table by age, development engineers of the processing industries (chemicals, food, materials): ages 19 to 22, then 23 to 26.",
+fr,2-3,40000,49999,year,,2023,O,base,scipay:fr-385a,,
+fr,5,50000,50000,year,,2023,E,base,fmul:fr-est-5 scipay:fr-385a,,"lower edge of the open band above 50,000"
+fr,10,50000,50000,year,,2023,E,base,fmul:fr-est-10 scipay:fr-385a,,"lower edge of the open band above 50,000"
+nl,0,3640,3640,month,12,2026,E,base,fmul:nl-est-0 scipay:nl-wr26,First years: scale 9 of a research institute for food and materials; then a university post in formulation for a doctor of chemistry; without holiday pay.,scale 9 of Wageningen Research assumed
+nl,2-3,3808,3932,month,12,2026,E,base,fmul:nl-est-2-3 scipay:nl-wr26,,scale 9 of Wageningen Research assumed
+nl,5,4422,5760,month,12,2026,A,base,fmul:nl-ut,,
+nl,10,5760,5760,month,12,2026,A,base,fmul:nl-ut,,
+es,0,29856.97,29856.97,year,,2026,A,base,scipay:es-quim indph:es-groups,"Chemical industry, lowest pay of group 5, group 6 (degree with practice, research collaboration) and group 7.",
+es,2-3,34935.76,34935.76,year,,2026,A,base,scipay:es-quim indph:es-groups,,
+es,5,34935.76,34935.76,year,,2026,A,base,scipay:es-quim indph:es-groups,,
+es,10,42450.95,42450.95,year,,2026,A,base,scipay:es-quim indph:es-groups,,
+pt,0,1499.15,1499.15,month,14,2026,E,base,fmul:pt-est-0 scipay:pt-ts scipay:pt-ts occth:pt-14,No pay of an industrial post found: degree career of the public service; 14 payments.,"degree career, first position assumed"
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,fmul:pt-est-2-3 scipay:pt-ts scipay:pt-ts occth:pt-14,,"degree career, first position assumed"
+pt,5,1499.15,1499.15,month,14,2026,E,base,fmul:pt-est-5 scipay:pt-ts scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,fmul:pt-est-10 scipay:pt-ts scipay:pt-ts occth:pt-14,,second position assumed
+br,0,5215.39,5215.39,month,13,2026,E,base,fmul:br-est-0 chms:br-ufam qca:br-qa occth:br-13,"No pay of a formulation chemist found: chemist of a federal university, then an analyst of the public vaccine laboratory; 13 payments.",pay of a university chemist assumed
+br,2-3,8082.55,8082.55,month,13,2026,E,base,fmul:br-est-2-3 chms:br-ufam qca:br-qa occth:br-13,,pay of an analyst in a vaccine laboratory assumed
+br,5,8082.55,8082.55,month,13,2026,E,base,fmul:br-est-5 chms:br-ufam qca:br-qa occth:br-13,,pay of an analyst in a vaccine laboratory assumed
+br,10,9434,9434,month,13,2026,E,base,fmul:br-est-10 chms:br-ufam qca:br-qa occth:br-13,,"the same, grown like another federal scale"
+in,0,25000,31000,month,12,2026,S,base,fmul:in-ipft fmul:in-cimap fmul:in-ipft-sp,"Institutes for pesticides and for medicinal plants, project posts; from the fifth year with a doctorate or as a specialist; without house rent.",
+in,2-3,28000,35000,month,12,2026,S,base,fmul:in-ipft fmul:in-cimap fmul:in-ipft-sp,,
+in,5,56100,67000,month,12,2026,S,base,fmul:in-ipft fmul:in-cimap fmul:in-ipft-sp,,
+in,10,78000,78000,month,12,2026,S,base,fmul:in-ipft fmul:in-cimap fmul:in-ipft-sp,,
+id,0,5730000,5730000,month,12,2026,E,base,fmul:id-est-0 indpay:id-est-0 minw:id-ump,"No published pay found: the Jakarta minimum wage of 2026, raised by the steps of the civil service; a graduate probably earns more.",the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,fmul:id-est-2-3 indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,fmul:id-est-5 indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,fmul:id-est-10 indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,7010,7010,month,12,2024,E,base,fmul:sa-est-0 scipay:sa-g7,"No published pay found: general civil-service scale, grade 7, basic pay.",grade 7 of the general scale assumed
+sa,2-3,7740,8105,month,12,2024,E,base,fmul:sa-est-2-3 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,5,8835,8835,month,12,2024,E,base,fmul:sa-est-5 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,10,10660,10660,month,12,2024,E,base,fmul:sa-est-10 scipay:sa-g7,,grade 7 of the general scale assumed
+us,0,58460,58460,year,,2025,E,base,fmul:us-est-0 scipay:us-192031,All chemists: from the lowest tenth to the median.,10th percentile of all chemists
+us,2-3,66655,66655,year,,2025,E,base,fmul:us-est-2-3 scipay:us-192031,,quarter of the way to the median
+us,5,74850,74850,year,,2025,E,base,fmul:us-est-5 scipay:us-192031,,half way to the median
+us,10,91240,91240,year,,2025,E,base,fmul:us-est-10 scipay:us-192031,,median of all chemists
+uk,0,25000,32000,year,,2026,G,base,fmul:uk-pay,"Career guide, product development scientist: start, experienced, senior.",
+uk,2-3,35000,45000,year,,2026,G,base,fmul:uk-pay,,
+uk,5,35000,45000,year,,2026,G,base,fmul:uk-pay,,
+uk,10,50000,70000,year,,2026,G,base,fmul:uk-pay,,

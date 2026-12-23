@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,22768.20,22768.20,year,,2026,S,base,minw:fr-smic,"The Smic at entry, above the workers' minimums of the dairy agreement; then the median of qualified food workers by age in 2023.",
+fr,2-3,26000,27999,year,,2023,E,base,chee:fr-est chee:fr-insee,,"BTS 2023 PCS 625G, ages 23-26"
+fr,5,26000,27999,year,,2023,E,base,chee:fr-est chee:fr-insee,,"BTS 2023 PCS 625G, ages 23-26"
+fr,10,28000,29999,year,,2023,E,base,chee:fr-est chee:fr-insee,,"BTS 2023 PCS 625G, ages 27-30"
+nl,0,3012.52,3012.52,month,12,2025,A,base,chee:nl-scale chee:nl-place,"Dairy-industry agreement, scales of August 2025: all-round operator of the cheese dairy, group V, one step a year, without the holiday allowance.",
+nl,2-3,3105.78,3105.78,month,12,2025,A,base,chee:nl-scale chee:nl-place,,
+nl,5,3251.31,3251.31,month,12,2025,A,base,chee:nl-scale chee:nl-place,,
+nl,10,3508.90,3508.90,month,12,2025,A,base,chee:nl-scale chee:nl-place,,
+es,0,19542.25,19542.25,year,,2026,A,base,foodop:es-lac foodop:es-place,"National agreement of the dairy industries, provisional tables 2026: operator, then specialist from five years, placing assumed; night, Sunday and seniority pay on top.",
+es,2-3,19542.25,19542.25,year,,2026,A,base,foodop:es-lac foodop:es-place,,
+es,5,20015.45,20015.45,year,,2026,A,base,foodop:es-lac foodop:es-place,,
+es,10,20015.45,20015.45,year,,2026,A,base,foodop:es-lac foodop:es-place,,
+pt,0,936,936,month,14,2026,A,base,indpay:pt-lat foodop:pt-place elec:pt-14,"Dairy agreement 2026: production operator, then specialised operator from five years, placing assumed, in 14 payments.",
+pt,2-3,936,936,month,14,2026,A,base,indpay:pt-lat foodop:pt-place elec:pt-14,,
+pt,5,1020,1020,month,14,2026,A,base,indpay:pt-lat foodop:pt-place elec:pt-14,,
+pt,10,1020,1020,month,14,2026,A,base,indpay:pt-lat foodop:pt-place elec:pt-14,,
+br,0,1621.0,2250.04,month,13,2026,S,base,minw:br-sm indpay:br-pr-3 elec:br-13,"From the national minimum wage of 2026 to the regional floor of the state of Paraná for industrial production workers; 13 payments; later points add the 3\,\% every five years of a federal company's career plan.",
+br,2-3,1621.0,2250.04,month,13,2026,S,base,minw:br-sm indpay:br-pr-3 indpay:br-imb-step elec:br-13,,
+br,5,1669.63,2317.54,month,13,2026,E,base,foodop:br-est-5 minw:br-sm indpay:br-pr-3 indpay:br-imb-step,,"the entry range raised by one grade of 3\,\%"
+br,10,1719.72,2387.07,month,13,2026,E,base,foodop:br-est-10 minw:br-sm indpay:br-pr-3 indpay:br-imb-step,,"the entry range raised by two grades of 3\,\%"
+in,0,196700,196700,year,,2024,E,base,indpay:in-est-0 indpay:in-asi,"Mean wage per factory worker of the Annual Survey of Industries 2024--25, taken as the pay after five years.","the survey mean moved by 3\,\% a year of service"
+in,2-3,211800,211800,year,,2024,E,base,indpay:in-est-2-3 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,5,228000,228000,year,,2024,E,base,indpay:in-est-5 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+in,10,264400,264400,year,,2024,E,base,indpay:in-est-10 indpay:in-asi,,"the survey mean moved by 3\,\% a year of service"
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; industrial districts set their own.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technician, a group that includes factory workers), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,31990,31990,year,,2025,E,base,chee:us-est chee:us-pay hosp:us-years,"National wages of food batchmakers, who include cheesemakers, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,37200,37200,year,,2025,E,base,chee:us-est chee:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,42290,42290,year,,2025,E,base,chee:us-est chee:us-pay hosp:us-years,,the median annual wage
+us,10,45440,45440,year,,2025,E,base,chee:us-est chee:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage at entry, then the full-time median of food and drink process operatives in ASHE 2025.",
+uk,2-3,26300,26300,year,,2025,E,base,chee:uk-est foodop:uk-ashe hosp:uk-trade,,halfway between entry and 5 years
+uk,5,27820,27820,year,,2025,E,base,chee:uk-est foodop:uk-ashe hosp:uk-trade,,ASHE 2025 median times the age profile of the food trades at 22-29
+uk,10,29560,29560,year,,2025,E,base,chee:uk-est foodop:uk-ashe hosp:uk-trade,,the same at 30-39

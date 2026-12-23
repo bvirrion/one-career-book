@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1908.01,1908.01,month,12,2026,A,base,hosp:fr-hcr-month hosp:fr-hcr-dipl hosp:fr-hcr-jobs,"Hotels, cafés and restaurants agreement, November 2026: a holder of the CAP starts at level II, step 1, for 35 hours a week.",
+fr,2-3,26000,27999,year,,2023,E,base,cook:fr-est cook:fr-insee,,"BTS 2023 PCS 636D, ages 19-22"
+fr,5,28000,29999,year,,2023,E,base,cook:fr-est cook:fr-insee,,"BTS 2023 PCS 636D, ages 23-26"
+fr,10,28000,29999,year,,2023,E,base,cook:fr-est cook:fr-insee,,"BTS 2023 PCS 636D, ages 27-30"
+nl,0,2468.35,2468.35,month,12,2026,A,base,hosp:nl-loon hosp:nl-jobs,"Horeca-cao, July 2026, 38 hours a week: group III (kok I) at entry, group IV (kok II), then group V (independent cook), without the 8 % holiday allowance.",
+nl,2-3,2562.13,2562.13,month,12,2026,E,base,cook:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 2 of group IV
+nl,5,2718.95,2718.95,month,12,2026,E,base,cook:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 5 of group IV
+nl,10,3032.79,3032.79,month,12,2026,E,base,cook:nl-est hosp:nl-loon hosp:nl-steps,,end of group V as an independent cook
+es,0,1298.44,1298.44,month,14,2026,A,base,hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: cook or chef de partie, with the seniority supplement.",
+es,2-3,1298.44,1298.44,month,14,2026,A,base,hosp:es-soria,,
+es,5,1337.39,1337.39,month,14,2026,A,base,cook:es-sen hosp:es-soria hosp:es-soria-sen,,
+es,10,1506.19,1506.19,month,14,2026,A,base,cook:es-sen hosp:es-soria hosp:es-soria-sen,,
+pt,0,936.00,936.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,"Restaurant agreement AHRESP--SITESE 2026: a vocational graduate enters as cook 3rd class (level V), then cook 2nd class (VI) and 1st class (VIII) after five years in each.",
+pt,2-3,936.00,936.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+pt,5,952.00,952.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+pt,10,1028.00,1028.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+br,0,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,"Collective-meals agreement of the State of Rio de Janeiro: cook, no seniority steps.",
+br,2-3,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+br,5,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+br,10,2002.00,2002.00,month,13,2024,A,base,hosp:br-meals,,
+in,0,19900,19900,month,12,2025,S,base,mla:in-l2 hosp:in-canteen,"Central government canteens: assistant halwai-cum-cook, pay level 2, cells 1/4/6/11, basic pay before allowances.",
+in,2-3,21700,21700,month,12,2025,S,base,mla:in-l2 hosp:in-canteen,,
+in,5,23100,23100,month,12,2025,S,base,mla:in-l2 hosp:in-canteen,,
+in,10,26800,26800,month,12,2025,S,base,mla:in-l2 hosp:in-canteen,,
+id,0,6300000,6300000,month,12,2026,E,base,cook:id-est minw:id-ump hosp:br-ratio,"Around Jakarta's minimum wage of 2026.",the Jakarta minimum times the Brazilian ratio of a cook's floor to an auxiliary's
+id,2-3,6540000,6540000,month,12,2026,E,base,cook:id-est minw:id-ump hosp:br-ratio hosp:nl-loon,,the entry estimate raised by the Dutch growth of the cook
+id,5,6940000,6940000,month,12,2026,E,base,cook:id-est minw:id-ump hosp:br-ratio hosp:nl-loon,,same method
+id,10,7740000,7740000,month,12,2026,E,base,cook:id-est minw:id-ump hosp:br-ratio hosp:nl-loon,,same method
+sa,0,3560,3560,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,"Scale of Saudi craft workers in government bodies, cooks included: class B, then class C.",
+sa,2-3,4055,4055,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+sa,5,4385,4385,month,12,2025,S,base,hosp:sa-cells hosp:sa-jobs,,
+sa,10,5510,5510,month,12,2025,E,base,cook:sa-est hosp:sa-scale hosp:sa-jobs,,class C reached after six years of experience
+us,0,49841,49841,year,,2026,S,base,nyst:scale nyst:grades,"New York State, cook, grade 11 of the state's schedule, from April 2026.",
+us,2-3,53051,54656,year,,2026,S,base,nyst:scale nyst:grades,,
+us,5,57866,57866,year,,2026,S,base,nyst:scale nyst:grades,,
+us,10,61076,61076,year,,2026,S,base,nyst:scale nyst:grades,,
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage at entry, then the full-time median of chefs in ASHE 2025.",
+uk,2-3,27150,27150,year,,2025,E,base,cook:uk-est hosp:uk-trade,,halfway between entry and 5 years
+uk,5,29520,29520,year,,2025,E,base,cook:uk-est cook:uk-ashe hosp:uk-trade,,ASHE 2025 median of chefs times the age profile of the food trades at 22-29
+uk,10,31370,31370,year,,2025,E,base,cook:uk-est cook:uk-ashe hosp:uk-trade,,the same at 30-39

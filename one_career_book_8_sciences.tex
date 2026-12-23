@@ -1,0 +1,29 @@
+% ============================================================================
+% One Career Book 8: Sciences
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH nice -n 19 latexmk -outdir=build/book8 one_career_book_8_sciences.tex
+% Gates:  tools/gates.sh book8 --log
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\hyphenation{Chapter Chapters}
+\setlength{\emergencystretch}{1.5em}% Book 8: lets lines with unbreakable "Chapter N" references stretch instead of overflowing
+\widowpenalty=10000 \clubpenalty=10000 % Book 8: no single line of a paragraph alone at the top or foot of a page
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Book 8: Sciences}
+\title{One Career Book 8: Sciences}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/book8-preface}
+{\linespread{0.98}\selectfont\tableofcontents}% slightly tighter: no last contents page with two lines on it
+\mainmatter
+\input{parts/book8/book}
+
+\end{document}

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,hosp:fr-rr minw:fr-smic,"Fast-food agreement (IDCC 1501), level I then II: the legal minimum (Smic) is now above these steps and applies; 35 hours a week.",
+fr,2-3,1897.35,1897.35,month,12,2026,S,base,hosp:fr-rr hosp:fr-rr-class minw:fr-smic,,
+fr,5,1897.35,1897.35,month,12,2026,S,base,hosp:fr-rr hosp:fr-rr-class minw:fr-smic,,
+fr,10,1897.35,1897.35,month,12,2026,S,base,hosp:fr-rr hosp:fr-rr-class minw:fr-smic,,
+nl,0,2468.35,2468.35,month,12,2026,A,base,hosp:nl-loon hosp:nl-jobs,"Horeca-cao, July 2026, 38 hours a week: group II at entry, then group III (fast-food crew, reference variant), without the 8 % holiday allowance.",
+nl,2-3,2554.85,2554.85,month,12,2026,E,base,crew:nl-est hosp:nl-loon hosp:nl-steps,,indicative step 2 of group III
+nl,5,2582.71,2582.71,month,12,2026,E,base,crew:nl-est hosp:nl-loon hosp:nl-steps,,end of group III
+nl,10,2582.71,2582.71,month,12,2026,E,base,crew:nl-est hosp:nl-loon hosp:nl-steps,,end of group III
+es,0,1221.00,1221.00,month,14,2026,A,base,hosp:es-mrm minw:es-smi,"Agreement of the restaurant chains: level IV (the minimum wage) for six months, then level III.",
+es,2-3,1239.32,1239.32,month,14,2026,A,base,hosp:es-mrm-3 hosp:es-mrm-rule,,
+es,5,1239.32,1239.32,month,14,2026,A,base,hosp:es-mrm-3 hosp:es-mrm-rule,,
+es,10,1239.32,1239.32,month,14,2026,A,base,hosp:es-mrm-3 hosp:es-mrm-rule,,
+pt,0,920.00,920.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,"Restaurant agreement AHRESP--SITESE 2026: apprentice (level I), operador (V), next category after five years (VI).",
+pt,2-3,936.00,936.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+pt,5,936.00,936.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+pt,10,952.00,952.00,month,14,2026,A,base,hosp:pt-rest hosp:pt-rest-jobs hosp:pt-rest-rule,,
+br,0,1821.60,1821.60,month,13,2024,A,base,hosp:br-meals,"Collective-meals agreement of the State of Rio de Janeiro: food-service auxiliary, then griddle cook (chapeiro); no seniority steps.",
+br,2-3,1854.60,1854.60,month,13,2024,A,base,hosp:br-meals,,
+br,5,1854.60,1854.60,month,13,2024,A,base,hosp:br-meals,,
+br,10,1854.60,1854.60,month,13,2024,A,base,hosp:br-meals,,
+in,0,18456,18456,month,12,2025,E,base,crew:in-est hosp:in-delhi,"Delhi's legal minimum wages.",Delhi minimum wage of an unskilled worker
+in,2-3,20371,20371,month,12,2025,E,base,crew:in-est hosp:in-delhi,,Delhi minimum wage of a semi-skilled worker
+in,5,20371,20371,month,12,2025,E,base,crew:in-est hosp:in-delhi,,Delhi minimum wage of a semi-skilled worker
+in,10,22411,22411,month,12,2025,E,base,crew:in-est hosp:in-delhi,,Delhi minimum wage of a skilled worker
+id,0,5729876,5729876,month,12,2026,S,base,minw:id-ump,"Minimum wage of Jakarta 2026, without the yearly holiday allowance.",
+id,2-3,5930000,5930000,month,12,2026,E,base,crew:id-est minw:id-ump hosp:nl-loon,,the Jakarta minimum raised by the Dutch growth of the same job
+id,5,6000000,6000000,month,12,2026,E,base,crew:id-est minw:id-ump hosp:nl-loon,,same method
+id,10,6000000,6000000,month,12,2026,E,base,crew:id-est minw:id-ump hosp:nl-loon,,same method
+sa,0,3000,3000,month,12,2025,E,base,crew:sa-est hosp:sa-cells hosp:sa-jobs,"Scale of Saudi waiters and other ordinary workers in government bodies (class A).",the government scale of waiters (class A step 1)
+sa,2-3,3375,3375,month,12,2025,E,base,crew:sa-est hosp:sa-cells hosp:sa-jobs,,same scale step 4
+sa,5,3625,3625,month,12,2025,E,base,crew:sa-est hosp:sa-cells hosp:sa-jobs,,same scale step 6
+sa,10,4250,4250,month,12,2025,E,base,crew:sa-est hosp:sa-cells hosp:sa-jobs,,same scale step 11
+us,0,22840,22840,year,,2025,E,base,crew:us-est crew:us-pay hosp:us-years,"National wages of fast-food and counter workers, 2025, at full-time hours.",10th percentile of annual wages taken as entry pay
+us,2-3,27070,27070,year,,2025,E,base,crew:us-est crew:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,31200,31200,year,,2025,E,base,crew:us-est crew:us-pay hosp:us-years,,the median annual wage
+us,10,33520,33520,year,,2025,E,base,crew:us-est crew:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week.",
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,,
+uk,5,24784.50,24784.50,year,,2026,E,base,crew:uk-est hosp:uk-nlw-year,,still the National Living Wage
+uk,10,26510,26510,year,,2026,E,base,crew:uk-est crew:uk-age hosp:uk-nlw-year,,the minimum times the pay of elementary workers aged 30--39 over 22--29

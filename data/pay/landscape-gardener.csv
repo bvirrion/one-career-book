@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,12.51,12.51,hour,1820,2026,S,base,lscap:fr-pay minw:fr-smic,"Agreement of landscape firms, workers O4 to O6; at the start the legal minimum, above levels O1 to O3.",
+fr,2-3,12.51,12.59,hour,1820,2026,A,base,lscap:fr-pay minw:fr-smic,,
+fr,5,12.59,12.95,hour,1820,2026,A,base,lscap:fr-pay minw:fr-smic,,
+fr,10,13.56,13.56,hour,1820,2026,A,base,lscap:fr-pay minw:fr-smic,,
+nl,0,2817.8,2817.8,month,12,2026,A,base,lscap:nl-pay lscap:nl-def,"Landscape agreement, group III, after ten years the all-round gardener of group V; holiday allowance left out.",
+nl,2-3,2923.95,2978.63,month,12,2026,A,base,lscap:nl-pay lscap:nl-def,,
+nl,5,3091.22,3091.22,month,12,2026,A,base,lscap:nl-pay lscap:nl-def,,
+nl,10,3391.98,3391.98,month,12,2026,A,base,lscap:nl-pay lscap:nl-def,,
+es,0,19541.55,19541.55,year,,2026,A,base,lscap:es-yr lscap:es-pay,"State gardening agreement: gardener, skilled gardener, after ten years foreman.",
+es,2-3,20566.8,20566.8,year,,2026,A,base,lscap:es-yr lscap:es-pay,,
+es,5,20969.7,20969.7,year,,2026,A,base,lscap:es-yr lscap:es-pay,,
+es,10,23460.15,23460.15,year,,2026,A,base,lscap:es-yr lscap:es-pay,,
+pt,0,959,959,month,14,2026,A,base,lscap:pt-pay farmp:pt-anefa,"Agreement of forest, farm and environment contractors; after ten years general foreman.",
+pt,2-3,959,959,month,14,2026,A,base,lscap:pt-pay farmp:pt-anefa,,
+pt,5,959,959,month,14,2026,A,base,lscap:pt-pay farmp:pt-anefa,,
+pt,10,1011,1011,month,14,2026,A,base,lscap:pt-pay farmp:pt-anefa,,
+br,0,2181.63,2181.63,month,13,2026,E,base,lscap:br-est-0 farmp:br-pr,No pay of landscape firms found; regional minimum of Paraná.,service workers of the regional minimum assumed
+br,2-3,2250.04,2250.04,month,13,2026,E,base,lscap:br-est-2-3 farmp:br-pr,,machine operators assumed
+br,5,2407.9,2407.9,month,13,2026,E,base,lscap:br-est-5 farmp:br-pr,,middle technicians assumed
+br,10,2972,2972,month,13,2026,E,base,lscap:br-est-10 farmp:br-cna,,mean of employees in agribusiness
+in,0,14690,21840,month,12,2026,E,base,lscap:in-est-0 lscap:in-con minw:in-constr,"Legal minimum for construction in the central sphere, 26 days a month.",unskilled class assumed
+in,2-3,17186,24258,month,12,2026,E,base,lscap:in-est-2-3 lscap:in-con minw:in-constr,,semi-skilled class assumed
+in,5,20644,26624,month,12,2026,E,base,lscap:in-est-5 lscap:in-con minw:in-constr,,skilled class assumed
+in,10,24258,28886,month,12,2026,E,base,lscap:in-est-10 lscap:in-con minw:in-constr,,highly skilled class assumed
+id,0,3701709,3701709,month,12,2026,S,base,veh:id-sem,"Legal minimum of the city of Semarang, first year of work.",
+id,2-3,3818313,3818313,month,12,2026,E,base,lscap:id-est-2-3 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+id,5,3938618,3938618,month,12,2026,E,base,lscap:id-est-5 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+id,10,4322486,4322486,month,12,2026,E,base,lscap:id-est-10 gardn:id-sem indpay:id-sen,,minimum of the city times the seniority of the civil service
+sa,0,3560,3560,month,12,2026,E,base,lscap:sa-est-0 indpay:sa-b farmp:sa-crf,"Pay table of government wage earners, craftsmen; for Saudi nationals only.",class B assumed
+sa,2-3,3890,4055,month,12,2026,E,base,lscap:sa-est-2-3 indpay:sa-b farmp:sa-crf,,class B after two to three years
+sa,5,4690,4690,month,12,2026,E,base,lscap:sa-est-5 indpay:sa-c farmp:sa-crf,,"class C after two years, assumed"
+sa,10,6130,6130,month,12,2026,E,base,lscap:sa-est-10 indpay:sa-d farmp:sa-crf,,"class D after four years, assumed"
+us,0,31150,31150,year,,2025,E,base,lscap:us-est-0 farmp:us-w3,National wages of landscaping and groundskeeping workers; after ten years their supervisors.,10th percentile
+us,2-3,36190,39150,year,,2025,E,base,lscap:us-est-2-3 farmp:us-w3,,25th percentile to median
+us,5,46830,46830,year,,2025,E,base,lscap:us-est-5 farmp:us-w3,,75th percentile
+us,10,47390,58430,year,,2025,E,base,lscap:us-est-10 farmp:us-w3,,"supervisors, 25th percentile to median"
+uk,0,26436.8,26436.8,year,,2026,S,base,lscap:uk-min minw:uk-nlw,Legal minimum for 40 hours a week; then gardeners and landscape gardeners in the earnings survey of 2025.,
+uk,2-3,28562,28562,year,,2026,E,base,lscap:uk-est-2-3 scipay:uk-5113,,median of the earnings survey
+uk,5,32544,32544,year,,2026,E,base,lscap:uk-est-5 scipay:uk-5113,,upper quarter of the earnings survey
+uk,10,36000,36000,year,,2026,E,base,lscap:uk-est-10 lscap:uk-ncs,,"experienced, careers service"

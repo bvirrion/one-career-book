@@ -1,0 +1,243 @@
+% ============================================================================
+% Profile: forge worker (slug forge-worker), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7221/7223; UK SOC 2020 5212, 8120; US SOC 51-4022; PCS-ESE 623F; CNO-11 7321.
+% Scope: solid metal shaped hot (or cold) by hammer or press in industry, with heat treatment. Molten metal is the foundry
+% worker's; the craft blacksmith and the farrier are not a career of this book.
+% Pay: the basis of every row is in data/pay/forge-worker.csv and in the measure box.
+\chapter{Forge worker}\label{ch:forge-worker}
+
+\omimg{book2/ai/forge-worker-main.jpg}{0.76\linewidth}{A forge worker lays a glowing bar on the die of a press. The tongs keep the hands
+far from the blow.}
+
+\begin{ataglance}
+\glance{The job}{Shapes hot metal with hammers and presses into parts that must be very strong.} % ledger: forgew:fr-cidj
+\glance{Route in}{Straight into the workshop, an apprenticeship of two years in India, or a metal course.} % ledger: forgew:in-fht, forgew:fr-cidj-study, forgew:us-tasks
+\glance{Licence}{None found in the ten countries.} % ledger: forgew:fr-cidj-study, forgew:uk-bs
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{4173} (Indonesia, estimate) to \usd{39513} (the Netherlands); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{49030} (the United States, estimate).} % ledger: indpay:id-est-0, indpay:nl-mt-d, indpay:id-est-10, forgew:us-est-10
+\glance{Hours}{Regular hours, or two or three shifts; 54\,\% of US forge workers work more than 40 hours a week.} % ledger: forgew:fr-cidj-hours, forgew:us-ctx
+\glance{Status}{Employee.} % ledger: forgew:fr-cidj-where
+\end{ataglance}
+
+\section{The job}
+
+A bar of steel is heated until it glows. It is soft now, yet still solid. A hammer or a press drives it into a hollow block of harder steel, the die, and it takes that shape. The result is stronger than precise, which suits bolts, tools, hooks and
+crankshafts. % ledger: forgew:fr-cidj, forgew:us-fws, forgew:in-stamp
+
+\needspace{4\baselineskip}
+\noindent The forge worker: % ledger: forgew:fr-cidj, forgew:us-fws, forgew:in-stamp
+\begin{itemize}[nosep]
+\item prepares the dies and sets the press;
+\item heats the metal to the right temperature;
+\item turns and moves the piece with tongs between the blows;
+\item trims the edges and measures the result;
+\item looks after the cooling, which gives the part its hardness.
+\end{itemize}
+
+\paragraph{Hot or cold.} Some metal is forged without heating it first. Presses do both kinds of work. % ledger: forgew:fr-cidj, forgew:us-tasks
+
+\paragraph{Heat as a second tool.} After the forging, parts go back into a furnace and are cooled in water, oil or air. This makes them hard, or tough, or takes the tension out of
+them. % ledger: forgew:in-heat, forgew:us-ops
+
+\paragraph{Four posts at one hammer.} The Indian trade lists them. The striker hits the hot metal, hard or light, as directed. The drop forger works with dies and a machine. Helpers move the levers, place the metal and carry it
+off. The heat treater runs the furnace and the cooling baths. % ledger: forgew:in-posts, forgew:in-heat
+
+\paragraph{From a hook to a propeller.} In US federal workshops a common piece weighs less than 45 kilograms. The propeller of a ship can weigh almost 30 tonnes. % ledger: forgew:us-fws
+
+\paragraph{The craft cousin.} The blacksmith heats and hammers as well, one piece at a time, for customers who want a gate or a repair. Self-employment is common. % ledger: forgew:uk-bs, forgew:uk-bs-tasks
+
+\input{parts/book2/people/forge-worker} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The file.} It gives the sizes of the part, the kind of steel and the temperature. From them follow the steps and the dies. % ledger: forgew:fr-cidj-file
+
+\paragraph{Setting up.} Punch and die are fixed in the machine. The pressure and the depth of the stroke are set, and a first piece is forged and measured. % ledger: forgew:in-stamp, forgew:us-tasks
+
+\paragraph{From furnace to press.} The bar comes out red hot. Long tongs lay it on the die, and a signal goes to the colleague at the hammer. % ledger: forgew:in-stamp
+
+\paragraph{Blow by blow.} Before each strike the shape is judged by eye and the piece is moved. When it has cooled too much, it goes back into the fire. % ledger: forgew:in-stamp
+
+\paragraph{The next die.} One part may need several dies, from the rough form to the final one. Oil, sawdust or coal dust on the die comes before the blow. % ledger: forgew:in-stamp
+
+\paragraph{Finishing.} The extra metal at the edges is cut off and the sizes are checked. The parts wait for the furnace that will harden them. % ledger: forgew:us-tasks, forgew:in-heat
+
+\section{Routes in}
+
+India has an apprenticeship under the name of the trade. Elsewhere the way in is a course in casting, plate work or machining, or the job itself. % ledger: forgew:in-fht, forgew:fr-cidj-study, cncmac:es-tm
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Any schooling};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Helper: loading,\\moving, trimming};
+\node[box] (sch) at (4.6,1.1) {Metal course or\\apprenticeship\\(2--3 years)};
+\node[box] (op) at (9.2,0) {Forge worker};
+\node[box] (al) at (13.5,1.1) {Methods or\\tool design};
+\node[box] (sv) at (13.5,-1.1) {Team leader,\\foreman};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in. The office above asks for more study, in France a \loc{BTS Forge}.}
+\end{omfigure}
+% ledger: forgew:in-fht, forgew:fr-cidj-study, forgew:fr-cidj-next, forgew:fr-cidj-office
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Fonderie}, or \loc{Technicien en chaudronnerie industrielle} & 3 y & end of lower secondary \\ % ledger: forgew:fr-cidj-study, shoe:fr-dip
+Netherlands & \loc{Allround constructiewerker} (mbo level 3) & 3 y & lower secondary diploma (vmbo) \\ % ledger: indrt:nl-cons
+Spain & \loc{Técnico en Mecanizado} (grado medio) & \num{2000} h & lower secondary certificate \\ % ledger: cncmac:es-tm, elec:es-title
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & short course \loc{Operador de Forno de Tratamento Térmico} & 160 h & none found \\ % ledger: indrt:br-fic-fornotrat
+India & apprenticeship \loc{Forger and Heat Treater} & 2 y & class 10 \\ % ledger: forgew:in-fht
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & learning on the job & --- & employer's choice \\ % ledger: forgew:us-tasks
+United Kingdom & learning on the job; college for blacksmiths & --- & employer's choice \\ % ledger: forgew:uk-bs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: six months, then the shop.} The apprentice spends half a year on basic training and a year and a half in the forge. Someone who already holds a trade certificate goes to the firm at once, for twelve
+months. % ledger: forgew:in-fht
+
+\paragraph{Britain: the craft has schools, the industry has the shop.} The careers service lists college courses in blacksmithing, an apprenticeship in welding and work as an assistant for the craft. An industrial blacksmith may later manage a
+workshop or train as a design engineer. % ledger: forgew:uk-bs, forgew:uk-bs-tasks
+
+\paragraph{The United States: three levels of skill.} In federal workshops a grade 8 worker forges chisels, tongs and hooks. Grade 10 plans and makes shackles and crankshafts to within a millimetre and a half or so. Grade 11 takes on
+the large and odd-shaped pieces. % ledger: forgew:us-fws
+
+\paragraph{Moving between countries.} No licence for the trade was found in the ten countries. The tongs, dies and power hammers of the Indian course are also those of the US standard. % ledger: forgew:in-stamp, forgew:us-ops
+
+\section{How selective it is, and where to study}
+
+The entry is open: France counts beginners at the legal minimum, and India asks for class 10. The work itself is hot, loud and heavy. % ledger: forgew:fr-cidj-pay, forgew:us-risk
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées}, then the forge & points from the marks of the last year of lower secondary \\ % ledger: forgew:fr-cidj-study, elec:fr-affelnet
+Netherlands & mbo colleges and training firms & right to a place for those registered by 1 April \\ % ledger: indrt:nl-cons-paths, elec:nl-toelating
+Spain & vocational schools & marks for machining: 5.00 (all admitted) to 6.58 in 22 results of Andalusia, 2025 \\ % ledger: machop:es-cut
+Portugal & vocational schools and training centres & none found \\ % ledger: elec:pt-cp
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-fornotrat
+India & the firm, with a basic training centre & selection under the Apprentices Act \\ % ledger: forgew:in-fht
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & institutes of the training corporation (TVTC) & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & the forge & employer's own hiring \\ % ledger: forgew:us-tasks
+United Kingdom & the forge & employer's own hiring \\ % ledger: forgew:uk-bs
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}); none was found that names the forge worker, so this book assumes the group and the years. Three countries have public scales (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment, for workers who form and heat-treat metal. India is the artisan scale of BHEL, a public engineering company, for artisans in
+general. Saudi Arabia is a public scale for Saudi nationals. The US figures are percentiles of all forging machine operators, read as years (\textsf{E}). In Britain no scale was found: the figures are the legal minimum
+and points of the pay distribution of metal machine operatives, then of plate workers, smiths and moulders (\textsf{E}). Indonesia is an estimate from the minimum wage of Jakarta (\textsf{E}). France is the median pay band by age, in 2023, of a group with smiths, hammer and press operators, boilermakers and sheet metal workers (\textsf{E}). % ledger: indpay:fr-met-1, indpay:fr-met-5, forgew:fr-place, indpay:nl-mt-d, forgew:nl-place, indpay:es-met-g4, forgew:es-place, indpay:pt-aim, forgew:pt-place, indpay:br-nuc, forgew:br-place, indpay:in-psu, forgew:in-place, indpay:sa-b, indpay:sa-def, forgew:us-oes, indpay:uk-floor, forgew:uk-ashe, forgew:uk-ashe-op, indpay:id-est-0, forgew:fr-bts, forgew:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/forge-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{forge-worker}{Gross pay of forge workers by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: the government pays more.} Half of the people who set up and run forging machines earned between \usd{42440} and \usd{60130} in 2025. In the federal workshops around Norfolk, in Virginia, grade 10 starts at about \usd{66700} a year. % ledger: forgew:us-oes2, indpay:us-fws-nor
+
+\paragraph{Brazil: heat treatment after a year and a half.} At Nuclep the category that forms and heat-treats metal asks for eighteen months of experience and starts at \brl{3625} a month. A beginner without experience
+starts at \brl{2033}, in support work. % ledger: indpay:br-nuc, indpay:br-nuc-exp, indpay:br-nuc-posts, forgew:br-place
+
+\paragraph{The Netherlands: seven steps.} In the group assumed here, pay rises from \eur{2914} to \eur{3144} a month over seven years. Shift work adds 14\,\%. % ledger: indpay:nl-mt-d, forgew:nl-place, indpay:nl-mt-shift
+
+\paragraph{Britain: hidden in larger groups.} The statistics count smiths with plate workers and moulders. Together they had a median of \gbp{36686} in 2025. The operators of metalworking machines had
+\gbp{31332}. % ledger: forgew:uk-ashe, forgew:uk-ashe-op
+
+\paragraph{France: the start.} The careers service CIDJ gives the legal minimum wage for a beginner, and promotion through further training after that. The table is higher from the first year, because it counts what was paid over a full year, not the rate of the first month. % ledger: forgew:fr-cidj-pay, forgew:fr-cidj-next, forgew:fr-bts
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Heat.} Furnaces and glowing metal are close all day, with the risk of burns. % ledger: forgew:us-risk
+\item \textbf{Noise.} 75\,\% of US forge workers have disturbing noise every day. Ear protection is part of the outfit. % ledger: forgew:us-ctx, forgew:us-risk
+\item \textbf{Standing and lifting.} 86\,\% stand almost all the time; pieces of up to 20 kilograms are handled often. % ledger: forgew:us-ctx, forgew:us-risk
+\item \textbf{Air.} Dust, smoke, fumes and gases are frequent. % ledger: forgew:us-risk
+\end{itemize}
+
+\paragraph{Accidents in figures.} US firms that forge and stamp metal recorded 4.6 injuries and illnesses for 100 full-time workers in 2024, against 3.2 in all metal products. In 2.7 of them the worker had to stay away or change task. % ledger: indrt:us-inj-forging, indrt:us-inj-fabmetal
+
+\paragraph{What is hard.} The piece must be shaped before it cools, or go back into the fire. For 38\,\% the pace of the machine is extremely important, and 54\,\% have time pressure every day. % ledger: forgew:in-stamp, forgew:us-pace, forgew:us-ctx
+
+\paragraph{Protection.} Hard hat, gloves, ear plugs, glasses and safety shoes are named in the US standard. 99\,\% of the workers wear such equipment every day. The floor can be uneven and wet, and long periods
+in an awkward position are part of the work. % ledger: forgew:us-risk, forgew:us-ctx
+
+\paragraph{Shifts.} Some production runs around the clock in France, at times at the weekend or with staff on call. % ledger: forgew:fr-cidj-hours
+
+\paragraph{Customers.} Makers of aircraft, cars, machines and ships use forged parts, and so do the producers of metal. % ledger: forgew:fr-cidj-where
+
+\paragraph{Metals.} The US federal standard names six for a full forge worker: carbon, stainless and tool steels, brass, copper and aluminium. % ledger: forgew:us-metals
+
+\section{Where it leads}
+
+\paragraph{Up the shop.} French forge workers can become qualified workers, then team leader, foreman or head of the workshop, by further training or promotion. % ledger: forgew:fr-cidj-next
+
+\paragraph{To the office.} With a \loc{BTS} the way is open to methods and design: choosing the process, designing the dies, working out times and prices, simulating the flow of the metal on a
+computer. % ledger: forgew:fr-cidj-office, forgew:fr-cidj-study
+
+\paragraph{To the anvil.} Craft work is another road. The British careers service describes the blacksmith who makes single pieces, restores old metalwork or teaches. % ledger: forgew:uk-bs-next
+
+\needspace{20\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Forge helper};
+\node[role] (op) at (4.7,0) {Forge worker};
+\node[role] (st) at (9.4,0) {Setter of presses\\and dies};
+\node[role] (sv) at (13.6,0) {Methods or die\\designer};
+\node[lat] (sm) at (0,-1.6) {Foundry worker};
+\node[role] (qc) at (4.7,-1.6) {Team leader,\\foreman};
+\node[lat] (sa) at (9.4,-1.6) {Heat treater};
+\node[lat] (ow) at (13.6,-1.6) {Craft blacksmith,\\own workshop};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sa);
+\draw[->, omCard, thick] (qc.south) -- ++(0,-0.4) -| node[yrs, pos=0.25] {5--10 y} (ow.south);
+\end{tikzpicture}
+\par\smallskip{\small Where forge workers come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: forgew:fr-cidj-next, forgew:fr-cidj-office, forgew:uk-bs-tasks
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Toolmaker (\cref{ch:toolmaker}): makes the dies in which the metal is forged.
+\item CNC machinist (\cref{ch:cnc-machinist}): cuts the forged part to its exact size.
+\item Metal fabricator (\cref{ch:metal-fabricator}): bends and joins plates and beams.
+\item Foundry worker (\cref{ch:foundry-worker}): pours the metal that the forge only softens.
+\end{itemize}
+\label{ch:forge-worker:end}

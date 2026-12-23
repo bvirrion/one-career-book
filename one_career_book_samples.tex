@@ -1,0 +1,30 @@
+% ============================================================================
+% One Career Book -- Samples: five careers
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH latexmk one_career_book_samples.tex
+% (or: latexmk -outdir=build/<slug> ... when several builds run at once)
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Samples: five careers}
+\title{One Career Book}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/samples-note}
+\tableofcontents
+\mainmatter
+\input{parts/book4/careers/nurse}
+\input{parts/book1/careers/electrician}
+\input{parts/book7/careers/software-developer}
+\input{parts/samples/profiles/teacher}
+\input{parts/book7/careers/quant}
+
+\end{document}

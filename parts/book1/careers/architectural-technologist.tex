@@ -1,0 +1,233 @@
+% ============================================================================
+% Profile: Architectural technologist (slug architectural-technologist), Book 1, written 2026-12-12 (stint 11).
+% Codes (not printed): UK SOC 2020 2452 (chartered architectural technologists, planning officers and consultants);
+% Netherlands hbo bachelor Bouwkunde, CBS class 0721 assumed; France PCS-ESE 472A assumed (no occupation of the name);
+% Spain CNO-11 subgroup 31 assumed; US: no occupation of the name, architectural and civil drafters (17-3011) used.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/architectural-technologist.md).
+% Scope: the degree-level technical designer of buildings (the UK's architectural technologist, the Dutch
+% bouwkundige); the drafter is the draughtsperson and BIM technician's chapter, the architect a later book.
+% Pay: UK E SOC 2452 (own unit, with planning officers); NL E CBS 0721; FR E 472A; ES E EES 31; US E drafters (bim: rows);
+% PT/BR/IN/ID/SA = BIM technician x 1.0476 (UK 2452/3120).
+% ============================================================================
+\chapter{Architectural technologist}\label{ch:architectural-technologist}
+
+\omimg{book1/ai/architectural-technologist-main.jpg}{0.7\linewidth}{An architectural technologist checks a wall
+detail on a drawing with a builder on a housing site.}
+
+\begin{ataglance}
+\glance{The job}{Turns a building design into the technical plans that let it be built: construction details, materials, the building rules, then the tenders and the checking of the work.} % ledger: archt:uk-tasks
+\glance{Route in}{A degree in architectural technology (Britain) or building engineering (the Netherlands), or a higher apprenticeship; elsewhere the technician courses of the draughtsperson.} % ledger: archt:uk-uni, archt:uk-app, archt:nl-hbo
+\glance{Licence}{None to practise; in Britain chartered status with the Chartered Institute of Architectural Technologists after a degree and experience.} % ledger: archt:uk-reg
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{2826}--\usd{4872} (Indonesia, estimate) to \usd{55704} (Netherlands, estimate); after 10 years from \usd{3845}--\usd{7865} (Indonesia, estimate) to \usd{75000} (Netherlands, estimate).} % ledger: archt:id-est-0, archt:nl-est, archt:id-est-10
+\glance{Hours}{43 to 45 a week in England; 38 on average for young Dutch graduates.} % ledger: archt:uk-hours, archt:nl-out
+\glance{Status}{Employees of architecture, engineering and building firms; 4\,\% of young Dutch graduates self-employed.} % ledger: archt:nl-out, archt:nl-jobs, bim:us-emp
+\end{ataglance}
+
+\section{The job}
+
+An architect's design says what a building will look like; the architectural technologist works out how it will be
+built. England's careers service lists the tasks: % ledger: archt:uk-tasks
+\begin{itemize}[nosep]
+\item turn architectural ideas into design plans with the client;
+\item gather and analyse technical data;
+\item produce the building plans in CAD software;
+\item choose the construction materials that meet the brief;
+\item advise on environmental and legal rules;
+\item manage projects, contract bids and tenders;
+\item track progress on site and inspect the finished work.
+\end{itemize}
+
+\paragraph{Technologist and draughtsperson.} The technologist chooses the technical solution and the materials; the
+draughtsperson draws the plans. In Britain the two are counted apart, the technologists with planning officers and the
+draughtspersons with CAD and architectural technicians. % ledger: archt:uk-soc, bim:uk-ashe
+
+\paragraph{The Dutch bouwkundige.} The Netherlands trains a close profile in its building-engineering bachelor's degrees.
+Its graduates work as work planners and production planners (29\,\%), technical draughtspersons (16\,\%), civil
+engineers (12\,\%), building inspectors and surveyors (5\,\%), site supervisors (5\,\%) and building
+architects (4\,\%). % ledger: archt:nl-hbo, archt:nl-jobs
+
+\paragraph{Where it is done.} In offices, on building sites, and at the client's business or home. % ledger: archt:uk-env
+
+\input{parts/book1/people/architectural-technologist} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The day.} Most of it at a screen: detailing walls, roofs and junctions in the drawing or building model,
+choosing materials, checking a design against the building rules and answering the questions of the builders and
+the engineers. Some days are spent on site, checking progress and the finished work, or with clients; tender
+documents and bids come at set dates. % ledger: archt:uk-tasks, archt:uk-env
+
+\paragraph{The week.} England's careers service gives 43 to 45 hours a week, with some evenings away from home; young
+Dutch graduates of building engineering work 38 hours a week on average. In the US, 73\,\% of architectural and civil
+drafters work 40 hours a week. % ledger: archt:uk-hours, archt:nl-out, bim:us-onet-40h
+
+\paragraph{Employed or self-employed.} Most are employees: in the US half of drafters work in architecture and
+engineering firms (49\,\%), others in manufacturing (21\,\%) and construction (13\,\%); 4\,\% of young Dutch graduates
+are self-employed, and England's careers service names one's own practice as a later step. % ledger: bim:us-emp, archt:nl-out, archt:uk-prog
+
+\section{Routes in}
+
+The usual route is a degree in architectural technology or building engineering; Britain also has higher and degree
+apprenticeships of three to four years, and trainee posts after A levels. % ledger: archt:uk-uni, archt:uk-app, archt:nl-hbo
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of upper secondary school};
+\node[box] (sch) at (4.4,1.1) {Degree in architectural technology or building engineering};
+\node[box] (app) at (4.4,-1.1) {Higher or degree apprenticeship (3--4 years)};
+\node[box] (q) at (8.8,0) {Architectural technologist};
+\node[box] (lic) at (13.0,0) {Chartered status (Britain)};
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (sec.east) -- (app.west);
+\draw[->, omCard, thick] (sch.east) -- (q.west);
+\draw[->, omCard, thick] (app.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (lic);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes; in Britain chartered status needs experience after the degree.}
+\end{omfigure}
+% ledger: archt:uk-uni, archt:uk-app, archt:uk-reg, archt:nl-hbo
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no occupation of the name; the building draughtsperson's title (level 4) & \nodata & none \\ % ledger: archt:fr-pcs, bim:fr-tp
+Netherlands & hbo bachelor \loc{Bouwkunde} (building engineering) & \nodata & none \\ % ledger: archt:nl-hbo
+Spain & no occupation of the name; higher technician in building projects (\num{2000} hours) & 2 & none found \\ % ledger: bim:es-pedif
+Portugal & construction design and digital modelling technician (level 4); CAD operator (level 2) & \nodata & \nodata \\ % ledger: archt:pt-cnq4, archt:pt-cnq2
+Brazil & technician in buildings (\loc{técnico em edificações}, \num{1200} hours); occupation of architectural design draughtsperson & 2--4 & registration with a regional council of industrial technicians \\ % ledger: archt:br-ifmg-h, archt:br-ifmg-sem, archt:br-ifmg-cbo, archt:br-crt
+India & Diploma in Architectural Assistantship, after class 10 & 3 & \nodata \\ % ledger: archt:in-daa
+Indonesia & architectural draughtsperson, levels 2 to 4 of the national framework & \nodata & construction competence certificate \\ % ledger: archt:id-jg
+Saudi Arabia & technical-college diploma after secondary school, or a secondary industrial institute & 2.5 or 3 & skills test for foreign workers\textsuperscript{a} \\ % ledger: elec:sa-pv, elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & no occupation of the name; drafters: an associate degree in drafting, 42\,\% of new hires a bachelor's & 2 & none \\ % ledger: archt:us-occ, bim:us-train, bim:us-onet-edu
+United Kingdom & degree in architectural technology, or a level-4 or level-6 apprenticeship (3--4 years) & \nodata & chartered status, voluntary\textsuperscript{b} \\ % ledger: archt:uk-uni, archt:uk-app, archt:uk-reg
+\bottomrule
+\end{tabularx}\par\smallskip
+\textsuperscript{a}\,For foreign workers in targeted skilled occupations.
+\textsuperscript{b}\,Chartered Architectural Technologist, after an approved course and experience.\par} % ledger: elec:sa-pv, archt:uk-reg
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} The occupation is not reserved in most countries read, so a technologist who
+moves usually needs no recognition to work; the British chartered title is a professional body's, not a licence. Brazil
+registers its building technicians with a regional council of industrial technicians, and Indonesia asks a
+construction competence certificate for each job title. % ledger: archt:uk-reg, archt:br-crt, archt:id-jg
+
+\section{How selective it is, and where to study}
+
+\paragraph{Britain.} The degree in architectural technology, accredited by the Chartered Institute of Architectural
+Technologists, usually asks for two or three A levels; employers may also accept a foundation degree, an HNC or an HND,
+taught for example at MidKent College or Burton and South Derbyshire College. The apprenticeships ask for five GCSEs at
+grades 9 to 4 (level 3) or four or five GCSEs and A levels (levels 4 and 6). % ledger: archt:uk-uni, archt:uk-app
+
+\paragraph{The Netherlands.} Thirteen programmes of the hbo bachelor \loc{Bouwkunde} are listed, at Saxion, Windesheim
+(Zwolle and Almere), Avans (Tilburg and 's-Hertogenbosch), HZ, NHL Stenden, Hogeschool Rotterdam, HAN, Inholland
+(Alkmaar and Haarlem), De Haagse Hogeschool and the private NCOI. Of the graduates, 82\,\% work in the field 18 months
+later, and half found a substantial job within three months; the site rates the prospects of finding a job ``less
+good''. % ledger: archt:nl-hbo, archt:nl-out
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where it is taught & How places are given, with the figures found \\
+\midrule
+France & building draughtsperson's title (see that chapter) & no figures for this occupation \\ % ledger: archt:fr-pcs
+Netherlands & 13 hbo \loc{Bouwkunde} programmes & 82\,\% in the field 18 months after; starting pay \eur{3102} a month \\ % ledger: archt:nl-hbo, archt:nl-out
+Spain & vocational institutes (building projects) & no figures for this occupation \\ % ledger: bim:es-pedif
+Portugal & vocational schools and apprenticeship courses (national catalogue) & no figures found \\ % ledger: archt:pt-cnq4
+Brazil & federal institutes and technical schools (e.g.\ IFMG Congonhas) & a selection process; 35 places a semester at Congonhas \\ % ledger: archt:br-ifmg-places
+India & government and private polytechnics (e.g.\ Panchkula) & state-board norms after class 10; no figures found \\ % ledger: archt:in-daa
+Indonesia & \nodata & no figures found \\
+Saudi Arabia & technical colleges and secondary industrial institutes of the national training corporation & high-school or intermediate certificate; no figures found \\ % ledger: elec:sa-tvtc-col, elec:sa-tvtc-inst
+United States & community colleges (drafting) & no figures for this occupation \\ % ledger: bim:us-train
+United Kingdom & universities (accredited degrees); colleges (HNC, HND); employers (apprenticeships) & 2 to 3 A levels for a degree \\ % ledger: archt:uk-uni, archt:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\section{Pay by experience}
+
+\begin{measure}
+All figures are estimates (\textsf{E}): Britain's chartered architectural technologists, planning officers and
+consultants (2025, the occupation's own unit, shared with planning officers); Dutch building and natural-science
+technicians (2025, assumed); French building draughtspersons (2023, assumed); Spanish science and engineering
+technicians (2022, assumed); US architectural and civil drafters' median with all drafters' 10th percentile (2025), as
+the US has no occupation of the name. For Portugal, Brazil, India, Indonesia and Saudi Arabia the figures are a
+neighbour's pay, the BIM technician's, times 1.0476, the British ratio of the two medians. % ledger: archt:uk-ashe, archt:uk-soc, archt:nl-cbs, archt:nl-brc, archt:fr-bts, archt:fr-pcs, archt:es-ees, archt:es-sub, archt:us-occ, archt:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/architectural-technologist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{architectural-technologist}{Gross pay of architectural technologists by years of experience, at
+purchasing-power parity (PPP), thousands of international dollars a year; the midpoint of a published range is
+shown. The table above gives local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} England's careers service gives \gbp{25000} for a starter and \gbp{50000} for an
+experienced technologist, a wider span than the survey's estimate; young Dutch graduates of building engineering start
+at an estimated \eur{3102} a month, \eur{329} above the average of all hbo bachelors. % ledger: archt:uk-pay, archt:uk-est-ashe, archt:nl-out
+
+\paragraph{What makes pay grow.} Chartered status, a specialism (heritage conservation or environmental work),
+management of projects and one's own practice; no source read gives pay by any of them. % ledger: archt:uk-reg, archt:uk-prog
+
+\paragraph{How the estimates were made.} The British, French and Spanish surveys give pay by age, not by experience:
+work is taken to start at about 22 in Britain and 20 in France and Spain, and each point gets its age's pay. In the
+Netherlands entry is the lower quartile and five years the median; in the US entry is the 10th percentile and five
+years the median. The BIM technician's cells used for five countries are traced in that chapter. % ledger: archt:uk-est-ashe, archt:fr-est-bts, archt:es-est-ees, archt:nl-est, archt:us-est, archt:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Screen work.} Long hours at a computer; 99\,\% of US architectural and civil drafters work indoors in a
+controlled environment every day. % ledger: bim:us-onet-in
+\item \textbf{Deadlines.} Tenders, bids and the builders' questions come at set dates; 43 to 45 hours a week in
+England. % ledger: archt:uk-tasks, archt:uk-hours
+\item \textbf{Site visits.} Inspections of progress and of finished work on building sites. % ledger: archt:uk-tasks, archt:uk-env
+\end{itemize}
+
+\section{Where it leads}
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.4cm, align=center, minimum height=0.95cm, inner sep=2pt}, >=Stealth]
+\node[role] (r) at (0,0) {Architectural technologist};
+\node[role] (c) at (4.6,1.0) {Chartered technologist, then a specialism};
+\node[role] (m) at (4.6,-0.4) {Project manager or consultant};
+\node[role] (o) at (4.6,-1.8) {Own practice};
+\node[role] (t) at (9.2,1.0) {Teaching and research};
+\draw[->, omCard, thick] (r.east) -- (c.west);
+\draw[->, omCard, thick] (r.east) -- (m.west);
+\draw[->, omCard, thick] (r.east) -- (o.west);
+\draw[->, omCard, thick] (c) -- (t);
+\end{tikzpicture}
+\par\smallskip{\small The moves named by England's careers service; no source read gives the usual years before
+them.}
+\end{omfigure}
+% ledger: archt:uk-prog, archt:uk-reg
+
+\paragraph{Chartered status.} After an approved course comes associate membership of the institute; with
+qualifications and experience, the chartered title, and registers for heritage conservation or environmental
+work. % ledger: archt:uk-reg
+
+\paragraph{Management and own practice.} Management, consultancy, one's own practice, or research and teaching in
+higher education. % ledger: archt:uk-prog
+
+\paragraph{Planning the work.} In the Netherlands the largest group of building-engineering graduates (29\,\%) work as
+work and production planners, the bridge to site management. % ledger: archt:nl-jobs
+
+\section{Related careers}
+
+Draughtsperson and BIM technician (\cref{ch:bim-technician}); building surveyor (\cref{ch:building-surveyor}); site
+manager (\cref{ch:site-manager}); energy auditor (\cref{ch:energy-auditor}).
+
+\label{ch:architectural-technologist:end}

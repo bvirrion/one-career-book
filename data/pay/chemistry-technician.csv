@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,27000,27000,year,,2023,E,base,chemt:fr-est-0 scipay:fr-475a,"Gross pay by age of the technicians of industrial research and development in the national table, printed in bands.","PCS 475A, middle of the median band, ages 19-22"
+fr,2-3,32500,32500,year,,2023,E,base,chemt:fr-est-2-3 scipay:fr-475a,,"PCS 475A, middle of the median band, ages 23-26"
+fr,5,37500,37500,year,,2023,E,base,chemt:fr-est-5 scipay:fr-475a,,"PCS 475A, middle of the median band, ages 27-30"
+fr,10,45000,45000,year,,2023,E,base,chemt:fr-est-10 scipay:fr-475a,,"PCS 475A, middle of the median band, ages 31-34"
+nl,0,3781,3914.37,month,12,2026,A,base,chemt:nl-lanx chemt:nl-inv,Laboratory analyst in two chemical companies' agreements (low and high): from the minimum to the maximum of the scale.,
+nl,2-3,4111,4290.78,month,12,2026,E,base,chemt:nl-est-2-3,,a quarter of the way up the scale
+nl,5,4441,4667.18,month,12,2026,E,base,chemt:nl-est-5,,middle of the scale
+nl,10,5101,5419.99,month,12,2026,E,base,chemt:nl-est-10,,"maximum of the scale, assumed reached"
+es,0,26201.81,30914.04,year,,2026,A,base,scipay:es-quim scipay:es-quim-shift,"Chemical-industry agreement, guaranteed yearly pay: group 4 (analyses under supervision), by day (low) or on continuous shifts (high); at 10 years group 5.",
+es,2-3,26201.81,30914.04,year,,2026,A,base,scipay:es-quim scipay:es-quim-shift,,
+es,5,26280.24,30992.47,year,,2026,A,base,chemt:es-sen,,
+es,10,29856.97,34570.13,year,,2026,A,base,scipay:es-quim scipay:es-quim-shift,,
+pt,0,930,935,month,14,2026,A,base,chemt:pt-cct elec:pt-14,"Chemical-industry agreement, monthly minimum in smaller (low) and larger (high) firms: analyst third class, second class, first class, then chief analyst; 14 payments.",
+pt,2-3,935,945,month,14,2026,E,base,chemt:pt-est-2-3 elec:pt-14,,"analyst classes of the agreement, a move up assumed"
+pt,5,942,955,month,14,2026,E,base,chemt:pt-est-5 elec:pt-14,,"analyst classes of the agreement, a move up assumed"
+pt,10,942,1042,month,14,2026,E,base,chemt:pt-est-10 elec:pt-14,,"analyst classes of the agreement, a move up assumed"
+br,0,3181.39,3181.39,month,13,2026,S,base,scipay:br-pccd scipay:br-pcc-step occth:br-pcctae-cargos occth:br-13,"Federal universities' technical staff, class D (laboratory technicians), basic pay, one step a year, without the qualification bonus, 13 payments.",
+br,2-3,3447.61,3588.97,month,13,2026,S,base,scipay:br-pccd scipay:br-pcc-step occth:br-pcctae-cargos occth:br-13,,
+br,5,3889.29,3889.29,month,13,2026,S,base,scipay:br-pccd scipay:br-pcc-step occth:br-pcctae-cargos occth:br-13,,
+br,10,4754.71,4754.71,month,13,2026,S,base,scipay:br-pccd scipay:br-pcc-step occth:br-pcctae-cargos occth:br-13,,
+in,0,35400,35400,month,12,2026,S,base,chemt:in-barc-lvl scipay:in-l6,"Scientific assistant with a B.Sc. at the atomic research centre: pay level 6, then the grades reached after four and eight years; basic pay without allowances.",
+in,2-3,37600,38700,month,12,2026,S,base,scipay:in-l6 occth:in-incr,,
+in,5,46200,46200,month,12,2026,E,base,chemt:in-est-5,,"grade C after four years, pay level 7"
+in,10,50500,50500,month,12,2026,E,base,chemt:in-est-10,,"grade D after eight years, pay level 8 assumed"
+id,0,2845900,2845900,month,12,2026,S,base,ltec:id-d3-pay,"Public laboratories, Diploma III: civil-service basic pay plus the laboratory staff's functional allowance, no promotion (as for the laboratory technician).",
+id,2-3,2924200,2924200,month,12,2026,S,base,ltec:id-d3-pay,,
+id,5,3005000,3005000,month,12,2026,S,base,ltec:id-d3-pay,,
+id,10,3262800,3262800,month,12,2026,S,base,ltec:id-d3-pay,,
+sa,0,5240,5240,month,12,2024,E,base,chemt:sa-est-0 scipay:sa-g5,"No pay of the job found: general civil-service scale, grade 5, basic pay.",grade 5 of the civil-service scale assumed
+sa,2-3,5770,6035,month,12,2024,E,base,chemt:sa-est-2-3 scipay:sa-g5,,grade 5 of the civil-service scale assumed
+sa,5,6565,6565,month,12,2024,E,base,chemt:sa-est-5 scipay:sa-g5,,grade 5 of the civil-service scale assumed
+sa,10,7890,7890,month,12,2024,E,base,chemt:sa-est-10 scipay:sa-g5,,grade 5 of the civil-service scale assumed
+us,0,41740,41740,year,,2025,E,base,chemt:us-est-0 scipay:us-194031,"Chemical technicians, percentiles mapped to experience.",10th percentile
+us,2-3,46400,46400,year,,2025,E,base,chemt:us-est-2-3 scipay:us-194031,,between the 10th percentile and the median
+us,5,51100,51100,year,,2025,E,base,chemt:us-est-5 scipay:us-194031,,between the 10th percentile and the median
+us,10,60390,60390,year,,2025,E,base,chemt:us-est-10 scipay:us-194031,,median
+uk,0,25020,29388,year,,2025,E,base,chemt:uk-est-0 scipay:uk-3111 scipay:uk-3119,"Full-time laboratory technicians (low) and other science and production technicians (high), percentiles mapped to experience.",25th percentiles
+uk,2-3,26607,32774,year,,2025,E,base,chemt:uk-est-2-3 scipay:uk-3111 scipay:uk-3119,,between the 25th percentile and the median
+uk,5,28193,36159,year,,2025,E,base,chemt:uk-est-5 scipay:uk-3111 scipay:uk-3119,,medians
+uk,10,31071,41478,year,,2025,E,base,chemt:uk-est-10 scipay:uk-3111 scipay:uk-3119,,between the median and the 75th percentile

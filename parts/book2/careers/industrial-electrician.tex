@@ -1,0 +1,266 @@
+% ============================================================================
+% Profile: industrial electrician (slug industrial-electrician), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7412; UK SOC 2020 5241; US SOC 47-2111/51-2020; PCS-ESE 628B; CNO-11 7521; BRC 0761; ROME I1309.
+% Scope: power, motors, switchgear and controls in factories. The electrician of buildings is in the book of the building trades; programs and robots belong to the automation technician.
+% Pay: the basis of every row is in data/pay/industrial-electrician.csv and in the measure box.
+\chapter{Industrial electrician}\label{ch:industrial-electrician}
+
+\omimg{book2/ai/industrial-electrician-main.jpg}{0.76\linewidth}{First prove that it is dead. Then touch it.}
+
+\begin{ataglance}
+\glance{The job}{Installs and repairs the power supply, motors and control cabinets of a factory.} % ledger: indele:fr-work, indele:us-2805, indele:nl-km
+\glance{Route in}{Two to three years of vocational training, or an apprenticeship.} % ledger: indele:nl-km, indele:in-ele, elec:es-hours, elec:us-apprent
+\glance{Licence}{Often: a licence in most US states, the employer's authorisation in France, a certificate in Indonesia.} % ledger: elec:us-licence, elec:fr-habil-law, elec:id-skttk
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{3702} (India) to \usd{42640} (the United States, estimate); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{63190} (the United States, estimate).} % ledger: indpay:in-beml, indele:us-est-0, indpay:id-est-10, indele:us-est-10
+\glance{Hours}{Full time; shifts, nights and on-call duty in many plants.} % ledger: elec:us-hours, indele:fr-cond
+\glance{Status}{Employee of a factory, a transport company or a contractor.} % ledger: indele:fr-cond, elec:us-contractors
+\end{ataglance}
+
+\section{The job}
+
+A house needs light and sockets. A factory needs far more: transformers, motors of every size, long cable trays and cabinets full of switches. The industrial electrician builds this network and keeps it alive. The work includes: % ledger: indele:fr-work, indele:nl-km, indele:in-ele
+
+\begin{itemize}[nosep]
+\item laying and connecting cables; % ledger: indele:nl-km
+\item mounting switches, relays and motors; % ledger: indele:us-2805, indele:in-ele
+\item measuring voltage, current, heat and insulation; % ledger: indele:fr-fault
+\item finding faults and replacing parts; % ledger: indele:fr-fault
+\item testing before the power comes back; % ledger: indele:fr-fault
+\item keeping drawings and records in order. % ledger: indele:fr-work, indele:fr-fault
+\end{itemize}
+
+\paragraph{Reading the plan.} Every wire has a place in a diagram. The electrician reads it like a map and follows the current from the main switch to the motor. % ledger: indele:fr-work, indele:us-2805
+
+\paragraph{Measuring instead of guessing.} The multimeter is the first tool. A thermal camera shows where a terminal or a motor is too hot. % ledger: indele:fr-work
+
+\paragraph{Motors.} They drive pumps, fans, belts and presses. Trainees in India take them apart, wind new coils, reverse them and control their speed. % ledger: indele:in-ele
+
+\paragraph{The cabinet.} A steel cabinet beside the machine holds fuses, contactors and relays. The electrician changes the worn ones and tightens the rest. % ledger: indele:fr-work
+
+\paragraph{The border with electronics.} Some electricians find the bad circuit board and change it. Repairing the board itself is the work of an electronics technician. % ledger: indele:us-2805-elt
+
+\paragraph{Who decides?} A beginner follows a work order. An experienced electrician gets the building plan, and chooses the cables, the routes and the method, with little or no check. % ledger: indele:us-2805
+
+\paragraph{Where they work.} Factories, railways and other transport companies, shipyards, power stations. % ledger: indele:fr-cond, indele:us-2805-cond
+
+\input{parts/book2/people/industrial-electrician} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible day in the maintenance team of a large plant. % ledger: indele:fr-work, indele:fr-cond
+
+\paragraph{Early shift.} The night electrician reports that a fan has tripped its protection three times. % ledger: indele:fr-cond, indele:fr-work
+
+\paragraph{The papers.} Before anything is opened, the electrician looks at the diagram, the maintenance file and the rules for switching on again. % ledger: indele:fr-work
+
+\paragraph{Dead, and proved dead.} The fan is switched off and locked, so that no one can put it back. A tester then shows that there is really no voltage. % ledger: indele:uk-hse-dead, indele:uk-hse
+
+\paragraph{The measurement.} The insulation of the motor is weak. Water has got into the terminal box. % ledger: indele:fr-fault
+
+\paragraph{The change.} A new motor is lifted in with a colleague, connected and turned by hand. On the first try it runs backwards, so two wires are swapped. % ledger: indele:in-ele, indele:fr-fault, indele:us-2805-cond
+
+\paragraph{The round.} In the afternoon there is a list: ten cabinets to open, to clean and to look at with the thermal camera. % ledger: indele:fr-work
+
+\paragraph{A small job.} A foreman wants a socket moved. It is quick, but it goes on the drawing too. % ledger: indele:us-2805, indele:fr-fault
+
+\paragraph{Signing.} The record says what was measured and what was replaced, and the electrician signs it. % ledger: indele:fr-fault
+
+\paragraph{On call.} A telephone goes home with one of the team. If the power fails at night, that person comes back. % ledger: indele:fr-cond
+
+\section{Routes in}
+
+There are two doors. One is a general electrician's training, followed by work in a factory. The other is a course for industrial installations or for maintenance. % ledger: elec:es-jobs, indele:nl-km, indele:uk-app
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Electrician\\in buildings};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Apprenticeship\\in a plant};
+\node[box] (sch) at (4.6,1.1) {Vocational course\\in electricity};
+\node[box] (op) at (9.2,0) {Industrial\\electrician};
+\node[box] (al) at (13.5,1.1) {Senior\\electrician};
+\node[box] (sv) at (13.5,-1.1) {Team\\leader};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Training in electricity comes first, then the plant.}
+\end{omfigure}
+% ledger: elec:es-jobs, indele:nl-km, indele:us-2805
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Métiers de l'électricité et de ses environnements connectés} & 3 y & none found \\ % ledger: indele:fr-bac, elec:fr-bacpro-years
+Netherlands & \loc{Eerste monteur elektrotechnische industriële installaties en systemen} (mbo) & 2--3 y & vmbo or mbo level 2 diploma \\ % ledger: indele:nl-km
+Spain & \loc{Técnico en Instalaciones Eléctricas y Automáticas} & \num{2000} h & compulsory school (ESO) \\ % ledger: elec:es-title, elec:es-hours, elec:es-jobs, elec:es-cut-and25
+Portugal & \loc{cursos profissionais} (level 4) & 3 y & 9 years of school \\ % ledger: elec:pt-cp
+Brazil & \loc{Técnico em Eletroeletrônica} & \num{1200} h & beside upper secondary school, in Santa Catarina \\ % ledger: indele:br-senai, indrt:br-senai-sc
+India & ITI trade \loc{Electrician} & 2 y & class 10 with science and mathematics \\ % ledger: elec:in-iti, indele:in-ele
+Indonesia & vocational school (SMK), then a certificate of competence & 3 y (installation) & selection by school marks or a test \\ % ledger: elec:id-smk-sel, elec:id-skttk, indrt:id-smk-3y
+Saudi Arabia & diploma of a technical college (TVTC) & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & apprenticeship & 4--5 y & high-school diploma or a certificate after it \\ % ledger: elec:us-apprent, indele:us-tools
+United Kingdom & apprenticeship in engineering maintenance, electrical field (level 3) & --- & employer's choice \\ % ledger: indele:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The Netherlands: a course for factories.} It is separate from the course for buildings. Students learn to lay cables and connect systems, and also to divide the work in a small team. % ledger: indele:nl-km
+
+\paragraph{Spain: one title, many jobs.} The two-year course names the industrial electrician and the maintenance electrician beside the electrician of building sites. % ledger: elec:es-jobs, elec:es-hours
+
+\paragraph{India: motors in the second year.} The first year is about circuits, wiring and meters. The second brings motors, control cabinets, inverters and even charging stations for cars. % ledger: indele:in-ele
+
+\paragraph{The United States: paid hours.} Most electricians learn as apprentices for four or five years. On the Hanford site the rate rises from \usd{25.20} an hour in the first \num{1600} hours to \usd{53.55} in the last. % ledger: elec:us-apprent, indele:us-han
+
+\paragraph{England: one field of three.} The maintenance apprenticeship can be done in electrical work, in mechanics, or in control and instrumentation. % ledger: indele:uk-app
+
+\paragraph{France: the authorisation.} Whoever works on or near electrical installations needs one. The employer gives it after a training and a health check, and a refresher is advised every three years. % ledger: elec:fr-habil-law, elec:fr-habil, elec:fr-habil-recycle
+
+\paragraph{Brazil: a course that counts.} The safety rule for electricity recognises as qualified only those with a specific course from the official school system. % ledger: elec:br-nr10-qual
+
+\paragraph{The first year.} The beginner replaces switches, relays and outlets to a written order and asks when something looks strange. % ledger: indele:us-2805
+
+\paragraph{Moving between countries.} This is one of the harder trades to carry across a border: the rules for installations, the licences and the tests are national. Saudi Arabia tests skilled workers from abroad before they get a visa. % ledger: elec:us-licence, elec:fr-habil-law, elec:id-skttk, elec:sa-pv
+
+\section{How selective it is, and where to study}
+
+Dutch employers find electricians very hard to hire, and Spain has installers on its list of occupations that are hard to fill. The licence is another matter: in Texas 28\,\% passed the test in 2025. % ledger: elec:nl-uwv-krap, elec:es-dc-elec, elec:us-tx-jman25
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées}, apprentice centres & none found \\ % ledger: indele:fr-bac
+Netherlands & mbo colleges & right to a place for those registered by 1 April; 64\,\% of the students passed \\ % ledger: elec:nl-toelating, indele:nl-km
+Spain & vocational training centres & everyone, or marks of up to \num{6.33} out of 10, in one school of Andalusia \\ % ledger: elec:es-title, elec:es-cut-and25
+Portugal & vocational schools & diploma of the 9th year \\ % ledger: elec:pt-cp
+Brazil & SENAI, federal institutes & 66 applicants for 40 places in one federal course \\ % ledger: indele:br-senai, elec:br-ifsp-sjc
+India & industrial training institutes & 20 places in each class \\ % ledger: elec:in-unit
+Indonesia & vocational schools (SMK) & marks of five half-years, or a test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & technical colleges & secondary-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & joint training centres, firms & the licence test: 28\,\% passed in Texas in 2025 \\ % ledger: elec:us-apprent, elec:us-tx-jman25
+United Kingdom & the firm, with a training provider & employer's choice of the apprentice \\ % ledger: indele:uk-app
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+France is the median pay band of electricians who maintain industrial equipment, by age. Britain and the United States are pay surveys of all electricians, so building sites are included (\textsf{E}). The Netherlands and the Madrid region are metal agreements, with groups assumed by this book. Portugal is the agreement for electrical goods, whose qualified trades include the electrician; it has no step after the skilled worker, so the last two figures are equal (\textsf{A}). Brazil is a technician in electrotechnics at the federal company INB, and India an operator at the public company BEML, which hired 58 electricians in 2026; later years are estimates (\textsf{S}, \textsf{E}). Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). Indonesia is estimated from the minimum wage of Jakarta (\textsf{E}). % ledger: indele:nl-cbs, indele:es-place, indpay:es-met-g4, indpay:pt-ani-pq, elec:pt-cct-pq, indpay:br-inb, indpay:in-beml, machop:in-beml-test, indpay:sa-c, indpay:sa-def, indele:us-oes, indele:nl-place, indpay:nl-mt-e
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/industrial-electrician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{industrial-electrician}{Gross pay of industrial electricians by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{The United States: far apart.} A quarter of the electricians earned more than \usd{83940} in 2025, and one in ten more than \usd{108510}. In the federal workshops around Norfolk, in Virginia, the full grade starts at \usd{32.07} an hour, about \usd{66700} a year. % ledger: indele:us-oes, indpay:us-fws-nor, indele:us-2805
+
+\paragraph{The top of the trade.} On the Hanford site a skilled electrician has \usd{63} an hour, a foreman 10 to 20\,\% more and a general foreman 30\,\% more. % ledger: indele:us-han
+
+\paragraph{The Netherlands.} Half of the electricians earn between \eur{20.50} and \eur{29.40} an hour. % ledger: indele:nl-cbs
+
+\paragraph{Britain: the grade counts.} In the electrical contracting industry the national rate is \gbp{18.38} an hour for an electrician, \gbp{20.08} for an approved one and \gbp{22.70} for a technician. % ledger: elec:uk-jib-el, elec:uk-jib-ae, elec:uk-jib-tech
+
+\paragraph{Shifts.} The Dutch metal agreement adds 14\,\% to the pay for shift work. % ledger: indpay:nl-mt-shift
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{High voltage.} 73\,\% of US electricians meet hazardous conditions every day. % ledger: indele:us-ctx
+\item \textbf{Bending and reaching.} 84\,\% bend or twist almost all the time. % ledger: indele:us-ctx
+\item \textbf{Ladders and scaffolds.} 66\,\% are on them for most of the day. % ledger: indele:us-ctx
+\item \textbf{Protection.} 95\,\% wear safety equipment every day. % ledger: indele:us-ctx
+\item \textbf{Small wounds.} 65\,\% have cuts or burns every day. % ledger: indele:us-ctx
+\end{itemize}
+
+\paragraph{The danger.} Electricity cannot be seen or heard. In Britain a company was fined after an electrician got a severe shock: nobody had made sure that the supply was off. % ledger: indele:uk-hse-dead
+
+\paragraph{Other forces.} A machine without power can still move, because air or oil under pressure holds it. These have to be released as well. % ledger: indele:uk-hse
+
+\paragraph{The places.} Crane tracks nine metres up, cable tunnels, the engine room of a ship. It can be noisy, greasy and wet. % ledger: indele:us-2805-cond
+
+\paragraph{What is hard.} A motor trips, and the cause may be heat, damp, a loose terminal or the machine behind it. The electrician rules them out one by one while production waits, and decides alone what to do. % ledger: indele:fr-fault, indele:us-2805
+
+\paragraph{The hours.} Plants that never stop need electricians at night, on Sundays and on public holidays, by shift or by telephone. % ledger: indele:fr-cond
+
+\paragraph{What it takes.} Exactness, which 76\,\% call extremely important, and order in the papers. In France the electrician does the tests required before the restart, then fills in and signs the record. % ledger: indele:us-ctx, indele:fr-fault
+
+\paragraph{Plant or contractor.} Two out of three US electricians, 66\,\%, work for electrical contractors. The French maintenance electrician works for industrial or transport companies, with frequent travel between sites. % ledger: elec:us-contractors, indele:fr-cond
+
+\paragraph{Weight.} Tools and parts of up to nine kilograms are carried often, and up to eighteen now and then. % ledger: indele:us-2805-cond
+
+\paragraph{What experience changes.} With the years the instructions get shorter. At first the order names the switch to replace; later the electrician plans and lays out whole systems from drawings. % ledger: indele:us-2805
+
+\paragraph{Responsibility.} 69\,\% carry a very high responsibility for the safety of others. % ledger: indele:us-ctx
+
+\paragraph{Jobs.} The United States had \num{757220} employed electricians of all kinds in 2025. % ledger: elec:us-emp
+
+\section{Where it leads}
+
+\paragraph{Special work.} At the highest federal grade in the United States electricians build prototypes and change control systems for tests. % ledger: indele:us-2805
+
+\paragraph{Automation.} The specialist category of the Spanish installer adds automation and the management of buildings. The school title already joins the two subjects in its name. % ledger: elec:es-title, elec:es-ibte
+
+\paragraph{Leading a team.} Dutch students learn to divide the work from the start, because the first mechanic guides others. % ledger: indele:nl-km
+
+\paragraph{A firm of one's own.} In the United States 7\,\% of electricians are self-employed, mostly in housing. % ledger: elec:us-selfemp
+
+\paragraph{More study.} A certificate as an installer, a diploma as a technician, or a higher course in electrical engineering can follow. % ledger: elec:es-ibt, elec:in-iti-path
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Electrician\\in buildings};
+\node[role] (op) at (4.7,0) {Industrial\\electrician};
+\node[role] (st) at (9.4,0) {Senior\\electrician};
+\node[role] (sv) at (13.6,0) {Maintenance\\manager};
+\node[lat] (sm) at (0,-1.6) {Automation\\technician};
+\node[lat] (qc) at (4.7,-1.6) {Panel builder};
+\node[lat] (sa) at (9.4,-1.6) {Maintenance\\planner};
+\node[lat] (ow) at (13.6,-1.6) {Own firm};
+\draw[->, omCard, thick] (g) -- node[yrs] {2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {8 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {8 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where industrial electricians come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: indele:nl-km, elec:us-selfemp, elec:in-iti-path
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Industrial maintenance technician (\cref{ch:industrial-maintenance-technician}): looks after the whole machine, mechanics included.
+\item Millwright (\cref{ch:millwright}): sets up the motor that the electrician connects.
+\item Electrical panel builder (\cref{ch:electrical-panel-builder}): builds the cabinets in a workshop.
+\item Electrician (Book~1): works in houses and offices.
+\end{itemize}
+\label{ch:industrial-electrician:end}

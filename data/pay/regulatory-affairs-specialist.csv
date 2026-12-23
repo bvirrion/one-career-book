@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,45000,45000,year,,2023,E,base,cphar:fr-est-0 cphar:fr-insee,"No regulatory affairs figure: salaried pharmacists in all settings by age (national table, pay bands), the middle of the median band at ages 23-26, then the floor of the top band, 50,000 or more",INSEE-BTS2023 PCS 344D ages 23-26: middle of the median band
+fr,2-3,50000,50000,year,,2023,E,base,cphar:fr-est-2-3,,INSEE-BTS2023 PCS 344D ages 27-30: floor of the top band
+fr,5,50000,50000,year,,2023,E,base,cphar:fr-est-5,,INSEE-BTS2023 PCS 344D ages 27-30: floor of the top band
+fr,10,50000,50000,year,,2023,E,base,cphar:fr-est-10,,INSEE-BTS2023 PCS 344D ages 31-34: floor of the top band
+nl,0,26.5,26.5,hour,2080,2025,E,base,regaf:nl-est-0 regaf:nl-cbs,"No regulatory affairs scale: the CBS group of biologists, mathematicians and natural scientists, hourly pay percentiles mapped to experience (special payments excluded)",CBS 86355 group 0711 25th percentile
+nl,2-3,30.6,30.6,hour,2080,2025,E,base,regaf:nl-est-2-3,,CBS 86355 group 0711 (25th percentile + median) / 2
+nl,5,34.7,34.7,hour,2080,2025,E,base,regaf:nl-est-5,,CBS 86355 group 0711 median
+nl,10,39.25,39.25,hour,2080,2025,E,base,regaf:nl-est-10,,CBS 86355 group 0711 (median + 75th percentile) / 2
+es,0,34935.76,34935.76,year,,2026,A,base,indph:es-smg indph:es-groups indph:es-scope,"State chemical-industry agreement (it covers pharmaceutical firms): guaranteed minimum annual pay of group 6 (graduate posts), then group 7 at 10 years (assumed)",
+es,2-3,34935.76,34935.76,year,,2026,A,base,indph:es-smg,,
+es,5,34935.76,34935.76,year,,2026,A,base,indph:es-smg,,
+es,10,42450.95,42450.95,year,,2026,E,base,indph:es-est-10,,Group 7 minimum (move to group 7 assumed)
+pt,0,1120,1120,month,14,2024,A,base,indph:pt-apifarma elec:pt-14,"Pharmaceutical-industry agreement (APIFARMA), minimum monthly pay, 14 payments: trainee specialist technician, then specialist technician, then head of department at 10 years (assumed)",
+pt,2-3,19628,19628,year,,2024,E,base,indph:pt-est-2-3 indph:pt-tec,,Specialist technician minimum x 14
+pt,5,19628,19628,year,,2024,E,base,indph:pt-est-5,,Specialist technician minimum x 14 (no seniority step)
+pt,10,26446,26446,year,,2024,E,base,indph:pt-est-10,,Head of department minimum x 14 (promotion assumed)
+br,0,17726.42,17726.42,month,13,2026,S,base,regaf:br-sub regaf:br-rules regaf:br-13,"Medicines agency (Anvisa) and the other regulatory agencies: specialist's subsidio from April 2026, one padrao a year, promotion to the next class after the last padrao; 13 payments, the holiday third not included",
+br,2-3,18442.57,18811.42,month,13,2026,S,base,regaf:br-sub regaf:br-rules,,
+br,5,19853.59,19853.59,month,13,2026,S,base,regaf:br-sub regaf:br-rules,,
+br,10,21914.64,21914.64,month,13,2026,S,base,regaf:br-sub regaf:br-rules,,
+in,0,29200,29200,month,12,2026,S,base,phtech:in-post bmls:in-cells,"No regulator scale read: a government hospital pharmacist (AIIMS), pay level 5, one increment a year, as a public stand-in; allowances not included",
+in,2-3,31900,31900,month,12,2026,E,base,cphar:in-est-2-3,,Pay level 5 cell 4
+in,5,33900,33900,month,12,2026,E,base,cphar:in-est-5,,Pay level 5 cell 6
+in,10,39200,39200,month,12,2026,E,base,cphar:in-est-10,,Pay level 5 cell 11
+id,0,2903600,2903600,month,12,2024,S,base,stmed:id-grade stmed:id-3b regaf:id-bpom,"Medicines agency (BPOM) inspector as a civil-service pharmacist, grade III/b, basic pay at 0, 2, 4 and 10 years in grade; allowances not included",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,7420,7420,month,12,2025,S,base,cphar:sa-scale,"No regulator scale read: health jobs scale, pharmacist, basic pay, one step a year, as a public stand-in",
+sa,2-3,8300,8740,month,12,2025,S,base,cphar:sa-scale,,
+sa,5,9655,9655,month,12,2025,E,base,cphar:sa-est-5,,Pharmacist level 2 step 2 (one step a year through the levels)
+sa,10,12090,12090,month,12,2025,E,base,cphar:sa-est-10,,Pharmacist level 3 step 3
+us,0,70623,70623,year,,2026,E,base,regaf:us-est-0 regaf:us-gs regaf:us-fda,"Medicines regulator (FDA), General Schedule, Washington locality: a ladder of one grade a year from GS-9 to GS-13 assumed, then the scale's steps",GS-9 step 1
+us,2-3,102415,102415,year,,2026,E,base,regaf:us-est-2-3,,GS-12 step 1 at 2.5 years
+us,5,129904,129904,year,,2026,E,base,regaf:us-est-5,,GS-13 step 3
+us,10,142084,142084,year,,2026,E,base,regaf:us-est-10,,GS-13 step 6
+uk,0,37988.5,37988.5,year,,2025,E,base,regaf:uk-est-0 regaf:uk-ashe,"Quality assurance and regulatory professionals (all industries), full-time, percentiles mapped to experience",ASHE 2482 full-time 25th percentile
+uk,2-3,44460.7,44460.7,year,,2025,E,base,regaf:uk-est-2-3,,ASHE 2482 (25th percentile + median) / 2
+uk,5,50932.9,50932.9,year,,2025,E,base,regaf:uk-est-5,,ASHE 2482 median
+uk,10,59749.25,59749.25,year,,2025,E,base,regaf:uk-est-10,,ASHE 2482 (median + 75th percentile) / 2

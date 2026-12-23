@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,agmac:fr-est-0 agmac:fr-bts,,"INSEE 2023, unit 634C, median band of ages 19--22"
+fr,2-3,28000,29999,year,,2023,E,base,agmac:fr-est-2-3 agmac:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,agmac:fr-est-5 agmac:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,agmac:fr-est-10 agmac:fr-bts,,"INSEE 2023, unit 634C, median band of ages 27--30"
+nl,0,3002,3002,month,12,2026,A,base,indpay:nl-mt-e agmac:nl-place,"Metal and engineering agreement, March 2026, group E, a step a year to the seventh, placing assumed; 8\,\% holiday allowance and 14\,\% for shift work on top.",group E assumed
+nl,2-3,3111,3154,month,12,2026,A,base,indpay:nl-mt-e agmac:nl-place,,group E assumed
+nl,5,3263,3263,month,12,2026,A,base,indpay:nl-mt-e agmac:nl-place,,group E assumed
+nl,10,3411,3411,month,12,2026,A,base,indpay:nl-mt-e agmac:nl-place,,"group E assumed, top step"
+es,0,20687.47,20687.47,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map ,"Metal agreement of the Madrid region, tables of 2026, yearly pay; the groups for the years are assumed.",group 7
+es,2-3,22030.78,22030.78,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map ,,group 6
+es,5,22263.68,22263.68,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map ,,group 5
+es,10,23930.65,23930.65,year,,2026,A,base,indpay:es-met-g4 gaseng:es-met-map ,,group 4
+pt,0,920,920,month,14,2026,S,base,minw:pt-rmmg elec:pt-14,The legal minimum of 2026 at entry; then the agreement of a group of milk co-operatives that also repairs farm equipment; the classes for the years are assumed; 14 payments.,the legal minimum
+pt,2-3,960,960,month,14,2025,A,base,veh:pt-lac veh:pt-lacx elec:pt-14,,"mechanic, second class"
+pt,5,998,998,month,14,2025,A,base,veh:pt-lac veh:pt-lacx elec:pt-14,,"mechanic, first class"
+pt,10,998,1006,month,14,2025,A,base,veh:pt-lac veh:pt-lacx elec:pt-14,,"mechanic, first class, to workshop chief"
+br,0,4200,4200,month,13,2026,S,base,veh:br-sma elec:br-13,"Basic pay of a mechanic of light and heavy machines for a town in Goiás, notice of 2026, 40 hours a week; 13 payments.",
+br,2-3,4200,4200,month,13,2026,S,base,veh:br-sma elec:br-13,,
+br,5,4326.0,4326.0,month,13,2026,E,base,agmac:br-est-5 veh:br-sma elec:br-13 indpay:br-imb-step,,"the first pay raised by one grade of 3\,\%"
+br,10,4455.78,4455.78,month,13,2026,E,base,agmac:br-est-10 veh:br-sma elec:br-13 indpay:br-imb-step,,"the first pay raised by two grades of 3\,\%"
+in,0,14970,14970,month,12,2024,S,base,veh:in-py,"Legal minimum of 2024 for the automobile workshops of Puducherry, taken for tractor workshops, before a cost-of-living allowance that is not counted.",fitter
+in,2-3,15144,15144,month,12,2024,S,base,veh:in-py,,bench fitter
+in,5,16066,16066,month,12,2024,E,base,agmac:in-est-5 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,18626,18626,month,12,2024,E,base,agmac:in-est-10 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,2773184,2773184,month,12,2026,S,base,veh:id-cil,"Minimum wage of 2026 of the district of Cilacap, Central Java, at entry.",
+id,2-3,2861000.0,2861000.0,month,12,2026,E,base,agmac:id-est-2-3 veh:id-cil indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,2951000.0,2951000.0,month,12,2026,E,base,agmac:id-est-5 veh:id-cil indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,3238000.0,3238000.0,month,12,2026,E,base,agmac:id-est-10 veh:id-cil indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (a skilled worker, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,37470,37470,year,,2025,E,base,agmac:us-est-0 agmac:us-oes,,the 10th percentile
+us,2-3,46450,46450,year,,2025,E,base,agmac:us-est-2-3 agmac:us-oes,,the 25th percentile
+us,5,51500,51500,year,,2025,E,base,agmac:us-est-5 agmac:us-oes,,half-way from the 25th percentile to the median
+us,10,56550,56550,year,,2025,E,base,agmac:us-est-10 agmac:us-oes,,the median
+uk,0,24780.0,24780.0,year,,2026,E,base,agmac:uk-est-0 agmac:uk-hours agmac:uk-hours minw:uk-nlw,From the legal minimum of 2026 for 37.5 hours a week to the figure of the careers service for experienced workers; its figure for starters is below that minimum and is not used.,legal minimum of 12.71 an hour for 37.5 hours a week
+uk,2-3,28080.0,28080.0,year,,2026,E,base,agmac:uk-est-2-3 agmac:uk-hours agmac:uk-hours minw:uk-nlw,,a quarter of the way from the first to the last step
+uk,5,31390.0,31390.0,year,,2026,E,base,agmac:uk-est-5 agmac:uk-hours agmac:uk-hours minw:uk-nlw,,half-way from the first to the last step
+uk,10,38000,38000,year,,2026,G,base,agmac:uk-hours,,"the careers service, experienced"

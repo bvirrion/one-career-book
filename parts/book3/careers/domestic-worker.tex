@@ -1,0 +1,195 @@
+% Profile: domestic worker (Book 3, rulings 13-14, written 2026-12-22). Facts: sources/ledger/domestic-worker.md and the shared rows named there.
+% Codes (not printed): ISCO-08 9111 Domestic cleaners and helpers, 5152 Domestic housekeepers; SOC 2020 9223, 6231; RNCP37715; SOC 37-2012.
+\chapter{Domestic worker}\label{ch:domestic-worker}
+\omimg{book3/ai/domestic-worker-ironing.jpg}{0.82\linewidth}{A domestic worker irons shirts by the window of a family home.}
+
+\begin{ataglance}
+\glance{The job}{Keeps a private home in order: cleaning, laundry, ironing, cooking, errands, sometimes children or older people.}% ledger: domw:fr-tasks, domw:nl-tasks
+\glance{Route in}{No qualification asked in the sources read; France has a title with a block on the home.}% ledger: domw:us-edu, domw:fr-tasks
+\glance{Licence}{None; contract and pay rules of household work apply.}% ledger: carpay:es-dom, carpay:br-dom, carpay:sa-dom
+\glance{Pay}{Entry from \usd{2660} a year (India) to \usd{35360} (US); at 10 years \usd{2660} (India) to \usd{38771} (Netherlands).}% ledger: carpay:in-ayah, minw:us-states, carpay:us-ny-dom, carpay:nl-hbh
+\glance{Hours}{Full-time in one home, or part-time for several employers with gaps between.}% ledger: domw:fr-work, carpay:nl-dom, carpay:es-dom
+\glance{Status}{Employee of a household or of a service firm; in the Netherlands, below four days a week, not employed.}% ledger: domw:fr-work, carpay:nl-dom
+\end{ataglance}
+
+\section{The job}
+A domestic worker keeps a private home clean and in order, washes and irons, and in many homes also cooks, shops or looks after people. % ledger: domw:fr-tasks, domw:nl-tasks
+
+\begin{itemize}[nosep]
+\item \textbf{Cleaning:} each surface with the technique and the dose of product that fits it. % ledger: domw:fr-tasks
+\item \textbf{Laundry:} sorting, washing, ironing, simple sewing. % ledger: domw:fr-tasks
+\item \textbf{Kitchen:} simple dishes, washing up. % ledger: domw:nl-tasks, domw:fr-tasks
+\item \textbf{Errands:} shopping, medicines, the dog, the garden. % ledger: domw:nl-tasks
+\item \textbf{People:} minding children, personal care, where agreed. % ledger: domw:nl-tasks, domw:fr-tasks
+\end{itemize}
+
+\paragraph{A visit is prepared.} The French title describes the order of the work: learn what is expected, organise the visit, prepare the equipment, dose the products by the instructions, choose the technique for the surface. The worker wears protective equipment and uses products sparingly. % ledger: domw:fr-tasks, domw:fr-work
+
+\paragraph{One employer or several.} In France the worker may be hired by one household, by several, or by a service that sends its employees to the homes. % ledger: domw:fr-work
+
+\paragraph{What counts as household work.} The Dutch tax office draws the circle wide: cleaning, washing, ironing and cooking, the garden, minding children, walking the dog, errands, small repairs, driving and personal care. % ledger: domw:nl-tasks
+
+\paragraph{New laws.} In Indonesia parliament passed a law on the protection of household workers in April 2026. In Saudi Arabia a regulation for all who work for a household appeared in the official gazette on 18 December 2026; contracts are registered on an electronic platform, and an employer may not force a task on anybody. Spain and Brazil have rules of their own for work in private homes. % ledger: carpay:id-dom, domw:sa-date, domw:sa-tasks, carpay:es-dom, carpay:br-dom
+
+\paragraph{Neighbouring careers.} A home care worker looks after the person first (\cref{ch:home-care-worker}), a nanny after the children (\cref{ch:nanny}), a hotel housekeeper after guest rooms (\cref{ch:hotel-housekeeper}). % ledger: domw:fr-tasks, domw:uk-up
+
+\paragraph{How big is it?} The American count, 1,332,100 employees, takes homes, hotels and hospitals together. No source read gives the number in private homes alone. % ledger: domw:us-jobs, domw:us-names
+
+\input{parts/book3/people/domestic-worker} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{Eight o'clock: the first home.} The family is leaving. On the table lies a note: guests on Saturday, please iron the blue tablecloth. The worker opens the windows, strips the beds, starts the machine. The order of the rooms is always the same, from top to bottom and from dry to wet. % ledger: domw:fr-tasks
+
+\paragraph{Ten o'clock: bathroom and kitchen.} Lime remover first, because it needs ten minutes. During these ten minutes the refrigerator is wiped out. Gloves on, the window open, never two products together. % ledger: domw:fr-tasks, domw:fr-work
+
+\paragraph{Noon.} Half an hour for bread and the bus. The next home is three stops away. % ledger: domw:fr-work
+
+\paragraph{One o'clock: the second home.} An older gentleman is at home. The shirts are ironed, a lamp is changed from a ladder and not from a chair, the medicines are fetched from the pharmacy. % ledger: domw:nl-tasks, domw:fr-work
+
+\paragraph{Four o'clock.} The child of the family comes home and gets a pancake. The worker writes on the pad: washing powder is running out, a tile is loose behind the door. Keys, alarm, done. % ledger: domw:nl-tasks, domw:fr-tasks
+
+\section{Routes in}
+In the US 45\,\% of employers of maids and cleaners take people without a finished high school. In France a title of level 3 covers the work, among other things. % ledger: domw:us-edu, domw:fr-tasks
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b0) at (0,-0.9) {School or\\ another job};
+\node[box] (b1) at (3.4,0) {Course or\\ title for\\ household work};
+\node[box] (b4) at (3.4,-1.8) {First home,\\ by contact\\ or by a firm};
+\node[box] (b2) at (6.8,-0.9) {Domestic\\ worker};
+\node[box] (b3) at (10.2,-0.9) {Housekeeper of\\ a large home};
+\draw[->, omCard] (b0) |- (b1); \draw[->, omCard] (b0) |- (b4);
+\draw[->, omCard] (b1) -| (b2); \draw[->, omCard] (b4) -| (b2); \draw[->, omCard] (b2) -- (b3);
+\end{tikzpicture}% ledger: domw:fr-tasks, domw:fr-work, domw:uk-up, domw:us-edu
+\par\smallskip{\small Two ways into the work: with a course or title, or directly in a first home.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Rule or requirement \\
+\midrule
+France & \loc{Titre professionnel assistant de vie aux familles} (family life assistant), level 3, voluntary & -- & grid of levels in the household agreement \\% ledger: domw:fr-tasks, carpay:fr-pe
+Netherlands & none & -- & fewer than 4 days a week: not employed \\% ledger: carpay:nl-dom
+Spain & none & -- & household service decree; 40 hours a week \\% ledger: carpay:es-dom
+Portugal & none & -- & 40 hours a week at most, 22 working days of leave \\% ledger: minw:pt-hours, minw:pt-leave
+Brazil & none & -- & written hours; rules for household workers \\% ledger: carpay:br-dom, domw:br-doors
+India & none & -- & domestic work on Karnataka's list of legal minimums \\% ledger: carpay:in-ayah
+Indonesia & none; training foreseen by the law of 2026 & -- & law on household workers \\% ledger: carpay:id-dom
+Saudi Arabia & none & -- & from 21 years; contract registered on a platform \\% ledger: carpay:sa-dom, domw:sa-tasks
+United States & none or high school diploma & -- & rights of domestic workers in New York \\% ledger: domw:us-edu, carpay:us-ny-dom
+United Kingdom & none & -- & legal minimum wage, 28 days of leave \\% ledger: minw:uk-nlw, minw:uk-leave
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} In Saudi Arabia the contract of a household worker is of fixed length. It gives a full paid day off each week, 30 days of paid leave after two years with a return ticket, and one month's pay for each four years at the end. The worker has to be at least 21. Indonesia's new law asks for licences from the firms that place household workers. % ledger: carpay:sa-dom, carpay:id-dom
+
+\section{How selective it is, and where to study}
+No source read asks for a school certificate as a condition; the training that exists is voluntary. % ledger: domw:us-edu, domw:fr-tasks
+
+\paragraph{France.} The title \emph{Assistant de vie aux familles} has three blocks, and the first is about the home and the linen: preparing equipment, measuring products, cleaning by the kind of surface, ironing, simple sewing. The others cover care of adults and of children at home, so the holder can take on more kinds of work. % ledger: domw:fr-tasks, homec:fr-title
+
+\paragraph{United States.} Of the employers of maids and cleaners asked, 45\,\% take people without a finished high school and 36\,\% want the diploma. % ledger: domw:us-edu
+
+\paragraph{Indonesia.} The new law foresees vocational training for household workers and licences for the firms that place them. % ledger: carpay:id-dom
+
+\paragraph{Saudi Arabia.} Household workers must be at least 21 years old. % ledger: carpay:sa-dom
+
+\paragraph{Netherlands.} Household helps in home care are employees of the care organisation and have a pay scale; those hired by a private person for fewer than four days a week are not counted as employed. % ledger: carpay:nl-hbh, carpay:nl-dom
+
+\Needspace*{0.25\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+Base pay of \textbf{employees}, full-time, without board and lodging. The French figures are the minimum of the agreement for private households, the Dutch ones the agreement of home-care firms that employ household helps. Spain, Portugal, Brazil, India, the US and the UK are shown at a legal minimum, because no scale by years was found: the line is flat, and real pay is what the two sides agree. Indonesia is built on a minimum wage, Saudi Arabia on an upper mark. Figures marked \textsf{E} are estimates.
+% ledger: carpay:fr-pe, carpay:nl-hbh, minw:es-smi, minw:pt-rmmg, minw:br-sm, carpay:in-ayah, minw:us-states, hosp:uk-nlw-year, indpay:id-est-0, carpay:sa-dom-est
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/domestic-worker_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{domestic-worker}{Base pay of an employed domestic worker at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{A flat line.} In Spain, Portugal, Brazil, India, the US and the UK the table shows a legal minimum at every point, because no steps for experience were found. Spain has one rule for this: without an agreement pay rises each year by the average rise of the collective agreements. % ledger: domw:es-rise, minw:es-smi, minw:uk-nlw
+
+\paragraph{Steps where there is an agreement.} Dutch home-care employers have six steps for household help, from \eur{2359} to \eur{2859} a month, as far as the legal minimum is not higher. In France the grid for private households begins at \eur{12.68} an hour, and a certificate of the branch adds 4 or 5\,\%. % ledger: carpay:nl-hbh, carpay:fr-pe
+
+\paragraph{Extra hours.} In Brazil overtime costs the household at least 50\,\% more, an hour at night 20\,\% more, an hour on a journey with the family 25\,\% more. The working hours must be written in the contract, and attendance is recorded. New York pays one and a half times the wage after 40 hours a week, or after 44 for those who live in. % ledger: carpay:br-dom, domw:br-rest, domw:br-doors, carpay:us-ny-dom
+
+\paragraph{By the hour.} In Spain an hour of household work costs at least \eur{9.55} in 2026, all included. % ledger: minw:es-dom
+
+\paragraph{Board and lodging.} In Spain they may count for at most 30\,\% of the wage. In France lodging is set at \eur{71} a month and a meal at \eur{4.70}. In Brazil a worker who lives in the house may stay there during leave but must not work. % ledger: carpay:es-dom, carpay:fr-pe, domw:br-rest
+
+\paragraph{Not employed.} The Dutch rule for private persons means that no payroll tax or contributions are withheld for work on fewer than four days a week. % ledger: carpay:nl-dom
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{On the feet.} 84\,\% of US maids and housekeeping cleaners stand nearly all the time, 72\,\% walk nearly all the time. % ledger: domw:us-body
+\item \textbf{The back.} 70\,\% bend or twist nearly all the time. % ledger: domw:us-body
+\item \textbf{Time.} 53\,\% work under time pressure every day. % ledger: domw:us-time
+\item \textbf{Mistakes.} 51\,\% say that one would not be serious at all. % ledger: domw:us-near
+\end{itemize}
+
+\paragraph{Hours.} In Spain the limit is 40 hours of effective work a week. Presence in the house may be added by agreement, up to 20 hours a week on average. Afterwards the employee need not stay in the home, and nobody has to live there during leave. Live-in workers have at least two hours a day for the main meals. In Saudi Arabia the limit is ten hours a day, with no more than five without a break and eight hours of rest in a row. % ledger: domw:es-contract, carpay:es-dom, carpay:sa-dom
+
+\paragraph{Weekly rest.} Spain gives 36 hours in a row each week, Brazil one day, Saudi Arabia a full paid day, New York one day. % ledger: carpay:es-dom, carpay:br-dom, carpay:sa-dom, carpay:us-ny-dom
+
+\paragraph{Sickness and leave.} The Saudi regulation gives 30 days of sick leave a year, half at full pay and half at half pay. Spain and Brazil give 30 days of annual leave, in Brazil with a third more pay. New York asks for three paid days off after a year. % ledger: domw:sa-tasks, carpay:es-dom, carpay:br-dom, carpay:us-ny-dom
+
+\paragraph{Freedom and contact.} American answers are divided: 29\,\% have a lot of freedom in their decisions, 24\,\% none. Of the workers asked, 39\,\% work with others but not closely. Infections are met every day by 38\,\% and never by 52\,\%; hotels and hospitals are included in these figures. % ledger: domw:us-free, domw:us-near, domw:us-names
+
+\paragraph{Schedule.} A regular schedule is usual in the US, for 86\,\%, and 73\,\% work 40 hours. In France the hours may have gaps. % ledger: domw:us-time, domw:fr-work
+
+\paragraph{Health at work.} The French title trains its holders to look after their own health: protective equipment, instructions for use of each product, and the rules against accidents. % ledger: domw:fr-work, homec:fr-more
+
+\paragraph{Written terms.} Spain asks for a pay slip with each payment. New York asks for a written notice of pay and leave, Brazil for a written record of hours. % ledger: domw:es-contract, carpay:us-ny-dom, carpay:br-dom
+
+\section{Where it leads}
+The sources describe three directions: hotels, home care, and more than one employer. % ledger: domw:uk-up, domw:fr-work, carpay:nl-hbh
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {First home,\\ trial};
+\node[role] (m1) at (4,0) {Domestic\\ worker};
+\node[role] (m2) at (8,0) {Housekeeper of\\ a large home};
+\node[role] (m3) at (12,0) {Head housekeeper,\\ hotel};
+\node[lat] (l0) at (0,-2.8) {Home care worker};
+\node[lat] (l1) at (4,-2.8) {Nanny};
+\node[lat] (l2) at (8,-2.8) {Hotel\\ housekeeping};
+\node[lat] (l3) at (12,-2.8) {Own cleaning\\ firm};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (4,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (8,-1.6) -- (l2.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l3.north);
+\end{tikzpicture}% ledger: domw:uk-up, domw:fr-tasks, domw:nl-tasks
+\par\smallskip{\small The usual moves of a domestic worker; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Hotels.} A hotel housekeeper earns \gbp{21000} to \gbp{28000} in the UK according to the careers service, and can become head housekeeper or accommodation services manager. Supervisors plan rotas, inspect rooms and train staff. % ledger: domw:uk-up
+
+\paragraph{Home care.} Dutch home-care organisations employ household helps and carers under one agreement, in different scales. The French title qualifies for both kinds of work. % ledger: carpay:nl-hbh, carpay:nl-vvt25, domw:fr-tasks
+
+\paragraph{Several employers.} A French household worker may have several employers at the same time or work for a service. % ledger: domw:fr-work
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Home care worker} (\cref{ch:home-care-worker}): the same homes, with care for the person.
+\item \textbf{Nanny} (\cref{ch:nanny}): the children of the house.
+\item \textbf{Cleaner} (\cref{ch:cleaner}): offices, schools and stations, for a firm.
+\item \textbf{Hotel housekeeper} (\cref{ch:hotel-housekeeper}): the guest rooms of a hotel.
+\end{itemize}% ledger: domw:fr-tasks, domw:nl-tasks, domw:uk-up
+\label{ch:domestic-worker:end}

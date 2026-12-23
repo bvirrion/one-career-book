@@ -1,0 +1,309 @@
+% ============================================================================
+% Study chapter 4 of Book 1: the construction technician courses (CONTRIBUTING ruling 13).
+% Ledger: sources/ledger/study-construction-technician.md (prefix stctec); sitem:, bsurv:, lsurv:, bim:, enaud:, elec:
+% and stappr: rows are cited from the careers' and earlier chapters' ledgers.
+% ============================================================================
+\chapter{Construction technician courses}\label{ch:study:construction-technician}
+
+Between the trades and the engineers stand the technicians: they draw the building, measure the land, organise the
+site and check the work. Their courses come after the trades' first courses, or straight after secondary school; they
+last two to four years and lead to the five careers at the end of Part~II. This chapter describes what they teach, how
+they are named and how long they last in the ten countries, how selective they are and where their graduates go.
+
+\section{What you learn}
+
+\paragraph{Three branches.} The technician courses share a common base (building technology, regulations, reading and
+drawing plans, health and safety) and then lean towards one of three branches: the \emph{drawing office} (plans,
+computer-aided drawing, three-dimensional models), \emph{measurement} (surveying instruments and maps) and the
+\emph{site} (planning, costing and running the works). England's T Level shows the base and the branches in one
+course: a common core of health and safety, building regulations, construction methods, digital engineering,
+sustainability, project management, budgeting, procurement and risk, then one specialism of four: civil engineering,
+building services design, project delivery, or surveying and design. % ledger: stctec:uk-tlevel
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.1cm, align=center, minimum height=1.0cm, inner sep=3pt},
+    car/.style={box, fill=white, text width=2.8cm}, >=Stealth]
+\node[box] (base) at (0,0) {Common base: building technology, regulations, plans, safety};
+\node[box] (d) at (4.6,1.5) {Drawing office};
+\node[box] (m) at (4.6,0) {Measurement};
+\node[box] (s) at (4.6,-1.5) {Site};
+\node[car] (c1) at (9.2,2.2) {Draughtsperson and BIM technician};
+\node[car] (c2) at (9.2,0.75) {Land surveyor};
+\node[car] (c3) at (9.2,-0.75) {Building surveyor, energy auditor};
+\node[car] (c4) at (9.2,-2.2) {Site manager};
+\draw[->, omCard, thick] (base.east) -- (d.west);
+\draw[->, omCard, thick] (base.east) -- (m.west);
+\draw[->, omCard, thick] (base.east) -- (s.west);
+\draw[->, omCard, thick] (d.east) -- (c1.west);
+\draw[->, omCard, thick] (m.east) -- (c2.west);
+\draw[->, omCard, thick] (s.east) -- (c3.west);
+\draw[->, omCard, thick] (s.east) -- (c4.west);
+\end{tikzpicture}
+\par\smallskip{\small The branches of the technician courses and the careers of this book they lead to.}
+\end{omfigure}
+% ledger: stctec:uk-tlevel, stctec:nl-uta-uitv, stctec:nl-uta-teken, stctec:nl-uta-maat
+
+\paragraph{The drawing office.} Drawing starts by hand and moves to the computer. India's two-year draughtsman course
+begins with free-hand sketches, roofs and trusses, and spends its second year on computer-aided drawing, 3D models,
+public buildings and the detailing of reinforced concrete. France's professional title in building drawing has three
+blocks: the drawings for the pre-project and the building permit, the drawings for the project and the builders'
+tenders, and the survey and drawing of an existing building. % ledger: bim:in-dgt, bim:fr-tp
+
+\paragraph{Measurement.} The surveying courses teach the instruments one after the other: India's surveyor trade goes
+from compasses and plane tables to theodolites, levels, the total station and satellite receivers, and ends with
+computer-aided drawing and geographic information systems. France's two-year surveying certificate names digital modelling in its
+title. % ledger: lsurv:in-dgt-role, lsurv:fr-bts, lsurv:fr-bts-years
+
+\paragraph{The site.} The site courses teach planning, costs, quality and the running of a team. Spain's
+\loc{Técnico Superior en Organización y Control de Obras de Construcción} (\num{2000} hours) names its jobs: foremen of
+structural, finishing, renovation and civil works, assistant planner, assistant cost controller, document control
+technician and setting-out specialist. In the ministry's draft curriculum, the first year, entirely at school,
+covers structures, setting out, planning, project documents and the building and civil-works processes (210 hours for
+building alone); the second year is about control: of structures, of building and civil works, of costs (quantities
+and valuations), and of rehabilitation (140 hours). The student must pass modules worth at least 80\,\% of the first
+year's hours to enter the second, which ends with 400 hours in a firm and a 40-hour project. % ledger: stctec:es-ococ, stctec:es-ococ-total, stctec:es-ococ-y1, stctec:es-ococ-y2, stctec:es-ococ-fct
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.0128cm, y=1cm, font=\footnotesize]
+\def\seg#1#2#3#4#5{\filldraw[#5, draw=white, line width=0.8pt] (#1,#2) rectangle ++(#3,0.95); \node[align=center, text width=#3*0.0128cm-2pt, font=\scriptsize]
+  at (#1+#3/2,#2+0.475) {#4};}
+\node[anchor=east] at (-20,1.675) {Year 1};
+\node[anchor=east] at (-20,0.475) {Year 2};
+\seg{0}{1.2}{100}{Struc-\\tures}{omGlance!30}
+\seg{100}{1.2}{130}{Setting\\ out}{omGlance!30}
+\seg{230}{1.2}{80}{Plan-\\ning}{omGlance!30}
+\seg{310}{1.2}{130}{Docu-\\ments}{omGlance!30}
+\seg{440}{1.2}{210}{Building\\ processes}{omGlance!30}
+\seg{650}{1.2}{130}{Civil-works\\ processes}{omGlance!30}
+\seg{780}{1.2}{90}{Work\\ rights}{black!8}
+\seg{870}{1.2}{90}{English}{black!8}
+\seg{0}{0}{80}{Quan-\\tities}{omGlance!15}
+\seg{80}{0}{100}{Check\\ struc-\\tures}{omGlance!15}
+\seg{180}{0}{100}{Check\\ build-\\ing}{omGlance!15}
+\seg{280}{0}{80}{Check\\ civil}{omGlance!15}
+\seg{360}{0}{140}{Rehabili-\\tation}{omGlance!15}
+\seg{500}{0}{60}{Firm}{black!8}
+\seg{560}{0}{40}{}{black!8}
+\seg{600}{0}{400}{Training in a firm\\ (400 h)}{omCard!25}
+\seg{1000}{0}{40}{}{omCard!45}
+\draw[omCard] (0,-0.15) -- (1040,-0.15);
+\foreach \h in {0,250,500,750,1000} {\draw[omCard] (\h,-0.15) -- ++(0,-0.08) node[below, font=\scriptsize] {\h};}
+\node at (520,-0.75) {hours};
+\end{tikzpicture}
+\par\smallskip{\small The \num{2000} hours of Spain's higher course in organising and controlling construction works,
+by module, in the ministry's draft curriculum. ``Check'': control of execution; ``Firm'': the module on starting a business; the unlabelled blocks of year 2 are
+40 hours in English (grey) and the final project (dark).}
+\end{omfigure}
+% ledger: stctec:es-ococ-y1, stctec:es-ococ-y2, stctec:es-ococ-fct
+
+\paragraph{Practice.} Every course has time in firms: at least 9 weeks for England's T Level, 8 weeks in the French
+building BTS at Felletin, 150 hours a year in India's two-year trades. In England the technician can also learn as an
+apprentice, two years for the surveying technician and three for the design and build technician and the site
+supervisor. % ledger: stctec:uk-tlevel, stctec:fr-bts-fel, lsurv:in-dgt, bsurv:uk-tech, bim:uk-st0043, sitem:uk-std
+
+\paragraph{An example of a four-year course.} The Dutch middle-management course in building
+(\loc{Middenkaderfunctionaris bouw}, MBO level 4) at Noorderpoort, a regional college in Stadskanaal, lasts four years
+on the school-based route, with work placements of 10 weeks in each of the first two years and 20 weeks in each of the
+last two, 60 weeks in all. It takes a vmbo or mavo diploma, a pass from the third year of the general tracks, or an
+MBO diploma of level 2 or 3, and its diploma opens any higher professional (hbo) programme. Beyond the national
+tuition fee, from 18 (\eur{1511} a year in 2026/27), the school lists books, software and work clothes of about
+\eur{715} in the first year and \eur{190}, \eur{85} and \eur{60} in the next three, and the student brings a
+laptop. % ledger: stctec:nl-noord, stctec:nl-noord-bpv, stctec:nl-noord-entry, stctec:nl-noord-cost, stappr:nl-lesgeld
+
+\section{Names and lengths in ten countries}
+
+The table gives, for each country, the technician courses found on the official pages read. Levels are those of the
+national frameworks. % ledger: stctec:nl-mbo4, lsurv:fr-bts, bim:fr-tp
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.3cm}@{}}
+\toprule
+Country & Courses & Length & Entry \\
+\midrule
+France & \loc{BTS Bâtiment}; \loc{BTS Métiers du géomètre-topographe et de la modélisation numérique} (level 5); \loc{BUT Génie civil -- Construction durable}; professional titles in building drawing (level 4) and site management (level 5) & BTS 2 years; BUT 6 semesters & baccalauréat \\ % ledger: stctec:fr-bts-fel, lsurv:fr-bts, lsurv:fr-bts-years, stctec:fr-but-ill, bim:fr-tp, sitem:fr-tp
+Netherlands & MBO level 4 (middle management): \loc{Uitvoerder bouw/infra} (site manager), \loc{Middenkaderfunctionaris Bouw}, \loc{Middenkaderfunctionaris Landmeetkunde} (surveying), \loc{Tekenaar constructeur} (drawing) & up to 4 years for the two \loc{Middenkader} courses & vmbo diploma \\ % ledger: stctec:nl-mbo4, stctec:nl-4yr, elec:nl-entry
+Spain & \loc{Técnico Superior en Organización y Control de Obras de Construcción}; \loc{Técnico Superior en Proyectos de Edificación} (building design) & \num{2000} hours each & \nodata \\ % ledger: stctec:es-ococ, bim:es-pedif
+Portugal & no course identified on an official page read & \nodata & \nodata \\
+Brazil & \loc{curso técnico em Edificações} (building technician) at the federal institutes, alongside or after secondary school & \nodata & \nodata \\ % ledger: stctec:br-ifsp-edif
+India & ITI Draughtsman (Civil); ITI Surveyor (NSQF level 4) & 2 years each & class 10 \\ % ledger: bim:in-dgt, lsurv:in-dgt
+Indonesia & no course identified on an official page read & \nodata & \nodata \\
+Saudi Arabia & technical colleges, intermediate diploma (NQF level 6) & 2 years + 1 preparatory (international colleges) & high school certificate \\ % ledger: stctec:sa-tc
+United States & associate degree in drafting; certificates; much learning on the job & \nodata & high school diploma \\ % ledger: bim:us-train, lsurv:us-train, bsurv:us-train
+United Kingdom & T Level in Design, Surveying and Planning for Construction; apprenticeships: surveying technician (level 3), design and build technician (level 4), construction site supervisor (level 4) & T Level 2 years; apprenticeships 2, 3 and 3 years & GCSEs; set by the school or employer \\ % ledger: stctec:uk-tlevel, bsurv:uk-tech, bim:uk-st0043, sitem:uk-std
+\bottomrule
+\end{tabularx}\par\smallskip
+Costs are given for the vocational systems as a whole in \cref{ch:study:apprenticeship}.\par}
+\end{dated}
+
+\begin{omfigure}
+\begin{tikzpicture}[x=1.4cm, y=0.55cm, font=\footnotesize]
+\foreach \y/\lab/\len in {0/{India, ITI draughtsman or surveyor (after class 10)}/2,
+                          1/{France, BTS (after the baccalauréat)}/2,
+                          2/{England, T Level (after GCSEs)}/2,
+                          3/{England, surveying technician apprenticeship}/2,
+                          4/{France, BUT (after the baccalauréat)}/3,
+                          5/{England, design and build technician apprenticeship}/3,
+                          6/{Saudi Arabia, international technical college}/3,
+                          7/{Netherlands, MBO middle management (at most)}/4} {
+  \fill[omGlance!60] (0,-\y-0.35) rectangle (\len,-\y+0.35);
+  \node[anchor=east, align=right] at (-0.1,-\y) {\lab};
+  \node[anchor=west] at (\len+0.05,-\y) {\len};
+}
+\draw[omCard] (0,0.7) -- (0,-7.7);
+\node[anchor=north] at (2,-8.1) {years of the course};
+\end{tikzpicture}
+\par\smallskip{\small Usual length of some technician courses, in years. Saudi Arabia: two years after a preparatory year
+of English.}
+\end{omfigure}
+% ledger: bim:in-dgt, lsurv:in-dgt, lsurv:fr-bts-years, stctec:uk-tlevel, bsurv:uk-tech, stctec:fr-but-ill, bim:uk-st0043, stctec:sa-tc, stctec:nl-4yr
+
+\section{How selective it is}
+
+\paragraph{France.} Admission goes through Parcoursup, on the school file. Two examples from 2025: the BUT in civil
+engineering at the IUT d'Illkirch offered 125 places; \num{1273} candidates applied, 392 received an offer and 131
+enrolled, 63\,\% of them with a general and 37\,\% with a technological baccalauréat; the school results weigh 70\,\%,
+motivation 25\,\%. The building BTS at Felletin had 160 applicants for 25 places (30 in 2026), made 129 offers and
+enrolled 23, 30\,\% of them from a vocational baccalauréat. % ledger: stctec:fr-but-ill, stctec:fr-but-ill-bac, stctec:fr-but-ill-crit, stctec:fr-bts-fel, stctec:fr-bts-fel-bac
+
+\paragraph{France, three more BTS.} The surveying BTS and the BTS in construction cost management (\loc{management
+économique de la construction}, the training of the building economist) show the same pattern: many applications,
+offers to most applicants who are ranked, few places. All three lycées are public and charge no fees.
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+ & Surveying, & Cost management, & Cost management, \\
+ & Lycée Mézeray, & Lycée Le Corbusier, & Lycée Schuman Perret, \\
+ & Argentan & Illkirch-Graffenstaden & Le Havre \\
+\midrule
+Places, 2025 & 15 & 30 & 15 \\
+Applicants, 2025 & 139 & 198 & 170 \\
+Offers made & 99 & 130 & 124 \\
+Enrolled & 13 & 31 & 12 \\ % ledger: stctec:fr-geo-arg, stctec:fr-mec-ill, stctec:fr-mec-lh
+Admitted with a general / technological / vocational bac (\%) & 31 / 0 / 69 & 16 / 49 / 35 & 8 / 42 / 50 \\ % ledger: stctec:fr-geo-arg-bac, stctec:fr-mec-ill-bac, stctec:fr-mec-lh-bac
+Heaviest criterion in the selection & work methods, 60\,\% & results and methods, 30\,\% each & results and motivation, 35\,\% each \\ % ledger: stctec:fr-geo-arg-crit, stctec:fr-mec-ill-crit, stctec:fr-mec-lh-crit
+Diploma obtained in two or three years (national rate of the BTS) & 65.8\,\% & 58.1\,\% & 58.1\,\% \\ % ledger: stctec:fr-geo-succ, stctec:fr-mec-succ
+\bottomrule
+\end{tabularx}\par\smallskip
+Parcoursup, 2025 round. Offers outnumber places because applicants hold several offers and keep one.\par}
+\end{dated}
+
+The criteria differ more than the numbers: the surveying BTS at Argentan gives 2\,\% of the weight to school results
+and 60\,\% to work methods, and took more than two thirds of its students from vocational baccalauréats; the BUT in civil
+engineering at the IUT d'Illkirch gives 70\,\% to school results and took no holder of a vocational baccalauréat. At Le Havre, 36 of the 170 applicants were not
+ranked at all. Verdict: open to holders of the baccalauréat, more selective in the large university institutes; the
+BTS take most of their students from the vocational and technological baccalauréats. % ledger: stctec:fr-geo-arg-crit, stctec:fr-geo-arg-bac, stctec:fr-but-ill-crit, stctec:fr-but-ill-bac, stctec:fr-mec-lh
+
+A larger building BTS, at the public Lycée Dumont d'Urville Laplace in Caen (24 places, free, the second year possible
+as an apprentice), had 308 applicants in 2025, ranked 214, made 153 offers and enrolled 24: 49\,\% with a vocational,
+38\,\% with a technological and 13\,\% with a general baccalauréat. Its selection gives the largest weight to soft
+skills (35\,\%), then school results (30\,\%), motivation (20\,\%) and work methods (15\,\%). Nationally, 83.8\,\% of
+the students of the building BTS pass into the second year and 52\,\% obtain the diploma in two or three years. % ledger: stctec:fr-bat-caen, stctec:fr-bat-caen-bac, stctec:fr-bat-caen-crit, stctec:fr-bat-succ
+
+\paragraph{Netherlands.} An applicant with the required prior education who registers by 1~April has a right to a
+place on the MBO course. Verdict: not selective. % ledger: elec:nl-toelating
+
+\paragraph{Spain.} Places are allocated by school marks within priority groups; holders of the upper-secondary
+\loc{Bachillerato} enter the higher courses by their marks. In Andalucía in 2025, 16 centres (12 public, 4 state-funded
+private) offered the higher course in building design (\loc{Proyectos de Edificación}); in 7 of them the cut-off of the
+first priority group was above the pass mark of 5, the highest at the IES Politécnico in Seville (7.06 out of 10), the
+IES El Arenal in Dos Hermanas (6.88) and the IES Politécnico Jesús Marín in Málaga (6.74); in the other 9, every
+applicant of that group was admitted. Verdict: open at most centres, competitive at the large public institutes of the
+cities. % ledger: stctec:es-cut-pedif, stctec:es-cut-pedif-max
+
+\paragraph{Brazil.} The federal institute of São Paulo (IFSP) admitted to its building technician course in the
+second half of 2026 on its entrance test only where applicants outnumbered places: 43 applicants for 40 places in the
+evening class in São Paulo, 30 for 40 in the afternoon class, 22 for 40 at Itapetininga; where first-choice applicants
+do not exceed the places, they are admitted without the test. Verdict: open at most campuses. % ledger: stctec:br-ifsp-edif, stctec:br-ifsp-noexam
+
+\paragraph{Portugal and Indonesia.} No admission figure was found for a technician course in construction.
+
+\paragraph{India.} ITI seats are filled from a merit list ranked by the class-10 marks. Verdict: open; selective by
+school marks where seats are few. % ledger: elec:in-merit, bim:in-dgt
+
+\paragraph{Saudi Arabia.} The technical colleges take holders of the high school certificate. No admission figure was
+found. % ledger: stctec:sa-tc
+
+\paragraph{United States.} The drafting and surveying courses ask for a high school diploma; many technicians learn on
+the job. The associate degrees in drafting are taught mostly at public two-year colleges, whose published tuition and
+fees averaged \usd{4210} a year in 2026--27 for students of the college's district. Verdict: open. % ledger: bim:us-train, lsurv:us-train, stctec:us-cc-tuition
+
+\paragraph{United Kingdom.} Each school or college sets the T Level's entry requirements; an apprentice must first be
+hired by an employer, and the level-4 standards typically ask for five GCSEs including maths, English and a science.
+The T Level in design, surveying and planning is the largest of the three construction T Levels: \num{1588}
+students received results in 2025/26, of whom 95.6\,\% passed and 20.1\,\% reached a distinction or better, against
+830 students and 81.2\,\% for building services engineering and 213 and 75.1\,\% for onsite construction. Verdict: the
+employer's hiring is the selection for apprentices; the T Level is open, set by each college. % ledger: stctec:uk-tlevel, bim:uk-st0043, sitem:uk-std, stctec:uk-tl-dsp, stelen:uk-tl-bse, ststfi:uk-tl-onsite
+
+\section{Where graduates go}
+
+\paragraph{France.} Of the 568 people awarded the professional title in building drawing in 2022, 67\,\% were in work
+six months later, 60\,\% in the job it trains for; two years later 77\,\% were in that job. % ledger: bim:fr-tp-ij
+
+\paragraph{France, after the BTS.} Most BTS graduates of these lycées study on: of the graduates of 2023 and 2024,
+41\,\% at Argentan (surveying), 59\,\% at Illkirch and 55\,\% at Le Havre (cost management) were continuing their
+studies, and 27\,\%, 24\,\% and 24\,\% were in salaried employment in France. Nationally, the salaried graduates of
+2022 earned a median of \eur{1740} a month net one year after the surveying BTS (\eur{20880} a year, net) and
+\eur{1660} after the cost-management BTS (\eur{19920}). At Caen, 68\,\% of the building BTS's graduates went on
+studying and 21\,\% were in salaried work; nationally the salaried graduates earned a median of \eur{1700} a month net
+(\eur{20400} a year). % ledger: stctec:fr-bat-caen-dest, stctec:fr-bat-pay, stctec:fr-bat-pay-y, stctec:fr-geo-arg-dest, stctec:fr-mec-ill-dest, stctec:fr-mec-lh-dest, stctec:fr-geo-pay, stctec:fr-geo-pay-y, stctec:fr-mec-pay, stctec:fr-mec-pay-y
+
+\begin{omfigure}
+\begin{tikzpicture}[x=0.07cm, y=0.62cm, font=\footnotesize]
+\foreach \lab/\w/\st/\ot [count=\i] in {{Surveying, Argentan}/27/41/32, {Cost management, Illkirch}/24/59/17, {Cost management, Le Havre}/24/55/21, {Building, Caen}/21/68/11, {Building envelope, Saint-Étienne-du-Rouvray}/40/36/24, {Electrical, Saint-Étienne}/51/32/17, {Heating and cooling, Saint-Étienne-du-Rouvray}/45/41/14, {Timber building (apprentices), Lyon}/30/70/0} {
+  \fill[omGlance!70] (0,-\i) rectangle (\w,-\i+0.7);
+  \fill[omGlance!25] (\w,-\i) rectangle (\w+\st,-\i+0.7);
+  \fill[black!8] (\w+\st,-\i) rectangle (100,-\i+0.7);
+  \node[anchor=east] at (-1,-\i+0.35) {\lab};
+  \node[font=\scriptsize] at (\w/2,-\i+0.35) {\w};
+  \node[font=\scriptsize] at (\w+\st/2,-\i+0.35) {\st};
+}
+\node[anchor=west, font=\scriptsize] at (0,0.25) {\% in salaried work \quad then \% studying \quad then other};
+\end{tikzpicture}
+\par\smallskip{\small Graduates of 2023 and 2024 of eight BTS in this book's fields, by lycée or school: in salaried
+employment in France (dark), continuing their studies (light), other situations (grey).}
+\end{omfigure}
+% ledger: stctec:fr-geo-arg-dest, stctec:fr-mec-ill-dest, stctec:fr-mec-lh-dest, stelen:fr-elt-mimard-dest, stelen:fr-fed-corb-dest, ststfi:fr-scbh-dest, stctec:fr-bat-caen-dest, ststfi:fr-eb-corb-dest
+
+\paragraph{Netherlands.} The construction agreement places technicians on six staff levels; the drawing office starts at
+level 3, setting out sits at level 4, site management runs from level 3 to 6. % ledger: stctec:nl-uta-teken, stctec:nl-uta-maat, stctec:nl-uta-uitv
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}lXrr@{}}
+\toprule
+Level & Examples of jobs & Minimum (EUR an hour) & Maximum \\
+\midrule
+3 & simple detail and working drawings; assistant site manager & 19.19 & 25.69 \\ % ledger: stctec:nl-uta-3, stctec:nl-uta-teken, stctec:nl-uta-uitv
+4 & building, steel and reinforcement drawings; setting out with a total station & 21.70 & 29.49 \\ % ledger: stctec:nl-uta-4, stctec:nl-uta-teken, stctec:nl-uta-maat
+5 & designs of houses and small buildings; leading small projects & 24.97 & 34.43 \\ % ledger: stctec:nl-uta-5, stctec:nl-uta-teken, stctec:nl-uta-uitv
+6 & design and calculation of structures; management of medium projects & 29.22 & 40.81 \\ % ledger: stctec:nl-uta-6, stctec:nl-uta-teken, stctec:nl-uta-uitv
+\bottomrule
+\end{tabularx}\par\smallskip
+Staff salaries of the Dutch construction agreement from 1 January 2026; the minimum rises to 104\,\%, 110\,\% and
+116\,\% after 2, 4 and 6 years.\par}
+\end{dated}
+% ledger: stctec:nl-uta-grow
+
+\paragraph{United States.} The technicians work mostly for architectural and engineering firms: 49\,\% of drafters and
+60\,\% of surveying and mapping technicians; 36\,\% of building inspectors work for local governments. % ledger: bim:us-emp, lsurv:us-emp, bsurv:us-emp
+
+\paragraph{United Kingdom.} The T Level leads to building control, building, civil engineering, geospatial and
+surveying technician jobs, or on to a higher apprenticeship or a degree. The going rate for building and civil
+engineering technicians is \gbp{33400} a year. % ledger: stctec:uk-tlevel, bsurv:uk-going
+
+\paragraph{Spain, Portugal, Brazil, India, Indonesia, Saudi Arabia.} No destination figure for a technician course in
+construction was found.
+
+\section{The careers it leads to}
+
+The site branch leads to construction site manager (\cref{ch:site-manager}), building surveyor
+(\cref{ch:building-surveyor}) and energy auditor (\cref{ch:energy-auditor}); the measurement branch to land surveyor
+(\cref{ch:land-surveyor}); the drawing office to draughtsperson and BIM technician (\cref{ch:bim-technician}). Many
+building surveyors come from the trades of Part~II instead: in the US most inspectors have worked as carpenters,
+electricians or plumbers. % ledger: stctec:es-ococ, stctec:uk-tlevel, bsurv:us-train
+
+\label{ch:study:construction-technician:end}

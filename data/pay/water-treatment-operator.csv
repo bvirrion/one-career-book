@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,29999,year,,2023,E,base,watop:fr-est-0 watop:fr-ins,,"INSEE 2023, unit 628E, median band of ages 19--22"
+fr,2-3,30000,34999,year,,2023,E,base,watop:fr-est-2-3 watop:fr-ins,,"INSEE 2023, unit 628E, median band of ages 23--26"
+fr,5,30000,34999,year,,2023,E,base,watop:fr-est-5 watop:fr-ins,,"INSEE 2023, unit 628E, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,watop:fr-est-10 watop:fr-ins,,"INSEE 2023, unit 628E, median band of ages 27--30"
+nl,0,3111,3329,month,12,2026,A,base,watop:nl-scale watop:nl-step watop:nl-place,"Agreement of the drinking-water companies, July 2026, groups 6 and 7 assumed, 2.5\,\% more for each good year; the holiday allowance comes on top.",first pay of the groups
+nl,2-3,3269,3585,month,12,2026,A,base,watop:nl-scale watop:nl-step watop:nl-place,,"two to three rises of 2.5\,\%"
+nl,5,3520,3767,month,12,2026,A,base,watop:nl-scale watop:nl-step watop:nl-place,,five rises
+nl,10,3982,4261,month,12,2026,A,base,watop:nl-scale watop:nl-step watop:nl-place,,ten rises
+es,0,22034.95,22034.95,year,,2026,A,base,watop:es-tab watop:es-def watop:es-place,"National agreement of the water cycle, provisional table of 2026; the levels for the years are assumed.","group 2, level B"
+es,2-3,22564.64,22564.64,year,,2026,A,base,watop:es-tab watop:es-def watop:es-place,,"group 2, level A"
+es,5,23170.39,23170.39,year,,2026,A,base,watop:es-tab watop:es-def watop:es-place,,"group 3, level B"
+es,10,23851.61,23851.61,year,,2026,A,base,watop:es-tab watop:es-def watop:es-place,,"group 3, level A"
+pt,0,1009.58,1069.58,month,14,2025,S,base,watop:pt-arm watop:pt-posts watop:pt-place elec:pt-14,"Company agreement of the public water company of Madeira, 2025: operators of sewage works and of desalination plants; one or two levels more with the years, assumed; 14 payments.",levels 4 and 6
+pt,2-3,1039.58,1099.58,month,14,2025,S,base,watop:pt-arm watop:pt-posts watop:pt-place elec:pt-14,,levels 5 and 7
+pt,5,1069.58,1129.58,month,14,2025,S,base,watop:pt-arm watop:pt-posts watop:pt-place elec:pt-14,,levels 6 and 8
+pt,10,1129.58,1189.58,month,14,2025,S,base,watop:pt-arm watop:pt-posts watop:pt-place elec:pt-14,,levels 8 and 10
+br,0,4426.6,4426.6,month,13,2024,S,base,watop:br-caesb elec:br-13,"Operator of a treatment station at Caesb, the public water company of the Federal District, notice of November 2024; 13 payments.",on admission
+br,2-3,4869.27,4869.27,month,13,2024,S,base,watop:br-caesb elec:br-13,,after the probation period
+br,5,5015.35,5015.35,month,13,2024,E,base,watop:br-est-5 watop:br-caesb indpay:br-imb-step,,"the pay after probation raised by one grade of 3\,\%"
+br,10,5165.81,5165.81,month,13,2024,E,base,watop:br-est-10 watop:br-caesb indpay:br-imb-step,,"the pay after probation raised by two grades of 3\,\%"
+in,0,389244.0,389244.0,year,,2026,E,base,indpay:in-l2 indpay:in-da watop:in-place,"Central pay matrix, level 2, with 63\,\% dearness allowance, the level of technicians with an ITI certificate, taken for the operator; no notice for the post was found.",basic pay x dearness allowance
+in,2-3,412716.0,424452.0,year,,2026,E,base,indpay:in-l2 indpay:in-da watop:in-place,,basic pay x dearness allowance
+in,5,451836.0,451836.0,year,,2026,E,base,indpay:in-l2 indpay:in-da watop:in-place,,basic pay x dearness allowance
+in,10,524208.0,524208.0,year,,2026,E,base,indpay:in-l2 indpay:in-da watop:in-place,,basic pay x dearness allowance
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,The Jakarta minimum wage of 2026 at entry; the pay scales of the water companies were not found.,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (assistant technicians, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,39110,39110,year,,2025,E,base,watop:us-est-0 watop:us-oes,,the 10th percentile
+us,2-3,48040,48040,year,,2025,E,base,watop:us-est-2-3 watop:us-oes,,the 25th percentile
+us,5,54030,54030,year,,2025,E,base,watop:us-est-5 watop:us-oes,,half-way from the 25th percentile to the median
+us,10,60020,60020,year,,2025,E,base,watop:us-est-10 watop:us-oes,,the median
+uk,0,29140,29140,year,,2025,E,base,watop:uk-est-0 watop:uk-ashe,"Pay survey of water and sewerage plant operatives, 2025, full-time.",the 20th percentile
+uk,2-3,30680,30680,year,,2025,E,base,watop:uk-est-2-3 watop:uk-ashe,,the 25th percentile
+uk,5,35020,35020,year,,2025,E,base,watop:uk-est-5 watop:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,39350,39350,year,,2025,E,base,watop:uk-est-10 watop:uk-ashe,,the median

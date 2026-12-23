@@ -1,0 +1,217 @@
+@@slug cleaner
+@@title Cleaner
+@@prefix clnr
+@@job_en a cleaner
+@@paywho an employed cleaner of buildings
+@@codes ISCO-08 9112 Cleaners and helpers in offices, hotels and other establishments; RNCP39938; RNCP37872; ROME K2204; SOC 2020 9223; SOC 37-2011 Janitors and Cleaners; CBO 5143-20
+@@shared `study-security-cleaning-pay.md` (`cleanpay`), `study-us-bls.md` (`bls`), `minw`, `indpay`, `hosp`, `nyst`
+@@sources
+UK-NCS-CL | National Careers Service, cleaner | https://nationalcareers.service.gov.uk/job-profiles/cleaner
+UK-SKE-CHO | Skills England, apprenticeship cleaning hygiene operative, ST0843 | https://skillsengland.education.gov.uk/apprenticeships/st0843-v1-1
+UK-HSE-DER | Health and Safety Executive, cleaning, work-related contact dermatitis | https://www.hse.gov.uk/cleaning/topics/dermatitis.htm
+UK-HSE-FALL | Health and Safety Executive, cleaning, work at height | https://www.hse.gov.uk/cleaning/falls.htm
+US-ONET-CL | O*NET OnLine, 37-2011.00 Janitors and Cleaners (updated 2026) | https://www.onetonline.org/link/details/37-2011.00
+FR-RNCP-CAP | France compétences, RNCP39938, CAP Agent de propreté et d'hygiène | https://www.francecompetences.fr/recherche/rncp/39938/
+FR-RNCP-TP | France compétences, RNCP37872, professional title Agent de propreté et d'hygiène | https://www.francecompetences.fr/recherche/rncp/37872/
+IN-DGT-HH | Directorate General of Training (India), syllabus Hospital Housekeeping | https://www.dgt.gov.in/sites/default/files/2024-12/Hospital%20Housekeeping_CTS2.0_NSQF-3.5.pdf
+ID-KEP106 | Ministry of Manpower (Indonesia), decision 106 of 2024, competency standard for cleaning services | https://jdih.kemnaker.go.id/peraturan/detail/2494/keputusan-menteri-ketenagakerjaan-nomor-106-tahun-2024
+ID-KEP167 | Ministry of Manpower (Indonesia), decision 167 of 2024, qualification levels for cleaning services | https://jdih.kemnaker.go.id/peraturan/detail/2506/keputusan-menteri-ketenagakerjaan-nomor-167-tahun-2024
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+@@rows
+uk-tasks | United Kingdom, tasks: mix chemicals and detergents safely and in the right amounts; clean offices, houses or vehicles, windows and shop fronts; ladders, water-fed poles or mobile platforms; infection control in hospital wards and operating theatres; stock of products; health and safety rules | text | text | UK-NCS-CL
+uk-entry | United Kingdom: no set entry requirements for direct application; reliability; experience helps for specialised cleaning, for instance in a medical setting; an enhanced background check may be needed | text | text | UK-NCS-CL
+uk-where | United Kingdom: at a client's home or business, a public or private hospital, a school; the place may be dirty; a uniform may be needed | text | text | UK-NCS-CL
+uk-hours | United Kingdom: 34 to 42 hours a week, split shifts among them | 34--42 | hours a week | UK-NCS-CL
+uk-guide | United Kingdom, careers service: 19,000 at the start, 25,000 with experience | 19000; 25000 | GBP a year | UK-NCS-CL
+uk-up | United Kingdom: specialist cleaning services, supervisor or manager, own business | text | text | UK-NCS-CL
+uk-skills | United Kingdom, asked for: thoroughness, attention to detail, working alone, customer service, hand skills, fitness and endurance, order in time and workload | text | text | UK-NCS-CL
+uk-appr | England: level-2 apprenticeship cleaning hygiene operative, with a health-care and a commercial option; since 1 September 2026 new starts get no government funding | 2; 2026 | level; year | UK-SKE-CHO
+uk-derm | United Kingdom: work-related dermatitis comes from contact with cleaning products and water; hands first, then forearms and face; it can keep people off work or force them to change jobs; gloves, moisturiser and regular checks prevent it | text | text | UK-HSE-DER
+uk-fall | United Kingdom: accidents in cleaning come from stepladders, from overstretching on ladders and from standing on benches or chairs to reach high surfaces | text | text | UK-HSE-FALL
+uk-ashe | United Kingdom, cleaners and domestics, full-time, 2025: a quarter earn less than 21,074, median 24,173.8, a quarter more than 27,993.9; 90,000 full-time jobs; cleaning supervisors median 28,765.1, caretakers 28,841.1 | 21074; 24173.8; 27993.9; 90000; 28765.1; 28841.1 | GBP a year; jobs | UK-ASHE-14
+us-tasks | United States, tasks: floors swept, mopped, scrubbed and vacuumed; cleaning solutions mixed to specification; windows and mirrors; heavy furniture moved; supplies ordered; major repairs reported; doors locked after hours, electrical appliances checked; rooms set up for events; snow cleared | text | text | US-ONET-CL
+us-body | United States: walking almost all the time 61 %, more than half of it 31 %; standing almost all the time 47 %; hands almost all the time 56 %; repetitive motions more than half the time or more 63 %; kneeling or stooping half the time or more 54 % | 61; 31; 47; 56; 63; 54 | % | US-ONET-CL
+us-risk | United States: protective equipment every day 84 %; diseases or infections every day 43 %, never 39 %; contaminants every day 39 %; minor cuts, burns or bites every day 13 % | 84; 43; 39; 39; 13 | % | US-ONET-CL
+us-free | United States: a lot of freedom to set tasks and priorities 58 %, to decide 51 % | 58; 51 | % | US-ONET-CL
+us-people | United States: talks face to face every day 57 %; unpleasant or angry people every day 19 % | 57; 19 | % | US-ONET-CL
+us-week | United States: 40 hours a week 40 %, less 33 %, more 28 % | 40; 33; 28 | % | US-ONET-CL
+fr-cap | France, CAP: reads the order, the protocols and the prevention plan; examines surfaces, dirt and damage; plans the order of operations; dusting, washing and polishing by hand and machine, stripping; clients in care, food and cosmetics industries | text | text | FR-RNCP-CAP
+fr-tp | France, professional title: offices, corridors, places open to the public; windows with a pole, without ladder or stepladder; disinfection of washrooms, hospital rooms and food plants; time allotted on a job sheet; safety of the users during the work | text | text | FR-RNCP-TP
+fr-rate | France, the same title: 3,689 holders in 2021; after six months 75 % in work, 63 % in the trade; after two years 46 % in it | 3689; 75; 63; 46 | persons; % | FR-RNCP-TP
+in-iti | India, one-year trade Hospital Housekeeping: from age 14 with the 10th class; 1,200 hours, of which 840 of practice, and 150 on the job; cleaning procedures, water treatment, waste, pest and odour control, first aid, fire-fighting | 14; 1200; 840; 150 | years; hours | IN-DGT-HH
+in-job | India, the same, job description: also minor painting, plumbing and electrical work, filters of air conditioners, lawns; reports the need for major repairs | text | text | IN-DGT-HH
+id-skkni | Indonesia, national competency standard of 21 May 2024 for cleaning services: safety procedures, complaints of clients, machines, cleaning of buildings and gardens, hazardous waste | 2024 | year | ID-KEP106
+id-kkni | Indonesia, decision of 5 August 2024: six qualification levels for cleaning services, from 1 to 6 | 6 | levels | ID-KEP167
+fr-year | Placed by this book, France, 35 hours a week: agent on hiring; confirmed agent after two and three years; qualified agent, first step after five years, second after ten; columns A to B | 12.52--13.05 | EUR an hour | FR-RNCP-CAP
+nl-place | Placed by this book, Netherlands: group 1, steps 1, 3, 4 and 4; after ten years up to the last step of group 2 | 2556; 2725; 2808; 2915 | EUR a month | FR-RNCP-CAP
+es-calc | Derived, Spain: 39.75 x 455 days; with one seniority step of 10.90 x 15 payments after three years, three after nine | 18086.25; 18249.75; 18576.75 | EUR a year | FR-RNCP-CAP
+in-month | Derived, India: legal minimum for sweeping and cleaning in the central sphere (minw:in-clean), 26 days, areas C and A | 14690; 21840 | INR a month | IN-DGT-HH
+@@pay
+@fr|hour|1820|2026|Agreement of cleaning firms, April 2026, agent, then qualified agent, 35 hours a week, columns A and B.
+0 12.52,12.71 A fr-year cleanpay:fr-3043
+2-3 12.57,12.86 A fr-year cleanpay:fr-3043
+5 12.70,12.91 A fr-year cleanpay:fr-3043
+10 12.81,13.05 A fr-year cleanpay:fr-3043
+@nl|month|12|2026|Agreement of cleaning firms, July 2026, group 1, one step a year, 38 hours a week, without holiday and year-end pay.
+0 2556 A nl-place cleanpay:nl-sch
+2-3 2725,2808 A nl-place cleanpay:nl-sch
+5 2808 A nl-place cleanpay:nl-sch
+10 2808,2915 A nl-place cleanpay:nl-sch
+@es|year||2026|Agreement of Asturias, 455 days' pay a year, with a supplement for each three years of service.
+0 18086.25 A es-calc cleanpay:es-limp
+2-3 18086.25,18249.75 A es-calc cleanpay:es-limp-extra
+5 18249.75 A es-calc cleanpay:es-limp-extra
+10 18576.75 A es-calc cleanpay:es-limp-extra
+@pt|month|14|2026|Agreement of cleaning firms, cleaner of offices; the hospital cleaner is the higher figure.
+0 925,935 A cleanpay:pt-fs
+2-3 925,935 A cleanpay:pt-fs
+5 925,935 A cleanpay:pt-fs
+10 925,935 A cleanpay:pt-fs
+@br|month|13|2025|Agreement of service firms of Rio de Janeiro, March 2025; one floor for all years.
+0 1730.75 A cleanpay:br-seac
+2-3 1730.75 A cleanpay:br-seac
+5 1730.75 A cleanpay:br-seac
+10 1730.75 A cleanpay:br-seac
+@in|month|12|2026|Legal minimum in the central sphere, October 2026, sweeping and cleaning, 26 days a month, areas C to A.
+0 14690,21840 S in-month minw:in-clean
+2-3 14690,21840 S in-month minw:in-clean
+5 14690,21840 S in-month minw:in-clean
+10 14690,21840 S in-month minw:in-clean
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Government wages scale for Saudis, class A, which names cleaners.
+0 3000 S hosp:sa-cells hosp:sa-jobs
+2-3 3250,3375 S hosp:sa-cells
+5 3625 S hosp:sa-cells
+10 4250 S hosp:sa-cells
+@us|year||2026|New York State, cleaner, grade 5 of the state's schedule.
+0 35856 S nyst:scale nyst:grades
+2-3 38320,39552 S nyst:scale nyst:grades
+5 42016 S nyst:scale nyst:grades
+10 44480 S nyst:scale nyst:grades
+@uk|year||2025|Legal minimum of April 2026, then cleaners, full-time, by the spread of pay.
+0 24784.50 S hosp:uk-nlw-year
+2-3 24784.50 S hosp:uk-nlw-year
+5 24784.50 S hosp:uk-nlw-year
+10 27993.9 E uk-ashe|the pay above which a quarter of the cleaners lie
+@@people
+cleaners
+22/64/42, 44/86/65, 22/64/42, 40/82/62, 30/72/51
+{92}{13}{92}{13}
+orderly work, often alone; no schooling asked, and many have schooling in another language than the test's.
+@@img
+cleaner-office-corridor
+A cleaner washes the floor of an office corridor with a scrubbing machine.
+In a wide office corridor in Rotterdam at first light, a cleaner, a man in his thirties of West African origin in a plain teal polo shirt, dark trousers and non-slip shoes, steers a walk-behind floor scrubber; a yellow folding wet-floor stand without text, a tidy trolley with colour-coded cloths, glass doors and plants behind him.
+@@glance
+The job: Keeps offices, schools, hospitals and homes clean. {{uk-tasks, us-tasks}}
+Route in: No diploma for most posts; short courses on the job. {{uk-entry, cleanpay:nl-sch-rules}}
+Diploma: A basic vocational certificate exists, for instance in France, Indonesia and India. {{fr-cap, id-kkni, in-iti}}
+Hours: Early, late or in two parts; part-time is common. {{uk-hours, us-week, cleanpay:fr-inrs-time}}
+Status: Employee of a cleaning firm or of the place that is cleaned; own business possible. {{uk-up, uk-where, cleanpay:nl-sch-rules}}
+@@job
+A cleaner removes dirt and germs from buildings and leaves the rooms ready for the people who use them. The work follows a plan: which room, how often, with which product. {{uk-tasks, us-tasks, fr-cap}}
+- Floors: swept, mopped, vacuumed, washed with a machine. {{us-tasks}}
+- Surfaces: desks, doors, mirrors, glass within reach. {{us-tasks, fr-tp}}
+- Washrooms: cleaned and disinfected. {{fr-tp}}
+- Products: mixed in the right amount, stored safely, ordered in time. {{uk-tasks, us-tasks}}
+- Rooms: furniture moved, tables set up for a meeting. {{us-tasks}}
+- Building: doors locked, lamps and appliances checked, damage reported. {{us-tasks}}
+P First look, then clean. :: The French certificate begins with an examination of the place: what the surface is made of, what kind of dirt lies on it, what is damaged, who is working nearby. Only then come the order of the tasks and the choice of product and machine. {{fr-cap}}
+P Clean is not one thing. :: In an office the aim is comfort. In a hospital room, a laboratory or a food plant it is safety, and written protocols say how each surface is treated. Elsewhere simple cleaning is mostly enough, says the French prevention institute; disinfection is for places where germs must be kept very low. {{fr-tp, fr-cap, cleanpay:fr-inrs-dis}}
+P Most work is not in offices. :: Offices brought the French cleaning firms 34\,\% of their business in 2022, blocks of flats 25\,\%, industry 9\,\%, health care 8\,\%, shops and schools 5\,\% each. {{cleanpay:fr-inrs}}
+P Big work-force, small firms. :: More than 600{,}000 people work for nearly 15{,}000 cleaning firms in France, and 93\,\% of the firms have fewer than 50 employees. The Dutch agreement speaks of 150{,}000 cleaners, the American statistics of 2.4 million janitors and building cleaners. {{cleanpay:fr-inrs, cleanpay:nl-sch-rules, bls:janitors-and-building-cleaners}}
+P Whose cleaner? :: Some belong to the school or hospital that they clean, others to a firm that works under contract. When a Dutch or Spanish contract goes to another firm, the cleaners of the site as a rule go with it. {{uk-where, cleanpay:nl-sch-rules, cleanpay:es-limp-extra}}
+P More than cleaning. :: In the United States and India the same person may clear snow or mow the lawn, do minor repairs and lock up at night. {{us-tasks, in-job}}
+P Glass within reach. :: A cleaner washes windows from the floor, if need be with a pole. In the French title ladders are ruled out; in Spain windows from the inside and shop fronts belong to the cleaner, dangerous work to a higher grade. {{fr-tp, cleanpay:es-limp-def}}
+@@day
+P Half past five. :: The cleaner lets himself into an office building, puts on his work shoes and reads the plan. A note says that coffee was spilled on the third floor. {{fr-cap, uk-tasks}}
+P Six o'clock. :: Bins first, then desks and door handles. He folds each cloth in four, so that eight clean sides are at hand before he takes the next one. {{us-tasks, fr-cap}}
+P Seven o'clock. :: The coffee stain. He tries the product in a corner of the carpet, waits, and treats the rest. A loose socket goes on the list for the caretaker. {{fr-cap, us-tasks}}
+P Half past seven. :: Washrooms: red cloths only, gloves on, the disinfectant left to work for the time given on the label. {{fr-tp, uk-tasks}}
+P A quarter past eight. :: The first employees arrive. He runs the scrubbing machine along the last corridor, puts out the sign for the wet floor and greets everybody by name. {{us-tasks, fr-tp}}
+@@routes
+Most cleaners start without a diploma and learn at work. Certificates exist, and they help towards hospitals, food plants and posts as team leader. {{uk-entry, fr-cap, cleanpay:nl-sch-rules, in-iti}}
+@@fig
+School,/any level
+First weeks/with an/instructor
+Cleaner
+Basic course/or vocational/certificate
+Machines,/hospital,/team leader
+From the first shift to a certificate in about a year, while working.
+uk-entry, cleanpay:nl-sch-rules, fr-cap, uk-up
+@@table
+fr | none, or CAP \loc{Agent de propreté et d'hygiène} (vocational certificate), or the professional title | \nodata | none | fr-cap, fr-tp
+nl | none; basic training offered by the employer | within 12 months of hiring | instruction in safe work within 3 months | cleanpay:nl-sch-rules
+es | none for cleaners | none | none; practice for the specialised grades | cleanpay:es-limp-def
+pt | \nodata | \nodata | \nodata | cleanpay:pt-fs
+br | none asked for in the agreement | none | none | cleanpay:br-seac
+in | none, or the trade Hospital Housekeeping after the 10th class | 1 year | from age 14 | in-iti
+id | certificate at one of six levels of the national framework | \nodata | none found; the standard serves training and tests | id-skkni, id-kkni
+sa | none for the lowest class of the state's scale | none | none | hosp:sa-jobs
+us | no formal credential | short training on the job | none | bls:janitors-and-building-cleaners
+uk | none, a college course, or a level-2 apprenticeship | \nodata | enhanced background check for some places | uk-entry, uk-appr
+@@move
+P Moving between countries. :: No licence stands in the way: none of the ten countries was found to reserve the work. A right to work is needed, and often a clean record for schools and hospitals. Language is the other hurdle. Dutch employers can receive money towards a course of Dutch for their cleaners, and the French prevention institute notes that part of the staff does not master French well. {{uk-entry, cleanpay:nl-sch-rules, cleanpay:fr-inrs-risk}}
+@@select
+Employers look for people who are reliable, thorough and able to work alone. {{uk-entry, uk-skills}}
+P France. :: The professional title went to 3{,}689 people in 2021. Six months later 75\,\% were in work and 63\,\% in the trade; after two years 46\,\% were still in it. {{fr-rate}}
+P Netherlands. :: Instruction comes within three months, the offer of the basic training within twelve. {{cleanpay:nl-sch-rules}}
+P United Kingdom. :: There are no set entry requirements for a cleaner. The level-2 apprenticeship has one branch for hospitals and one for businesses. Since September 2026 the state no longer pays for new apprentices in it. {{uk-entry, uk-appr}}
+P India. :: Industrial training institutes teach Hospital Housekeeping in one year: 840 hours of practice, 240 of theory, 120 of general skills, then 150 in a workplace. The trade is open from the age of 14 after the 10th class. {{in-iti}}
+P Indonesia. :: The standard of 2024 covers safety, complaints, machines, buildings, gardens and hazardous waste. Six levels lead from the first to the sixth of the national framework. {{id-skkni, id-kkni}}
+P Skills. :: The British careers service lists attention to detail, endurance, order in time and workload, and good manners with clients. {{uk-skills}}
+P Reading the label. :: The French prevention institute asks firms to teach their staff to read labels and to follow a written method, and to replace dangerous products where another one does the work. {{cleanpay:fr-inrs-dis}}
+@@measure
+Base pay of \textbf{employees}, full-time, without extra pay for nights or Sundays. Many cleaners work part-time and earn less in proportion. France, the Netherlands, Spain, Portugal and Brazil show the agreements of cleaning firms; this book placed grades and years. India shows the legal minimum for sweeping and cleaning, Saudi Arabia the state's scale for Saudi employees, the United States a cleaner of New York State. In the United Kingdom the median of 2025 lies below the legal minimum of 2026, which is shown instead. Indonesia is an estimate from the minimum wage. Figures marked \textsf{E} are estimates. {{fr-year, nl-place, es-calc, cleanpay:pt-fs, cleanpay:br-seac, in-month, hosp:sa-jobs, nyst:grades, uk-ashe, hosp:uk-nlw-year, indpay:id-est-0}}
+@@paytext
+P Nights and Sundays. :: Dutch cleaners receive 30\,\% more for the hours from 21:30 to midnight from Monday to Thursday, and 50\,\% from Friday to Sunday. In Asturias a night hour brings 25\,\% more and a public holiday \eur{23.98} beside the day's pay. {{cleanpay:nl-sch-extra, cleanpay:es-limp-extra}}
+P Dirt and danger. :: Asturias adds 20\,\% for toxic, dangerous or very hard work. In Rio de Janeiro cleaners in hospitals receive 20\,\% more, those who work in the refuse rooms of buildings 40\,\%. {{cleanpay:es-limp-extra, cleanpay:br-seac-x}}
+P Experience counts little. :: The Dutch scale ends after four steps, \eur{252} a month above the first. Portugal and Brazil have a single amount for all years. {{cleanpay:nl-sch, cleanpay:pt-fs, cleanpay:br-seac}}
+P United States. :: The national median was \usd{36840} in 2025. By the hour the government paid \usd{20.76}, schools \usd{18.63}, health care \usd{18.35}. {{bls:janitors-and-building-cleaners}}
+P United Kingdom. :: Half of the full-time cleaners earned less than \gbp{24174} in 2025. A quarter had more than \gbp{27994}, and supervisors a median of \gbp{28765}. {{uk-ashe}}
+P The next rises. :: Dutch hourly pay goes up by 3.1\,\% on 1 January 2027. {{cleanpay:nl-sch}}
+P Careers service. :: The British careers service gives \gbp{19000} at the start and \gbp{25000} with experience. At full time the first figure is no longer lawful for adults: the legal minimum of 2026 comes to \gbp{24785} for a week of 37.5 hours. {{uk-guide, hosp:uk-nlw-year}}
+@@cond
+- Body: 61\,\% of US cleaners walk almost all the time; 54\,\% kneel or stoop for half of it or more. {{us-body}}
+- Repetition: The same movements for more than half of the time in 63\,\% of cases. {{us-body}}
+- Germs: Every day for 43\,\%, never for 39\,\%: it depends on the building. {{us-risk}}
+- Protection: 84\,\% wear gloves, glasses or safety shoes every day. {{us-risk}}
+P Muscles and joints. :: They make up 96\,\% of the occupational diseases recognised in the French cleaning trade. Falls from a height and falls on the level cause about a quarter of the accidents each. {{cleanpay:fr-inrs-risk}}
+P Skin. :: Water and cleaning products can damage the hands. The British safety authority recommends gloves, cream and a regular look at the skin, because dermatitis found early is easier to treat and a severe case can end a career. {{uk-derm}}
+P Chairs are not ladders. :: Accidents happen on stepladders, and when somebody stands on a chair to reach a high shelf. {{uk-fall}}
+P When the others are away. :: In France 19\,\% of the staff work partly between eight in the evening and midnight, 9\,\% partly between midnight and five. Some firms ask their clients to have the cleaning done by day; 95\,\% of the clients who agreed say that they are satisfied. {{cleanpay:fr-inrs-time}}
+P The week. :: Two American cleaners in five work 40 hours, a third less. British cleaners have 34 to 42 hours, sometimes in two shifts a day; a full week in Asturias has 38.5. {{us-week, uk-hours, cleanpay:es-limp-extra}}
+P Alone, with room to decide. :: More than half of the American cleaners have a lot of freedom to set their own order of tasks. Most speak with others face to face every day all the same. {{us-free, us-people}}
+P Growing older in the job. :: The Dutch agreement counts the work as heavy. In the last five years before the state pension, a cleaner with ten years in the trade may work 80\,\% of the time for 95\,\% of the pay. Every year cleaner and manager talk about the workload. {{cleanpay:nl-sch-old, cleanpay:nl-sch-rules}}
+P Two by two. :: A cleaning group in Brittany lets 48 of its 800 employees work in pairs. Nobody is alone if something happens in a remote cellar, and the hard tasks are shared. {{cleanpay:fr-inrs-pair}}
+P Tools. :: The same firm lets its staff try each new tool first. A broom with a small water tank replaces the bucket where the tap is far away; a vacuum cleaner carried on the back leaves one hand free for the banister. {{cleanpay:fr-inrs-pair}}
+P A broken day. :: Work before the offices open and after they close, with a long gap at midday, is hard to combine with a family. Staircases of blocks of flats can be cleaned at any hour, which allows a day in one piece. {{cleanpay:fr-inrs-pair}}
+P On the way. :: Many cleaners go from one site to the next, so traffic belongs to the risks of the trade. {{cleanpay:fr-inrs-dis}}
+@@lead
+The first step up is usually a team leader who still cleans: in Spain with three to nine people, in the Netherlands as working foreman in group 3 or 4. {{cleanpay:es-limp-def, cleanpay:nl-sch-jobs}}
+@@map
+Cleaner/on trial
+Cleaner
+Team leader/or working/foreman
+Site/manager
+Hospital or/laboratory/cleaner
+Window or/facade/cleaner
+Machine/operator
+Own/cleaning/business
+cleanpay:nl-sch-jobs, cleanpay:es-limp-def, uk-up, fr-tp, cleanpay:fr-3043-sup
+@@leadtext
+P Team leader. :: French team leaders begin at \eur{14.43} an hour, about 15\,\% above a beginner. In Portugal the difference is smaller: \eur{955} for a foreman against \eur{925}. {{cleanpay:fr-3043-sup, cleanpay:fr-3043, cleanpay:pt-fs}}
+P Site manager. :: Dutch managers of several sites stand in groups 5 and 6, up to \eur{3470} a month. A Portuguese general supervisor has \eur{1387}. {{cleanpay:nl-sch-jobs, cleanpay:nl-sch, cleanpay:pt-fs}}
+P Specialist. :: Windows, facades, trains, floors, food plants and cleaning after a fire or a flood have grades of their own in the Dutch agreement. {{cleanpay:nl-sch-jobs}}
+P Own business. :: The British careers service names it beside the post of supervisor or manager. In the United States 5\,\% of the building cleaners work for themselves. {{uk-up, bls:janitors-and-building-cleaners}}
+@@related
+Window cleaner | window-cleaner | glass and facades, often at a height
+Hotel housekeeper | hotel-housekeeper | guest rooms, bed linen and service
+Domestic worker | domestic-worker | one or several private homes
+Laundry and dry-cleaning worker | laundry-worker | washes and irons textiles
+Refuse collector | - | streets and bins instead of rooms; another book of this series
+uk-up, cleanpay:nl-sch-jobs

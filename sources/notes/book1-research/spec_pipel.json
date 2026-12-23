@@ -1,0 +1,8 @@
+{"slug": "pipelayer", "p": "pipel", "uk": {"soc": "8159", "title": "Construction operatives n.e.c.", "grp": "81"}, "es": {"sub": "72"}, "fr": {"pcs": "621E"},
+ "us": {"p10": 36550, "p50": 49000, "ids": ["pipel:us-p10", "pipel:us-pay"], "src": "ONET-PIPE"},
+ "proxy": {"slug": "groundworker", "name": "groundworker", "ratio": 1.0399, "ratio_id": "pipel:all-ratio", "src": "BOOK1-GRNDW", "how": "US ratio of pipelayers' to construction laborers' median pay", "ccs": ["pt", "br", "in", "id", "sa"]},
+ "rows": {
+ "nl": [["0","18.95","18.95","hour","2080","2026","A","base","ststfi:nl-bi-a pipel:nl-func pipel:nl-est ststfi:nl-bi-week","Guaranteed wages of the construction agreement (cao Bouw & Infra), January 2026: pipelayer III (group A), II (group B), I (group D, leading others), placed on the points by assumption, times 2,080 hours (40 a week); one wage per group, no steps; 8 % holiday allowance on top.","pipelayer III"],
+        ["2-3","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b pipel:nl-func pipel:nl-est","","pipelayer II assumed"],
+        ["5","20.02","20.02","hour","2080","2026","A","base","ststfi:nl-bi-b pipel:nl-func pipel:nl-est","","pipelayer II assumed"],
+        ["10","22.68","22.68","hour","2080","2026","A","base","ststfi:nl-bi-d pipel:nl-func pipel:nl-est","","pipelayer I assumed"]]}}

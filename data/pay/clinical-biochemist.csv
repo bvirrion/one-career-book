@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,19406.35,19406.35,year,,2023,S,base,stmed:fr-int-1 mmic:fr-des,"Doctor's route: interne in biologie médicale (years 1 and 3 of four), then hospital assistant and hospital practitioner, step 2; pharmacist interns follow the same diploma and scales; on-call shifts and the exclusive public-service allowance not included.",
+fr,2-3,28408.30,28408.30,year,,2023,S,base,stmed:fr-int-3,,
+fr,5,33643.13,33643.13,year,,2023,S,base,stmed:fr-ast,,
+fr,10,58082.41,58082.41,year,,2023,S,base,stmed:fr-ph stmed:fr-ph-dur,,
+nl,0,4185,4185,month,12,2026,E,base,cbio:nl-est-0 cbio:nl-route,"University hospitals, stand-in: no scale is published for clinical chemists, who are mostly scientists in the Netherlands; the trainee clinical scientists' scale 10M (steps 0 and 2), then the registered clinical physicist's scale 13 (steps 1 and 6); holiday allowance and year-end payment excluded.",Trainee clinical scientists' scale 10M of the university hospitals as stand-in
+nl,2-3,4589,4589,month,12,2026,E,base,cbio:nl-est-2-3,,Trainee clinical scientists' scale 10M as stand-in
+nl,5,7069,7069,month,12,2026,E,base,cbio:nl-est-5,,Registered clinical physicist's scale 13 as stand-in
+nl,10,7989,7989,month,12,2026,E,base,cbio:nl-est-10,,Registered clinical physicist's scale 13 as stand-in
+es,0,20301.12,20301.12,year,,2026,S,base,stmed:es-res cbio:es-rd,"Resident in Laboratorio Clínico (years 1 and 3 of four; open to doctors, pharmacists, biologists, biochemists and chemists), Balearic health service scale, 14 payments, then the hospital specialist (FEA) with a three-year supplement; guards not included.",
+es,2-3,24185.39,24185.39,year,,2026,S,base,stmed:es-res,,
+es,5,54413.14,54413.14,year,,2026,S,base,stmed:es-fea,,
+es,10,55119.74,55119.74,year,,2026,E,base,rad:es-est-10,,Hospital specialist's pay plus one three-year seniority supplement
+pt,0,1920.20,1920.20,month,14,2026,S,base,stmed:pt-int stmed:pt-tru mmic:pt-places,"Public medical career, 14 payments: common year (level 24), internship in Patologia Clínica (levels 30 and 35), then assistente position 1 (level 53).",
+pt,2-3,2245.48,2245.48,month,14,2026,S,base,stmed:pt-int stmed:pt-tru,,
+pt,5,2516.53,2516.53,month,14,2026,S,base,stmed:pt-int stmed:pt-tru,,
+pt,10,3538.86,3538.86,month,14,2026,S,base,stmed:pt-car stmed:pt-tru,,
+br,0,4106.09,4106.09,month,12,2026,S,base,stmed:br-bolsa path:br-unicamp,"Doctor's route: resident's grant in Patologia Clínica/Medicina Laboratorial (3 years), then a hospital doctor at Ebserh; later point estimated.",
+br,2-3,4106.09,4106.09,month,12,2026,S,base,stmed:br-bolsa path:br-unicamp,,
+br,5,11464.35,11464.35,month,13,2026,S,base,stmed:br-ebserh,,
+br,10,14485.86,14485.86,month,13,2026,E,base,rad:br-est-10,,Ebserh specialist pay scaled by the Dutch academic specialist's growth over five steps
+in,0,56100,56100,month,12,2026,S,base,em:in-jr stmed:in-l10,"Central government hospitals, basic pay: junior resident at level 10 (cells 1 and 4, through the three-year MD in biochemistry), then senior resident at level 11; allowances excluded.",
+in,2-3,61300,61300,month,12,2026,S,base,stmed:in-l10 cbio:in-md,,
+in,5,67700,67700,month,12,2026,S,base,stmed:in-sr stmed:in-l11,,
+in,10,78500,78500,month,12,2026,E,base,rad:in-est-10,,Pay level 11 with five yearly increments
+id,0,3200000,6500000,month,12,2026,S,base,gp:id-bbh,"Internship living allowance by area (year 1), then civil-service doctor, grade III/b (also the first grade of a specialist), basic pay after 2, 4 and 10 years in grade; allowances excluded.",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b stmed:id-grade,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,9200,9200,month,12,2025,S,base,stmed:sa-res,"Health jobs scale, basic pay a month: resident level 1 steps 1 and 3 during the residency, then registrar level 1 steps 1 and 4; allowances excluded.",
+sa,2-3,10190,10190,month,12,2025,S,base,stmed:sa-res,,
+sa,5,11190,11190,month,12,2025,S,base,stmed:sa-reg,,
+sa,10,12855,12855,month,12,2025,S,base,stmed:sa-reg,,
+us,0,95772,95772,year,,2026,S,base,stmed:us-res cbio:us-acgme,"Resident at UC San Diego Health, postgraduate years 1 and 3 (clinical pathology, then the 12-month chemical pathology fellowship); at 5 years an estimate; at 10 years the May 2025 median of all pathologists (no separate figure for chemical pathologists).",
+us,2-3,101887,101887,year,,2026,S,base,stmed:us-res,,
+us,5,247238.62,247238.62,year,,2025,E,base,path:us-est-5,,Median of pathologists divided by the Dutch academic specialist's growth over five steps
+us,10,312400,312400,year,,2025,O,base,path:us-pay,,
+uk,0,41226,41226,year,,2026,S,base,stmed:uk-fy cbio:uk-route,"England, doctor's route: foundation year 1, internal medicine training year 1, chemical pathology ST4, then consultant (years 0--2).",
+uk,2-3,55355,55355,year,,2026,S,base,stmed:uk-fy,,
+uk,5,67998,67998,year,,2026,S,base,stmed:uk-fy cbio:uk-route,,
+uk,10,113565,113565,year,,2026,S,base,stmed:uk-cons,,

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,bmaint:fr-est-bts bmaint:fr-bts,,"BTS 2023 PCS 632K, ages 19-22"
+fr,2-3,26000,27999,year,,2023,E,base,bmaint:fr-est-bts bmaint:fr-bts,,"BTS 2023 PCS 632K, ages 23-26"
+fr,5,26000,27999,year,,2023,E,base,bmaint:fr-est-bts bmaint:fr-bts,,"BTS 2023 PCS 632K, ages 23-26"
+fr,10,28000,29999,year,,2023,E,base,bmaint:fr-est-bts bmaint:fr-bts,,"BTS 2023 PCS 632K, ages 27-30"
+nl,0,19.7,19.7,hour,2080,2025,E,base,bmaint:nl-est bmaint:nl-cbs,,"the lower quartile of the occupation's hourly pay, taken as entry pay"
+nl,2-3,22.33,22.33,hour,2080,2025,E,base,bmaint:nl-est bmaint:nl-cbs ststfi:nl-share,,between the lower quartile and the median (Dutch scale)
+nl,5,24.9,24.9,hour,2080,2025,E,base,bmaint:nl-est bmaint:nl-cbs,,the occupation's median hourly pay
+nl,10,26.76,26.76,hour,2080,2025,E,base,bmaint:nl-est bmaint:nl-cbs ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+es,0,16250,16250,year,,2022,E,base,bmaint:es-est-ees bmaint:es-ees bmaint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 20"
+es,2-3,16400,16400,year,,2022,E,base,bmaint:es-est-ees bmaint:es-ees bmaint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 22.5"
+es,5,17140,17140,year,,2022,E,base,bmaint:es-est-ees bmaint:es-ees bmaint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 25"
+es,10,18620,18620,year,,2022,E,base,bmaint:es-est-ees bmaint:es-ees bmaint:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 30"
+pt,0,789,789,month,14,2026,E,base,bmaint:pt-est-0 elec:pt-cct-960 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+pt,2-3,812,910,month,14,2026,E,base,bmaint:pt-est-2-3 elec:pt-cct-988 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+pt,5,910,910,month,14,2026,E,base,bmaint:pt-est-5 elec:pt-cct-1108 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+pt,10,910,910,month,14,2026,E,base,bmaint:pt-est-10 elec:pt-cct-1108 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+br,0,1440,1990,month,13,2024,E,base,bmaint:br-est-0 elec:br-cct-meio bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+br,2-3,1500,2120,month,13,2024,E,base,bmaint:br-est-2-3 elec:br-est-2-3 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+br,5,1550,2260,month,13,2024,E,base,bmaint:br-est-5 elec:br-est-5 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+br,10,1630,2360,month,13,2024,E,base,bmaint:br-est-10 elec:br-est-10 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+in,0,11000,26000,month,12,2026,E,base,bmaint:in-est-0 elec:in-est-0 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+in,2-3,13000,35200,month,12,2026,E,base,bmaint:in-est-2-3 elec:in-est-2-3 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+in,5,15000,44400,month,12,2026,E,base,bmaint:in-est-5 elec:in-est-5 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+in,10,15700,46500,month,12,2026,E,base,bmaint:in-est-10 elec:in-est-10 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+id,0,3200000,6510000,month,12,2026,E,base,bmaint:id-est-0 elec:id-est-0 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+id,2-3,3340000,6710000,month,12,2026,E,base,bmaint:id-est-2-3 elec:id-est-2-3 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+id,5,3480000,6930000,month,12,2026,E,base,bmaint:id-est-5 elec:id-est-5 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+id,10,3640000,7240000,month,12,2026,E,base,bmaint:id-est-10 elec:id-est-10 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+sa,0,2670,2670,month,12,2025,E,base,bmaint:sa-est-0 elec:sa-est-0 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+sa,2-3,3000,3000,month,12,2025,E,base,bmaint:sa-est-2-3 elec:sa-est-2-3 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+sa,5,3300,3870,month,12,2025,E,base,bmaint:sa-est-5 elec:sa-est-5 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+sa,10,3450,4040,month,12,2025,E,base,bmaint:sa-est-10 elec:sa-est-10 bmaint:all-ratio,,the electrician's pay in the same country times the British ratio of the building maintenance operatives' unit median to electricians'
+us,0,35350,35350,year,,2025,E,base,bmaint:us-est bmaint:us-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,42550,42550,year,,2025,E,base,bmaint:us-est bmaint:us-p10 bmaint:us-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,49590,49590,year,,2025,E,base,bmaint:us-est bmaint:us-pay,,the median annual wage
+us,10,53280,53280,year,,2025,E,base,bmaint:us-est bmaint:us-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,31710,31710,year,,2025,E,base,bmaint:uk-est-ashe bmaint:uk-ashe bmaint:uk-ashe-age,,"ASHE 2025 SOC 8159 median x group 81 age profile, age 22"
+uk,2-3,31710,31710,year,,2025,E,base,bmaint:uk-est-ashe bmaint:uk-ashe bmaint:uk-ashe-age,,"ASHE 2025 SOC 8159 median x group 81 age profile, age 24.5"
+uk,5,32050,32050,year,,2025,E,base,bmaint:uk-est-ashe bmaint:uk-ashe bmaint:uk-ashe-age,,"ASHE 2025 SOC 8159 median x group 81 age profile, age 27"
+uk,10,33760,33760,year,,2025,E,base,bmaint:uk-est-ashe bmaint:uk-ashe bmaint:uk-ashe-age,,"ASHE 2025 SOC 8159 median x group 81 age profile, age 32"

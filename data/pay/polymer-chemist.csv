@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,3366,3366,month,12,2026,A,base,polyc:fr-est-0 polyc:fr-plast,"Plastics industry, lowest monthly pay by coefficient; the coefficient for each number of years is assumed.",coefficient 900 assumed for a graduate engineer
+fr,2-3,3525,3525,month,12,2026,E,base,polyc:fr-est-2-3 polyc:fr-plast,,coefficient 910 assumed
+fr,5,3525,4047,month,12,2026,E,base,polyc:fr-est-5 polyc:fr-plast,,coefficients 910 to 920 assumed
+fr,10,4047,5253,month,12,2026,E,base,polyc:fr-est-10 polyc:fr-plast,,coefficients 920 to 930 assumed
+nl,0,3204,3204,month,12,2026,A,base,polyc:nl-pfas polyc:nl-light,"Universities: doctoral candidate in polymer chemistry, then a doctor who formulates resins; without holiday pay.",
+nl,2-3,3500,3780,month,12,2026,E,base,polyc:nl-est-2-3 polyc:nl-pfas matsc:nl-est-2-3,,between the first and the last year of a doctoral post
+nl,5,4422,5760,month,12,2026,A,base,fmul:nl-ut,,
+nl,10,5760,5760,month,12,2026,A,base,fmul:nl-ut,,
+es,0,23765.4,23765.4,year,,2026,S,base,polyc:es-uva,"University post with a master's, 1,980.45 euros in twelve payments; then the chemical industry, lowest pay of groups 6 and 7.",
+es,2-3,23765.4,23765.4,year,,2026,S,base,polyc:es-uva,,
+es,5,34935.76,34935.76,year,,2026,A,base,scipay:es-quim indph:es-groups,,
+es,10,42450.95,42450.95,year,,2026,A,base,scipay:es-quim indph:es-groups,,
+pt,0,28000,28000,year,,2026,E,base,polyc:pt-est-0 matsc:pt-ra,"Coimbra, polymer laboratory: doctor, 2,408.11 euros in 14 payments. Before and after: posts of a nanotechnology laboratory in Braga.",research assistant of another laboratory assumed
+pt,2-3,28000,28000,year,,2026,E,base,polyc:pt-est-2-3 matsc:pt-ra,,research assistant of another laboratory assumed
+pt,5,33713.54,33713.54,year,,2026,S,base,polyc:pt-ipn occth:pt-14,,
+pt,10,37000,40000,year,,2026,E,base,polyc:pt-est-10 matsc:pt-pd,,researcher of another laboratory assumed
+br,0,7710.83,10752.33,month,13,2026,E,base,polyc:br-est-0 pmsc:br-scale phys:br-ct occth:br-13,"No pay of the job found: technologist of the federal research institutes, without a further title and with a master's; 13 payments.",scale of the federal research institutes assumed
+br,2-3,7958.35,11097.5,month,13,2026,E,base,polyc:br-est-2-3 pmsc:br-scale phys:br-ct occth:br-13,,scale of the federal research institutes assumed
+br,5,8477.64,11821.61,month,13,2026,E,base,polyc:br-est-5 pmsc:br-scale phys:br-ct occth:br-13,,scale of the federal research institutes assumed
+br,10,9928.86,13845.26,month,13,2026,E,base,polyc:br-est-10 pmsc:br-scale phys:br-ct occth:br-13,,scale of the federal research institutes assumed
+in,0,25000,31000,month,12,2026,E,base,polyc:in-est-0 chms:in-iict1,"No pay of the job could be read: project posts of a national chemical institute, then a permanent scientist; without house rent.",project associate with a master's in chemistry assumed
+in,2-3,28000,35000,month,12,2026,E,base,polyc:in-est-2-3 chms:in-iict,,project associate II assumed
+in,5,42000,42000,month,12,2026,E,base,polyc:in-est-5 chms:in-iict,,senior project associate assumed
+in,10,67700,67700,month,12,2026,E,base,polyc:in-est-10 scipay:in-l11,,"level 11, first cell, assumed"
+id,0,2903600,2903600,month,12,2024,S,base,scipay:id-pns3b polyc:id-brin,"Government researcher, basic pay of grade III after a master's; the research allowance is not included, its amount is not published openly.",
+id,2-3,2995000,2995000,month,12,2024,S,base,scipay:id-pns3b polyc:id-brin,,
+id,5,3089300,3220000,month,12,2024,S,base,scipay:id-pns3b polyc:id-brin,,
+id,10,3533900,3683400,month,12,2024,S,base,scipay:id-pns3b polyc:id-brin,,
+sa,0,7010,7010,month,12,2024,E,base,polyc:sa-est-0 scipay:sa-g7,"No published pay found: general civil-service scale, grade 7, basic pay.",grade 7 of the general scale assumed
+sa,2-3,7740,8105,month,12,2024,E,base,polyc:sa-est-2-3 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,5,8835,8835,month,12,2024,E,base,polyc:sa-est-5 scipay:sa-g7,,grade 7 of the general scale assumed
+sa,10,10660,10660,month,12,2024,E,base,polyc:sa-est-10 scipay:sa-g7,,grade 7 of the general scale assumed
+us,0,73871,73871,year,,2026,E,base,polyc:us-est-0 polyc:us-ads,"Pay in advertisements for polymer chemists: the lower quarter at the start, the mean after five years; then a federal chemist.",lower quartile of advertised pay
+us,2-3,84125,84125,year,,2026,E,base,polyc:us-est-2-3 polyc:us-ads,,half way to the mean
+us,5,94378,94378,year,,2026,E,base,polyc:us-est-5 polyc:us-ads,,mean of advertised pay
+us,10,121785,121785,year,,2026,E,base,polyc:us-est-10 chms:us-dea,,federal chemist at grade GS-13 assumed
+uk,0,38784,38784,year,,2026,S,base,polyc:uk-bath,"University of Bath, post for a doctor, bottom and top of grade 7.",
+uk,2-3,38784,46049,year,,2026,S,base,polyc:uk-bath,,
+uk,5,46049,46049,year,,2026,S,base,polyc:uk-bath,,
+uk,10,50000,70000,year,,2026,E,base,polyc:uk-est-10 fmul:uk-pay,,senior product development scientist assumed

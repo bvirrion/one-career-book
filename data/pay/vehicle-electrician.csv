@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,vehel:fr-est-0 vehel:fr-bts,,"INSEE 2023, unit 634C, median band of ages 19--22"
+fr,2-3,28000,29999,year,,2023,E,base,vehel:fr-est-2-3 vehel:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,vehel:fr-est-5 vehel:fr-bts,,"INSEE 2023, unit 634C, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,vehel:fr-est-10 vehel:fr-bts,,"INSEE 2023, unit 634C, median band of ages 27--30"
+nl,0,37117,37117,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,"Agreement of the car and two-wheeler trade, table of February 2026, 38 hours a week, with 8\,\% holiday pay; the groups for the years are assumed.","group D, start"
+nl,2-3,39671,40422,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group E, after 2 and 3 years"
+nl,5,43714,43714,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group F, after 5 years"
+nl,10,47589,47589,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group G, last step"
+es,0,26854.24,26854.24,year,,2025,A,base,veh:es-nav veh:es-hours,"Agreement of the vehicle workshops of Navarra, tables of 2025, 1,720 hours a year; the classes for the years are assumed; other provinces have agreements of their own.",third-class craftsman
+es,2-3,26854.24,26854.24,year,,2025,A,base,veh:es-nav veh:es-hours,,third-class craftsman
+es,5,27577.06,27577.06,year,,2025,A,base,veh:es-nav veh:es-hours,,second-class craftsman
+es,10,28981.68,29686.58,year,,2025,A,base,veh:es-nav veh:es-diag,,"first-class craftsman, without and with the diagnosis supplement"
+pt,0,925,925,month,14,2026,A,base,veh:pt-ant elec:pt-14,"Road haulage agreement, workshop posts, table of March 2026; the levels for the years are assumed; 14 payments.","trainee, second year"
+pt,2-3,939,939,month,14,2026,A,base,veh:pt-ant elec:pt-14,,"electrician, level 1"
+pt,5,958.3,958.3,month,14,2026,A,base,veh:pt-ant elec:pt-14,,"electrician, level 2"
+pt,10,972.95,972.95,month,14,2026,A,base,veh:pt-ant elec:pt-14,,principal craftsman
+br,0,4200,4200,month,13,2026,S,base,veh:br-sma elec:br-13,"Basic pay of a vehicle electrician for a town in Goiás, notice of 2026, 40 hours a week; 13 payments.",
+br,2-3,4200,4200,month,13,2026,S,base,veh:br-sma elec:br-13,,
+br,5,4326.0,4326.0,month,13,2026,E,base,vehel:br-est-5 veh:br-sma elec:br-13 indpay:br-imb-step,,"the first pay raised by one grade of 3\,\%"
+br,10,4455.78,4455.78,month,13,2026,E,base,vehel:br-est-10 veh:br-sma elec:br-13 indpay:br-imb-step,,"the first pay raised by two grades of 3\,\%"
+in,0,14796,14796,month,12,2024,S,base,veh:in-py,"Legal minimum of 2024 for the automobile workshops of Puducherry, before a cost-of-living allowance that is not counted.",assistant electrician
+in,2-3,14970,14970,month,12,2024,S,base,veh:in-py,,electrician
+in,5,15882,15882,month,12,2024,E,base,vehel:in-est-5 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,18412,18412,month,12,2024,E,base,vehel:in-est-10 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,3701709,3701709,month,12,2026,S,base,veh:id-sem,"Minimum wage of 2026 of the city of Semarang, Central Java, at entry, as for the car mechanic.",
+id,2-3,3818000.0,3818000.0,month,12,2026,E,base,vehel:id-est-2-3 veh:id-sem indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,3939000.0,3939000.0,month,12,2026,E,base,vehel:id-est-5 veh:id-sem indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,4322000.0,4322000.0,month,12,2026,E,base,vehel:id-est-10 veh:id-sem indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,4280,4280,month,12,2026,S,base,indpay:sa-c indpay:sa-def,"Basic pay of a Saudi government wage earner of class C (a skilled worker, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,4690,4895,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,5,5305,5305,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+sa,10,6330,6330,month,12,2026,S,base,indpay:sa-c indpay:sa-def,,
+us,0,35590,35590,year,,2025,E,base,vehel:us-est-0 vehel:us-oes,,the 10th percentile
+us,2-3,43310,43310,year,,2025,E,base,vehel:us-est-2-3 vehel:us-oes,,the 25th percentile
+us,5,45860,45860,year,,2025,E,base,vehel:us-est-5 vehel:us-oes,,half-way from the 25th percentile to the median
+us,10,48420,48420,year,,2025,E,base,vehel:us-est-10 vehel:us-oes,,the median
+uk,0,24780.0,24780.0,year,,2026,E,base,vehel:uk-est-0 vehel:uk-hours vehel:uk-hours minw:uk-nlw,From the legal minimum of 2026 for 37.5 hours a week to the figure of the careers service for experienced workers; its figure for starters is below that minimum and is not used.,legal minimum of 12.71 an hour for 37.5 hours a week
+uk,2-3,28080.0,28080.0,year,,2026,E,base,vehel:uk-est-2-3 vehel:uk-hours vehel:uk-hours minw:uk-nlw,,a quarter of the way from the first to the last step
+uk,5,31390.0,31390.0,year,,2026,E,base,vehel:uk-est-5 vehel:uk-hours vehel:uk-hours minw:uk-nlw,,half-way from the first to the last step
+uk,10,38000,38000,year,,2026,G,base,vehel:uk-hours,,"the careers service, experienced"

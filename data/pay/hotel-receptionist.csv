@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1908.01,1908.01,month,12,2026,A,base,hrec:fr-place hosp:fr-hcr-month,"Hotels, cafés and restaurants agreement, November 2026: receptionist, from level II to level III, step 3; the grade runs to level IV, step 2.",
+fr,2-3,2036.93,2036.93,month,12,2026,A,base,hrec:fr-place hosp:fr-hcr-month,,
+fr,5,2094.56,2094.56,month,12,2026,A,base,hrec:fr-place hosp:fr-hcr-month,,
+fr,10,2165.85,2165.85,month,12,2026,A,base,hrec:fr-place hosp:fr-hcr-month,,
+nl,0,2468.35,2468.35,month,12,2026,A,base,hrec:nl-place hosp:nl-loon hosp:nl-jobs-hotel,"Horeca-cao, July 2026, 38 hours a week: receptionist II, group IV, without the 8\,\% holiday allowance.",
+nl,2-3,2562.13,2562.13,month,12,2026,E,base,hrec:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 2 of group IV
+nl,5,2718.95,2718.95,month,12,2026,E,base,hrec:nl-place hosp:nl-loon hosp:nl-steps,,indicative step 5 of group IV
+nl,10,2778.00,2778.00,month,12,2026,A,base,hrec:nl-place hosp:nl-loon hosp:nl-jobs-hotel,,
+es,0,1364.86,1364.86,month,14,2026,A,base,hrec:es-place hosp:es-soria,"Hotel and restaurant agreement of the province of Soria, 2026: receptionist, with the seniority supplement, in 14 payments.",
+es,2-3,1364.86,1364.86,month,14,2026,A,base,hrec:es-place hosp:es-soria,,
+es,5,1405.81,1405.81,month,14,2026,A,base,hrec:es-place hosp:es-soria hosp:es-soria-sen,,
+es,10,1583.24,1583.24,month,14,2026,A,base,hrec:es-place hosp:es-soria hosp:es-soria-sen,,
+pt,0,940,940,month,14,2026,A,base,hrec:pt-place hosp:pt-hotel,"Hotel agreement 2026, group A: trainee, receptionist of the second and first grade, principal receptionist, in 14 payments.",
+pt,2-3,957,957,month,14,2026,A,base,hrec:pt-place hosp:pt-hotel,,
+pt,5,969,969,month,14,2026,A,base,hrec:pt-place hosp:pt-hotel,,
+pt,10,1044,1044,month,14,2026,A,base,hrec:pt-place hosp:pt-hotel,,
+br,0,1837.87,1837.87,month,13,2025,A,base,hrec:br-place hosp:br-serv,"Services agreement of the city of Rio de Janeiro, March 2025: floor of receptionists, no seniority steps.",
+br,2-3,1837.87,1837.87,month,13,2025,A,base,hrec:br-place hosp:br-serv,,
+br,5,1837.87,1837.87,month,13,2025,A,base,hrec:br-place hosp:br-serv,,
+br,10,1837.87,1837.87,month,13,2025,A,base,hrec:br-place hosp:br-serv,,
+in,0,13014,13014,month,12,2024,S,base,hrec:in-pudu,"Puducherry, minimum wages in hotels, September 2024: receptionist, grade I, without the price allowance; no steps.",
+in,2-3,13014,13014,month,12,2024,S,base,hrec:in-pudu,,
+in,5,13014,13014,month,12,2024,S,base,hrec:in-pudu,,
+in,10,13014,13014,month,12,2024,S,base,hrec:in-pudu,,
+id,0,3267693,3267693,month,12,2026,S,base,hrec:id-est hosp:id-bali,"Bali 2026: minimum wage of star hotels, accommodation and food service, without the yearly holiday allowance.",
+id,2-3,3370600,3370600,month,12,2026,E,base,hrec:id-est indpay:id-sen,,the Bali minimum times the seniority steps of the civil service
+id,5,3476800,3476800,month,12,2026,E,base,hrec:id-est indpay:id-sen,,same method
+id,10,3815700,3815700,month,12,2026,E,base,hrec:id-est indpay:id-sen,,same method
+sa,0,4000,4000,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,"A Saudi employee.",pay at which a Saudi counts fully in the employer's quota
+sa,2-3,4370,4370,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat hosp:sa-cells,,the same raised by the steps of class B of the government scale
+sa,5,4930,4930,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat hosp:sa-cells,,same method
+sa,10,5850,5850,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat hosp:sa-cells,,same method
+us,0,27120,27120,year,,2025,E,base,hrec:us-est hrec:us-pay hosp:us-years,"National wages of hotel desk clerks, 2025.",10th percentile of annual wages taken as entry pay
+us,2-3,31140,31140,year,,2025,E,base,hrec:us-est hrec:us-pay hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,35070,35070,year,,2025,E,base,hrec:us-est hrec:us-pay hosp:us-years,,the median annual wage
+us,10,37680,37680,year,,2025,E,base,hrec:us-est hrec:us-pay hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; then receptionists of all sectors, 2025.",
+uk,2-3,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,,
+uk,5,26730,26730,year,,2025,E,base,hrec:uk-est hrec:uk-ashe,,halfway from the minimum to the pay at 10 years
+uk,10,28680,28680,year,,2025,E,base,hrec:uk-est hrec:uk-ashe,,75th percentile of full-time receptionists

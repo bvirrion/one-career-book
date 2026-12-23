@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,45000,year,,2026,G,base,erp:fr-g-0,"A recruiter's bands for functional project managers (ERP, CRM, BI), Paris region: 0--2, 2--5, 5--10 years; the 10--15 band is open (over 70,000), so 10 years is an estimate.",
+fr,2-3,45000,60000,year,,2026,G,base,erp:fr-g-2,,
+fr,5,60000,70000,year,,2026,G,base,erp:fr-g-5,,
+fr,10,72800,91000,year,,2026,E,base,erp:fr-est-10,,developer pay here $\times$ French guide's functional project manager/developer ratio (an estimate built on an estimate)
+nl,0,4120,5660,month,12,2026,E,base,erp:nl-est-0,"Estimates: the developer's pay at each point (recruiter's bands) times the Spanish guide's ratio of SAP SD/MM consultant to Java developer pay; at 10 years the official median of systems analysts and ICT advisers, all ages.",developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+nl,2-3,4490,6150,month,12,2026,E,base,erp:nl-est-2-3,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+nl,5,5000,6820,month,12,2026,E,base,erp:nl-est-5,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+nl,10,39.4,39.4,hour,2080,2025,E,base,erp:nl-est-cbs erp:nl-cbs,,"CBS 86355 0813 median, all ages, for 10 years"
+es,0,35000,45000,year,,2026,G,base,erp:es-g-1,"A recruiter's bands for SAP SD/MM consultants: 1--3 (entry and 2--3 years), 4--7, 8+ years.",
+es,2-3,35000,45000,year,,2026,G,base,erp:es-g-1,,
+es,5,45000,65000,year,,2026,G,base,erp:es-g-4,,
+es,10,65000,80000,year,,2026,G,base,erp:es-g-8,,
+pt,0,25000,25000,year,,2025,R,base,erp:pt-r-0,"A survey of IT professionals: average pay in business applications (BI, CRM, ERP), under 3 years (entry and 2--3 years), 3--6, over 6 years (self-reported).",
+pt,2-3,25000,25000,year,,2025,R,base,erp:pt-r-0,,
+pt,5,30000,30000,year,,2025,R,base,erp:pt-r-5,,
+pt,10,43068,43068,year,,2025,R,base,erp:pt-r-10,,
+br,0,5420,5420,month,13,2023,E,base,erp:br-est-0,"Same estimate, from a salary guide's developer pay (2023).",developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+br,2-3,8620,8620,month,13,2023,E,base,erp:br-est-2-3,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+br,5,10400,10400,month,13,2023,E,base,erp:br-est-5,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+br,10,13400,13400,month,13,2023,E,base,erp:br-est-10,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+in,0,468000,1030000,year,,2025,E,base,erp:in-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio (an estimate built on an estimate)
+in,2-3,615000,1350000,year,,2025,E,base,erp:in-est-2-3,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+in,5,1100000,2200000,year,,2025,E,base,erp:in-est-5,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+in,10,2900000,3900000,year,,2025,E,base,erp:in-est-10,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+id,0,6150000,9850000,month,12,2026,E,base,erp:id-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+id,2-3,6150000,9850000,month,12,2026,E,base,erp:id-est-2-3,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+id,5,11000000,19800000,month,12,2026,E,base,erp:id-est-5,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+id,10,20100000,39000000,month,12,2026,E,base,erp:id-est-10,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+sa,0,14800,22200,month,12,2025,E,base,erp:sa-est-0,"Same estimate, from a staffing firm's developer bands.",developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+sa,2-3,14800,22200,month,12,2025,E,base,erp:sa-est-2-3,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+sa,5,19800,30800,month,12,2025,E,base,erp:sa-est-5,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio
+sa,10,26700,41500,month,12,2025,E,base,erp:sa-est-10,,developer pay here $\times$ Spanish guide's SAP SD/MM consultant/Java developer ratio (an estimate built on an estimate)
+us,0,63977,63977,year,,2026,G,base,erp:us-g-0,"A salary-data firm's averages for SAP consultants (its junior SAP consultant page, by years): under 1, 2--4, 5--8, over 8 years.",
+us,2-3,104052,104052,year,,2026,G,base,erp:us-g-2,,
+us,5,123324,123324,year,,2026,G,base,erp:us-g-5,,
+us,10,136758,136758,year,,2026,G,base,erp:us-g-10,,
+uk,0,55000,65000,year,,2026,G,base,erp:uk-g-3,"A recruiter's London bands for SAP FICO consultants: 0--3 (entry and 2--3 years), 3--5, 5+ years.",
+uk,2-3,55000,65000,year,,2026,G,base,erp:uk-g-3,,
+uk,5,65000,75000,year,,2026,G,base,erp:uk-g-5,,
+uk,10,75000,85000,year,,2026,G,base,erp:uk-g-10,,

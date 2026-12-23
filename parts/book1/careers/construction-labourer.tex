@@ -1,0 +1,233 @@
+% ============================================================================
+% Profile: Construction labourer (slug construction-labourer), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): UK SOC 2020 9120 (912 Elementary construction occupations); US SOC 47-2061 Construction
+% Laborers; ISCO-08 9313; PCS-ESE 681A (assumed); ES CNO-11 96.
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/construction-labourer.md).
+% Scope: the general site labourer and trades helper. The groundworker, pipelayer and road worker have their own
+% chapters (Groundworks part).
+% Pay: NL A cao Bouw & Infra group A (bouwvakhelper); ES A Madrid levels XII-X; PT A Madeira unskilled worker; BR A
+% Açailândia ajudante; FR E 681A from 23; UK E SOC 912; US E BLS laborers and helpers p10/median; IN/ID/SA
+% scaffolder x 0.6002 (Brazilian helper/scaffolder floors).
+% ============================================================================
+\chapter{Construction labourer}\label{ch:construction-labourer}
+
+\omimg{book1/ai/construction-labourer-trench.jpg}{0.7\linewidth}{Two construction labourers on a housing site: one
+fills a foundation trench with gravel, the other carries timber boards.}
+
+\begin{ataglance}
+\glance{The job}{Prepares and clears sites, digs trenches, moves materials, lays concrete and helps the trades on building, road and civil works sites.} % ledger: clab:uk-tasks, clab:us-tasks
+\glance{Route in}{Direct hiring with short training on the job; in England also a college course or a level-2 apprenticeship.} % ledger: clab:us-edu, clab:uk-routes
+\glance{Licence}{A site card in Britain (CSCS); safety certification often asked for in the US.} % ledger: clab:uk-routes, clab:us-edu
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1181}--\usd{3015} (India, estimate) to \usd{44539} (Netherlands, agreement minimum); after 10 years from \usd{1790}--\usd{5370} (India, estimate) to \usd{50160} (United States, estimate).} % ledger: clab:in-est-0, ststfi:nl-bi-a, clab:in-est-10, clab:us-est
+\glance{Hours}{40 to 44 hours a week in England, often with evenings and weekends; 40 in the Dutch and Madrid construction agreements.} % ledger: clab:uk-hours, ststfi:nl-bi-week, elec:es-madrid-hours
+\glance{Status}{Mostly employees of building firms; in the US, 24\,\% are self-employed.} % ledger: scaf:us-lab-emp
+\end{ataglance}
+
+\section{The job}
+
+The construction labourer does the work that every site needs and that no trade owns: getting the site ready,
+moving materials, digging, and helping the tradespeople. The US counts about 1.67 million construction labourers and
+helpers in 2025, 1.49 million of them labourers. % ledger: clab:us-tasks, clab:us-jobs
+
+The work, as England's careers service and the US handbook list it:
+\begin{itemize}[nosep]
+\item clean and prepare sites, removing debris and hazards;
+\item load, unload and carry materials, by hand or with machinery, and supply tradespeople with bricks, mortar and
+timber;
+\item mark out and dig trenches for foundations and drains, backfill holes and compact earth;
+\item erect formwork, fix reinforcing bars and lay concrete for foundations, floors and beams;
+\item build or take apart bracing, scaffolding and temporary structures;
+\item build or resurface roads and lay kerbs and paving;
+\item operate tools such as jackhammers, saws and drills.
+\end{itemize}
+% ledger: clab:uk-tasks, clab:us-tasks
+
+\paragraph{Main specialisations.} Many labourers work as helpers to one trade: in the US, \num{65000} helpers work for
+electricians, \num{45300} for pipelayers and plumbers and \num{21900} for carpenters. The Dutch construction
+agreement groups under one function, the construction helper, what used to be separate jobs: groundworker, labourer,
+carrier, road-building helper, track worker and others. % ledger: clab:us-jobs, clab:nl-func
+
+\input{parts/book1/people/construction-labourer} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The day.} The day follows the site: the labourer prepares the ground or the materials before the trades
+need them, then clears up behind them. England's careers service describes work on site, at height at times and
+outdoors in all weathers. In the US most labourers work full time; highway and bridge crews may work at night to
+avoid traffic, and in cold northern climates winter limits the work. % ledger: clab:uk-tasks, clab:uk-hours, clab:us-sched
+
+\paragraph{The week.} 40 to 44 hours a week in England, often with evenings and weekends, sometimes away from home;
+40 in the Dutch construction agreement (8 a day) and in the Madrid agreement; the legal week is 35 hours in France; a
+Brazilian construction agreement sets 44; Saudi law allows up to 48 (36 in Ramadan for Muslim workers). % ledger: clab:uk-hours, ststfi:nl-bi-week, elec:es-madrid-hours, elec:fr-35h, elec:br-cct-44h, plumb:sa-hours
+
+\paragraph{Employed or self-employed.} In the US, 32\,\% of labourers and helpers work for specialty trade
+contractors, 24\,\% are self-employed, 17\,\% work in the construction of buildings and 15\,\% in heavy and civil
+engineering. Elsewhere the agreements read cover employees of building firms. % ledger: scaf:us-lab-emp, clab:nl-func, clab:es-levels
+
+\section{Routes in}
+
+No country read asks for a qualification: the labourer is hired and trained on the job, and the trade courses are a
+way in to the next step. % ledger: clab:us-edu, clab:uk-routes, clab:nl-func, clab:br-cct
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of compulsory\\schooling};
+\node[box] (job) at (4.4,0.8) {Hired by a firm,\\trained on the job};
+\node[box] (co) at (4.4,-0.8) {College course or\\apprenticeship (England)};
+\node[box] (q) at (8.8,0) {Construction\\labourer};
+\node[box] (al) at (13.0,0) {Trade, plant\\or supervisor};
+\draw[->, omCard, thick] (sec.east) -- (job.west);
+\draw[->, omCard, thick] (sec.east) -- (co.west);
+\draw[->, omCard, thick] (job.east) -- (q.west);
+\draw[->, omCard, thick] (co.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes. In Britain a site card (CSCS) is needed to train and work on a site; driving
+plant needs an age of 18 and a driving licence.}
+\end{omfigure}
+% ledger: clab:uk-routes, clab:uk-plant, clab:us-edu
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no qualification of the job's own found & \nodata & \nodata \\
+Netherlands & none: the construction helper's work needs no special knowledge & 0 & none \\ % ledger: clab:nl-func
+Spain & none: hired at the agreement's labourer level, with a 15-day trial period & 0 & none \\ % ledger: clab:es-levels, clab:es-trial
+Portugal & none: hired as an unskilled worker under the agreement & 0 & none \\ % ledger: clab:pt-cct
+Brazil & none: the helper needs no specific skill or knowledge & 0 & none \\ % ledger: clab:br-cct
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & \nodata \\
+United States & no formal credential; short training on the job; some union apprenticeships & 0 & safety certification often asked \\ % ledger: clab:us-edu
+United Kingdom & none required; a college course or a level-2 apprenticeship & 0 & CSCS card \\ % ledger: clab:uk-routes
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read regulates the job; the British site card is the one document
+asked for before work. % ledger: clab:uk-routes
+
+\section{How selective it is, and where to study}
+
+The job is not selective: the employer hires, often with no qualification asked. Where a course is taken, places in
+the building trades are given as the table that follows shows, country by country. % ledger: clab:us-edu, clab:uk-routes, elec:fr-affelnet, elec:nl-toelating
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the trades are taught & How places are given, with the figures found \\
+\midrule
+France & \loc{lycées professionnels} and apprentice training centres (CFA) & year-9 marks scored through Affelnet \\ % ledger: elec:fr-affelnet
+Netherlands & mbo colleges, at school (BOL) or four days a week in a firm (BBL) & a right to a place if registered by 1 April \\ % ledger: elec:nl-toelating
+Spain & public institutes (IES) and integrated vocational centres & lower-secondary marks within priority groups; in Andalucía, 7 of 8 centres of the construction course admitted every first-group applicant (2025) \\ % ledger: ststfi:es-cut-cons
+Portugal & \loc{cursos profissionais} of public secondary and vocational schools, three years & open after the 9th grade; no figures found \\ % ledger: elec:pt-cp
+Brazil & federal institutes; SENAI; firms that hire apprentices & a test only where applicants outnumber places; firms must take apprentices for 5--15\,\% of skilled jobs \\ % ledger: elec:br-ifsp-noexam, stappr:br-apr-quota
+India & government and private ITIs, in units of about 20 seats & state merit lists on class-10 marks (Goa: 30\,\% of seats for women) \\ % ledger: elec:in-merit, elec:in-unit
+Indonesia & public and private vocational schools (SMK) & report marks of five semesters, achievements or a test; 15\,\% of places for poor or disabled pupils \\ % ledger: elec:id-smk-sel, elec:id-smk-quota
+Saudi Arabia & TVTC institutes of industry, architecture and construction, after intermediate school & the school certificate; no figures found \\ % ledger: stappr:sa-tvtc-inst, stappr:sa-tvtc-ind
+United States & employers; apprenticeships sponsored by local unions or trade associations & the employer's hiring; no figures found \\ % ledger: clab:us-edu
+United Kingdom & further-education colleges; construction firms for apprenticeships & apprenticeships usually ask for some GCSEs including English and maths \\ % ledger: clab:uk-routes
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The school level asked for.} Low. In the US no formal credential is typically required, though some
+employers prefer a high school diploma; employers often ask for safety certification following federal OSHA
+guidelines, before or after hiring, and sometimes a driver's licence. In England direct application has no set
+requirements; site experience, knowledge of building materials or work at a builders' merchant helps. % ledger: clab:us-edu, clab:uk-routes
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch, Spanish, Portuguese and Brazilian figures are agreement minimums (\textsf{A}): the construction helper of
+the Dutch construction agreement (January 2026, one wage for the group, times \num{2080} hours); the labourer levels of the Madrid construction agreement (2026, placed on the points by assumption); the
+unskilled worker of the Madeira agreement (2026, 14 payments); the helper of a construction agreement in Maranhão
+(from November 2024, 13 payments). The French, British and US figures are estimates
+(\textsf{E}) from the official surveys: unskilled structural building workers in France (2023, work taken to start at
+23), elementary construction occupations in Britain (2025), and US construction labourers and helpers (May 2025). India, Indonesia and Saudi Arabia: the scaffolder's times 0.60, the ratio of the helper's to the scaffolder's floor in the Brazilian
+agreement. % ledger: ststfi:nl-bi-a, clab:es-pay, clab:es-levels, clab:pt-cct, clab:br-cct, clab:fr-est, clab:uk-ashe, scaf:us-lab-pay, clab:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/construction-labourer_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{construction-labourer}{Gross pay of construction labourers by years of experience, at purchasing-power
+parity (PPP), thousands of international dollars a year; the midpoint of a published range is shown. The table above
+gives local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} The agreement minimums do not rise with years: a labourer's pay grows by moving
+to a higher function. England's careers service gives \gbp{23000} for a starter and \gbp{35000} for an experienced
+labourer. In the US the median is \usd{47120} for labourers and \usd{43260} for helpers of the trades. % ledger: clab:nl-func, clab:pt-cct, clab:uk-pay, clab:us-pay-split
+
+\paragraph{How the estimates were made.} The British survey gives pay by age: work is taken to start at about 22,
+and each point gets the pay of its age. In the US, entry is the 10th percentile and five years the median. The
+scaffolder's cells used for three countries are traced in that chapter (\cref{ch:scaffolder}). % ledger: clab:uk-est-ashe, clab:us-est, clab:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Injuries.} US construction labourers have one of the highest rates of injuries and illnesses of all
+occupations: slips, falls and contact with objects; some work at great heights. % ledger: scaf:us-lab-env
+\item \textbf{Weather and hours.} Outdoors in all weathers, sometimes at height; evenings, weekends and nights on
+some sites, and time away from home; in England workers may have to bring their own boots, hard hat and
+high-visibility top. % ledger: clab:uk-hours, clab:us-sched, clab:uk-plant
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for the building sector as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths, 22 of
+them from falls from height; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Spain, 2025 (provisional): 11.32 fatal accidents per \num{100000} construction workers, against 2.81 for all
+sectors; % ledger: roof:es-con-fatal
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{To a trade or to plant.} England's careers service names training on the job to become a qualified
+tradesperson or a plant operator, or moving into demolition or road resurfacing; with experience, team leader or site
+supervisor. % ledger: clab:uk-next
+
+\paragraph{Up the agreements.} In the Madrid agreement the labourer (level XII) can move to specialised labourer
+(XI) and trade helper or specialist (X); the Brazilian agreement's next step is the half-qualified worker
+(\loc{meio oficial}, \brl{1749} a month against \brl{1562}). % ledger: clab:es-levels, clab:es-pay, clab:br-cct
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Construction\\labourer};
+\node[role] (tr) at (3.6,0) {Tradesperson or\\plant operator};
+\node[role] (sv) at (7.2,0) {Team leader or\\site supervisor};
+\node[lat, text width=3.0cm] (dm) at (11.0,0) {Demolition or\\road surfacing};
+\draw[->, omCard, thick] (p) -- (tr);
+\draw[->, omCard, thick] (tr) -- (sv);
+\draw[->, omCard, thick, dashed] (p.south) -- ++(0,-0.3) -| (dm.south);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves; no source read gives the usual years before them. Dashed: a lateral move.}
+\end{omfigure}
+% ledger: clab:uk-next
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US;
+French site foremen are in the band from \eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Groundworker (\cref{ch:groundworker}); scaffolder (\cref{ch:scaffolder}); demolition operative (\cref{ch:demolition-operative}); plant
+operator (\cref{ch:plant-operator}). % ledger: clab:uk-next, clab:uk-routes
+
+\label{ch:construction-labourer:end}

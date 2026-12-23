@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,49999,year,,2023,E,base,savet:fr-est-0 savet:fr-insee,"INSEE, full-time salaried veterinarians (PCS 311E), median band by age; entry at about 24, six years after the bac",PCS 311E ages 23-26
+fr,2-3,40000,49999,year,,2023,E,base,savet:fr-est-2-3,,PCS 311E ages 27-30
+fr,5,40000,49999,year,,2023,E,base,savet:fr-est-5,,PCS 311E ages 27-30
+fr,10,50000,50000,year,,2023,E,base,savet:fr-est-10,,"PCS 311E ages 31-34, open top band: its floor"
+nl,0,4235.14,4235.14,month,12,2026,A,base,savet:nl-vet stvet:nl-cao,"Veterinary practices' agreement: vet A (group 10) at most four years, vet B (group 11), vet C (group 12); 1 July 2026 scale before indexation; 8 % holiday allowance not included",
+nl,2-3,5204.51,5204.51,month,12,2026,E,base,savet:nl-est-2-3,,Group 10 middle of the open scale
+nl,5,6079.55,6079.55,month,12,2026,E,base,savet:nl-est-5,,Group 11 middle of the open scale
+nl,10,7085.28,7085.28,month,12,2026,E,base,savet:nl-est-10,,Group 12 middle of the open scale
+es,0,21938.13,21938.13,year,,2026,A,base,stvet:es-conv,"Veterinary centres' agreement: supervised vet (at most three years), then generalist vet; annual minimum; the career scales from 4 years not included",
+es,2-3,21938.13,21938.13,year,,2026,A,base,stvet:es-conv,,
+es,5,23693.20,23693.20,year,,2026,A,base,stvet:es-conv,,
+es,10,23693.20,23693.20,year,,2026,A,base,stvet:es-conv,,
+pt,0,19975.02,19975.02,year,,2026,E,base,savet:pt-est-0 dent:pt-ratio,"No Portuguese scale or agreement read: the Spanish agreement's minimum, scaled by the ratio of Portuguese to Spanish public specialists' pay",Spanish supervised vet x 0.91
+pt,2-3,19975.02,19975.02,year,,2026,E,base,savet:pt-est-2-3,,Spanish supervised vet x 0.91
+pt,5,21573.04,21573.04,year,,2026,E,base,savet:pt-est-5,,Spanish generalist vet x 0.91
+pt,10,21573.04,21573.04,year,,2026,E,base,savet:pt-est-10,,Spanish generalist vet x 0.91
+br,0,13778.50,13778.50,month,13,2026,E,base,savet:br-est-0 savet:br-floor savet:br-sm,"Statutory minimum for veterinary graduates: six minimum wages for six hours a day, hours beyond six at +25 %; eight hours a day assumed",8.5 minimum wages
+br,2-3,13778.50,13778.50,month,13,2026,E,base,savet:br-est-2-3,,8.5 minimum wages
+br,5,13778.50,13778.50,month,13,2026,E,base,savet:br-est-5,,8.5 minimum wages
+br,10,13778.50,13778.50,month,13,2026,E,base,savet:br-est-10,,8.5 minimum wages
+in,0,56100,56100,month,12,2026,S,base,savet:in-post stmed:in-l10,"Government veterinary officer (Andaman and Nicobar), pay matrix level 10, cells 1, 4, 6 and 11; allowances not included",
+in,2-3,61300,61300,month,12,2026,S,base,stmed:in-l10,,
+in,5,65000,65000,month,12,2026,S,base,stmed:in-l10,,
+in,10,75400,75400,month,12,2026,S,base,stmed:in-l10,,
+id,0,2903600,2903600,month,12,2024,S,base,savet:id-mv stmed:id-3b,"Civil-service veterinarian (medik veteriner), first level, grade III/b, basic pay at 0, 2, 4 and 10 years in grade; promotion to III/c not counted; allowances not included",
+id,2-3,2995000,2995000,month,12,2024,S,base,stmed:id-3b,,
+id,5,3089300,3089300,month,12,2024,S,base,stmed:id-3b,,
+id,10,3390500,3390500,month,12,2024,S,base,stmed:id-3b,,
+sa,0,7420,7420,month,12,2025,E,base,savet:sa-est-0 savet:sa-est,"No veterinarian's scale read: the pharmacist's column of the health-jobs scale stands in, basic pay",Pharmacist level 1 step 1
+sa,2-3,8300,8740,month,12,2025,E,base,savet:sa-est-2-3,,Pharmacist level 1 steps 3-4
+sa,5,9655,9655,month,12,2025,E,base,savet:sa-est-5,,Pharmacist level 2 step 2
+sa,10,12090,12090,month,12,2025,E,base,savet:sa-est-10,,Pharmacist level 3 step 3
+us,0,73920,73920,year,,2025,E,base,savet:us-est-0 stvet:us-bls,"May 2025, veterinarians: the veterinary-services median at 10 years, the 10th percentile of all vets at entry, linear between",10th percentile
+us,2-3,87900,87900,year,,2025,E,base,savet:us-est-2-3,,Linear between entry and 10 years
+us,5,102000,102000,year,,2025,E,base,savet:us-est-5,,Linear between entry and 10 years
+us,10,129990,129990,year,,2025,O,base,stvet:us-bls,,
+uk,0,32000,32000,year,,2026,G,base,stvet:uk-ncs,"National Careers Service starting pay; ASHE 2025 full-time veterinarians: 25th percentile at 2-3 years, 40th at 5, median at 10",
+uk,2-3,42470.3,42470.3,year,,2025,E,base,savet:uk-est-2-3 savet:uk-ashe,,ASHE 2240 full-time 25th percentile
+uk,5,49028.6,49028.6,year,,2025,E,base,savet:uk-est-5,,ASHE 2240 full-time 40th percentile
+uk,10,51588.6,51588.6,year,,2025,O,base,savet:uk-ashe,,

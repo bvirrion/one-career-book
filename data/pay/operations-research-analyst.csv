@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28600,36800,year,,2026,E,base,ora:fr-est-0,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+fr,2-3,36800,44900,year,,2026,E,base,ora:fr-est-2-3,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+fr,5,45900,57400,year,,2026,E,base,ora:fr-est-5,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+fr,10,58500,73100,year,,2026,E,base,ora:fr-est-10,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio (an estimate built on an estimate)"
+nl,0,3461,4704,month,12,2026,R,base,ora:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of engineers and researchers in mathematics and the natural sciences (BRC 071), all ages (38-hour week, without holiday allowance).",
+nl,2-3,3730,5160,month,12,2026,E,base,ora:nl-est-2-3,,geometric mean of the entry and 5-year figures
+nl,5,4025,5653,month,12,2026,R,base,ora:nl-wi,,
+nl,10,5681,5681,month,12,2025,E,base,ora:nl-cbs,,"CBS-86355 engineers and researchers in mathematics and the natural sciences (BRC 071) median, all ages, placed at 10 years"
+es,0,20300,32900,year,,2022,E,base,ora:es-est,"Official mean pay of the occupation group (CNO 24, all ages) moved to each point by the age profile of its major group (entry at about 23).","INE-EES-OCC CNO 24 mean x INE-EES-AGE major group 2, under 25 to 25-34, route entry at 23"
+es,2-3,32900,32900,year,,2022,E,base,ora:es-est,,"INE-EES-OCC CNO 24 mean x INE-EES-AGE major group 2, 25-34, route entry at 23"
+es,5,32900,32900,year,,2022,E,base,ora:es-est,,"INE-EES-OCC CNO 24 mean x INE-EES-AGE major group 2, 25-34, route entry at 23"
+es,10,32900,40500,year,,2022,E,base,ora:es-est,,"INE-EES-OCC CNO 24 mean x INE-EES-AGE major group 2, 25-34 to 35-44, route entry at 23"
+pt,0,25100,25100,year,,2025,E,base,ora:pt-est-0,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+pt,2-3,25100,25100,year,,2025,E,base,ora:pt-est-2-3,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+pt,5,30600,30600,year,,2025,E,base,ora:pt-est-5,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+pt,10,43900,43900,year,,2025,E,base,ora:pt-est-10,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+br,0,4110,4110,month,13,2026,E,base,ora:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
+br,2-3,5100,5100,month,13,2026,E,base,ora:br-est-2-3,,official average x US growth of the career from 5 years to this point
+br,5,5869.56,5869.56,month,13,2026,O,base,ora:br-caged,,
+br,10,6740,6740,month,13,2026,E,base,ora:br-est-10,,official average x US growth of the career from 5 years to this point
+in,0,310000,683000,year,,2025,E,base,ora:in-est-0,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio (an estimate built on an estimate)"
+in,2-3,408000,899000,year,,2025,E,base,ora:in-est-2-3,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+in,5,765000,1530000,year,,2025,E,base,ora:in-est-5,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+in,10,2010000,2710000,year,,2025,E,base,ora:in-est-10,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+id,0,4080000,6530000,month,12,2026,E,base,ora:id-est-0,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+id,2-3,4080000,6530000,month,12,2026,E,base,ora:id-est-2-3,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+id,5,7650000,13800000,month,12,2026,E,base,ora:id-est-5,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+id,10,13900000,27100000,month,12,2026,E,base,ora:id-est-10,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+sa,0,9800,14700,month,12,2025,E,base,ora:sa-est-0,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+sa,2-3,9800,14700,month,12,2025,E,base,ora:sa-est-2-3,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+sa,5,13800,21400,month,12,2025,E,base,ora:sa-est-5,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio"
+sa,10,18500,28800,month,12,2025,E,base,ora:sa-est-10,,"developer pay here $\times$ US salary-data firm (operations research analyst to software developer, same levels) ratio (an estimate built on an estimate)"
+us,0,68997,68997,year,,2026,G,base,ora:us-g-0,"Operations research analysts, averages by level of a salary-data firm: 0--2, 2--4, 4--7, 7+ years.",
+us,2-3,85537,85537,year,,2026,G,base,ora:us-g-2,,
+us,5,98488,98488,year,,2026,G,base,ora:us-g-5,,
+us,10,113169,113169,year,,2026,G,base,ora:us-g-10,,
+uk,0,26000,31000,year,,2026,G,base,ora:uk-pay,"The national graduate careers service: starting, with experience (2--3 and 5 years), senior after the Civil Service Fast Stream.",
+uk,2-3,40000,60000,year,,2026,G,base,ora:uk-pay,,
+uk,5,40000,60000,year,,2026,G,base,ora:uk-pay,,
+uk,10,50000,60000,year,,2026,G,base,ora:uk-pay,,

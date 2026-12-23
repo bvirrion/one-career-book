@@ -1,0 +1,252 @@
+% ============================================================================
+% Profile: CNC machinist (slug cnc-machinist), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 7223; UK SOC 2020 5221; US SOC 51-4041, 51-9161; PCS-ESE 623G; CNO-11 7323.
+% Scope: turning, milling, boring and grinding of metal parts on computer-controlled and conventional machine tools;
+% the operator who only loads the machine is the machine operator, the maker of moulds and dies the toolmaker.
+% Pay: the basis of every row is in data/pay/cnc-machinist.csv and in the measure box.
+\chapter{CNC machinist}\label{ch:cnc-machinist}
+
+\omimg{book2/ai/cnc-machinist-main.jpg}{0.76\linewidth}{A CNC machinist measures a part that has just left the milling machine.
+The rest of the batch waits until this one is right.}
+
+\begin{ataglance}
+\glance{The job}{Cuts metal into precise parts with computer-controlled lathes, milling machines and grinders.} % ledger: cncmac:fr-cidj, cncmac:us-tasks
+\glance{Route in}{A course or an apprenticeship of two to three and a half years; or up from machine operator.} % ledger: cncmac:es-tm, cncmac:in-cncmt, cncmac:nl-apv-y, cncmac:uk-app, cncmac:us-fws
+\glance{Licence}{None found in the ten countries.} % ledger: cncmac:uk-route, cncmac:fr-cidj-study
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from between \usd{3702} and \usd{6462} (India, a public company) to \usd{40707} (the Netherlands); after 10 years from \usd{4872} (Indonesia, estimate) to \usd{58750} (the United States, estimate).} % ledger: indpay:in-psu, indpay:nl-mt-e, indpay:id-est-10, cncmac:us-est-10
+\glance{Hours}{40 to 44 hours a week in Britain, with shifts; 44\,\% of US machinists work more than 40.} % ledger: cncmac:uk-ncs, cncmac:us-week
+\glance{Status}{Employee, often of a small firm that makes parts for larger ones.} % ledger: cncmac:fr-cidj-where
+\end{ataglance}
+
+\section{The job}
+
+A block or a bar of metal goes into the machine, and a cutting tool takes away everything that is not the part. CNC means computer numerical control: the tool follows
+a program. The machinist: % ledger: cncmac:es-tm, cncmac:uk-task, cncmac:fr-cidj
+\begin{itemize}[nosep]
+\item reads the drawing and works out the best order of the cuts;
+\item writes the program, or checks it;
+\item fixes the metal and the tools, and sets speeds and tolerances;
+\item makes a first part, measures it and corrects;
+\item watches the run and changes what needs changing.
+\end{itemize}
+
+\paragraph{Turning, milling, grinding.} On a lathe the part turns and the tool stands still. A milling machine works the other way round. Grinders come last, for a fine surface and the final
+size. % ledger: cncmac:us-fws, cncmac:in-roles, cncmac:fr-cidj
+
+\paragraph{Three roles in one trade.} India trains for all three. The operator loads the metal and watches the machine. The setter prepares it, makes trial runs and corrects faults. The programmer
+writes and tests the program. The French setter-operator does all three: programs, sets up and runs the machine. % ledger: cncmac:in-roles, cncmac:fr-cidj
+
+\paragraph{Many metals.} Stainless steel, aluminium, titanium and magnesium are on the list of the US government's workshops, with plastics, rubber and nylon. % ledger: cncmac:us-mat
+
+\paragraph{Who needs the parts.} Makers of aircraft, cars, ships, machines, medical equipment and lenses. The Dutch course prepares for the workshop and for the cleanroom. % ledger: cncmac:nl-apv, cncmac:fr-cidj-where
+
+\input{parts/book2/people/cnc-machinist} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+\paragraph{The order.} A drawing, a number of pieces, a date. The machinist studies the dimensions and the tolerances, that is, how far each size may stray. % ledger: cncmac:us-tasks, cncmac:nl-apv
+
+\paragraph{The program.} Most parts are simple enough for a program typed in at the machine. Shapes that need the tool to move along three or more axes at once are drawn and programmed on a separate
+computer. % ledger: cncmac:us-prog
+
+\paragraph{The set-up.} The metal is clamped and the tools go into their holders. The program is loaded and tried
+out. % ledger: cncmac:in-roles, cncmac:nl-apv
+
+\paragraph{The first piece.} It comes out and is measured with a micrometer. If a size is wrong, the fault is corrected and another trial is
+run. % ledger: cncmac:us-tasks, cncmac:in-roles
+
+\paragraph{The run.} The machine repeats the part. The machinist watches feed and speed, checks a piece from time to time, and shapes or changes the cutting tools. % ledger: cncmac:us-tasks, cncmac:us-fws
+
+\paragraph{The next job.} While one machine cuts, the machinist prepares the following order, or settles a question with an
+engineer. % ledger: cncmac:uk-task
+
+\paragraph{End of shift.} The machine gets its routine upkeep and the records of the product are filed. % ledger: cncmac:uk-task, cncmac:nl-apv
+
+\section{Routes in}
+
+The course takes two years in Spain and India, and three in the Netherlands. The English apprentice trains for 42 months. In the US people also move up from operator, grade by
+grade. % ledger: cncmac:es-tm, cncmac:in-cncmt, cncmac:nl-apv-y, cncmac:uk-app, cncmac:us-fws
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Machine operator};
+\node[box] (sec) at (0,1.1) {End of lower\\secondary};
+\node[box] (tr) at (4.6,-1.1) {Setting up\\one kind of machine};
+\node[box] (sch) at (4.6,1.1) {Course or\\apprenticeship\\(2--3.5 years)};
+\node[box] (op) at (9.2,0) {CNC machinist};
+\node[box] (al) at (13.5,1.1) {Programmer};
+\node[box] (sv) at (13.5,-1.1) {Toolmaker or\\team leader};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways in. The lower one follows the grades of the US government's workshops.}
+\end{omfigure}
+% ledger: cncmac:es-tm, cncmac:uk-app, cncmac:us-fws, machop:us-ooh-adv, machop:us-prog
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{bac pro Technicien en réalisation de produits mécaniques} & 3 y & end of lower secondary \\ % ledger: cncmac:fr-bac, cncmac:fr-cidj-study, shoe:fr-dip
+Netherlands & \loc{Allround precisieverspaner} (mbo level 3) & 3 y & none found \\ % ledger: cncmac:nl-apv, cncmac:nl-apv-y
+Spain & \loc{Técnico en Mecanizado} (grado medio) & \num{2000} h & lower secondary certificate \\ % ledger: cncmac:es-tm, elec:es-title
+Portugal & \loc{cursos profissionais} (level 4) in metalworking & 3 y & 9 years of school \\ % ledger: elec:pt-cp, indrt:pt-cnq-mtool
+Brazil & short courses in conventional machining & 300--360 h & none found \\ % ledger: indrt:br-fic-maqusin, indrt:br-fic-usiconv
+India & ITI trade \loc{CNC Machining Technician} & 2 y & class 10 \\ % ledger: cncmac:in-cncmt
+Indonesia & vocational school (SMK), then hire & 3 y & lower secondary, on report marks \\ % ledger: elec:id-smk-sel, indrt:id-smk-3y
+Saudi Arabia & secondary industrial institute & 3 y & intermediate school \\ % ledger: indrt:sa-tvtc-inst
+United States & long training on the job & --- & high-school diploma \\ % ledger: bls:machinists-and-tool-and-die-makers-mach
+United Kingdom & \loc{Machining technician} apprenticeship (level 3), or college & 42 months & five GCSEs for level 3 \\ % ledger: cncmac:uk-app, cncmac:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: by hand first.} The trainees turn and mill simple parts on ordinary machines before they write their first program. The second year goes to computer-controlled turning and machining
+centres. % ledger: cncmac:in-cncmt
+
+\paragraph{France: parts or tools.} The \loc{bac pro} has two options, one for production and one for the making and upkeep of tools. The two- and three-year courses that follow lead to posts with
+more responsibility. % ledger: cncmac:fr-bac, cncmac:fr-cidj-study
+
+\paragraph{The United States: up the grades.} In the government's workshops a grade 8 operator runs one kind of machine that somebody else has set up. At grade 9 the operator sets it up alone. The grade 10
+machinist plans the work, chooses among most machine tools and shapes the cutting tools. % ledger: cncmac:us-fws
+
+\paragraph{Moving between countries.} No licence for the trade was found in the ten countries. A British college course, an apprenticeship or experience of the machines all open the
+door. % ledger: cncmac:uk-route
+
+\section{How selective it is, and where to study}
+
+The French careers service lists the trade among those that recruit, and in Andalusia the mark needed for the course stays between 5 and
+6.6 out of 10. % ledger: cncmac:fr-cidj-where, machop:es-cut
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & vocational \loc{lycées} and apprentice centres & points from the marks of the last year of lower secondary \\ % ledger: cncmac:fr-bac, elec:fr-affelnet
+Netherlands & mbo colleges and training firms & right to a place for those registered by 1 April \\ % ledger: cncmac:nl-apv, elec:nl-toelating
+Spain & vocational schools & marks: 5.00 (all admitted) to 6.58 in 22 results of Andalusia, 2025 \\ % ledger: machop:es-cut
+Portugal & vocational schools and training centres & none found \\ % ledger: elec:pt-cp
+Brazil & schools that offer the federal short courses & none found \\ % ledger: indrt:br-fic-maqusin
+India & industrial training institutes (ITI) & 24 trainees a class; rank by the class-10 percentage in the ITIs of Goa \\ % ledger: cncmac:in-cncmt, elec:in-merit
+Indonesia & state and private vocational schools & report marks of five semesters, aptitude test \\ % ledger: elec:id-smk-sel
+Saudi Arabia & institutes of the training corporation (TVTC) & none found \\ % ledger: indrt:sa-tvtc-inst
+United States & the workshop & employer's own hiring \\ % ledger: bls:machinists-and-tool-and-die-makers-mach
+United Kingdom & colleges and firms & employer's own hiring for the apprenticeship \\ % ledger: cncmac:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{India: a test for the public firms.} BEML, which makes rail and mining equipment, looked for 40 machinists and 93 turners in 2026. Applicants needed a first-class trade certificate and an
+apprenticeship, then sat a two-hour test of 100 questions, with a pass mark of 45\,\%. % ledger: machop:in-beml-test
+
+\paragraph{Spain: doors open.} In 22 results published for Andalusia in 2025, the highest mark was 6.58, at the IES Ostippo in Estepa. At the IES El Valle in Jaén everyone was
+admitted. % ledger: machop:es-cut
+
+\section{Pay by experience}
+
+\begin{measure}
+The Netherlands, the Madrid region and Portugal have agreements for the whole metal industry (\textsf{A}); this book assumes the group of a machinist and the years. Three countries have
+public scales (\textsf{S}). Brazil is Nuclep, a federal maker of heavy equipment, which states the experience asked for each category; private workshops may pay less. India shows two public
+companies, one hiring on contracts of four years at most, the other with a scale for artisans. Saudi Arabia is a public scale for Saudi nationals. The US figures are percentiles of all machinists, read as years (\textsf{E}); operators of computer-controlled tools are counted apart there, with a lower median of \usd{50690}. In Britain the first two points are the careers service's figure for a starter and the first quartile of the trade (\textsf{E}); the last two are the grades of
+workshop technicians at the universities of Cardiff and Glasgow (\textsf{S}). Indonesia is an estimate from the minimum wage of Jakarta
+(\textsf{E}). France is the median pay band by age, in 2023, of skilled machining operators (\textsf{E}). Turners, millers and operators of computer-controlled machines are in that group, and so is the machine operator of \cref{ch:machine-operator}. The metal agreement's minimum rates in the classes that suit a machinist are lower, \eur{23620} to \eur{28700} a year. The Indian and Brazilian rows are those of public employers and come back in several later chapters; a private workshop may pay far less. % ledger: indpay:fr-met-1, indpay:fr-met-5, cncmac:fr-place, indpay:nl-mt-e, cncmac:nl-place, indpay:es-met-g4, cncmac:es-place, indpay:pt-aim, cncmac:pt-place, indpay:br-nuc, indpay:br-nuc-exp, indpay:in-psu, indpay:in-beml, machop:in-beml-test, indpay:sa-b, indpay:sa-def, cncmac:us-oes, cncmac:us-oes-op, cncmac:uk-ncs, cncmac:uk-ashe, cncmac:uk-card, cncmac:uk-glas, indpay:id-est-0, cncmac:fr-bts, cncmac:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/cnc-machinist_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{cnc-machinist}{Gross pay of CNC machinists by years of experience, at purchasing-power parity (PPP),
+thousands of international dollars a year; the midpoint of a range is shown. The table above gives local currency and US
+dollars at market exchange rates.}
+
+\paragraph{The United States: what one employer pays.} In the federal workshops around Norfolk, in Virginia, a machinist of the full level reaches the top step after six years, with \usd{37.41} an hour, about \usd{77800} a year. In the whole country only one machinist in ten earned more than \usd{80010} in 2025. % ledger: indpay:us-fws-nor, indpay:us-fws-step, cncmac:us-fws, cncmac:us-oes
+
+\paragraph{Britain: a wide middle.} Half of the full-time setters and setter-operators earned between \gbp{30075} and \gbp{42855} in 2025. The careers service gives \gbp{42000} for an experienced
+machinist. % ledger: cncmac:uk-ashe, cncmac:uk-ncs
+
+\paragraph{Brazil: paid by responsibility.} At Nuclep a turner or miller works under guidance after three years, under supervision after four, and alone after six. Each of these categories pays about a fifth more than
+the one before. % ledger: cncmac:br-place, indpay:br-nuc, indpay:br-nuc-exp
+
+\paragraph{Portugal: small steps between grades.} The agreement leaves \eur{10} to \eur{15} a month between one grade of machinist and the next. The technician who programs the machines is two
+grades higher, at \eur{1020}. % ledger: indpay:pt-aim, indpay:pt-aim-posts
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Precision.} For 61\,\% of US machinists it is extremely important to be exact, and for the others very important. % ledger: cncmac:us-ctx
+\item \textbf{On one's feet.} 62\,\% stand almost all the time. Loads of up to 18 kilograms are frequent. % ledger: cncmac:us-ctx, cncmac:us-risk
+\item \textbf{Chips and blades.} Metal chips fly, and rotating parts can catch a hand. 62\,\% work near dangerous equipment every day. % ledger: cncmac:us-risk, cncmac:us-ctx
+\item \textbf{Noise and deadlines.} 56\,\% have disturbing noise every day, 57\,\% time pressure. % ledger: cncmac:us-ctx
+\end{itemize}
+
+\paragraph{The coolant.} A fluid cools and greases the cut. On the skin it can cause dermatitis, and its mist can cause asthma and other lung diseases. British firms have to control the mist and
+follow the health of the workers exposed to it. % ledger: cncmac:uk-mwf
+
+\paragraph{What is hard.} At the top US grade most parts are one of a kind. The drawing may lack dimensions or tolerances, and the machinist has to work out
+how to hold and cut the piece. % ledger: cncmac:us-fws, cncmac:us-ctx
+
+\paragraph{Accidents in figures.} US machine shops recorded 2.7 injuries and illnesses for 100 full-time workers in 2024, the same rate as all manufacturing. In 1.5 of them the worker stayed away or changed
+task. % ledger: indrt:us-inj-machshop, indrt:us-inj-manuf
+
+\paragraph{Jobs.} The US had \num{344900} machinists and toolmakers in 2025. In France the employers are above all small subcontractors of the large groups. % ledger: bls:machinists-and-tool-and-die-makers-mach, cncmac:fr-cidj-where
+
+\section{Where it leads}
+
+\paragraph{Programming.} Programmers of computer-controlled tools had a median of \usd{68120} in the US in 2025, almost \usd{10000} more than machinists. % ledger: machop:us-prog, bls:machinists-and-tool-and-die-makers-mach
+
+\paragraph{Tools and moulds.} Toolmaking is close to the trade. In US federal workshops it begins one grade above the machinist. % ledger: indpay:us-fws-nor, cncmac:us-tool
+
+\paragraph{Leading and teaching.} At Glasgow the technician supervises junior staff, trains apprentices and shows students how to use the machines. At Nuclep the upper categories plan the work of the machine
+shop. % ledger: cncmac:uk-glas, indpay:br-nuc-posts
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Machine operator};
+\node[role] (op) at (4.7,0) {CNC machinist};
+\node[role] (st) at (9.4,0) {CNC programmer};
+\node[role] (sv) at (13.6,0) {Methods or\\production planning};
+\node[lat] (sm) at (0,-1.6) {Quality inspector};
+\node[role] (qc) at (4.7,-1.6) {Machine shop\\team leader};
+\node[role] (sa) at (9.4,-1.6) {Toolmaker};
+\node[role] (ow) at (13.6,-1.6) {Own machine shop};
+\draw[->, omCard, thick] (g) -- node[yrs] {1--3 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3--5 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {3--5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {5 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {4--6 y} (sa);
+\draw[->, omCard, thick] (sa) -- node[yrs] {5 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where CNC machinists come from and go. The years are this book's orders of magnitude, without a
+source; the dashed box is a sideways move.}
+\end{omfigure}
+% ledger: cncmac:us-fws, machop:us-ooh-adv, cncmac:uk-glas
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Machine operator (\cref{ch:machine-operator}): runs a machine that others have set up.
+\item Wood machinist (\cref{ch:wood-machinist}): the same machines, for wood.
+\item Additive manufacturing technician (\cref{ch:additive-manufacturing-technician}): builds the part up instead of cutting it out.
+\item Toolmaker (\cref{ch:toolmaker}): makes the moulds, dies and fixtures, one at a time.
+\end{itemize}
+\label{ch:cnc-machinist:end}

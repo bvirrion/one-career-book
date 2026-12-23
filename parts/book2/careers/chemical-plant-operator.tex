@@ -1,0 +1,249 @@
+% ============================================================================
+% Profile: chemical plant operator (slug chemical-plant-operator), Book 2, written 2026-12-22.
+% Codes (not printed): ISCO-08 3133/8131; UK SOC 2020 8113; US SOC 51-8091, 51-9011; CNO-11 3133/8131; ROME H2301.
+% Scope: production of chemicals, field and control room. Refineries (54) and medicines (55) have their own chapters.
+% Pay: the basis of every row is in data/pay/chemical-plant-operator.csv and in the measure box.
+\chapter{Chemical plant operator}\label{ch:chemical-plant-operator}
+
+\omimg{book2/ai/chemical-plant-operator-main.jpg}{0.76\linewidth}{A round among the pipes: the control room sees numbers, and the operator outside sees the plant.}
+
+\begin{ataglance}
+\glance{The job}{Runs the plant in which raw materials become plastics, paints or fertiliser.} % ledger: cheop:uk-job, cheop:fr-job, cheop:in-rcf
+\glance{Route in}{A course of six months to three years, or hire as a learner.} % ledger: cheop:fr-afpa, cheop:uk-route, cheop:nl-post, plineop:nl-pb
+\glance{Licence}{None for the trade; certificates of the plant itself, step by step.} % ledger: cheop:nl-cert, plineop:nl-pb
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from between \usd{3029} and \usd{6581} (India) to \usd{48400} (the United States, estimate); after 10 years from \usd{4651} (Indonesia, estimate) to \usd{78120} (the United States, estimate).} % ledger: cheop:id-cil, cheop:us-est-0, cheop:id-est-10, cheop:us-est-10
+\glance{Hours}{Mostly shifts in teams; more than 40 a week for 82\,\% in the US.} % ledger: cheop:nl-shift, cheop:in-shift, cheop:us-ctx
+\glance{Status}{Employee of a chemical company, private or state-owned.} % ledger: cheop:nl-lanx, cheop:in-rcf
+\end{ataglance}
+
+\section{The job}
+
+Paint, plastic, solvents, cosmetics and fertiliser all begin in a plant of tanks, pumps and pipes. The operator starts the process, keeps it within its limits and brings it to a stop. The work includes: % ledger: cheop:uk-job, cheop:in-rcf, cheop:us-tasks
+
+\begin{itemize}[nosep]
+\item loading and mixing the raw materials; % ledger: cheop:uk-job
+\item watching temperature, pressure and flow; % ledger: cheop:fr-job
+\item changing the settings when a value drifts; % ledger: cheop:us-tasks
+\item taking samples for the laboratory; % ledger: cheop:us-tasks, cheop:uk-job
+\item walking the rounds and looking for leaks; % ledger: cheop:us-equip, cheop:us-tasks
+\item filling drums, pails and bags; % ledger: cheop:fr-job
+\item cleaning and keeping the line in order. % ledger: cheop:uk-job
+\end{itemize}
+
+\paragraph{In the field and at the panel.} Two people make one team. One walks through the plant with a radio, opens valves and listens to pumps. The other sits at the panel in the control room and sees every number at once. In a Rotterdam plant these are two posts with two grades of pay. % ledger: cheop:nl-post, cheop:fr-job, cheop:us-tasks
+
+\paragraph{Batch or stream.} Some products are made in portions: fill, heat, wait, empty, clean. Others flow without a pause. The first kind has more handwork, the second more watching. % ledger: cheop:fr-afpa, cheop:uk-job
+
+\paragraph{Three basic moves.} A public French course teaches them in this order: change a substance without a reaction, for instance by filtering or crystallising it; let two substances react; then separate liquids by distillation. % ledger: cheop:fr-afpa
+
+\paragraph{Not a chemist.} The operator takes the samples, and the laboratory tests them. The work is exact all the same: 96\,\% of those who tend single machines in the US call exactness extremely important. % ledger: cheop:uk-job, cheop:us-tasks, cheop:us-equip
+
+\paragraph{What a plant makes.} A state company in Mumbai makes fertiliser, and 188 operators were sought for it in one year. British operators make paint and cosmetics, among other things. The machines look alike everywhere: tanks, pumps, columns, filters. % ledger: cheop:in-rcf, cheop:in-entry, cheop:uk-job, cheop:es-tit
+
+\paragraph{Danger is part of the plan.} Rules against fire and explosion come before output. If something leaks, the operator shuts the equipment down. % ledger: cheop:us-equip
+
+\input{parts/book2/people/chemical-plant-operator} % Who does this job: best-guess charts (user 2026-12-12)
+
+\section{A working day}
+
+This is a possible late shift in the field of a plant that makes a solvent. % ledger: cheop:uk-job, cheop:us-tasks
+
+\paragraph{Taking over.} The early team tells what is running, which pump is noisy, and which tank is nearly full. % ledger: cheop:us-tasks, cheop:nl-shift
+
+\paragraph{The first round.} Helmet, glasses, gloves, gas detector. The operator walks past the tanks, looks at the gauges, and lays a hand near a bearing to feel if it is hot. % ledger: cheop:us-ctx, cheop:us-tasks
+
+\paragraph{A sample.} A little liquid runs into a bottle behind a screen. The bottle gets a label and goes to the laboratory. % ledger: cheop:us-tasks, cheop:uk-job
+
+\paragraph{A call from the panel.} The flow in one line is falling. The operator finds a filter that is clogging, switches to the second one, and reports it. The number climbs again. % ledger: cheop:us-tasks, cheop:fr-job
+
+\paragraph{Filling.} Two pallets of drums are filled and weighed. Each drum gets its danger label. % ledger: cheop:fr-job, cheop:uk-job
+
+\paragraph{Making safe for repair.} A pump will be opened tomorrow. It is emptied, rinsed and locked tonight, and two people check the list. % ledger: cheop:us-equip, cheop:uk-job
+
+\paragraph{The end.} The values go into the log. The night team arrives, and the noisy pump is the first thing it hears about. % ledger: cheop:us-tasks
+
+\section{Routes in}
+
+Plants train their own operators, and a technical course shortens the way. % ledger: cheop:nl-cert, cheop:in-rcf, cheop:fr-afpa
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (any) at (0,-1.1) {Hire without\\a course};
+\node[box] (sec) at (0,1.1) {Secondary\\school};
+\node[box] (tr) at (4.6,-1.1) {Learner\\in the plant};
+\node[box] (sch) at (4.6,1.1) {Course in\\process technology};
+\node[box] (op) at (9.2,0) {Chemical plant\\operator};
+\node[box] (al) at (13.5,1.1) {Quality control\\or maintenance};
+\node[box] (sv) at (13.5,-1.1) {Shift\\supervisor};
+\draw[->, omCard, thick] (any.east) -- (tr.west);
+\draw[->, omCard, thick] (sec.east) -- (sch.west);
+\draw[->, omCard, thick] (tr.east) -- (op.south west);
+\draw[->, omCard, thick] (sch.east) -- (op.north west);
+\draw[->, omCard, thick] (op.north east) -- (al.west);
+\draw[->, omCard, thick] (op.south east) -- (sv.west);
+\end{tikzpicture}
+\par\smallskip{\small Two ways to the same plant; the certificates for each unit are earned on the spot.}
+\end{omfigure}
+% ledger: cheop:nl-post, cheop:nl-cert, cheop:fr-afpa, cheop:uk-next
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & course for apparatus operators (level of a CAP), with six weeks in a firm & 6 months & reading, writing, counting; age 18 in practice \\ % ledger: cheop:fr-afpa, cheop:fr-age
+Netherlands & \loc{Procesoperator B} (mbo level 3), also as work and study with a plant & 3 y & vmbo or mbo level 2 diploma \\ % ledger: plineop:nl-pb, cheop:nl-icl
+Spain & \loc{Técnico en Planta Química} & \num{2000} h & lower-secondary certificate \\ % ledger: cheop:es-tit
+Portugal & courses for young people, or hire & --- & from age 15 for the courses \\ % ledger: indrt:pt-cef
+Brazil & \loc{Operador de Processos Químicos Industriais}, a short federal course & 200 h & none found \\ % ledger: indrt:br-fic-quim
+India & diploma in chemical engineering and a year of training, or science degree with the attendant operator certificate; then the company & 4 y or more & tenth or twelfth class \\ % ledger: cheop:in-entry, cheop:in-rcf
+Indonesia & vocational secondary school (SMK), industrial chemistry & 3 y & lower-secondary school \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & technical diploma & 2.5 y & secondary school \\ % ledger: elec:sa-tvtc-col
+United States & hire, then training on the job & a few days to 1 y & high-school diploma asked by 68\,\% \\ % ledger: cheop:us-edu, bls:nc-chem-plant
+United Kingdom & process operative apprenticeship (level 2) or technician (level 3), or direct hire & 2--3 y & some GCSEs; five for level 3 \\ % ledger: cheop:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{The Netherlands: a job as a course.} One firm in Terneuzen keeps a post for operators in training. They work, go to school, and are paid for both. % ledger: cheop:nl-icl
+
+\paragraph{France: half a year.} The public course takes \num{980} hours and ends with a state title. A second course leads one level higher, to production technician. % ledger: cheop:fr-afpa, cheop:fr-next
+
+\paragraph{Why eighteen matters.} Plants of the highest hazard class and plants with shifts rarely take anyone younger. The French course says so before people sign up. % ledger: cheop:fr-age
+
+\paragraph{Britain: straight in.} Some firms hire without a course and ask for GCSEs in mathematics, English and a science. A forklift certificate helps. % ledger: cheop:uk-route
+
+\paragraph{India: study first.} The state company asks for a diploma in chemical engineering, or a science degree with a trade certificate on top. A full year of practical training must come before the application. % ledger: cheop:in-entry
+
+\paragraph{Spain: the work of a whole plant.} The middle-grade course prepares for the process and also for steam, water and energy, on which every plant depends. % ledger: cheop:es-tit
+
+\paragraph{Changing plants.} What was learnt in one plant is useful in the next, but the certificates for its units start again. % ledger: cheop:nl-cert
+
+\section{How selective it is, and where to study}
+
+The French course asks for reading, writing and counting. The state company in India chooses by a test of 100 questions and a test of skill. % ledger: cheop:fr-age, cheop:in-test
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Where the job is learnt & How places are given, with the figures found \\
+\midrule
+France & Afpa centres; vocational schools; firms & interview, file, perhaps a test of what is known \\ % ledger: cheop:fr-afpa
+Netherlands & mbo colleges, firms with a work-and-learn post & right to a place for those registered by 1 April \\ % ledger: elec:nl-toelating, cheop:nl-icl
+Spain & vocational training centres & for those who finished compulsory school \\ % ledger: elec:es-title, cheop:es-tit
+Portugal & vocational training centres & none found \\ % ledger: indrt:pt-cef
+Brazil & federal institutes and other schools & none found \\ % ledger: indrt:br-fic-quim
+India & polytechnics; then companies such as RCF & 188 places in 2026: online test, then a skill test \\ % ledger: cheop:in-test, cheop:in-entry
+Indonesia & vocational secondary schools & none found \\ % ledger: indrt:id-smk-3y
+Saudi Arabia & technical colleges & high-school certificate \\ % ledger: elec:sa-tvtc-col
+United States & chemical firms, community colleges & certificate after school asked by 30\,\% \\ % ledger: cheop:us-edu
+United Kingdom & colleges and employers & GCSEs, then an application to the firm \\ % ledger: cheop:uk-route
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\needspace{17\baselineskip}
+\section{Pay by experience}
+
+\begin{measure}
+The Spanish and Portuguese figures are the lowest pay of each country's chemical agreement, and this book assumed the groups for the years (\textsf{A}). The Netherlands is the agreement of one firm in Rotterdam, which names its operators by grade. Brazil starts from the lowest pay agreed in one part of São Paulo state. India is what a state fertiliser company offers new operators (\textsf{S}), with the trainee's stipend as the lower end of the first range, and later years are estimated. Indonesia is the legal minimum of Cilegon, and Saudi Arabia is a public scale. The United States and Britain are estimates from pay surveys (\textsf{E}). France is the median pay band by age, in 2023, of the operators in charge of large plants (\textsf{E}). % ledger: indpay:es-qui-3, cheop:es-place, indpay:pt-qui-high, cheop:pt-place, cheop:nl-lanx, cheop:nl-post, cheop:br-floor, cheop:in-rcf, cheop:id-cil, indpay:sa-c, cheop:us-oes, cheop:uk-ashe, cheop:fr-bts, cheop:fr-pcs
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/chemical-plant-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{chemical-plant-operator}{Gross pay of chemical plant operators by years of experience, at purchasing-power parity (PPP), thousands of
+international dollars a year; the midpoint of a range is shown. The table above gives local currency and US dollars at
+market exchange rates.}
+
+\paragraph{What shifts add.} In the Rotterdam plant, round-the-clock work in five teams adds 30.5\,\% to the pay of every month. % ledger: cheop:nl-shift
+
+\paragraph{A step for every unit.} The same plant pays a learner from \eur{3129} a month, a field operator up to \eur{4248}, a panel operator up to \eur{4608} and an all-round operator up to \eur{5101}. % ledger: cheop:nl-lanx, cheop:nl-post
+
+\paragraph{India: the first year.} A trainee gets 22\,000 rupees a month and a shared room for six months. After that it is about 47\,800 a month in all. % ledger: cheop:in-rcf
+
+\paragraph{The United States: plant or machine.} People who run a whole plant had a median of \usd{78120} in 2025. Those who tend single reactors and mixers had \usd{58040}. % ledger: cheop:us-oes, bls:nc-chem-equipment
+
+\paragraph{Britain: two figures.} The career service speaks of \gbp{34000} with experience, and of \gbp{22000} for a starter, which is now less than the legal minimum of a full-time year. % ledger: cheop:uk-pay, indpay:uk-floor
+
+\section{Working conditions}
+
+\begin{itemize}[nosep]
+\item \textbf{Protective clothing.} All US operators asked wear it every day. % ledger: cheop:us-ctx
+\item \textbf{Contaminants.} 69\,\% are exposed to them every day. % ledger: cheop:us-ctx
+\item \textbf{Noise.} 63\,\% work with it every day. % ledger: cheop:us-ctx
+\item \textbf{Outdoors.} 56\,\% are out in all weathers every day. % ledger: cheop:us-ctx
+\item \textbf{Heights.} 49\,\% climb to high places every day. % ledger: cheop:us-ctx
+\end{itemize}
+
+\paragraph{Dangerous substances.} 79\,\% of those who tend single machines face hazardous conditions every day, and 66\,\% wear breathing protection or other special gear. % ledger: cheop:us-equip
+
+\paragraph{Time and exactness.} 78\,\% of US plant operators feel time pressure every day. % ledger: cheop:us-ctx, cheop:us-equip
+
+\paragraph{Nights.} Many plants never stop. The teams change through mornings, evenings, nights and weekends. In Rotterdam nobody has to work overtime after the age of 57. % ledger: cheop:nl-shift, cheop:in-shift, cheop:nl-old
+
+\paragraph{The machine sets the pace.} 47\,\% of US operators call the speed of the equipment extremely important for their own pace. They also listen for warning signals through the whole shift. % ledger: cheop:us-tasks, cheop:us-ctx
+
+\paragraph{Accidents.} In the whole of Spanish manufacturing about 44 of every \num{1000} workers had an accident with sick leave in 2025. US chemical plants recorded 1.6 injuries and illnesses for 100 full-time workers in 2024, against 2.7 in all manufacturing. % ledger: indrt:es-inj-manuf, indrt:us-inj-chem, indrt:us-inj-manuf
+
+\paragraph{The body.} 80\,\% of those who tend single machines stand for more than half of the time. Among the operators of whole plants 36\,\% sit for less than half of it, and 29\,\% for about half. % ledger: cheop:us-stand
+
+\paragraph{Jobs.} The US had \num{16700} operators of whole chemical plants in 2025. % ledger: cheop:us-emp
+
+\section{Where it leads}
+
+\paragraph{Panel and all-round.} The usual way goes from the field to the panel, and then to every unit of the plant. % ledger: cheop:nl-post
+
+\paragraph{Two steps on the shift.} A Dutch firm in Terneuzen counts a second and a first process operator, and above them the leader of the day shift. % ledger: cheop:nl-icl
+
+\paragraph{Shift supervisor.} An experienced operator helps to lead the shift, and later leads it. % ledger: cheop:nl-post, cheop:uk-next
+
+\paragraph{Other work in the plant.} Some change to quality control, maintenance, safety or the training of new people. % ledger: cheop:uk-next
+
+\paragraph{Other plants.} Spanish training for the trade also covers refineries, fertilisers, water treatment and energy. % ledger: cheop:es-tit
+
+\needspace{18\baselineskip}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.8cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth, yrs/.style={font=\scriptsize, fill=white, inner sep=1pt}]
+\node[role] (g) at (0,0) {Learner\\operator};
+\node[role] (op) at (4.7,0) {Chemical plant\\operator};
+\node[role] (st) at (9.4,0) {Panel\\operator};
+\node[role] (sv) at (13.6,0) {Shift\\supervisor};
+\node[lat] (sm) at (0,-1.6) {Power plant\\operator};
+\node[lat] (qc) at (4.7,-1.6) {Quality\\inspector};
+\node[lat] (sa) at (9.4,-1.6) {Water treatment\\operator};
+\node[lat] (ow) at (13.6,-1.6) {Safety\\adviser};
+\draw[->, omCard, thick] (g) -- node[yrs] {2 y} (op);
+\draw[->, omCard, thick] (op) -- node[yrs] {3 y} (st);
+\draw[->, omCard, thick] (st) -- node[yrs] {5 y} (sv);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sm);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (qc);
+\draw[->, omCard, thick] (op) -- node[yrs] {1 y} (sa);
+\draw[->, omCard, thick] (st) -- node[yrs] {4 y} (ow);
+\end{tikzpicture}
+\par\smallskip{\small Where chemical plant operators come from and go. The years are this book's orders of magnitude, without a
+source; dashed boxes are sideways moves.}
+\end{omfigure}
+% ledger: cheop:nl-post, cheop:uk-next, cheop:es-tit
+
+\section{Related careers}
+
+\begin{itemize}[nosep]
+\item Refinery operator (\cref{ch:refinery-operator}): the same rounds and the same control room, with crude oil.
+\item Water treatment operator (\cref{ch:water-treatment-operator}): smaller plants, more biology, and often outside alone.
+\item Production line operator (\cref{ch:production-line-operator}): tends packing or filling machines, with less danger and shorter training.
+\item Chemistry technician (Book~8): works in the laboratory with the samples that the operator takes.
+\end{itemize}
+\label{ch:chemical-plant-operator:end}

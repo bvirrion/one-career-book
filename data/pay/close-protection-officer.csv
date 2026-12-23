@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2039.33,2039.33,month,12,2026,E,base,clpro:fr-est cleanpay:fr-1351,"Agreement of private security, coefficients placed by this book, with the seniority bonus.",coefficient 150
+fr,2-3,2152.09,2152.09,month,12,2026,E,base,clpro:fr-est cleanpay:fr-1351,,coefficient 160
+fr,5,2195.13,2195.13,month,12,2026,E,base,clpro:fr-est cleanpay:fr-1351-sen,,coefficient 160 with the bonus after four years
+fr,10,2513.20,2513.20,month,12,2026,E,base,clpro:fr-est cleanpay:fr-1351-sen,,coefficient 175 with the bonus after ten years
+nl,0,2826,2826,month,12,2026,E,base,clpro:nl-est cleanpay:nl-pb,"Agreement of private security, scale 4, placed by this book, 36 hours a week.","scale 4, first step shown"
+nl,2-3,2941,2941,month,12,2026,E,base,clpro:nl-est cleanpay:nl-pb,,"scale 4, two steps further"
+nl,5,3057,3057,month,12,2026,E,base,clpro:nl-est cleanpay:nl-pb,,"scale 4, four steps further"
+nl,10,3403,3403,month,12,2026,E,base,clpro:nl-est cleanpay:nl-pb,,"scale 4, last step"
+es,0,23118.21,23118.21,year,,2026,A,base,cleanpay:es-seg,"State agreement of security companies, bodyguard, without the monthly supplement for the post.",
+es,2-3,23118.21,23118.21,year,,2026,A,base,cleanpay:es-seg,,
+es,5,23806.11,23806.11,year,,2026,A,base,clpro:es-sen cleanpay:es-seg-sen,,
+es,10,24494.01,24494.01,year,,2026,A,base,clpro:es-sen cleanpay:es-seg-sen,,
+pt,0,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,"Agreement of security companies, guard; no separate line for personal protection.",
+pt,2-3,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+pt,5,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+pt,10,1015.95,1015.95,month,14,2026,A,base,cleanpay:pt-seg,,
+br,0,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,"Agreement of Rio Grande do Sul, personal protection, 220 hours a month; the supplement for danger is not included.",
+br,2-3,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,,
+br,5,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,,
+br,10,2657.60,2657.60,month,13,2026,A,base,cleanpay:br-vig,,
+in,0,24258,28886,month,12,2026,E,base,clpro:in-est minw:in-watch,"Legal minimum of armed guards, central sphere, October 2026, 26 days a month, areas C to A.",the legal minimum of armed guards
+in,2-3,24258,28886,month,12,2026,E,base,clpro:in-est minw:in-watch,,the legal minimum of armed guards
+in,5,24258,28886,month,12,2026,E,base,clpro:in-est minw:in-watch,,the legal minimum of armed guards
+in,10,24258,28886,month,12,2026,E,base,clpro:in-est minw:in-watch,,the legal minimum of armed guards
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0,"From the minimum wage of Jakarta, 2026.",the minimum wage of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same raised by the growth of the civil-service scale
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,the same raised by the growth of the civil-service scale
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,the same raised by the growth of the civil-service scale
+sa,0,3560,3560,month,12,2026,E,base,clpro:sa-est hosp:sa-cells,"Government wages scale for Saudis, class B, placed by this book.","class B, step 1"
+sa,2-3,3890,4055,month,12,2026,E,base,clpro:sa-est hosp:sa-cells,,"class B, steps 3 and 4"
+sa,5,4385,4385,month,12,2026,E,base,clpro:sa-est hosp:sa-cells,,"class B, step 6"
+sa,10,5210,5210,month,12,2026,E,base,clpro:sa-est hosp:sa-cells,,"class B, step 11"
+us,0,38020,38020,year,,2025,E,base,clpro:us-est bls:security-guards-guard,Upper half of the pay of all security guards; no figure for bodyguards alone.,the median of all security guards
+us,2-3,43225,43225,year,,2025,E,base,clpro:us-est bls:security-guards-guard,,a quarter of the way from there to the highest tenth
+us,5,48430,48430,year,,2025,E,base,clpro:us-est bls:security-guards-guard,,half of the way
+us,10,58840,58840,year,,2025,E,base,clpro:us-est bls:security-guards-guard,,the pay above which a tenth of the guards lie
+uk,0,28256.2,28256.2,year,,2025,E,base,clpro:uk-ashe,"A wider group of security and protective specialists, full-time; many bodyguards are paid by the day.",the pay below which a tenth of the group lie
+uk,2-3,34702.8,34702.8,year,,2025,E,base,clpro:uk-ashe,,the pay below which a quarter of the group lie
+uk,5,43957.0,43957.0,year,,2025,E,base,clpro:uk-ashe,,the median of the group
+uk,10,55156.3,55156.3,year,,2025,E,base,clpro:uk-ashe,,the pay above which a quarter of the group lie

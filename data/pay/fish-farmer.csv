@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,14.29,15.38,hour,1820,2026,E,base,fishf:fr-est-0 scipay:fr-692a,"INSEE counts fishers and fish farm workers together, 2023; divided by 1,820 hours.",most frequent band at 19 to 22 years
+fr,2-3,15.38,16.48,hour,1820,2026,E,base,fishf:fr-est-2-3 scipay:fr-692a,,most frequent band at 23 to 26 years
+fr,5,16.48,19.23,hour,1820,2026,E,base,fishf:fr-est-5 scipay:fr-692a,,most frequent band from 27 years
+fr,10,16.48,19.23,hour,1820,2026,E,base,fishf:fr-est-10 scipay:fr-692a,,most frequent band from 31 years
+nl,0,2573.72,2573.72,month,12,2026,E,base,fishf:nl-est-0 farmp:nl-ot farmp:nl-otf,No agreement for fish or mussel farms was found: the agreement for open cultivation taken instead.,group D assumed
+nl,2-3,2669.6,2669.6,month,12,2026,E,base,fishf:nl-est-2-3 farmp:nl-ot farmp:nl-otf,,group D assumed
+nl,5,2815.06,2815.06,month,12,2026,E,base,fishf:nl-est-5 farmp:nl-ot farmp:nl-otf,,group D assumed
+nl,10,2866.3,3165.5,month,12,2026,E,base,fishf:nl-est-10 farmp:nl-ot farmp:nl-otf,,group D to E assumed
+es,0,17360.67,17360.67,year,,2026,A,base,fishf:es-pay,"National agreement for marine aquaculture: specialist, second class, first class, up to diver or skipper.",
+es,2-3,18219.72,18219.72,year,,2026,A,base,fishf:es-pay,,
+es,5,19558.69,19558.69,year,,2026,A,base,fishf:es-pay,,
+es,10,19558.69,21930.88,year,,2026,A,base,fishf:es-pay,,
+pt,0,935,935,month,14,2026,A,base,fishf:pt-scope,"Agreement of the contractors for forestry, farming and environment, which covers fresh-water fish farms: worker, then operator; 14 payments.",
+pt,2-3,959,959,month,14,2026,A,base,fishf:pt-scope,,
+pt,5,959,959,month,14,2026,A,base,fishf:pt-scope,,
+pt,10,959,1011,month,14,2026,E,base,fishf:pt-est-10 fishf:pt-scope,,operator to foreman assumed
+br,0,1842,1842,month,13,2026,S,base,farmp:br-sc,"Regional minimum of Santa Catarina, which names aquaculture firms.",
+br,2-3,1842,1842,month,13,2026,S,base,farmp:br-sc,,
+br,5,2443,2443,month,13,2026,E,base,fishf:br-est-5 farmp:br-cna,,mean of the self-employed in agribusiness
+br,10,2972,2972,month,13,2026,E,base,fishf:br-est-10 farmp:br-cna,,mean of employees in agribusiness
+in,0,12636,13962,month,12,2026,E,base,fishf:in-est-0 farmp:in-month minw:in-agri,"Legal minimum for farm work in the central sphere, 26 days a month.",unskilled class assumed
+in,2-3,12896,15262,month,12,2026,E,base,fishf:in-est-2-3 farmp:in-month minw:in-agri,,semi-skilled class assumed
+in,5,13988,16562,month,12,2026,E,base,fishf:in-est-5 farmp:in-month minw:in-agri,,skilled class assumed
+in,10,13988,16562,month,12,2026,E,base,fishf:in-est-10 farmp:in-month minw:in-agri,,skilled class assumed
+id,0,2818585,2818585,month,12,2026,S,base,indpay:id-jt-dist,"Legal minimum of the district of Kudus in Central Java, first year of work.",
+id,2-3,2907370,2907370,month,12,2026,E,base,fishf:id-est-2-3 fishf:id-kud,,minimum of the district times the seniority of the civil service
+id,5,2998974,2998974,month,12,2026,E,base,fishf:id-est-5 fishf:id-kud,,minimum of the district times the seniority of the civil service
+id,10,3291262,3291262,month,12,2026,E,base,fishf:id-est-10 fishf:id-kud,,minimum of the district times the seniority of the civil service
+sa,0,3000,3000,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,"Pay table of government wage earners, group of workers with animals; for Saudi nationals only.",
+sa,2-3,3250,3560,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,5,3560,3890,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+sa,10,4280,5100,month,12,2026,S,base,farmp:sa-ordp farmp:sa-ord,,
+us,0,31020,31020,year,,2025,E,base,fishf:us-est-0 farmp:us-anim,"National wages of farm, ranch and aquaculture animal workers, then of supervisors.",25th percentile
+us,2-3,36670,36670,year,,2025,E,base,fishf:us-est-2-3 farmp:us-anim,,median
+us,5,45700,45700,year,,2025,E,base,fishf:us-est-5 farmp:us-anim,,75th percentile
+us,10,59320,59320,year,,2025,E,base,fishf:us-est-10 farmp:us-w1,,median of supervisors
+uk,0,26279,26279,year,,2026,E,base,fishf:uk-est-0 fishf:uk-ssf,"Pay range offered by one Scottish salmon farmer, March 2026.",lower end of one advert
+uk,2-3,26279,30232,year,,2026,E,base,fishf:uk-est-2-3 fishf:uk-ssf,,range of one advert
+uk,5,30232,30232,year,,2026,E,base,fishf:uk-est-5 fishf:uk-ssf,,upper end of one advert
+uk,10,35000,35000,year,,2026,E,base,fishf:uk-est-10 fishf:uk-ncs,,"experienced, careers service"

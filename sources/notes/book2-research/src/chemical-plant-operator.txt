@@ -1,0 +1,109 @@
+@title Chemical plant operator
+@note Codes (not printed): ISCO-08 3133/8131; UK SOC 2020 8113; US SOC 51-8091, 51-9011; CNO-11 3133/8131; ROME H2301.
+@note Scope: production of chemicals, field and control room. Refineries (54) and medicines (55) have their own chapters.
+@note Pay: FR A chemical agreement; NL A Lanxess; ES A groups 3-5; PT A groups IX-VI; BR A/E Vinhedo; IN S/E RCF; ID S/E Cilegon; SA S class C; US E 51-8091; UK E 8113.
+@img 0.76 | A round among the pipes: the control room sees numbers, and the operator outside sees the plant.
+@g The job | Runs the plant in which raw materials become plastics, paints or fertiliser. | cheop:uk-job, cheop:fr-job, cheop:in-rcf
+@g Route in | A course of six months to three years, or hire as a learner. | cheop:fr-afpa, cheop:uk-route, cheop:nl-post, plineop:nl-pb
+@g Licence | None for the trade; certificates of the plant itself, step by step. | cheop:nl-cert, plineop:nl-pb
+@g Pay | PAYLINE | auto
+@g Hours | Mostly shifts in teams; more than 40 a week for 82\,\% in the US. | cheop:nl-shift, cheop:in-shift, cheop:us-ctx
+@g Status | Employee of a chemical company, private or state-owned. | cheop:nl-lanx, cheop:in-rcf
+@sec The job
+T Paint, plastic, solvents, cosmetics and fertiliser all begin in a plant of tanks, pumps and pipes. The operator starts the process, keeps it within its limits and brings it to a stop. The work includes: | cheop:uk-job, cheop:in-rcf, cheop:us-tasks
+* loading and mixing the raw materials; | cheop:uk-job
+* watching temperature, pressure and flow; | cheop:fr-job
+* changing the settings when a value drifts; | cheop:us-tasks
+* taking samples for the laboratory; | cheop:us-tasks, cheop:uk-job
+* walking the rounds and looking for leaks; | cheop:us-equip, cheop:us-tasks
+* filling drums, pails and bags; | cheop:fr-job
+* cleaning and keeping the line in order. | cheop:uk-job
+
+P In the field and at the panel. | Two people make one team. One walks through the plant with a radio, opens valves and listens to pumps. The other sits at the panel in the control room and sees every number at once. In a Rotterdam plant these are two posts with two grades of pay. | cheop:nl-post, cheop:fr-job, cheop:us-tasks
+P Batch or stream. | Some products are made in portions: fill, heat, wait, empty, clean. Others flow without a pause for months. The first kind has more handwork, the second more watching. | cheop:fr-afpa, cheop:uk-job
+P Three basic moves. | A public French course teaches them in this order: change a substance without a reaction, for instance by filtering or crystallising it; let two substances react; then separate liquids by distillation. | cheop:fr-afpa
+P Not a chemist. | The recipe comes from the laboratory. The operator knows what the substances do to one another, and above all what must never meet. | cheop:uk-job, cheop:us-equip
+P What a plant makes. | A state company in Mumbai makes fertiliser, and 188 operators were sought for it in one year. British operators make paint and cosmetics, among other things. The machines look alike everywhere: tanks, pumps, columns, filters. | cheop:in-rcf, cheop:in-entry, cheop:uk-job, cheop:es-tit
+P Danger is part of the plan. | Rules against fire and explosion come before output. If something leaks, the operator shuts the equipment down. | cheop:us-equip
+@people
+@sec A working day
+T This is a possible late shift in the field of a plant that makes a solvent. | cheop:uk-job, cheop:us-tasks
+P Taking over. | The early team tells what is running, which pump is noisy, and which tank is nearly full. | cheop:us-tasks, cheop:nl-shift
+P The first round. | Helmet, glasses, gloves, gas detector. The operator walks past the tanks, looks at the gauges, and lays a hand near a bearing to feel if it is hot. | cheop:us-ctx, cheop:us-tasks
+P A sample. | A little liquid runs into a bottle behind a screen. The bottle gets a label and goes to the laboratory. | cheop:us-tasks, cheop:uk-job
+P A call from the panel. | The flow in one line is falling. The operator finds a filter that is clogging, switches to the second one, and reports it. The number climbs again. | cheop:us-tasks, cheop:fr-job
+P Filling. | Two pallets of drums are filled and weighed. Each drum gets its danger label. | cheop:fr-job, cheop:uk-job
+P Making safe for repair. | A pump will be opened tomorrow. It is emptied, rinsed and locked tonight, and two people check the list. | cheop:us-equip, cheop:uk-job
+P The end. | The values go into the log. The night team arrives, and the noisy pump is the first thing it hears about. | cheop:us-tasks
+@sec Routes in
+T Plants train their own operators, because no two plants are alike. A technical course shortens the way. | cheop:nl-cert, cheop:in-rcf, cheop:fr-afpa
+@route Hire without\\a course | Secondary\\school | Learner\\in the plant | Course in\\process technology | Chemical plant\\operator | Field\\operator | Shift\\supervisor | Two ways to the same plant; the certificates for each unit are earned on the spot. | cheop:nl-post, cheop:nl-cert, cheop:fr-afpa, cheop:uk-next
+@rt
+France & course for apparatus operators (level of a CAP), with six weeks in a firm & 6 months & reading, writing, counting; age 18 in practice | cheop:fr-afpa, cheop:fr-age
+Netherlands & \loc{Procesoperator B} (mbo level 3), also as work and study with a plant & 3 y & vmbo or mbo level 2 diploma | plineop:nl-pb, cheop:nl-icl
+Spain & \loc{Técnico en Planta Química} & \num{2000} h & lower-secondary certificate | cheop:es-tit
+Portugal & courses for young people, or hire & \nodata & from age 15 for the courses | indrt:pt-cef
+Brazil & \loc{Operador de Processos Químicos Industriais}, a short federal course & 200 h & \nodata | indrt:br-fic-quim
+India & diploma in chemical engineering and a year of training, or science degree with the attendant operator certificate; then the company & 4 y or more & tenth or twelfth class | cheop:in-entry, cheop:in-rcf
+Indonesia & vocational secondary school (SMK), industrial chemistry & 3 y & lower-secondary school | indrt:id-smk-3y
+Saudi Arabia & technical diploma & 2.5 y & secondary school | elec:sa-tvtc-col
+United States & hire, then training on the job & a few days to 1 y & high-school diploma asked by 68\,\% | cheop:us-edu, bls:nc-chem-plant
+United Kingdom & process operative apprenticeship (level 2) or technician (level 3), or direct hire & 2--3 y & some GCSEs; five for level 3 | cheop:uk-route
+
+P The Netherlands: a job as a course. | One firm in Terneuzen keeps a post for operators in training. They work, go to school, and are paid for both. | cheop:nl-icl
+P France: half a year. | The public course takes \num{980} hours and ends with a state title. A second course leads one level higher, to production technician. | cheop:fr-afpa, cheop:fr-next
+P Why eighteen matters. | Plants of the highest hazard class and plants with shifts rarely take anyone younger. The French course says so before people sign up. | cheop:fr-age
+P Britain: straight in. | Some firms hire without a course and ask for GCSEs in mathematics, English and a science. A forklift certificate helps. | cheop:uk-route
+P India: study first. | The state company asks for a diploma in chemical engineering, or a science degree with a trade certificate on top. A full year of practical training must come before the application. | cheop:in-entry
+P Spain: the work of a whole plant. | The middle-grade course prepares for the process and also for steam, water and energy, on which every plant depends. | cheop:es-tit
+P Changing plants. | What was learnt in one plant is useful in the next, but the certificates for its units start again. | cheop:nl-cert
+@sec How selective it is, and where to study
+T The courses take most people who meet the conditions. State companies choose by test. | cheop:fr-afpa, cheop:in-test
+@st
+France & Afpa centres; vocational schools; firms & interview, file, perhaps a test of what is known | cheop:fr-afpa
+Netherlands & mbo colleges, firms with a work-and-learn post & right to a place for those registered by 1 April | elec:nl-toelating, cheop:nl-icl
+Spain & vocational training centres & for those who finished compulsory school | elec:es-title, cheop:es-tit
+Portugal & vocational training centres & \nodata | indrt:pt-cef
+Brazil & federal institutes and other schools & \nodata | indrt:br-fic-quim
+India & polytechnics; then companies such as RCF & 188 places in 2026: online test, then a skill test | cheop:in-test, cheop:in-entry
+Indonesia & vocational secondary schools & \nodata | indrt:id-smk-3y
+Saudi Arabia & technical colleges & high-school certificate | elec:sa-tvtc-col
+United States & chemical firms, community colleges & certificate after school asked by 30\,\% | cheop:us-edu
+United Kingdom & colleges and employers & GCSEs, then an application to the firm | cheop:uk-route
+
+@sec Pay by experience
+M The French, Spanish and Portuguese figures are the lowest pay of each country's chemical agreement, and this book assumed the groups for the years (\textsf{A}). The Netherlands is the agreement of one firm in Rotterdam, which names its operators by grade. Brazil starts from the lowest pay agreed in one part of São Paulo state. India is what a state fertiliser company offers new operators (\textsf{S}), and later years are estimated. Indonesia is the legal minimum of Cilegon, and Saudi Arabia is a public scale. The United States and Britain are estimates from pay surveys (\textsf{E}). | indpay:fr-chim, cheop:fr-place, indpay:es-qui-3, cheop:es-place, indpay:pt-qui-high, cheop:pt-place, cheop:nl-lanx, cheop:nl-post, cheop:br-floor, cheop:in-rcf, cheop:id-cil, indpay:sa-c, cheop:us-oes, cheop:uk-ashe
+@pay chemical plant operators
+P What shifts add. | In the Rotterdam plant, round-the-clock work in five teams adds 30.5\,\% to the pay of every month. | cheop:nl-shift
+P A step for every unit. | The same plant pays a learner from \eur{3129} a month, a field operator up to \eur{4248}, a panel operator up to \eur{4608} and an all-round operator up to \eur{5101}. | cheop:nl-lanx, cheop:nl-post
+P India: the first year. | A trainee gets 22\,000 rupees a month and a shared room for six months. After that it is about 47\,800 a month in all. | cheop:in-rcf
+P The United States: plant or machine. | People who run a whole plant had a median of \usd{78120} in 2025. Those who tend single reactors and mixers had \usd{58040}. | cheop:us-oes, bls:nc-chem-equipment
+P Britain: two figures. | The career service speaks of \gbp{22000} for a starter and \gbp{34000} with experience. | cheop:uk-pay
+@sec Working conditions
+* \textbf{Protective clothing.} All US operators asked wear it every day. | cheop:us-ctx
+* \textbf{Contaminants.} 69\,\% are exposed to them every day. | cheop:us-ctx
+* \textbf{Noise.} 63\,\% work with it every day. | cheop:us-ctx
+* \textbf{Outdoors.} 56\,\% are out in all weathers every day. | cheop:us-ctx
+* \textbf{Heights.} 49\,\% climb to high places every day. | cheop:us-ctx
+
+P Dangerous substances. | 79\,\% of those who tend single machines face hazardous conditions every day, and 66\,\% wear breathing protection or other special gear. The rules on both are strict, and nobody bends them alone. | cheop:us-equip
+P Time and exactness. | 78\,\% of US plant operators feel time pressure every day. A valve opened in the wrong order can spoil a batch, or worse. | cheop:us-ctx, cheop:us-equip
+P Nights. | Many plants never stop. The teams change through mornings, evenings, nights and weekends. In Rotterdam nobody has to work overtime after the age of 57. | cheop:nl-shift, cheop:in-shift, cheop:nl-old
+P The machine sets the pace. | 47\,\% of US operators call the speed of the equipment extremely important for their own pace. They also listen for warning signals through the whole shift. | cheop:us-tasks, cheop:us-ctx
+P Accidents. | In the whole of Spanish manufacturing about 44 of every \num{1000} workers had an accident with sick leave in 2025. No figure for chemical plants alone was read. | indrt:es-inj-manuf
+P Smells and suits. | On a summer day the suit is hot, on a winter night the ladders are icy. Some people like being outside with the machines, and some long for a desk. | cheop:us-ctx
+P The body. | Most of a shift is spent on the feet, on stairs and gratings, with drums and hoses in between. At the panel it is the opposite, and hours pass in a chair. | cheop:us-stand, cheop:us-ctx
+P Jobs. | The number of US plant operators should fall a little by 2035. About \num{1300} places still open each year among \num{16700}. | cheop:us-emp
+P What it takes. | Attention, a good nose and ear, trust in the team, and respect for a rule whose reason is not visible at that moment. | cheop:uk-job, cheop:us-equip
+@sec Where it leads
+P Panel and all-round. | The usual way goes from the field to the panel, and then to every unit of the plant. | cheop:nl-post
+P Two steps on the shift. | A Dutch firm in Terneuzen counts a second and a first process operator, and above them the leader of the day shift. | cheop:nl-icl
+P Shift supervisor. | An experienced operator helps to lead the shift, and later leads it. | cheop:nl-post, cheop:uk-next
+P Other work in the plant. | Some change to quality control, maintenance, safety or the training of new people. | cheop:uk-next
+P Other plants. | Spanish training for the trade also covers refineries, fertilisers, water treatment and energy. | cheop:es-tit
+@map Learner\\operator | Chemical plant\\operator | Panel\\operator | Shift\\supervisor | ~Power plant\\operator | ~Quality\\inspector | ~Water treatment\\operator | ~Safety\\adviser | 2 y | 3 y | 5 y | 1 y | 1 y | 1 y | 4 y | chemical plant operators | cheop:nl-post, cheop:uk-next, cheop:es-tit
+@sec Related careers
+R Power plant operator (\cref{ch:power-plant-operator}): the same rounds and the same control room, with steam and electricity as the product.
+R Water treatment operator (\cref{ch:water-treatment-operator}): smaller plants, more biology, and often outside alone.
+R Production line operator (\cref{ch:production-line-operator}): tends packing or filling machines, with less danger and shorter training.
+R Chemistry technician: works in the laboratory with the samples that the operator takes, and has a chapter in the book of sciences.

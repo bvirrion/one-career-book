@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,E,base,vbody:fr-est-0 vbody:fr-bts,,"INSEE 2023, unit 634A, median band of ages 19--22"
+fr,2-3,28000,29999,year,,2023,E,base,vbody:fr-est-2-3 vbody:fr-bts,,"INSEE 2023, unit 634A, median band of ages 23--26"
+fr,5,28000,29999,year,,2023,E,base,vbody:fr-est-5 vbody:fr-bts,,"INSEE 2023, unit 634A, median band of ages 23--26"
+fr,10,30000,34999,year,,2023,E,base,vbody:fr-est-10 vbody:fr-bts,,"INSEE 2023, unit 634A, median band of ages 27--30"
+nl,0,36508,36508,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,"Agreement of the car and two-wheeler trade, table of February 2026, 38 hours a week, with 8\,\% holiday pay; the groups for the years are assumed.","group C, start"
+nl,2-3,38206,38724,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group D, after 2 and 3 years"
+nl,5,41835,41835,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group E, after 5 years"
+nl,10,42496,42496,year,,2026,A,base,veh:nl-tab veh:nl-hol veh:nl-fam,,"group E, last step"
+es,0,26854.24,26854.24,year,,2025,A,base,veh:es-nav veh:es-hours,"Agreement of the vehicle workshops of Navarra, tables of 2025, 1,720 hours a year; the classes for the years are assumed; other provinces have agreements of their own.",third-class craftsman
+es,2-3,26854.24,26854.24,year,,2025,A,base,veh:es-nav veh:es-hours,,third-class craftsman
+es,5,27577.06,27577.06,year,,2025,A,base,veh:es-nav veh:es-hours,,second-class craftsman
+es,10,28981.68,28981.68,year,,2025,A,base,veh:es-nav veh:es-hours,,first-class craftsman
+pt,0,920,920,month,14,2026,S,base,minw:pt-rmmg elec:pt-14,"The minimum wage at entry, then the metal trades in the agreement of the construction industry, 2026; no agreement for car workshops on the mainland was found; 14 payments.",the national minimum wage
+pt,2-3,940,940,month,14,2026,A,base,veh:pt-con elec:pt-14,,third class
+pt,5,949,949,month,14,2026,A,base,veh:pt-con elec:pt-14,,second class
+pt,10,983,983,month,14,2026,A,base,veh:pt-con elec:pt-14,,first class
+br,0,2250.04,2250.04,month,13,2026,S,base,indpay:br-pr-3 elec:br-13,"Regional minimum of the state of Paraná for industrial production workers, 2026; 13 payments.",
+br,2-3,2250.04,2250.04,month,13,2026,S,base,indpay:br-pr-3 elec:br-13,,
+br,5,2317.54,2317.54,month,13,2026,E,base,vbody:br-est-5 indpay:br-pr-3 elec:br-13 indpay:br-imb-step,,"the regional minimum raised by one grade of 3\,\%"
+br,10,2387.07,2387.07,month,13,2026,E,base,vbody:br-est-10 indpay:br-pr-3 elec:br-13 indpay:br-imb-step,,"the regional minimum raised by two grades of 3\,\%"
+in,0,14796,14796,month,12,2024,S,base,veh:in-py,"Legal minimum of 2024 for the automobile workshops of Puducherry, before a cost-of-living allowance that is not counted.",assistant tinker
+in,2-3,14970,14970,month,12,2024,S,base,veh:in-py,,tinker
+in,5,15882,15882,month,12,2024,E,base,vbody:in-est-5 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+in,10,18412,18412,month,12,2024,E,base,vbody:in-est-10 veh:in-py indpay:in-psu,,"the same minimum raised by 3\,\% a year from the third year"
+id,0,5777364.09,5777364.09,month,12,2026,S,base,veh:id-tang,"Sectoral minimum wage of 2026 for bodywork and vehicle factories in the city of Tangerang, near Jakarta, taken for repair shops too.",
+id,2-3,5959000.0,5959000.0,month,12,2026,E,base,vbody:id-est-2-3 veh:id-tang indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,5,6147000.0,6147000.0,month,12,2026,E,base,vbody:id-est-5 veh:id-tang indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+id,10,6746000.0,6746000.0,month,12,2026,E,base,vbody:id-est-10 veh:id-tang indpay:id-sen,,the legal minimum of the industry's districts times the seniority steps of the civil service
+sa,0,3560,3560,month,12,2026,S,base,indpay:sa-b indpay:sa-def,"Basic pay of a Saudi government wage earner of class B (a craftsman, assumed), one step a year, a scale for Saudi nationals only; other nationals are paid by contract.",
+sa,2-3,3890,4055,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,5,4385,4385,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+sa,10,5210,5210,month,12,2026,S,base,indpay:sa-b indpay:sa-def,,
+us,0,36910,36910,year,,2025,E,base,vbody:us-est-0 vbody:us-oes,,the 10th percentile
+us,2-3,45750,45750,year,,2025,E,base,vbody:us-est-2-3 vbody:us-oes,,the 25th percentile
+us,5,50320,50320,year,,2025,E,base,vbody:us-est-5 vbody:us-oes,,half-way from the 25th percentile to the median
+us,10,54890,54890,year,,2025,E,base,vbody:us-est-10 vbody:us-oes,,the median
+uk,0,26070,26070,year,,2025,E,base,vbody:uk-est-0 vbody:uk-ashe,,the 10th percentile
+uk,2-3,30830,30830,year,,2025,E,base,vbody:uk-est-2-3 vbody:uk-ashe,,the 25th percentile
+uk,5,32930,32930,year,,2025,E,base,vbody:uk-est-5 vbody:uk-ashe,,half-way from the 25th percentile to the median
+uk,10,35030,35030,year,,2025,E,base,vbody:uk-est-10 vbody:uk-ashe,,the median

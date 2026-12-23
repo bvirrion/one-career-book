@@ -1,0 +1,247 @@
+@@slug private-investigator
+@@title Private investigator
+@@prefix pinv
+@@job_en a private investigator
+@@paywho an investigator employed by an agency
+@@codes ISCO-08 3411 Police inspectors and detectives / 3411 private detectives; RNCP40299; CBO 3518-05; SOC 33-9021 Private Detectives and Investigators; SOC 2020 3319
+@@shared `study-security-cleaning-pay.md` (`cleanpay`), `study-us-bls.md` (`bls`), `leis`, `indpay`, `hosp`
+@@sources
+US-ONET-PI | O*NET OnLine, 33-9021.00 Private Detectives and Investigators (updated 2026) | https://www.onetonline.org/link/details/33-9021.00
+US-CA-PI | California Bureau of Security and Investigative Services, private investigator fact sheet | https://bsis.ca.gov/forms_pubs/pi_fact.shtml
+FR-RNCP-ARP | France compétences, RNCP40299, professional bachelor for private investigators | https://www.francecompetences.fr/recherche/rncp/40299/
+FR-INPI-ARP | INPI (France), private investigator, definition and rules of the profession | https://www.inpi.fr/agent-de-recherches-privees
+NL-ONDER | Ondernemersplein (Netherlands), licence for a private security or investigation firm | https://ondernemersplein.overheid.nl/wetten-en-regels/vergunning-aanvragen-voor-een-particuliere-beveiligingsorganisatie-of-recherchebureau/
+NL-GEDRAG | Staatscourant 2022 nr. 5003, privacy code of private investigation firms, 18 February 2022 | https://www.officielebekendmakingen.nl/stcrt-2022-5003.pdf
+NL-KEUR | Kiwa, quality mark for private investigation firms, version 2, 2024 | https://careers.kiwa.com/globalassets/netherlands/kiwa-ncp/pdf/keurmerk-particulier-onderzoeksbureau-versie-2-2024.pdf
+ES-LSP | BOE-A-2014-3649, Ley 5/2014 de Seguridad Privada, current text | https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649
+ES-INT318 | BOE-A-2011-3172, Orden INT/318/2011 on private security staff | https://www.boe.es/buscar/act.php?id=BOE-A-2011-3172
+ES-SEG | BOE-A-2026-8569, state agreement of security companies 2026--2030 | https://www.boe.es/boe/dias/2026/04/18/pdfs/BOE-A-2026-8569.pdf
+PT-LEI34 | Portugal, Lei 34/2013, private security, current text (Procuradoria-Geral Distrital de Lisboa) | https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1924&tabela=leis
+BR-L13432 | Brazil, Lei 13.432 of 11 April 2017, private detectives (Câmara dos Deputados) | https://www2.camara.leg.br/legin/fed/lei/2017/lei-13432-11-abril-2017-784605-publicacaooriginal-152349-pl.html
+IN-PRS | PRS Legislative Research (India), The Private Detective Agencies (Regulation) Bill, 2007 | https://prsindia.org/billtrack/the-private-detective-agencies-regulation-bill-2007-112
+UK-HO-2013 | Home Office, new regulation of private investigators to be introduced, 2013 | https://www.gov.uk/government/news/new-regulation-of-private-investigators-to-be-introduced
+UK-SIA-NEED | Security Industry Authority, find out if you need an SIA licence (updated January 2026) | https://www.gov.uk/guidance/find-out-if-you-need-an-sia-licence
+UK-ASHE-14 | ONS, Annual Survey of Hours and Earnings 2025, table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md
+@@rows
+us-tasks | United States, tasks: reports and case summaries; databases, credit reports, public records; background checks before hiring; false insurance claims and stolen funds; questioning people in cases of divorce, child custody or missing persons; watching people with binoculars and cameras; testimony at court; posing as a customer or employee | text | text | US-ONET-PI
+us-fin | United States, further tasks: financial standing of companies, money taken by embezzlers; talks with firms, police and postal officials | text | text | US-ONET-PI
+us-exact | United States: being exact extremely important 80 %, very important 13 %; time pressure every day 43 %, every week 46 % | 80; 13; 43; 46 | % | US-ONET-PI
+us-free | United States: a lot of freedom in decisions 64 %, in tasks and goals 60 % | 64; 60 | % | US-ONET-PI
+us-body | United States: sitting almost all the time 47 %, more than half of it 29 %; in a vehicle every day 31 %, every week 27 %; outdoors every day 12 %, every week 25 % | 47; 29; 31; 27; 12; 25 | % | US-ONET-PI
+us-angry | United States: unpleasant or angry people every week 23 %, every month 44 %; situations of conflict every week 29 % | 23; 44; 29 | % | US-ONET-PI
+us-week | United States: more than 40 hours a week 57 %, 40 hours 17 %, less 26 %; irregular schedule 45 % | 57; 17; 26; 45 | % | US-ONET-PI
+us-edu | United States, education asked of a new hire: bachelor's degree 38 %, high school diploma 25 %, associate's degree 16 % | 38; 25; 16 | % | US-ONET-PI
+us-jobs | United States: 39,500 employed in 2025, growth of 5 to 6 % to 2035, 3,200 openings a year | 39500; 5--6; 3200 | jobs; %; openings | US-ONET-PI
+ca-exp | United States, California: three years, 6,000 hours, of paid investigative work, or a law degree or four years of police science with 4,000 hours, or an associate degree with 5,000; then a two-hour examination on laws, evidence, undercover work and surveillance | 6000; 4000; 5000; 2 | hours | US-CA-PI
+ca-past | United States, California: experience counts as a sworn police officer, military police officer or insurance adjuster, among others | text | text | US-CA-PI
+fr-lang | France, professional bachelor: information research, analysis and synthesis, written and spoken French, at least one foreign language, reading of legal rules | text | text | FR-RNCP-ARP
+br-duty | Brazil, law of 2017: keep sources secret, respect intimacy, privacy, honour and image, never use the findings in a dispute with the client | text | text | BR-L13432
+ca-gun | United States, California: no gun on duty without a firearms permit of the bureau | text | text | US-CA-PI
+fr-work | France, professional bachelor: inquiries whose evidence can be used in court; checks against swindles; search for missing persons; action against counterfeits and industrial spying; for private people, firms and local authorities | text | text | FR-RNCP-ARP
+fr-jobs | France, the same: banks, insurers and their fraud units, defence in criminal cases, industry; employee, head of an agency, independent, head of security | text | text | FR-RNCP-ARP
+fr-card | France: professional card of the CNAPS, valid five years; clean criminal record; approval for heads of agencies | 5 | years | FR-RNCP-ARP
+fr-mac | France: a course of 35 hours within the two years before the card runs out; liability insurance | 35; 2 | hours; years | FR-INPI-ARP
+fr-eu | France: citizens of the EU or EEA may get the card with the training of their own country, or one year of work in the last ten where nothing is regulated; an adaptation period or a test may be asked | 1; 10 | years | FR-INPI-ARP
+nl-lic | Netherlands: an investigation firm needs a licence from the ministry (Justis); an enforcement officer with police powers may not work in one without an exemption | text | text | NL-ONDER
+nl-dip | Netherlands: investigators need the diploma Particulier Onderzoeker; trainees must have it within one year and work under a mentor; permission of the chief of police and an identity card | 1 | year | NL-KEUR
+nl-code | Netherlands, code: a lawful ground for each use of personal data; private places such as homes, warehouses and offices only with permission of the person entitled; shops, hotel lounges and restaurants count as open; data that are not needed are destroyed soon | text | text | NL-GEDRAG
+nl-code2 | Netherlands, code, methods described: interviews, watching, hidden cameras, computer systems, confidential communication, test purchases; the methods used must be recorded; the person investigated must be informed | text | text | NL-GEDRAG
+nl-keep | Netherlands, code: the file is kept in case the client or a court returns to it; five years, the limit for claims | 5 | years | NL-GEDRAG
+es-48 | Spain, law: detectives obtain information and evidence on private conduct for clients with a legitimate interest: economic, working, commercial, family and social life, except in homes; also at fairs, hotels, shows and big shops, and on offences prosecuted only on request | text | text | ES-LSP
+es-lim | Spain, law: the client's legitimate interest must be shown and noted in the file; no inquiry into intimate life at home; nothing that could be mistaken for the police; each case in a register | text | text | ES-LSP
+es-rep | Spain, law: one report for each case, with the register number, client, purpose, means, results, detectives and actions; only facts that bear on the purpose; kept at least three years; pictures and sound destroyed after three years unless a court or police case needs them | 3 | years | ES-LSP
+es-prop | Spain, law: the work must be reasonable, necessary, suitable and in proportion | text | text | ES-LSP
+nl-int | Netherlands, code: every interview is voluntary; nobody can be kept from leaving; the person is told beforehand why the interview takes place and what the statement will be used for | text | text | NL-GEDRAG
+nl-cam | Netherlands, code: a hidden camera asks for particular care; the criminal code forbids secret pictures made unlawfully | text | text | NL-GEDRAG
+nl-emp | Netherlands, code: the findings serve as the basis for a decision that the employer or other client takes | text | text | NL-GEDRAG
+nl-court | Netherlands, code: investigators are called to testify with some regularity, often long after the case; clients include firms and public bodies with rules of conduct for staff and visitors | text | text | NL-GEDRAG
+uk-plan | United Kingdom, 2013: the announced licence was to need a recognised qualification, a confirmed identity and a check of the criminal record | text | text | UK-HO-2013
+es-dip | Spain: diploma of private detective of at least 1,800 hours over at least three courses, at institutes of criminology or other official centres; then a professional identity card | 1800; 3 | hours; courses | ES-INT318
+es-pay | Spain, agreement of security companies 2026: employee with a bachelor's degree 25,695.72 a year | 25695.72 | EUR a year | ES-SEG
+pt-lim | Portugal, law on private security: activities that belong to the courts or the police alone are forbidden to it | text | text | PT-LEI34
+br-def | Brazil, law of 2017: a detective plans and carries out the collection of non-criminal information of private interest to the client; written contract with fees, time and place; a signed report at the end | text | text | BR-L13432
+br-lim | Brazil, the same: no part in police operations; may help a police inquiry only if the client and the police chief agree; no disclosure of results; respect of privacy; no training is required, that article was vetoed | text | text | BR-L13432
+in-bill | India: a bill of 2007 to license detective agencies was withdrawn on 23 March 2020 | 2007; 2020 | year | IN-PRS
+uk-2013 | United Kingdom, 2013: the Home Secretary announced a licence for private investigators; until then anyone could work as one, whatever their skills or criminal record | 2013 | year | UK-HO-2013
+uk-list | United Kingdom, 2026: the front-line licences of the SIA are for cash transport, close protection, door supervision, public space surveillance and security guarding, beside key holding; none is for investigators | 5 | licences | UK-SIA-NEED
+uk-ashe | United Kingdom, group of protective service associate professionals not placed elsewhere (32,000 full-time jobs), 2025: a tenth earn less than 28,256.2, a quarter less than 34,702.8, median 43,957.0 | 28256.2; 34702.8; 43957.0 | GBP a year | UK-ASHE-14
+fr-est | Estimate, France: placed on the supervisors' grid of private security (cleanpay:fr-1351-sup), coefficients 150, 160, 170 and 185 | 2234.30; 2357.77; 2480.93; 2666.29 | EUR a month | FR-RNCP-ARP
+nl-est | Estimate, Netherlands: placed on scale 5 of private security (cleanpay:nl-pb), steps 4, 6, 7, 9 and 13 | 2999; 3114; 3172; 3287; 3518 | EUR a month | NL-KEUR
+es-sen | Derived, Spain: 25,695.72 with the growth of a guard's pay after five and ten years (guard:es-sen, 1.0331 and 1.0662) | 26546; 27397 | EUR a year | ES-SEG
+pt-est | Estimate, Portugal: head guard, then supervisor of the agreement of security companies (cleanpay:pt-seg) | 1124.51; 1313.82 | EUR a month | PT-LEI34
+br-est | Estimate, Brazil: guard, personal guard and security agent of the agreement of Rio Grande do Sul (cleanpay:br-vig) | 2211.00; 2657.60; 2994.20 | BRL a month | BR-L13432
+in-est | Estimate, India: skilled, then highly skilled level of Karnataka's minimum wages (leis:in-kar), zones 3 to 1 | 23376.43; 31114.02 | INR a month | IN-PRS
+sa-est | Estimate, Saudi Arabia: class C of the government's wage scale (hosp:sa-cells), steps 1, 3, 4, 6 and 11 | 4280; 4690; 4895; 5305; 6330 | SAR a month | US-ONET-PI
+us-est | Derived, United States: 36,740 + 0.5056 x (51,220 - 36,740); 51,220 x 1.0745 (method hosp:us-years) | 44061; 55036 | USD a year | US-ONET-PI
+@@pay
+@fr|month|12|2026|No agreement for investigators was found; placed among the supervisors of private security.
+0 2234.30 E fr-est cleanpay:fr-1351-sup|coefficient 150 of the supervisors' grid
+2-3 2357.77 E fr-est cleanpay:fr-1351-sup|coefficient 160
+5 2480.93 E fr-est cleanpay:fr-1351-sup|coefficient 170
+10 2666.29 E fr-est cleanpay:fr-1351-sup|coefficient 185
+@nl|month|12|2026|Agreement of private security, scale 5, placed by this book.
+0 2999 E nl-est cleanpay:nl-pb|scale 5, first step
+2-3 3114,3172 E nl-est cleanpay:nl-pb|scale 5 after two and three years
+5 3287 E nl-est cleanpay:nl-pb|scale 5 after five years
+10 3518 E nl-est cleanpay:nl-pb|scale 5, last step
+@es|year||2026|Agreement of security companies, employee with a bachelor's degree, placed by this book.
+0 25695.72 E es-pay|employee with a bachelor's degree
+2-3 25695.72 E es-pay|employee with a bachelor's degree
+5 26546 E es-sen es-pay|the same with the growth of a guard's pay
+10 27397 E es-sen es-pay|the same with the growth of a guard's pay
+@pt|month|14|2026|Agreement of security companies, head guard, then supervisor, placed by this book.
+0 1124.51 E pt-est cleanpay:pt-seg|head guard
+2-3 1124.51 E pt-est cleanpay:pt-seg|head guard
+5 1313.82 E pt-est cleanpay:pt-seg|supervisor
+10 1313.82 E pt-est cleanpay:pt-seg|supervisor
+@br|month|13|2026|Agreement of security firms in Rio Grande do Sul, placed by this book.
+0 2211.00 E br-est cleanpay:br-vig|guard
+2-3 2657.60 E br-est cleanpay:br-vig|personal guard
+5 2657.60 E br-est cleanpay:br-vig|personal guard
+10 2994.20 E br-est cleanpay:br-vig|security agent
+@in|month|12|2026|Minimum wages of Karnataka, zones 3 to 1.
+0 23376.43,28285.47 E in-est leis:in-kar|skilled level
+2-3 23376.43,28285.47 E in-est leis:in-kar|skilled level
+5 25714.07,31114.02 E in-est leis:in-kar|highly skilled level
+10 25714.07,31114.02 E in-est leis:in-kar|highly skilled level
+@id|month|12|2026|From the minimum wage of Jakarta, 2026.
+0 5730000 E indpay:id-est-0|the minimum wage of Jakarta
+2-3 5910000 E indpay:id-est-2-3|the same raised by the growth of the civil-service scale
+5 6100000 E indpay:id-est-5|the same raised by the growth of the civil-service scale
+10 6690000 E indpay:id-est-10|the same raised by the growth of the civil-service scale
+@sa|month|12|2026|Class C of the government's wage scale.
+0 4280 E sa-est hosp:sa-cells|first step of class C
+2-3 4690,4895 E sa-est hosp:sa-cells|steps after two and three years
+5 5305 E sa-est hosp:sa-cells|step after five years
+10 6330 E sa-est hosp:sa-cells|step after ten years
+@us|year||2025|Private detectives and investigators, by the spread of pay.
+0 36740 E bls:private-detectives-and-investigators hosp:us-years|the pay below which a tenth of the investigators lie
+2-3 44061 E us-est hosp:us-years|half of the way from there to the median
+5 51220 O bls:private-detectives-and-investigators
+10 55036 E us-est hosp:us-years|the median with a fixed yearly growth
+@uk|year||2025|A wider group of security and protective specialists, full-time.
+0 28256.2 E uk-ashe|the pay below which a tenth of the group lie
+2-3 34702.8 E uk-ashe|the pay below which a quarter of the group lie
+5 34702.8,43957.0 E uk-ashe|between the lower quarter and the median of the group
+10 43957.0 E uk-ashe|the median of the group
+@@people
+private investigators
+46/82/62, 44/90/62, 36/82/56, 26/76/48, 26/74/48
+{103}{13}{108}{13}
+the work is reading, questioning and writing reports that must hold before a court.
+@@img
+private-investigator-files
+An investigator compares papers and photographs at the desk.
+In a small office in Madrid at dusk, a private investigator, a woman in her fifties with short grey-blond hair and reading glasses, in a plain brown jacket, sits at a wooden desk and compares a printed photograph of an empty street corner with handwritten notes; a camera with a long lens, a closed laptop and a stack of cardboard folders beside her; through the window the lights of the city; all papers without readable text.
+@@glance
+The job: Gathers information and evidence for private clients. {{es-48, fr-work}}
+Route in: Studies of up to three years in Spain, a diploma within a year in the Netherlands, no course in Brazil. {{es-dip, nl-dip, br-lim}}
+Licence: Card or licence in France, Spain, the Netherlands and California; none in the UK. {{fr-card, es-dip, nl-dip, ca-exp, uk-list}}
+Hours: More than 40 a week for over half of US investigators; often irregular. {{us-week}}
+Status: Employee or head of an agency, or independent. {{fr-jobs}}
+@@job
+A private investigator finds out facts for somebody who has a lawful interest in them, and sets them down so that they can be used, often before a court. {{es-48, fr-work}}
+- Records: public registers, databases, papers of a case. {{us-tasks}}
+- Interviews: people who know something, asked with care. {{us-tasks, nl-code2}}
+- Watching: persons and places, on foot or from a car, with a camera. {{us-tasks, us-body}}
+- Money: false insurance claims, stolen funds, the standing of a firm. {{us-tasks, us-fin}}
+- People: missing persons, background checks before hiring. {{us-tasks, fr-work}}
+- Reports: what was done, what was found, signed and dated. {{br-def, nl-code2}}
+P Who are the clients? :: Private people, firms, banks, insurers and sometimes local authorities. In France the work reaches from a missing relative to counterfeit goods and industrial spying. American investigators also work on divorces and on the custody of children. {{fr-work, fr-jobs, us-tasks}}
+P A lawful interest. :: In Spain the detective must ask why the client wants to know, and note the reason in the file. Economic, working, family and social life may be looked into, but never what happens inside a home. {{es-48, es-lim}}
+P No police powers. :: A Spanish detective may use no car or badge that could be taken for those of the police. A Brazilian one may not take part in police operations and may help an inquiry only if the client and the head of the police station agree. Portugal forbids private security firms every task that belongs to the courts or the police. {{es-lim, br-lim, pt-lim}}
+P Watching within limits. :: The Dutch code treats shops, hotel lounges and restaurants as places open to everybody. Homes, offices and warehouses may be entered only with the permission of the person entitled. Each method used, from an interview to a hidden camera, must be written down with its reasons. {{nl-code, nl-code2}}
+P After the case. :: Dutch firms keep the file, in case the client or a court returns to it. In Brazil the detective hands over a signed report with the methods used and a conclusion, and may not tell anybody else what was found. {{nl-keep, br-def, br-lim}}
+P One case, one report. :: Spanish law asks for a single report on each case: who ordered it, for what purpose, with which means, by which detectives and with what result. Only facts that bear on the purpose may stand in it. Pictures and recordings are destroyed after three years unless a court or the police need them. {{es-rep}}
+P Asking questions. :: An investigator cannot make anybody talk. The Dutch code says that every interview is voluntary, that the person may leave at any moment, and that the reason and the use of the statement are explained beforehand. {{nl-int}}
+P Inside a firm. :: Dutch firms and public bodies call in investigators when their own rules of conduct may have been broken. The investigator looks for the facts, and the employer decides what follows. {{nl-court, nl-emp}}
+P Hidden cameras. :: They ask for particular care, because secret pictures made unlawfully are a crime in the Netherlands. {{nl-cam}}
+P Offences on request. :: Spanish detectives may also look into offences that are prosecuted only when the injured person asks for it. Fairs, hotels, exhibitions and large shops may call them in to watch what goes on. {{es-48}}
+@@day
+P Half past seven. :: The investigator sits in a parked car across from a garage. An insurer wants to know whether a man who reported a bad back can lift. For an hour nobody comes. {{us-tasks, us-body}}
+P Half past eight. :: The man unloads tyres from a van, one after another. Eleven photographs, each with its time. {{us-tasks}}
+P Eleven o'clock. :: At the office, registers. Two companies share an address and a director; the investigator draws a small diagram for the client's lawyer. {{us-tasks, us-fin}}
+P Three o'clock. :: A meeting with a woman who has not heard from her brother for six years. The investigator asks what she knows, and also why she wants to find him. {{es-lim, fr-work}}
+P Five o'clock. :: The report on the garage: place, time, distance, what could be seen and what could not. No opinion, no guess. {{br-def, us-exact}}
+@@routes
+The way in runs from three courses of study to no rule at all. {{es-dip, uk-2013, br-lim}}
+@@fig
+Upper/secondary/or a job
+Studies or/diploma of/investigator
+Clean record,/card or/licence
+Private/investigator
+Head of an/agency
+California asks for 6{,}000 hours of paid investigative work before its licence.
+es-dip, nl-dip, fr-card, ca-exp, fr-jobs
+@@table
+fr | \loc{Licence professionnelle} (professional bachelor) or a recognised certificate | \nodata | card of the CNAPS, five years | fr-work, fr-card
+nl | diploma \loc{Particulier Onderzoeker}, on the job | within 1 | licence of the firm, permission of the police chief, identity card | nl-dip, nl-lic
+es | \loc{Diploma de detective privado} | 1{,}800 hours, 3 courses | professional identity card | es-dip
+pt | no course in the law on private security | \nodata | nothing that belongs to courts or police | pt-lim
+br | none; training is not required | none | law of 2017: written contract and report | br-def, br-lim
+in | none | none | bill for a licence withdrawn in 2020 | in-bill
+id | none found; the police courses are for guards | \nodata | \nodata | guard:id-gada
+sa | none found; the law on private security is for guards | \nodata | \nodata | guard:sa-law
+us | bachelor's degree or experience | 3 of work (California) | licence of the state after an examination | us-edu, ca-exp
+uk | none | none | no licence for this work among those of the SIA | uk-list, uk-2013
+@@move
+P Moving between countries. :: France gives its card to citizens of the European Union with the training of their own country. Where the trade is not regulated at home, one year of work in the last ten is enough; an adaptation period or a test may be added. {{fr-eu}}
+P Different laws. :: The Dutch code follows European data law; Spain and Brazil have acts of their own for detectives. {{nl-code, es-lim, br-def}}
+@@select
+Where there is a rule, it asks for a clean record first and for training second. {{fr-card, nl-dip, uk-2013}}
+P Spain. :: The diploma takes at least 1{,}800 hours over three courses, at an institute of criminology or another official centre. The identity card follows. {{es-dip}}
+P France. :: The professional card lasts five years. A course of 35 hours in the last two of them is needed to renew it. Studies include law, information research and at least one foreign language. {{fr-card, fr-mac, fr-lang}}
+P Netherlands. :: A trainee may start work at once under a mentor, but must hold the diploma within one year. The chief of police gives permission for each member of the firm. {{nl-dip}}
+P United States. :: California asks for three years of paid investigation, less with a degree in law or police science, and a written examination of two hours. More than a third of the answers to the national survey name a bachelor's degree as the usual education of a new investigator. {{ca-exp, us-edu}}
+P United Kingdom and India. :: The British government announced a licence in 2013; the list of licences of 2026 still has none for investigators. India's bill of 2007 was withdrawn in 2020. {{uk-2013, uk-list, in-bill}}
+P What was planned in Britain. :: The announced licence was to ask for a recognised qualification, a confirmed identity and a check of the criminal record. {{uk-plan}}
+P Skills. :: The French degree trains students to find sources and judge them, to sum up what they have read, and to write and speak clearly. {{fr-lang}}
+P Brazil. :: No course is required. An article of the law of 2017 that asked for training was vetoed before the law came into force. {{br-lim}}
+@@measure
+Base pay of \textbf{employees}; what an independent investigator earns from fees is not shown. No agreement for investigators was found in Europe or Brazil, so France, the Netherlands, Spain, Portugal and Brazil are estimates from the agreements of security firms. The United States show the spread of pay of the trade itself, the United Kingdom that of a wider group. India is an estimate from the minimum wages of Karnataka, Saudi Arabia from the government's wage scale, Indonesia from the minimum wage. Figures marked \textsf{E} are estimates. {{fr-est, nl-est, es-pay, pt-est, br-est, bls:private-detectives-and-investigators, uk-ashe, in-est, sa-est, indpay:id-est-0}}
+@@paytext
+P United States. :: Half of the investigators earned less than \usd{51220} in 2025. The lowest tenth had less than \usd{36740}, the highest more than \usd{97630}. {{bls:private-detectives-and-investigators}}
+P The employer counts. :: With public authorities the American median was \usd{75810}, in finance and insurance \usd{72740}. {{bls:private-detectives-and-investigators}}
+P The same work for the state. :: An investigator in the lowest grade of New York State belongs to grade 14, which runs from \usd{61995} to \usd{75723} a year. {{nyst:grades, guard:us-nyso}}
+P Fees. :: Brazilian law wants the fee and the way of paying it in the written contract. {{br-def}}
+P Outlook. :: American employment is expected to grow by 5 to 6\,\% by 2035, with 3{,}200 openings. {{us-jobs}}
+P United Kingdom. :: The official survey has no separate line for investigators. The group in which this book places them has 32{,}000 full-time jobs and a median of \gbp{43957}; a tenth of it earns less than \gbp{28256}. {{uk-ashe}}
+P Spain. :: No scale for detectives was found. The nearest is that of an employee with a bachelor's degree in a security company, \eur{25696} a year. {{es-pay}}
+@@cond
+- Clock: 57\,\% of US investigators work more than 40 hours a week; 45\,\% have an irregular schedule. {{us-week}}
+- Body: Nearly half sit almost all the time, at a desk or in a car. {{us-body}}
+- Pressure: Tight deadlines every day for 43\,\%, every week for another 46\,\%. {{us-exact}}
+- Conflict: Every week for 29\,\%. {{us-angry}}
+P On the road. :: Three American investigators in ten are in a vehicle every day, and another quarter every week. One in eight works outdoors daily. {{us-body}}
+P Freedom. :: Nearly two in three decide a lot by themselves. Exact work is extremely important for four in five. {{us-free, us-exact}}
+P Angry people. :: Two in three meet unpleasant or angry people at least once a month. {{us-angry}}
+P Weapons. :: A Californian investigator may carry a gun only with a permit of its own. {{ca-gun}}
+P Secrecy. :: The Brazilian law binds a detective to protect sources, to respect the privacy and the image of people, and never to use what was found against the client. {{br-duty}}
+P Before the judge. :: Investigators may have to testify. American and Dutch sources both name it as part of the work. {{nl-court, us-tasks}}
+P In proportion. :: Spanish law sets four tests for each step: it must be reasonable, necessary, suitable and in proportion to its aim. {{es-prop}}
+P Paper. :: Every Spanish case stands in a register, and its report is kept for at least three years. The Dutch code keeps the file for five, because claims can be brought until then. {{es-lim, es-rep, nl-keep}}
+P Agreed in writing. :: In Brazil a contract names the fee, the expected time and the place before the work begins. {{br-def}}
+@@lead
+From employee to head of an agency or independent: the French register names these steps beside posts as head of security in a firm. {{fr-jobs}}
+@@map
+Police officer/or insurance/adjuster
+Private/investigator
+Head of an/agency
+Head of/security
+Insurance/fraud office
+Store/detective
+CCTV/operator
+Personal/protection
+ca-past, fr-jobs, us-tasks
+@@leadtext
+P Own agency. :: In France the head of an agency needs an approval beside the card and an insurance for liability. A Dutch firm needs a licence of the ministry. {{fr-card, fr-mac, nl-lic}}
+P Into a firm. :: Banks and insurers have fraud units of their own, and industry hires heads of security. {{fr-jobs}}
+P Coming from elsewhere. :: California counts years as a police officer, a military police officer or an insurance adjuster as experience. In the Netherlands enforcement officers with police powers need an exemption before they may work for an investigation firm. {{ca-past, nl-lic}}
+P Passing it on. :: Experienced Dutch investigators act as mentors for trainees, with written agreements on time and supervision. {{nl-dip}}
+@@related
+Security guard | security-guard | protects a site instead of asking questions
+Close protection officer | close-protection-officer | protects a person
+CCTV operator | cctv-operator | watches through cameras
+Police officer | - | investigates crimes with public powers; another book of this series
+Loss adjuster | - | assesses damage and claims; another book of this series
+us-tasks, ca-past, fr-jobs

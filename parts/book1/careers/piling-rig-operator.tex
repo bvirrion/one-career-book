@@ -1,0 +1,195 @@
+% ============================================================================
+% Profile: Piling rig operator (slug piling-rig-operator), Book 1, written 2026-12-12 (second run).
+% Codes (not printed): US SOC 47-2072 Pile driver operators; UK SOC 2020 8229 (assumed: the map's codes for the
+% piling attendant are not plant codes); PCS-ESE 621C (assumed); ES CNO-11 83 (assumed).
+% Every figure line ends with a ledger comment naming its rows (sources/ledger/piling-rig-operator.md).
+% Scope: operators of driven, bored and screw piling rigs and foundation rigs, with the piling crew (attendants).
+% Pay: NL A cao Bouw & Infra A/C/D/E (learner, small rig, mobile rig, with diploma); FR E 621C; ES E EES 83;
+% UK E SOC 8229; US E O*NET 47-2072 median, p10 by laborers' ratio; PT/BR/IN/ID/SA groundworker x 0.9887.
+% ============================================================================
+\chapter{Piling rig operator}\label{ch:piling-rig-operator}
+
+\omimg{book1/ai/piling-rig-operator-rig.jpg}{0.7\linewidth}{A piling rig bores a foundation pile on a city building
+site while a piling attendant guides the reinforcement cage.}
+
+\begin{ataglance}
+\glance{The job}{Operates the rigs that drive, bore or screw piles into the ground to carry buildings, bridges and walls: sets up the rig, positions the leader and hammer or auger over each pile, drives or bores it to depth, and maintains the machine.} % ledger: pilin:us-def, pilin:us-tasks, pilin:nl-func
+\glance{Route in}{Usually from piling attendant: an 18- to 24-month level-2 apprenticeship in England, then a level-3 rig operator's role; an operator's diploma raises the Dutch pay group.} % ledger: pilin:uk-std, pilin:nl-func
+\glance{Licence}{None found for the trade; in the Netherlands no work at piling rigs under 18 without an instructor, and a medical every two years for rig operators.} % ledger: pilin:nl-rules
+\glance{Pay}{Gross, a year, in US dollars at 2025 exchange rates: at entry from \usd{1459}--\usd{3731} (India, estimate) to \usd{54670} (United States, estimate); after 10 years from \usd{2203}--\usd{6622} (India, estimate) to \usd{78760} (United States, estimate).} % ledger: pilin:in-est-0, pilin:us-est, pilin:in-est-10
+\glance{Hours}{60\,\% of US pile driver operators work a 40-hour week; 40 in the Dutch construction agreement.} % ledger: pilin:us-ctx, ststfi:nl-bi-week
+\glance{Status}{Employees of piling and foundation contractors, in a crew with attendants.} % ledger: pilin:us-jobs, pilin:uk-occ
+\end{ataglance}
+
+\section{The job}
+
+Where the ground near the surface is too weak to carry a building, a bridge or a quay, piles carry the load down to
+firmer layers. The piling rig operator puts them in. The US database describes pile driver operators who run rigs on
+skids, barges, crawler tracks or cranes to drive piles for retaining walls, bulkheads and the foundations of
+buildings, bridges and piers. % ledger: pilin:us-def
+Its tasks: position the leader with the hoist controls, lift the pile into it and align the hammer, run the hammer to
+the required depth, check the equipment before work, and clean, lubricate and refill it. % ledger: pilin:us-tasks
+
+\paragraph{How many.} The US counts \num{2300} pile driver operators in 2025, with a decline expected to 2035 and about
+200 openings over the ten years. % ledger: pilin:us-jobs
+
+\paragraph{Main specialisations.} Driven piles and sheet piles, hammered or vibrated in; bored and screw piles cast in
+place, and the other foundation rigs (ground anchors, diaphragm walls), which the Dutch agreement groups with them; and
+the specialist roles of the piling crew in England: mud plant operative, tremie operative and charge hand. % ledger: pilin:nl-func, pilin:uk-std
+
+\input{parts/book1/people/piling-rig-operator} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+
+\paragraph{The crew.} The operator works with piling attendants, who load and move materials, measure, mark and cut,
+guide the plant and check the machinery. In the Dutch agreement the crew under the rig sets it up, places the tube,
+pile or sheet pile, and for piles cast in the ground fills the tube with concrete and hangs the reinforcement. % ledger: pilin:uk-occ, pilin:nl-func
+
+\paragraph{The week.} 60\,\% of US pile driver operators work 40 hours; 40 hours in the Dutch construction agreement;
+the legal week is 35 hours in France; Saudi law allows up to 48 (36 in Ramadan for Muslim workers). % ledger: pilin:us-ctx, ststfi:nl-bi-week, elec:fr-35h, plumb:sa-hours
+
+\paragraph{Employers.} Piling and foundation contractors; construction is the US operators' top industry. % ledger: pilin:us-jobs
+
+\section{Routes in}
+
+Operators usually rise from the piling crew; England's apprenticeship trains the attendant, and the Dutch agreement
+pays more to the operator with a recognised operator's diploma. % ledger: pilin:uk-std, pilin:nl-func
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=3.0cm, align=center, minimum height=1.0cm, inner sep=3pt}, >=Stealth]
+\node[box] (sec) at (0,0) {End of compulsory\\schooling};
+\node[box] (co) at (4.4,0.8) {Piling attendant\\apprenticeship};
+\node[box] (lab) at (4.4,-0.8) {Plant operator or\\groundworker};
+\node[box] (q) at (8.8,0) {Piling rig\\operator};
+\node[box] (al) at (13.0,0) {Charge hand or\\piling supervisor};
+\draw[->, omCard, thick] (sec.east) -- (co.west);
+\draw[->, omCard, thick] (sec.east) -- (lab.west);
+\draw[->, omCard, thick] (co.east) -- (q.west);
+\draw[->, omCard, thick] (lab.east) -- (q.west);
+\draw[->, omCard, thick] (q) -- (al);
+\end{tikzpicture}
+\par\smallskip{\small The usual routes; in the US, 53\,\% of operators say a new hire needs a high school diploma.}
+\end{omfigure}
+% ledger: pilin:uk-std, pilin:uk-occ, pilin:us-edu
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Qualification & Years & Licence or registration \\
+\midrule
+France & no course of the trade found; the CAP for public works plant operators & 2 & none found \\ % ledger: plant:fr-cap, elec:fr-cap-years
+Netherlands & no course of the trade found; an operator's diploma (SOMA, SBW or Bouwradius) & \nodata & medical every two years \\ % ledger: pilin:nl-func, pilin:nl-rules
+Spain & no certificate of the trade found & 0 & none found \\
+Portugal & no course of the trade found & 0 & none found \\
+Brazil & no course of the trade found & \nodata & \nodata \\
+India & no route found on an official page read & \nodata & \nodata \\
+Indonesia & no route found on an official page read & \nodata & \nodata \\
+Saudi Arabia & no route found on an official page read & \nodata & \nodata \\
+United States & 53\,\% of new hires need a high school diploma, 21\,\% a post-secondary certificate & 0 & none found \\ % ledger: pilin:us-edu
+United Kingdom & Piling attendant apprenticeship (level 2), with the level-2 NVQ in piling operations; then the rig & 1.5--2 & none found \\ % ledger: pilin:uk-std
+\bottomrule
+\end{tabularx}\par}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} No country read licenses the trade; the Dutch rules on young workers and medicals
+apply to all rig operators there. % ledger: pilin:nl-rules
+
+\section{How selective it is, and where to study}
+
+The employer hires and trains, in every country read; England's apprenticeship is the only course of the piling trade
+found. % ledger: pilin:uk-std, pilin:us-edu
+
+\paragraph{England.} The piling attendant apprenticeship (ST0268, level 2) takes 18 to 24 months, with a funding band of
+up to \gbp{15000}; the apprentice must hold the level-2 NVQ in piling operations, and one without level-1 English and
+maths must reach it. It leads to level-3 specialist roles, among them piling rig operator. % ledger: pilin:uk-std
+
+\paragraph{Netherlands.} The agreement places the operator of a mobile piling or foundation rig in group D, with
+special skill from training or experience, and in group E if he holds the operator's diploma of the SOMA college, SBW
+or Bouwradius. % ledger: pilin:nl-func
+
+\paragraph{The school level asked for.} Low. Among US pile driver operators, 53\,\% say a new hire needs a high school
+diploma, 21\,\% a post-secondary certificate and 19\,\% less than a diploma. % ledger: pilin:us-edu
+
+\section{Pay by experience}
+
+\begin{measure}
+The Dutch figures are agreement minimums (\textsf{A}) of the construction agreement, January 2026, times \num{2080}
+hours: learner operator (group A), small-rig operator (group C), mobile-rig operator (group D) and operator with
+diploma (group E), placed on the points by assumption. The other figures are estimates (\textsf{E}): skilled site
+plant drivers in France (2023), mobile heavy equipment operators in Spain (2022) and mobile machine operators in
+Britain (2025), by assumption; the US pile driver operators' own median (2025), with a 10th percentile scaled from
+construction laborers. Portugal, Brazil, India, Indonesia and Saudi Arabia: the groundworker's figures times 0.99, the
+British ratio of plant operators' to groundworkers' median pay. % ledger: ststfi:nl-bi-a, ststfi:nl-bi-c, ststfi:nl-bi-d, ststfi:nl-bi-e, pilin:nl-est, pilin:fr-bts, pilin:es-ees, pilin:uk-soc, pilin:uk-ashe, pilin:us-pay, pilin:us-p10, pilin:all-ratio
+\end{measure}
+
+\begin{figure}[!htbp]
+\begin{datedfloat}{2026}
+\input{figdata/out/piling-rig-operator_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{piling-rig-operator}{Gross pay of piling rig operators by years of experience, at purchasing-power parity
+(PPP), thousands of international dollars a year; the midpoint of a published range is shown. The table above gives
+local currency and US dollars at market exchange rates.}
+
+\paragraph{What the figures say.} The US median is \usd{73300} (\usd{35.24} an hour), above the US median of
+construction laborers. In the Dutch agreement the operator with diploma is four groups above the learner. % ledger: pilin:us-pay, clab:us-pay-split, pilin:nl-func
+
+\paragraph{How the estimates were made.} The French, Spanish and British surveys give pay by age: work is taken to
+start at about 20 in France and Spain and 22 in Britain, and each point gets its age's pay. In the US, entry is the 10th
+percentile and five years the median. The groundworker's cells used for five countries are traced in that chapter
+(\cref{ch:groundworker}). % ledger: pilin:fr-est-bts, pilin:es-est-ees, pilin:uk-est-ashe, pilin:us-est, pilin:all-ratio
+
+\section{Working conditions}
+
+\begin{itemize}
+\item \textbf{Noise and weather.} 98\,\% of US pile driver operators work outdoors in all weathers every day and 79\,\%
+in uncomfortable noise every day. % ledger: pilin:us-ctx
+\item \textbf{The rig.} 74\,\% are exposed to hazardous equipment every day; the Dutch agreement keeps workers under 18
+away from piling rigs unless an instructor supervises them. % ledger: pilin:us-ctx, pilin:nl-rules
+\end{itemize}
+
+\paragraph{The building sector in figures.} The risks are measured for construction as a whole:
+\begin{itemize}[nosep]
+\item France, 2024: 38.1 accidents with sick leave a year per \num{1000} building employees, and 146 deaths; % ledger: plumb:fr-btp-if, plumb:fr-btp-deaths
+\item Spain, 2025 (provisional): 11.32 fatal accidents per \num{100000} construction workers, against 2.81 for all
+sectors; % ledger: roof:es-con-fatal
+\item Great Britain, 2025/26: 2.4\,\% of construction workers injured in a year and 1.9\,\% with a musculoskeletal
+disorder caused by work, against 1.9\,\% and 1.2\,\% of all workers. % ledger: plumb:uk-con-inj, plumb:uk-con-msd
+\end{itemize}
+
+\section{Where it leads}
+
+\paragraph{Up the crew.} England's apprenticeship sets the ladder: piling attendant, then the level-3 specialist piling
+operative, such as rig operator or charge hand, and with experience the supervision of piling work. % ledger: pilin:uk-std
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!8, rounded corners=2pt, font=\footnotesize,
+    text width=2.7cm, align=center, minimum height=0.95cm, inner sep=2pt},
+    lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (p) at (0,0) {Piling attendant};
+\node[role] (sk) at (3.6,0) {Piling rig\\operator};
+\node[role] (sv) at (7.2,0) {Charge hand or\\piling supervisor};
+\node[lat, text width=3.2cm] (sp) at (11.0,0) {Other plant\\or cranes};
+\draw[->, omCard, thick] (p) -- (sk);
+\draw[->, omCard, thick] (sk) -- (sv);
+\draw[->, omCard, thick, dashed] (sk.south) -- ++(0,-0.3) -| (sp.south);
+\end{tikzpicture}
+\par\smallskip{\small The usual moves; no source read gives the usual years before them. Dashed: a lateral move.}
+\end{omfigure}
+% ledger: pilin:uk-std, pilin:uk-occ
+
+\paragraph{Pay of the next role.} In the official surveys, supervisors of building trades earn a median of
+\gbp{45062} a year in Britain (\usd{59333}), \eur{34853} in Spain in 2022 (\usd{39383}) and \usd{79920} in the US;
+French site foremen are in the band from \eur{40000} to \eur{49999}. % ledger: plumb:next-uk-5330, plumb:next-uk-5330-usd, plumb:next-es-32, plumb:next-es-32-usd, plumb:next-us-supv, plumb:next-fr-481b
+
+\section{Related careers}
+
+Plant operator (\cref{ch:plant-operator}); groundworker (\cref{ch:groundworker}); water well driller
+(\cref{ch:water-well-driller}); tunnel worker (\cref{ch:tunnel-worker}); site investigation driller (\cref{ch:site-investigation-driller}). % ledger: pilin:uk-occ
+
+\label{ch:piling-rig-operator:end}

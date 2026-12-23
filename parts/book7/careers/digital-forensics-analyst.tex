@@ -1,0 +1,238 @@
+% Profile: digital forensics analyst (Book 7, 2026-12-12). Facts: sources/ledger/digital-forensics-analyst.md (prefix
+% dforen); context rows from cybersecurity-analyst.md (cyber: ANSSI survey, ISC2 study), penetration-tester.md
+% (pentest), software-developer.md (dev), nurse.md (nurse: Indian pay matrix cells) and quant.md (quant).
+% Codes (not printed): ISCO-08 2529 (database and network professionals n.e.c.); O*NET-SOC 15-1299.06 Digital
+% Forensics Analysts; UK SOC 2020 2135 cyber security professionals (ASHE estimates); ROME M1844.
+\chapter{Digital forensics analyst}\label{ch:digital-forensics-analyst}
+\omimg{book7/ai/digital-forensics-analyst-lab.jpg}{0.72\linewidth}{A digital forensics analyst takes a seized hard
+drive out of its sealed evidence bag, before copying it through a write-blocker; a colleague logs the exhibit.}
+
+\begin{ataglance}
+\glance{The job}{Recovers, preserves and analyses the data on computers, phones and networks after a crime or an
+attack, so that it can serve as evidence; writes the report and may give evidence in court.}% ledger: dforen:us-desc, dforen:us-tasks, dforen:uk-court
+\glance{Route in}{A degree in computer science, cyber security or digital forensics, or an apprenticeship in the UK; often
+a first post in IT support, networks or development.}% ledger: dforen:uk-ncs-routes, dforen:uk-quals
+\glance{Licence}{None in general; in England and Wales, forensic units must meet the regulator's statutory code for
+the analysis of storage devices.}% ledger: dforen:uk-fsr
+\glance{Pay}{In US dollars, entry from \usd{3474}--\usd{5549} (Indonesia, estimate) to \usd{77900} (United States,
+estimate); after 10 years from \usd{8316} (India, public scale) to \usd{147876} (United States). Cells marked E are
+estimates.}% ledger: dforen:id-est-0, dforen:us-est-0, dforen:in-s-10, dforen:us-g-10
+\glance{Hours}{Full time, 37 to 40 hours a week in the UK; on-call rotas in some units; occasional evenings.}% ledger: dforen:uk-ncs-hours, dforen:uk-hours
+\glance{Status}{Employees of police forces, government laboratories, consultancies, banks and accountancy firms; some
+self-employed consultants.}% ledger: dforen:uk-emp, dforen:uk-prog
+\end{ataglance}
+
+\section{The job}
+A fraud leaves its traces in e-mails and spreadsheets, a burglary gang in the phones of its members, a ransomware
+attack in the logs of the servers it encrypted. The digital forensics analyst finds those traces and makes them
+usable as evidence. The US occupational database describes the job as investigating computer-based crimes by
+collecting digital evidence, such as media and logs from intrusions, analysing it, and preserving and presenting it
+in criminal, fraud, counterintelligence and law enforcement cases.% ledger: dforen:us-desc
+
+\paragraph{The tasks.} The first rule is never to change the original. The analyst makes an exact copy of each
+disk, phone or memory card, the ``image'', and works on the copy; the original is sealed and every hand it passes
+through is recorded. The work then follows a list that the US database and the English careers service give in
+much the same words: examine laptops, phones and tablets; recover lost, deleted or damaged data; investigate operating
+and file systems; check the signatures of files to find hidden ones; recover or decrypt seized data; trace data
+trails and phone records; record each step; and write the report, sign statements and give
+evidence.% ledger: dforen:us-tasks, dforen:uk-ncs-tasks
+
+\paragraph{Two branches.} In criminal cases the evidence must stand in court, and the analyst works for the police,
+a government laboratory or a firm hired by the defence or the prosecution. In companies the same skills serve
+incident response: after a cyber attack, the analyst finds how the attackers got in, what they took and how long
+they stayed. The US salary-data firm describes this side: forensic analysis of computer systems and servers,
+investigation of security incidents, recovery of e-mails and databases.% ledger: dforen:us-desc, dforen:us-g-desc
+
+\paragraph{The tools.} The UK graduate careers service names commercial forensic suites and phone-extraction
+tools among those in use; scripting and knowledge of file systems, networks and phones do the rest.% ledger: dforen:uk-quals
+
+\paragraph{Who employs them.} The UK graduate careers service lists cyber security and forensics consultancies, banks and
+accountancy firms, government departments, the intelligence services, IT and telecoms firms, the police and law
+enforcement, and the public sector, health included; it names GCHQ, MI5 and the National Crime Agency. No country
+counts the job apart: the US Bureau of Labor Statistics files it under ``computer occupations, all other'', a group
+of 471,200 jobs in 2025.% ledger: dforen:uk-emp, dforen:us-wage
+
+\input{parts/book7/people/digital-forensics-analyst} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+No source gives the analyst's day by the clock; the tasks give its parts. A day in a police or laboratory unit
+starts with the cases in hand: devices arrive in sealed bags with their paperwork, are logged, imaged and put back
+under seal. Hours go to the analysis itself, searching an image for the files, messages, locations and times that
+the investigators asked about, and checking that every finding can be repeated by another examiner. Then comes
+writing: a report the court and the lawyers can follow, and sometimes a statement or an appearance as an expert
+witness. In incident response the order changes: the call comes when the attack is found, and the first hours go to
+securing logs and memory before they are lost.% ledger: dforen:us-tasks, dforen:uk-ncs-tasks, dforen:uk-court
+
+\paragraph{The week.} The English careers service gives 37 to 40 hours a week, with occasional evenings; the graduate
+careers service adds that some organisations need round-the-clock cover through an on-call rota, and that both full-
+and part-time posts exist. In the US database, 63\,\% of analysts give 40 hours as their typical week. The law caps
+the week: 48 hours on average in the United Kingdom unless the worker opts out; 44 hours in Brazil, cut by a
+constitutional amendment of October 2026 to 42 and then 40; 40 in Indonesia; 48 in Saudi Arabia. The Spanish IT
+agreement caps the year at 1,800 hours.% ledger: dforen:uk-ncs-hours, dforen:uk-hours, dforen:us-week, dev:uk-48h, dev:br-week, dev:id-week, dev:sa-week, dev:es-1800
+
+\paragraph{Where.} In a laboratory or an office, at a client's business, and at times at a crime scene, where the
+analyst helps the investigators find and secure the devices.% ledger: dforen:uk-ncs-hours, dforen:uk-court
+
+\paragraph{Employed or self-employed.} Most are employees. With experience some work as self-employed consultants,
+instructed in particular by lawyers.% ledger: dforen:uk-prog
+
+\section{Routes in}
+No country licenses the analyst in general. The English careers service lists degrees or postgraduate study in
+forensic computing and security, computer science, cyber security, digital forensics or financial technology; and four
+apprenticeships of two to four years: Cyber Security Technologist (level 4), Digital Forensic Technician (level 4),
+Cyber Security Technical Professional (a level-6 degree apprenticeship) and Advanced Digital Forensic Professional
+(level 7). Many start as IT support technicians, network engineers or junior developers and learn forensics on the
+job. In the US database, 56\,\% of new hires needed a bachelor's degree, 22\,\% a two-year associate's degree and
+15\,\% some college.% ledger: dev:all-licence, dforen:uk-ncs-routes, dforen:us-edu
+
+\paragraph{Certifications and rules.} The UK graduate careers service names the CREST and GIAC certifications; the
+professional bodies are the Chartered Institute of Information Security and BCS. Some law enforcement and government
+posts require a security clearance. In England and Wales, the Forensic Science Regulator's statutory code applies to
+five digital activities, among them the capture and analysis of data from storage devices, cell site analysis and the
+recovery of CCTV footage; where the code requires an international standard, the unit shows compliance through UKAS
+accreditation.% ledger: dforen:uk-quals, dforen:uk-ncs-prog, dforen:uk-fsr
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=0.95cm, execute at begin node=\hyphenpenalty10000\relax}, box/.default=white, >=Stealth]
+\node[box=omGlance!12] (deg) at (0,0.8) {Degree in computing,\\cyber security or\\digital forensics};
+\node[box=omGlance!12] (app) at (0,-1.0) {Apprenticeship,\\levels 4 to 7 (UK)};
+\node[box] (it) at (4.0,-1.0) {IT support,\\networks or\\development};
+\node[box] (tr) at (7.9,0) {Forensic training\\on the job,\\certifications};
+\node[box=omGlance!25, font=\footnotesize\bfseries] (fa) at (11.8,0) {Digital forensics\\analyst};
+\draw[->] (deg.east) -- (tr.west); \draw[->] (deg.east) -- (it.north west);
+\draw[->] (app.east) -- (it.west); \draw[->] (it.east) -- (tr.west);
+\draw[->] (tr) -- (fa);
+\end{tikzpicture}
+\par\smallskip{\small The routes in: a degree or an apprenticeship, often a first post in IT, then forensic training
+and certifications.}
+\end{omfigure}% ledger: dforen:uk-ncs-routes, dforen:uk-quals
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.0cm}>{\centering\arraybackslash}p{1.35cm}l@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & ISCED & Years & Licence \\
+\midrule
+France & engineering degree or \loc{master} in computing or cyber security & 7 & 5 & none \\% ledger: quant:fr-ing, quant:fr-master, cyber:fr-anssi-dip
+Netherlands & HBO or WO bachelor in computing & 6 & 3--4 & none \\% ledger: quant:nl-bachelor
+Spain & \loc{grado} in computer engineering; \loc{máster} in cyber security & 6; 7 & 4+1 & none \\% ledger: dev:es-grado
+Portugal & \loc{licenciatura} in computer engineering & 6 & 3 & none \\% ledger: dev:pt-lic
+Brazil & \loc{bacharelado} in computer science & 6 & 3,200 h & none \\% ledger: dev:br-bach
+India & B.Tech in computer science; M.Sc.\ in digital forensics & 6; 7 & 4; 2 & none \\% ledger: dev:in-ug, dforen:in-nfsu
+Indonesia & \loc{sarjana} (S1) in informatics & 6 & 4 & none \\% ledger: dev:id-s1
+Saudi Arabia & bachelor's in computing & 6 & 3--4 & none \\% ledger: dev:sa-bach
+United States & bachelor's in computer science or a related field & 6 & 4 & none \\% ledger: dforen:us-edu, dev:us-bach-years
+United Kingdom & degree, or apprenticeship (levels 4--7) & 4--7 & 2--4 & code for units \\% ledger: dforen:uk-ncs-routes, dforen:uk-fsr, dev:uk-degree-years
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\paragraph{Moving between countries.} Degrees and certifications travel; evidence rules, accreditation and security
+clearances are national, and a court decides who may give evidence before it.% ledger: dforen:uk-fsr, dforen:uk-quals, dforen:uk-court
+
+\section{How selective it is, and where to study}
+The degrees are those of the developer and the cybersecurity analyst, from open universities to very selective
+engineering schools; the table gives the computing schools and their admission figures. Some universities teach the
+subject by name: the English careers service lists degrees in forensic computing and in digital forensics, and India
+has a university for the forensic sciences, the National Forensic Sciences University, whose two-year M.Sc.\ in
+Digital Forensics and Information Security (80 credits) prepares for posts such as digital forensics analyst,
+cybercrime investigator and scientific officer. Its M.Sc.\ in forensic science admits through the national postgraduate
+entrance test, CUET (PG), then a merit list.% ledger: dforen:uk-ncs-routes, dforen:in-nfsu, dforen:in-nfsu-pg
+
+\input{parts/book7/schools/computing}
+
+\paragraph{What employers look at.} The graduate careers service notes that an entry-level IT or cyber security
+post is a way in without a degree, that a postgraduate degree helps after an unrelated first degree, and that
+security clearance is needed for some law enforcement and government posts. In India, public laboratories recruit by grade:
+the Delhi forensic laboratory's junior scientific officer (cyber forensic) is a gazetted post with recruitment rules
+of its own.% ledger: dforen:uk-quals, dforen:in-jso
+
+\FloatBarrier
+\needspace{0.12\textheight}% keeps the heading with the first paragraph
+\section{Pay by experience}
+\paragraph{What official statistics give.} No country publishes the pay of digital forensics analysts apart. In the
+United States the wider group ``computer occupations, all other'' had a median of \usd{116580} in 2025; in the United
+Kingdom the median of cyber security professionals in full-time jobs was \gbp{55180} in 2025.% ledger: dforen:us-wage, dforen:uk-ashe
+
+\begin{measure}[What the pay figures measure]
+\textbf{G}, salary guides: a salary-data firm's levels of computer forensics analysts in the United States (2--4,
+4--7 and 7 or more years), and the UK graduate careers service's starting pay. \textbf{S}, a public scale in India:
+the Delhi forensic laboratory's junior scientific officer (cyber forensic) on pay level 7, basic pay without the
+allowances, one step a year. \textbf{E}, estimates. In the United States, entry follows the developer's growth below
+the first level; in the United Kingdom, the later points follow the official median of cyber security professionals
+along the age profile of their professional group. No guide of the other seven countries has a forensics row, so a
+ratio is used: the software developer's pay (\cref{ch:software-developer}) times the US firm's forensics/developer
+ratio (0.95 at entry and at 2--3 years, 0.97 at 5 years, 0.86 at 10 years). All figures are gross base
+pay.% ledger: dforen:us-g-2, dforen:uk-pay, dforen:in-jso, dforen:in-s-0, dforen:us-est-0, dforen:uk-est-ashe, dforen:fr-est-0, dforen:fr-est-10
+\end{measure}
+
+\paragraph{What makes pay grow.} Experience, accreditation and the move to senior or lead analyst. The English
+careers service gives \gbp{30000} for a starter and \gbp{65000} for an experienced analyst; the graduate careers
+service gives \gbp{35000}--\gbp{50000} with experience and \gbp{60000} or more for a senior analyst, a specialist or a
+manager, mainly in larger organisations and specialist consultancies. In the US levels the average rises from
+\usd{102449} at 2--4 years to \usd{147876} at 7 years and more, and \usd{174775} at the fourth level. In India
+the public post moves one cell of the pay level a year, and allowances come on top of the basic pay in the
+table.% ledger: dforen:uk-ncs-pay, dforen:uk-pay, dforen:us-g-2, dforen:us-g-10, dforen:in-s-0, nurse:in-incr
+
+\begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
+\input{figdata/out/digital-forensics-analyst_pay.tex}
+\end{dated}
+
+\paychart{digital-forensics-analyst}{Gross pay of digital forensics analysts by years of experience, at
+purchasing-power parity, thousands of international dollars a year (midpoint of a published range).}
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Disturbing material.} Investigations can involve indecent images and terrorist communications.% ledger: dforen:uk-court
+\item \textbf{Court.} Findings are tested by the other side; the analyst may be cross-examined as an expert
+witness.% ledger: dforen:uk-court
+\item \textbf{Deadlines and on-call.} In the US database, 48\,\% face time pressure at least once a week; some UK units
+run an on-call rota for round-the-clock cover.% ledger: dforen:us-time, dforen:uk-hours
+\item \textbf{Consequences of error.} A changed original or a broken chain of custody can make evidence unusable;
+36\,\% of US analysts call the consequence of an error very serious.% ledger: dforen:us-error, dforen:us-tasks
+\item \textbf{Stress.} In France, 62\,\% of the security professionals surveyed by the national security agency find
+their work stressful; 68\,\% of the ISC2 study's respondents are satisfied with their job.% ledger: cyber:fr-anssi-stress, cyber:isc2-sat
+\end{itemize}
+
+\section{Where it leads}
+\paragraph{Senior analyst and manager.} The English careers service gives the path: senior or lead analyst, IT security
+co-ordinator, and manager of a digital forensic investigations department; the graduate careers service adds team
+leadership in forensics or cyber security, at \gbp{60000} or more for a senior, specialist or manager.% ledger: dforen:uk-ncs-prog, dforen:uk-pay
+
+\paragraph{Consultant and expert witness.} With experience, consultancy of one's own, instructed by firms and
+lawyers, and work as an expert witness.% ledger: dforen:uk-prog, dforen:uk-court
+
+\paragraph{Lateral moves.} The graduate careers service names cyber security analysis
+(\cref{ch:cybersecurity-analyst}), incident response and penetration testing (\cref{ch:penetration-tester}); the
+English careers service names cyber security consultancy.% ledger: dforen:uk-prog, dforen:uk-ncs-prog
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, rounded corners=2pt, fill=#1, font=\footnotesize, align=center,
+    text width=2.9cm, minimum height=1.05cm, execute at begin node=\hyphenpenalty10000\relax}, role/.default=white,
+    side/.style={role=omGlance!8, dashed}, >=Stealth]
+\node[role] (it) at (0,0) {IT support,\\networks or\\development};
+\node[role=omGlance!25, font=\footnotesize\bfseries] (a) at (4.2,0) {Digital forensics\\analyst};
+\node[role] (lead) at (8.4,0) {Senior or\\lead analyst};
+\node[role] (mgr) at (12.6,0) {Manager of a\\forensics unit};
+\node[side] (sec) at (2.6,-2.4) {Cybersecurity\\analyst or\\incident response};
+\node[side] (pen) at (6.2,-2.4) {Penetration\\tester};
+\node[side] (con) at (9.8,-2.4) {Consultant or\\expert witness};
+\draw[->, omCard, thick] (it) -- (a);
+\draw[->, omCard, thick] (a) -- (lead);
+\draw[->, omCard, thick] (lead) -- (mgr);
+\draw[omCard!70, dashed] (a.south) -- (4.2,-1.3) -- (9.8,-1.3);
+\draw[omCard!70, dashed] (4.2,-1.3) -- (2.6,-1.3);
+\foreach \n/\x in {sec/2.6,pen/6.2,con/9.8} \draw[->, omCard!70, dashed] (\x,-1.3) -- (\n.north);
+\end{tikzpicture}
+\par\smallskip{\small Where the job leads. Solid arrows: steps up in forensics; dashed: moves to defence, to testing,
+or to consultancy. No source gives the years of each step.}
+\end{omfigure}% ledger: dforen:uk-ncs-prog, dforen:uk-prog
+
+\section{Related careers}
+Next to the digital forensics analyst in this book are the cybersecurity analyst (\cref{ch:cybersecurity-analyst}),
+who detects the attacks the analyst later reconstructs, the penetration tester (\cref{ch:penetration-tester}) and the
+security engineer (\cref{ch:security-engineer}). Other books of the series profile the cybercrime investigator and the
+forensic police technician, who work on the same cases from the police side.% ledger: dforen:uk-prog, dforen:uk-emp
+
+\label{ch:digital-forensics-analyst:end}

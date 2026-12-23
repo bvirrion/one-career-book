@@ -1,0 +1,38 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2000,2000,month,12,2026,G,base,winem:fr-pay,National youth information centre: oenologist at the start and with experience.,
+fr,2-3,2277,2277,month,12,2026,E,base,winem:fr-est-2-3 winem:fr-min,,minimum of a middle position of the wine agreement assumed
+fr,5,2500,3000,month,12,2026,G,base,winem:fr-pay,,
+fr,10,3331,3331,month,12,2026,E,base,winem:fr-est-10 winem:fr-min,,minimum of position 9 of the wine agreement assumed
+nl,0,3096,3096,month,12,2026,E,base,winem:nl-est-0 winem:nl-g,"No pay of the job found: pay of a brewery, one group above the all-round operator, by years in the job.",pay group G of a brewery assumed
+nl,2-3,3233,3291,month,12,2026,E,base,winem:nl-est-2-3 winem:nl-g,,pay group G of a brewery assumed
+nl,5,3425,3425,month,12,2026,E,base,winem:nl-est-5 winem:nl-g,,pay group G of a brewery assumed
+nl,10,3752,3752,month,12,2026,E,base,winem:nl-est-10 winem:nl-g,,pay group G of a brewery assumed
+es,0,31133.43,31133.43,year,,2025,A,base,winem:es-cava winem:es-cava-g,"Cava and sparkling wines of Catalonia, group 5, work linked to oenology; with the extra payments.",
+es,2-3,31133.43,31133.43,year,,2025,A,base,winem:es-cava winem:es-cava-g,,
+es,5,33546.52,33546.52,year,,2025,E,base,winem:es-est-5 winem:es-cava winem:es-cava-g,,"move to group 4, head of laboratory or cellars, assumed"
+es,10,39772,39772,year,,2025,E,base,winem:es-est-10 winem:es-cava winem:es-cava-g,,"move to group 2, technical director, assumed"
+pt,0,1279.89,1279.89,month,14,2026,A,base,winem:pt-mad occth:pt-14,"Madeira wine trade, wine technician; without the seniority supplements.",
+pt,2-3,1279.89,1279.89,month,14,2026,A,base,winem:pt-mad occth:pt-14,,
+pt,5,1279.89,1279.89,month,14,2026,A,base,winem:pt-mad occth:pt-14,,
+pt,10,1573.45,1573.45,month,14,2026,E,base,winem:pt-est-10 winem:pt-mad occth:pt-14,,"move to grade I, management, assumed"
+br,0,12814.61,12814.61,month,13,2025,S,base,fdsc:br-emb occth:br-13,"Researcher at the national farm research company, whose posts in 2024 included oenology, with a master's degree; no pay of a private winery found.",
+br,2-3,13436.71,13436.71,month,13,2025,E,base,winem:br-est-2-3 fdsc:br-emb binf:br-est-2-3,,growth of the public research scale assumed
+br,5,14089.01,14089.01,month,13,2025,E,base,winem:br-est-5 fdsc:br-emb binf:br-est-5,,growth of the public research scale assumed
+br,10,16500.83,16500.83,month,13,2025,E,base,winem:br-est-10 fdsc:br-emb binf:br-est-10,,growth of the public research scale assumed
+in,0,25000,25000,month,12,2026,E,base,winem:in-est-0 fdsc:in-yp,No pay of the job found: project posts of a public institute for food technology.,young professional in food technology assumed
+in,2-3,31000,31000,month,12,2026,E,base,winem:in-est-2-3 fdsc:in-ys,,project associate with a master's assumed
+in,5,45000,45000,month,12,2026,E,base,winem:in-est-5 fdsc:in-ys,,associate in product development assumed
+in,10,55000,55000,month,12,2026,E,base,winem:in-est-10 fdsc:in-ys,,young scientist with experience assumed
+id,0,5730000,5730000,month,12,2026,E,base,winem:id-est-0 indpay:id-est-0 minw:id-ump,"No pay of the job found: the Jakarta minimum wage of 2026, raised by the steps of the civil service.",the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,winem:id-est-2-3 indpay:id-est-2-3 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,winem:id-est-5 indpay:id-est-5 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,winem:id-est-10 indpay:id-est-10 minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,none,,,,,,,,barten:sa-ban,,
+us,0,43905,43905,year,,2025,E,base,winem:us-est-0 brewr:us-pay brewr:us-group,National wages of a wider group that names the winemaker: from below the median to the 90th percentile.,half way from the 10th percentile to the median
+us,2-3,51610,51610,year,,2025,E,base,winem:us-est-2-3 brewr:us-pay brewr:us-group,,median of the group
+us,5,65680,65680,year,,2025,E,base,winem:us-est-5 brewr:us-pay brewr:us-group,,half way from the median to the 90th percentile
+us,10,79750,79750,year,,2025,E,base,winem:us-est-10 brewr:us-pay brewr:us-group,,90th percentile of the group
+uk,0,28000,32000,year,,2026,E,base,winem:uk-est-0 brewr:uk-pay,"No pay of the job could be read: the usual pay of brewers, from the start to head brewer.",starting pay of a technical brewer assumed
+uk,2-3,35000,35000,year,,2026,E,base,winem:uk-est-2-3 brewr:uk-pay,,pay of a brewer with experience assumed
+uk,5,35000,45000,year,,2026,E,base,winem:uk-est-5 brewr:uk-pay,,pay of an experienced technical brewer assumed
+uk,10,35000,50000,year,,2026,E,base,winem:uk-est-10 brewr:uk-pay,,pay of a head brewer assumed

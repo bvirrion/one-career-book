@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,S,base,minw:fr-smic trav:fr-advise,"Tour operators and guides agreement: adviser, groups A and B, replaced by the legal minimum; then experienced adviser.",
+fr,2-3,1897.35,1936.25,month,12,2026,A,base,trav:fr-scale trav:fr-advise,,
+fr,5,2033.06,2033.06,month,12,2025,E,base,trava:fr-est,,"experienced adviser, group C, with the premium of 5 years"
+fr,10,2198.03,2198.03,month,12,2025,E,base,trava:fr-est,,"experienced adviser, group D, with the premium of 10 years"
+nl,0,2543.05,2543.05,month,12,2026,S,base,trav:nl-floor trav:nl-jobs,"Travel trade agreement, September 2026: seller, groups 2 and 3, without the 8\,\% holiday allowance; the legal minimum at entry.",
+nl,2-3,2543.05,2636.68,month,12,2026,A,base,trav:nl-scale trav:nl-floor,,
+nl,5,2716.57,2716.57,month,12,2026,E,base,trava:nl-est,,one per cent a year above the group's minimum
+nl,10,2855.15,2855.15,month,12,2026,E,base,trava:nl-est,,same method
+es,0,17094,19501.44,year,,2026,A,base,minw:es-smi trav:es-entry trav:es-scale trava:es-path,"State agreement of travel agencies, 2025, 16 payments: from basic training (legal minimum of 2026) to a higher vocational diploma.",
+es,2-3,1118.19,1218.84,month,16,2025,A,base,trav:es-entry trav:es-scale trava:es-path,,
+es,5,1118.19,1328.53,month,16,2025,A,base,trav:es-entry trav:es-scale trava:es-path,,
+es,10,1328.53,1464.72,month,16,2025,A,base,trav:es-entry trav:es-scale trava:es-path,,
+pt,0,938.40,938.40,month,14,2026,A,base,trav:pt-scale trav:pt-rule,"Travel agencies agreement, July 2026: tourism technician.",
+pt,2-3,979.35,979.35,month,14,2026,A,base,trav:pt-scale trav:pt-rule,,
+pt,5,1027.95,1027.95,month,14,2026,E,base,trav:pt-scale,,"second grade, a step chosen by this book"
+pt,10,1087.49,1087.49,month,14,2026,E,base,trav:pt-scale,,"first grade, a step chosen by this book"
+br,0,2407.90,2407.90,month,13,2026,E,base,trava:br-est indpay:br-pr-4,"No agreement could be opened.","the regional minimum of the state of Paraná for technicians of secondary level"
+br,2-3,2407.90,2407.90,month,13,2026,E,base,trava:br-est indpay:br-pr-4,,same method
+br,5,2480.14,2480.14,month,13,2026,E,base,trava:br-est indpay:br-imb-step,,the same with one grade of 3 per cent every five years
+br,10,2554.54,2554.54,month,13,2026,E,base,trava:br-est indpay:br-imb-step,,same method
+in,0,22411,22411,month,12,2025,E,base,trava:in-est hosp:in-delhi,"No published figure could be read for this career.",Delhi's legal minimum wage for skilled workers
+in,2-3,22411,22411,month,12,2025,E,base,trava:in-est hosp:in-delhi,,same method
+in,5,24356,24356,month,12,2025,E,base,trava:in-est hosp:in-delhi,,Delhi's legal minimum wage for supervisory staff and graduates
+in,10,24356,24356,month,12,2025,E,base,trava:in-est hosp:in-delhi,,same method
+id,0,5730000,5730000,month,12,2026,E,base,indpay:id-est-0 minw:id-ump,"Minimum wage of Jakarta 2026, without the yearly holiday allowance.",the legal minimum of Jakarta
+id,2-3,5910000,5910000,month,12,2026,E,base,indpay:id-est-2-3,,the same times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,indpay:id-est-5,,same method
+id,10,6690000,6690000,month,12,2026,E,base,indpay:id-est-10,,same method
+sa,0,4000,4000,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,"A Saudi employee; half of the travel agents of a firm must be Saudi.",the pay at which a Saudi counts fully in the employment quota
+sa,2-3,4370,4370,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,the same with the steps of the government scale
+sa,5,4930,4930,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,same method
+sa,10,5850,5850,month,12,2026,E,base,hrec:sa-est minw:sa-nitaqat,,same method
+us,0,34610,34610,year,,2025,E,base,trava:us-est bls:travel-agents hosp:us-years,"National wages of travel agents, 2025, commissions included.",10th percentile of annual wages taken as entry pay
+us,2-3,42470,42470,year,,2025,E,base,trava:us-est bls:travel-agents hosp:us-years,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,50160,50160,year,,2025,E,base,trava:us-est bls:travel-agents hosp:us-years,,the median annual wage
+us,10,53900,53900,year,,2025,E,base,trava:us-est bls:travel-agents hosp:us-years,,the median times the Dutch 5-to-10-year rise
+uk,0,24784.50,24784.50,year,,2026,S,base,hosp:uk-nlw-year minw:uk-nlw,"National Living Wage (21 and over), April 2026, at 37.5 hours a week; then travel agents in the national survey.",
+uk,2-3,26710,26710,year,,2025,E,base,trava:uk-est trav:uk-ashe hosp:uk-trade,,halfway from the legal minimum to the 5-year figure
+uk,5,28640,28640,year,,2025,E,base,trava:uk-est trav:uk-ashe hosp:uk-trade,,the occupation's full-time median times the ratio of ages 22--29
+uk,10,30430,30430,year,,2025,E,base,trava:uk-est trav:uk-ashe hosp:uk-trade,,the same with the ratio of ages 30--39

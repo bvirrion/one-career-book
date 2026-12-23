@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,E,base,cpump:fr-est-bts cpump:fr-bts,,"BTS 2023 PCS 621C, ages 19-22"
+fr,2-3,30000,34999,year,,2023,E,base,cpump:fr-est-bts cpump:fr-bts,,"BTS 2023 PCS 621C, ages 23-26"
+fr,5,30000,34999,year,,2023,E,base,cpump:fr-est-bts cpump:fr-bts,,"BTS 2023 PCS 621C, ages 23-26"
+fr,10,30000,34999,year,,2023,E,base,cpump:fr-est-bts cpump:fr-bts,,"BTS 2023 PCS 621C, ages 27-30"
+nl,0,20.0,20.0,hour,2080,2025,E,base,cpump:nl-est cpump:nl-cbs,,"the lower quartile of the occupation's hourly pay, taken as entry pay"
+nl,2-3,21.92,21.92,hour,2080,2025,E,base,cpump:nl-est cpump:nl-cbs ststfi:nl-share,,between the lower quartile and the median (Dutch scale)
+nl,5,23.8,23.8,hour,2080,2025,E,base,cpump:nl-est cpump:nl-cbs,,the occupation's median hourly pay
+nl,10,25.57,25.57,hour,2080,2025,E,base,cpump:nl-est cpump:nl-cbs ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+es,0,16200,16200,year,,2022,E,base,cpump:es-est-ees cpump:es-ees cpump:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 20"
+es,2-3,16550,16550,year,,2022,E,base,cpump:es-est-ees cpump:es-ees cpump:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 22.5"
+es,5,18320,18320,year,,2022,E,base,cpump:es-est-ees cpump:es-ees cpump:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 25"
+es,10,21860,21860,year,,2022,E,base,cpump:es-est-ees cpump:es-ees cpump:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 30"
+pt,0,961,1710,month,14,2026,E,base,cpump:pt-est-0 plant:pt-wi-start cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+pt,2-3,977,1800,month,14,2026,E,base,cpump:pt-est-2-3 plant:pt-est-2-3 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+pt,5,992,1880,month,14,2026,E,base,cpump:pt-est-5 plant:pt-wi-5y cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+pt,10,1070,2020,month,14,2026,E,base,cpump:pt-est-10 plant:pt-est-10 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+br,0,2680,3300,month,13,2024,E,base,cpump:br-est-0 elec:br-cct-q1 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+br,2-3,2820,3560,month,13,2024,E,base,cpump:br-est-2-3 plant:br-est-2-3 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+br,5,2960,3820,month,13,2024,E,base,cpump:br-est-5 plant:br-est-5 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+br,10,3180,4100,month,13,2024,E,base,cpump:br-est-10 plant:br-est-10 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+in,0,19500,59700,month,12,2026,E,base,cpump:in-est-0 plant:in-est-0 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+in,2-3,20400,64700,month,12,2026,E,base,cpump:in-est-2-3 plant:in-est-2-3 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+in,5,21200,69500,month,12,2026,E,base,cpump:in-est-5 plant:in-est-5 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+in,10,22800,74600,month,12,2026,E,base,cpump:in-est-10 plant:in-est-10 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+id,0,3890000,7150000,month,12,2026,E,base,cpump:id-est-0 plant:id-est-0 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+id,2-3,4150000,7280000,month,12,2026,E,base,cpump:id-est-2-3 plant:id-est-2-3 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+id,5,4400000,7410000,month,12,2026,E,base,cpump:id-est-5 plant:id-est-5 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+id,10,4730000,7960000,month,12,2026,E,base,cpump:id-est-10 plant:id-est-10 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+sa,0,1660,3050,month,12,2025,E,base,cpump:sa-est-0 plant:sa-est-0 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+sa,2-3,1560,2940,month,12,2025,E,base,cpump:sa-est-2-3 plant:sa-est-2-3 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+sa,5,1460,2830,month,12,2025,E,base,cpump:sa-est-5 plant:sa-est-5 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+sa,10,1570,3040,month,12,2025,E,base,cpump:sa-est-10 plant:sa-est-10 cpump:all-ratio,,the plant operator's pay in the same country times the ratio of 1 (the US counts the trade with construction equipment operators)
+us,0,41550,41550,year,,2025,E,base,cpump:us-est plant:us-pay-p10,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,50680,50680,year,,2025,E,base,cpump:us-est plant:us-pay-p10 plant:us-pay-p50 ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,59600,59600,year,,2025,E,base,cpump:us-est plant:us-pay-p50,,the median annual wage
+us,10,64040,64040,year,,2025,E,base,cpump:us-est plant:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
+uk,0,33580,33580,year,,2025,E,base,cpump:uk-est-ashe cpump:uk-ashe cpump:uk-ashe-age,,"ASHE 2025 SOC 8229 median x group 82 age profile, age 22"
+uk,2-3,33580,33580,year,,2025,E,base,cpump:uk-est-ashe cpump:uk-ashe cpump:uk-ashe-age,,"ASHE 2025 SOC 8229 median x group 82 age profile, age 24.5"
+uk,5,34100,34100,year,,2025,E,base,cpump:uk-est-ashe cpump:uk-ashe cpump:uk-ashe-age,,"ASHE 2025 SOC 8229 median x group 82 age profile, age 27"
+uk,10,36710,36710,year,,2025,E,base,cpump:uk-est-ashe cpump:uk-ashe cpump:uk-ashe-age,,"ASHE 2025 SOC 8229 median x group 82 age profile, age 32"

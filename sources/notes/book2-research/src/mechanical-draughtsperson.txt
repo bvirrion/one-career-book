@@ -1,0 +1,111 @@
+@title Mechanical draughtsperson
+@note Codes (not printed): ISCO-08 3118; UK SOC 2020 3120; US SOC 17-3013, GS 0802 (former 0818); PCS-ESE 472A/473B; CNO-11 3110; ROME H1203.
+@note Scope: drawings and models of machines and parts in industry. Building and architectural drawing belongs to Book 1.
+@note Pay: ES A engineering agreement (names the post); FR, NL A metal agreements; PT A names the post; BR S INB (names the post) then E; IN S space agency Draughtsman B; ID E Batam minimum wage; SA S class D; US S General Schedule 0802; UK E ASHE 3120.
+@img 0.76 | From the part to the drawing. More often it goes the other way.
+@g The job | Turns an idea for a machine into models and drawings from which it can be made. | mdraw:fr-job, mdraw:us-job
+@g Route in | A course in technical drawing or mechanical design, two to four years, or an apprenticeship. | mdraw:in-dgt, mdraw:nl-tc, mdraw:uk-se
+@g Licence | None found; some calculations are reserved to engineers in Portugal. | mdraw:br-inb, mdraw:pt-post
+@g Pay | PAYLINE | auto
+@g Hours | Office hours: 37 to 42 a week in Britain, between 8 am and 6 pm. | mdraw:uk-ncs
+@g Status | Employee of a design office, in a factory, a shipyard or an engineering company. | mdraw:fr-kinds, mdraw:uk-se, mdraw:in-csl
+@sec The job
+T An engineer sketches a pump. The workshop cannot build it from a sketch: it needs every size, every hole and every material. The mechanical draughtsperson supplies them. The work includes: | mdraw:us-job, mdraw:us-shop
+* a model of the machine in three dimensions; | mdraw:us-tasks, mdraw:fr-job
+* a drawing of each part and of the whole; | mdraw:us-tasks, mdraw:us-shop
+* dimensions, tolerances and fits; | mdraw:us-shop
+* the list of parts and materials; | mdraw:uk-duty
+* changes when the design changes. | mdraw:uk-duty, mdraw:br-inb
+
+P Testing before making. | The model on the screen has a size and a material. It can be tried out before any metal is cut. | mdraw:fr-job
+P The drawing board has gone. | Almost everything is drawn on a computer. Some programs send the drawing straight to the machine tool. | mdraw:fr-cad
+P A language with rules. | Lines, symbols and views follow standards, so that a workshop far away reads the same thing. | mdraw:fr-job, mdraw:in-dgt
+P What must be shown. | The draughtsperson decides which views and sections are needed. Sometimes there is only an incomplete sketch or a spoken explanation to start from. | mdraw:us-job
+P More than drawing. | In Portugal the senior post also calculates and follows the making, the tests and the assembly. | mdraw:pt-post
+P Three kinds in France. | One leads a group and solves problems, one does diagrams and calculations, one draws for manuals. | mdraw:fr-kinds
+P Choosing the material. | English technicians help to select materials and components and to compare several solutions. What they draw has to be possible to build. | mdraw:uk-duty
+P Which industries. | Cars, trains, aircraft, spacecraft and ships are typical in France. In England energy, water, food and medicine makers are named too. | mdraw:fr-kinds, mdraw:uk-se
+@people
+@sec A working day
+P The project team. | The team goes through what is due this week. A customer wants a part of the pump changed. | mdraw:uk-se, mdraw:uk-duty
+P What does the customer need? | The draughtsperson reads the technical papers and asks the designer. The sketch leaves some things open. | mdraw:uk-duty, mdraw:us-job
+P At the screen. | The model grows: a shaft, a housing, a cover. Standard parts, such as screws, are identified by their number. | mdraw:us-tasks, mdraw:us-shop
+P Will it fit? | Two parts touch each other in the model. The draughtsperson moves a screw and checks the clearance again. | mdraw:us-tasks, mdraw:uk-duty
+P Can it be made? | A question goes to the workshop. A deep narrow slot looks fine on the screen, but it has to be cut by a real tool. | mdraw:us-shop, mdraw:uk-duty
+P Down to the paper. | The model becomes a set of drawings, with sections, dimensions and tolerances. The list of parts follows. | mdraw:us-shop, mdraw:uk-duty
+P The second pair of eyes. | The design manager checks the drawings and signs them. Until then they are not released. | mdraw:uk-se
+P Which version is right? | Every change gets a number and is written in the register. Nobody should build from an old drawing. | mdraw:uk-duty
+P As it was built. | A fitter has solved a problem in another way. The drawing is changed to show what was really built. | mdraw:uk-duty
+P Sitting. | In the US 47\,\% sit almost all day, and another 41\,\% more than half of it. | mdraw:us-ctx
+P The week. | 56\,\% work 40 hours and 44\,\% more. A deadline presses 45\,\% of them every week. | mdraw:us-ctx
+@sec Routes in
+T Most countries have a course that leads straight to the drawing office. In others the way goes through a mechanical diploma. | mdraw:in-dgt, mdraw:nl-tc, mdraw:es-dfm, mdraw:in-csl
+@route Machinist\\or fitter | Secondary\\school | Course in\\technical drawing | Course in\\mechanical design | Mechanical\\draughtsperson | Designer,\\team leader | Design\\engineer | The course is the main door; a trade helps to draw what can be made. | mdraw:fr-start, mdraw:br-inb, mdraw:fr-kinds
+@rt
+France | \loc{bac professionnel}, \loc{BTS} or \loc{BUT} in design & \nodata & \nodata | mdraw:fr-start
+Netherlands | \loc{Tekenaar constructeur} (mbo level 4) & 3--4 y & vmbo diploma of the higher streams | mdraw:nl-tc
+Spain | \loc{Técnico Superior en Diseño en Fabricación Mecánica} & \num{2000} h & \nodata | mdraw:es-dfm
+Portugal | \loc{cursos profissionais} (level 4) & 3 y & 9 years of school | elec:pt-cp
+Brazil | course for \loc{desenhista projetista}, with AutoCAD & 400 h or more & upper secondary, for the post at INB | mdraw:br-inb
+India | \loc{Draughtsman (Mechanical)} & 2 y & class 10 with science and mathematics | mdraw:in-dgt
+Indonesia | diploma (D3) in design of precision tools & 3 y & upper secondary, test; at most 21 years old | mdraw:id-polman
+Saudi Arabia | diploma of a technical college (TVTC) & 2.5 y & secondary school | elec:sa-tvtc-col
+United States | high school, or a two-year degree & 2 y after school & \nodata | mdraw:us-edu
+United Kingdom | apprenticeship \loc{Engineering design technician} (level 3) & 3.5 y & 5 GCSEs with English and mathematics | mdraw:uk-se, mdraw:uk-ncs
+
+P India: pencil first. | In the first year trainees draw by hand and visit the trades they will draw for, from the fitter to the foundry. In the second year they model gears, cams and pulleys on the computer. | mdraw:in-dgt
+P The Netherlands: school or job. | Students either go to school all week, with placements, or work four days and go to school on the fifth. The second way comes with a contract and pay. A level 3 course of two to three years also exists. | mdraw:nl-tc, mdraw:nl-tw
+P England: one of five. | The apprentice takes about 42 months. Mechanical design is one of five branches, next to piping, structures, electricity and control. | mdraw:uk-se
+P Spain: tools and moulds. | The diploma covers machine parts, but also moulds for plastics and tools for sheet metal. | mdraw:es-dfm
+P The United States: open to many. | 44\,\% of firms ask a new hire for a high-school diploma, 23\,\% for a two-year degree. | mdraw:us-edu
+P India: a shipyard hires. | Cochin Shipyard wanted 20 senior draughtspersons in mechanics at the end of 2025. They answer an online test first and then show their skill in a practical test. Half of the marks is enough to pass each one. | mdraw:in-csl
+P Indonesia: tools first. | The polytechnic for manufacturing in Bandung has a diploma in the design of precision tools and a longer course in mechanical design. Students must not be colour-blind. | mdraw:id-polman
+P Trying it out. | Some software makers offer student versions or free trials, says the British careers service. | mdraw:uk-ncs
+P Moving between countries. | No licence was found that would stop a move. The programs and the kinds of drawing are much the same. | mdraw:in-dgt, mdraw:br-inb, mdraw:us-shop
+
+@sec How selective it is, and where to study
+T The courses are open to many. The well-known employers choose by a test, often in two parts, one written and one practical. | mdraw:in-isro, mdraw:in-csl, mdraw:id-polman
+@st
+France | vocational schools and universities & \nodata | mdraw:fr-start
+Netherlands | mbo colleges & right to a place for those registered by 1 April | elec:nl-toelating
+Spain | vocational training centres & \nodata | mdraw:es-dfm
+Portugal | vocational schools & diploma of the 9th year | elec:pt-cp
+Brazil | course centres & INB: reserve list by competition | mdraw:br-inb, indpay:br-inb-reg
+India | industrial training institutes & space agency: 80 questions, then a skill test | mdraw:in-dgt, mdraw:in-isro
+Indonesia | Politeknik Manufaktur Bandung & national test score or own test | mdraw:id-polman
+Saudi Arabia | technical colleges & secondary-school certificate | elec:sa-tvtc-col
+United States | colleges; the employer & employer's own hiring | mdraw:us-edu, mdraw:us-ihs
+United Kingdom | the firm, with a training provider; colleges & employer's choice of the apprentice | mdraw:uk-se, mdraw:uk-ncs
+
+@sec Pay by experience
+M Three countries name the job. The Spanish agreement of engineering companies has a level for the draughtsperson and a higher one for the designer, the Portuguese metal agreement has the grades (\textsf{A}), and INB in Brazil has the post (\textsf{S}; later years \textsf{E}). France and the Netherlands are the metal agreements with a group assumed by this book (\textsf{A}). India is the draughtsperson of the space agency. The US is the federal pay table, with the grades of a notice for a drafting technician. Saudi Arabia is a public scale for Saudi nationals (\textsf{S}). In all of these the years are assumed. Britain is estimated from the pay survey, Indonesia from the minimum wage of Batam (\textsf{E}). | indpay:es-ing, indpay:es-ing-cl, mdraw:es-place, indpay:pt-aim, mdraw:pt-post, mdraw:br-inb, indpay:br-inb, indpay:fr-met-1, indpay:fr-met-5, mdraw:fr-place, indpay:nl-mt-e, indpay:nl-mt-f, mdraw:nl-place, mdraw:in-isro, indpay:in-l3, indpay:in-da, mdraw:us-ihs, mdraw:us-place, indpay:sa-d, indpay:sa-def, mdraw:uk-ashe
+@pay mechanical draughtspersons
+P Spain: low minimums. | The agreement sets \eur{18079} a year for the draughtsperson and \eur{19937} for the designer. These are the tables of 2024, the latest found. | indpay:es-ing, indpay:es-ing-cl
+P The whole US market. | The median was \usd{71550} in 2025, and one in ten earned more than \usd{106580}. A federal post for drawings of buildings and sites was offered at \usd{55822} to \usd{75989} in 2026. | mdraw:us-oes, mdraw:us-ihs
+P India: a shipyard and rockets. | Cochin Shipyard pays senior draughtspersons \inr{42773} a month with allowances. It asks for a three-year diploma and two years of experience. The space agency asks for the two-year certificate. | mdraw:in-csl, mdraw:in-isro, mdraw:in-dgt
+P Britain. | The careers service gives \gbp{24000} for a starter and \gbp{42000} with experience, close to the figures of the survey. | mdraw:uk-ncs, mdraw:uk-ashe
+P France: a beginner. | The Paris youth information centre gives \eur{2200} a month. | mdraw:fr-start
+@sec Working conditions
+* \textbf{Indoors.} In the US everybody asked works in a heated or cooled room every day. | mdraw:us-ctx
+* \textbf{The same movements.} 42\,\% repeat them almost all day. | mdraw:us-ctx
+* \textbf{Visits to the workshop.} 45\,\% wear safety equipment every day, although the desk is the main place. | mdraw:us-ctx
+* \textbf{Now and then a site.} English technicians go there at times and have to know the dangers. | mdraw:uk-se
+
+P What is hard. | A wrong figure is copied into every part. 40\,\% call the result of an error serious and 19\,\% very serious. | mdraw:us-ctx
+P Changes, again and again. | Drawings are corrected as the project moves on. | mdraw:fr-proj, mdraw:uk-duty
+P Not alone. | 37\,\% are in constant contact with others: designers, customers, the workshop. | mdraw:us-ctx, mdraw:uk-duty
+P The desk is not silent. | 31\,\% meet distracting noise at least once a week, though not every day. | mdraw:us-ctx
+P Seeing in space. | The work needs mathematics and geometry in space, together with rigour and precision. | mdraw:fr-proj
+P Job security. | In the US the group is expected to shrink until 2035. \num{42100} people work in it, and \num{2900} places are still to be filled each year. | mdraw:us-emp
+P What software changed. | Drawing has become much faster, says the French careers page, and the quality has risen. | mdraw:fr-cad
+@sec Where it leads
+P Designer. | In France and Portugal the next step is the draughtsperson who designs, calculates and often leads others. | mdraw:fr-kinds, mdraw:pt-post
+P The project. | Experienced French designers work out costs, study whether a project is possible and lead a team. | mdraw:fr-proj
+P Tools and moulds. | The Spanish diploma also opens the way to developing dies, tooling and moulds. | mdraw:es-dfm
+@map CNC machinist\\or fitter | Mechanical\\draughtsperson | Designer | Head of the\\design office | ~Manufacturing\\technician | Mould and\\tool designer | ~Additive\\manufacturing\\technician | ~Design\\engineer | 2--3 y | 5 y | 5--10 y | 3 y | 3--5 y | 1 y | 3--5 y | mechanical draughtspersons | mdraw:fr-kinds, mdraw:fr-proj, mdraw:es-dfm
+@sec Related careers
+R Manufacturing technician (\cref{ch:manufacturing-technician}): plans how the drawn part is made.
+R CNC machinist (\cref{ch:cnc-machinist}): cuts the part from the drawing.
+R Toolmaker (\cref{ch:toolmaker}): builds the dies and moulds.
+R Additive manufacturing technician (\cref{ch:additive-manufacturing-technician}): prints the model layer by layer.
+R Metrology technician (\cref{ch:metrology-technician}): measures whether the tolerances were kept.

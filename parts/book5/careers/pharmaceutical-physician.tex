@@ -1,0 +1,226 @@
+% Profile: pharmaceutical physician (Book 5, written 2026-12-18, stint 14). Facts:
+% sources/ledger/pharmaceutical-physician.md; shared rows from study-medicine.md (stmed), radiologist.md (rad),
+% general-practitioner.md (gp), emergency-physician.md (em). No employer is named as a choice; the US regulator is
+% named as the publisher of its pay bands. The pay table: doctor's first posts, then the FDA bands (US) or the public
+% hospital doctor's pay as a stand-in (E) at 5 and 10 years.
+% Codes (not printed): ISCO-08 2212; O*NET-SOC 29-1229.00 Physicians, All Other; 11-9121.01 Clinical Research
+% Coordinators (neighbour).
+\chapter{Pharmaceutical physician}\label{ch:pharmaceutical-physician}
+\omimg{book5/ai/pharmaceutical-physician-safety-review.jpg}{0.72\linewidth}{A safety review of a medicine in
+development: the pharmaceutical physician reads the reports of side effects and decides what they mean for the
+patients still taking it.}
+
+\begin{ataglance}
+\glance{The job}{A doctor who works on medicines rather than on patients: their development and trials, their
+evaluation and registration, the monitoring of their safety once on the market, in the pharmaceutical industry,
+contract research organisations and medicines regulators.}% ledger: pharmp:uk-def, pharmp:us-fda
+\glance{Route in}{A medical degree and some years of clinical work (four in the UK before specialty training), then
+a post in a company or a regulator; in the UK a four-year specialty training leads to the specialist register.}% ledger: pharmp:uk-def, pharmp:uk-pmst, pharmp:uk-dpm
+\glance{Licence}{Registration as a doctor; in the UK the Diploma in Pharmaceutical Medicine and the specialty's
+certificate of completion of training.}% ledger: pharmp:uk-pmst, pharmp:uk-dpm
+\glance{Pay}{Published only for the US regulator: \usd{143913} at 5 years and \usd{169279} at 10 years (base pay of
+physician bands at the Food and Drug Administration). Elsewhere the table shows the public hospital doctor's pay as a
+stand-in.}% ledger: pharmp:us-gs, pharmp:us-fda
+\glance{Hours}{No figure is published for the hours of pharmaceutical physicians.}% ledger: pharmp:uk-def
+\glance{Status}{Employees of pharmaceutical companies, contract research organisations and regulators; more than
+1,200 in the UK.}% ledger: pharmp:uk-def
+\end{ataglance}
+
+\section{The job}
+Every medicine reaches patients through a chain of studies, decisions and checks, and doctors sit at each link: they
+design and supervise the clinical trials, judge whether the evidence shows benefit and harm, write and review the
+applications to regulators, and watch for side effects once the medicine is in use. The specialty that does this
+work is called pharmaceutical medicine. % ledger: pharmp:uk-def, pharmp:uk-dpm, pharmp:us-fda
+
+\paragraph{Clinical development.} Planning, running and reading the trials of a new medicine, one of the six
+fields of the UK training, beside statistics and data management. % ledger: pharmp:uk-dpm
+
+\paragraph{Regulation.} At a regulator the physician reviews the clinical trial data submitted for a medicine and
+gives the medical view on whether it should be approved; in a company the physician prepares those submissions.
+% ledger: pharmp:us-fda, pharmp:uk-dpm
+
+\paragraph{Drug safety.} Once a medicine is used by many patients, rare side effects appear: the physician assesses
+the adverse event reports and decides whether the medicine's information or use must change.
+% ledger: pharmp:us-fda, pharmp:uk-dpm
+
+\paragraph{Medical affairs.} The UK curriculum's ``healthcare marketplace'' module covers the medical side of a
+medicine's use in health systems, and its clinical pharmacology module the science of how medicines act in
+patients. % ledger: pharmp:uk-dpm
+
+\input{parts/book5/people/pharmaceutical-physician} % Who does this job: best-guess charts (user 2026-12-18)
+
+\section{A working day}
+\paragraph{Reviews and reports.} Much of the day is reading and judging evidence: trial results, safety reports,
+the documents of an application; at the US regulator, clinical trial data and adverse event reports.
+% ledger: pharmp:us-fda
+
+\paragraph{Teams.} The physician works with statisticians, data managers, regulatory specialists and safety
+scientists, the fields the UK training spreads over its six modules. % ledger: pharmp:uk-dpm
+
+\paragraph{Patients at a distance.} The patients are those in the trials and those taking the medicine; the UK
+expects four years of direct clinical care before training begins, so that the physician brings that experience to
+the work. % ledger: pharmp:uk-def, pharmp:uk-pmst
+
+\paragraph{Hours and status.} Salaried work in companies, research organisations and regulators; no source gives
+the hours of pharmaceutical physicians. % ledger: pharmp:uk-def
+
+\section{Routes in}
+The medical degree is described with the general practitioner (\cref{ch:general-practitioner}). Pharmaceutical
+physicians enter after some years of clinical practice. Only the UK has a training
+programme for the specialty itself: four years in a pharmaceutical organisation approved by the General Medical
+Council, with the Diploma in Pharmaceutical Medicine, leading to the specialist register. Spain and the UK also
+train clinical pharmacologists, a neighbouring hospital specialty.
+% ledger: pharmp:uk-pmst, pharmp:uk-dpm, pharmp:es-fc, pharmp:uk-cp
+
+\paragraph{Moving between countries.} The basic medical degree is recognised automatically throughout the European
+Union; a specialist title is recognised automatically only where the specialty figures for both countries in the EU
+directive's list. % ledger: gp:all-eu
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.6cm, minimum height=1.0cm}, >=Stealth]
+\node[box] (sec) at (0,0) {Upper secondary\\ school};
+\node[box] (med) at (3.3,0) {Medical degree};
+\node[box] (cli) at (6.6,0) {Clinical training,\\ 4 years or more};
+\node[box] (pmt) at (9.9,0.9) {Pharmaceutical\\ medicine\\ training (UK)};
+\node[box] (job) at (9.9,-0.9) {Post in industry\\ or a regulator};
+\node[box] (end) at (13.2,0) {Pharmaceutical\\ physician};
+\draw[->, omCard] (sec) -- (med); \draw[->, omCard] (med) -- (cli);
+\draw[->, omCard] (cli.east) -- (pmt.west); \draw[->, omCard] (cli.east) -- (job.west);
+\draw[->, omCard] (pmt.east) -- (end.west); \draw[->, omCard] (job.east) -- (end.west);
+\end{tikzpicture}% ledger: pharmp:uk-def, pharmp:uk-pmst
+\par\smallskip{\small The usual route: a medical degree and years of clinical work, then a post in a company or a
+regulator; in the UK, four years of specialty training in pharmaceutical medicine.}
+\end{omfigure}
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+Country & Usual route (local name) & Training \\
+\midrule
+France & Medical degree and a specialty, then a post in industry or a regulator & \nodata \\% ledger: stmed:fr-int-1
+Netherlands & \loc{Geneeskunde} and clinical work, then a post & \nodata \\% ledger: gp:nl-degree
+Spain & MIR residency (among others \loc{Farmacología Clínica}), then a post & \nodata \\% ledger: pharmp:es-fc
+Portugal & \loc{Mestrado integrado em Medicina} and internship, then a post & \nodata \\% ledger: stmed:pt-int
+Brazil & \loc{Graduação em Medicina} and residency, then a post & \nodata \\% ledger: gp:br-degree
+India & MBBS and internship, MD, then a post & \nodata \\% ledger: gp:in-mbbs, anae:in-md
+Indonesia & Medical degree and internship, then a post & \nodata \\% ledger: gp:id-int
+Saudi Arabia & Medical degree and internship year, then a post & \nodata \\% ledger: stmed:sa-kau
+United States & MD or DO and residency, then a post (the regulator's physician bands) & \nodata \\% ledger: stmed:us-route, pharmp:us-fda
+United Kingdom & Four years of clinical work, then Pharmaceutical Medicine Specialty Training & 4 years, to the specialist register \\% ledger: pharmp:uk-pmst, pharmp:uk-dpm
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{How selective it is, and where to study}
+\paragraph{The medical degree.} Entry to medicine is selective in all ten countries; the named schools and their
+figures are given with the general practitioner (\cref{ch:general-practitioner}). % ledger: stmed:us-aamc25, stmed:uk-ucas
+
+\paragraph{Specialty training.} UK applicants to pharmaceutical medicine training need four years of clinical
+training or experience, a licence to practise and a post in an approved pharmaceutical organisation: selection is by
+the employer. In 2025 clinical pharmacology and therapeutics at ST4 drew 16 applications for 8 posts in England, 2.00
+a post; Spain's 2026 selection offered 24 residency places in \loc{Farmacología Clínica} out of 9,276.
+% ledger: pharmp:uk-pmst, pharmp:uk-cp, pharmp:es-fc
+
+\paragraph{The examination.} The UK's Diploma in Pharmaceutical Medicine has no alternative: it must be passed before
+the certificate of completion of training. % ledger: pharmp:uk-dpm
+
+\begin{dated}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & Programme or post & Places and selectivity \\
+\midrule
+Spain & Residency in \loc{Farmacología Clínica} & 24 places out of 9,276 \\% ledger: pharmp:es-fc
+United States & Physician posts at the Food and Drug Administration & bands C (non-supervisory) to G--H (executive) \\% ledger: pharmp:us-fda
+United Kingdom & Pharmaceutical Medicine Specialty Training & after 4 years of clinical work; post in an approved organisation \\% ledger: pharmp:uk-pmst
+United Kingdom & Clinical pharmacology and therapeutics ST4, 2025 & 16 applications for 8 posts (2.00 a post) \\% ledger: pharmp:uk-cp
+\bottomrule
+\end{tabularx}}
+\end{dated}
+
+\section{Pay by experience}
+\begin{measure}
+Base pay. Experience counts from the first paid post after the medical degree, so the entry and 2--3 year points are
+the doctor's first posts in the public system of each country (France \loc{interne}; the Netherlands, the university
+hospitals' scale for doctors in training; Spain resident; Portugal the common year and the internship; Brazil the
+resident's grant; India the junior resident; Indonesia the internship and the civil-service grade; Saudi Arabia the
+resident; the US UC San Diego's residents; England the foundation and core training years). No pay of
+pharmaceutical physicians is published in the ten countries except the US regulator's: at 5 and 10 years the US
+cells are the base pay of the Food and Drug Administration's physician bands (GS-14 and GS-15 equivalents, step 1,
+Washington locality, without the physicians' market pay). Everywhere else the 5- and 10-year cells (\textsf{E}) are
+the public hospital doctor's pay at the same point, a stand-in, not a measure of pay in industry. Indian, Indonesian
+and Saudi figures are basic pay, without the allowances.
+% ledger: stmed:fr-int-1, stmed:fr-int-3, stmed:nl-aios, stmed:es-res, stmed:pt-int, stmed:br-bolsa, em:in-jr, gp:id-bbh, stmed:id-3b, stmed:sa-res, stmed:us-res, stmed:uk-fy, pharmp:us-fda, pharmp:us-gs, pharmp:fr-est-5, pharmp:fr-est-10, pharmp:nl-est-5, pharmp:nl-est-10, pharmp:es-est-5, pharmp:es-est-10, pharmp:pt-est-5, pharmp:pt-est-10, pharmp:br-est-5, pharmp:br-est-10, pharmp:in-est-5, pharmp:in-est-10, pharmp:id-est-5, pharmp:id-est-10, pharmp:sa-est-5, pharmp:sa-est-10, pharmp:uk-est-5, pharmp:uk-est-10
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/pharmaceutical-physician_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{pharmaceutical-physician}{Base pay of a pharmaceutical physician: the doctor's first posts, then at 5 and 10
+years the US regulator's physician bands or, elsewhere, the public hospital doctor's pay as a stand-in, thousands of
+international dollars a year at purchasing-power parity.}
+
+\paragraph{The regulator's scale.} In the US the Food and Drug Administration pays non-supervisory physicians in its
+band C, equivalent to grade GS-14 (\usd{143913} to \usd{187093} a year in the Washington area in 2026), and team
+leads and senior physicians in band D, equivalent to GS-15 (\usd{169279} to \usd{197200}, the legal cap); physicians
+may also receive a market supplement, not included here. % ledger: pharmp:us-fda, pharmp:us-gs
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Desk work.} Reading and judging data and documents rather than examining patients.
+% ledger: pharmp:us-fda
+\item \textbf{Responsibility.} The decisions concern every patient who will take the medicine: approval, the
+information that goes with it, and changes when side effects appear. % ledger: pharmp:us-fda, pharmp:uk-dpm
+\item \textbf{Teams.} Statisticians, data managers, regulatory and safety specialists. % ledger: pharmp:uk-dpm
+\item \textbf{Clinical experience.} The UK requires four years of clinical work before training.
+% ledger: pharmp:uk-pmst
+\end{itemize}
+
+\section{Where it leads}
+The pharmaceutical physician works in one of the fields of the specialty (trials, safety, regulation, medical
+affairs) and moves up within it; at a regulator the physician bands set the steps. % ledger: pharmp:uk-dpm, pharmp:us-fda
+
+\paragraph{Specialist registration.} In the UK the four years of training end with the certificate of completion
+of training and entry to the specialist register. % ledger: pharmp:uk-dpm
+
+\paragraph{The regulator's ladder.} At the US Food and Drug Administration physicians move from the non-supervisory
+band C to team lead or senior physician (band D), supervisory posts (bands D to F) and executive posts (bands G and
+H). % ledger: pharmp:us-fda
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed},
+    yrs/.style={font=\scriptsize, align=center, inner sep=1.5pt}, >=Stealth]
+\node[role] (en) at (0,0) {Pharmaceutical\\ physician};
+\node[role] (sr) at (4.4,0) {Team lead or senior\\ (band D)};
+\node[role] (hd) at (8.8,0) {Supervisory posts\\ (bands D--F)};
+\node[role] (ex) at (13.2,0) {Executive posts\\ (bands G--H)};
+\node[lat] (cs) at (0,-2.2) {Clinician\\ scientist};
+\node[lat] (cp) at (6.6,-2.2) {Clinical\\ pharmacology};
+\node[lat] (cl) at (13.2,-2.2) {Return to\\ clinical work};
+\draw[->, omCard] (en) -- node[yrs, above] {years} (sr);
+\draw[->, omCard] (sr) -- node[yrs, above] {years} (hd);
+\draw[->, omCard] (hd) -- (ex);
+\draw[omCard, dashed] (en.south) -- (0,-1.3) -- (13.2,-1.3);
+\draw[->, omCard, dashed] (0,-1.3) -- (cs.north);
+\draw[->, omCard, dashed] (6.6,-1.3) -- (cp.north);
+\draw[->, omCard, dashed] (13.2,-1.3) -- (cl.north);
+\end{tikzpicture}% ledger: pharmp:us-fda, pharmp:uk-dpm
+\par\smallskip{\small The steps of the US regulator's physician bands; dashed: neighbouring careers.}
+\end{omfigure}
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Clinician scientist} (\cref{ch:clinician-scientist}): research on the patients' side.
+\item \textbf{Medical director} (\cref{ch:medical-director}): medical leadership of an organisation.
+\item \textbf{Regulatory affairs specialist} (\cref{ch:regulatory-affairs-specialist}): the applications to regulators.
+\item \textbf{Industrial pharmacist} (\cref{ch:industrial-pharmacist}): making medicines to standard.
+\item \textbf{Clinical research associate} (Book~8): monitors clinical trials.
+\item \textbf{Pharmaceutical scientist} (Book~8): discovers and develops medicines.
+\end{itemize}
+\label{ch:pharmaceutical-physician:end}
