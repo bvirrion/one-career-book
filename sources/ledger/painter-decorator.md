@@ -13,14 +13,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | SE-ST0295 | Skills England, apprenticeship standard ST0295 Painter and decorator, level 2 | https://skillsengland.education.gov.uk/apprenticeships/st0295-v1-0 |
 | HO-ASO | UK Home Office, Immigration Rules, Appendix Skilled Occupations, Table 1a, going rates based on median ASHE pay for 37.5 hours a week (additional codes, for applicants granted before 22 July 2025) | https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations |
 | BR-CCT-MA | Convenção coletiva de trabalho 2024/2025 (Ministry of Labour registration MA000147/2025, 11 June 2025) between SINICON (national heavy-construction employers' union) and the construction workers' union of Açailândia e Região, Maranhão; copy attached to a federal procurement file on gov.br | https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/maranhao/inexigibilidade-de-licitacao/pregao-eletronico-90001-2026/cct-edificacaoes-e-of-manute.pdf |
-| WI-FR-PAINT | WageIndicator Foundation, France, ``Peintres en bâtiment et poseurs de papiers peints'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-peintres-en-batiment-et-poseurs-de-papiers-peints/ |
-| WI-ES-PAINT | WageIndicator Foundation, Spain, ``Pintores y empapeladores'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/pintores-y-afines/ |
-| WI-PT-PAINT | WageIndicator Foundation, Portugal, ``Pintores da construção e similares'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/pintores-e-trabalhadores-relacionados/ |
-| WI-IN-PAINT | WageIndicator Foundation, India, ``Painters and related workers'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-painters-and-related-workers/ |
-| WI-ID-PAINT | WageIndicator Foundation, Indonesia, ``Pekerja Pengecatan Bangunan dan YBDI'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-tukang-cat/ |
-| WI-US-PAINT | WageIndicator Foundation, United States, ``Painters and related workers'', job description and salary (figures labelled 2026) | https://wageindicator.org/en-us/work-in-usa/job-description-and-salary/painters-and-related-workers |
-| WI-UK-PAINT | WageIndicator Foundation, United Kingdom, ``Painters and related workers'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/painters-and-related-workers/ |
-| WI-BR-PAINT | WageIndicator Foundation, Brazil, ``Pintores da construção e similares'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-pintores-de-obras-e-revestidores-de-interiores/ |
 | BLS-CFOI24 | US Bureau of Labor Statistics, Census of Fatal Occupational Injuries, chart: rate and number of fatal work injuries in selected occupations, 2024 | https://www.bls.gov/charts/census-of-fatal-occupational-injuries/rate-and-number-of-fatal-work-injuries-in-selected-occupations.htm |
 | BR-FIC13 | Ministério da Educação, Guia Pronatec de Cursos FIC, 3rd edition (Portaria MEC nº 899, 20 September 2013), copy hosted by the Instituto Federal Fluminense | https://portal2015.iff.edu.br/reitoria/arquivo/arquivos-2016/guia-pronatec-de-cursos-fic-3a-edicao-portaria-mec-899-2013.pdf |
 | FFB-ATMP24 | Fédération Française du Bâtiment, Sinistralité AT/MP 2024 dans le BTP (19 January 2026; Assurance Maladie figures for 2024) | https://www.ffbatiment.fr/actualites-batiment/actualite-ba/sinistralite-at-mp-2024-btp-baisse-at-risques-majeurs-persistants |
@@ -33,6 +25,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | ONET-PAINT-D | O*NET OnLine, 47-2141.00 Painters, Construction and Maintenance, details report (work context) | https://www.onetonline.org/link/details/47-2141.00 |
 | ONET-SUPV | O*NET OnLine, 47-1011.00 First-Line Supervisors of Construction Trades and Extraction Workers, summary report (median wage 2025) | https://www.onetonline.org/link/summary/47-1011.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| BP-IN-MW | India, central minimum wages for construction (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -58,47 +54,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | paint:uk-std | England: apprenticeship standard ST0295 Painter and decorator, level 2 (the earliest version gave 36 months) | 24 | months | SE-ST0295 | 2026-12-11 |
 | paint:uk-going | UK, SOC 5323 painters and decorators: going rate for a skilled-worker visa (Table 1a, the floor of GBP 33,400; for applicants granted before 22 July 2025) | 33400 | GBP a year (37.5 h) | HO-ASO | 2026-12-11 |
 | paint:br-cct-cat | Açailândia construction agreement: pintor (painter) is listed in the Oficial category | rule | text | BR-CCT-MA | 2026-12-11 |
-| paint:fr-wi-start | WageIndicator, France, Peintres en bâtiment et poseurs de papiers peints: gross monthly pay at the start | 2,180--2,727 | EUR a month | WI-FR-PAINT | 2026-12-11 |
-| paint:fr-wi-5y | Same, after 5 years, 35-hour week | 2,292--2,903 | EUR a month | WI-FR-PAINT | 2026-12-11 |
-| paint:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5056: 2,180 + 0.5056 x 112; 2,727 + 0.5056 x 176, rounded | 2,240--2,820 | EUR a month | WI-FR-PAINT | 2026-12-11 |
-| paint:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r = 2,292 x 1.0745; 2,903 x 1.0745, rounded | 2,460--3,120 | EUR a month | WI-FR-PAINT | 2026-12-11 |
-| paint:es-wi-start | WageIndicator, Spain, Pintores y empapeladores: gross monthly pay at the start | 1,367--1,766 | EUR a month | WI-ES-PAINT | 2026-12-11 |
-| paint:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,446--1,893 | EUR a month | WI-ES-PAINT | 2026-12-11 |
-| paint:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5056: 1,367 + 0.5056 x 79; 1,766 + 0.5056 x 127, rounded | 1,410--1,830 | EUR a month | WI-ES-PAINT | 2026-12-11 |
-| paint:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r = 1,446 x 1.0745; 1,893 x 1.0745, rounded | 1,550--2,030 | EUR a month | WI-ES-PAINT | 2026-12-11 |
-| paint:pt-wi-start | WageIndicator, Portugal, Pintores da construção e similares: gross monthly pay at the start | 1,019--1,535 | EUR a month | WI-PT-PAINT | 2026-12-11 |
-| paint:pt-wi-5y | Same, after 5 years, 40-hour week | 1,033--1,553 | EUR a month | WI-PT-PAINT | 2026-12-11 |
-| paint:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5056: 1,019 + 0.5056 x 14; 1,535 + 0.5056 x 18, rounded | 1,030--1,540 | EUR a month | WI-PT-PAINT | 2026-12-11 |
-| paint:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r = 1,033 x 1.0745; 1,553 x 1.0745, rounded | 1,110--1,670 | EUR a month | WI-PT-PAINT | 2026-12-11 |
-| paint:in-wi-start | WageIndicator, India, Painters and related workers: net monthly pay at the start | 15,592--51,759 | INR a month, net | WI-IN-PAINT | 2026-12-11 |
-| paint:in-wi-5y | Same, after 5 years, 48-hour week | 20,293--77,258 | INR a month | WI-IN-PAINT | 2026-12-11 |
-| paint:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 51,759 x 12 is below in-87a (no income tax); provident fund not added; rounded | 15,600--51,800 | INR a month | WI-IN-PAINT | 2026-12-11 |
-| paint:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 77,258 x 12 below in-87a; rounded | 20,300--77,300 | INR a month | WI-IN-PAINT | 2026-12-11 |
-| paint:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.5056: 15,592 + 0.5056 x 4,701; 51,759 + 0.5056 x 25,499, rounded | 18,000--64,700 | INR a month | WI-IN-PAINT | 2026-12-11 |
-| paint:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r = 20,293 x 1.0745; 77,258 x 1.0745, rounded | 21,800--83,000 | INR a month | WI-IN-PAINT | 2026-12-11 |
-| paint:id-wi-start | WageIndicator, Indonesia, Pekerja Pengecatan Bangunan dan YBDI: net monthly pay at the start | 3,704,120--8,695,101 | IDR a month, net | WI-ID-PAINT | 2026-12-11 |
-| paint:id-wi-5y | Same, after 5 years, 40-hour week | 4,078,079--9,170,886 | IDR a month | WI-ID-PAINT | 2026-12-11 |
-| paint:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,704,120 -> 3,818,680; 8,695,101 -> 9,206,632; rounded | 3,820,000--9,210,000 | IDR a month | WI-ID-PAINT | 2026-12-11 |
-| paint:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,078,079 -> 4,204,205; 9,170,886 -> 9,751,080; rounded | 4,200,000--9,750,000 | IDR a month | WI-ID-PAINT | 2026-12-11 |
-| paint:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5056: 3,818,680 + 0.5056 x 385,525; 9,206,632 + 0.5056 x 544,449, rounded | 4,010,000--9,480,000 | IDR a month | WI-ID-PAINT | 2026-12-11 |
-| paint:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r = 4,204,205 x 1.0745; 9,751,080 x 1.0745, rounded | 4,520,000--10,500,000 | IDR a month | WI-ID-PAINT | 2026-12-11 |
-| paint:us-wi-start | WageIndicator, United States, Painters and related workers: gross monthly pay at the start | 2,403--4,930 | USD a month | WI-US-PAINT | 2026-12-11 |
-| paint:us-wi-5y | Same, after 5 years, 40-hour week | 2,572--5,777 | USD a month | WI-US-PAINT | 2026-12-11 |
-| paint:us-est-2-3 | Estimate, United States 2--3 years: us-wi-start + share x (us-wi-5y -- us-wi-start), share = nl-share = 0.5056: 2,403 + 0.5056 x 169; 4,930 + 0.5056 x 847, rounded | 2,490--5,360 | USD a month | WI-US-PAINT | 2026-12-11 |
-| paint:us-est-10 | Estimate, United States 10 years: us-wi-5y x nl-r = 2,572 x 1.0745; 5,777 x 1.0745, rounded | 2,760--6,210 | USD a month | WI-US-PAINT | 2026-12-11 |
-| paint:uk-wi-start | WageIndicator, United Kingdom, Painters and related workers: gross monthly pay at the start | 2,351--3,866 | GBP a month | WI-UK-PAINT | 2026-12-11 |
-| paint:uk-wi-5y | Same, after 5 years, 38-hour week | 2,406--3,810 | GBP a month | WI-UK-PAINT | 2026-12-11 |
-| paint:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5056: 2,351 + 0.5056 x 55; 3,866 + 0.5056 x -56, rounded | 2,380--3,840 | GBP a month | WI-UK-PAINT | 2026-12-11 |
-| paint:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r = 2,406 x 1.0745; 3,810 x 1.0745, rounded | 2,590--4,090 | GBP a month | WI-UK-PAINT | 2026-12-11 |
-| paint:br-wi-start | WageIndicator, Brazil, Pintores da construção e similares: net monthly pay at the start | 2,044--3,628 | BRL a month, net | WI-BR-PAINT | 2026-12-11 |
-| paint:br-wi-5y | Same, after 5 years, 44-hour week | 2,283--4,168 | BRL a month | WI-BR-PAINT | 2026-12-11 |
-| paint:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 1,749 x 2,283/2,044 = 1,953.5; (high ends) 2,422.2 x 4,168/3,628 = 2,782.7; rounded (2024 pay) | 1,950--2,780 | BRL a month | WI-BR-PAINT | 2026-12-11 |
-| paint:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5056: 1,749 + 0.5056 x 204.5; 2,422.2 + 0.5056 x 360.5, rounded | 1,850--2,600 | BRL a month | WI-BR-PAINT | 2026-12-11 |
-| paint:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r = 1,953.5 x 1.0745; 2,782.7 x 1.0745, rounded | 2,100--2,990 | BRL a month | WI-BR-PAINT | 2026-12-11 |
-| paint:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-wi-start x 12)/us-allocc-mean = 3933 x 28,836/69770; 3933 x 59,160/69770, rounded | 1,630--3,330 | SAR a month | WI-US-PAINT | 2026-12-11 |
-| paint:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3 x 12)/us-allocc-mean = 3933 x 29,880/69770; 3933 x 64,320/69770, rounded | 1,680--3,630 | SAR a month | WI-US-PAINT | 2026-12-11 |
-| paint:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-wi-5y x 12)/us-allocc-mean = 3933 x 30,864/69770; 3933 x 69,324/69770, rounded | 1,740--3,910 | SAR a month | WI-US-PAINT | 2026-12-11 |
-| paint:sa-est-10 | Estimate, Saudi Arabia 10 years: sa-expat-wage x (us-est-10 x 12)/us-allocc-mean = 3933 x 33,120/69770; 3933 x 74,520/69770, rounded | 1,870--4,200 | SAR a month | WI-US-PAINT | 2026-12-11 |
 | paint:uk-ashe | UK, ASHE 2025 Table 14, SOC 2020 5323 Painters and decorators, full-time employee jobs: median gross annual pay (p10 23,768, 19 thousand jobs) | 33274 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
 | paint:uk-ashe-age | UK, ASHE 2025 Table 20, SOC 2020 group 53, full-time median gross annual pay by age: 18-21 21,459, 22-29 32,182, 30-39 39,025, 40-49 39,150; all ages 35,837 (Table 14) | 21459--39025 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
 | paint:uk-est-ashe | Estimate, UK: the occupation median (paint:uk-ashe) times its group's age-band median over the all-ages median, read linearly between band midpoints (22-29 at age 26, 30-39 at 35) and held at the 22-29 value below 26; the 18-21 band, which counts apprentices, is left out; work as a qualified worker assumed to start at about 22, so entry is age 22, 2-3 years 24.5, 5 years 27, 10 years 32: entry 29,880, 2-3 years 29,880, 5 years 30,590, 10 years 34,120 | 29880--34120 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
@@ -157,3 +112,27 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | paint:next-nl-0722-y | next-nl-0722 x 2,080 hours (40 a week, cao Bouw & Infra) | 65312 | EUR a year | CBS-86355 | 2026-12-11 |
 | paint:next-nl-0722-usd | next-nl-0722-y / fx:nl-2025 | 73801 | USD a year | CBS-86355 | 2026-12-11 |
 | paint:next-us-supv | US first-line supervisors of construction trades and extraction workers, 2025: median annual wage (913,300 jobs) | 79920 | USD a year | ONET-SUPV | 2026-12-11 |
+| paint:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 940 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| paint:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 949 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| paint:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| paint:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983--1,008 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| paint:in-est-0 | Estimate, India 0 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 17,190--24,260 | INR a month | BP-IN-MW | 2026-12-27 |
+| paint:in-est-2-3 | Estimate, India 2--3 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| paint:in-est-5 | Estimate, India 5 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| paint:in-est-10 | Estimate, India 10 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 24,260--28,890 | INR a month | BP-IN-MW | 2026-12-27 |
+| paint:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| paint:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| paint:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| paint:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| paint:br-est-0 | Brazil, 0 years: junior level of the occupation pintor de obras on the job board (brpay:pintor-de-obras) | 1,694--2,083 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| paint:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation pintor de obras on the job board (brpay:pintor-de-obras) | 2,083--2,894 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| paint:br-est-5 | Brazil, 5 years: pleno level of the occupation pintor de obras on the job board (brpay:pintor-de-obras) | 2,083--2,894 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| paint:br-est-10 | Brazil, 10 years: senior level of the occupation pintor de obras on the job board (brpay:pintor-de-obras) | 2,894--3,562 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| paint:us-est-0 | Estimate, United States 0 years: the 10th percentile of annual wages, taken as entry pay (paint:us-pay-p10, paint:us-pay-p50) | 37,440 | USD a year | BLS-OOH-PAINT | 2026-12-27 |
+| paint:us-est-2-3 | Estimate, United States 2--3 years: halfway from the 10th percentile to the median (Dutch scale) (paint:us-pay-p10, paint:us-pay-p50, ststfi:nl-share) | 43,490 | USD a year | BLS-OOH-PAINT | 2026-12-27 |
+| paint:us-est-5 | Estimate, United States 5 years: the median annual wage (paint:us-pay-p10, paint:us-pay-p50) | 49,400 | USD a year | BLS-OOH-PAINT | 2026-12-27 |
+| paint:us-est-10 | Estimate, United States 10 years: the median times the Dutch 5-to-10-year rise (paint:us-pay-p10, paint:us-pay-p50, ststfi:nl-r) | 53,080 | USD a year | BLS-OOH-PAINT | 2026-12-27 |
+| paint:sa-est-0 | Estimate, Saudi Arabia 0 years: elec:sa-expat-wage x paint:us-est-0 / elec:us-allocc-mean = 3933 x 37440 / 69770, three significant figures | 2,110 | SAR a month | BLS-OOH-PAINT | 2026-12-27 |
+| paint:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: elec:sa-expat-wage x paint:us-est-2-3 / elec:us-allocc-mean = 3933 x 43490 / 69770, three significant figures | 2,450 | SAR a month | BLS-OOH-PAINT | 2026-12-27 |
+| paint:sa-est-5 | Estimate, Saudi Arabia 5 years: elec:sa-expat-wage x paint:us-est-5 / elec:us-allocc-mean = 3933 x 49400 / 69770, three significant figures | 2,780 | SAR a month | BLS-OOH-PAINT | 2026-12-27 |
+| paint:sa-est-10 | Estimate, Saudi Arabia 10 years: elec:sa-expat-wage x paint:us-est-10 / elec:us-allocc-mean = 3933 x 53080 / 69770, three significant figures | 2,990 | SAR a month | BLS-OOH-PAINT | 2026-12-27 |

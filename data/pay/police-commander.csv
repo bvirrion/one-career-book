@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,48780,51300,year,,2026,E,total,policom:fr-est-0 policom:fr-net,Published net pay of a commissaire turned into gross; bonuses included.,net pay divided by 0.80
+fr,2-3,54000,56630,year,,2026,E,total,policom:fr-est-2-3 policom:fr-net,,"straight line to the end of a career of 35 years, net divided by 0.80"
+fr,5,59235,61961,year,,2026,E,total,policom:fr-est-5 policom:fr-net,,"straight line to the end of a career of 35 years, net divided by 0.80"
+fr,10,69690,72621,year,,2026,E,total,policom:fr-est-10 policom:fr-net,,"straight line to the end of a career of 35 years, net divided by 0.80"
+nl,0,3734.58,3734.58,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,"Head of a team, \loc{teamchef B}, scale 10; irregular hours left out.",
+nl,2-3,4013.73,4195.12,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+nl,5,4511.11,4511.11,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+nl,10,5283.38,5283.38,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+es,0,51169,51169,year,,2022,E,total,policom:es-est-0 acaapay:es-ine59 acaapay:es-tri acaapay:es-lev,"Best-paid tenth of all workers in protection and security, for an inspector jefe and then a comisario.",lowest pay of the best-paid tenth
+es,2-3,51169,51169,year,,2022,E,total,policom:es-est-2-3 acaapay:es-ine59 acaapay:es-tri acaapay:es-lev,,lowest pay of the best-paid tenth
+es,5,51875,51875,year,,2022,E,total,policom:es-est-5 acaapay:es-ine59 acaapay:es-tri acaapay:es-lev,,the same with one seniority supplement
+es,10,56770,56770,year,,2022,E,total,policom:es-est-10 acaapay:es-ine59 acaapay:es-tri acaapay:es-lev,,the same with three seniority supplements and the level of comisario
+pt,0,35206.81,35206.81,year,,2026,S,total,acaapay:pt-psp acaapay:pt-prog policom:pt-calc,"\loc{Subcomissário}: base pay and the supplement for service and risk; the shortest time for each position, no promotion counted.",
+pt,2-3,36975.18,36975.18,year,,2026,S,total,acaapay:pt-psp acaapay:pt-prog policom:pt-calc,,
+pt,5,37859.36,37859.36,year,,2026,S,total,acaapay:pt-psp acaapay:pt-prog policom:pt-calc,,
+pt,10,39680.82,39680.82,year,,2026,S,total,acaapay:pt-psp acaapay:pt-prog policom:pt-calc,,
+br,0,27831.7,27831.7,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,"\loc{Delegado} of the federal police, by class; the shortest time for each promotion.",
+br,2-3,27831.7,27831.7,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,,
+br,5,30869.46,30869.46,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,,
+br,10,35377.35,35377.35,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,,
+in,0,91443,91443,month,12,2026,S,base,policom:in-pay scipay:in-l10 acaapay:in-da-ips acaapay:in-da,"Indian Police Service: level 10, level 11 after four years, level 12 after nine; dearness allowance of 63~\% included, other allowances left out.",
+in,2-3,96985,99919,month,12,2026,S,base,policom:in-pay scipay:in-l10 acaapay:in-da-ips acaapay:in-da,,
+in,5,113611,113611,month,12,2026,S,base,policom:in-pay scipay:in-l11 acaapay:in-da-ips acaapay:in-da,,
+in,10,136268,136268,month,12,2026,S,base,policom:in-pay scipay:in-l12 acaapay:in-da-ips acaapay:in-da,,
+id,0,3448600,3448600,month,12,2024,E,base,policom:id-est-0 acaapay:id-pol,"Basic pay of the national police, middle officers; allowances left out.",rank of Ajun Komisaris assumed
+id,2-3,3556400,3556400,month,12,2024,E,base,policom:id-est-2-3 acaapay:id-pol,,rank of Komisaris assumed
+id,5,3784300,3784300,month,12,2024,E,base,policom:id-est-5 acaapay:id-pol,,rank of Komisaris assumed
+id,10,3902600,3902600,month,12,2024,E,base,policom:id-est-10 acaapay:id-pol,,rank of Ajun Komisaris Besar assumed
+sa,0,10275,10275,month,12,2025,E,base,policom:sa-est-0 scipay:sa-g10,"General civil-service scale, assumed: no police scale could be read; allowances left out.",civil-service grade 10 assumed
+sa,2-3,11295,11805,month,12,2025,E,base,policom:sa-est-2-3 scipay:sa-g10,,civil-service grade 10 assumed
+sa,5,12825,12825,month,12,2025,E,base,policom:sa-est-5 scipay:sa-g10,,civil-service grade 10 assumed
+sa,10,15375,15375,month,12,2025,E,base,policom:sa-est-10 scipay:sa-g10,,civil-service grade 10 assumed
+us,0,86048,86048,year,,2025,E,total,policom:us-est-0 policom:us-pay bls:police-and-detectives,National median of police supervisors at five years; the other points from the spread among all police.,half way from the lowest tenth to the median
+us,2-3,96044,96044,year,,2025,E,total,policom:us-est-2-3 policom:us-pay bls:police-and-detectives,,three quarters of the way to the median
+us,5,106040,106040,year,,2025,E,total,policom:us-est-5 policom:us-pay bls:police-and-detectives,,median of supervisors
+us,10,121227,121227,year,,2025,E,total,policom:us-est-10 policom:us-pay bls:police-and-detectives,,a quarter of the way to the highest tenth
+uk,0,70344,70344,year,,2025,S,base,acaapay:uk-pol,"Chief inspector, points 1 and 3 of the scale, no promotion counted; England and Wales.",
+uk,2-3,73149,73149,year,,2025,S,base,acaapay:uk-pol,,
+uk,5,73149,73149,year,,2025,S,base,acaapay:uk-pol,,
+uk,10,73149,73149,year,,2025,S,base,acaapay:uk-pol,,

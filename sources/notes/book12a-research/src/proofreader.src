@@ -1,0 +1,85 @@
+H proofreader | proofr | Proofreader | ISCO-08 4413; O*NET-SOC 43-9081.00; SOC 2020 3412; PCS-ESE 352B | occupational-therapist.md (occth), study-sciences-pay.md (scipay), study-12b-pay.md (humbpay), teacher.md (teach)
+M proofs | A proofreader checks the page proofs of a book line by line.
+G The job | Reads a text for the last time before it is printed or put online, and marks what is still wrong. | proofr:uk-what, proofr:uk-diff, proofr:us-tasks
+G Route in | A degree in languages or publishing, or a course in proofreading; often through another post at a publisher. | proofr:uk-ncs, proofr:fr-sheet, proofr:us-ctx
+G Licence | None; the French state register lists a voluntary certificate. | proofr:fr-rs, proofr:uk-ncs
+G Pay | From \usd{2185} a year (Indonesia) to \usd{35255} (the Netherlands) at the start; after ten years, from \usd{2884} to \usd{51527}. | proofr:id-krea, proofr:nl-pay
+G Hours | 24 to 37 a week in England, at hours of one's own choice. | proofr:uk-ncs
+G Status | Mostly freelance; employee of a publisher, a printer or a public office. | proofr:uk-ncs, proofr:fr-sheet, proofr:in-post
+S The job
+X A proofreader checks a text that is already laid out in pages, just before it goes to the printer or online. The copy-editor comes earlier and may change sentences; the proofreader only takes out what is still wrong. An editor decides on the content, and a translator carries it into another language. | proofr:uk-what, proofr:uk-diff
+P Reading for errors. | Spelling, commas and missing or repeated words come first. Printers' marks, or comments in a file, show what has to be changed and where. The French publishing agreement describes the post as reading proofs with care for punctuation, syntax and spelling. | proofr:uk-what, proofr:us-tasks, proofr:fr-class
+P Keeping a text consistent. | A name must be spelled in the same way on page 5 and on page 250. The style guide of the client says whether numbers are written as words, how dates look and whether the spelling is British or American. The proofreader notes each choice and checks the whole text against it. | proofr:uk-what
+P Checking the page. | Page numbers must agree with the table of contents, captions with their pictures and footnotes with their marks. A column of figures that does not add up is reported. Bad line breaks and uneven spaces are marked as well. | proofr:uk-what, proofr:us-tasks
+P Changing little. | The page is finished, so one added line can push a picture to the next page. The proofreader does not rewrite the style and does not move paragraphs unless the client has asked for it. | proofr:uk-what
+P Asking the author. | Checking facts is not part of the order in Britain. If a sentence sounds wrong, the proofreader writes a question for the author or the editor. American proofreaders more often look facts up online themselves. | proofr:uk-what, proofr:us-tasks
+P The second round. | The corrected pages come back, and each mark is compared with the new version. A correction can bring a new mistake with it. | proofr:us-tasks, proofr:uk-diff
+P Software. | A program for spelling and typography makes the first pass and finds double spaces and wrong quotation marks. French publishers expect a proofreader to know what artificial intelligence can do with a text, where it fails and what the law says about it. | proofr:fr-rs, proofr:fr-sheet
+P More than proofs. | In French publishing houses a \loc{lecteur-correcteur} also reads manuscripts critically, prepares them for the typesetter and makes the index. A publisher in Tangerang asked one person to edit, correct and proofread schoolbooks. | proofr:fr-class, proofr:id-krea
+W
+S A working day
+P Nine o'clock. | A freelance proofreader starts at home with the last 60 pages of a novel. The pages lie on the desk, the style sheet of the publisher is open on the screen. | proofr:uk-ncs, proofr:fr-sheet, proofr:uk-what
+P Half past ten. | A minor character has changed the spelling of the surname in chapter 14. The proofreader searches the whole file for both forms and marks the wrong ones. | proofr:uk-what
+P Noon. | All corrections are entered in the file, with three questions for the author. The file goes to the production editor by e-mail before the agreed hour. | proofr:us-tasks, proofr:us-ctx
+P Two o'clock. | A museum leaflet of eight pages is next. Opening times, telephone numbers and the captions of the pictures are checked against the client's list. | proofr:uk-what
+P Half past three. | The second proofs of a science textbook arrive. The proofreader goes through 140 marks from last week and finds two that were not carried out. | proofr:us-tasks, proofr:uk-ncs
+P Five o'clock. | An agency asks for a price for a yearly report. The proofreader looks at five sample pages, estimates the hours and sends an offer with a date. | proofr:uk-ncs, proofr:nl-pay
+S Routes in
+X No law reserves this work, and no country in the table asks for a set diploma. Employers and clients look at the command of the language, a short specialised course and samples of work. | proofr:uk-ncs, proofr:fr-sheet
+P With a degree. | English, languages, publishing and journalism are the usual subjects. Of the American proofreaders asked, 47~\% said that a new colleague needs a bachelor's degree, 23~\% named a two-year degree and 12~\% some time at a college. | proofr:uk-ncs, proofr:us-ctx
+P With a short course. | In Britain the professional body and a training centre for publishers teach the marks and the method. France keeps a certificate in the correction of publications on its register. The Arabic language academy in Riyadh runs a higher diploma in language correction that lasts one school year. | proofr:uk-ncs, proofr:fr-rs, proofr:sa-ksaa
+P From inside a publisher. | Many begin as an editorial assistant and move to proofs from there. An English higher apprenticeship for publishing professionals takes about two years. | proofr:uk-ncs
+P From another field. | A knowledge of a subject such as science helps to win orders for textbooks in it. The Indian ministry of law accepts a degree in law for its proof readers. | proofr:uk-ncs, proofr:in-post
+D a@0,0 School-leaving\\ certificate ;; b@4.2,0.9 Degree in languages\\ or publishing ;; c@4.2,-0.9 Degree or work\\ in another field ;; d@8.4,0.9 Editorial\\ assistant ;; e@8.4,-0.9 Course in\\ proofreading ;; f@12.6,0 Proofreader ;; a.east>b.west a.east>c.west b.east>d.west c.east>e.west d.east>f.west e.east>f.west | By a post at a publisher (above) or by a specialised course from another field (below). | proofr:uk-ncs, proofr:fr-sheet
+R France | \loc{bac}~+2 or~+3, or a specialised school | 2--3 years | application | proofr:fr-sheet
+R Netherlands | command of the language; no set course | -- | application, own clients | proofr:nl-pay
+R Spain | post as \loc{asistente} or \loc{técnico editorial} | -- | application | proofr:es-lev
+R Portugal | -- | -- | -- | scipay:pt-ts
+R Brazil | \loc{revisor de texto} at a federal university | -- | state competition | proofr:br-exam
+R India | degree, 5 years with printing work in English | -- | departmental test | proofr:in-post
+R Indonesia | \loc{S1} | -- | application to a publisher | proofr:id-gpu, proofr:id-krea
+R Saudi Arabia | higher diploma in language correction | 1 school year | -- | proofr:sa-ksaa
+R United States | bachelor's or a two-year degree | -- | application | proofr:us-ctx
+R United Kingdom | degree or apprenticeship; short course | about 2 years | application, recommendation | proofr:uk-ncs
+S How selective it is, and where to study
+P United Kingdom. | There is much competition for few advertised jobs. Most orders come by word of mouth, by recommendation or through an agency, and a portfolio of work, paid or unpaid, helps to show the skill. | proofr:uk-ncs
+P India. | The legislative department of the ministry of law looked for two proof readers in May 2026. It asked for a degree, five years of experience with printing work in English and a pass in a test of English proofreading. | proofr:in-post
+P Brazil. | Federal universities fill the post of reviser by competition. The paper used in Viçosa had 40 questions, 15 on the Portuguese language and 25 on the work itself. | proofr:br-exam
+P Indonesia. | A large publisher in Jakarta offered one post for a copy editor of literature in November 2026. It wanted a degree, a sure command of the rules of Indonesian, good English and experience with books. | proofr:id-gpu
+T France | Certificate in the correction of publications | on the state register | proofr:fr-rs
+T Netherlands | -- | no set course | proofr:nl-pay
+T Spain | -- | no course named in the agreement | proofr:es-lev
+T Portugal | -- | -- | scipay:pt-ts
+T Brazil | University of Viçosa, competition for a reviser | 40 questions | proofr:br-exam
+T India | Ministry of law, proof readers | 2 posts (2026) | proofr:in-post
+T Indonesia | Gramedia, copy editor for literature | 1 post (2026) | proofr:id-gpu
+T Saudi Arabia | King Salman academy, higher diploma | one school year | proofr:sa-ksaa
+T United States | Colleges, degree in any field of languages | bachelor's asked by 47~\% | proofr:us-ctx
+T United Kingdom | Courses of the professional body (CIEP) | short courses | proofr:uk-ncs
+S Pay by experience
+E Pay before tax of employees at full time; the years begin with the first post as a proofreader. Lowest pay of the publishers' agreements in France and Spain, public scales in Brazil and India, a publisher's offer in Indonesia at the start and the figures of a Dutch site for the self-employed. National wages are read as steps of experience in the United States. Freelancers are not in the table. NE cells (\textsf{E}) are estimates. | Pay of a proofreader at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P France. | A proofreader at grade E9 of the publishing agreement must earn at least \eur{1928} a month. After five years in the firm the lowest pay is \eur{2005}, after ten years \eur{2065}. A technician on the next grade starts at \eur{1958}, a manager on the lowest grade at \eur{2241}. | proofr:fr-pay, proofr:fr-pay2, proofr:fr-class
+P United States. | Half of all proofreaders earn less than \usd{51120} a year. The lowest tenth stays below \usd{34510}, the highest tenth earns more than \usd{79290}. | proofr:us-pay
+P Freelancers in Britain. | The professional body suggests at least \gbp{31.92} an hour for proofreading and \gbp{37.11} for copy-editing. Holidays, insurance, pension and the office have to be paid from it, so it cannot be compared with the pay of an employee. | proofr:uk-rates
+P Netherlands. | Employees earn about \eur{2600} a month at the start and \eur{3800} after more than ten years. Freelancers ask for about \eur{55} an hour without VAT, or for a price by the word or by the text. | proofr:nl-pay
+P India. | The ministry of law pays a proof reader on level 5, from \inr{29200} to \inr{92300} a month. | proofr:in-post
+S Working conditions
+I Hours. | British proofreaders work 24 to 37 hours a week and choose the time themselves. In the United States 66~\% have a regular timetable and 34~\% an irregular one. | proofr:uk-ncs, proofr:us-ctx
+I Deadlines. | The proofs come at the end of the work on a book, when little time is left. 75~\% of the Americans asked feel time pressure every day. | proofr:us-ctx
+I Place. | Much of the work is done at home. French publishers employ proofreaders as home workers, who may have several employers at once. | proofr:fr-sheet
+I Body. | 85~\% sit almost all the time and 75~\% repeat the same movements. Hands and eyes go over the page line by line. | proofr:us-ctx
+I Exactness. | For 94~\% it is extremely important to be exact. | proofr:us-ctx
+I People. | Contact goes mostly by e-mail, which 84~\% use every day. 30~\% never have a conflict at work. | proofr:us-ctx
+S Where it leads
+L Editorial\\ assistant ; Proofreader ; Copy-editor ; Head of the\\ correction service // 1 // Editor ; Technical\\ writer ; Translator ; Librarian | Steps at a publisher (solid) and moves to neighbouring fields (dashed). | proofr:uk-ncs, proofr:fr-class, proofr:fr-sheet
+P Copy-editing. | Many proofreaders combine their work with other services for texts. Copy-editing goes deeper into the text and is paid better: the lowest rate suggested in Britain is \gbp{5.19} higher an hour. | proofr:uk-rates, proofr:nl-pay
+P Head of a correction service. | In larger French houses one person chooses the outside proofreaders, plans the rounds and keeps the rules of the house together. The job sheet of the publishers asks for three to five years of experience. | proofr:fr-class, proofr:fr-sheet
+P A special subject. | Some proofreaders keep to one field, such as science textbooks for schools. The Indian ministry of law wants its proof readers to know printing work or the law. | proofr:uk-ncs, proofr:in-post
+P Project management. | An experienced freelancer can take over the whole path of a book from manuscript to print. The British body suggests at least \gbp{46.19} an hour for it. | proofr:uk-rates
+S Related careers
+C Editor | editor | chooses and shapes texts together with the author.
+C Translator | translator | carries a text into another language.
+C Technical writer | technical-writer | writes manuals and instructions.
+C Copywriter | copywriter | writes texts for advertising.
+C School librarian | school-librarian | runs the library of a school.
+C Archivist | 12B | keeps and opens historical documents.

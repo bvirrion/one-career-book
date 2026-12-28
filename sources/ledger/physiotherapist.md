@@ -16,12 +16,12 @@ Shared pay scales: see `sources/notes/book4.md`, section ``Scale library''.
 | ES-IBSALUT-2026 | Servei de Salut de les Illes Balears (IB-Salut), ``Tablas retributivas 2026'', Tabla I and Tabla II (01-01-2026) | https://ibsalut.es/docs/rrhh/normativa/instrucciones%20y%20circulares/es/Tablas%20retributivas_2026_ESP.pdf |
 | PT-DL29A | Decreto-Lei n.º 29-A/2026, de 30 de janeiro, Diário da República 1.ª série n.º 21, suplemento (annex: amounts of the single pay table, TRU, 2026; copy hosted by a public university's HR page) | https://drh.tecnico.ulisboa.pt/files/sites/45/dl29_a_2026_brap.pdf |
 | PT-LTFP | Lei n.º 35/2014 (Lei Geral do Trabalho em Funções Públicas), consolidated text published by the Autoridade Tributária, Portal das Finanças | https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Lei_35_2014.pdf |
-| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm |
+| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4090-13-julho-1962-353863-normaatualizada-pl.html |
 | IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India: rule 10 and the Pay Matrix (Schedule Part A), as reproduced in a compilation of 7th CPC government orders on the National Institute of Immunology's site | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024 (19 February 2024), lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024, by grade and years in grade (Daftar C-1, III/a) | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
 | SA-HJ-2025 | Health Jobs Regulation (لائحة الوظائف الصحية) with its pay scale approved by Royal Order 4097/MB of 25/6/1432 H (2011), guide document posted in January 2025 by a public university (Qassim University) | https://www.qu.edu.sa/wp-content/uploads/2025/05/v1/2025-01-22-10-33-53_الوظائف-الصحية.pdf |
 | SA-MOH-LAW | Ministry of Health, Law of Practicing Healthcare Professions (Royal Decree M/59 of 04/11/1426H) and its implementing regulation (official English translation) | https://www.moh.gov.sa/en/Ministry/Rules/Documents/Law-of-Practicing-Healthcare-Professions.pdf |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 | ES-EURYDICE | Eurydice, Spain: bachelor (last update 9 December 2025) | https://eurydice.eacea.ec.europa.eu/eurypedia/spain/bachelor |
 | EC-AUTO | European Commission, DG Employment, Social Affairs and Inclusion, ``Automatic recognition'' (Directive 2005/36/EC, sectoral professions) | https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/automatic-recognition_en |
 | NL-RVO-BIG | Ondernemersplein (Rijksdienst voor Ondernemend Nederland), ``Inschrijven in het BIG-register'' | https://ondernemersplein.overheid.nl/wetten-en-regels/inschrijven-in-het-big-register/ |
@@ -35,7 +35,6 @@ Shared pay scales: see `sources/notes/book4.md`, section ``Scale library''.
 | US-OPM-RUS26 | US Office of Personnel Management, Salary Table 2026-RUS (Rest of U.S., General Schedule, effective January 2026) | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/RUS.aspx |
 | US-OPM-WGI | US Office of Personnel Management, fact sheet ``Within-Grade Increases'' (waiting periods) | https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/within-grade-increases/ |
 | US-VA-PT | USAJOBS announcement, Physical Therapist (0633), GS-11 to GS-12, Department of Veterans Affairs, Atlanta VA Health Care System, opened 10 August 2026 (closed) | https://www.usajobs.gov/job/879774900 |
-| UK-HC-PT | NHS Health Careers, ``Entry requirements and training (physiotherapist)'' | https://www.healthcareers.nhs.uk/explore-roles/allied-health-professionals/roles-allied-health-professions/physiotherapist/entry-requirements-and-training-physiotherapist |
 | FR-FHF-MK2015 | Arrêté du 2 septembre 2015 relatif au diplôme d'État de masseur-kinésithérapeute, JO (copy hosted by the Fédération hospitalière de France) | https://fhf.fr/sites/default/files/documents/Arr%C3%AAt%C3%A9%20du%2002%2009%202015.pdf |
 | FR-ROUEN-MK | Université de Rouen Normandie, ``Formation de masseur-kinésithérapeute'' (access routes and places, 2025--2026) | https://www.univ-rouen.fr/formation/choisir-sa-formation/formation-de-masseur-kinesitherapeute/ |
 | FR-FHF-G1G4 | Fédération hospitalière de France, Pôle RHH, ``Note relative au reclassement statutaire des paramédicaux de catégorie A de la FPH'', 4 October 2021 (decrees 2021-1256 to 2021-1259) | https://fhf.fr/sites/default/files/documents/Note%20relative%20au%20reclassement%20statutaire%20des%20param%C3%A9dicaux%20de%20cat%C3%A9gorie%20A%20de%20la%20FPH%20.pdf |
@@ -46,7 +45,7 @@ Shared pay scales: see `sources/notes/book4.md`, section ``Scale library''.
 | PT-DGES-7230 | DGES, Guia das provas de ingresso / course page, Instituto Politécnico do Porto, Escola Superior de Saúde, Fisioterapia (7230/9504) (read through the search engine's copy: the site timed out) | https://www.dges.gov.pt/guias/detcursopi.asp?codc=9504&code=7230 |
 | PT-L122-2019 | Lei n.º 122/2019, de 30 de setembro, creating the Ordem dos Fisioterapeutas and approving its statute (Diário da República; read through the search engine's copy: the site refuses automated reading) | https://diariodarepublica.pt/dr/detalhe/lei/122-2019-125016439 |
 | PT-SRAP-2021 | DGAEP, ``SRAP 2021'' (guide to public-sector pay positions and levels; copy hosted by IFAP) | https://www.ifap.pt/documents/182/25181217/SRAP+2021/22432a7f-0cb2-c65a-662f-b9513be40d88 |
-| BR-L6316 | Lei n.º 6.316, de 17 de dezembro de 1975 (federal and regional councils of physiotherapy and occupational therapy), Planalto (read through the search engine's copy) | https://www.planalto.gov.br/ccivil_03/leis/1970-1979/L6316.htm |
+| BR-L6316 | Lei n.º 6.316, de 17 de dezembro de 1975 (federal and regional councils of physiotherapy and occupational therapy), Planalto (read through the search engine's copy) | https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6316-17-dezembro-1975-366429-publicacaooriginal-1-pl.html |
 | IN-NCAHP-BPT | National Commission for Allied and Healthcare Professions, Ministry of Health and Family Welfare, ``Competency based curriculum for Physiotherapy'', approved syllabus 2025 (copy hosted by Nagaland University) | https://nagalanduniversity.ac.in/file/documents/2026-bpt.pdf |
 | IN-PMSSY-JAMMU | Ministry of Health and Family Welfare, PMSSY, office order No. A.12015/04/2022-PMSSY-IV of 23 April 2025: posts and pay levels, AIIMS Jammu | https://pmssy.mohfw.gov.in/files/orders/CR%20post%20Jammu.pdf |
 | IN-PMSSY-DEOGHAR | Ministry of Health and Family Welfare, PMSSY, office order of 23 April 2025: posts and pay levels, AIIMS Deoghar | https://pmssy.mohfw.gov.in/files/orders/CR%20post%20Deoghar.pdf |
@@ -57,6 +56,8 @@ Shared pay scales: see `sources/notes/book4.md`, section ``Scale library''.
 | US-VA-PT13 | USAJOBS announcement, Physical Therapist (Clinical Specialist), GS-13, Department of Veterans Affairs, Ann Arbor, opened 8 September 2026 (closed) | https://www.usajobs.gov/job/883816100 |
 | ONET-PT-D | O*NET OnLine, 29-1123.00 Physical Therapists, details page (education, work context, work schedules), updated 2026 | https://www.onetonline.org/link/details/29-1123.00 |
 | UK-NCS-PHYSIO | National Careers Service (UK Department for Education), job profile Physiotherapist | https://nationalcareers.service.gov.uk/job-profiles/physiotherapist |
+| UK-PROS-PHYSIOTHERAPIS | Prospects (Jisc), job profile ``Physiotherapist'' | https://www.prospects.ac.uk/job-profiles/physiotherapist |
+| UK-NHS-LSF | NHS Business Services Authority, NHS Learning Support Fund: training grant | https://www.nhsbsa.nhs.uk/nhs-learning-support-fund-lsf/training-grant |
 
 ## Rows
 
@@ -83,17 +84,17 @@ Shared pay scales: see `sources/notes/book4.md`, section ``Scale library''.
 | physio:us-gs12-4 | GS-12 step 4, Rest of U.S., 2026 | 98459 | USD a year | US-OPM-RUS26 | 2026-12-11 |
 | physio:us-gs12-7 | GS-12 step 7, Rest of U.S., 2026 | 107411 | USD a year | US-OPM-RUS26 | 2026-12-11 |
 | physio:us-wgi | Within-grade increases: steps 2--4 after 52 weeks each, steps 5--7 after 104 weeks, steps 8--10 after 156 weeks (so GS-12 step 2 one year after promotion, step 4 after three, step 7 after nine) | 52; 104; 156 | weeks | US-OPM-WGI | 2026-12-11 |
-| physio:uk-route | Full-time degree three years (part time six); two-year accelerated master's with a relevant degree; degree apprenticeship (employer and government pay fees); HCPC registration before practising; at least 5,000 GBP a year of non-repayable support for eligible students | 3; 6; 2; 5000 | years; years; years; GBP a year | UK-HC-PT | 2026-12-11 |
-| physio:uk-entry | Typical entry: two or three A levels including a biological science and/or PE, five GCSEs grades 4--9 including English, maths and a science; universities set their own requirements, interviews | rule | text | UK-HC-PT | 2026-12-11 |
-| physio:uk-b5-1 | NHS Agenda for Change band 5, under 2 years, England, from April 2026 | 32073 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b5-2 | Band 5, 2--4 years | 34592 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b5-3 | Band 5, 4+ years | 39043 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b6-1 | Band 6, under 2 years | 39959 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b6-3 | Band 6, 5+ years | 48117 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b7-1 | Band 7, under 2 years | 49387 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b7-3 | Band 7, 5+ years | 56515 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b8a-1 | Band 8a, under 2 years | 57528 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| physio:uk-b8a-3 | Band 8a, 5+ years | 64750 | GBP a year | NHS-HC-AFC | 2026-12-11 |
+| physio:uk-route | UK: degree usually 3 years full time (4 in Scotland); accelerated master's of 2 years for graduates; degree apprenticeship of usually 4 years; HCPC registration; training grant of 5,000 GBP a year for eligible students (NHS Learning Support Fund), not repaid | 3; 2; 4; 5000 | years; years; years; GBP a year | UK-PROS-PHYSIOTHERAPIS; UK-NCS-PHYSIO; UK-NHS-LSF | 2026-12-27 |
+| physio:uk-entry | Typical entry: 2 or 3 A levels or equivalent, including biology | rule | text | UK-NCS-PHYSIO | 2026-12-27 |
+| physio:uk-b5-1 | NHS Agenda for Change band 5, under 2 years, England, from April 2026 | 32073 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b5-2 | Band 5, 2--4 years | 34592 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b5-3 | Band 5, 4+ years | 39043 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b6-1 | Band 6, under 2 years | 39959 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b6-3 | Band 6, 5+ years | 48117 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b7-1 | Band 7, under 2 years | 49387 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b7-3 | Band 7, 5+ years | 56515 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b8a-1 | Band 8a, under 2 years | 57528 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| physio:uk-b8a-3 | Band 8a, 5+ years | 64750 | GBP a year | NHS-HC-AFC | 2026-12-27 |
 | physio:fr-de | France: training for the state diploma lasts four years in an institute (IFMK), preceded by a validated university year (art. 2); weekly placement allowance 30 EUR in the first cycle, 40 in the second, on a 35-hour placement week | 4; 1; 30; 40 | years; year; EUR a week | FR-FHF-MK2015 | 2026-12-11 |
 | physio:fr-access | France: the job needs the Diplôme d'État de masseur-kinésithérapeute; further training (paediatric, respiratory physiotherapy) and specialisations (osteopathy, chiropractic) may be required; vaccinations required | rule | text | ROME-J1404 | 2026-12-11 |
 | physio:fr-rouen | Rouen: 115 IFMK places in 2025--2026 (55 at the university hospital's institute, 60 at a second institute), open to students of the health-access year (PASS), the second year of health sciences, STAPS years 1--2 and life-sciences years 1--2 | 115; 55; 60 | places | FR-ROUEN-MK | 2026-12-11 |
@@ -132,9 +133,9 @@ Shared pay scales: see `sources/notes/book4.md`, section ``Scale library''.
 | physio:pt-est-5 | Estimate, Portugal 5 years: 20251.14 x step 4/step 1 (2303.86/1944.50 = 1.18481) = 23994, rounded | 24000 | EUR a year | PT-DL29A; FR-CDG31-2024 | 2026-12-11 |
 | physio:pt-est-10 | Estimate, Portugal 10 years: 20251.14 x step 6/step 1 (2550.00/1944.50 = 1.31139) = 26557, rounded | 26600 | EUR a year | PT-DL29A; FR-CDG31-2024 | 2026-12-11 |
 | physio:br-grad | Brazil: bachelor's in Fisioterapia, minimum 4,000 hours; courses of 3,600--4,000 h take at least five years | 4000; 5 | hours; years | BR-CNE-RES4 | 2026-12-11 |
-| physio:br-council | Brazil: practising as a physiotherapist or occupational therapist is allowed only to holders of a professional card from the competent body (art. 12), the regional council (CREFITO) | rule | text | BR-L6316 | 2026-12-11 |
+| physio:br-council | Brazil: practising as a physiotherapist or occupational therapist is allowed only to holders of a professional card from the competent body (art. 12), the regional council (CREFITO) | rule | text | BR-L6316 | 2026-12-27 |
 | physio:br-ebserh | Federal university hospitals' company (Ebserh), physiotherapist, 30-hour week, class 1 level I, from October 2026 | 6541.37 | BRL a month | BR-EBSERH-PCCS | 2026-12-11 |
-| physio:br-13 | Christmas bonus (13th salary), paid in December | 13 | payments a year | BR-L4090 | 2026-12-11 |
+| physio:br-13 | Christmas bonus (13th salary), paid in December | 13 | payments a year | BR-L4090 | 2026-12-27 |
 | physio:yr-br | Brazil entry a year: 6541.37 x 13 | 85038 | BRL a year | BR-EBSERH-PCCS | 2026-12-11 |
 | physio:br-est-2-3 | Estimate, Brazil 3 years: 85037.81 x India's matrix cell 4/cell 1 at level 6 (38700/35400 = 1.09322) = 92965, rounded | 93000 | BRL a year | BR-EBSERH-PCCS; IN-7CPC-RULES | 2026-12-11 |
 | physio:br-est-5 | Estimate, Brazil 5 years: 85037.81 x cell 6/cell 1 (41100/35400 = 1.16102) = 98731, rounded | 98700 | BRL a year | BR-EBSERH-PCCS; IN-7CPC-RULES | 2026-12-11 |

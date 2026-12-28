@@ -21,9 +21,6 @@ Not read: kew.org (robots.txt), sp.senac.br and nqr.gov.in (no connection), with
 | VH-ID-JT | Government of Central Java, minimum wages 2026 of the province and its districts | https://jatengprov.go.id/publik/gubernur-ahmad-luthfi-tetapkan-ump-jawa-tengah-2026-rp2-327-38607/ |
 | IN-7CPC-NII | Pay matrix of the Seventh Pay Commission, compilation of the National Institute of Immunology | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
 | SA-RIY-PARKS | Riyadh Municipality, new parks, 15 March 2025 | https://alriyadh.gov.sa/en/news/newgardens |
-| US-WICH | City of Wichita, Gardener I, September 2026 | https://www.governmentjobs.com/careers/wichita/jobs/newprint/3125647 |
-| US-HOU | City of Houston, Gardener, December 2026 | https://www.governmentjobs.com/careers/houston/jobs/newprint/5574460 |
-| US-RAL | City of Raleigh, Historic Cemetery Gardener, December 2026 | https://www.governmentjobs.com/careers/raleighnc/jobs/newprint/5582834 |
 | US-NYC2 | New York City Parks, Gardener, level II, 2026 | https://cityjobs.nyc.gov/job/gardener-ii-in-bronx-jid-45945 |
 | US-NYC1 | New York City Parks, Gardener, level 1, seasonal, April to September 2026 | https://www.nycgovparks.org/sub_opportunities/employment/pdf/2026/january/Gardener-I-Seasonal-Citywide-2026-QR-revised-2-6-2026__69866afc89b6f.pdf |
 | US-ONET-GRD | O*NET OnLine, Landscaping and Groundskeeping Workers | https://www.onetonline.org/link/summary/37-3011.00 |
@@ -56,9 +53,6 @@ Not read: kew.org (robots.txt), sp.senac.br and nqr.gov.in (no connection), with
 | gardn:in-mg | India, qualification Master Gardener, version 4.0 of May 2024: from 18 years; after a level 3 qualification and three years of experience, or level 3.5; raising saplings, preparing and laying out the garden, upkeep; homes, parks and hotels; stamina for long hours outdoors | 18; 3; 3 | years; level | IN-ASCI-MG | 2026-12-22 |
 | gardn:in-l1 | India, central matrix, level 1, basic pay a month, cells 1; 3; 4; 6; 11 (one cell a year) | 18000; 19100; 19700; 20900; 24200 | INR a month | IN-7CPC-NII | 2026-12-22 |
 | gardn:sa-riy | Saudi Arabia, Riyadh: 87 new parks in three years, more than 700 in all, 615 before; more than 745,000 square metres | 87; 700; 615; 745000 | parks; m2 | SA-RIY-PARKS | 2026-12-22 |
-| gardn:us-wich | United States, Wichita, Gardener I, September 2026: 18.09 to 25.57 an hour; no experience required, six months welcome; truck licence within six months; Monday to Friday 7.00 to 15.30; flowers, shrubs, trees, turf, sweeping, snow, moving trees with a root ball, help with prescribed burns; loads of up to 150 pounds with a colleague | 18.09-25.57; 6; 150 | USD an hour; months; lb | US-WICH | 2026-12-22 |
-| gardn:us-hou | United States, Houston, Gardener, December 2026: 19.32 to 19.61 an hour; two years of experience; Monday to Friday 6.30 to 15.30; loads of up to 80 pounds; heat, cold, wet, air pollution | 19.32-19.61; 2; 80 | USD an hour; years; lb | US-HOU | 2026-12-22 |
-| gardn:us-ral | United States, Raleigh, gardener of the historic cemeteries, December 2026: 49,329 to 69,020 a year; six months of training after high school and one to three years of experience; beds, turf, places for pollinators, invasive plants, pesticides and their records, volunteers, tours, repair of monuments; often above 100 degrees Fahrenheit | 49329-69020; 1-3; 100 | USD a year; years; degrees F | US-RAL | 2026-12-22 |
 | gardn:us-nyc2 | United States, New York City Parks, Gardener level II 2026: 64,852 to 74,580 a year; open to gardeners already in the service; leads employees and volunteers, keeps records | 64852-74580 | USD a year | US-NYC2 | 2026-12-22 |
 | gardn:us-nyc1 | United States, New York City Parks, seasonal gardener April to September 2026: 24.16 an hour; one year of experience or a certificate of a botanical garden, or 30 college credits, half of them in horticulture or a related subject; driving licence | 24.16; 1; 30 | USD an hour; years; credits | US-NYC1 | 2026-12-22 |
 | gardn:us-task | United States, groundskeepers, tasks by importance: mowing and edging, vehicles and powered tools, hand tools, pruning, litter, flower beds; also watering, repairs, leaves, paths and burial sites, snow and salt, spraying | list | text | US-ONET-GRD | 2026-12-22 |
@@ -90,11 +84,8 @@ Not read: kew.org (robots.txt), sp.senac.br and nqr.gov.in (no connection), with
 | gardn:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: class A after two years, or class B, which asks three years of experience | 3250; 3560 | SAR a month | IP-SA-WAGE | 2026-12-22 |
 | gardn:sa-est-5 | Estimate, Saudi Arabia 5 years: class B two years after the change | 3890 | SAR a month | IP-SA-WAGE | 2026-12-22 |
 | gardn:sa-est-10 | Estimate, Saudi Arabia 10 years: class B seven years after the change, 3,560 plus 7 times 165 | 4715 | SAR a month | IP-SA-WAGE | 2026-12-22 |
-| gardn:us-yr | Calculation, 2,080 hours: 18.09 = 37,627.20; 19.32 = 40,185.60; 19.61 = 40,788.80 | 37627.20; 40185.60; 40788.80 | USD a year | US-WICH; US-HOU | 2026-12-22 |
-| gardn:us-ralh | United States, Raleigh, the same post: pay at hiring 49,329 to 59,175 | 49329-59175 | USD a year | US-RAL | 2026-12-22 |
 | gardn:fr-c1y | Calculation from gardn:fr-c1: six steps of one year, three of three years and one of four bring the eleventh step after 6 + 9 + 4 years | 19 | years | FR-FPT-C1 | 2026-12-22 |
 | gardn:br-comp | Brazil, Jandira competition 2026: gardeners, bricklayers and gravediggers in the same group of the elementary-school level; written test on 21 February 2027 | list | text | BR-JAND26 | 2026-12-22 |
-| gardn:us-ralt | United States, Raleigh, cemetery gardener: Monday to Friday from 7.00 | 7.00 | time | US-RAL | 2026-12-22 |
 | gardn:fr-msac | France 2024, landscape firms and farm contractors, accidents with time off: hedge trimmers 6.0 %, branches and stems 5.3, chainsaws 4.0; wrong movement without fall or blow 21.2 | 6.0; 5.3; 4.0; 21.2 | % | FR-MSA-CTN4 | 2026-12-22 |
 | gardn:fr-capa2 | France, CAPa Jardinier paysagiste, activities: upkeep of landscaped and natural areas; may work on the upkeep of natural areas | list | text | FR-FC-38386 | 2026-12-22 |
 | gardn:us-est-0 | Estimate, United States 0 years: 10th percentile of landscaping and groundskeeping workers (farmp:us-w3) | 31150 | USD a year | US-ONET-LW | 2026-12-22 |

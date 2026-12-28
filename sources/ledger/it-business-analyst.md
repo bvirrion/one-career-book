@@ -6,24 +6,19 @@ Ids of other ledgers (dev:, act:, erp:, stcomp:, stitdip:, fx:, ppp:) are cited 
 
 | key | source | URL |
 |---|---|---|
-| SAL-ITBA | Salary.com, Business Analyst, Information Technology, salary listing, United States (``as of December 01, 2026''; average, percentiles, averages by years of experience) | https://www.salary.com/research/salary/listing/business-analyst-information-technology-salary |
 | MP-FR-TECH | Michael Page France, Étude de rémunérations 2026, Technologies grids (fixed gross, Paris region, bands 0--2, 2--5, 5--10, 10--15+ years) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal, 7th edition (survey; gross annual salaries, full-time employees) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | NCS-BA | National Careers Service (England), Business analyst job profile | https://nationalcareers.service.gov.uk/job-profiles/business-analyst |
 | SE-ST0117 | Skills England, IS business analyst apprenticeship standard ST0117 (version 1.0, updated 30 December 2022) | https://skillsengland.education.gov.uk/apprenticeships/st0117-v1-0 |
 | MIAGE | Réseau MIAGE (French universities' network of MIAGE degrees), home page | https://www.miage.fr/ |
+| MW-UK-NMW | GOV.UK, ``National Minimum Wage and National Living Wage rates'' | https://www.gov.uk/national-minimum-wage-rates |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| itba:us-g-0 | Average salary, business analysts (information technology), US, less than 1 year | 68066 | USD a year | SAL-ITBA | 2026-12-12 |
-| itba:us-g-1 | Same, 1--2 years | 68343 | USD a year | SAL-ITBA | 2026-12-12 |
-| itba:us-g-2 | Same, 2--4 years | 71972 | USD a year | SAL-ITBA | 2026-12-12 |
-| itba:us-g-5 | Same, 5--8 years | 76799 | USD a year | SAL-ITBA | 2026-12-12 |
-| itba:us-g-10 | Same, over 8 years | 77144 | USD a year | SAL-ITBA | 2026-12-12 |
-| itba:us-g-all | Average base salary, business analysts (information technology), US, December 2026 (25th--75th percentile 62,671--83,695) | 71972 | USD a year | SAL-ITBA | 2026-12-12 |
 | itba:fr-g-0 | Business analyst, Paris region, fixed gross, 0--2 years (2026) | 40000--45000 | EUR a year | MP-FR-TECH | 2026-12-12 |
 | itba:fr-g-2 | Same, 2--5 years | 45000--50000 | EUR a year | MP-FR-TECH | 2026-12-12 |
 | itba:fr-g-5 | Same, 5--10 years (10--15+ years: over 65,000) | 50000--65000 | EUR a year | MP-FR-TECH | 2026-12-12 |
@@ -34,6 +29,7 @@ Ids of other ledgers (dev:, act:, erp:, stcomp:, stitdip:, fx:, ppp:) are cited 
 | itba:es-g-next | Spain, 2026, 1--3 / 4--7 / 8+ years (thousand EUR): product owner 30--45 / 45--65 / 65--75; product manager 40--55 / 55--75 / 75--90; project manager 40--55 / 55--70 / 70--80 | 30000--90000 | EUR a year | ES-MP-2026 | 2026-12-12 |
 | itba:pt-r-next | Portugal, gross annual salary, full-time employees, 2025, under 3 / 3--6 / over 6 years: product owner or product manager 28,333 / 43,750 / 61,667; project manager 26,339 / 30,000 / 49,698 (self-reported survey) | 26339--61667 | EUR a year | PT-LJ-2025 | 2026-12-12 |
 | itba:uk-ncs | UK (England), business analyst: starter salary 23,000; experienced 55,000; 37 to 39 hours a week, evenings occasionally; office or a client's business | 23000 | GBP a year | NCS-BA | 2026-12-12 |
+| itba:uk-est-0 | Estimate, United Kingdom 0 years: starting pay of the careers service (itba:uk-ncs, 23,000) raised where it lies below a full-time year at the legal minimum of 2026 (indpay:uk-floor, 24,780) | 24780 | GBP a year | NCS-BA; MW-UK-NMW | 2026-12-27 |
 | itba:uk-ncs-exp | Same: experienced salary | 55000 | GBP a year | NCS-BA | 2026-12-12 |
 | itba:uk-ncs-tasks | Same, tasks: learn what the business needs from managers; document what the business does and how; analyse and suggest changes; explain effects, costs, benefits and risks; organise testing and quality checks; support staff through the change | 6 | tasks | NCS-BA | 2026-12-12 |
 | itba:uk-ncs-route | Same, routes: any degree teaching analytical skills, preferred business information systems, business management, computing, computer science (usually 2--3 A levels); business analyst level 4 higher apprenticeship; project manager level 6 degree apprenticeship; direct entry with several years in project management, consulting or IT; professional body BCS, The Chartered Institute for IT | 3 | routes | NCS-BA | 2026-12-12 |
@@ -51,23 +47,27 @@ Ids of other ledgers (dev:, act:, erp:, stcomp:, stitdip:, fx:, ppp:) are cited 
 | itba:nl-est-5 | Estimate (E): dev:nl-g-5 (4550--6200 a month) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519), rounded to three significant figures | 3880--5280 | EUR a month | MP-FR-TECH | 2026-12-12 |
 | itba:fr-est-10 | Estimate (E): dev:fr-est-10 (75600--94500 a year) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 64400--80500 | EUR a year | MP-FR-TECH | 2026-12-12 |
 | itba:pt-est-0 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (itba:fr-g-0 mid 42.5 / act:fr-g-dev mid 46 = 0.9239), rounded to three significant figures | 28400--28400 | EUR a year | MP-FR-TECH | 2026-12-12 |
-| itba:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (itba:fr-g-2 mid 47.5 / act:fr-g-dev mid 53.5 = 0.8879), rounded to three significant figures | 27300--27300 | EUR a year | MP-FR-TECH | 2026-12-12 |
+| itba:pt-est-2-3 | Estimate (E): itba:pt-est-0 taken as under 3 years, because the developer figure behind it is one for all the first three years | 28400--28400 | EUR a year | MP-FR-TECH | 2026-12-27 |
 | itba:pt-est-5 | Estimate (E): dev:pt-r-5 (40035--40035 a year) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519), rounded to three significant figures | 34100--34100 | EUR a year | MP-FR-TECH | 2026-12-12 |
 | itba:pt-est-10 | Estimate (E): dev:pt-r-10 (56771--56771 a year) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 48400--48400 | EUR a year | MP-FR-TECH | 2026-12-12 |
-| itba:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 a month) $\times$ (itba:fr-g-0 mid 42.5 / act:fr-g-dev mid 46 = 0.9239), rounded to three significant figures | 4070--4070 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itba:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 a month) $\times$ (itba:fr-g-2 mid 47.5 / act:fr-g-dev mid 53.5 = 0.8879), rounded to three significant figures | 6210--6210 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itba:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 a month) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519), rounded to three significant figures | 8090--8090 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itba:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 a month) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 10200--10200 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itba:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (itba:fr-g-0 mid 42.5 / act:fr-g-dev mid 46 = 0.9239), rounded to three significant figures | 351000--772000 | INR a year | MP-FR-TECH | 2026-12-12 |
 | itba:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (itba:fr-g-2 mid 47.5 / act:fr-g-dev mid 53.5 = 0.8879), rounded to three significant figures | 444000--977000 | INR a year | MP-FR-TECH | 2026-12-12 |
 | itba:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519), rounded to three significant figures | 852000--1700000 | INR a year | MP-FR-TECH | 2026-12-12 |
 | itba:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 2210000--2980000 | INR a year | MP-FR-TECH | 2026-12-12 |
 | itba:id-est-0 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (itba:fr-g-0 mid 42.5 / act:fr-g-dev mid 46 = 0.9239), rounded to three significant figures | 4620000--7390000 | IDR a month | MP-FR-TECH | 2026-12-12 |
-| itba:id-est-2-3 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (itba:fr-g-2 mid 47.5 / act:fr-g-dev mid 53.5 = 0.8879), rounded to three significant figures | 4440000--7100000 | IDR a month | MP-FR-TECH | 2026-12-12 |
+| itba:id-est-2-3 | Estimate (E): itba:id-est-0 taken as under 3 years, because the developer figure behind it is one for all the first three years | 4620000--7390000 | IDR a month | MP-FR-TECH | 2026-12-27 |
 | itba:id-est-5 | Estimate (E): dev:id-g-5 (10000000--18000000 a month) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519), rounded to three significant figures | 8520000--15300000 | IDR a month | MP-FR-TECH | 2026-12-12 |
 | itba:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000 a month) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 15300000--29800000 | IDR a month | MP-FR-TECH | 2026-12-12 |
 | itba:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (itba:fr-g-0 mid 42.5 / act:fr-g-dev mid 46 = 0.9239), rounded to three significant figures | 11100--16600 | SAR a month | MP-FR-TECH | 2026-12-12 |
-| itba:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (itba:fr-g-2 mid 47.5 / act:fr-g-dev mid 53.5 = 0.8879), rounded to three significant figures | 10700--16000 | SAR a month | MP-FR-TECH | 2026-12-12 |
+| itba:sa-est-2-3 | Estimate (E): itba:sa-est-0 taken as under 3 years, because the developer figure behind it is one for all the first three years | 11100--16600 | SAR a month | MP-FR-TECH | 2026-12-27 |
 | itba:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519), rounded to three significant figures | 15300--23900 | SAR a month | MP-FR-TECH | 2026-12-12 |
-| itba:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 20400--31700 | SAR a month | MP-FR-TECH | 2026-12-12 |
 | itba:es-est-0 | Estimate (E): dev:es-r-0 (20000--30000 a year) $\times$ (itba:es-g-1 mid 37.5 / dev:es-g-2 mid 32.5 = 1.1538), rounded to three significant figures | 23100--34600 | EUR a year | ES-MP-2026 | 2026-12-12 |
+| itba:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of computer systems analysts (uscomp:csa) | 67340 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itba:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of computer systems analysts (uscomp:csa) | 82860 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itba:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of computer systems analysts (uscomp:csa) | 105850 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itba:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of computer systems analysts (uscomp:csa) | 134110 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itba:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) $\times$ (itba:fr-g-0 mid 42.5 / act:fr-g-dev mid 46 = 0.9239), rounded to three significant figures | 3230--5220 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itba:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) $\times$ (itba:fr-g-2 mid 47.5 / act:fr-g-dev mid 53.5 = 0.8879), rounded to three significant figures | 5020--12600 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itba:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519), rounded to three significant figures; under the 2--3-year figure, which is printed for both points (itba:br-est-2-3) | 5020--12600 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itba:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 12100--16600 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itba:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (itba:fr-g-0 mid 42.5 / act:fr-g-dev mid 46 = 0.9239), rounded to three significant figures | 362000--796000 | INR a year | MP-FR-TECH | 2026-12-27 |
+| itba:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (itba:fr-g-5 mid 57.5 / act:fr-g-dev mid 67.5 = 0.8519; the 5--10 years band, as the guide gives only a floor after 10 years), rounded to three significant figures | 19400--30200 | SAR a month | MP-FR-TECH | 2026-12-27 |

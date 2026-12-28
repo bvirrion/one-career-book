@@ -1,0 +1,88 @@
+H publisher | publis | Publisher | ISCO-08 1349; O*NET-SOC 11-9199.00; SOC 2020 1259 | editor.md (editor), study-sciences-pay.md (scipay), study-10a-pay.md (bizapay)
+M dummy | A publisher tests the paper of a new book on an unprinted sample.
+G The job | Decides which books a house brings out and answers for their cost and their sales. | publis:fr-resp, publis:fr-dir
+G Route in | Several years as an editor or in the sales of a publishing house. | publis:id-chief, publis:us-uf, editor:uk-entry
+G Licence | None. | publis:us-uf, publis:id-chief
+G Pay | From \usd{4734} a year (Indonesia) to \usd{61077} (the United States) at the start; after ten years, from \usd{8011} to \usd{137280}. | bizapay:id-kk-cw, publis:us-nd, publis:us-psu
+G Hours | 36 hours a week in the Dutch agreement, 35 to 39 and often more in Britain. | publis:nl-pay, editor:uk-cond
+G Status | Employees of publishing houses and universities; owners of small houses. | publis:nl-class, publis:uk-lse
+S The job
+X A publisher puts money into a text that nobody has bought yet. The editor makes the single book better; the publisher decides whether it appears, how many copies are printed and whether it is printed again later. | publis:fr-resp, publis:fr-dir, publis:uk-back
+P The programme. | A house plans its books in seasons. The publisher sets the programme for a field, for instance schoolbooks or crime novels, looks for authors and proposes new kinds of products. The catalogue of each season shows the result. | publis:fr-resp, publis:us-wmu
+P The calculation. | Each project has a budget. It contains the author's share, translation, editing, design, printing, storage and advertising. French publishing directors choose projects by their profitability and by the state of the market. | publis:fr-dir, publis:us-uf
+P The print run. | In France a new title was printed in 6,849 copies on average in 2025, a reprint in 2,924. Shorter runs keep the stock small and allow the house to react to demand. | publis:fr-titles
+P Working with the market. | Publishers study sales figures, trends and rival books before they decide. An editor-in-chief in Bandung draws up the publishing strategy from research of this kind and watches the timetable and the quality of every book. New subjects and new forms are part of the task. | publis:id-chief, publis:us-psu
+P Production. | A press in Pennsylvania lists the steps which its manager oversees: copy-editing, design, layout, proofreading, index, printing and the digital edition. The manager approves proofs and covers and signs the contracts with printers and designers. | publis:us-psu
+P Contracts. | The publisher signs the agreements with authors, agents and other houses. French houses paid authors \eur{543.8} million in 2025, on average 11.7~\% of the shop price before tax. | publis:us-cor, publis:fr-sales
+P Rights. | A book can live on as a paperback, a translation or a film. In France such sales of rights brought \eur{131.4} million in 2025. Publishers signed 13,517 contracts with houses abroad, for translations and for books produced together. Italian, Spanish and Chinese were the first three languages. | publis:fr-sales, publis:fr-rights
+P Paperback and screen. | The same text is often sold in several forms. Paperbacks made up 26.3~\% of the copies sold by French publishers in 2025, but only 15.6~\% of the money. Digital editions brought 10~\% of sales: 5.8~\% in literature, 48.2~\% in books for professions and universities. | publis:fr-forms
+P Old titles. | Books of earlier years need decisions as well. They are reprinted, revised or given up. Of 106,642 titles printed in France in 2025 more than 70,000 were reprints. | publis:uk-back, publis:fr-titles
+P The shops. | The publisher follows where the books are sold. In France large specialised stores had 29.8~\% of the market for printed books in 2025, bookshops 25.7~\%, internet shops 20.1~\% and supermarkets 16.8~\%. | publis:fr-shops, publis:us-psu
+W
+S A working day
+P Nine o'clock. | The publisher looks at the sales of the previous week. One cookery book sells faster than planned, and the printer needs an order by tomorrow. | publis:us-psu, publis:us-wmu
+P Ten o'clock. | Four editors present new projects. For each of them there is a sheet with the expected costs and sales. Two are accepted, one is refused and one goes back for a new calculation. | publis:fr-resp, publis:us-cor
+P Noon. | An agent telephones about the contract for the second novel of an author. They discuss the author's share and the rights for a paperback and a film. | publis:fr-dir, publis:us-cor
+P Two o'clock. | The production department shows two kinds of paper for an illustrated book. The cheaper one makes the pictures dull, so the number of pages is cut. | publis:fr-resp, publis:us-wmu
+P Half past three. | The sales manager and the publisher go through the catalogue for the spring and move one title to the autumn. | publis:us-wmu
+P Five o'clock. | A publisher from Lisbon calls about the Portuguese rights of a children's book. | publis:fr-sales, publis:us-cor
+S Routes in
+X Nobody begins as a publisher. The post follows after years in a house, and the careers of editors depend, among other things, on the profit of their books, the critics and their relations with authors. | publis:id-chief, publis:us-uf, publis:uk-back
+P From the editor's desk. | Editorial assistants become editors, then commissioning editors with a list of their own. A publisher in Bandung asks its editor-in-chief for seven years in publishing or the media, three of them at the head of a team. | editor:uk-ncs, publis:id-chief
+P From sales, marketing or rights. | Some commissioning editors come from these departments. In scientific houses scholars are sometimes engaged directly for their knowledge of the field. | publis:uk-side
+P A master's in publishing. | Courses in Paris, Amsterdam, Madrid and Lisbon teach contracts, costs and production, with time in a publishing house. | editor:fr-p13, editor:nl-uva, editor:es-uam, editor:pt-nova
+P To the head of a university press. | American universities ask for six to ten years of experience and a bachelor's or master's degree. A press in Pennsylvania also wants three years in charge of staff. | publis:us-uf, publis:us-cor, publis:us-psu
+D a@0,0 Degree or\\ master ;; b@4.2,0.9 Editorial\\ assistant ;; c@4.2,-0.9 Sales or\\ rights ;; d@8.4,0 Editor with\\ own list ;; e@12.6,0 Publisher ;; a.east>b.west a.east>c.west b.east>d.west c.east>d.west d.east>e.west | The way to the post, through the editors (above) or through sales and rights (below). | editor:uk-ncs, publis:uk-side, publis:id-chief
+R France | \loc{master}, \loc{Métiers du livre et de l'édition} | 5 years | file and interview | editor:fr-p13
+R Netherlands | \loc{master Redacteur/editor} | 4--5 years | selection | editor:nl-uva, editor:nl-uvat
+R Spain | degree, master in publishing | 5 years | curriculum vitae, interview | editor:es-uam
+R Portugal | \loc{mestrado}, \loc{Edição de Texto} | 3 years, then 1.5 | application | editor:pt-nova
+R Brazil | \loc{bacharelado}, \loc{Editoração} | 4 years | \loc{vestibular} | editor:br-usp
+R India | degree, then editor | 3 years, then 5--7 | application | editor:in-nbt25
+R Indonesia | \loc{sarjana}, then editor | 4 years, then 7 | application | publis:id-chief
+R Saudi Arabia | -- | -- | -- | scipay:sa-g8
+R United States | degree, then a press | 4 years, then 6--10 | application | publis:us-uf, publis:us-cor
+R United Kingdom | degree, then editor | 3 years, then practice | application | editor:uk-entry, publis:uk-lse
+S How selective it is, and where to study
+P Few posts. | A publisher usually runs a whole programme, so there are fewer such posts than posts for editors. About 150 French houses with nearly 500 imprints take part in the statistics of their association. | publis:fr-shops, publis:fr-resp
+P France. | The master's in publishing at Paris Nord takes 20 students a year by application file and interview. They need a placement in a publishing house before they begin. | editor:fr-p13
+P Spain and Portugal. | The Universidad Autónoma in Madrid has 40 places, and its students bring out a real book. The course in Lisbon has 25 places. | editor:es-uam, editor:pt-nova
+P Brazil. | The Universidade de São Paulo offered 15 places for its bachelor's degree in publishing in 2026. | editor:br-usp
+P India and Indonesia. | The National Book Trust in Delhi had one post for an editor in English and one in Hindi in 2025, for people with five to seven years of practice. The publisher in Bandung prefers graduates of literature, Indonesian, communication, journalism or education and asks for a wide circle of contacts. | editor:in-nbt25, publis:id-chief
+P United Kingdom. | The university press in London that looked for a head of publishing had brought out 13 books and five journals. It asked for long experience in publishing and for ideas for new projects. An editorial board and a small team in the library run the press, whose books are free to read online. | publis:uk-lse
+T France | Université Sorbonne Paris Nord | 20 places a year | editor:fr-p13
+T Netherlands | Universiteit van Amsterdam | selective, applications until 1 March | editor:nl-uvat
+T Spain | Universidad Autónoma de Madrid | 40 places | editor:es-uam
+T Portugal | Universidade NOVA de Lisboa | 25 places | editor:pt-nova
+T Brazil | Universidade de São Paulo | 15 places (2026) | editor:br-usp
+T India | National Book Trust, Delhi, editor | 2 posts (2025), 5 to 7 years | editor:in-nbt25
+T Indonesia | Publisher in Bandung, editor-in-chief | 7 years, 3 as a leader | publis:id-chief
+T Saudi Arabia | -- | -- | scipay:sa-g8
+T United States | University presses, director | 6 to 10 years | publis:us-uf, publis:us-cor
+T United Kingdom | University press in London, head | long experience | publis:uk-lse
+S Pay by experience
+E Pay before tax at full time; the years begin with the first list or programme of one's own, not with the first post in a publishing house. The Dutch agreement names the publisher, the French one the head of publishing (\loc{responsable d'édition}) and the Spanish one the \loc{editor}. The British and American figures are pay guides and offers for commissioning editors and for the heads of university presses. Owners of a house live from its profit, which the table does not show. NE cells (\textsf{E}) are estimates. | Pay of a publisher at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P France. | The lowest pay of a head of publishing is \eur{43437} a year, and \eur{45175} after five years in the firm. The next grade begins at \eur{50012}. | publis:fr-pay
+P Netherlands. | The agreement knows two kinds of publisher. The first starts at \eur{3635.85} a month for 36 hours and rises to \eur{4976.75}, the second goes from \eur{4007.98} to \eur{5507.49}. | publis:nl-pay, publis:nl-class
+P United States. | A public university in Florida pays the director of its press \usd{82000} to \usd{140000}. A manager of a press in Pennsylvania with ten years of experience gets \usd{91488} to \usd{137280}. At a private university in Indiana the range for the director is \usd{129089} to \usd{253397}. | publis:us-uf, publis:us-psu, publis:us-nd
+P United Kingdom. | Commissioning editors get \gbp{28000} to \gbp{45000}. The head of a small university press in London was offered \gbp{50606} to \gbp{58505}. | editor:uk-pay, publis:uk-lse
+P India. | The National Book Trust offered experienced editors \inr{85000} to \inr{100000} a month. No figure for heads of publishing was found. | editor:in-nbt25
+S Working conditions
+I Place. | An office in the city, with visits to authors, printers and book fairs, some of them abroad. In Britain most houses are in London and the South East. | editor:uk-cond, publis:us-wmu
+I Hours. | Offices keep ordinary hours, in Bandung Monday to Friday from 8 to 5. Launches and fairs fill evenings and weekends. | publis:id-chief, editor:uk-cond
+I Benefits. | The post at the London press came with an occupational pension, generous leave and part of the work done from home. | publis:uk-lse
+I Risk. | Success is measured: by profit, by the opinion of critics and by the authors who stay. | publis:uk-back
+I Market. | French publishers sold books and rights for \eur{2883.3} million in 2025, 0.6~\% less than the year before. They brought out 19.2~\% fewer new titles than in 2019, so as not to flood the shops. | publis:fr-sales, publis:fr-titles
+I Law and figures. | Copyright, licences and the rules for accessible formats belong to the daily work, and so do reports, forecasts and the payments to authors. | publis:us-psu
+I People. | The publisher hires, trains and leads editors and works with designers, printers and the sales force. | publis:us-wmu, publis:fr-resp
+S Where it leads
+L Editorial\\ assistant ; Commissioning\\ editor ; Publisher ; Publishing\\ director // 2 // Rights\\ manager ; Literary\\ agent ; Head of a\\ university press ; Own publishing\\ house | From the first post to the head of a house (solid), and moves to neighbouring fields (dashed). | editor:uk-ncs, publis:fr-resp, publis:fr-dir, publis:uk-lse
+P Publishing director. | In a French house the \loc{directeur éditorial} supervises several heads of publishing, decides on the policy and answers for the results of the whole sector. The \loc{directeur littéraire} looks for authors, runs a group of readers and follows the contracts. | publis:fr-dir
+P University press. | The director of a press plans for years ahead and is responsible for editing, production, marketing, orders, warehouse and accounts. In one American case fourteen other presses use the same warehouse. | publis:us-uf, publis:us-cor2
+P Larger or smaller house. | A small house shows all sides of the trade early. A large one has clear steps and more posts to move to. | publis:uk-side
+S Related careers
+C Editor | editor | works with the author on the single book.
+C Sales manager | Book 10 | leads the people who sell to the shops.
+C Bookseller | Book 3 | sells the finished book to readers.
+C Copywriter | copywriter | writes the advertising.
+C Graphic designer | Book 13 | designs covers and pages.

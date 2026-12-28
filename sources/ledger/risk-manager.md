@@ -1,0 +1,57 @@
+# Ledger --- risk manager (prefix `riskman`), Book 9 half A, written 2026-12-23
+
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| RK-FR-CIC | CIC, job sheet Analyste risques, April 2025 | https://recrutement.cic.fr/partage/fr/CSD-CIC-FILIALECM/RECRUTEMENT-CIC/telechargements/fiches-metiers/analyste-risques.pdf |
+| RK-FR-CM | Crédit Mutuel, job sheet Risk manager, April 2025 | https://recrutement.creditmutuel.fr/partage/fr/CSD-CM/RECRUTEMENT-CM/telechargements/fiches-metiers/risk-manager.pdf |
+| RK-FR-AFG | Association française de la gestion financière, job sheet Contrôle des risques de marchés | https://afg.asso.fr/app/uploads/2025/02/Fiche-metier-Controle-des-risques-de-marches.pdf |
+| RK-FR-APEC | Apec, Référentiel des métiers cadres du secteur de la banque, 2012, sheet 17, Analyste de risques, pp. 137--141 | https://www.observatoire-metiers-banque.fr/wp-content/uploads/2022/11/Referentieldesmetierscadresdanslabanque_apec.pdf |
+| RK-UK-PRO | Prospects (graduate careers service), Risk manager, September 2026 | https://www.prospects.ac.uk/job-profiles/risk-manager |
+| RK-US-ONET | O*NET OnLine, 13-2054.00 Financial Risk Specialists | https://www.onetonline.org/link/details/13-2054.00 |
+| FP-NL-CAO | Agreement of the Dutch banks, table 3a (shared key) | https://www.fnv.nl/getmedia/560414b5-516d-4124-aed3-b4c96341e6cb/866-banken-cao-01-01-2025-tm-31-12-2026-v16042025.pdf?ext=.pdf |
+| FG-PT-AD | Adecco, Guia Salarial 2026, Portugal, pp. 7--8 (shared key) | https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-pt.pdf |
+| FM-BR-CAGED | Numerando, wages of new formal contracts (shared key) | https://numerando.com.br/salarios |
+| FG-ID-BANK | Survey of bank pay by a payroll firm, March 2026 (shared key) | https://kantorku.id/blog/gaji-karyawan-bank/ |
+| FP-SA-RAJ | Al Rajhi Bank, disclosure on pay, 2025 (shared key) | https://www.alrajhibank.com.sa/ir25/financial_statements/notes_to_the_consolidated_financial_statements.html |
+| FM-US-ONW | O*NET OnLine, wages of 13-2054.00, 2025 (shared key) | https://www.onetonline.org/link/localwages/13-2054.00 |
+| BR-RISCOS | Numerando, salaries by occupation from CAGED, 2026 (shared key) | https://numerando.com.br/salarios/analista-de-riscos |
+| FG-ES-LHH | LHH, Guía Salarial 2026, Spain, Banca, pp. 22--23 (multinational firms, base pay, by minimum years of experience) (shared key) | https://www.lhh.com/es-es/guia-salarial/-/jssmedia/project/lhh/lhhes/pdfs/guia-salarial-2026-lhh.pdf |
+| FM-ES-INE | INE, Encuesta de Estructura Salarial 2022, by occupation (shared key) | data/derived/PAY_DATA.md |
+| BT-IN-SBIJA | State Bank of India, Junior Associates 2024 (Ladakh), detailed advertisement, 7 December 2024 (shared key) | https://sbi.co.in/documents/77530/0/07122024-JA+2024-Ladakh-Detailed+Advt.pdf/29ec9d4e-606b-59f9-b36d-56f32853005b |
+| FG-UK-RSK | Prospects, Risk manager (shared key) | https://www.prospects.ac.uk/job-profiles/risk-manager |
+
+## Rows
+
+| id | claim | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| riskman:fr-cic | France, risk analyst in a bank group: identifies, measures and controls one kind of risk (operational, credit, financial, climate); stress tests and scenarios; methods of measurement; follows changes in the rules; reports for the management, presentations in risk committees; trains colleagues; gives the internal and outside auditors what they need; degree in finance, risk management or statistics, experience in financial analysis or audit; critical mind | text | text | RK-FR-CIC | 2026-12-23 |
+| riskman:fr-cm | France, risk manager for market activities in the same group, called its guard rail (garde-fou): follows political and financial news; checks the risks taken each day and the limits; analyses the behaviour of those who take risks and helps them to improve; daily reports on results, risks and valuations; finds errors in the entry of trades; studies for the management, the control bodies and the supervisors | text | text | RK-FR-CM | 2026-12-23 |
+| riskman:fr-afg | France, market risk control in fund companies: checks portfolios against limits, value at risk, tests with past data, stress tests; Python, R, VBA; degree of five years in finance, applied mathematics, economics or engineering; FRM or CFA certificates; three to five years of experience; explains technical matters clearly, works under pressure; later head of market risk, head of risk, consultant | 5; 3--5 | years | RK-FR-AFG | 2026-12-23 |
+| riskman:fr-ap | France, risk analysts work in retail banks, corporate and investment banks and credit companies; they report to the head of risk | text | text | RK-FR-APEC | 2026-12-23 |
+| riskman:fr-ap4 | France, the same: credit risk, a debtor does not pay in time; market risk, the value of assets changes with rates, currencies and prices; liquidity risk, debts fall due before the money comes in, or assets are hard to sell; operational risk, losses from processes, persons, systems or events outside | 4 | kinds | RK-FR-APEC | 2026-12-23 |
+| riskman:fr-aptask | France, the same, tasks: map of risks, watch list, stress tests, limits for decisions, second opinion on loans, analysis of incidents, plan to continue work after a breakdown, reports for the supervisors, training of colleagues | text | text | RK-FR-APEC | 2026-12-23 |
+| riskman:uk-duty | United Kingdom, risk manager in any sector: plans the handling of risks, compares them with the level the organisation accepts, reports to the board and the departments, reviews rules, buys insurance, makes plans for emergencies, trains staff; fields: finance, climate, computer systems, fraud, law and contracts, supply chains, safety | text | text | RK-UK-PRO | 2026-12-23 |
+| riskman:uk-route | United Kingdom, the same: open to all graduates; accounting, engineering, finance, economics, IT, law, management, mathematics, risk management, science or statistics help; trainee programmes in large companies; placement of a year or summer internship; master's degrees in risk management at several universities, not essential; the usual first post is risk analyst or trainee | text | text | RK-UK-PRO | 2026-12-23 |
+| riskman:uk-app | United Kingdom, the same: apprenticeships as compliance and risk officer (level 3) and risk and safety management professional (level 7); start as an assistant with A-levels; certificate of the Institute of Risk Management at level 5, optional | 3; 7; 5 | level | RK-UK-PRO | 2026-12-23 |
+| riskman:uk-hours | United Kingdom, the same: usually 9 to 5, Monday to Friday, longer in senior posts; part-time work more likely in larger organisations; pay in London and in finance often much higher than elsewhere | 9--5 | hours | RK-UK-PRO | 2026-12-23 |
+| riskman:uk-emp | United Kingdom, the same, employers: banks, insurers, consulting and audit firms, energy, engineering and construction, transport, local and central government, emergency services | text | text | RK-UK-PRO | 2026-12-23 |
+| riskman:uk-up | United Kingdom, the same: from analyst to risk manager, risk director and chief risk officer; moves between sectors widen experience and may raise the pay | text | text | RK-UK-PRO | 2026-12-23 |
+| riskman:us-tasks | United States, financial risk specialists, tasks: analyse what could harm assets or earnings; statistical analyses with software or econometric models; talk with traders about the risks of their positions; scenarios of severe market events; build and check models; plans for emergencies; keep the data clean; charts, reports and recommendations | text | text | RK-US-ONET | 2026-12-23 |
+| riskman:us-edu | United States, the same: most of these occupations require a bachelor's degree of four years, some do not; job titles risk analyst, risk manager, risk specialist | 4 | years | RK-US-ONET | 2026-12-23 |
+| riskman:nl-est | Estimate, Netherlands: scale 10 of the banks' agreement (finapay:nl-cao) at the start, after 2 and 3, 5 and 10 years; Rabobank places a financial risk manager in its own scales 10 and 11 (finanl:rabo-risk) | 47777.38; 51227.72--52833.14; 56204.14; 64610.44 | EUR a year | FP-NL-CAO | 2026-12-23 |
+| riskman:pt-gui | Estimate, Portugal, from finagui:pt-risk: lowest value at five years, middle of the range at ten | 40000; 60000 | EUR a year | FG-PT-AD | 2026-12-23 |
+| riskman:br-est | Estimate, Brazil: median of new contracts of risk managers (finamkt:br-risk) at ten years | 15901 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| riskman:id-est | Estimate, Indonesia, from finagui:id-ca: lowest value at entry, a quarter and half of the way through the range after two to three and five years, highest value after ten | 10000000; 12000000; 14000000; 18000000 | IDR a month | FG-ID-BANK | 2026-12-23 |
+| riskman:sa-est | Estimate, Saudi Arabia: average pay of staff in control functions of one bank at ten years, the other points by the steps of the civil service (finapay:sa-ctrl) | 14100; 15560--16290; 17740; 21400 | SAR a month | FP-SA-RAJ | 2026-12-23 |
+| riskman:us-est | Estimate, United States, from finamkt:us-risk: lowest tenth at entry, lowest quarter after two to three years, highest quarter after ten | 64820; 83980; 158250 | USD a year | FM-US-ONW | 2026-12-23 |
+| riskman:br-med | Estimate, Brazil: the median of the national figures (finabr:riscos), which are not given by years of experience, placed at five years | 4598 | BRL a month | BR-RISCOS | 2026-12-23 |
+| riskman:us-med | Estimate, United States: the median of the national figures (finamkt:us-risk), which are not given by years of experience, placed at five years | 117330 | USD a year | FM-US-ONW | 2026-12-23 |
+| riskman:us-pct | Estimate, United States: national wages of May 2025, financial risk specialists (page of occupation 13-2054.00): lowest tenth at the start, lowest quarter after two to three years, median after five, highest quarter after ten; the statistics give no years of experience, this book places them (sources/notes/book9-us-placing.md) | 64820; 83980; 117330; 158250 | USD a year | FM-US-ONW | 2026-12-24 |
+| riskman:es-pct | Estimate, Spain: specialists in administration, finance and marketing (finamkt:es-26), 2022, all hours: lowest tenth at the start, lowest quarter after two to three years, median after five, highest quarter after ten | 20180.7; 27624.21; 40187.32; 55152.3 | EUR a year | FM-ES-INE | 2026-12-24 |
+| riskman:in-whole | Estimate, India: officer of the public banks, then the grade of the specialists, scale III (credana:in-calc: 48,480; 52,480 to 54,480; 85,920; 99,320): basic pay times 1.72, the whole pay over the basic pay that State Bank of India states for new clerks (banktel:in-tot) | 83390; 90270--93710; 147780; 170830 | INR a month | BT-IN-SBIJA | 2026-12-24 |
+| riskman:pt-est-b | Estimate, Portugal, Lisbon, a recruiter's guide without years: lowest value and lower quarter of the risk analyst; lowest value and middle of the risk manager | 24000; 30500; 40000; 60000 | EUR a year | FG-PT-AD | 2026-12-24 |
+| riskman:br-est-b | Estimate, Brazil, after ten years: the highest quarter of new contracts of risk analysts (finabr:riscos) begins | 8000 | BRL a month | BR-RISCOS | 2026-12-24 |
+| riskman:uk-est-b | Estimate, United Kingdom, national ranges of a graduate careers service without years (finagui:uk-rsk): risk analysts at the start, risk managers after two to three years, experienced managers after five, senior managers after ten | 28000--33000; 35000--45000; 50000--75000; 75000--100000 | GBP a year | FG-UK-RSK | 2026-12-24 |

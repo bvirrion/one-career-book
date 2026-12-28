@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,20000,21999,year,,2023,O,base,claihan:fr-insee,"Median pay of technical employees of insurers by age. INSEE band at the age reached, first post at about 21.",
+fr,2-3,30000,34999,year,,2023,O,base,claihan:fr-insee,,
+fr,5,30000,34999,year,,2023,O,base,claihan:fr-insee,,
+fr,10,30000,34999,year,,2023,O,base,claihan:fr-insee,,
+nl,0,32400,44400,year,,2026,E,base,claihan:nl-est-0 claihan:nl-adm claihan:nl-schm claihan:nl-asr,"Pay offered in vacancies, twelve months, thirteen at the insurer; the posts after five years concern injuries.","offer for an administrative post in claims, years not stated"
+nl,2-3,42732,53424,year,,2026,G,base,claihan:nl-adm claihan:nl-schm claihan:nl-asr,,
+nl,5,45500,71500,year,,2026,G,base,claihan:nl-adm claihan:nl-schm claihan:nl-asr,,
+nl,10,45500,71500,year,,2026,G,base,claihan:nl-adm claihan:nl-schm claihan:nl-asr,,
+es,0,20000,20000,year,,2026,A,base,finins:es-seg claihan:es-hog claihan:es-cicos claihan:es-sen,"Lowest pay of the insurers' agreement at the start, then vacancies by the experience they ask for.",
+es,2-3,20000,23000,year,,2026,G,base,finins:es-seg claihan:es-hog claihan:es-cicos claihan:es-sen,,
+es,5,28000,32000,year,,2026,G,base,finins:es-seg claihan:es-hog claihan:es-cicos claihan:es-sen,,
+es,10,38000,42000,year,,2026,G,base,finins:es-seg claihan:es-hog claihan:es-cicos claihan:es-sen,,
+pt,0,1304.85,1304.85,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,"Lowest pay of operational specialists at one large insurer, steps after three and six years.",
+pt,2-3,1413.75,1413.75,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,,
+pt,5,1413.75,1413.75,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,,
+pt,10,1512.24,1512.24,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,,
+br,0,1898,1898,month,13,2026,E,base,claihan:br-est-0 finbpay:br-cg-analista-de-sinistros bizapay:num-place,New contracts of claims analysts in October 2026.,lowest tenth of the new contracts
+br,2-3,2209,2209,month,13,2026,E,base,claihan:br-est-2-3 finbpay:br-cg-analista-de-sinistros bizapay:num-place,,lowest quarter
+br,5,2800,2800,month,13,2026,E,base,claihan:br-est-5 finbpay:br-cg-analista-de-sinistros bizapay:num-place,,median
+br,10,3759,3759,month,13,2026,E,base,claihan:br-est-10 finbpay:br-cg-analista-de-sinistros bizapay:num-place,,highest quarter
+in,0,46000,46000,month,12,2026,E,base,claihan:in-est-0 finmeth:in-clerk-y finmeth:in-clerk finapay:in-csa,"Clerks of the public banks, with allowances for a large city, the nearest clerks with a published scale.","clerks of the public banks with the allowances that a large public bank prints for Mumbai, at the start"
+in,2-3,51100,54000,month,12,2026,E,base,claihan:in-est-2-3 finmeth:in-clerk-y finmeth:in-clerk finapay:in-csa,,"clerks of the public banks with the allowances that a large public bank prints for Mumbai, after two and three years"
+in,5,60300,60300,month,12,2026,E,base,claihan:in-est-5 finmeth:in-clerk-y finmeth:in-clerk finapay:in-csa,,"clerks of the public banks with the allowances that a large public bank prints for Mumbai, after five years"
+in,10,78600,78600,month,12,2026,E,base,claihan:in-est-10 finmeth:in-clerk-y finmeth:in-clerk finapay:in-csa,,"clerks of the public banks with the allowances that a large public bank prints for Mumbai, after ten years"
+id,0,5729876,5729876,month,12,2026,E,base,claihan:id-est-0 minw:id-ump claihan:id-guide,No pay of claims staff could be read; bank staff in operations and analysis are taken as the nearest group.,legal minimum of Jakarta
+id,2-3,6000000,6000000,month,12,2026,E,base,claihan:id-est-2-3 minw:id-ump claihan:id-guide,,lower end of the pay of bank staff in operations and analysis
+id,5,9000000,9000000,month,12,2026,E,base,claihan:id-est-5 minw:id-ump claihan:id-guide,,middle of the same band
+id,10,12000000,12000000,month,12,2026,E,base,claihan:id-est-10 minw:id-ump claihan:id-guide,,upper end of the same band
+sa,0,7000,9500,month,12,2026,G,base,finins:sa-pay,Market averages of a job board for claims staff.,
+sa,2-3,10750,10750,month,12,2026,E,base,claihan:sa-est-2-3 finins:sa-pay,,half way from the upper end of the entry pay to the average
+sa,5,12000,12000,month,12,2026,E,base,claihan:sa-est-5 finins:sa-pay,,average pay in claims
+sa,10,15000,15000,month,12,2026,E,base,claihan:sa-est-10 finins:sa-pay,,half way between the average and the highest pay of the job board
+us,0,48850,48850,year,,2025,E,base,claihan:us-est-0 claihan:us-onet,"National wages of claims adjusters, examiners and investigators; the statistics give shares of the group and no years.","lowest tenth of the national wages, placed on the years by this book"
+us,2-3,61160,61160,year,,2025,E,base,claihan:us-est-2-3 claihan:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,78000,78000,year,,2025,E,base,claihan:us-est-5 claihan:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,98030,98030,year,,2025,E,base,claihan:us-est-10 claihan:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,24780,24780,year,,2026,E,base,claihan:uk-est-0 claihan:uk-ncs claihan:uk-pay,"Two careers services: starters, claims handlers, experienced claims handlers.",starter pay of the careers service raised to the legal minimum
+uk,2-3,25000,35000,year,,2026,G,base,claihan:uk-ncs claihan:uk-pay,,
+uk,5,35000,35000,year,,2026,E,base,claihan:uk-est-5 claihan:uk-ncs claihan:uk-pay,,upper end of the usual pay
+uk,10,40000,40000,year,,2026,G,base,claihan:uk-ncs claihan:uk-pay,,

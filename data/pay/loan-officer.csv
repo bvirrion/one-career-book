@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,44000,year,,2026,G,base,finagui:fr-prof,"Advisers for professional customers in the Paris region, fixed pay by years of experience in a recruiter's guide.",
+fr,2-3,44000,50000,year,,2026,G,base,finagui:fr-prof,,
+fr,5,50000,58000,year,,2026,G,base,finagui:fr-prof,,
+fr,10,55000,60000,year,,2026,G,base,finagui:fr-prof,,
+nl,0,37089.37,37089.37,year,,2026,A,base,finapay:nl-cao loanoff:nl-est,"Agreement of the banks, scale 8, 36 hours a week.",
+nl,2-3,39671.88,40974.11,year,,2026,A,base,finapay:nl-cao loanoff:nl-est,,
+nl,5,43582.44,43582.44,year,,2026,A,base,finapay:nl-cao loanoff:nl-est,,
+nl,10,50099.45,50099.45,year,,2026,A,base,finapay:nl-cao loanoff:nl-est,,
+es,0,21966.99,21966.99,year,,2026,A,base,finapay:es-access finapay:es-lev loanoff:es-calc,"Agreement of the banks: entry level, level 11, level 8 for specialised commercial staff, level 7.",
+es,2-3,24417.80,26089.70,year,,2026,A,base,finapay:es-access finapay:es-lev loanoff:es-calc,,
+es,5,31883.52,34143.42,year,,2026,E,base,finapay:es-access finapay:es-lev loanoff:es-calc loanoff:es-est-near,,"level 8 of the agreement, assumed for specialised commercial staff"
+es,10,33487.09,35872.27,year,,2026,E,base,finapay:es-access finapay:es-lev loanoff:es-calc,,level 7 assumed after ten years
+pt,0,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev loanoff:pt-calc,"Agreement of several banks, specialists: level 8, then level 10.",
+pt,2-3,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev loanoff:pt-calc,,
+pt,5,1321.00,1321.00,month,14,2025,A,base,finapay:pt-lev loanoff:pt-calc,,
+pt,10,1623.29,1623.29,month,14,2025,E,base,finapay:pt-lev loanoff:pt-calc,,grade III assumed after ten years
+br,0,3081.95,3081.95,month,13,2025,A,base,finapay:br-floor loanoff:br-est,"Agreement of the banks: office floor, then the floor with the bonus of a position of trust.",
+br,2-3,3378.82,3378.82,month,13,2025,A,base,finapay:br-floor loanoff:br-est,,
+br,5,5237.17,5237.17,month,13,2025,E,base,finapay:br-floor loanoff:br-est,,the bonus of 55 \% assumed from the fifth year
+br,10,5237.17,5237.17,month,13,2025,E,base,finapay:br-floor loanoff:br-est,,the bonus of 55 \% assumed from the fifth year
+in,0,83390,83390,month,12,2026,E,base,finapay:in-po banktel:in-tot loanoff:in-whole,"Basic pay of an officer of scale I in the public banks, without allowances.","basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,2-3,90270,93710,month,12,2026,E,base,finapay:in-po banktel:in-tot loanoff:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,5,100590,100590,month,12,2026,E,base,finapay:in-po banktel:in-tot loanoff:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,10,120120,120120,month,12,2026,E,base,finapay:in-po banktel:in-tot loanoff:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+id,0,6000000,6000000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,"Relationship officers of a private bank, who bring in and prepare loans, in a payroll firm's survey of bank pay.","the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,2-3,6600000,6900000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,5,7500000,7500000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,10,9000000,9000000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+sa,0,5867,5867,month,12,2025,E,total,finapay:sa-grad,Average pay of the largest staff group of one bank at five years.,the bank's average times the steps of grade 6 of the civil service
+sa,2-3,6457,6752,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+sa,5,7342,7342,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+sa,10,8817,8817,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+us,0,39430,39430,year,,2025,E,base,loanoff:us-pct,"National wages of loan officers: lowest tenth, lowest quarter, median, highest quarter.",national percentile placed on the years by this book
+us,2-3,52730,52730,year,,2025,E,base,loanoff:us-pct,,national percentile placed on the years by this book
+us,5,76690,76690,year,,2025,E,base,loanoff:us-pct,,national percentile placed on the years by this book
+us,10,104080,104080,year,,2025,E,base,loanoff:us-pct,,national percentile placed on the years by this book
+uk,0,29802.3,29802.3,year,,2025,E,total,finapay:uk-3534 loanoff:uk-est,"Financial accounts managers, full-time: lowest tenth, lowest quarter, median and highest quarter.",a point of the national distribution placed at this experience
+uk,2-3,37836.9,37836.9,year,,2025,E,total,finapay:uk-3534 loanoff:uk-est,,a point of the national distribution placed at this experience
+uk,5,49088.7,49088.7,year,,2025,E,total,finapay:uk-3534 loanoff:uk-est loanoff:uk-med,,the national median stands for this number of years
+uk,10,64799.8,64799.8,year,,2025,E,total,finapay:uk-3534 loanoff:uk-est,,a point of the national distribution placed at this experience

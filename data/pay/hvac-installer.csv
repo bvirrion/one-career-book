@@ -11,30 +11,30 @@ es,0,16250,16250,year,,2022,E,base,hvac:es-est-ees hvac:es-ees hvac:es-ees-age,,
 es,2-3,16400,16400,year,,2022,E,base,hvac:es-est-ees hvac:es-ees hvac:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 22.5"
 es,5,17140,17140,year,,2022,E,base,hvac:es-est-ees hvac:es-ees hvac:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 25"
 es,10,18620,18620,year,,2022,E,base,hvac:es-est-ees hvac:es-ees hvac:es-ees-age,,"EES 2022 subgroup 72 median x major group 7 age profile, age 30"
-pt,0,987,1341,month,14,2026,R,base,hvac:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
-pt,2-3,1000,1380,month,14,2026,E,base,hvac:pt-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
-pt,5,1015,1421,month,14,2026,R,base,hvac:pt-wi-5y elec:pt-14,,
-pt,10,1060,1490,month,14,2026,E,base,hvac:pt-est-10 elec:nl-r105,,5 years times the Dutch 5-to-10-year rise
-br,0,2677.4,2677.4,month,13,2024,A,base,elec:br-cct-q1 hvac:br-cct-cat elec:br-13,"Minimum of one regional construction agreement (Maranhão, 2024), \loc{qualificado I}, which includes the refrigeration mechanic; 13 payments.",
-br,2-3,2810,2840,month,13,2024,E,base,hvac:br-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
-br,5,2950,3000,month,13,2024,E,base,hvac:br-est-5 hvac:br-wi-start hvac:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
-br,10,3080,3140,month,13,2024,E,base,hvac:br-est-10 elec:nl-r105,,5 years times the Dutch 5-to-10-year rise
-in,0,20900,62300,month,12,2026,E,base,hvac:in-est-0 hvac:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,2-3,22500,72000,month,12,2026,E,base,hvac:in-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
-in,5,24100,81700,month,12,2026,E,base,hvac:in-est-5 hvac:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,10,25200,85400,month,12,2026,E,base,hvac:in-est-10 elec:nl-r105,,5 years times the Dutch 5-to-10-year rise
-id,0,3690000,9230000,month,12,2026,E,base,hvac:id-est-0 hvac:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,2-3,3930000,10100000,month,12,2026,E,base,hvac:id-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
-id,5,4170000,10900000,month,12,2026,E,base,hvac:id-est-5 hvac:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,10,4360000,11400000,month,12,2026,E,base,hvac:id-est-10 elec:nl-r105,,5 years times the Dutch 5-to-10-year rise
-sa,0,1980,3700,month,12,2025,E,base,hvac:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean hvac:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,2-3,2010,3940,month,12,2025,E,base,hvac:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean hvac:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,5,2040,4180,month,12,2025,E,base,hvac:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean hvac:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,10,2130,4370,month,12,2025,E,base,hvac:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean hvac:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-us,0,2924,5471,month,12,2026,R,base,hvac:us-wi-start,"WageIndicator survey, month times 12.",
-us,2-3,2970,5830,month,12,2026,E,base,hvac:us-est-2-3 elec:nl-share,,halfway to 5 years (Dutch scale)
-us,5,3018,6184,month,12,2026,R,base,hvac:us-wi-5y,,
-us,10,3150,6460,month,12,2026,E,base,hvac:us-est-10 elec:nl-r105,,5 years times the Dutch 5-to-10-year rise
+pt,0,940,940,month,14,2026,E,base,hvac:pt-est-0 buildpay:pt-trade buildpay:pt-cool elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,2-3,949,949,month,14,2026,E,base,hvac:pt-est-2-3 buildpay:pt-trade buildpay:pt-cool elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,5,983,983,month,14,2026,E,base,hvac:pt-est-5 buildpay:pt-trade buildpay:pt-cool elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,10,983,1039,month,14,2026,E,base,hvac:pt-est-10 buildpay:pt-trade buildpay:pt-cool elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+br,0,1678,2082,month,13,2026,G,base,hvac:br-est-0 brpay:mecanico-de-refrigeracao elec:br-13,"Job board's figures from the register of employment for the \loc{mecânico de refrigeração}: junior, pleno, senior.",
+br,2-3,2082,3618,month,13,2026,G,base,hvac:br-est-2-3 brpay:mecanico-de-refrigeracao elec:br-13,,
+br,5,2082,3618,month,13,2026,G,base,hvac:br-est-5 brpay:mecanico-de-refrigeracao elec:br-13,,
+br,10,3618,4778,month,13,2026,G,base,hvac:br-est-10 brpay:mecanico-de-refrigeracao elec:br-13,,
+in,0,17190,24260,month,12,2026,E,base,hvac:in-est-0 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,2-3,20640,26620,month,12,2026,E,base,hvac:in-est-2-3 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,5,20640,26620,month,12,2026,E,base,hvac:in-est-5 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,10,24260,28890,month,12,2026,E,base,hvac:in-est-10 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+id,0,5730000,5730000,month,12,2026,E,base,hvac:id-est-0 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,hvac:id-est-2-3 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,hvac:id-est-5 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,hvac:id-est-10 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,2260,2260,month,12,2025,E,base,hvac:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean hvac:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,2860,2860,month,12,2025,E,base,hvac:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean hvac:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,3440,3440,month,12,2025,E,base,hvac:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean hvac:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,3700,3700,month,12,2025,E,base,hvac:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean hvac:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,40050,40050,year,,2025,E,base,hvac:us-est-0 hvac:us-pay-p10 hvac:us-pay-p50,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,50650,50650,year,,2025,E,base,hvac:us-est-2-3 hvac:us-pay-p10 hvac:us-pay-p50 ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,61010,61010,year,,2025,E,base,hvac:us-est-5 hvac:us-pay-p10 hvac:us-pay-p50,,the median annual wage
+us,10,65560,65560,year,,2025,E,base,hvac:us-est-10 hvac:us-pay-p10 hvac:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
 uk,0,37810,37810,year,,2025,E,base,hvac:uk-est-ashe hvac:uk-ashe hvac:uk-ashe-age,,"ASHE 2025 SOC 5225 median x group 52 age profile, age 22"
 uk,2-3,37810,37810,year,,2025,E,base,hvac:uk-est-ashe hvac:uk-ashe hvac:uk-ashe-age,,"ASHE 2025 SOC 5225 median x group 52 age profile, age 24.5"
 uk,5,38430,38430,year,,2025,E,base,hvac:uk-est-ashe hvac:uk-ashe hvac:uk-ashe-age,,"ASHE 2025 SOC 5225 median x group 52 age profile, age 27"

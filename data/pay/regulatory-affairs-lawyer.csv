@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,50000,year,,2026,G,base,lawapay:fr-mp-house,"Recruiter's guide 2026, company lawyers for consumer and economic law, Paris region: 0--2, 2--5, 5--10, 10--15 years.",
+fr,2-3,50000,60000,year,,2026,G,base,lawapay:fr-mp-house,,
+fr,5,60000,90000,year,,2026,G,base,lawapay:fr-mp-house,,
+fr,10,90000,110000,year,,2026,G,base,lawapay:fr-mp-house,,
+nl,0,3496.31,3496.31,month,12,2026,E,base,regulaw:nl-est-0 scipay:nl-rijk regulaw:nl-acm,"Central government scale for 36 hours, budget of extra pay left out: scale 10, then 11; scale 12 is that of the senior lawyers of the market authority.","scale 10 of the central government assumed, start"
+nl,2-3,3854.8,4132.76,month,12,2026,E,base,regulaw:nl-est-2-3 scipay:nl-rijk regulaw:nl-acm,,"scale 10 assumed, after 2 and 3 years"
+nl,5,4636.63,4636.63,month,12,2026,E,base,regulaw:nl-est-5 scipay:nl-rijk regulaw:nl-acm,,"scale 11 assumed, two years after the change of scale"
+nl,10,4818.39,7094.18,month,12,2026,S,base,regulaw:nl-acm scipay:nl-rijk,,
+es,0,29483.39,29483.39,year,,2026,E,base,regulaw:es-est-0 lawapay:es-25,"Recruiter's guide 2026, mid-sized law firms, administrative and competition law: 1--3, 4--6, over 10 years.","lowest quarter of all legal professionals, 2022"
+es,2-3,35000,40000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,5,40000,55000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,10,85000,85000,year,,2026,G,base,lawapay:es-lhh-mid,,
+pt,0,2343,2343,month,14,2025,S,base,regulaw:pt-scale,"Pay grid of the transport regulator, 14 payments: first level at the start, up to the fifth for lawyers hired with three years.",
+pt,2-3,2343,3183,month,14,2025,S,base,regulaw:pt-scale regulaw:pt-amt,,
+pt,5,3183,3183,month,14,2025,E,base,regulaw:pt-est-5 regulaw:pt-scale regulaw:pt-amt,,fifth level assumed after 5 years
+pt,10,3714,3714,month,14,2025,E,base,regulaw:pt-est-10 regulaw:pt-scale,,tenth and last level assumed after 10 years
+br,0,17726.42,17726.42,month,13,2026,S,base,regulaw:br-scale regulaw:br-anpd,"Scale of the specialists of the federal regulatory agencies, one step a year.",
+br,2-3,18442.57,18811.42,month,13,2026,S,base,regulaw:br-scale,,
+br,5,19853.59,19853.59,month,13,2026,S,base,regulaw:br-scale,,
+br,10,22802.19,22802.19,month,13,2026,S,base,regulaw:br-scale,,
+in,0,45000,45000,month,12,2025,S,base,regulaw:in-cerc,"Fees of the law consultants of the central electricity regulator: 0--3 years, from 4 years, from 8 years.",
+in,2-3,45000,80000,month,12,2025,S,base,regulaw:in-cerc,,
+in,5,64000,110000,month,12,2025,S,base,regulaw:in-cerc,,
+in,10,94000,125000,month,12,2025,S,base,regulaw:in-cerc,,
+id,0,5729876,5729876,month,12,2026,E,base,regulaw:id-est-0 minw:id-ump,"Minimum wage of Jakarta, then raised like the French pay in the first line.",minimum wage of Jakarta 2026
+id,2-3,7000000,7000000,month,12,2026,E,base,regulaw:id-est-2-3 minw:id-ump regulaw:fr-ratio,,first point x 1.222
+id,5,9550000,9550000,month,12,2026,E,base,regulaw:id-est-5 minw:id-ump regulaw:fr-ratio,,first point x 1.667
+id,10,12730000,12730000,month,12,2026,E,base,regulaw:id-est-10 minw:id-ump regulaw:fr-ratio,,first point x 2.222
+sa,0,12350,12350,month,12,2025,E,base,regulaw:sa-est-0 finapay:sa-tad,"Pay of a graduate programme, then the control staff of one bank; no open figure for lawyers was found.","graduate programme of the stock exchange group, bachelor"
+sa,2-3,15560,16290,month,12,2025,E,base,regulaw:sa-est-2-3 finapay:sa-ctrl,,"control staff of a bank, two to three years"
+sa,5,17740,17740,month,12,2025,E,base,regulaw:sa-est-5 finapay:sa-ctrl,,"control staff of a bank, five years"
+sa,10,21400,21400,month,12,2025,E,base,regulaw:sa-est-10 finapay:sa-ctrl finapay:sa-raj-avg,,average of the control staff of a bank
+us,0,85447,111087,year,,2026,S,base,regulaw:us-clerk,"Lawyers of the federal energy regulator in Washington: GS-11, then GS-13, GS-14 and GS-15, for which two, three and four years are asked.",
+us,2-3,121785,158322,year,,2026,S,base,regulaw:us-pay,,
+us,5,143913,187093,year,,2026,S,base,regulaw:us-pay,,
+us,10,169279,197200,year,,2026,S,base,regulaw:us-pay,,
+uk,0,42054.7,42054.7,year,,2025,E,base,regulaw:uk-est-0 lawapay:uk-2412,Official survey of all solicitors and lawyers; at 2--3 years the post of legal adviser at a regulator in Belfast.,lowest quarter of all solicitors and lawyers
+uk,2-3,47615,59518,year,,2025,S,base,regulaw:uk-ur,,
+uk,5,57060.4,57060.4,year,,2025,E,base,regulaw:uk-est-5 lawapay:uk-2412,,median of all solicitors and lawyers
+uk,10,78295.2,78295.2,year,,2025,E,base,regulaw:uk-est-10 lawapay:uk-2412,,highest quarter of all solicitors and lawyers

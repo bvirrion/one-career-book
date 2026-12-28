@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,49999,year,,2023,O,base,propval:fr-insee,"Median pay of senior staff in property by age, then the lower limit of the open band and a survey of property management. INSEE band at the age reached, first post at about 23.",
+fr,2-3,40000,49999,year,,2023,O,base,propval:fr-insee,,
+fr,5,50000,50000,year,,2023,E,base,propval:fr-est-5 propval:fr-insee,,"lower limit of the open band above 50,000"
+fr,10,51000,51000,year,,2026,E,base,propval:fr-est-10 bizapay:fr-ap-imm,,"Apec 2026, property management, median at 35 to 45"
+nl,0,3568,3568,month,12,2026,E,base,propval:nl-est-0 propval:nl-dev propval:nl-hand propval:nl-heid,"Pay offered in vacancies of a municipality, a bank and a valuation firm.",lower end of municipal scale 9
+nl,2-3,3568,5096,month,12,2026,G,base,propval:nl-dev propval:nl-hand propval:nl-heid,,
+nl,5,4350,6690,month,12,2026,G,base,propval:nl-dev propval:nl-hand propval:nl-heid,,
+nl,10,4500,7500,month,12,2026,G,base,propval:nl-dev propval:nl-hand propval:nl-heid,,
+es,0,19396.14,19396.14,year,,2026,A,base,bizapay:es-inmo bizapay:es-inmo-tri,"Least pay of valuation technicians in the agreement for property firms, extra pay after three and nine years.",
+es,2-3,19821.79,19821.79,year,,2026,A,base,bizapay:es-inmo bizapay:es-inmo-tri,,
+es,5,19821.79,19821.79,year,,2026,A,base,bizapay:es-inmo bizapay:es-inmo-tri,,
+es,10,20656.75,20656.75,year,,2026,A,base,bizapay:es-inmo bizapay:es-inmo-tri,,
+pt,0,26000,26000,year,,2026,E,base,propval:pt-est-0 bizapay:pt-ad-tec,"A recruiter’s range for technical consultants in property, which gives no years.",lower end of the guide for technical consultants in Porto
+pt,2-3,28000,28000,year,,2026,E,base,propval:pt-est-2-3 bizapay:pt-ad-tec,,lower end in Lisbon
+pt,5,39000,39000,year,,2026,E,base,propval:pt-est-5 bizapay:pt-ad-tec,,middle of the Lisbon range
+pt,10,50000,50000,year,,2026,E,base,propval:pt-est-10 bizapay:pt-ad-tec,,upper end in Lisbon
+br,0,1849,1849,month,13,2026,E,base,propval:br-est-0 finbpay:br-cg-avaliador-de-imoveis bizapay:num-place,New contracts of property valuers in October 2026.,lowest tenth of the new contracts
+br,2-3,2000,2000,month,13,2026,E,base,propval:br-est-2-3 finbpay:br-cg-avaliador-de-imoveis bizapay:num-place,,lowest quarter
+br,5,2241,2241,month,13,2026,E,base,propval:br-est-5 finbpay:br-cg-avaliador-de-imoveis bizapay:num-place,,median
+br,10,2701,2701,month,13,2026,E,base,propval:br-est-10 finbpay:br-cg-avaliador-de-imoveis bizapay:num-place,,highest quarter
+in,0,80900,80900,month,12,2026,E,base,propval:in-est-0 finmeth:in-off-y finapay:in-po finins:in-gic,"Officers and civil engineers of public banks, with allowances estimated from another public scale.","officer of a public bank at the start, with allowances at the rate of the state reinsurer"
+in,2-3,87600,87600,month,12,2026,E,base,propval:in-est-2-3 finmeth:in-off-y finapay:in-po finins:in-gic,,"the same after two steps, with allowances"
+in,5,108200,108200,month,12,2026,E,base,propval:in-est-5 finmeth:in-spec-y finmeth:in-off-y finabr:in-ubscale finapay:in-po finins:in-gic,,"civil engineer of a public bank on scale II, with allowances"
+in,10,143400,143400,month,12,2026,E,base,propval:in-est-10 finmeth:in-spec-y finmeth:in-off-y finabr:in-ubscale finapay:in-po finins:in-gic,,"senior civil engineer on scale III, with allowances"
+id,0,17895725,17895725,month,12,2024,S,base,propval:id-sum propval:id-tukin scipay:id-pns3,Valuers of the tax office: basic pay with the performance allowance.,
+id,2-3,17983525,17983525,month,12,2024,S,base,propval:id-sum propval:id-tukin scipay:id-pns3,,
+id,5,18199325,18199325,month,12,2024,S,base,propval:id-sum propval:id-tukin scipay:id-pns3,,
+id,10,25101800,25101800,month,12,2024,S,base,propval:id-sum propval:id-tukin scipay:id-pns3,,
+sa,0,7000,7000,month,12,2025,E,base,propval:sa-est-0 propval:sa-guide,"A payroll firm’s guide for accountants, taken for valuers, for whom no open figure was found.",lowest pay of accountants of the middle level
+sa,2-3,8500,8500,month,12,2025,E,base,propval:sa-est-2-3 propval:sa-guide,,half way from the lowest to the median
+sa,5,10000,10000,month,12,2025,E,base,propval:sa-est-5 propval:sa-guide,,median of accountants of the middle level
+sa,10,13000,13000,month,12,2025,E,base,propval:sa-est-10 propval:sa-guide,,half way between the median and the highest pay of the guide
+us,0,40030,40030,year,,2025,E,base,propval:us-est-0 propval:us-onet,National wages of appraisers and assessors of real estate; the statistics give shares of the group and no years.,"lowest tenth of the national wages, placed on the years by this book"
+us,2-3,50970,50970,year,,2025,E,base,propval:us-est-2-3 propval:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,67960,67960,year,,2025,E,base,propval:us-est-5 propval:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,92760,92760,year,,2025,E,base,propval:us-est-10 propval:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,25000,35000,year,,2026,G,base,propval:uk-pay,"Careers service: graduates, associate members, chartered surveyors, senior chartered surveyors.",
+uk,2-3,45000,45000,year,,2026,E,base,propval:uk-est-2-3 propval:uk-pay,,average pay of associate members
+uk,5,45000,70000,year,,2026,G,base,propval:uk-pay,,
+uk,10,70000,100000,year,,2026,G,base,propval:uk-pay,,

@@ -1,0 +1,91 @@
+H university-lecturer | univlec | University lecturer | ISCO-08 2310; O*NET-SOC 25-1125.00, 25-1123.00; SOC 2020 2311; PCS-ESE 342B | physicist.md (phys), mathematician.md (math), study-12a-teachpay.md (humapay), study-science-degrees.md (scideg), study-us-bls-9-14.md (bls)
+M seminar | A history lecturer discusses an old map with students in a seminar.
+G The job | Teaches students in lectures and seminars, supervises their theses, and does research in the same subject. | univlec:uk-ncs, univlec:uk-gla
+G Route in | A doctorate, publications and some teaching, then an open competition for the post. | univlec:uk-ncs, univlec:fr-qual25, univlec:es-losu
+G Licence | None in most countries; a national qualification in France and an accreditation in Spain for the permanent posts. | univlec:fr-qual25, univlec:es-losu
+G Pay | From a range of \usd{2440} to \usd{5009} a year (Indonesia) to \usd{84100} (the United States) at the start; after ten years, up to \usd{109000}. | univlec:id-cpns, univlec:us-uc
+G Hours | 35 to 40 a week by contract, of which 6 to 16 in class; often longer. | univlec:uk-gla, univlec:nl-uu, univlec:in-ugc, univlec:pt-ecdu, univlec:us-ctx
+G Status | Civil servant or permanent employee; the first contract is often limited or on trial. | univlec:nl-uu, univlec:pt-ecdu, univlec:es-losu
+S The job
+X A university lecturer teaches a subject to students and adds to it by doing research. This chapter takes its examples from history, literature and languages; the career is built in the same way in the other subjects. The titles differ: \loc{maître de conférences} in France, assistant professor in the United States, \loc{professor auxiliar} in Portugal. | univlec:uk-ncs, univlec:fr-orl, univlec:us-uc, univlec:pt-ecdu
+P Lectures and seminars. | A lecturer in medieval history in Glasgow gives lectures and seminars in the first-year course and one or two courses for classes of up to 36 students. In the last year a small group follows a special subject with the same teacher for the whole year. | univlec:uk-gla
+P Preparing courses. | The lecturer chooses the texts and sources, writes the plan of the course and renews it as research goes on. New staff often teach outside their own field as well: the lecturer in British literature in Nice also gives classes in translation and written English to students of other programmes. | univlec:uk-ncs, univlec:us-tasks, univlec:fr-nice
+P Supervision. | Students come one by one to discuss a dissertation, from the choice of the question to the last draft. Lecturers also follow placements, act as personal tutors and, later in the career, guide doctoral students. | univlec:fr-orl, univlec:uk-ncs, univlec:uk-gla
+P Examinations. | The same people who teach set the papers and mark them. They read essays, write comments and sit on the boards that decide on the results. | univlec:us-tasks, univlec:uk-gla
+P Research. | In Glasgow a third of the contracted time is reserved for research, in Utrecht 40~\%. For a historian this means work in archives and libraries, then articles and books. Lecturers present their work at conferences and judge the articles of others for journals. | univlec:uk-gla, univlec:nl-uu, univlec:us-tasks
+P Money for research. | Larger projects need a grant from outside. The application with its plan and budget is written by the lecturer, and Utrecht asks candidates for a plan with a chance of winning one. | univlec:nl-uu, univlec:uk-ncs, univlec:us-tasks
+P Running the department. | Somebody has to lead a degree programme, draw up timetables, recruit students and chair committees. These duties are shared among the staff and grow with the years. | univlec:fr-orl, univlec:fr-nice, univlec:uk-gla, univlec:us-tasks
+P Neighbouring jobs. | A schoolteacher teaches a set programme to pupils and does no research. The education researcher and other researchers at institutes do research with little or no teaching. | educres:us-quant, univlec:uk-ncs
+W
+S A working day
+P Nine o'clock. | A lecture for the first year on trade in the late Middle Ages. The lecturer speaks for most of the hour, shows maps and sources on the screen and answers questions at the end. | univlec:uk-gla, univlec:us-tasks
+P Half past ten. | Office hour. One student brings the outline of a dissertation, another asks about a mark, a third needs advice on the courses of next year. | univlec:us-tasks, univlec:uk-ncs
+P Noon. | Messages and a form for the examination office. The lecturer also sends a journal the report on an article by another historian. | univlec:us-ctx, univlec:us-tasks
+P Two o'clock. | A seminar with twenty students. They have read two sources at home and compare them, and the lecturer leads the discussion and corrects misreadings. | univlec:uk-gla, univlec:us-tasks
+P Half past three. | Meeting of the department on the programme of the next year. The staff divide the courses and look for somebody to replace a colleague on research leave. | univlec:fr-orl, univlec:us-tasks
+P Half past four. | Two hours for the lecturer's own work, a chapter that is due at the end of the month. Essays to mark go home in the bag. | univlec:us-ctx, univlec:us-tasks
+S Routes in
+X The way leads through a doctorate nearly everywhere. After it come some years of temporary teaching or research, and then an application for a permanent post, often in another town. | univlec:uk-ncs, univlec:fr-qual25, univlec:uk-gla, math:uk-postdoc
+P The doctorate. | It takes three to four years after the master's in most countries and up to six in India. In the Netherlands doctoral candidates are employees of the university. Many teach their first classes at this stage. | scideg:fr-phd, scideg:nl-phd, scideg:in-phd, univlec:uk-ncs
+P France. | Doctors send their file to a national council, which gives the qualification, and then apply for single posts. A committee of the university hears the candidates. | univlec:fr-qual25, univlec:fr-camp26
+P Spain and Portugal. | In Spain an assistant with a doctorate works under a limited contract and collects the merits for the accreditation. Portugal engages assistant professors without a limit of time, with a trial period of five years. | univlec:es-losu, univlec:pt-ecdu
+P Tenure track. | American colleges hire assistant professors on trial for a permanent post. The application holds a letter, a statement on teaching, a list of publications and references. | univlec:us-whit
+P With a master's. | In Indonesia a master's opens the grade of assistant lecturer, and in Saudi Arabia universities engage good graduates as teaching assistants who go on to a doctorate. | univlec:id-cpns, univlec:sa-load
+P A teaching certificate. | English universities expect new lecturers to take one beside the work. | univlec:uk-ncs
+D a@0,0 Master's in the\\ subject ;; b@4.2,0 Doctorate,\\ 3 to 6 years ;; c@8.4,0.9 Temporary teaching\\ or research post ;; d@8.4,-0.9 National check\\ (France, Spain) ;; e@12.6,0 University\\ lecturer ;; a.east>b.west b.east>c.west b.east>d.west c.east>e.west d.east>e.west | After the doctorate most candidates pass through temporary posts, in France and Spain also through a national check of their file. | scideg:fr-phd, scideg:in-phd, univlec:fr-qual25, univlec:es-losu, math:uk-postdoc
+R France | \loc{doctorat}, then \loc{maître de conférences} | 8 years | national qualification, then competition for a post | scideg:fr-phd, univlec:fr-qual25
+R Netherlands | \loc{promotie}, then \loc{universitair docent} | 4 years for the doctorate | application, first contract limited | scideg:nl-phd, univlec:nl-uu
+R Spain | \loc{doctorado}, \loc{ayudante doctor}, \loc{titular} | doctorate up to 4 years | competition; accreditation by ANECA | scideg:es-phd, univlec:es-losu
+R Portugal | \loc{doutoramento}, then \loc{professor auxiliar} | doctorate 3--4 years | competition; 5 years on trial | scideg:pt-phd, univlec:pt-ecdu
+R Brazil | \loc{doutorado}, then \loc{professor do magistério superior} | -- | public competition | math:br-prof
+R India | master's, national test or \loc{Ph.D.}, then assistant professor | doctorate 3--6 years | advertisement and interview | scideg:in-phd, univlec:in-curaj
+R Indonesia | \loc{S2} for \loc{asisten ahli}, \loc{S3} for \loc{lektor} | -- | civil-service test, interview, trial lesson | univlec:id-cpns
+R Saudi Arabia | teaching assistant (\loc{muid}), doctorate, assistant professor | doctorate 3 years or more | bachelor's with the mark very good | univlec:sa-load, scideg:sa-phd
+R United States | \loc{Ph.D.}, then tenure track | -- | application with references | univlec:us-whit
+R United Kingdom | \loc{PhD}, temporary posts, lecturer | -- | application and interview | univlec:uk-ncs, univlec:uk-gla
+S How selective it is, and where to study
+P France. | In 2025 the national council accepted 66~\% of the files in languages and literature and 64~\% in the humanities. The campaign of 2026 had 1,298 posts for all subjects and 7.1 candidates per post; 1,236 of them were filled. | univlec:fr-qual25, univlec:fr-camp26
+P United States. | 38~\% of the history teachers asked call the competition in their field extremely strong, and as many call it strong. | univlec:us-ctx
+P United Kingdom. | The careers service calls the competition for posts strong and warns that a move to another university may be needed. | univlec:uk-ncs
+P Indonesia. | The state offered 10,395 posts of lecturer in one selection in 2024. The candidates need an average of at least 3.00 out of 4, pass a computer test and give a trial lesson. | univlec:id-cpns
+P India. | Universities advertise a few posts per subject. The Central University of Rajasthan had 24 teaching posts in April 2026, one of them for an assistant professor of English. | univlec:in-curaj
+P Doctoral places. | The harder step often comes earlier. In Portugal 26~\% of the candidates in the social sciences won a doctoral grant in 2026. | educres:pt-fct
+T France | Universities of Orléans, Nice and others | 7.1 candidates per post, all subjects (2026) | univlec:fr-camp26, univlec:fr-orl, univlec:fr-nice
+T Netherlands | Utrecht University, humanities | doctorate, publications, research plan | univlec:nl-uu
+T Spain | \loc{FPU} contracts for the doctorate | 870 contracts, all subjects (2025) | math:es-fpu-n
+T Portugal | FCT grants for the doctorate | 26~\% successful in the social sciences (2026) | educres:pt-fct
+T Brazil | UFMG, doctorate in education | 80 places (2027), half reserved | educres:br-ufmg
+T India | Central University of Rajasthan | 24 teaching posts, 1 in English (2026) | univlec:in-curaj
+T Indonesia | State universities | 10,395 posts of lecturer (2024) | univlec:id-cpns
+T Saudi Arabia | King Saud University | mark very good for assistants, doctorate for professors | univlec:sa-load
+T United States | Whittier College, history | doctorate in hand, two letters of reference | univlec:us-whit
+T United Kingdom | University of Glasgow, history | doctorate or equal experience | univlec:uk-gla
+S Pay by experience
+E Pay before tax at full time; the years begin with the first post as lecturer or assistant professor after the doctorate, in Indonesia after the master's. Official statistics for all subjects in France, public or university scales in the nine other countries, with one step a year or every two years as the scale says; the steps at five and ten years are our reading of the scales. The American scale is that of the University of California, the British one that of Glasgow. NE cells (\textsf{E}) are estimates. | Pay of a university lecturer at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United States. | The University of California pays assistant professors \usd{84100} on the first step and \usd{108900} on the sixth, and professors up to \usd{220500}. A small college in the same state offers \usd{80000} to \usd{85000} in history. The median of all teachers in higher education is \usd{85330}. | univlec:us-uc2, univlec:us-whit, bls:postsecondary-teachers
+P United Kingdom. | Glasgow offered a lecturer in history \gbp{41064} to \gbp{46049} in 2026. The next grade begins at \gbp{50253}. The careers service gives \gbp{75000} for experienced staff. | univlec:uk-gla, univlec:uk-glapay, univlec:uk-ncs
+P France. | The first step of the scale is \eur{2358.01} a month before bonuses, the fifth \eur{3436.10}. With bonuses the middle of all posts lies between \eur{40000} and \eur{49999} a year up to the age of 34. | math:fr-mcf, math:fr-insee-342b
+P Netherlands. | Assistant professors earn \eur{4925} to \eur{6682} a month, with 8~\% holiday pay and a year-end payment of 8.3~\% on top. | univlec:nl-uu
+P Brazil. | A doctor with exclusive dedication begins at \brl{13753.96} a month in a federal university and reaches \brl{16877.23} after nine years. | math:br-prof
+P India. | Academic level 10 runs from \inr{57700} to \inr{182400} a month, with allowances on top. | univlec:in-curaj
+S Working conditions
+I Hours. | Contracts say 35 hours in Glasgow, 38 in Utrecht and 40 in India. 72~\% of the American history teachers asked work more than 40 hours. | univlec:uk-gla, univlec:nl-uu, univlec:in-ugc, univlec:us-ctx
+I Hours in class. | Six to nine a week in Portugal, up to 14 for an assistant professor in Saudi Arabia and 16 in India. Spain counts by the year: 120 to 240 hours. | univlec:pt-ecdu, univlec:sa-load, univlec:in-ugc, univlec:es-losu
+I Freedom. | 94~\% of the American teachers have a lot of freedom in their decisions. | univlec:us-ctx
+I Deadlines. | 54~\% have a deadline at least once a week, 18~\% every day. | univlec:us-ctx
+I Term and vacation. | India has thirty working weeks of teaching in the year. The time between terms goes to examinations, research and new courses. | univlec:in-ugc, univlec:us-tasks
+I Places. | Lecture halls, seminar rooms, a shared or single office, libraries and archives. Some teach on two sites, as in Orléans and Châteauroux. | univlec:fr-orl, univlec:us-tasks
+I Security. | The first years are often uncertain: twelve months in Utrecht, five years on trial in Portugal. | univlec:nl-uu, univlec:pt-ecdu
+S Where it leads
+L Doctoral candidate ; Lecturer, assistant\\ professor ; Senior lecturer,\\ associate professor ; Professor // 1 // Research\\ institute ; University\\ administration ; Publishing, museums ; Head of a\\ programme | Common moves. Dashed: neighbouring fields. | univlec:uk-ncs, univlec:sa-load, univlec:us-uc, univlec:uk-gla
+P Senior lecturer. | In Britain the next steps are senior lecturer, reader and professor. In Saudi Arabia promotion to associate professor is possible after four years at the earliest, with enough published work. | univlec:uk-ncs, univlec:sa-load
+P Professor. | France opened 604 posts of professor in 2026 with 3.3 candidates for each. In California the scale of professors begins at \usd{121300}. | univlec:fr-camp26, univlec:us-uc
+P Leading a programme. | Lecturers take charge of a degree or a department beside their teaching. In Saudi Arabia deans and their deputies teach fewer hours, at least three a week. | univlec:uk-ncs, univlec:sa-dean
+P Outside the university. | Research institutes take people with a doctorate, and Utrecht looks for historians who have also taught in secondary schools. | educres:us-quant, univlec:nl-uu
+S Related careers
+C Education researcher | education-researcher | does research on schools without teaching students.
+C Teacher | teacher | teaches the same subjects to pupils of secondary schools.
+C Language teacher | language-teacher | teaches languages to learners of all ages.
+C Historian | 12B | does research on the past, often in a university post.
+C Philosopher | 12B | works and teaches mostly at universities.
+C Mathematician | Book 7 | follows the same career in another subject.

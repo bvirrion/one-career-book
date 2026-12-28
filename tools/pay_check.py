@@ -18,11 +18,18 @@ FLOOR = 24780
 n = {}
 def out(k, s, t): n[k] = n.get(k, 0) + 1; print(f"{k:7} {s}: {t}")
 order, part = [], ""
-for l in open(f"parts/book{book}/book.tex", encoding="utf-8"):
-    if l.lstrip().startswith("%"): continue
+def lines(path):
+    """book.tex, with the group files it inputs (Books 9 to 14) read in place"""
+    for l in open(path, encoding="utf-8"):
+        if l.lstrip().startswith("%"): continue
+        g = re.search(r"\\input\{(parts/book\d+/groups/[^}]+)\}", l)
+        if g: yield from lines(g[1] + ".tex")
+        else: yield l
+for l in lines(f"parts/book{book}/book.tex"):
     m = re.search(r"\\part\{([^}]*)\}", l); part = m[1] if m else part
     m = re.search(r"careers/([a-z0-9-]+)", l)
     if m: order.append((m[1], part))
+if not order: sys.exit(f"pay_check: no career found for book {book}")
 basis = {}
 for slug, part in order:
     if only and slug not in only: continue
@@ -61,4 +68,4 @@ for slug, part in order:
     b = "".join("I" if re.search(r"fr-bts|fr-\d{3}[a-z]|INSEE", r["ledger"] + r["note"] + r["method"], re.I) else r["kind"] for r in fr)
     basis.setdefault(part, []).append(f"{slug}={b}")
 for p, v in basis.items(): print(f"fr      [{p}] " + " ".join(v))
-print("\n" + (", ".join(f"{k} {v}" for k, v in sorted(n.items())) or "nothing"))
+print(f"\n{len(order)} careers: " + (", ".join(f"{k} {v}" for k, v in sorted(n.items())) or "nothing"))

@@ -1,0 +1,237 @@
+META insolvency-practitioner|Insolvency practitioner|16|insopra
+SHARED lawapay, lawasch, busilaw, scipay, minw
+CODES O*NET-SOC 23-1011.00; ISCO-08 2611, 2411; SOC 2020 2412, 2421; ROME K1903; CNO-11 2511; CBO 2410-05
+IMG insolvency-stocktaking|An insolvency practitioner and an assistant list the machines of a workshop that has stopped work. The list decides what can be sold for the creditors.
+PROMPT In a closed furniture workshop a person of about forty-five in a plain coat and an assistant of about twenty-five with a clipboard walk along a row of idle woodworking machines and count them; an older owner in work clothes stands beside them and explains; dust, stacked planks, daylight from high windows.
+ART an insolvency practitioner
+PEOPLE insolvency practitioners|42/78/60, 64/92/81, 40/80/61, 26/64/45, 18/52/34|113 10 115 10
+GL The job|Takes over the affairs of companies and people who cannot pay their debts, rescues what can be rescued and shares out the rest among the creditors.|insopra:uk-act, insopra:uk-proc
+GL Route in|A degree in law, accounting or business, several years in insolvency work, then an examination or a place on the court's list.|insopra:uk-exam, insopra:fr-routes, insopra:in-elig, insopra:nl-court
+GL Licence|Yes in nearly every country: a licence, an official list or an appointment by the court for each case.|insopra:uk-act, insopra:fr-routes, insopra:in-elig, insopra:sa-law, insopra:us-qual
+GL Pay|At the start from about \usd{4200} a year in Indonesia to \usd{90675} for lawyers in the United States.|lawapay:id-kk, insopra:us-est
+GL Hours|Overtime is frequent in French offices when a case opens; two in three American lawyers work more than 40 hours a week.|insopra:fr-press, busilaw:us-hours
+GL Status|Employee of an accounting, law or specialised firm at first; later appointed in person to each case.|insopra:uk-what, insopra:fr-routes, insopra:nl-court
+SEC job
+I An insolvency practitioner takes charge when a company or a person can no longer pay their debts. The law gives this person powers over the property, the bank accounts and the contracts of the debtor, and the duty to treat all creditors by the same rules.|insopra:uk-act, insopra:uk-proc, insopra:uk-power
+P The first days|After the judgment the Dutch \loc{curator} contacts the directors at once, opens a bank account for the estate and takes stock. A first public report is due within one month. Every later report adds what is new, with the accounts of the estate.|insopra:nl-first, insopra:nl-report
+P Rescue or closure|Many procedures try first to save the business. In a British administration the practitioner may continue the company, or sell it to repay creditors. In a liquidation the buildings, machines and vehicles are sold and the money is paid out in an order fixed by law.|insopra:uk-proc, insopra:fr-two
+P Creditors|Suppliers, banks, tax offices and employees report what they are owed. The practitioner checks each claim, draws up the list and defends it if somebody objects. In France the \loc{mandataire judiciaire} also asks the guarantee fund to advance unpaid wages.|insopra:fr-two, insopra:sa-duty, insopra:uk-what
+P Investigation|The practitioner looks into the months before the failure. British law gives powers to investigate wrongdoing by directors and to take over property obtained by fraud. In a Dutch case the judge must give permission before a director is taken to court.|insopra:uk-power, insopra:nl-permit
+P Personal debts|Private persons go through similar procedures. In the United States the trustee examines the debtor under oath in a recorded meeting with the creditors, sells what the law does not protect and pays the creditors. In the United Kingdom fewer than 20 specialised firms handle over 90 % of the voluntary arrangements, in which a person repays part of the debts.|insopra:us-meet, insopra:us-types, insopra:uk-iva
+P Two professions in France|The \loc{administrateur judiciaire} supervises or assists the management while a rescue is prepared. The \loc{mandataire judiciaire} represents the creditors and carries out the liquidation. Outside the courts the first may also act as a confidential adviser in negotiations with banks.|insopra:fr-two, insopra:fr-conf
+P Insolvency practitioner and insolvency lawyer|A business lawyer (\cref{ch:business-lawyer}) advises one bank, one supplier or the debtor. The practitioner is neutral, answers to the court or to a regulator and must look after the creditors as a whole. In the Netherlands the person named is nevertheless often a lawyer.|insopra:uk-what, insopra:nl-court
+SEC day
+P 8.30, the files|The practitioner goes through the week's deadlines with two assistants: a report to the court, a list of claims and the notice to a landlord. An assistant has compared the bank statements with the accounts of the estate.|insopra:nl-report, insopra:uk-trainee
+P 9.30, a closed workshop|The company was declared bankrupt yesterday. The director shows the machines, the stock and the order book, and hands over the passwords of the bookkeeping. A valuer will come tomorrow.|insopra:nl-first, insopra:nl-permit
+P 11.30, the staff|The employees want to know whether they will be paid. The practitioner explains which wages the guarantee fund advances, what papers are needed and what will happen to their contracts.|insopra:fr-two, insopra:uk-people
+P 14.00, two offers|Two buyers are interested in the machines and the name of the firm. The practitioner compares price, payment and the number of jobs kept, then writes a request for the judge's permission.|insopra:nl-permit, insopra:fr-two
+P 16.00, meeting of creditors|In another case the debtor answers questions about a car that was given away last year. The practitioner leads the meeting and sees to it that everybody stays calm.|insopra:us-meet
+P 17.30, time sheet|The hours are written down by task, because the court will check them before it fixes the fee. A supplier who was not paid still calls, and the practitioner explains when money can be expected.|insopra:nl-report, insopra:nl-rate, insopra:uk-people
+SEC routes
+I The usual first post is assistant in a firm that handles insolvencies. The right to be appointed comes later, with an examination, a list kept by a public body or, in some countries, the choice of the judge.|insopra:uk-exam, insopra:fr-routes, insopra:nl-court, insopra:br-need
+P France|The older route has two examinations, three years of paid traineeship apart. A first degree of four years in law, economics or management gives access to the first of them. Since 2015 holders of the master's called ALED, on the administration and liquidation of companies in difficulty, may join the list after 30 months of traineeship.|insopra:fr-routes, insopra:fr-need
+P United Kingdom|There is no minimum entry requirement beyond secondary school, but most practitioners come from accounting or law. Firms take graduates and people with two A-levels as trainees. The licence demands the examination of the Joint Insolvency Examination Board, evidence of insolvency experience and references.|insopra:uk-exam, insopra:uk-trainee
+P Netherlands|The \loc{curator} is usually a lawyer who has finished a law degree and the three-year traineeship of the bar. Courts keep a list of people who meet their conditions and name one for each bankruptcy. The hourly rate rises with the years since admission as a lawyer.|insopra:nl-court, lawasch:nl-stage, insopra:nl-rate
+P Spain|Judges name a lawyer with five years of practice and special training in insolvency law, or an economist or auditor with the same length of experience. The insolvency act foresees a professional examination and a public register with three classes of cases. These articles take effect only when a regulation is approved.|insopra:es-now, insopra:es-law, insopra:es-draft
+P India|Members of the institutes of accountants, cost accountants and company secretaries, lawyers with ten years of practice and managers with ten or fifteen years may sit the Limited Insolvency Examination. Young graduates can take a two-year postgraduate programme instead, with 1,920 hours of internship, and register without waiting.|insopra:in-elig, insopra:in-pgip
+P Indonesia|A \loc{kurator} must first be an advocate or a public accountant. The course of the professional association AKPI lasts about two weeks and ends with a written and an oral examination. Registration with the ministry follows.|insopra:id-need, insopra:id-course
+P United States|Trustees are chosen by an office of the Department of Justice. They must be a member of the bar, a certified public accountant or hold a degree with business subjects, and pass a check of their background.|insopra:us-types, insopra:us-qual, insopra:us-check
+D1 Degree in law,/ accounting/ or business;Assistant in an/ insolvency firm;Examination or/ traineeship;Licence or/ court list|Lawyer or/ accountant@1;Ten years of/ practice@2|a>b,b>c,c>d,a~>e,e~>f,f~>d|From the degree through a specialised firm (top). Dashed: the way of lawyers and accountants who add insolvency work later, as in India.|insopra:uk-exam, insopra:fr-routes, insopra:in-elig, insopra:id-need
+ROUTE France|\loc{master} ALED + 30 months, or two examinations|5 + 2.5 to 3 years|11 and 2 admitted to the traineeships in 2025|insopra:fr-routes, insopra:fr-exam
+ROUTE Netherlands|law, \loc{advocaat}, \loc{curator}|university + 3 years|chosen by the court from its list|insopra:nl-court, lawasch:nl-stage
+ROUTE Spain|law or economics, \loc{administrador concursal}|4 years + 5 of practice|named by the judge; examination foreseen|insopra:es-now, insopra:es-law
+ROUTE Portugal|degree, \loc{administrador judicial}|degree + traineeship|written examination after the traineeship|insopra:pt-need, insopra:pt-who
+ROUTE Brazil|law, accounting, economics or management|4 to 5 years|register of the court, named by the judge|insopra:br-need, lawasch:br-dir
+ROUTE India|accountant, company secretary or lawyer + 10 years|10 years, or 2 with the programme|examination, 60 % to pass|insopra:in-elig, insopra:in-syll, insopra:in-pgip
+ROUTE Indonesia|\loc{advokat} or accountant, \loc{kurator}|profession + course|test with 100 places, then examination|insopra:id-need, insopra:id-course
+ROUTE Saudi Arabia|accounting or law, \loc{amin iflas}|4 years + experience|licence of the Bankruptcy Commission|insopra:sa-law, insopra:sa-train
+ROUTE United States|law or accounting, \loc{panel trustee}|4 to 7 years + experience|vacancy, background check|insopra:us-qual, insopra:us-check, lawasch:us-jd
+ROUTE United Kingdom|degree or A-levels, trainee, JIEB|several years of insolvency work|examination: 50 % and 39 % passed in 2025|insopra:uk-exam, insopra:uk-pass
+SEC moving
+P Moving between countries|Insolvency law differs from country to country, and so do the licences. The United Kingdom has no rule for recognising foreign qualifications: a newcomer follows the route of a beginner, and the licence is then valid in all four nations. Spain asks for knowledge of the language concerned, or at least English, when a case reaches into other countries.|insopra:uk-foreign, insopra:es-cross
+SEC select
+P France|The numbers are very small. In 2025, 34 people registered for the entrance examination of the \loc{administrateurs}, 21 sat it and 11 were admitted. For the \loc{mandataires} 16 registered, 11 sat and 2 were admitted. The final examinations were passed by 3 of 6 and 5 of 7.|insopra:fr-exam
+P United Kingdom|In 2025 half of the candidates in England passed the paper on companies, the best result for some years. The paper on personal insolvency was passed by 39 %, that is 18 people. The examiners ask for practical judgement: estimates of money, advice to directors and the choice between procedures.|insopra:uk-pass, insopra:uk-paper
+P Indonesia|About 400 people applied for the Jakarta course of 2025. The 100 places went to the fastest who answered a test of 20 questions, and they were filled in under four minutes.|insopra:id-course
+P India|The examination is a computer test of objective questions, many of them on case studies. The pass mark is 60 %, and a wrong answer costs a quarter of its marks. The two-year programme has 52 places for people up to 28 years old and costs \inr{1350000}.|insopra:in-syll, insopra:in-pgip
+SCH France|Université Paris-Panthéon-Assas, law|master's level needed for the entrance examination|insopra:fr-need
+SCH Netherlands|Leiden University, law|\loc{vwo} diploma|lawasch:nl-lei
+SCH Spain|Universidad Complutense, Madrid, law|admission mark 8.154 of 14|lawasch:es-ucm
+SCH Portugal|University of Lisbon, law|445 places; last admitted 153.0 of 200|lawasch:pt-ul
+SCH Brazil|Public universities, law|national test Enem or own examination|scideg:br-enem
+SCH India|Indian Institute of Corporate Affairs, insolvency programme|52 places; examination, discussion, interview|insopra:in-pgip
+SCH Indonesia|AKPI, course for \loc{kurator}|100 of about 400 applicants (Jakarta, 2025)|insopra:id-course
+SCH Saudi Arabia|Public universities, law or accounting|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|Stanford Law School|315 offers to 5,832 applicants (2026)|lawasch:us-stan
+SCH United Kingdom|Joint Insolvency Examination Board|50 % passed companies, 39 % persons (2025)|insopra:uk-pass
+MEASURE Pay before tax, counted from the first post in insolvency work after the studies. United Kingdom: recruiter's guide for insolvency firms in eight regions. Spain: recruiter's guide for insolvency lawyers. France: a pay-slip service and one advertisement. Brazil: lowest rates agreed for employed lawyers in São Paulo. The other cells are estimates (\textsf{E}) from the pay of lawyers, in Saudi Arabia from that of accountants. Fees of appointed practitioners are given in the text.|insopra:uk-pay, insopra:es-pay, insopra:fr-pay, insopra:fr-ad, lawapay:br-adv, insopra:nl-est, insopra:pt-est, insopra:in-est, insopra:id-est, lawapay:sa-est-law, insopra:us-est
+SEC pay
+P United Kingdom|The guide for the first half of 2026 puts junior administrators in London at \gbp{25000} to \gbp{30000} and administrators with the first insolvency certificate at \gbp{35000} to \gbp{40000}. Managers who have passed the licensing examination earn \gbp{65000} to \gbp{70000} there, directors \gbp{100000} to \gbp{125000}. Bonuses come on top.|insopra:uk-pay
+P France|Assistants of a \loc{mandataire} start at about \eur{2500} a month and reach \eur{4000} as seniors. An office near Paris offered \eur{45000} to \eur{50000} a year for five years of experience in November 2026. The practitioners themselves live on fees fixed by the state. In more than 45 % of liquidations the assets do not cover the costs, and a fund then pays \eur{1500} a case.|insopra:fr-pay, insopra:fr-ad, insopra:fr-fee
+P Netherlands|The court sets the fee: a basic hourly rate times a factor that grows from 0.8 for a lawyer of under three years to 1.6 after eleven years. Assistants who are not lawyers count for 0.4 to 0.6. It is paid from what is left in the estate.|insopra:nl-rate, insopra:nl-paid
+P Spain and Brazil|The reformed Spanish act limits the fee to 4 % of the debtor's assets, with a ceiling in euros. Brazilian judges may award at most 5 % of the debts in a reorganisation or of the sale price in a bankruptcy. For very large companies the reference rate falls below 1 %.|insopra:es-fee, insopra:br-fee
+P India|The regulator fixes a least fee for each month of a case: \inr{100000} when the accepted claims are up to 50 crore rupees and \inr{500000} above 10,000 crore. A bonus is possible for a quick result. Only 1,975 of the 4,461 registered practitioners held the permission to take cases in June 2026.|insopra:in-fee, insopra:in-number
+P United States|Trustees in ordinary bankruptcies receive a share of the money they pay out, from 25 % of the first \usd{5000} down to 3 % above a million. Permanent trustees for repayment plans are limited to \usd{184900} a year in 2026. The office of one of them offered a staff lawyer \usd{90000} or more.|insopra:us-fee, insopra:us-cap, insopra:us-ad
+COND Pressure.|Legal time limits are strict, and work comes in waves when new cases open. A French university names endurance among the qualities required, since the procedures are long and heavy.|insopra:fr-press, insopra:fr-qual
+COND People in distress.|Directors lose control of their firm and employees fear for their jobs. The chair of the British examination board calls empathy crucial, together with the ability to keep a distance.|insopra:uk-people
+COND Hours.|Overtime is frequent in French offices during the opening of a case. Among lawyers in the United States 66 % work more than 40 hours a week.|insopra:fr-press, busilaw:us-hours
+COND Control.|British regulators made 396 routine visits to practitioners in 2025. Dutch time sheets go to the supervising judge with every report.|insopra:uk-visits, insopra:nl-report
+COND Responsibility.|American trustees and British practitioners must be covered by a bond. Brazilian law keeps the administrator responsible for work given to outside specialists.|insopra:us-check, insopra:uk-bond, insopra:br-third
+COND Travel.|Work alternates between the office, the court and the premises of the debtor.|insopra:nl-first, insopra:fr-ad
+SEC leads
+D2 Trainee/ administrator;Administrator with/ own cases;Manager,/ licensed;Partner or/ appointed trustee|Restructuring/ adviser;Corporate/ finance;Insolvency/ lawyer;Risk and/ compliance|b|The steps in an insolvency firm. Dashed: careers outside it.|insopra:uk-pay, insopra:uk-trainee, insopra:uk-leads
+P Taking appointments|On 1 January 2026 the United Kingdom had 1,480 licensed practitioners, of whom 1,262 took cases in their own name. The others hold the licence without taking appointments. Some practitioners run a small office of their own, others are partners in international accounting firms.|insopra:uk-number, insopra:uk-firms
+P Specialising|Some practitioners handle only companies, others only private persons, and many do both. Brazil forbids holding three or more very large reorganisations at the same time. The Spanish act foresees three classes of practitioners for cases of growing difficulty.|insopra:uk-firms, insopra:br-limit, insopra:es-law
+P Other work with the same knowledge|Employees move to restructuring advice, corporate finance, risk management and compliance audits. A French \loc{administrateur judiciaire} also works before any court case, in confidential talks between a company, its banks and its suppliers.|insopra:uk-leads, insopra:fr-conf
+REL Business lawyer|(\cref{ch:business-lawyer})|contracts and company law for one client.
+REL Bailiff|(\cref{ch:bailiff})|collects single debts and seizes property for one creditor.
+REL Mediator|(\cref{ch:mediator})|helps both sides to an agreement, without power over the property.
+REL Tax lawyer||taxes of companies and private persons.
+REL External auditor|(Book 9)|checks the accounts of companies that go on trading.
+S INSO-UK-REV|Insolvency Service, Annual Review of Insolvency Practitioner Regulation 2025|https://www.gov.uk/government/publications/insolvency-practitioner-regulation-process-review-2025/annual-review-of-insolvency-practitioner-regulation-2025
+S INSO-UK-REG|UK Government, regulated professions register, Insolvency Practitioner|https://www.regulated-professions.service.gov.uk/professions/insolvency-practitioner
+S INSO-UK-ICAEW|ICAEW, What is an insolvency practitioner?|https://www.icaew.com/regulation/insolvency/understanding-business-restructuring-and-insolvency/what-is-an-insolvency-practitioner
+S INSO-UK-GREAT|ICAEW, What makes a great insolvency practitioner (updated August 2026)|https://www.icaew.com/insights/viewpoints-on-the-news/2022/aug-2022/what-makes-a-great-insolvency-practitioner
+S INSO-UK-JIEB|Joint Insolvency Examination Board, Examiners' report 2025, England|https://jieb.co.uk/wp-content/uploads/2026/06/JIEB-Examiner-Report-2025-England.pdf
+S INSO-UK-GAZ|The Gazette and R3, What does it take to work as an IP?|https://www.thegazette.co.uk/all-notices/content/100783
+S INSO-UK-TJ|targetjobs, advertisement for a trainee insolvency administrator|https://targetjobs.co.uk/jobs/trainee-graduate-insolvency-administrator-227542
+S INSO-UK-AMB|Ambition, Salary guide H1 2026, Insolvency and Restructuring|https://www.ambition.co.uk/blog/2026/07/insolvency-and-restructuring-salary-guide
+S INSO-UK-ACCA|ACCA, Insolvency practitioner|https://www.accaglobal.com/middle-east/en/study-with-acca/your-career/sectors-industries-roles/insolvency-practitioner.html
+S INSO-FR-ASSAS|Université Paris-Panthéon-Assas, careers service, Administrateur judiciaire, mandataire judiciaire (2022)|https://www.assas-universite.fr/sites/default/files/cio-moe/administrateur_judiciaire_8.pdf
+S INSO-FR-UD|Univ-droit, Administrateur judiciaire|https://univ-droit.fr/metiers-du-droit/26658-administrateur-judiciaire
+S INSO-FR-CN|CNAJMJ, Rapport annuel 2025, September 2026|https://www.cnajmj.fr/wp-content/uploads/2026/09/Rapport-annuel-2025-du-CNAJMJ.pdf
+S INSO-FR-FP|Fiche-paie.fr, Mandataire judiciaire: pay 2026|https://fiche-paie.fr/metier/mandataire-judiciaire
+S INSO-FR-MP|Michael Page France, advertisement for an assistant of a mandataire judiciaire, November 2026|https://www.michaelpage.fr/job-detail/collaborateur-mandataire-juridicaire-fh/ref/jn-112026-7154972
+S INSO-NL-REC|Recofa, guidelines for bankruptcies and suspensions of payment 2026|https://www.rechtspraak.nl/binaries/_rts_1770969713884/content/assets/uit/lbvr/abv/lbvr-abv-recofa-richtlijnen-faillissement-surseances-2026.pdf
+S INSO-NL-EJ|European e-Justice Portal, insolvency, the Netherlands|https://e-justice.europa.eu/pdf-export/8697_nl
+S INSO-ES-LC|Texto refundido de la Ley Concursal, consolidated text|https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859
+S INSO-ES-2003|Ley 22/2003, Concursal, consolidated text|https://www.boe.es/buscar/act.php?id=BOE-A-2003-13813
+S INSO-PT-EJ|European e-Justice Portal, legal professions, Portugal|https://e-justice.europa.eu/pdf-export/2641_pt
+S INSO-PT-CSM|Conselho Superior da Magistratura, opinion on the traineeships of insolvency administrators, 2013|https://csm.org.pt/ficheiros/pareceres/2013/2013_005_parecerestagiosadministradoresjudiciais.pdf
+S INSO-BR-231|Corregedoria Nacional de Justiça, Provimento 231, June 2026|https://atos.cnj.jus.br/files/original125408202606256a3d24f00f9e7.pdf
+S INSO-BR-141|Conselho Nacional de Justiça, Recomendação 141/2023|https://atos.cnj.jus.br/atos/detalhar/5187
+S INSO-IN-NEWS|Insolvency and Bankruptcy Board of India, quarterly newsletter, April to June 2026|https://ibbi.gov.in/uploads/publication/2a6b0d98890fdf684bb77baa10b131bc.pdf
+S INSO-IN-SYL|Insolvency and Bankruptcy Board of India, syllabus of the Limited Insolvency Examination, May 2025|https://ibbi.gov.in/Syllabus-LIwef05may2025.pdf
+S INSO-IN-FEE|Insolvency and Bankruptcy Board of India, regulations on the resolution process, Schedule II (June 2026)|https://ibbi.gov.in/uploads/legalframwork/3c823e0e70ca54d08d26fde4f04545e7.pdf
+S INSO-IN-PGIP|Indian Institute of Corporate Affairs, Post Graduate Insolvency Programme 2026-28|https://iica.nic.in/pgip/Report/PGIP-Broucher.pdf
+S INSO-IN-PGF|Indian Institute of Corporate Affairs, programme fees|https://iica.nic.in/pgip/fees.aspx
+S INSO-ID-HOL|Hukumonline, Jalur yang bisa ditempuh untuk menjadi kurator|https://www.hukumonline.com/berita/a/jalur-yang-bisa-ditempuh-untuk-menjadi-kurator-lt64549b19466a4?page=all
+S INSO-ID-AKPI|Hukumonline, Pendidikan Kurator AKPI Angkatan XXXII, March 2025|https://www.hukumonline.com/berita/a/pendidikan-kurator-akpi-angkatan-xxxii-resmi-dimulai-lt67d0ff4c44147
+S INSO-SA-LAW|Ministry of Investment, Bankruptcy Law (English text)|https://misa.gov.sa/app/uploads/2025/07/Bankruptcy-Law.pdf
+S INSO-SA-PED|Saudipedia, Bankruptcy Commission|https://saudipedia.com/%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D9%84%D8%A7%D8%B3
+S INSO-US-CFR|28 CFR 58.3, qualification for membership on panels of private trustees|https://www.law.cornell.edu/cfr/text/28/58.3
+S INSO-US-PTI|US Trustee Program, Private trustee information|https://www.justice.gov/ust/private-trustee-information
+S INSO-US-VAC|US Trustee Program, vacancies for private trustees|https://www.justice.gov/ust/advertisements-vacancies-private-bankruptcy-estate-trustees
+S INSO-US-MAN|US Trustee Program, Policy and practices manual, volume 2, chapter 7 cases|https://www.justice.gov/ust/file/volume_2_chapter_7_case_administration.pdf/dl
+S INSO-US-326|11 U.S.C. 326, limitation on compensation of trustee|https://www.law.cornell.edu/uscode/text/11/326
+S INSO-US-586|28 U.S.C. 586, standing trustees|https://www.law.cornell.edu/uscode/text/28/586
+S INSO-US-EX|Office of Personnel Management, Executive Schedule 2026|https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/pdf/2026/EX.pdf
+S INSO-US-SC|South Carolina Bar, advertisement for a staff attorney of a chapter 13 trustee|https://www.scbar.org/for-lawyers/membership/careers/job-listings/23244/staff-attorney-the-office-of-dawn-m-hardesty-chapter-13-trustee/
+R uk-act|United Kingdom: whoever acts as liquidator, trustee in bankruptcy, administrator, administrative receiver, or nominee or supervisor of a voluntary arrangement must be authorised by a recognised professional body as insolvency practitioner; must comply with the statutory duties of the appointment|rule|text|INSO-UK-REV; INSO-UK-REG
+R uk-proc|United Kingdom, procedures: liquidation (assets collected, sold, money paid to creditors in a specific order); administration (rescue the company or sell its assets to repay creditors); voluntary arrangement (repay all or part of the debts); bankruptcy of persons (property sold and shared among creditors)|list|text|INSO-UK-ICAEW
+R uk-what|United Kingdom: most practitioners are accountants or insolvency specialists in accounting firms; many competing interests, main duty usually the interests of creditors; claims are agreed only when funds are available; monitored by regulators|list|text|INSO-UK-ICAEW
+R uk-power|United Kingdom: duty and powers to investigate wrongdoing or fraud by directors of insolvent businesses; may take over by court order the financial affairs or property of those conducting fraud|rule|text|INSO-UK-GAZ
+R uk-iva|United Kingdom: more than 90 % of individual voluntary arrangements are carried out by fewer than 20 specialist organisations|90; 20|%; firms|INSO-UK-JIEB
+R uk-people|United Kingdom, chair of the examination board: directors told that they no longer run the business, employees worried about their future, creditors concerned about their money, customers, landlords; a distressed situation; empathy crucial, without being drawn into the emotions|list|text|INSO-UK-GREAT
+R uk-exam|United Kingdom: examinations of the Joint Insolvency Examination Board, evidence of insolvency experience, fitness and propriety, references; most have a background in accounting or law; no minimum entry requirement other than secondary school|rule|text|INSO-UK-REG
+R uk-foreign|United Kingdom: no provisions for recognising foreign qualifications and experience, route for new entrants; the licence is valid in all four nations|rule|text|INSO-UK-REG
+R uk-pass|England 2025, pass rates: corporate insolvency (highest for some years); personal insolvency, 18 candidates passed|50; 39|%|INSO-UK-JIEB
+R uk-paper|England 2025, content of the papers: money available if a claim is won against an offer; funding of court actions; closing down against continuing to trade; advice to directors|list|text|INSO-UK-JIEB
+R uk-trainee|United Kingdom, advertisement of an advisory firm for a trainee or graduate: supports colleagues' cases, reports according to insolvency law, deadlines, accuracy, contact with banks, agents and lawyers, later own cases; good degree or two A-levels; support for the insolvency certificates|list|text|INSO-UK-TJ
+R uk-number|United Kingdom, 1 January 2026: licensed practitioners; of these taking appointments; a year earlier 1,504 and 1,265|1480; 1262|people|INSO-UK-REV
+R uk-visits|United Kingdom 2025, routine monitoring visits started by the three professional bodies (227, 151 and 18)|396|visits|INSO-UK-REV
+R uk-bond|United Kingdom: practitioners need a bond; new wording required from 1 January 2026|rule|text|INSO-UK-REV
+R uk-firms|United Kingdom: practitioners range from senior partners of global accounting and law firms to people with a small business of their own; some specialise in personal or corporate insolvency, many work in both|rule|text|INSO-UK-GAZ
+R uk-leads|Insolvency professionals move to restructuring advice, corporate finance, turnaround consulting, risk management and compliance auditing|list|text|INSO-UK-ACCA
+R uk-pay|United Kingdom, recruiter's guide H1 2026, base pay, London: junior administrator 25--30; administrator without qualification 30--38; with CPI certificate 35--40; assistant manager 55--60; manager with licensing examination 65--70; senior manager 75--95; director 100--125. Eight regions of Great Britain, lowest and highest: junior 22--30; with CPI 30--40; assistant manager 42--60; manager with examination 55--70; bonuses extra|see quantity|thousand GBP a year|INSO-UK-AMB
+R fr-two|France: the administrateur judiciaire, named by the court, supervises, assists or represents the management, draws up the economic and social balance and proposes continuation, sale or liquidation; the mandataire judiciaire represents the creditors, asks for advances on unpaid wages, receives and checks the claims, as liquidator dismisses the staff, sells the assets and pays the creditors by rank|list|text|INSO-FR-ASSAS
+R fr-conf|France: the administrateur judiciaire also acts before any court case, in confidential procedures (mandat ad hoc, conciliation), bound to secrecy, and negotiates with banks and suppliers|rule|text|INSO-FR-UD; INSO-FR-ASSAS
+R fr-routes|France: access examination, 36 months of traineeship in an office, aptitude examination, list; or since the act of 2015 a master's in administration and liquidation of companies in difficulty (ALED) and 30 months of traineeship|36; 30|months|INSO-FR-CN
+R fr-need|France, access examination: at least a first year of master's (four years) in law, economics or management, or accounting diplomas; legal and financial subjects; traineeship paid|4|years|INSO-FR-ASSAS; INSO-FR-UD
+R fr-exam|France 2025: access examination, administrateur: registered 34, sat 21, admitted 11; mandataire: 16, 11, 2; aptitude examination, administrateur: sat 6, passed 3; mandataire: 7, 5|see quantity|people|INSO-FR-CN
+R fr-fee|France: fees for court work fixed by the state every two years; in more than 45 % of liquidations the assets do not cover the costs; a fund then guarantees 1,500 a case|45; 1500|%; EUR|INSO-FR-CN
+R fr-qual|France, qualities named: diplomatic, conciliatory, enduring (procedures heavy and long, stress), negotiator|list|text|INSO-FR-ASSAS
+R fr-press|France, staff of a mandataire judiciaire: overtime frequent when procedures open; strict legal deadlines, large sums, difficult human situations|list|text|INSO-FR-FP
+R fr-pay|France 2026, gross pay of an assistant of a mandataire judiciaire: beginner; median; senior|2500; 3200; 4000|EUR a month|INSO-FR-FP
+R fr-ad|France, advertisement, office of a mandataire judiciaire in Bobigny, at least five years in insolvency procedures: receives directors, writes reports and requests, takes part in hearings, sells assets|45000--50000|EUR a year|INSO-FR-MP
+R nl-first|Netherlands: the curator contacts the bankrupt or its director without delay, keeps an estate account at a bank, and makes agreements on the sale of assets with secured creditors as soon as possible|rule|text|INSO-NL-REC
+R nl-report|Netherlands: first public report within one month of the judgment; later reports show the new findings in bold; each report with an interim financial report and a time sheet for the supervising judge|1|month|INSO-NL-REC
+R nl-permit|Netherlands: permission of the supervising judge for the private sale of assets, the transfer of a business (with the draft contract) and court action against directors|rule|text|INSO-NL-REC
+R nl-rate|Netherlands: hourly rate = basic rate times a factor by years since first admission as a lawyer: under 3 years 0.8; 3--5 1.1; 5--8 1.2; 8--11 1.4; over 11 1.6; assistants who are not lawyers 0.4 to 0.6|0.8--1.6; 0.4--0.6|factor|INSO-NL-REC
+R nl-court|Netherlands: the court that declares the bankruptcy appoints a curator, often a lawyer; it keeps a list of persons who qualify and meet certain conditions|rule|text|INSO-NL-EJ
+R nl-paid|Netherlands: the court fixes the pay of the curator; for a natural person as a rule not more than the assets available|rule|text|INSO-NL-EJ; INSO-NL-REC
+R es-law|Spain, articles 61 and 62: only persons with the degree and the examination of professional aptitude fixed by the regulation may be entered in the public insolvency register; experienced lawyers, economists, business graduates and auditors may be excused; three classes of cases by complexity; named in turn, by the judge's choice in the most complex|rule|text|INSO-ES-LC
+R es-cross|Spain, article 62: in cross-border cases knowledge of the language of the countries concerned or at least of English|rule|text|INSO-ES-LC
+R es-fee|Spain, article 86: highest total fee the lower of a fixed sum in euros and 4 % of the value of the debtor's assets; may be exceeded by at most half for complex cases|4|%|INSO-ES-LC
+R es-draft|Spain, transitional provision of the insolvency act: the articles on appointment, examination and fees enter into force when the regulation of the insolvency administration is approved; until then the rules of the older act apply|rule|text|INSO-ES-LC
+R es-now|Spain, article 27 of the older act: practising lawyer with five years of experience and special training in insolvency law, or economist, business graduate or auditor with five years of experience and a specialisation in insolvency|5|years|INSO-ES-2003
+R es-pay|Spain, lawyers in insolvency, small to large national firms (from lawapay:es-mp-small, lawapay:es-mp-large): junior 22--42; associate 30--60; senior associate 45--90; director 85--120|see quantity|thousand EUR a year|LAW-ES-MP
+R pt-who|Portugal: the administrador judicial supervises recovery procedures and manages or liquidates the insolvent estate; supervised by the commission CAAJ|rule|text|INSO-PT-EJ
+R pt-need|Portugal: professional traineeship with a theoretical and a practical part, then an admission examination; passing does not by itself give the right to be entered|rule|text|INSO-PT-CSM
+R br-need|Brazil: named by the judge from an electronic register; preferably a completed degree and lawyer, economist, business administrator or accountant, or a specialised company|rule|text|INSO-BR-231
+R br-limit|Brazil: nobody may be named who already holds three or more large reorganisations (debts above 300 million BRL) at the same time|3|cases|INSO-BR-231
+R br-third|Brazil: third parties may be hired only for specific technical work; the administrator stays fully responsible|rule|text|INSO-BR-231
+R br-fee|Brazil: fee at most 5 % of the debts in a reorganisation or of the sale of the assets in a bankruptcy; reference rates 1 % from 300 to 500 million BRL of debts, 0.5 % to 1 billion and lower above|5; 1; 0.5|%|INSO-BR-141; INSO-BR-231
+R in-elig|India: Limited Insolvency Examination after ten years as member of the institutes of chartered accountants, company secretaries or cost accountants or of a bar council, ten years in law after a law degree, ten years in management after a master's or fifteen after a bachelor's; then registration|10; 15|years|INSO-IN-NEWS
+R in-syll|India, the examination: objective questions on a computer, case studies, a quarter of the marks deducted for a wrong answer; pass mark; fee 5,000 plus tax|60; 25|%|INSO-IN-SYL
+R in-pgip|India, Post Graduate Insolvency Programme: two years, 52 seats, up to 28 years old, written examination, group discussion and interview, internships of 1,440 and 480 hours, no need for ten years of experience; fee 1,350,000|2; 52; 28; 1920; 1350000|years; places; years; hours; INR|INSO-IN-PGIP; INSO-IN-PGF
+R in-number|India, 30 June 2026: registered insolvency professionals, persons and entities; with permission to take cases|4461; 1975|registrations|INSO-IN-NEWS
+R in-fee|India, least fee a month by accepted claims: up to 50 crore INR; to 500 crore; to 2,500 crore; to 10,000 crore; above; extra for a plan within 165 to 330 days|100000; 200000; 300000; 400000; 500000|INR a month|INSO-IN-FEE
+R id-need|Indonesia: a kurator must be a registered advocate or public accountant, have followed the course and passed the examination, and register with the ministry; checked within three working days|rule|text|INSO-ID-HOL
+R id-course|Indonesia, AKPI course of March 2025, about two weeks in Jakarta: about 400 applicants, 100 places filled within 3 minutes 37 seconds by a test of 20 questions; written and oral examination afterwards|400; 100; 20|people; places; questions|INSO-ID-AKPI
+R sa-law|Saudi Arabia: the court appoints a trustee from the list of the Bankruptcy Commission, which licenses trustees and experts; fees fixed under the regulations|rule|text|INSO-SA-LAW
+R sa-duty|Saudi Arabia: the trustee studies the debtor's contracts and prepares a list of the creditors' claims for the court|rule|text|INSO-SA-LAW
+R sa-train|Saudi Arabia: the Bankruptcy Commission offers preparatory programmes for people who want the licence of trustee or expert, and further training|rule|text|INSO-SA-PED
+R us-types|United States: trustees are appointed and supervised by the US Trustee Program of the Department of Justice; chapter 7 trustees are named to a panel in each district and receive cases in rotation; they collect assets that are not exempt, sell them and pay creditors; standing trustees for chapters 12 and 13 administer repayment plans; not government employees|rule|text|INSO-US-PTI
+R us-meet|United States: the trustee presides at the meeting of creditors, administers the oath, examines the debtor on assets, transfers and possible fraud, records the meeting and keeps control of the behaviour of all present|list|text|INSO-US-MAN
+R us-qual|United States, panel trustee: member of the bar, certified public accountant, bachelor's degree with business subjects or a master's in business, or equivalent experience accepted by the US Trustee|list|text|INSO-US-CFR
+R us-check|United States: applicants undergo a background check and must qualify to be bonded; vacancies are published by district|rule|text|INSO-US-VAC
+R us-fee|United States, chapter 7 and 11: at most 25 % of the first 5,000 paid out, 10 % to 50,000, 5 % to 1,000,000 and 3 % above|25; 10; 5; 3|%|INSO-US-326
+R us-cap|United States: pay of a standing trustee at most the rate of level V of the Executive Schedule; January 2026|184900|USD a year|INSO-US-586; INSO-US-EX
+R us-ad|United States, South Carolina, staff attorney in the office of a chapter 13 trustee, two years of legal experience preferred: pay begins at|90000|USD a year|INSO-US-SC
+R nl-est|Netherlands, estimate for 0, 2--3, 5 and 10 years (from lawapay:nl-firm): tenth of the twenty published rates for the first, fourth and seventh year of lawyers in firms; 5 years half way between fourth and seventh|3940; 5985; 7075.96; 8166.91|EUR a month|LAW-NL-STAND
+R pt-est|Portugal, estimate for 0, 2--3, 5 and 10 years (from lawapay:pt-ade-porto, lawapay:pt-ade): Porto to Lisbon, lowest figures for junior associates; middle for juniors; middle for senior associates; highest figures for senior associates|20000; 27500--34000; 36500--50000; 48000--75000|EUR a year|LAW-PT-ADE
+R in-est|India, estimate for 0, 2--3, 5 and 10 years (from lawapay:in-firm): low figure and range of third-tier law firms for 0--4 years; low figure for 4--7 years; low figure for 6--9 years, assumed for a registered professional with few cases|1200000; 1200000--2000000; 2200000; 3500000|INR a year|LAW-IN-MP
+R id-est|Indonesia, estimate for 0 years (from lawapay:id-kk, minw:id-ump): range of the first year above the minimum wage of Jakarta|5729876--6500000|IDR a month|LAW-ID-KK
+R us-est|United States, estimate for 0, 5 and 10 years (from lawapay:us-231011, insopra:us-cap): half way from the lowest tenth to the lowest quarter of all lawyers; half way from the lowest quarter to the median; the highest pay of a standing trustee|90675; 131330; 184900|USD a year|LAW-US-LW; INSO-US-586
+CSV
+fr,0,2500,2500,month,12,2026,G,base,insopra:fr-pay,"Pay-slip service, assistant of a mandataire judiciaire: beginner, median and senior; at five years one advertisement.",
+fr,2-3,3200,3200,month,12,2026,G,base,insopra:fr-pay,,
+fr,5,45000,50000,year,,2026,G,base,insopra:fr-ad,,
+fr,10,4000,4000,month,12,2026,G,base,insopra:fr-pay,,
+nl,0,3940,3940,month,12,2026,E,base,insopra:nl-est lawapay:nl-firm,"Rates of 20 law firms, first, fourth and seventh year, middle of the list, without holiday pay.",tenth of the twenty published rates for the first year
+nl,2-3,5985,5985,month,12,2026,E,base,insopra:nl-est lawapay:nl-firm,,the same for the fourth year
+nl,5,7075.96,7075.96,month,12,2026,E,base,insopra:nl-est lawapay:nl-firm,,half way between the fourth and the seventh year
+nl,10,8166.91,8166.91,month,12,2026,E,base,insopra:nl-est lawapay:nl-firm,,the same for the seventh year
+es,0,22000,42000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,"Recruiter's guide, lawyers in insolvency, small to large national firms: junior, associate, senior associate, director.",
+es,2-3,30000,60000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,,
+es,5,45000,90000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,,
+es,10,85000,120000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,,
+pt,0,20000,20000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,"Pay of lawyers in firms in Porto and Lisbon from a recruiter's guide.",lowest figure for junior associates
+pt,2-3,27500,34000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,,middle of the bands of junior associates
+pt,5,36500,50000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,,middle of the bands of senior associates
+pt,10,48000,75000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,,highest figures for senior associates
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Lowest rates of the agreement for employed lawyers in law firms of the State of São Paulo.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+in,0,1200000,1200000,year,,2026,E,base,insopra:in-est lawapay:in-firm,"Recruiter's guide for lawyers in third-tier firms.",low figure for 0--4 years
+in,2-3,1200000,2000000,year,,2026,E,base,insopra:in-est lawapay:in-firm,,range for 0--4 years
+in,5,2200000,2200000,year,,2026,E,base,insopra:in-est lawapay:in-firm,,low figure for 4--7 years
+in,10,3500000,3500000,year,,2026,E,base,insopra:in-est lawapay:in-firm,,low figure for 6--9 years
+id,0,5729876,6500000,month,12,2026,E,base,insopra:id-est lawapay:id-kk minw:id-ump,"Pay guide for legal staff, not below the minimum wage of Jakarta.",range for the first year above the minimum wage of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,8500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the ratio"
+sa,2-3,9500,9500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the ratio"
+sa,5,13500,13500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the ratio"
+sa,10,21600,21600,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the ratio"
+us,0,90675,90675,year,,2025,E,base,insopra:us-est lawapay:us-231011,"National wages of lawyers, one advertisement at two years and the legal limit for a standing trustee at ten.",half way from the lowest tenth to the lowest quarter of all lawyers
+us,2-3,102990,102990,year,,2025,E,base,insopra:us-est lawapay:us-231011,,lowest quarter of all lawyers
+us,5,131330,131330,year,,2025,E,base,insopra:us-est lawapay:us-231011,,half way from the lowest quarter to the median
+us,10,184900,184900,year,,2026,E,base,insopra:us-est insopra:us-cap,,highest pay of a standing trustee
+uk,0,25000,30000,year,,2026,G,base,insopra:uk-pay,"Recruiter's guide for insolvency firms: junior administrator in London; administrator with a certificate, assistant manager and manager with the licensing examination, lowest and highest of eight regions.",
+uk,2-3,30000,40000,year,,2026,G,base,insopra:uk-pay,,
+uk,5,42000,60000,year,,2026,G,base,insopra:uk-pay,,
+uk,10,55000,70000,year,,2026,G,base,insopra:uk-pay,,

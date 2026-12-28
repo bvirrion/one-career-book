@@ -1,0 +1,45 @@
+# Ledger --- singers (prefix `singer`), Book 13, no. 22 of half B, written 2026-12-23
+
+Pay counts from the first paid post in the job. Shared rows: study-13b-pay.md (`artbpay`), study-13b-schools.md (`artbsch`), study-sciences-pay.md (`scipay`), study-science-degrees.md (`scideg`), study-us-bls-9-14.md (`bls`), study-hospitality-pay.md (`hosp`).
+Codes (not printed): SOC 27-2042; ISCO-08 2652; ROME L1202; CBO 2627-05.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-PRO-MUS | Prospects (Graduate Futures Institute and Jisc), musician | https://www.prospects.ac.uk/job-profiles/musician |
+| UK-NCS-MUS | National Careers Service, musician | https://nationalcareers.service.gov.uk/job-profiles/classical-musician |
+| US-ONET-MUS | O*NET OnLine, 27-2042.00, musicians and singers | https://www.onetonline.org/link/details/27-2042.00 |
+| US-BERK-SS | Berklee College of Music, careers, backup singer | https://www.berklee.edu/careers/roles/session-singer |
+| US-NIDCD | National Institute on Deafness and Other Communication Disorders, taking care of your voice | https://www.nidcd.nih.gov/health/taking-care-your-voice |
+| B13B-SHARED | rows of other ledgers named in the quantity column | sources/ledger/study-13b-pay.md |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| singer:onet | United States, O*NET: sings as a soloist or in a group, with or without accompaniment; practises vocal exercises, studies with vocal coaches; memorises music or sings from notation; follows choral leaders for cues; interprets or changes music with knowledge of harmony, rhythm and voice; improvises, transposes; records; performs for radio, television and film; auditions; promotes the own music; works with a manager or agent; researches roles | list | text | US-ONET-MUS | 2026-12-23 |
+| singer:pro-job | United Kingdom, Prospects: concerts, festivals, theatres; auditions for choirs and groups; demos, social media, contact with agents and record companies; fees, accounts, distribution of recordings; gigs and tours arranged alone or by a manager; educational work in schools and the community | list | text | UK-PRO-MUS | 2026-12-23 |
+| singer:pro-hours | United Kingdom, same page: no regular pattern; rehearsals by day, performances in the evening, studio recordings late into the evening; time away from home on tour; many are self-employed and combine teaching, writing and touring; royalties if the music is registered with PPL or PRS; criticism and rejection to be accepted | rule | text | UK-PRO-MUS | 2026-12-23 |
+| singer:pro-route | United Kingdom, same page: no degree needed, but highly regarded in classical music; most start at an early age; conservatoires by audition, three or four years; experience in choirs, bands and as a solo artist; word of mouth and recommendations lead to auditions; demos to local venues | rule | text | UK-PRO-MUS | 2026-12-23 |
+| singer:pro-emp | United Kingdom, same page: solo performers, bands, backing groups; opera companies as main employers of classical singers, very few professional choirs; choral societies hire soloists; holiday camps, cruise ships, theatre companies; usually another job and part-time playing until success | list | text | UK-PRO-MUS | 2026-12-23 |
+| singer:pro-leads | United Kingdom, same page: composer, conductor, own ensemble, music education, administration, producer, manager, writer, record company | list | text | UK-PRO-MUS | 2026-12-23 |
+| singer:ncs | United Kingdom, careers service: 34 to 36 hours a week, variable; evenings, weekends, public holidays, away from home; learns and rehearses pieces, prepares for auditions, records demos, uses social media; emotionally demanding; talent competitions, festivals and events to become known; graded exams in vocals | 34-36 | hours a week | UK-NCS-MUS | 2026-12-23 |
+| singer:berk-job | United States, Berklee: backup singer, supporting parts in the studio (session singer), on tour, in advertising, games, television and film; mostly freelance; reads a part at sight and sings it with little rehearsal; changes style on request; on stage sometimes with choreography; matches the lead singer in tone and phrasing | list | text | US-BERK-SS | 2026-12-23 |
+| singer:berk-route | United States, same page: session singers usually trained at a conservatory or university, start with demo tracks; live backup singers often start in original bands; reliability brings recommendations; a reel of recordings shows styles | list | text | US-BERK-SS | 2026-12-23 |
+| singer:berk-pay | United States, same page: union session rates from 52.25 an hour in a large choral group to 236.25 for a solo or duo on a sound recording | 52.25; 236.25 | USD an hour | US-BERK-SS | 2026-12-23 |
+| singer:voice | United States, health institute: singers are at risk of voice problems, such as nodules on the vocal folds; advice: water, rest, no smoking, breath support, no singing when hoarse, no extremes of the range, microphone; most problems can be treated | list | text | US-NIDCD | 2026-12-23 |
+| singer:uk-calc | Calculation from artbpay:uk-eq-com, artbpay:uk-eq-solt and artbpay:uk-mu-res, 52 weeks: tour 569.14 = 29,595.28; West End up to 799 seats 745.57 = 38,769.64; resident singer 936.89 = 48,718.28 | 29595.28; 38769.64; 48718.28 | GBP a year | B13B-SHARED | 2026-12-23 |
+| singer:nl-est | Estimate, Netherlands: scale 1 of the orchestras (artbpay:nl-ork), steps 0; 2-3; 5; 10; the pay table of the radio choir is not in the published agreement | 3207; 3431-3543; 3779; 4124 | EUR a month | B13B-SHARED | 2026-12-23 |
+| singer:pt-est | Estimate, Portugal: general scale of public posts (scipay:pt-ts), positions 1, 1, 2 and 2; no pay of choir singers found | 1499.15; 1499.15; 1762.31; 1762.31 | EUR a month | B13B-SHARED | 2026-12-23 |
+| singer:id-est-0 | Estimate, Indonesia, 0 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.799, the Dutch ratio of the two occupations (45350 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-ork) | 5729876 | IDR a month | B13B-SHARED | 2026-12-23 |
+| singer:id-est-2-3 | Estimate, Indonesia, 2--3 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.799, the Dutch ratio of the two occupations (45350 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-ork) | 5729876; 6790000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| singer:id-est-5 | Estimate, Indonesia, 5 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.799, the Dutch ratio of the two occupations (45350 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-ork) | 6390000; 7990000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| singer:id-est-10 | Estimate, Indonesia, 10 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.799, the Dutch ratio of the two occupations (45350 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-ork) | 7990000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| singer:sa-est-0 | Estimate, Saudi Arabia 0 years: no published pay found; general civil-service scale, grade 5, step 1 (scipay:sa-g5), assumed for a public music group | 5240 | SAR a month | B13B-SHARED | 2026-12-23 |
+| singer:sa-est-2-3 | Estimate, Saudi Arabia 2-3 years: no published pay found; general civil-service scale, grade 5, step 3 and 4 (scipay:sa-g5), assumed for a public music group | 5770-6035 | SAR a month | B13B-SHARED | 2026-12-23 |
+| singer:sa-est-5 | Estimate, Saudi Arabia 5 years: no published pay found; general civil-service scale, grade 5, step 6 (scipay:sa-g5), assumed for a public music group | 6565 | SAR a month | B13B-SHARED | 2026-12-23 |
+| singer:sa-est-10 | Estimate, Saudi Arabia 10 years: no published pay found; general civil-service scale, grade 5, step 11 (scipay:sa-g5), assumed for a public music group | 7890 | SAR a month | B13B-SHARED | 2026-12-23 |
+| singer:us-est | Estimate, United States: starting pay in the Army Band 79612 (artbpay:us-army) plus the rise of basic pay of a staff sergeant (acaapay:us-enl, E-6 from 3401.10 a month to 3743.10 over two, 3908.10 over three, 4068.90 over four and 4759.50 over ten years) times 12: 2--3 years 83716 and 85696; 5 years 87626; 10 years 95913 | 83716; 85696; 87626; 95913 | USD a year | B13B-SHARED | 2026-12-23 |
+| singer:in-est | Estimate, India: no salary of singers found: musician of the national institute of Kathak dance, 30,000 with eight to ten years on stage (musici:in-kk); the earlier points by the steps of the Dutch orchestras, 3,207; 3,431 to 3,543; 3,779 over 4,124 (artbpay:nl-ork) | 23330; 24960-25770; 27490; 30000 | INR a month | B13B-SHARED | 2026-12-24 |
+| singer:fr-est | Estimate, France: entry the legal minimum (minw:fr-smic), since the rate of the backing singer, 1,867.02 (artbpay:fr-prv-song), is lower; 5 and 10 years the singer in a cabaret of about 300 seats and in a larger one (artbpay:fr-cab), sizes placed on years by this book | 1897.35; 2863.58; 3045.71 | EUR a month | B13B-SHARED | 2026-12-24 |

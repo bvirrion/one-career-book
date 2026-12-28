@@ -1,0 +1,153 @@
+!title Administrative civil servant
+!cap An officer compares a paper file with the record on the screen.
+!job Handles files, prepares decisions and runs services in a ministry or a national agency. §nl-task,in-task
+!route A competition or an assessed selection, mostly after a degree; in Britain school-leaving subjects are enough. §es-gest,uk-route
+!lic None, but entry goes through the state's own selection; nationality rules apply. §uk-route,us-task
+!pay From {{id0r}} a year (Indonesia) to {{us0}} (United States) at the start; ten years on, from {{id10}} (Indonesia) to {{us10}} (United States). §lawbpay:id-setneg,us-qual,scipay:us-gs,id-calc,scipay:id-pns3,us-task
+!hours 36 to 40 a week in most countries, office hours. §uk-cond,br-post,scipay:nl-rijk
+!status Civil servant, usually permanent after a probation. §fr-train,us-task
+
+# The job
+An administrative civil servant works in a ministry, a prefecture or a national agency and turns laws and decisions into files that are examined, answered and closed. The same grade can cover grants, staff matters, purchasing, permits or the budget of a school. §fr-task,fr-place,nl-task
+
+**Examining a case.** An application or a letter arrives. The officer collects the information that belongs to it, checks whether the facts are right and compares them with the rules. The Dutch job profile says that the rules are the test, and not the personal conviction of the officer. §nl-task,in-task
+
+**Writing the note.** In an Indian ministry the officer writes a note on the file: the question, the precedents, the mistakes found and a suggested course of action. When the line is already clear, a draft reply goes up at once. At most four levels should see a file before it is decided. §in-task,in-proc
+
+**Keeping records.** Whoever handles a subject is also the keeper of its papers. Letters get a number, notes are signed and dated, and personal data are protected. British officers maintain both databases and paper files. §in-task,in-proc,uk-task,nl-care
+
+**Payments and time limits.** Many officers process claims, invoices and grants. They watch how long each case takes and pass difficult ones to a senior colleague. §uk-task,nl-task
+
+**Running a service.** Graduates are often given a small team or a project early. A French \loc{attaché} may manage staff matters in a prefecture, purchasing in a ministry or the administration of a secondary school. §fr-task,fr-place
+
+**Analysing the administration itself.** In the American government, management and program analysts study how an office works, set criteria for its results and recommend changes. One notice of 2026 asked for an analyst to link client agencies with the developers of a personnel system. §us-task,us-task2
+
+**The names.** The post is called \loc{attaché d'administration} in France, \loc{gestor} in Spain, \loc{técnico superior} in Portugal, \loc{analista técnico} in Brazil, assistant section officer in India and executive officer in Britain. §fr-task,es-gest,scipay:pt-ts,br-post,in-task,uk-up
+
+@people
+
+# A working day
+**9.00.** The officer opens the electronic post box of the section and sorts the letters. The most urgent ones come first; two belong to files that already exist. §in-proc,in-task
+
+**9.45.** First case: an application for a grant. One statement of costs does not agree with the invoice. The officer writes to the applicant, asks for the missing page and notes the new time limit. §nl-task,uk-task
+
+**11.00.** Telephone call from a member of the public about a payment that has not arrived. The record shows an old account number. The officer explains what is needed to correct it. §uk-task
+
+**11.30.** Note for the head of section on an unusual request. The officer looks for a similar case in the older files and finds one that was refused, with the reasons. §in-task
+
+**14.00.** Meeting with a colleague from another agency who has to give an opinion on the same file. They agree on a date. §nl-task
+
+**15.00.** Monthly table of cases received, closed and late. The officer adds a proposal to simplify the form that causes most questions. §nl-care,uk-task
+
+**16.15.** Second reading of a colleague's draft decision. The reasons are clear, but one article of the law is quoted from an earlier version. §nl-task,in-task
+
+# Routes in
+States recruit through competitions or assessed selections that are open to many subjects of study. What differs is the level asked for and the length of the training that follows. §fr-exam,es-gest,uk-route
+
+**France.** Five regional institutes in Bastia, Lille, Lyon, Metz and Nantes train the \loc{attachés}. Graduates with three years of study may compete, and there are separate competitions for public staff and for people with other work behind them. All write a note on a practical case and have an interview; a second paper returns in 2027. §fr-exam
+
+**Fourteen months.** The French training is paid. It has eight months at the institute, with a placement of six weeks, and six in the first post. Trainees choose that post in the order of their ranking. §fr-train
+
+**Spain.** The management corps asks for 100 questions in 90 minutes, where a wrong answer costs a third of a right one, and then a practical case with five questions in 150 minutes. Those who pass take a course at the national institute of public administration. §es-gest
+
+**India.** Assistant section officers are at the base of the central secretariat service. The combined examination for graduates has two stages and fills posts in many departments; the training institute runs a foundation course for new officers. §in-task,in-exam,in-exam2
+
+**Brazil.** A law of March 2026 brought several older careers together in one, the \loc{analista técnico do Poder Executivo Federal}. It asks for a degree and a public competition, and the ministry of management places the officers in ministries and agencies. §br-post
+
+**Britain.** No degree is needed: five GCSE subjects with English and mathematics are usually enough. The selection looks at behaviour, strengths, ability and experience, and there are also apprenticeships. §uk-route
+
+@flow The usual ways in. §fr-exam,fr-train,es-gest,uk-route
+a 0 0 Upper secondary
+b 1 1.2 Degree in\\ any subject
+c 1 -1.2 School subjects\\ or apprenticeship
+d 2 1.2 National\\ competition
+e 2 -1.2 Assessed selection\\ of a department
+f 3 0 Training and\\ first post
+a>b
+a>c
+b>d
+c>e
+b>e
+d>f
+e>f
+
+@routes
+France | \loc{licence}, then an institute of administration | 3 years, then 14 months | written case and interview | fr-exam,fr-train
+Netherlands | bachelor, for example public administration, then a vacancy | 3 years or more | post in the profile for handling and developing | lawbsch:nl-lei,nl-task
+Spain | \loc{grado}, then the competition for subgroup A2 | 4 years, then the preparation | test, practical case, course | es-gest,scideg:es-ba
+Portugal | \loc{licenciatura}, then \loc{técnico superior} | 3 to 4 years | degree post in the public service | dev:pt-lic,scipay:pt-ts
+Brazil | degree, then the public competition | 4 years or more | objective and written papers | br-post,lawbsch:br-cpnu,bizbsch:br-fgv
+India | bachelor, then the graduate-level examination | 3 years or more | two stages, foundation course | in-exam,in-exam2,scideg:in-12
+Indonesia | \loc{sarjana}, then the national civil service test | 4 years | file, then the computer test | id-exam,dev:id-s1
+Saudi Arabia | bachelor, then a post on the civil-service scale | 3 to 4 years | open to nationals | dev:sa-bach,lawbpay:sa-app
+United States | bachelor with very good marks, or experience | 4 years, or one year at grade 5 | file and online assessment | us-qual,us-task2
+United Kingdom | five GCSE subjects, apprenticeship or degree | none to 3 years | behaviours, strengths, ability | uk-route
+
+**Moving between countries.** The posts are mostly for citizens. The United States and Saudi Arabia ask for nationality, and Britain applies its own nationality rules. Inside a country moving is easy: a French \loc{attaché} can change ministry or go from a central to a regional service. §us-task,lawbpay:sa-app,uk-route,fr-place
+
+# How selective it is, and where to study
+**France.** The five institutes together had more than 11,000 people registered for 944 posts in 2025. In Metz 668 graduates wrote the paper in 2026 for 80 posts, and 260 were invited to the interview. The last of these had 12.62 marks of 20. §fr-exam,fr-metz
+
+**Spain.** The call of December 2025 offered 1,356 places to outsiders and 2,950 to serving staff who move up from a lower group. The administrative corps below it had 1,700 places for outsiders. §es-gest,es-c1
+
+**India.** About 2.8 million people applied for the graduate-level examination of 2025, and about 1.35 million came to the first stage. In the end 15,118 qualified. §in-exam,in-exam2
+
+**Indonesia and Brazil.** In Indonesia 3,572,660 people applied for the civil service in 2024. The Brazilian unified competition of 2025 had 761,545 registered for 3,652 posts. §id-exam,lawbsch:br-cpnu
+
+@schools
+France | Institut régional d'administration, Nantes | 1,134 registered, 749 present, 85 posts for graduates (2026) | lawbsch:fr-ira
+Netherlands | Leiden University in The Hague, public administration | open with any \loc{vwo} profile, matching procedure | lawbsch:nl-lei
+Spain | Instituto Nacional de Administración Pública, selective course | after a competition for 1,356 places (2025) | es-gest
+Portugal | Universidade de Lisboa, political science | last mark 159.5 of 200, 44 places (2026) | humbsch:pt-ul-ciencia-politica
+Brazil | FGV EAESP, business administration, four years | own selection | bizbsch:br-fgv
+India | Institute of Secretariat Training and Management | foundation course for those who passed | in-task
+Indonesia | Universitas Indonesia, public administration | 51 of 1,018 in the national test (2026) | lawbsch:id-pub
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | Civil Service Fast Stream, all schemes | 703 recommended of 69,046 applicants (2026) | lawbsch:uk-fs
+
+# Pay by experience
+@measure Pay before tax from public scales. Bonuses are counted where the source prints them, as in France and Brazil. {{E}} are estimates, mostly on how fast an officer rises.
+
+@chart Pay of an administrative civil servant at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**France.** The pay has two parts. The index pay is the same everywhere; the bonus depends on the ministry and the post. In one ministry the bonus starts at \eur{13200} a year in regional services and at \eur{14800} in central ones. §lawbpay:fr-aae,fr-calc
+
+**Brazil.** A performance part is paid on top of the basic pay, from 30 to 100 points. A new officer gets 80 points, which makes \brl{8110} a month, and \brl{8500} with all 100. The last step of the career pays \brl{14857.28}. §br-step,br-ate
+
+**Spain.** The pay adds the group, the level of the post and a supplement for the post itself. Each three years of service bring \eur{585.96} a year more. §es-calc
+
+**India.** The level of the post fixes the basic pay, here level 7 with \inr{44900} a month at the start. An allowance for rising prices comes on top, which has stood at 63 \% since July 2026. §in-level,scipay:in-l7,lawbpay:in-da
+
+**United Kingdom.** Each department has its own scale. The ministry of defence paid executive officers \gbp{30740} to \gbp{33730} from August 2025; the next grade starts at \gbp{37720}. The employer pays 29 \% into the pension. §uk-mod,uk-pay
+
+**United States.** The same grade pays more in expensive regions. Grades 9 to 12 were offered at \usd{70623} to \usd{133142} in Washington. §us-task
+
+# Working conditions
+- Hours: 37 a week in Britain, 40 in Brazil, mostly from Monday to Friday. Saudi offices work seven hours a day and five in Ramadan. §uk-cond,br-post,lawbpay:sa-hours
+- Place: An office. Part-time, flexible and hybrid work may be possible. §uk-cond
+- Pace: Time limits, complaints and changes of computer system. Some departments ask for shifts or weekends. §uk-cond
+- Neutrality: British officers have to stay politically impartial, as the Civil Service is independent of the government of the day. Dutch ones apply the rules without regard to their own convictions. §uk-task,nl-task
+- Checks: Identity and background are examined before the start; some posts need a security clearance. §uk-route,us-task
+- Where: One British civil servant in five works in London. First posts in France are mostly in the wider region of the institute or in Paris. §uk-cond,fr-place
+
+# Where it leads
+@map From the first post. Dashed: neighbouring posts. §uk-up,in-five,fr-place
+Officer in\\a section | Senior officer | Head of\\section | Head of\\division
+Audit or\\finance office | Policy\\work | Regional\\service | Another\\ministry
+
+**Up the grades.** British officers rise from executive officer to higher and senior executive officer, and then to grades 7 and 6 with experience in managing policy or operations. In India an officer with more than five years in the grade may send cases straight to the branch officer. §uk-up,in-five
+
+**Fewer junior posts.** In Britain 75.5 \% of the civil servants are now executive officers or higher, against 62.1 \% in 2016. More than half of all staff work in the direct delivery of services. §uk-stat
+
+**By promotion competition.** Spain keeps more places of the management corps for serving staff than for outsiders. France has its own competition for people already in public service. §es-gest,fr-exam
+
+**Out of the ministry.** Experience in government is also asked for by companies, charities and consultancies. §uk-up
+
+# Related careers
+- > \cref{ch:local-government-officer} :: does similar work for a town or a region.
+- > \cref{ch:senior-civil-servant} :: leads the services in which these officers work.
+- > \cref{ch:policy-analyst} :: prepares the choices of a government before they are decided.
+- > \cref{ch:tax-inspector} :: checks the returns of taxpayers.
+- > \cref{ch:public-finance-auditor} :: examines how public money was spent.
+- > Executive assistant (Book 10) :: organises the work of one manager.

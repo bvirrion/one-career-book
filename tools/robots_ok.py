@@ -10,12 +10,50 @@ unreachable). A CLOSED page is not read and not cited (run of 2026-12-22). Exit 
 import re
 import subprocess
 import sys
-import urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 AGENTS = ("ClaudeBot", "Claude-User", "Claude-Web", "Claude-SearchBot", "anthropic-ai", "*")
 UA = "one-career-book fact check"
+
+
+class Robots:
+    """RFC 9309: the group that names the agent, else "*"; the longest matching rule wins, Allow on a tie; "*" and a
+    final "$" are wildcards. (urllib.robotparser ignores wildcards and takes the first match: closed pages of
+    magnet.me came out OPEN until 2026-12-23.)"""
+
+    def __init__(self, body):
+        self.groups, names, in_rules = {}, [], False
+        for line in body.lstrip("\ufeff").splitlines():
+            key, sep, val = line.split("#", 1)[0].partition(":")
+            key, val = key.strip().lower(), val.strip()
+            if not sep:
+                continue
+            if key == "user-agent":
+                if in_rules:
+                    names, in_rules = [], False
+                names.append(val.lower())
+                self.groups.setdefault(val.lower(), [])
+            elif key in ("allow", "disallow"):
+                in_rules = True
+                if val:
+                    for n in names:
+                        self.groups[n].append((key == "allow", norm(val)))
+
+    def can_fetch(self, agent, url):
+        u = urlsplit(url)
+        path = norm((u.path or "/") + ("?" + u.query if u.query else ""))
+        best = (0, True)
+        for allow, pat in self.groups.get(agent.lower(), self.groups.get("*", [])):
+            end = pat.endswith("$")
+            rx = ".*".join(re.escape(x) for x in pat.rstrip("$").split("*")) + ("$" if end else "")
+            if re.match(rx, path, re.S):
+                best = max(best, (len(pat), allow))
+        return best[1]
+
+
+def norm(p):
+    return quote(unquote(p, errors="replace"), safe="/?=&*$:;,@!'()+~%")
 
 
 def rules(root):
@@ -25,9 +63,7 @@ def rules(root):
     if r.returncode or not code.isdigit():
         return None, "unreachable"
     if code == "200" and "<html" not in body[:2000].lower():
-        p = urllib.robotparser.RobotFileParser()
-        p.parse(body.splitlines())
-        return p, ""
+        return Robots(body), ""
     if code in ("200", "404", "410"):
         return "none", "no robots.txt"
     return None, "robots.txt answers " + code

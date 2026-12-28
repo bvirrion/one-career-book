@@ -9,13 +9,11 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | ONET-BIA | O*NET OnLine (US Department of Labor), 15-2051.01 Business Intelligence Analysts, summary report (wages and employment are those of the parent occupation, data scientists, 2025) | https://www.onetonline.org/link/summary/15-2051.01 |
 | PROSP-DA | Prospects (Graduate Futures Institute), job profile Data analyst (October 2026) | https://www.prospects.ac.uk/job-profiles/data-analyst |
 | NCS-DAS | National Careers Service (Department for Education), job profile Data analyst-statistician | https://nationalcareers.service.gov.uk/job-profiles/data-analyst-statistician |
-| SAL-DA | Salary.com, Data Analyst I salary in the United States (``as of December 01, 2026''; table of salary by experience level) | https://www.salary.com/research/salary/benchmark/data-analyst-i-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | IN-MP-2025 | Michael Page (recruiter), India Salary Guide 2025 (INR lakh a year); copy hosted by a university careers service | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
 | MP-FR-TECH | Michael Page (PageGroup France), Étude de rémunérations 2026, Technology grids (fixed gross annual salary, Paris region, by years of experience in the post: 0--2, 2--5, 5--10, 10--15 and more), pp.\ 77--78 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
 | NBG-DANAL | Nationale Beroepengids, Salaris data analist (updated 19 March 2025) | https://www.nationaleberoepengids.nl/salaris/data-analist |
-| SAL-BR-BI | Portal Salário, Analista de BI (business intelligence) (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/analista-de-bi-business-intelligence/ |
 | O-NET-15-2051-01 | O*NET, Business Intelligence Analysts 15-2051.01 details (2026) | https://www.onetonline.org/link/details/15-2051.01 |
 | BLS-CPSEEA42-HTM | BLS, CPS Table 42, People at work by telework status ... occupation (November 2026 (not seasonally adjusted)) | https://www.bls.gov/web/empsit/cpseea42.htm |
 | BLS-CPSAAT11-HTM | BLS, CPS tables 11 and 11b, 2025 annual averages (2025) | https://www.bls.gov/cps/cpsaat11.htm |
@@ -33,6 +31,8 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | KEMNAKER-J-KEPUTUSAN-MENA | Kemnaker JDIH, Keputusan Menteri Ketenagakerjaan Nomor 200 Tahun 2021 (30 Desember 2021) | https://jdih.kemnaker.go.id/peraturan/detail/2848/keputusan-menaker-nomor-200-tahun-2021 |
 | EUROSTAT-INDEX-PHP-TITL | Eurostat (Statistics Explained), ICT specialists in employment (data extracted April 2026) | https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT_specialists_in_employment |
 | MINISTRY-O-DEPUTY-MINISTE | Ministry of Communications and Information Technology (MCIT), Deputy Minister of Communications: investing in the nation's talent... (09/07/2025) | https://mcit.gov.sa/en/news/deputy-minister-communications-investing-nation%E2%80%99s-talent-cornerstone-building-thriving-digital |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -51,10 +51,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | danal:uk-env | Office, remote or hybrid; consulting may involve travel to clients | list | text | PROSP-DA | 2026-12-11 |
 | danal:uk-prog | Progression: junior analyst, analyst, senior analyst, lead analyst or analytics manager; specialisms: business intelligence, data governance, visualisation, product analytics; related roles: business analyst, data engineer, data scientist, independent consultant; Royal Statistical Society Data Analyst professional status | list | text | PROSP-DA | 2026-12-11 |
 | danal:uk-routes | Data analyst-statistician routes: degree in statistics, mathematics, economics, operational research or psychology; T Level in Digital Data Analytics; apprenticeships: data technician (level 3), data analyst (level 4), data scientist (level 6); Civil Service Fast Stream and Government Statistical Service; starter 28,000, experienced 65,000 | list | text | NCS-DAS | 2026-12-11 |
-| danal:us-g-0 | Average salary, Data Analyst I (0--2 years), US, December 2026 (median 69,819; 25th--75th percentile 64,753--77,099) | 69819 | USD a year | SAL-DA | 2026-12-11 |
-| danal:us-g-2 | Average salary, Data Analyst II (2--4 years), US, December 2026 | 86903 | USD a year | SAL-DA | 2026-12-11 |
-| danal:us-g-5 | Average salary, Data Analyst III (4--7 years), US, December 2026 | 100527 | USD a year | SAL-DA | 2026-12-11 |
-| danal:us-g-10 | Average salary, Data Analyst IV (7+ years), US, December 2026 (level V, 7--10 years: 159,576) | 123044 | USD a year | SAL-DA | 2026-12-11 |
 | danal:uk-g-ldn | Data Analyst, London, permanent, 2026: 0--3 years 50,000--65,000; 3--5 years 65,000--80,000; 5+ years 80,000--90,000 | 50000--65000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | danal:es-g-1 | Data analyst, Spain, 1--3 years (2026); business analyst 30,000--45,000 | 30000--45000 | EUR a year | ES-MP-2026 | 2026-12-11 |
 | danal:es-g-4 | Data analyst, Spain, 4--7 years (2026) | 45000--65000 | EUR a year | ES-MP-2026 | 2026-12-11 |
@@ -64,7 +60,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | danal:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (danal:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 35400--35400 | EUR a year | ES-MP-2026 | 2026-12-11 |
 | danal:pt-est-5 | Estimate (E): dev:pt-r-5 (40035--40035 a year) $\times$ (danal:es-g-4 mid 55000 / dev:es-g-5 mid 50000 = 1.1000), rounded to three significant figures | 44000--44000 | EUR a year | ES-MP-2026 | 2026-12-11 |
 | danal:pt-est-10 | Estimate (E): dev:pt-r-10 (56771--56771 a year) $\times$ (danal:es-g-8 mid 75000 / dev:es-g-10 mid 65000 = 1.1538), rounded to three significant figures | 65500--65500 | EUR a year | ES-MP-2026 | 2026-12-11 |
-| danal:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (danal:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 438000--965000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | danal:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (danal:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 577000--1270000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | danal:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (danal:es-g-4 mid 55000 / dev:es-g-5 mid 50000 = 1.1000), rounded to three significant figures | 1100000--2200000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | danal:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (danal:es-g-8 mid 75000 / dev:es-g-10 mid 65000 = 1.1538), rounded to three significant figures | 3000000--4040000 | INR a year | ES-MP-2026 | 2026-12-11 |
@@ -75,16 +70,11 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | danal:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (danal:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 13800--20800 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | danal:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (danal:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 13800--20800 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | danal:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (danal:es-g-4 mid 55000 / dev:es-g-5 mid 50000 = 1.1000), rounded to three significant figures | 19800--30800 | SAR a month | ES-MP-2026 | 2026-12-11 |
-| danal:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (danal:es-g-8 mid 75000 / dev:es-g-10 mid 65000 = 1.1538), rounded to three significant figures | 27600--42900 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | danal:fr-g-0 | Analyst BI/Data analyst/Data steward, Paris region, fixed gross, 0--2 years (2026) | 40000--45000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | danal:fr-g-2 | Analyst BI/Data analyst/Data steward, Paris region, fixed gross, 2--5 years (2026) | 45000--55000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | danal:fr-g-5 | Analyst BI/Data analyst/Data steward, Paris region, fixed gross, 5--10 years (2026) | 55000--70000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | danal:fr-g-10 | Analyst BI/Data analyst/Data steward, Paris region, fixed gross, 10--15 and more years (2026) | 70000--80000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | danal:nl-nbg | Nationale Beroepengids, Salaris data analist (updated 19 March 2025), careers guide (editorial salary ranges): junior (0-2 years) 3500-4000 a month; medior (3-5 years) 4000-5500; senior (over 5 years) 5500-6000 | 3500-4000; 4000-5500; 5500-6000 | EUR a month | NBG-DANAL | 2026-12-11 |
-| danal:br-caged | Analista de BI (business intelligence), average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 5,798.22 (102,370 workers; 42 hours a week) | 5798.22 | BRL a month | SAL-BR-BI | 2026-12-11 |
-| danal:br-est-0 | Estimate (E): danal:br-caged (5798.22, taken as 5 years) x US growth of the career from 5 years to 0 (danal:us-g-0 69819 / danal:us-g-5 100527 = 0.6945), rounded | 4030 | BRL a month | SAL-BR-BI | 2026-12-11 |
-| danal:br-est-2-3 | Estimate (E): danal:br-caged (5798.22, taken as 5 years) x US growth of the career from 5 years to 2-3 (danal:us-g-2 86903 / danal:us-g-5 100527 = 0.8645), rounded | 5010 | BRL a month | SAL-BR-BI | 2026-12-11 |
-| danal:br-est-10 | Estimate (E): danal:br-caged (5798.22, taken as 5 years) x US growth of the career from 5 years to 10 (danal:us-g-10 123044 / danal:us-g-5 100527 = 1.2240), rounded | 7100 | BRL a month | SAL-BR-BI | 2026-12-11 |
 | danal:us-wc-email | BI analysts, O*NET work context: e-mail use | 95 | % responded "Every day" | ONET-BIA | 2026-12-11 |
 | danal:us-wc-sit | BI analysts: time spent sitting | 77 | % "Continually or almost continually" | ONET-BIA | 2026-12-11 |
 | danal:us-wc-exact | BI analysts: importance of being exact or accurate | 64 | % "Extremely important" | ONET-BIA | 2026-12-11 |
@@ -146,3 +136,13 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | danal:uk-fs-gsr | Fast Stream 2025, Government Social Research Service scheme: 16 vacancies; 3,487 first-preference applications; 21 recommended; 0.6 % | 16; 3487; 21; 0.6 | vacancies; applications; appointments; % | CABINET-OF-CIVIL-SERVICE | 2026-12-11 |
 | danal:uk-fs-digital | Fast Stream 2025, Digital scheme: 42 vacancies; 6,047 first-preference applications; 58 recommended; 1.0 % | 42; 6047; 58; 1.0 | vacancies; applications; appointments; % | CABINET-OF-CIVIL-SERVICE | 2026-12-11 |
 | danal:uk-fs-all | Fast Stream 2025, all schemes: 676 vacancies; 84,003 registrations; 72,691 first-preference applications; 754 recommended; 1.0 % | 676; 72691; 754; 1.0 | vacancies; applications; appointments; % | CABINET-OF-CIVIL-SERVICE | 2026-12-11 |
+| danal:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of data scientists (uscomp:ds) | 67240 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| danal:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of data scientists (uscomp:ds) | 85660 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| danal:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of data scientists (uscomp:ds) | 120230 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| danal:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of data scientists (uscomp:ds) | 158880 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| danal:br-est-0 | Brazil, 0 years: junior level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 3000--4000 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| danal:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 4000--6500 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| danal:br-est-5 | Brazil, 5 years: pleno level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 4000--6500 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| danal:br-est-10 | Brazil, 10 years: senior level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 6500--8000 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| danal:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (danal:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 452000--995000 | INR a year | ES-MP-2026 | 2026-12-27 |
+| danal:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (danal:es-g-8 mid 75000 / dev:es-g-10 mid 65000 = 1.1538), rounded to three significant figures | 26300--40800 | SAR a month | ES-MP-2026 | 2026-12-27 |

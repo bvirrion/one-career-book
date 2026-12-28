@@ -1,0 +1,148 @@
+!title International organisation officer
+!cap Two officers check the papers before a session.
+!job Plans, runs and reports on the work of an organisation of states, such as the United Nations or the European Union. §ny-task,vi-task
+!route Master's and two years of experience, or an examination for young graduates: five to eight years. §un-step,un-ypp,uf-req
+!lic Entry by examination, by a state programme or for a single post; no licence. §un-ypp,eu-epso,fr-jea
+!pay In New York {{us0}} a year at the start and {{us10}} ten years on; in New Delhi {{in0}} and {{in10}}. §un-calc
+!hours Full time; tours of two to five years in one place. §uf-req
+!status International civil servant, mostly on fixed-term contracts; permanent after a competition in the European Union. §un-perm,eu-cat
+
+# The job
+International organisations are created and paid by states, from the United Nations and its agencies to the European Union. Their officers prepare the decisions of the member states, run programmes and report on the results. §ny-task,dp-task,vi-task
+
+**Programmes.** A programme officer turns a decision into work: a plan, a budget, partners, dates and measures of success. A programme analyst of the UN Development Programme studies political, social and economic trends, runs the activities of one field and evaluates them. §dp-task,ny-task
+
+**Papers.** Much of the work is writing. An officer in Vienna drafts messages, studies and policy advice for the head of the office, checks statements for accuracy and collects the material for each meeting. §vi-task
+
+**Meetings.** States decide in committees. Officers prepare the documents, follow the discussion, take notes and write a short summary of what was agreed. Afterwards they check that recommendations are carried out. §vi-task,ny-task
+
+**Partners.** The work is done with ministries, other agencies, donors and associations. In a country office the analyst speaks with all of them; at headquarters the officer coordinates departments and other organisations. §dp-task,ny-task
+
+**Fields.** The same grades exist for specialists, such as statisticians and public information officers. The UN Population Fund lists programme, operations, communication and information systems among its professional posts. §fp-int,un-field
+
+**Employers.** The United Nations has offices in 193 countries. Its Secretariat had 36,791 staff at the end of 2022, of whom 13,490 were professionals. The agencies recruit for themselves. The institutions of the European Union sit mainly in Brussels, Luxembourg and Strasbourg. §un-size,un-staff,eu-epso2
+
+**Headquarters and field.** The large offices of the Secretariat are in New York, Geneva, Vienna, Nairobi, Addis Ababa, Bangkok, Beirut and Santiago. There officers serve committees and departments. In a country office they work with the government and with partners on the spot, close to the projects. §un-off,dp-task,ny-task
+
+**Under other names.** Titles name the task: programme analyst, programme management officer, policy coordination officer. The grade follows, P for professional staff in the United Nations and AD for administrators in the European Union. §dp-task,ny-task,vi-task,eu-pay
+
+@people
+
+# A working day
+The day of a programme officer at a headquarters. §ny-task,vi-task
+
+**8.45.** The officer reads the overnight messages from three country offices. One reports that a delivery of school equipment is held at customs. §dp-task,ny-task
+
+**9.30.** Call with that office and a colleague from the legal department. They agree on a letter to the ministry of finance; the officer drafts it before lunch. §ny-task
+
+**11.00.** Committee of member states. The officer sits behind the chair with the figures of the programme, answers two questions and takes notes. §vi-task
+
+**13.30.** Summary of the meeting: decisions, open points, who does what by when. It is one page and goes out the same day. §vi-task
+
+**14.30.** Evaluation of a project that ended in summer. The officer compares the results with the plan and marks where a figure has no source. §ny-task,dp-task
+
+**16.00.** Preparation of a visit of the head of department to a field office: programme, people to meet, a note on each open question. §ny-task
+
+**17.30.** Reading of a draft statement in French, the second working language of the house. Two words are changed because they promise more than the states decided. §vi-task
+
+# Routes in
+There are three doors: an examination for young graduates, a programme paid by the home country, and direct application for a post. §un-ypp,fr-jea,uf-req
+
+**Direct application.** The United Nations usually asks for a master's and counts years. Grade P-2 needs two years of relevant experience, P-3 five, P-4 seven, P-5 ten. UNICEF asks for eight years at P-4. A bachelor's with two more years may replace the master's in some posts. §un-step,uf-req,vi-task
+
+**Examination of the United Nations.** The Young Professionals Programme takes graduates up to the age of 32 from countries that have too few staff in the Secretariat; the list changes every year. A written part online and an interview lead to a roster that lasts three years. A place on it is not yet a post. §un-ypp
+
+**Paid by the home country.** France pays posts for young experts in the United Nations and the OSCE. Candidates need at least three years of experience. The contract runs for a year, can be renewed once and is paid at grade P-2. §fr-jea
+
+**European Union.** Officials enter through open competitions. The one for graduates of 2026 has reasoning tests, tests of knowledge of the Union and of digital skills, and an essay. Successful candidates go on a reserve list. Contract staff and national experts work for a limited time. §eu-epso,eu-cat
+
+**Languages.** Fluent English is expected nearly everywhere. UNICEF also asks for a second official language of the United Nations: Arabic, Chinese, French, Russian or Spanish. §uf-req,vi-task
+
+@flow The usual ways in. §un-ypp,fr-jea,eu-epso,un-step
+a 0 0 Bachelor and\\ master's
+b 1 1.2 Examination for\\ young graduates
+c 1 -1.2 Two to five years\\ of experience
+d 2 1.2 Roster or\\ reserve list
+e 2 -1.2 State programme or\\ direct application
+f 3 0 Associate officer
+a>b
+a>c
+b>d
+c>e
+d>f
+e>f
+
+@routes
+France | master's and three years of experience, then a post paid by the state | 8 years | call every spring | fr-jea,quant:fr-master
+Netherlands | university bachelor and master's, then two years of experience | 6 to 7 years | \loc{vwo} diploma; post by post | quant:nl-master,un-step
+Spain | \loc{grado} and master's, then two years of experience | 7 years | mark out of 14; post by post | scideg:es-ba,un-step
+Portugal | \loc{licenciatura} and master's, then two years of experience | 7 years | national access contest; post by post | dev:pt-lic,un-step
+Brazil | degree and master's, then two years of experience | 8 years | national exam; post by post | scideg:br-enem,un-step
+India | bachelor and master's, then two years of experience | 7 years | class 12; post by post | scideg:in-12,un-step
+Indonesia | \loc{sarjana} and master's, then two years of experience | 8 years | national test; post by post | dev:id-s1,un-step
+Saudi Arabia | bachelor and master's, then two years of experience | 8 years | two national tests; post by post | dev:sa-bach,un-step
+United States | bachelor and master's, then two years of experience | 8 years | college application; post by post | dev:us-bach-years,un-step,us-io
+United Kingdom | bachelor and master's, then two years of experience | 6 years | A-levels; post by post | quant:uk-bachelor,un-step
+
+**Moving between countries.** Professional staff are normally hired to work outside their own country. At UNICEF a tour lasts five years at a headquarters and three or two at a hard station, and staff are expected to change region. Member states as a rule do not tax the salary; citizens of the United States remain liable to tax at home. §fp-int,uf-req,uf-rot,us-io
+
+# How selective it is, and where to study
+**European Union.** The competition for graduates of 2026 drew 174,727 applications. The first round, reasoning tests in November, counted 75,274 candidates. The essay and the other tests follow in 2027. §eu-epso
+
+**United Nations.** In 2022, 76 people joined the Secretariat through the Young Professionals Programme. Where more than 40 candidates of one country choose the same subject, only the best on paper sit the examination. §un-staff,un-ypp
+
+**Studies.** Job descriptions name public administration, international relations, political and social science, law and management. In London the bachelor in international relations had 830 applications for 60 places; in Jakarta 18 of 1,436 passed the university's own test. §vi-task,lawbsch:uk-lse-ir,lawbsch:id-pol
+
+**Age and career.** The staff of the Secretariat are 47.2 years old on average. The step table counts years of earlier work, so that people also enter at P-4 or P-5 after seven or ten years elsewhere. §un-staff,un-step
+
+@schools
+France | Université Paris Nanterre, political science | 130 places, 6,407 applications (2026) | lawbsch:fr-nan
+Netherlands | Universiteit Leiden in The Hague, public administration | open with any \loc{vwo} profile, after a matching procedure | lawbsch:nl-lei
+Spain | Universidad Autónoma de Madrid, political science and public administration | cut-off mark 8.886 of 14 | humbsch:es-mad2
+Portugal | Universidade de Lisboa, political science | 44 places, last mark 159.5 of 200 | humbsch:pt-ul-ciencia-politica
+Brazil | Fundação Getulio Vargas, São Paulo, business administration | four years, own selection | bizbsch:br-fgv
+India | National Law School of India University, Bengaluru | entry through the common law test | lawasch:in-nls
+Indonesia | Universitas Indonesia, international relations | 18 of 1,436 in its own test (2026) | lawbsch:id-pol
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | London School of Economics, international relations | 830 applications, intake 60, AAA | lawbsch:uk-lse-ir
+
+# Pay by experience
+@measure The table shows one employer, the United Nations, in ten duty stations: gross base salary before the internal tax, plus the post adjustment for the cost of living.. The steps follow the table for years of experience: P-2 at the start, P-3 after five years, P-4 after seven. No cell is an estimate.
+
+@chart Pay of a United Nations officer at entry and after 2--3, 5 and 10 years, by duty station, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**One scale for the world.** The net base salary of a new P-2 officer is \usd{56046} a year in 2026, that of a P-3 \usd{71335} and that of a P-4 \usd{86027}. A post adjustment comes on top: 75.6 \% in New York, 77.9 \% in the United Kingdom, 54.6 \% in Paris, 28.8 \% in Brazil. §lawbpay:un-scale,un-pa
+
+**Why it differs.** The adjustment compares prices, rents and exchange rates with New York. It is meant to give the same purchasing power in every place. §un-paw
+
+**European Union.** A new administrator, grade AD 5, has a basic salary of \eur{6404.90} a month. A single person without the allowance for foreigners takes home \eur{4874.02} in Brussels, with it \eur{5898.80}. Grade AD 9 starts at \eur{10496.16}. A step comes every two years, a grade by merit. §eu-pay
+
+**What is not counted.** Organisations add allowances that depend on the person and the place, for example the European household allowance. They are left out of the table. §us-io2,eu-pay
+
+# Working conditions
+- Contracts: At the end of 2022 about two thirds of the Secretariat's staff had fixed-term appointments, a quarter permanent or continuing ones. §un-perm
+- Moving: Two to five years in one place; staff of UNICEF are expected to work in different regions, emergencies included. §uf-req,uf-rot
+- Languages: English and French are the working languages of the Secretariat; for a post in New York English was required and French strongly desired. §ny-lang
+- Colleagues: Professional staff are normally hired from abroad, so that teams bring together many countries. §fp-int
+- Review: In Vienna a new officer agrees on a work plan in the first month. Progress is discussed every quarter and reviewed after half a year and at the end of the year. §vi-rev
+- Taxes: Pay is free of national tax for most staff. §us-io
+
+# Where it leads
+@map The professional grades. Dashed: neighbouring fields. §un-step,un-staff
+Associate officer\\P-2 | Officer P-3 | Senior officer\\P-4, P-5 | Director D-1, D-2
+Diplomat | Humanitarian aid | Ministry at home | Think tank or\\university
+
+**Climbing.** Each grade asks for more years of experience: ten for P-5, fifteen for D-1. In 2022 the Secretariat had 802 directors for 12,688 other professionals. §un-step,un-staff
+
+**After a state programme.** The French programme is meant to help young experts enter these organisations for good. The one to three years at grade P-2 count as experience for later posts. §fr-jea
+
+**In the European Union.** Officials may rise to a higher grade after at least two years, by merit, and can apply for posts as head of a team. §eu-pay
+
+# Related careers
+- > \cref{ch:diplomat} :: represents one state, also in these organisations.
+- > \cref{ch:humanitarian-aid-worker} :: helps people in crises on the ground.
+- > \cref{ch:ngo-programme-officer} :: runs projects of an association.
+- > \cref{ch:policy-analyst} :: prepares decisions of a national government.
+- > \cref{ch:public-affairs-adviser} :: explains the interests of a firm or a region to the institutions.
+- > \cref{ch:senior-civil-servant} :: leads a directorate in a ministry.

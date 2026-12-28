@@ -7,25 +7,18 @@ software developer's pay table (data/pay/software-developer.csv).
 
 | key | source | URL |
 |---|---|---|
-| SAL-HPC | Salary.com, Hpc Engineer, United States (``as of December 1, 2026''; average, percentiles, averages by years of experience, degree shares, related jobs) | https://www.salary.com/research/salary/hiring/hpc-engineer-salary |
 | INSERM-IT | Inserm, Département des ressources humaines, Échelonnement et traitement mensuel brut des fonctionnaires appartenant aux corps des ingénieurs et des personnels techniques de la recherche, à compter du 1er janvier 2025 (updated 14 October 2024; point value 59.0734 a year since 1 July 2023; décret 83-1260) | https://pro.inserm.fr/wp-content/uploads/2020/08/2024_01_Echelonnement-et-traitement-mensuel-brut-des-fonctionnaires-appartenant-aux-corps-des-IT_.pdf |
 | REFERENS-E1E45 | Ministry of Higher Education and Research, REFERENS III job sheet E1E45 ``Expert-e en calcul scientifique'' (BAP E, ingénieur de recherche), October 2016; copy hosted by Université Savoie Mont Blanc | https://www.univ-smb.fr/wp-content/uploads/2026/02/e1e45-expert-e-en-calcul-scientifique.pdf |
 | TOP500-2026-11 | TOP500, November 2026 list (68th edition), top ten systems | https://www.top500.org/lists/top500/2026/11/ |
 | EUROHPC-SC | EuroHPC Joint Undertaking, Our supercomputers (page citing the November 2026 TOP500) | https://eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en |
 | EUMASTER4HPC | EUMaster4HPC, pan-European master's programme in HPC, home page (University of Luxembourg) | https://eumaster4hpc.uni.lu/ |
 | ONET-1299.08 | O*NET OnLine, 15-1299.08 Computer Systems Engineers/Architects, details (work context) | https://www.onetonline.org/link/details/15-1299.08 |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| hpc:us-g-0 | Average salary, HPC engineers, US, less than 1 year | 71348 | USD a year | SAL-HPC | 2026-12-12 |
-| hpc:us-g-1 | Same, 1--2 years | 84368 | USD a year | SAL-HPC | 2026-12-12 |
-| hpc:us-g-2 | Same, 2--4 years | 109342 | USD a year | SAL-HPC | 2026-12-12 |
-| hpc:us-g-5 | Same, 5--8 years | 122151 | USD a year | SAL-HPC | 2026-12-12 |
-| hpc:us-g-10 | Same, more than 8 years | 143086 | USD a year | SAL-HPC | 2026-12-12 |
-| hpc:us-g-all | Average salary, HPC engineers, US, 1 December 2026 (25th--75th percentile 97,221--116,184); related: HPC system administrator 108,551 | 107252 | USD a year | SAL-HPC | 2026-12-12 |
-| hpc:us-edu | Highest degree of HPC engineers, US (salary-data firm): bachelor's 61.0 \%, master's 21.6 \%, associate's 9.2 \% | 61.0; 21.6; 9.2 | \% | SAL-HPC | 2026-12-12 |
 | hpc:fr-ie | Ingénieurs d'études de classe normale (public research bodies), monthly gross base pay from 1 January 2025: step 1 1,944.49 (start); step 2 2,047.87 (at 1 year); step 3 2,106.95 (at 2 years 6 months); step 4 2,200.48 (at 4 years); step 8 2,648.45 (at 10 years); step 14 3,337.64 (at 23 years, last) | 1944.49; 2047.87; 2200.48; 2648.45 | EUR a month | INSERM-IT | 2026-12-12 |
 | hpc:fr-ir | Ingénieurs de recherche de classe normale, monthly gross base pay from 1 January 2025: step 1 2,289.09 (start); step 2 2,417.08 (at 1 year); step 3 2,550.00 (at 2 years 6 months); step 4 2,682.91 (at 4 years); step 7 3,372.10 (at 10 years); step 10 4,110.52 (at 18 years, last) | 2289.09; 2550.00; 2682.91; 3372.10 | EUR a month | INSERM-IT | 2026-12-12 |
 | hpc:fr-irhc | Ingénieurs de recherche hors classe, monthly gross base pay from 1 January 2025: step 1 3,017.66 to the special step HE-B3 5,277.22 | 3017.66--5277.22 | EUR a month | INSERM-IT | 2026-12-12 |
@@ -40,35 +33,39 @@ software developer's pay table (data/pay/software-developer.csv).
 | hpc:us-week | Computer systems engineers/architects (closest US group), duration of typical work week: 40 hours 59 \%, more than 40 hours 41 \% | 41 | \% more than 40 hours | ONET-1299.08 | 2026-12-12 |
 | hpc:us-press | Same group, strict deadlines: once a week or more but not every day 59 \%, every day 14 \% | 59; 14 | \% | ONET-1299.08 | 2026-12-12 |
 | hpc:us-sit | Same group, sitting continually or almost continually 41 \%, more than half the time 32 \% | 41; 32 | \% | ONET-1299.08 | 2026-12-12 |
-| hpc:nl-est-0 | Estimate (E): dev:nl-g-0 (3350--4600 a month) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 2930--4020 | EUR a month | SAL-HPC | 2026-12-12 |
-| hpc:nl-est-2-3 | Estimate (E): dev:nl-g-2 (3650--5000 a month) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 3710--5090 | EUR a month | SAL-HPC | 2026-12-12 |
-| hpc:nl-est-5 | Estimate (E): dev:nl-g-5 (4550--6200 a month) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 4320--5880 | EUR a month | SAL-HPC | 2026-12-12 |
-| hpc:nl-est-10 | Estimate (E): dev:nl-g-10 (5600--6400 a month) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 4680--5350 | EUR a month | SAL-HPC | 2026-12-12 |
-| hpc:es-est-0 | Estimate (E): dev:es-r-0 (20000--30000 a year) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 17500--26200 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:es-est-2-3 | Estimate (E): dev:es-g-2 (25000--40000 a year) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 25400--40700 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:es-est-5 | Estimate (E): dev:es-g-5 (40000--60000 a year) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 38000--57000 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:es-est-10 | Estimate (E): dev:es-g-10 (60000--70000 a year) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 50200--58500 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:pt-est-0 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 26800--26800 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 31200--31200 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:pt-est-5 | Estimate (E): dev:pt-r-5 (40035--40035 a year) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 38000--38000 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:pt-est-10 | Estimate (E): dev:pt-r-10 (56771--56771 a year) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 47500--47500 | EUR a year | SAL-HPC | 2026-12-12 |
-| hpc:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 a month) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 3840--3840 | BRL a month | SAL-HPC | 2026-12-12 |
-| hpc:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 a month) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 7120--7120 | BRL a month | SAL-HPC | 2026-12-12 |
-| hpc:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 a month) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 9020--9020 | BRL a month | SAL-HPC | 2026-12-12 |
-| hpc:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 a month) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 10000--10000 | BRL a month | SAL-HPC | 2026-12-12 |
-| hpc:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year, kind E) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 332000--730000 | INR a year | SAL-HPC | 2026-12-12 |
-| hpc:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 509000--1120000 | INR a year | SAL-HPC | 2026-12-12 |
-| hpc:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 949000--1900000 | INR a year | SAL-HPC | 2026-12-12 |
-| hpc:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 2170000--2930000 | INR a year | SAL-HPC | 2026-12-12 |
-| hpc:id-est-0 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 4370000--6990000 | IDR a month | SAL-HPC | 2026-12-12 |
-| hpc:id-est-2-3 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 5090000--8140000 | IDR a month | SAL-HPC | 2026-12-12 |
-| hpc:id-est-5 | Estimate (E): dev:id-g-5 (10000000--18000000 a month) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 9490000--17100000 | IDR a month | SAL-HPC | 2026-12-12 |
-| hpc:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000 a month) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 15000000--29300000 | IDR a month | SAL-HPC | 2026-12-12 |
-| hpc:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 10500--15700 | SAR a month | SAL-HPC | 2026-12-12 |
-| hpc:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 12200--18300 | SAR a month | SAL-HPC | 2026-12-12 |
-| hpc:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 17100--26600 | SAR a month | SAL-HPC | 2026-12-12 |
-| hpc:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month, kind E) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 20000--31100 | SAR a month | SAL-HPC | 2026-12-12 |
-| hpc:uk-est-0 | Estimate (E): dev:uk-g-0 (30000--31000 a year) $\times$ (hpc:us-g-0 mid 71348 / dev:us-g-0 mid 81690 = 0.8734), rounded to three significant figures | 26200--27100 | GBP a year | SAL-HPC | 2026-12-12 |
-| hpc:uk-est-2-3 | Estimate (E): dev:uk-g-3 (45000--80000 a year) $\times$ (hpc:us-g-2 mid 109342 / dev:us-g-2 mid 107490 = 1.0172), rounded to three significant figures | 45800--81400 | GBP a year | SAL-HPC | 2026-12-12 |
-| hpc:uk-est-5 | Estimate (E): dev:uk-g-5 (80000--100000 a year) $\times$ (hpc:us-g-5 mid 122151 / dev:us-g-5 mid 128690 = 0.9492), rounded to three significant figures | 75900--94900 | GBP a year | SAL-HPC | 2026-12-12 |
-| hpc:uk-est-10 | Estimate (E): dev:uk-g-10 (95000--140000 a year) $\times$ (hpc:us-g-10 mid 143086 / dev:us-g-10 mid 171160 = 0.8360), rounded to three significant figures | 79400--117000 | GBP a year | SAL-HPC | 2026-12-12 |
+| hpc:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of software developers (uscomp:sd) | 82460 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of software developers (uscomp:sd) | 105210 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of software developers (uscomp:sd) | 135980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of software developers (uscomp:sd) | 171980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:nl-est-0 | Estimate (E): dev:nl-g-0 (3350--4600) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 3350--4600 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:nl-est-2-3 | Estimate (E): dev:nl-g-2 (3650--5000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 3650--5000 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:nl-est-5 | Estimate (E): dev:nl-g-5 (4550--6200) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 4550--6200 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:nl-est-10 | Estimate (E): dev:nl-g-10 (5600--6400) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 5600--6400 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:es-est-0 | Estimate (E): dev:es-r-0 (20000--30000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 20000--30000 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:es-est-2-3 | Estimate (E): dev:es-g-2 (25000--40000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 25000--40000 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:es-est-5 | Estimate (E): dev:es-g-5 (40000--60000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 40000--60000 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:es-est-10 | Estimate (E): dev:es-g-10 (60000--70000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 60000--70000 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:pt-est-0 | Estimate (E): dev:pt-r-0 (30714) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 30714 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 30714 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:pt-est-5 | Estimate (E): dev:pt-r-5 (40035) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 40035 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:pt-est-10 | Estimate (E): dev:pt-r-10 (56771) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 56771 | EUR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 3501--5650 | BRL a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 5650--14159 | BRL a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 5650--14159 | BRL a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 14159--19438 | BRL a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 500000--1100000 | INR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 1000000--2000000 | INR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 2600000--3500000 | INR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:id-est-0 | Estimate (E): dev:id-g-0 (5000000--8000000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 5000000--8000000 | IDR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:id-est-2-3 | Estimate (E): dev:id-g-0 (5000000--8000000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 5000000--8000000 | IDR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:id-est-5 | Estimate (E): dev:id-g-5 (10000000--18000000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 10000000--18000000 | IDR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 18000000--35000000 | IDR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 12000--18000 | SAR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 12000--18000 | SAR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 18000--28000 | SAR a month | US-ONET-WAGES | 2026-12-27 |
+| hpc:uk-est-0 | Estimate (E): dev:uk-g-0 (30000--31000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 30000--31000 | GBP a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:uk-est-2-3 | Estimate (E): dev:uk-g-3 (45000--80000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 45000--80000 | GBP a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:uk-est-5 | Estimate (E): dev:uk-g-5 (80000--100000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 80000--100000 | GBP a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:uk-est-10 | Estimate (E): dev:uk-g-10 (95000--140000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 95000--140000 | GBP a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 392000--862000 | INR a year | US-ONET-WAGES | 2026-12-27 |
+| hpc:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 22800--35400 | SAR a month | US-ONET-WAGES | 2026-12-27 |

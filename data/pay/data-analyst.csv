@@ -15,11 +15,11 @@ pt,0,35400,35400,year,,2025,E,base,danal:pt-est-0,,developer pay here $\times$ S
 pt,2-3,35400,35400,year,,2025,E,base,danal:pt-est-2-3,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
 pt,5,44000,44000,year,,2025,E,base,danal:pt-est-5,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
 pt,10,65500,65500,year,,2025,E,base,danal:pt-est-10,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
-br,0,4030,4030,month,13,2026,E,base,danal:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
-br,2-3,5010,5010,month,13,2026,E,base,danal:br-est-2-3,,official average x US growth of the career from 5 years to this point
-br,5,5798.22,5798.22,month,13,2026,O,base,danal:br-caged,,
-br,10,7100,7100,month,13,2026,E,base,danal:br-est-10,,official average x US growth of the career from 5 years to this point
-in,0,438000,965000,year,,2025,E,base,danal:in-est-0,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio (an estimate built on an estimate)
+br,0,3000,4000,month,13,2026,G,base,danal:br-est-0 brpay:analista-de-dados dev:br-13th,"Job board's figures from the register of employment for the \loc{analista de dados}: junior, pleno, senior.",
+br,2-3,4000,6500,month,13,2026,G,base,danal:br-est-2-3 brpay:analista-de-dados dev:br-13th,,
+br,5,4000,6500,month,13,2026,G,base,danal:br-est-5 brpay:analista-de-dados dev:br-13th,,
+br,10,6500,8000,month,13,2026,G,base,danal:br-est-10 brpay:analista-de-dados dev:br-13th,,
+in,0,452000,995000,year,,2025,E,base,danal:in-est-0 dev:in-est-0,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio (an estimate built on an estimate)
 in,2-3,577000,1270000,year,,2025,E,base,danal:in-est-2-3,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
 in,5,1100000,2200000,year,,2025,E,base,danal:in-est-5,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
 in,10,3000000,4040000,year,,2025,E,base,danal:in-est-10,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
@@ -30,11 +30,11 @@ id,10,20800000,40400000,month,12,2026,E,base,danal:id-est-10,,developer pay here
 sa,0,13800,20800,month,12,2025,E,base,danal:sa-est-0,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
 sa,2-3,13800,20800,month,12,2025,E,base,danal:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
 sa,5,19800,30800,month,12,2025,E,base,danal:sa-est-5,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio
-sa,10,27600,42900,month,12,2025,E,base,danal:sa-est-10,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio (an estimate built on an estimate)
-us,0,69819,69819,year,,2026,G,base,danal:us-g-0,"Data analysts, averages by level of a salary-data firm: 0--2, 2--4, 4--7, 7+ years.",
-us,2-3,86903,86903,year,,2026,G,base,danal:us-g-2,,
-us,5,100527,100527,year,,2026,G,base,danal:us-g-5,,
-us,10,123044,123044,year,,2026,G,base,danal:us-g-10,,
+sa,10,26300,40800,month,12,2025,E,base,danal:sa-est-10 dev:sa-est-10,,developer pay here $\times$ Spanish recruiter (data analyst to Java developer) ratio (an estimate built on an estimate)
+us,0,67240,67240,year,,2025,E,base,danal:us-est-0 uscomp:ds,"National wages of May 2025 for data scientists (a group that holds business intelligence analysts): lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,85660,85660,year,,2025,E,base,danal:us-est-2-3 uscomp:ds,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,120230,120230,year,,2025,E,base,danal:us-est-5 uscomp:ds,,"national median, taken as pay after 5 years"
+us,10,158880,158880,year,,2025,E,base,danal:us-est-10 uscomp:ds,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,28000,32000,year,,2026,G,base,danal:uk-pay,"A graduate careers service, whole UK: starting, with experience (2--3 and 5 years), senior (10 years).",
 uk,2-3,35000,50000,year,,2026,G,base,danal:uk-pay,,
 uk,5,35000,50000,year,,2026,G,base,danal:uk-pay,,

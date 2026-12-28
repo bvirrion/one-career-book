@@ -8,14 +8,12 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 |---|---|---|
 | BLS-OOH-ISA | US Bureau of Labor Statistics, Occupational Outlook Handbook, Information Security Analysts (pay of May 2025) | https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm |
 | NCS-ITSEC | National Careers Service (Department for Education), job profile IT security co-ordinator (alternative titles: information security analyst, cyber security specialist) | https://nationalcareers.service.gov.uk/job-profiles/it-security-co-ordinator |
-| SAL-ISA | Salary.com, Information Security Analyst I salary in the United States (``as of December 01, 2026''; table of salary by experience level) | https://www.salary.com/research/salary/benchmark/information-security-analyst-i-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal (survey; average gross annual salaries by role and experience, p.\ 52) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | IN-MP-2025 | Michael Page (recruiter), India Salary Guide 2025, Contracting, Corporate IT Centres, base salary range for 12 months (INR lakh); copy hosted by a university careers service | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
 | SA-NEXTWO | Nextwo (tech staffing firm), Tech Talent Salary Benchmarks: Saudi Arabia vs. Jordan vs. Egypt in 2025, 1 July 2025 (monthly compensation, SAR) | https://nextwo.com/blog/tech-talent-salary-benchmarks-saudi-arabia-mena-2025 |
 | MP-FR-TECH | Michael Page (PageGroup France), Étude de rémunérations 2026, Technology grids (fixed gross annual salary, Paris region, by years of experience in the post: 0--2, 2--5, 5--10, 10--15 and more), pp.\ 77--78 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
-| SAL-BR-SEG | Portal Salário, Analista em segurança da informação, CBO 2123-20 (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/analista-em-seguranca-da-informacao-cbo-212320/ |
 | ID-PP5-2024 | Peraturan Pemerintah No. 5 Tahun 2024, Lampiran: Daftar gaji pokok pegawai negeri sipil (in force from 1 January 2024; certified copy hosted by Universitas Gadjah Mada) | https://luk.tsipil.ugm.ac.id/atur/PP5-2024GajiPNS.pdf |
 | ID-PERPRES9-2017 | Peraturan Presiden No. 9 Tahun 2017 tentang Tunjangan Jabatan Fungsional Pranata Komputer (copy hosted by the Ministry of Defence) | https://www.kemhan.go.id/itjen/wp-content/uploads/2017/08/ps9-2017.pdf |
 | BLS-OOH-MGR | US Bureau of Labor Statistics, Occupational Outlook Handbook, Computer and Information Systems Managers (pay of May 2025; last modified 30 November 2026) | https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm |
@@ -37,6 +35,8 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | DSCI-SKILL | Data Security Council of India with the SANS Institute, Indian Cyber Security Skilling Landscape Report 2025-26, press release (1 May 2026) | https://www.dsci.in/files/content/press-release/2026/dsci-sans-indian-cyber-security-skilling-landscape-report-v2.pdf |
 | NCA-KEI26 | National Cybersecurity Authority (Saudi Arabia), Report on Key Economic Indicators in the Cybersecurity Sector in the Kingdom 2026, news page (14 October 2026) | https://nca.gov.sa/en/news/report-on-key-economic-indicators-in-the-cybersecurity-sector-in-the-kingdom-2026/ |
 | NCA-KEI25 | National Cybersecurity Authority (Saudi Arabia), Key Economic Indicators in Cybersecurity Sector in the Kingdom 2025, news page (17 September 2025) | https://nca.gov.sa/en/news/key-economic-indicators-in-cybersecurity-sector-in-the-kingdom-2025/ |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -57,10 +57,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | cyber:uk-tasks | Duties: assess risks to IT systems and develop procedures to reduce them; test defences manually and with automated tools; monitor and log incidents and suspicious activity in real time; investigate breaches, assess damage and fix flaws; manage maintenance and upgrades of security systems; advise on improving security; test new technologies, including AI, for security use | list | text | NCS-ITSEC | 2026-12-11 |
 | cyber:uk-env | Workplace: a client's business or an office | list | text | NCS-ITSEC | 2026-12-11 |
 | cyber:uk-prog | Career path: professional registration in a specialism; security consultancy; the police, the security services or specialist law firms investigating computer crime | list | text | NCS-ITSEC | 2026-12-11 |
-| cyber:us-g-0 | Average salary, Information Security Analyst I (0--2 years), US, December 2026 (median 78,100; 25th--75th percentile 71,993--85,720) | 78100 | USD a year | SAL-ISA | 2026-12-11 |
-| cyber:us-g-2 | Average salary, Information Security Analyst II (2--4 years), US, December 2026 | 91807 | USD a year | SAL-ISA | 2026-12-11 |
-| cyber:us-g-5 | Average salary, Information Security Analyst III (4--7 years), US, December 2026 | 119663 | USD a year | SAL-ISA | 2026-12-11 |
-| cyber:us-g-10 | Average salary, Information Security Analyst IV (7+ years), US, December 2026 (level V, 7--10 years: 162,003) | 139853 | USD a year | SAL-ISA | 2026-12-11 |
 | cyber:uk-g-3 | Cyber Security Engineer, London, permanent, 0--3 years (2026); network security engineer 60,000--70,000 | 60000--70000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | cyber:uk-g-5 | Cyber Security Engineer, London, permanent, 3--5 years (2026) | 70000--80000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | cyber:uk-g-10 | Cyber Security Engineer, London, permanent, 5+ years (2026) | 80000--95000 | GBP a year | MM-UK-PERM | 2026-12-11 |
@@ -81,17 +77,12 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | cyber:nl-est-10 | Estimate (E): dev:nl-g-10 (5600--6400 a month) $\times$ (cyber:es-g-8 mid 65000 / dev:es-g-10 mid 65000 = 1.0000), rounded to three significant figures | 5600--6400 | EUR a month | ES-MP-2026 | 2026-12-11 |
 | cyber:id-est-0 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (cyber:es-g-1 mid 40000 / dev:es-g-2 mid 32500 = 1.2308), rounded to three significant figures | 6150000--9850000 | IDR a month | ES-MP-2026 | 2026-12-11 |
 | cyber:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000 a month) $\times$ (cyber:es-g-8 mid 65000 / dev:es-g-10 mid 65000 = 1.0000), rounded to three significant figures | 18000000--35000000 | IDR a month | ES-MP-2026 | 2026-12-11 |
-| cyber:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (cyber:es-g-8 mid 65000 / dev:es-g-10 mid 65000 = 1.0000), rounded to three significant figures | 23900--37200 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | cyber:fr-g-0 | Analyste sécurité/SOC/SIEM, Paris region, fixed gross, 0--2 years (2026) | 45000--50000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | cyber:fr-g-2 | Analyste sécurité/SOC/SIEM, Paris region, fixed gross, 2--5 years (2026) | 55000--70000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | cyber:fr-g-5 | Analyste sécurité/SOC/SIEM, Paris region, fixed gross, 5--10 years (2026) | 70000--85000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | cyber:fr-g-10 | Analyste sécurité/SOC/SIEM, Paris region, fixed gross, 10--15 and more years (2026): more than 85,000 | 85000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | cyber:fr-g-dev | Ingénieur d'études et développement (C\#/.Net, Java, PHP, JS), Paris region, fixed gross, 5--10 years (2026) | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | cyber:fr-est-10 | Estimate (E): dev:fr-est-10 (75600--94500 a year) $\times$ (cyber:fr-g-5 mid 77500 / cyber:fr-g-dev mid 67500 = 1.1481), rounded to three significant figures; the guide gives only a floor (cyber:fr-g-10) | 86800--108000 | EUR a year | MP-FR-TECH | 2026-12-11 |
-| cyber:br-caged | Analista em segurança da informação, CBO 2123-20, average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 9,359.23 (8,772 workers; 41 hours a week) | 9359.23 | BRL a month | SAL-BR-SEG | 2026-12-11 |
-| cyber:br-est-0 | Estimate (E): cyber:br-caged (9359.23, taken as 5 years) x US growth of the career from 5 years to 0 (cyber:us-g-0 78100 / cyber:us-g-5 119663 = 0.6527), rounded | 6110 | BRL a month | SAL-BR-SEG | 2026-12-11 |
-| cyber:br-est-2-3 | Estimate (E): cyber:br-caged (9359.23, taken as 5 years) x US growth of the career from 5 years to 2-3 (cyber:us-g-2 91807 / cyber:us-g-5 119663 = 0.7672), rounded | 7180 | BRL a month | SAL-BR-SEG | 2026-12-11 |
-| cyber:br-est-10 | Estimate (E): cyber:br-caged (9359.23, taken as 5 years) x US growth of the career from 5 years to 10 (cyber:us-g-10 139853 / cyber:us-g-5 119663 = 1.1687), rounded | 10900 | BRL a month | SAL-BR-SEG | 2026-12-11 |
 | cyber:id-pns | Civil-service basic pay a month (PP 5/2024): III/a MKG 0 2,785,700; MKG 2 2,873,500; MKG 4 2,964,000; III/b MKG 4 3,089,300; III/b MKG 10 3,390,500; III/c MKG 10 3,533,900; a pay step every 2 years | 2785700; 2873500; 2964000; 3089300; 3390500; 3533900 | IDR a month | ID-PP5-2024 | 2026-12-11 |
 | cyber:id-tf | Functional allowance of government computer staff (Pranata Komputer) a month: Ahli Pertama 540,000; Ahli Muda 960,000 | 540000; 960000 | IDR a month | ID-PERPRES9-2017 | 2026-12-11 |
 | cyber:uk-ashe-median | gross annual pay, SOC 2135 cyber security professionals, full-time jobs, median, 2025 | 55180.4 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
@@ -169,8 +160,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | cyber:pt-students | Enrolments in higher-education cybersecurity courses, Portugal, 2024/2025 (up 7 %); women's share | 1548; 8 | enrolments; % | CNCS-SOC25 | 2026-12-11 |
 | cyber:pt-hire | Portuguese firms finding it hard to hire cybersecurity professionals in the past 12 months; of those, citing a lack of candidates | 16; 51 | % | CNCS-SOC25 | 2026-12-11 |
 | cyber:pt-vac | Portuguese firms with an open full-time cybersecurity vacancy, second quarter of 2024 (EU 7 %) | 10 | % | CNCS-SOC25 | 2026-12-11 |
-| cyber:br-hours | Information-security analysts, Brazil: contract weekly hours; workers in the sample; hires in 12 months | 41; 8772; 4548 | hours; people; hires | SAL-BR-SEG | 2026-12-11 |
-| cyber:br-range | Information-security analysts, Brazil, pay of formal hires in the 12 months to November 2026: floor; median; ceiling | 5790.90; 7828; 16892 | BRL a month | SAL-BR-SEG | 2026-12-11 |
 | cyber:br-ict-women | Women's share of Brazil's ICT employment, 2025 (1.2 million employed); of ICT director and manager posts | 39.2; 35.2 | % | BRASSCOM-DIV | 2026-12-11 |
 | cyber:in-isc2 | India respondents to the ISC2 2025 study: budget cuts (51 % in 2024); hiring freezes (54 %); job satisfaction (66 %) | 39; 44; 71 | % | ISC2-IN | 2026-12-11 |
 | cyber:in-isc2-stay | India respondents: intend to stay in the profession for the whole career; exhausted keeping up with threats | 82; 44 | % | ISC2-IN | 2026-12-11 |
@@ -184,3 +173,12 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | cyber:sa-market | Saudi cybersecurity market, 2025: total; government share; private share | 16.3; 31; 69 | SAR billion; %; % | NCA-KEI26 | 2026-12-11 |
 | cyber:uk-ashe | gross annual pay, SOC 2135 cyber security professionals, full-time jobs, 2025: median; 25th percentile; 75th percentile; jobs | 55180.4; 42822.4; 73093.2; 26000 | GBP a year; jobs | ONS-ASHE-T14 | 2026-12-11 |
 | cyber:es-ine | Gross annual pay 2022, CNO-11 subgroup 27 IT professionals (which holds security specialists): mean; median; 90th percentile | 45093.97; 41845.95; 67741.25 | EUR a year | INE-EES-OCC | 2026-12-11 |
+| cyber:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of information security analysts (uscomp:isa) | 75090 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cyber:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of information security analysts (uscomp:isa) | 97810 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cyber:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of information security analysts (uscomp:isa) | 129180 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cyber:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of information security analysts (uscomp:isa) | 163500 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cyber:br-est-0 | Brazil, 0 years: junior level of the occupation analista de segurança da informação on the job board (brpay:analista-de-seguranca-da-informacao) | 3575--5366 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| cyber:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation analista de segurança da informação on the job board (brpay:analista-de-seguranca-da-informacao) | 5366--14187 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| cyber:br-est-5 | Brazil, 5 years: pleno level of the occupation analista de segurança da informação on the job board (brpay:analista-de-seguranca-da-informacao) | 5366--14187 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| cyber:br-est-10 | Brazil, 10 years: senior level of the occupation analista de segurança da informação on the job board (brpay:analista-de-seguranca-da-informacao) | 14187--21378 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| cyber:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (cyber:es-g-8 mid 65000 / dev:es-g-10 mid 65000 = 1.0000), rounded to three significant figures | 22800--35400 | SAR a month | ES-MP-2026 | 2026-12-27 |

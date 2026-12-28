@@ -1,0 +1,108 @@
+META fashion-designer | fashdes | 18 | Fashion designer | toilepins | O*NET-SOC 27-1022.00; ISCO-08 2163; SOC 2020 3422; ROME B1805
+CAP The coat in cotton first. The wool is too dear for mistakes.
+G Designs clothes and accessories, chooses the cloth and follows the first piece until it fits. ## uk-tasks, us-tasks
+G Three to five years of fashion school, internships, a portfolio. ## uk-route, artasch:fr-mode-dup
+G None. ## uk-route
+G From \usd{4173} a year (Indonesia) to \usd{49593} (Netherlands) at the start; ten years on, up to \usd{80960} (United States). ## id-est-0, nl-est-0, us-est-10
+G 40 to 42 a week in Britain, much more before a show. ## uk-ncs, uk-hours
+G Employed by brands and retailers; a third of American designers are self-employed. ## uk-emp, bls:fashion-designers
+S The job
+I The sleeve does not hang. On the drawing it falls from the shoulder like water, and on the dummy it stands off like a chimney. The coat is still of plain cotton, a trial in the cheapest cloth there is, because the wool costs forty times as much. Twelve pins come out, the sleeve is turned by the width of a finger, and twelve pins go in. Now it falls. Now the back pulls. By evening the cotton is covered with pencil marks, and from these marks, and not from the drawing, the coat will be cut four thousand times. ## us-tasks, uk-tasks
+P The season ahead :: In summer the designer works on winter, and on the winter after that. ## uk-tasks
+P The board :: Pieces of cloth, photographs, buttons, a leaf, a colour from an old door. A whole season is pinned on one wall before there is one dress. ## uk-tasks
+P The range :: Not one coat, but thirty pieces that can be sold together: coats, shirts, trousers, a scarf. ## uk-tasks
+P Cloth :: It is chosen with the fingers, at fairs and in the books of the mills. Weight, fall, price, and whether it survives a washing machine. ## uk-tasks, us-tasks
+P The working drawing :: Flat, exact and without any poetry. Every seam, every button, every length in centimetres, for a factory that may be ten thousand kilometres away. ## uk-tasks, us-tasks
+P The pattern :: The coat as a puzzle of flat paper. In large houses a pattern cutter makes it. In small ones the designer does, at night. ## uk-size, us-tasks
+P Samples :: The first piece comes back from the factory with one arm longer than the other. Comments, second piece. ## uk-tasks, us-tasks
+P Fittings :: On a dummy and then on a living person, who can walk, sit down, and say where it scratches. ## uk-tasks, us-tasks
+P Buyers and prices :: The sales people know what sold last year. The designer knows what will be beautiful next year. They meet on Tuesdays. ## uk-tasks
+P Accessories :: Bags, belts, hats and shoes have designers of their own in large houses. In small ones they come at the end of the week. ## uk-tasks, us-tasks
+P The label inside :: Wash at 30, do not iron. Somebody has tested it. ## us-tasks
+P Making it possible :: Eleven buttons become seven, silk becomes something like silk, and the coat can be sold in every town. ## uk-tasks, us-tasks
+P The show :: Months of work, ten minutes of walking. ## uk-tasks
+PEOPLE
+S A working day
+P 9.00 :: A parcel from the factory: sample number two of the coat. The arms are equal. The pockets are too high, unless one has no elbows. ## uk-tasks
+P 9.45 :: Comments with drawings and arrows, sent before the factory closes for the night. ## us-tasks, us-cont
+P 10.30 :: Meeting about the spring range. Too much green, says the buyer. The green is explained. One green goes. ## uk-tasks
+P 12.30 :: Lunch, standing, next to a table with 60 buttons. ## uk-tasks
+P 13.00 :: Fitting. The model sits down, and the skirt climbs up. Four centimetres more, and a pleat behind. ## uk-tasks, us-tasks
+P 14.30 :: A man with two suitcases shows linen from Portugal. The third piece is wonderful, and too dear. It is ordered for one dress only. ## uk-tasks
+P 16.00 :: Drawing. Nobody talks. ## us-tasks
+P 18.30 :: The show is in nine days. Pizza arrives for eleven. ## uk-hours
+S Routes in
+I No diploma is required by law, and nearly all come with one. What counts is the portfolio, with the mood boards, the technical drawings and photographs of clothes that really exist. ## uk-route, uk-port
+P Fashion school :: Three to five years: drawing, cloth, cutting, sewing, history, the computer. At the Indian state institute draping and pattern making stand next to portfolio and range. ## artasch:in-nift-fd, artasch:fr-mode-dup
+P Sewing :: Somebody who has sewn a collar draws a better one. ## artasch:in-nift-fd, us-tasks
+P Internships :: Essential, says the British careers service: a fashion house, a studio, a manufacturer. The first weeks consist of coffee, pins and watching. ## uk-route
+P Apprenticeship :: In Britain at several levels, in the workrooms and offices of the trade. ## uk-route
+P Without a degree :: Sometimes, with a strong portfolio and years of work. ## uk-route
+P Short courses and master's :: Menswear, shoes, durable fashion, the business side: useful later, not a condition. ## uk-route
+P The shop floor :: Selling clothes is not lost time. One sees what people do in front of a mirror. ## uk-route
+P The show at the end of school :: The final collections are shown in public, and people from the trade sit in the rows. ## uk-route
+ROUTE Upper secondary,/ sewing;Fashion/ school;Apprentice-/ship;Internships,/ portfolio;Work in the/ workroom;Design/ assistant;Fashion/ designer :: ab ac bd ce de- df ef fg :: Common ways in. Almost everybody begins as an assistant. ## uk-lead, uk-route
+TR
+France | \loc{DN MADE mention mode}, or a private fashion school | 3 to 5 years | \loc{Parcoursup}, file ## artasch:fr-mode-dup, gallman:fr-p1
+Netherlands | bachelor in fashion design at an arts academy | 4 years | \loc{havo} or \loc{mbo 4}, portfolio ## artasch:nl-rietv, scideg:nl-ba
+Spain | higher diploma or \loc{grado} in fashion design | 4 years | \loc{Bachillerato} and entrance test ## artasch:es-dis, scideg:es-ba
+Portugal | \loc{licenciatura} in fashion design | 3 years | national access contest ## artasch:pt-ipcb-int, artbsch:pt-lic
+Brazil | degree in \loc{moda} or \loc{design} | 4 years | \loc{Enem} or \loc{vestibular} ## artasch:br-usp, scideg:br-enem, artasch:br-len
+India | bachelor of design at the fashion institute (NIFT) | 4 years | entrance examination ## artasch:in-nift-fd
+Indonesia | \loc{sarjana} in fashion design | 4 years | school record or national test ## dev:id-s1
+Saudi Arabia | bachelor in fashion design | 4 to 5 years | school marks and national tests ## dev:sa-bach
+United States | bachelor's degree in fashion design or merchandising | 4 years | portfolio ## bls:fashion-designers, scideg:us-wisc
+United Kingdom | degree, foundation degree or HND in fashion | 2 to 3 years | portfolio, A levels ## uk-route
+S How selective it is, and where to study
+P Paris :: The École Duperré, a free public school, had 2,376 candidates in 2026 for 24 places in clothes and accessories. It ranked 74 and made 30 offers. ## artasch:fr-mode-dup
+P Next door :: The course in styling and image at the same school had 1,693 candidates for 12 places. ## artasch:fr-mode-dup2
+P Compared :: Graphic design at the Lycée Estienne, also famous, had 1,994 for 15. Textiles at Duperré had 511 for 12, a much quieter door to the same trade. ## artasch:fr-gra-est, artasch:fr-tex-dup
+P India :: The national fashion institute belongs to the Ministry of Textiles. It has campuses in many cities, and it calls fashion design its flagship. ## artasch:in-nift-fd
+P Madrid and São Paulo :: In design as a whole the Complutense closed at 11.137 out of 14, and the state university of São Paulo took 40. ## artasch:es-ucm-dis, artasch:br-usp
+P The posts :: In the United States there are 32,700. That is few for a country of that size. Competition is intense, above all for women's clothes and famous names. ## bls:fashion-designers, uk-route
+TS School or exam
+France | École Duperré, Paris, clothes and accessories | 24 places, 2,376 candidates (2026) ## artasch:fr-mode-dup
+Netherlands | Arts academies, own selection | portfolio and interview ## artasch:nl-rietv
+Spain | Universidad Complutense, design | cut-off 11.137 out of 14 (2026) ## artasch:es-ucm-dis
+Portugal | Polytechnic of Castelo Branco, design | last mark 125.3 out of 200 ## artasch:pt-ipcb-int
+Brazil | Universidade de São Paulo, design | 40 places (2026) ## artasch:br-usp
+India | National Institute of Fashion Technology | entrance examination ## artasch:in-nift-fd
+Indonesia | Universities with fashion design | national test ## dev:id-s1
+Saudi Arabia | Public universities | school marks and national tests ## dev:sa-bach
+United States | Own selection of each school | portfolio ## bls:fashion-designers
+United Kingdom | Degrees in fashion design | portfolio, A levels ## uk-route
+S Pay by experience
+M Pay before tax for employees. Designers with a label of their own are left out: nobody publishes their income by years of work, and some years it is a loss. The American row is the official survey of fashion designers, the British one a guide of the university careers service that begins with junior designers. The Portuguese row is an agreement that names the fashion designer. The French and Dutch rows are official pay of designers of all kinds. The other rows are pay scales or a legal minimum. #E cells (\textsf{E}) are estimates.
+P United States :: Half earn less than \usd{80960}, a tenth less than \usd{39490}, and a tenth more than \usd{146870}. In shops the middle is \usd{43020}, in the head offices of groups \usd{105350}. ## bls:fashion-designers
+P Britain :: \gbp{18000} to \gbp{24000} for a design assistant, \gbp{25000} to \gbp{30000} for a junior designer, \gbp{50000} to \gbp{60000} for a senior. The official survey puts the middle of all at \gbp{37145.50}. ## uk-pay, artapay:uk-3422
+P An assistant's first year :: The lower figures lie under the British legal minimum for a full-time year. The table therefore begins with the junior designer. ## uk-pay, indpay:uk-floor
+P France :: From \eur{30000} to \eur{34999} at 23 to 26 years, in a group that holds graphic, fashion and interior designers. ## artapay:fr-465A
+P Portugal :: At least \eur{18914.28} a year in the shops and services around Aveiro. ## pt-year
+P What moves it :: The kind of fashion, couture, ready-to-wear or fast fashion, the size of the firm, and the city. ## uk-payd
+S Working conditions
+B Where :: A studio with dummies, rolls of cloth and too few chairs, or an open office of a large brand. ## uk-hours, uk-emp
+B Hours :: 40 to 42 a week by the book. Half of the Americans work more. Before a show nobody counts. ## uk-ncs, us-cont, uk-hours
+B Deadlines :: The season does not wait for a good idea. Nearly half feel this pressure every week. ## us-cont
+B Freedom :: Four in ten Americans call theirs limited. A shirt must first of all be sold. ## us-cont
+B Rivals :: Many, and talented. ## us-cont, uk-route
+B Travel :: To mills, factories and fairs. ## uk-travel
+B Beginning :: Slow. An assistant sees many of the ideas of others and few of the assistant's own. ## uk-lead
+B What people like :: A stranger at a bus stop, wearing the coat with one button missing. It has been worn, then. ## uk-tasks
+S Where it leads
+MAP Design/ assistant;Fashion/ designer;Senior,/ head designer;Creative/ director :: Buying or/ styling;Costume/ design;Teaching;Own label :: Common moves. Dashed: neighbouring fields. ## uk-lead, uk-related
+P Designer :: Own pieces within the range of the house. ## uk-lead
+P Senior and head designer :: After several years: a range, a team, a budget, and the last word about the green. ## uk-lead
+P Creative director :: The face of the house. There are few houses. ## uk-lead, uk-emp
+P Another house :: People change employers often, and this is how many climb. ## uk-lead
+P Freelance :: Collections for several clients, from a rented room or the kitchen. ## uk-free, uk-hours
+P Own label :: Clothes, and in addition rent, bills, factories, debts and returned parcels. The British service names money and business sense in the same breath as contacts. ## uk-free
+P Beside the drawing table :: Buying, styling, fashion writing, photographs, costumes for film. ## uk-related
+P Home and gifts :: Cushions, bags, plates. Designs travel well. ## uk-lead
+REL Textile designer | textile-designer | begins one step earlier, with the cloth.
+REL Costume designer | costume-designer | dresses one person for one story.
+REL Fashion merchandiser | 10 | plans how many coats, and when.
+REL Tailor and dressmaker | 2 | makes one coat for one back.
+REL Fashion model | fashion-model | shows it, and feels where it scratches.
+REL Retail buyer | 10 | decides what reaches the shop.
+BIG5 fashion designers | 80 54 54 46 58 | 100 12 104 12 | drawing, cloth and trends, strong rivalry, deadlines of the seasons
+IMG A fashion studio in the late afternoon: a fashion designer, a woman in her thirties of Black African appearance with braided hair and a tape measure around her neck, kneels before a dress form with a coat of undyed cotton and turns the sleeve, pins between two fingers; behind her a wall with fabric swatches and drawings without text, a sewing machine, a roll of dark green wool.

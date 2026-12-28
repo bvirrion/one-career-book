@@ -1,0 +1,207 @@
+=head
+slug: stockbroker
+name: stockbroker
+plural: stockbrokers
+prefix: stockb
+date: 2026-12-23
+codes: ISCO-08 3311; SOC 2020 3531; SOC 41-3031; PCS 376A.
+scene: client
+caption: A stockbroker goes through a list of shares with two clients.
+big5: 42/82/63, 52/92/76, 58/94/80, 32/76/54, 16/58/36
+reason: 111 11 113 11
+why: exact with orders and records, at ease with clients and with selling, calm when prices fall.
+prompt: In a bright office of a brokerage firm in an old stone building with tall windows, a stockbroker, a woman of about forty-five of Brazilian looks with short dark hair in a dark green blazer, sits at a round wooden table with an elderly couple of South Asian looks in plain good clothes and points with a pen to a sheet of paper on the table; behind them a desk with a telephone and two screens turned away; soft morning light.
+=glance
+The job: Buys and sells shares and bonds for clients, and in many firms advises them. %% stockb:uk-pros, stockb:uk-serv
+Route in: A degree in finance, economics or management, then exams while working. %% stockb:uk-ncs, stockb:fr-broker, finamkt:us-sec-edu
+Licence: Needed in most countries, for example the SIE and Series 7 in the US. %% finamkt:us-s7, stockb:in-nism, stockb:br-cvm, stockb:id-wppe
+Hours: Often from 7 to 18 in the UK, 50 to 60 a week. %% stockb:uk-hours, stockb:uk-ncs
+Status: Employee of a bank or broker; in Brazil also under contract for one. %% stockb:uk-hours, stockb:br-cvm
+=job
+A stockbroker buys and sells shares, bonds and funds on the instructions of clients. The clients are private persons or institutions such as insurers and pension funds. %% stockb:uk-pros, stockb:uk-serv
+* Take: orders of clients and pass them to the market. %% stockb:us-onet, stockb:br-cvm
+* Watch: prices, news and results of companies. %% finamkt:us-sec-work, stockb:uk-pros
+* Explain: risks and terms of a purchase. %% stockb:uk-pros, finamkt:us-sec-work
+* Recommend: shares and funds, where the service allows it. %% stockb:uk-serv
+* Record: every order and every price. %% finamkt:us-sec-work, stockb:in-dealer
+* Find: new clients. %% finamkt:us-sec-work, stockb:br-cvm
+P Three kinds of service. Under an execution-only service the broker carries out the order and gives no opinion. Under an advisory service the broker recommends shares, but the client decides on every purchase. Under a discretionary service the two agree on aims, and the broker then buys and sells without asking each time. %% stockb:uk-serv
+P The order. The broker takes the instruction of the client, completes the order and sends it to the exchange or to the trading department of the firm. Afterwards the client is told about the result. In the United States the completion of order tickets and exact records are among the most important tasks of the occupation. Every transaction is also reviewed against the rules of the supervisor. %% stockb:us-onet, finamkt:us-sec-work
+P Knowing the client. Before any advice the broker asks about income, savings, debts, insurance and aims. The Brazilian rules say that a recommendation must fit the profile of the client. The broker then discusses the choices and prepares a proposal. %% stockb:us-onet, stockb:br-cvm
+P Private clients. In the Netherlands the investment advisers of the banks do this work. At ABN AMRO they advise wealthy customers on their portfolios, or manage them, together with the private banker. Assistants prepare the talks and do the administration of the orders. %% stockb:nl-adv, stockb:nl-assist
+P Institutions. A dealer for institutions carries out large orders of funds and insurers. The securities company of Canara Bank in India asks its dealer for speed in single orders and in baskets of many shares. The dealer also keeps track of what each client likes to buy, makes recommendations and sees that every trade is settled on time. %% stockb:in-dealer
+P Between buyer and seller. The French job sheet describes the broker as the person between two sides of a trade. The broker has to know one market very well, such as raw materials or European shares, and speaks daily with analysts and traders. Competition between brokers is hard, and new clients have to be won. %% stockb:fr-broker
+P Tools. Brokers use trading programs, databases, spreadsheets and a program for customer records. In India dealers work with the systems NEAT and ODIN or with Bloomberg. Calls and e-mails fill every day. %% stockb:in-dealer, stockb:us-tools, finamkt:us-sec-ctx
+P Neighbouring jobs. A trader sets prices and carries the risk for the bank, while a broker acts for the client. The institutional salesperson brings large investors to a bank. A financial planner looks at pensions, insurance and tax as a whole. The equity research analyst writes the reports that brokers use. %% finamkt:fr-op-sale, stockb:uk-pros, stockb:uk-ncs
+=day
+P Before eight. The stockbroker is at the desk early and reads the news from Asia, the results of three companies and the notes of the analysts. A list of clients to call is ready before the market opens. %% stockb:uk-hours, stockb:uk-pros
+P Opening of the market. In London trading starts at 8:00. The orders that came in overnight are entered, and the first prices are confirmed to the clients by telephone. %% stockb:uk-hours, stockb:us-onet
+P Late morning. A new client wants to invest savings. The broker asks about income, debts and plans, explains the risk of single shares and writes down the answers. %% stockb:us-onet, stockb:uk-pros
+P Afternoon. The broker prepares a report on a portfolio for a meeting. Two calls to possible new clients follow, and one of them ends with an appointment. %% stockb:uk-pros, finamkt:us-sec-work
+P After the close. Trading ends at 16:30. The broker checks all orders of the day with the settlement staff, corrects one entry and completes the records. %% stockb:uk-hours, stockb:in-dealer, finamkt:us-sec-work
+=routesintro
+Most brokers have a degree, although the law seldom asks for one. The licence comes afterwards, usually in the first months of work and with the support of the employer. %% stockb:uk-ncs, stockb:br-cvm, finamkt:us-sec-edu, stockb:uk-train
+=route
+Finance,/ economics or/ management ; Degree or/ apprenticeship ; Trainee and/ licence exams ; Stockbroker %% stockb:uk-ncs, stockb:uk-train, finamkt:us-s7
+In the United States the employer has to sponsor the candidate for the Series 7 exam.
+=rules
+France | licence professionnelle in banking or master in finance (bachelor's or master's level) | 3; 5 | AMF exam within six months of the start %% stockb:fr-broker, finalic:fr-amf
+Netherlands | hbo- or wo-opleiding in economics (bachelor's degree) | 3--4 | registration with DSI, asked for by many employers %% stockb:nl-adv, stockb:nl-dsi
+Spain | none named by the supervisor | -- | 80 hours of training to inform clients, 150 to advise; six months of experience %% stockb:es-cnmv, stockb:es-exp
+Portugal | none named by the guide | -- | none named by the guide %% finagui:pt-adv
+Brazil | ensino médio (upper secondary school) | -- | exam and registration as assessor de investimento %% stockb:br-cvm
+India | degree in any subject with 50\,\% of the marks | 3 | NISM Series VIII exam for equity derivatives %% stockb:in-dealer, stockb:in-nism
+Indonesia | D3 (three-year diploma), or upper secondary school with three years of work | 3 | WPPE certificate %% stockb:id-wppe
+Saudi Arabia | bachelor's or master's degree for the exchange's programme | 4; 6 | CME-1, two exams %% finapay:sa-tad, finalic:sa-cme1
+United States | bachelor's degree wanted by 55\,\% of those asked | 4 | SIE and Series 7 exams %% finamkt:us-sec-edu, finamkt:us-s7
+United Kingdom | bachelor's degree, 2:1, or a higher apprenticeship | 3 | registration with the FCA %% stockb:uk-ncs
+=routes
+P Degree. The British careers service names management, economics, finance and mathematics as useful subjects, and an upper second-class degree for the graduate schemes. In France the usual courses are a professional bachelor's degree for customer advisers in banking and a master's degree in finance. %% stockb:uk-ncs, stockb:fr-broker
+P Without a degree. In Brazil upper secondary school is enough for the licence, and in Indonesia it is enough together with three years of work in finance. In the United Kingdom an apprenticeship for investment operations leads to the same professional exams. In the United States 27\,\% of those asked said that a high school diploma was enough for a new broker. %% stockb:br-cvm, stockb:id-wppe, stockb:uk-ncs, finamkt:us-sec-edu
+P Learning at work. A trainee sits beside experienced brokers and studies for the exams. The firm often pays for courses, exams and study leave. In the Netherlands beginners start as assistants to the investment advisers and also serve clients themselves. %% stockb:uk-train, stockb:nl-assist
+P Changing over. People also come from banking, accounting and insurance, or from the administration of investments. Experience in selling to customers counts as well. The Indian securities company wanted three to five years in a brokerage firm for its dealer. %% stockb:uk-ncs, stockb:uk-train, stockb:in-dealer
+P Skills. A broker needs sound mathematics, knowledge of accounting and the ability to explain a complex product clearly. The British careers service adds good judgement and persistence. The French job sheet lists persuasion, curiosity, quick reactions and resistance to stress. %% stockb:uk-pros, stockb:fr-broker
+=select
+P United States. The Series 7 exam has 125 questions in 3 hours and 45 minutes and costs \usd{395}. The candidate must also pass the shorter SIE exam. A separate exam, the Series 63, covers the law of the states. %% finamkt:us-s7, finalic:us-finra
+P India. The exam of the National Institute of Securities Markets has 100 questions in two hours and costs \inr{1500}. The pass mark is 60\,\%, and wrong answers cost a quarter of a mark. Sales staff and dealers in equity derivatives need it. %% stockb:in-nism
+P France. The exam of the market supervisor has 120 questions with several answers to choose from. Candidates need 80\,\% in each of two groups of questions. Whoever has started work without it has six months to pass and works under supervision until then. %% finalic:fr-amfx, finalic:fr-amf
+P Spain. The guide of the supervisor asks for at least 80 hours of training for staff who only inform clients and 150 hours for those who advise. Every year 20 or 30 hours follow. New staff work under supervision until they have six months of experience. %% stockb:es-cnmv, stockb:es-exp
+P Indonesia. There are two certificates. The lower one allows the marketing of securities, the higher one covers the whole work of the broker. The course for the higher one lists 17 units, from the opening of an account to the watch over the settlement of trades. %% stockb:id-wppe, stockb:id-wppep
+=measure
+Fixed pay of \textbf{employees}, full-time, without commission and bonus. These can be a large part of income in this job, so the table shows only the secure part. France uses the minimum pay in the agreement of the financial markets firms. The Netherlands use the scales of the bank agreement that ABN AMRO printed for investment advisers and their assistants. India uses the pay scales of one bank's securities company; from five years on the values are the whole yearly cost of a post, with allowances. Brazil, the United States and the United Kingdom use official statistics for brokers, and this book places their points on the years; the British entry comes from a careers service. Spain uses the agreement of the banks for specialists. Portugal begins with such an agreement and continues with financial advisers in a recruiter's guide. Saudi Arabia uses the exchange's programme for graduates and the average of one bank. Indonesia joins an estimate for graduates in banks with one post at a brokerage firm. Figures marked \textsf{E} are estimates. %% stockb:fr-min, stockb:nl-adv, stockb:nl-assist, stockb:in-pay, finabr:corretor, finamkt:us-sec, finapay:uk-3531, finagui:uk-sto, finapay:es-lev, stockb:es-est, finagui:pt-adv, finapay:sa-tad, finapay:sa-risk, stockb:id-kisi, finapay:id-grad
+=pay
+P Commission. British junior brokers in a large bank start on about \gbp{25000} plus commission. Some London firms pay \gbp{40000} and a bonus. With experience the base pay can reach \gbp{100000} to \gbp{150000}, and the variable part depends on results. %% finagui:uk-sto, stockb:uk-comm
+P United States. Half of the sales agents for securities earn more than \usd{78660} a year. The lowest tenth is below \usd{48040}, and the highest tenth above \usd{212880}. The group includes traders. %% finamkt:us-sec
+P France. The agreement of the branch sets a minimum for seven grades, from \eur{1868} to \eur{4389} a month since June 2026. After five years an employee of grade II.A moves to grade II.B. Actual pay in Paris is often higher than these minimum rates. %% stockb:fr-min, stockb:fr-class, finamkt:fr-op-pay
+P Netherlands. ABN AMRO placed assistants in scale 6 or 7, and an investment adviser with at least eight years in scale 11, which starts at \eur{54617.55}. Rabobank offered \eur{5115} to \eur{7308} a month for a senior specialist in 2024. %% stockb:nl-assist, stockb:nl-adv, finapay:nl-cao, stockb:nl-rabo
+P Brazil. New contracts for brokers have a median of \brl{4000} a month, and a tenth of them are above \brl{11650}. Investment advisers who named their pay in a career portal have a middle value of \brl{4200}. %% finabr:corretor, stockb:br-vagas
+P India. The securities company of Canara Bank gives the yearly cost of an assistant manager as about \inr{700000}, with an incentive on top. A junior officer on contract begins with \inr{34800} a month. %% stockb:in-pay
+=cond
+* Place. An office, with a telephone and several screens. %% stockb:uk-hours, finamkt:us-sec-ctx
+* Hours. 50 to 60 a week in the UK. %% stockb:uk-ncs
+* Pace. Time pressure every day for 30\,\% in the US. %% finamkt:us-sec-ctx
+* Contacts. Clients, analysts, traders, settlement staff. %% stockb:uk-ncs, stockb:in-dealer
+P The clock of the market. The London exchange trades from 8:00 to 16:30, and brokers work before and after these hours. The usual day lasts from about 7 to 18. Work at weekends is only occasional, but clients in other time zones can make longer days necessary. %% stockb:uk-hours
+P Telephone and e-mail. In the United States 97\,\% of brokers use both every day. For 60\,\% of them the contact with outside customers is extremely important. Most of the day is spent sitting at a desk. %% finamkt:us-sec-ctx, stockb:us-ctx
+P Targets. Brokers have targets for income, new clients and clients who stay. In the United States 74\,\% call their work highly or extremely competitive. The pay of senior brokers varies widely, because commission depends on results. %% stockb:uk-ncs, finamkt:us-sec-ctx, stockb:uk-comm
+P Mistakes. For 65\,\% of American brokers exact work is extremely important, and half of them say that an error would have very or extremely serious results. %% finamkt:us-sec-ctx
+P Limits of the role. In Brazil an investment adviser may not hold money of clients, use their passwords or manage their portfolio. The broker for whom the adviser works is responsible for these acts. The adviser may also not pass the work on to another person. %% stockb:br-cvm, stockb:br-cvmx
+=leadintro
+A broker gains larger clients with the years. Later steps lead to the management of a team, to private banking or to the management of funds. %% stockb:uk-train, stockb:uk-ncs
+=lead
+Trainee;Stockbroker;Senior broker;Partner or/ director
+Trader;Private banker;Portfolio/ manager;Financial/ planner
+1 %% stockb:uk-train, stockb:uk-ncs
+Usual moves of a stockbroker; dashed: neighbouring work.
+=next
+P Larger clients. A broker with a good record receives larger portfolios and may lead a team. Advanced qualifications such as the Chartered Wealth Manager or the CFA help at this stage. Success depends on results, on the clients won and on the willingness to change the firm. %% stockb:uk-train
+P Partner or own firm. Some experienced brokers become partners. Others found a firm of their own, which needs the permission of the supervisor. In Brazil investment advisers can also work as a company under contract with a broker. %% stockb:uk-ncs, stockb:uk-train, stockb:br-cvm
+P Other posts in finance. British brokers move on to work as trader, relationship manager or fund manager. The French sheet names the arrangement of new issues and the design of financial products as next steps. %% stockb:uk-ncs, stockb:fr-broker
+P Advice for wealthy clients. Dutch banks have ranks from assistant to senior investment specialist. The senior ranks serve customers with at least one million euros invested, and work closely with private bankers. %% stockb:nl-rabo, stockb:nl-assist, stockb:nl-adv
+=related
+Trader @trader: sets prices and carries the risk for a bank.
+Institutional salesperson @institutional-salesperson: sells shares, bonds and currencies to large investors.
+Private banker @private-banker: looks after all financial matters of wealthy clients.
+Equity research analyst @equity-research-analyst: writes the reports on companies that brokers use.
+=csv
+fr,0,32268,32268,year,,2026,A,base,stockb:fr-min stockb:fr-class,"Minimum pay in the agreement of the financial markets firms: grade II.A, II.B after five years, then III.B.",
+fr,2-3,32268,32268,year,,2026,A,base,stockb:fr-min stockb:fr-class,,
+fr,5,35400,35400,year,,2026,A,base,stockb:fr-min stockb:fr-class,,
+fr,10,42900,42900,year,,2026,E,base,stockb:fr-min stockb:fr-est,,the minimum of the grade that asks for long experience
+nl,0,29510.10,33049.08,year,,2026,S,base,finapay:nl-cao stockb:nl-assist,"Scales that one bank printed: assistants in scale 6 or 7, advisers with at least eight years in scale 11; 36 hours a week.",
+nl,2-3,31550.60,36488.75,year,,2026,S,base,finapay:nl-cao stockb:nl-assist,,
+nl,5,47777.38,47777.38,year,,2026,E,base,finapay:nl-cao stockb:nl-est,,the start of scale 10 assumed between the two printed scales
+nl,10,54617.55,54617.55,year,,2026,S,base,finapay:nl-cao stockb:nl-adv,,
+es,0,21966.99,21966.99,year,,2026,A,base,finapay:es-access finapay:es-lev,"Agreement of the banks: entry level, level 11 after two years, then levels 7 and 6 for specialists.",
+es,2-3,24417.80,26089.70,year,,2026,A,base,finapay:es-access finapay:es-lev,,
+es,5,33487.09,35872.27,year,,2026,E,base,finapay:es-lev stockb:es-est,,level 7 of the bank agreement assumed for a specialist
+es,10,35090.06,37600.46,year,,2026,E,base,finapay:es-lev stockb:es-est,,level 6 of the bank agreement assumed for a specialist
+pt,0,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev,"Agreement of several banks, specialists of level 8, then financial advisers in Lisbon, a recruiter's guide.",
+pt,2-3,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev,,
+pt,5,41500,41500,year,,2026,E,base,finagui:pt-adv stockb:pt-est,,the middle of the range for financial advisers
+pt,10,55000,55000,year,,2026,E,base,finagui:pt-adv stockb:pt-est,,the highest value of the range for financial advisers
+br,0,3317,3317,month,13,2026,E,base,finabr:corretor stockb:br-est,"New contracts of brokers of securities: lowest quarter, median, midway between the median and the highest quarter, highest quarter.",points of the distribution stand for years of experience
+br,2-3,4000,4000,month,13,2026,E,base,finabr:corretor stockb:br-est,,points of the distribution stand for years of experience
+br,5,5000,5000,month,13,2026,E,base,finabr:corretor stockb:br-est,,points of the distribution stand for years of experience
+br,10,6000,6000,month,13,2026,E,base,finabr:corretor stockb:br-est,,points of the distribution stand for years of experience
+in,0,34800,34800,month,12,2025,S,total,stockb:in-pay,"The securities company of one public bank: junior officer on contract in the first and third year, then the yearly cost of an assistant manager and a deputy manager.",
+in,2-3,40800,40800,month,12,2025,S,total,stockb:in-pay,,
+in,5,700000,700000,year,,2025,S,total,stockb:in-pay stockb:in-dealer,,
+in,10,1100000,1100000,year,,2025,E,total,stockb:in-pay stockb:in-est,,the rank of deputy manager assumed after ten years
+id,0,7308500,7308500,month,12,2026,E,base,finapay:id-grad,"Graduates in banks of Jakarta, then a post for the settlement of trades at one brokerage firm, with the growth of the civil service.",the minimum wage times the graduates' step
+id,2-3,8000000,10000000,month,12,2026,E,base,stockb:id-kisi stockb:id-est,,a post beside the job at a brokerage firm
+id,5,9360000,9360000,month,12,2026,E,base,stockb:id-kisi stockb:id-est,,the middle of that post times the growth from two to five years
+id,10,10710000,10710000,month,12,2026,E,base,stockb:id-kisi stockb:id-est,,the middle of that post times the growth from two to ten years
+sa,0,12350,14000,month,12,2025,E,base,finapay:sa-tad,"Graduate programme of the stock exchange group, then the average of the staff who take risks for one bank.",the pay of the exchange group's graduate programme
+sa,2-3,20650,21580,month,12,2025,E,base,finapay:sa-risk,,the bank's average times the steps of the civil service
+sa,5,23440,23440,month,12,2025,E,base,finapay:sa-risk,,the bank's average times the steps of the civil service
+sa,10,28100,28100,month,12,2025,E,base,finapay:sa-risk,,the bank's average times the steps of the civil service
+us,0,48040,48040,year,,2025,E,base,finamkt:us-sec stockb:us-est,"Sales agents for securities and financial services: lowest tenth, lowest quarter, median, highest quarter.",points of the distribution stand for years of experience
+us,2-3,56540,56540,year,,2025,E,base,finamkt:us-sec stockb:us-est,,points of the distribution stand for years of experience
+us,5,78660,78660,year,,2025,E,base,finamkt:us-sec stockb:us-est,,the national median stands for this number of years
+us,10,129950,129950,year,,2025,E,base,finamkt:us-sec stockb:us-est,,points of the distribution stand for years of experience
+uk,0,25000,40000,year,,2026,G,base,finagui:uk-sto,"Graduate careers service: beginners in a large bank and in some London firms; then brokers, full-time: lowest quarter, median.",
+uk,2-3,43594,43594,year,,2025,E,base,finapay:uk-3531 stockb:uk-est,,points of the distribution stand for years of experience
+uk,5,58458.8,58458.8,year,,2025,E,base,finapay:uk-3531 stockb:uk-est,,the national median stands for this number of years
+uk,10,100000,100000,year,,2026,E,base,finagui:uk-sto stockb:uk-est,,the lowest value that the careers service gives for experienced brokers
+=sources
+| SB-UK-PROS | Prospects, Stockbroker | https://www.prospects.ac.uk/job-profiles/stockbroker |
+| SB-UK-NCS | National Careers Service, Stockbroker | https://nationalcareers.service.gov.uk/job-profiles/stockbroker |
+| SB-FR-ATLAS | Atlas (skills fund of the financial services) and AMAFI, Fiche métier Marchés financiers, Broker, October 2022 | https://www.amafi.fr/wp-content/uploads/2024/10/OPCO-FICHE-METIER_Marches-financiers-A4_V08HD_Q13_J.pdf |
+| SB-FR-MIN | Agreement of 17 June 2026 on minimum pay, collective agreement of the financial markets activities (IDCC 2931) | https://www.juristique.org/wp-content/uploads/2026/09/accord-17-juin-2026-salaires-marches-financiers.pdf |
+| SB-FR-CCNM | AMAFI, Convention collective nationale des activités de marchés financiers, articles 47 to 51 | https://amafi.fr/wp-content/uploads/2024/10/ccnm.pdf |
+| SB-NL-ABNA | Banken.nl, ABN AMRO, vacancy Assistent Beleggingsadviseur (closed) | https://www.banken.nl/vacatures/37003/abn-amro/assistent-beleggingsadviseur |
+| SB-NL-ABNG | Banken.nl, ABN AMRO, vacancy Beleggingsadviseur Groningen (closed) | https://www.banken.nl/vacatures/35699/abn-amro/beleggingsadviseur-groningen |
+| SB-NL-RABO | Banken.nl, Rabobank, vacancy Senior Beleggingsspecialist, September 2024 | https://www.banken.nl/vacatures/40236/rabobank/senior-beleggingsspecialist-regio-zuid-west |
+| SB-NL-DSI | DSI, DSI-certificeringen | https://www.dsi.nl/dsi-certificeringen/ |
+| SB-ES-CNMV | Comisión Nacional del Mercado de Valores, Technical Guide 4/2017 (English text) | https://www.cnmv.es/DocPortal/Legislacion/Guias-Tecnicas/GuiaTecnica_2017_4_en.pdf |
+| SB-BR-CVM | Comissão de Valores Mobiliários, Resolução CVM 178 of 14 February 2023 | https://conteudo.cvm.gov.br/cvm_institucional/export/sites/cvm/legislacao/resolucoes/anexos/100/resol178.pdf |
+| SB-BR-VAG | VAGAS.com.br, Mapa VAGAS de Carreiras, Assessor de Investimentos | https://www.vagas.com.br/mapa-de-carreiras/cargos/assessor-de-investimentos |
+| SB-IN-NISM | National Institute of Securities Markets, FAQ, Series VIII Equity Derivatives | https://www.nism.ac.in/frequently-asked-questions-equity-derivatives-certification-examination |
+| SB-IN-CBSL | Canara Bank Securities Ltd., Recruitment Project 2025--2026 | https://www.canmoney.in/pdf/Recuritiment%20Details%202025-26.pdf |
+| SB-ID-TIC | The Indonesia Capital Market Institute, Perantara Pedagang Efek (WPPE) | https://ticmi.co.id/program/sertifikasi/pasar-modal/wppe |
+| SB-ID-TICP | The Indonesia Capital Market Institute, Perantara Pedagang Efek Pemasaran (WPPE-P) | https://ticmi.co.id/program/sertifikasi/pasar-modal/wppe-pemasaran |
+| SB-ID-KISI | Dealls, Korea Investment and Sekuritas Indonesia, vacancy Settlement Senior Associate | https://dealls.com/loker/settlement-senior-associate~korea-investment-and-sekuritas-indonesia-pt |
+| SB-US-ONET | O*NET OnLine, Securities, Commodities, and Financial Services Sales Agents, 41-3031.00 | https://www.onetonline.org/link/details/41-3031.00 |
+| FP-NL-CAO | CAO Banken 2025--2026 (shared key) | https://www.fnv.nl/getmedia/560414b5-516d-4124-aed3-b4c96341e6cb/866-banken-cao-01-01-2025-tm-31-12-2026-v16042025.pdf?ext=.pdf |
+| BR-CORRETOR | Numerando, salaries by occupation from CAGED, 2026 (shared key) | https://numerando.com.br/salarios/corretor-de-valores-ativos-financeiros-mercadorias-e-derivativos |
+| FP-ES-TAB | Pay tables of the Spanish bank agreement 2026 (shared key) | https://ccoo-servicios.es/archivos/260424_tablas_salariales_Banca_2024-2026.pdf |
+| FG-PT-AD | Adecco, Guia Salarial 2026, Portugal, pp. 7--8 (shared key) | https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-pt.pdf |
+| FG-UK-STO | Prospects, Stockbroker (shared key) | https://www.prospects.ac.uk/job-profiles/stockbroker |
+=rows
+| stockb:uk-pros | United Kingdom, stockbroker: buys and sells stocks, shares and other securities for private and institutional clients; between the client and the exchange; analyses markets, companies and the economy, explains opportunities and risks, manages and reviews portfolios, prepares reports, finds new business | text | text | SB-UK-PROS | 2026-12-23 |
+| stockb:uk-serv | United Kingdom, three services: advisory (recommends, trades only when the client agrees), discretionary (agrees aims, then buys and sells for the client), execution-only (acts on instruction without advice); institutional clients are companies such as insurers, pension funds and hedge funds, retail clients are individuals and families | 3 | services | SB-UK-PROS | 2026-12-23 |
+| stockb:uk-hours | United Kingdom, stockbroker: often from around 7 am to 6 pm; trading in London typically 8 am to 4.30 pm; work outside these hours for clients in other time zones; weekends occasionally; busy office; self-employment possible under the rules | 7--18; 8:00--16:30 | time | SB-UK-PROS | 2026-12-23 |
+| stockb:uk-train | United Kingdom, trainee learns beside experienced brokers and studies for qualifications; employers may pay courses, exams and study leave; entry also from banking, accountancy, insurance, investment administration; sales experience helps; later larger portfolios, leading a team, wealth or fund management, partner or own regulated firm; Chartered Wealth Manager or CFA for advanced staff; progress depends on results, clients and willingness to move | text | text | SB-UK-PROS | 2026-12-23 |
+| stockb:uk-comm | United Kingdom, stockbroker: commission or bonus on top of base pay, linked to performance; senior pay varies widely | text | text | SB-UK-PROS | 2026-12-23 |
+| stockb:uk-ncs | United Kingdom, stockbroker: 50 to 60 hours a week, early mornings; degree (at least 2:1 for graduate schemes), higher or degree apprenticeship in investment operations or financial services, or a move from accountancy, banking or insurance; subjects management, economics, finance, maths; registration as approved person with the FCA; works with analysts, instructs traders, targets for profit, new business and keeping clients; skills: maths, knowledge of economics and accounting, judgement, persistence, customer service; later trader, relationship manager, fund manager, partner or own business; starter 35,000, experienced 125,000 | 50--60; 35000; 125000 | hours; GBP a year | SB-UK-NCS | 2026-12-23 |
+| stockb:fr-broker | France, broker on the exchanges: between buyer and seller; knows one market very well (technology, raw materials, European shares); wins clients in hard competition; daily exchange with analysts and traders; persuasion, curiosity, quick reaction, rigour, listening, resistance to stress; professional bachelor's degree in banking for customer advisers, master's degree in finance; AMF certificate; later originator or structurer | text | text | SB-FR-ATLAS | 2026-12-23 |
+| stockb:fr-min | France, agreement of the financial markets activities, minimum pay a month from 1 June 2026 from 1,868 (grade I.A) to 4,389 (III.C); a year: grade I.A 22,248 (as printed); I.B 26,736; II.A 32,268; II.B 35,400; III.A 36,852; III.B 42,900; III.C 52,668 | 1868; 4389; 22248; 26736; 32268; 35400; 36852; 42900; 52668 | EUR a year | SB-FR-MIN | 2026-12-23 |
+| stockb:fr-class | France, the same agreement: grade II.A asks for general knowledge or a recognised professional diploma or training; after at least five years in II.A the employer classes the employee in II.B; III.A higher education or wide experience; III.B long professional experience and real expertise | 5 | years | SB-FR-CCNM | 2026-12-23 |
+| stockb:nl-assist | Netherlands, ABN AMRO, assistant to the investment advisers: prepares talks with clients, daily and administrative work, serves clients too; bachelor or master level, DSI registration an advantage; team of about 35; scale 6 or 7 according to experience | 6--7 | scale | SB-NL-ABNA | 2026-12-23 |
+| stockb:nl-adv | Netherlands, ABN AMRO, investment adviser: advises on and manages the portfolios of clients of the private bank; bachelor or master level in economics; at least 8 years in financial services; DSI registration; scale 11 | 8; 11 | years; scale | SB-NL-ABNG | 2026-12-23 |
+| stockb:nl-rabo | Netherlands, Rabobank, senior investment specialist, 2024: clients with at least one million euros invested; works with the private bankers; long experience in investment advice; DSI registration; 5,115.32 to 7,307.58 a month (scale 10) for 36 hours, thirteenth month and 11 % budget on top | 5115.32--7307.58 | EUR a month | SB-NL-RABO | 2026-12-23 |
+| stockb:nl-dsi | Netherlands, DSI keeps registers for staff who inform or advise clients on investments, for securities traders and for investment analysts; the registers meet the European guidelines on knowledge; many firms make the certificate compulsory for their staff | text | text | SB-NL-DSI | 2026-12-23 |
+| stockb:es-cnmv | Spain, guide of the supervisor: at least 80 hours of training for staff who give information on investments and 150 for staff who give advice; then 20 and 30 hours a year; firms may set fewer hours with reasons | 80; 150; 20; 30 | hours | SB-ES-CNMV | 2026-12-23 |
+| stockb:es-exp | Spain, the same guide: at least six months of full-time experience; staff without the qualification or experience work under supervision | 6 | months | SB-ES-CNMV | 2026-12-23 |
+| stockb:br-cvm | Brazil, investment adviser (assessor de investimento): finds clients, receives and passes on orders, gives information on products, with recommendations that fit the client's profile; works under a contract with a broker, as a person or a company; upper secondary school, exams on technique and ethics, accreditation and registration; the broker answers for the adviser's acts | text | text | SB-BR-CVM | 2026-12-23 |
+| stockb:br-cvmx | Brazil, forbidden to the investment adviser: taking or handing over money or securities of clients, managing portfolios, using the client's passwords, passing the work on to others, sending own account statements | text | text | SB-BR-CVM | 2026-12-23 |
+| stockb:br-vagas | Brazil, investment advisers, from CVs in a career portal, pay a month: beginners or small firms below 3,000, middle value 4,200, experienced staff or large firms above 6,400; most frequent degrees business administration and economics | 3000; 4200; 6400 | BRL a month | SB-BR-VAG | 2026-12-23 |
+| stockb:in-nism | India, NISM Series VIII, equity derivatives: the required standard for dealers (approved users) and sales staff of trading members; 100 questions in 2 hours, a quarter of the marks of a question taken off for a wrong answer, pass mark 60 %, fee 1,500 rupees | 100; 60; 1500 | questions; %; INR | SB-IN-NISM | 2026-12-23 |
+| stockb:in-dealer | India, Canara Bank Securities, institutional dealer, Mumbai, 2025: degree in any subject with 50 %; at least 3 to 5 years in dealing at a brokerage firm; Bloomberg, Omnesys, NEAT, ODIN or NOW; directional and basket trades; market intelligence, relations with institutional desks; tracks what clients prefer, recommends, keeps trade files, timely execution, settlement and confirmation every day; Excel | 3--5; 50 | years; % | SB-IN-CBSL | 2026-12-23 |
+| stockb:in-pay | India, the same company, 2025: junior officer on contract 34,800 a month in the first, 37,200 in the second, 40,800 in the third year; assistant manager basic 25,440 to 36,740, yearly cost about 700,000 plus incentive; deputy manager basic 38,160 to 50,360, yearly cost about 1,100,000 | 34800; 40800; 700000; 1100000 | INR a month; INR a year | SB-IN-CBSL | 2026-12-23 |
+| stockb:id-wppe | Indonesia, broker's certificate (WPPE), level 5: 17 units, among them recommending shares and bonds, opening accounts, carrying out trades, watching settlement and portfolios, managing risk; entry with a three-year diploma, or upper secondary school with three years in financial services, and a course | 17; 3 | units; years | SB-ID-TIC | 2026-12-23 |
+| stockb:id-wppep | Indonesia, broker's certificate for marketing (WPPE-P), level 4: 12 units; entry with a two-year diploma, or upper secondary school with two years in financial services, and a course | 12; 2 | units; years | SB-ID-TICP | 2026-12-23 |
+| stockb:id-kisi | Indonesia, a brokerage firm in Jakarta, senior associate for the settlement of trades: 1 to 3 years of experience, broker's certificate an advantage, 8,000,000 to 10,000,000 a month | 8000000--10000000 | IDR a month | SB-ID-KISI | 2026-12-23 |
+| stockb:us-onet | United States, further tasks of the same agents by importance: completes order tickets for clients' transactions 87, asks clients about assets, debts, cash flow, insurance, tax and aims 86, discusses choices and keeps clients informed 85, makes proposals for clients' needs 79, passes orders to exchanges or trading departments 75, supplies the latest prices 69 | text | points of 100 | SB-US-ONET | 2026-12-23 |
+| stockb:us-ctx | The same agents: contact with outside customers extremely important 60 %; sitting continually or almost continually 46 %, more than half of the time 36 % | 60; 46; 36 | % of respondents | SB-US-ONET | 2026-12-23 |
+| stockb:us-tools | The same agents, software: programs for customer records, databases, spreadsheets, document management | text | text | SB-US-ONET | 2026-12-23 |
+| stockb:fr-est | Estimate, France, ten years: minimum of grade III.B, which asks for long professional experience (stockb:fr-min, stockb:fr-class) | 42900 | EUR a year | SB-FR-MIN | 2026-12-23 |
+| stockb:nl-est | Estimate, Netherlands, five years: start of scale 10 (finapay:nl-cao), the scale of one bank's investment specialists (stockb:nl-rabo), between scale 7 of assistants and scale 11 of advisers | 47777.38 | EUR a year | FP-NL-CAO | 2026-12-23 |
+| stockb:es-est | Estimate, Spain, from finapay:es-lev: level 7 after five years and level 6 after ten, the levels for specialists with autonomy (as in credana:es-calc) | 33487.09--35872.27; 35090.06--37600.46 | EUR a year | FP-ES-TAB | 2026-12-23 |
+| stockb:pt-est | Estimate, Portugal, from finagui:pt-adv: middle of the range for financial advisers, (28,000 + 55,000) / 2, at five years, highest value at ten | 41500; 55000 | EUR a year | FG-PT-AD | 2026-12-23 |
+| stockb:br-est | Estimate, Brazil, from finabr:corretor: lowest quarter at entry, median after two to three years, midway from the median to the highest quarter (4,000 + 6,000) / 2 at five, highest quarter at ten | 3317; 4000; 5000; 6000 | BRL a month | BR-CORRETOR | 2026-12-23 |
+| stockb:in-est | Estimate, India, ten years: yearly cost of a deputy manager (stockb:in-pay), the next rank above the assistant manager | 1100000 | INR a year | SB-IN-CBSL | 2026-12-23 |
+| stockb:id-est | Estimate, Indonesia: the range of stockb:id-kisi after two to three years; its middle 9,000,000 times 1.04 at five and 1.19 at ten years, the graduates' growth of finapay:id-grad counted from the third year (1.0865 / 1.0478 = 1.04; 1.243 / 1.0478 = 1.19) | 9360000; 10710000 | IDR a month | SB-ID-KISI | 2026-12-23 |
+| stockb:us-est | Estimate, United States, from finamkt:us-sec: lowest tenth at entry, lowest quarter after two to three years, median at five, highest quarter at ten | 48040; 56540; 78660; 129950 | USD a year | SB-US-ONET | 2026-12-23 |
+| stockb:uk-est | Estimate, United Kingdom, from finapay:uk-3531: lowest quarter after two to three years, median at five; at ten the lowest value for experienced brokers of finagui:uk-sto | 43594; 58458.8; 100000 | GBP a year | FG-UK-STO | 2026-12-23 |

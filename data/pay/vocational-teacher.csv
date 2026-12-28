@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2910,2910,month,12,2025,S,total,teach:fr-pay-start,"Teacher of a \loc{lycée professionnel}: the start of all secondary teachers with their allowances, then the usual pay band of these teachers by age (31 to 34, 35 to 38, 39 to 42, for a first post at about 30, after some years in the trade).",
+fr,2-3,35000,39999,year,,2023,O,total,vocatea:fr-insee,,
+fr,5,35000,39999,year,,2023,O,total,vocatea:fr-insee,,
+fr,10,40000,49999,year,,2023,O,total,vocatea:fr-insee,,
+nl,0,3861,3861,month,12,2026,A,base,humapay:nl-mbo,"Vocational college, scale LB, one step a year; people from a trade often start higher.",
+nl,2-3,4197,4366,month,12,2026,A,base,humapay:nl-mbo,,
+nl,5,4704,4704,month,12,2026,A,base,humapay:nl-mbo,,
+nl,10,5546,5546,month,12,2026,A,base,humapay:nl-mbo,,
+es,0,36702.20,36702.20,year,,2026,S,base,humapay:es-fp,"Specialist teacher of vocational training in Castile and León, all fourteen payments.",
+es,2-3,36702.20,37288.16,year,,2026,S,base,humapay:es-fp,,
+es,5,37288.16,37288.16,year,,2026,S,base,humapay:es-fp,,
+es,10,39443.02,39443.02,year,,2026,S,base,humapay:es-fp,,
+pt,0,1621.97,1621.97,month,14,2026,S,base,humapay:pt-tecesp,"Specialised technician hired by a school for a trade, with a degree and a professional certificate; the rate does not rise with service.",
+pt,2-3,1621.97,1621.97,month,14,2026,S,base,humapay:pt-tecesp,,
+pt,5,1967.25,1967.25,month,14,2026,E,base,vocatea:pt-est-5 humapay:pt-doc teach:pt-steps,,"the teachers' scale, for a technician who has become a permanent teacher"
+pt,10,2130.01,2130.01,month,14,2026,E,base,vocatea:pt-est-10 humapay:pt-doc teach:pt-steps,,"the teachers' scale, for a technician who has become a permanent teacher"
+br,0,6397.19,6397.19,month,13,2026,S,base,humapay:br-ebtt,"Teacher of a federal institute, full time with exclusive dedication, first degree only; with a master's, \brl{9595.78} at the start.",
+br,2-3,6781.02,6781.02,month,13,2026,S,base,humapay:br-ebtt,,
+br,5,7120.07,7120.07,month,13,2026,E,base,spectea:br-est-5 humapay:br-ebtt,,"class B1 plus one step, at the 5\,\% of the scale with a master's"
+br,10,7849.88,7849.88,month,13,2026,E,base,spectea:br-est-10 humapay:br-ebtt,,"class B1 plus three steps, at the 5\,\% of the scale with a master's"
+in,0,35400,35400,month,12,2026,E,base,vocatea:in-est-0 scipay:in-l6,"Instructor of a state industrial training institute, basic pay.","level 6 of the central matrix, first cell, assumed for a state instructor"
+in,2-3,37600,37600,month,12,2026,E,base,vocatea:in-est-2-3 scipay:in-l6,,"level 6, third cell"
+in,5,41100,41100,month,12,2026,E,base,vocatea:in-est-5 scipay:in-l6,,"level 6, sixth cell"
+in,10,47600,47600,month,12,2026,E,base,vocatea:in-est-10 scipay:in-l6,,"level 6, eleventh cell"
+id,0,2785700,2785700,month,12,2024,S,base,teach:id-3a,Civil-service teacher of a state vocational school (\loc{SMK}); certified teachers add an allowance equal to the basic pay.,
+id,2-3,2873500,2873500,month,12,2024,S,base,teach:id-3a-mkg2,,
+id,5,2964000,2964000,month,12,2024,S,base,teach:id-3a-mkg5,,
+id,10,3252900,3252900,month,12,2024,S,base,teach:id-3a-mkg10 teach:id-allow,,
+sa,0,8070,8070,month,12,2026,E,base,vocatea:sa-est-0 humapay:sa-prac teach:sa-entry,Trainer of a technical college; no scale of the training corporation could be read.,"the scale of state school teachers with a teaching degree or diploma, level 1, second step"
+sa,2-3,9070,9570,month,12,2026,E,base,vocatea:sa-est-2-3 humapay:sa-prac teach:sa-entry,,"the scale of state school teachers with a teaching degree or diploma, level 1, fourth and fifth step"
+sa,5,10570,10570,month,12,2026,E,base,vocatea:sa-est-5 humapay:sa-prac teach:sa-entry,,"the scale of state school teachers with a teaching degree or diploma, level 2, first step"
+sa,10,13170,13170,month,12,2026,E,base,vocatea:sa-est-10 humapay:sa-prac teach:sa-entry,,"the scale of state school teachers with a teaching degree or diploma, level 2, sixth step"
+us,0,50040,50040,year,,2025,E,base,vocatea:us-est-0 vocatea:us-nat,National wages of career and technical education teachers in secondary schools.,national percentile placed on the years by this book: lowest tenth
+us,2-3,60590,60590,year,,2025,E,base,vocatea:us-est-2-3 vocatea:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,66270,66270,year,,2025,E,base,vocatea:us-est-5 vocatea:us-nat,,national percentile placed on the years by this book: median
+us,10,80060,80060,year,,2025,E,base,vocatea:us-est-10 vocatea:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,28000,28000,year,,2026,G,base,vocatea:uk-job,"Careers service at the start, then the national survey of college teachers.",
+uk,2-3,31757,31757,year,,2025,E,base,vocatea:uk-est-2-3 vocatea:uk-ashe,,lowest fifth of the college teachers in the national survey
+uk,5,36529,36529,year,,2025,E,base,vocatea:uk-est-5 vocatea:uk-ashe,,halfway between the lowest fifth and the median
+uk,10,41301,41301,year,,2025,E,base,vocatea:uk-est-10 vocatea:uk-ashe,,the national median

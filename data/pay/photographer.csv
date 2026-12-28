@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1897.35,1897.35,month,12,2026,E,base,photog:fr-est-0 minw:fr-smic,"Agreement of the photography firms, minimum rates of 2024, then the median of all employed photographers.",legal minimum in place of the lowest rates
+fr,2-3,1944,1944,month,12,2024,E,base,photog:fr-est-2-3 photog:fr-grid,,coefficient 195 of the agreement assumed
+fr,5,2125,2125,month,12,2024,E,base,photog:fr-est-5 photog:fr-grid,,coefficient 210 of the agreement assumed
+fr,10,30000,34999,year,,2023,E,base,photog:fr-est-10 photog:fr-bts,,"INSEE 2023, employed photographers, median band of all ages"
+nl,0,19.8,19.8,hour,2080,2025,E,base,photog:nl-est photog:nl-cbs,"Employees among the artistic specialists, a wider group; photographers alone are not published.",lowest quarter of the group
+nl,2-3,23,23,hour,2080,2025,E,base,photog:nl-est photog:nl-cbs,,halfway from the lowest quarter to the median
+nl,5,26.2,26.2,hour,2080,2025,E,base,photog:nl-est photog:nl-cbs,,median of the group
+nl,10,34.4,34.4,hour,2080,2025,E,base,photog:nl-est photog:nl-cbs,,highest quarter of the group
+es,0,19809.48,19809.48,year,,2025,A,base,photog:es-calc photog:es-grid,"Agreement of the photographic industry, level 5, with its extra payments and one supplement for each five years.",
+es,2-3,19809.48,19809.48,year,,2025,A,base,photog:es-calc photog:es-grid,,
+es,5,20813.56,20813.56,year,,2025,A,base,photog:es-calc photog:es-sen,,
+es,10,21817.49,21817.49,year,,2025,A,base,photog:es-calc photog:es-sen,,
+pt,0,1499.15,1499.15,month,14,2026,S,base,photog:pt-ist scipay:pt-ts,"Photographer of a public university, degree career of the public service, 14 payments.",
+pt,2-3,1499.15,1499.15,month,14,2026,S,base,photog:pt-ist scipay:pt-ts,,
+pt,5,1499.15,1499.15,month,14,2026,E,base,photog:pt-est-5 scipay:pt-ts,,first position assumed to last
+pt,10,1762.31,1762.31,month,14,2026,E,base,photog:pt-est-10 scipay:pt-ts,,second position assumed
+br,0,2607.70,2607.70,month,13,2026,S,base,artbpay:br-tae artbpay:br-tae-jobs occth:br-13,"Photographer of a federal university, level C, one step a year; bonus for a higher diploma left out.",
+br,2-3,2825.91,2941.77,month,13,2026,S,base,artbpay:br-tae scipay:br-pcc-step occth:br-13,,
+br,5,3187.95,3187.95,month,13,2026,S,base,artbpay:br-tae scipay:br-pcc-step occth:br-13,,
+br,10,3897.31,3897.31,month,13,2026,S,base,artbpay:br-tae scipay:br-pcc-step occth:br-13,,
+in,0,25500,25500,month,12,2026,S,base,photog:in-pib scipay:in-l4,"Photo and video journalist of the government press office, level 4 of the public pay table; allowances left out.",
+in,2-3,27100,27900,month,12,2026,S,base,photog:in-pib scipay:in-l4,,
+in,5,29600,29600,month,12,2026,S,base,photog:in-pib scipay:in-l4,,
+in,10,34300,34300,month,12,2026,S,base,photog:in-pib scipay:in-l4,,
+id,0,5729876,5729876,month,12,2026,E,base,photog:id-est-0 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artbpay:us-lw-pho,"Pay guide for graphic designers in Indonesia, times the American ratio of the two jobs; never below the legal minimum of Jakarta.","graphic designers of the guide, times 0.71"
+id,2-3,5729876,6030000,month,12,2026,E,base,photog:id-est-2-3 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artbpay:us-lw-pho,,"graphic designers of the guide, times 0.71"
+id,5,5729876,7090000,month,12,2026,E,base,photog:id-est-5 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artbpay:us-lw-pho,,"graphic designers of the guide, times 0.71"
+id,10,7090000,7090000,month,12,2026,E,base,photog:id-est-10 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artbpay:us-lw-pho,,"graphic designers of the guide, times 0.71"
+sa,0,5240,5240,month,12,2025,E,base,photog:sa-est-0 scipay:sa-g5,"General scale of the public service, in place of a published figure for photographers.",grade 5 of the general scale assumed
+sa,2-3,5770,6035,month,12,2025,E,base,photog:sa-est-2-3 scipay:sa-g5,,grade 5 of the general scale assumed
+sa,5,6565,6565,month,12,2025,E,base,photog:sa-est-5 scipay:sa-g5,,grade 5 of the general scale assumed
+sa,10,7890,7890,month,12,2025,E,base,photog:sa-est-10 scipay:sa-g5,,grade 5 of the general scale assumed
+us,0,30820,30820,year,,2025,E,base,photog:us-est artbpay:us-lw-pho,"National wages of employed photographers, all ages: lowest tenth, lowest quarter, median, highest quarter.",lowest tenth of all ages
+us,2-3,36050,36050,year,,2025,E,base,photog:us-est artbpay:us-lw-pho,,lowest quarter of all ages
+us,5,44660,44660,year,,2025,E,base,photog:us-est artbpay:us-lw-pho,,median of all ages
+us,10,62740,62740,year,,2025,E,base,photog:us-est artbpay:us-lw-pho,,highest quarter of all ages
+uk,0,25000,25000,year,,2026,G,base,photog:uk-ncs,"State careers service at the start and with experience; between them full-time employees, photographers together with operators of audio-visual equipment.",
+uk,2-3,26775.3,26775.3,year,,2025,E,base,photog:uk-est photog:uk-ashe,,lowest quarter
+uk,5,32566.9,32566.9,year,,2025,E,base,photog:uk-est photog:uk-ashe,,median
+uk,10,45000,45000,year,,2026,G,base,photog:uk-ncs,,

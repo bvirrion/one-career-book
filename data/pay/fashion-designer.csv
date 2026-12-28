@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,32878,32878,year,,2026,A,base,artapay:fr-cout artapay:fr-cout-job,"Agreement of Parisian couture, guaranteed yearly minimum of the stylist: group 4 levels A and B, group 5 levels A and C; levels placed by this book.",
+fr,2-3,34621,34621,year,,2026,A,base,artapay:fr-cout artapay:fr-cout-job,,
+fr,5,39045,39045,year,,2026,A,base,artapay:fr-cout artapay:fr-cout-job,,
+fr,10,45604,45604,year,,2026,A,base,artapay:fr-cout artapay:fr-cout-job,,
+nl,0,39790,39790,year,,2026,A,base,artapay:nl-mitt artapay:nl-mitt-jobs,"Agreement of the fashion and textile industry, hourly pay for 40 hours and 52 weeks: stylist (group 8) with yearly steps, then the top of the designer (group 9).",
+nl,2-3,42765,44262,year,,2026,A,base,artapay:nl-mitt-calc artapay:nl-mitt-jobs,,
+nl,5,47258,47258,year,,2026,A,base,artapay:nl-mitt-calc artapay:nl-mitt-jobs,,
+nl,10,59842,59842,year,,2026,A,base,artapay:nl-mitt artapay:nl-mitt-jobs,,
+es,0,1623.11,1623.11,month,14,2026,A,base,artapay:es-tex-des,"Agreement of the textile and clothing industry, designer in the knitwear branch, with seniority.",
+es,2-3,1623.11,1623.11,month,14,2026,A,base,artapay:es-tex-des,,
+es,5,1671.8,1671.8,month,14,2026,A,base,artapay:es-tex-calc,,
+es,10,1720.5,1720.5,month,14,2026,A,base,artapay:es-tex-calc,,
+pt,0,1206,1206,month,14,2026,A,base,artapay:pt-cloth,"Agreement of the clothing industry, group A, which names the fashion designer; one minimum for every length of service.",
+pt,2-3,1206,1206,month,14,2026,A,base,artapay:pt-cloth,,
+pt,5,1206,1206,month,14,2026,A,base,artapay:pt-cloth,,
+pt,10,1206,1206,month,14,2026,A,base,artapay:pt-cloth,,
+br,0,2070,2070,month,13,2026,E,base,fashdes:br-est-0 artapay:br-cg-fash,"Wages at hiring in the official job register, fashion designers.",lowest tenth at hiring
+br,2-3,2400,2400,month,13,2026,E,base,fashdes:br-est-2-3 artapay:br-cg-fash,,lowest quarter at hiring
+br,5,3200,3200,month,13,2026,E,base,fashdes:br-est-5 artapay:br-cg-fash,,median at hiring
+br,10,5000,5000,month,13,2026,E,base,fashdes:br-est-10 artapay:br-cg-fash,,highest quarter at hiring
+in,0,35400,35400,month,12,2026,E,base,fashdes:in-est-0 scipay:in-l6,Public pay table and contract posts of designers in public bodies; no public post for a fashion designer with its pay was found.,level 6 of the public pay table assumed
+in,2-3,45000,50000,month,12,2026,E,base,fashdes:in-est-2-3 artapay:in-iith-code,,pay of a designer of a technology institute assumed
+in,5,55000,55000,month,12,2026,E,base,fashdes:in-est-5 artapay:in-iith-code artapay:in-pb-ge,,halfway from that designer to a graphic editor with five years
+in,10,60000,80000,month,12,2026,E,base,fashdes:in-est-10 artapay:in-pb-ge artapay:in-pb-cd,,from a graphic editor with five to a creative designer with eight years of experience
+id,0,5729876,6000000,month,12,2026,E,base,fashdes:id-est-0 artapay:id-kk-gd minw:id-ump,"Pay guide for graphic designers in Indonesia, taken as it is; never below the legal minimum of Jakarta.",graphic designers of the guide
+id,2-3,6000000,8500000,month,12,2026,E,base,fashdes:id-est-2-3 artapay:id-kk-gd minw:id-ump,,graphic designers of the guide
+id,5,8000000,10000000,month,12,2026,E,base,fashdes:id-est-5 artapay:id-kk-gd minw:id-ump,,graphic designers of the guide
+id,10,10000000,10000000,month,12,2026,E,base,fashdes:id-est-10 artapay:id-kk-gd minw:id-ump,,graphic designers of the guide
+sa,0,7070,7070,month,12,2026,E,base,fashdes:sa-est-0 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-fash,"The official wage threshold of graphic designers, raised with the spread of British graphic designers, times the ratio of the two jobs in the US.","graphic designers, times 1.29"
+sa,2-3,7290,7290,month,12,2026,E,base,fashdes:sa-est-2-3 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-fash,,"graphic designers, times 1.29"
+sa,5,8790,8790,month,12,2026,E,base,fashdes:sa-est-5 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-fash,,"graphic designers, times 1.29"
+sa,10,10790,10790,month,12,2026,E,base,fashdes:sa-est-10 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-fash,,"graphic designers, times 1.29"
+us,0,39490,39490,year,,2025,E,base,fashdes:us-est-0 artapay:us-lw-fash,"Official survey of fashion designers on a payroll, all ages: lowest tenth, lowest quarter, median, highest quarter.",lowest tenth of all ages
+us,2-3,51940,51940,year,,2025,E,base,fashdes:us-est-2-3 artapay:us-lw-fash,,lowest quarter of all ages
+us,5,80960,80960,year,,2025,E,base,fashdes:us-est-5 artapay:us-lw-fash,,median of all ages
+us,10,106470,106470,year,,2025,E,base,fashdes:us-est-10 artapay:us-lw-fash,,highest quarter of all ages
+uk,0,25000,30000,year,,2026,G,base,fashdes:uk-pay,"Guide of the careers service of the universities: junior designer, designer, senior designer.",
+uk,2-3,30000,45000,year,,2026,G,base,fashdes:uk-pay,,
+uk,5,45000,50000,year,,2026,E,base,fashdes:uk-est-5 fashdes:uk-pay,,from the top of the designer to the start of the senior designer
+uk,10,50000,60000,year,,2026,G,base,fashdes:uk-pay,,

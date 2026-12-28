@@ -1,0 +1,205 @@
+META notary|Notary|14|notary
+SHARED lawapay, lawasch, convey, scipay
+CODES O*NET-SOC 23-1011.00; ISCO-08 2611, 2619; SOC 2020 2419; ROME K1901; CNO-11 2591; CBO 2413-05
+IMG notary-house-sale|A notary goes through a deed with the buyers and the seller of a house. It becomes valid when all of them and the notary have signed.
+PROMPT A notary of about fifty in a dark jacket sits at a round wooden table in a bright office and explains a printed deed to a young couple and an older person selling a house; a plain embossing press and a fountain pen lie on the table, shelves of closed files behind.
+ART a notary
+PEOPLE notaries|38/76/57, 62/93/80, 34/72/53, 42/80/62, 24/62/42|113 10 121 9
+GL The job|Draws up and records deeds on houses, families and companies, checks that everyone understands them and keeps the originals.|notary:fr-tasks, notary:nl-tasks
+GL Route in|Law, then a further diploma or master's and one to six years in a notary's office; in Spain a state competition.|notary:fr-desn, notary:nl-train, notary:id-rules, notary:pt-stage, notary:es-comp
+GL Licence|Yes: the state appoints notaries. In the United States and India the office is a side activity with small fixed fees.|notary:fr-tasks, notary:nl-kinds, notary:us-ny, notary:in-fees
+GL Pay|At the start from about \usd{4200} a year in Indonesia to \usd{61000} in the Netherlands, before an office of one's own.|notary:id-est, notary:nl-ad
+GL Hours|38 to 40 a week for employees in the Netherlands; many notaries call the workload high.|notary:nl-ad, notary:nl-like
+GL Status|Employee of an office at first; later partner or owner, and at the same time a public officer.|notary:fr-tasks, notary:nl-kinds
+SEC job
+I A notary is a lawyer to whom the state gives the power to make documents official. The notary writes down what people have agreed, checks that they understand it, signs the deed and keeps the original.|notary:fr-tasks, notary:pt-who
+P The deed|A notarial deed is proof of what was signed and on which date. In France it has the same force as a final judgment, and the notary answers personally for its content. The Dutch notary records transfers of property, family matters and company business; for some of them the law admits no other profession.|notary:fr-tasks, notary:nl-tasks
+P Houses and land|Property is the largest part of the work in France and a considerable part in the Netherlands. The notary checks who owns the house, what debts rest on it and which taxes are due, and has the change entered in the public register. The number of deeds rises and falls with the housing market.|notary:fr-market, notary:nl-tasks, convey:fr-mono, convey:nl-deed
+P Families|Marriage contracts, wills, gifts and the division of an estate are drawn up with the family at the table. The notary explains the rules that must be respected and what each choice means later. In the Netherlands family deeds are increasing because the population is older and families are more varied.|notary:fr-tasks, notary:nl-demand
+P Neutral between the parties|A lawyer speaks for one side. The notary must weigh the interests of everyone concerned, inform them and make sure that each of them really wants the result. A Dutch notary may not in principle refuse work that the law assigns to the office, but must refuse and report transactions that look criminal.|notary:nl-duty, notary:pt-who
+P Money laundering|Notaries are expected to notice money of doubtful origin. Dutch notaries find this duty important, and also heavy: it brings paperwork, unclear rules and the risk of complaints. The duty of secrecy keeps them from warning one another.|notary:nl-gate
+P Notary public in common-law countries|In England and Wales a notary confirms documents that will be used abroad, for example powers of attorney. The profession has only about 775 members, and all but about 150 are also solicitors. In New York a notary public takes oaths and confirms signatures and does not need to have studied law.|notary:uk-what, notary:uk-number, notary:us-ny
+P Notary and conveyancer|The conveyancer (\cref{ch:conveyancer}) prepares the sale of houses, in England for one of the two sides. In France, the Netherlands and Portugal that preparation is the work of the notary's staff, while the deed itself is reserved to the notary.|convey:fr-mono, convey:nl-deed, convey:pt-notary
+SEC day
+P 9.00, the files of the day|The notary checks the three deeds that will be signed today. For one sale the certificate of a bank is still missing, and a clerk calls the bank.|notary:nl-tasks, convey:fr-clerc
+P 10.00, sale of a flat|Buyers and seller sit at the table. The notary reads out the important clauses, asks whether everything is clear and answers a question about the shared roof. Then everyone signs on a screen.|notary:nl-duty, notary:fr-tasks, notary:nl-digital
+P 11.30, a will|An elderly person wants to leave the house to one of three children. The notary speaks with this client alone, explains what the law reserves for the others and proposes two solutions.|notary:fr-tasks, notary:nl-duty
+P 14.00, foundation of a company|Two partners bring their draft articles. The notary corrects the rules on voting and asks for papers that show where the capital comes from.|notary:nl-tasks, notary:nl-gate
+P 15.30, with the trainee|A trainee has prepared the division of an estate. The two compare the figures with the bank statements and the tax form.|notary:fr-desn, notary:nl-train
+P 17.00, registers|The deeds of the day go to the land register and the tax office. The originals are stored in the archive of the office.|notary:nl-tasks, notary:pt-who
+SEC routes
+I In countries with civil law the way leads through a law degree, a special diploma and work in a notary's office to an appointment by the state. In England, the United States and India the title is added to another profession.|notary:fr-desn, notary:nl-train, notary:uk-route, notary:us-ny, notary:in-rules
+P France|After a master's in law the diploma DESN takes 24 months, spent partly in an office as a paid trainee and partly at the national institute INFN. Holders of a master's in notarial law recognised by the institute enter by right, others by selection. The programme covers property, family and company law, bookkeeping and the management of an office.|notary:fr-desn, notary:fr-prog
+P Netherlands|University studies in notarial law are followed by six years of practice as a \loc{kandidaat-notaris}, including a professional course of three years. A committee then judges personal suitability. An owner is appointed by royal decree after presenting a business plan; the \loc{toegevoegd notaris} signs deeds as an employee.|notary:nl-train, notary:nl-kinds
+P Spain|The title is won in an open competition of the state. The first two examinations are oral: four subjects in 60 minutes, then six subjects in 60 minutes, drawn by lot from a published programme. A legal opinion and the drafting of a deed follow, each in up to six hours.|notary:es-comp, notary:es-exam
+P Portugal|The order of notaries admits law graduates to a traineeship of at most twelve months, which ends with an examination. Trainees receive at least the minimum wage plus a quarter. An office of one's own needs a licence, awarded by competition.|notary:pt-stage, notary:pt-pay, notary:pt-licence
+P Brazil|Offices are given out by public competition. Since 2025 candidates must first pass a national examination of 100 questions with at least 60 correct answers. It is open to law graduates and to people who have worked for ten years in such an office.|notary:br-enac, notary:br-need
+P Indonesia|After the law degree come a two-year master's in notarial law, 24 months in a notary's office and an examination on professional ethics. The minimum age is 27. A legal information service counts nine to thirteen years in all.|notary:id-rules, notary:id-years
+D1 Law degree;Master's or diploma/ in notarial law;Trainee in a/ notary's office;Notary with/ own office|Solicitor or/ advocate@1;Notarial course or/ years of practice@2;State competition/ (Spain, Brazil)@3|a>b,b>c,c>d,a~>e,e~>f,f~>d,g~>d|The usual way in civil-law countries (top). Dashed: the English and Indian way, and the state competition.|notary:fr-desn, notary:nl-train, notary:uk-route, notary:in-rules, notary:es-comp, notary:br-enac
+ROUTE France|\loc{master} in law + DESN, \loc{notaire}|5 + 2 years|by right with a recognised master's, otherwise selection|notary:fr-desn
+ROUTE Netherlands|university notarial law, \loc{kandidaat-notaris}|university + 6 years|committee on suitability, business plan|notary:nl-train
+ROUTE Spain|law degree, \loc{oposición}|4 years + preparation|state competition of four examinations|notary:es-comp, notary:es-exam
+ROUTE Portugal|law degree, \loc{estágio notarial}|4 years + 12 months|final examination; licence for an office|notary:pt-stage, notary:pt-licence
+ROUTE Brazil|law degree, \loc{tabelião de notas}|5 years|national examination, then competition of a state court|notary:br-enac, lawasch:br-dir
+ROUTE India|LLB, advocate, notary|5 years + 7 to 10 of practice|application to the government|notary:in-rules, lawasch:in-aibe
+ROUTE Indonesia|\loc{sarjana hukum} + \loc{magister kenotariatan}|9 to 13 years in all|ethics examination, 27 years old|notary:id-rules, notary:id-years
+ROUTE Saudi Arabia|law or sharia, \loc{katib adl} or licensed \loc{muwaththiq}|4 years + experience|course and test for the licence|notary:sa-exp, notary:sa-course, lawasch:sa-lic
+ROUTE United States|any occupation, notary public|one examination|short written examination in New York|notary:us-ny
+ROUTE United Kingdom|solicitor or graduate + notarial course|2 years after the degree|certificate of the Faculty Office|notary:uk-route
+SEC moving
+P Moving between countries|The office belongs to the state that grants it, so a French or Dutch appointment does not count elsewhere. England has the most open rule: notaries from any country may apply for recognition and may have to take a test. Portugal accepts foreign law degrees that have been recognised as equal to its own.|notary:uk-rec, notary:pt-stage, notary:nl-kinds
+SEC select
+P Spain|The competition of February 2025 offered 140 places, 14 of them reserved for candidates with a disability. In the oral parts the candidate speaks without questions from the board. The board may stop the examination if the first subjects are clearly insufficient.|notary:es-comp, notary:es-exam
+P Brazil|9,326 people registered for the third national examination in 2026; 5,536 came and 840 passed, about 15 % of those present. The certificate is valid for six years and allows its holder to enter the competitions of the state courts.|notary:br-res, notary:br-enac
+P France|The institute INFN trains more than 5,000 people a year, future notaries and staff. About three quarters of the new diploma holders are women. New offices are opened in areas chosen by the government, and applicants are drawn by lot.|notary:fr-infn, notary:fr-women, notary:fr-lot
+P India|The number of notaries is fixed for every state. In Maharashtra the state government may appoint 1,313 and the central government a separate number. Women and members of listed castes and tribes may apply after seven years of practice as a lawyer, others after ten.|notary:in-number, notary:in-rules
+SCH France|INFN, diploma DESN|by right or by selection; 24 months|notary:fr-desn
+SCH Netherlands|Leiden University, law|\loc{vwo} diploma|lawasch:nl-lei
+SCH Spain|State competition for notaries|140 places (2025)|notary:es-comp
+SCH Portugal|University of Lisbon, law|445 places; last admitted 153.0 of 200|lawasch:pt-ul
+SCH Brazil|National examination of the notaries' offices (ENAC)|840 of 5,536 present passed (2026)|notary:br-res
+SCH India|National Law School, Bengaluru|310 places through CLAT|lawasch:in-nls
+SCH Indonesia|Universitas Gadjah Mada, law|320 places|lawasch:id-ugm
+SCH Saudi Arabia|Public universities, law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|New York, examination for notaries|\usd{15} for the examination, \usd{60} for the application|notary:us-ny
+SCH United Kingdom|University College London, notarial course|2 years at a distance|notary:uk-route
+MEASURE Pay before tax, counted from the first post after the law studies. France and Spain: agreements of the notaries' offices, in Spain for graduate employees only. Netherlands: an advertisement and a job guide. Brazil and India: employed lawyers, before a first office as notary. The other cells are estimates (\textsf{E}) from the pay of lawyers, clerks and public officials.|notary:fr-min, notary:es-min, notary:nl-ad, notary:nl-guide, lawapay:br-adv, lawapay:in-mohua, notary:id-est, notary:sa-est, notary:us-est, notary:uk-est, notary:pt-est
+SEC pay
+P France|The agreement gives a trainee at least \eur{2361} a month and \eur{2588} in the second year. With the diploma it is \eur{3558}, and after appointment as a salaried notary \eur{4366}, paid 13 times a year. Self-employed notaries kept an average net result of \eur{189600} each in 2024, after \eur{288000} in 2021.|notary:fr-min, notary:fr-result
+P Netherlands|An office in Limburg offered \eur{3300} to \eur{4500} a month for a beginner in November 2026. A job guide puts the pay of a \loc{kandidaat-notaris} between \eur{3000} and \eur{6000}. There is no collective agreement, which many employed notaries would like to have.|notary:nl-ad, notary:nl-guide, notary:nl-like
+P Spain|Graduate employees of an office have a fixed pay of \eur{27886} to \eur{31018} a year under the agreement. The sources read give no figure for the income of the notaries themselves, so all four cells are those of employees.|notary:es-min
+P Brazil|Holders of a notary's or registry office reported the highest average income of all occupations to the tax office, \brl{2.8} million a year. The average covers holders of every age and says little about a first office. The estimate for ten years therefore uses the pay of a new federal judge.|notary:br-income, notary:br-est
+P India|The fees are fixed by rule and small: 15 rupees for confirming a signature and 150 rupees for a document to be used abroad. The office therefore only adds to the income of a lawyer. A notary must first have practised for ten years, and the cells show what public bodies offer lawyers on contract in that time.|notary:in-fees, notary:in-rules, lawapay:in-ctil, lawapay:in-mohua
+P United States and United Kingdom|A New York notary may charge \usd{2.00} for an oath or a signature. Such fees do not make a living, so the American cells are those of legal secretaries, assumed to hold the office as well. The British cells follow the group of other legal professionals.|notary:us-ny, notary:us-est, notary:uk-est
+COND Workload.|Dutch notaries give their profession an average mark of 6.3 out of 10. Interest in the work and its value to society count for it, a high workload, supervision and paperwork against it.|notary:nl-like
+COND Hours.|The Dutch advertisement offers full-time or part-time work in office hours. Employed notaries complain about few possibilities to work part-time or at home.|notary:nl-ad, notary:nl-like
+COND Responsibility.|The notary answers personally for mistakes in a deed. Complaints in the Netherlands have fallen since 2022 and seldom lead to a penalty.|notary:fr-tasks, notary:nl-control
+COND Control.|Dutch notaries are inspected by a public office and also check one another in regular audits.|notary:nl-control
+COND Age.|French notaries with their own office are 48 years old on average, employed notaries 42.|notary:fr-women
+COND Digital work.|Most Dutch notaries are in favour of signing standard deeds online, but want to meet clients in person for family matters.|notary:nl-digital
+SEC leads
+D2 Trainee;Assistant notary/ or candidate;Employed/ notary;Partner or owner/ of an office|Company/ lawyer;Tax adviser;Public/ registries;Bank, property/ company|b|The steps in an office. Dashed: careers outside it.|notary:fr-desn, notary:nl-kinds, notary:nl-like, convey:pt-notary
+P An office of one's own|In October 2025 France had 12,361 self-employed notaries in 7,175 offices, 64 % more offices than in 2016. The way to ownership is a new office or a share of an existing one. In the Netherlands more than half of the employed notaries see the price of such a share as an obstacle.|notary:fr-number, notary:nl-like
+P Staying employed|A salaried notary signs deeds without carrying the risk of a business. In France the status is often a passage to self-employment. About half of the Dutch candidates and employed notaries find the life of an owner unattractive because of its long days and its liability.|notary:fr-women, notary:nl-kinds, notary:nl-like
+P Specialising|Notaries may concentrate on property, family or company law. In England a notary with two foreign languages and further examinations can become a scrivener notary, of whom there are about 35.|notary:nl-tasks, notary:uk-number, notary:uk-what
+REL Conveyancer|(\cref{ch:conveyancer})|prepares the sale of houses.
+REL Family lawyer|(\cref{ch:family-lawyer})|represents one side in a divorce or a dispute over an estate.
+REL Business lawyer|(\cref{ch:business-lawyer})|contracts and company law for one client.
+REL Real estate lawyer|(\cref{ch:real-estate-lawyer})|leases, building contracts and property deals.
+REL Tax lawyer|(\cref{ch:tax-lawyer})|taxes on gifts, estates and companies.
+S NOTA-FR-ASSAS|Université Paris-Panthéon-Assas, careers service, Notaire (2022)|https://www.assas-universite.fr/sites/default/files/cio-moe/notaire_6.pdf
+S NOTA-FR-DESN|INFN, Diplôme d'études supérieures de notariat|https://www.infn.fr/formation/diplome-detudes-superieures-de-notariat-desn/
+S NOTA-FR-INFN|Institut national des formations notariales, home page|https://www.infn.fr/
+S NOTA-FR-ADLC|Autorité de la concurrence, avis 26-A-03 on notaries, February 2026|https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-02/26a03_0.pdf
+S NOTA-FR-SAL|Salerya, minimum pay under the agreement of notaries' offices (IDCC 2205), October 2026|https://salerya.fr/conventions/notariat/
+S NOTA-FR-AV65|Agreement IDCC 2205, amendment 65 of 19 February 2026|https://fiche-paie.fr/convention-collective/notariat-2205/texte/kalitext000054177364
+S NOTA-NL-WODC|WODC and Pro Facto, Staat van het Notariaat II, summary, February 2026|https://repository.wodc.nl/server/api/core/bitstreams/ba5ea340-2a02-47a8-a7b8-79e0fa806658/content
+S NOTA-NL-MP|Manpower, advertisement for a kandidaat-notaris, 25 November 2026|https://www.manpower.nl/nl/vacatures/231979/kandidaat-notaris
+S NOTA-NL-JB|Jobbird, Kandidaat-notaris: salaris, taken en meer|https://career.jobbird.com/nl/beroepengids/juridisch/kandidaat-notaris
+S NOTA-ES-25|BOE-A-2025-3811, competition for the title of notary|https://boe.es/boe/dias/2025/02/26/pdfs/BOE-A-2025-3811.pdf
+S NOTA-ES-REG|Reglamento de la organización y régimen del Notariado, consolidated text|https://www.boe.es/buscar/act.php?id=BOE-A-1944-6578
+S NOTA-ES-CONV|BOE-A-2025-14859, III Convenio of notaries and their staff, tables 2026|https://www.boe.es/boe/dias/2025/07/17/pdfs/BOE-A-2025-14859.pdf
+S NOTA-PT-ORD|Ordem dos Notários, Carreira notarial em Portugal, June 2024|https://ordem.notarios.pt/storage/media/2024/06/carreira-notarial-em-pt-04-06-2024.pdf
+S NOTA-BR-CNJ|Conselho Nacional de Justiça, notice of the ENAC 2026.2|https://www.cnj.jus.br/wp-content/uploads/2026/09/edital-abertura-enac-02-2026.pdf
+S NOTA-BR-ARP|Arpen-SP, result of the third ENAC, August 2026|https://www.arpensp.org.br/noticia/cnj-homologa-o-resultado-definitivo-do-3-enac
+S NOTA-BR-GOV|Agência Gov, tax statistics by occupation, July 2026|https://agenciagov.ebc.com.br/noticias/202607/receita-federal-disponibiliza-paineis-com-estatisticas-das-declaracoes-do-imposto-de-renda-da-pessoa-fisica
+S NOTA-IN-RULES|Department of Legal Affairs, Notaries Rules 1956, consolidated|https://cdnbbsr.s3waas.gov.in/s36a4cbdaedcbda0fa8ddc7ea32073c475/uploads/2025/01/2025012828375573.pdf
+S NOTA-ID-HOL|Hukumonline, Berapa Tahun yang Dibutuhkan untuk Jadi Notaris|https://www.hukumonline.com/klinik/a/berapa-tahun-yang-dibutuhkan-untuk-jadi-notaris-lt65606f0818f88/
+S NOTA-SA-UQN|Umm al-Qura (official gazette), executive rules of the Notarisation Law|https://www.uqn.gov.sa/details?p=17181
+S NOTA-UK-SOC|The Notaries Society, Becoming a notary|https://www.thenotariessociety.org.uk/pages/becoming-a-notary
+S NOTA-UK-SOC2|The Notaries Society, The notarial profession|https://www.thenotariessociety.org.uk/pages/the-notarial-profession
+S NOTA-UK-REG|UK Government, regulated professions register, Notary public|https://www.regulated-professions.service.gov.uk/professions/notary-public
+S NOTA-US-NY|New York Department of State, Become a notary public|https://dos.ny.gov/become-notary-public
+S NOTA-US-NYF|New York Department of State, Notary public, frequently asked questions|https://dos.ny.gov/notary-public-frequently-asked-questions
+R fr-tasks|France, the notary is a public officer appointed by the minister of justice; draws up, authenticates and keeps deeds; the deed has the same force as a final judgment and proves content and date; answers personally; advises families on passing on property (marriage, gifts, wills, the rules to be respected and the meaning of their choices), property and tax questions, companies; independent business or employee|list|text|NOTA-FR-ASSAS
+R fr-desn|France, DESN: 24 months alternating between an office, as trainee notary (notaire stagiaire), and the institute INFN, after a master's in law; by right with a master's in notarial law under agreement with the institute, otherwise by selection; leads to assistant notary, salaried notary, partner or holder of an own office|24|months|NOTA-FR-DESN
+R fr-prog|France, DESN programme: preparatory module 100 hours; first period 85 hours, second 300 hours (family 90, property 120, business and company law 90), third 168 hours on running an office as a business (management, bookkeeping)|100; 85; 300; 168|hours|NOTA-FR-DESN
+R fr-infn|France, the institute INFN trains more than 5,000 students a year, future notaries and their staff|5000|people|NOTA-FR-INFN
+R fr-number|France, 31 October 2025, without the three departments of Alsace and Moselle: self-employed notaries; offices; growth of offices since January 2016; of self-employed notaries|12361; 7175; 64; 42|people; offices; %; %|NOTA-FR-ADLC
+R fr-women|France: about three quarters of new diploma holders and two thirds of salaried notaries are women, half of the self-employed; average age of self-employed 48, salaried 42; the salaried status is often a passage to self-employment|75; 48; 42|%; years|NOTA-FR-ADLC
+R fr-lot|France: new offices are created in areas listed on a map by the government; candidates are drawn by lot|rule|text|NOTA-FR-ADLC
+R fr-market|France: the notaries' activity follows the property market; the number of deeds reflects the number of sales of property: growth in 2021 and 2022, fall in 2023 and 2024|rule|text|NOTA-FR-ADLC
+R fr-result|France, average net result of a self-employed notary: 2021; 2022; 2023; 2024|288.0; 279.8; 189.8; 189.6|thousand EUR a year|NOTA-FR-ADLC
+R fr-min|France, agreement of the notaries' offices, minimum a month from 1 October 2026, 13 payments a year: trainee, first year (coefficient 146); second year (160); diploma holder, assistant notary (C1, 220); salaried notary, appointed (C2, 270); manager C3 (340)|2361; 2588; 3558; 4366; 5498|EUR a month|NOTA-FR-SAL; NOTA-FR-AV65
+R nl-tasks|Netherlands: notaries record legal relations in deeds on persons and family, property registered in the land register, and companies; for a number of acts the law admits only the notary; they keep public registers up to date; a considerable part of the demand lies in property and depends on the housing market|list|text|NOTA-NL-WODC
+R nl-demand|Netherlands: the number of family deeds grows steadily through ageing of the population and more complex families|rule|text|NOTA-NL-WODC
+R nl-duty|Netherlands: duty in principle to do the work the law assigns; duty of care, information and checking the will of the parties; weighs the interests of all parties concerned; duties to report and refuse suspicious transactions|list|text|NOTA-NL-WODC
+R nl-gate|Netherlands: gatekeeper against money laundering and other crime (money of doubtful origin): seen as an important task, with administrative burden (paperwork), unclear rules, risk of complaints and liability; secrecy prevents notaries from sharing signals with one another|list|text|NOTA-NL-WODC
+R nl-kinds|Netherlands: notary-owner appointed by royal decree, public officer and entrepreneur; toegevoegd notaris, employed, may sign deeds under the responsibility of an owner; kandidaat-notaris, graduate in notarial law, works under a notary and may in principle not sign alone|list|text|NOTA-NL-WODC
+R nl-train|Netherlands: university study of notarial law, six years as a trainee (stage) including a professional course of three years; personal suitability judged by a committee; business plan for an own office; continuing education afterwards|6; 3|years|NOTA-NL-WODC
+R nl-like|Netherlands, survey of notaries: average mark for the profession 6.3; liked for its content and value to society; high workload, supervision, discipline and paperwork against it; many want a collective agreement (cao), as there is none, complain of an unhealthy balance, few possibilities to work flexibly, part-time or at home; about half of candidates and employed notaries find ownership unattractive (less balance, more liability, higher income in return); for more than half goodwill, the price of a share, is an obstacle|6.3; 50|mark; %|NOTA-NL-WODC
+R nl-control|Netherlands: public supervision by the financial supervision office (BFT), compulsory audits by colleagues, disciplinary law; complaints falling since 2022, seldom upheld or followed by a penalty|rule|text|NOTA-NL-WODC
+R nl-digital|Netherlands: a large majority of notaries favour signing certain standard deeds digitally; for family matters most want to meet the client in person|rule|text|NOTA-NL-WODC
+R nl-ad|Netherlands, advertisement for a kandidaat-notaris in Echt-Susteren (Limburg), 0 to 1 year of experience: gross a month; hours a week, full-time or part-time, in office hours|3300--4500; 38--40|EUR a month; hours|NOTA-NL-MP
+R nl-guide|Netherlands, kandidaat-notaris: starting pay at least 3,000; with experience up to about 6,000|3000; 6000|EUR a month|NOTA-NL-JB
+R es-comp|Spain, open competition for the title of notary, February 2025: places; of these reserved for persons with a disability; law graduates of full age|140; 14|places|NOTA-ES-25
+R es-exam|Spain: first examination, four subjects aloud in at most 60 minutes (three of civil law, one of tax law); second, six subjects in 60 minutes (commercial, mortgage, notarial, procedural or administrative law); subjects drawn by lot from a published programme; no questions from the board; the board may exclude a candidate after the first subjects if clearly insufficient; third, a legal opinion in at most six hours; fourth, a deed and a case in bookkeeping, at most six hours|60; 60; 6; 6|minutes; hours|NOTA-ES-REG
+R es-min|Spain, agreement of the notaries' offices, fixed pay 2026, group 1 (graduate employees), level 3; level 2; level 1|27886.49; 29362.36; 31018.05|EUR a year|NOTA-ES-CONV
+R pt-who|Portugal: the notary is a jurist whose documents have public faith, a public officer who makes documents authentic and keeps them in the archive, and an independent professional, impartial and freely chosen|rule|text|NOTA-PT-ORD
+R pt-stage|Portugal: law degree, or a foreign law degree recognised as equal; traineeship at the order of notaries at any time of the year, at most 12 months (4 and 8) under a notary with at least five years in office, half for lawyers of five years; final examination|12; 4; 8|months|NOTA-PT-ORD
+R pt-pay|Portugal: trainees who work receive at least the national minimum wage plus 25 %|25|%|NOTA-PT-ORD
+R pt-licence|Portugal: the licence for a notary's office is awarded by public competition when places are free, by order of the minister of justice; one licence each; at least two years in the municipality|2|years|NOTA-PT-ORD
+R br-enac|Brazil, ENAC, national examination required for the competitions of the state courts for notaries' and registry offices: 100 questions in five hours, 60 on notarial and registry law; passed with 60 % (50 % for some groups); certificate valid six years|100; 60; 6|questions; %; years|NOTA-BR-CNJ
+R br-need|Brazil, ENAC: for law graduates, or for people who have worked ten years in a notary's or registry office|10|years|NOTA-BR-CNJ
+R br-res|Brazil, ENAC: third examination, 14 June 2026: registered; present; passed. First examination, April 2025: 18,166 registered|9326; 5536; 840|people|NOTA-BR-ARP
+R br-income|Brazil, tax returns by occupation, published July 2026: average yearly income of holders of notaries' and registry offices, the highest of all occupations; members of the judiciary 1.4 million|2.8|million BRL a year|NOTA-BR-GOV
+R in-rules|India, to be a notary: a lawyer (legal practitioner) with at least ten years of practice; seven years for women and for members of the listed castes, tribes and backward classes; the government appoints on application, certificate for five years|10; 7; 5|years|NOTA-IN-RULES
+R in-fees|India, highest fees: confirming the signing of a document 15; oath or affidavit 15; document to be used abroad 150; certified copy 5 a page|15; 15; 150; 5|INR|NOTA-IN-RULES
+R in-number|India, highest number of notaries fixed for each state; Maharashtra, by the state government; Uttar Pradesh|1313; 2625|people|NOTA-IN-RULES
+R id-rules|Indonesia: law degree and master's in notarial law, at least 27 years old, 24 unbroken months in a notary's office after the master's, member of the notaries' association, ethics examination (UKEN), oath; not at the same time public employee or advocate|27; 24|years; months|NOTA-ID-HOL
+R id-years|Indonesia, law degree 3.5 to 4 years, master's in notarial law two to four years; in all about nine to thirteen years until appointment|9--13|years|NOTA-ID-HOL
+R sa-exp|Saudi Arabia, public notary (katib adl): counted as experience: work as judge, investigator or prosecutor, licensed lawyer or licensed notary (muwaththiq), legal adviser in public or private bodies, law teacher|list|text|NOTA-SA-UQN
+R sa-course|Saudi Arabia, licensed notary (muwaththiq): training course with a minimum number of hours and a least mark in its test|rule|text|NOTA-SA-UQN
+R uk-what|England and Wales: a notary attests the authenticity of deeds and other documents for use abroad, with an own seal, and prepares powers of attorney; protected title; scrivener notaries have further qualifications and at least two foreign languages|list|text|NOTA-UK-REG
+R uk-number|England and Wales: notaries; not also solicitors; scrivener notaries|775; 150; 35|people|NOTA-UK-SOC2
+R uk-route|England and Wales: solicitor, barrister, chartered legal executive or graduate, 21 years old; certificate of the Faculty Office; Notarial Practice Course of University College London, two years by distance learning; two years of supervision after appointment|2; 2|years|NOTA-UK-SOC
+R uk-rec|United Kingdom: notaries qualified in any other country may apply for recognition; an aptitude test or a period of adaptation may be required|rule|text|NOTA-UK-REG
+R us-ny|New York, notary public: written examination (members of the state's bar exempt) 15, application 60; fee for an oath, an acknowledgment or proof of a signature 2.00|15; 60; 2.00|USD|NOTA-US-NY; NOTA-US-NYF
+R nl-est|Netherlands, estimate for 2--3 and 10 years (from notary:nl-guide, lawapay:nl-jur): half way between the guide's lowest and highest figure; highest quarter of all legal professionals, 51.2 an hour times 36 times 52 over 12|4500; 7987.20|EUR a month|NOTA-NL-JB; CBS-86355
+R pt-est|Portugal: trainee, computed as minimum wage 920 times 1.25, 14 payments (from notary:pt-pay, minw:pt-rmmg); estimate for 2--3, 5 and 10 years (from lawapay:pt-ade-porto): the low figures of the guide for lawyers in Porto|1150 a month; 20000; 25000; 31000|EUR a year|NOTA-PT-ORD; LAW-PT-ADE
+R br-est|Brazil, estimate for 10 years, after a competition (from lawapay:br-judge): the pay of a new federal judge, assumed because the offices differ|37761.11|BRL a month|LAW-BR-CNJ
+R id-est|Indonesia, estimate for 0, 2--3, 5 and 10 years (from lawapay:id-kk-sector, lawapay:id-kk, minw:id-ump): minimum wage of Jakarta; range in a notary's office above it; low ends for legal staff with 3--5 and more than 5 years, assumed for an own office|5729876; 5729876--8000000; 8500000; 15000000|IDR a month|LAW-ID-KK
+R sa-est|Saudi Arabia, estimate for 0, 2--3, 5 and 10 years (from scipay:sa-g9): grade 9 of the general civil-service scale, steps 1, 3 and 4, 6, 11, assumed for a public notary|9275; 10215; 10685; 11625; 13975|SAR a month|SA-PSAU-GEN
+R us-est|United States, estimate for 0, 2--3, 5 and 10 years (from lawapay:us-436012): lowest tenth, lowest quarter, median and highest quarter of legal secretaries, assumed for employees who are also notaries|36500; 44450; 55570; 71970|USD a year|LAW-US-LW
+R uk-est|United Kingdom, estimate for 0, 2--3, 5 and 10 years (from lawapay:uk-2419): lowest quarter of other legal professionals; half way to the median; median; 70th percentile|26797.5; 31340; 35882.4; 50985.4|GBP a year|ONS-ASHE-T14
+CSV
+fr,0,2361,2588,month,13,2026,A,base,notary:fr-min,"Agreement of the notaries' offices, minimum of trainee, diploma holder, salaried notary and manager, placed by this book.",
+fr,2-3,3558,3558,month,13,2026,A,base,notary:fr-min,,
+fr,5,4366,4366,month,13,2026,A,base,notary:fr-min,,
+fr,10,5498,5498,month,13,2026,A,base,notary:fr-min,,
+nl,0,3300,4500,month,12,2026,G,base,notary:nl-ad,"One advertisement, a job guide and the national table of legal professionals, without holiday pay.",
+nl,2-3,4500,4500,month,12,2026,E,base,notary:nl-est notary:nl-guide,,half way between the guide's lowest and highest figure
+nl,5,6000,6000,month,12,2026,G,base,notary:nl-guide,,
+nl,10,7987.20,7987.20,month,12,2025,E,base,notary:nl-est lawapay:nl-jur,,highest quarter of legal professionals
+es,0,27886.49,27886.49,year,,2026,A,base,notary:es-min,"Agreement of the notaries' offices, graduate employees, three levels.",
+es,2-3,29362.36,29362.36,year,,2026,A,base,notary:es-min,,
+es,5,31018.05,31018.05,year,,2026,A,base,notary:es-min,,
+es,10,31018.05,31018.05,year,,2026,A,base,notary:es-min,,
+pt,0,1150,1150,month,14,2026,E,base,notary:pt-est notary:pt-pay minw:pt-rmmg,"Legal minimum of trainees, then a guide for lawyers in Porto, low figures.",minimum wage and a quarter
+pt,2-3,20000,20000,year,,2026,E,base,notary:pt-est lawapay:pt-ade-porto,,low figure for junior associates
+pt,5,25000,25000,year,,2026,E,base,notary:pt-est lawapay:pt-ade-porto,,low figure for senior associates
+pt,10,31000,31000,year,,2026,E,base,notary:pt-est lawapay:pt-ade-porto,,low figure for heads of practice
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Agreement for employed lawyers in São Paulo; the last cell for the holder of an office.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,37761.11,37761.11,month,13,2026,E,base,notary:br-est lawapay:br-judge,,new federal judge assumed
+in,0,50000,50000,month,12,2026,S,base,lawapay:in-ctil,"Lawyers on contract with public bodies, before the ten years of practice that a notary needs are complete.",
+in,2-3,60000,80000,month,12,2026,S,base,lawapay:in-mohua,,
+in,5,80000,120000,month,12,2026,S,base,lawapay:in-mohua,,
+in,10,120000,200000,month,12,2026,S,base,lawapay:in-mohua,,
+id,0,5729876,5729876,month,12,2026,E,base,notary:id-est minw:id-ump,"Pay guide for legal staff, first in a notary's office, not below the minimum wage of Jakarta.",minimum wage of Jakarta
+id,2-3,5729876,8000000,month,12,2026,E,base,notary:id-est lawapay:id-kk-sector minw:id-ump,,range for notaries' offices above the minimum wage
+id,5,8500000,8500000,month,12,2026,E,base,notary:id-est lawapay:id-kk,,low end for legal staff with 3--5 years
+id,10,15000000,15000000,month,12,2026,E,base,notary:id-est lawapay:id-kk,,low end for more than 5 years
+sa,0,9275,9275,month,12,2026,E,base,notary:sa-est scipay:sa-g9,"General civil-service scale, grade 9, assumed for a public notary; allowances left out.",grade 9 assumed
+sa,2-3,10215,10685,month,12,2026,E,base,notary:sa-est scipay:sa-g9,,grade 9 assumed
+sa,5,11625,11625,month,12,2026,E,base,notary:sa-est scipay:sa-g9,,grade 9 assumed
+sa,10,13975,13975,month,12,2026,E,base,notary:sa-est scipay:sa-g9,,grade 9 assumed
+us,0,36500,36500,year,,2025,E,base,notary:us-est lawapay:us-436012,"National wages of legal secretaries, assumed for employees who are also notaries public.",lowest tenth
+us,2-3,44450,44450,year,,2025,E,base,notary:us-est lawapay:us-436012,,lowest quarter
+us,5,55570,55570,year,,2025,E,base,notary:us-est lawapay:us-436012,,median
+us,10,71970,71970,year,,2025,E,base,notary:us-est lawapay:us-436012,,highest quarter
+uk,0,26797.50,26797.50,year,,2025,E,base,notary:uk-est lawapay:uk-2419,"National pay of other legal professionals in full-time posts.",lowest quarter
+uk,2-3,31340,31340,year,,2025,E,base,notary:uk-est lawapay:uk-2419,,half way to the median
+uk,5,35882.40,35882.40,year,,2025,E,base,notary:uk-est lawapay:uk-2419,,median
+uk,10,50985.40,50985.40,year,,2025,E,base,notary:uk-est lawapay:uk-2419,,70th percentile

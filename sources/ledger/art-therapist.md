@@ -12,8 +12,7 @@ Spain, Portugal, India, Indonesia or Saudi Arabia.
 
 | key | source | URL |
 |---|---|---|
-| UK-HC-ART | NHS Health Careers (NHS England), ``Art therapist/art psychotherapist'' role page | https://www.healthcareers.nhs.uk/explore-roles/allied-health-professionals/roles-allied-health-professions/art-therapistart-psychotherapist |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 | UK-HCPC-REG | Health and Care Professions Council, ``Register summary'' (figures as of 2 December 2026) | https://www.hcpc-uk.org/data/the-register/register-summary/ |
 | UK-GOLD-MA | Goldsmiths, University of London, MA Art Psychotherapy (entry 2027/28) | https://www.gold.ac.uk/pg/ma-art-psychotherapy/ |
 | US-ONET-ART | O*NET OnLine, details report 29-1125.01 Art Therapists (tasks, work context) | https://www.onetonline.org/link/details/29-1125.01 |
@@ -23,17 +22,21 @@ Spain, Portugal, India, Indonesia or Saudi Arabia.
 | NL-SK123-VT | Studiekeuze123, ``Vaktherapie (hbo bachelor)'', study page (CROHO 34644) | https://www.studiekeuze123.nl/studies/34644-vaktherapie-hbo-bachelor |
 | FR-RNCP-41659 | France Compétences, RNCP41659 ``Art-thérapeute'', level 6, certifier IRFAT, registered 27 November 2025 | https://www.francecompetences.fr/recherche/rncp/41659/ |
 | BR-PNPIC-849 | Ministério da Saúde (Brazil), Portaria 849 of 27 March 2017 (practices added to the national policy of integrative and complementary practices), copy of the Minas Gerais health department | https://www.saude.mg.gov.br/wp-content/uploads/2025/01/portaria-849-PNPIC.pdf |
+| UK-NCS-P-ART-THERAPIST | National Careers Service (UK Department for Education), job profile ``Art therapist'' | https://nationalcareers.service.gov.uk/job-profiles/art-therapist |
+| UK-PROS-ART-THERAPIST | Prospects (Jisc), job profile ``Art therapist'' | https://www.prospects.ac.uk/job-profiles/art-therapist |
+| UK-NHSS-ART-THERAPIST | NHS Scotland Careers, ``Art therapist'' | https://www.careers.nhs.scot/explore-careers/allied-health-professions/art-therapist/ |
+| UK-NJP-ARTS | NHS Employers, National job profiles: arts (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2026-08/national-profile-art-dance-movement-drama-and-music.pdf |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
 | arth:all-codes | Codes: O*NET-SOC 29-1125.01 Art Therapists; ISCO-08 2269; ROME K1104 (France's art-therapist title points to psychology); not printed | 29-1125.01 | code | US-ONET-ART | 2026-12-12 |
-| arth:uk-def | UK: art therapists use art to help people deal with complex or distressing emotional issues, especially when they cannot express them in words; one-to-one or in groups; clients of all ages with emotional, behavioural or mental health problems, learning disabilities, life-limiting, neurological conditions or physical illness | list | text | UK-HC-ART | 2026-12-12 |
-| arth:uk-where | UK employers: NHS, social services, education (primary, secondary, further, special), prisons, private practice; most NHS art therapists work part time | list | text | UK-HC-ART | 2026-12-12 |
-| arth:uk-route | UK: an approved master's in art therapy or art psychotherapy (full or part time), then HCPC registration; a level 7 degree apprenticeship with limited openings; master's entry usually a first degree in art or a related subject, experience in mental health, education, special needs or social services, and a portfolio | rule | text | UK-HC-ART | 2026-12-12 |
-| arth:uk-band | UK: NHS art therapist posts typically start at band 6 | 6 | band | UK-HC-ART | 2026-12-12 |
-| arth:uk-b6 | NHS Agenda for Change band 6, England, from April 2026: under 2 years; 2--5 years; 5+ years | 39959; 42170; 48117 | GBP a year | NHS-HC-AFC | 2026-12-12 |
+| arth:uk-def | UK: art therapists help clients to express feelings and emotions through art, in tailored sessions for individuals and groups of all ages, and create a secure setting for people with emotional, behavioural or mental health problems, learning or physical disabilities, life-limiting conditions | list | text | UK-NCS-P-ART-THERAPIST; UK-NHSS-ART-THERAPIST | 2026-12-27 |
+| arth:uk-where | UK: NHS or private hospitals, schools, prisons, the community; part-time and portfolio work common, many art therapists self-employed or dividing their time between the NHS, private practice and teaching | list | text | UK-NCS-P-ART-THERAPIST; UK-PROS-ART-THERAPIST | 2026-12-27 |
+| arth:uk-route | UK: a master's approved by the HCPC, usually 2 years full time or 3 to 4 part time; a first degree in visual or creative arts, psychology, nursing, social work or education; usually at least 1 year of relevant work experience; an Arts Therapist level 7 degree apprenticeship of about 2 years; HCPC registration | 2; 3--4; 1 | years; years; year | UK-NCS-P-ART-THERAPIST; UK-PROS-ART-THERAPIST | 2026-12-27 |
+| arth:uk-band | UK: newly qualified art therapists in the NHS start at band 6; experienced posts band 7 | 6; 7 | band | UK-PROS-ART-THERAPIST; UK-NJP-ARTS | 2026-12-27 |
+| arth:uk-b6 | NHS Agenda for Change band 6, England, from April 2026: under 2 years; 2--5 years; 5+ years | 39959; 42170; 48117 | GBP a year | NHS-HC-AFC | 2026-12-27 |
 | arth:uk-hcpc | HCPC register, 2 December 2026: arts therapists (art, music and drama together); occupational therapists; physiotherapists; all 15 professions | 6429; 49385; 80224; 374790 | registrants | UK-HCPC-REG | 2026-12-12 |
 | arth:uk-gold | Goldsmiths MA Art Psychotherapy: 2 years full time or 3 part time; usually a second-class degree in visual arts or design or a related area; at least 1,500 hours of relevant work in health, social services or education; portfolio; two-hour group interview with a 10-minute portfolio presentation, then a short individual interview; clinical placement 2 days a week; weekly personal therapy at the student's cost; enhanced criminal-record (DBS) check; places limited and selection competitive; fees 2027/28 home full time, home part time (a year), international full time | 2; 3; 1500; 12300; 8200; 26500 | years; years; hours; GBP; GBP; GBP | UK-GOLD-MA | 2026-12-12 |
 | arth:us-tasks | O*NET art therapists, most important tasks (out of 100): conduct art therapy sessions 99; talk with clients during sessions 98; write treatment plans and reports 94; assess needs through drawing, painting, sculpting 92; design sessions to the client's goals 92; observe and document reactions and progress 92 | 99; 98; 94; 92; 92; 92 | importance | US-ONET-ART | 2026-12-12 |

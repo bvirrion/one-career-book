@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Industrial Production Managers | https://www.onetonline.org/link/summary/11-3051.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,15 +27,11 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| BR | Portal Salário, Gerente de Produção, CLT pay from CAGED records | https://www.salario.com.br/profissao/gerente-de-producao-cbo-141205/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, plant manager | https://www.naukrigulf.com/salaries/plant-manager-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, plant manager | https://www.naukrigulf.com/salaries/plant-manager-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, plant manager | https://www.naukrigulf.com/salaries/plant-manager-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, plant manager | https://www.naukrigulf.com/salaries/plant-manager-salary-in-saudi-arabia |
-| WIin | WageIndicator manufacturing managers, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-manufacturing-managers |
-| WIpt | WageIndicator industrial and production engineers, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/engenheiros-industriais-e-de-producao |
-| WIid | WageIndicator industrial and production engineers, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-insinyur-industri-dan-produksi |
+| SA-NLO-26 | National Labor Observatory, Saudi Arabia, wages of Saudi employees, first quarter of 2026 (key of the row teach:sa-prof-wage) | https://nlo.gov.sa/ |
+| EP-PT-ANI | CCT ANIMEE, setor elétrico e eletrónico, from 1 April 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-PT-APCOR | Agreement of the cork industry, BTE 30/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-IN-PG | Power Grid Corporation of India, engineer trainees 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
 
 ## Rows
 
@@ -53,7 +49,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbq:us-sector4 | Fabricated metal product manufacturing, median May 2025 | 109920 | USD a year | BLS | 2026-12-16 |
 | engbq:uk-hours | Manufacturing systems engineer typical week, weekends on a rota | 37 to 41 | hours | NCS | 2026-12-16 |
 | engbq:uk-exp | Manufacturing systems engineer, experienced | 50000 | GBP a year | NCS | 2026-12-16 |
-| engbq:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engbq:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engbq:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engbq:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engbq:es-ad | Ingeniería en Tecnologías Industriales, 2025/26 ordinary group 1 | 12.114 | cut-off | esr | 2026-12-16 |
@@ -123,38 +119,20 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbq:es-est-2-3 | INE 13 mean times 1 age mean / overall mean, starting age 32 from engbq:es-sub, engbq:es-age2, engbq:es-age0 | 40190.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engbq:es-est-5 | INE 13 mean times 1 age mean / overall mean, starting age 32 from engbq:es-sub, engbq:es-age3, engbq:es-age0 | 55591.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engbq:es-est-10 | INE 13 mean times 1 age mean / overall mean, starting age 32 from engbq:es-sub, engbq:es-age3, engbq:es-age0 | 55591.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engbq:br-mean | Gerente de Produção, Brazilian monthly mean | 6743.9 | BRL per month | BR | 2026-12-16 |
-| engbq:br-pivot | US median benchmark in comparison group, used for ratios | 126060 | USD per year | BLS | 2026-12-16 |
-| engbq:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbq:br-mean, elec:br-13, engbq:us-lo, engbq:us-med, engbq:us-hi, engbq:br-pivot | 54247.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbq:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbq:br-mean, elec:br-13, engbq:us-lo, engbq:us-med, engbq:us-hi, engbq:br-pivot | 70959.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbq:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbq:br-mean, elec:br-13, engbq:us-lo, engbq:us-med, engbq:us-hi, engbq:br-pivot | 87671.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbq:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbq:br-mean, elec:br-13, engbq:us-lo, engbq:us-med, engbq:us-hi, engbq:br-pivot | 115302.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbq:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engbq:sa-band0 | plant manager, Saudi Arabia, 9-12 years, self-report | 14532 | SAR per month | NG0 | 2026-12-16 |
-| engbq:sa-est-0 | Assume ten years of prior work. Naukrigulf plant manager monthly average for 9-12 years x 12 from engbq:sa-band0 | 174384.0 | SAR per year | NG0 | 2026-12-16 |
-| engbq:sa-band1 | plant manager, Saudi Arabia, 12-15 years, self-report | 14547 | SAR per month | NG1 | 2026-12-16 |
-| engbq:sa-est-2-3 | Assume ten years of prior work. Naukrigulf plant manager monthly average for 12-15 years x 12 from engbq:sa-band1 | 174564.0 | SAR per year | NG1 | 2026-12-16 |
-| engbq:sa-band2 | plant manager, Saudi Arabia, 15-20 years, self-report | 18207 | SAR per month | NG2 | 2026-12-16 |
-| engbq:sa-est-5 | Assume ten years of prior work. Naukrigulf plant manager monthly average for 15-20 years x 12 from engbq:sa-band2 | 218484.0 | SAR per year | NG2 | 2026-12-16 |
-| engbq:sa-band3 | plant manager, Saudi Arabia, 20-25 years, self-report | 23256 | SAR per month | NG3 | 2026-12-16 |
-| engbq:sa-est-10 | Assume ten years of prior work. Naukrigulf plant manager monthly average for 20-25 years x 12 from engbq:sa-band3 | 279072.0 | SAR per year | NG3 | 2026-12-16 |
-| engbq:in-entry | manufacturing managers entry, take-home monthly | [32452, 83406] | INR per month | WIin | 2026-12-16 |
-| engbq:in-five | manufacturing managers five, take-home monthly | [58407, 127256] | INR per month | WIin | 2026-12-16 |
-| engbq:in-est-0 | manufacturing managers, entry x 12, plus INR 21600 model member contribution, omitting income tax from engbq:in-entry, engbq:in-model | 411024.0 to 1022472.0 | INR per year | WIin | 2026-12-16 |
-| engbq:in-est-2-3 | manufacturing managers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engbq:in-entry, engbq:in-five, engbq:in-model | 566754.0 to 1285572.0 | INR per year | WIin | 2026-12-16 |
-| engbq:in-est-5 | manufacturing managers, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engbq:in-five, engbq:in-model | 722484.0 to 1548672.0 | INR per year | WIin | 2026-12-16 |
-| engbq:in-est-10 | manufacturing managers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engbq:in-five, engbq:in-model, engbq:growth | 971652.0 to 2082774.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engbq:pt-entry | industrial and production engineers entry, gross monthly | [1123, 1737] | EUR per month | WIpt | 2026-12-16 |
-| engbq:pt-five | industrial and production engineers five, gross monthly | [1328, 2203] | EUR per month | WIpt | 2026-12-16 |
-| engbq:pt-est-0 | industrial and production engineers, entry x 14 from engbq:pt-entry, elec:pt-14 | 15722.0 to 24318.0 | EUR per year | WIpt | 2026-12-16 |
-| engbq:pt-est-2-3 | industrial and production engineers, (entry + five-year) / 2 x 14 from engbq:pt-entry, engbq:pt-five, elec:pt-14 | 17157.0 to 27580.0 | EUR per year | WIpt | 2026-12-16 |
-| engbq:pt-est-5 | industrial and production engineers, five-year x 14 from engbq:pt-five, elec:pt-14 | 18592.0 to 30842.0 | EUR per year | WIpt | 2026-12-16 |
-| engbq:pt-est-10 | industrial and production engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engbq:pt-five, elec:pt-14, engbq:growth | 25004.0 to 41479.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engbq:id-entry | industrial and production engineers entry, take-home monthly | [4827091, 12796846] | IDR per month | WIid | 2026-12-16 |
-| engbq:id-five | industrial and production engineers five, take-home monthly | [6355976, 21907392] | IDR per month | WIid | 2026-12-16 |
-| engbq:id-est-0 | industrial and production engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbq:id-entry, elec:id-jht, elec:id-jp | 59716590.0 to 158311497.0 | IDR per year | WIid | 2026-12-16 |
-| engbq:id-est-2-3 | industrial and production engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbq:id-entry, engbq:id-five, elec:id-jht, elec:id-jp | 69173610.0 to 214665390.0 | IDR per year | WIid | 2026-12-16 |
-| engbq:id-est-5 | industrial and production engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbq:id-five, elec:id-jht, elec:id-jp | 78630631.0 to 271019282.0 | IDR per year | WIid | 2026-12-16 |
-| engbq:id-est-10 | industrial and production engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbq:id-five, elec:id-jht, elec:id-jp, engbq:growth | 105748555.0 to 364487697.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engbq:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
+| engbq:sa-est-0 | Estimate, Saudi Arabia 0 years: average pay of Saudi professionals times the American ratio of this occupation to professionals: 10,600 x 126,060/(1,567 x 52) at five years, the other points by the steps of grade 8 of the civil service (teach:sa-prof-wage, teach:us-cps-prof, engbq:us-med, scipay:sa-g8) | 13020 | SAR a month | SA-NLO-26 | 2026-12-27 |
+| engbq:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: average pay of Saudi professionals times the American ratio of this occupation to professionals: 10,600 x 126,060/(1,567 x 52) at five years, the other points by the steps of grade 8 of the civil service (teach:sa-prof-wage, teach:us-cps-prof, engbq:us-med, scipay:sa-g8) | 14370; 15050 | SAR a month | SA-NLO-26 | 2026-12-27 |
+| engbq:sa-est-5 | Estimate, Saudi Arabia 5 years: average pay of Saudi professionals times the American ratio of this occupation to professionals: 10,600 x 126,060/(1,567 x 52) at five years, the other points by the steps of grade 8 of the civil service (teach:sa-prof-wage, teach:us-cps-prof, engbq:us-med, scipay:sa-g8) | 16400 | SAR a month | SA-NLO-26 | 2026-12-27 |
+| engbq:sa-est-10 | Estimate, Saudi Arabia 10 years: average pay of Saudi professionals times the American ratio of this occupation to professionals: 10,600 x 126,060/(1,567 x 52) at five years, the other points by the steps of grade 8 of the civil service (teach:sa-prof-wage, teach:us-cps-prof, engbq:us-med, scipay:sa-g8) | 19770 | SAR a month | SA-NLO-26 | 2026-12-27 |
 | engbq:alternative | Training route for Manufacturing systems engineer | English apprenticeships at Level 6 include manufacturing, robotics and process plant engineering. An earlier college course can be a step towards that training. | example | NCS | 2026-12-16 |
+| engbq:pt-est-0 | Estimate, Portugal 0 years: least pay of the two highest grades of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt-m) | 2441--2795 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbq:pt-est-2-3 | Estimate, Portugal 2--3 years: least pay of the two highest grades of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt-m) | 2441--2795 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbq:pt-est-5 | Estimate, Portugal 5 years: least pay of the two highest grades of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt-m) | 2780--3320 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbq:pt-est-10 | Estimate, Portugal 10 years: least pay of the two highest grades of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt-m) | 2780--3320 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbq:in-est-0 | Estimate, India 0 years: scale of a manager in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in-m) | 1336440 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbq:in-est-2-3 | Estimate, India 2--3 years: scale of a manager in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in-m) | 1417830--1460360 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbq:in-est-5 | Estimate, India 5 years: scale of a manager in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in-m) | 1549300 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbq:in-est-10 | Estimate, India 10 years: scale of a manager in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in-m) | 1796060 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbq:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry, counted from ten years of experience (engpay:id-m) | 11430000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engbq:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry, counted from ten years of experience (engpay:id-m) | 12510000--13050000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engbq:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry, counted from ten years of experience (engpay:id-m) | 14130000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engbq:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry, counted from ten years of experience (engpay:id-m) | 16860000 | IDR a month | EP-ID-PU33 | 2026-12-27 |

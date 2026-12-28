@@ -1,0 +1,62 @@
+# Shared ledger of half 9A: pay for the markets careers
+
+Prefix `finamkt`. Read 2026-12-23.
+
+## Sources
+
+| Key | Description | URL |
+|---|---|---|
+| FM-BR-CAGED | Numerando, wages of new formal contracts by occupation, from the register Novo CAGED of the Ministry of Labour (page of each occupation: /salarios/<occupation>) | https://numerando.com.br/salarios |
+| FM-ES-INE | INE, Encuesta de Estructura Salarial 2022, by occupation (CNO-11), via data/derived/es_ine_ees2022_occ.csv | data/derived/PAY_DATA.md |
+| FM-US-ONW | O*NET OnLine, national wages by occupation, percentiles, 2025 data of the Bureau of Labor Statistics (page of each occupation: /link/localwages/<code>) | https://www.onetonline.org/link/localwages/13-2051.00 |
+| FM-UK-ASHE | ONS, Annual Survey of Hours and Earnings 2025 (revised), table 14, full-time, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md |
+| FM-NL-CBS | CBS, StatLine 86355NED, pay an hour by occupation (BRC 2014), 2025, via data/derived/nl_cbs_86355.csv | data/derived/PAY_DATA.md |
+| FM-US-S79 | FINRA, Series 79, Investment Banking Representative Exam | https://www.finra.org/registration-exams-ce/qualification-exams/series79 |
+| FM-US-S86 | FINRA, Series 86 and 87, Research Analyst Exams | https://www.finra.org/registration-exams-ce/qualification-exams/series86-87 |
+| FM-US-S7 | FINRA, Series 7, General Securities Representative Exam | https://www.finra.org/registration-exams-ce/qualification-exams/series7 |
+| FM-FR-APEC4 | Apec and Observatoire des métiers de la banque, Référentiel des métiers cadres du secteur de la banque (2012), sheet 4, opérateur de marché | https://www.observatoire-metiers-banque.fr/wp-content/uploads/2022/11/Referentieldesmetierscadresdanslabanque_apec.pdf |
+| FM-NL-TRAD | Banken.nl, vacancy 47778, ABN AMRO, Senior Rates Derivatives Trader | https://www.banken.nl/vacatures/47778/abn-amro/senior-rates-derivatives-trader-amsterdam |
+| FM-US-SECO | O*NET OnLine, Securities, Commodities, and Financial Services Sales Agents, 41-3031.00 | https://www.onetonline.org/link/details/41-3031.00 |
+
+## Rows
+
+| id | claim | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| finamkt:br-risk | Brazil, October 2026, monthly wage at hiring, formal contracts, risk manager (gerente de riscos), 100 contracts: lowest tenth; lowest quarter; median; highest quarter; highest tenth | 2700; 5375; 15901; 25625; 32100 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| finamkt:br-fund | The same, manager of funds and portfolios (administrador de fundos e carteiras de investimento), 97 contracts | 3357; 5370; 6683; 8000; 16400 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| finamkt:br-ir | The same, investor relations professional, 37 contracts | 3600; 4466; 9000; 11461; 13888 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| finamkt:br-rf | The same, January 2026, technician of bank operations in fixed and variable income, 33 contracts | 2560; 3871; 5237; 6720; 11231 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| finamkt:br-corp | The same, October 2026, manager of large accounts (corporate), 48 contracts | 5055; 7915; 11629; 22218; 31200 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| finamkt:br-econ | The same, financial economist, 702 contracts | 2600; 3284; 4094; 6000; 9118 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| finamkt:br-capt | The same, August 2026, manager of fund raising (funds and institutional investments), 36 contracts | 1810; 6892; 9839; 16309; 23000 | BRL a month | FM-BR-CAGED | 2026-12-23 |
+| finamkt:es-26 | Spain 2022, gross yearly pay of employees, all hours, specialists in administration, finance and marketing (CNO group 26): lowest tenth; lowest quarter; median; highest quarter; highest tenth | 20180.7; 27624.21; 40187.32; 55152.3; 71646.22 | EUR a year | FM-ES-INE | 2026-12-23 |
+| finamkt:us-fin | United States 2025, financial and investment analysts (O*NET 13-2051.00): lowest tenth; lowest quarter; median; highest quarter; highest tenth | 63720; 79290; 102740; 133340; 180860 | USD a year | FM-US-ONW | 2026-12-23 |
+| finamkt:us-sec | United States 2025, securities, commodities and financial services sales agents (brokers and traders among them) (O*NET 41-3031.00): lowest tenth; lowest quarter; median; highest quarter; highest tenth | 48040; 56540; 78660; 129950; 212880 | USD a year | FM-US-ONW | 2026-12-23 |
+| finamkt:us-mgr | United States 2025, financial managers (investment fund managers among them) (O*NET 11-3031.03): lowest tenth; lowest quarter; median; highest quarter; highest tenth | 94310; 125490; 166570; 219980; 323270 | USD a year | FM-US-ONW | 2026-12-23 |
+| finamkt:us-risk | United States 2025, financial risk specialists (O*NET 13-2054.00): lowest tenth; lowest quarter; median; highest quarter; highest tenth | 64820; 83980; 117330; 158250; 196110 | USD a year | FM-US-ONW | 2026-12-23 |
+| finamkt:us-exam | United States 2025, financial examiners (O*NET 13-2061.00): lowest tenth; lowest quarter; median; highest quarter; highest tenth | 56230; 70660; 94160; 129600; 174200 | USD a year | FM-US-ONW | 2026-12-23 |
+| finamkt:uk-1131 | United Kingdom 2025, full-time, financial managers and directors (SOC 1131): lowest tenth; lowest quarter; median; highest quarter; highest tenth | 34567.5; 50209.8; 76533.3; 120211.8; 196889.3 | GBP a year | FM-UK-ASHE | 2026-12-23 |
+| finamkt:nl-0412 | Netherlands 2025, financial specialists and economists (BRC 0412), gross pay an hour: lowest quarter; median; highest quarter | 28.5; 37.4; 49.7 | EUR an hour | FM-NL-CBS | 2026-12-23 |
+| finamkt:nl-0412y | The same, for 36 hours in 52 weeks (28.5; 37.4; 49.7 times 1,872) | 53352; 70013; 93038 | EUR a year | FM-NL-CBS | 2026-12-23 |
+| finamkt:us-s79 | United States, Series 79 exam for investment banking: 75 questions (data 37, new issues 20, mergers and restructuring 18), 2 h 30 min, pass mark 73, 395 dollars; the SIE exam is needed as well; the candidate must be sponsored by a member firm; covers offers of debt and equity, mergers, tender offers, restructurings, sales of assets | 75; 73; 395 | questions; points; USD | FM-US-S79 | 2026-12-23 |
+| finamkt:us-s86 | United States, Series 86 and 87 exams for research analysts: 85 and 50 questions, 295 and 195 dollars; the SIE exam is needed as well; levels I and II of the CFA exam exempt from Series 86; needed by those who write research on shares for the public | 85; 50; 295; 195 | questions; USD | FM-US-S86 | 2026-12-23 |
+| finamkt:us-s7 | United States, Series 7 exam for general securities representatives: 125 questions, 3 h 45 min, 395 dollars; the SIE exam is needed as well; sale of shares, bonds, funds, options | 125; 395 | questions; USD | FM-US-S7 | 2026-12-23 |
+| finamkt:fr-op | France, market operator (opérateur de marché: trader, seller, sales trader, broker, market maker): carries out transactions for cover, investment or speculation for the bank, broker or its clients (large firms, public bodies, institutions); buys and sells at the best price | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-sale | France, the seller (vendeur, sales) brings clients to place orders, whatever their kind; the task is only the growth of the flows on which the bank earns a commission; the trader sets the price of securities and currencies, manages the portfolio and the margin | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-work | France, market operators: keep the portfolio in balance within the limits of risk; call other banks for their prices; follow prices and indices in real time; fix a buying and a selling price at once for a client or a seller; take in what economists and analysts say; tell the client the price as fast as possible; help to build products and tools | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-prim | France: on the primary market new shares and bonds are issued for firms that need money, on the secondary market existing ones change hands | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-desk | France: a trader in treasury manages the short and medium-term money of the bank, one in currencies the needs of clients and expected movements, one in shares the value of shares and the behaviour of clients; a proprietary trader invests for the bank itself | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-team | France, market operators work under the head of the room, of the front office or of a desk, with sellers, financial analysts, middle and back office | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-dip | France, market operators: master in banking and finance, statistics or mathematics with modelling; business or engineering school with a speciality in finance, mathematics or international trade | 5 | years | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-exp | France, market operators: open to graduates and young managers after a long internship in the front office | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-skill | France, market operators: knowledge of the exchanges, economics and politics of the markets, some mathematics, computing, sales skills, perfect practice of English; analysis, critical mind, sense of priorities, anticipation, immediate reaction, physical and mental resistance to stress | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-cert | France: since 2010 certification by the AMF is compulsory for market operators; permanent reports on their operations and answers to the risk and compliance departments; pay under review since the crisis | 2010 | year | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-pay | France 2012, market operators: young managers 40,000 to 60,000 a year, experienced ones 60,000 to 100,000 and more, with a variable part | 40000--60000; 60000--100000 | EUR a year | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-move | France, market operators: before, financial analyst; after, head of the front or middle office, financial engineer, expert in structured finance, in risk and compliance; many stay in the room, lead others or change product | text | text | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:fr-op-day | France, the day of a trader in structured products: before 9:00 the press and notes of brokers on the night in the United States and Asia; European markets open from 9:00 to 17:30; covers the portfolio by buying and selling shares; constant contact with sellers and structurers; after the close calculates and explains the result; stress comes from the movements and from doubt about decisions; checks on every operation have grown | 9:00--17:30 | time | FM-FR-APEC4 | 2026-12-23 |
+| finamkt:nl-trad | Netherlands, senior trader in interest-rate derivatives at a large bank, 2026: prices, executes and manages the risk of swaps; discusses markets with clients; works with sales, treasury, research, risk, IT and quantitative analysts; helps to automate | text | text | FM-NL-TRAD | 2026-12-23 |
+| finamkt:nl-trad-req | The same, requirements: master in economics, finance, econometrics, mathematics or engineering; at least ten years in markets; decisions under pressure; Python, SQL, VBA | 10 | years | FM-NL-TRAD | 2026-12-23 |
+| finamkt:nl-trad-pay | The same, pay: grade 12 to 13 of the bank agreement, 40 hours a week; work partly at home possible | 12--13; 40 | grade; hours | FM-NL-TRAD | 2026-12-23 |
+| finamkt:us-sec-work | United States, sales agents for securities and financial services, tasks by importance: offers to buy or sell 95, watch markets 94, agree on prices best for the client 91, exact records 90, report results 87, find channels for sales 83, review all transactions for the rules 82, trading strategies 81, inform others of the market 77, offer advice on securities 76, contact possible customers 73, explain terms 72 | text | points of 100 | FM-US-SECO | 2026-12-23 |
+| finamkt:us-sec-ctx | The same, conditions: more than 40 hours in a typical week 44 %, 40 hours 42 %, less 14 %; e-mail every day 97 %, telephone every day 97 %, talks face to face every day 82 %; time pressure every day 30 %, weekly 37 %; extremely competitive 24 %, highly 50 %; exactness extremely important 65 %; an error extremely serious 23 %, very serious 27 %; a lot of freedom in decisions 47 % | 44; 97; 30; 24; 65; 23 | % of respondents | FM-US-SECO | 2026-12-23 |
+| finamkt:us-sec-edu | The same, education that a new hire needs: bachelor's degree 55 %, high school diploma 27 % | 55; 27 | % of respondents | FM-US-SECO | 2026-12-23 |

@@ -8,14 +8,11 @@ Ids of other ledgers (dev:, itsup:, stitdip:, stcomp:, fx:, ppp:) are cited dire
 |---|---|---|
 | BLS-OOH-NSA | US Bureau of Labor Statistics, Occupational Outlook Handbook, Network and Computer Systems Administrators (pay of May 2025) | https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm |
 | NCS-NE | National Careers Service (Department for Education), job profile Network engineer | https://nationalcareers.service.gov.uk/job-profiles/network-engineer |
-| SAL-SA | Salary.com, Systems Administrator I salary in the United States (``as of December 01, 2026''; table of salary by experience level) | https://www.salary.com/research/salary/benchmark/systems-administrator-i-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal (survey; average gross annual salaries by role and experience, p.\ 52) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | FR-TPC-SA | The Product Crew (recruitment firm), salary study 2026, System Administrator (updated March 2026; 37 respondents) | https://tpc-recrutement.com/ressources/salaires/tech/system-administrator |
 | MP-FR-TECH | Michael Page (PageGroup France), Étude de rémunérations 2026, Technology grids (fixed gross annual salary, Paris region, by years of experience in the post: 0--2, 2--5, 5--10, 10--15 and more), pp.\ 77--78 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
-| WI-NL-SYSB | WageIndicator Netherlands (Loonwijzer), Systeembeheerders (2026) | https://wageindicator.org/nl-nl/werk-in-nederland/functie-en-salaris/systeembeheerders |
-| SAL-BR-REDES | Portal Salário, Administrador de redes, CBO 2123-10 (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/administrador-de-redes-cbo-212310/ |
 | ID-PP5-2024 | Peraturan Pemerintah No. 5 Tahun 2024, Lampiran: Daftar gaji pokok pegawai negeri sipil (in force from 1 January 2024; certified copy hosted by Universitas Gadjah Mada) | https://luk.tsipil.ugm.ac.id/atur/PP5-2024GajiPNS.pdf |
 | ID-PERPRES9-2017 | Peraturan Presiden No. 9 Tahun 2017 tentang Tunjangan Jabatan Fungsional Pranata Komputer (copy hosted by the Ministry of Defence) | https://www.kemhan.go.id/itjen/wp-content/uploads/2017/08/ps9-2017.pdf |
 | BLS-CPS11 | US Bureau of Labor Statistics, CPS table 11, Employed persons by detailed occupation, sex, race and Hispanic or Latino ethnicity, 2025 annual averages | https://www.bls.gov/cps/cpsaat11.htm |
@@ -28,7 +25,6 @@ Ids of other ledgers (dev:, itsup:, stitdip:, stcomp:, fx:, ppp:) are cited dire
 | EUROSTAT-ICT | Eurostat, Statistics Explained, ICT specialists in employment (data extracted April 2026) | https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT_specialists_in_employment |
 | SEFP-OEP2025 | Ministerio para la Transformación Digital y de la Función Pública, press release: 17,986 places called for central-government employment (22 December 2025) | https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_sefp/2025/12/convocatorias-age/20251219NPconvocatoriaSEFP.pdf |
 | DGAEP-DL88 | DGAEP, Decreto-Lei n.º 88/2023, de 10 de outubro, anotado (public IT careers; December 2024) | https://www.dgaep.gov.pt/upload//estruturas_regimes/Decreto_Lei_88_2023_Anotado.pdf |
-| SAL-BR-GERTI | Portal Salário, Gerente de operação de tecnologia da informação, CBO 1425-15 (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/gerente-de-operacao-de-tecnologia-da-informacao-cbo-142515 |
 | HRDF-ICT | Human Resources Development Fund (Saudi Arabia), news: 65,000 Saudi nationals hired in the ICT sector (28 December 2025) | https://www.hrdf.org.sa/en/media-center/news/general/employment-65-000/ |
 | ONET-1244 | O*NET OnLine, Details report 15-1244.00 Network and Computer Systems Administrators (US Department of Labor; updated 2026) | https://www.onetonline.org/link/details/15-1244.00 |
 | COMPTIA-NET | CompTIA, Network+ (N10-009) certification page (exam launched 20 June 2024) | https://www.comptia.org/en-us/certifications/network/ |
@@ -36,6 +32,8 @@ Ids of other ledgers (dev:, itsup:, stitdip:, stcomp:, fx:, ppp:) are cited dire
 | PROS-NE | Prospects (Graduate Futures Institute), Job profile: Network engineer (February 2026) | https://www.prospects.ac.uk/job-profiles/network-engineer |
 | SE-ST0127 | Skills England, Apprenticeship standard Network engineer (ST0127), version log (version 2.0 for starts from 2 November 2026) | https://skillsengland.education.gov.uk/apprenticeships/st0127 |
 | RNCP-37680 | France Compétences, Fiche RNCP37680, TP Administrateur d'infrastructures sécurisées (expiry 28 February 2027) | https://www.francecompetences.fr/recherche/rncp/37680/ |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -55,10 +53,6 @@ Ids of other ledgers (dev:, itsup:, stitdip:, stcomp:, fx:, ppp:) are cited dire
 | netadm:uk-routes | Routes: foundation degree, HND or degree (network engineering, computer science, electronic engineering, network security); college courses and the T Level in Digital Support and Security; apprenticeships: level 3 network cable installer, level 4 network engineer, level 6 digital and technology solutions professional (network engineer option); or start as IT support assistant or network technician and earn a certificate on the job (for example CCNP, CompTIA Network+, a Microsoft Azure network certification) | list | text | NCS-NE | 2026-12-11 |
 | netadm:uk-tasks | Duties: install and upgrade networks, set up user accounts, permissions and security, monitor performance and respond to issues, fix networking problems, maintain back-up systems, keep systems to technical, security and data standards | list | text | NCS-NE | 2026-12-11 |
 | netadm:uk-prog | Career path: specialise in cyber security, data analysis or software development; move into network management, business analysis or technical architecture; freelance consultant | list | text | NCS-NE | 2026-12-11 |
-| netadm:us-g-0 | Average salary, Systems Administrator I (0--2 years), US, December 2026 (median 73,658; 25th--75th percentile 67,371--78,254) | 73658 | USD a year | SAL-SA | 2026-12-11 |
-| netadm:us-g-2 | Average salary, Systems Administrator II (2--4 years), US, December 2026 | 93831 | USD a year | SAL-SA | 2026-12-11 |
-| netadm:us-g-5 | Average salary, Systems Administrator III (4--7 years), US, December 2026 | 111137 | USD a year | SAL-SA | 2026-12-11 |
-| netadm:us-g-10 | Average salary, Systems Administrator V (7--10 years), US, December 2026 (IV, 7+ years: 129,145) | 151739 | USD a year | SAL-SA | 2026-12-11 |
 | netadm:uk-g-3 | Network Administrator, London, permanent, 0--3 years (2026); Windows systems administrator 55,000--65,000 | 45000--50000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | netadm:uk-g-5 | Network Administrator, London, permanent, 3--5 years (2026); Windows systems administrator 65,000--75,000 | 50000--60000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | netadm:uk-g-10 | Network Administrator, London, permanent, 5+ years (2026); Windows systems administrator 75,000--85,000 | 60000--70000 | GBP a year | MM-UK-PERM | 2026-12-11 |
@@ -70,7 +64,6 @@ Ids of other ledgers (dev:, itsup:, stitdip:, stcomp:, fx:, ppp:) are cited dire
 | netadm:pt-r-10 | Average gross annual salary, sysadmin engineers, more than 6 years, Portugal, 2025 | 41129 | EUR a year | PT-LJ-2025 | 2026-12-11 |
 | netadm:fr-r-all | System Administrator, France, 2026: median 40,000, 25th percentile 35,000, 90th percentile 52,000 (all experience; 37 respondents) | 40000; 35000; 52000 | EUR a year | FR-TPC-SA | 2026-12-11 |
 | netadm:fr-r-usd | netadm:fr-r-all median / fx:fr-2025 (0.884969) = USD 45,200 | 45200 | USD a year | FR-TPC-SA | 2026-12-11 |
-| netadm:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (netadm:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 438000--965000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | netadm:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (netadm:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 577000--1270000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | netadm:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (netadm:es-g-4 mid 47500 / dev:es-g-5 mid 50000 = 0.9500), rounded to three significant figures | 950000--1900000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | netadm:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (netadm:es-g-8 mid 60000 / dev:es-g-10 mid 65000 = 0.9231), rounded to three significant figures | 2400000--3230000 | INR a year | ES-MP-2026 | 2026-12-11 |
@@ -79,20 +72,13 @@ Ids of other ledgers (dev:, itsup:, stitdip:, stcomp:, fx:, ppp:) are cited dire
 | netadm:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (netadm:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 13800--20800 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | netadm:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (netadm:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 13800--20800 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | netadm:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (netadm:es-g-4 mid 47500 / dev:es-g-5 mid 50000 = 0.9500), rounded to three significant figures | 17100--26600 | SAR a month | ES-MP-2026 | 2026-12-11 |
-| netadm:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (netadm:es-g-8 mid 60000 / dev:es-g-10 mid 65000 = 0.9231), rounded to three significant figures | 22100--34300 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | netadm:fr-g-0 | Administrateur systèmes/réseaux, Paris region, fixed gross, 0--2 years (2026) | 35000--40000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | netadm:fr-g-2 | Administrateur systèmes/réseaux, Paris region, fixed gross, 2--5 years (2026) | 40000--45000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | netadm:fr-g-5 | Administrateur systèmes/réseaux, Paris region, fixed gross, 5--10 years (2026) | 45000--55000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | netadm:fr-g-10 | Administrateur systèmes/réseaux, Paris region, fixed gross, 10--15 and more years (2026): more than 55,000 | 55000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | netadm:fr-g-dev | Ingénieur d'études et développement (C\#/.Net, Java, PHP, JS), Paris region, fixed gross, 5--10 years (2026) | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | netadm:fr-est-10 | Estimate (E): dev:fr-est-10 (75600--94500 a year) $\times$ (netadm:fr-g-5 mid 50000 / netadm:fr-g-dev mid 67500 = 0.7407), rounded to three significant figures; the guide gives only a floor (netadm:fr-g-10) | 56000--70000 | EUR a year | MP-FR-TECH | 2026-12-11 |
-| netadm:nl-wi | Systeembeheerders (2026), self-reported (WageIndicator): starting pay usually 2806-3379 a month; after 5 years 3211-3985 a month | 2806-3379; 3211-3985 | EUR a month | WI-NL-SYSB | 2026-12-11 |
-| netadm:nl-est-2-3 | Estimate (E): geometric mean of netadm:nl-wi at entry (2806-3379) and at 5 years (3211-3985), rounded | 3000-3670 | EUR a month | WI-NL-SYSB | 2026-12-11 |
 | netadm:nl-cbs | CBS, employees' hourly pay 2025, 0812 Systeembeheerders en netwerkspec...: p25 29, median 34.9, p75 40.8 an hour (excluding special payments); median x 38 hours x 52 weeks / 12 = 5747 a month | 5747 | EUR a month | CBS-86355 | 2026-12-11 |
-| netadm:br-caged | Administrador de redes, CBO 2123-10, average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 6,417.23 (2,809 workers; 42 hours a week) | 6417.23 | BRL a month | SAL-BR-REDES | 2026-12-11 |
-| netadm:br-est-0 | Estimate (E): netadm:br-caged (6417.23, taken as 5 years) x US growth of the career from 5 years to 0 (netadm:us-g-0 73658 / netadm:us-g-5 111137 = 0.6628), rounded | 4250 | BRL a month | SAL-BR-REDES | 2026-12-11 |
-| netadm:br-est-2-3 | Estimate (E): netadm:br-caged (6417.23, taken as 5 years) x US growth of the career from 5 years to 2-3 (netadm:us-g-2 93831 / netadm:us-g-5 111137 = 0.8443), rounded | 5420 | BRL a month | SAL-BR-REDES | 2026-12-11 |
-| netadm:br-est-10 | Estimate (E): netadm:br-caged (6417.23, taken as 5 years) x US growth of the career from 5 years to 10 (netadm:us-g-10 151739 / netadm:us-g-5 111137 = 1.3653), rounded | 8760 | BRL a month | SAL-BR-REDES | 2026-12-11 |
 | netadm:id-pns | Civil-service basic pay a month (PP 5/2024): III/a MKG 0 2,785,700; MKG 2 2,873,500; MKG 4 2,964,000; III/b MKG 4 3,089,300; III/b MKG 10 3,390,500; III/c MKG 10 3,533,900; a pay step every 2 years | 2785700; 2873500; 2964000; 3089300; 3390500; 3533900 | IDR a month | ID-PP5-2024 | 2026-12-11 |
 | netadm:id-tf | Functional allowance of government computer staff (Pranata Komputer) a month: Ahli Pertama 540,000; Ahli Muda 960,000 | 540000; 960000 | IDR a month | ID-PERPRES9-2017 | 2026-12-11 |
 | netadm:uk-ashe-median | gross annual pay, SOC 2137 IT network professionals, full-time jobs, median, 2025 | 48521.0 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
@@ -143,7 +129,17 @@ Ids of other ledgers (dev:, itsup:, stitdip:, stcomp:, fx:, ppp:) are cited dire
 | netadm:eu-women | Women among ICT specialists employed in the EU, 2025 | 19.5 | % | EUROSTAT-ICT | 2026-12-11 |
 | netadm:es-oep | Spanish central government, call of 22 December 2025: Cuerpo de Gestión de Sistemas e Informática (group A2): 680 open places plus 520 by internal promotion; Cuerpo de Técnicos Auxiliares de Informática (C1): 1,030 plus 340 | 680; 520; 1030; 340 | places | SEFP-OEP2025 | 2026-12-11 |
 | netadm:pt-esti | Portuguese public career especialista de sistemas e tecnologias de informação (Decreto-Lei 88/2023): degree required; entry at level 24 of the single pay table, 11 pay positions up to level 62 | 24; 11; 62 | TRU level; positions | DGAEP-DL88 | 2026-12-11 |
-| netadm:br-caged-med | Administrador de redes, CBO 2123-10, Brazil, 12 months to November 2026: median 4,420; floor 3,316.53; ceiling 13,678.40 a month; 42 hours a week | 4420; 3316.53; 13678.40; 42 | BRL a month; hours | SAL-BR-REDES | 2026-12-11 |
-| netadm:br-caged-flow | Same occupation, Brazil, 12 months: 1,365 hires, 1,444 departures; women 12.2 % of hires; average age 33.9; most common age 25 | 1365; 1444; 12.2; 33.9; 25 | hires; departures; %; years | SAL-BR-REDES | 2026-12-11 |
-| netadm:br-next-mgr | Gerente de operação de tecnologia da informação (CBO 1425-15), Brazil: average 15,782.99, median 14,414 a month | 15782.99; 14414 | BRL a month | SAL-BR-GERTI | 2026-12-11 |
 | netadm:sa-hrdf | Saudis whose hiring in the ICT sector the Human Resources Development Fund supported, 2020 to mid-2025 | 65000 | people | HRDF-ICT | 2026-12-11 |
+| netadm:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of network and computer systems administrators (uscomp:nsa) | 62640 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| netadm:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of network and computer systems administrators (uscomp:nsa) | 78010 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| netadm:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of network and computer systems administrators (uscomp:nsa) | 99130 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| netadm:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of network and computer systems administrators (uscomp:nsa) | 126640 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| netadm:br-est-0 | Brazil, 0 years: junior level of the occupation analista de redes on the job board (brpay:analista-de-redes) | 2543--3612 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| netadm:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation analista de redes on the job board (brpay:analista-de-redes) | 3612--9431 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| netadm:br-est-5 | Brazil, 5 years: pleno level of the occupation analista de redes on the job board (brpay:analista-de-redes) | 3612--9431 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| netadm:br-est-10 | Brazil, 10 years: senior level of the occupation analista de redes on the job board (brpay:analista-de-redes) | 9431--15022 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| netadm:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (netadm:es-g-1 mid 37500 / dev:es-g-2 mid 32500 = 1.1538), rounded to three significant figures | 452000--995000 | INR a year | ES-MP-2026 | 2026-12-27 |
+| netadm:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (netadm:es-g-8 mid 60000 / dev:es-g-10 mid 65000 = 0.9231), rounded to three significant figures | 21000--32700 | SAR a month | ES-MP-2026 | 2026-12-27 |
+| netadm:nl-est-0 | Estimate (E): dev:nl-g-0 (3350--4600) $\times$ the ratio of the two median wages in the United States (uscomp:nsa 99130 / uscomp:sd 135980 = 0.7290), rounded to three significant figures | 2440--3350 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| netadm:nl-est-2-3 | Estimate (E): dev:nl-g-2 (3650--5000) $\times$ the ratio of the two median wages in the United States (uscomp:nsa 99130 / uscomp:sd 135980 = 0.7290), rounded to three significant figures | 2660--3650 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| netadm:nl-est-5 | Estimate (E): dev:nl-g-5 (4550--6200) $\times$ the ratio of the two median wages in the United States (uscomp:nsa 99130 / uscomp:sd 135980 = 0.7290), rounded to three significant figures | 3320--4520 | EUR a month | US-ONET-WAGES | 2026-12-27 |

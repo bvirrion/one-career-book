@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1915,1915,month,12,2026,E,base,tattart:fr-est-0 leis:fr-scale leis:fr-class,"Agreement of beauty institutes, December 2026; tattoo artists are not named, and the level is assumed.","coefficient 160, assumed"
+fr,2-3,1955,1955,month,12,2026,E,base,tattart:fr-est-2-3 leis:fr-scale leis:fr-class,,"coefficient 180, assumed"
+fr,5,2035,2035,month,12,2026,E,base,tattart:fr-est-5 leis:fr-scale leis:fr-class,,"coefficient 200, assumed"
+fr,10,2113,2113,month,12,2026,E,base,tattart:fr-est-10 leis:fr-scale leis:fr-class,,"coefficient 230, assumed"
+nl,0,2552.78,2552.78,month,12,2026,E,base,tattart:nl-est-0 hairb:nl-scale,No agreement covers tattoo shops; steps of the hair salons are used instead.,first step of the hairstylist
+nl,2-3,2636.51,2636.51,month,12,2026,E,base,tattart:nl-est-2-3 hairb:nl-scale,,fourth step of the hairstylist
+nl,5,2701.93,2701.93,month,12,2026,E,base,tattart:nl-est-5 hairb:nl-scale,,third step of the allround hairdresser
+nl,10,3017.51,3017.51,month,12,2026,E,base,tattart:nl-est-10 hairb:nl-scale,,top step of the topstylist
+es,0,1350,1350,month,14,2026,E,base,tattart:es-est-0 hairb:es-scale hairb:es-groups,"Agreement of hair and beauty salons, which names micropigmentation in group IV but not tattooing.","group III, assumed"
+es,2-3,1375,1375,month,14,2026,E,base,tattart:es-est-2-3 hairb:es-scale hairb:es-groups,,"group IV, assumed"
+es,5,1375,1375,month,14,2026,E,base,tattart:es-est-5 hairb:es-scale hairb:es-groups,,"group IV, assumed"
+es,10,1375,1375,month,14,2026,E,base,tattart:es-est-10 hairb:es-scale hairb:es-groups,,"group IV, assumed"
+pt,0,952,952,month,14,2026,E,base,tattart:pt-est-0 hairb:pt-scale,"Agreement of commerce and services of the Algarve, classes of hairdressers and beauty workers; tattooing is not named.","third class, assumed"
+pt,2-3,978,978,month,14,2026,E,base,tattart:pt-est-2-3 hairb:pt-scale,,"second class, assumed"
+pt,5,1010,1010,month,14,2026,E,base,tattart:pt-est-5 hairb:pt-scale,,"first class, assumed"
+pt,10,1010,1010,month,14,2026,E,base,tattart:pt-est-10 hairb:pt-scale,,"first class, assumed"
+br,0,1621,1621,month,13,2026,E,base,tattart:br-est-0 artapay:br-cg-art,"Wages at hiring in the official job register, visual artists; most tattoo artists are self-employed.",lowest tenth at hiring
+br,2-3,2000,2000,month,13,2026,E,base,tattart:br-est-2-3 artapay:br-cg-art,,lowest quarter at hiring
+br,5,2361,2361,month,13,2026,E,base,tattart:br-est-5 artapay:br-cg-art,,median at hiring
+br,10,5750,5750,month,13,2026,E,base,tattart:br-est-10 artapay:br-cg-art,,highest quarter at hiring
+in,0,28285.47,28285.47,month,12,2026,E,base,tattart:in-est-0 leis:in-kar leis:in-kar-rule,"Legal minimum of Karnataka, Bengaluru zone, May 2026; tattooing is not named, and the class is assumed.","class of skilled work, assumed"
+in,2-3,28285.47,28285.47,month,12,2026,E,base,tattart:in-est-2-3 leis:in-kar leis:in-kar-rule,,"class of skilled work, assumed"
+in,5,31114.02,31114.02,month,12,2026,E,base,tattart:in-est-5 leis:in-kar leis:in-kar-rule,,"class of highly skilled work, assumed"
+in,10,31114.02,31114.02,month,12,2026,E,base,tattart:in-est-10 leis:in-kar leis:in-kar-rule,,"class of highly skilled work, assumed"
+id,0,5729876,5729876,month,12,2026,E,base,tattart:id-est-0 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-craft,"Pay guide for graphic designers in Indonesia, times the ratio of the two jobs in the US; never below the legal minimum of Jakarta.","graphic designers of the guide, times 0.73"
+id,2-3,5729876,6220000,month,12,2026,E,base,tattart:id-est-2-3 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-craft,,"graphic designers of the guide, times 0.73"
+id,5,5860000,7320000,month,12,2026,E,base,tattart:id-est-5 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-craft,,"graphic designers of the guide, times 0.73"
+id,10,7320000,7320000,month,12,2026,E,base,tattart:id-est-10 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-craft,,"graphic designers of the guide, times 0.73"
+sa,0,4030,4030,month,12,2026,E,base,tattart:sa-est-0 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-craft,"The official wage threshold of graphic designers, raised with the spread of British graphic designers, times the ratio of the two jobs in the US.","graphic designers, times 0.73"
+sa,2-3,4150,4150,month,12,2026,E,base,tattart:sa-est-2-3 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-craft,,"graphic designers, times 0.73"
+sa,5,5000,5000,month,12,2026,E,base,tattart:sa-est-5 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-craft,,"graphic designers, times 0.73"
+sa,10,6140,6140,month,12,2026,E,base,tattart:sa-est-10 artapay:sa-hrsd-mkt artapay:uk-2142 artapay:us-lw-graph artapay:us-lw-craft,,"graphic designers, times 0.73"
+us,0,36580,36580,year,,2025,E,base,tattart:us-est-0 tattart:us-1019,"Official group of artists not listed elsewhere, all ages: lowest tenth, lowest quarter, median, highest quarter; no separate figure exists for tattoo artists.",lowest tenth of all ages
+us,2-3,42010,42010,year,,2025,E,base,tattart:us-est-2-3 tattart:us-1019,,lowest quarter of all ages
+us,5,71240,71240,year,,2025,E,base,tattart:us-est-5 tattart:us-1019,,median of all ages
+us,10,115150,115150,year,,2025,E,base,tattart:us-est-10 tattart:us-1019,,highest quarter of all ages
+uk,0,24780,24780,year,,2025,E,base,tattart:uk-est-0 indpay:uk-floor beaut:uk-ashe,"Official survey of beauticians and related workers, full time, all ages; the careers service gives no salary for tattooists.",legal minimum for a full week
+uk,2-3,24881,24881,year,,2025,E,base,tattart:uk-est-2-3 beaut:uk-ashe,,median of beauticians
+uk,5,26232,26232,year,,2025,E,base,tattart:uk-est-5 beaut:uk-ashe,,60th percentile of beauticians
+uk,10,27252,27252,year,,2025,E,base,tattart:uk-est-10 beaut:uk-ashe,,70th percentile of beauticians

@@ -1,0 +1,45 @@
+# Ledger --- schools of public administration and politics (prefix `lawbsch`), Book 11 half B, written 2026-12-23
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| FR-PS26-19192 | Parcoursup 2026, licence Administration publique, Université de Caen Normandie | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=19192 |
+| FR-PS26-15006 | Parcoursup 2026, licence Science politique, Université Paris Nanterre | https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=15006 |
+| NL-LEI-BK | Universiteit Leiden, bachelor Bestuurskunde (The Hague) | https://www.universiteitleiden.nl/onderwijs/opleidingen/bachelor/bestuurskunde |
+| UK-LSE-IR | London School of Economics, BSc International Relations | https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations |
+| UK-FS26 | Cabinet Office, Civil Service Fast Stream, recruitment data 2026 | https://www.gov.uk/government/publications/civil-service-fast-stream-recruitment-data-2026/civil-service-fast-stream-recruitment-data-2026-html |
+| FR-IRA-NAN26 | Regional institute of administration, Nantes, report of the jury, session of 2026 | https://www.fonction-publique.gouv.fr/files/files/Devenir%20agent%20public/IRA/Rapports%20jury/2026/Rapport%20du%20jury%20Nantes.pdf |
+| UK-LSE-POL | London School of Economics, BSc Politics | https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-politics |
+| US-HKS-MPP | Harvard Kennedy School, Master in Public Policy | https://www.hks.harvard.edu/educational-programs/masters-programs/master-public-policy |
+| ID-UIKEK | Universitas Indonesia, selectivity of first degrees 2026 | https://simak.ui.ac.id/keketatan-s1-vokasi-ui-2025/ |
+| IN-UPSC-AR74 | Union Public Service Commission, 74th Annual Report 2023--24 | https://www.upsc.gov.in/uploads/2026/06/74th-Annual-Report.pdf |
+| FR-INSP25 | Institut national du service public, report of the president of the juries, entrance competitions 2025 | https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_la_presidente_des_jurys_de_concours_insp_2025.pdf |
+| ES-BOE25937 | Boletín Oficial del Estado, 18 December 2025, competition for the Cuerpo Superior de Administradores Civiles del Estado | https://boe.es/boe/dias/2025/12/18/pdfs/BOE-A-2025-25937.pdf |
+| BR-CPNU2 | Ministério da Gestão e da Inovação em Serviços Públicos, press kit of the second Concurso Público Nacional Unificado, 2025 | https://www.gov.br/gestao/pt-br/concursonacional/cpnu-2/informacoes-gerais/presskit_cpnu2.pdf |
+| BR-CPNU2B | The same ministry, press kit of the second stage, December 2025 | https://www.gov.br/gestao/pt-br/canais_atendimento/imprensa/avisos-de-pauta/ministra-esther-dweck-apresentara-balanco-da-aplicacao-das-provas-discursivas-do-cpnu-2/presskit_cpnu2-2fase.pdf |
+| BR-USP-27 | Universidade de São Paulo, Tabela de vagas 2027 (30 June 2026) | https://jornal.usp.br/wp-content/uploads/2026/06/20260630_tabela-fuvest-corrigida.pdf |
+| US-UCLA | UCLA Undergraduate Admission, Transfer Profile by Major, Fall 2025 | https://admission.ucla.edu/apply/transfer/transfer-profile/2025/major |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| lawbsch:fr-caen | France, first degree in public administration, Université de Caen, 2026: places; applicants; offers; enrolled | 40; 423; 343; 43 | people | FR-PS26-19192 | 2026-12-23 |
+| lawbsch:fr-nan | France, first degree in political science, Université Paris Nanterre, 2026: places; applicants; offers; enrolled | 130; 6407; 916; 170 | people | FR-PS26-15006 | 2026-12-23 |
+| lawbsch:nl-lei | Netherlands, Leiden University in The Hague, bachelor in public administration: open with any vwo profile or the first year of hbo, after a matching procedure; a specialisation from the first year | rule | text | NL-LEI-BK | 2026-12-23 |
+| lawbsch:uk-lse-ir | United Kingdom, London School of Economics, international relations: usual offer AAA; applications; intake | AAA; 830; 60 | grades; people | UK-LSE-IR | 2026-12-23 |
+| lawbsch:uk-fs | United Kingdom, Civil Service Fast Stream 2026, applications by first choice; recommended for appointment; success rate: all schemes 69,046, 703, 1.0; government policy 10,817, 225, 2.1; diplomatic and development 13,550, 21, 0.2; economics 1,196, 56, 4.7; social research 3,509, 12, 0.3; finance 4,023, 38, 0.9 | 69046; 703; 1.0; 10817; 225; 2.1; 13550; 21; 0.2; 1196; 56; 4.7; 3509; 12; 0.3; 4023; 38; 0.9 | people; % | UK-FS26 | 2026-12-23 |
+| lawbsch:fr-ira | France, regional institute of administration of Nantes 2026, which trains attachés of the state: competition for graduates 1,134 registered, 749 wrote the paper, 85 posts, one in 8.8 of those present; the paper is a note written from a file; marks from 5.01 to 17.81; for public staff 50 posts, one in 6.7; for people from other work 15 posts | 1134; 749; 85; 8.8; 5.01; 17.81; 50; 6.7; 15 | people; posts; marks | FR-IRA-NAN26 | 2026-12-23 |
+| lawbsch:uk-lse-pol | United Kingdom, London School of Economics, politics: usual offer AAA; applications; intake | AAA; 319; 37 | grades; people | UK-LSE-POL | 2026-12-23 |
+| lawbsch:us-hks | United States, Harvard Kennedy School, Master in Public Policy: two years; most students do an internship on policy in the summer between | 2 | years | US-HKS-MPP | 2026-12-23 |
+| lawbsch:id-pub | Indonesia, Universitas Indonesia 2026, applicants, places and % by national test and by the university's own test: public administration 1,018, 51, 5.01 and 1,573, 52, 3.31; tax administration 1,416, 50, 3.53 and 1,829, 51, 2.79 | 1018; 51; 5.01; 1573; 52; 3.31; 1416; 50; 3.53; 1829; 51; 2.79 | people; % | ID-UIKEK | 2026-12-23 |
+| lawbsch:id-pol | Indonesia, Universitas Indonesia 2026, the same for international relations 1,136, 19, 1.67 and 1,436, 18, 1.25; political science 737, 24, 3.26 and 1,073, 28, 2.61; economics 1,102, 45, 4.08 and 1,868, 58, 3.10; criminology 1,468, 23, 1.57 and 1,377, 32, 2.32 | 1136; 19; 1.67; 1436; 18; 1.25; 737; 24; 3.26; 1073; 28; 2.61; 1102; 45; 4.08; 1868; 58; 3.10; 1468; 23; 1.57; 1377; 32; 2.32 | people; % | ID-UIKEK | 2026-12-23 |
+| lawbsch:in-cse | India, Civil Services Examination 2022 (one examination for the administrative, foreign, police, revenue and other central services): 1,135,697 applied; 573,735 sat the first examination; 13,090 qualified for the main one; 2,525 interviewed; 1,020 recommended for 1,022 vacancies; main examination of nine papers and an interview | 1135697; 573735; 13090; 2525; 1020; 1022; 9 | people; papers | IN-UPSC-AR74 | 2026-12-23 |
+| lawbsch:fr-insp | France, INSP, entrance competitions 2025, general route: 2,612 registered, 1,492 sat all written papers, 60 admitted; competition for graduates 1,628 registered, 955 present, 65 at the oral, 27 places, one in 35; for public staff 609, 312, 52, 22 places, one in 15; third competition 207, 101, 5 places, one in 20; doctors 145, 109, 2 places, one in 54; an interview and a group exercise at the oral | 2612; 1492; 60; 1628; 955; 65; 27; 35; 609; 312; 52; 22; 15; 207; 101; 5; 20; 145; 109; 2; 54 | people; places | FR-INSP25 | 2026-12-23 |
+| lawbsch:fr-insp-or | France, INSP 2025, route for diplomacy with an eastern or African language (Orient): competition for graduates 304 registered, 144 present, 15 at the oral, 4 places; for public staff 60, 39, 10, 3 places; 8 admitted in all | 304; 144; 15; 4; 60; 39; 10; 3; 8 | people; places | FR-INSP25 | 2026-12-23 |
+| lawbsch:es-tac | Spain, higher corps of civil administrators of the State, call of December 2025: 146 places in open competition, 45 for serving staff; four papers: an essay of four hours, languages, four themes told aloud in an hour, a case or report of four hours; then a selective course | 146; 45; 4 | places; papers | ES-BOE25937 | 2026-12-23 |
+| lawbsch:br-cpnu | Brazil, second national unified competition 2025: 3,652 posts in 32 bodies, 3,144 of them for graduates; 761,545 people registered; nine blocks of posts; block 6, economic and social development, about 44,400 registered; fee 70 reais; an objective paper, then a written one | 3652; 32; 3144; 761545; 9; 44436; 70 | posts; people; BRL | BR-CPNU2 | 2026-12-23 |
+| lawbsch:br-cpnu2 | Brazil, same competition: 42,489 people were called to the written stage | 42489 | people | BR-CPNU2B | 2026-12-23 |
+| lawbsch:br-usp | Brazil, Universidade de São Paulo, places a year for 2027: management of public policies 120; international relations 60; economics in São Paulo 180; social sciences 210 | 120; 60; 180; 210 | places | BR-USP-27 | 2026-12-23 |
+| lawbsch:us-ucla | United States, UCLA, students moving there in 2025 after two years at another college, applicants and share admitted: political science 1,517, 34 %; economics 1,517, 16 %; public affairs 120, 46 %; global studies 152, 41 %; sociology 1,199, 41 %; geography 60, 62 %; international development studies 50, 32 % | 1517; 34; 1517; 16; 120; 46; 152; 41; 1199; 41; 60; 62; 50; 32 | people; % | US-UCLA | 2026-12-23 |

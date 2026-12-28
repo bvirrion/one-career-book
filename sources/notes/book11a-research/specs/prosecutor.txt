@@ -1,0 +1,207 @@
+META prosecutor|Prosecutor|24|prosec
+SHARED lawapay, lawasch, scipay, lawbpay, scideg, dev, barris
+CODES O*NET-SOC 23-1011.00; ISCO-08 2611; SOC 2020 2411; ROME K1904; CNO-11 2512; CBO 2422
+IMG prosecutor-hearing|A prosecutor addresses the court.
+PROMPT In a plain modern French criminal courtroom, a woman prosecutor of about forty-five of North African origin, in a black magistrate's robe with a white pleated band, stands at a raised light-wood desk at the side of the room and speaks with one hand resting on an open case file; an empty bench and a grey wall behind the desk, daylight from tall windows, serious attentive face, no readable text, no emblem, no flag, no screens, the other people only as soft shapes with their backs turned.
+ART a prosecutor
+PEOPLE prosecutors|46/82/65, 60/92/79, 44/84/64, 22/62/41, 20/58/36|111 10 121 9
+GL The job|Decides whether a suspected offence goes to court, directs the police inquiry in many countries and presents the case at the trial.|prosec:fr-parq, prosec:uk-role
+GL Route in|A law degree, then a public competition with a paid training course in France, Spain, Portugal and Indonesia; first work as a lawyer in Brazil and India; direct recruitment of lawyers in the United States and the United Kingdom.|lawasch:fr-enmc, prosec:es-conv, prosec:pt-cej, prosec:br-mt, prosec:in-app, prosec:uk-elig, prosec:us-bx
+GL Licence|Appointment by the state. In the United Kingdom also a practising certificate as solicitor or barrister, in the United States admission to the bar.|prosec:fr-parq, prosec:uk-elig, prosec:us-bx
+GL Pay|At the start from about \usd{7100} a year in Indonesia to about \usd{99000} in the Netherlands; ten years on, from about \usd{8900} in Indonesia to between \usd{97200} and \usd{165200} in the United States.|prosec:usa-pay, lawapay:nl-judge, prosec:id-est
+GL Hours|Office hours, court days and turns on call at night and at weekends.|prosec:es-cej, prosec:uk-direct, prosec:us-bx
+GL Status|Official of the state, in France under the authority of the minister of justice, in Spain in an autonomous service inside the judiciary.|prosec:fr-parq, prosec:es-role
+SEC job
+I A prosecutor acts for the public in criminal cases. The office reads what the police have found, decides whether there will be a trial and asks the court for a decision.|prosec:fr-parq, prosec:uk-role
+P The decision to charge|The prosecutor reads the reports of the police and the statements of victims and witnesses. Then comes a choice: to close the file, to ask for more inquiries, to settle the matter without a trial or to bring it to court.|prosec:fr-parq, prosec:uk-role
+P Directing the inquiry|In France the public prosecutor directs the work of the criminal police and can open a judicial investigation for serious and complex cases. In Saudi Arabia members of the prosecution carry out investigations themselves.|prosec:fr-parq, prosec:sa-role
+P In court|The prosecutor sets out the facts, questions witnesses and says which verdict and which sentence the law calls for. In France the prosecutor does not take part in the deliberation of the judges.|prosec:fr-parq, prosec:uk-role
+P Decisions on liberty|A prosecutor gives an opinion on bail and on detention before the trial. In Spain the control of prisoners on remand is part of the training of every new prosecutor.|prosec:uk-role, prosec:es-cej
+P Victims and witnesses|The office explains its decisions to victims and decides how vulnerable witnesses should be treated in court.|prosec:uk-role, prosec:uk-scot
+P After the judgment|The office can appeal. In France it sees to it that the sentence is carried out. In Saudi Arabia members of the prosecution visit prisons and hear the complaints of prisoners.|prosec:fr-parq, prosec:sa-role
+P Beyond crime|Prosecutors also act where the law protects people who cannot act for themselves: children, and adults with a disability. In Scotland they look into sudden deaths. Brazilian prosecutors have collective rights, such as those of consumers, as a subject of their entrance examination.|prosec:es-cej, prosec:uk-scot, prosec:br-mt
+P Fields|Large offices have sections for violence in the family, young offenders, organised crime, economic crime, cybercrime, the environment and road safety.|prosec:es-cej, prosec:us-bx
+P A hierarchy|French prosecutors work under the authority of the minister of justice, who gives general instructions and none in single cases. What they say at a hearing is free. In Spain the service has its own hierarchy under the prosecutor general.|prosec:fr-parq, prosec:es-role
+P Not the same as|A criminal defence lawyer (\cref{ch:criminal-defence-lawyer}) speaks for the accused. A judge decides. A barrister (\cref{ch:barrister}) in England may be instructed to present a prosecution case in court, and some are employed by the prosecution service.|prosec:uk-staff, barris:uk-pros
+SEC day
+P 8.30, the night's arrests|The prosecutor on duty telephones three police stations. One suspect is released, one will be brought to court today, and for the third the police must find a witness.|prosec:fr-parq, prosec:uk-direct
+P 9.30, files|Twelve new reports lie in the tray. For each there is a short note: close, ask for more, or charge.|prosec:fr-parq, prosec:uk-role
+P 11.00, a victim|A woman who has reported violence wants to know why the case takes so long. The prosecutor explains the next steps and the protection that can be requested.|prosec:uk-role
+P 13.30, the hearing|Nine cases are on the list. In each the prosecutor sums up the facts and proposes a sentence, and changes one proposal after hearing the accused.|prosec:fr-parq
+P 17.30, a long inquiry|With two investigators the prosecutor goes through the bank records of a fraud case and decides which accounts to ask for next.|prosec:fr-parq, prosec:es-cej
+P 22.00, on call|The telephone rings. There has been a serious accident, and the police ask whether the driver may be held.|prosec:us-bx, prosec:es-cej
+SEC routes
+I The route follows the legal system. Where prosecutors are magistrates, they are chosen by a competition at the start of the career. Elsewhere the state recruits lawyers.|lawasch:fr-enmc, prosec:es-conv, prosec:uk-elig, prosec:us-bx
+P France|Four years of study give access to the competition of the national school for judges and prosecutors (\loc{École nationale de la magistrature}). The course lasts 31 months, most of it in courts, and is paid. Graduates serve the state for at least ten years.|lawasch:fr-enmc, prosec:fr-enm
+P Netherlands|A master's in law with the subjects needed for the legal professions and at least two years of legal work outside the courts. The training lasts from 18 months to four years. Early on, the trainee must pass a test in a simulated hearing before appearing in court; it can be repeated once.|prosec:nl-train
+P Spain|A common state examination for judges and prosecutors, then a course at the centre for legal studies in Madrid: 20 weeks of theory and 22 weeks in prosecutors' offices in 2022.|prosec:es-conv, prosec:es-cej
+P Portugal|A law degree of the older five-year type or a degree with the taught part of a master's, or five years of legal work. The school for magistrates has two cycles, each of about ten months, followed by a year of supervised practice.|prosec:pt-cej
+P Brazil|A law degree, three years of legal work and a competition of the public ministry of a state or of the federation.|prosec:br-mt
+P India|For the assistant public prosecutors of Delhi: a law degree, three years at the bar and an age of at most 35. The selection is made by the Union Public Service Commission, and two years of probation follow.|prosec:in-app
+P Indonesia|A law degree, the entrance selection for civil servants and then the course for prosecutors, which lasted 134 days in 2026. The recruiting page gives a highest age of 24 at entry.|prosec:id-faq, prosec:id-pppj
+P United States|Law school and the bar. The office of the district attorney in the Bronx, New York, hires students in their last year and asks for three years of service.|lawasch:us-jd, prosec:us-bx
+P United Kingdom|A qualified solicitor or barrister applies for a post as Crown Prosecutor. The service also takes legal trainees. Scotland has a separate service with a two-year traineeship.|prosec:uk-elig, prosec:uk-car, prosec:uk-scot
+D1 Law degree;State/ examination;Course,/ 20 weeks;Office,/ 22 weeks|Judge@1;Prosecutor,/ 3rd category@3;Prosecutor,/ 2nd category@2|a>b,b>c,c>d,b~>e,d>f,f>g|Spain. The three papers are common to both careers; the mark decides who may choose first between judge and prosecutor.|prosec:es-conv, prosec:es-cej, prosec:es-pay
+ROUTE France|any degree of four years, \loc{ENM}|4 years + 31 months|public competition|lawasch:fr-enmc
+ROUTE Netherlands|law, work, \loc{officier van justitie}|4 to 5 years + 2, + 1.5 to 4|tests, assessment and interviews|prosec:nl-train, lawasch:nl-lei
+ROUTE Spain|law, \loc{abogado fiscal}|4 years + preparation + 10 months|public competition, 200 places|prosec:es-conv, prosec:es-cej
+ROUTE Portugal|law, \loc{procurador da República}|5 years + about 2, + 1|public competition, 89 places|prosec:pt-cej, prosec:pt-places
+ROUTE Brazil|law, \loc{promotor de justiça}|5 years + 3|public competition|lawasch:br-dir, prosec:br-mt
+ROUTE India|law, advocate, assistant public prosecutor|5 years + 3|public service commission|lawasch:in-aibe, prosec:in-app
+ROUTE Indonesia|law, \loc{jaksa}|4 years + service and 134 days|civil-service selection|prosec:id-faq, prosec:id-pppj
+ROUTE Saudi Arabia|law or sharia|\nodata|\nodata|lawasch:sa-exp
+ROUTE United States|J.D. and bar|7 years|direct recruitment|lawasch:us-jd, prosec:us-bx
+ROUTE United Kingdom|solicitor or barrister|3 years + 2|direct recruitment|lawasch:uk-qual, prosec:uk-elig
+SEC moving
+P Moving between countries|The office is a public one and is often reserved for citizens. Spain asks for Spanish nationality, the Bronx for citizenship of the United States. Mato Grosso in Brazil also admits Portuguese citizens with equal rights. The Crown Prosecution Service in England admitted nationals of the Commonwealth, of Switzerland and of the European Economic Area in its campaign of 2020.|prosec:es-conv, prosec:us-bx, prosec:br-mt, prosec:uk-elig
+SEC select
+P France|Of 2,209 people who sat the first competition for judges and prosecutors in 2025, 321 were admitted, among them 247 women.|lawasch:fr-enm
+P Spain|The first paper is a test of 100 questions in 2 hours 45 minutes. In the second and in the third the candidate speaks from memory for 60 minutes on five topics drawn by lot. The call of June 2026 had 375 places for judges and 200 for prosecutors.|prosec:es-conv
+P Portugal|Written papers, oral papers and a psychological examination. The call of 2026 had 89 places for prosecutors. More than a thousand people applied for all places for magistrates in 2025.|prosec:pt-cej, prosec:pt-places
+P Brazil|The state of Mato Grosso announced eight places and a reserve list in 2026. An objective paper of 100 questions is followed by written papers, an oral and an assessment of diplomas.|prosec:br-mt
+P Netherlands|Candidates pass a letter selection, an analytical test, interviews with a psychologist and a role play. Each year at most 48 to 54 trainees begin.|prosec:nl-train
+P What is looked for|Sound judgment, clear writing and speech, firmness, and respect for victims and for the accused alike. English applicants are tested on how they reach a legal decision and explain it.|prosec:uk-role, prosec:uk-scot
+SCH France|\loc{École nationale de la magistrature}|321 admitted of 2,209 who sat (2025)|lawasch:fr-enm
+SCH Netherlands|Leiden University, law|three-year bachelor, then a master's|lawasch:nl-lei
+SCH Spain|Centre for legal studies (\loc{CEJ}), Madrid|200 places (2026)|prosec:es-conv
+SCH Portugal|\loc{Centro de Estudos Judiciários}|89 places for prosecutors (2026)|prosec:pt-places
+SCH Brazil|Public universities, law|national test Enem or own examination|scideg:br-enem
+SCH India|National Law School, Bengaluru|310 places, common test CLAT|lawasch:in-nls
+SCH Indonesia|Universitas Indonesia, law|national test: 174 of 4,187 admitted|lawasch:id-ui
+SCH Saudi Arabia|Public universities, law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|Stanford Law School|5,832 applications, 315 offers (2026)|lawasch:us-stan
+SCH United Kingdom|London School of Economics, LLB|3,102 applications, 193 students (2025)|lawasch:uk-lse
+SEC pay
+MEASURE Pay before tax from public scales, counted from the appointment as prosecutor, after the training. Bonuses, duty turns and housing or city allowances are left out; the Indian figures include the dearness allowance. United States: federal prosecutors, by years of legal experience. United Kingdom: England and Wales outside London, 2024/25. Indonesia and Saudi Arabia are estimates.|lawapay:fr-mag-2, lawapay:nl-judge, prosec:es-pay, prosec:pt-scale, prosec:br-mpf, prosec:in-pay, prosec:usa-pay, prosec:uk-pay, prosec:id-est, prosec:sa-est
+P France|The index pay starts at \eur{2402} a month and reaches \eur{4179} after nine years. Bonuses come on top and are not in the table. During the course a trainee receives \eur{1897}.|lawapay:fr-mag-2, lawapay:fr-mag-t
+P Spain and Portugal|A new Spanish prosecutor has about \eur{59100} a year, and about \eur{74900} after promotion to the second category. A Portuguese one starts with \eur{3857} a month, paid 14 times, and moves up after seven and after eleven years. Prosecutors without a house of the state also receive a housing allowance, set at \eur{875} in the statute.|prosec:es-pay, prosec:pt-scale
+P Brazil|A new prosecutor of the federal district receives \brl{37766} a month and a federal prosecutor \brl{39753}. The highest pay in the public ministry, \brl{46366}, is that of the prosecutor general.|prosec:br-mpf
+P United States|Federal prosecutors with up to two years of experience are paid between \usd{63163} and \usd{107376}, those with nine years or more between \usd{97181} and \usd{165209}. An addition for the place of work follows, 17~\% in most of the country and 38~\% in New York. The Bronx pays \usd{90000} to a new lawyer who is admitted to the bar.|prosec:usa-pay, prosec:usa-loc, prosec:us-bx
+P United Kingdom|A Crown Prosecutor outside London earned \gbp{42320} to \gbp{46780} in 2024/25 and a senior one \gbp{54080} to \gbp{61650}. London pays more. There are no automatic yearly steps.|prosec:uk-pay, prosec:uk-prog
+SEC conditions
+COND On call.|Crimes happen at all hours. In England a special unit of more than 290 people takes charging decisions around the clock. In the Bronx prosecutors work evenings, nights and holidays in turn and may be called to a crime scene.|prosec:uk-direct, prosec:us-bx
+COND Workload.|France had 3.2 prosecutors for 100,000 inhabitants in 2022, against a European median of 11.2.|prosec:fr-cepej
+COND Security of the post.|French prosecutors can be moved without their consent, unlike judges. In Spain the 76 new prosecutors of 2025 found only ten permanent posts on offer; the other 66 began without a fixed place.|prosec:fr-parq, prosec:es-mem
+COND Well-being.|In the Crown Prosecution Service each employee lost 7.9 working days to sickness in 2025/26, against 8.4 in the whole civil service. Seven employees in ten are women.|prosec:uk-ar
+COND Limits on private life.|Indonesian applicants must be unmarried and remain so until they are confirmed as civil servants, and must meet a minimum height.|prosec:id-rules
+SEC leads
+D2 Crown/ Prosecutor;Senior Crown/ Prosecutor;Specialist/ Prosecutor;Senior/ Specialist|Crown/ Advocate;Legal/ Manager;Judge|b|The grades of the prosecution service in England and Wales. Dashed: advocacy in the higher courts, management and the bench.|prosec:uk-pay, barris:uk-pros
+P Higher posts|In France the career leads from deputy (\loc{substitut}) to vice-prosecutor and head of an office, or to the prosecution service of an appeal court. In Portugal the scale rises to index 240 for an assistant prosecutor general.|prosec:fr-parq, prosec:pt-scale
+P Moving between cases|After 18 to 24 months in the Bronx a prosecutor of minor offences can move to serious crime. Spanish prosecutors apply for posts in other cities; 608 changes of post were counted in 2025.|prosec:us-bx, prosec:es-mem2
+P Other professions|Years as a prosecutor count as experience for the lawyer's licence in Saudi Arabia. In England the bench is open to experienced barristers, and the lawyers of the prosecution service are solicitors or barristers.|lawasch:sa-exp, barris:uk-pros, prosec:uk-staff
+REL Criminal defence lawyer|(\cref{ch:criminal-defence-lawyer})|the other side of the same trial.
+REL Barrister|(\cref{ch:barrister})|pleading in the higher courts of England.
+REL Judge|(\cref{ch:judge})|the decision in the case.
+REL Human rights lawyer|(\cref{ch:human-rights-lawyer})|people against the state.
+REL Police detective|(Book 14)|the inquiry on the ground.
+S PROS-FR-PARQ|Ministère de la justice, Les magistrats du parquet|https://www.justice.gouv.fr/justice-france/acteurs-justice/magistrats/magistrats-du-parquet
+S PROS-FR-EJ|European e-Justice Portal, Initial training of judges and prosecutors, France|https://e-justice.europa.eu/topics/training-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-judges-and-prosecutors-european-union/fr_en
+S PROS-FR-CEPEJ|Ministère de la justice, Publication du rapport 2024 de la CEPEJ|https://www.justice.gouv.fr/actualites/espace-presse/publication-du-rapport-2024-commission-europeenne-levaluation-systemes-judiciaires
+S PROS-NL-EJ|European e-Justice Portal, Basisopleiding van rechters en openbare aanklagers, Netherlands|https://e-justice.europa.eu/topics/training-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-judges-and-prosecutors-european-union/nl_nl
+S PROS-ES-CONV|BOE-A-2026-12918, call for the judicial and prosecution careers, 4 June 2026|https://www.boe.es/boe/dias/2026/06/15/pdfs/BOE-A-2026-12918.pdf
+S PROS-ES-EJ|European e-Justice Portal, Initial training of judges and prosecutors, Spain|https://e-justice.europa.eu/topics/training-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-judges-and-prosecutors-european-union/es_en
+S PROS-ES-MJ|Ministerio de Justicia (Spain), Carrera Fiscal|https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-convocatorias-perfiles/carrera-fiscal
+S PROS-ES-L31|Ley 31/2022, budget of 2023, article 28|https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-22128
+S PROS-ES-RDL4|Real Decreto-ley 4/2024, article 6|https://www.boe.es/buscar/act.php?id=BOE-A-2024-12944
+S PROS-ES-RDL14|Real Decreto-ley 14/2025, pay of the public sector 2025 and 2026|https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24445
+S PROS-ES-R24|Secretaría de Estado de Presupuestos y Gastos, resolutions of 5 October 2023 and 7 February 2024, the two further rises of 0.5 %|https://www.boe.es/buscar/doc.php?id=BOE-A-2024-2324
+S PROS-ES-MEM|Fiscalía General del Estado, Memoria 2026, chapter I, 5.6|https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_I/cap_I_5_6.html
+S PROS-ES-MEM7|Fiscalía General del Estado, Memoria 2026, chapter I, 5.7|https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_I/cap_I_5_7.html
+S PROS-PT-EJ|European e-Justice Portal, Formação inicial de juízes e procuradores, Portugal|https://e-justice.europa.eu/topics/training-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-judges-and-prosecutors-european-union/pt_pt
+S PROS-PT-GOV|Governo de Portugal, Criadas 215 novas vagas para formação de magistrados (2026)|https://portugal.gov.pt/gc25/comunicacao/noticias/criadas-215-novas-vagas-para-formacao-de-magistrados
+S PROS-PT-SIM|Simula.pt, Quanto ganha um procurador do Ministério Público (scale of annex II of the statute, 2026)|https://simula.pt/artigos/quanto-ganha-procurador-ministerio-publico/
+S PROS-BR-MT|Ministério Público de Mato Grosso, edital no. 1/2026, promotor de justiça substituto|https://conhecimento.fgv.br/sites/default/files/concursos/edital-mpmt-17.03.pdf
+S PROS-BR-MPF|Ministério Público Federal, Tabela do subsídio mensal dos membros do Ministério Público da União|https://transparencia.mpf.mp.br/conteudo/gestao-de-pessoas/plano-de-carreira/tabelas-procuradores-2015_2025-lei-14521-de-22-11-2023.pdf
+S PROS-IN-APP|Government of Delhi, Directorate of Prosecution, Assistant Public Prosecutor Recruitment Rules, 2025|https://prosecution.delhi.gov.in/sites/default/files/Prosecution/RR/rrapp.pdf
+S PROS-ID-FAQ|Kejaksaan RI, recruitment channel, FAQ (2026)|https://rekrutmen.kejaksaan.go.id/faq
+S PROS-ID-PPPJ|Badan Diklat Kejaksaan RI, opening of the course for prosecutors, 14 July 2026|https://badiklat.kejaksaan.go.id/berita/s/badiklat-kejaksaan-ri-resmi-buka-pppj-angkatan-83-gelombang-ii-124d1
+S PROS-ID-C24|Kejaksaan RI, announcement of the civil-service selection 2024 (copy at Universitas Gadjah Mada)|https://deb.sv.ugm.ac.id/wp-content/uploads/sites/98/2024/08/CPNS-KEJAKSAAN-2024.pdf
+S PROS-ID-P117|Perpres 117/2014, functional allowance of prosecutors|https://jdih.bkn.go.id/common/dokumen/PERPRES%20NOMOR%20117%20TAHUN%202014%20-%20TUNJANGAN%20JF%20JAKSA.pdf
+S PROS-ID-K4|Peraturan Kejaksaan 4/2020, performance allowance by job class|https://peraturan.bpk.go.id/Download/163050/Peraturan%20Kejaksaan%20Nomor%204%20Tahun%202020.pdf
+S PROS-SA-CRIM|Saudi Arabia, Law of Criminal Procedure (English text, Ministry of Investment)|https://misa.gov.sa/app/uploads/2025/07/Law-of-Criminal-Procedure.pdf
+S PROS-US-AD|United States Department of Justice, pay plan of the Assistant United States Attorneys, 2025|https://www.justice.gov/usao/career-center/salary-information/administratively-determined-pay-plan-charts
+S PROS-US-BX|Bronx District Attorney, entry-level Assistant District Attorney, autumn 2027|https://cityjobs.nyc.gov/job/fall-2027-assistant-district-attorney-in-bronx-jid-46327
+S PROS-UK-PACK|Crown Prosecution Service, Crown Prosecutor candidate pack (2020)|https://www.cps.gov.uk/sites/default/files/documents/publications/Crown-Prosecutor-Candidate-Information-Pack.pdf
+S PROS-UK-FOI|Crown Prosecution Service, Breakdown of CPS legal staff, with the pay ranges of 2024/25|https://www.cps.gov.uk/foi/2025/breakdown-cps-legal-staff
+S PROS-UK-DATA|Crown Prosecution Service, CPS staffing data as at March 2025|https://www.cps.gov.uk/foi/2025/cps-staffing-data-march-2025
+S PROS-UK-CAR|Crown Prosecution Service, Careers|https://www.cps.gov.uk/careers-crown-prosecution-service
+S PROS-UK-AR|Crown Prosecution Service, Annual report and accounts 2025--26|https://assets.publishing.service.gov.uk/media/6abbc6f9f7702c86e39f51b3/CPS_Annual_Report_and_Accounts_2025-26.pdf
+S PROS-UK-SCOT|Crown Office and Procurator Fiscal Service, Legal traineeships; application pack for procurator fiscal deputes|https://www.copfs.gov.uk/media/szmp3ip2/procurator-fiscal-depute-aberdeen-application-pack.docx
+R fr-parq|France, prosecutors: magistrates who ask for the application of the law and conduct the prosecution; may close a case, open a judicial investigation for serious or complex crimes, direct the criminal police, speak at the hearing without taking part in the deliberation, propose a sentence, see to its execution; appointed by the president on the proposal of the minister; under the authority of the minister, general instructions only; free speech at the hearing; may be moved without consent; substitut, vice-procureur, procureur adjoint, procureur, appeal-court posts|rule|text|PROS-FR-PARQ
+R fr-enm|France, national school: about 70 % of the training in placements, mostly in court; trainees are paid and undertake to serve the state for at least ten years|70; 10|%; years|PROS-FR-EJ
+R fr-cepej|France 2022: prosecutors per 100,000 inhabitants; European median|3.2; 11.2|prosecutors per 100,000 people|PROS-FR-CEPEJ
+R nl-train|Netherlands, trainee prosecutor: master's in law with the subjects for the legal professions, at least two years of legal work outside the courts; letter selection, analytical test, psychologist, role play, interviews; training 18 months to four years; test in a simulated hearing before appearing in court, one repeat; at most 48 to 54 trainees a year; work placement on ordinary, then serious cases|2; 18--48; 48--54|years; months; people a year|PROS-NL-EJ
+R es-conv|Spain, call of June 2026: places for judges; for prosecutors; first paper, 100 questions in 165 minutes; second and third papers, five topics each, 60 minutes, spoken; Spanish nationality|375; 200; 100; 165; 60|places; places; questions; minutes; minutes|PROS-ES-CONV
+R es-cej|Spain, training of new prosecutors at the centre for legal studies, 2022: theory 20 weeks; placement 22 weeks; modules on criminal procedure, minors, disability, violence against women, economic crime, computer crime, environment, road safety; compulsory duties: on-call service, hearings, control of remand prisoners; the mark orders the choice between judge and prosecutor|20; 22|weeks|PROS-ES-EJ
+R es-role|Spain, prosecution service: part of the judiciary with autonomy, own organs, acts under unity and hierarchy, impartial, prosecutor general assisted by a council|rule|text|PROS-ES-MJ
+R es-pay|Spain, computed for 2026: base pay of 2023 (abogado fiscal 20,878.44; fiscal 23,861.76 in twelve months) raised by the two further rises of 0.5 % for 2023 (x 1.035/1.025) and x 1.025 x 1.025 x 1.015, 14 payments, plus 12 supplements of lawapay:es-judge-dest x 1.015; service supplement of 5 % of the entry base every three years. New prosecutor of the third category 59,134.21; with one supplement 60,445.64; second category, group 4, one supplement 74,940.71; three supplements 77,563.57; group 3, three supplements 81,363.24|see quantity|EUR a year|PROS-ES-L31;PROS-ES-RDL4;PROS-ES-RDL14;PROS-ES-R24
+R es-mem|Spain 2025: new prosecutors; women; men; without a fixed post; permanent posts offered|76; 59; 17; 66; 10|people|PROS-ES-MEM
+R es-mem2|Spain 2025: changes of post; share of the service|608; 21.65|changes; %|PROS-ES-MEM7
+R pt-cej|Portugal, school for magistrates: law degree of five years, or degree with the taught part of a master's or doctorate, or degree with five years of legal work; written papers, oral papers, psychological examination; first cycle 15 September to 15 July, second cycle 1 September to 15 July, supervised practice of 12 months|10; 10; 12|months|PROS-PT-EJ
+R pt-places|Portugal 2026: places for judges of the general courts; prosecutors; administrative courts; candidates in 2025|79; 89; 47; 1000|places; places; places; people (more than)|PROS-PT-GOV
+R pt-scale|Portugal 2026, prosecutors, base a month, 14 payments: supervised practice 2,857.28; from taking office 3,857.33 (index 135); 7 years 4,428.78 (155); 11 years, or 5 years with the mark Bom in a general court 5,000.24 (175); assistant prosecutor general index 240; housing compensation 875|see quantity|EUR a month|PROS-PT-SIM
+R br-mt|Brazil, Mato Grosso, call of 2026: places; first pay; three years of legal work; objective paper of 100 questions (constitutional, civil, criminal law, collective protection, children and youth), written papers, oral, diplomas; Brazilian or Portuguese nationality with equal rights|8; 37765.55; 3; 100|places; BRL a month; years; questions|PROS-BR-MT
+R br-mpf|Brazil, public ministry of the Union, all-in pay from February 2025: promotor adjunto of the federal district; procurador da República and promotor; procurador regional; subprocurador-geral; ceiling|37765.56; 39753.22; 41845.49; 44047.88; 46366.19|BRL a month|PROS-BR-MPF
+R in-app|India, Delhi, rules of 2025, assistant public prosecutor: posts; pay level; age limit; law degree and three years at the bar; probation of two years; chosen by the Union Public Service Commission|265; 10; 35; 3; 2|posts; level; years; years; years|PROS-IN-APP
+R in-pay|India, computed (from prosec:in-app, scipay:in-l10, lawbpay:in-da): level 10 with 63 % dearness allowance, cells 1; 3; 4; 6; 11|91443; 96985; 99919; 105950; 122902|INR a month|PROS-IN-APP
+R id-faq|Indonesia 2026: prosecutor, first expert grade: law degree; highest age at entry|24|years|PROS-ID-FAQ
+R id-pppj|Indonesia, course for prosecutors, 14 July to 26 November 2026: length; participants|134; 507|days; people|PROS-ID-PPPJ
+R id-rules|Indonesia, selection of 2024: unmarried until confirmed as civil servant; height at least 160 cm for men, 155 cm for women; grade average at least 3.00; English test|160; 155; 3.00|cm; cm; mark|PROS-ID-C24
+R id-tunj|Indonesia, functional allowance of prosecutors a month: III/a 2,400,000; III/b 3,000,000; III/c 3,600,000; III/d 4,200,000; IV/a 6,000,000|2400000--6000000|IDR a month|PROS-ID-P117
+R id-tukin|Indonesia, prosecution service, performance allowance a month by job class: 7 3,915,950; 8 4,595,150; 9 5,079,200; 10 5,979,200; 11 8,757,600|3915950--8757600|IDR a month|PROS-ID-K4
+R id-est|Indonesia, estimate: basic pay (scipay:id-pns3) + functional allowance (prosec:id-tunj) + performance allowance of a job class chosen by this book (prosec:id-tukin): III/a, class 8 9,780,850; after two years 9,868,650; III/b, classes 8 and 9 10,684,450--11,168,500; III/c, classes 9 to 11 12,213,100--15,891,500|9780850; 9868650; 10684450--11168500; 12213100--15891500|IDR a month|PROS-ID-K4;PROS-ID-P117
+R sa-role|Saudi Arabia, the prosecution starts and pursues the criminal action before the courts, investigates, may search and detain within limits, and its members visit prisons and hear complaints of prisoners|rule|text|PROS-SA-CRIM
+R sa-est|Saudi Arabia, estimate: the scale of prosecutors was not found in an official text; grades 8 to 10 of the general civil service at the same year (scipay:sa-g8, scipay:sa-g10)|8010--10275; 8840--11805; 10085--12825; 12160--15375|SAR a month|SA-PSAU-GEN
+R usa-pay|United States, Assistant United States Attorneys, scale of January 2025 without locality pay: up to 2 years; 3 to 4 years; 5 years; 9 years and more|63163--107376; 67863--115369; 72918--123959; 97181--165209|USD a year|PROS-US-AD
+R usa-loc|United States, locality addition 2025: rest of the country; New York; highest total|17.06; 37.95; 191800|%; %; USD a year|PROS-US-AD
+R us-bx|United States, Bronx, entry-level prosecutors: not yet admitted; admitted to the bar; service of three years; evening, night, weekend and holiday duty, calls to crime scenes; from minor to serious crime after 18 to 24 months; bureaus for domestic violence and special victims; citizenship|85000; 90000; 3|USD a year; USD a year; years|PROS-US-BX
+R uk-role|England and Wales, Crown Prosecutor: advise the police on charges, decide on the evidence whether to go on, choose witnesses, bail, pleas, explain decisions to victims, witnesses and police, present cases; tested on decisions, communication, legal intellect|rule|text|PROS-UK-PACK
+R uk-elig|England and Wales, campaign of 2020: practising certificate or eligible for one, law degree or conversion, professional course and traineeship; nationals of the United Kingdom, the European Economic Area, Switzerland and the Commonwealth|rule|text|PROS-UK-PACK
+R uk-pay|England and Wales outside London, 2024/25: Crown Prosecutor; Senior Crown Prosecutor; Specialist Prosecutor; Senior Specialist Prosecutor; London, Crown Prosecutor|42320--46780; 54080--61650; 63370--73550; 74560--84870; 44570--49030|GBP a year|PROS-UK-FOI
+R uk-staff|England and Wales, March 2025: solicitors employed; barristers employed as Crown Advocates; barristers in other posts|2409; 129; 440|people|PROS-UK-FOI
+R uk-prog|England and Wales: no formal pay progression; discretionary rises after yearly bargaining|rule|text|PROS-UK-DATA
+R uk-car|England and Wales: legal traineeships to become a solicitor or barrister; recruitment of Crown Prosecutors and Senior Crown Prosecutors; 25 days of leave, 30 after five years|25; 30|days|PROS-UK-CAR
+R uk-direct|England and Wales 2025/26, unit for charging decisions at all hours: staff (more than); cases|290; 87000|people; cases|PROS-UK-AR
+R uk-ar|England and Wales 2025/26, prosecution service: working days lost to sickness per employee; civil service; women among all employees|7.9; 8.4; 70|days; days; %|PROS-UK-AR
+R uk-scot|Scotland, the only prosecution service: decides on reports of the police, investigates sudden and unexplained deaths, supports victims and witnesses; two-year traineeship to qualify as a solicitor; good judgement, advocacy|2|years|PROS-UK-SCOT
+CSV
+fr,0,2402.32,2402.32,month,12,2024,S,base,lawapay:fr-mag-2,"Index pay without bonuses, from the first step of the published grid.",
+fr,2-3,2865.06,3081.66,month,12,2024,S,base,lawapay:fr-mag-2,,
+fr,5,3485.33,3485.33,month,12,2024,S,base,lawapay:fr-mag-2,,
+fr,10,4179.44,4179.44,month,12,2024,S,base,lawapay:fr-mag-2,,
+nl,0,7302.91,7302.91,month,12,2024,S,base,lawapay:nl-judge,"Category 9 of the scale of judges and prosecutors, without holiday and year-end pay.",
+nl,2-3,7764.51,7995.31,month,12,2024,E,base,lawapay:nl-judge,,"equal yearly steps between the first and the last amount"
+nl,5,8456.91,8456.91,month,12,2024,E,base,lawapay:nl-judge,,the same
+nl,10,9380.31,9380.31,month,12,2024,S,base,lawapay:nl-judge,,
+es,0,59134.21,59134.21,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,"Third category in a small group of towns; second category after promotion.",
+es,2-3,59134.21,60445.64,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,,
+es,5,60445.64,74940.71,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,,
+es,10,77563.57,81363.24,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,,
+pt,0,3857.33,3857.33,month,14,2026,S,base,prosec:pt-scale,"Scale of the statute, without the housing allowance.",
+pt,2-3,3857.33,3857.33,month,14,2026,S,base,prosec:pt-scale,,
+pt,5,3857.33,5000.24,month,14,2026,S,base,prosec:pt-scale,,
+pt,10,4428.78,5000.24,month,14,2026,S,base,prosec:pt-scale,,
+br,0,37765.55,39753.22,month,13,2026,S,base,prosec:br-mt prosec:br-mpf,"Substitute prosecutor of a state, and federal prosecutor.",
+br,2-3,37765.55,39753.22,month,13,2026,S,base,prosec:br-mt prosec:br-mpf,,
+br,5,39753.22,39753.22,month,13,2026,S,base,prosec:br-mpf,,
+br,10,39753.22,41845.49,month,13,2026,S,base,prosec:br-mpf,,
+in,0,91443,91443,month,12,2026,S,base,prosec:in-pay prosec:in-app,"Assistant public prosecutors of Delhi, level 10, with dearness allowance.",
+in,2-3,96985,99919,month,12,2026,S,base,prosec:in-pay prosec:in-app,,
+in,5,105950,105950,month,12,2026,S,base,prosec:in-pay prosec:in-app,,
+in,10,122902,122902,month,12,2026,S,base,prosec:in-pay prosec:in-app,,
+id,0,9780850,9780850,month,12,2024,E,base,prosec:id-est prosec:id-tunj prosec:id-tukin scipay:id-pns3,"Basic pay and two allowances; the job class behind the second allowance is assumed.",job class 8 assumed
+id,2-3,9868650,9868650,month,12,2024,E,base,prosec:id-est prosec:id-tunj prosec:id-tukin scipay:id-pns3,,job class 8 assumed
+id,5,10684450,11168500,month,12,2024,E,base,prosec:id-est prosec:id-tunj prosec:id-tukin scipay:id-pns3,,job classes 8 and 9 assumed
+id,10,12213100,15891500,month,12,2024,E,base,prosec:id-est prosec:id-tunj prosec:id-tukin scipay:id-pns3,,job classes 9 to 11 assumed
+sa,0,8010,10275,month,12,2026,E,base,prosec:sa-est scipay:sa-g8 scipay:sa-g10,"The own scale of prosecutors was not found: grades 8 to 10 of the general civil service.",grades 8 and 10 of the general scale
+sa,2-3,8840,11805,month,12,2026,E,base,prosec:sa-est scipay:sa-g8 scipay:sa-g10,,the same
+sa,5,10085,12825,month,12,2026,E,base,prosec:sa-est scipay:sa-g8 scipay:sa-g10,,the same
+sa,10,12160,15375,month,12,2026,E,base,prosec:sa-est scipay:sa-g8 scipay:sa-g10,,the same
+us,0,63163,107376,year,,2025,S,base,prosec:usa-pay,"Federal prosecutors by years of legal experience, without the addition for the place of work.",
+us,2-3,67863,115369,year,,2025,S,base,prosec:usa-pay,,
+us,5,72918,123959,year,,2025,S,base,prosec:usa-pay,,
+us,10,97181,165209,year,,2025,S,base,prosec:usa-pay,,
+uk,0,42320,46780,year,,2024,S,base,prosec:uk-pay,"Crown Prosecutor, Senior Crown Prosecutor, Specialist Prosecutor, placed by this book.",
+uk,2-3,46780,54080,year,,2024,S,base,prosec:uk-pay,,
+uk,5,54080,61650,year,,2024,S,base,prosec:uk-pay,,
+uk,10,63370,73550,year,,2024,S,base,prosec:uk-pay,,

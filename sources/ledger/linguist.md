@@ -1,0 +1,56 @@
+# Ledger --- Linguist (prefix `lingui`), Book 12, no. 38 of half B, written 2026-12-23
+
+Shared rows: `study-us-bls-9-14.md` (bls), `study-sciences-pay.md` (scipay), `study-12b-schools.md` (humbsch), `mathematician.md` (math, Book 7), `historian.md` (histor), `university-lecturer.md` (univlec, half A).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-PROSP-LEX | Prospects, job profile lexicographer | https://www.prospects.ac.uk/job-profiles/lexicographer |
+| UK-PROSP-LING | Prospects, what can I do with a linguistics degree?, April 2026 | https://www.prospects.ac.uk/careers-advice/what-can-i-do-with-my-degree/linguistics |
+| FR-ORL-LING | Université d'Orléans, maître de conférences in sociolinguistics, 2026 | https://www.univ-orleans.fr/upload/public/2026-03/260592_Poste_MCF_2026%2007%20UFR%20LLSH%20LLL_0.pdf |
+| FR-UPC-LING | Université Paris Cité, maître de conférences in languages for special purposes and language processing, 2026 | https://u-paris.fr/wp-content/uploads/2026/03/PhaRe_FichePoste_16479_20260125_161500.pdf |
+| FR-CNU-07 | Ministry of higher education, demographic sheet of section 07, language sciences, October 2026 | https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-12/07.pdf |
+| NL-LEI-LING | Universiteit Leiden, assistant professor of Dutch linguistics, June 2026 (AcademicTransfer) | https://www.academictransfer.com/362149/ |
+| NL-LEI-MOR | Leiden University, postdoctoral researcher in computational linguistics, October 2026 (AcademicTransfer) | https://www.academictransfer.com/nl/jobs/364368/postdoctoral-researcher-computational-linguistics-morphology-and-constructicography-of-dutch |
+| NL-FRY | Fryske Akademy, two doctoral researchers in linguistics, August 2026 (AcademicTransfer) | https://www.academictransfer.com/nl/jobs/363275/twee-promovendi-in-de-taalkunde |
+| NL-RAD-NLP | Radboudumc, researcher in natural language processing, 2026 (AcademicTransfer) | https://www.academictransfer.com/en/jobs/363252/staff-researcher-nlp-expert |
+| BR-GOELDI | Museu Paraense Emilio Goeldi, Edital 01/2024, researchers | https://ceps.ufpa.br/images/conteudo/ConcursoPublico/goeldi_01-2024_pesquisador/Edital_Pesquisador_Museu%20Goeldi_Retificado.pdf |
+| BR-FAPESP-LC | Agencia FAPESP, technical training in computational linguistics at Unicamp, March 2026 | https://agencia.fapesp.br/treinamento-tecnico-em-linguistica-computacional-na-unicamp/57584 |
+| IN-CIIL-393 | Central Institute of Indian Languages, junior resource person (academic) II, 2026 | https://apply.ciil.org/single_jobs/393 |
+| IN-CIIL-392 | Central Institute of Indian Languages, junior resource person (academic) I, 2026 | https://apply.ciil.org/single_jobs/392 |
+| IN-CIIL-435 | Central Institute of Indian Languages, project posts on adult literacy, 2026 | https://apply.ciil.org/single_jobs/435 |
+| US-NSA-LANG | USAJOBS, Department of Defense, multidisciplined language analyst, 2026 | https://www.usajobs.gov/job/888109500 |
+| UL-CURAJ | Central University of Rajasthan, Advertisement 4502 of 20 April 2026 for 24 teaching positions | https://www.curaj.ac.in/sites/default/files/Advertisement%20No.%204502%20dated%2020%20April,%202026%20for%2024%20teaching%20positions%20(2).pdf |
+| ONET-LW-251123 | O*NET OnLine, 25-1123.00 English Language and Literature Teachers, Postsecondary, national wages, May 2025 (U.S. Bureau of Labor Statistics) | https://www.onetonline.org/link/localwages/25-1123.00 |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| lingui:uk-lex | United Kingdom, lexicographers: search large collections of texts and transcripts (corpus) for evidence of meanings and usage; decide on new entries, revise old ones, write short definitions, rank meanings, keep to the style rules; bilingual dictionaries need translation; dictionaries read by machines are made with computational linguists and data scientists; many are freelance; usual hours 9 to 5; few publishers, strong competition | list | text | UK-PROSP-LEX | 2026-12-23 |
+| lingui:uk-lexpay | United Kingdom, lexicographers: assistant editors 20,000 to 30,000; with experience or as senior editor 25,000 to 40,000; highly experienced or managing editor up to 60,000; freelance 20 to 50 an hour | 20000-30000; 25000-40000; 60000; 20-50 | GBP a year; GBP an hour | UK-PROSP-LEX | 2026-12-23 |
+| lingui:uk-deg | United Kingdom, linguistics graduates: the subject deals with the science, function and evolution of language; careers from teaching and marketing to research and data science; lexicographer and speech and language therapist among the directly related jobs; master's in applied or forensic linguistics | list | text | UK-PROSP-LING | 2026-12-23 |
+| lingui:fr-orl | France, Orléans, lecturer in sociolinguistics, 2026: laboratory with colleagues in Tours and of the national library that collects, processes, analyses and archives recordings of spoken language; long survey of speech in the town; teaching from the first year to the doctorate: sociolinguistics, field work, surveys, corpora, language policy | list | text | FR-ORL-LING | 2026-12-23 |
+| lingui:fr-upc | France, Université Paris Cité, lecturer, 2026: languages for special purposes, natural language processing and artificial intelligence; describe, model or assist the production of specialised texts; teaching with corpora and critical use of digital tools | list | text | FR-UPC-LING | 2026-12-23 |
+| lingui:fr-cnu | France, language sciences, section 07 of the national council of universities, end of 2025: 262 professors and 505 maîtres de conférences; from 2021 to 2025 165 posts of maître de conférences were published, with 1,867 applications, 11.3 a post, 160 filled | 262; 505; 165; 1867; 11.3; 160 | people; posts; applications | FR-CNU-07 | 2026-12-23 |
+| lingui:nl-lei | Netherlands, Leiden, assistant professor of Dutch linguistics, August 2026: teaches at bachelor's and master's level, supervises theses and internships, own research, applications for funds; doctorate in the linguistics of Dutch; 0.6 of full time; 4,728 to 6,433 a month at full time, scale 11, or start in scale 10 | 0.6; 4728; 6433 | share; EUR a month | NL-LEI-LING | 2026-12-23 |
+| lingui:nl-mor | Netherlands, Leiden, postdoctoral researcher, from January 2027: team of three builds a digital network of Dutch words and patterns of word formation with the national institute for the Dutch language; finds, tests and develops digital tools, among them language models, for classification and annotation; doctorate in linguistics; from 4,925 a month | 3; 4925 | people; EUR a month | NL-LEI-MOR | 2026-12-23 |
+| lingui:nl-fry | Netherlands, Leeuwarden and Groningen, two doctoral researchers, October 2026: one on sentence structure and word forms in West, East and North Frisian, one on new maps of dialects in Friesland; four years; 3,059 a month in the first year to 3,881 in the last | 4; 3059; 3881 | years; EUR a month | NL-FRY | 2026-12-23 |
+| lingui:nl-nlp | Netherlands, Nijmegen university hospital, 2026: language processing on the notes in patient files of people with an intellectual disability, to find infections and swallowing problems earlier | list | text | NL-RAD-NLP | 2026-12-23 |
+| lingui:br-goeldi | Brazil, Museu Goeldi in Belém, Edital 01/2024, one researcher in linguistics: documents and analyses indigenous languages of the Amazon; field research; sounds, sentences, meanings, dictionaries, narratives; keeps and enlarges the museum's collection of recordings; trains indigenous researchers; doctorate and at least six months of field work in villages | 1; 6 | post; months | BR-GOELDI | 2026-12-23 |
+| lingui:br-goeldipay | Brazil, the same: researcher Adjunto I, 40 hours: basic pay 6,710.29, supplement for a doctorate 5,412.57, performance bonus up to 2,152.00, together 14,274.86 (figures of May 2023) | 6710.29; 5412.57; 2152.00; 14274.86 | BRL a month | BR-GOELDI | 2026-12-23 |
+| lingui:br-fap | Brazil, Unicamp, 2026, grant for computational linguistics in a project on academic writing: graduates with at least five years of experience or a doctorate; 40 hours; 9,760 a month | 5; 9760 | years; BRL a month | BR-FAPESP-LC | 2026-12-23 |
+| lingui:in-ciil2 | India, Central Institute of Indian Languages at Mysuru, 2026, junior resource person II: master's in linguistics, applied linguistics or an Indian language with 55 per cent; translation, glossaries, editing of machine or human translations; 42,931 a month; contract | 55; 42931 | per cent; INR a month | IN-CIIL-393 | 2026-12-23 |
+| lingui:in-ciil1 | India, the same institute, junior resource person I, 2026: master's in linguistics, an Indian language or translation studies with 55 per cent and three years of experience; two or more languages; seven posts; 46,236 a month; contract for the national translation mission | 3; 7; 46236 | years; posts; INR a month | IN-CIIL-392 | 2026-12-23 |
+| lingui:in-ciil3 | India, the same institute, project on adult literacy, 2026: master's in linguistics, applied linguistics, education or a social science; field work at Mysuru, Delhi or Roorkee, academic writing; 37,000 a month; temporary | 37000 | INR a month | IN-CIIL-435 | 2026-12-23 |
+| lingui:us-nsa | United States, National Security Agency, language analysts, called linguists there, 2026: transcribe, translate and analyse messages in foreign languages, report on them; a training programme of up to three years with four to five stations; bachelor's degree without experience for the first grade; security clearance; 50,460 to 187,093 a year from the first to the senior grades | 3; 4-5; 50460; 187093 | years; stations; USD a year | US-NSA-LANG | 2026-12-23 |
+| lingui:in-est-10 | Estimate, India, 10 years: five yearly increments of 3 per cent on the first cell of academic level 10 | 66800 | INR a month | UL-CURAJ | 2026-12-23 |
+| lingui:us-pct | English Language and Literature Teachers, Postsecondary, United States, May 2025: 10th, 25th, 50th, 75th percentile of yearly wages; commissions counted, year-end bonuses and overtime premiums not (loanoff:us-method) | 48270; 60900; 78760; 103130 | USD a year | ONET-LW-251123 | 2026-12-24 |
+| lingui:us-est-0 | Estimate, United States, 0 years: 10th percentile of lingui:us-pct | 48270 | USD a year | ONET-LW-251123 | 2026-12-24 |
+| lingui:us-est-2-3 | Estimate, United States, 2--3 years: 25th percentile of lingui:us-pct | 60900 | USD a year | ONET-LW-251123 | 2026-12-24 |
+| lingui:us-est-5 | Estimate, United States, 5 years: 50th percentile of lingui:us-pct | 78760 | USD a year | ONET-LW-251123 | 2026-12-24 |
+| lingui:us-est-10 | Estimate, United States, 10 years: 75th percentile of lingui:us-pct | 103130 | USD a year | ONET-LW-251123 | 2026-12-24 |
+| lingui:br-est-2-3 | Estimate, Brazil, 2--3 years: first step of lingui:br-goeldipay kept, no later step in the source | 14274.86 | BRL a month | BR-GOELDI | 2026-12-24 |
+| lingui:br-est-5 | Estimate, Brazil, 5 years: first step of lingui:br-goeldipay kept, no later step in the source | 14274.86 | BRL a month | BR-GOELDI | 2026-12-24 |
+| lingui:br-est-10 | Estimate, Brazil, 10 years: first step of lingui:br-goeldipay kept, no later step in the source | 14274.86 | BRL a month | BR-GOELDI | 2026-12-24 |

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,32280,32280,year,,2025,S,total,humapay:fr-pe-start,"Statutory pay at the start with the allowances of every teacher; then the usual pay band of the profession by age (27 to 30, 27 to 34, 35 to 38, for a first post at about 25).",
+fr,2-3,30000,34999,year,,2023,O,total,primtea:fr-insee,,
+fr,5,30000,34999,year,,2023,O,total,primtea:fr-insee,,
+fr,10,35000,39999,year,,2023,O,total,primtea:fr-insee,,
+nl,0,3665,3665,month,12,2026,A,base,humapay:nl-po-l,"Scale LB, one step a year; holiday and year-end payments left out.",
+nl,2-3,3867,3980,month,12,2026,A,base,humapay:nl-po-l,,
+nl,5,4235,4235,month,12,2026,A,base,humapay:nl-po-l,,
+nl,10,5296,5296,month,12,2026,A,base,humapay:nl-po-l,,
+es,0,34783.78,34783.78,year,,2026,S,base,humapay:es-m,"State teacher in Castile and León, all fourteen payments, a supplement for each three years.",
+es,2-3,34783.78,35369.74,year,,2026,S,base,humapay:es-m humapay:es-m-yr,,
+es,5,35369.74,35369.74,year,,2026,S,base,humapay:es-m-yr,,
+es,10,37524.60,37524.60,year,,2026,S,base,humapay:es-m-yr,,
+pt,0,1770.69,1770.69,month,14,2026,S,base,humapay:pt-doc,"The one scale of all state teachers: ten steps, most of them four years long.",
+pt,2-3,1770.69,1770.69,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,5,1967.25,1967.25,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,10,2130.01,2130.01,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+br,0,5130.63,5130.63,month,13,2026,S,base,humasel:br-piso humasel:br-salv-pay,"National floor for 40 hours, which is also the starting pay of the city of Salvador; later points with the steps of Niterói.",
+br,2-3,5130.63,5130.63,month,13,2026,E,base,primtea:br-est-2-3 humasel:br-piso humapay:br-nit-step,,no step yet
+br,5,5643.69,5643.69,month,13,2026,E,base,primtea:br-est-5 humasel:br-piso humapay:br-nit-step,,floor plus one step of a tenth
+br,10,6208.06,6208.06,month,13,2026,E,base,primtea:br-est-10 humasel:br-piso humapay:br-nit-step,,floor plus two steps of a tenth
+in,0,35400,35400,month,12,2026,S,base,humapay:in-kvs-pay scipay:in-l6,"Primary teacher of the central schools, level 6, one cell a year; the allowance for living costs is left out.",
+in,2-3,37600,38700,month,12,2026,S,base,scipay:in-l6,,
+in,5,41100,41100,month,12,2026,S,base,scipay:in-l6,,
+in,10,47600,47600,month,12,2026,S,base,scipay:in-l6,,
+id,0,2785700,2785700,month,12,2024,S,base,teach:id-3a,Civil-service teacher with a degree; certified teachers add an allowance equal to the basic pay.,
+id,2-3,2873500,2873500,month,12,2024,S,base,teach:id-3a-mkg2,,
+id,5,2964000,2964000,month,12,2024,S,base,teach:id-3a-mkg5,,
+id,10,3252900,3252900,month,12,2024,S,base,teach:id-3a-mkg10 teach:id-allow,,
+sa,0,8070,8070,month,12,2026,S,base,humapay:sa-prac teach:sa-entry,"Practitioner with a degree in education (from step 2), one step a year.",
+sa,2-3,9070,9570,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+sa,5,10570,10570,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+sa,10,13170,13170,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+us,0,47960,47960,year,,2025,E,base,primtea:us-est-0 primtea:us-nat,National wages of all elementary school teachers.,national percentile placed on the years by this book: lowest tenth
+us,2-3,57710,57710,year,,2025,E,base,primtea:us-est-2-3 primtea:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,63970,63970,year,,2025,E,base,primtea:us-est-5 primtea:us-nat,,national percentile placed on the years by this book: median
+us,10,81450,81450,year,,2025,E,base,primtea:us-est-10 primtea:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,34069,34069,year,,2026,S,base,teach:uk-m1-26,"England outside London, a point a year on the main range, then the upper range.",
+uk,2-3,38400,38400,year,,2026,S,base,teach:uk-m3-26,,
+uk,5,46940,46940,year,,2026,S,base,teach:uk-m6-26,,
+uk,10,49134,52835,year,,2026,S,base,teach:uk-upr-26 teach:uk-upr-apply,,

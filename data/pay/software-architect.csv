@@ -15,11 +15,11 @@ pt,0,22500,22500,year,,2025,R,base,cloudarch:pt-r-0,"Survey averages for solutio
 pt,2-3,22500,22500,year,,2025,R,base,cloudarch:pt-r-0,,
 pt,5,42500,42500,year,,2025,R,base,cloudarch:pt-r-5,,
 pt,10,63561,63561,year,,2025,R,base,cloudarch:pt-r-10,,
-br,0,6220,6220,month,13,2023,E,base,swarch:br-est-0,"Same estimate, from a salary guide's developer pay (2023).",developer pay here $\times$ French guide's software architect/developer ratio
-br,2-3,10100,10100,month,13,2023,E,base,swarch:br-est-2-3,,developer pay here $\times$ French guide's software architect/developer ratio
-br,5,13000,13000,month,13,2023,E,base,swarch:br-est-5,,developer pay here $\times$ French guide's software architect/developer ratio
-br,10,16400,16400,month,13,2023,E,base,swarch:br-est-10,,developer pay here $\times$ French guide's software architect/developer ratio
-in,0,537000,1180000,year,,2025,E,base,swarch:in-est-0,"Entry and 2--3 years: same estimate. At 5 and 10 years a recruiter's bands for architecture in IT services firms, by total years of experience (5--10, 10--15).",developer pay here $\times$ French guide's software architect/developer ratio (an estimate built on an estimate)
+br,0,4950,7980,month,13,2026,E,base,swarch:br-est-0 dev:br-est-0,"Same estimate, from a job board's developer pay.",developer pay here $\times$ French guide's software architect/developer ratio
+br,2-3,8180,20500,month,13,2026,E,base,swarch:br-est-2-3 dev:br-est-2-3,,developer pay here $\times$ French guide's software architect/developer ratio
+br,5,8180,20500,month,13,2026,E,base,swarch:br-est-5 dev:br-est-5,,developer pay here $\times$ French guide's software architect/developer ratio
+br,10,19400,26600,month,13,2026,E,base,swarch:br-est-10 dev:br-est-10,,developer pay here $\times$ French guide's software architect/developer ratio
+in,0,554000,1220000,year,,2025,E,base,swarch:in-est-0 dev:in-est-0,"Entry and 2--3 years: same estimate. At 5 and 10 years a recruiter's bands for architecture in IT services firms, by total years of experience (5--10, 10--15).",developer pay here $\times$ French guide's software architect/developer ratio (an estimate built on an estimate)
 in,2-3,724000,1590000,year,,2025,E,base,swarch:in-est-2-3,,developer pay here $\times$ French guide's software architect/developer ratio
 in,5,3000000,4000000,year,,2025,G,base,swarch:in-g-5,,
 in,10,4000000,5500000,year,,2025,G,base,swarch:in-g-10,,
@@ -30,11 +30,11 @@ id,10,3930500,4493900,month,12,2026,S,base,devops:id-pns devops:id-tf,,
 sa,0,17000,25400,month,12,2025,E,base,swarch:sa-est-0,"Same estimate, from a staffing firm's developer bands.",developer pay here $\times$ French guide's software architect/developer ratio
 sa,2-3,17400,26100,month,12,2025,E,base,swarch:sa-est-2-3,,developer pay here $\times$ French guide's software architect/developer ratio
 sa,5,24700,38400,month,12,2025,E,base,swarch:sa-est-5,,developer pay here $\times$ French guide's software architect/developer ratio
-sa,10,32800,51000,month,12,2025,E,base,swarch:sa-est-10,,developer pay here $\times$ French guide's software architect/developer ratio (an estimate built on an estimate)
-us,0,75210,75210,year,,2026,G,base,swarch:us-g-0,"A salary-data firm's averages for software architects, levels I, II, III and V (0--2, 2--4, 4--7, 7--10 years).",
-us,2-3,94383,94383,year,,2026,G,base,swarch:us-g-2,,
-us,5,128690,128690,year,,2026,G,base,swarch:us-g-5,,
-us,10,176958,176958,year,,2026,G,base,swarch:us-g-10,,
+sa,10,31200,48500,month,12,2025,E,base,swarch:sa-est-10 dev:sa-est-10,,developer pay here $\times$ French guide's software architect/developer ratio (an estimate built on an estimate)
+us,0,105210,105210,year,,2025,E,base,swarch:us-est-0 uscomp:sd,"National wages of May 2025 for software developers: lowest quarter, median, highest quarter and highest tenth, one step up, as the post follows years as a developer.","lowest quarter of developers' national wages, one step up for a post that follows years as a developer"
+us,2-3,135980,135980,year,,2025,E,base,swarch:us-est-2-3 uscomp:sd,,"median of developers' national wages, one step up for a post that follows years as a developer"
+us,5,171980,171980,year,,2025,E,base,swarch:us-est-5 uscomp:sd,,"highest quarter of developers' national wages, one step up for a post that follows years as a developer"
+us,10,214670,214670,year,,2025,E,base,swarch:us-est-10 uscomp:sd,,"highest tenth of developers' national wages, one step up for a post that follows years as a developer"
 uk,0,85000,95000,year,,2026,G,base,swarch:uk-g-3,"A recruiter's London bands for technical architects: 0--3 (entry and 2--3 years), 3--5, 5+ years in the post.",
 uk,2-3,85000,95000,year,,2026,G,base,swarch:uk-g-3,,
 uk,5,95000,130000,year,,2026,G,base,swarch:uk-g-5,,

@@ -1,0 +1,193 @@
+META tax-lawyer|Tax lawyer|17|taxlaw
+SHARED lawapay, lawasch, busilaw, minw, scideg, dev
+CODES O*NET-SOC 23-1011.00; ISCO-08 2611; SOC 2020 2412; ROME K1903; CNO-11 2511; CBO 2410-20
+IMG tax-tribunal-hearing|A tax lawyer explains a file to the judges of a tax tribunal. The client, who owns the company, listens at the table.
+PROMPT In a plain modern hearing room a lawyer of about forty in a dark suit stands at a table with thick binders and speaks calmly to three judges of different ages and origins who sit at a raised wooden bench; beside the lawyer an older business owner in a simple jacket listens; pale walls, daylight, a carafe of water, no flags.
+ART a tax lawyer
+PEOPLE tax lawyers|44/80/62, 62/92/80, 38/76/57, 20/58/38, 24/62/43|114 10 116 10
+GL The job|Advises on the tax side of large decisions and defends companies and people against the tax authority, up to the courts.|taxlaw:fr-dau, taxlaw:es-role
+GL Route in|A law degree, the training of a lawyer and usually a year of special study in tax law.|taxlaw:fr-dau, taxlaw:es-train, taxlaw:us-nyu
+GL Licence|Admission as a lawyer. Before a tax tribunal itself, many countries also accept accountants or other tax specialists.|taxlaw:es-role, taxlaw:in-rep, taxlaw:id-rep, taxlaw:us-exam
+GL Pay|At the start from about \usd{4200} a year in Indonesia to about \usd{112000} or more in national firms in London; after ten years up to \usd{221370} in the United States.|lawapay:id-kk, lawapay:uk-hs-lon, taxlaw:us-est
+GL Hours|35 to 40 hours in an ordinary British firm, longer when a sale of a company must be signed.|lawasch:uk-hours, taxlaw:uk-task
+GL Status|Employee or partner of a law firm, lawyer of the tax authority, or employee of a company's tax department.|taxlaw:fr-dau, taxlaw:uk-task, taxlaw:us-irs
+SEC job
+I A tax lawyer knows the law on taxes and uses it for a client or for the state. Part of the work is advice before a decision, such as the sale of a company. The other part is dispute: an inspection, an objection, a case before a tribunal.|taxlaw:fr-dau, taxlaw:es-tasks, taxlaw:uk-task
+P Advice on transactions|Nearly every sale, merger or loan has consequences for tax. The tax lawyer works in a team with other lawyers, compares several ways of doing the same thing and writes down the tax due and the risk of each. The advice must stay within the law.|taxlaw:uk-task, taxlaw:es-tasks, taxlaw:fr-cidj
+P Inspections|When inspectors examine a company, the lawyer hands in evidence, answers in writing and negotiates the result. The lawyer also watches that the inspectors respect the rights of the taxpayer.|taxlaw:es-tasks
+P Objections and appeals|A taxpayer who disagrees first complains to the authority itself, and time limits are short. In Saudi Arabia the objection must be made within 60 days, and a rejected objection can be taken to the dispute circuits within 30 days. The lawyer drafts the claim, collects the documents and speaks at the hearing.|taxlaw:sa-steps, taxlaw:es-tasks
+P Working for the state|Tax authorities have lawyers of their own. In the United States one division of the tax authority's legal office employs over 960 lawyers and paralegals. They answer petitions, write opinions for the inspectors and plead in the Tax Court. British government lawyers also advise on new tax laws.|taxlaw:us-irs, taxlaw:uk-task
+P Fields|Some lawyers deal with company tax and reorganisations, others with firms active in several countries, and others with the inheritances of families. A small group defends people accused of tax fraud, which is criminal law.|taxlaw:es-fields
+P Tax lawyer and tax adviser|A tax adviser (Book 9) mainly prepares returns and calculations and gives technical advice. In Spain an adviser may discover a mistake in a tax bill, but it is the lawyer who drafts the appeal and represents the client in court. The two often work on the same file.|taxlaw:es-role
+SEC day
+P 9.00, new rules|The lawyer reads a judgment of the week and the text of a changed law, then sends clients a short note on what it means for them. Tax law changes every year.|taxlaw:uk-task, taxlaw:fr-dau
+P 10.00, sale of a company|Colleagues who draft the contract ask who will bear old tax debts of the company. The tax lawyer proposes a clause and calculates the tax under two forms of sale.|taxlaw:uk-task, taxlaw:es-tasks
+P 11.30, an inspection|The inspectors want to know why a subsidiary abroad was paid for its services. The lawyer presents the contracts and asks for time to deliver missing invoices.|taxlaw:es-tasks, taxlaw:es-fields
+P 14.00, drafting|An objection must be filed before the time limit ends. The lawyer sets out the facts, the articles of the law and earlier decisions, and checks every amount with an accountant.|taxlaw:sa-steps, taxlaw:fr-dau
+P 16.00, client meeting|A couple wants to pass its firm on to a daughter. The lawyer explains the inheritance tax in plain words and asks for the latest accounts.|taxlaw:es-fields, taxlaw:uk-task
+P 17.30, preparing a hearing|A tribunal will hear a case next week by video. The lawyer numbers the documents and rehearses the order of the arguments with a trainee.|taxlaw:uk-hear, taxlaw:us-irs
+SEC routes
+I The way in is that of every lawyer, with tax added at the end of the studies or in the first post. A second degree in accounting or business is an advantage.|taxlaw:es-train, taxlaw:uk-all, taxlaw:fr-cidj
+P France|A master's in tax law comes first, then the entrance examination of a bar school and 18 months of training. The second year of the master in company tax at Université Paris Dauphine-PSL includes a placement of 12 weeks. Its graduates start at a median of \eur{42000} a year.|lawasch:fr-school, taxlaw:fr-m2, taxlaw:fr-dau
+P Netherlands|Several universities teach tax law as a subject of its own. A graduate who also holds the bachelor in general law may enter the training of the bar; the others usually become tax advisers. About one in six tax lawyers by degree who join a professional firm begins in a law firm, and half join accounting firms.|taxlaw:nl-vu, taxlaw:nl-start
+P United Kingdom|Trainees qualify as solicitors first, with the two parts of the national examination and two years of work experience. Some then add the title of chartered tax adviser. Barristers follow their own course and a pupillage.|taxlaw:uk-train, lawasch:uk-qual
+P Spain|The law degree, the master's for access to the profession and the state examination come first. Universities offer further master's degrees on tax advice and international taxation.|taxlaw:es-train, lawasch:es-access
+P United States|After the J.D. and the bar examination many specialists study one more year for a Master of Laws (LL.M.) in taxation. The programme of New York University has 24 credits, 20 of them in advanced tax courses. The tax authority accepts this degree in place of a year of legal experience.|lawasch:us-jd, taxlaw:us-nyu, taxlaw:us-grade
+P India|An advocate may appear for a taxpayer before the income-tax authorities and the Appellate Tribunal, and so may a chartered accountant. Tax cases are thus open to both professions.|taxlaw:in-rep, lawasch:in-aibe
+P Indonesia|Only holders of a special licence may plead in the Tax Court. An advocate needs extra proof of tax knowledge, for instance a tax certificate called \loc{brevet}. The licence is granted within days and lasts two years.|taxlaw:id-rep, taxlaw:id-lic
+D1 Law degree;Master's or/ LL.M. in tax;Bar training/ or traineeship;Tax lawyer|Degree in tax/ or accounting@0;Tax adviser@2|a>b,b>c,c>d,a~>c,e~>f,f~>d|The usual way through law and tax studies (top). Dashed: lawyers who learn tax in their first post, and tax advisers who qualify as lawyers later.|taxlaw:fr-dau, taxlaw:nl-vu, taxlaw:uk-train, taxlaw:us-nyu
+ROUTE France|law, \loc{master} in tax, \loc{CAPA}|5 years + 18 months|entrance examination: 4,331 admitted in 2025|lawasch:fr-school, lawasch:fr-crfpa
+ROUTE Netherlands|law and tax law, \loc{advocaat}|4 years + 3|law degree, then a post in a law firm|taxlaw:nl-vu, lawasch:nl-stage
+ROUTE Spain|law, \loc{máster de acceso}, tax course|4 years + the courses|state examination|taxlaw:es-train, lawasch:es-access
+ROUTE Portugal|law, \loc{advogado}|4 years + 18 months|examination of the bar|lawasch:pt-lawyer, lawasch:pt-ul
+ROUTE Brazil|law, \loc{advogado tributarista}|5 years|examination of the bar (OAB)|lawasch:br-dir, taxlaw:br-carf
+ROUTE India|BA LLB or LLB, advocate|5 years|All India Bar Examination|lawasch:in-nls, lawasch:in-aibe, taxlaw:in-rep
+ROUTE Indonesia|law, \loc{advokat}, licence of the Tax Court|4 years + 2|bar examination, then file with proof of tax studies|lawasch:id-adv, taxlaw:id-rep, taxlaw:id-lic
+ROUTE Saudi Arabia|law or sharia, licensed lawyer|4 years + 2|two years of experience|lawasch:sa-lic, taxlaw:sa-steps
+ROUTE United States|J.D., bar, often LL.M. in tax|7 years + 1|law school and bar examination|lawasch:us-jd, lawasch:us-bar, taxlaw:us-nyu
+ROUTE United Kingdom|degree, SQE, solicitor|3 years + 2 and more|SQE1: 42 % passed in July 2026|lawasch:uk-qual, lawasch:uk-sqe1
+SEC moving
+P Moving between countries|Tax law is national, so a lawyer who moves has to learn a new system. Inside the European Union, lawyers may register under their home title, and in Portugal they need a local colleague in court until they pass an examination in Portuguese. Foreign lawyers who take the tax degree in New York must first attend two summer courses on American law. Specialists in international tax work with treaties against double taxation and with companies that are active in several countries.|lawasch:pt-eu, taxlaw:us-nyu, taxlaw:es-fields
+SEC select
+P United States|The legal office of the tax authority recruits graduates of the year in an honours programme. It asks for a place in the best quarter of the class or an average mark of 3.35. Those chosen promise to stay three years.|taxlaw:us-hon
+P Lawyers and others in the Tax Court|A lawyer enters the American Tax Court with a certificate of good standing and a fee of \usd{50}. Everybody else has to pass a written examination. In 2025 it was sat by 167 people and passed by 14, which is 8 %.|taxlaw:us-adm, taxlaw:us-exam
+P France|The bar schools admitted 4,331 people in 2025. The tax master's at Dauphine has 30 places in its second year.|lawasch:fr-crfpa, taxlaw:fr-m2
+P Netherlands|Tax studies are attended by few people: the universities now give about 600 to 700 master's degrees in tax law a year. Fifteen months after the degree 70 % of these graduates have a permanent contract, against 39 % in general law.|taxlaw:nl-grad, taxlaw:nl-perm
+SCH France|Université Paris Dauphine-PSL, master in company tax|30 places in the second year|taxlaw:fr-m2
+SCH Netherlands|Leiden University, law|\loc{vwo} diploma|lawasch:nl-lei
+SCH Spain|Universidad Complutense, Madrid, law|admission mark 8.154 of 14|lawasch:es-ucm
+SCH Portugal|University of Lisbon, law|445 places; last admitted 153.0 of 200|lawasch:pt-ul
+SCH Brazil|Public universities, law|national test Enem or own examination|scideg:br-enem
+SCH India|National Law School, Bengaluru|310 places, common test CLAT|lawasch:in-nls
+SCH Indonesia|Universitas Indonesia, law|4.16 % admitted by the national test (2026)|lawasch:id-ui
+SCH Saudi Arabia|Public universities, law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|New York University, LL.M. in Taxation|for holders of a law degree; 24 credits|taxlaw:us-nyu
+SCH United Kingdom|University of Cambridge, law|A*AA and the test LNAT|lawasch:uk-cam
+MEASURE Pay before tax. Netherlands: average pay of master's graduates in tax law 15 months and ten years after the degree, from the national statistics office; the steps between are estimates (\textsf{E}). France and Spain: recruiters' guides for tax specialists. United Kingdom, Portugal, India and Indonesia: guides for lawyers of all fields. Saudi Arabia: the pay of accountants, raised by the ratio of lawyers to accountants in other countries. Brazil: lowest rates agreed for employed lawyers in São Paulo. United States: starting pay of the class of 2025, then national wages of all lawyers, placed by this book.|taxlaw:nl-pay, taxlaw:nl-est, lawapay:fr-mp-house, lawapay:es-lhh-mid, lawapay:uk-hs-lon, lawapay:pt-ade, lawapay:in-firm, lawapay:id-kk, lawapay:sa-est-bus, lawapay:br-adv, taxlaw:us-start, taxlaw:us-est, taxlaw:uk-est, taxlaw:id-est
+SEC pay
+P Netherlands|Graduates in tax law earned \eur{3673} a month on average 15 months after the degree and \eur{6525} after ten years. In general law the figures were \eur{3382} and \eur{5431}. Part of the difference comes from longer working weeks.|taxlaw:nl-pay, taxlaw:nl-law
+P France|The guide for companies puts tax specialists at \eur{45000} to \eur{60000} in the first two years, more than any other legal specialty it lists. After ten years it gives \eur{110000} to \eur{130000}.|lawapay:fr-mp-house
+P United States|The tax authority offered \usd{74678} to \usd{197200} in 2026 for lawyers of grades 11 to 14, local supplement included. Law graduates with a tax LL.M. start one grade higher than the others.|taxlaw:us-irs, taxlaw:us-hon
+P United Kingdom|Firms in London pay newly qualified solicitors \gbp{85000} to \gbp{105000} if they are national firms and about \gbp{150000} if they are among the largest. The Government Legal Department paid its lawyers of grade 7 from \gbp{59200} to \gbp{67273} in 2024.|lawapay:uk-hs-lon, taxlaw:uk-gld
+P Partners|A partner earns by the profit of the firm. A French tax lawyer may hope to become a partner after about ten years.|lawasch:uk-partner, taxlaw:fr-cidj
+COND Office work.|Most hours go into reading, calculating and writing. Among American lawyers 65 % sit almost all day.|busilaw:us-sit, taxlaw:uk-task
+COND Hours.|British solicitors in ordinary firms work 35 to 40 hours, with evenings and weekends in large firms when a deadline needs it. Dutch graduates in tax law have contracts of 38.4 hours on average at the start.|lawasch:uk-hours, taxlaw:nl-pay
+COND Hearings.|Of the 1,095 hearings of the British tax tribunal in 2025--26, 661 were held by video and 167 on paper only. Difficult cases are heard in a hearing centre.|taxlaw:uk-hear
+COND Losing.|In the United Kingdom the tax authority won 2,646 of the 2,989 decisions of 2025--26. Many other disputes end by agreement before a judgment.|taxlaw:uk-win
+COND Remote work.|The American tax authority allows its lawyers to work partly from home, with occasional travel.|taxlaw:us-irs
+COND Responsibility.|Half of the American lawyers surveyed say that a mistake in their job can be extremely serious.|busilaw:us-error
+SEC leads
+D2 Trainee or/ junior lawyer;Associate/ in tax;Senior associate/ or counsel;Partner or/ head of tax|Lawyer of the/ tax authority;Company tax/ department;Tax judge or/ arbitrator;Own/ practice|b|The steps in a law firm. Dashed: other places where the same knowledge is used.|taxlaw:fr-dau, taxlaw:fr-cidj, taxlaw:us-irs, taxlaw:pt-caad
+P Company or own firm|After some years in a firm, French tax lawyers move to the tax department of a large company or open a practice of their own. In a company the responsibilities and the pay grow with experience.|taxlaw:fr-dau, taxlaw:fr-cidj
+P Where disputes are decided|Spain's tax tribunals inside the administration received 196,442 complaints in 2024, three in ten of them about income tax. The Brazilian federal tax council CARF gave 16,635 judgments in 2025. Dutch district courts received 31,090 tax cases, a third fewer than the year before.|taxlaw:es-tea, taxlaw:br-carf, taxlaw:nl-cases
+P Arbitration in Portugal|The arbitration centre CAAD has decided tax disputes since 2011. It received 1,424 cases in 2024 and needed four and a half months on average. About 60 % of the decisions of that year favoured the taxpayer.|taxlaw:pt-caad
+P Saudi Arabia|The committees for zakat, tax and customs gave about 111,000 decisions in the first instance between 2018 and the end of 2025. About one in five went in favour of the claimant. Lawyers represent the parties under the law on the legal profession.|taxlaw:sa-cases, taxlaw:sa-steps
+REL Business lawyer|(\cref{ch:business-lawyer})|the contracts of the same transactions.
+REL Trial lawyer|(\cref{ch:trial-lawyer})|court cases in all fields of civil law.
+REL Tax adviser|(Book 9)|returns, calculations and advice, without the role in court.
+REL Tax inspector|(this book, part Public administration)|the other side of the table in an inspection.
+REL Notary|(\cref{ch:notary})|inheritances and sales of houses, with the taxes due on them.
+S TAXL-FR-DAU|Université Paris Dauphine-PSL, Comment devenir avocat fiscaliste ?|https://dauphine.psl.eu/formations/metiers/avocat-fiscaliste
+S TAXL-FR-M2|Université Paris Dauphine-PSL, Master 2 Fiscalité de l'entreprise, 2026/2027|https://dauphine.psl.eu/formations/masters/droit-des-affaires/2e-annee-de-master-fiscalite-de-lentreprise
+S TAXL-FR-CIDJ|CIDJ, Fiscaliste|https://www.cidj.com/s-orienter/metiers/fiscaliste
+S TAXL-ES-UE|Universidad Europea, Abogado fiscalista: career page|https://universidadeuropea.com/blog/abogado-fiscalista/
+S TAXL-ES-TEA|Ministerio de Hacienda, Memoria de los Tribunales Económico-Administrativos 2024|https://www.hacienda.gob.es/sgt/teac/memorias%20teac/memoria-tea-2024.pdf
+S TAXL-NL-SEO|SEO Economisch Onderzoek, Arbeidsmarktpositie van jonge fiscalisten 2024 (data of CBS and DUO)|https://taxlive.nl/media/ngqlpgmm/arbeidsmarktpositie-jonge-fiscalisten-2024.pdf
+S TAXL-NL-VU|Vrije Universiteit Amsterdam, master Fiscaal recht, Toekomst|https://vu.nl/nl/onderwijs/master/fiscaal-recht/toekomst
+S TAXL-NL-RS|Raad voor de rechtspraak, Jaarverslag Rechtspraak 2025|https://www.rechtspraak.nl/binaries/_rts_1776914786729/content/assets/rvdr/jd/rvdr-jd-jaarverslag-rechtspraak-2025.pdf
+S TAXL-UK-ULAW|University of Law, Legal practice areas: tax law|https://www.law.ac.uk/employability/legal-practice-areas/tax-law/
+S TAXL-UK-AAL|AllAboutLaw, Tax law|https://www.allaboutlaw.co.uk/law-careers/legal-practice-areas/tax-law
+S TAXL-UK-TTUG|Courts and Tribunals Judiciary, Tax Tribunals Users Group, minutes of 23 April 2026|https://www.judiciary.uk/wp-content/uploads/2026/04/Tax-Tribunals-Users-Group-TTUG-meeting-minutes-23-April-2026.pdf
+S TAXL-UK-HMRC|HM Revenue and Customs, Performance data 2025 to 2026, quarter 4|https://www.gov.uk/government/publications/hmrc-performance-update-january-to-march-2026/hmrc-performance-data-2025-to-2026-quarter-4
+S TAXL-UK-GLD|Government Legal Department, salary bands 2024--2025 (answer to a request for information)|https://assets.publishing.service.gov.uk/media/6a074b27229555d0fe8266ca/25_036_GLD_Salary_bands_during_2024-2025_Financial_Year.pdf
+S TAXL-US-JOB|USAJOBS, General Attorney (Tax), IRS Office of Chief Counsel, Litigation and Advisory, May 2026|https://www.usajobs.gov/job/867935100
+S TAXL-US-HON|Internal Revenue Service, Office of Chief Counsel, Honors program for entry-level attorneys|https://jobs.irs.gov/resources/honors-program-entry-level-attorneys
+S TAXL-US-EXAM|United States Tax Court, Statistical information, nonattorney examination|https://ustaxcourt.gov/files/documents/Statistics_2026_Nonattorney_Exam.pdf
+S TAXL-US-PRAC|United States Tax Court, Practitioners|https://ustaxcourt.gov/practitioners/
+S TAXL-US-NYU|New York University, Bulletin, Taxation (LL.M.)|https://bulletins.nyu.edu/graduate/law/programs/taxation-llm/
+S TAXL-IN-515|Income Tax Department, India, Income-tax Act, 2025, section 515|https://www.incometaxindia.gov.in/w/section-515-1
+S TAXL-ID-HOL|Hukumonline, Klinik, Cara menjadi konsultan pajak dan kuasa hukum pajak|https://www.hukumonline.com/klinik/a/perbedaan-konsultan-pajak-dan-kuasa-hukum-pajak-lt559b2088cfb87/
+S TAXL-SA-PROC|General Secretariat of the Zakat, Tax and Customs Committees, Procedures of the committees|https://gstc.gov.sa/en/DocumentsLb/Publications/Documents/Zakat,%20Tax,%20and%20Customs%20Committee%20Procedures.pdf
+S TAXL-SA-STAT|General Secretariat of the Zakat, Tax and Customs Committees, Completed cases report, December 2025|https://gstc.gov.sa/en/DocumentsLb/Statistics/Documents/Completed%20Cases%20Report%20-%20December%202025.pdf
+S TAXL-PT-CAAD|CAAD, Balanço de 14 anos de jurisprudência arbitral tributária, July 2025|https://www.ordemeconomistas.pt/xportalv3/file/XEOCM_Documento/82131927/file/Balan%C3%A7o%20de%2014%20Anos%20de%20Jurisprud%C3%AAncia%20Arbitral%20Tribut%C3%A1ria%2010072025%20-%20Nuno%20Villa%20Lobo.pdf
+S TAXL-BR-CARF|Conselho Administrativo de Recursos Fiscais (CARF), management report, January 2026|https://www.gov.br/carf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-2025/dados-abertos-gerenciais202601.pdf
+R fr-dau|France, tax lawyer: sums up tax and legal rules for a company's strategy, works with other lawyers, accountants and tax colleagues, helps clients with declarations, defends them before the administrative courts and in mergers, follows reforms; needs the CAPA; first a law firm, later the legal and tax department of a large company or an own firm; graduates of the Dauphine course in company tax: median pay a year|42000|EUR a year|TAXL-FR-DAU
+R fr-m2|France, Dauphine-PSL, second year of the master in company tax: places; placement|30; 12|places; weeks|TAXL-FR-M2
+R fr-cidj|France, tax specialist: seeks the best option for tax within the law, defends the choices in an inspection; master's in tax law, double degree with a business school valued; partner possible after about ten years in a firm, more responsibility and pay in a company, or an own firm later|10|years|TAXL-FR-CIDJ
+R es-role|Spain: the tax lawyer has legal training, must belong to a bar and may represent clients in court; the tax adviser centres on technical and administrative management and cannot represent in court; an adviser may detect a mistake in a tax bill, the lawyer drafts the appeal and represents the client|rule|text|TAXL-ES-UE
+R es-tasks|Spain, tasks: represents clients in inspections (evidence, written answers, negotiation with inspectors, rights of the taxpayer); tax planning within the law with several alternatives compared; appeals to the authority, the tax tribunals and the courts; tax effect of mergers, acquisitions and reorganisations|list|text|TAXL-ES-UE
+R es-fields|Spain, fields: company tax and reorganisations; international tax (transfer prices, subsidiaries abroad, treaties against double taxation); inheritance and family wealth; tax crime|list|text|TAXL-ES-UE
+R es-train|Spain, training: law degree, master's for the profession, examination, membership of a bar; then master's degrees or courses in tax; constant further training because of reforms|list|text|TAXL-ES-UE
+R es-tea|Spain, tax tribunals inside the administration, 2024: complaints received; about personal income tax; resolved|196442; 59566; 222737|complaints|TAXL-ES-TEA
+R nl-vu|Netherlands: after the master in tax law jobs with large accounting firms, tax and law firms, the state and companies; with the bachelor in general law as well, access to the training of the bar|rule|text|TAXL-NL-VU
+R nl-start|Netherlands, graduates of the master in tax law 2020--22: share working in professional services 75 %; of these with accounting auditors 51 %, in law firms 16 %|75; 51; 16|%|TAXL-NL-SEO
+R nl-pay|Netherlands, graduates of the master in tax law, average gross pay a month and contract hours a week: 15 months after the degree (class of 2021/22); ten years after (class of 2012/13)|3673, 38.4; 6525, 36.7|EUR a month, hours|TAXL-NL-SEO
+R nl-law|Netherlands, graduates of the master in Dutch law, the same: 15 months; ten years|3382, 36.9; 5431, 34.8|EUR a month, hours|TAXL-NL-SEO
+R nl-perm|Netherlands, share with a permanent contract 15 months after the degree: tax law; Dutch law|70; 39|%|TAXL-NL-SEO
+R nl-grad|Netherlands, master's degrees in tax law a year: some years ago above 700; expected in the coming years towards 600|700; 600|graduates|TAXL-NL-SEO
+R nl-cases|Netherlands, tax cases received by the district courts, 2024; 2025; change|45950; 31090; -32|cases; %|TAXL-NL-RS
+R uk-task|United Kingdom, tax lawyers advise private people, companies or the government; most work is not about disputes; private clients: meetings, tax on buying and selling assets; companies: part of a larger deal with other teams (mergers, property, finance); lawyers of the tax authority investigate, prosecute, defend cases and advise on new tax laws; tax law is complex and changes every year; advice in practical terms|list|text|TAXL-UK-ULAW
+R uk-train|United Kingdom: solicitors' examination and two years of qualifying work, or bar course and pupillage; a further title such as chartered tax adviser may be required|rule|text|TAXL-UK-ULAW
+R uk-all|United Kingdom: extra qualifications in accounting an advantage; close connection with nearly all other fields of law|rule|text|TAXL-UK-AAL
+R uk-hear|United Kingdom, First-tier Tribunal, tax chamber, 2025--26: hearings; face to face; video; hybrid; on paper. Standard and complex cases by default in a hearing centre, basic cases by video|1095; 206; 661; 61; 167|hearings|TAXL-UK-TTUG
+R uk-win|United Kingdom, 2025--26: decisions of courts and tribunals in cases of the tax authority; won; partly won; lost; success rate. Some cases end by agreement without a ruling|2989; 2646; 86; 257; 91.4|decisions; %|TAXL-UK-HMRC
+R uk-gld|United Kingdom, Government Legal Department, lawyers of grade 7, from April 2024: lowest level, national; highest level, London|59200; 67273|GBP a year|TAXL-UK-GLD
+R us-irs|United States, tax authority, lawyers for litigation and advice, May 2026, grades 11 to 14: pay with local supplement; division of over 960 lawyers and paralegals; prepares answers to petitions, motions; legal opinions; advice to agents; represents the authority in the Tax Court; telework possible, occasional travel; full-time|74678--197200; 960|USD a year; people|TAXL-US-JOB
+R us-grade|United States, the same post, conditions: law degree and bar; grade 13 with one year of legal and one year of tax experience, grade 14 with two years of tax experience; an LL.M. in tax counts as the year of legal experience|1; 2|years|TAXL-US-JOB
+R us-hon|United States, honours programme of the tax authority's legal office: best 25 % of the class or average of 3.35 (scale to 4), otherwise law admission test of 160; start at grade 11 (law degree) or 12 (LL.M.); three-year commitment|25; 3.35; 3|%; mark; years|TAXL-US-HON
+R us-exam|United States Tax Court, written examination for people who are not lawyers, 2025: sat; passed; rate|167; 14; 8.38|people; %|TAXL-US-EXAM
+R us-adm|United States Tax Court, admission of lawyers: certificate of good standing from a court; fee|50|USD|TAXL-US-PRAC
+R us-nyu|United States, New York University, LL.M. in Taxation: 24 credits, 20 of them in advanced tax courses; lawyers trained abroad also take two summer courses on American law and legal practice|24; 20|credits|TAXL-US-NYU
+R in-rep|India: a taxpayer may attend before the income-tax authorities and the Appellate Tribunal through an authorised representative, among them a legal practitioner entitled to practise in a civil court or a chartered accountant|rule|text|TAXL-IN-515
+R id-rep|Indonesia: only a holder of the licence may assist or represent parties in the Tax Court; degree in tax, accounting or customs, or another degree with extra proof (diploma in tax, tax certificate called brevet, work in a tax office); an advocate may obtain it with this proof; not open to public servants|rule|text|TAXL-ID-HOL
+R id-lic|Indonesia, licence for the Tax Court: file checked in 3 working days, decision within 5 more; valid|2|years|TAXL-ID-HOL
+R sa-steps|Saudi Arabia: objection to the authority within 60 days, answer within 90 days; then settlement committee or claim before the dispute circuits within 30 days; parties represented under the law on the legal profession|60; 90; 30|days|TAXL-SA-PROC
+R sa-cases|Saudi Arabia, first-instance decisions of the committees on zakat, tax and customs, 2018 to December 2025: sum about; accepted|111000; 20|decisions; %|TAXL-SA-STAT
+R pt-caad|Portugal, tax arbitration at CAAD: cases received 2024; average time in 2024 (4 months 15 days); decisions for the taxpayer in 2024; all cases received from 2011 to July 2025|1424; 4.5; 60.4; 10858|cases; months; %; cases|TAXL-PT-CAAD
+R br-carf|Brazil, federal council of tax appeals (CARF), judgments 2024; 2025|23147; 16635|judgments|TAXL-BR-CARF
+R us-start|United States, class of 2025, starting pay (from lawapay:us-nalp, lawapay:us-nalp-firm): median of government lawyers; median in firms of 101 to 250 lawyers|81000; 135000|USD a year|LAW-US-NALP
+R nl-est|Netherlands, estimate for 2--3 and 5 years (from taxlaw:nl-pay): straight line between the pay 15 months and ten years after the degree, read at two and a half and at five years|4080; 4895|EUR a month|TAXL-NL-SEO
+R id-est|Indonesia, estimate for 0 years (from lawapay:id-kk, minw:id-ump): range of the first year above the minimum wage of Jakarta|5729876--6500000|IDR a month|LAW-ID-KK
+R us-est|United States, estimate for 2--3, 5 and 10 years (from lawapay:us-231011): lowest quarter, median and highest quarter of all lawyers|102990; 159670; 221370|USD a year|LAW-US-LW
+R uk-est|United Kingdom, estimate for 10 years (from lawapay:uk-hs-lon): last published step, 3 to 5 years, national firms in London|95000--105000|GBP a year|LAW-UK-HS
+CSV
+fr,0,45000,60000,year,,2026,G,base,lawapay:fr-mp-house,"Recruiter's guide, specialists in tax law in companies, by years of experience.",
+fr,2-3,60000,80000,year,,2026,G,base,lawapay:fr-mp-house,,
+fr,5,80000,110000,year,,2026,G,base,lawapay:fr-mp-house,,
+fr,10,110000,130000,year,,2026,G,base,lawapay:fr-mp-house,,
+nl,0,3673,3673,month,12,2023,O,base,taxlaw:nl-pay,"Average pay of master's graduates in tax law, all employers, 15 months and ten years after the degree.",
+nl,2-3,4080,4080,month,12,2023,E,base,taxlaw:nl-est taxlaw:nl-pay,,straight line between the two published figures
+nl,5,4895,4895,month,12,2023,E,base,taxlaw:nl-est taxlaw:nl-pay,,the same line at five years
+nl,10,6525,6525,month,12,2023,O,base,taxlaw:nl-pay,,
+es,0,25000,45000,year,,2026,G,base,lawapay:es-mp-small lawapay:es-mp-large,"Recruiters' guides, tax lawyers in small to large national firms, then in mid-sized firms.",
+es,2-3,35000,40000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,5,40000,60000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,10,85000,110000,year,,2026,G,base,lawapay:es-lhh-mid lawapay:es-mp-small,,
+pt,0,14000,36000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,"Recruiter's guide, law firms, from the lowest figure for Porto to the highest for Lisbon; the first cell is the traineeship.",
+pt,2-3,20000,48000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+pt,5,25000,75000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+pt,10,31000,150000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Lowest rates of the agreement for employed lawyers in law firms of the State of São Paulo.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+in,0,1200000,3200000,year,,2026,G,base,lawapay:in-firm,"Recruiter's guide, law firms of the first and second tier.",
+in,2-3,1200000,3200000,year,,2026,G,base,lawapay:in-firm,,
+in,5,2500000,5800000,year,,2026,G,base,lawapay:in-firm,,
+in,10,6000000,8500000,year,,2026,G,base,lawapay:in-firm,,
+id,0,5729876,6500000,month,12,2026,E,base,taxlaw:id-est lawapay:id-kk minw:id-ump,"Pay guide for legal staff, not below the minimum wage of Jakarta.",range for the first year above the minimum wage of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,12000,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the mean and the American ratio"
+sa,2-3,9500,13400,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the mean and the American ratio"
+sa,5,13500,19100,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the mean and the American ratio"
+sa,10,21600,30500,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the mean and the American ratio"
+us,0,81000,135000,year,,2025,G,base,taxlaw:us-start lawapay:us-nalp lawapay:us-nalp-firm,"Starting pay of the class of 2025, median of government lawyers to median of firms with 101 to 250 lawyers; afterwards national wages of all lawyers.",
+us,2-3,102990,102990,year,,2025,E,base,taxlaw:us-est lawapay:us-231011,,lowest quarter of all lawyers
+us,5,159670,159670,year,,2025,E,base,taxlaw:us-est lawapay:us-231011,,median of all lawyers
+us,10,221370,221370,year,,2025,E,base,taxlaw:us-est lawapay:us-231011,,highest quarter of all lawyers
+uk,0,85000,105000,year,,2026,G,base,lawapay:uk-hs-lon,"Recruiter's guide, solicitors in national firms in London.",
+uk,2-3,88000,92000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,5,95000,105000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,10,95000,105000,year,,2026,E,base,taxlaw:uk-est lawapay:uk-hs-lon,,last published step for 3 to 5 years

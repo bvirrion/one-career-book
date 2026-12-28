@@ -23,7 +23,6 @@ the page or document.
 | SBB-25736 | SBB (designated by the Dutch Ministry of Education as National Reference Point), certificate supplement, Eerste monteur elektrotechnische installaties in de gebouwde omgeving, crebo 25736 (offered from 1 August 2022) | https://s-bb.nl/doc/pdf/1385855/nl-NL |
 | CAO-TI | Cao Technisch Installatiebedrijf, 1 February 2026 to 31 January 2028, text as published by the signatory union FNV (version of 20 November 2026) | https://www.fnv.nl/getmedia/eee67fd3-e806-40f4-9c45-e3e75488dce4/525-metaal-en-techniek-technisch-installatiebedrijf-cao-01-02-2026-tm-31-01-2028-v20112026.pdf?ext=.pdf |
 | BOE-RD177 | Real Decreto 177/2008, de 8 de febrero, título de Técnico en Instalaciones Eléctricas y Automáticas (Boletín Oficial del Estado) | https://www.boe.es/eli/es/rd/2008/02/08/177 |
-| ARAGON-BT | Gobierno de Aragón, Dirección General de Industria, ``Profesionales habilitados en instalaciones eléctricas de baja tensión'' (7 August 2024), summary of ITC-BT-03 of Real Decreto 842/2002 | https://aragon.es/documents/d/guest/01-profesionales-bt-2024 |
 | PT-LEI14 | Lei n.º 14/2015, de 16 de fevereiro, Diário da República, 1.ª série, n.º 32 (as published in 2015; copy hosted by the Regional Government of Madeira) | https://www.madeira.gov.pt//Portals/21/Documentos/Economia/Energia/Lei10_2015.pdf |
 | ANQEP-CP | ANQEP (Portuguese National Agency for Qualification and Vocational Education), Cursos profissionais (page of 2026) | https://www.anqep.gov.pt/np4/cursos_profissionais.html |
 | MTE-NR10 | Ministério do Trabalho e Emprego (Brazil), NR 10, Segurança em instalações e serviços em eletricidade, consolidated text (last change Portaria SEPRT n.º 915 of 30 July 2019) | https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-10-atualizada-2019-1.pdf |
@@ -41,20 +40,13 @@ the page or document.
 | SJIB-B | SJIB, Handbook 2026--28, Section B National Working Rules -- Hours, Wages and Travel (PDF uploaded January 2026) | https://sjib.org.uk/wp-content/uploads/2026/01/SJIB-Handbook-26-28_Section-B.pdf |
 | NL-FCHB | Handboek Functie-indeling voor de Metaal en Techniek, fifth edition 2024 (Vakraad Metaal en Techniek; part of the Cao TI under its article 10), PDF published by Techniek Nederland, January 2025 | https://technieknederland.nl/media/vaebzjpy/hb-5e-editie-2024-dd-januari-2025.pdf |
 | CAPEB83 | CAPEB 83 (Var federation of the French craft builders' confederation), Circulaire sociale, edition of 1 June 2026: building workers' minimum wages at 1 June 2026 (PDF) | https://www.capeb.fr/www/capeb/media//var/document/CIRCULAIRE%20SOCIALE%20Juin%202026%20MAJ.pdf |
-| WI-FR | WageIndicator Foundation, France, ``Électriciens du bâtiment et assimilés'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-electriciens-du-batiment-et-assimiles |
-| WI-ES | WageIndicator Foundation, Spain, ``Electricistas de obras y afines'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/electricistas-y-afines/ |
-| WI-BR | WageIndicator Foundation, Brazil, ``Eletricistas da construção e similares'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-eletricistas-de-construcao-e-similares/ |
-| WI-IN | WageIndicator Foundation, India, ``Building and related electricians'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-building-and-related-electricians |
-| WI-ID | WageIndicator Foundation, Indonesia, ``Pekerja Kelistrikan Bangunan dan Ybdi'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-tukang-listrik-yang-berhubungan-dengan-gedung/ |
 | BOCM-CONSTR | Boletín Oficial de la Comunidad de Madrid n.º 311, 31 December 2025: Convenio colectivo del Sector de Construcción y Obras Públicas de la Comunidad de Madrid (code 28001055011982), with the 2026 pay tables | https://www.bocm.es/boletin/CM_Orden_BOCM/2025/12/31/BOCM-20251231-1.PDF |
 | PT-CCT26 | Contrato coletivo between ANIMEE (Portuguese association of electrical and electronic firms) and FE and other unions, pay revision of 20 February 2026 (published in BTE n.º 23, 22 June 2026), as republished by the Regional Government of Madeira (2 July 2026) | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/CCT-Setor%20El%C3%A9trico.pdf |
 | PT-CCT26R | Same agreement, correction of the minimum pay table (republished by the Regional Government of Madeira, July 2026) | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/CCT-SETOR%20EL%C3%89TRICO-RETIFICA%C3%87%C3%83O.pdf |
 | PT-CCT24 | Same agreement, 2024 revision with occupational groups and careers (republished by the Regional Government of Madeira, 8 July 2024) | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/CCT%20-%20material%20eletrico%20e%20eletr%C3%B3nico-%202024.pdf |
 | PT-AT-PIV | Autoridade Tributária e Aduaneira, Portal das Finanças, binding information (ficha doutrinária) PIV 26913, quoting articles 263 and 264 of the Código do Trabalho | https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/informacoes_vinculativas/rendimento/cirs/Documents/PIV_26913.pdf |
 | BR-CCT-MA | Convenção coletiva de trabalho 2024/2025 (Ministry of Labour registration MA000147/2025, 11 June 2025) between SINICON (national heavy-construction employers' union) and the construction workers' union of Açailândia e Região, Maranhão; copy attached to a federal procurement file on gov.br | https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/maranhao/inexigibilidade-de-licitacao/pregao-eletronico-90001-2026/cct-edificacaoes-e-of-manute.pdf |
-| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm |
-| SALCOM-US-I | Salary.com (a pay-data firm), Electrician I salary, United States (``As of December 01, 2026''), with its career-path table for Electrician II--IV | https://www.salary.com/research/salary/benchmark/electrician-i-salary |
-| SALCOM-US-IV | Salary.com, Electrician IV salary, United States (``As of December 01, 2026'') | https://www.salary.com/research/salary/benchmark/electrician-iv-salary |
+| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4090-13-julho-1962-353863-normaatualizada-pl.html |
 | INCOMETAX-AY27 | Income Tax Department (Government of India), ``Salaried Individuals for AY 2026-27'' (page last reviewed 9 July 2026) | https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1 |
 | DJPB-PAJAK25 | Ministry of Finance of Indonesia, Directorate General of Treasury, ``Ringkasan Kewajiban Perpajakan Instansi Pemerintah 2025'' (file of 12 March 2025, hosted by the procurement unit of the Ministry of Marine Affairs and Fisheries) | https://ukpbj.kkp.go.id/media/uploads/material/ringkasan-kewajiban-perpajakan-instansi-pemerintah-2025.pdf |
 | BPJSTK-18913 | BPJS Ketenagakerjaan (Indonesia's workers' social security agency), ``Berapa besaran iuran JHT, JKK, JKM, JP dan JKP?'' (17 December 2025) | https://www.bpjsketenagakerjaan.go.id/artikel/18913/artikel-berapa-besaran-iuran-jht-jkk-jkm-jp-dan-jkp |
@@ -76,6 +68,10 @@ the page or document.
 | BOE-DC26Q4 | Resolución de 6 de noviembre de 2026 (SEPE), Catálogo de Ocupaciones de Difícil Cobertura, fourth quarter of 2026, BOE núm. 299, 2 December 2026 | https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25347.pdf |
 | SENAI-MAPA30 | CNI Agência de Notícias da Indústria (the industry confederation's news service), ``Indústria precisa qualificar 20,3 milhões de trabalhadores até 2030 no Brasil, aponta SENAI'' (7 December 2026), on the SENAI Mapa do Trabalho Industrial 2027--2030 | https://noticias.portaldaindustria.com.br/noticias/mercado-de-trabalho/industria-precisa-qualificar-203-milhoes-de-trabalhadores-ate-2030-no-brasil-aponta-senai/ |
 | IEA-WEE25 | IEA, World Energy Employment 2025, executive summary (5 December 2025) | https://www.iea.org/reports/world-energy-employment-2025/executive-summary |
+| BP-IN-MW | India, central minimum wages for construction (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
+| BOE-REBT | BOE, Real Decreto 842/2002, Reglamento electrotécnico para baja tensión, ITC-BT-03 (consolidated text) | https://www.boe.es/buscar/pdf/2002/BOE-A-2002-18099-consolidado.pdf |
 
 ## Rows
 
@@ -116,8 +112,8 @@ the page or document.
 | elec:es-hours | Same title: duration | 2000 | hours | BOE-RD177 | 2026-12-10 |
 | elec:es-jobs | Same title, occupations: instalador-mantenedor electricista, electricista de construcción, electricista industrial, de mantenimiento, montador de instalaciones de energía solar fotovoltaica, among others | occupations | text | BOE-RD177 | 2026-12-10 |
 | elec:es-ibt | Same title guarantees the knowledge required for the authorised low-voltage installer card, basic (IBTB) and specialist (IBTE) categories (additional provision 3.4) | rule | text | BOE-RD177 | 2026-12-10 |
-| elec:es-rebt | ITC-BT-03: the low-voltage installer works within an enabled installation firm and must be able to show one of: university degree, vocational title or certificate of professionalism, recognised work experience, EU recognition, accredited personal certification | rule | text | ARAGON-BT | 2026-12-10 |
-| elec:es-ibte | Specialist category adds automation and building management, overhead and underground distribution lines, fire and explosion risk premises, operating theatres, generation of 10 kW or more | rule | text | ARAGON-BT | 2026-12-10 |
+| elec:es-rebt | ITC-BT-03: the low-voltage installer works within an enabled installation firm and must be able to show one of: university degree, vocational title or certificate of professionalism, recognised work experience, EU recognition, accredited personal certification | rule | text | BOE-REBT | 2026-12-27 |
+| elec:es-ibte | Specialist category adds automation and building management, overhead and underground distribution lines, fire and explosion risk premises, operating theatres, generation of 10 kW or more | rule | text | BOE-REBT | 2026-12-27 |
 | elec:pt-tre | Lei 14/2015 art. 5: técnico responsável pela execução needs an engineering title, a dual-certification qualification with electrical short training units, or completion of those units | rule | text | PT-LEI14 | 2026-12-10 |
 | elec:pt-dgeg | Lei 14/2015 art. 2(6): technicians register before starting, with the card issued by DGEG; installation firms with the permit of the Instituto da Construção e do Imobiliário | rule | text | PT-LEI14 | 2026-12-10 |
 | elec:pt-recog | Lei 14/2015 art. 3(2): recognition of qualifications acquired outside Portugal by EU/EEA citizens follows Lei 9/2009 (Directive 2005/36/EC), with DGEG competent for technicians | rule | text | PT-LEI14 | 2026-12-10 |
@@ -198,15 +194,11 @@ the page or document.
 | elec:fr-grid-210 | Same grid, level III ``compagnons professionnels (brevets, bacs professionnels)'', position 1, coefficient 210 | 2170.80 | EUR a month | CAPEB83 | 2026-12-10 |
 | elec:fr-grid-250 | Same grid, level IV ``maîtres ouvriers ou chefs d'équipe'', position 1, coefficient 250 | 2510.38 | EUR a month | CAPEB83 | 2026-12-10 |
 | elec:fr-grid-270 | Same grid, level IV, position 2, coefficient 270 | 2680.18 | EUR a month | CAPEB83 | 2026-12-10 |
-| elec:fr-wi-start | WageIndicator, France, building electricians: gross monthly pay ``au début de son contrat'' | 2186--2964 | EUR a month | WI-FR | 2026-12-10 |
-| elec:fr-wi-5y | Same, after 5 years' seniority, 35-hour week | 2261--3111 | EUR a month | WI-FR | 2026-12-10 |
 | elec:es-madrid-viii | Madrid construction agreement, 2026 total annual pay, level VIII Oficial 1.ª de oficio (base pay, activity bonus, transport allowance, June and Christmas extra payments, holidays) | 25103.23 | EUR a year | BOCM-CONSTR | 2026-12-10 |
 | elec:es-madrid-ix | Same, level IX Oficial 2.ª de oficio | 23831.20 | EUR a year | BOCM-CONSTR | 2026-12-10 |
 | elec:es-madrid-vii | Same, level VII (capataz, especialista de oficio) | 25561.46 | EUR a year | BOCM-CONSTR | 2026-12-10 |
 | elec:es-madrid-vi | Same, level VI (encargado) | 26164.38 | EUR a year | BOCM-CONSTR | 2026-12-10 |
 | elec:es-madrid-hours | Madrid construction agreement art. 49: 40 hours a week of effective work on average, Monday to Friday; 1,736 hours in 2026; no more than nine ordinary hours a day | 40 | hours a week | BOCM-CONSTR | 2026-12-10 |
-| elec:es-wi-start | WageIndicator, Spain, building electricians: gross monthly pay at the start | 1448--1955 | EUR a month | WI-ES | 2026-12-10 |
-| elec:es-wi-5y | Same, after five years, 37.5-hour week | 1510--2026 | EUR a month | WI-ES | 2026-12-10 |
 | elec:pt-cct-960 | ANIMEE agreement, minimum monthly pay from 1 April 2026, grade 10: PQ -- Praticante (up to 2 years) | 960 | EUR a month | PT-CCT26 | 2026-12-10 |
 | elec:pt-cct-988 | Same, grade 9: PQ -- Pré-oficial (1st and 2nd years) | 988 | EUR a month | PT-CCT26 | 2026-12-10 |
 | elec:pt-cct-1108 | Same, grade 6: PQ -- Oficial | 1108 | EUR a month | PT-CCT26 | 2026-12-10 |
@@ -220,18 +212,7 @@ the page or document.
 | elec:br-cct-meio | Same, Meio oficial (knows the trade but lacks the oficial's skill and speed; works under guidance) | 1749.00 | BRL a month | BR-CCT-MA | 2026-12-10 |
 | elec:br-cct-q1 | Same, Qualificado I (includes eletricista montador, eletricista de manutenção) | 2677.40 | BRL a month | BR-CCT-MA | 2026-12-10 |
 | elec:br-cct-44h | Same agreement: 44-hour week, which may be worked Monday to Friday (one 8-hour and four 9-hour days) | 44 | hours a week | BR-CCT-MA | 2026-12-10 |
-| elec:br-13 | Lei 4.090: a Christmas bonus of 1/12 of December pay per month of service, paid to every employee (13 payments a year) | 13 | payments a year | BR-L4090 | 2026-12-10 |
-| elec:br-wi-start | WageIndicator, Brazil, building electricians: net monthly pay at the start | 2525--5763 | BRL a month, net | WI-BR | 2026-12-10 |
-| elec:br-wi-5y | Same, after 5 years, 44-hour week | 2728--6534 | BRL a month | WI-BR | 2026-12-10 |
-| elec:in-wi-start | WageIndicator, India, building and related electricians: net monthly pay at the start of the job | 13413--31624 | INR a month, net | WI-IN | 2026-12-10 |
-| elec:in-wi-5y | Same, after 5 years of service, 48-hour week | 18272--54132 | INR a month | WI-IN | 2026-12-10 |
-| elec:id-wi-start | WageIndicator, Indonesia, building electricians: net monthly pay at the start (``bersih'') | 3777315--7510255 | IDR a month, net | WI-ID | 2026-12-10 |
-| elec:id-wi-5y | Same, after 5 years, 40-hour week | 4113842--7980068 | IDR a month | WI-ID | 2026-12-10 |
-| elec:us-sc-1 | Salary.com, Electrician I (0--1 years), median base pay | 57670 | USD a year | SALCOM-US-I | 2026-12-10 |
-| elec:us-sc-2 | Salary.com, Electrician II (1--3 years), median base pay | 64708 | USD a year | SALCOM-US-I | 2026-12-10 |
-| elec:us-sc-3 | Salary.com, Electrician III (3--5 years), median base pay | 71346 | USD a year | SALCOM-US-I | 2026-12-10 |
-| elec:us-sc-4 | Salary.com, Electrician IV (5--7 years), median base pay | 83510 | USD a year | SALCOM-US-IV | 2026-12-10 |
-| elec:us-sc-sup | Salary.com, Electrical Maintenance Supervisor (7+ years), base pay shown in the career path | 84065 | USD a year | SALCOM-US-IV | 2026-12-10 |
+| elec:br-13 | Lei 4.090: a Christmas bonus of 1/12 of December pay per month of service, paid to every employee (13 payments a year) | 13 | payments a year | BR-L4090 | 2026-12-27 |
 | elec:nl-fc-35-phys | Handbook family 35, physical aspects: all weathers at every stage of a building; noise, sometimes dirty work, occasional heavy work (digging, stiff cables) and lifting; protective equipment; personal risk from working at heights and in hard-to-reach places | conditions | text | NL-FCHB | 2026-12-10 |
 | elec:us-allocc-mean | US, all occupations, annual mean wage, May 2025 | 69770 | USD a year | BLS-OEWS-T1 | 2026-12-10 |
 | elec:in-87a | India, new tax regime, AY 2026-27: rebate of up to INR 60,000 under section 87A when taxable income does not exceed INR 12,00,000 (so no income tax up to that income) | 1200000 | INR a year | INCOMETAX-AY27 | 2026-12-10 |
@@ -242,26 +223,6 @@ the page or document.
 | elec:sa-expat-wage | Saudi Arabia, average monthly wage of expatriate workers, Q2 2025, as reported from GASTAT's labour market statistics (Saudi workers: SAR 11,034) | 3933 | SAR a month | ARGAAM-Q2-25 | 2026-12-10 |
 | elec:nl-share | Derived: share of the Dutch group-E rise from 0 to 5 years reached at 2--3 years = (mean of nl-pay-e2, nl-pay-e3 -- nl-pay-e0)/(nl-pay-e5 -- nl-pay-e0) = (3132.5 -- 3002)/(3263 -- 3002) | 0.5 | ratio | CAO-TI | 2026-12-10 |
 | elec:nl-r105 | Derived: Dutch group-E rise from 5 to 10 years = nl-pay-e7/nl-pay-e5 = 3411/3263 (the top step, reached after 7 years) | 1.04536 | ratio | CAO-TI | 2026-12-10 |
-| elec:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + nl-share x (fr-wi-5y -- fr-wi-start) = 2186 + 0.5 x 75; 2964 + 0.5 x 147, rounded | 2,220--3,040 | EUR a month | WI-FR | 2026-12-10 |
-| elec:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r105 = 2261 x 1.04536; 3111 x 1.04536, rounded | 2,360--3,250 | EUR a month | WI-FR | 2026-12-10 |
-| elec:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + nl-share x (es-wi-5y -- es-wi-start) = 1448 + 0.5 x 62; 1955 + 0.5 x 71, rounded | 1,480--1,990 | EUR a month | WI-ES | 2026-12-10 |
-| elec:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r105 = 1510 x 1.04536; 2026 x 1.04536, rounded | 1,580--2,120 | EUR a month | WI-ES | 2026-12-10 |
-| elec:br-est-5 | Estimate, Brazil 5 years: br-cct-meio x br-wi-5y/br-wi-start (low ends) = 1749.00 x 2728/2525 = 1889.6; br-cct-oficial x (high ends) = 2422.20 x 6534/5763 = 2746.3; rounded (2024 pay) | 1,890--2,750 | BRL a month | BR-CCT-MA | 2026-12-10 |
-| elec:br-est-2-3 | Estimate, Brazil 2--3 years: entry + nl-share x (br-est-5 -- entry) = 1749.00 + 0.5 x 140.6; 2422.20 + 0.5 x 324.1, rounded | 1,820--2,580 | BRL a month | BR-CCT-MA | 2026-12-10 |
-| elec:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r105 = 1889.6 x 1.04536; 2746.3 x 1.04536, rounded | 1,980--2,870 | BRL a month | BR-CCT-MA | 2026-12-10 |
-| elec:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 31,624 x 12 is below in-87a (no income tax); provident fund not added; rounded | 13,400--31,600 | INR a month | WI-IN | 2026-12-10 |
-| elec:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 54,132 x 12 = 649,584 below in-87a; rounded | 18,300--54,100 | INR a month | WI-IN | 2026-12-10 |
-| elec:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + nl-share x (in-wi-5y -- in-wi-start) = 13413 + 0.5 x 4859; 31624 + 0.5 x 22508, rounded | 15,800--42,900 | INR a month | WI-IN | 2026-12-10 |
-| elec:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r105 = 18272 x 1.04536; 54132 x 1.04536, rounded | 19,100--56,600 | INR a month | WI-IN | 2026-12-10 |
-| elec:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi-start = G -- (id-jht + id-jp) x G -- id-pph5 x max(0, 12G -- id-ptkp)/12: 3,777,315 -> 3,894,139; 7,510,255 -> 7,918,755; rounded | 3,890,000--7,920,000 | IDR a month | WI-ID | 2026-12-10 |
-| elec:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,113,842 -> 4,241,074; 7,980,068 -> 8,429,422; rounded | 4,240,000--8,430,000 | IDR a month | WI-ID | 2026-12-10 |
-| elec:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + nl-share x (id-est-5 -- id-est-0), unrounded inputs: 3,894,139 + 0.5 x 346,935; 7,918,755 + 0.5 x 510,666, rounded | 4,070,000--8,170,000 | IDR a month | WI-ID | 2026-12-10 |
-| elec:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r105 = 4,241,074 x 1.04536; 8,429,422 x 1.04536, rounded | 4,430,000--8,810,000 | IDR a month | WI-ID | 2026-12-10 |
-| elec:us-est-10 | Estimate, US 10 years: (us-sc-3; us-sc-4) x nl-r105 = 71346 x 1.04536; 83510 x 1.04536, rounded | 74,600--87,300 | USD a year | SALCOM-US-IV | 2026-12-10 |
-| elec:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x us-sc-1/us-allocc-mean = 3933 x 57670/69770, rounded | 3,250 | SAR a month | ARGAAM-Q2-25 | 2026-12-10 |
-| elec:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x us-sc-2/us-allocc-mean = 3933 x 64708/69770, rounded | 3,650 | SAR a month | ARGAAM-Q2-25 | 2026-12-10 |
-| elec:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-sc-3; us-sc-4)/us-allocc-mean = 3933 x 71346/69770; 3933 x 83510/69770, rounded | 4,020--4,710 | SAR a month | ARGAAM-Q2-25 | 2026-12-10 |
-| elec:sa-est-10 | Estimate, Saudi Arabia 10 years: sa-expat-wage x us-est-10 (unrounded)/us-allocc-mean = 3933 x 74582/69770; 3933 x 87298/69770, rounded | 4,200--4,920 | SAR a month | ARGAAM-Q2-25 | 2026-12-10 |
 | elec:fr-grid-185-y | fr-grid-185 x 12 monthly payments | 23701 | EUR a year | CAPEB83 | 2026-12-10 |
 | elec:fr-grid-250-y | fr-grid-250 x 12 monthly payments | 30125 | EUR a year | CAPEB83 | 2026-12-10 |
 | elec:uk-jib-el-y | uk-jib-el x 1,950 hours (uk-sjib-week: 37.5 hours x 52 weeks) = 18.38 x 1950 | 35841 | GBP a year | JIB-ID26 | 2026-12-10 |
@@ -315,3 +276,23 @@ the page or document.
 | elec:es-est-ees | Estimate, Spain: the subgroup median (elec:es-ees) times the major group's age-band mean over its all-ages mean, read linearly between band midpoints (under 25 at age 22, 25-34 at 30, 35-44 at 40); work assumed to start at about 20, so entry is age 20, 2-3 years 22.5, 5 years 25, 10 years 30: entry 19,450, 2-3 years 19,630, 5 years 20,510, 10 years 22,290 | 19450--22290 | EUR a year | INE-EES-AGE | 2026-12-11 |
 | elec:fr-bts | France, INSEE Base Tous salariés 2023, PCS-ESE 633A Electriciens qualifiés de type artisanal (y.c. bâtiment), full-time jobs held all year, median band of gross annual pay by age: 19-22 26,000 to 27,999; 23-26 28,000 to 29,999; 27-30 30,000 to 34,999; 31-34 30,000 to 34,999; all ages 30,000 to 34,999 | 30000--34999 | EUR a year | INSEE-BTS2023 | 2026-12-11 |
 | elec:fr-est-bts | Estimate, France: the median band of the age group each point falls in (elec:fr-bts), work assumed to start at about 20: entry ages 19-22, 2-3 and 5 years ages 23-26, 10 years ages 27-30 | bands | EUR a year | INSEE-BTS2023 | 2026-12-11 |
+| elec:in-est-0 | Estimate, India 0 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 17,190--24,260 | INR a month | BP-IN-MW | 2026-12-27 |
+| elec:in-est-2-3 | Estimate, India 2--3 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| elec:in-est-5 | Estimate, India 5 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| elec:in-est-10 | Estimate, India 10 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 24,260--28,890 | INR a month | BP-IN-MW | 2026-12-27 |
+| elec:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| elec:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| elec:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| elec:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| elec:br-est-0 | Brazil, 0 years: junior level of the occupation eletricista on the job board (brpay:eletricista) | 1,762--2,248 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| elec:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation eletricista on the job board (brpay:eletricista) | 2,248--3,925 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| elec:br-est-5 | Brazil, 5 years: pleno level of the occupation eletricista on the job board (brpay:eletricista) | 2,248--3,925 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| elec:br-est-10 | Brazil, 10 years: senior level of the occupation eletricista on the job board (brpay:eletricista) | 3,925--5,324 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| elec:us-est-0 | Estimate, United States 0 years: the 10th percentile of annual wages, taken as entry pay (elec:us-pay-p10, elec:us-pay-p50) | 42,640 | USD a year | BLS-OOH | 2026-12-27 |
+| elec:us-est-2-3 | Estimate, United States 2--3 years: halfway from the 10th percentile to the median (Dutch scale) (elec:us-pay-p10, elec:us-pay-p50, ststfi:nl-share) | 53,030 | USD a year | BLS-OOH | 2026-12-27 |
+| elec:us-est-5 | Estimate, United States 5 years: the median annual wage (elec:us-pay-p10, elec:us-pay-p50) | 63,190 | USD a year | BLS-OOH | 2026-12-27 |
+| elec:us-est-10 | Estimate, United States 10 years: the median times the Dutch 5-to-10-year rise (elec:us-pay-p10, elec:us-pay-p50, ststfi:nl-r) | 67,900 | USD a year | BLS-OOH | 2026-12-27 |
+| elec:sa-est-0 | Estimate, Saudi Arabia 0 years: elec:sa-expat-wage x elec:us-est-0 / elec:us-allocc-mean = 3933 x 42640 / 69770, three significant figures | 2,400 | SAR a month | BLS-OOH | 2026-12-27 |
+| elec:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: elec:sa-expat-wage x elec:us-est-2-3 / elec:us-allocc-mean = 3933 x 53030 / 69770, three significant figures | 2,990 | SAR a month | BLS-OOH | 2026-12-27 |
+| elec:sa-est-5 | Estimate, Saudi Arabia 5 years: elec:sa-expat-wage x elec:us-est-5 / elec:us-allocc-mean = 3933 x 63190 / 69770, three significant figures | 3,560 | SAR a month | BLS-OOH | 2026-12-27 |
+| elec:sa-est-10 | Estimate, Saudi Arabia 10 years: elec:sa-expat-wage x elec:us-est-10 / elec:us-allocc-mean = 3933 x 67900 / 69770, three significant figures | 3,830 | SAR a month | BLS-OOH | 2026-12-27 |

@@ -1,0 +1,155 @@
+!title Intelligence analyst
+!cap Two analysts look for a pattern in a chart of links.
+!job Checks and combines information about threats or crimes and writes assessments for those who decide. §uk-task,us-task
+!route A degree in almost any subject, tests and a long security check, then training by the service. §uk-mi5,br-faq,in-ad,es-sel
+!lic None, but a security clearance and often the nationality of the country. §nl-emp,fr-exam,uk-mi5
+!pay From {{id0}} a year (Indonesia) to {{us0}} (United States) at the start; ten years on, from {{id10r}} (Indonesia) to {{us10}} (United States). §id-stin,scipay:id-pns3,us-navy,us-cbp,scipay:us-gs
+!hours 36 to 40 a week; shifts or extra hours in some posts and in a crisis. §uk-hours,uk-mi5
+!status Civil servant or public employee; some work for firms. §fr-task,uk-task
+
+# The job
+An intelligence analyst answers a question from incomplete information. The analyst collects reports, checks how reliable they are, compares them and writes down what is known, what is likely and what is missing. §uk-task,us-task,nl-task
+
+**For whom.** Analysts work for foreign and domestic intelligence services, defence, police and customs. Some work for consultancies or for the security team of a large company. The reports help policymakers and investigators to decide. §uk-task,us-fbi,uk-ctp
+
+**Collecting.** Dutch police analysts gather data from open and closed sources, following a plan. Open sources are those anyone can read; closed ones are the files of the police. §nl-task
+
+**Checking.** Known information is compared with other sources before it is used. In an American survey this is the task that analysts rate highest, at 88 out of 100. The age and the completeness of the data count as well. §us-task,nl-task
+
+**Finding links.** Analysts look for patterns in crimes, phone records and payments. They draw charts of the links between people and events, and maps of places. §us-task,uk-ctp,us-tools
+
+**Writing and briefing.** The result is a report or a short talk. It states how certain each finding is, and Dutch police analysts must also point out facts that may clear a suspect. §uk-task,nl-task
+
+**Watching a field.** In the Dutch security service each team has one field, for example terrorism in one part of the world. Researchers, analysts, IT staff and speakers of languages sit in the same team. §nl-emp
+
+**Long and short questions.** Some work helps to find the people behind one crime. Other work follows a trend over years and helps to prepare policy. §uk-ctp,us-cbp12
+
+@people
+
+# A working day
+**8.30.** The analyst logs in at the secured office. Forty new messages have come in overnight on the smuggling route the team follows. Most repeat what is known; three are marked for a closer look. §us-task,us-cbp
+
+**9.30.** Team meeting. A colleague who reads the local press reports a new bus company at the border, and the analyst notes the question of who owns it. §nl-emp,uk-task
+
+**10.15.** The analyst compares a tip from a source with border records and an older report. Two dates do not match, so the tip is marked as not confirmed. §us-task,nl-task
+
+**13.00.** Work on a chart that links six companies, two addresses and a series of payments. One link rests on a single document and is drawn as a dotted line. §us-task,us-tools
+
+**14.30.** The analyst writes two pages for the head of customs. The first paragraph gives the answer, the last one lists what is still unknown. A senior analyst reads the draft and asks for a clearer word on certainty. §uk-task,us-cbp
+
+**16.30.** Ten minutes of briefing and five of questions. Then the report is filed in the secured system, with its sources. §uk-task
+
+# Routes in
+Most analysts have a degree, but few services ask for a special one. Politics, languages, geography, law, economics, statistics and computing are all useful. The service teaches its own methods after recruitment. §fr-task,uk-mi5,us-fbi
+
+**France.** The foreign service takes analysts among its attachés, by competition after a first degree. Candidates choose one speciality, such as geopolitics, data analysis, history or a language. A second competition is open to holders of certain master's and engineering degrees. §fr-task,fr-exam
+
+**United Kingdom.** The programme of the Security Service lasts five and a half years. It asks for a good degree that includes work with data, or a year of analytical work. England also has an apprenticeship for analysts. §uk-mi5,uk-app
+
+**United States.** The FBI asks for a bachelor's degree and teaches new analysts for 12 weeks at its academy. They sign that they will move to any field office. §us-fbi
+
+**Spain.** Candidates of the national centre are first checked for security. Tests of knowledge, language and personality and interviews follow, then a period of suitability of up to two years. §es-sel
+
+**Portugal and Brazil.** A Portuguese officer spends one year on trial before the appointment. In Brazil the officer of the federal agency can have any degree; the last competition was in 2018. §pt-car,br-faq
+
+**India and Indonesia.** India takes graduates of 18 to 27 years who are ready to serve anywhere in the country. Indonesia has a state college with a programme for intelligence analysts. §in-ad,id-prog
+
+**Netherlands.** The police has its own ladder of functions in intelligence. The security service recruits for each post; its staff work under strict rules of secrecy and receive an allowance for them. §nl-ladder,nl-emp
+
+**Training on the job.** British analysts learn structured methods, report writing, briefing, the handling of data and special software. In the programme of the Security Service, four months of training come before a first post of two years or more. Beginners in the American Navy learn one region or one method first. §uk-train,uk-mi5,us-navy
+
+**Skills.** The work asks for a critical view of sources, clear writing and sound judgement when facts are missing. Analysts also have to discuss their conclusions with colleagues and accept corrections. §uk-skill,us-afosi2,fr-jury2
+
+@flow The usual ways in. §fr-exam,uk-mi5,uk-app,us-fbi,id-stin,nl-ladder
+a 0 0 Upper secondary
+b 1 1.2 Degree in politics,\\ languages or data
+c 1 -1.2 Apprenticeship or\\ police work
+d 2 1.2 Competition or\\ application
+e 2 -1.2 Security\\ check
+f 3 0 Analyst in\\ training
+a>b
+a>c
+b>d
+c>d
+d>e
+e>f
+
+@routes
+France | \loc{licence} or master, then \loc{attaché} | 3 to 5 years | competition of the service | fr-exam,scideg:fr-lic
+Netherlands | police functions in intelligence, or a degree | 3 to 5 years for a degree | application and vetting | nl-ladder,nl-emp,scideg:nl-ba
+Spain | \loc{grado}, then the national centre | 4 years, up to 2 on trial | subgroup A1 or A2 | es-sel,scideg:es-ba
+Portugal | \loc{licenciatura}, then \loc{oficial de informações} | 3 years, 1 on trial | selection by the service | pt-car,dev:pt-lic
+Brazil | any degree, then the federal agency | 4 years or more | competition, last in 2018 | br-faq,bizbsch:br-fgv
+India | any degree, then the Intelligence Bureau | 3 years or more | examination in three parts | in-ad,in-exam,scideg:in-12
+Indonesia | state intelligence college | 4 years | two stages of tests | id-stin,id-sel,dev:id-s1
+Saudi Arabia | bachelor, then a post of the state | 3 to 4 years | open to nationals | dev:sa-bach,lawbpay:sa-app
+United States | bachelor, then a federal agency | 4 years, then 12 weeks | grade 7 with a good degree | us-fbi,us-fbi-gs
+United Kingdom | degree or analytical work | 3 years, or 1 of work | application and vetting | uk-mi5,quant:uk-bachelor
+
+**Moving between countries.** The services of France, Britain and the United States take only their own nationals. Consultancies and companies are another way to do similar work. §fr-exam,uk-mi5b,us-fbi,uk-task
+
+# How selective it is, and where to study
+**The French competition.** In 2025 the foreign service had 11 posts and 1,068 people registered. Of these, 686 sat the papers, 45 reached the oral tests and 11 were taken, with 15 on a reserve list. §fr-jury
+
+**What the jury looks for.** The report of 2025 names listening, observation, summary and a critical mind. From 2027 a mark below 10 out of 20 in spoken English excludes a candidate. §fr-jury2,fr-ref
+
+**Time.** In Britain the recruitment for the analysts' programme takes nine to twelve months and ends with the highest level of security check. Candidates must be British citizens who have usually lived in the country for seven of the last ten years. §uk-mi5,uk-mi5b
+
+**Large and small intakes.** India offered 995 posts in 2023 and invited ten candidates a post to the second paper. The analysts' degree at James Madison University keeps at most 58 students a year after the first courses. §in-ad,in-exam,us-jmu
+
+@schools
+France | competition of the foreign service for \loc{attachés} | 11 posts, 1,068 registered (2025) | fr-jury
+Netherlands | Leiden University in The Hague, public administration | open with any \loc{vwo} profile, matching procedure | lawbsch:nl-lei
+Spain | Universidad Rey Juan Carlos, master for intelligence analysts | 20 to 40 places, on file | es-urjc
+Portugal | Universidade de Lisboa, political science | last mark 159.5 of 200, 44 places (2026) | humbsch:pt-ul-ciencia-politica
+Brazil | course of the federal intelligence agency | last competition in 2018 | br-faq
+India | examination of the Intelligence Bureau | 995 posts (2023) | in-ad
+Indonesia | state intelligence college, programme for analysts | computer test 40 \%, further tests 60 \% | id-prog,id-sel
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | James Madison University, intelligence analysis | at most 58 students after the core courses | us-jmu
+United Kingdom | London School of Economics, international relations | 60 of 830 applicants | lawbsch:uk-lse-ir
+
+# Pay by experience
+@measure Pay before tax from notices, public scales, one careers service and French statistics by age. {{E}} are estimates, since several services do not publish their pay.
+
+@chart Pay of an intelligence analyst at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**United States.** An entry post of the Navy paid \usd{57736} to \usd{91815} a year in 2026. Customs offered \usd{72737} to \usd{114413} in New York for the next grades and up to \usd{155521} for experienced analysts. §us-navy,us-cbp,us-cbp12
+
+**United Kingdom.** Salaries start around \gbp{27000} and reach \gbp{41000} to \gbp{45000} with experience. The programme of the Security Service pays \gbp{40428}, and \gbp{43705} after a year. §uk-pay,uk-mi5
+
+**France.** The middle pay of managers in state administration was \eur{30000} to \eur{34999} a year at 23 to 26 in 2023. From 31 it was \eur{40000} to \eur{49999}. §poliana:fr-333E
+
+**Netherlands.** Police functions in intelligence stand in scales 7, 8 and 9. Scale 7 starts at \eur{2749.76} a month and scale 9 pays \eur{4882.37} after ten steps. The security service adds a monthly allowance for the limits of the work. §nl-ladder,acaapay:nl-pol,nl-emp
+
+**Brazil.** The federal agency pays \brl{19973.23} a month at the start and \brl{27139.51} in the first step of the third class. §lawbpay:br-abin
+
+**India.** Staff of the Intelligence Bureau receive a security allowance of 20 \% on top of basic pay of \inr{44900} a month. §in-ad
+
+# Working conditions
+- Hours: Many British analysts work 37 to 40 hours a week. American analysts on watch duty work shifts, and a crisis can bring overtime at short notice. §uk-hours,us-afosi
+- Place: A secured office. Counter-terrorism police in the north-west of England do not allow work from home, and at the Dutch service it is an exception. §uk-ctp,nl-emp
+- Secrecy: Dutch analysts may not talk about their work in private, and some journeys and public appearances are closed to them. §nl-emp
+- Checks: Security checks before the start. Some American posts also bring polygraph and drug tests during the career. §us-navy,us-afosi
+- Screen: In the United States 65 \% of analysts sit almost all day, and 65 \% have a strict deadline every day or every week. §us-cond
+- Tools: Maps, databases, charts of links and programming languages such as Python and R. §us-tools,uk-career
+
+# Where it leads
+@map From the first post. Dashed: neighbouring posts. §uk-career,nl-ladder,us-cbp12
+Analyst in\\training | Analyst | Senior analyst\\of a field | Head of an\\analysis team
+Officer of\\a service | Policy adviser\\in a ministry | Risk analyst\\in a company | Research or\\teaching
+
+**Depth or lead.** With experience an analyst goes deeper into one subject, trains others or leads a team. In the Dutch police the steps are generalist, senior and operational expert. §uk-career,nl-ladder
+
+**More freedom in method.** Senior American customs analysts choose the methods themselves and write long-range estimates. The entry grades do the basic research for them. §us-cbp12,us-navy
+
+**A change of field.** Moving between teams or organisations broadens the experience of an analyst. The Dutch service offers courses and allows a change to a new field. §nl-emp,uk-career
+
+**Outside the state.** Consultancies and the security teams of companies also employ analysts. The Spanish master for analysts trains above all for the study of markets and competitors. §uk-task,es-urjc
+
+# Related careers
+- > Intelligence officer (Book 14) :: meets sources and gathers the information that analysts assess.
+- > \cref{ch:policy-analyst} :: compares the choices of a government before they are decided.
+- > \cref{ch:diplomat} :: reports from abroad and speaks for the country there.
+- > Financial crime analyst (Book 9) :: follows suspicious payments in a bank.
+- > Data analyst (Book 7) :: answers questions of an organisation with data.

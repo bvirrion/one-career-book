@@ -1,0 +1,13 @@
+#!/bin/bash
+# bld slug : spec -> files -> build one chapter -> checks -> sheets
+S=/tmp/claude-1000/s/970553487341/scratchpad/book14b; cd /home/bvirrion/repositories/one-course/one-career-book
+python3 $S/py/mk.py $S/spec/$1.py || exit 1
+cp $S/spec/$1.py sources/notes/book14b-research/spec_$1.py
+python3 tools/ai_stubs.py 2>&1 | tail -1
+tools/build_half.sh 14b $1 2>&1 | tail -6
+python3 tools/colour_check.py 14 $1 | tail -${2:-14}
+python3 tools/pattern_check.py 14 $1 | tail -6
+python3 tools/profile_size.py 14 2>/dev/null | grep -i "$1"
+python3 tools/number_check.py 14 $1 2>&1 | tail -4; python3 tools/pay_check.py 14 $1 2>&1 | tail -4
+P=build/book14b/ch/one_career_book_14_$1.pdf; n=$(pdfinfo $P | awk '/Pages/{print $2}'); echo pages $n
+rm -f $S/img/$1_*.png; $S/py/s $P 5 $n $S/img/$1 3 >/dev/null; ls $S/img/$1_*

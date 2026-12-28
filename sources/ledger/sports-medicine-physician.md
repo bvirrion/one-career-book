@@ -21,7 +21,6 @@ Pages read on 2026-12-18; PDFs read with `pdftotext` from the fetcher's saved co
 | IN-NSNIS-PGDSM | Netaji Subhas National Institute of Sports, Patiala (Sports Authority of India), ``Post Graduate Diploma in Sports Medicine'' (course page) | https://nsnis.org/academic-courses/post-graduate-diploma-in-sports-medicine |
 | ES-IBSALUT-2026 | Servei de Salut de les Illes Balears (IB-Salut), ``Tablas retributivas 2026'', Tablas I and II (01-01-2026) | https://ibsalut.es/docs/rrhh/normativa/instrucciones%20y%20circulares/es/Tablas%20retributivas_2026_ESP.pdf |
 | IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India: rule 10 and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
-| ID-FKUI-SM | Faculty of Medicine, Universitas Indonesia, ``Program Study of Sports Medicine'' (study programme page, 2026) | https://fk.ui.ac.id/?p=7687 |
 | NL-CAO-UMC-2026 | Cao umc 2026--2027 (1 January 2026 to 31 December 2027), version of 2 June 2026, annex C (copy published by the FNV union) | https://www.fnv.nl/getmedia/85697937-beb4-427b-b9ba-510cdf78ddbc/1192-universitair-medische-centra-cao-01-01-2026-tm-31-12-2027-v02062026.pdf?ext=.pdf |
 
 ## Rows
@@ -48,4 +47,3 @@ Pages read on 2026-12-18; PDFs read with `pdftotext` from the fetcher's saved co
 | spm:in-est-10 | India, estimate: pay matrix level 11, cell 6 (a specialist post at level 11 after the senior residency, five yearly increments), input stmed:in-l11 | 78500 | INR a month | IN-7CPC-RULES | 2026-12-18 |
 | spm:br-est-10 | Brazil, estimate: Ebserh specialist pay (11,464.35, stmed:br-ebserh) times the Dutch academic specialist's growth over five steps (12,676 / 10,032 = 1.2636, stmed:nl-ums) | 14485.86 | BRL a month | NL-CAO-UMC-2026 | 2026-12-18 |
 | spm:us-est-5 | United States, estimate: median of physicians, all other (265,930, spm:us-pay) divided by the Dutch academic specialist's growth over five steps (1.2636, stmed:nl-ums) | 210461 | USD a year | US-ONET-SM; NL-CAO-UMC-2026 | 2026-12-18 |
-| spm:id-ui | Indonesia: the Faculty of Medicine of Universitas Indonesia runs a study programme of sports medicine, a specialty programme for doctors | rule | text | ID-FKUI-SM | 2026-12-18 |

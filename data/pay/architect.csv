@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,"Official pay by age of salaried architects in private employment. Ages 23 to 26 stand for entry and two to three years, 27 to 30 for five and 31 to 34 for ten years.",
+fr,2-3,30000,34999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,,
+fr,5,35000,39999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,,
+fr,10,40000,49999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,,
+nl,0,3189,3189,month,12,2026,A,base,artapay:nl-cao-start,"Agreement of the architects' offices, scales 4 to 7; holiday pay of 8~\% left out.",
+nl,2-3,3594,3594,month,12,2026,A,base,artapay:nl-cao-bep artapay:nl-cao-5,,
+nl,5,4182,4182,month,12,2026,A,base,artapay:nl-cao-6 artapay:nl-cao-7,,
+nl,10,4856,4856,month,12,2026,A,base,artapay:nl-cao-7,,
+es,0,28664.12,28664.12,year,,2024,A,base,artapay:es-ing,"Agreement of the engineering and architecture offices, level of a master's degree that opens a regulated profession, with seniority.",
+es,2-3,28664.12,28664.12,year,,2024,A,base,artapay:es-ing,,
+es,5,29972.65,29972.65,year,,2024,A,base,artapay:es-ing-5 artapay:es-ing-tri,,
+es,10,32589.71,32589.71,year,,2024,A,base,artapay:es-ing-10 artapay:es-ing-tri,,
+pt,0,1499.15,1499.15,month,14,2026,S,base,scipay:pt-ts occth:pt-14,"Degree career of the public service, the scale of an architect in a town hall.",
+pt,2-3,1499.15,1499.15,month,14,2026,S,base,scipay:pt-ts occth:pt-pos1 occth:pt-14,,
+pt,5,1499.15,1499.15,month,14,2026,E,base,archit:pt-est-5 scipay:pt-ts occth:pt-14,,first position of the career assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,archit:pt-est-10 scipay:pt-ts occth:pt-14,,second position of the career assumed
+br,0,3000,3000,month,13,2026,E,base,archit:br-est-0 artapay:br-cg-arch,"Wages at hiring in the official job register, architects of buildings.",lowest tenth at hiring
+br,2-3,4000,4000,month,13,2026,E,base,archit:br-est-2-3 artapay:br-cg-arch,,lowest quarter at hiring
+br,5,5500,5500,month,13,2026,E,base,archit:br-est-5 artapay:br-cg-arch,,median at hiring
+br,10,9612,9612,month,13,2026,E,base,archit:br-est-10 artapay:br-cg-arch,,highest quarter at hiring
+in,0,53000,53000,month,12,2026,E,base,archit:in-est-0 artapay:in-spa,"Contract posts of the School of Planning and Architecture in Delhi, total pay, assumed for this job; the last figure raised by 3~\% a year for six years.","post without experience, assumed"
+in,2-3,60000,70000,month,12,2026,E,base,archit:in-est-2-3 artapay:in-spa,,"posts with two and three years of experience, assumed"
+in,5,80000,80000,month,12,2026,E,base,archit:in-est-5 artapay:in-spa,,"post with four years of experience, assumed"
+in,10,95500,95500,month,12,2026,E,base,archit:in-est-10 artapay:in-spa,,"the last post raised by 3 \% a year, assumed"
+id,0,9040000,9460000,month,12,2026,E,base,archit:id-est-0 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-arch,"Pay guide for graphic designers in Indonesia, times the ratio of the two jobs in the US; never below the legal minimum of Jakarta.","graphic designers of the guide, times 1.58"
+id,2-3,9460000,13400000,month,12,2026,E,base,archit:id-est-2-3 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-arch,,"graphic designers of the guide, times 1.58"
+id,5,12610000,15770000,month,12,2026,E,base,archit:id-est-5 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-arch,,"graphic designers of the guide, times 1.58"
+id,10,15770000,15770000,month,12,2026,E,base,archit:id-est-10 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-arch,,"graphic designers of the guide, times 1.58"
+sa,0,21820,21820,month,12,2026,E,base,archit:sa-est-0 artapay:sa-besp-arch artapay:uk-besp-arch,"Guide for international practices in Riyadh, housing and transport included.","pay with some experience times 0.73, the ratio of a beginner in London"
+sa,2-3,25000,25000,month,12,2026,G,base,artapay:sa-besp-arch,,
+sa,5,30000,30000,month,12,2026,G,base,artapay:sa-besp-arch,,
+sa,10,38000,38000,month,12,2026,G,base,artapay:sa-besp-arch,,
+us,0,62300,62300,year,,2025,E,base,archit:us-est-0 artapay:us-lw-arch,"Official survey of architects on a payroll, all ages: lowest tenth, lowest quarter, median, highest quarter.",lowest tenth of all ages
+us,2-3,77960,77960,year,,2025,E,base,archit:us-est-2-3 artapay:us-lw-arch,,lowest quarter of all ages
+us,5,99280,99280,year,,2025,E,base,archit:us-est-5 artapay:us-lw-arch,,median of all ages
+us,10,126550,126550,year,,2025,E,base,archit:us-est-10 artapay:us-lw-arch,,highest quarter of all ages
+uk,0,33744.6,33744.6,year,,2025,E,base,archit:uk-est-0 artapay:uk-2451,"Official survey of architects, full time, all ages: lowest tenth, lowest quarter, median, highest quarter.",lowest tenth of all ages
+uk,2-3,37364.6,37364.6,year,,2025,E,base,archit:uk-est-2-3 artapay:uk-2451,,lowest quarter of all ages
+uk,5,47095.6,47095.6,year,,2025,E,base,archit:uk-est-5 artapay:uk-2451,,median of all ages
+uk,10,55466.2,55466.2,year,,2025,E,base,archit:uk-est-10 artapay:uk-2451,,highest quarter of all ages

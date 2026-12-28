@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,47714,47714,year,,2026,S,total,schohea:fr-scale schohea:fr-ifse schohea:fr-calc,"Secondary schools: scale of the heads (\loc{personnels de direction}), step 6 on appointment, and the allowance for a head of a school of category 1 or 2.",
+fr,2-3,49718,49718,year,,2026,S,total,schohea:fr-scale schohea:fr-ifse schohea:fr-calc,,
+fr,5,51962,51962,year,,2026,S,total,schohea:fr-scale schohea:fr-ifse schohea:fr-calc,,
+fr,10,56342,56342,year,,2026,S,total,schohea:fr-scale schohea:fr-ifse schohea:fr-calc,,
+nl,0,4968,4968,month,12,2026,S,base,schohea:nl-d12 schohea:nl-step,"Primary schools, scale D12, step 6 on appointment, a step a year.",
+nl,2-3,5644,6031,month,12,2026,S,base,schohea:nl-d12 schohea:nl-step,,
+nl,5,6910,6910,month,12,2026,S,base,schohea:nl-d12 schohea:nl-step,,
+nl,10,7401,7401,month,12,2026,S,base,schohea:nl-d12 schohea:nl-step,,
+es,0,48786.98,48786.98,year,,2026,S,total,schohea:es-calc humapay:es-s humapay:es-dir,"Castile and León, secondary school of up to 600 pupils, head with 10 years of service on appointment.",
+es,2-3,49493.58,49493.58,year,,2026,S,total,schohea:es-calc humapay:es-s humapay:es-dir,,
+es,5,50200.18,50200.18,year,,2026,S,total,schohea:es-calc humapay:es-s humapay:es-dir,,
+es,10,50906.78,50906.78,year,,2026,S,total,schohea:es-calc humapay:es-s humapay:es-dir,,
+pt,0,2254.47,2254.47,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,"Teacher's scale after 12 years of service; the supplement of the head is not in the figures.",
+pt,2-3,2254.47,2254.47,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,5,2417.23,2417.23,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,10,2773.83,2773.83,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+br,0,6678.00,6678.00,month,13,2025,S,base,humapay:br-sp-dir,"State of São Paulo, 40 hours, scale for a teaching degree.",
+br,2-3,6678.00,6678.00,month,13,2025,S,base,humapay:br-sp-dir humapay:br-sp-rule,,
+br,5,7345.80,7345.80,month,13,2025,E,base,schohea:br-est-5 humapay:br-sp-dir humapay:br-sp-rule,,"second step of the scale, the first assessment coming after three years of probation"
+br,10,7793.16,7793.16,month,13,2025,E,base,schohea:br-est-10 humapay:br-sp-dir humapay:br-sp-rule,,"fourth step of the scale, a step at every second assessment assumed"
+in,0,78800,78800,month,12,2026,S,base,scipay:in-l12 humapay:in-kvs-pay,"Principal of a central school, pay level 12, without allowances.",
+in,2-3,83600,86100,month,12,2026,S,base,scipay:in-l12 humapay:in-kvs-pay,,
+in,5,91400,91400,month,12,2026,S,base,stmed:in-l12 humapay:in-kvs-pay,,
+in,10,105900,105900,month,12,2026,S,base,stmed:in-l12 humapay:in-kvs-pay,,
+id,0,3533900,3533900,month,12,2024,S,base,schohea:id-3c,"Civil servant of grade III/c after 10 years of service, basic pay only; the certified teacher's allowance doubles it.",
+id,2-3,3645200,3645200,month,12,2024,S,base,schohea:id-3c,,
+id,5,3760100,3760100,month,12,2024,S,base,schohea:id-3c,,
+id,10,4126600,4126600,month,12,2024,S,base,schohea:id-3c,,
+sa,0,11890,11890,month,12,2026,S,total,humapay:sa-prac humapay:sa-head schohea:sa-rule schohea:sa-calc,"Teacher's scale after 7 years, a step a year, and the monthly 800 of a school leader.",
+sa,2-3,12930,13450,month,12,2026,S,total,humapay:sa-prac humapay:sa-head schohea:sa-calc,,
+sa,5,13970,13970,month,12,2026,S,total,humapay:sa-prac humapay:sa-head schohea:sa-calc,,
+sa,10,15250,15250,month,12,2026,E,total,schohea:sa-est-10 humapay:sa-exp humapay:sa-head,,"rank of expert, level 1, step 4, and 800; a promotion is assumed"
+us,0,92800,92800,year,,2021,O,total,schohea:us-nces,"Average pay of heads of state and private schools, school year 2020--21, by years as a head.",
+us,2-3,92800,92800,year,,2021,O,total,schohea:us-nces,,
+us,5,99850,99850,year,,2021,E,total,schohea:us-est-5 schohea:us-nces,,halfway between the averages for less than three years and for ten years or more
+us,10,106900,106900,year,,2021,O,total,schohea:us-nces,,
+uk,0,63688,63688,year,,2026,S,base,schohea:uk-groups,"England without London, school of group 2, the size of most primary schools.",
+uk,2-3,66913,66913,year,,2026,E,base,schohea:uk-est-2-3 schohea:uk-groups,,"two steps of 2.5\,\% each, assumed"
+uk,5,72057,72057,year,,2026,E,base,schohea:uk-est-5 schohea:uk-groups,,"five steps of 2.5\,\% each, assumed"
+uk,10,73859,73859,year,,2026,E,base,schohea:uk-est-10 schohea:uk-groups,,"six steps of 2.5\,\% each, the assumed range of the post"

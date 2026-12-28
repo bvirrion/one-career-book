@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,42940,42940,year,,2026,E,total,fligins:fr-est-0 fligins:nl-payy minw:fr-smic minw:nl-hour,No French scale could be read.,scale of the Dutch airline academy times the ratio of the two hourly minimum wages
+fr,2-3,46180,53800,year,,2026,E,total,fligins:fr-est-2-3 fligins:nl-payy minw:fr-smic minw:nl-hour,,scale of the Dutch airline academy times the ratio of the two hourly minimum wages
+fr,5,51090,57730,year,,2026,E,total,fligins:fr-est-5 fligins:nl-payy minw:fr-smic minw:nl-hour,,scale of the Dutch airline academy times the ratio of the two hourly minimum wages
+fr,10,59250,67540,year,,2026,E,total,fligins:fr-est-10 fligins:nl-payy minw:fr-smic minw:nl-hour,,scale of the Dutch airline academy times the ratio of the two hourly minimum wages
+nl,0,51455,51455,year,,2024,A,total,fligins:nl-pay fligins:nl-extra fligins:nl-payy,"Academy of one airline, scales J and K.",
+nl,2-3,55336,64466,year,,2024,A,total,fligins:nl-pay fligins:nl-extra fligins:nl-payy,,
+nl,5,61213,69170,year,,2024,A,total,fligins:nl-pay fligins:nl-extra fligins:nl-payy,,
+nl,10,70999,80924,year,,2024,A,total,fligins:nl-pay fligins:nl-extra fligins:nl-payy,,
+es,0,38000,38000,year,,2026,G,base,fligins:es-pay,Vacancy of one academy: the ends of its range at the start and at five years.,
+es,2-3,46500,46500,year,,2026,E,base,fligins:es-est-2-3 fligins:es-pay,,middle of the published range
+es,5,55000,55000,year,,2026,G,base,fligins:es-pay,,
+es,10,59727,59727,year,,2026,E,base,fligins:es-est-10 fligins:es-pay fligins:us-scale,,upper end of the range times the step from lead to senior instructor on an American scale
+pt,0,28630,28630,year,,2026,E,base,fligins:pt-est-0 fligins:es-pay minw:pt-rmmg minw:es-smi,No published pay could be read.,pay of the Spanish academy times the ratio of the two minimum wages
+pt,2-3,35040,35040,year,,2026,E,base,fligins:pt-est-2-3 fligins:es-pay minw:pt-rmmg minw:es-smi,,pay of the Spanish academy times the ratio of the two minimum wages
+pt,5,41440,41440,year,,2026,E,base,fligins:pt-est-5 fligins:es-pay minw:pt-rmmg minw:es-smi,,pay of the Spanish academy times the ratio of the two minimum wages
+pt,10,45000,45000,year,,2026,E,base,fligins:pt-est-10 fligins:es-pay minw:pt-rmmg minw:es-smi,,pay of the Spanish academy times the ratio of the two minimum wages
+br,0,2050.15,2050.15,month,13,2025,A,base,fligins:br-pay fligins:br-paym,"Lowest pay in one school, without the extra flight hours; it does not rise with experience.",
+br,2-3,2050.15,2050.15,month,13,2025,A,base,fligins:br-pay fligins:br-paym,,
+br,5,2050.15,2050.15,month,13,2025,A,base,fligins:br-pay fligins:br-paym,,
+br,10,2050.15,2050.15,month,13,2025,A,base,fligins:br-pay fligins:br-paym,,
+in,0,125000,125000,month,12,2026,S,base,fligins:in-pay,"State academy, assistant instructor, without the pay for flight hours.",
+in,2-3,125000,125000,month,12,2026,S,base,fligins:in-pay,,
+in,5,162000,162000,month,12,2026,E,base,fligins:in-est-5 fligins:in-pay fligins:us-scale,,"times 32.00/24.75, the steps of an American scale"
+in,10,176000,176000,month,12,2026,E,base,fligins:in-est-10 fligins:in-pay fligins:us-scale,,"times 34.75/24.75, the steps of an American scale"
+id,0,5970000,5970000,month,13,2026,E,base,fligins:id-est-0 finapay:id-grad fligins:us-scaley teach:us-cps-prof,No published pay could be read.,pay of a graduate in a bank times the American ratio of flight instructors to professionals
+id,2-3,6160000,6350000,month,13,2026,E,base,fligins:id-est-2-3 finapay:id-grad fligins:us-scaley teach:us-cps-prof,,pay of a graduate in a bank times the American ratio of flight instructors to professionals
+id,5,6350000,6620000,month,13,2026,E,base,fligins:id-est-5 finapay:id-grad fligins:us-scaley teach:us-cps-prof,,pay of a graduate in a bank times the American ratio of flight instructors to professionals
+id,10,7270000,7580000,month,13,2026,E,base,fligins:id-est-10 finapay:id-grad fligins:us-scaley teach:us-cps-prof,,pay of a graduate in a bank times the American ratio of flight instructors to professionals
+sa,0,6880,6880,month,12,2026,E,total,fligins:sa-est-0 teach:sa-prof-wage teach:us-cps-prof fligins:us-scaley scipay:sa-g8,No published pay could be read.,average pay of Saudi professionals times the American ratio of flight instructors to professionals
+sa,2-3,7590,7950,month,12,2026,E,total,fligins:sa-est-2-3 teach:sa-prof-wage teach:us-cps-prof fligins:us-scaley scipay:sa-g8,,average pay of Saudi professionals times the American ratio of flight instructors to professionals
+sa,5,8660,8660,month,12,2026,E,total,fligins:sa-est-5 teach:sa-prof-wage teach:us-cps-prof fligins:us-scaley scipay:sa-g8,,average pay of Saudi professionals times the American ratio of flight instructors to professionals
+sa,10,10440,10440,month,12,2026,E,total,fligins:sa-est-10 teach:sa-prof-wage teach:us-cps-prof fligins:us-scaley scipay:sa-g8,,average pay of Saudi professionals times the American ratio of flight instructors to professionals
+us,0,14850,17820,year,,2025,E,base,fligins:us-est-0 fligins:us-scale fligins:us-wmu2,"College in Michigan, hourly pay times the 50 to 60 paid flight hours a month of another university.",hourly pay times 600 to 720 paid hours a year
+us,2-3,17100,21420,year,,2025,E,base,fligins:us-est-2-3 fligins:us-scale fligins:us-wmu2,,hourly pay times 600 to 720 paid hours a year
+us,5,19200,23040,year,,2025,E,base,fligins:us-est-5 fligins:us-scale fligins:us-wmu2,,hourly pay times 600 to 720 paid hours a year
+us,10,20850,25020,year,,2025,E,base,fligins:us-est-10 fligins:us-scale fligins:us-wmu2,,hourly pay times 600 to 720 paid hours a year
+uk,0,47763,47763,year,,2026,E,base,fligins:uk-est-0 fligins:uk-pay fligins:us-scale,Vacancy of one academy for an experienced instructor.,"vacancy times 24.75/28.50, the steps of an American scale"
+uk,2-3,55000,55000,year,,2026,G,base,fligins:uk-pay,,
+uk,5,61754,61754,year,,2026,E,base,fligins:uk-est-5 fligins:uk-pay fligins:us-scale,,vacancy times 32.00/28.50
+uk,10,67061,67061,year,,2026,E,base,fligins:uk-est-10 fligins:uk-pay fligins:us-scale,,vacancy times 34.75/28.50

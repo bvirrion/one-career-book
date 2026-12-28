@@ -1,0 +1,149 @@
+!title Public finance auditor
+!cap An auditor counts what the books say was delivered.
+!job Checks whether public money was collected and spent lawfully, sensibly and with results. §types,br-task
+!route A degree, often in accounting, law or economics, then a competition or a paid traineeship. §br-tcu,nl-tr,uk-tr
+!lic None as a rule; British trainees take the accountancy title ACA, Dutch ones RA, RE or RO. §uk-tr,nl-tr
+!pay From {{in0}} a year (India) to {{br0}} (Brazil) at the start; ten years on, from {{in10}} (India) to {{us10}} (United States). §in-calc,in-level,humbpay:in-l8,lawbpay:in-da,br-tcu,us-qual,scipay:us-gs
+!hours 36 to 40 a week, with visits to the bodies examined. §scipay:nl-rijk,br-tcu,id-cond
+!status Civil servant or public employee of an independent body. §nl-adr,br-steps,es-call
+
+# The job
+A public finance auditor works for a court of auditors, a national audit office or the audit service of a government. The auditor examines ministries, towns, hospitals and public companies and reports on how they used the money of the taxpayer. §types,fr-reu,nl-adr
+
+**Three questions.** The international standard names three types of audit. A financial audit asks whether the accounts are free from serious error or fraud. A compliance audit asks whether the rules were kept. A performance audit asks whether the money was used with economy, efficiency and effect, and recommends improvements. §types
+
+**Tracing a payment.** The auditor takes an amount from the accounts and follows it back through the ledger to the first document. An American notice adds the last step: to check that the goods or services were really provided. §us-task
+
+**Records on the spot.** Indian audit parties compare the cash book with the counterfoils of the receipts and with what was paid into the treasury. They also compare prices with market rates. Every entry checked is ticked and every voucher initialled, and a senior member of the party reviews the work. §in-check
+
+**Looking at results.** In France a regional chamber examines whether the acts were lawful, whether means were used sparingly and whether the aims set by the elected council were reached. It also checks budgets and may evaluate a local policy. §fr-reu
+
+**Choosing what matters.** Nobody can check every invoice. Auditors judge the risk of error and the size that would change the picture, and plan their tests accordingly. The working papers must be detailed enough for an experienced colleague to follow. §method
+
+**Hearing the other side.** The body examined can answer before a report is final. In India the draft is discussed on the closing day of the visit. The French Cour des comptes exchanges its findings with the bodies concerned and decides as a group. §in-visit,fr-cour
+
+@people
+
+# A working day
+**8.30.** The audit team arrives at a public hospital that was told of the visit three weeks ago. At the entry meeting the head of the team explains the aims of the audit and asks who keeps which records. §in-visit
+
+**9.30.** The auditor compares the cash book of one month with the receipts. Each line that agrees gets a tick. Two receipts are missing, and the auditor asks for them in writing. §in-check
+
+**11.00.** In the store room the auditor looks for equipment that was paid for in spring. The number of boxes agrees with the invoice, but one machine has not been unpacked. §us-task,id-cond
+
+**13.30.** A contract was split into several small orders. The auditor reads the purchasing rules, copies the dates into a table and tells the head of the team about the pattern. §types,us-task
+
+**15.00.** Interview with the head of finance about the way orders are approved. The answers explain part of the table and raise one new question. §fr-reu2,method
+
+**16.30.** Working papers. The auditor writes down what was tested, what was found and which document proves it, so that a colleague can review the file. §method,in-check
+
+# Routes in
+Audit offices take graduates of several subjects. Some want accounting from the start, others recruit widely and pay for the training. In France the usual candidate is already a civil servant. §us-qual,br-tcu,uk-tr,fr-reu2
+
+**United Kingdom.** The National Audit Office trains graduates and school-leavers for three years to the accountancy title ACA. It asks for a good degree in any subject or 120 UCAS points. Trainees have 25 weeks of paid study leave. §uk-tr,uk-cond
+
+**Netherlands.** The audit service of the central government offers a two-year traineeship in financial, IT or operational audit. Trainees study one day a week for a professional title, which the employer pays. §nl-tr
+
+**United States.** Federal auditors need a degree in accounting or auditing, or a related one with 24 semester hours in accounting. At least four years of experience in accounting can replace the degree when certain proofs are added. §us-qual
+
+**France.** The \loc{vérificateurs} come from the three civil services: State, local authorities and hospitals. A notice from La Réunion was open only to permanent civil servants of the highest category. It asked for legal, economic, financial and accounting analysis, and for clear speech and writing. §fr-num,fr-reu2
+
+**Spain, Portugal and Brazil.** The courts of auditors hold their own competitions. Spain asks for a degree and adds a compulsory course. Portugal has a trial period of at least a year with a training course. Brazil accepts a degree in any subject and ends the selection with a training programme. §es-call,pt-cat,br-tcu
+
+@flow The usual ways in. §uk-tr,nl-tr,es-call,br-tcu,fr-reu2
+a 0 0 Upper secondary
+b 1 1.2 Degree, often in\\ accounting or law
+c 1 -1.2 Trainee post\\ from school
+d 2 1.2 Competition of a\\ court of auditors
+e 2 -1.2 Paid training for\\ an audit title
+f 3 0 Auditor in\\ a team
+a>b
+a>c
+b>d
+b>e
+c>e
+d>f
+e>f
+
+@routes
+France | \loc{licence}, a civil-service competition, then a post as \loc{vérificateur} | 3 years, then experience | open to permanent civil servants | fr-num,fr-reu2,lawbsch:fr-ira
+Netherlands | bachelor or master, then the audit traineeship | 3 to 5 years, then 2 | one day of study a week | nl-tr
+Spain | \loc{grado}, then the competition of the \loc{Tribunal de Cuentas} | 4 years, then the preparation | exercises, then a course | es-call,scideg:es-ba
+Portugal | \loc{licenciatura}, then the special career of auditor | 3 to 4 years, then a trial year | training course | pt-cat,dev:pt-lic
+Brazil | degree in any subject, then the competition | 4 years or more | two papers, training programme | br-tcu,bizbsch:br-fgv
+India | bachelor, then the graduate-level examination | 3 years or more | start on probation, level 8 | admiser:in-exam2,in-level,scideg:in-12
+Indonesia | \loc{sarjana}, then the civil service test | 4 years | five years in the first region | id-bpk24,id-cond,dev:id-s1
+Saudi Arabia | bachelor, then a post in the civil service | 3 to 4 years | open to nationals | dev:sa-bach,lawbpay:sa-app
+United States | bachelor with 24 semester hours in accounting | 4 years | grades 7 and 9 for recent graduates | us-qual
+United Kingdom | degree or 120 UCAS points, then training | 3 years, then 3 | title ACA | uk-tr
+
+**Moving between countries.** State audit posts are usually tied to nationality or the right to work. Brazil admits Brazilians, and Portuguese citizens under a statute of equality between the two countries. The method travels better, because audit offices share the international standards. §br-nat,uk-right,types
+
+# How selective it is, and where to study
+**Few posts.** Spain offered 27 places in its technical corps in December 2025. The Brazilian competition of 2025 had 20 places, 11 of them in open competition. Indonesia recruited 142 first-level auditors in 2024, in a year when 3.57 million people applied to the civil service as a whole. §es-call,br-tcu,id-bpk24,admiser:id-exam
+
+**Small bodies.** France has a little over 400 \loc{vérificateurs}, 84 \% of them in the regional and territorial chambers. The Cour des comptes itself had 80 in 2020, beside 237 magistrates and 48 experts. §fr-num,fr-cour
+
+**Exams on the job.** British trainees passed 85 to 89 \% of their exams at the first try, depending on the level. One in a hundred was dismissed for failing. All who finished in 2024--2025 stayed with the office. §uk-pass
+
+**The selection in Britain.** It has an interactive assessment with a numerical test, a job simulation with written and video answers, and an assessment centre. §uk-sel
+
+@schools
+France | Institut régional d'administration, Nantes | 1,134 registered, 749 present, 85 posts for graduates (2026) | lawbsch:fr-ira
+Netherlands | Auditdienst Rijk, audit traineeship | online assessment and two interviews | nl-tr
+Spain | \loc{Tribunal de Cuentas}, technical corps | 27 places (2025) | es-call
+Portugal | Universidade de Lisboa, political science | last mark 159.5 of 200, 44 places (2026) | humbsch:pt-ul-ciencia-politica
+Brazil | \loc{Tribunal de Contas da União}, training programme | after a competition for 20 places (2025) | br-tcu
+India | Graduate-level examination, all departments | 15,118 qualified; about 1.35 million sat (2025) | admiser:in-exam,admiser:in-exam2
+Indonesia | Universitas Gadjah Mada, accounting | 150 places, three ways in | finbsch:id-ugm
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | CPA examination, paper on auditing | 50.03 \% passed (first nine months of 2026) | finbsch:us-cpa
+United Kingdom | National Audit Office, training scheme | exams passed at first try: 85 to 89 \% | uk-pass
+
+# Pay by experience
+@measure Pay before tax from public scales and notices of the audit offices themselves. {{E}} are estimates, mostly on how fast an auditor rises. For Saudi Arabia only a guide on internal auditors was found.
+
+@chart Pay of a public finance auditor at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**Brazil.** The federal court of accounts offered \brl{26159.01} a month in its notice of 2025. The career has thirteen steps in three classes, and on the last one the pay was about \brl{37000} before the reform of 2026. §br-tcu,br-steps,br-top
+
+**United Kingdom.** Graduates begin at \gbp{35787} in London and \gbp{28912} in Newcastle. Once qualified, after three years, they earn more than \gbp{62000} and \gbp{54000}. School-leavers begin at \gbp{29188} and \gbp{24178}. §uk-tr
+
+**Spain.** A supplement for the post makes up a large part of the pay. At the \loc{Tribunal de Cuentas} it is \eur{23813.44} a year for an assistant in verification and \eur{29628.06} or more for the head of a group. §es-posts,es-calc
+
+**Portugal.** The special career begins at \eur{2082.84} a month, paid 14 times. The category of auditor starts above the last regular position of the \loc{auditor verificador}, \eur{3827.36}. §lawbpay:pt-tc,pt-lev
+
+**Netherlands.** A trainee earns \eur{3496} a month and has a personal budget of 16.5 \% of the yearly pay on top. §nl-pay
+
+**Indonesia.** The audit board announced \idr{18000000} to \idr{19000000} a month for first-level auditors in 2024. A large part of it is a performance allowance that rises with the job class. §id-bpk24,lawbpay:id-bpk
+
+**India.** Assistant audit officers are on level 8 of the general matrix, from \inr{47600} a month before the allowance for prices. Senior audit officers are on level 10. §in-level,in-calc
+
+# Working conditions
+- Hours: 40 a week in the Brazilian court, 36 in the Dutch central government. Indonesian auditors accept work on holidays and beyond eight hours when an audit needs it. §br-tcu,scipay:nl-rijk,id-cond
+- Travel: An American notice speaks of up to a quarter of the time. In Indonesia audits also lead to remote areas by land, sea and air. §us-qual,id-cond
+- Place: Offices of the bodies examined, physical checks outside, and the auditor's own office. The British office asks for at least two days a week there. §id-cond,uk-cond
+- Independence: Auditors keep a professional distance and look for the possibility of fraud, whoever is examined. §method
+- Limits: The Indian manual reminds auditors that their first duty is correct accounts, and not criticism of the executive work of a department. §in-limit
+- Secrecy: Data may not go to people who have no part in the audit. §id-cond
+
+# Where it leads
+@map From the first post. Dashed: neighbouring posts. §pt-cat,es-posts,fr-reu2,in-level
+Trainee or\\junior auditor | Auditor in\\charge of files | Head of an\\audit team | Head of\\department
+Finance of a\\public body | Internal\\audit | Magistrate of\\a chamber | Audit office\\abroad
+
+**Leading a team.** In Portugal an \loc{auditor verificador} can become an auditor after five years and then coordinates teams in the field. In Spain the head of a group supervises the work of a unit. In India the posts of senior audit officer lie above those of assistant audit officer. §pt-cat,es-task,in-level
+
+**Up to grade 13.** The American traineeship for recent graduates begins at grade 7 or 9 and allows promotion up to grade 13. §us-qual
+
+**Within the French network.** A \loc{vérificateur} can move to another chamber, to the registry or to the general secretariat, or prepare for the competition for magistrate of a regional chamber. §fr-reu2
+
+**A lesson from an old case.** The Indian manual tells of a party that read orders and staff records but left the cash book unopened, and so missed an embezzlement by a clerk. It still asks every party to begin with the first records. §in-case,in-check
+
+# Related careers
+- > \cref{ch:tax-inspector} :: checks what citizens and companies owe the state.
+- > \cref{ch:administrative-civil-servant} :: handles the files and payments that auditors examine later.
+- > \cref{ch:compliance-officer} :: checks that a company keeps to the rules.
+- > Internal auditor (Book 9) :: examines an organisation from the inside.
+- > External auditor (Book 9) :: gives an opinion on the accounts of companies.
+- > \cref{ch:labour-inspector} :: checks workplaces and the rules on work.

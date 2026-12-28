@@ -1,40 +1,40 @@
 cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
-fr,0,34800,44700,year,,2026,E,base,robosw:fr-est-0,"Estimates: the developer's pay at each point (recruiter's guide, Paris region) times the ratio of robotics software engineer to software developer pay in a US salary-data firm's figures.",developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-fr,2-3,53600,65500,year,,2026,E,base,robosw:fr-est-2-3,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-fr,5,69000,86300,year,,2026,E,base,robosw:fr-est-5,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-fr,10,75200,94000,year,,2026,E,base,robosw:fr-est-10,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio (an estimate built on an estimate)
-nl,0,3330,4570,month,12,2026,E,base,robosw:nl-est-0,"Same estimate, from a recruiter's developer bands; at 10 years the official median of software developers, all ages.",developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-nl,2-3,4350,5950,month,12,2026,E,base,robosw:nl-est-2-3,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-nl,5,5230,7130,month,12,2026,E,base,robosw:nl-est-5,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
+fr,0,31600,40700,year,,2026,E,base,robosw:fr-est-0 dev:fr-g-0 uscomp:rob,Estimates: the software developer's pay here times the ratio of the two occupations' median pay in the United States (0.90).,developer pay here $\times$ US ratio of the two occupations' median pay
+fr,2-3,40700,49700,year,,2026,E,base,robosw:fr-est-2-3 dev:fr-g-2 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+fr,5,54200,67800,year,,2026,E,base,robosw:fr-est-5 dev:fr-g-5 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+fr,10,68300,85400,year,,2026,E,base,robosw:fr-est-10 dev:fr-est-10 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+nl,0,3030,4160,month,12,2026,E,base,robosw:nl-est-0 dev:nl-g-0 uscomp:rob,"Same estimate, from a recruiter's developer bands; at 10 years the official median of software developers, all ages.",developer pay here $\times$ US ratio of the two occupations' median pay
+nl,2-3,3300,4520,month,12,2026,E,base,robosw:nl-est-2-3 dev:nl-g-2 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,5,4110,5600,month,12,2026,E,base,robosw:nl-est-5 dev:nl-g-5 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
 nl,10,34.6,34.6,hour,2080,2025,E,base,robosw:nl-est-cbs robosw:nl-cbs,,"CBS 86355 0814 median, all ages, for 10 years"
 es,0,28000,38000,year,,2026,G,base,embed:es-g-1,"A recruiter's bands for C/C++ developers, the main language of robot software: 1--3 (entry and 2--3 years), 4--7, 8+ years.",
 es,2-3,28000,38000,year,,2026,G,base,embed:es-g-1,,
 es,5,38000,60000,year,,2026,G,base,embed:es-g-4,,
 es,10,60000,75000,year,,2026,G,base,embed:es-g-8,,
-pt,0,30500,30500,year,,2025,E,base,robosw:pt-est-0,"Same estimate, from a survey's back-end developer averages.",developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-pt,2-3,36600,36600,year,,2025,E,base,robosw:pt-est-2-3,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-pt,5,46100,46100,year,,2025,E,base,robosw:pt-est-5,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-pt,10,56500,56500,year,,2025,E,base,robosw:pt-est-10,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-br,0,4370,4370,month,13,2023,E,base,robosw:br-est-0,"Same estimate, from a salary guide's developer pay (2023).",developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-br,2-3,8330,8330,month,13,2023,E,base,robosw:br-est-2-3,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-br,5,10900,10900,month,13,2023,E,base,robosw:br-est-5,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-br,10,11900,11900,month,13,2023,E,base,robosw:br-est-10,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-in,0,378000,831000,year,,2025,E,base,robosw:in-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio (an estimate built on an estimate)
-in,2-3,595000,1310000,year,,2025,E,base,robosw:in-est-2-3,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-in,5,1150000,2300000,year,,2025,E,base,robosw:in-est-5,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-in,10,2590000,3480000,year,,2025,E,base,robosw:in-est-10,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-id,0,4970000,7950000,month,12,2026,E,base,robosw:id-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-id,2-3,5950000,9520000,month,12,2026,E,base,robosw:id-est-2-3,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-id,5,11500000,20700000,month,12,2026,E,base,robosw:id-est-5,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-id,10,17900000,34800000,month,12,2026,E,base,robosw:id-est-10,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-sa,0,11900,17900,month,12,2025,E,base,robosw:sa-est-0,"Same estimate, from a staffing firm's developer bands.",developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-sa,2-3,14300,21400,month,12,2025,E,base,robosw:sa-est-2-3,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-sa,5,20700,32200,month,12,2025,E,base,robosw:sa-est-5,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio
-sa,10,23800,37000,month,12,2025,E,base,robosw:sa-est-10,,developer pay here $\times$ US salary-data firm's robotics software engineer/software developer ratio (an estimate built on an estimate)
-us,0,81195,81195,year,,2026,G,base,robosw:us-g-0,"A salary-data firm's averages for robotics software engineers: under 1, 2--4, 5--8, over 8 years.",
-us,2-3,127961,127961,year,,2026,G,base,robosw:us-g-2,,
-us,5,148038,148038,year,,2026,G,base,robosw:us-g-5,,
-us,10,170196,170196,year,,2026,G,base,robosw:us-g-10,,
+pt,0,27800,27800,year,,2025,E,base,robosw:pt-est-0 dev:pt-r-0 uscomp:rob,"Same estimate, from a survey's back-end developer averages.",developer pay here $\times$ US ratio of the two occupations' median pay
+pt,2-3,27800,27800,year,,2025,E,base,robosw:pt-est-2-3 dev:pt-r-0 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,5,36200,36200,year,,2025,E,base,robosw:pt-est-5 dev:pt-r-5 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,10,51300,51300,year,,2025,E,base,robosw:pt-est-10 dev:pt-r-10 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,0,3170,5110,month,13,2026,E,base,robosw:br-est-0 dev:br-est-0 uscomp:rob,"Same estimate, from a job board's developer pay.",developer pay here $\times$ US ratio of the two occupations' median pay
+br,2-3,5110,12800,month,13,2026,E,base,robosw:br-est-2-3 dev:br-est-2-3 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,5,5110,12800,month,13,2026,E,base,robosw:br-est-5 dev:br-est-5 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,10,12800,17600,month,13,2026,E,base,robosw:br-est-10 dev:br-est-10 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,0,354000,779000,year,,2025,E,base,robosw:in-est-0 dev:in-est-0 uscomp:rob,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+in,2-3,452000,994000,year,,2025,E,base,robosw:in-est-2-3 dev:in-g-2 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,5,904000,1810000,year,,2025,E,base,robosw:in-est-5 dev:in-g-5 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,10,2350000,3160000,year,,2025,E,base,robosw:in-est-10 dev:in-g-10 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,0,4520000,7230000,month,12,2026,E,base,robosw:id-est-0 dev:id-g-0 uscomp:rob,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ US ratio of the two occupations' median pay
+id,2-3,4520000,7230000,month,12,2026,E,base,robosw:id-est-2-3 dev:id-g-0 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,5,9040000,1.63e+07,month,12,2026,E,base,robosw:id-est-5 dev:id-g-5 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,10,1.63e+07,3.16e+07,month,12,2026,E,base,robosw:id-est-10 dev:id-g-10 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,0,10800,16300,month,12,2025,E,base,robosw:sa-est-0 dev:sa-g-0 uscomp:rob,"Same estimate, from a staffing firm's developer bands.",developer pay here $\times$ US ratio of the two occupations' median pay
+sa,2-3,10800,16300,month,12,2025,E,base,robosw:sa-est-2-3 dev:sa-g-0 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,5,16300,25300,month,12,2025,E,base,robosw:sa-est-5 dev:sa-g-5 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,10,20600,32000,month,12,2025,E,base,robosw:sa-est-10 dev:sa-est-10 uscomp:rob,,developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+us,0,66810,66810,year,,2025,E,base,robosw:us-est-0 uscomp:rob,"National wages of May 2025 for engineers, all other (a group that holds robotics engineers): lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,90970,90970,year,,2025,E,base,robosw:us-est-2-3 uscomp:rob,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,122930,122930,year,,2025,E,base,robosw:us-est-5 uscomp:rob,,"national median, taken as pay after 5 years"
+us,10,158090,158090,year,,2025,E,base,robosw:us-est-10 uscomp:rob,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,31000,31000,year,,2026,G,base,robosw:uk-ncs,"Entry: the national careers service's starter salary for robotics engineers, whole UK; then the official median of programmers and software development professionals (all ages) moved to each point by its group's age profile (graduates enter at about 22).",
 uk,2-3,41920,41920,year,,2025,E,base,robosw:uk-est-ashe robosw:uk-ashe robosw:uk-ashe-age,,"ASHE 2025 SOC 2134 median x group 21 age profile, age 24.5"
 uk,5,43530,43530,year,,2025,E,base,robosw:uk-est-ashe robosw:uk-ashe robosw:uk-ashe-age,,"ASHE 2025 SOC 2134 median x group 21 age profile, age 27"

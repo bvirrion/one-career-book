@@ -15,11 +15,11 @@ pt,0,27600,27600,year,,2025,E,base,gamep:pt-est-0,,developer pay here $\times$ U
 pt,2-3,27600,27600,year,,2025,E,base,gamep:pt-est-2-3,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
 pt,5,37900,37900,year,,2025,E,base,gamep:pt-est-5,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
 pt,10,53700,53700,year,,2025,E,base,gamep:pt-est-10,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
-br,0,3170,3170,month,13,2026,E,base,gamep:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
-br,2-3,4990,4990,month,13,2026,E,base,gamep:br-est-2-3,,official average x US growth of the career from 5 years to this point
-br,5,5777.33,5777.33,month,13,2026,O,base,gamep:br-caged,,
-br,10,6640,6640,month,13,2026,E,base,gamep:br-est-10,,official average x US growth of the career from 5 years to this point
-in,0,342000,752000,year,,2025,E,base,gamep:in-est-0,,developer pay here $\times$ UK careers service (games developer to software developer) ratio (an estimate built on an estimate)
+br,0,3150,5080,month,13,2026,E,base,gamep:br-est-0 dev:br-est-0 dev:br-13th,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
+br,2-3,5080,12700,month,13,2026,E,base,gamep:br-est-2-3 dev:br-est-2-3 dev:br-13th,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
+br,5,5350,13400,month,13,2026,E,base,gamep:br-est-5 dev:br-est-5 dev:br-13th,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
+br,10,13400,18400,month,13,2026,E,base,gamep:br-est-10 dev:br-est-10 dev:br-13th,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
+in,0,353000,776000,year,,2025,E,base,gamep:in-est-0 dev:in-est-0,,developer pay here $\times$ UK careers service (games developer to software developer) ratio (an estimate built on an estimate)
 in,2-3,450000,990000,year,,2025,E,base,gamep:in-est-2-3,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
 in,5,947000,1890000,year,,2025,E,base,gamep:in-est-5,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
 in,10,2460000,3310000,year,,2025,E,base,gamep:in-est-10,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
@@ -30,11 +30,11 @@ id,10,17000000,33100000,month,12,2026,E,base,gamep:id-est-10,,developer pay here
 sa,0,10800,16200,month,12,2025,E,base,gamep:sa-est-0,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
 sa,2-3,10800,16200,month,12,2025,E,base,gamep:sa-est-2-3,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
 sa,5,17000,26500,month,12,2025,E,base,gamep:sa-est-5,,developer pay here $\times$ UK careers service (games developer to software developer) ratio
-sa,10,22600,35200,month,12,2025,E,base,gamep:sa-est-10,,developer pay here $\times$ UK careers service (games developer to software developer) ratio (an estimate built on an estimate)
-us,0,79292,79292,year,,2026,G,base,gamep:us-g-0,"Game programmers, averages by level of a salary-data firm: under 1, 2--4, 5--8, 8+ years.",
-us,2-3,124963,124963,year,,2026,G,base,gamep:us-g-2,,
-us,5,144570,144570,year,,2026,G,base,gamep:us-g-5,,
-us,10,166208,166208,year,,2026,G,base,gamep:us-g-10,,
+sa,10,21600,33500,month,12,2025,E,base,gamep:sa-est-10 dev:sa-est-10,,developer pay here $\times$ UK careers service (games developer to software developer) ratio (an estimate built on an estimate)
+us,0,82460,82460,year,,2025,E,base,gamep:us-est-0 uscomp:sd,"National wages of May 2025 for software developers: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,105210,105210,year,,2025,E,base,gamep:us-est-2-3 uscomp:sd,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,135980,135980,year,,2025,E,base,gamep:us-est-5 uscomp:sd,,"national median, taken as pay after 5 years"
+us,10,171980,171980,year,,2025,E,base,gamep:us-est-10 uscomp:sd,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,27000,27000,year,,2026,G,base,gamep:uk-pay-st,"Entry: the national careers service's starter salary, whole UK; then estimates on London developer pay.",
 uk,2-3,41900,41900,year,,2025,E,base,gamep:uk-est,"Official median of programmers and software development professionals (SOC 2134, the group that holds game programmers, all ages) moved to each point by the age profile of its group (graduates enter at about 22).","ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 median, route entry at 22"
 uk,5,41900,56400,year,,2025,E,base,gamep:uk-est,,"ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 to 30-39 medians, route entry at 22"

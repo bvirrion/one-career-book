@@ -1,0 +1,75 @@
+# Ledger --- special educational needs coordinator (prefix `speccoo`), Book 12 half A no. 14, written 2026-12-23
+
+Shared rows: `teach` (teacher.md), `spectea` (special-needs-teacher.md), `primtea` (primary-school-teacher.md), `humapay` and `humasel` (study-12a-teachpay.md, study-12a-teachsel.md), `scipay` (study-sciences-pay.md), `agadv` (agricultural-adviser.md), `bls` (study-us-bls-9-14.md).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| SC-WALS | Teaching Vacancies (Department for Education), SENCO, Edgar Stammers Primary Academy, Walsall, closing 1 January 2027 | https://teaching-vacancies.service.gov.uk/jobs/senco-edgar-stammers-primary-academy-walsall-west-midlands |
+| SC-WOLV | City of Wolverhampton, job description and person specification, SENCO, May 2023 | https://www.wolverhampton.gov.uk/sites/default/files/2023-05/Job%20ref%20TRINSENCO050623%20-%20Job%20description%20and%20person%20specification.pdf |
+| SC-NPQ | Department for Education, SENCO national professional qualification, guidance (last updated 16 December 2024) | https://www.gov.uk/guidance/special-educational-needs-co-ordinator-senco-national-professional-qualification |
+| SC-INOVA | Inova Basisonderwijs, Hoek van Holland, Intern begeleider / kwaliteitscoördinator (read December 2026) | https://www.inova-basisonderwijs.nl/Over-ons/vacatures/Vacature-intern-begeleider |
+| SC-MARNIX | Marnix Academie, Utrecht, post-hbo course Intern begeleider als kwaliteitscoördinator, basis, 2026 | https://www.marnixacademie.nl/wp-content/uploads/2026/03/Post-hbo-flyer-Intern-begeleider-basis-one-pager-2026.pdf |
+| SC-RHONE | French education service of the Rhône, post of enseignant référent de scolarisation 2026-2027 (copy of the union SE-UNSA) | https://www.se-unsa.org/wp-content/uploads/2026/07/fiche-de-postes-ersh-26-64886.pdf |
+| SC-DL54 | Portugal, Decree-Law 54/2018 on inclusive education, English version of the Directorate-General for Education | https://www.dge.mec.pt/sites/default/files/EEspecial/dl_54_2018_en_version_dge.pdf |
+| SC-TWIN | Twin Rivers Unified School District (California), Coordinator Special Education, 2026 (EDJOIN) | https://www.edjoin.org/Home/JobPosting/2293619 |
+| SC-PAC | Pacifica School District (California), Coordinator of Special Education (EDJOIN, read December 2026) | https://www.edjoin.org/Home/JobPosting/2287222 |
+| AMBT-PO | Ambtenarensalaris.nl, Salarisschalen primair onderwijs 2026, per 1 november 2026 | https://ambtenarensalaris.nl/salarisschalen-primair-onderwijs/ |
+| UGT-CYL | UGT Enseñanza Castilla y León, Retribuciones docentes Castilla y León 2026 | https://educacioncyl.ugt-sp.es/wp-content/uploads/RETRIBUCIONES-DOCENTES-2026-bocyl-5-enero-2026.pdf |
+| UK-STPCD26 | Department for Education, School teachers' pay and conditions document 2026 | https://assets.publishing.service.gov.uk/media/6ad21656dfa45fcb6753cb0b/School_teachers_pay_and_conditions_document_and_guidance_2026.pdf |
+| BLS-INSTRUCTIONAL-COORDINATORS | U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, ``instructional coordinators'' (pay May 2025, jobs 2025) | https://www.bls.gov/ooh/education-training-and-library/instructional-coordinators.htm |
+| FGV-SALVED | Fundação Getulio Vargas, city of Salvador, rules of the competition 01/2026 for teachers and pedagogical coordinators, third corrected version | https://conhecimento.fgv.br/sites/default/files/concursos/edital-preliminar-pref-salvador-prof-e-coordenador-academico-01.2026-ret3.pdf |
+| ID-INFRA-PPPK | Ministry for infrastructure coordination, Indonesia, legal documentation: Presidential Regulation 11/2024 on the pay of contract staff of the state | https://jdih.kemenkoinfra.go.id/en/perpres-112024-perubahan-gaji-dan-tunjangan-pegawai-pemerintah-dengan-perjanjian-kerja |
+| ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024 (19 February 2024), lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024, by grade and years in grade | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
+| IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India, and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, fichier détail postes (1/12 sample): weighted median band of gross annual pay of full-time jobs held all year, by PCS-ESE 4-position profession and 4-year age band, computed by `tools/derive_pay_data.py`; same approval, `data/derived/fr_insee_bts2023.csv`; Etalab Open Licence 2.0, source INSEE | https://www.insee.fr/fr/statistiques/8730395 |
+| WDEFT-SA | Wdeft (Saudi career platform), ``سلم رواتب المعلمين'', table of basic pay of the teaching posts, said to be copied word for word from the ministry's table annexed to the Regulation of teaching posts; read 23 December 2026 (its top step of the practitioner, 21,250, is the figure the ministry itself gave, MOE-SA-1440) | https://www.wdeftksa.com/sa/guides/teachers-salary-scale |
+| ONW-25-9031 | O*NET OnLine, national wages of 25-9031.00, Bureau of Labor Statistics 2025 | https://www.onetonline.org/link/localwages/25-9031.00 |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| speccoo:uk-wals | England, Walsall, primary school, coordinator from April 2027: full time, permanent, 34,069 to 52,835 a year and the responsibility payment TLR2A; maps the help given, sees to the targets of the plans, leads the consultations, writes applications for more support to the local authority; needs qualified teacher status and the national award or the readiness to take it | 34069; 52835 | GBP a year | SC-WALS | 2026-12-23 |
+| speccoo:uk-duty | England, Wolverhampton, duties of a coordinator: overview of the help for pupils with special needs, policy, register and map of the help, advice to colleagues, use of the budget and of staff, contact with psychologists, health and social care and the local authority, analysis of assessment data, small groups, yearly review of each plan with the parents and the pupil, passing on of information at a change of school, training days for staff; stays a teacher | text | text | SC-WOLV | 2026-12-23 |
+| speccoo:uk-spec | England, Wolverhampton, person wanted: qualified teacher, teaching experience, work at whole-school level, training of colleagues; national award within three years of the appointment; able to work under pressure, to influence and to negotiate, good records | 3 | years | SC-WOLV | 2026-12-23 |
+| speccoo:uk-npq | England: every mainstream school must have a coordinator; since September 2024 the compulsory qualification is the NPQ for SENCOs, 18 months of study in eight topics and a written assessment of 1,500 to 2,500 words | 18; 8; 1500; 2500 | months; topics; words | SC-NPQ | 2026-12-23 |
+| speccoo:uk-calc | Calculation, England outside London, September 2026: M6 46,940 + lowest TLR2 3,651 = 50,591; U1 49,134 + 3,651 = 52,785; U3 52,835 + 3,651 = 56,486; U3 + highest TLR2 8,913 = 61,748 | 50591; 52785; 56486; 61748 | GBP a year | UK-STPCD26 | 2026-12-23 |
+| speccoo:nl-inova | Netherlands, Hoek van Holland, primary school, coordinator (intern begeleider), 2026: 0.6 to 0.8 of a full post; pabo and a course for coordinators or a master's in special needs; three years of experience as coordinator or great promise; coaches teachers, accompanies pupils, analyses results, talks with parents and outside bodies, spars with the head; 8.33 % year-end payment, ten weeks of leave at 40 hours | 0.6; 0.8; 3; 8.33; 10 | of full time; years; %; weeks | SC-INOVA | 2026-12-23 |
+| speccoo:nl-marnix | Netherlands, Utrecht, course for coordinators after the teacher's degree: 8 meetings, one a month, 350 hours of study, 3,345 euros, from September 2026 | 8; 350; 3345 | meetings; hours; EUR | SC-MARNIX | 2026-12-23 |
+| speccoo:nl-lc | Netherlands, primary education agreement, scale LC from 1 November 2026, steps 6; 8; 9; 11; 12: 4,685; 5,200; 5,492; 6,147; 6,509 a month | 4685; 5200; 5492; 6147; 6509 | EUR a month | AMBT-PO | 2026-12-23 |
+| speccoo:nl-lc2 | Netherlands, the same agreement, scale LC, first and last step | 3688; 6509 | EUR a month | AMBT-PO | 2026-12-23 |
+| speccoo:uk-spec2 | England, Wolverhampton, the same description: commitment to maintaining confidentiality at all times | text | text | SC-WOLV | 2026-12-23 |
+| speccoo:fr-ref | France, Rhône, teacher in charge of a sector (enseignant référent), 2026/27: based at a lower secondary school; receives and advises the families, gathers the papers for the disability office, calls and leads the yearly meetings on each pupil, helps the teachers to carry out the plan, keeps a database, writes a yearly report; certificate CAPPEI required; 1,607 hours a year | 1607 | hours a year | SC-RHONE | 2026-12-23 |
+| speccoo:pt-team | Portugal, law of 2018: a team in every school group for inclusive education: a deputy of the head, a special education teacher, three members of the teachers' council, a psychologist, and for each pupil the class teacher and others; the head names the coordinator, who calls the meetings, leads the work and makes sure that the parents take part; the team proposes measures, follows them and advises teachers | text | text | SC-DL54 | 2026-12-23 |
+| speccoo:us-twin | United States, Sacramento area, school district, 2026: 123,694 to 153,481 a year for 209 days; leads the meetings on pupils' plans, watches class sizes, arranges transport, observes lessons, helps to choose and assess special education teachers, plans the budget, answers complaints, prepares training; needs a special education and an administrative credential and three years of special education | 123694; 153481; 209; 3 | USD a year; days; years | SC-TWIN | 2026-12-23 |
+| speccoo:us-pac | United States, near San Francisco, school district of Pacifica, 2026: 136,787 to 173,277 a year, twelve months; administrative credential or enrolment in a course for it | 136787; 173277 | USD a year | SC-PAC | 2026-12-23 |
+| speccoo:es-calc | Calculation, Castile and León 2026, maestro with 5; 8; 10; 15 years of service: 34,783.78 + one; two; three; five three-year supplements of 585.96, and the first training supplement 982.94 from the sixth year | 35369.74; 36938.64; 37524.60; 38696.52 | EUR a year | UGT-CYL | 2026-12-23 |
+
+<!-- estimates -->
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| speccoo:us-nat | United States, national wages of instructional coordinators 2025: lowest tenth 47,980; lowest quarter 60,780; median 77,440; highest quarter from 98,820 | 47980; 60780; 77440; 98820 | USD a year | ONW-25-9031 | 2026-12-24 |
+| speccoo:br-est-2-3 | Estimate, Brazil, special educational needs coordinator, 2--3 years: starting pay, no step yet (humasel:br-salv-pay) | 5130.63 | BRL a month | FGV-SALVED | 2026-12-24 |
+| speccoo:br-est-5 | Estimate, Brazil, special educational needs coordinator, 5 years: 10 % more after five years, as in the scale of Niterói (humasel:br-salv-pay, humapay:br-nit-ped) | 5643.69 | BRL a month | FGV-SALVED | 2026-12-24 |
+| speccoo:br-est-10 | Estimate, Brazil, special educational needs coordinator, 10 years: 10 % more after five and again after ten years, as in the scale of Niterói (humasel:br-salv-pay, humapay:br-nit-ped) | 6208.06 | BRL a month | FGV-SALVED | 2026-12-24 |
+| speccoo:in-est-0 | Estimate, India, special educational needs coordinator, 0 years: scale of a special educator of the central schools, the nearest post (scipay:in-l7, humapay:in-kvs-pay) | 52000 | INR a month | IN-7CPC-RULES | 2026-12-24 |
+| speccoo:in-est-2-3 | Estimate, India, special educational needs coordinator, 2--3 years: scale of a special educator of the central schools, the nearest post (scipay:in-l7) | 55200 | INR a month | IN-7CPC-RULES | 2026-12-24 |
+| speccoo:in-est-5 | Estimate, India, special educational needs coordinator, 5 years: scale of a special educator of the central schools, the nearest post (scipay:in-l7, humapay:in-kvs-pay) | 60400 | INR a month | IN-7CPC-RULES | 2026-12-24 |
+| speccoo:in-est-10 | Estimate, India, special educational needs coordinator, 10 years: sixteenth cell, five yearly increments of 3 % on the eleventh (scipay:in-l7) | 70000 | INR a month | IN-7CPC-RULES | 2026-12-24 |
+| speccoo:id-est-0 | Estimate, Indonesia, special educational needs coordinator, 0 years: civil-service basic pay, grade III/a after five years (teach:id-3a-mkg5) | 2964000 | IDR a month | ID-BKN-PP5 | 2026-12-24 |
+| speccoo:id-est-2-3 | Estimate, Indonesia, special educational needs coordinator, 2--3 years: grade III/b (scipay:id-pns3) | 3089300 | IDR a month | ID-BKN-PP5 | 2026-12-24 |
+| speccoo:id-est-5 | Estimate, Indonesia, special educational needs coordinator, 5 years: grade III/b with ten years of service (scipay:id-pns3) | 3390500 | IDR a month | ID-BKN-PP5 | 2026-12-24 |
+| speccoo:id-est-10 | Estimate, Indonesia, special educational needs coordinator, 10 years: grade III/c with ten years in the scale (scipay:id-pns3) | 3533900 | IDR a month | ID-BKN-PP5 | 2026-12-24 |
+| speccoo:sa-est-0 | Estimate, Saudi Arabia, special educational needs coordinator, 0 years: general scale of education staff, the job is not named (humapay:sa-prac, humasel:sa-move) | 10570 | SAR a month | WDEFT-SA | 2026-12-24 |
+| speccoo:sa-est-2-3 | Estimate, Saudi Arabia, special educational needs coordinator, 2--3 years: general scale of education staff, the job is not named (humapay:sa-prac, humasel:sa-move) | 11610--12130 | SAR a month | WDEFT-SA | 2026-12-24 |
+| speccoo:sa-est-5 | Estimate, Saudi Arabia, special educational needs coordinator, 5 years: general scale of education staff, the job is not named (humapay:sa-prac, humasel:sa-move) | 13170 | SAR a month | WDEFT-SA | 2026-12-24 |
+| speccoo:sa-est-10 | Estimate, Saudi Arabia, special educational needs coordinator, 10 years: five more steps of 520 on level 3, the size of the steps on level 2 (humapay:sa-prac) | 15770 | SAR a month | WDEFT-SA | 2026-12-24 |
+| speccoo:us-est-0 | Estimate, United States, special educational needs coordinator, 0 years: national percentile placed on the years by this book: lowest tenth (speccoo:us-nat) | 47980 | USD a year | ONW-25-9031 | 2026-12-24 |
+| speccoo:us-est-2-3 | Estimate, United States, special educational needs coordinator, 2--3 years: national percentile placed on the years by this book: lowest quarter (speccoo:us-nat) | 60780 | USD a year | ONW-25-9031 | 2026-12-24 |
+| speccoo:us-est-5 | Estimate, United States, special educational needs coordinator, 5 years: national percentile placed on the years by this book: median (speccoo:us-nat) | 77440 | USD a year | ONW-25-9031 | 2026-12-24 |
+| speccoo:us-est-10 | Estimate, United States, special educational needs coordinator, 10 years: national percentile placed on the years by this book: start of the highest quarter (speccoo:us-nat) | 98820 | USD a year | ONW-25-9031 | 2026-12-24 |
+
+<!-- /estimates -->

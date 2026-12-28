@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Mechanical Engineering Technologists and Technicians | https://www.onetonline.org/link/summary/17-3027.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| BR | Portal Salário, Técnico Mecânico, CLT pay from CAGED records | https://www.salario.com.br/profissao/tecnico-mecanico-cbo-314110/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, mechanical engineering technician | https://www.naukrigulf.com/salaries/mechanical-engineering-technician-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, mechanical engineering technician | https://www.naukrigulf.com/salaries/mechanical-engineering-technician-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, mechanical engineering technician | https://www.naukrigulf.com/salaries/mechanical-engineering-technician-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, mechanical engineering technician | https://www.naukrigulf.com/salaries/mechanical-engineering-technician-salary-in-saudi-arabia |
-| WIin | WageIndicator mechanical engineering technicians, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-mechanical-engineering-technicians |
-| WIpt | WageIndicator mechanical engineering technicians, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/tecnicos-de-engenharia-mecanica |
-| WIid | WageIndicator mechanical engineering technicians, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-ahli-ahli-teknik-mesin |
+| SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
 | next | BLS Mechanical engineers | https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| IP-IN-HAL | Hindustan Aeronautics Limited, operators on tenure, notification of 20 December 2025 (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
 
 ## Rows
 
@@ -55,7 +49,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engar:us-sector4 | Machinery manufacturing, median May 2025 | 68220 | USD a year | BLS | 2026-12-16 |
 | engar:uk-hours | Mechanical engineering technician typical week, evenings / weekends on shifts | 37 to 42 | hours | NCS | 2026-12-16 |
 | engar:uk-exp | Mechanical engineering technician, experienced | 47000 | GBP a year | NCS | 2026-12-16 |
-| engar:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engar:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engar:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engar:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engar:es-ad | Ingeniería Mecánica, 2025/26 ordinary group 1 | 11.867 | cut-off | esr | 2026-12-16 |
@@ -127,39 +121,17 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engar:es-est-2-3 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engar:es-sub, engar:es-age1, engar:es-age0 | 17353.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engar:es-est-5 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engar:es-sub, engar:es-age2, engar:es-age0 | 27587.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engar:es-est-10 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engar:es-sub, engar:es-age2, engar:es-age0 | 27587.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engar:br-mean | Técnico Mecânico, Brazilian monthly mean | 3760.27 | BRL per month | BR | 2026-12-16 |
-| engar:br-pivot | US median benchmark in comparison group, used for ratios | 74510 | USD per year | BLS | 2026-12-16 |
-| engar:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engar:br-mean, elec:br-13, engar:us-lo, engar:us-med, engar:us-hi, engar:br-pivot | 31754.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engar:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engar:br-mean, elec:br-13, engar:us-lo, engar:us-med, engar:us-hi, engar:br-pivot | 40319.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engar:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engar:br-mean, elec:br-13, engar:us-lo, engar:us-med, engar:us-hi, engar:br-pivot | 48884.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engar:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engar:br-mean, elec:br-13, engar:us-lo, engar:us-med, engar:us-hi, engar:br-pivot | 59230.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engar:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engar:sa-band0 | mechanical engineering technician, Saudi Arabia, 0-1 years, self-report | 5700 | SAR per month | NG0 | 2026-12-16 |
-| engar:sa-pay-0 | Naukrigulf mechanical engineering technician monthly average for 0-1 years x 12 from engar:sa-band0 | 68400.0 | SAR per year | NG0 | 2026-12-16 |
-| engar:sa-band1 | mechanical engineering technician, Saudi Arabia, 1-3 years, self-report | 5483 | SAR per month | NG1 | 2026-12-16 |
-| engar:sa-pay-2-3 | Naukrigulf mechanical engineering technician monthly average for 1-3 years x 12 from engar:sa-band1 | 65796.0 | SAR per year | NG1 | 2026-12-16 |
-| engar:sa-band2 | mechanical engineering technician, Saudi Arabia, 3-6 years, self-report | 5306 | SAR per month | NG2 | 2026-12-16 |
-| engar:sa-pay-5 | Naukrigulf mechanical engineering technician monthly average for 3-6 years x 12 from engar:sa-band2 | 63672.0 | SAR per year | NG2 | 2026-12-16 |
-| engar:sa-band3 | mechanical engineering technician, Saudi Arabia, 9-12 years, self-report | 6500 | SAR per month | NG3 | 2026-12-16 |
-| engar:sa-pay-10 | Naukrigulf mechanical engineering technician monthly average for 9-12 years x 12 from engar:sa-band3 | 78000.0 | SAR per year | NG3 | 2026-12-16 |
-| engar:in-entry | mechanical engineering technicians entry, take-home monthly | [14896, 38186] | INR per month | WIin | 2026-12-16 |
-| engar:in-five | mechanical engineering technicians five, take-home monthly | [23296, 65844] | INR per month | WIin | 2026-12-16 |
-| engar:in-est-0 | mechanical engineering technicians, entry x 12, plus INR 21600 model member contribution, omitting income tax from engar:in-entry, engar:in-model | 200352.0 to 479832.0 | INR per year | WIin | 2026-12-16 |
-| engar:in-est-2-3 | mechanical engineering technicians, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engar:in-entry, engar:in-five, engar:in-model | 250752.0 to 645780.0 | INR per year | WIin | 2026-12-16 |
-| engar:in-est-5 | mechanical engineering technicians, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engar:in-five, engar:in-model | 301152.0 to 811728.0 | INR per year | WIin | 2026-12-16 |
-| engar:in-est-10 | mechanical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engar:in-five, engar:in-model, engar:growth | 405013.0 to 1091675.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engar:pt-entry | mechanical engineering technicians entry, gross monthly | [1130, 1719] | EUR per month | WIpt | 2026-12-16 |
-| engar:pt-five | mechanical engineering technicians five, gross monthly | [1140, 1774] | EUR per month | WIpt | 2026-12-16 |
-| engar:pt-pay-0 | mechanical engineering technicians, entry x 14 from engar:pt-entry, elec:pt-14 | 15820.0 to 24066.0 | EUR per year | WIpt | 2026-12-16 |
-| engar:pt-est-2-3 | mechanical engineering technicians, (entry + five-year) / 2 x 14 from engar:pt-entry, engar:pt-five, elec:pt-14 | 15890.0 to 24451.0 | EUR per year | WIpt | 2026-12-16 |
-| engar:pt-pay-5 | mechanical engineering technicians, five-year x 14 from engar:pt-five, elec:pt-14 | 15960.0 to 24836.0 | EUR per year | WIpt | 2026-12-16 |
-| engar:pt-est-10 | mechanical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engar:pt-five, elec:pt-14, engar:growth | 21464.0 to 33401.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engar:id-entry | mechanical engineering technicians entry, take-home monthly | [3964296, 7073758] | IDR per month | WIid | 2026-12-16 |
-| engar:id-five | mechanical engineering technicians five, take-home monthly | [4820270, 9878849] | IDR per month | WIid | 2026-12-16 |
-| engar:id-est-0 | mechanical engineering technicians, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engar:id-entry, elec:id-jht, elec:id-jp | 49042837.0 to 87510408.0 | IDR per year | WIid | 2026-12-16 |
-| engar:id-est-2-3 | mechanical engineering technicians, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engar:id-entry, engar:id-five, elec:id-jht, elec:id-jp | 54337522.0 to 104861487.0 | IDR per year | WIid | 2026-12-16 |
-| engar:id-est-5 | mechanical engineering technicians, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engar:id-five, elec:id-jht, elec:id-jp | 59632206.0 to 122212565.0 | IDR per year | WIid | 2026-12-16 |
-| engar:id-est-10 | mechanical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engar:id-five, elec:id-jht, elec:id-jp, engar:growth | 80198004.0 to 164360912.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engar:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
+| engar:sa-est-0 | Estimate, Saudi Arabia 0 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 5240 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engar:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 5770; 6035 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engar:sa-est-5 | Estimate, Saudi Arabia 5 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 6565 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engar:sa-est-10 | Estimate, Saudi Arabia 10 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 7890 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
 | engar:alternative | Training route for Mechanical engineering technician | England offers Level 3 training in engineering and mechanical maintenance. A Level 2 foundation apprenticeship can provide an earlier starting point for an assistant. | example | NCS | 2026-12-16 |
 | engar:next | Mechanical engineers US median May 2025 | 104110 | USD per year | next | 2026-12-16 |
+| engar:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 5730000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engar:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 5910000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engar:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 6100000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engar:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 6690000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engar:in-est-0 | Estimate, India 0 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 508116 | INR a year | IP-IN-HAL | 2026-12-27 |
+| engar:in-est-2-3 | Estimate, India 2--3 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 547090 | INR a year | IP-IN-HAL | 2026-12-27 |
+| engar:in-est-5 | Estimate, India 5 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 589050 | INR a year | IP-IN-HAL | 2026-12-27 |
+| engar:in-est-10 | Estimate, India 10 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 682870 | INR a year | IP-IN-HAL | 2026-12-27 |

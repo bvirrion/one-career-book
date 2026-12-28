@@ -1,0 +1,64 @@
+# Ledger --- Sociologist (prefix `sociol`), Book 12, no. 27 of half B, written 2026-12-23
+
+Shared pay rows: `study-sciences-pay.md` (scipay), `mathematician.md` (math, Book 7), `university-lecturer.md` (univlec, half A), `bls-pages.md` (bls), `study-12b-schools.md` (humbsch), `social-researcher.md` (socires).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-WAR-SOC | University of Warwick, Research Fellow, Department of Sociology, 2026 (jobs.ac.uk) | https://www.jobs.ac.uk/job/DTB971/research-fellow-usa |
+| UK-BBK-SOC | Birkbeck, University of London, Lecturer in Sociology, 2026 (jobs.ac.uk) | https://www.jobs.ac.uk/job/DTI356/lecturer-in-sociology |
+| NL-GRO-SOC | University of Groningen, Assistant Professor Sociology, October 2026 (AcademicTransfer) | https://www.academictransfer.com/en/jobs/364742/assistant-professor-sociology |
+| NL-UU-SOC | Utrecht University, Assistant Professor in Social Inequality, July 2026 (AcademicTransfer) | https://www.academictransfer.com/en/jobs/362732/assistant-professor-in-social-inequality/ |
+| NL-TIL-SOC | Tilburg University, Junior Docent Sociologie, September 2025 (AcademicTransfer) | https://www.academictransfer.com/nl/jobs/354966/junior-docent-sociologie |
+| US-POM-SOC | Pomona College, Assistant Professor of Sociology, 2026 (Chronicle of Higher Education) | https://jobs.chronicle.com/job/38012821/tenure-track-assistant-professor-of-sociology/ |
+| US-UCR-SOC | University of California, Riverside, Assistant Professor or Associate Professor in Sociology, 2026 | https://aprecruit.ucr.edu/JPF02381 |
+| FR-LOR-SOC | Université de Lorraine, attaché temporaire en sociologie, 2026 | https://www.galaxie.enseignementsup-recherche.gouv.fr/ensup/ATERListesOffresPubliees/0542493S/FOPC_65709.pdf |
+| FR-CLER-SOC | Agence d'urbanisme Clermont Massif central, chargé d'études sociologie urbaine (Fnau) | https://fnau.org/fr/emploi/chargee-detudes-sociologie-urbaine-et-transitions/ |
+| FR-CNRS-GUIDE | CNRS, Guide du candidat chercheur, December 2025 | https://carrieres.cnrs.fr/wp-content/uploads/2025/12/Guide-du-candidat-chercheur-V7.pdf |
+| PT-CHAVES | Município de Chaves, Aviso n.º 27126/2026/2, 30 October 2026 | https://files.diariodarepublica.pt/2s/2026/10/211000000/0025200252.pdf |
+| PT-NOVA-SOC | Universidade NOVA de Lisboa, Edital n.º 1384/2026, professor auxiliar, Sociologia | https://www.fct.pt/wp-content/uploads/2026/10/Edital-n-1384-2026.pdf |
+| BR-UFU-SOC | Universidade Federal de Uberlândia, Edital PROGEP nº 51/2026 | https://www.portalselecao.ufu.br/servicos/ArquivoAdministrativo/download/daa172021eb0b28d756615925486f129 |
+| ES-UNED-SOC | BOE-A-2026-9339, UNED, posts of university teachers, 29 April 2026 | https://www.boe.es/boe/dias/2026/04/29/pdfs/BOE-A-2026-9339.pdf |
+| SA-UQU-REQ | Umm Al-Qura University, conditions for academic posts | https://uqu.edu.sa/hrdept/50107 |
+| US-ONET-SOC | O*NET OnLine, 19-3041.00 Sociologists | https://www.onetonline.org/link/details/19-3041.00 |
+| BLS-SOCIOLOGISTS | U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, ``sociologists'' (pay May 2025, jobs 2025) | https://www.bls.gov/ooh/life-physical-and-social-science/sociologists.htm |
+| UL-CURAJ | Central University of Rajasthan, Advertisement 4502 of 20 April 2026 for 24 teaching positions | https://www.curaj.ac.in/sites/default/files/Advertisement%20No.%204502%20dated%2020%20April,%202026%20for%2024%20teaching%20positions%20(2).pdf |
+| ONET-LW-193041 | O*NET OnLine, 19-3041.00 Sociologists, national wages, May 2025 (U.S. Bureau of Labor Statistics) | https://www.onetonline.org/link/localwages/19-3041.00 |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| sociol:us-tasks | United States, sociologists: collect data on attitudes, values and behaviour of groups by observation, interviews and documents; develop and test theories about crime, group relations, poverty and ageing; analyse and interpret the data; publish reports and present them at professional meetings; explain research to the public; advise administrators, social workers and legislators; write applications for grants; read the research and articles of other sociologists | list | text | US-ONET-SOC | 2026-12-23 |
+| sociol:us-ctx | United States, sociologists asked: over 40 hours a week 65 %, 40 hours 35 %; a lot of freedom to decide 80 %; e-mail every day 100 %; sitting more than half the time or almost always 90 %; strict deadlines once a week or more 35 %, once a month or more 45 %; extremely competitive 37 %; irregular schedules 32 % | 65; 35; 80; 100; 90; 35; 45; 37; 32 | % | US-ONET-SOC | 2026-12-23 |
+| sociol:uk-war | United Kingdom, Warwick, research fellow for two years from January 2027 in a European project on religion in struggles over mines in the United States: six months of preparation with a review of the literature, clearance by the ethics committee and training in methods; a year of fieldwork with participant observation in communities near mines, workshops and interviews; six months of writing: an article as first author, data packages, texts for a website and a book | 24; 6; 12; 6 | months | UK-WAR-SOC | 2026-12-23 |
+| sociol:uk-warpay | Warwick, the same post: 35,608 to 46,049 a year, full time | 35608; 46049 | GBP a year | UK-WAR-SOC | 2026-12-23 |
+| sociol:uk-bbk | United Kingdom, Birkbeck in London, lecturer in sociology 2026: teaches bachelor's and master's students in tutorials, seminars and large lectures, develops and leads modules, supervises projects, does research and attracts funding, helps to run the school; doctorate; quantitative methods, digital sociology, health and work welcome | list | text | UK-BBK-SOC | 2026-12-23 |
+| sociol:uk-bbkpay | Birkbeck, the same: 45,132 a year at the start, the grade rises to 62,075, London weighting included; 35 hours a week with evening teaching; 34 days of paid leave; open-ended | 45132; 62075; 35; 34 | GBP a year; hours; days | UK-BBK-SOC | 2026-12-23 |
+| sociol:nl-gro | Netherlands, Groningen, assistant professor of sociology 2026: research on how individual behaviour, social networks, organisations and norms shape policies on climate and inequality; teaches the bachelor's and master's, supervises theses and doctoral students; contact with partners in society; must be able to teach in Dutch; doctorate, good publications, chance of winning research funds | list | text | NL-GRO-SOC | 2026-12-23 |
+| sociol:nl-uu | Netherlands, Utrecht, assistant professor in social inequality 2026: 60 % teaching and 40 % research; doctorate in sociology, strong quantitative skills, articles in international journals, shares code and publishes openly; contract of 12 months with the prospect of a permanent one; 32 to 40 hours; 4,925 to 6,682 a month | 60; 40; 12; 32--40; 4925; 6682 | %; months; hours; EUR a month | NL-UU-SOC | 2026-12-23 |
+| sociol:nl-til | Netherlands, Tilburg, junior lecturer in sociology 2025: tutorials and some lectures in the bachelor's, supervises students' research projects, marks; master's in sociology; contract of 36 months; 3,546 to 5,538 a month | 36; 3546; 5538 | months; EUR a month | NL-TIL-SOC | 2026-12-23 |
+| sociol:us-pom | United States, Pomona College in California, assistant professor of sociology from 2027: two courses a semester, active research, mentoring of students; doctorate by the start; letter, statements on research and teaching, evidence of teaching, a writing sample, three letters of recommendation; 105,000 to 125,000 a year | 2; 105000; 125000; 3 | courses; USD a year; letters | US-POM-SOC | 2026-12-23 |
+| sociol:us-ucr | United States, University of California, Riverside, two posts in sociology from July 2027: empirical research guided by theory, strong record of publications, teaching at bachelor's and graduate level; doctorate; two samples of research and three letters; 84,100 to 104,900 as assistant professor, 103,600 to 114,800 as associate professor; review every two to three years | 84100; 104900; 103600; 114800 | USD a year | US-UCR-SOC | 2026-12-23 |
+| sociol:fr-ater | France, Nancy, temporary teaching and research post (ATER) in sociology, September 2026: general sociology, sociology of the family and qualitative methods, lectures and tutorials in the three years of the bachelor's and in a master's; research in the laboratory on towns, ages of life, gender and health, work; solid teaching experience wanted | list | text | FR-LOR-SOC | 2026-12-23 |
+| sociol:fr-cler | France, urban planning agency of Clermont-Ferrand, officer for studies in urban sociology: five years of study, three to five years of practice in studies on sociology, planning or the policy for poor districts; permanent, 35 hours, managerial status | 5; 3--5; 35 | years; hours | FR-CLER-SOC | 2026-12-23 |
+| sociol:fr-cnrs | France, CNRS, competition for permanent researchers: a file with a research project that names a laboratory, an audition in French or partly in English before a jury of researchers, then a list in order of merit; no more laureates than posts | list | text | FR-CNRS-GUIDE | 2026-12-23 |
+| sociol:pt-chav | Portugal, town of Chaves, October 2026: permanent post of técnico superior of sociology; a degree in sociology is compulsory and cannot be replaced by experience | 1 | post | PT-CHAVES | 2026-12-23 |
+| sociol:pt-nova | Portugal, NOVA University in Lisbon, October 2026: one post of professor auxiliar in sociology, theories and methods of the social sciences, teaching and research with the research unit; doctorate in sociology; selection on the file, open to all countries; foreigners must be able to teach in Portuguese within a year | 1 | post; year | PT-NOVA-SOC | 2026-12-23 |
+| sociol:br-ufu | Brazil, federal university of Uberlândia, 2026: competition for one post in sociology and foundations of education in Ituiutaba; doctorate in education, sociology or social sciences; exclusive dedication, 40 hours a week of teaching, research, extension work and administration; tests and points for degrees and publications | 1; 40 | post; hours | BR-UFU-SOC | 2026-12-23 |
+| sociol:es-uned | Spain, distance university UNED, April 2026: two posts of titular in sociology among those advertised, one for sociology of communication, music and criminology courses, one for sociology of health and population analysis | 2 | posts | ES-UNED-SOC | 2026-12-23 |
+| sociol:sa-uqu | Saudi Arabia, university of Mecca, academic posts: demonstrator with a bachelor's marked very good, at most 35 years old and 75 % in the aptitude test; lecturer with a master's; assistant professor with a doctorate, master's and doctorate in the same field, and one published study for every year from the third after the doctorate | 35; 75; 1 | years; %; study a year | SA-UQU-REQ | 2026-12-23 |
+| sociol:in-est-2-3 | Estimate, India, 2-3 years: two yearly increments of 3 per cent on the first cell | 61200 | INR a month | UL-CURAJ | 2026-12-23 |
+| sociol:in-est-5 | Estimate, India, 5 years: five yearly increments of 3 per cent on the first cell | 66800 | INR a month | UL-CURAJ | 2026-12-23 |
+| sociol:in-est-10 | Estimate, India, 10 years: ten yearly increments of 3 per cent on the first cell | 77500 | INR a month | UL-CURAJ | 2026-12-23 |
+| sociol:us-est-0 | Estimate, United States, 0 years: 10th percentile of sociol:us-pct | 65160 | USD a year | ONET-LW-193041 | 2026-12-24 |
+| sociol:us-est-2-3 | Estimate, United States, 2--3 years: 25th percentile of sociol:us-pct | 82300 | USD a year | ONET-LW-193041 | 2026-12-24 |
+| sociol:us-est-5 | Estimate, United States, 5 years: 50th percentile of sociol:us-pct | 106030 | USD a year | ONET-LW-193041 | 2026-12-24 |
+| sociol:us-est-10 | Estimate, United States, 10 years: 75th percentile of sociol:us-pct | 137420 | USD a year | ONET-LW-193041 | 2026-12-24 |
+| sociol:us-pct | Sociologists, United States, May 2025: 10th, 25th, 50th, 75th percentile of yearly wages; commissions counted, year-end bonuses and overtime premiums not (loanoff:us-method) | 65160; 82300; 106030; 137420 | USD a year | ONET-LW-193041 | 2026-12-24 |
+| sociol:uk-pct | ASHE 2025, Social and humanities scientists (SOC 2115), full-time, year: 20th, 25th, 50th, 70th percentile | 28963; 30060; 43310; 47778 | GBP a year | ONS-ASHE-T14 | 2026-12-24 |
+| sociol:uk-est-0 | Estimate, United Kingdom, 0 years: 20th percentile of sociol:uk-pct | 28963 | GBP a year | ONS-ASHE-T14 | 2026-12-24 |
+| sociol:uk-est-2-3 | Estimate, United Kingdom, 2--3 years: 25th percentile of sociol:uk-pct | 30060 | GBP a year | ONS-ASHE-T14 | 2026-12-24 |
+| sociol:uk-est-5 | Estimate, United Kingdom, 5 years: 50th percentile of sociol:uk-pct | 43310 | GBP a year | ONS-ASHE-T14 | 2026-12-24 |
+| sociol:uk-est-10 | Estimate, United Kingdom, 10 years: 70th percentile of sociol:uk-pct | 47778 | GBP a year | ONS-ASHE-T14 | 2026-12-24 |

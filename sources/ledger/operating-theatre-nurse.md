@@ -8,7 +8,6 @@ Facts printed in `parts/book4/careers/operating-theatre-nurse.tex`. Shared rows 
 
 | key | source | URL |
 |---|---|---|
-| NHS-HC-THEATRE | NHS Health Careers (NHS England), role page ``Theatre nurse'' | https://www.healthcareers.nhs.uk/explore-roles/nursing/roles-nursing/theatre-nurse |
 | FR-FHF-G1G4 | Fédération hospitalière de France, Pôle RHH, ``Note relative au reclassement statutaire des paramédicaux de catégorie A de la FPH'', 4 October 2021 (decrees 2021-1256 to 2021-1259) | https://fhf.fr/sites/default/files/documents/Note%20relative%20au%20reclassement%20statutaire%20des%20param%C3%A9dicaux%20de%20cat%C3%A9gorie%20A%20de%20la%20FPH%20.pdf |
 | FR-GRE-IFIP | CHU Grenoble Alpes, Institut de formation des infirmiers de bloc opératoire (IFIP), ``Les étapes clés de votre entrée à l'IFIP de Grenoble, concours 2026'' (document of 19 December 2025) | https://www.chu-grenoble.fr/sites/default/files/content/formation/documents/IFIP/Calendrier%20concours%20IFIP.pdf |
 | FR-MIL-IBODE | Ministère des Armées, Direction de la formation, de la recherche et de l'innovation du Service de santé des armées, note of 24 April 2026 on the military selection for the IBODE school, cycle 2027--2029 | https://evdg.sante.defense.gouv.fr/content/uploads/sites/25/2026/05/20260424-np-dfims-bc-931-selection-militaire-ibode.pdf |
@@ -16,16 +15,20 @@ Facts printed in `parts/book4/careers/operating-theatre-nurse.tex`. Shared rows 
 | NL-VUMC-MOO | Amsterdam UMC (VUmc site), ``Prijslijst Medisch Ondersteunende Opleidingen 2027, OK opleidingen'' | https://www.vumc.nl/home/prijslijst-moo_ok_2027.htm |
 | US-CCI-CNOR | Competency \& Credentialing Institute, ``CNOR'' certification page | https://www.cc-institute.org/cnor/ |
 | IN-INC-PBD | Indian Nursing Council, ``Guidelines and minimum requirements to establish Post Basic Diploma speciality programmes'' | https://www.indiannursingcouncil.org/uploads/pdf/167776027121061572796400970f403f2.pdf |
+| UK-NCS-P-NURSE | National Careers Service (UK Department for Education), job profile ``Nurse'' | https://nationalcareers.service.gov.uk/job-profiles/nurse |
+| UK-NCS-P-OPERATING-DEPA | National Careers Service (UK Department for Education), job profile ``Operating department practitioner'' | https://nationalcareers.service.gov.uk/job-profiles/operating-department-practitioner |
+| UK-NJP-THEATRE | NHS Employers, National job profiles: theatre (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2026-04/national-profiles-theatre-nurses.pdf |
+| UK-NHS-TCH | NHS Employers, NHS Terms and Conditions of Service Handbook (hours section 10, leave section 13, unsocial hours section 2) | https://www.nhsemployers.org/publications/tchandbook |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| otn:uk-phases | Theatre (perioperative) nurse: preoperative assessment (patient understands risks and benefits, fit for surgery); anaesthetic phase (supports the anaesthetist, prepares equipment, devices and drugs, assesses the patient); surgical phase (prepares instruments and equipment such as microscopes, lasers and endoscopes, passes instruments and swabs, responsible for instruments and swabs, links the team with the rest of the hospital); recovery (cares for the patient in the post-anaesthetic care unit, assesses for discharge to a ward) | rule | text | NHS-HC-THEATRE | 2026-12-12 |
-| otn:uk-where | Hospital operating theatres, anaesthetic and recovery areas; some work on wards, in clinics or in specialist areas such as cardiac catheterisation units; may specialise in one area or rotate (rotation more common in day surgery) | rule | text | NHS-HC-THEATRE | 2026-12-12 |
-| otn:uk-route | Must be a registered nurse; after an induction period, specialist training including theatre-specific courses | rule | text | NHS-HC-THEATRE | 2026-12-12 |
-| otn:uk-band | Agenda for Change, typically starting at band 5; standard week about 37.5 hours on shifts (nights, early starts, evenings, weekends, bank holidays); at least 27 days of leave plus bank holidays | 5; 37.5; 27 | band; hours a week; days | NHS-HC-THEATRE | 2026-12-12 |
-| otn:uk-moves | Progression: management, education, research, or further training as a surgical care practitioner; related roles: operating department practitioner, theatre support worker, surgeons, anaesthetists | rule | text | NHS-HC-THEATRE | 2026-12-12 |
+| otn:uk-phases | Theatre nurses are registered nurses with training in operating theatre duties; care in the three phases of anaesthetic, surgery and recovery: assesses and reassures patients, prepares theatre, drugs and equipment, provides instruments and swabs, monitors patients, assesses them for the return to a ward | rule | text | UK-NCS-P-OPERATING-DEPA; UK-NJP-THEATRE | 2026-12-27 |
+| otn:uk-where | Operating theatres of NHS and private hospitals | rule | text | UK-NCS-P-OPERATING-DEPA; UK-NJP-THEATRE | 2026-12-27 |
+| otn:uk-route | A registered nurse with training and experience in operating theatre duties | rule | text | UK-NCS-P-OPERATING-DEPA; UK-NCS-P-NURSE | 2026-12-27 |
+| otn:uk-band | Theatre nurse band 5, theatre nurse specialist band 6; standard NHS working week 37.5 hours, meal breaks excluded; higher rates for nights, evenings, weekends and public holidays where services run round the clock; 27 days of leave plus 8 public holidays on appointment | 5; 37.5; 27 | band; hours a week; days | UK-NJP-THEATRE; UK-NHS-TCH | 2026-12-27 |
+| otn:uk-moves | Progression: ward or team manager, matron, teaching and research; surgical care practitioner training | rule | text | UK-NCS-P-NURSE; UK-NCS-P-OPERATING-DEPA | 2026-12-27 |
 | otn:fr-grid | French public hospitals: operating theatre nurses with the state diploma (IBODE) are on the G2 grid with puéricultrices, physiotherapists and speech therapists (classe normale IB 489 to 886), above the nurse's grid | rule | text | FR-FHF-G1G4 | 2026-12-12 |
 | otn:fr-texts | France: training for the state diploma of operating theatre nurse (IBODE) governed by the arrêté of 27 April 2022; the diploma also obtainable by validation of experience (VAE) | rule | text | FR-MIL-IBODE | 2026-12-12 |
 | otn:fr-mil | Military selection 2026 for the IBODE school, cycle 2027--2029 (so a two-year course): places for the training; places by validation of experience; years | 25; 5; 2 | places; places; years | FR-MIL-IBODE | 2026-12-12 |

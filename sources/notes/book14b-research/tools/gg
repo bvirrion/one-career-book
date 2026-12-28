@@ -1,0 +1,4 @@
+#!/bin/bash
+# gg: pairs name url on stdin, in parallel
+S=/tmp/claude-1000/s/970553487341/scratchpad/book14b
+while read -r n u; do [ -n "$n" ] && $S/py/g.sh "$n" "$u" & done; wait

@@ -1,0 +1,156 @@
+!title Diplomat
+!cap A diplomat listens to a guest at a reception.
+!job Represents a state abroad, reports on another country, negotiates and helps citizens; between posts, works in the ministry at home. §in-task,uk-task
+!route Degree, then a national competition and a training period of six months to five years: five to nine years. §es-exam,uk-route,nl-route
+!lic Entry to the service by competition or selection; citizenship of the country is required everywhere. §es-exam,br-exam,us-rule,nl-route,uk-route
+!pay From {{id0r}} a year (Indonesia) to {{us0r}} (United States) at the start; ten years on, from {{id10}} (Indonesia) to {{us10r}} (United States), before allowances abroad. §id-pay,us-pay,us-rule,id-calc,lawbpay:id-tukin,scipay:id-pns3
+!hours 37 to 40 a week in Britain, with on-call work; other hours abroad. §uk-cond
+!status Civil servant of the foreign ministry, posted to a new place every three to four years. §uk-cond,fr-net
+
+# The job
+A diplomat represents a state in its embassies, consulates and missions abroad and works in its foreign ministry between posts. Diplomats protect the interests of their country, report on developments, negotiate agreements and look after their fellow citizens. §in-task,uk-task
+
+**Reporting.** An embassy keeps its ministry informed. Diplomats read, attend debates, talk to officials, journalists and business people, and write reports on developments that matter at home. The Indian ministry puts accurate reporting among the main duties of the service. §in-task,uk-task
+
+**Negotiating.** Diplomats negotiate agreements on various issues with the authorities of the country where they are posted, from trade and investment to culture. In organisations such as the United Nations many states negotiate at once. Dutch trainees learn negotiation, international law and consular work at the Clingendael institute. §in-task,nl-route
+
+**Consular work.** Consulates help citizens abroad and serve foreigners who need documents. British officers assist members of the public in person, assess visa applications, hold interviews and keep the travel advice up to date. §uk-task,in-task
+
+**Trade and culture.** Embassies support companies in trade and investment, prepare trade missions and organise cultural exchanges. A Dutch policy officer in The Hague may prepare such a mission or follow one country, such as Senegal or Germany. §uk-task,nl-work,in-task
+
+**In the ministry.** French staff alternate between France and posts abroad. At home the diplomat writes advice for the minister, answers questions of parliament and organises visits. Indian territorial divisions follow countries, functional divisions subjects such as disarmament or protocol. §nl-work,fr-net,in-task
+
+**A small profession.** India has about 850 officers for some 193 missions and the ministry. Britain counts 17,000 staff in 281 offices, of whom two thirds are employed locally. France had 13,719 staff at the end of 2022. §in-ifs,uk-cond,fr-net
+
+**Ranks.** India, Portugal and Saudi Arabia use nearly the same titles: attaché, secretary, often in three classes, counsellor, minister, ambassador. In a consulate the Indian ranks are vice-consul, consul and consul general. §in-ifs,lawbpay:sa-dip,lawbpay:pt-dip
+
+@people
+
+# A working day
+The day of a second secretary in an embassy. §uk-task,in-task
+
+**8.30.** The diplomat reads the newspapers of the country and the messages that arrived from the ministry overnight. Two points go on the list for the morning meeting. §in-task
+
+**9.15.** Meeting of the staff. The ambassador distributes the work: a visit of the minister of agriculture in ten days, a storm warning in the north, an answer to a question of parliament. §uk-task
+
+**10.00.** Call at the foreign ministry of the host country. The diplomat delivers the position of the government on a vote in an international body, asks for theirs and writes down the exact wording. §in-task
+
+**11.30.** Report to the capital: one page, first the result, then the reasons given, then an assessment marked as such. §in-task,uk-task
+
+**13.00.** Lunch with an economist of the central bank and a colleague from another embassy. The subject is the budget, which will be presented in autumn. §in-task
+
+**14.30.** Programme of the minister's visit: times, cars, interpreters, the names of those who take part, a visit to a dairy. §uk-task
+
+**16.00.** The consular section asks for help. A group of students is stranded in the north by the storm; the diplomat calls the local authorities and updates the travel advice. §uk-task
+
+**19.00.** Reception at another embassy. Two conversations are worth a note, which will be written the next morning. §in-task
+
+# Routes in
+States choose their diplomats through competitions that test languages, history, law, economics and the ability to speak. Most accept any degree. §es-exam,br-exam,uk-route
+
+**Spain.** The competition of December 2025 offered 36 places. It has four eliminating parts: a test of 135 minutes, examinations in English and a second language, an essay that is read aloud and discussed, and an oral of 60 minutes on four topics drawn by lot. A practical course of at most six months follows. §es-exam
+
+**Brazil and Portugal.** Brazil offered 50 posts in 2025. The first test has 240 statements to be marked right or wrong, from Portuguese to law; written papers follow. Portugal lets candidates pass from one part to the next only with 14 of 20 points or more. §br-exam,br-exam2,pt-exam
+
+**France.** The ministry recruits by competition at all levels, with 152 places in 2022. One route of the national school for senior officials is meant for diplomats with an eastern or African language: 8 were admitted in 2025. §fr-ways,lawbsch:fr-insp-or
+
+**India.** Entry goes through the Civil Services Examination, which also serves the administration and the police. The new officers train in Mussoorie and New Delhi, learn a compulsory foreign language and take up their first post where it is spoken. §in-ifs
+
+**Britain and the Netherlands.** Both have training programmes. The British one lasts five years: two placements at home, then a post abroad. The Dutch one begins at Clingendael and continues with three years in The Hague; in 2026 only staff of the ministry could apply. §uk-route,nl-route
+
+**United States.** Candidates pass a written test, an evaluation of their file and an oral assessment, and a medical and a background check. They enter for at most five years, in which they must win tenure and show that they command a foreign language. §us-rule
+
+@flow The usual ways in. §es-exam,nl-route,in-ifs,uk-route
+a 0 0 Upper secondary
+b 1 0 Degree in\\ any subject
+c 2 1.2 National\\ competition
+d 2 -1.2 Selection for a\\ training programme
+e 3 0 Third secretary,\\ then posts abroad
+a>b
+b>c
+b>d
+c>e
+d>e
+
+@routes
+France | master's, then a competition of the ministry or the state | 5 years and more | written papers and orals | fr-ways,lawbsch:fr-insp-or,quant:fr-master
+Netherlands | master's in any subject, then a three-year programme | 4 to 5 years, then 3 | file, tests, interviews; Dutch nationality | nl-route,quant:nl-master
+Spain | \loc{grado}, then the \loc{Carrera Diplomática} competition | 4 years, then the preparation | four eliminating exercises | es-exam,scideg:es-ba
+Portugal | \loc{licenciatura}, then the competition for \loc{adido} | 3 years or more | written papers, oral, interview | pt-exam,dev:pt-lic
+Brazil | degree in any subject, then the \loc{Rio Branco} competition | 4 years or more | objective test and written papers | br-exam,scideg:br-enem
+India | bachelor in any subject, then the Civil Services Examination | 3 years or more | first test, nine papers, interview | in-ifs,lawbsch:in-cse
+Indonesia | \loc{sarjana} in one of the listed subjects | 4 years | national test, English certificate | id-req,dev:id-s1
+Saudi Arabia | bachelor, then attaché | 4 years, then 3 as attaché | call of the ministry | dev:sa-bach,lawbpay:sa-dip
+United States | no degree prescribed, Foreign Service Officer Test | at most 5 years to tenure | test, file, oral assessment | us-rule
+United Kingdom | degree in any subject, then the Fast Stream | 3 years, then 5 | online tests, assessment centre, board | uk-route
+
+**Moving between countries.** The job consists of moving, but always for the same state. Citizenship is a condition in every service described here; the United Kingdom also asks for five years of residence. Specialists of other ministries can join for some years on loan, and embassies hire local staff under the law of the host country. §uk-route,fr-ways,fr-net,es-exam
+
+# How selective it is, and where to study
+**Britain.** The diplomatic stream has the lowest success rate of the large Fast Stream schemes. Of 13,550 people who chose it first in 2026, 21 were recommended for appointment, or 0.2 \%. §lawbsch:uk-fs
+
+**India.** Of 1,135,697 who applied for the examination of 2022, 1,020 were recommended for all services together. The foreign service receives 30 to 35 of them in an average year. §lawbsch:in-cse,in-ifs
+
+**France.** The route with an eastern or African language had 304 registered graduates for four places in 2025. Only 144 came to the written papers. §lawbsch:fr-insp-or
+
+**Preparation.** Any degree is accepted in most countries. Indonesia names its subjects, with international relations and law first. The London School of Economics had 830 applications for 60 places, the Universitas Indonesia 1,436 for 18 in its own test. §uk-route,id-req,lawbsch:uk-lse-ir,lawbsch:id-pol
+
+@schools
+France | Institut national du service public, route for eastern and African languages | 304 registered, 4 places for graduates (2025) | lawbsch:fr-insp-or
+Netherlands | Clingendael institute, for trainees of the ministry | course opens the programme; closed to outsiders in 2026 | nl-route
+Spain | Escuela Diplomática, Madrid | 36 places (2025) | es-exam
+Portugal | Ministry of foreign affairs, competition for \loc{adido} | 25 posts (2019) | pt-19
+Brazil | Instituto Rio Branco, Brasília | 50 posts (2025) | br-exam
+India | foreign service institute, New Delhi | 30 to 35 officers a year | in-ifs
+Indonesia | Universitas Indonesia, international relations | 18 of 1,436 in its own test (2026) | lawbsch:id-pol
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | London School of Economics, international relations | 830 applications, intake 60, AAA | lawbsch:uk-lse-ir
+
+# Pay by experience
+@measure Pay before tax for a post at home, from public scales; allowances for service abroad come on top and are not counted. The French bonus is that of another ministry, the Saudi figures use the general scale, as that of the diplomats is not readable. {{E}} are estimates.
+
+@chart Pay of a diplomat at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity, without allowances abroad.
+
+**Abroad.** Allowances change the picture. British diplomats may receive rent-free housing, travel costs, help with school fees and an allowance for hardship posts. §uk-pay
+
+**United States.** New officers start in class 6, 5 or 4 of the Foreign Service schedule. The first step of class 6 pays \usd{48708} a year, that of class 4 \usd{67240}; class 1 ends at \usd{164301}. §us-rule,us-pay
+
+**Brazil.** A third secretary earns \brl{22558.56} a month, a second secretary \brl{28449.88}. A minister of first class has \brl{36694}. §lawbpay:br-dip
+
+**Spain.** The pay follows the post. A secretary in Astana or Damascus stands on level 26, a consul in Havana on level 28, the second in command in Berlin on level 30. §es-post
+
+**Netherlands.** The programme pays \eur{4132} to \eur{6275} a month and a budget of 16.5 \% of the yearly salary. §nl-pay
+
+**Portugal.** An attaché has \eur{2137.05} a month, a secretary \eur{2353.90} to \eur{2904.18}, an ambassador up to \eur{5500.62}, in 14 payments. §lawbpay:pt-dip
+
+**United Kingdom.** The Fast Stream starts at \gbp{31186}. After five years its graduates reach grade 7, with \gbp{45000} to \gbp{55000}. §uk-pay
+
+**Indonesia.** The ministry printed a range of \idr{7.5} to \idr{9.5} million a month in its recruitment of 2026. §id-pay
+
+# Working conditions
+- Moving: A new post every three to four years, in turn at home and abroad. In France a third of the staff moves each year. §uk-cond,fr-net
+- Place: From a large embassy in Paris or Washington to a small and remote one. British staff apply for each post and are not sent where they did not ask to go; Indonesian candidates agree to serve in any mission. §uk-cond,id-req
+- Family: Dutch diplomats may move with partner and children, also to demanding places. The British package may include school fees and rent-free housing. §nl-work,uk-pay
+- Hours: 37 to 40 a week in Britain, with some on-call duty. Hours abroad depend on the post. §uk-cond,uk-task
+- Reserve: The diplomat speaks for the state. Indonesian recruits may not belong to a party; British officers have to be politically impartial. §id-req,uk-imp
+- Security: Candidates are vetted before they start. §uk-route,us-rule
+
+# Where it leads
+@map Ranks abroad. Dashed: neighbouring posts. §in-ifs,lawbpay:pt-dip
+Third secretary | First secretary | Counsellor | Ambassador
+Consul general | Ministry, head\\of division | International\\organisation | Loan to another\\ministry
+
+**Climbing.** Officers rise from third secretary to counsellor and minister. In India the ladder at home runs in parallel, from under secretary to secretary. §in-ifs
+
+**Choosing a field.** British officers may specialise in a region of the world or in a kind of work: relations with one country, work in organisations of many states, consular services, crisis response, project management or communication. Many posts abroad concern consular work, management and immigration. §uk-up
+
+**Tenure or not.** In the United States those who have not won tenure when their first appointment ends leave the service. The limit is five years. §us-rule
+
+# Related careers
+- > \cref{ch:international-organisation-officer} :: works for an organisation of states instead of one state.
+- > \cref{ch:policy-analyst} :: prepares public decisions at home.
+- > \cref{ch:senior-civil-servant} :: leads a directorate in a ministry.
+- > \cref{ch:intelligence-analyst} :: assesses foreign developments from many sources.
+- > \cref{ch:humanitarian-aid-worker} :: helps people in crises on the ground.
+- > \cref{ch:public-affairs-adviser} :: speaks for an organisation towards governments.

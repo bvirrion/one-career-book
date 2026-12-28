@@ -6,24 +6,17 @@ Ids of other ledgers (dev:, stcomp:, fx:, ppp:) are cited directly in the profil
 
 | key | source | URL |
 |---|---|---|
-| SAL-SAPJR | Salary.com, Junior SAP Consultant salary in the United States (``as of December 01, 2026''; average by years of experience) | https://www.salary.com/research/salary/position/junior-sap-consultant-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología, Business Applications (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | MP-FR-TECH | Michael Page France, Étude de rémunérations 2026, Technologies grids (fixed gross, Paris region, bands 0--2, 2--5, 5--10, 10--15+ years; freelance day rates) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal, 7th edition (survey; gross annual salaries, full-time employees) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | BLS-OOH-CSA | US Bureau of Labor Statistics, Occupational Outlook Handbook, Computer Systems Analysts | https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm |
-| SAP-BS7 | SAP News Center, ``Beyond 2030: SAP Business Suite 7, SAP NetWeaver customers, third-party databases and Java'' (7 October 2026) | https://news.sap.com/2026/10/beyond-2030-sap-business-suite-7-sap-netweaver-customers-third-party-databases-java/ |
-| SAP-CERT-FI | SAP Learning, SAP Certified -- SAP S/4HANA Cloud Private Edition, Financial Accounting (C\_TS4FI) | https://learning.sap.com/certifications/sap-certified-associate-sap-s-4hana-for-financial-accounting |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| erp:us-g-0 | Average salary, junior SAP consultants (salary-data firm's page by years), US, less than 1 year | 63977 | USD a year | SAL-SAPJR | 2026-12-12 |
-| erp:us-g-1 | Same, 1--2 years | 92063 | USD a year | SAL-SAPJR | 2026-12-12 |
-| erp:us-g-2 | Same, 2--4 years | 104052 | USD a year | SAL-SAPJR | 2026-12-12 |
-| erp:us-g-5 | Same, 5--8 years | 123324 | USD a year | SAL-SAPJR | 2026-12-12 |
-| erp:us-g-10 | Same, more than 8 years | 136758 | USD a year | SAL-SAPJR | 2026-12-12 |
 | erp:uk-g-3 | SAP FICO Consultant, London, permanent, 0--3 years (2026) | 55000--65000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | erp:uk-g-5 | SAP FICO Consultant, London, permanent, 3--5 years (2026) | 65000--75000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | erp:uk-g-10 | SAP FICO Consultant, London, permanent, 5+ years (2026) | 75000--85000 | GBP a year | MM-UK-PERM | 2026-12-12 |
@@ -46,16 +39,9 @@ Ids of other ledgers (dev:, stcomp:, fx:, ppp:) are cited directly in the profil
 | erp:us-csa-tasks | Computer systems analysts, US, duties: consult managers on the role of IT systems; research technologies and analyse costs and benefits; design systems by configuring hardware and software; oversee installation and customisation and test systems; write instruction manuals and train end users; many specialise in systems for one industry (financial, engineering) | 6 | duties listed | BLS-OOH-CSA | 2026-12-12 |
 | erp:us-csa-route | Computer systems analysts, US: typically a bachelor's degree in computer science or information systems; some firms hire business or liberal arts graduates; business courses or a management information systems major may help; some employers prefer an MBA with an information systems concentration; industry knowledge helpful; most work full time | 4 | years (bachelor's) | BLS-OOH-CSA | 2026-12-12 |
 | erp:us-csa-adv | Computer systems analysts, US, advancement: project manager, IT director or chief technology officer | 3 | roles named | BLS-OOH-CSA | 2026-12-12 |
-| erp:all-bs7 | SAP Business Suite 7: mainstream maintenance through 31 December 2027, optional extended maintenance through 31 December 2030 | 2027; 2030 | year | SAP-BS7 | 2026-12-12 |
-| erp:all-cert-fi | SAP Certified -- S/4HANA Cloud Private Edition, Financial Accounting (C\_TS4FI): 3 hours, pass score 60 %, English; attempts bought through a Learning Hub subscription | 60 | % pass score | SAP-CERT-FI | 2026-12-12 |
 | erp:nl-est-0 | Estimate (E): dev:nl-g-0 (3350--4600 a month) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 4120--5660 | EUR a month | ES-MP-2026 | 2026-12-12 |
 | erp:nl-est-2-3 | Estimate (E): dev:nl-g-2 (3650--5000 a month) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 4490--6150 | EUR a month | ES-MP-2026 | 2026-12-12 |
 | erp:nl-est-5 | Estimate (E): dev:nl-g-5 (4550--6200 a month) $\times$ (erp:es-g-4 mid 55 / dev:es-g-5 mid 50 = 1.1000), rounded to three significant figures | 5000--6820 | EUR a month | ES-MP-2026 | 2026-12-12 |
-| erp:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 a month) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 5420--5420 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| erp:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 a month) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 8620--8620 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| erp:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 a month) $\times$ (erp:es-g-4 mid 55 / dev:es-g-5 mid 50 = 1.1000), rounded to three significant figures | 10400--10400 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| erp:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 a month) $\times$ (erp:es-g-8 mid 72.5 / dev:es-g-10 mid 65 = 1.1154), rounded to three significant figures | 13400--13400 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| erp:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 468000--1030000 | INR a year | ES-MP-2026 | 2026-12-12 |
 | erp:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 615000--1350000 | INR a year | ES-MP-2026 | 2026-12-12 |
 | erp:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (erp:es-g-4 mid 55 / dev:es-g-5 mid 50 = 1.1000), rounded to three significant figures | 1100000--2200000 | INR a year | ES-MP-2026 | 2026-12-12 |
 | erp:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (erp:es-g-8 mid 72.5 / dev:es-g-10 mid 65 = 1.1154), rounded to three significant figures | 2900000--3900000 | INR a year | ES-MP-2026 | 2026-12-12 |
@@ -66,8 +52,17 @@ Ids of other ledgers (dev:, stcomp:, fx:, ppp:) are cited directly in the profil
 | erp:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 14800--22200 | SAR a month | ES-MP-2026 | 2026-12-12 |
 | erp:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 14800--22200 | SAR a month | ES-MP-2026 | 2026-12-12 |
 | erp:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (erp:es-g-4 mid 55 / dev:es-g-5 mid 50 = 1.1000), rounded to three significant figures | 19800--30800 | SAR a month | ES-MP-2026 | 2026-12-12 |
-| erp:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (erp:es-g-8 mid 72.5 / dev:es-g-10 mid 65 = 1.1154), rounded to three significant figures | 26700--41500 | SAR a month | ES-MP-2026 | 2026-12-12 |
 | erp:fr-est-10 | Estimate (E): dev:fr-est-10 (75600--94500 a year) $\times$ (erp:fr-g-5 mid 65 / dev:fr-g-5 mid 67.5 = 0.9630), rounded to three significant figures | 72800--91000 | EUR a year | MP-FR-TECH | 2026-12-12 |
 | erp:nl-cbs | Netherlands, CBS 86355, BRC 0813 systems analysts and ICT advisers, 2025: gross hourly pay P25 30.4, median 39.4, P75 48.2 (special payments such as the 8 % holiday allowance excluded); 155 thousand employees | 39.4 | EUR an hour | CBS-86355 | 2026-12-12 |
 | erp:nl-est-cbs | Estimate, Netherlands, 10 years: the occupation's 2025 median hourly pay over all ages (erp:nl-cbs) standing for 10 years, times 2,080 hours (40 a week); the holiday allowance is not added | 39.4 | EUR an hour | CBS-86355 | 2026-12-12 |
 | erp:uk-ashe | UK, ASHE 2025 Table 14, SOC 2020 2133 IT business analysts, architects and systems designers, full-time employee jobs: median gross annual pay (p10 35,537, 161 thousand jobs) | 60380 | GBP a year | ONS-ASHE-T14 | 2026-12-12 |
+| erp:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of computer systems analysts (uscomp:csa) | 67340 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| erp:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of computer systems analysts (uscomp:csa) | 82860 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| erp:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of computer systems analysts (uscomp:csa) | 105850 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| erp:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of computer systems analysts (uscomp:csa) | 134110 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| erp:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 4310--6950 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| erp:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 6950--17400 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| erp:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) $\times$ (erp:es-g-4 mid 55 / dev:es-g-5 mid 50 = 1.1000), rounded to three significant figures; under the 2--3-year figure, which is printed for both points (erp:br-est-2-3) | 6950--17400 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| erp:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) $\times$ (erp:es-g-8 mid 72.5 / dev:es-g-10 mid 65 = 1.1154), rounded to three significant figures | 15800--21700 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| erp:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (erp:es-g-1 mid 40 / dev:es-g-2 mid 32.5 = 1.2308), rounded to three significant figures | 482000--1060000 | INR a year | ES-MP-2026 | 2026-12-27 |
+| erp:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (erp:es-g-8 mid 72.5 / dev:es-g-10 mid 65 = 1.1154), rounded to three significant figures | 25400--39500 | SAR a month | ES-MP-2026 | 2026-12-27 |

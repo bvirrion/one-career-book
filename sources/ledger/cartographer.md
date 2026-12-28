@@ -10,7 +10,6 @@ Not read or not used: admiralty.co.uk vacancies, emploi-collectivites.fr, esri.c
 |---|---|---|
 | UK-PROSP-CART | Prospects, job profile, cartographer | https://www.prospects.ac.uk/job-profiles/cartographer |
 | UK-NCS-CART | National Careers Service, cartographer | https://nationalcareers.service.gov.uk/job-profiles/cartographer |
-| UK-OS-ASST | Ordnance Survey, vacancy, assistant cartographer, June 2026 (Built In) | https://builtin.com/job/assistant-cartographer-2/9560153 |
 | UK-ECO-UKHO | eco magazine, notice of the UK Hydrographic Office, junior geospatial specialist, 2026 | https://ecomagazine.com/careers/ocean-career-uk-hydrographic-office-junior-geospatial-specialist-2/ |
 | FR-CIDJ-CART | CIDJ, youth information centre, cartographer | https://www.cidj.com/s-orienter/metiers/cartographe |
 | FR-IGN-ISGN | IGN, national mapping institute, guide for the external competition for engineers, 2026 | https://www.ign.fr/publications-de-l-ign/institut/nous_rejoindre/concours/2026-Guide_candidat_ISGN_sur_titres.pdf |
@@ -24,12 +23,14 @@ Not read or not used: admiralty.co.uk vacancies, emploi-collectivites.fr, esri.c
 | ES-BOE-24137 | BOE-A-2026-24137, competition for the corps of technical engineers in topography, November 2026 | https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24137.pdf |
 | IN-SOI-CADRE | Survey of India, restructuring of the group B and C cadre, posts and pay levels | https://www.surveyofindia.gov.in/documents/annexure-b.pdf |
 | ES-USAL-26 | Universidad de Salamanca, state amounts of base pay, seniority and post level of civil servants, 2026 | https://www.usal.es/files/basicas_ptgas_funcionario.pdf |
-| BR-UNESP-MAN2026 | Universidade Estadual Paulista (Unesp), ``Vestibular Unesp 2026: Manual do Candidato'' | https://vestibular.unesp.br/Home/manualdocandidato/vestibular-unesp-2026----manual-do-candidato.pdf |
 | FR-JUR-106 | Juristique, Salaires 2026: ingénieurs d'études du CNRS (state index scale, corps 00106) | https://www.juristique.org/salaires-fonction-publique-etat/salaires-00106 |
 | DGAEP-SRAP | Direção-Geral da Administração e do Emprego Público, SRAP 2026, tabelas remuneratórias (10 April 2026) | https://www.dgaep.gov.pt/upload/catalogo/SRAP_2026.pdf |
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024, lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024 | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
 | SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
-| OPM-GS26 | US Office of Personnel Management, Salary Table 2026-GS, General Schedule base rates (incorporating the 1 % increase, January 2026) | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/GS.aspx |
+| US-OPM-RUS26 | US Office of Personnel Management, Salary Table 2026-RUS (Rest of U.S., General Schedule, effective January 2026) | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/RUS.aspx |
+| BR-ESTR-UNESP26 | Estratégia Vestibulares, applicants and applicants a place of the first round of Unesp 2026, by course and campus (figures of Vunesp) | https://vestibulares.estrategia.com/portal/noticias/relacao-candidato-vaga-unesp-2026-concorrencia-da-1a-fase-do-vestibular/ |
+| BR-UNESP-GUIA20 | Universidade Estadual Paulista (Unesp), Guia de Profissões, tables of courses (campus, places, minimum length), 2020 | https://www.ia.unesp.br/Home/ensino/graduacao/guia_de_profissoes_encarte_unesp_set-2020.pdf |
+| UK-OS-WD | Ordnance Survey, own careers site, Assistant Cartographer (JR002938), June 2026 | https://ordnancesurvey.wd3.myworkdayjobs.com/en-US/OS_Careers/job/Assistant-Cartographer-2_JR002938 |
 
 ## Rows
 
@@ -41,7 +42,7 @@ Not read or not used: admiralty.co.uk vacancies, emploi-collectivites.fr, esri.c
 | carto:uk-need | United Kingdom, same page: degree in geography, earth sciences, surveying, or graphic design, computing; no degree in cartography alone; training on the job; postgraduate courses in GIS and cartography; a portfolio of own maps | rule | text | UK-PROSP-CART | 2026-12-22 |
 | carto:uk-emp | United Kingdom, same page: Ordnance Survey, Hydrographic Office, ministries, planning departments, the armed forces, publishers, GIS and survey companies, oil and utilities; charities look for volunteers to map disaster areas | list | text | UK-PROSP-CART | 2026-12-22 |
 | carto:uk-ncs | United Kingdom, careers service: 37 to 42 hours a week; apprenticeships at levels 3, 6 and 7; 45,000 a year for the experienced | 37-42; 45000 | hours; GBP a year | UK-NCS-CART | 2026-12-22 |
-| carto:uk-os | United Kingdom, Ordnance Survey, assistant cartographer, June 2026: 26,451 a year; no experience asked; updates maps with new roads and buildings, simplifies, checks; about two years to the post of cartographer; an online test of the ability to learn and a two-hour session on site; five days a week in the office at first; 28 days of holiday; more than 230 years of mapping | 26451; 2; 2; 28; 230 | GBP a year; years; hours; days; years | UK-OS-ASST | 2026-12-22 |
+| carto:uk-os | United Kingdom, Ordnance Survey, assistant cartographer, June 2026: 26,451 a year; no experience asked; edits and maintains map data, updates maps with changes in the real world, looks for faults in the data; about two years to the post of cartographer, with more freedom and wider tasks; letter, online test of the ability to learn, session of about two hours with the cartographers; five days a week in the office at first, later at least half of the hours | 26451; 2; 2; 5; 50 | GBP a year; years; hours; days; % | UK-OS-WD | 2026-12-27 |
 | carto:uk-ukho | United Kingdom, Hydrographic Office in Taunton, 2026: junior geospatial specialist, 28,109 a year; training for a group that starts together in September; teams of ten to twelve; sailors' safety depends on the charts | 28109; 10-12 | GBP a year; people | UK-ECO-UKHO | 2026-12-22 |
 | carto:fr-cidj | France: two directions, the topographer's map of land and sea and the geographer's map of what people do; works for IGN, councils, railways, power companies; also at technician level, for example for the soils of vineyards and farms; 2,000 to 2,300 a month for a beginning engineer; five years of study or a two-year technical diploma | 2000-2300 | EUR a month | FR-CIDJ-CART | 2026-12-22 |
 | carto:fr-isgn | France, national mapping institute IGN, 2026: external competition on degrees for engineers of geographic sciences and computing, in specialities from earth science to artificial intelligence; master's level; three grades | 7; 3 | level; grades | FR-IGN-ISGN | 2026-12-22 |
@@ -74,8 +75,8 @@ Not read or not used: admiralty.co.uk vacancies, emploi-collectivites.fr, esri.c
 | carto:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: no published pay found; general civil-service scale, grade 8 (scipay:sa-g8), one step a year, assumed for a mapping specialist with a degree | 8840; 9255 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
 | carto:sa-est-5 | Estimate, Saudi Arabia 5 years: no published pay found; general civil-service scale, grade 8 (scipay:sa-g8), one step a year, assumed for a mapping specialist with a degree | 10085 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
 | carto:sa-est-10 | Estimate, Saudi Arabia 10 years: no published pay found; general civil-service scale, grade 8 (scipay:sa-g8), one step a year, assumed for a mapping specialist with a degree | 12160 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
-| carto:us-est-2-3 | Estimate, United States 2--3 years: first step of GS-9 and of GS-11 | 61722; 74678 | USD a year | OPM-GS26; US-USAJ-NGA | 2026-12-22 |
-| carto:us-est-5 | Estimate, United States 5 years: first step of GS-11 and of GS-12 | 74678; 89508 | USD a year | OPM-GS26; US-USAJ-NGA | 2026-12-22 |
-| carto:us-est-10 | Estimate, United States 10 years: top of the pay band of the agency (carto:us-nga) | 101097 | USD a year | OPM-GS26; US-USAJ-NGA | 2026-12-22 |
+| carto:us-est-2-3 | Estimate, United States 2--3 years: first step of GS-9 and of GS-11 | 61722; 74678 | USD a year | US-OPM-RUS26; US-USAJ-NGA | 2026-12-22 |
+| carto:us-est-5 | Estimate, United States 5 years: first step of GS-11 and of GS-12 | 74678; 89508 | USD a year | US-OPM-RUS26; US-USAJ-NGA | 2026-12-22 |
+| carto:us-est-10 | Estimate, United States 10 years: top of the pay band of the agency (carto:us-nga) | 101097 | USD a year | US-OPM-RUS26; US-USAJ-NGA | 2026-12-22 |
 | carto:uk-relo | United Kingdom, Prospects, career paths: people in small firms may have to move to advance; specialities such as photogrammetry, three-dimensional pictures and animated maps; freelance supply to other map companies and publishers, at a negotiated fee | rule | text | UK-PROSP-CART | 2026-12-22 |
-| carto:br-years | Brazil, Unesp 2026: length of the degree in cartographic engineering | 5-8 | years | BR-UNESP-MAN2026 | 2026-12-22 |
+| carto:br-years | Brazil, Unesp: cartographic engineering lasts at least 5 years | 5 | years | BR-ESTR-UNESP26; BR-UNESP-GUIA20 | 2026-12-27 |

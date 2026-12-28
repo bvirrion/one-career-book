@@ -11,26 +11,26 @@ es,0,20259.0,20259.0,year,,2022,E,base,engae:es-est-0 engae:es-sub engae:es-age1
 es,2-3,32876.0,32876.0,year,,2022,E,base,engae:es-est-2-3 engae:es-sub engae:es-age2 engae:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
 es,5,32876.0,32876.0,year,,2022,E,base,engae:es-est-5 engae:es-sub engae:es-age2 engae:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
 es,10,32876.0,32876.0,year,,2022,E,base,engae:es-est-10 engae:es-sub engae:es-age2 engae:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
-pt,0,15344.0,24220.0,year,,2026,E,base,engae:pt-est-0 engae:pt-entry elec:pt-14,,"civil engineers, entry x 14"
-pt,2-3,16639.0,27160.0,year,,2026,E,base,engae:pt-est-2-3 engae:pt-entry engae:pt-five elec:pt-14,,"civil engineers, (entry + five-year) / 2 x 14"
-pt,5,17934.0,30100.0,year,,2026,E,base,engae:pt-est-5 engae:pt-five elec:pt-14,,"civil engineers, five-year x 14"
-pt,10,24119.0,40481.0,year,,2026,E,base,engae:pt-est-10 engae:pt-five elec:pt-14 engae:growth,,"civil engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14"
-br,0,87107.0,87107.0,year,,2026,E,base,engae:br-est-0 engae:br-mean elec:br-13 engae:us-lo engae:us-med engae:us-hi engae:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-br,2-3,107914.0,107914.0,year,,2026,E,base,engae:br-est-2-3 engae:br-mean elec:br-13 engae:us-lo engae:us-med engae:us-hi engae:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-br,5,128720.0,128720.0,year,,2026,E,base,engae:br-est-5 engae:br-mean elec:br-13 engae:us-lo engae:us-med engae:us-hi engae:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-br,10,168534.0,168534.0,year,,2026,E,base,engae:br-est-10 engae:br-mean elec:br-13 engae:us-lo engae:us-med engae:us-hi engae:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-in,0,312768.0,732000.0,year,,2026,E,base,engae:in-est-0 engae:in-entry engae:in-model,,"civil engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax"
-in,2-3,430566.0,960078.0,year,,2026,E,base,engae:in-est-2-3 engae:in-entry engae:in-five engae:in-model,,"civil engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax"
-in,5,548364.0,1188156.0,year,,2026,E,base,engae:in-est-5 engae:in-five engae:in-model,,"civil engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax"
-in,10,737482.0,1597924.0,year,,2026,E,base,engae:in-est-10 engae:in-five engae:in-model engae:growth,,"civil engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax"
-id,0,53930227.0,113871835.0,year,,2026,E,base,engae:id-est-0 engae:id-entry elec:id-jht elec:id-jp,,"civil engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-id,2-3,61234652.0,150640967.0,year,,2026,E,base,engae:id-est-2-3 engae:id-entry engae:id-five elec:id-jht elec:id-jp,,"civil engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-id,5,68539076.0,187410099.0,year,,2026,E,base,engae:id-est-5 engae:id-five elec:id-jht elec:id-jp,,"civil engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-id,10,92176652.0,252043599.0,year,,2026,E,base,engae:id-est-10 engae:id-five elec:id-jht elec:id-jp engae:growth,,"civil engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-sa,0,74736.0,74736.0,year,,2026,E,base,engae:sa-est-0 engae:sa-band0,,Naukrigulf civil engineer monthly average for 0-1 years x 12
-sa,2-3,73872.0,73872.0,year,,2026,E,base,engae:sa-est-2-3 engae:sa-band1,,Naukrigulf civil engineer monthly average for 1-3 years x 12
-sa,5,80676.0,80676.0,year,,2026,E,base,engae:sa-est-5 engae:sa-band2,,Naukrigulf civil engineer monthly average for 3-6 years x 12
-sa,10,106752.0,106752.0,year,,2026,E,base,engae:sa-est-10 engae:sa-band3,,Naukrigulf civil engineer monthly average for 9-12 years x 12
+pt,0,1373,1557,month,14,2026,E,base,engae:pt-est-0 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+pt,2-3,1455,1739,month,14,2026,E,base,engae:pt-est-2-3 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+pt,5,1560,1891,month,14,2026,E,base,engae:pt-est-5 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+pt,10,1764,2261,month,14,2026,E,base,engae:pt-est-10 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+br,0,3879,6762,month,13,2026,G,base,brpay:engenheiro-civil elec:br-13,"Job board's figures from the register of employment for the \loc{engenheiro civil}: junior, pleno, senior.",
+br,2-3,6762,15249,month,13,2026,G,base,brpay:engenheiro-civil elec:br-13,,
+br,5,6762,15249,month,13,2026,G,base,brpay:engenheiro-civil elec:br-13,,
+br,10,15249,22531,month,13,2026,G,base,brpay:engenheiro-civil elec:br-13,,
+in,0,763680,763680,year,,2026,E,base,engae:in-est-0 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+in,2-3,983240,1012740,year,,2026,E,base,engae:in-est-2-3 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+in,5,1074410,1074410,year,,2026,E,base,engae:in-est-5 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+in,10,1245540,1245540,year,,2026,E,base,engae:in-est-10 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+id,0,6540000,6540000,month,12,2026,E,base,engae:id-est-0 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+id,2-3,7080000,7620000,month,12,2026,E,base,engae:id-est-2-3 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+id,5,8700000,8700000,month,12,2026,E,base,engae:id-est-5 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+id,10,11430000,11430000,month,12,2026,E,base,engae:id-est-10 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+sa,0,8650,8650,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,"State pay scale of engineering jobs in force since 31 December 2024, category engineer, one step a year; basic pay.",
+sa,2-3,9450,9850,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,,
+sa,5,10750,10750,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,,
+sa,10,13150,13150,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,,
 us,0,68240.0,68240.0,year,,2025,E,base,engae:us-est-0 engae:us-lo engae:us-med engae:us-hi,,"US distribution proxy, P10"
 us,2-3,84540.0,84540.0,year,,2025,E,base,engae:us-est-2-3 engae:us-lo engae:us-med engae:us-hi,,"US distribution proxy, (P10 + median) / 2"
 us,5,100840.0,100840.0,year,,2025,E,base,engae:us-est-5 engae:us-lo engae:us-med engae:us-hi,,"US distribution proxy, median"

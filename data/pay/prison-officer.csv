@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,35000,39999,year,,2023,O,total,acaapay:fr-531c,"National table of prison officers by age (23 to 26, 27 to 30, 31 to 34); entry at about 24; bonuses included.",
+fr,2-3,35000,39999,year,,2023,O,total,acaapay:fr-531c,,
+fr,5,35000,39999,year,,2023,O,total,acaapay:fr-531c,,
+fr,10,35000,39999,year,,2023,O,total,acaapay:fr-531c,,
+nl,0,2943,2943,month,12,2026,S,base,prisoff:nl-piw,Published range of the prison service; supplement for irregular hours left out.,
+nl,2-3,3122,3122,month,12,2026,E,base,prisoff:nl-est-2-3 prisoff:nl-piw,,a quarter of the way through the range
+nl,5,3302,3302,month,12,2026,E,base,prisoff:nl-est-5 prisoff:nl-piw,,middle of the range
+nl,10,3660,3660,month,12,2026,E,base,prisoff:nl-est-10 prisoff:nl-piw,,top of the range
+es,0,33694,37820,year,,2026,S,total,prisoff:es-calc acaapay:es-pris acaapay:es-base acaapay:es-tri,"Internal surveillance: state pay of group C1 and the supplement of the post, small to large prisons; seniority included.",
+es,2-3,33694,37820,year,,2026,S,total,prisoff:es-calc acaapay:es-pris acaapay:es-base acaapay:es-tri,,
+es,5,34146,38272,year,,2026,S,total,prisoff:es-calc acaapay:es-pris acaapay:es-base acaapay:es-tri,,
+es,10,35051,39177,year,,2026,S,total,prisoff:es-calc acaapay:es-pris acaapay:es-base acaapay:es-tri,,
+pt,0,1074.56,1074.56,month,14,2026,S,base,acaapay:pt-prison,"Base pay of the prison guard corps, without supplements.",
+pt,2-3,1074.56,1074.56,month,14,2026,E,base,prisoff:pt-est-2-3 acaapay:pt-prison,,first pay position kept
+pt,5,1130.72,1130.72,month,14,2026,E,base,prisoff:pt-est-5 acaapay:pt-prison,,second pay position assumed
+pt,10,1236.0,1236.0,month,14,2026,E,base,prisoff:pt-est-10 acaapay:pt-prison,,third pay position assumed
+br,0,4695.6,4695.6,month,13,2025,S,base,prisoff:br-sp occth:br-13,Prison police of the state of São Paulo; allowances left out.,
+br,2-3,4695.6,4695.6,month,13,2025,E,base,prisoff:br-est-2-3 prisoff:br-sp acaapay:br-ppf occth:br-13,,entry pay kept
+br,5,4953.6,4953.6,month,13,2025,E,base,prisoff:br-est-5 prisoff:br-sp acaapay:br-ppf occth:br-13,,entry pay times the federal prison police's step within the class
+br,10,5598.6,5598.6,month,13,2025,E,base,prisoff:br-est-10 prisoff:br-sp acaapay:br-ppf occth:br-13,,entry pay times the federal prison police's step to the next class
+in,0,32437,32437,month,12,2026,E,base,prisoff:in-est-0 prisoff:in-hr indpay:in-l2 acaapay:in-da-l2 acaapay:in-da,"Warder of the state of Haryana, functional pay level 2, read in the central pay table; dearness allowance of 63~\% included, other allowances left out.",level 2 of the central table assumed
+in,2-3,34393,35371,month,12,2026,E,base,prisoff:in-est-2-3 prisoff:in-hr indpay:in-l2 acaapay:in-da-l2 acaapay:in-da,,level 2 of the central table assumed
+in,5,37653,37653,month,12,2026,E,base,prisoff:in-est-5 prisoff:in-hr indpay:in-l2 acaapay:in-da-l2 acaapay:in-da,,level 2 of the central table assumed
+in,10,43684,43684,month,12,2026,E,base,prisoff:in-est-10 prisoff:in-hr indpay:in-l2 acaapay:in-da-l2 acaapay:in-da,,level 2 of the central table assumed
+id,0,2184000,2184000,month,12,2024,S,base,scipay:id-pns2a,"Civil-service basic pay, entry with an upper secondary certificate; allowances left out.",
+id,2-3,2288200,2288200,month,12,2024,S,base,scipay:id-pns2a,,
+id,5,2360300,2360300,month,12,2024,S,base,scipay:id-pns2a,,
+id,10,2511300,2511300,month,12,2024,S,base,scipay:id-pns2a,,
+sa,0,3945,3945,month,12,2025,E,base,prisoff:sa-est-0 scipay:sa-g3,"General civil-service scale, assumed: no scale of the prison service could be read; allowances left out.",civil-service grade 3 assumed
+sa,2-3,4325,4515,month,12,2025,E,base,prisoff:sa-est-2-3 scipay:sa-g3,,civil-service grade 3 assumed
+sa,5,4895,4895,month,12,2025,E,base,prisoff:sa-est-5 scipay:sa-g3,,civil-service grade 3 assumed
+sa,10,5845,5845,month,12,2025,E,base,prisoff:sa-est-10 scipay:sa-g3,,civil-service grade 3 assumed
+us,0,42760,42760,year,,2025,E,total,prisoff:us-est-0 bls:correctional-officers,"National wages of correctional officers and jailers, placed on the years.",lowest tenth
+us,2-3,46805,46805,year,,2025,E,total,prisoff:us-est-2-3 bls:correctional-officers,,a quarter of the way to the median
+us,5,50850,50850,year,,2025,E,total,prisoff:us-est-5 bls:correctional-officers,,half way to the median
+us,10,58940,58940,year,,2025,E,total,prisoff:us-est-10 bls:correctional-officers,,median
+uk,0,37131,37131,year,,2026,S,total,acaapay:uk-prison,"England and Wales outside the London region, 39 hours, with the supplement for unsocial hours.",
+uk,2-3,38430,39097,year,,2026,S,total,acaapay:uk-prison,,
+uk,5,39097,39097,year,,2026,S,total,acaapay:uk-prison,,
+uk,10,39097,39097,year,,2026,S,total,acaapay:uk-prison,,

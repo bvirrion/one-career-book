@@ -1,0 +1,183 @@
+META arbitrator|Arbitrator|27|arbitr
+SHARED lawapay, lawasch, scideg, dev, minw, mediat
+CODES O*NET-SOC 23-1022.00; ISCO-08 2619; SOC 2020 2419; ROME K1903; CNO-11 2599; CBO 2410
+IMG arbitrator-hearing-room|An arbitrator listens to an engineer during a hearing.
+PROMPT In a plain modern meeting room with a long light-wood table, an arbitrator of about sixty, a woman of South Asian origin with short grey hair and a dark jacket, sits at the head of the table and listens with a pen in her hand to a middle-aged male engineer who points at a small grey scale model of a bridge support on the table; two lawyers sit on either side with closed folders and water glasses, a wide window with a soft view of rooftops behind, calm daylight, serious and attentive mood, no readable text, no logo, no flags.
+ART an arbitrator
+PEOPLE arbitrators|50/88/71, 60/92/79, 34/76/56, 34/74/55, 12/50/30|114 11 121 9
+GL The job|Decides a dispute as a private judge chosen by the parties; the decision binds them.|arbitr:nl-how, arbitr:fr-what
+GL Route in|Years of practice as a lawyer, engineer or other expert first, then appointment case by case.|mediat:us-diff, arbitr:us-ooh, arbitr:id-law
+GL Licence|None in most countries. Indonesia asks for an age of 35 and 15 years of experience, Saudi Arabia for a degree in law or sharia.|arbitr:us-ooh, arbitr:id-law, arbitr:sa-law
+GL Pay|Paid by the case. In the first career, at the start from about \usd{4200} a year in Indonesia to between \usd{112000} and \usd{138000} in London firms; ten years on, from \usd{10900} in Indonesia to \usd{170000} for the head of a practice in Lisbon.|arbitr:icc-fee, arbitr:id-est, lawapay:id-kk, lawapay:uk-hs-lon, lawapay:pt-ade
+GL Hours|More than 40 a week for 47~\% of those asked in the United States.|mediat:us-onet
+GL Status|Appointed for one case at a time and paid by the parties.|arbitr:fr-what, arbitr:icc-fee, arbitr:us-ooh
+SEC job
+I Companies that sign a contract often agree that a dispute will go to arbitrators and not to a court. The arbitrator hears both sides and gives a decision, called an award.|arbitr:fr-what, arbitr:nl-how
+P Accepting a case|A person proposed as arbitrator first tells the parties about any link with them that could raise a doubt. Under the rules of the International Chamber of Commerce (ICC) in Paris this is a signed statement.|arbitr:es-law, arbitr:icc-rules
+P Setting the timetable|The tribunal of one or three arbitrators holds a first conference with the parties. It fixes who writes what and when, and whether there will be a hearing.|arbitr:icc-rules, arbitr:nl-how
+P Reading the file|The claimant files a written claim and the other side a written defence, sometimes followed by a second round. Contracts, letters and drawings come with them.|arbitr:nl-how
+P Hearing witnesses|At the hearing the parties explain their case and the arbitrators question witnesses and experts. In a case about a building they may go and look at it.|arbitr:nl-how
+P Applying the rules|French arbitrators decide by the law, or by fairness if the parties have asked for that. English law tells the tribunal to give each side a reasonable chance to answer and to avoid needless delay and expense.|arbitr:fr-what, arbitr:uk-act
+P Writing the award|The award gives the decision and the reasons and is signed by the arbitrators. At the ICC a court of the institution checks the draft before it is signed.|arbitr:fr-what, arbitr:icc-rules
+P What follows|The award binds the parties like a judgment. In Brazil it needs no approval by a court and cannot be appealed. If the loser does not pay, the winner turns to the courts.|arbitr:fr-what, arbitr:br-law
+P The cases|Building and engineering made up 28~\% of the ICC's cases in 2025 and energy 15~\%. American arbitrators also decide disputes between investors and brokers, and French law keeps the whole procedure confidential.|arbitr:icc-stat, arbitr:us-finra, arbitr:fr-what
+P Not the same as|A mediator (\cref{ch:mediator}) helps the sides to agree and decides nothing. A judge (\cref{ch:judge}) is appointed by the state; an arbitrator is chosen and paid by the parties.|mediat:us-diff, arbitr:fr-what
+SEC day
+P 8.30, a possible conflict|An institution asks whether the arbitrator is free for a new case. One of the companies was a client of the arbitrator's former firm nine years ago, and that goes into the statement.|arbitr:icc-rules, arbitr:es-law
+P 9.30, the hearing|Third day of a dispute about a cracked bridge support. Two engineers sit side by side and answer the same questions from the tribunal.|arbitr:nl-how, arbitr:icc-stat
+P 12.45, among the three|The arbitrators eat together and compare notes. They do not agree yet on when the crack was first seen.|arbitr:fr-what
+P 14.00, a request for more time|One side wants to file a late report. The president of the tribunal lets the other side answer first and then allows it, with a week for a reply.|arbitr:uk-act
+P 16.30, a small case|In another matter there is no hearing. The arbitrator reads forty pages and decides on the documents.|arbitr:icc-rules
+P 18.00, the draft|Two pages of the award on interest and costs are written before the day ends.|arbitr:fr-what
+SEC routes
+I Nobody starts as an arbitrator. The parties choose people whose work they know or whom an institution proposes, so the way in is a first career and a good name.|arbitr:us-ooh, arbitr:nl-how, arbitr:icc-rules
+P A first profession|Most arbitrators are lawyers, business professionals or retired judges with knowledge of one field. Dutch arbitrators in trade and building disputes come from the industry itself.|mediat:us-diff, arbitr:nl-how
+P Who may be chosen|Spain, Portugal and Brazil ask only for full legal capacity and independence. In Spain a sole arbitrator who decides by law must be a jurist, unless the parties agree otherwise.|arbitr:es-law, arbitr:pt-law, arbitr:br-law
+P Indonesia|An arbitrator must be at least 35 and have at least 15 years of active experience in the field. Judges, prosecutors and court registrars may not be appointed.|arbitr:id-law
+P Saudi Arabia|A degree in law or sharia is required; in a tribunal of several members it is enough that the chairman has one.|arbitr:sa-law
+P United States|The arbitration service of the securities industry takes applicants with a four-year degree and five years of paid professional work. A free course and a test, with 80~\% to pass, come before the first case.|arbitr:us-finra
+P Learning the procedure|Many learn it as counsel for a party, or in the secretariat of an institution. The centre at the High Court of Delhi engages young advocates for that, first for six months.|arbitr:in-diac, arbitr:uk-ciarb
+P A title|The Chartered Institute of Arbitrators in London has associates, members and fellows. Its fast course for fellows asks for five years of practice in arbitration and ends with the writing of an award under examination.|arbitr:uk-ciarb, arbitr:uk-reg
+D1 Degree,/ law or other;Practice,/ 5--15 years;Training/ and test;First/ case|Lawyer in/ disputes@1;Staff of an/ institution@2|a>b,b>c,c>d,e~>b,f~>c|The usual order. Dashed: two places where the procedure is learnt.|arbitr:us-ooh, arbitr:us-finra, arbitr:id-law, arbitr:in-diac
+ROUTE France|law, practice as \loc{avocat}|5 to 6 years + practice|choice of the parties|lawasch:fr-school, arbitr:fr-what
+ROUTE Netherlands|law or a technical profession|3 to 4 years + practice|choice of the parties|lawasch:nl-lei, arbitr:nl-how
+ROUTE Spain|law, for a sole arbitrator|4 years + practice|choice of the parties|arbitr:es-law, lawasch:es-access
+ROUTE Portugal|any; independence required|\nodata|choice of the parties|arbitr:pt-law
+ROUTE Brazil|any; trust of the parties|5 years for law|choice of the parties|arbitr:br-law, lawasch:br-dir
+ROUTE India|law, then an arbitration centre|3 or 5 years + practice|choice; interview for the staff|lawasch:in-aibe, arbitr:in-diac
+ROUTE Indonesia|any field, 35 years old|15 years of experience|choice of the parties|arbitr:id-law
+ROUTE Saudi Arabia|law or sharia|4 years + practice|choice of the parties|arbitr:sa-law, dev:sa-bach
+ROUTE United States|any degree|4 years + 5 of work|application, then choice|arbitr:us-finra
+ROUTE United Kingdom|any, fellow of the institute|5 to 10 years of practice|assessment, then choice|arbitr:uk-ciarb
+SEC moving
+P Moving between countries|Few legal jobs cross borders so easily. In Spain and Portugal nationality is no obstacle. When the ICC appoints the president of a tribunal, that person must normally come from another country than the parties. In 2025 its arbitrators came from 93 countries and territories.|arbitr:es-law, arbitr:pt-law, arbitr:icc-rules, arbitr:icc-stat
+SEC select
+P Being chosen|In 2025 the ICC confirmed or appointed arbitrators \num{1386} times, and 998 people shared these mandates. British nationals led with 11~\%, before Americans with 8~\% and Brazilians with 7~\%.|arbitr:icc-stat, arbitr:icc-nat
+P Women|Women received 29.6~\% of the ICC's appointments in 2025. Where the parties chose, the share was 23~\%; where the institution chose, 44.6~\%.|arbitr:icc-stat, arbitr:icc-nat
+P How often|An arbitrator on the American securities list may get one or two cases a year, or fewer. The names on each list sent to the parties are drawn at random.|arbitr:us-finra
+P Who suits the work|People who can read long files, stay fair with difficult parties and make up their minds. In a survey of 2025, 23~\% of users named arbitrators who do not manage their cases actively as a main cause of delay.|arbitr:us-ooh, arbitr:qm
+SCH France|Regional bar schools|less than 30~\% admitted|lawasch:fr-school
+SCH Netherlands|Universiteit Leiden, law|open to those with the right diploma|lawasch:nl-lei
+SCH Spain|Universidad Complutense, Madrid, law|mark of 8.15 out of 14|lawasch:es-ucm
+SCH Portugal|Universidade de Lisboa, law|mark of the last admitted: \nodata|lawasch:pt-ul
+SCH Brazil|Faculties of law|\nodata|lawasch:br-dir
+SCH India|Arbitration centre, High Court of Delhi|9 posts for young advocates (2026)|arbitr:in-diac
+SCH Indonesia|Universitas Indonesia, law|6.75~\% admitted on school record (2026)|lawasch:id-ui
+SCH Saudi Arabia|King Saud University, Riyadh|school marks and two national tests|scideg:sa-ksu
+SCH United States|Course of the securities arbitrators|80~\% to pass, two attempts|arbitr:us-finra
+SCH United Kingdom|Chartered Institute of Arbitrators|five years of practice, three assessments|arbitr:uk-ciarb
+SEC pay
+MEASURE Arbitrators are paid by the case, and no country publishes their income by years of practice. The table shows the first career: lawyers in law firms, staff of an arbitration centre in India, all arbitrators and mediators in the United States. Years count from that first post.|arbitr:icc-fee, arbitr:in-diac, lawapay:us-231022, lawapay:nl-firm
+P Fees by the amount|The ICC sets the fee between two limits that rise with the sum in dispute. For one million dollars a single arbitrator receives between \usd{14627} and \usd{64130}, for the whole case.|arbitr:icc-fee
+P India|The law has a model scale. A dispute over \inr{10000000} brings \inr{337500} to each arbitrator, and a quarter more to one who sits alone. The scale stops at \inr{3000000}.|arbitr:in-fee
+P United States|The securities service pays \usd{300} a hearing session and \usd{250} a day more to the chair. All arbitrators, mediators and conciliators in employment had a median of \usd{75530} in 2025.|arbitr:us-finra, lawapay:us-231022
+P Staff of an institution|The centre in Delhi pays researchers \inr{65000} a month, deputy counsel \inr{100000} and offered its chief counsel, with ten years of experience, \inr{125000}.|arbitr:in-diac, arbitr:in-chief
+P Law firms|Dutch firms publish monthly rates for employed lawyers from \eur{3353} in the first year to \eur{11919} in the seventh. London offices of national firms pay \gbp{85000} to \gbp{105000} at qualification.|lawapay:nl-firm, lawapay:uk-hs-lon
+P Portugal|Fees not settled in advance are fixed by the arbitrators themselves, by the difficulty, the value and the time. A court can lower them.|arbitr:pt-law
+SEC conditions
+COND Uneven work.|Cases come when the parties choose, and no list guarantees the next one. Someone with one case a year needs another income.|arbitr:us-finra, arbitr:us-ooh
+COND Reading and sitting.|Four in five of those asked in the United States sit almost all the time, and 85~\% are free to organise their work.|mediat:us-onet
+COND Travel.|Hearings take place where the parties agree. ICC cases of 2025 had their seat in 123 cities; conferences are often held by video.|arbitr:icc-stat, arbitr:us-ooh, arbitr:icc-rules
+COND Time limits.|Without another agreement the award is due within six months in France and Brazil and within twelve in Portugal and Saudi Arabia.|arbitr:fr-what, arbitr:br-law, arbitr:pt-law, arbitr:sa-law
+COND Silence.|Arbitrators under the ICC rules must keep the case confidential.|arbitr:icc-rules
+COND Tension.|The parties can be difficult, and 45~\% of arbitrators and mediators asked meet conflict every day. A party may also challenge the arbitrator for bias.|mediat:us-onet, arbitr:us-ooh, arbitr:es-law
+SEC leads
+D2 Lawyer or/ expert;Tribunal/ secretary;Co-arbitrator;President of/ a tribunal|Counsel for/ parties;Posts in an/ institution|b|Roles in arbitration, from the least to the most responsible. Dashed: neighbouring work.|arbitr:icc-rules, arbitr:in-diac, arbitr:us-ooh
+P Bigger cases|In 2025 the ICC received 169 cases under its faster procedure for smaller sums. In a tribunal of three the majority decides; if there is none, the president makes the award alone.|arbitr:icc-stat, arbitr:icc-rules
+P Institutions|Arbitration centres employ counsel who follow the cases, check deadlines and drafts and advise on the rules. In Delhi ten years at the bar or in such an institution are asked for the post at the top.|arbitr:in-chief, arbitr:in-diac
+P Secretary of a tribunal|Under the ICC rules a tribunal may take a secretary, who works under its direction and decides nothing. The secretary must be as independent as the arbitrators and signs the same statement. It is a place from which a young lawyer sees a tribunal at work.|arbitr:icc-rules
+P Neighbouring roles|Fellows of the London institute also work as mediators and as adjudicators in building disputes. Those with an outstanding record can apply to become chartered arbitrators.|arbitr:uk-ciarb, arbitr:uk-reg
+REL Mediator|(\cref{ch:mediator})|agreement instead of a decision.
+REL Judge|(\cref{ch:judge})|decisions for the state.
+REL Business lawyer|(\cref{ch:business-lawyer})|the contracts that send disputes to arbitration.
+REL Trial lawyer|(\cref{ch:trial-lawyer})|pleading before courts and tribunals.
+REL Civil engineer|(Book 6)|the experts of building disputes.
+S ARBI-ICC-26|International Chamber of Commerce, 2026 Arbitration Rules|https://iccwbo.org/dispute-resolution/dispute-resolution-services/arbitration/rules-procedure/2026-arbitration-rules/
+S ARBI-ICC-ST|International Chamber of Commerce, DRS statistics 2025|https://iccwbo.org/wp-content/uploads/sites/3/2026/06/2026_ICC_DRS_Statistics_EN.pdf
+S ARBI-CMS|CMS, ICC dispute resolution statistics 2025: key takeaways|https://cms.law/en/are/legal-updates/icc-dispute-resolution-statistics-2025-key-takeaways-for-arbitration-users
+S ARBI-QM|White \& Case and Queen Mary University of London, 2025 International Arbitration Survey, efficiency and effectiveness|https://www.whitecase.com/insight-our-thinking/2025-international-arbitration-survey-efficiency-effectiveness
+S ARBI-FR-ENT|Entreprendre.Service-Public, Private dispute resolution: arbitration|https://entreprendre.service-public.gouv.fr/vosdroits/F34629?lang=en
+S ARBI-NL-RS|De Rechtspraak, Arbitrage|https://www.rechtspraak.nl/oplossen-zonder-rechter/arbitrage
+S ARBI-ES-LEY|Ley 60/2003 de Arbitraje|https://www.boe.es/buscar/act.php?id=BOE-A-2003-23646
+S ARBI-PT-LAV|Lei da Arbitragem Voluntária, Lei 63/2011|https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1579&tabela=leis
+S ARBI-BR-LEI|Câmara dos Deputados (Brazil), Lei 9.307 of 1996, updated text|https://www2.camara.leg.br/legin/fed/lei/1996/lei-9307-23-setembro-1996-349058-normaatualizada-pl.html
+S ARBI-IN-DC|Delhi International Arbitration Centre, advertisement for deputy counsel, 29 April 2026|https://www.delhihighcourt.nic.in/files/2026-04/recuritment/deputy_counsel_diac_vacany.pdf
+S ARBI-IN-LR|Delhi International Arbitration Centre, advertisement for law researchers, July 2025|https://www.delhihighcourt.nic.in/files/2025-07/recuritment/diac_advertisement_for_law_researcher.pdf
+S ARBI-IN-CC|Delhi International Arbitration Centre, advertisement for chief counsel, 9 October 2024|https://delhihighcourt.nic.in/files/2025-03/1275138932670687d8b6dde.pdf
+S ARBI-IN-SC|Supreme Court of India, judgment of 30 August 2022 on the fees of arbitrators, with the text of the Fourth Schedule|https://api.sci.gov.in/supremecourt/2021/28254/28254_2021_2_1501_37867_Judgement_30-Aug-2022.pdf
+S ARBI-ID-HO|Hukumonline, Syarat dan prosedur menjadi arbiter (text of article 12 of Law 30/1999)|https://www.hukumonline.com/klinik/a/syarat-dan-prosedur-menjadi-arbiter-lt53abca8761d37/
+S ARBI-SA-LAW|Ministry of Investment (Saudi Arabia), Law of Arbitration, English text|https://misa.gov.sa/app/uploads/2025/07/Law-of-Arbitration.pdf
+S ARBI-US-FB|FINRA, Become an arbitrator|https://www.finra.org/arbitration-mediation/become-arbitrator
+S ARBI-US-FP|FINRA, Rule 12214, Payment of arbitrators|https://www.finra.org/rules-guidance/rulebooks/finra-rules/12214
+S ARBI-US-OOH|Bureau of Labor Statistics, Occupational Outlook Handbook, Arbitrators, mediators, and conciliators|https://www.bls.gov/ooh/legal/arbitrators-mediators-and-conciliators.htm
+S ARBI-UK-ACT|Arbitration Act 1996, section 33|https://www.legislation.gov.uk/ukpga/1996/23/section/33
+S ARBI-UK-ARF|Chartered Institute of Arbitrators, Accelerated Route to Fellowship, International Arbitration 2026|https://www.ciarb.org/media/3aajcea3/ciarb-eab-accelerated-route-to-fellowship-international-arbitration_2026.pdf
+S ARBI-UK-FEL|Chartered Institute of Arbitrators, Fellow members|https://www.ciarb.org/membership/routes-to-membership/fellow/
+S ARBI-UK-REG|Regulated Professions Register, Chartered Arbitrator|https://www.regulated-professions.service.gov.uk/professions/chartered-arbitrator
+R icc-rules|ICC Arbitration Rules in force from 1 June 2026: signed statement of acceptance, availability, impartiality and independence; president of another nationality than the parties when the Court appoints; first case management conference and timetable; conferences by video possible; tribunal may decide on documents; challenge for bias; arbitrators keep the case confidential; majority award, president alone if there is none, reasons stated; the Court scrutinises the draft award; tribunal secretaries; expedited procedure|rules|text|ARBI-ICC-26
+R icc-fee|ICC scale of arbitrators' fees, 2026: 3,000 to 18.02 % of the amount up to 50,000, then falling percentages for each band; computed for an amount of 1,000,000: least; most; fixed by the Court by diligence, time, speed and difficulty|14627; 64130|USD a case|ARBI-ICC-26
+R icc-stat|ICC, 2025: cases filed under the rules; confirmations and appointments; arbitrators; jurisdictions they come from; share of women, all; share of women when the Court appoints; cities of seat; building and engineering; energy; expedited cases|881; 1386; 998; 93; 29.6; 44.6; 123; 28; 15; 169|cases; times; people; jurisdictions; %; %; cities; %; %; cases|ARBI-ICC-ST
+R icc-nat|ICC, 2025: nationality of arbitrators, United Kingdom; United States; Brazil; share of women among those named by the parties|11; 8; 7; 23|%|ARBI-CMS
+R qm|Survey of 2,402 users of arbitration, 2025: lack of proactive case management by arbitrators named as harming efficiency; excessively delayed awards|23; 16|% of respondents|ARBI-QM
+R fr-what|France, arbitration inside the country: arbitrators chosen and paid by the parties, natural persons in odd number; disclosure of links; law, or fairness if the parties ask; confidential; award signed by all, binding like a judgment, enforced through the court; at most six months without another agreement|6|months|ARBI-FR-ENT
+R nl-how|Netherlands: one or three arbitrators who work in the industry concerned; written claim and defence, sometimes a second round; hearing, witnesses, experts, visit to a building; written award that binds the parties; the winner turns to the bailiff through the court|1; 3|arbitrators|ARBI-NL-RS
+R es-law|Spain: any person with full civil rights, nationality no obstacle; a sole arbitrator who decides by law must be a jurist unless agreed otherwise; independence, disclosure, challenge|rules|text|ARBI-ES-LEY
+R pt-law|Portugal: natural persons with full capacity, independent, nationality no obstacle; fees agreed in writing or fixed by the arbitrators by complexity, value and time, a court may reduce them; award within 12 months, can be extended|12|months|ARBI-PT-LAV
+R br-law|Brazil: any capable person who has the trust of the parties; odd number; the arbitrator is judge of fact and law, no appeal or approval by a court; six months without another agreement|6|months|ARBI-BR-LEI
+R in-diac|India, arbitration centre at the High Court of Delhi, contract posts for enrolled advocates, first six months, extendable to three years: law researcher, two years' experience (2025); deputy counsel, three years' experience (2026); posts of deputy counsel; interview|65000; 100000; 9|INR a month; INR a month; posts|ARBI-IN-LR;ARBI-IN-DC
+R in-chief|India, the same centre, chief counsel, ten years as advocate or in an arbitral institution (2024)|125000|INR a month|ARBI-IN-CC
+R in-fee|India, model fees of the Fourth Schedule for each arbitrator: up to 500,000; at 10,000,000; ceiling; sole arbitrator a quarter more|45000; 337500; 3000000; 25|INR; INR; INR; %|ARBI-IN-SC
+R id-law|Indonesia, Law 30/1999, article 12: at least 35 years old; at least 15 years of active experience in the field; no family link or interest; judges, prosecutors and registrars excluded|35; 15|years|ARBI-ID-HO
+R sa-law|Saudi Arabia, arbitration law: full capacity, good conduct, university degree in sharia or law, for a panel the chairman at least; award within 12 months, extension of up to six|12; 6|months|ARBI-SA-LAW
+R us-finra|United States, arbitrators of securities disputes: four-year degree, five years of paid professional work; free course, 80 % to pass, two attempts; perhaps one or two cases a year; lists drawn at random; pay for a hearing session; extra for the chair a day|5; 80; 1--2; 300; 250|years; %; cases a year; USD; USD a day|ARBI-US-FB;ARBI-US-FP
+R us-ooh|United States: arbitrators are usually lawyers, business professionals or retired judges with knowledge of a field; no national licence; difficult or confrontational people; meeting rooms, travel to an agreed place; analysis, decisions, fairness; jobs with mediators and conciliators in 2025|10500|jobs|ARBI-US-OOH
+R uk-act|England, Wales and Northern Ireland: the tribunal must act fairly, give each party a reasonable opportunity to put its case and answer, and avoid unnecessary delay or expense|rule|text|ARBI-UK-ACT
+R uk-ciarb|United Kingdom, Chartered Institute of Arbitrators: fast course for fellows, five years of practice as representative or arbitrator, award writing examination; or ten years of experience; fields arbitration, adjudication, mediation|5; 10|years|ARBI-UK-ARF;ARBI-UK-FEL
+R uk-reg|United Kingdom: grades associate, member, fellow; fellows can become chartered arbitrator before a selection panel; no reserved activity, only the title|3|grades|ARBI-UK-REG
+R nl-est|Netherlands, estimate (from lawapay:nl-firm): lawyers of 20 firms after five years half way between the rates of the fourth and the seventh year; after ten years the rates of the seventh year|5497.28--9798.50; 6246.55--11919|EUR a month|LAW-NL-STAND
+R es-est|Spain, estimate (from lawapay:es-25): legal professionals, lowest quarter; half way to the median; median; highest quarter|29483.39; 34062; 38640; 55639.92|EUR a year|INE-EES-OCC
+R br-est|Brazil, estimate (from lawapay:br-adv): highest minimum of the agreement also after ten years|6500|BRL a month|LAW-BR-SINSA
+R id-est|Indonesia, estimate (from lawapay:id-kk, minw:id-ump): from the minimum wage of Jakarta to the top of the first band|5729876--6500000|IDR a month|LAW-ID-KK
+R us-est|United States, estimate (from lawapay:us-231022): lowest quarter; half way to the median; median; highest quarter|57360; 66445; 75530; 108000|USD a year|LAW-US-LW
+R uk-est|United Kingdom, estimate (from lawapay:uk-hs-lon): national firms in London, rates of three to five years also after ten|95000--105000|GBP a year|LAW-UK-HS
+CSV
+fr,0,28873,28873,year,,2023,O,base,lawapay:fr-cnbf-lib,"Median income of self-employed lawyers of all fields after costs: under 2 years, 2 to 10, over 10.",
+fr,2-3,45356,45356,year,,2023,O,base,lawapay:fr-cnbf-lib,,
+fr,5,45356,45356,year,,2023,O,base,lawapay:fr-cnbf-lib,,
+fr,10,63634,63634,year,,2023,O,base,lawapay:fr-cnbf-lib,,
+nl,0,3353,5713,month,12,2026,G,base,lawapay:nl-firm,"Lawyers in 20 law firms, lowest to highest rate.",
+nl,2-3,4748,7678,month,12,2026,G,base,lawapay:nl-firm,,
+nl,5,5497.28,9798.50,month,12,2026,E,base,arbitr:nl-est lawapay:nl-firm,,half way between the fourth and the seventh year
+nl,10,6246.55,11919,month,12,2026,E,base,arbitr:nl-est lawapay:nl-firm,,rates of the seventh year
+es,0,29483.39,29483.39,year,,2022,E,base,arbitr:es-est lawapay:es-25,"National figures for all legal professionals, placed on the years by assumption.",lowest quarter
+es,2-3,34062,34062,year,,2022,E,base,arbitr:es-est lawapay:es-25,,half way to the median
+es,5,38640,38640,year,,2022,E,base,arbitr:es-est lawapay:es-25,,median
+es,10,55639.92,55639.92,year,,2022,E,base,arbitr:es-est lawapay:es-25,,highest quarter
+pt,0,14400,36000,year,,2026,G,base,lawapay:pt-ade,"Guide for lawyers in Lisbon, trainee to head of a practice.",
+pt,2-3,20000,48000,year,,2026,G,base,lawapay:pt-ade,,
+pt,5,25000,75000,year,,2026,G,base,lawapay:pt-ade,,
+pt,10,47000,150000,year,,2026,G,base,lawapay:pt-ade,,
+in,0,50000,50000,month,12,2026,S,base,lawapay:in-ctil,"Contract posts: a public centre for trade law, then the arbitration centre of the High Court of Delhi.",
+in,2-3,65000,100000,month,12,2026,S,base,arbitr:in-diac,,
+in,5,100000,100000,month,12,2026,S,base,arbitr:in-diac,,
+in,10,125000,125000,month,12,2024,S,base,arbitr:in-chief,,
+id,0,5729876,6500000,month,12,2026,E,base,arbitr:id-est lawapay:id-kk minw:id-ump,"Guide for legal staff of all fields.",not below the legal minimum of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+us,0,57360,57360,year,,2025,E,base,arbitr:us-est lawapay:us-231022,"National figures for arbitrators, mediators and conciliators in employment, placed on the years by assumption.",lowest quarter
+us,2-3,66445,66445,year,,2025,E,base,arbitr:us-est lawapay:us-231022,,half way to the median
+us,5,75530,75530,year,,2025,E,base,arbitr:us-est lawapay:us-231022,,median
+us,10,108000,108000,year,,2025,E,base,arbitr:us-est lawapay:us-231022,,highest quarter
+uk,0,85000,105000,year,,2026,G,base,lawapay:uk-hs-lon,"Guide: solicitors in national firms in London, counted from qualification.",
+uk,2-3,88000,92000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,5,95000,105000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,10,95000,105000,year,,2026,E,base,arbitr:uk-est lawapay:uk-hs-lon,,rates of three to five years
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Minimum rates of the agreement for employed lawyers in the State of São Paulo.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,E,base,arbitr:br-est lawapay:br-adv,,last step of the agreement
+sa,0,8500,12000,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the mean and the American ratio"
+sa,2-3,9500,13400,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the mean and the American ratio"
+sa,5,13500,19100,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the mean and the American ratio"
+sa,10,21600,30500,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the mean and the American ratio"

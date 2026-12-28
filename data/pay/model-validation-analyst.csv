@@ -3,38 +3,38 @@ fr,0,45000,52000,year,,2026,G,base,quant:fr-g0,"A recruiter's guide, quantitativ
 fr,2-3,50000,65000,year,,2026,G,base,quant:fr-g2,,
 fr,5,65000,90000,year,,2026,G,base,quant:fr-g5,,
 fr,10,90000,100000,year,,2026,G,base,quant:fr-g10,,
-nl,0,3790,5210,month,12,2026,E,base,modval:nl-est-0,"Estimates: the software developer's pay here times the US salary-data firm's model validation/developer ratio (1.13 at entry, 1.30 at 2--3 years, 1.26 at 5 and 10 years).",developer pay here $\times$ US salary-data firm's model validation/developer ratio
-nl,2-3,4740,6490,month,12,2026,E,base,modval:nl-est-2-3,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-nl,5,5730,7810,month,12,2026,E,base,modval:nl-est-5,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-nl,10,7060,8060,month,12,2026,E,base,modval:nl-est-10,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-es,0,22600,33900,year,,2026,E,base,modval:es-est-0,"Estimates, as for the Netherlands.",developer pay here $\times$ US salary-data firm's model validation/developer ratio
-es,2-3,32400,51900,year,,2026,E,base,modval:es-est-2-3,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-es,5,50400,75600,year,,2026,E,base,modval:es-est-5,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-es,10,75600,88200,year,,2026,E,base,modval:es-est-10,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-pt,0,34800,34800,year,,2025,E,base,modval:pt-est-0,"Estimates, as for the Netherlands.",developer pay here $\times$ US salary-data firm's model validation/developer ratio
-pt,2-3,39900,39900,year,,2025,E,base,modval:pt-est-2-3,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-pt,5,50400,50400,year,,2025,E,base,modval:pt-est-5,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-pt,10,71500,71500,year,,2025,E,base,modval:pt-est-10,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-br,0,4980,4980,month,13,2023,E,base,modval:br-est-0,"Estimates, as for the Netherlands.",developer pay here $\times$ US salary-data firm's model validation/developer ratio
-br,2-3,9080,9080,month,13,2023,E,base,modval:br-est-2-3,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-br,5,12000,12000,month,13,2023,E,base,modval:br-est-5,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-br,10,15100,15100,month,13,2023,E,base,modval:br-est-10,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-in,0,430000,946000,year,,2025,E,base,modval:in-est-0,"Estimates, as for the Netherlands.",developer pay here $\times$ US salary-data firm's model validation/developer ratio (an estimate built on an estimate)
-in,2-3,649000,1430000,year,,2025,E,base,modval:in-est-2-3,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-in,5,1260000,2520000,year,,2025,E,base,modval:in-est-5,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-in,10,3280000,4410000,year,,2025,E,base,modval:in-est-10,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-id,0,5660000,9050000,month,12,2026,E,base,modval:id-est-0,"Estimates, as for the Netherlands.",developer pay here $\times$ US salary-data firm's model validation/developer ratio
-id,2-3,6490000,10400000,month,12,2026,E,base,modval:id-est-2-3,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-id,5,12600000,22700000,month,12,2026,E,base,modval:id-est-5,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-id,10,22700000,44100000,month,12,2026,E,base,modval:id-est-10,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-sa,0,13600,20400,month,12,2025,E,base,modval:sa-est-0,"Estimates, as for the Netherlands.",developer pay here $\times$ US salary-data firm's model validation/developer ratio
-sa,2-3,15600,23400,month,12,2025,E,base,modval:sa-est-2-3,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-sa,5,22700,35300,month,12,2025,E,base,modval:sa-est-5,,developer pay here $\times$ US salary-data firm's model validation/developer ratio
-sa,10,30100,46900,month,12,2025,E,base,modval:sa-est-10,,developer pay here $\times$ US salary-data firm's model validation/developer ratio (an estimate built on an estimate)
-us,0,92443,92443,year,,2026,G,base,modval:us-g-0,"A salary-data firm's quantitative model validation pay by years: less than 1, 2--4, 5--8, over 8.",
-us,2-3,139506,139506,year,,2026,G,base,modval:us-g-2,,
-us,5,162164,162164,year,,2026,G,base,modval:us-g-5,,
-us,10,130250,130250,year,,2026,G,base,modval:us-g-10,,
+nl,0,2890,3970,month,12,2026,E,base,modval:nl-est-0 dev:nl-g-0 uscomp:risk,Estimates: the software developer's pay here times the ratio of the two occupations' median pay in the United States (0.86).,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,2-3,3150,4310,month,12,2026,E,base,modval:nl-est-2-3 dev:nl-g-2 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,5,3930,5350,month,12,2026,E,base,modval:nl-est-5 dev:nl-g-5 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,10,4830,5520,month,12,2026,E,base,modval:nl-est-10 dev:nl-g-10 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+es,0,17300,25900,year,,2026,E,base,modval:es-est-0 dev:es-r-0 uscomp:risk,"Estimates, as for the Netherlands.",developer pay here $\times$ US ratio of the two occupations' median pay
+es,2-3,21600,34500,year,,2026,E,base,modval:es-est-2-3 dev:es-g-2 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+es,5,34500,51800,year,,2026,E,base,modval:es-est-5 dev:es-g-5 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+es,10,51800,60400,year,,2026,E,base,modval:es-est-10 dev:es-g-10 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,0,26500,26500,year,,2025,E,base,modval:pt-est-0 dev:pt-r-0 uscomp:risk,"Estimates, as for the Netherlands.",developer pay here $\times$ US ratio of the two occupations' median pay
+pt,2-3,26500,26500,year,,2025,E,base,modval:pt-est-2-3 dev:pt-r-0 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,5,34500,34500,year,,2025,E,base,modval:pt-est-5 dev:pt-r-5 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,10,49000,49000,year,,2025,E,base,modval:pt-est-10 dev:pt-r-10 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,0,3020,4880,month,13,2026,E,base,modval:br-est-0 dev:br-est-0 uscomp:risk,"Estimates, as for the Netherlands.",developer pay here $\times$ US ratio of the two occupations' median pay
+br,2-3,4880,12200,month,13,2026,E,base,modval:br-est-2-3 dev:br-est-2-3 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,5,4880,12200,month,13,2026,E,base,modval:br-est-5 dev:br-est-5 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,10,12200,16800,month,13,2026,E,base,modval:br-est-10 dev:br-est-10 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,0,338000,744000,year,,2025,E,base,modval:in-est-0 dev:in-est-0 uscomp:risk,"Estimates, as for the Netherlands.",developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+in,2-3,431000,949000,year,,2025,E,base,modval:in-est-2-3 dev:in-g-2 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,5,863000,1730000,year,,2025,E,base,modval:in-est-5 dev:in-g-5 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,10,2240000,3020000,year,,2025,E,base,modval:in-est-10 dev:in-g-10 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,0,4310000,6900000,month,12,2026,E,base,modval:id-est-0 dev:id-g-0 uscomp:risk,"Estimates, as for the Netherlands.",developer pay here $\times$ US ratio of the two occupations' median pay
+id,2-3,4310000,6900000,month,12,2026,E,base,modval:id-est-2-3 dev:id-g-0 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,5,8630000,1.55e+07,month,12,2026,E,base,modval:id-est-5 dev:id-g-5 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,10,1.55e+07,3.02e+07,month,12,2026,E,base,modval:id-est-10 dev:id-g-10 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,0,10400,15500,month,12,2025,E,base,modval:sa-est-0 dev:sa-g-0 uscomp:risk,"Estimates, as for the Netherlands.",developer pay here $\times$ US ratio of the two occupations' median pay
+sa,2-3,10400,15500,month,12,2025,E,base,modval:sa-est-2-3 dev:sa-g-0 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,5,15500,24200,month,12,2025,E,base,modval:sa-est-5 dev:sa-g-5 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,10,19700,30500,month,12,2025,E,base,modval:sa-est-10 dev:sa-est-10 uscomp:risk,,developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+us,0,64820,64820,year,,2025,E,base,modval:us-est-0 uscomp:risk,"National wages of May 2025 for financial risk specialists: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,83980,83980,year,,2025,E,base,modval:us-est-2-3 uscomp:risk,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,117330,117330,year,,2025,E,base,modval:us-est-5 uscomp:risk,,"national median, taken as pay after 5 years"
+us,10,158250,158250,year,,2025,E,base,modval:us-est-10 uscomp:risk,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,38520,38520,year,,2025,E,base,modval:uk-est-ashe modval:uk-ashe modval:uk-ashe-age,"An official median, finance and investment analysts and advisers, along the age profile of their professional group: no UK source gives the model validator's pay.","ASHE 2025 SOC 2422 median x group 24 age profile, age 22"
 uk,2-3,38520,38520,year,,2025,E,base,modval:uk-est-ashe modval:uk-ashe modval:uk-ashe-age,,"ASHE 2025 SOC 2422 median x group 24 age profile, age 24.5"
 uk,5,39980,39980,year,,2025,E,base,modval:uk-est-ashe modval:uk-ashe modval:uk-ashe-age,,"ASHE 2025 SOC 2422 median x group 24 age profile, age 27"

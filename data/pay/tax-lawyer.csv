@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,45000,60000,year,,2026,G,base,lawapay:fr-mp-house,"Recruiter's guide, specialists in tax law in companies, by years of experience.",
+fr,2-3,60000,80000,year,,2026,G,base,lawapay:fr-mp-house,,
+fr,5,80000,110000,year,,2026,G,base,lawapay:fr-mp-house,,
+fr,10,110000,130000,year,,2026,G,base,lawapay:fr-mp-house,,
+nl,0,3673,3673,month,12,2023,O,base,taxlaw:nl-pay,"Average pay of master's graduates in tax law, all employers, 15 months and ten years after the degree.",
+nl,2-3,4080,4080,month,12,2023,E,base,taxlaw:nl-est taxlaw:nl-pay,,straight line between the two published figures
+nl,5,4895,4895,month,12,2023,E,base,taxlaw:nl-est taxlaw:nl-pay,,the same line at five years
+nl,10,6525,6525,month,12,2023,O,base,taxlaw:nl-pay,,
+es,0,25000,45000,year,,2026,G,base,lawapay:es-mp-small lawapay:es-mp-large,"Recruiters' guides, tax lawyers in small to large national firms, then in mid-sized firms.",
+es,2-3,35000,40000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,5,40000,60000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,10,85000,110000,year,,2026,G,base,lawapay:es-lhh-mid lawapay:es-mp-small,,
+pt,0,14000,36000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,"Recruiter's guide, law firms, from the lowest figure for Porto to the highest for Lisbon; the first cell is the traineeship.",
+pt,2-3,20000,48000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+pt,5,25000,75000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+pt,10,31000,150000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Lowest rates of the agreement for employed lawyers in law firms of the State of São Paulo.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+in,0,1200000,3200000,year,,2026,G,base,lawapay:in-firm,"Recruiter's guide, law firms of the first and second tier.",
+in,2-3,1200000,3200000,year,,2026,G,base,lawapay:in-firm,,
+in,5,2500000,5800000,year,,2026,G,base,lawapay:in-firm,,
+in,10,6000000,8500000,year,,2026,G,base,lawapay:in-firm,,
+id,0,5729876,6500000,month,12,2026,E,base,taxlaw:id-est lawapay:id-kk minw:id-ump,"Pay guide for legal staff, not below the minimum wage of Jakarta.",range for the first year above the minimum wage of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,12000,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the mean and the American ratio"
+sa,2-3,9500,13400,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the mean and the American ratio"
+sa,5,13500,19100,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the mean and the American ratio"
+sa,10,21600,30500,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the mean and the American ratio"
+us,0,81000,135000,year,,2025,G,base,taxlaw:us-start lawapay:us-nalp lawapay:us-nalp-firm,"Starting pay of the class of 2025, median of government lawyers to median of firms with 101 to 250 lawyers; afterwards national wages of all lawyers.",
+us,2-3,102990,102990,year,,2025,E,base,taxlaw:us-est lawapay:us-231011,,lowest quarter of all lawyers
+us,5,159670,159670,year,,2025,E,base,taxlaw:us-est lawapay:us-231011,,median of all lawyers
+us,10,221370,221370,year,,2025,E,base,taxlaw:us-est lawapay:us-231011,,highest quarter of all lawyers
+uk,0,85000,105000,year,,2026,G,base,lawapay:uk-hs-lon,"Recruiter's guide, solicitors in national firms in London.",
+uk,2-3,88000,92000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,5,95000,105000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,10,95000,105000,year,,2026,E,base,taxlaw:uk-est lawapay:uk-hs-lon,,last published step for 3 to 5 years

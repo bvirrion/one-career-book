@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,55000,65000,year,,2026,G,base,finagui:fr-bp,"Private bankers in the Paris region, fixed pay by years of experience in a recruiter's guide; the last value is the lower end of an open band.",
+fr,2-3,60000,75000,year,,2026,G,base,finagui:fr-bp,,
+fr,5,75000,95000,year,,2026,G,base,finagui:fr-bp,,
+fr,10,100000,100000,year,,2026,G,base,finagui:fr-bp,,
+nl,0,41738.83,41738.83,year,,2026,E,base,finapay:nl-cao finanl:rabo-pb privban:nl-est,"Bank agreement, scale 9, then the range of one bank for a senior private banker, 36 hours a week.",scale 9 assumed for the first years; the lowest value and the middle of the senior range after five and ten years
+nl,2-3,44677.29,46148.26,year,,2026,E,base,finapay:nl-cao finanl:rabo-pb privban:nl-est,,scale 9 assumed for the first years; the lowest value and the middle of the senior range after five and ten years
+nl,5,52241.64,52241.64,year,,2026,E,base,finanl:hb-verm privban:nl-est-b,,lowest pay of the posts of two banks
+nl,10,71928,71928,year,,2026,E,base,finanl:rabo-pb privban:nl-est-b,,lowest pay of the posts of two banks
+es,0,28000,28000,year,,2026,E,base,finagui:es-lhw privban:es-lh,"Wealth management in multinational firms, a recruiter's guide: junior adviser, senior adviser, director of private banking.","the guide starts at three years: its first value stands for two to three, less a fifth for entry"
+es,2-3,35000,35000,year,,2026,E,base,finagui:es-lhw privban:es-lh,,"the guide starts at three years: its first value stands for two to three, less a fifth for entry"
+es,5,70000,70000,year,,2026,G,base,finagui:es-lhw,,
+es,10,100000,100000,year,,2026,G,base,finagui:es-lhw,,
+pt,0,30000,30000,year,,2026,E,base,finagui:pt-pb finagui:pt-spb privban:pt-gui,"Private bankers and senior private bankers in Lisbon, a recruiter's guide without years of experience.","the lowest and the middle value of the private banker, then the middle and the highest of the senior one"
+pt,2-3,40000,40000,year,,2026,E,base,finagui:pt-pb finagui:pt-spb privban:pt-gui,,"the lowest and the middle value of the private banker, then the middle and the highest of the senior one"
+pt,5,56000,56000,year,,2026,E,base,finagui:pt-pb finagui:pt-spb privban:pt-gui,,"the lowest and the middle value of the private banker, then the middle and the highest of the senior one"
+pt,10,70000,70000,year,,2026,E,base,finagui:pt-pb finagui:pt-spb privban:pt-gui,,"the lowest and the middle value of the private banker, then the middle and the highest of the senior one"
+br,0,7660,7660,month,13,2026,E,base,finabr:private privban:br-est,"Wages of new contracts of managers for private banking customers: lowest tenth, lowest quarter, median, highest quarter.",points of the distribution stand for years of experience
+br,2-3,9378,9378,month,13,2026,E,base,finabr:private privban:br-est,,points of the distribution stand for years of experience
+br,5,10000,10000,month,13,2026,E,base,finabr:private privban:br-est privban:br-med,,the national median stands for this number of years
+br,10,11700,11700,month,13,2026,E,base,finabr:private privban:br-est,,points of the distribution stand for years of experience
+in,0,1000630,1000630,year,,2026,E,base,finapay:in-po banktel:in-tot privban:in-est-b,"Officer scale of the public banks with allowances, then the median pay of managers at the largest private bank.",pay of an officer of the public banks with allowances
+in,2-3,1083190,1124470,year,,2026,E,base,finapay:in-po banktel:in-tot privban:in-est-b,,pay of an officer of the public banks with allowances
+in,5,1612976,1612976,year,,2026,E,base,finaprg:in-hdfc privban:in-est-b,,"median pay of managers at the largest private bank, assumed for this post"
+in,10,2840000,2840000,year,,2026,E,base,finaprg:in-hdfc privban:in-est-b,,"median pay of managers at the largest private bank, assumed for this post"
+id,0,9000000,9000000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,"Relationship managers at two state banks, a survey of bank pay, range without years.",range that a survey gives for relationship managers at two state banks
+id,2-3,10400000,11100000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,,range that a survey gives for relationship managers at two state banks
+id,5,12500000,12500000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,,range that a survey gives for relationship managers at two state banks
+id,10,16000000,16000000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,,range that a survey gives for relationship managers at two state banks
+sa,0,8390,8390,month,12,2025,E,total,finapay:sa-grad privban:sa-est-b,"Customer staff of one bank, raised by the usual distance between this job and a personal banker in the other nine countries.",pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+sa,2-3,9490,9930,month,12,2025,E,total,finapay:sa-grad privban:sa-est-b,,pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+sa,5,15570,15570,month,12,2025,E,total,finapay:sa-grad privban:sa-est-b,,pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+sa,10,21510,21510,month,12,2025,E,total,finapay:sa-grad privban:sa-est-b,,pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+us,0,50190,50190,year,,2025,E,base,privban:us-pct,"National wages of personal financial advisers: lowest tenth, lowest quarter, median, highest quarter.",national percentile placed on the years by this book
+us,2-3,72440,72440,year,,2025,E,base,privban:us-pct,,national percentile placed on the years by this book
+us,5,105070,105070,year,,2025,E,base,privban:us-pct,,national percentile placed on the years by this book
+us,10,176790,176790,year,,2025,E,base,privban:us-pct,,national percentile placed on the years by this book
+uk,0,34000,42000,year,,2026,G,base,finagui:uk-ret finagui:uk-adv finapay:uk-2422 privban:uk-est,"Graduate careers service: programmes of large banks at the start, wealth managers (the value they may pass) after ten years; between them finance and investment analysts and advisers, full-time.",
+uk,2-3,42000,42000,year,,2026,E,base,finagui:uk-ret privban:uk-gui,,the highest starting pay of the graduate programmes
+uk,5,50578.1,50578.1,year,,2025,E,total,finapay:uk-2422 privban:uk-est privban:uk-med,,the national median stands for this number of years
+uk,10,55000,100000,year,,2026,E,base,finagui:uk-adv privban:uk-est-b,,range of senior financial advisers

@@ -1,0 +1,157 @@
+!title Labour inspector
+!cap A labour inspector discusses a missing guard rail with two roofers on a building site.
+!job Checks in workplaces whether the rules on hours, wages, contracts and safety are kept; advises, orders changes or imposes penalties. §fr-task,sa-power,uk-task
+!route Degree in law, engineering, economics or any other subject, a competition, then up to a year and a half of paid training. §fr-conc,fr-train,uk-entry
+!lic None. The state appoints the inspector and gives a card with powers. §sa-power,sa-rule
+!pay From {{id0}} a year (Indonesia) to {{uk0r}} (United Kingdom) at the start; ten years on, from {{id10}} (Indonesia) to {{us10}} (United States). §id-calc,lawbpay:id-setneg,uk-pay,scipay:id-pns3,us-whi,scipay:us-gs
+!hours Office hours, with evenings and weekends after serious accidents. §uk-cond
+!status Civil servant of the state, independent in the single case. §fr-task,sa-rule
+
+# The job
+A labour inspector visits workplaces and checks for the state whether employers respect the labour law. The inspector informs both sides about the rules, demands corrections and, where necessary, punishes. §fr-task
+
+**What is checked.** In France one inspector deals with the whole of labour law: working hours, wages, collective rights, safety, illegal work and exploitation. The work covers every branch, among them building, industry, farming, transport and services. §fr-task
+
+**Two models.** Other countries divide the field. British health and safety inspectors deal with accidents, machines and dangerous substances. American wage and hour investigators check pay and hours, and do so in all branches. The Dutch inspectorate has separate programmes for safe work and for fair work. §uk-task,us-whi,nl-hit,nl-acc
+
+**The visit.** Inspectors may enter any workplace. In Saudi Arabia they show an identity card on arrival, and the rules forbid them to announce the visit in advance. They examine machines and installations, take samples of the materials used and may order urgent changes. §sa-power,sa-power2
+
+**Records and interviews.** The inspector examines records, books and files about the workers and may copy them. Employers and workers are questioned alone or before witnesses. American investigators interview both sides, review the records of the firm and are expected to handle hostile or distressed people calmly. §sa-power2,us-task
+
+**Measures.** British inspectors give advice, issue improvement or prohibition notices and prepare prosecutions. American investigators obtain the correction of minor violations and negotiate the payment of back wages. In France the inspector chooses between advice, a demand to comply and a penalty, and is independent in this decision under international conventions. §uk-task,us-task,fr-task
+
+**Accidents.** Serious accidents at work are investigated on the spot, with photographs, measurements and samples. In the Netherlands 4,807 accidents were reported in 2025 and 3,044 investigations were opened. In the same year 59 people were killed at work. §uk-task,nl-acc
+
+**Projects.** Inspectorates also visit whole branches at once. In 2025 Dutch inspectors went to 40 music festivals, where they looked at noise and at work at height. One stage builder had climbed eight metres without being fastened. §nl-fest
+
+**Informing.** Inspectors discuss with employers and workers how the rules can be applied, above all where the law is not known. Informing firms and helping them to comply is one of the three tasks named by the French ministry. §sa-power2,fr-task
+
+**Neighbouring jobs.** A safety officer is employed by the firm and is there every day, while the inspector comes from the state. A tax inspector visits the same firms and checks what they owe the state. §uk-task,sa-rule,taxins:uk-task
+
+@people
+
+# A working day
+**7.30.** Visit to a building site without notice. The inspector shows the identity card, asks for the person in charge and walks round the scaffold. A guard rail is missing on the third level, so the work there is stopped until it is in place. §sa-power,uk-task
+
+**9.30.** Interviews with two subcontractors and their workers about hours and contracts. The inspector copies the attendance sheets for the comparison with the pay slips. §sa-power2,us-task
+
+**11.30.** Inspection of a restaurant kitchen. The number of people at work is compared with the list of staff, and the owner is told which papers are still missing. §fr-task,sa-power2
+
+**13.30.** Back at the office, the photographs and measurements of the morning are filed. The inspector checks the pay records of a warehouse and calculates unpaid overtime in a spreadsheet. §uk-task,us-task
+
+**15.00.** Consultation hour. A worker reports that the last wage was not paid, and the inspector explains the procedure and opens a file. §us-task,fr-task
+
+**16.00.** The report on the building site is written with the facts observed and the measure taken, and goes to the superior. The site is entered in the diary for a second visit. §sa-rule,sa-rep
+
+# Routes in
+Labour inspectors are chosen by the state and trained after the choice. A degree is usual, but its subject is mostly open. §fr-conc,uk-entry,es-conc
+
+**France.** There are three competitions: one for graduates with a degree of three years, one for public staff with four years of service and one for people with eight years in private work, elected office or associations. The training that follows lasts eighteen months, near Lyon, with courses and placements in turn. The last six months prepare for the future post. §fr-conc,fr-train
+
+**Spain.** The higher corps of inspectors takes graduates of any subject. After written, oral and practical examinations comes a selective course of up to 400 hours at the school of the inspectorate. §es-conc
+
+**Brazil.** The competition of 2024 was the first for thirteen years and offered 900 posts. Those who passed had 208 hours of lessons in 26 days in Brasília, with examinations, and then practical training in their regions. §br-conc,br-conc2
+
+**United Kingdom.** Health and safety inspectors need a degree of at least a lower second in any subject, or an equal qualification, and a driving licence. Engineering, environmental health, food technology and science are useful subjects. Tests, a written exercise and interviews decide. §uk-entry
+
+**United States.** Investigators start in grade 7 or 9 and are trained on the job. Grade 7 asks for good college marks, an average of 3.0 out of 4, or a year of graduate study. §us-whi,us-gpa
+
+**Saudi Arabia.** The inspector must be a Saudi with a university degree or two years of inspection work, and takes an oath before starting. An interest in an inspected firm is forbidden. §sa-rule
+
+@flow The usual ways in. The training is paid. §fr-conc,fr-train,uk-entry
+a 0 0 Upper secondary
+b 1 1.2 Degree in law,\\ science, economics
+c 1 -1.2 Years of work\\ in any trade
+d 2 1.2 Open\\ competition
+e 2 -1.2 Competition for\\ experienced people
+f 3 0 Training at the\\ inspectorate
+a>b
+a>c
+b>d
+c>e
+d>f
+e>f
+
+@routes
+France | \loc{licence} or more, competition, 18 months of training | 5 years or more | 35 posts for outsiders in 2026 | fr-conc,fr-train
+Netherlands | \loc{hbo} or university bachelor | 3 to 4 years | \loc{havo}, \loc{mbo} level 4 or \loc{vwo} | scideg:nl-ba
+Spain | \loc{grado}, \loc{oposición}, course at the school of the inspectorate | 4 years or more | 151 posts for outsiders in 2026 | es-conc,scideg:es-ba
+Portugal | \loc{licenciatura}, then a competition for inspectors | 3 years or more | national access contest | dev:pt-lic,lawbpay:pt-insp
+Brazil | degree, \loc{concurso}, course in Brasília | 4 years or more | national competition, 900 posts in 2024 | br-conc,scideg:br-enem
+India | degree, then a national or state examination | 3 to 4 years + examination | class 12 for the degree | scideg:in-12,lawbsch:in-cse
+Indonesia | \loc{sarjana}, then the civil-service selection | 4 years + tests | school record, national test or own test | dev:id-s1,lawbpay:id-setneg
+Saudi Arabia | bachelor, or two years in inspection | 4 to 5 years | Saudi nationals only | sa-rule,dev:sa-bach
+United States | bachelor with good marks, or a year of graduate study | 4 to 5 years | application to the federal service | us-whi,dev:us-bach-years
+United Kingdom | degree in any subject, then the trainee programme | 3 years + training | online application, tests, interview | uk-entry,uk-pay
+
+**Moving between countries.** The French competition is open to French nationals only, and Saudi inspectors must be Saudis. Knowledge of the national labour law is examined in each country. Technical knowledge of machines, noise and dangerous substances is asked for in several of them. §sa-rule,fr-conc2,uk-spec,nl-fest
+
+# How selective it is, and where to study
+**France.** The competition of 2026 offered 60 posts: 35 for graduates, 10 for public staff and 15 for people with other experience. It has three written papers of four, three and four hours, a group exercise and an interview of 30 minutes with the jury. A mark of 6 or less out of 20 in that interview excludes. §fr-conc
+
+**Preparation in France.** The institute offers free preparation online. A class for graduates of modest means lasts six months and comes with a grant of \eur{4000}. §fr-prep,fr-train
+
+**Spain.** The call of January 2026 had 151 posts for outsiders. The examinations include written papers of four hours, 50 minutes of oral presentation on four topics, practical cases and a language. §es-conc
+
+**Brazil.** Of the 900 people who passed in 2025, 58 \% were between 31 and 40 years old and 35 \% were women. §br-conc2
+
+**United Kingdom.** Competition for trainee posts is described as high. Experience in health and safety, in industry or in building is an advantage. §uk-entry,uk-spec
+
+@schools
+France | national institute of labour, employment and training, near Lyon | 60 posts (2026), 18 months, paid | fr-conc,fr-train
+Netherlands | Universiteit Leiden in The Hague, public administration | open with any \loc{vwo} profile, after a matching procedure | lawbsch:nl-lei
+Spain | school of the labour inspectorate, after the \loc{oposición} | 151 posts for outsiders, up to 400 hours | es-conc
+Portugal | Universidade de Lisboa, law | 445 places, last mark 153.0 of 200 | lawasch:pt-ul
+Brazil | national school of labour inspection, after the \loc{concurso} | 900 posts, 208 hours | br-conc
+India | Civil Services Examination, for the higher labour posts among others | 1,020 chosen of 1,135,697 who applied | lawbsch:in-cse
+Indonesia | Universitas Indonesia, law | 125 of 4,127 in its own test (2026) | lawasch:id-ui
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | any college; good marks open grade 7 | average of 3.0 out of 4 | us-gpa
+United Kingdom | trainee programme of the safety authority | tests, interview, written exercise | uk-entry
+
+# Pay by experience
+@measure Pay before tax, counted from the first day of the paid training. France includes the usual bonus, Brazil leaves its efficiency bonus out. Britain is shown for health and safety inspectors, the United States for investigators of wages and hours. {{E}} are estimates.
+
+@chart Pay of a labour inspector at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**France.** Winners of the competition for graduates get at least \eur{2086} a month in the first twelve months of training and about \eur{2929} in the last six. Once appointed they get at least \eur{3100}, of which \eur{875} is a bonus. About \eur{2500} is left after contributions. §fr-pay
+
+**Spain.** Posts of labour inspector stand on level 26 or 27. With the supplement printed for them they bring about \eur{46300} and \eur{50500} a year. §lawbpay:es-insp
+
+**Brazil.** Labour auditors have the scale of the federal tax auditors: \brl{22922} a month at the start and \brl{32505} on the last step, before the efficiency bonus. §lawbpay:br-lab
+
+**United Kingdom.** Health and safety inspectors usually start at \gbp{38000} to \gbp{42000} and reach about \gbp{47700} after the training programme. Senior and specialist inspectors earn \gbp{55000} to \gbp{77000}. §uk-pay
+
+**United States.** Outside the high-cost regions grade 7 starts at \usd{50460}, grade 9 at \usd{61722} and grade 12, the highest of this post, at \usd{89508}. §us-whi,scipay:us-gs
+
+**Portugal.** The inspection career starts at \eur{1499} a month, fourteen times a year. Its last position is \eur{4058}. §lawbpay:pt-insp
+
+**Netherlands, India, Indonesia, Saudi Arabia.** No amounts for this post were found on official pages. The table uses the general scales of the civil service with an assumed grade. §scipay:nl-rijk,taxins:in-calc,id-calc,scipay:sa-g7
+
+# Working conditions
+- Place: The week is divided between the office and visits to factories, building sites, farms, shops and kitchens, indoors and outdoors. §uk-cond,uk-task
+- Conditions: Workplaces can be noisy, dirty or dangerous, and protective clothing is worn. §uk-cond
+- Hours: Normal office hours. After a serious accident the inspector is called in the evening or at the weekend. Part-time work is possible. §uk-cond
+- Travel: Daily trips within the district, with some nights away. American investigators travel up to 25 \% of the time. §uk-cond,us-whi
+- Rules for the visit: Saudi inspectors visit while the firm is in full work, hand in the report on the next working day and return soon after a serious breach. §sa-rule
+- Report: It keeps to what was observed and is signed by the inspector and by the employer or a representative. §sa-rep
+- Breaches found: In 2025 the Dutch inspectorate found a breach of the rules on fair work in 51 \% of its first inspections. §nl-hit
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §fr-up,uk-pay,us-whi
+Trainee | Inspector | Senior or\\specialist | Head of\\service
+Safety in a\\company | Employment\\law | Training | Policy
+
+**Grades.** The French corps has three: inspector, deputy director and director of labour. Inspectors can also change field, district or service. §fr-up
+
+**Specialisation.** British inspectors work in branches such as building, farming, manufacturing or dangerous substances. Specialist inspectors for engineering, occupational hygiene or nuclear safety need technical qualifications and experience in industry. §uk-spec
+
+**Federal ladder.** An American investigator can rise to grade 12 in the same post. §us-whi
+
+# Related careers
+- > \cref{ch:tax-inspector} :: visits firms for the tax administration.
+- > Employment lawyer :: represents workers or employers in disputes.
+- > \cref{ch:compliance-officer} :: checks inside a firm that rules are kept.
+- > HR manager (Book 10) :: answers for contracts, hours and pay in the firm.
+- > Construction health and safety officer (Book 1) :: looks after safety on building sites for the contractor.
+- > Environmental health officer (Book 8) :: inspects food businesses, housing and noise for a council.

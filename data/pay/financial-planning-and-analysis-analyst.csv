@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,49999,year,,2023,O,base,finaanaly:fr-insee,"Median pay of finance and accounting managers in small and middle-sized firms, then pay offered in vacancies. INSEE band at the age reached, first post at about 23.",
+fr,2-3,40000,49999,year,,2023,O,base,finaanaly:fr-insee,,
+fr,5,49500,60500,year,,2026,G,base,finaanaly:fr-fpa,,
+fr,10,60000,70000,year,,2026,E,base,finaanaly:fr-est-10 finaanaly:fr-gent,,pay offered to an experienced controller in a group (years not stated)
+nl,0,32205,32205,year,,2026,E,base,finaanaly:nl-est-0 finaanaly:nl-unit4 finaanaly:nl-jumbo finaanaly:nl-ebn finaanaly:nl-rand,"Pay offered in vacancies, by the years of experience they ask for; monthly pay times twelve.",lower end of the pay offered to an analyst with two to five years
+nl,2-3,32205,69600,year,,2026,G,base,finaanaly:nl-unit4 finaanaly:nl-jumbo,,
+nl,5,75000,75000,year,,2026,G,base,finaanaly:nl-unit4 finaanaly:nl-jumbo finaanaly:nl-ebn finaanaly:nl-rand,,
+nl,10,63816,91152,year,,2026,G,base,finaanaly:nl-unit4 finaanaly:nl-jumbo finaanaly:nl-ebn finaanaly:nl-rand,,
+es,0,30000,37000,year,,2026,G,base,finaanaly:es-jun finaanaly:es-mur finaanaly:es-bcn finaanaly:es-mad,"Pay offered in vacancies for controllers with planning tasks, by the years of experience they ask for.",
+es,2-3,35000,40000,year,,2026,G,base,finaanaly:es-jun finaanaly:es-mur finaanaly:es-bcn finaanaly:es-mad,,
+es,5,50000,55000,year,,2026,G,base,finaanaly:es-jun finaanaly:es-mur finaanaly:es-bcn finaanaly:es-mad,,
+es,10,60000,75000,year,,2026,G,base,finaanaly:es-jun finaanaly:es-mur finaanaly:es-bcn finaanaly:es-mad,,
+pt,0,28000,30000,year,,2026,E,base,finaanaly:pt-est-0 finaanaly:pt-guide,"Recruiter's guide: business controllers, Porto and Lisbon.",lower end of the band
+pt,2-3,34750,37500,year,,2026,E,base,finaanaly:pt-est-2-3 finaanaly:pt-guide,,a quarter of the way up the band
+pt,5,41500,45000,year,,2026,E,base,finaanaly:pt-est-5 finaanaly:pt-guide,,middle of the band
+pt,10,55000,60000,year,,2026,E,base,finaanaly:pt-est-10 finaanaly:pt-guide,,upper end of the band
+br,0,4300,4300,month,13,2026,R,base,finaanaly:br-vagas finaanal:br-qb,"Pay stated in curricula: beginner, middle value, experienced.",
+br,2-3,5600,5600,month,13,2026,R,base,finaanaly:br-vagas finaanal:br-qb,,
+br,5,7000,7000,month,13,2026,R,base,finaanaly:br-vagas finaanal:br-qb,,
+br,10,7500,12000,month,13,2026,E,base,finaanaly:br-est-10 finaanaly:br-vagas finaanal:br-qb,,senior financial analysts in the guide of an education site
+in,0,1000000,1288000,year,,2026,E,base,finaanaly:in-est-0 characc:in-campus finaanaly:us-ladder bls:financial-analysts,"Average offer to new chartered accountants, raised with the growth of pay in the American survey.",up to the average offer to newly qualified accountants in the campus programme of their institute
+in,2-3,1743000,1743000,year,,2026,E,base,finaanaly:in-est-2-3 characc:in-campus finaanaly:us-ladder bls:financial-analysts,,"offer to new accountants times the growth in the United States from the lowest tenth of analysts to analysts with 2 to 4 years (86,250 / 63,720)"
+in,5,2122000,2122000,year,,2026,E,base,finaanaly:in-est-5 characc:in-campus finaanaly:us-ladder bls:financial-analysts,,"the same, to senior analysts with 5 to 7 years (105,000 / 63,720)"
+in,10,2426000,2426000,year,,2026,E,base,finaanaly:in-est-10 characc:in-campus finaanaly:us-ladder bls:financial-analysts,,"the same, to the highest pay of senior analysts (120,000 / 63,720)"
+id,0,5729876,6000000,month,12,2026,E,base,finaanaly:id-est-0 finbpay:id-kk-fin minw:id-ump,"Pay guide of 2026 for finance staff by years of work, planning included.",band of the guide raised to the legal minimum of Jakarta
+id,2-3,6000000,9000000,month,12,2026,G,base,finbpay:id-kk-fin,,
+id,5,6000000,9000000,month,12,2026,G,base,finbpay:id-kk-fin,,
+id,10,9000000,15000000,month,12,2026,G,base,finbpay:id-kk-fin,,
+sa,0,10000,10000,month,12,2025,E,base,finaanaly:sa-est-0 finaanaly:sa-guide,"Salary guide, financial analysts with 3 to 7 years, spread over the four points.",lowest pay of financial analysts
+sa,2-3,12500,12500,month,12,2025,E,base,finaanaly:sa-est-2-3 finaanaly:sa-guide,,half way from the lowest pay to the median of financial analysts
+sa,5,15000,15000,month,12,2025,E,base,finaanaly:sa-guide finaanaly:sa-est-near,,"pay of financial analysts, the nearest job in the guide"
+sa,10,22000,22000,month,12,2025,E,base,finaanaly:sa-est-10 finaanaly:sa-guide,,highest pay of financial analysts
+us,0,63720,63720,year,,2025,E,base,finaanaly:us-est-0 finaanaly:us-onet,"National lowest tenth, then the survey of the professional association: analyst, senior analyst.","lowest tenth of the national wages, placed at the start by this book"
+us,2-3,74000,98500,year,,2025,G,base,bls:financial-analysts finaanaly:us-ladder,,
+us,5,90000,120000,year,,2025,G,base,bls:financial-analysts finaanaly:us-ladder,,
+us,10,90000,120000,year,,2025,G,base,bls:financial-analysts finaanaly:us-ladder,,
+uk,0,36008,40991,year,,2026,S,base,finaanaly:uk-lse finaanaly:uk-bp,"Pay scale of a London university, then a guide for finance business partners.",
+uk,2-3,40991,43854,year,,2026,S,base,finaanaly:uk-lse finaanaly:uk-bp,,
+uk,5,50000,60000,year,,2026,E,base,finaanaly:uk-est-5 finaanaly:uk-lse finaanaly:uk-bp,,"finance business partner in the South East, first years in that rank"
+uk,10,70000,75000,year,,2026,E,base,finaanaly:uk-est-10 finaanaly:uk-lse finaanaly:uk-bp,,"finance business partner in the South East, 5 years and more in that rank"

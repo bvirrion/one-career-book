@@ -29,10 +29,10 @@ source cell is the date the page or document shows.
 | EURY-PT-ITE | Eurydice, Eurypedia Portugal, Initial education for teachers working in early childhood and school education (last update 23 March 2026) | https://eurydice.eacea.ec.europa.eu/eurypedia/portugal/initial-education-teachers-working-early-childhood-and-school-education |
 | EURY-PT-1C | Eurydice, Eurypedia Portugal, First-cycle programmes (last update 27 April 2026) | https://eurydice.eacea.ec.europa.eu/eurypedia/portugal/first-cycle-programmes |
 | PT-LTFP | Lei n.º 35/2014 (Lei Geral do Trabalho em Funções Públicas), consolidated text published by the Autoridade Tributária, Portal das Finanças (PDF), article 150 | https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Lei_35_2014.pdf |
-| BR-L11738 | Presidência da República, Lei n.º 11.738/2008 (piso salarial profissional nacional do magistério), consolidated text with the 2026 value | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11738.htm |
+| BR-L11738 | Presidência da República, Lei n.º 11.738/2008 (piso salarial profissional nacional do magistério), consolidated text with the 2026 value | https://www2.camara.leg.br/legin/fed/lei/2008/lei-11738-16-julho-2008-578202-normaatualizada-pl.html |
 | BR-SIPEC | Ministério da Gestão e da Inovação em Serviços Públicos, SIPEC message 566366 of 10 February 2026, ``Atualização piso magistério 2026'' (Portaria MEC n.º 82 of 29 January 2026) | https://www.gov.br/servidor/pt-br/canais_atendimento/central-sipec/comunicas-1/fevereiro-2026/comunicado-566366-folha-de-pagamento-atualizacao-piso-magisterio-2026.pdf |
-| BR-CF | Presidência da República, Constituição Federal, art. 7 VIII and art. 39 §3 (consolidated text) | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm |
-| BR-LDB | Presidência da República, Lei n.º 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional), arts. 62, 65, 67 (consolidated text) | https://www.planalto.gov.br/ccivil_03/leis/l9394.htm |
+| BR-CF | Presidência da República, Constituição Federal, art. 7 VIII and art. 39 §3 (consolidated text) | https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html |
+| BR-LDB | Presidência da República, Lei n.º 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional), arts. 62, 65, 67 (consolidated text) | https://www2.camara.leg.br/legin/fed/lei/1996/lei-9394-20-dezembro-1996-362578-normaatualizada-pl.html |
 | IN-KVS-0125 | Central government school systems under the Ministry of Education, Department of School Education and Literacy, Government of India, Recruitment Notification 01/2025 (teaching posts; PDF on the government's s3waas host) | https://cdnbbsr.s3waas.gov.in/s3kv02c42cf0250e08664c1ef7249361ef/uploads/2025/11/2025111824.pdf |
 | IN-CTET | Central Board of Secondary Education, CTET September 2026 Information Bulletin (PDF linked from ctet.nic.in) | https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf |
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024 (PDF of 19 February 2024), lampiran I: civil-service basic pay under PP Nomor 5 Tahun 2024, column 4, by grade and years in grade | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
@@ -118,6 +118,10 @@ source cell is the date the page or document shows.
 | ES-CEDEFOP | Cedefop, Spotlight on jobs and skills: Spain (2026) | https://www.cedefop.europa.eu/files/8168_en.pdf |
 | ID-KEMEN-26 | Kemendikdasmen, press release, Kemendikdasmen Dorong Partisipasi Semesta Penuhi Ketersediaan Guru yang Kompeten dan Sejahtera (14 April 2026) | https://kgtkkaltara.kemendikdasmen.go.id/news/detail/kemendikdasmen-dorong-partisipasi-semesta-penuhi-ketersediaan-guru-yang-kompeten-dan-sejahtera |
 | UK-WALES | Welsh Government, School Teachers' Pay and Conditions (Wales) Document 2025 (September 2025) | https://www.gov.wales/sites/default/files/publications/2025-09/school-teachers-pay-and-conditions-wales-document-2025.pdf |
+| BR-MEC-PISO | Ministério da Educação (Brazil), national floor for teachers 2026, 30 January 2026 | https://www.gov.br/mec/pt-br/assuntos/noticias/2026/janeiro/piso-nacional-do-magisterio-e-fixado-em-r-5-1-mil |
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, fichier détail postes (1/12 sample): weighted median band of gross annual pay of full-time jobs held all year, by PCS-ESE 4-position profession and 4-year age band, computed by `tools/derive_pay_data.py`; same approval, `data/derived/fr_insee_bts2023.csv`; Etalab Open Licence 2.0, source INSEE | https://www.insee.fr/fr/statistiques/8730395 |
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, gross annual pay by PCS-ESE and age, via data/derived/fr_insee_bts2023.csv | data/derived/PAY_DATA.md |
+| ONW-25-2031 | O*NET OnLine, national wages of 25-2031.00, Bureau of Labor Statistics 2025 | https://www.onetonline.org/link/localwages/25-2031.00 |
 
 ## Rows
 
@@ -197,11 +201,11 @@ source cell is the date the page or document shows.
 | teach:pt-entry | Portugal, national public recruitment procedure; professional qualification for the recruitment group; probation of at least one year | 1 | year | EURY-PT-COND | 2026-12-10 |
 | teach:pt-master | Portugal, initial teacher training is a master's degree (since 2007): 120 ECTS, at least 60 in professional practice including supervised teaching | 120; 60 | ECTS | EURY-PT-ITE | 2026-12-10 |
 | teach:pt-lic | Portugal, licenciatura: between three and four years (180 to 240 ECTS) | 3--4 | years | EURY-PT-1C | 2026-12-10 |
-| teach:br-piso | Brazil, national pay floor of public basic-education teachers (piso salarial profissional nacional), 2026, for at most 40 hours a week | 5130.63 | BRL a month | BR-L11738 | 2026-12-10 |
+| teach:br-piso | Brazil, national pay floor of public basic-education teachers (piso salarial profissional nacional), 2026, for at most 40 hours a week | 5130.63 | BRL a month | BR-L11738 | 2026-12-27 |
 | teach:br-piso-act | Brazil, piso set by Portaria MEC n.º 82 of 29 January 2026, effective from 1 January 2026 | 2026 | year | BR-SIPEC | 2026-12-10 |
-| teach:br-two-thirds | Brazil, at most two thirds of the working hours in activities with pupils | 2/3 | share | BR-L11738 | 2026-12-10 |
-| teach:br-13 | Brazil, a 13th-month salary (art. 7 VIII), applied to public servants by art. 39 §3 | 13 | payments a year | BR-CF | 2026-12-10 |
-| teach:br-licenciatura | Brazil, teachers for basic education are trained at higher-education level in a licenciatura; teacher training includes at least 300 hours of teaching practice; public posts by competitive examination | 300 | hours | BR-LDB | 2026-12-10 |
+| teach:br-two-thirds | Brazil, at most two thirds of the working hours in activities with pupils | 2/3 | share | BR-L11738 | 2026-12-27 |
+| teach:br-13 | Brazil, a 13th-month salary (art. 7 VIII), applied to public servants by art. 39 §3 | 13 | payments a year | BR-CF | 2026-12-27 |
+| teach:br-licenciatura | Brazil, teachers for basic education are trained at higher-education level in a licenciatura; teacher training includes at least 300 hours of teaching practice; public posts by competitive examination | 300 | hours | BR-LDB | 2026-12-27 |
 | teach:in-tgt-pay | India, central government schools, Trained Graduate Teacher: pay level 7, Rs 44 900 -- 1 42 400 (7th CPC pay matrix) | 44900; 142400 | INR a month | IN-KVS-0125 | 2026-12-10 |
 | teach:in-pgt-pay | India, central government schools, Post Graduate Teacher: pay level 8, Rs 47 600 -- 1 51 100 | 47600; 151100 | INR a month | IN-KVS-0125 | 2026-12-10 |
 | teach:in-tgt-qual | India, TGT: a four-year integrated degree with B.Ed. component, or a bachelor's degree plus B.Ed. (50 % marks); CTET Paper II; upper age 35 | rule | rule | IN-KVS-0125 | 2026-12-10 |
@@ -309,12 +313,8 @@ source cell is the date the page or document shows.
 | teach:br-nit-1 | Brazil, Niterói municipal teachers, Professor II (16 h a week, higher-education level), class I (0 to 5 years of service), monthly base pay from June 2025 | 3106.73 | BRL a month | BR-NIT-25 | 2026-12-10 |
 | teach:br-nit-2 | Brazil, Niterói, Professor II, class II (from 5 completed years) | 3417.42 | BRL a month | BR-NIT-25 | 2026-12-10 |
 | teach:br-nit-3 | Brazil, Niterói, Professor II, class III (from 10 completed years) | 3759.16 | BRL a month | BR-NIT-25 | 2026-12-10 |
-| teach:br-est-5 | ESTIMATE, Brazil, 5 years: national floor x Niterói class II / class I = teach:br-piso x teach:br-nit-2 / teach:br-nit-1 = 5130.63 x 3417.42 / 3106.73 = 5643.7, rounded | 5640 | BRL a month | BR-NIT-25 | 2026-12-10 |
-| teach:br-est-10 | ESTIMATE, Brazil, 10 years: teach:br-piso x teach:br-nit-3 / teach:br-nit-1 = 5130.63 x 3759.16 / 3106.73 = 6208.1, rounded | 6210 | BRL a month | BR-NIT-25 | 2026-12-10 |
 | teach:sa-est-typ | ESTIMATE (intermediate), Saudi Arabia, typical secondary teacher: Saudi professionals' average wage x US ratio of secondary teachers to professionals = teach:sa-prof-wage x teach:us-cps-sec / teach:us-cps-prof = 10600 x 1455 / 1567 | 9842 | SAR a month | SA-NLO-26 | 2026-12-10 |
 | teach:sa-est-0 | ESTIMATE, Saudi Arabia, entry: teach:sa-est-typ x England M1 / England median classroom teacher = 9842 x (32916 / 51047) [teach:uk-mpr-25, teach:uk-median] = 6346.5, rounded | 6350 | SAR a month | SA-NLO-26 | 2026-12-10 |
-| teach:sa-est-2-3 | ESTIMATE, Saudi Arabia, 2--3 years: teach:sa-est-typ x (32916 / 51047) x (M3 / M1 of 2026 = 38400 / 34069) [teach:uk-mpr-25, teach:uk-median, teach:uk-m3-26, teach:uk-m1-26] = 7153.3, rounded | 7150 | SAR a month | SA-NLO-26 | 2026-12-10 |
-| teach:sa-est-5 | ESTIMATE, Saudi Arabia, 5 years: teach:sa-est-typ x England M6 / median = 9842 x (45352 / 51047) [teach:uk-mpr-25, teach:uk-median] = 8744.3, rounded | 8740 | SAR a month | SA-NLO-26 | 2026-12-10 |
 | teach:sa-est-10 | ESTIMATE, Saudi Arabia, 10 years: teach:sa-est-typ x England upper-range midpoint / median = 9842 x (49260 / 51047) [teach:uk-upr-25, teach:uk-median] = 9497.8, rounded | 9500 | SAR a month | SA-NLO-26 | 2026-12-10 |
 | teach:sa-12 | Saudi Arabia: the monthly wage is annualised over 12 months (no extra month is paid in the sources read) | 12 | payments a year | SA-NLO-26 | 2026-12-10 |
 | teach:fr-pay-start-yr | France, statutory gross pay at the start of the career, yearly = teach:fr-pay-start x 12 payments = 2910 x 12 | 34920 | EUR a year | DEPP-PANO-7 | 2026-12-10 |
@@ -407,3 +407,19 @@ source cell is the date the page or document shows.
 | teach:es-out-share | Spain, teaching professionals (ISCO 23), share of all job openings 2022--2035 | 6 | % | ES-CEDEFOP | 2026-12-10 |
 | teach:id-out-retire | Indonesia, teachers retiring each year (Director-General of teachers, 2026) | 70000; 80000 | teachers a year | ID-KEMEN-26 | 2026-12-10 |
 | teach:us-out-enrol | United States: ``projected declines over the decade in both the school-aged demographic and student enrollment should constrain demand for high school teachers'' (2025--35) | rule | statement | BLS-OOH-HS | 2026-12-10 |
+| teach:fr-insee | France, INSEE 2023, professeurs agrégés et certifiés (PCS 341A), median band of gross annual pay by age: 27 to 38 35,000 to 39,999; 39 to 54 40,000 to 49,999; from 55 50,000 and more | 35000; 39999; 40000; 49999; 50000 | EUR a year | INSEE-BTS2023 | 2026-12-23 |
+
+<!-- estimates -->
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| teach:br-est-5 | Estimate, Brazil, teacher, 5 years: floor plus one step of a tenth (humasel:br-piso, humapay:br-nit-step) | 5643.69 | BRL a month | BR-MEC-PISO | 2026-12-23 |
+| teach:br-est-10 | Estimate, Brazil, teacher, 10 years: floor plus two steps of a tenth (humasel:br-piso, humapay:br-nit-step) | 6208.06 | BRL a month | BR-MEC-PISO | 2026-12-23 |
+| teach:us-nat | United States, national wages of secondary school teachers 2025: lowest tenth 48,780; lowest quarter 59,980; median 72,040; highest quarter from 92,570 | 48780; 59980; 72040; 92570 | USD a year | ONW-25-2031 | 2026-12-24 |
+| teach:br-est-2-3 | Estimate, Brazil, teacher, 2--3 years: no step yet (humasel:br-piso, humapay:br-nit-step) | 5130.63 | BRL a month | BR-MEC-PISO | 2026-12-24 |
+| teach:us-est-0 | Estimate, United States, teacher, 0 years: national percentile placed on the years by this book: lowest tenth (teach:us-nat) | 48780 | USD a year | ONW-25-2031 | 2026-12-24 |
+| teach:us-est-2-3 | Estimate, United States, teacher, 2--3 years: national percentile placed on the years by this book: lowest quarter (teach:us-nat) | 59980 | USD a year | ONW-25-2031 | 2026-12-24 |
+| teach:us-est-5 | Estimate, United States, teacher, 5 years: national percentile placed on the years by this book: median (teach:us-nat) | 72040 | USD a year | ONW-25-2031 | 2026-12-24 |
+| teach:us-est-10 | Estimate, United States, teacher, 10 years: national percentile placed on the years by this book: start of the highest quarter (teach:us-nat) | 92570 | USD a year | ONW-25-2031 | 2026-12-24 |
+
+<!-- /estimates -->

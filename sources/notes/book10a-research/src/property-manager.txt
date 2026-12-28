@@ -1,0 +1,170 @@
+@@meta
+prefix=propman
+group=property
+title=Property manager
+plural=property managers
+codes=ISCO-08 1439, 3334; O*NET-SOC 11-9141.00; SOC 2020 1251; ROME C1501, C1502.
+img=property-manager-cellar
+caption=A property manager and a plumber look for the source of a leak.
+paycap=Pay of a property manager at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.
+@@ledger
+S | UK-NCS-EO | National Careers Service (England), Estates officer | https://nationalcareers.service.gov.uk/job-profiles/estates-officer
+S | UK-NCS-HO | National Careers Service (England), Housing officer | https://nationalcareers.service.gov.uk/job-profiles/housing-officer
+S | US-ONET-119141 | O*NET OnLine, 11-9141.00 Property, Real Estate, and Community Association Managers (updated 2026) | https://www.onetonline.org/link/details/11-9141.00
+S | US-HANO | Housing Authority of New Orleans, Assistant Property Manager, job announcement of 4 August 2026 | https://www.hano.org/wp-content/uploads/Assistant-Property-Manager.pdf
+S | FR-SP-SYN | Service Public, Syndic de copropriété (F2608), 8 July 2026 | https://www.service-public.gouv.fr/particuliers/vosdroits/F2608
+S | FR-RNCP42881 | France compétences, RNCP 42881, Gestionnaire de parcs immobiliers (level 6) | https://www.francecompetences.fr/recherche/rncp/42881/
+S | NL-MAG-VB | Magnet.me, Work-on, Allround vastgoedbeheerder Tilburg, July 2026 | https://magnet.me/nl-NL/vacature/1060292/allround-vastgoedbeheerder-tilburg
+R | uk-what | England, estates officer, tasks: tenancy applications and agreements; sets and reviews rents; negotiates with suppliers and service firms; organises building repairs, cleaning and recycling; works closely with owners; analyses financial data and manages a budget; reports to senior managers; building and environmental rules | text | text | UK-NCS-EO
+R | uk-week | England, the same: hours a week; evenings for events or appointments; pay a year of beginners; of the experienced | 38--40; 27000; 55000 | hours; GBP; GBP | UK-NCS-EO
+R | uk-route | England, the same, ways in: degree or higher diploma in facilities management, surveying, construction management or building services; apprenticeships of level 3 or 4 of about two years; direct entry from building services or surveying; later estates manager, or rural estates, housing associations, heritage sites, health service buildings | 3; 4; 2 | level; level; years | UK-NCS-EO
+R | uk-ho | England, housing officer: allocates homes and explains the rules of the tenancy; inspects; helps with rent payments and arrears; deals with anti-social behaviour and breaches; works with social services; pay a year from; to; may start as a housing or administration assistant; calm in stressful situations; background checks | 23000; 35000 | GBP a year | UK-NCS-HO
+R | us-what | United States, property managers, tasks: oversee operation, maintenance and improvement of properties; direct the collection of rents and the payment of insurance, tax and expenses; plan repairs; budgets and financial reports; bids of contractors; meetings with owners' boards and committees, disputes between neighbours; complaints; leases; rents compared with the market | text | text | US-ONET-119141
+R | us-what2 | United States, the same: inspect grounds and equipment routinely; clean common areas, change light bulbs and make small repairs; market empty space; contact with insurers, fire and police departments; show homes to prospective tenants | text | text | US-ONET-119141
+R | us-week | United States, the same: more than 40 hours a week; 40 hours | 59; 41 | % of workers | US-ONET-119141
+R | us-ctx | United States, the same: a lot of freedom to decide; electronic mail every day; conversations face to face every day; telephone every day; time pressure every day; every week; outdoors every day; in a vehicle every day | 52; 100; 81; 74; 15; 41; 19; 19 | % of workers | US-ONET-119141
+R | us-conf | United States, the same: conflicts every day; every week; every month; unpleasant, angry or rude people once a month or more | 11; 19; 41; 68 | % of workers | US-ONET-119141
+R | us-edu | United States, the same, education asked of a new hire: bachelor's degree; two-year degree; some college | 48; 22; 15 | % of answers | US-ONET-119141
+R | us-hano | New Orleans, public housing, assistant property manager, 2026: pay a year; two-year degree in property, business or finance, two years of experience preferred; certificate for public housing within one year and for homes with tax credits within six months; driving licence | 50000; 64300; 2; 2; 1; 6 | USD; USD; years; years; year; months | US-HANO
+R | us-hano-w | New Orleans, the same, tasks: supervises a team of leasing specialists; checks applicants; files of tenants and yearly renewal; inspections and contractors; complaints; papers for evictions for cause or unpaid rent, court hearings; measured by empty homes, repairs done, rent collected and time until a home is let again | text | text | US-HANO
+R | fr-syn | France, every building with several owners must have a syndic; a professional one needs the professional card with the mention syndic, a financial guarantee and liability insurance; chosen by a vote of the owners with an absolute majority after a comparison of offers | 3 | conditions | FR-SP-SYN
+R | fr-syn-w | France, syndic, tasks: draft budget and its vote each year; separate accounts; collection of charges, unpaid ones too; bank account in the name of the owners within three months; yearly general meeting, called, attended and minuted; upkeep, cleaning, lift, fire safety, urgent works; insurance; record book; hires the caretaker; represents the owners in court | 3 | months | FR-SP-SYN
+R | fr-rncp | France, certificate Gestionnaire de parcs immobiliers, level 6 (three years after the baccalauréat): entry with a baccalauréat, into the second or third year with studies in property; new mandates, leases and renewals, owners and tenants, energy works, mediation, co-ownership | 6; 3 | level; years | FR-RNCP42881
+R | us-hano-f | New Orleans, the same: checks of credit and criminal records before the lease; verification of employment, income and household size; yearly renewal of the certificate of each tenant | 1 | year | US-HANO
+R | fr-rncp-w | France, the same certificate, abilities: searches for new mandates for management, letting or the office of syndic; interviews owners on needs; estimates the rent of homes, shops and industrial buildings; advises owners on sale, energy works and their finance; mediation between owner, tenants and building firms to prevent disputes; posts: head of letting, manager of a set of rented homes, syndic, technical manager of a site | text | text | FR-RNCP42881
+R | nl-ad | Netherlands, advertisement of July 2026, vastgoedbeheerder in Tilburg: pay a month from; to; one to five years of experience; higher professional education or that level; driving licence; tenants and owners, maintenance, repairs, fire safety inspections with the municipality, handing over of keys, leases and invoices; staff can be reached day and night for urgent cases; experience in property welcome, not required; 25 days of leave; a team of four | 3000; 3300; 1; 5; 25; 4 | EUR a month; EUR a month; years; years; days; persons | NL-MAG-VB
+R | uk-move | England, estates officer: public bodies often hire commercial firms for the work on their estates, so there may be moves between the private and the public sector | text | text | UK-NCS-EO
+S | SA-REGA-FAQ2 | Real Estate General Authority, frequently asked questions | https://rega.gov.sa/en/contact-us/frequently-asked-questions/
+R | sa-firm | Saudi Arabia, licence FAL for the management of properties is given to establishments, which then manage administrative and financial matters of properties for others; another licence covers facilities, that is the technical matters | 2 | licences | SA-REGA-FAQ2
+R | fr-est | Estimate, France, cadres in property management for families (bizapay:fr-ap-imm): lowest tenth; up to the median; median; median at 35 to 45 | 37000; 37000--50000; 50000; 51000 | EUR a year | B10-SHARED
+R | nl-est | Estimate, Netherlands: ends of an advertisement (propman:nl-ad), then scale 8 of the central government after five and ten years (bizapay:nl-rijk-8) | 3000; 3300; 3741.48; 4457.77 | EUR a month | B10-SHARED
+R | es-sal | Spain, agreement for property firms (bizapay:es-inmo; bizapay:es-inmo-tri): clerk of first rank; the same with the extra for three years; then estimates, technician with a middle degree with the extra for three years; for nine years | 19396.14; 19821.79; 24037.75; 24872.71 | EUR a year | B10-SHARED
+R | pt-est | Estimate, Portugal, guide without years for technical consultants in property (bizapay:pt-ad-tec): least in Porto; first third; two thirds; most in Lisbon | 26000; 34000; 42000; 50000 | EUR a year | B10-SHARED
+R | in-est | Estimate, India: legal minimum for graduates in Delhi (bizapay:in-dl), twelve months; basic pay of the grades E1, E2 and E3 in a state-owned company (bizapay:in-aycl), twelve months, allowances not included | 292272; 480000; 600000; 720000 | INR a year | B10-SHARED
+R | id-est | Estimate, Indonesia, guide for office administrators (bizapay:id-kk-adm): first year; second; 3 to 5 years; then specialist in administration (bizapay:id-kk-adms) | 3000000--5000000; 4000000--6000000; 5500000--8000000; 8000000--12000000 | IDR a month | B10-SHARED
+R | sa-est | Estimate, Saudi Arabia, guide for specialists in human resources (bizapay:sa-zen-hrs), assumed for property managers: least; between least and median; median; most | 7000; 8500; 10000; 15000 | SAR a month | B10-SHARED
+R | us-est | Estimate, United States: percentiles of property managers, placed by bizapay:place (bizapay:us-119141) | 41010; 50720; 69990; 97910 | USD a year | B10-SHARED
+R | uk-est | Estimate, United Kingdom: percentiles of property, housing and estate managers, placed by bizapay:place (bizapay:uk-1251) | 27133; 33255.60; 43767.50; 59611.90 | GBP a year | B10-SHARED
+@@pay
+fr ;; year ;;  ;; 2026 ;; total ;; E ;; 37000|37000-50000|50000|51000 ;; :fr-est bizapay:fr-ap-imm ;; Property managers of \loc{cadre} rank, 2026, bonus included. ;; Apec 2026, property management, lowest tenth|Apec 2026, up to the median|Apec 2026, median|Apec 2026, median at 35 to 45
+nl ;; month ;; 12 ;; 2026 ;; base ;; E ;; 3000|3300|3741.48|4457.77 ;; :nl-est :nl-ad bizapay:nl-rijk-8 ;; Advertisement for one to five years of experience, then a scale of the central government, without the 8\,\% holiday allowance. ;; advertisement, lower end|advertisement, upper end|government scale 8, after five years|government scale 8, after ten years
+es ;; year ;;  ;; 2026 ;; base ;; A,A,E,E ;; 19396.14|19821.79|24037.75|24872.71 ;; :es-sal bizapay:es-inmo bizapay:es-inmo-tri ;; Agreement for property firms, clerk of first rank, then technician with a middle degree, least pay. ;; ||agreement, technician with a middle degree, three years of service|the same, nine years of service
+pt ;; year ;;  ;; 2026 ;; base ;; E ;; 26000|34000|42000|50000 ;; :pt-est bizapay:pt-ad-tec ;; Recruiter's guide for technical consultants in property, which gives no years. ;; Adecco guide, least|Adecco guide, first third of the range|Adecco guide, two thirds of the range|Adecco guide, most
+br ;; month ;; 13 ;; 2026 ;; base ;; G ;; 2500-3150|3150-4650|4650-5500|4650-5500 ;; bizapay:br-emp-gerente-de-condominio ;; Job board's guide of 2026 for the \loc{gerente de condomínio}: junior, pleno, senior.
+in ;; year ;;  ;; 2026 ;; base ;; E ;; 292272|480000|600000|720000 ;; :in-est bizapay:in-dl bizapay:in-aycl ;; Legal minimum for graduates, then officers in the administration of a state-owned company, basic pay. ;; legal minimum for graduates in Delhi|state-owned company, grade E1|state-owned company, grade E2|state-owned company, grade E3
+id ;; month ;; 12 ;; 2026 ;; base ;; E ;; 3000000-5000000|4000000-6000000|5500000-8000000|8000000-12000000 ;; :id-est bizapay:id-kk-adm bizapay:id-kk-adms ;; Pay guide of an HR software firm for office administrators, 2026. ;; guide, office administrator, first year|guide, office administrator, second year|guide, office administrator, 3 to 5 years|guide, specialist in administration
+sa ;; month ;; 12 ;; 2025 ;; base ;; E ;; 7000|8500|10000|15000 ;; :sa-est bizapay:sa-zen-hrs ;; Payroll firm's guide of 2025 for specialists in an office function. ;; guide, HR specialist, least|guide, between least and median|guide, HR specialist, median|guide, HR specialist, most
+us ;; year ;;  ;; 2025 ;; base ;; E ;; 41010|50720|69990|97910 ;; :us-est bizapay:us-119141 bizapay:place ;; National wages of property and community association managers, 2025. ;; lowest tenth|lowest quarter|median|highest quarter
+uk ;; year ;;  ;; 2025 ;; total ;; E ;; 27133|33255.6|43767.5|59611.9 ;; :uk-est bizapay:uk-1251 bizapay:place ;; National earnings of property, housing and estate managers in full-time jobs, 2025. ;; lowest tenth|lowest quarter|median|highest quarter
+@@people
+orderly, hard to provoke and used to saying no; both reasoning scores a little above the average adult.
+27/68/47, 52/88/72, 40/80/61, 31/73/52, 17/56/35
+106 12 107 12
+@@prompt
+The brick-vaulted cellar corridor of an old apartment house, warm light of a bare bulb, bicycles and wooden compartments along the wall: a property manager, a man of about fifty with a South Indian face, grey moustache, reading glasses pushed up on the forehead and a dark-green quilted jacket, points a torch at a wet pipe under the ceiling;
+beside him a plumber, a young woman with short red hair and blue overalls, stands on a small ladder with a wrench, and an old tenant in slippers and a cardigan watches from the foot of the stone stairs.
+Realistic; ordinary natural faces, not any real people, no readable text, no screens, no logo.
+@@glance
+The job::Looks after buildings for their owners: tenants, rents, repairs, contracts and accounts. ## :us-what :uk-what
+Route in::Degree or apprenticeship in property or business, or years as an assistant in an office. ## :uk-route :fr-rncp :uk-ho
+Licence::In France a professional card for the firm that manages a building of several owners; in Saudi Arabia a licence for the firm. ## :fr-syn bizart:sa-fal
+Pay::From {{id,0,low}} a year (Indonesia) to {{fr,0,high}} (France) at entry; from {{id,10,low}} (Indonesia) to {{us,10,high}} (US) after ten years. ## :id-est :fr-est :us-est
+Hours::38 to 40 a week in England, with meetings in the evening; more than 40 for most in America. ## :uk-week :us-week
+Status::Employee of a management firm, a housing association, a public body or an owner. ## :uk-route :us-hano
+@@job
+A property manager keeps buildings in order for people who own them and do not look after them themselves. One manager is responsible for many homes, offices or shops at the same time. ## :us-what :uk-what
+* Tenants:: applications, leases, renewals and the return of the keys. ## :uk-what :nl-ad
+* Rent:: the amount, its collection and the letters when it does not come. ## :uk-what :us-what
+* Repairs:: offers of several firms, the order, a look at the finished work. ## :us-what
+* Rounds:: roof, stairs, lift, heating and grounds at fixed times. ## :us-what2
+* Accounts:: a budget for each building and a report to the owner. ## :us-what
+* Disputes:: noise, bicycles in the hall, a neighbour's dog. ## :us-what :uk-ho
+P What separates it from its neighbours:: The letting agent (\cref{ch:letting-agent}) finds a tenant and then leaves. The facilities manager (\cref{ch:facilities-manager}) serves the people who work in a building. The asset manager (\cref{ch:real-estate-asset-manager}) decides for the owner whether to keep, improve or sell it. ## :us-what :uk-what
+P Buildings with many owners:: In France every house whose flats belong to different people must have a \loc{syndic}, who carries out what the owners have decided. The \loc{syndic} draws up the budget, keeps separate accounts, collects the charges and calls the general meeting once a year. The owners elect this person or firm by an absolute majority, after a comparison of several offers. ## :fr-syn :fr-syn-w
+P Water, fire, lift:: The same authorities list upkeep, cleaning, the lift, fire safety and urgent works. In an emergency the \loc{syndic} orders the repair at once and informs the owners afterwards. The manager also takes out the insurance of the building, reports damage and hires the caretaker. ## :fr-syn-w
+P Public housing:: English housing officers allocate homes, explain the rules and help tenants who are behind with the rent. They work with social services and deal with anti-social behaviour. In New Orleans a manager is measured by the number of empty homes, by repairs done, by the rent collected and by the time until a home is let again. ## :uk-ho :us-hano-w
+P Choosing tenants:: In the public housing of New Orleans the assistant manager supervises the interviews, the check of income, credit and criminal records, and the signing of the lease. The files are checked again every year, because the right to a home there depends on income. ## :us-hano-w :us-hano-f
+P New orders:: Management firms also have to win owners. The French certificate begins with the search for new mandates and with the interview of an owner, and it asks the candidate to estimate the rent of a home, a shop or a hall. Later the manager advises the same owner on a sale, on energy works and on how to pay for them. ## :fr-rncp-w
+P When rent is not paid:: Reminders and an agreement on payments come first. Later the manager prepares the papers for an eviction and may have to appear in court. ## :us-hano-w :uk-ho
+@@day
+P Eight o'clock:: The property manager listens to the messages of the night. Water has come through a ceiling on the third floor. ## :nl-ad :us-what
+P Half past eight:: In the cellar with the plumber. The pipe is older than the plan of the house. Two flats will be without water until noon, and a notice goes up in the hall. ## :us-what2 :fr-syn-w
+P Eleven o'clock:: Three offers for a new roof lie side by side. The cheapest one leaves out the scaffolding. ## :us-what
+P One o'clock:: A tenant moves out. The manager walks through the rooms with a list, reads the meters and takes the keys. ## :nl-ad
+P Three o'clock:: Unpaid charges of the quarter. One owner has died, and the letters have to go to the heirs. ## :fr-syn-w
+P Seven in the evening:: General meeting in a school hall. Forty owners, eleven items on the paper, an hour and a half on the colour of the front door. ## :fr-syn-w :us-what
+@@routes
+Studies in property or business lead to the post, and so do years as an assistant in a management office. ## :uk-route :uk-ho :fr-rncp
+@@routemap
+\node[box] (sch) at (0,1.4) {Secondary\\ school};
+\node[box] (deg) at (3.7,2.6) {Studies: property,\\ surveying, business};
+\node[box] (app) at (3.7,1.2) {Apprenticeship,\\ about 2 years};
+\node[box] (ass) at (3.7,-0.2) {Housing or\\ office assistant};
+\node[box] (jun) at (7.6,1.4) {Assistant\\ property manager};
+\node[box] (pm) at (11.4,1.4) {Property\\ manager};
+\draw[->, omCard] (sch) -- (deg); \draw[->, omCard] (sch) -- (app); \draw[->, omCard] (sch) -- (ass); \draw[->, omCard] (deg) -- (jun); \draw[->, omCard] (app) -- (jun); \draw[->, omCard] (ass) -- (jun); \draw[->, omCard] (jun) -- (pm);
+CAP The usual ways to the post.
+IDS :uk-route :uk-ho :us-hano :fr-rncp
+@@table
+fr ;; \loc{Gestionnaire de parcs immobiliers} (manager of properties), level 6, or \loc{BTS Professions immobilières} ;; 2--3 ;; card of the firm for management and for \loc{syndic} ;; :fr-rncp :fr-syn bizart:fr-immo
+nl ;; \loc{hbo} (higher professional education) or that level ;; 4 ;; none asked in the advertisement ;; :nl-ad
+es ;; degree, higher or middle, for the technical grades of the agreement ;; 3--4 ;; no national rule read ;; bizapay:es-inmo
+pt ;; none named by the guide ;; -- ;; none found ;; bizapay:pt-ad-tec
+br ;; \loc{Administração} (business administration) ;; 4 ;; entry as a broker for those who let homes ;; bizapay:br-vag-gerente-de-condominio bizart:br-cor
+in ;; none named ;; -- ;; none found for management alone ;; bizapay:in-aycl
+id ;; none named by the guide ;; -- ;; none found ;; bizapay:id-kk-adm
+sa ;; none named by the authority ;; -- ;; licence \loc{FAL} for the management of property, for firms ;; bizart:sa-fal :sa-firm
+us ;; bachelor's or two-year degree ;; 2--4 ;; certificates for public housing ;; :us-edu :us-hano
+uk ;; degree, higher diploma or apprenticeship of level 3 or 4 ;; 2--3 ;; the agency joins a complaints scheme ;; :uk-route bizart:uk-red
+@@moving
+P Moving between countries:: Tenancies, shared buildings and evictions follow national law. A French card or an American certificate for public housing has no use elsewhere. In Saudi Arabia the manager of an owners' association must be a Saudi, and the management of property for others needs a licence, which is given to firms only. ## bizart:sa-re :sa-firm :fr-syn :us-hano
+@@study
+In the American survey 48\,\% name a bachelor's degree as the education of a new hire, 22\,\% a two-year degree and 15\,\% some college. ## :us-edu
+P United Kingdom:: Degrees and higher diplomas in surveying, construction management or facilities management take one to three A levels. Apprenticeships of level 3 or 4 last about two years. Housing offices also take assistants without a degree and train them, after a background check. ## :uk-route :uk-ho
+P France:: A certificate of level 6 trains managers of rented homes and of shared buildings over three years after the baccalauréat; people with two years of studies in property enter in the third. The subjects run from new mandates and leases to energy works and mediation. ## :fr-rncp
+P United States:: New Orleans asked in 2026 for a two-year degree in property, business or finance and preferred two years of experience as an assistant. New staff must pass a certificate for public housing within a year and another one, for homes built with tax credits, within six months. ## :us-hano
+P Netherlands:: A firm in Tilburg asked for higher professional education or that level, experience with customers and a driving licence. Experience in property was welcome, but not required. ## :nl-ad
+P Brazil:: Most managers of residential buildings on a job board studied business administration. Before this work 19\,\% were administrative assistants and 9\,\% building managers; 54\,\% are women. ## bizapay:br-vag-gerente-de-condominio
+@@measure
+Years are counted from the first post in the management of property. The British and American figures are national earnings, placed on the years by a rule of this book, and the French ones are those of managers of \loc{cadre} rank. Brazil has a guide with years. Spain shows the least pay of an agreement, the Netherlands an advertisement and then a government scale. No figure for property managers was found in India, Indonesia and Saudi Arabia, where the pay of administrative staff was assumed; the Portuguese range belongs to technical consultants in property. Figures marked \textsf{E} are estimates; all are for full-time work, before tax. ## :uk-est :us-est :fr-est bizapay:br-emp-gerente-de-condominio :es-sal :nl-est :in-est :id-est :sa-est :pt-est
+@@payx
+P France:: Half of the managers for family property earned more than \eur{50000} in 2026 with bonus; a tenth had less than \eur{37000} and a tenth more than \eur{79000}. After the age of 45 the median was \eur{55000}. ## bizapay:fr-ap-imm
+P United Kingdom:: The median of property, housing and estate managers was \gbp{43767} in 2025. The careers service names \gbp{27000} to \gbp{55000} for estates officers and \gbp{23000} to \gbp{35000} for housing officers. ## bizapay:uk-1251 :uk-week :uk-ho
+P United States:: A tenth earned less than \usd{41010} in 2025 and a tenth more than \usd{139680}. Assistants in the public housing of New Orleans were offered \usd{50000} to \usd{64300}. ## bizapay:us-119141 :us-hano
+P Brazil:: The guide gives \brl{2500} to \brl{3150} a month in the first two years and \brl{4650} to \brl{5500} after five. ## bizapay:br-emp-gerente-de-condominio
+P Spain:: The agreement pays an extra for years of service, \eur{425.65} a year after three and \eur{1260.61} after nine. ## bizapay:es-inmo-tri
+P Netherlands:: The firm in Tilburg offered \eur{3000} to \eur{3300} a month to people with one to five years of experience, with 25 days of leave. ## :nl-ad
+@@cond
+* Hours::: 38 to 40 a week in England; 59\,\% of American managers work more than 40. ## :uk-week :us-week
+* Evenings::: meetings of owners and appointments with tenants. ## :uk-week :fr-syn-w
+* Urgent cases::: the Dutch firm can be reached day and night. ## :nl-ad
+* Outdoors and on the road::: 19\,\% of American managers every day. ## :us-ctx
+P Angry people:: Two thirds of American managers deal with unpleasant or angry people once a month or more. Conflicts come every day for 11\,\%, every week for 19\,\% and every month for 41\,\%. The English careers service asks for calm in stressful situations. ## :us-conf :uk-ho
+P Money of others:: Rents and charges belong to the owners. In France they have to be paid into a bank account in the name of the owners, opened within three months, and the firm needs a financial guarantee in case money is lost. ## :fr-syn-w :fr-syn
+P A day of messages:: Every American manager in the survey writes electronic mail every day, 81\,\% talk with people face to face and 74\,\% are on the telephone. Time is short every day for 15\,\% and every week for another 41\,\%. ## :us-ctx
+P Between two sides:: Tenants want repairs, owners want low costs, and both telephone the same person. The French certificate asks for mediation between owner, tenant and building firm, so that a dispute does not end in court. ## :fr-rncp-w :us-what
+P A small team:: In the Tilburg firm four people look after a set of buildings, from the lease and the invoice to the fire inspection with the municipality. The advertisement speaks of a telephone and a laptop, and of regular visits to the buildings by car. ## :nl-ad
+P Freedom:: About half have a lot of freedom to decide. The owner sets the budget, and larger works in a French house need a vote. ## :us-ctx :fr-syn-w
+@@leads0
+The number of buildings grows first, then the number of staff. ## :uk-route :us-hano-w
+@@leadmap
+\node[role] (ass) at (0,0) {Assistant\\ manager};
+\node[role] (pm) at (3.7,0) {Property\\ manager};
+\node[role] (sen) at (7.4,0) {Senior or\\ estates manager};
+\node[role] (hea) at (11.1,0) {Head of\\ management};
+\node[lat] (fac) at (1.8,-2.6) {Facilities\\ management};
+\node[lat] (ass2) at (5.5,-2.6) {Asset\\ management};
+\node[lat] (own) at (9.2,-2.6) {Own firm};
+\draw[->, omCard] (ass) -- (pm); \draw[->, omCard] (pm) -- (sen); \draw[->, omCard] (sen) -- (hea);
+\draw[->, omCard, dashed] (pm.south) -- (3.7,-1.6) -| (fac.north); \draw[->, omCard, dashed] (3.7,-1.6) -| (ass2.north); \draw[->, omCard, dashed] (sen.south) -- (7.4,-1.6) -| (own.north);
+CAP Solid: the ladder in a management firm; dashed: other fields.
+IDS :uk-route :us-hano bizart:fr-immo
+@@leads
+P Senior posts:: In New Orleans the assistant works under a senior property manager and already leads a team that lets homes. In England the estates officer can become estates manager. ## :us-hano-w :uk-route
+P Special fields:: Rural estates, housing associations, heritage sites and the buildings of the health service have managers of their own. Because public bodies often give this work to private firms, people move between the two. ## :uk-route :uk-move
+P Assets and energy:: The French certificate leads to posts such as manager of a set of rented homes, head of letting or technical manager of a site. Energy works in old houses are part of its subjects, from the plan to the finance. ## :fr-rncp-w
+P Own firm:: In France this needs the professional card for management or for the office of \loc{syndic}, a financial guarantee and insurance; a diploma of three years or years of work in the trade open the way to the card. ## :fr-syn bizart:fr-immo bizart:fr-immo-exp
+@@related
+* Letting agent:: (\cref{ch:letting-agent}), who finds the tenants and draws up the lease. ## :us-what
+* Facilities manager:: (\cref{ch:facilities-manager}), who runs the services of a workplace. ## :uk-route
+* Real estate asset manager:: (\cref{ch:real-estate-asset-manager}), who speaks for the owner of many buildings. ## :uk-what

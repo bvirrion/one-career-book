@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,O,total,primtea:fr-insee,"Specialised primary-school teacher in charge of a sector: usual pay band of primary-school teachers by age (27 to 34 at first, 35 to 46 later), premium not counted.",
+fr,2-3,30000,34999,year,,2023,O,total,primtea:fr-insee,,
+fr,5,35000,39999,year,,2023,O,total,primtea:fr-insee,,
+fr,10,35000,39999,year,,2023,O,total,primtea:fr-insee,,
+nl,0,4685,4685,month,12,2026,A,base,speccoo:nl-lc,"Agreement of primary education, scale LC from step 6, a step a year.",
+nl,2-3,5200,5492,month,12,2026,A,base,speccoo:nl-lc,,
+nl,5,6147,6147,month,12,2026,A,base,speccoo:nl-lc,,
+nl,10,6509,6509,month,12,2026,A,base,speccoo:nl-lc,,
+es,0,35369.74,35369.74,year,,2026,S,base,speccoo:es-calc,"State teacher in Castile and León with a role of coordination, without a supplement for it.",
+es,2-3,36938.64,36938.64,year,,2026,S,base,speccoo:es-calc,,
+es,5,37524.60,37524.60,year,,2026,S,base,speccoo:es-calc,,
+es,10,38696.52,38696.52,year,,2026,S,base,speccoo:es-calc,,
+pt,0,1967.25,1967.25,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,"The one scale of all state teachers, from the second step.",
+pt,2-3,1967.25,2130.01,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,5,2130.01,2130.01,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,10,2254.47,2254.47,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+br,0,5130.63,5130.63,month,13,2026,S,base,humasel:br-salv-pay,"Pedagogical coordinator of the city of Salvador, 40 hours, at the starting pay of a teacher; the allowance of 20~\% is left out.",
+br,2-3,5130.63,5130.63,month,13,2026,E,base,speccoo:br-est-2-3 humasel:br-salv-pay,,"starting pay, no step yet"
+br,5,5643.69,5643.69,month,13,2026,E,base,speccoo:br-est-5 humasel:br-salv-pay humapay:br-nit-ped,,"10 % more after five years, as in the scale of Niterói"
+br,10,6208.06,6208.06,month,13,2026,E,base,speccoo:br-est-10 humasel:br-salv-pay humapay:br-nit-ped,,"10 % more after five and again after ten years, as in the scale of Niterói"
+in,0,52000,52000,month,12,2026,E,base,speccoo:in-est-0 scipay:in-l7 humapay:in-kvs-pay,"Special educator of the central schools, level 7, from the sixth cell, a cell a year.","scale of a special educator of the central schools, the nearest post"
+in,2-3,55200,55200,month,12,2026,E,base,speccoo:in-est-2-3 scipay:in-l7,,"scale of a special educator of the central schools, the nearest post"
+in,5,60400,60400,month,12,2026,E,base,speccoo:in-est-5 scipay:in-l7 humapay:in-kvs-pay,,"scale of a special educator of the central schools, the nearest post"
+in,10,70000,70000,month,12,2026,E,base,speccoo:in-est-10 scipay:in-l7,,"sixteenth cell, five yearly increments of 3 % on the eleventh"
+id,0,2964000,2964000,month,12,2024,E,base,speccoo:id-est-0 teach:id-3a-mkg5,"Civil-service teacher with a degree, basic pay after five years of teaching; certified teachers add an allowance equal to the basic pay.","civil-service basic pay, grade III/a after five years"
+id,2-3,3089300,3089300,month,12,2024,E,base,speccoo:id-est-2-3 scipay:id-pns3,,grade III/b
+id,5,3390500,3390500,month,12,2024,E,base,speccoo:id-est-5 scipay:id-pns3,,grade III/b with ten years of service
+id,10,3533900,3533900,month,12,2024,E,base,speccoo:id-est-10 scipay:id-pns3,,grade III/c with ten years in the scale
+sa,0,10570,10570,month,12,2026,E,base,speccoo:sa-est-0 humapay:sa-prac humasel:sa-move,"Practitioner with a degree in education, from level 2, one step a year.","general scale of education staff, the job is not named"
+sa,2-3,11610,12130,month,12,2026,E,base,speccoo:sa-est-2-3 humapay:sa-prac humasel:sa-move,,"general scale of education staff, the job is not named"
+sa,5,13170,13170,month,12,2026,E,base,speccoo:sa-est-5 humapay:sa-prac humasel:sa-move,,"general scale of education staff, the job is not named"
+sa,10,15770,15770,month,12,2026,E,base,speccoo:sa-est-10 humapay:sa-prac,,"five more steps of 520 on level 3, the size of the steps on level 2"
+us,0,47980,47980,year,,2025,E,base,speccoo:us-est-0 speccoo:us-nat,"National wages of all instructional coordinators, a wider group, beginners included.",national percentile placed on the years by this book: lowest tenth
+us,2-3,60780,60780,year,,2025,E,base,speccoo:us-est-2-3 speccoo:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,77440,77440,year,,2025,E,base,speccoo:us-est-5 speccoo:us-nat,,national percentile placed on the years by this book: median
+us,10,98820,98820,year,,2025,E,base,speccoo:us-est-10 speccoo:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,50591,50591,year,,2026,S,total,speccoo:uk-calc teach:uk-tlr-26,"England outside London: teacher's scale from M6, then the upper range, plus a responsibility payment.",
+uk,2-3,52785,52785,year,,2026,S,total,speccoo:uk-calc teach:uk-tlr-26,,
+uk,5,56486,56486,year,,2026,S,total,speccoo:uk-calc teach:uk-tlr-26,,
+uk,10,56486,61748,year,,2026,S,total,speccoo:uk-calc teach:uk-tlr-26,,

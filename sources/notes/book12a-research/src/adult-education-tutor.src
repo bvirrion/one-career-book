@@ -1,0 +1,89 @@
+H adult-education-tutor | adultut | Adult education tutor | ISCO-08 2359, 2353; O*NET-SOC 25-3011.00; SOC 2020 2319; PCS-ESE 423B | teacher.md (teach), language-teacher.md (langtea), study-12a-teachpay.md (humapay), study-12a-teachsel.md (humasel), study-us-bls-9-14.md (bls)
+M class | A tutor helps a student with a sheet of sums in an evening class.
+G The job | Teaches adults reading, writing, arithmetic, everyday computer use and school subjects they missed. | adultut:uk-ncs, adultut:us-tasks, adultut:br-pr
+G Route in | A teaching qualification or a degree with a course on teaching adults; many come from another job. | adultut:uk-route, adultut:fr-who, adultut:nl-qual
+G Licence | None as a rule; state schools and colleges ask for a teaching qualification. | adultut:nl-qual, adultut:es-cond, adultut:uk-route
+G Pay | From \usd{2029} a year (Indonesia) to \usd{52354} (the Netherlands) at the start; after ten years, from \usd{2369} to \usd{75202}. | teach:id-3a, teach:id-3a-mkg10, humapay:nl-mbo
+G Hours | 35 to 40 a week at full time, often fewer; many lessons in the evening. | adultut:uk-ncs, adultut:us-ctx
+G Status | Employee of a town, a college or an association, often part time or paid by the hour. | adultut:uk-wor, adultut:uk-med, adultut:nl-ams
+S The job
+X An adult education tutor teaches people who left school long ago or never finished it. The subjects are reading and writing, arithmetic, the use of a computer and the programme of the school certificates. Some students want a better job, others wish to help their children with homework. | adultut:uk-ncs, adultut:us-tasks, adultut:uk-med, adultut:br-pr
+P The first interview. | Before the course the tutor finds out what the student can already do. A short test and a talk about the student's aims lead to a plan of learning with small steps. | adultut:uk-ncs, adultut:us-tasks
+P Mixed groups. | Students of different ages and levels sit in the same room. The Amsterdam college hands its tutors ready-made material and asks them to adapt it to a mixed group. Teaching goes back and forth between the whole group and single students. | adultut:uk-ncs, adultut:us-tasks, adultut:nl-ams
+P Material from daily life. | The Amsterdam college asks for language that can be used at once, not for rules out of a grammar book. Its course is about how to look for work, and its students are adults who want to find a job sooner. | adultut:nl-ams, adultut:us-tasks
+P School certificates. | In Brazil adults make up for the lower secondary level in two years and for the upper level in one and a half. The state of Paraná had about 35,800 such students in 2026. English tutors prepare for certificates in English and mathematics. | adultut:br-pr, adultut:uk-wor
+P Recognising what people know. | Portuguese Qualifica centres first look at what adults have learnt at work and in life. The part that is missing for a diploma is then taught in courses. | adultut:pt-qual
+P Encouragement. | Worcestershire's tutors work with students from 16 to 24 whose schooling was interrupted. They build up confidence as well as knowledge. American tutors, too, list it among their tasks to encourage students to go on learning. | adultut:us-tasks, adultut:uk-wor
+P Records. | The tutor marks homework, prepares tests and keeps the records which the law requires for every student. | adultut:us-tasks, adultut:uk-ncs
+P How many need it. | In France one person in ten has great difficulty with reading, writing and arithmetic after going to school in the country. That is 3.7 million people. | adultut:fr-illit
+P Volunteers. | In India volunteers do most of this work: more than 5.22 million of them teach about 40.3 million registered learners. English tutors guide volunteers who help in class. | adultut:in-ullas, adultut:uk-ncs
+P Neighbouring jobs. | The language teacher teaches a foreign language to paying students or pupils. The vocational teacher teaches a trade, and the private tutor teaches one pupil at a time at home. | langtea:uk-job, vocatea:uk-job
+W
+S A working day
+P Eleven o'clock. | The tutor prepares the lessons of the day at the centre. A worksheet on percentages is rewritten with prices from the leaflet of a supermarket. | adultut:uk-ncs, adultut:us-tasks
+P One o'clock. | First interview with a new student, a cleaner of forty-six. She reads slowly and wants to pass the test for a driving licence, so they choose a reading group twice a week. | adultut:uk-ncs
+P Two o'clock. | Arithmetic group with nine students. Two of them work on a computer, and a volunteer helps a man who has forgotten his glasses. | adultut:uk-ncs, adultut:uk-med
+P Four o'clock. | The tutor enters the attendance, marks a pile of short texts and rings up a student who has missed three lessons. | adultut:us-tasks
+P Six o'clock. | Reading group after work. The students read a letter from a landlord aloud, look up the hard words and write an answer together. | adultut:uk-ncs, adultut:uk-med
+P Half past eight. | End of the lesson. One student stays behind to ask about the course for the next level, and the tutor writes down the date of the information evening. | adultut:us-tasks, adultut:uk-med
+S Routes in
+X Two groups meet in this job: teachers who change from children to adults, and people from other trades who take a course in teaching. In France psychologists also work with adults, in guidance and assessment. | adultut:fr-who
+P England. | A graduate can take a teaching course of one year. Without a degree there is a certificate or a diploma at level 5, with a special path for literacy, arithmetic or English for newcomers, or an apprenticeship of about two years. | adultut:uk-route
+P France. | The public centres called Greta engage school teachers and people from business on the strength of their CV. The institute AFPA trains its own trainers for sixteen weeks. | adultut:fr-who
+P Netherlands. | Vocational colleges ask for a teaching qualification. Graduates from another job may start without one and earn a certificate while they teach. | adultut:nl-qual
+P Spain and Portugal. | Teachers of the public centres come from the ordinary bodies of state teachers. The Spanish authorities offer them further training for work with adults. | adultut:es-cond, adultut:es-train, adultut:pt-qual
+P Through volunteering. | The English careers service advises some hours as a volunteer in a class to find out whether the work suits. | adultut:uk-route
+D a@0,0 Degree or trade ;; b@4.2,0.9 Teacher at a school ;; c@4.2,-0.9 Volunteer or\\ assistant in class ;; d@8.4,-0.9 Course on teaching\\ adults, 1 to 2 years ;; e@12.6,0 Adult education\\ tutor ;; a.east>b.west a.east>c.west c.east>d.west b.east>e.west d.east>e.west | By way of a school (above) or from another occupation (below). | adultut:fr-who, adultut:uk-route, adultut:nl-qual
+R France | teacher or professional, then \loc{formateur d'adultes} | 16 weeks at AFPA | on the CV | adultut:fr-who
+R Netherlands | teaching degree, or degree and certificate \loc{PDG} | 1 year for graduates | application | adultut:nl-qual
+R Spain | \loc{maestro} or secondary teacher | -- | state competition | adultut:es-cond, humasel:es-clm-pri
+R Portugal | teacher, then a \loc{Centro Qualifica} | -- | through the school | adultut:pt-qual
+R Brazil | \loc{licenciatura}, then the classes of \loc{EJA} | 4 years or more | town competition | humasel:br-lic, humasel:br-salv
+R India | volunteer; teachers with a diploma or \loc{B.Ed.} | -- | registration with the programme | adultut:in-ullas
+R Indonesia | \loc{S1}, then \loc{pamong belajar} at a state centre | -- | civil-service selection | teach:id-3a
+R Saudi Arabia | teaching degree | -- | selection by the ministry | humapay:sa-prac
+R United States | bachelor's; in part of the posts a master's | 4 years | application | adultut:us-ctx, bls:adult-literacy-and-ged-teachers
+R United Kingdom | degree and teaching course, or \loc{Diploma in Teaching}, level 5 | 1--2 years | application | adultut:uk-route
+S How selective it is, and where to study
+P An open field. | The centres choose their tutors themselves, by application. Centres look at the teaching qualification and at experience with adults. The Amsterdam college wants knowledge of basic skills and of lessons for adults who read little. | adultut:nl-ams, adultut:uk-med, adultut:fr-who
+P Spain. | The way into the public centres is the competition for teachers. For primary teachers Castile-La Mancha had 174 posts in 2026; 2,271 candidates sat the tests and 870 passed both. | humasel:es-clm-pri
+P Brazil. | In Salvador 21 posts for teachers of the first years drew 2,595 candidates in 2026, or 123.57 for each post. | humasel:br-salv
+P United States. | 41~\% of the teachers of adults asked say that a new colleague needs a bachelor's, 20~\% a master's. | adultut:us-ctx
+P England. | The colleges want good school marks in English and mathematics, and experience in the subject for the diploma. | adultut:uk-route2
+T France | AFPA, training of its own trainers | 16 weeks | adultut:fr-who
+T Netherlands | Teacher training colleges, one-year course | degree in the subject | adultut:nl-qual
+T Spain | Castile-La Mancha, competition for primary teachers | 174 posts, 2,271 present (2026) | humasel:es-clm-pri
+T Portugal | 309 Qualifica centres | teachers of the schools that run them | adultut:pt-qual
+T Brazil | City of Salvador, teacher of the first years | 21 posts, 2,595 candidates (2026) | humasel:br-salv
+T India | Literacy programme ULLAS | open to all volunteers | adultut:in-ullas
+T Indonesia | Universitas Negeri Yogyakarta, primary teaching | 280 places, 4,559 applicants (2026) | humasel:id-uny-ped
+T Saudi Arabia | King Saud University and others | school marks and two national tests | teach:sa-sel-ksu
+T United States | Universities, bachelor's in any subject | -- | bls:adult-literacy-and-ged-teachers
+T United Kingdom | Colleges, diploma in teaching at level 5 | school marks in English and mathematics | adultut:uk-route2
+S Pay by experience
+E Pay before tax at full time; the years begin with the first paid teaching post. Official statistics for all trainers of adults in France, the agreement of the vocational colleges in the Netherlands, public teachers' scales in Spain, Portugal, Brazil and Indonesia, the figures of the careers service in the United Kingdom. In Brazil a full post has 24 hours a week. Many tutors are paid by the hour and earn less than the table shows. NE cells (\textsf{E}) are estimates. | Pay of an adult education tutor at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United Kingdom. | The careers service gives \gbp{26000} at the start and \gbp{36000} with experience. Worcestershire pays by the hour: \gbp{13.26} for an assistant, \gbp{14.82} for a tutor and \gbp{16.35} for a senior tutor, with 14.49~\% on top. | adultut:uk-ncs, adultut:uk-wor
+P United States. | The median is \usd{61540} a year, and the highest tenth earns more than \usd{98030}. Local school districts pay a median of \usd{63010}, private centres \usd{51870}. | bls:adult-literacy-and-ged-teachers
+P France. | Half of the trainers aged 23 to 26 earn less than a sum between \eur{24000} and \eur{25999} a year. From the age of 43 this middle value lies between \eur{30000} and \eur{34999}. | langtea:fr-insee
+P Netherlands. | Teachers of adults in vocational colleges start at \eur{3861} a month and reach \eur{5715} on the last step. | humapay:nl-mbo
+P Brazil. | Niterói pays its teachers of the first years \brl{4893.12} a month for 24 hours a week, and a tenth more after five years. | humapay:br-nit-p1, humapay:br-nit-step
+S Working conditions
+I Hours. | 73~\% of the American teachers asked work fewer than 40 hours a week. The timetable is regular for 97~\%. | adultut:us-ctx
+I Evenings. | Courses take place by day and in the evening, when students come from work. In Amsterdam a morning course runs from 9.30 to 12.30. | adultut:uk-med, adultut:nl-ams
+I Short contracts. | The Amsterdam post runs from March 2027 to the end of the school year, with 16 to 40 hours a week. Worcestershire engages its tutors by the hour, as the courses need them. | adultut:nl-ams, adultut:uk-wor
+I Several places. | A tutor may teach at two centres, in a library or a community hall and online in the same week. | adultut:uk-med, adultut:nl-ams
+I The students. | They come of their own will, and quarrels are rare: 14~\% of the American teachers have a conflict once a week. Another 19~\% have one about once a month, and 43~\% about once a year. | adultut:us-ctx2, adultut:us-tasks
+I Freedom. | 44~\% have a lot of freedom in their decisions and 35~\% some. | adultut:us-ctx
+S Where it leads
+L Volunteer,\\ assistant ; Tutor ; Senior tutor ; Head of department,\\ centre manager // 1 // Language\\ teacher ; Training\\ consultant ; Trainer of\\ teachers ; Careers\\ adviser | Steps from volunteer in class to head of department (solid) and moves to neighbouring fields (dashed). | adultut:uk-route, adultut:uk-wor, adultut:pt-qual
+P Senior tutor. | A senior tutor in Worcestershire earns \gbp{16.35} an hour instead of \gbp{14.82}. The work adds help with the planning of the programme, with checks of quality and with new colleagues. | adultut:uk-wor
+P Head of department. | With experience a tutor can lead a department or train other teachers. In France trainers of the institute AFPA also take part in the choice of the trainees and develop new courses. | adultut:uk-route
+P Freelance work. | Some teach on their own account for firms, colleges and associations. | adultut:uk-route
+P Guidance. | The 309 Portuguese Qualifica centres also need people who lead the first interview and plan the way to a diploma. | adultut:pt-qual, adultut:fr-who
+S Related careers
+C Language teacher | language-teacher | teaches foreign languages to pupils and adults.
+C Vocational teacher | vocational-teacher | teaches a trade at a college.
+C Teacher | teacher | teaches a subject to pupils of secondary schools.
+C Private tutor | private-tutor | teaches one pupil at a time.
+C Careers adviser | 12B | helps adults to choose a new occupation.
+C Social worker | 12B | supports families in difficulty.

@@ -1,0 +1,7 @@
+import re,subprocess
+t=open('/tmp/claude-1000/s/970553487341/scratchpad/book10a/apec/a26.txt',encoding='utf8').read().split('\f')
+keys=["ASSISTANAT DE DIRECTION","GESTION IMMOBILI","COMMERCIAUX DANS L'IMMOBILIER","RELATION CLIENTS","MÉTIERS DE LA COMMUNICATION","DIRECTION DE LA COMMUNICATION","RÉDACTION TECHNIQUE","PROGRAMMES IMMOBILIERS","SOCIO-ÉCONOMIQUES ET DU MARKETING","PAIE ET","FORMATION","SIRH","RECRUTEMENT ET","RESSOURCES HUMAINES","DIRECTION MARKETING","PROJET MARKETING","MARKETING DIGITAL","MARKETING","ÉDITION, TRAD","SERVICES GÉN","PRODUIT"]
+for i,p in enumerate(t):
+    m=re.search(r'LES MÉTIERS [^\n]{5,110}',p)
+    if m and any(k in p[:1500] for k in keys):
+        print('=== p',i+1,re.sub(r'\s+',' ',m[0]))

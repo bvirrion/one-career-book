@@ -1,0 +1,78 @@
+KEEP HEAD
+@cap A settlements analyst telephones a broker about a trade that has not matched.
+KEEP IMG
+G The job | Makes sure that securities and money are exchanged on the right day after a trade. %% .us-ms, .uk-t1
+G Route in | A degree in business, finance or economics; in some banks also an apprenticeship or a clerk's post. %% .us-ms, .br-inter, .tw-citi
+G Licence | Depends on the country: broker's licence in Taiwan, the _AMF_ examination for post-trade managers in France. %% .tw-citi, finalic:fr-amf
+PAY
+G Hours | Set by the cut-off times of the markets, with peaks. %% .us-kkr, .eu-hours
+G Status | Employee of a bank, broker, custodian, insurer, investment firm or commodity trader. %% .us-ms, .fr-cnp, .us-kkr, .vit
+# The job
+A settlements analyst makes sure that the two sides of a trade in securities exchange the securities and the money on the agreed day. The analyst sends the instructions, checks that both sides agree and resolves trades that fail. %% .us-ms, .uk-t1, .eu-life
+- *Instructions:* trades are instructed to custodians and settlement systems in time. %% .us-kkr, .eu-life
+- *Matching:* the instructions of buyer and seller are compared, and differences are cleared. %% .eu-life, .us-kkr
+- *Exceptions:* failing trades and breaks with counterparties are investigated. %% .us-ms
+- *Buy-ins:* traders are told about possible buy-ins of securities that have not arrived. %% .us-kkr
+- *Records:* positions are checked every day against depositories, custodians and agents. %% .us-ms, .br-inter
+- *Exposure:* amounts at risk and deadlines are watched, and urgent cases are passed on. %% .us-ms
+*What settlement is.* The settlement date is the day on which the buyer receives the securities and the seller receives the money. In the United Kingdom this happens no later than two business days after the trade. The system is called CREST and is run by Euroclear. %% .uk-t1
+*The way of an instruction.* After the trade, client and broker confirm the details to each other. Where a central counterparty clears the trade, it becomes the buyer to the seller and the seller to the buyer. The instructions then travel through a chain of custodians to the central securities depository, where they are matched and settled. Status messages travel back along the same chain. %% .eu-life
+*Difference from the neighbouring jobs.* The settlements analyst works on one stage, between the trade and the exchange of securities and money. The investment operations analyst also handles corporate actions, cash and client reports for a fund manager ({{investment-operations-analyst}}). The product controller calculates the profit or loss of the trading desk ({{product-controller}}). %% .uk-t1, inveanal:uk-sum, inveanal:uk-duties, prodcon:pt-bnp
+*Failed trades.* In the European Economic Area 7.14% of settlement instructions failed in an average month between March 2023 and February 2024. Cash penalties for late settlement came to EUR127258663 a month on average. The rates depend on the kind of security. %% .eu-fail, .eu-pen
+*In an insurance company.* A French insurer near Paris employs settlement staff for its own portfolios. They follow the instructions and their status every day and reconcile the positions with the depositary. Securities lending, repos, collateral, coupons and other corporate actions belong to the same post. Every trade settled late costs the company a penalty. %% .fr-cnp
+*In commodity trading.* An energy trader uses the same job title for the invoicing of its trades. The analyst issues invoices for sales, purchases and transport, reconciles stocks each month and tells the treasury how much cash will move. Unusual results are explained to the accounting team. %% .vit
+# PEOPLE
+# A working day
+*8.00: failing trades.* The settlements analyst opens the list of trades that should have settled the day before. For each one the system shows a reason, such as missing securities or a different amount. The analyst sorts the list by size and age. %% .us-ms, .us-kkr
+*9.00: counterparties.* The analyst writes to brokers and custodians about unmatched instructions. One broker has used a wrong account number and sends a corrected instruction. %% .us-ms, .us-kkr, .eu-life
+*11.00: reconciliation.* Positions and cash are compared with the records of the depository and the custodian. A difference of one trade is traced to a late booking by the trading desk. %% .us-ms, .br-inter
+*13.30: today's settlements.* The analyst checks that securities and cash are available for the trades that are due today. A shortage is reported to the traders, who may borrow the securities. %% .us-kkr, .fr-cnp
+*15.30: trades of the day.* New trades are confirmed and instructed before the cut-off time of the market. Those without an answer from the other side are followed first. %% .us-kkr, .eu-hours
+*17.00: hand-over.* The analyst writes a short report on open cases and exposures and passes urgent ones to the manager or to a team in another time zone. %% .us-ms
+# Routes in
+Vacancies ask for accuracy, good use of Excel and basic accounting. Most employers want a degree or experience in a financial institution. %% .us-ms, .br-inter, .tw-citi
+*Degree.* A Brazilian bank accepts degrees in business administration, accounting, finance, economics or law. The energy trader accepts business, engineering or a related field. %% .br-inter, .vit
+*Experience.* An American bank in Taipei requires at least three years of experience, with a bachelor's degree or equal experience. An investment firm in Boston asks for four to six years and knowledge of DTC and Euroclear. %% .tw-citi, .us-kkr
+*Bank examinations in India.* The public banks recruit clerks and officers by examination. Officers need a degree in any subject and must be between 20 and 30 years old. %% finapay:in-csa, finapay:in-po-elig
+*Apprenticeship.* England has an apprenticeship for investment operations technicians. It covers matching, confirmation and settlement and takes 18 to 24 months. %% inveanal:uk-tech
+*Certificates and licences.* The Brazilian bank asks for the certificate PQO or CPA-20. In Taiwan a local securities broker licence is required. In France people in charge of clearing or post-trade work take the examination of the _AMF_, the markets authority, with 120 questions and a pass mark of 80% in each of two parts. %% .br-inter, .tw-citi, finalic:fr-amf, finalic:fr-amfx
+KEEP ROUTE
+KEEP T1
+# How selective it is, and where to study
+No school trains only for settlement. Selection takes place at the courses in finance and accounting and at the examinations of banks. %% finbsch:es-mad, finapay:in-po-elig
+*Montpellier.* The accounting _BTS_ of the Lycée Jules Guesde had 36 places and 1,259 applicants in 2026. The school could have made an offer to 283 of them. %% finbsch:fr-cg-montpellier
+*French banks.* Among the people hired on permanent contracts in bank processing in 2025, 58% had at least five years of study after school and 15% had two. %% finafr:omb-trait
+*Madrid.* The course in finance, banking and insurance at Universidad Complutense had a cut-off mark of 9.420 out of 14 in 2025. Accounting and finance at Rey Juan Carlos in Móstoles required 8.288. %% finbsch:es-mad
+*Depok, near Jakarta.* The three-year diploma in finance and banking at Universitas Indonesia had 342 applicants for 15 places in the university's own test. %% finbsch:id-ui
+KEEP T2
+# Pay by experience
+M Pay before tax, counted from the first post, without bonus. France and the United Kingdom: recruiters' guides for this work in Paris and London. Spain: the back-office band of such a guide, junior and senior. United States: the lowest tenth of brokerage clerks at the start, then the range printed by one investment bank for this post. India: the scales of the public banks for the first years, then a recruiter's guide. Netherlands and Portugal: the agreements of the banks, at levels assumed here. Brazil: the bank workers' agreement, then averages of a job board. Saudi Arabia: average pay of the ordinary staff of one bank. Indonesia: a guide for financial services. @E@ cells (\textsf{E}) are estimates.
+*United Kingdom.* A settlements analyst in a London investment bank earns GBP35000 to GBP45000 in the first three years. After five years the range is GBP55000 to GBP75000. %% .uk-mm
+*United States.* The investment bank in Baltimore named USD64000 to USD107000 a year, with a possible yearly bonus. The investment firm in Boston offered a base salary of USD90000 to USD130000. The median pay of brokerage clerks in the country is USD65750. %% .us-mspay, .us-kkrpay, .us-mnm
+*France.* A back-office officer for market transactions in the Paris region earns EUR38000 to EUR43000 a year in the first two years. With ten to fifteen years the range is EUR50000 to EUR70000. %% .fr-guide
+*India.* In the centres of multinational banks an assistant vice-president in settlement earns INR2000000 to INR2800000 a year. A clerk of a public bank starts at INR24050 a month before allowances. %% .in-guide, finapay:in-csa
+*Brazil.* Office staff in banks earn at least BRL3081.95 a month at the start and BRL3378.82 after 90 days under the national agreement. %% finapay:br-floor
+# Working conditions
+- *Deadlines.* The European settlement run for the next day starts at 20.00, one business day after the trade. Instructions have to be sent before it. %% .eu-hours
+- *Shorter periods.* The United Kingdom and the European Union plan to move from two business days to one on 11 October 2027. The British supervisor asked firms to change and test their systems by the end of 2026. %% .uk-t1, .uk-t1fca, inveanal:eu-t1
+- *India.* Shares settle one business day after the trade. Settlement on the same day is optional and is being widened to the 500 largest companies. %% .in-t0
+- *Time pressure.* In the American survey 70% of brokerage clerks work under time pressure every day. Being exact is extremely important for 73%. %% finonet:brok-ctx
+- *Contact.* All of them use e-mail and the telephone every day. %% finonet:brok-ctx
+- *Automation.* Analysts help to automate manual steps, and some employers ask for a critical use of artificial intelligence. %% .us-ms, .us-kkr, .vit
+- *Many systems.* The European Economic Area has 34 central securities depositories, 14 central counterparties and 11 currencies. %% .eu-csd
+- *Place.* The post in Taipei is on site. %% .tw-citi
+# Where it leads
+KEEP LADDER
+*Senior analyst.* An experienced analyst takes the difficult cases of one market or product. At the bank in Taipei this includes the training of newer colleagues. %% .tw-citi, .us-kkr
+*Settlements manager.* In a London investment bank the manager earns GBP70000 to GBP80000 in the first three years in the post. After five years the range is GBP90000 to GBP120000. %% .uk-mgr
+*Collateral and securities lending.* These activities also depend on the delivery of securities on time. The French insurer gives them to the same team as settlement. %% .fr-cnp
+*Trade support.* Trade support staff correct bookings and help with new transactions for the traders, before settlement begins. %% prodcon:fr-alt, .us-kkr
+*Systems and projects.* Analysts who know why trades fail take part in the automation of the process, together with technology teams. %% .us-ms, .vit
+# Related careers
+- *Investment operations analyst* ({{investment-operations-analyst}}): supports trades for a fund manager from confirmation to reporting.
+- *Fund administrator* ({{fund-administrator}}): calculates the value of a fund.
+- *Product controller* ({{product-controller}}): explains the daily result of a trading desk.
+- *Compliance officer*: checks that rules are followed.
+- *Treasury analyst*: manages the cash and payments of a company.
+- *Accounts payable clerk*: checks and pays the invoices of suppliers.
+- *Freight forwarder* (Book 10): organises the transport of goods and its documents.

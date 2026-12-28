@@ -1,0 +1,108 @@
+META game-designer | gamedes | 15 | Game designer | paperproto | O*NET-SOC 15-1255.01; ISCO-08 2166, 2513; SOC 2020 2142; ROME E1205
+CAP The game exists for the first time: paper, buttons and a die. It is already too difficult.
+G Invents the rules, goals and difficulties of a video game, and changes them until people play on. ## uk-tasks, fr-tasks
+G Three to five years of game school or another degree; games of one's own to try. ## artapay:fr-snjv-edu, uk-own
+G None. ## uk-route
+G From \usd{4173} a year (Indonesia) to \usd{53750} (United States) at the start; ten years on, up to \usd{104000}. ## id-est-0, us-est-0, us-est-10
+G 30 to 40 a week in Britain, much more before a release. ## uk-hours
+G Employed in a studio; freelance work is rare. ## uk-lead, uk-emp
+S The job
+I How high can the hero jump? Too low, and the game is about walls. Too high, and there are no walls any more. The designer writes 2.4 into a table and lets a colleague play. The colleague falls into the same hole eleven times, laughs at the tenth, and stops at the eleventh. So the hole becomes narrower by a hand. Two days later nobody falls, and nobody laughs either. The hole becomes wider by a finger. The player will never know that somebody measured the laughing. ## fr-tasks, us-tasks
+P Not the drawing, not the code :: Artists make what is seen, programmers what runs. The game designer decides what happens when a key is pressed, and why anybody should want to press it again. ## uk-tasks, fr-tasks
+P Rules :: What may one do, what does it cost, what is won? A good rule fits on a card and gives trouble for a hundred hours. ## fr-tasks, us-tasks
+P Paper first :: A mechanism can be tried with cards, dice and scraps of paper, because paper can be changed in a minute. ## uk-tasks, us-tasks
+P The prototype :: Then grey boxes on a screen, ugly and playable. If it is no fun in grey, colours will not help. ## uk-tasks, us-tasks
+P The document :: Every behaviour is written down with drawings and flow charts, so that thirty people build the same game. It changes every week. ## us-tasks, fr-tasks
+P Balance :: Tables with hundreds of numbers: strength, price, speed, chance. One weapon that is a little too good empties the game of all the others. ## fr-tasks, us-tasks
+P Learning without a teacher :: The first level explains the keys, and the player must not notice the lesson. After that the difficulty climbs, rests and climbs again. ## fr-tasks
+P Story :: Missions, characters, dialogue. Large studios have narrative designers for this, small ones do not. ## us-tasks, fr-tasks
+P Camera and keys :: Where does the player look from, and which finger does what? A camera that hides the enemy behind a tree has ended many evenings. ## fr-tasks
+P Other people's games :: Rivals are played with a notebook on the knees. Films, music and books are searched for ideas. ## us-tasks
+P Watching people play :: Behind a window or over a shoulder, with a notebook. Helping is forbidden. ## us-tasks, uk-tasks
+P The market :: Who will play this, on what machine, and what are they playing now? ## uk-tasks, us-tasks
+PEOPLE
+S A working day
+P 10.00 :: Meeting of the team. The dragon will be a week late. Could the story do without a dragon for a week? ## us-cont, us-tasks
+P 10.30 :: The table of prices. A magic sword costs less than a loaf of bread. Somebody has slipped by one line. ## fr-tasks
+P 11.30 :: Level three is played for the fortieth time, with the left hand, to feel like a beginner. ## us-tasks
+P 13.00 :: Lunch with a board game. This counts as work, more or less. ## us-tasks
+P 14.00 :: Play test. A girl of twelve finds a way over the roof that nobody had planned. It is better than the planned one. ## us-tasks
+P 15.30 :: The roof is made official. The programmer sighs, the artist needs tiles. ## uk-tasks
+P 17.00 :: The document is corrected: ``roofs, see page 41''. ## fr-tasks, us-tasks
+P 18.00 :: Going home, and noticing in the bus that the ticket machine has no feedback at all. ## fr-tasks
+S Routes in
+I Many people have an idea for a game. An employer asks for something else, a game that can be played. ## uk-own, uk-route
+P Game school or design :: Three to five years. The French reference book also names schools of digital design and engineering schools with a course in games. ## artapay:fr-snjv-edu, fr-tasks
+P Any other degree :: Science and technology help. The British service says that arts, social sciences and humanities are accepted too, with knowledge of games. ## uk-route
+P The test room :: Many careers begin there. A tester plays the same door four hundred times, writes down how it fails, and learns how a studio works. ## uk-lead, fr-tasks
+P Level designer :: The usual next step, or the first: one place, built from other people's rules. ## uk-lead, fr-tasks
+P Games of one's own :: Small ones, finished. A storyboard, a prototype, and a version that an employer can try in five minutes. ## uk-own
+P Game jams :: One or two days, a team, a game. Afterwards one knows what one is bad at. ## uk-own
+P Writing and speaking :: Ideas are put before a team, and sometimes before people with money. Clear sentences and calm nerves are part of the training. ## uk-code
+P Some code :: The engines ask for it, and a designer who can build the trial alone does not have to wait for anybody. ## uk-code
+ROUTE Upper secondary;Game school,/ other degree;Self-taught,/ jams;Tester,/ internship;Own small/ games;Junior or/ level designer;Game designer :: ab ac bd be ce df ef fg :: Common ways in. An own game that works is asked for on all of them. ## uk-lead, uk-own, fr-tasks
+TR
+France | game school or school of digital design | 3 to 5 years | portfolio, own contest or \loc{Parcoursup} ## artapay:fr-snjv-edu, artasch:fr-num-aama, gallman:fr-p1
+Netherlands | bachelor in game design or in media technology | 4 years | \loc{havo} or \loc{mbo 4}, portfolio ## scideg:nl-ba
+Spain | \loc{grado} in design or in video games, often a master after it | 4 to 5 years | \loc{Bachillerato} and entrance test ## artapay:es-dev, scideg:es-ba
+Portugal | \loc{licenciatura} in games or multimedia | 3 years | national access contest ## artasch:pt-ipcb-int, artbsch:pt-lic
+Brazil | degree in digital games or \loc{design} | 4 years | \loc{Enem} or \loc{vestibular} ## artasch:br-usp, scideg:br-enem, artasch:br-len
+India | bachelor of design, or a computing degree | 4 years | national design test (UCEED) ## artasch:in-uceed, artasch:in-bdes
+Indonesia | \loc{sarjana} in design or computing | 4 years | school record or national test ## dev:id-s1
+Saudi Arabia | bachelor in computing or design | 4 to 5 years | school marks and national tests ## dev:sa-bach
+United States | bachelor's degree in game design, art or computing | 4 years | own selection ## bls:web-developers, scideg:us-wisc
+United Kingdom | degree in a useful field, not required | 3 years | portfolio, own games ## uk-route, scideg:uk-york
+S How selective it is, and where to study
+P Paris :: Narrative and interactive design at the applied arts school in the 15th district: 619 candidates for 15 places in 2026, 54 offers. ## artasch:fr-num-aama
+P India :: The design institutes have 245 places behind one national test. ## artasch:in-uceed
+P Madrid and São Paulo :: Design closed at 11.137 out of 14 at the Complutense in 2026. The state university in São Paulo has 40 places a year. ## artasch:es-ucm-dis, artasch:br-usp
+P The job itself :: Six in ten American game designers call their field extremely competitive. In Britain the competition is called fierce, for posts and for internships alike. ## us-cont, uk-route
+P How few they are :: Designers hold 9~\% of the 10,508 jobs in Spanish studios. Programmers and artists are far more numerous. ## artapay:es-dev, esprog
+P A path with a queue :: Internships are advertised now and then, and applications for them pour in. The service suggests writing to studios that have announced nothing. ## uk-route, uk-spec
+P Diplomas in the studios :: Three in four people in the Spanish industry have a higher diploma. Only three in a hundred have no formal training. ## artapay:es-dev, esprog
+TS School or exam
+France | ENSAAMA, Paris, digital design | 15 places, 619 candidates (2026) ## artasch:fr-num-aama
+Netherlands | Bachelor's degrees in game design | own selection or open ## scideg:nl-ba
+Spain | Universidad Complutense, design | cut-off 11.137 out of 14 (2026) ## artasch:es-ucm-dis
+Portugal | Polytechnic of Castelo Branco, communication and audiovisual design | last mark 125.3 out of 200 ## artasch:pt-ipcb-int
+Brazil | Universidade de São Paulo, design | 40 places (2026) ## artasch:br-usp
+India | National design test (UCEED) | 245 places ## artasch:in-uceed
+Indonesia | Universities, design or computing | national test ## dev:id-s1
+Saudi Arabia | Public universities | school marks and national tests ## dev:sa-bach
+United States | Own selection of each college | school file ## bls:web-developers
+United Kingdom | Degrees in game design | portfolio, A levels ## uk-route
+S Pay by experience
+M Pay before tax for employees, without bonuses. The French row comes from the pay scales of 50 game companies, collected by their association: medians for game designers, from the regions to Paris. The British row is the guide of the university careers service, raised to the legal minimum at the start. The American row is the official group of web and interface designers, which also holds the game designers; the Dutch row is that of designers. The other rows are pay scales or a legal minimum. #E cells (\textsf{E}) are estimates.
+P France :: The median is \eur{29500} a year in the regions and \eur{31900} in Paris for the first two years. After eight it is \eur{40000} and \eur{46500}. ## artapay:fr-snjv-gd
+P One step up :: Lead game designers earn 15 to 25~\% more, the same survey says. Level designers earn as much as game designers. ## artapay:fr-snjv-eq
+P Britain :: \gbp{41000} to \gbp{47000} with experience, over \gbp{50000} for seniors. A tester gets about \gbp{25000}. ## uk-pay
+P Designer or artist? :: In the French survey the two start almost level, and in the regions the experienced artist is slightly ahead, with \eur{42500}. ## artapay:fr-snjv-3d, artapay:fr-snjv-gd
+P United States :: The official group, much wider than games, has a median of \usd{104000}. ## bls:web-designers
+P What moves it :: The size of the studio, the kind of game and the city. ## uk-payd
+S Working conditions
+B Where :: A studio, among artists, programmers and people with headphones. ## uk-hours
+B Hours :: Every American asked said more than 40 a week. In Britain 30 to 40, and then the weeks before a release, which the trade calls crunch. ## us-cont, uk-hours
+B Company :: Four in five call teamwork extremely important. ## us-cont
+B Sitting :: Almost all day for more than eight in ten. ## us-cont
+B Killing one's ideas :: Most of them do not survive the first test. A designer needs many, and must not love them too much. ## us-tasks
+B Numbers :: Much of the work is a table, and a sense for chance and percentages helps every day. ## uk-code, fr-tasks
+B Employers :: Mostly small independent studios, and a few very large ones. ## uk-emp
+B Contracts :: Nine in ten are permanent in Spain. ## artapay:es-dev
+B What people like :: A stranger who says ``only one more try'' at midnight. ## uk-tasks
+S Where it leads
+MAP Tester;Level or/ game designer;Senior/ designer;Lead designer,/ producer :: Interface/ design;Consultant;Teaching;Own studio :: Common moves. Dashed: neighbouring fields. ## uk-lead, fr-tasks
+P Senior :: After several years, with whole systems of a game to look after. ## uk-lead
+P Lead designer :: More meetings, fewer inventions. The careers service says so openly. ## uk-lead
+P Producer :: Plans, money, people. The French reference book names it as a natural next step. ## fr-tasks
+P Own studio :: Three people and one idea. Most companies in the field are small. ## uk-lead, uk-emp
+P Economy and progress :: Some specialise in the numbers: prices, rewards, how long it takes to earn a horse. ## fr-tasks, uk-lead
+P Serious games :: For health, fitness and schools, where winning means that somebody has learnt to breathe correctly. ## uk-emp
+P Interfaces :: Other interactive media need people who know why somebody gives up. ## uk-lead, uk-tasks
+REL Game artist | game-artist | gives the rules a face.
+REL Software developer | 7 | makes them run.
+REL UX and UI designer | ux-and-ui-designer | the opposite aim: no obstacles at all.
+REL Animator | animator | how high the hero jumps, seen from outside.
+REL Writer | writer | the story without the keys.
+REL Mathematician | 7 | for those who prefer the table to the dragon.
+BIG5 game designers | 80 52 46 50 52 | 112 12 110 12 | rules, tables and balance, texts, tests with players and long teamwork
+IMG A small game studio kitchen table in the evening light: a game designer, a woman in her thirties of Middle Eastern appearance with a loose headscarf and a striped shirt, moves a wooden button across a hand-drawn paper map with coloured dice, cards without text and little paper houses, a younger colleague of European appearance laughs with both hands on his head; laptops closed at the edge of the table.

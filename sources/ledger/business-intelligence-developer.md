@@ -10,11 +10,12 @@ official hiring records for ``analista de BI''.
 |---|---|---|
 | MP-FR-TECH | Michael Page France, Étude de rémunérations 2026, Technologies grids (fixed gross, Paris region; bands 0--2, 2--5, 5--10, 10--15 years and more) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
-| SAL-BIDEV | Salary.com, Business Intelligence Developer, salary listing, United States (``December 01, 2026''; average, percentiles, averages by years of experience, related jobs) | https://www.salary.com/research/salary/listing/business-intelligence-developer-salary |
 | IN-MP-2025 | Michael Page India, Salary Guide 2025, Technology, Digital and Analytics (base salary, INR lakh a year) | https://www.michaelpage.co.in/salary-guide |
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal, 7th edition (survey; gross annual salaries, full-time employees) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | ONET-DWS | O*NET OnLine, 15-1243.01 Data Warehousing Specialists, summary report (updated 6 October 2026; wages and employment of database architects) | https://www.onetonline.org/link/summary/15-1243.01 |
 | MS-PL300 | Microsoft Learn, Microsoft Certified: Power BI Data Analyst Associate (exam PL-300), certification page (updated 5 November 2026) | https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/ |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -29,23 +30,11 @@ official hiring records for ``analista de BI''.
 | bidev:uk-g-5 | Same, 3--5 years | 60000--70000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | bidev:uk-g-10 | Same, 5+ years | 70000--95000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | bidev:uk-g-other | London, permanent, 2026 (thousand GBP, 0--3 / 3--5 / 5+ years): Power BI developer 50--65 / 65--85 / 85--100; data warehouse developer 50--70 / 70--85 / 85--105; business intelligence manager 80--90 / 90--100 / 100--120; data architect 75--85 / 85--100 / 100--140 | 50000--140000 | GBP a year | MM-UK-PERM | 2026-12-12 |
-| bidev:us-g-0 | Average salary, business intelligence developers, US, less than 1 year | 67642 | USD a year | SAL-BIDEV | 2026-12-12 |
-| bidev:us-g-1 | Same, 1--2 years | 86221 | USD a year | SAL-BIDEV | 2026-12-12 |
-| bidev:us-g-2 | Same, 2--4 years | 113476 | USD a year | SAL-BIDEV | 2026-12-12 |
-| bidev:us-g-5 | Same, 5--8 years | 125458 | USD a year | SAL-BIDEV | 2026-12-12 |
-| bidev:us-g-10 | Same, more than 8 years | 168396 | USD a year | SAL-BIDEV | 2026-12-12 |
-| bidev:us-g-all | Average salary, business intelligence developers, US, December 2026 (25th--75th percentile 104,201--125,688) | 114313 | USD a year | SAL-BIDEV | 2026-12-12 |
-| bidev:us-g-rel | Related jobs, US averages, December 2026: junior BI developer 69,817; lead BI developer 120,650; BI manager 139,086; BI director 214,169; VP of business intelligence 258,447 | 69817--258447 | USD a year | SAL-BIDEV | 2026-12-12 |
 | bidev:in-g-5 | Business intelligence and analytics, India, multinational banks, financial institutions, consulting firms and global capability centres, 3--6 years, base (2025) | 2000000--3500000 | INR a year | IN-MP-2025 | 2026-12-12 |
 | bidev:in-g-10 | Same, 6--10 years (10--15 years 55--75 lakh; 15+ 75--100 lakh) | 3500000--5000000 | INR a year | IN-MP-2025 | 2026-12-12 |
 | bidev:pt-r-0 | Business applications (BI/CRM/ERP), Portugal, gross annual salary, full-time employees, less than 3 years, 2025 (self-reported survey) | 25000 | EUR a year | PT-LJ-2025 | 2026-12-12 |
 | bidev:pt-r-5 | Same, 3--6 years | 30000 | EUR a year | PT-LJ-2025 | 2026-12-12 |
 | bidev:pt-r-10 | Same, over 6 years | 43068 | EUR a year | PT-LJ-2025 | 2026-12-12 |
-| bidev:br-est-0 | Estimate (E): danal:br-caged (5798.22 a month, analista de BI, taken as 5 years) $\times$ US growth of the BI developer from 5 years to entry (bidev:us-g-0 67642 / bidev:us-g-5 125458 = 0.5392), rounded | 3130 | BRL a month | SAL-BIDEV | 2026-12-12 |
-| bidev:br-est-2-3 | Estimate (E): danal:br-caged (5798.22) $\times$ (bidev:us-g-2 113476 / bidev:us-g-5 125458 = 0.9045), rounded | 5240 | BRL a month | SAL-BIDEV | 2026-12-12 |
-| bidev:br-est-10 | Estimate (E): danal:br-caged (5798.22) $\times$ (bidev:us-g-10 168396 / bidev:us-g-5 125458 = 1.3422), rounded | 7780 | BRL a month | SAL-BIDEV | 2026-12-12 |
-| bidev:in-est-0 | Estimate (E): bidev:in-g-5 (2000000--3500000 a year) $\times$ US growth of the BI developer from 5 years to entry (bidev:us-g-0 67642 / bidev:us-g-5 125458 = 0.5392), rounded to three significant figures | 1080000--1890000 | INR a year | SAL-BIDEV | 2026-12-12 |
-| bidev:in-est-2-3 | Estimate (E): bidev:in-g-5 (2000000--3500000 a year) $\times$ (bidev:us-g-2 113476 / bidev:us-g-5 125458 = 0.9045), rounded to three significant figures | 1810000--3170000 | INR a year | SAL-BIDEV | 2026-12-12 |
 | bidev:us-dws-tasks | Data warehousing specialists, tasks: develop warehouse process models (sourcing, loading, transformation, extraction); verify the structure, accuracy and quality of warehouse data; map data between source systems, warehouses and data marts; develop extraction procedures from other systems (administration, billing, claims); design and implement warehouse database structures; set standards of naming and structure; troubleshoot; write or modify programs | 10 | tasks | ONET-DWS | 2026-12-12 |
 | bidev:us-dws-tech | Data warehousing specialists, in-demand technologies named: IBM SPSS Statistics, SAS, MATLAB, Microsoft Power BI, Tableau, Splunk Enterprise, Atlassian JIRA, Amazon DynamoDB, Apache Cassandra, MongoDB, Oracle PL/SQL, Microsoft SQL Server Reporting Services | 12 | tools | ONET-DWS | 2026-12-12 |
 | bidev:us-dws-edu | Data warehousing specialists: job zone four; education of new hires as reported: bachelor's 78 \%, high school 4 \%, post-secondary certificate 4 \%; typical work week 40 hours: 52 \% | 78 | \% | ONET-DWS | 2026-12-12 |
@@ -66,4 +55,14 @@ official hiring records for ``analista de BI''.
 | bidev:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (bidev:fr-g-0 mid 41.5 / act:fr-g-dev mid 46 (0--2 years) = 0.9022), rounded to three significant figures | 10800--16200 | SAR a month | MP-FR-TECH | 2026-12-12 |
 | bidev:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (bidev:fr-g-2 mid 50 / act:fr-g-dev mid 53.5 (2--5 years) = 0.9346), rounded to three significant figures | 11200--16800 | SAR a month | MP-FR-TECH | 2026-12-12 |
 | bidev:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (bidev:fr-g-5 mid 62.5 / act:fr-g-dev mid 67.5 (5--10 years) = 0.9259), rounded to three significant figures | 16700--25900 | SAR a month | MP-FR-TECH | 2026-12-12 |
-| bidev:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (bidev:fr-g-10 mid 75 / act:fr-g-dev mid 80 (10--15 years and more) = 0.9375), rounded to three significant figures | 22400--34900 | SAR a month | MP-FR-TECH | 2026-12-12 |
+| bidev:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of data scientists (uscomp:ds) | 67240 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| bidev:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of data scientists (uscomp:ds) | 85660 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| bidev:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of data scientists (uscomp:ds) | 120230 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| bidev:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of data scientists (uscomp:ds) | 158880 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| bidev:br-est-0 | Brazil, 0 years: junior level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 3000--4000 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bidev:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 4000--6500 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bidev:br-est-5 | Brazil, 5 years: pleno level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 4000--6500 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bidev:br-est-10 | Brazil, 10 years: senior level of the occupation analista de dados on the job board (brpay:analista-de-dados) | 6500--8000 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bidev:in-est-0 | Estimate (E): bidev:in-g-5 (2000000--3500000) $\times$ the step from the median to the lowest tenth of the national wages in the United States (uscomp:ds 67240 / 120230 = 0.5593), rounded to three significant figures | 1120000--1960000 | INR a year | US-ONET-WAGES | 2026-12-27 |
+| bidev:in-est-2-3 | Estimate (E): bidev:in-g-5 (2000000--3500000) $\times$ the step from the median to the lowest quarter of the national wages in the United States (uscomp:ds 85660 / 120230 = 0.7125), rounded to three significant figures | 1420000--2490000 | INR a year | US-ONET-WAGES | 2026-12-27 |
+| bidev:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (bidev:fr-g-10 mid 75 / act:fr-g-dev mid 80 (10--15 years and more) = 0.9375), rounded to three significant figures | 21400--33200 | SAR a month | MP-FR-TECH | 2026-12-27 |

@@ -1,0 +1,155 @@
+!title Tax inspector
+!cap A tax inspector goes through the accounts of a small business with the owner.
+!job Checks whether people and firms have declared and paid the right tax: examines accounts, visits businesses, negotiates settlements and defends decisions before tribunals. §uk-task,uk-visit
+!route Degree in any subject, more often accounting, economics or law, then a competition and paid training. §uk-sel,fr-train,us-grade
+!lic None. The power to look into the books comes with the appointment. §uk-visit,fr-train
+!pay From {{id0}} a year (Indonesia) to {{br0}} (Brazil) at the start; ten years on, from {{id10}} (Indonesia) to {{us10}} (United States). §id-calc,id-tuk,scipay:id-pns3,lawbpay:br-tax,us-grade,scipay:us-gs
+!hours 37 a week in Britain, 40 in the United States. §uk-cond,us-grade
+!status Civil servant of the state. A few leave later for tax advice. §uk-prog
+
+# The job
+A tax inspector checks for the state whether people and companies have paid the tax that the law asks of them. The inspector examines returns and accounts, asks for documents, visits businesses and decides or proposes what is owed. §uk-task,us-onet
+
+**Returns and objections.** Much of the work is done on files. A Dutch tax officer studies the return and the documents, decides and explains the decision to the citizen or to the adviser. The same post handles questions and objections on income tax. §nl-task
+
+**A full enquiry.** When a business is examined in depth, British inspectors look at its finances to find out how it really operates. They consider the life style of the owners, visit the premises and meet people face to face. Directors, lawyers and accountants are interviewed. §uk-visit,uk-ncs
+
+**Settlement or tribunal.** The inspector negotiates a settlement with the taxpayer and with the accountant or solicitor who represents them. If they do not agree, the case goes to an independent tribunal, where inspectors represent the administration in writing and in person. §uk-task,uk-visit
+
+**Fraud.** Some inspectors investigate fraud and money hidden offshore. Others specialise in large business or in value added tax. §uk-task,uk-prog
+
+**In the United States.** Revenue agents examine taxpayers in the field or from a central office, and deal with their representatives and accountants. Tasks include notices on late payment, requests for documents and a record of every contact in the case. The highest grade works on international cases and very wealthy taxpayers. §us-task,us-onet,us-grade
+
+**In France.** The tax administration counts more than 50 kinds of post for an inspector. The auditor checks companies with much autonomy. Others lead a team, analyse the finances of towns, value property, help firms in difficulty or act as lawyers of the administration. §fr-job
+
+**Team.** Inspectors may lead caseworkers, who prepare the files. The Dutch tax service has about 28,000 staff, and one of its directorates deals with about 11 million people. §uk-ncs,nl-task
+
+**Neighbouring jobs.** A tax adviser knows the same law and works for the taxpayer. A public finance auditor examines what the state spends, not what it receives. A customs officer checks goods at the border. §uk-task,uk-prog,lawbpay:pt-tc
+
+@people
+
+# A working day
+**8.30.** The inspector prepares a visit to a transport firm: the last three returns, the fuel bills and the number of lorries registered. The questions are written down in order. §uk-visit,uk-task
+
+**10.00.** At the firm, the director and the accountant show the books and the garage. The inspector compares invoices with the bank statements and asks for the contracts that are missing. §uk-visit,uk-ncs,us-onet
+
+**13.00.** Back at the office, a note on the visit and the list of documents requested go into the file. Every contact is recorded with its date. §us-onet
+
+**14.00.** Negotiation by video with the solicitor of another company about the amount of an additional assessment. Both sides present their calculation, and a second meeting is arranged. §uk-task
+
+**15.30.** Two objections to income tax decisions are examined. One is accepted because a certificate had been overlooked, the other is refused with a written explanation. §nl-task
+
+**16.45.** The team discusses a new judgment on value added tax and which open cases it affects. §uk-prog,uk-ncs
+
+# Routes in
+Tax administrations recruit graduates and train them. Knowledge of tax is not needed at the start in Britain, while the American and Dutch services prefer accounting, economics or tax law. §uk-sel,us-grade,nl-pay
+
+**United Kingdom.** The specialist programme takes graduates of any subject with at least a lower second, and civil servants without a degree. It lasts three to four years and leads through several departments. §uk-sel,uk-prog
+
+**France.** Candidates need a degree of three years or more and pass a competition. The training that follows is paid: eight months at the national school of public finance and four months in the first office. §fr-train
+
+**Spain.** The higher corps of inspectors and the technical corps of the treasury recruit separately. The call of December 2025 had 128 posts for outsiders in the higher corps and 446 in the technical corps. After the examinations the higher corps has a course of up to twelve months. §es-sup,es-tec
+
+**United States.** Graduates in accounting start in one of the federal grades from 5 on. Accountants with experience can enter in grade 13. §us-grade
+
+**Netherlands.** The vacancy for an officer in supervision and objections asks for a professional bachelor, preferably in tax law or economics. New officers have a long induction with courses and coaching. §nl-pay
+
+**Saudi Arabia.** The tax and customs authority trains graduates in accounting, finance, economics and law for twelve months. Of those who finished its programmes, 87 \% had a full-time job within six months. §sa-prog,sa-prog2
+
+@flow The usual ways in. The training is paid and takes from one to four years. §fr-train,uk-prog,es-sup
+a 0 0 Upper secondary
+b 1 1.2 Degree in\\ accounting or law
+c 1 -1.2 Office post in\\ the tax service
+d 2 1.2 Competition
+e 2 -1.2 Internal\\ promotion
+f 3 0 Paid training,\\ first cases
+a>b
+a>c
+b>d
+c>e
+d>f
+e>f
+
+@routes
+France | \loc{licence} or more, competition, one year of training | 4 years or more | written papers and an oral | fr-train,fr-cal
+Netherlands | \loc{hbo} or university bachelor in tax law or economics | 3 to 4 years | normal application | nl-pay,scideg:nl-ba
+Spain | \loc{grado}, \loc{oposición}, course of up to a year | 5 years or more | five examinations | es-sup,scideg:es-ba
+Portugal | \loc{licenciatura}, then a competition | 3 years or more | national access contest | dev:pt-lic,lawbpay:pt-tax
+Brazil | degree, then the \loc{concurso} of the federal tax service | 4 years or more | national competition | lawbpay:br-tax,scideg:br-enem
+India | degree, then a national examination for the central services | 3 to 4 years + examination | Civil Services Examination for the top posts | lawbsch:in-cse,scideg:in-12
+Indonesia | \loc{sarjana} in tax administration or economics, then the civil-service selection | 4 years + tests | school record, national test or own test | dev:id-s1,lawbsch:id-pub
+Saudi Arabia | bachelor, then training of a year at the authority | 5 years | mark of at least 4 out of 5 | sa-prog,dev:sa-bach
+United States | bachelor in accounting | 4 years | application to the federal service | us-grade,dev:us-bach-years
+United Kingdom | any degree, then the specialist programme | 3 years + 3 to 4 | three online tests, video, assessment | uk-sel,uk-prog
+
+**Moving between countries.** Tax inspectors are officials of their own state, and training and examinations deal with its law. International cases are a field of their own in the American service, and in Britain some inspectors move to private firms as tax advisers. §us-grade,uk-prog,fr-train
+
+# How selective it is, and where to study
+**Spain.** The higher corps has five examinations. Among them are 14 written questions in four hours, a language, two practical cases of four hours each and two public orals of 60 and 45 minutes on topics drawn by lot. §es-sup
+
+**United Kingdom.** Candidates fill in a form and take three online tests: verbal, numerical and skills. A recorded video interview and half a day of assessment follow, and those who pass are put on a ranked list. One application a year is allowed. §uk-sel
+
+**France.** For the competition of 2026 people registered in September and October 2025 and wrote the papers on 1 and 2 December. The orals ran until 13 March, and the results came on 24 March. §fr-cal
+
+**India.** The revenue service recruits through the Civil Services Examination, which it shares with the administrative, foreign and police services. In 2022, 1,135,697 people applied and 1,020 were recommended. §lawbsch:in-cse
+
+@schools
+France | national school of public finance, after the competition | 8 months, paid | fr-train
+Netherlands | Universiteit Leiden, law | 3 years | lawasch:nl-lei
+Spain | course after the \loc{oposición}, institute of fiscal studies | 128 and 446 posts (2025 call) | es-sup,es-tec
+Portugal | Universidade de Lisboa, law | 445 places, last mark 153.0 of 200 | lawasch:pt-ul
+Brazil | law degree, at any recognised school | 5 years | lawasch:br-dir
+India | Civil Services Examination | 1,020 chosen of 1,135,697 who applied | lawbsch:in-cse
+Indonesia | Universitas Indonesia, tax administration | 51 of 1,829 in its own test (2026) | lawbsch:id-pub
+Saudi Arabia | training programme of the tax and customs authority | 12 months, mark of 4 out of 5 | sa-prog
+United States | any college with accounting | 4 years | dev:us-bach-years,us-grade
+United Kingdom | Tax Specialist Programme | ranked list, 3 to 4 years | uk-sel,uk-prog
+
+# Pay by experience
+@measure Pay before tax, counted from the first day in training or in post. France shows real pay by age, Britain a programme with a fixed amount at its end. Spain, Brazil and Saudi Arabia are shown without the bonuses of the tax service. {{E}} are estimates.
+
+@chart Pay of a tax inspector at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**Brazil.** A federal tax auditor starts at \brl{22922} a month and reaches \brl{32505} on the last step. An efficiency bonus of \brl{5750}, and of \brl{11500} after 36 months, comes on top. §lawbpay:br-tax,br-calc
+
+**United Kingdom.** The programme pays \gbp{36320} in the first year and \gbp{41289} in London. Those who finish it are guaranteed \gbp{56344}, in London \gbp{63397}. §uk-pay
+
+**United States.** Outside the high-cost regions grade 5 starts at \usd{40736}, grade 7 at \usd{50460} and grade 13 at \usd{106437}. The median of all tax examiners, collectors and revenue agents was \usd{62370} in 2025. §us-grade,scipay:us-gs,bls:tax-examiners-and-collectors-and-revenue-agents
+
+**France.** An inspector at the first step in the Paris region had \eur{27432} net a year in 2021. Inspectors and other higher staff of taxes, treasury and customs aged 27 to 38 have a median between \eur{40000} and \eur{50000} gross, later \eur{50000} or more. §fr-333b,fr-net
+
+**Netherlands.** The vacancy of the tax service gives \eur{3496} to \eur{6275} a month. §nl-pay
+
+**Spain.** Posts of inspector of class A in the tax agency in Madrid stand on level 28 with a specific supplement of \eur{33333} a year, about \eur{66300} in all. The supplements of the first posts were not found; the table assumes level 26. §lawbpay:es-hac,lawbpay:es-n26
+
+**Portugal.** Inspectors of the tax and customs authority start at \eur{1710} a month, fourteen times a year, and the scale ends at \eur{4116}. §lawbpay:pt-tax
+
+**Indonesia.** The allowance is larger than the basic pay. For one grade of a local tax office it is \idr{13986750} a month; 60 \% depends on the results of the office and 40 \% on those of the person. §id-tuk
+
+**India, Saudi Arabia.** The table uses the general scales of the state with an assumed grade and one step a year. §in-calc,scipay:sa-g7
+
+# Working conditions
+- Place: An office for most of the work, with visits to the premises of businesses. British trainees spend at least 60 \% of their time in the office. §uk-visit,uk-cond
+- Hours: 37 hours a week in Britain, from Monday to Friday and longer now and then. Part-time, shared and term-time posts exist. American agents work 40 hours. §uk-cond,us-grade
+- Leave: American agents have 13 public holidays and up to 26 days of leave. §us-grade
+- Contact: Discussions with taxpayers, directors, accountants and lawyers, by letter, by telephone and face to face. §us-onet,uk-ncs
+- Load: Large numbers of files; one Dutch directorate serves about 11 million people. §nl-task
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §uk-prog,uk-ncs,fr-net,us-grade
+Trainee | Inspector | Senior\\inspector | Head of\\office
+Large firms | Fraud | Tax advice | Policy and\\law
+
+**Specialist.** After the British programme inspectors take posts in large business, value added tax or fraud. American agents reach grade 14 with international cases and very wealthy taxpayers. §uk-prog,us-grade
+
+**Manager.** Inspectors lead teams of caseworkers. In France the next grade is principal inspector, whose scale ended at \eur{52358} net in 2021 against \eur{43323} for inspectors. §uk-ncs,fr-net
+
+**Private practice.** Some inspectors move to private firms as tax advisers or work for themselves. §uk-prog
+
+# Related careers
+- > Tax adviser (Book 9) :: advises taxpayers and prepares their returns.
+- > \cref{ch:public-finance-auditor} :: examines the spending of public bodies.
+- > \cref{ch:labour-inspector} :: visits firms to check wages, hours and safety.
+- > Tax lawyer :: represents taxpayers in disputes.
+- > \cref{ch:compliance-officer} :: checks inside a firm that rules are kept.
+- > Customs officer (Book 14) :: checks goods and duties at the border.

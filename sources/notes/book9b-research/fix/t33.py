@@ -1,0 +1,37 @@
+from ed import *
+s='product-controller'
+S(s,"journals are entered and reconciled with the general ledger.","journals (entries that correct or complete the books) are entered and reconciled with the general ledger, the main accounts of the bank.")
+S(s,"works for the desks that trade repos.","works for the desks that trade repos, short loans against securities.")
+S(s,"The CPA paper on financial accounting was passed by 43.54~\\% in the first three quarters of 2026. This is the lowest rate among the three core papers.","Among the three core papers of the CPA examination, the one on financial accounting has the lowest pass rate.")
+S(s,"In May 2026 the Final examination of the chartered accountants was taken in both groups at once by 23,776 people. Of these, 3,345 passed, or 14.07~\\%.","The Final examination of the chartered accountants can be taken in two groups. In May 2026, 14.07~\\% of those who took both at once passed.")
+S(s,"In 2025 it was passed by 2,681 of the 7,498 candidates with marks in all papers.","In 2025 it was passed by 35.76~\\% of the candidates with marks in all papers.")
+S(s,"In 2025 the cut-off mark was 11.043 out of 14 for finance and accounting at Universidad Carlos III. For economics and finance at Universidad Autónoma it was 10.905.","For economics and finance at Universidad Autónoma the cut-off mark was 10.905 out of 14 in 2025.")
+S(s,"Two days a week remain customary in French banks, with fixed or forbidden days.","French banks usually allow two days a week (\\cref{ch:investment-operations-analyst}).")
+S(s,"Among American accountants and auditors, 97~\\% use e-mail every day and 59~\\% sit continually or almost continually. Half work more than 40 hours in a typical week.","The work is done at a screen. Half of American accountants and auditors, the wider group, work more than 40 hours in a typical week.")
+S(s,"\\paragraph{United Kingdom.} A product control analyst in a London bank earns","\\paragraph{United Kingdom.} The British figures are those of London. A product control analyst in a bank there earns")
+S(s,"In the centres of multinational banks an assistant vice-president in product control earns","Assistant vice-president is a higher grade than the analyst's. In the centres of multinational banks it earns")
+s='pension-administrator'
+t=open(path(s)).read(); t=re.sub(r'\\paragraph\{A state system\.\}.*?\n(?=\n)','',t,flags=re.S); open(path(s),'w').write(t)
+S(s,"In Kent several senior posts became free in 2026 because colleagues had been promoted.","")
+uncite(s,'pensadm:us-wy')
+s='settlements-analyst'
+S(s,"traders are told about possible buy-ins of securities that have not arrived.","when securities do not arrive, the buyer may purchase them elsewhere at the cost of the seller; traders are warned of such buy-ins.") if False else S(s,"traders are told about possible buy-ins of securities that have not arrived.","traders are told about possible buy-ins, that is, replacement purchases of securities that have not arrived.")
+S(s,"trades are instructed to custodians and settlement systems in time.","trades are instructed in time to settlement systems and to custodians, the banks that hold securities for others.")
+S(s,"Securities lending, repos, collateral, coupons and other corporate actions belong to the same post.","Securities lending, repos (short loans against securities) and collateral (securities that guarantee a debt) belong to the same post. So do coupons, the interest paid on bonds, and other payments or changes decided by the issuer.")
+S(s,"The three-year diploma in finance and banking at Universitas Indonesia had 342 applicants for 15 places in the university's own test. In the national test the same course had 2,300 applicants for 30 places.","The three-year diploma in finance and banking at Universitas Indonesia had 2,300 applicants for 30 places in the national test.")
+S(s,"The course in finance, banking and insurance at Universidad Complutense had a cut-off mark of 9.420 out of 14 in 2025. Accounting and finance at Rey Juan Carlos in Móstoles required 8.288.","Accounting and finance at Rey Juan Carlos in Móstoles had a cut-off mark of 8.288 out of 14 in 2025.")
+S(s,"In the American survey 70~\\% of brokerage clerks work under time pressure every day. Being exact is extremely important for 73~\\%.","Trades have to be instructed before the cut-off time of each market, every day.")
+S(s,"\\item \\textbf{Contact.} All of them use e-mail and the telephone every day.","\\item \\textbf{Contact.} Brokers, custodians and traders are reached by e-mail and telephone every day.")
+S(s,"In the centres of multinational banks an assistant vice-president in settlement earns","Assistant vice-president is a higher grade than the analyst's. In the centres of multinational banks it earns")
+S(s,"A clerk of a public bank starts at \\inr{24050} a month before allowances.","A clerk of a public bank with a degree starts at about \\inr{46000} a month in Mumbai, allowances included.")
+s='regulatory-reporting-analyst'
+S(s,"amounts such as risk-weighted assets are calculated under the rules.","amounts such as risk-weighted assets are calculated under the rules. For this figure each loan or other asset is counted at a percentage that depends on its risk.")
+S(s,"show the capital, the liquidity, the loans","show the capital, the liquidity (the cash and safe assets for sudden payments), the loans")
+S(s,"A London bank without branches welcomes","An online bank in London welcomes")
+S(s,"The London bank without branches offered","An online bank in London offered")
+S(s,"admitted 91 of 2,683 applicants to accounting through the national test and 46 of 2,397 through its own test.","admitted 91 of 2,683 applicants to accounting through the national test.")
+S(s,"was passed by 18,124 of 90,217 candidates in May 2026. That is 20.09~\\%. The Foundation is the first of three examinations.","is the first of three. In May 2026 about one candidate in five passed.")
+S(s,"The London School of Economics received 18 applications a place for accounting and finance in 2025. Its usual offer is A*AA, with an A in mathematics.","For accounting and finance the usual offer of the London School of Economics is A*AA, with an A in mathematics.")
+S(s,"In the centres of multinational banks an assistant vice-president in this field earns","Assistant vice-president is a higher grade than the analyst's. In the centres of multinational banks it earns")
+s='fund-administrator'
+S(s,"It has three units and a total qualification time of 243 hours, and it is taken in more than 50 countries.","Its length is given in \\cref{ch:investment-operations-analyst}.")

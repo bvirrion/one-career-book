@@ -1,0 +1,96 @@
+@title Regulatory reporting analyst
+@a a regulatory reporting analyst
+@pl regulatory reporting analysts
+@codes O*NET-SOC 13-2011.00, 13-2061.00; ISCO-08 2411; SOC 2020 2421, 3534; ROME M1203; CBO 2522
+@stem regulatory-reporting-analyst-table
+@cap Four people, one return, and a line on page nineteen that has doubled since the spring.
+@charts 27/65/47, 60/92/79, 19/58/37, 30/70/50, 28/66/47 | 114 | 110 | rules read closely and turned into figures: near product control in numbers, higher in reading
+IMG Late afternoon in a small meeting room in Luxembourg: a regulatory reporting analyst, a woman in her late twenties of Indian appearance with a long plait and a mustard-coloured blouse, bends over printed tables spread across a round table and holds a ruler under one line. Two older colleagues, a bald man in a grey waistcoat and a woman with short white hair, lean in to look. Coffee cups, a window with bare trees and an old stone bridge outside.
+G The job | Prepares the returns in which a bank tells its supervisor how much capital, cash and risk it has. %% .uk-vital, .uk-monzo, .fr-worm
+G Route in | Degree in finance, accounting or risk; often some years in accounting first. %% .fr-worm, .us-lin
+G Licence | None named in the vacancies read. %% .fr-worm, .uk-monzo, .us-lin, .us-ds
+G Pay | From USD4521 a year (Indonesia) to USD56020 (US) at the start; ten years on, up to USD98753 (UK). %% .id-est-0, .us-est-0, .uk-mm
+G Hours | Office hours that swell before each deadline. %% .us-ds, .fr-worm
+G Status | Employee of a bank, a branch of a foreign bank or a fund company. %% .uk-monzo, .us-lin, .fr-worm
+# The job
+A bank supervisor cannot walk through every bank every week. It reads instead. Each quarter, and for some figures each month, every bank fills in long tables about itself: its capital, its loans, the money it could lose, the cash it could raise. The regulatory reporting analyst prepares these returns and answers for each cell. %% .uk-vital, .fr-worm, .us-call
+*Capital.* How much of its own money does the bank have for the risks it takes? Each loan is given a weight: the riskier, the heavier. In Europe and Britain these tables belong to a set called COREP. %% .uk-vital, .uk-metro, .fr-worm
+*Cash.* If many customers wanted their money back at once, how long would it last? The returns on liquidity give the answer. %% .fr-worm, .uk-monzo
+*Accounts.* A second set, FINREP, holds the balance sheet and the result in the supervisor's own form. American banks file the Call Report: 86 hours of work a quarter for the longest version, by the official estimate, and 35 for the shortest. %% .fr-worm, .us-burden
+*Reading the rule.* Is a loan to a hotel owner a loan to a firm or a loan on a building? The answer changes the weight, and the weight changes the capital. A good part of the job is reading: rules, instructions, amendments. %% .uk-metro, .fr-worm, .uk-citi
+*Tracing the figure.* Every total comes from somewhere: a ledger, a loan system, a branch abroad. If the sum looks odd, the analyst follows it back to the source. %% .us-lin, .uk-monzo, .fr-worm
+*Why it matters.* When the crisis of 2007 came, many banks could not even add up their own risks quickly and exactly. %% .bcbs
+*Next door.* The product controller explains yesterday's result to the traders ({{product-controller}}). The compliance officer watches over conduct. This analyst writes to the state, on fixed dates, in numbers. %% prodcon:pt-bnp, .us-call
+# PEOPLE
+# A working day
+*8.30.* Eleven working days to the quarterly return. The loan data came in overnight, 212,000 rows. A first check rejects 37 of them. %% .uk-monzo, .fr-worm
+*9.30.* Twenty-nine have no country. The loan department has been promising to fill in this field since the summer. Another message, this time with a list. %% .uk-monzo, .us-ds
+*11.00.* Meeting about a new product, a mortgage with a pause button. How will it be counted? Nobody had asked yet. The analyst takes the question away. %% .uk-monzo, .us-ds
+*12.30.* Lunch with a colleague from accounting. They talk about anything but tables.
+*13.30.* Line 19 has doubled. A mistake? No: two borrowers belong to the same family of companies and now have to be added together. A note goes into the file, with the paragraph of the rule. %% .us-ds, .uk-citi
+*15.15.* The total in the return and the total in the ledger differ by 6,200. A payment on the last evening of the quarter. Explained, signed. %% .us-lin
+*16.30.* Programming. A query that did in forty minutes what now takes three. %% .uk-monzo, .fr-worm
+*17.30.* The head of the team goes through the dashboard. Two cells are still red. %% .uk-monzo
+# Routes in
+Nobody studies regulatory reporting at eighteen. People arrive from accounting, audit, risk or data, and learn the tables here. %% .fr-worm, .us-lin
+*A degree with figures.* A Paris bank asks for higher education in finance, accounting, risk or banking. An American branch insists on accounting or finance. %% .fr-worm, .us-lin
+*Some years before.* Three years of bank reporting for the post in Paris; five to seven for a senior one in the United States. Beginners start by preparing single tables under supervision. %% .fr-worm, .us-lin, .us-ds
+*Data.* Excel everywhere. The query language SQL is a bonus in London, or can be learnt there. Being able to extract large amounts of data, and to distrust them, is written into the French vacancy. %% .uk-monzo, .fr-worm
+*An accountancy qualification.* Not demanded in the vacancies read here, though the ledger is close by. India's chartered accountants, for example, pass three examinations, and only one in five gets through the first. %% .fr-worm, .us-lin, finbsch:in-ca-found
+ROUTE Upper\\ secondary / school | Bachelor in / accounting / or finance | Master, business / or engineering / school | Accounting, / audit or risk | Regulatory / reporting / analyst | A bachelor's degree in the United States, often five years of study in France, then work in accounting, audit or risk. %% .us-lin, .fr-worm, finafr:omb-ctrl
+T France | _DCG_ and _DSCG_, or a master in finance | 5 years | _Parcoursup_, then selection for the master's %% finbsch:fr-dcg-soissons, finbsch:fr-dscg, scideg:fr-lic
+T Netherlands | university or applied bachelor in economics or accounting | 3 or 4 years | _vwo_; _havo_ or _mbo_ level 4 for the _hbo_ %% scideg:nl-ba
+T Spain | _grado_ in economics and finance | 4 years | _Bachillerato_ and entrance exam %% scideg:es-ba, finbsch:es-mad
+T Portugal | _licenciatura_ in economics, finance or accounting | 3 to 4 years | national access contest %% dev:pt-lic
+T Brazil | _bacharelado_ in accounting | 4 years | _Enem_ or _vestibular_ %% scideg:br-enem, scideg:br-bio
+T India | bachelor, then chartered accountancy | 3 years and more | class 12; Foundation examination %% scideg:in-12, finbsch:in-ca-found
+T Indonesia | _sarjana_ in _Akuntansi_ | 4 years | school record, national test or own test %% finbsch:id-ugm, dev:id-s1
+T Saudi Arabia | bachelor in accounting or finance | 3 to 4 years | school marks and two national tests %% dev:sa-bach, scideg:sa-ksu
+T United States | bachelor in accounting or finance | 4 years | own selection by each university %% .us-lin, scideg:us-wisc
+T United Kingdom | bachelor in accounting, finance or a subject with numbers | 3 years | A levels %% scideg:uk-york, finbsch:uk-lse
+# How selective it is, and where to study
+Supervisors want accuracy, so banks look for people who have already been tested on it. Of those hired for good into control and compliance by French banks in 2025, 77% had studied for five years or more. %% finafr:omb-ctrl
+*Soissons.* The first diploma of French accountancy, the _DCG_, is taught in large cities and small ones. The Lycée Gérard de Nerval in Soissons had 24 places for 922 applicants in 2026; 162 of them could have had one. %% finbsch:fr-dcg-soissons
+*Jakarta.* Universitas Indonesia took 91 of 2,683 candidates for accounting through the national test, and 46 of 2,397 through its own. %% finbsch:id-ui
+*London.* Accounting and finance at the London School of Economics: 18 applications a place in 2025, and an offer of A*AA with the A in mathematics. %% finbsch:uk-lse
+*The interview.* One London bank holds a first call, a technical interview and a conversation about behaviour, within three to four weeks. %% .uk-monzosel
+T France | Lycée Gérard de Nerval, Soissons, _DCG_ | 24 places, 922 applicants (2026) %% finbsch:fr-dcg-soissons
+T Netherlands | Universities, economics or accounting | secondary diploma, no ranking found %% scideg:nl-ba
+T Spain | Universidad Autónoma de Madrid, economics and finance | 10.905 of 14 (2025) %% finbsch:es-mad
+T Portugal | Public universities | national access contest %% dev:pt-lic
+T Brazil | Public universities, accounting | _Enem_ or own examination %% scideg:br-enem
+T India | Chartered accountancy, Foundation examination | 18,124 of 90,217 passed (May 2026) %% finbsch:in-ca-found
+T Indonesia | Universitas Indonesia, _Akuntansi_ | 46 of 2,397 in its own test %% finbsch:id-ui
+T Saudi Arabia | Public universities | school marks and two national tests %% dev:sa-bach, scideg:sa-ksu
+T United States | Any university, accounting or finance | bachelor in about four years %% scideg:us-wisc
+T United Kingdom | London School of Economics, accounting and finance | 18 applications a place (2025) %% finbsch:uk-lse
+# Pay by experience
+M Pay before tax, counted from the first post, without bonus. The French and British rows are recruiters' guides for this very work in Paris and London, and the Portuguese band comes from such a guide as well. Spain: the band for compliance in banks. Netherlands: scales 9 and 10 of the banks' agreement, assumed. Brazil: the bank workers' agreement, then averages for accounting staff on a job board. India: the scales of the public banks and the Reserve Bank, then a recruiter's guide. Saudi Arabia: average pay of the control staff of one bank. United States: accountants and auditors, by tenths. 32 cells (\textsf{E}) are estimates.
+*London.* GBP40000 to GBP50000 in the first three years and GBP65000 to GBP75000 after five, says a recruiter. A senior analyst at a young bank was offered GBP56100 to GBP64000 in 2026. %% .uk-mm, .uk-monzopay
+*Paris.* EUR45000 to EUR50000 for a beginner, by a recruiter's guide. A small private bank offered less, EUR40000 to EUR45000, and wanted three years of experience. %% .fr-guide, .fr-worm
+*Lisbon and Porto.* EUR25000 to EUR42000 in Lisbon and EUR23000 to EUR40000 in Porto. %% .pt-guide
+*India.* In the centres of multinational banks an assistant vice-president in this field gets INR2000000 to INR3500000 a year. %% .in-guide
+*Next to accountants.* American accountants and auditors have a median of USD83680. The lowest tenth stays under USD56020 and the highest is above USD144090. %% .us-mnm
+# Working conditions
+- *A calendar that does not move.* Month, quarter, year. The return is due whether or not the system works that day. %% .fr-worm, .us-ds
+- *Where the time goes.* In one American bank 55% of the work is preparing and filing, 20% written procedures and new rules, 15% better methods and 10% projects. %% .us-ds
+- *Consequences.* A British bank gave some commercial loans the wrong weight. The correction came to about GBP900 million of weighted assets and the fine to GBP5376000. An American bank in London paid GBP43.9 million for unreliable returns, although it had enough capital all along. %% .uk-metro, .uk-citi
+- *Paper trail.* Every choice is written down, with the reason and the rule. Thin documentation counted against both of the banks above. %% .us-ds, .uk-metro, .uk-citi
+- *Machines.* Data flows are being automated, and a Paris bank wants to find out how artificial intelligence can help. %% .fr-worm, .uk-monzo
+- *Changing forms.* In April 2026 the European Banking Authority proposed fewer data points and lighter duties for small banks. The old tables stay until the new rules apply. %% .eu-simple
+- *Place.* Office and home, mixed. %% .fr-worm, .uk-monzo
+# Where it leads
+LADDER Accountant or\\ junior analyst | Regulatory\\ reporting analyst | Assistant\\ vice-president | Head of\\ regulatory reporting || Bank\\ supervisor | Risk or\\ treasury | Consulting,\\ reporting software | Financial\\ control || Upward in regulatory reporting, or sideways into related work (dashed). %% .uk-steps, .uk-headrr, .us-lin, .uk-monzo
+*A whole return.* From one table to one report, with one's own name under it. %% .uk-monzo
+*The grades of a London bank.* Assistant vice-president at GBP75000 to GBP90000 at first, vice-president at GBP90000 to GBP100000, director at GBP120000 to GBP130000. %% .uk-steps
+*Head of the function.* Signs, explains and, when a figure was wrong, tells the supervisor. London pay starts at GBP100000 to GBP120000. %% .uk-headrr, .uk-citi
+*To the other side.* The supervisor needs people who know how a return is made. India's Reserve Bank had 60 posts for officers in grade B in 2026. %% finapay:in-rbi, .us-call
+*Data work.* Whoever has rebuilt the flow of a bank's figures can also do so elsewhere. %% .fr-worm, .uk-monzo
+# Related careers
+- *Product controller* ({{product-controller}}): the daily result of the traders.
+- *Compliance officer*: rules on conduct rather than on capital.
+- *Risk analyst*: estimates the losses the return has to show.
+- *Financial controller*: the accounts of the whole firm.
+- *External auditor*: checks the accounts from outside.
+- *Data analyst* (Book 7): the same tools, other questions.
+- *Tax adviser*: also writes to the state, about other money.

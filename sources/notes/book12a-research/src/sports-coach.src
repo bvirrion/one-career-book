@@ -1,0 +1,88 @@
+H sports-coach | sporcoa | Sports coach | ISCO-08 3422; O*NET-SOC 27-2022.00; SOC 2020 3432 | study-minimum-wages.md (minw), study-leisure-pay.md (leis), study-us-bls.md (bls), study-sciences-pay.md (scipay), study-12a-teachsel.md (humasel), hotel-receptionist.md (hrec), teacher.md (teach)
+M swim | A swimming coach shows an arm movement at the edge of the pool.
+G The job | Trains athletes or teams, plans their season and leads them in competition. | sporcoa:uk-task, sporcoa:us-task
+G Route in | Own practice of the sport, helping at a club, then the coaching awards of the federation. | sporcoa:uk-lev, sporcoa:uk-ncs
+G Licence | A state diploma for paid coaches in France, a professional title in Portugal; none in the Netherlands. | sporcoa:fr-des, sporcoa:pt-title, sporcoa:nl-mbo
+G Pay | From \usd{2029} a year (Indonesia) to \usd{43094} (Netherlands) at the start; after ten years, from \usd{2369} to \usd{73000}. | teach:id-3a, teach:id-3a-mkg10, sporcoa:nl-scale, bls:coaches-and-scouts
+G Hours | Late afternoons, evenings and weekends; half of the American coaches work more than 40 hours. | sporcoa:uk-cond, sporcoa:us-ctx
+G Status | Volunteers are the majority; paid coaches at clubs, federations, schools and public bodies, or self-employed. | sporcoa:uk-cond
+S The job
+X A sports coach makes other people better at one sport. The coach may have a group of eight-year-olds or one runner before a world championship. The method is the same: watch, find what is missing, practise it and watch again. | sporcoa:uk-task
+P Technique. | The coach breaks a movement into steps, shows it and lets the athletes repeat it. A swimmer first learns the kick, then the arm, then both together. Corrections have to be short and clear. | sporcoa:uk-task, sporcoa:id-swi
+P The plan. | A season leads up to a few important days. The coach writes a programme for each athlete, looks for competitions that fit the athlete's level and keeps records of the results. At the higher levels the coach also works from research and tests: a Dutch coach at level 4 takes skill tests, compares them with fixed criteria and talks them over with the athlete. | sporcoa:uk-task, sporcoa:nl-lev
+P The team. | In team sports the coach chooses who plays. Before a match the coach studies films and reports about the opponents and decides on the tactics. In American schools and universities the search for new players is part of the job as well. | sporcoa:us-task
+P The match. | During a competition the coach watches, changes players and gives instructions. A Dutch coach at level 4 must analyse the match while it is played, know the rules, correct unfair behaviour and coach in a positive tone. Afterwards the coach goes through the match with the athletes and the staff and draws conclusions for the next sessions. | sporcoa:nl-lev
+P Selection. | A coach at level 4 in the Netherlands also chooses athletes for a regional or national selection. The coach collects scouting reports, judges each athlete against written criteria and explains the choice to those concerned. | sporcoa:nl-lev
+P Safety. | Nobody may get hurt because a bar was loose or a child was too tired. More than 60~\% of the American coaches asked carry high or very high responsibility for the health of others. | sporcoa:us-ctx, sporcoa:us-task
+P People around the athlete. | A coach talks with parents, physiotherapists, doctors and nutrition experts. The coach also takes athletes to training and events, enters them for competitions and helps to find sponsors. | sporcoa:uk-task
+P Different from the gym. | A fitness instructor helps members of a gym to feel better. A coach works towards competitions, in one sport and often for years with the same people. | sporcoa:uk-task, sporcoa:fr-dej
+W
+S A working day
+P Six o'clock. | The first group is in the water before school. Fourteen swimmers do three thousand metres, and the coach takes the times. | sporcoa:uk-cond, sporcoa:uk-task
+P Eight o'clock. | The times go into the table. One girl has become slower for two weeks, and the coach makes a note to speak with her and her parents. | sporcoa:uk-task
+P Eleven o'clock. | Office work: entries for a competition in March, rooms for thirty people, a letter to a sponsor. | sporcoa:uk-task
+P Two o'clock. | With the physiotherapist the coach goes through the shoulder of an injured swimmer. Two weeks without butterfly are agreed. | sporcoa:uk-task
+P Half past four. | The young group comes. The coach lies on a bench and shows the arm movement, then corrects each child in the water. | sporcoa:uk-task, sporcoa:id-swi
+P Seven o'clock. | The best group trains until nine. The girl from the morning says that she sleeps badly before exams, and her plan is changed. | sporcoa:uk-cond, sporcoa:uk-task
+S Routes in
+X Most coaches begin as helpers in the club where they played. The first award of a federation follows, then one level after the other. | sporcoa:uk-ncs, sporcoa:uk-lev
+P The ladder of awards. | In Britain each sport has its own awards. With level 1, possible from the age of 16, a coach assists; with level 2 the coach plans and leads sessions. Level 4 is for international posts. | sporcoa:uk-lev
+P Netherlands. | The Olympic committee describes six levels. Level 4 is for the main coach of a club or for a coach of talents in a region, and requires level 3. Level 5 is for international sport and adds the direction of a support team and the use of research. A school diploma of four years, trainer-coach and instructor, also leads to level 4. | sporcoa:nl-lev, sporcoa:nl-mbo
+P France. | Paid coaching requires a diploma. The DEJEPS prepares for coaching towards performance in one sport. It asks for no school certificate, but every centre tests its candidates. | sporcoa:fr-dej, sporcoa:fr-des
+P Portugal and Brazil. | In Portugal nobody may coach without the professional title, which is renewed every three years with three credits of further training. In Brazil work in physical education is reserved for graduates on the register of the regional council. | sporcoa:pt-title, sporcoa:br-lei
+P Former athletes. | India lets participants in Olympic or Asian Games apply with a short certificate in place of the diploma. In Spain the best athletes in the country are excused from the practical test of the athletics course. | sporcoa:in-sai, sporcoa:es-rd
+D a@0,0 Own practice\\ of the sport ;; b@4.2,0.9 Helper at\\ a club ;; c@4.2,-0.9 Degree in\\ sport ;; d@8.4,0.9 Awards of the\\ federation ;; e@8.4,-0.9 State diploma\\ or title ;; f@12.6,0 Sports coach ;; a.east>b.west a.east>c.west b.east>d.west c.east>e.west d.east>f.west e.east>f.west d.south>e.north | Through the club (above) or through studies (below). | sporcoa:uk-lev, sporcoa:fr-des, sporcoa:pt-title
+R France | \loc{DEJEPS perfectionnement sportif} | 1--2 years | tests of the centre | sporcoa:fr-dej, sporcoa:fr-des
+R Netherlands | \loc{mbo 4 Trainer-coach} | 4 years | school certificate | sporcoa:nl-mbo
+R Spain | \loc{Técnico Deportivo} | 1,005 hours | \loc{ESO}, practical test | sporcoa:es-rd
+R Portugal | \loc{Título de Treinador}, grades I--IV | 3 years' validity | course or degree | sporcoa:pt-title, sporcoa:pt-bel
+R Brazil | \loc{bacharelado em Educação Física} | 4 years | \loc{Enem} or \loc{vestibular} | sporcoa:br-lei, sporcoa:br-usp, scideg:br-enem
+R India | Diploma in Coaching, Patiala | -- | graduate or top athlete | sporcoa:in-sai
+R Indonesia | \loc{Pendidikan Kepelatihan Olahraga} | 4 years | national or own test | humasel:id-uny-sport, sporcoa:id-gym
+R Saudi Arabia | diploma with a work contract | 1 year | secondary school, interview | sporcoa:sa-dip
+R United States | bachelor's degree, own career | 4 years | application | sporcoa:us-ctx, bls:coaches-and-scouts
+R United Kingdom | awards at levels 1 to 4 | weeks to years | from 16 | sporcoa:uk-lev
+S How selective it is, and where to study
+P Paid posts. | Most coaches in Britain are volunteers, and many paid ones begin part-time. In professional football posts are often not advertised at all. More than two thirds of the American coaches asked call their field highly or extremely competitive. | sporcoa:uk-cond, sporcoa:uk-app, sporcoa:us-ctx
+P India. | The Sports Authority advertised 323 posts for assistant coaches in 26 sports in 2026. Candidates may be at most 30 years old. A test at the computer counts for 40~\% and a test of coaching with 40 criteria for 60~\%; only three candidates for each post reach the second. | sporcoa:in-sai
+P Indonesia. | The state university in Yogyakarta has 200 places a year for sports coaching, and 1,504 people applied. The state also employs coaches: the first level of the post asks for a bachelor's degree. | humasel:id-uny-sport, sporcoa:id-jf
+P France. | The higher diploma in athletics takes at least 1,200 hours, 500 of them in a club. Candidates need 300 hours of coaching at regional level. They lead a session of 30 minutes, answer questions for 20 and analyse a film of a competition. | sporcoa:fr-des
+P Brazil. | The public university of São Paulo offered 220 places in physical education in 2026 on three campuses. | sporcoa:br-usp
+T France | Courses for the DESJEPS, athletics | 300 hours of coaching, two tests | sporcoa:fr-des
+T Netherlands | Schools for sport, \loc{mbo 4} | profession not regulated | sporcoa:nl-mbo
+T Spain | Courses for \loc{Técnico Deportivo} | practical test | sporcoa:es-rd
+T Portugal | Parish of Belém, Lisbon | degree and title, one post | sporcoa:pt-bel
+T Brazil | Universidade de São Paulo | 220 places | sporcoa:br-usp
+T India | Sports Authority of India | 323 posts, two tests | sporcoa:in-sai
+T Indonesia | Universitas Negeri Yogyakarta | 200 places, 1,504 applicants | humasel:id-uny-sport
+T Saudi Arabia | Course in Riyadh | 18 to 35 years, interview | sporcoa:sa-dip
+T United States | Schools and universities | 41~\% call it highly competitive | sporcoa:us-ctx
+T United Kingdom | Courses of the federations | open from 16; check of the record | sporcoa:uk-lev
+S Pay by experience
+E Pay before tax at full time, although many coaches are paid by the hour or not at all; bonuses and prize money are left out. The French agreement names trainers in professional sport and the Indian scale assistant coaches. The Portuguese figures begin with a post for a swimming coach. The Dutch agreement covers the federations, but we chose the scale ourselves. Spain shows the pay of instructors in sports facilities. The Indonesian figures are the basic pay of the state post of sports coach, without allowances. NE cells (\textsf{E}) are estimates. | Pay of a sports coach at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P France. | The agreement for sport has classes of its own for trainers in professional sport. Class A begins at \eur{2008.07} a month, class C at \eur{2296.25}. Head coaches in class D get at least \eur{43308.35} a year. | sporcoa:fr-pay
+P India. | An assistant coach of the Sports Authority starts at \inr{35400} a month and gets one increment a year. Allowances of the central government come on top. | sporcoa:in-sai
+P Brazil. | Half of the coaches hired outside football got \brl{2500} a month or less in 2026. In football the median is nearly the same, \brl{2567}, but the average is \brl{5158}, because a few earn a great deal. | sporcoa:br-num, sporcoa:br-foot
+P United Kingdom. | New coaches at local authorities begin at \gbp{18000} to \gbp{26000} a year; the lower figures are below the legal minimum for a full year of work. Senior coaches at national bodies or professional clubs get about \gbp{32500}, a few more than \gbp{90000}. | sporcoa:uk-pay
+P United States. | The median was \usd{47320} in 2025. The lowest tenth earned less than \usd{28790} and the highest more than \usd{98860}. | bls:coaches-and-scouts
+S Working conditions
+I Evenings. | Athletes train before and after school or work. A swimming school in Jakarta looked for a coach only for Saturdays and Sundays, from 8 to 17 o'clock. | sporcoa:uk-cond, sporcoa:id-swi
+I Contracts. | Many contracts end with the season. Dutch federations may give a coach any number of fixed-term contracts in a row. | sporcoa:uk-cond, sporcoa:nl-contr
+I Results. | Some contracts add a bonus when athletes or teams do well. | sporcoa:uk-pay, sporcoa:uk-cond
+I Travel. | Competitions mean long journeys and nights away from home. | sporcoa:uk-cond
+I Conflicts. | 61~\% of the American coaches asked deal with a conflict at least once a week. | sporcoa:us-ctx
+I Women. | 38~\% of the coaches in Britain are women. | sporcoa:uk-cond
+S Where it leads
+L Assistant\\ coach ; Coach ; Head coach ; National\\ coach // 1 // PE teacher ; Fitness\\ instructor ; Performance\\ analyst ; Sports development\\ officer | From the club to the national team (solid) and moves to neighbouring fields (dashed). | sporcoa:uk-lev, sporcoa:nl-lev
+P Head coach. | The head coach leads the other coaches and answers for the budget. In the French agreement such managers are in class D. | sporcoa:us-task, sporcoa:fr-pay
+P National coach. | Federations engage coaches for their national teams for a limited time. In the Netherlands this is written into the agreement for sport. | sporcoa:nl-contr
+P Teacher. | In the Netherlands the school diploma for coaches also opens the way to the training of teachers of physical education or to physiotherapy. | sporcoa:nl-mbo
+P Technical director. | In the Dutch system a coach at level 5 directs the whole team around the athletes and may help to write the technical policy of the federation. | sporcoa:nl-lev
+P On one's own. | Self-employed work is common among British coaches. In the United States 8~\% of coaches and scouts are self-employed. | sporcoa:uk-cond, bls:coaches-and-scouts
+S Related careers
+C Physical education teacher | physical-education-teacher | teaches all pupils of a school, not only athletes.
+C Sports scientist | sports-scientist | measures what the training does.
+C Athletic trainer | athletic-trainer | prevents and treats injuries of the team.
+C Fitness instructor | Book 3 | trains members of a gym.
+C Sports psychologist | 12B | helps with fear and concentration.
+C Sports analyst | Book 7 | works with the data of the matches.

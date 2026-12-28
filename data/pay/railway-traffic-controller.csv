@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,35000,39999,year,,2023,E,total,railcon:fr-est-0 railcon:fr-466c,"National medians by age for staff in charge of transport operations, head signallers among them; first post at about 23; bonuses included.","INSEE-BTS2023 PCS 466C, ages 23 to 26, first post at about 23"
+fr,2-3,35000,39999,year,,2023,E,total,railcon:fr-est-2-3 railcon:fr-466c,,"INSEE-BTS2023 PCS 466C, ages 23 to 26"
+fr,5,35000,39999,year,,2023,E,total,railcon:fr-est-5 railcon:fr-466c,,"INSEE-BTS2023 PCS 466C, ages 27 to 30"
+fr,10,35000,39999,year,,2023,E,total,railcon:fr-est-10 railcon:fr-466c,,"INSEE-BTS2023 PCS 466C, ages 31 to 34"
+nl,0,4120.96,4120.96,month,12,2026,A,base,railcon:nl-scale,"Agreement of the infrastructure company, scale 7 with its yearly rise; allowances and choice budget left out.",
+nl,2-3,4404.52,4546.30,month,12,2026,A,base,railcon:nl-scale railcon:nl-step,,
+nl,5,4829.86,4829.86,month,12,2026,A,base,railcon:nl-scale railcon:nl-step,,
+nl,10,5538.75,5538.75,month,12,2026,A,base,railcon:nl-scale railcon:nl-step,,
+es,0,36274,36274,year,,2021,A,total,railcon:es-band railcon:es-extra railcon:es-post,"Agreement of the infrastructure company, pay bands of traffic supervisors with their lowest amounts, 2021.",
+es,2-3,36274,38100,year,,2021,E,total,railcon:es-est-2-3 railcon:es-band railcon:es-extra,,level 3 to level 2 of the bands assumed
+es,5,38100,38100,year,,2021,E,total,railcon:es-est-5 railcon:es-band railcon:es-extra,,lowest amount of level 2 assumed
+es,10,38867,49557,year,,2021,E,total,railcon:es-est-10 railcon:es-band railcon:es-extra,,level 1 of the bands assumed
+pt,0,1180.00,1180.00,month,14,2025,A,base,railcon:pt-pay,"Agreement of the infrastructure company, railway command operator, with the yearly rise.",
+pt,2-3,1226.72,1250.84,month,14,2025,A,base,railcon:pt-pay,,
+pt,5,1300.65,1300.65,month,14,2025,A,base,railcon:pt-pay,,
+pt,10,1434.89,1434.89,month,14,2025,A,base,railcon:pt-pay,,
+br,0,3970.81,3970.81,month,12,2026,E,base,railcon:br-est-0 railcon:br-class railcon:br-pay,"Pay table of a state company of urban trains; the levels are placed by us, because controllers have worked in the company before.","second part of the career, from level 124, one level every two years assumed"
+br,2-3,4073.07,4073.07,month,12,2026,E,base,railcon:br-est-2-3 railcon:br-class railcon:br-pay,,"second part of the career, from level 124, one level every two years assumed"
+br,5,4178.28,4178.28,month,12,2026,E,base,railcon:br-est-5 railcon:br-class railcon:br-pay,,"second part of the career, from level 124, one level every two years assumed"
+br,10,4512.66,4512.66,month,12,2026,E,base,railcon:br-est-10 railcon:br-class railcon:br-pay,,"second part of the career, from level 124, one level every two years assumed"
+in,0,57702,57702,month,12,2026,E,base,railcon:in-est-0 scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,Section controller; the notices of the railways could not be opened; dearness allowance of 63~\% included.,"level 6 of the public pay table assumed, as for a station master, one step a year"
+in,2-3,61288,63081,month,12,2026,E,base,railcon:in-est-2-3 scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,,"level 6 of the public pay table assumed, as for a station master, one step a year"
+in,5,66993,66993,month,12,2026,E,base,railcon:in-est-5 scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,,"level 6 of the public pay table assumed, as for a station master, one step a year"
+in,10,77588,77588,month,12,2026,E,base,railcon:in-est-10 scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,,"level 6 of the public pay table assumed, as for a station master, one step a year"
+id,0,7000000,7000000,month,12,2026,E,total,railcon:id-est-0 railcon:us-wage,No published pay could be read.,pay of Indonesian graduates times the American ratio of railroad conductors and yardmasters to professionals
+id,2-3,7220000,7440000,month,12,2026,E,total,railcon:id-est-2-3 railcon:us-wage,,pay of Indonesian graduates times the American ratio of railroad conductors and yardmasters to professionals
+id,5,7440000,7760000,month,12,2026,E,total,railcon:id-est-5 railcon:us-wage,,pay of Indonesian graduates times the American ratio of railroad conductors and yardmasters to professionals
+id,10,8510000,8880000,month,12,2026,E,total,railcon:id-est-10 railcon:us-wage,,pay of Indonesian graduates times the American ratio of railroad conductors and yardmasters to professionals
+sa,0,8060,8060,month,12,2026,E,total,railcon:sa-est-0 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof railcon:us-wage,No published pay could be read.,pay of Saudi professionals times the American ratio of railroad conductors and yardmasters to professionals
+sa,2-3,8890,9310,month,12,2026,E,total,railcon:sa-est-2-3 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof railcon:us-wage,,pay of Saudi professionals times the American ratio of railroad conductors and yardmasters to professionals
+sa,5,10150,10150,month,12,2026,E,total,railcon:sa-est-5 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof railcon:us-wage,,pay of Saudi professionals times the American ratio of railroad conductors and yardmasters to professionals
+sa,10,12230,12230,month,12,2026,E,total,railcon:sa-est-10 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof railcon:us-wage,,pay of Saudi professionals times the American ratio of railroad conductors and yardmasters to professionals
+us,0,41.0748,41.0748,hour,2080,2026,A,base,railcon:us-metro,"Commuter railway of Los Angeles, agreement of 2026: a share of the full rate that grows with the months of service; overtime left out.",
+us,2-3,50.5536,53.7132,hour,2080,2026,A,base,railcon:us-metro,,
+us,5,60.0324,60.0324,hour,2080,2026,A,base,railcon:us-metro,,
+us,10,63.1920,63.1920,hour,2080,2026,A,base,railcon:us-metro,,
+uk,0,42427,42427,year,,2025,E,total,railcon:uk-est-0 railcon:uk-pay,"Rail transport operatives, the group of signallers and controllers.","published percentile, median or mean of the occupation, placed on this year of experience by us"
+uk,2-3,49595,49595,year,,2025,E,total,railcon:uk-est-2-3 railcon:uk-pay,,"published percentile, median or mean of the occupation, placed on this year of experience by us"
+uk,5,54739,54739,year,,2025,E,total,railcon:uk-est-5 railcon:uk-pay,,"published percentile, median or mean of the occupation, placed on this year of experience by us"
+uk,10,61851,61851,year,,2025,E,total,railcon:uk-est-10 railcon:uk-pay,,"published percentile, median or mean of the occupation, placed on this year of experience by us"

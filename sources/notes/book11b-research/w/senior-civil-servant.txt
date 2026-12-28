@@ -1,0 +1,158 @@
+!title Senior civil servant
+!cap A senior official goes through the figures for a decision with three members of the department.
+!job Leads a department of the state administration, is responsible for its staff and budget, and gives ministers the advice on which they decide. §nl-role,us-job,es-int
+!route Degree, a competition or a career in the administration of ten years or more, then selection for the post. §pt-sel,in-emp,es-int
+!lic None. Many posts are open only to serving civil servants or citizens; some need a security clearance. §id-open,us-job
+!pay In the first senior post from {{id0}} a year (Indonesia) to {{us0}} (United States); ten years later, from {{id10}} (Indonesia) to {{us10r}} (United States). §id-calc,lawbpay:id-tukin,lawbpay:id-ecl,lawbpay:us-es
+!hours 37 a week or more in the British contract, with additional hours as the work requires. §uk-con
+!status Civil servant, appointed to a post for some years; in several countries also outsiders on a contract. §nl-app,lawbpay:br-cce
+
+# The job
+A senior civil servant runs a part of the state administration and answers for it to a minister. The first senior posts are head of a subdirectorate or deputy director; above them come directors, directors-general and the head of the ministry. §nl-role,lawbpay:uk-scs,es-int
+
+**Advice to the minister.** Dutch senior officials turn developments in society into advice for ministers and state secretaries. The British contract says how this advice has to be made: it rests on a rigorous analysis of the evidence, and it serves governments of different political persuasions equally well. §nl-role,uk-code
+
+**Budget and contracts.** A subdirector in the Spanish interior ministry drafts and carries out the budget of a part of the ministry. The same person manages its buildings, runs the body that awards its contracts and supervises the cash office and the payroll. In the United States one director is responsible for a portfolio of purchases worth 22 billion dollars. §es-int,us-job2
+
+**Staff.** Leading people is one of the five qualifications that the American government asks of all its senior executives. In the Spanish ministry of culture the head of human resources plans the staff, negotiates with the trade unions, runs training and directs the internal inspection. §us-ecq,es-rrhh
+
+**Planning.** An executive director in the American department of defence directs the long-range planning of the organisation and issues the guidance that follows from it. The post links these plans to the money available each year and defends the budget before those who approve it. §us-job
+
+**Agreement with others.** The same post builds consensus between services of the state, allied countries and industry. It also coordinates with the leadership of the whole department of defence, so that expert knowledge from other offices enters the long-range plan. §us-job
+
+**Delivery.** American executives are also judged on results and on efficiency: they are expected to manage resources strategically and to cut wasteful spending. They have to hold individuals accountable and keep a culture of high performance in their teams. §us-ecq,us-job2
+
+**Officials and politicians.** Most senior officials keep their posts when the government changes. In the United States 5,805 of the 6,651 members of the senior service have career appointments, and the law limits the others to one post in ten. Some posts are kept for career staff to protect confidence in the impartiality of the administration. §us-n,us-sel
+
+**Under other names.** The service is called Senior Civil Service in Britain and Senior Executive Service in the United States, \loc{Algemene Bestuursdienst} in the Netherlands. A head of department is \loc{sous-directeur} in France, \loc{subdirector general} in Spain, \loc{diretor de serviços} in Portugal and joint secretary in India. §lawbpay:uk-scs,us-n,nl-n,lawbpay:fr-sd,es-int,lawbpay:pt-dir,in-emp
+
+@people
+
+# A working day
+**8.30.** The director reads the papers for the day: a draft answer for the minister, a table with the spending of the month and a complaint from a region. Two pages go back to their authors with questions on the evidence. §uk-code,es-int
+
+**9.30.** Weekly meeting with the heads of the units. Each reports on progress against the plan, on vacancies and on sick leave, and the director decides which unit gets the one post that is free. §es-rrhh,us-ecq
+
+**11.00.** Budget meeting with the finance department. The director explains why a building project costs more than planned and which other work can wait until the next year. §es-int,us-job
+
+**13.30.** Briefing of the minister on a new rule. The policy team presents three options, the director names the risks of each and says which one the department recommends. The minister decides. §nl-role,uk-code
+
+**15.00.** Meeting with the trade unions on a new roster for the counters in the regional offices. The talks end with a list of points on which both sides want figures before the next round. §es-rrhh
+
+**16.30.** Interview with a candidate for the post of deputy, together with a colleague from another ministry. The panel scores the answers on the qualifications named in the notice. §us-sel,pt-sel
+
+**17.45.** Signatures and mail. A question from parliament has to be answered by the next morning, so two members of staff and the director stay to finish the text. §uk-con,uk-code
+
+# Routes in
+Nobody starts in this job. The two usual ways are a competition for graduates that leads to an administrative career, and promotion from the middle ranks; a smaller number come from outside the state. §es-int,in-emp,nl-n
+
+**France.** The national institute of public service trains the future \loc{administrateurs de l'État}. Its competitions are separate for graduates, public staff, people from other work and holders of a doctorate. The post of \loc{sous-directeur} has a pay grid of its own above that career. §lawbsch:fr-insp,lawbpay:fr-adm,lawbpay:fr-sd
+
+**Spain.** Posts of \loc{subdirector general} are for civil servants of the highest group, A1, and the notices ask for five years in it. Entry to that group is by competition. The higher corps of civil administrators has four papers: an essay, languages, four themes told aloud in one hour, and a case. §es-int,lawbsch:es-tac
+
+**Portugal.** An independent commission runs the competitions for directors-general. Candidates must have held their degree for ten years, eight for a deputy. After tests and an interview the commission names three people, and the government chooses one of them within 45 working days. §pt-sel
+
+**India.** Officers of the administrative service enter through the national examination. After 16 years of service they can be listed for posts of joint secretary in the central government, and those who entered from 2007 on must first have served two years there at a lower level. §in-emp,lawbsch:in-cse
+
+**United States.** Career posts are advertised. A panel rates the candidates, the agency chooses, and a review board certifies that the person has the five executive qualifications. The first year is a probation period. §us-sel,us-ecq
+
+**Netherlands, United Kingdom.** The Dutch service publishes its vacancies, 339 in 2024, and 21 \% of those who entered came from outside the state. The British service recruits on merit by fair and open competition. §nl-n,uk-ten
+
+@flow The usual ways to a first senior post. §es-int,in-emp,nl-n,lawbsch:fr-insp
+a 0 0 Upper secondary
+b 1 1.2 Degree,\\ any subject
+c 2 1.2 Competition for\\ the higher service
+d 2 -1.2 Office post,\\ promotion
+e 3 0 Selection for a\\ senior post
+a>b
+a>d
+b>c
+c>e
+d>e
+
+@routes
+France | master's, then the competition of the \loc{INSP} | 5 years + training | written papers and an oral | lawbsch:fr-insp,quant:fr-master
+Netherlands | university master's, then posts in the administration | 4 to 5 years + posts | \loc{vwo} diploma; vacancies are published | nl-n,quant:nl-master
+Spain | \loc{grado}, then the competition for a corps of group A1 | 4 years + preparation + 5 in the group | mark out of 14 | es-int,lawbsch:es-tac,scideg:es-ba
+Portugal | \loc{licenciatura}, then posts and a competition for managers | 3 years + 8 to 10 since the degree | list of three names | pt-sel,dev:pt-lic
+Brazil | degree, then a federal career or a direct appointment | 4 years or more + posts | national competition for the career | lawbsch:br-cpnu,lawbpay:br-cce
+India | degree, then the Civil Services Examination | 3 years + tests + 16 in service | three stages | lawbsch:in-cse,in-emp
+Indonesia | \loc{sarjana}, service, then open selection | 4 years + posts | open to civil servants | id-open,dev:id-s1
+Saudi Arabia | bachelor, service, then a post in grade 14 or 15 | 4 years + posts | Saudi nationals | lawbpay:sa-app,dev:sa-bach
+United States | bachelor or master's, then senior posts | 4 to 6 years + posts | five executive qualifications | us-sel,us-ecq,dev:us-bach-years
+United Kingdom | degree, then the Fast Stream or a career in or outside the state | 3 years or more + posts | open competition | uk-ten,lawbsch:uk-fs
+
+**Moving between countries.** These posts are among the least open to foreigners. The Saudi regulation reserves the posts of the civil service for nationals and allows others for a time where no national has the competence. American executives need a security clearance for many posts. §lawbpay:sa-app,us-job
+
+# How selective it is, and where to study
+**France.** In 2025 the competitions of the institute had 2,612 people registered for the general route. Of these, 1,492 sat all the papers and 60 were admitted. Among graduates one candidate in 35 was admitted, among public staff one in 15, among people from other work one in 20. §lawbsch:fr-insp
+
+**Brazil.** The second national competition of 2025 offered 3,652 posts, 3,144 of them for graduates, and 761,545 people registered. After the objective paper 42,489 were called to the written stage. §lawbsch:br-cpnu,lawbsch:br-cpnu2
+
+**India.** For the Civil Services Examination of 2022, 1,135,697 people applied and 573,735 sat the first paper. The main examination was open to 13,090, the interview to 2,525, and 1,020 were recommended. §lawbsch:in-cse
+
+**Spain.** The call of December 2025 for the higher corps of civil administrators had 146 places in open competition and 45 for serving staff. After the papers comes a selective course. §lawbsch:es-tac
+
+**Number of senior posts.** The Netherlands had 2,051 management posts in scale 15 or higher at the end of 2024, about 1.4 \% of the staff of the state. Of these, 106 belong to the top group. §nl-n,nl-role
+
+@schools
+France | national institute of public service, Strasbourg | 60 admitted, 1,492 sat the papers (2025) | lawbsch:fr-insp
+Netherlands | Universiteit Leiden in The Hague, public administration | open with any \loc{vwo} profile, after a matching procedure | lawbsch:nl-lei
+Spain | higher corps of civil administrators | 146 places in open competition (2025) | lawbsch:es-tac
+Portugal | Universidade de Lisboa, political science | 44 places, last mark 159.5 of 200 | humbsch:pt-ul-ciencia-politica
+Brazil | second national unified competition | 3,652 posts, 761,545 registered (2025) | lawbsch:br-cpnu
+India | Civil Services Examination | 1,020 of 573,735 who sat the first paper (2022) | lawbsch:in-cse
+Indonesia | Universitas Indonesia, public administration | 52 of 1,573 in its own test (2026) | lawbsch:id-pub
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | Civil Service Fast Stream, all schemes | 703 of 69,046 (2026) | lawbsch:uk-fs
+
+# Pay by experience
+@measure Pay before tax, counted from the first senior post, which usually follows five to sixteen years in the administration. Scales of the state: France with one ministry's bonus, India with the dearness allowance, Saudi Arabia without allowances. {{E}} are estimates.
+
+@chart Pay of a senior civil servant in the first senior post and 2--3, 5 and 10 years later, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**United Kingdom.** Deputy directors earn \gbp{86000} to \gbp{117800}, directors \gbp{105000} to \gbp{162500}, directors-general \gbp{135000} to \gbp{208100}. The median of a deputy director was \gbp{90800} in 2024; the same work in private firms had a median of \gbp{133600}. §lawbpay:uk-scs,uk-med
+
+**United States.** The Senior Executive Service has one band without steps, from \usd{151661} to \usd{209600}. Agencies with a certified appraisal system can pay up to \usd{228000}. There is no supplement for expensive cities. §lawbpay:us-es,us-sel
+
+**France.** A \loc{sous-directeur} starts at an index pay of \eur{3495} a month. The bonus is almost as large: one ministry prints a yearly base of \eur{36000} to \eur{40000} for most posts of the first grade. Senior managers of the State took home \eur{7026} a month on average in 2024. §lawbpay:fr-sd,lawbpay:fr-ifse,lawbpay:fr-net
+
+**Spain.** The head of a subdirectorate-general stands on level 30 with a specific supplement of \eur{30436} a year. All parts together make about \eur{65800}, plus \eur{707} for each three years of service. §lawbpay:es-l30
+
+**Netherlands.** Of the 2,051 management posts, 1,245 are in scale 15, which runs from \eur{6820} to more than \eur{9560} a month after ten years. Scale 16 starts at \eur{7659}. §nl-n,lawbpay:nl-rijkhi
+
+**Brazil.** Commissioned posts of level 13 pay \brl{14420} a month, those of level 17 \brl{27943}. Civil servants in such a post keep their career pay and receive a smaller sum on top. §lawbpay:br-cce
+
+**India.** A joint secretary starts at a basic pay of \inr{144200} a month, to which 63 \% dearness allowance is added. §lawbpay:in-l13,lawbpay:in-da
+
+**Portugal.** A head of division has \eur{2929} a month, a director of services \eur{3347}, a director-general \eur{4184}, fourteen times a year. §lawbpay:pt-dir
+
+**Saudi Arabia, Indonesia.** The Saudi grade 14 starts at \sar{17015} a month and grade 15 at \sar{20855}. The Indonesian figures add basic pay, an allowance for the post and a performance allowance. §lawbpay:sa-g14,id-calc
+
+# Working conditions
+- Hours: At least 37 hours over five days in the British contract, and additional hours as reasonable and necessary. One American notice includes weekends in times of crisis. §uk-con,us-job
+- Place: An office in the capital or in a regional centre, with meetings through most of the day. §es-rrhh,us-job
+- Travel: Up to a quarter of the time in one American post, some of it at short notice. §us-job
+- Mobility: American executives sign that they can be moved to another post or place. British contracts allow a transfer to any post of the senior service. §us-job,uk-con
+- Leave: 25 days in Britain at the start, 30 after five years. §uk-con
+- Duties: Confidential matters stay confidential, and interests outside the job have to be declared. §uk-code
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §nl-role,lawbpay:uk-scs,uk-ten
+Head of unit | Deputy director | Director | Director-general
+Public agency | International\\organisation | Audit office | Private firm
+
+**Upwards.** From deputy director the way goes to director and director-general. Median pay rises by about 30 \% from the first of these grades to the second in Britain. The number of posts shrinks quickly: in the Netherlands from 1,245 in scale 15 to 88 in scale 19. §uk-med,nl-n
+
+**From post to post.** Senior officials change posts often. The British median is 2.8 years in the same post, the Dutch average four years and nine months. The Dutch top group serves five to seven years in a post, nine at the most, and then has to apply for another one. §uk-ten,nl-n,nl-role
+
+**Outside the ministry.** Agencies, regional administrations and public companies need the same experience with budgets, staff and politics. In Britain the wider public sector and private firms pay their directors far more than the ministries do. §uk-med,nl-n
+
+# Related careers
+- > \cref{ch:policy-analyst} :: prepares the options on which the senior official advises.
+- > \cref{ch:administrative-civil-servant} :: does the daily work of the departments and is often the first step.
+- > \cref{ch:local-government-officer} :: does similar work for a town or a region.
+- > \cref{ch:diplomat} :: represents the state abroad.
+- > \cref{ch:public-finance-auditor} :: examines how departments spend their money.
+- > Chief executive (Book 10) :: leads a company.

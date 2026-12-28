@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,29484.17,29484.17,year,,2026,A,base,lawapay:fr-avo-min,"Minimum of the agreement for salaried lawyers, provinces, first and third year, then five years.",
+fr,2-3,35426.41,35426.41,year,,2026,A,base,lawapay:fr-avo-min,,
+fr,5,48353,48353,year,,2026,A,base,lawapay:fr-avo-min,,
+fr,10,48353,48353,year,,2026,E,base,crimlaw:fr-est lawapay:fr-avo-min,,last step of the agreement
+nl,0,3353,3353,month,12,2026,E,base,crimlaw:nl-est lawapay:nl-firm,"Lowest published rate of a first-year trainee lawyer, then the lower half of national wages of legal professionals, 36 hours a week.",lowest first-year rate of 20 firms
+nl,2-3,4305.60,4305.60,month,12,2025,E,base,crimlaw:nl-est lawapay:nl-jur,,lowest quarter of legal professionals
+nl,5,4719,4719,month,12,2025,E,base,crimlaw:nl-est lawapay:nl-jur,,a quarter of the way from there to their median
+nl,10,5132.40,5132.40,month,12,2025,E,base,crimlaw:nl-est lawapay:nl-jur,,half way to their median
+es,0,22000,30000,year,,2026,G,base,lawapay:es-mp-small,"Recruiter's guide, criminal law in small national firms: junior, associate, senior associate, placed by this book.",
+es,2-3,30000,45000,year,,2026,G,base,lawapay:es-mp-small,,
+es,5,30000,45000,year,,2026,G,base,lawapay:es-mp-small,,
+es,10,45000,85000,year,,2026,G,base,lawapay:es-mp-small,,
+pt,0,14000,30000,year,,2026,G,base,lawapay:pt-ade-porto,"Recruiter's guide, lawyers of all fields in Porto; the first cell is the traineeship.",
+pt,2-3,20000,35000,year,,2026,G,base,lawapay:pt-ade-porto,,
+pt,5,25000,48000,year,,2026,G,base,lawapay:pt-ade-porto,,
+pt,10,31000,100000,year,,2026,G,base,lawapay:pt-ade-porto,,
+br,0,38321.32,38321.32,month,13,2026,S,base,crimlaw:br-pay,"Public defenders of the State of Tocantins, substitute, second and first class.",
+br,2-3,40338.23,40338.23,month,13,2026,E,base,crimlaw:br-est crimlaw:br-pay,,second class assumed
+br,5,40338.23,40338.23,month,13,2026,E,base,crimlaw:br-est crimlaw:br-pay,,second class assumed
+br,10,42461.29,42461.29,month,13,2026,E,base,crimlaw:br-est crimlaw:br-pay,,first class assumed
+in,0,20000,45000,month,12,2022,S,base,crimlaw:in-scheme,"National legal aid scheme, small to large towns, assistant (0 to 3 years) and chief (10 years).",
+in,2-3,20000,45000,month,12,2022,S,base,crimlaw:in-scheme,,
+in,5,30000,50000,month,12,2022,E,base,crimlaw:in-est crimlaw:in-scheme,,lower ends for a deputy (seven years)
+in,10,60000,100000,month,12,2022,S,base,crimlaw:in-scheme,,
+id,0,5729876,6500000,month,12,2026,E,base,trialaw:id-est lawapay:id-kk minw:id-ump,"Pay guide for legal staff, lower ends, not below the minimum wage of Jakarta.",range for the first year above the minimum wage of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,8500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the ratio"
+sa,2-3,9500,9500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the ratio"
+sa,5,13500,13500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the ratio"
+sa,10,21600,21600,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the ratio"
+us,0,68156,68156,year,,2025,S,base,crimlaw:us-del,"Assistant public defenders of the State of Delaware, grades I to IV, table of July 2025.",
+us,2-3,77086,77086,year,,2025,E,base,crimlaw:us-est crimlaw:us-del,,"grade II assumed, lowest amount"
+us,5,87198,87198,year,,2025,E,base,crimlaw:us-est crimlaw:us-del,,"grade III assumed, lowest amount"
+us,10,98656,98656,year,,2025,E,base,crimlaw:us-est crimlaw:us-del,,"grade IV assumed, lowest amount"
+uk,0,29385.60,29385.60,year,,2025,E,base,crimlaw:uk-est lawapay:uk-2412,"National full-time pay of solicitors and lawyers.",lowest tenth
+uk,2-3,35720,35720,year,,2025,E,base,crimlaw:uk-est lawapay:uk-2412,,half way to the lowest quarter
+uk,5,42054.70,42054.70,year,,2025,E,base,crimlaw:uk-est lawapay:uk-2412,,lowest quarter
+uk,10,57060.40,57060.40,year,,2025,E,base,crimlaw:uk-est lawapay:uk-2412,,median

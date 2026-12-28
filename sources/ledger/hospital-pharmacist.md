@@ -24,7 +24,7 @@ read); the per-specialty split of Spain's 2027 FIR places (annex cut off).
 | PT-DL46-2025 | Decreto-Lei n.º 46/2025, de 27 de março (Diário da República, 1.ª série, n.º 61): pay tables of the special medical career and of médicos internos (copy hosted by the regional government of Madeira) | https://madeira.gov.pt//Portals/25/Documentos/Legislacao/DL_46_2025.pdf |
 | FR-FHF-GUIDEPH | Fédération hospitalière de France, ``Guide du praticien hospitalier dans les établissements publics de santé'', February 2026 | https://www.fhf.fr/sites/default/files/2026-05/Guide%20du%20PH.pdf |
 | IN-AIIMS-BTI-2024 | AIIMS Bathinda, vacancy notice on deputation AIIMS/BTI/RC/Deputation Posts/1418 of 4 May 2024 | https://www.aiimsbathinda.edu.in/images/Reqruitment/20240504053109.pdf |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 | BR-EBSERH-ED2024 | Ebserh, Concurso Público 01/2024, Edital nº 03 (área assistencial) of 18 December 2024, Annex III, requirements, pay and hours of the posts (FGV) | https://conhecimento.fgv.br/sites/default/files/concursos/edital-area-assistencial-13_12_2024.pdf |
 
 ## Rows
@@ -55,6 +55,6 @@ read); the per-specialty split of Spain's 2027 FIR places (annex cut off).
 | hphar:us-est-0 | Estimate, US entry: the hospitals' median (stpharm:us-bls) x the ratio of all pharmacists' 10th percentile to their median (99,290 / 140,910) | 110800 | USD a year | US-BLS-OOH-PHARM | 2026-12-19 |
 | hphar:us-est-2-3 | Estimate, US 2--3 years: linear between entry and the hospitals' median at 2.5 years | 122400 | USD a year | US-BLS-OOH-PHARM | 2026-12-19 |
 | hphar:us-est-5 | Estimate, US 5 years: linear between entry and the hospitals' median at 5 years | 134100 | USD a year | US-BLS-OOH-PHARM | 2026-12-19 |
-| hphar:uk-b6 | NHS Agenda for Change band 6, England, from April 2026: under 2 years; 2--5 years; 5+ years | 39959; 42170; 48117 | GBP a year | NHS-HC-AFC | 2026-12-19 |
-| hphar:uk-est-10 | Estimate, UK 10 years: band 7, 5+ years (medphys:uk-b7-3), a move to band 7 assumed after band 6 | 56515 | GBP a year | NHS-HC-AFC | 2026-12-19 |
+| hphar:uk-b6 | NHS Agenda for Change band 6, England, from April 2026: under 2 years; 2--5 years; 5+ years | 39959; 42170; 48117 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| hphar:uk-est-10 | Estimate, UK 10 years: band 7, 5+ years (medphys:uk-b7-3), a move to band 7 assumed after band 6 | 56515 | GBP a year | NHS-HC-AFC | 2026-12-27 |
 | hphar:es-ap | Spain, Balearic health service 2026: primary-care pharmacist (farmacéutico de atención primaria), group A1 level 24, a year, 14 payments | 50812.18 | EUR a year | ES-IBSALUT-2026 | 2026-12-19 |

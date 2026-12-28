@@ -7,8 +7,6 @@ Ids of other ledgers (dev:, devops:, stitdip:, stcomp:, fx:, ppp:) are cited dir
 | key | source | URL |
 |---|---|---|
 | NCS-APP | National Careers Service (Department for Education), job profile App developer | https://nationalcareers.service.gov.uk/job-profiles/app-developer |
-| SAL-MOBAPP | Salary.com, Mobile Applications Developer II salary in the United States (``as of December 01, 2026''; table of related levels with years of experience) | https://www.salary.com/research/salary/benchmark/mobile-applications-developer-ii-salary |
-| SAL-MOBAPP-L | Salary.com, Mobile Application Developer salary in the United States (``as of December 01, 2026''; average and percentiles, all experience) | https://www.salary.com/research/salary/listing/mobile-application-developer-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal (survey; average gross annual salaries by role and experience, p.\ 52; contractors p.\ 53) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | FR-TPC-IOS | The Product Crew (recruitment firm), salary study 2026, Développeur iOS (updated March 2026; 26 respondents; fixed plus variable) | https://tpc-recrutement.com/ressources/salaires/tech/developpeur-ios |
@@ -21,6 +19,7 @@ Ids of other ledgers (dev:, devops:, stitdip:, stcomp:, fx:, ppp:) are cited dir
 | ANDROID-KOTLIN | Android Developers (Google), Android's Kotlin-first approach | https://developer.android.com/kotlin/first |
 | APPLE-SWIFT | Apple, Swift (developer page) | https://developer.apple.com/swift/ |
 | GPLAY-FEE | Google, Play Console Help, Get started with Play Console (registration) | https://support.google.com/googleplay/android-developer/answer/6112435 |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
@@ -37,12 +36,6 @@ Ids of other ledgers (dev:, devops:, stitdip:, stcomp:, fx:, ppp:) are cited dir
 | mobdev:uk-g-3 | Android Developer and iOS Developer (same bands), London, permanent, 0--3 years (2026) | 55000--65000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | mobdev:uk-g-5 | Android and iOS Developer, London, permanent, 3--5 years (2026) | 65000--75000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | mobdev:uk-g-10 | Android and iOS Developer, London, permanent, 5+ years (2026) | 75000--85000 | GBP a year | MM-UK-PERM | 2026-12-12 |
-| mobdev:us-g-2 | Average salary, Mobile Applications Developer (2--4 years), US | 105999 | USD a year | SAL-MOBAPP | 2026-12-12 |
-| mobdev:us-g-5 | Average salary, Mobile Applications Developer, Sr. (4--7 years), US | 128690 | USD a year | SAL-MOBAPP | 2026-12-12 |
-| mobdev:us-mgr | Average salary, Mobile Applications Development Manager (7+ years), US | 156621 | USD a year | SAL-MOBAPP | 2026-12-12 |
-| mobdev:us-est-0 | Estimate (E): mobdev:us-g-2 (105,999) x dev:us-g-0 / dev:us-g-2 (81,690 / 107,490 = 0.7600), the developer's growth from entry to 2--4 years in the same source, rounded to the nearest hundred | 80600 | USD a year | SAL-MOBAPP | 2026-12-12 |
-| mobdev:us-est-10 | Estimate (E): mobdev:us-g-5 (128,690) x dev:us-g-10 / dev:us-g-5 (171,160 / 128,690 = 1.3300), the developer's growth from 4--7 to 7--10 years, rounded to the nearest hundred | 171200 | USD a year | SAL-MOBAPP | 2026-12-12 |
-| mobdev:us-avg | Average salary, mobile application developers, US, all experience (10th percentile 87,185; 90th 122,593) | 106144 | USD a year | SAL-MOBAPP-L | 2026-12-12 |
 | mobdev:pt-r-0 | Average gross annual salary, mobile apps developers, full-time employees, less than 3 years, Portugal, 2025 (-35.3 % on 2024) | 27500 | EUR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:pt-r-5 | Average gross annual salary, mobile apps developers, 3 to 6 years, Portugal, 2025 | 42500 | EUR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:pt-r-10 | Average gross annual salary, mobile apps developers, more than 6 years, Portugal, 2025 | 60909 | EUR a year | PT-LJ-2025 | 2026-12-12 |
@@ -67,17 +60,21 @@ Ids of other ledgers (dev:, devops:, stitdip:, stcomp:, fx:, ppp:) are cited dir
 | mobdev:es-est-2-3 | Estimate (E): dev:es-g-2 (25000--40000 a year) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 22400--35800 | EUR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:es-est-5 | Estimate (E): dev:es-g-5 (40000--60000 a year) $\times$ (mobdev:pt-r-5 mid 42500 / dev:pt-r-5 mid 40035 = 1.0616), rounded to three significant figures | 42500--63700 | EUR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:es-est-10 | Estimate (E): dev:es-g-10 (60000--70000 a year) $\times$ (mobdev:pt-r-10 mid 60909 / dev:pt-r-10 mid 56771 = 1.0729), rounded to three significant figures | 64400--75100 | EUR a year | PT-LJ-2025 | 2026-12-12 |
-| mobdev:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 a month) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 3940--3940 | BRL a month | PT-LJ-2025 | 2026-12-12 |
-| mobdev:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 a month) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 6270--6270 | BRL a month | PT-LJ-2025 | 2026-12-12 |
-| mobdev:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 a month) $\times$ (mobdev:pt-r-5 mid 42500 / dev:pt-r-5 mid 40035 = 1.0616), rounded to three significant figures | 10100--10100 | BRL a month | PT-LJ-2025 | 2026-12-12 |
-| mobdev:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 a month) $\times$ (mobdev:pt-r-10 mid 60909 / dev:pt-r-10 mid 56771 = 1.0729), rounded to three significant figures | 12900--12900 | BRL a month | PT-LJ-2025 | 2026-12-12 |
-| mobdev:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 340000--749000 | INR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 448000--985000 | INR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (mobdev:pt-r-5 mid 42500 / dev:pt-r-5 mid 40035 = 1.0616), rounded to three significant figures | 1060000--2120000 | INR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (mobdev:pt-r-10 mid 60909 / dev:pt-r-10 mid 56771 = 1.0729), rounded to three significant figures | 2790000--3760000 | INR a year | PT-LJ-2025 | 2026-12-12 |
 | mobdev:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 10700--16100 | SAR a month | PT-LJ-2025 | 2026-12-12 |
 | mobdev:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 10700--16100 | SAR a month | PT-LJ-2025 | 2026-12-12 |
 | mobdev:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (mobdev:pt-r-5 mid 42500 / dev:pt-r-5 mid 40035 = 1.0616), rounded to three significant figures | 19100--29700 | SAR a month | PT-LJ-2025 | 2026-12-12 |
-| mobdev:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (mobdev:pt-r-10 mid 60909 / dev:pt-r-10 mid 56771 = 1.0729), rounded to three significant figures | 25600--39900 | SAR a month | PT-LJ-2025 | 2026-12-12 |
 | mobdev:all-kotlin | Android development Kotlin-first since 2019: Jetpack libraries, Jetpack Compose, samples and documentation designed for Kotlin; Android Studio creates new projects in Kotlin by default; Java still supported | 2019 | year | ANDROID-KOTLIN | 2026-12-12 |
 | mobdev:all-swift | Swift: ``a powerful and intuitive programming language for all Apple platforms''; frameworks such as SwiftUI, SwiftData, Swift Testing | list | text | APPLE-SWIFT | 2026-12-12 |
+| mobdev:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of software developers (uscomp:sd) | 82460 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mobdev:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of software developers (uscomp:sd) | 105210 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mobdev:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of software developers (uscomp:sd) | 135980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mobdev:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of software developers (uscomp:sd) | 171980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mobdev:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 3130--5060 | BRL a month | PT-LJ-2025 | 2026-12-27 |
+| mobdev:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 5060--12700 | BRL a month | PT-LJ-2025 | 2026-12-27 |
+| mobdev:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) $\times$ (mobdev:pt-r-5 mid 42500 / dev:pt-r-5 mid 40035 = 1.0616), rounded to three significant figures | 6000--15000 | BRL a month | PT-LJ-2025 | 2026-12-27 |
+| mobdev:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) $\times$ (mobdev:pt-r-10 mid 60909 / dev:pt-r-10 mid 56771 = 1.0729), rounded to three significant figures | 15200--20900 | BRL a month | PT-LJ-2025 | 2026-12-27 |
+| mobdev:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (mobdev:pt-r-0 mid 27500 / dev:pt-r-0 mid 30714 = 0.8954), rounded to three significant figures | 351000--772000 | INR a year | PT-LJ-2025 | 2026-12-27 |
+| mobdev:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (mobdev:pt-r-10 mid 60909 / dev:pt-r-10 mid 56771 = 1.0729), rounded to three significant figures | 24500--38000 | SAR a month | PT-LJ-2025 | 2026-12-27 |

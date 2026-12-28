@@ -21,7 +21,6 @@ scale found (the physiotherapist's pay is shown).
 | UK-UCAS-PO | UCAS, ``Prosthetist and orthotist'' (NHS allied health careers: University of Salford and University of Strathclyde degrees; HCPC registration); read through the search engine's copy | https://www.ucas.com/careers/nhs/allied-health-careers/prosthetist-and-orthotist |
 | FR-RNCP40038 | France Compétences, fiche RNCP40038 ``BTS -- Orthoprothésiste'' (arrêté of 27 November 2024, published 20 December 2024) | https://www.francecompetences.fr/recherche/RNCP/40038 |
 | FR-BPI-ORTHO | Bpifrance Création, ``Orthoprothésiste -- Réglementation'' (public health code art. L4364-1 to L4364-8; diploma required) ; read through the search engine's copy | https://bpifrance-creation.fr/activites-reglementees/orthoprothesiste |
-| FR-ONISEP-BTSOP | Onisep, ``BTS orthoprothésiste'' (three years; employers); read through the search engine's copy (onisep refuses automated reading) | https://www.onisep.fr/ressources/univers-formation/formations/post-bac/bts-orthoprothesiste |
 | FR-INSEE-433C | INSEE, PCS 2003 profession 433c ``Autres spécialistes de l'appareillage médical'' (definition and job titles) | https://www.insee.fr/fr/metadonnees/pcs2003/professionRegroupee/433c |
 | ES-RD905-2013 | Real Decreto 905/2013 of 22 November, title of Técnico Superior en Ortoprótesis y Productos de Apoyo (BOE 17 December 2013); read through the search engine's copy | https://www.boe.es/eli/es/rd/2013/11/22/905 |
 | PT-DGES-TS | DGES, ``Tecnologias da Saúde'': the regulated diagnosis and therapy professions, among them the orthoprosthetist (read through the search engine's copy: the site timed out) | https://www.dges.gov.pt/pt/pagina/tecnologias-da-saude?plid=371 |
@@ -30,6 +29,8 @@ scale found (the physiotherapist's pay is shown).
 | IN-SVNIRTAR | Swami Vivekanand National Institute of Rehabilitation Training and Research (SVNIRTAR), Cuttack, course page (BPO); read through the search engine's copy | https://svnirtar.nic.in/?q=node/10 |
 | ID-KEMKES-OP | Ministry of Health (Indonesia), ``Kemenkes tingkatkan tenaga ortotik prostetik'', 15 January 2019 | https://kemkes.go.id/id/kemenkes-tingkatkan-tenaga-ortotik-prostetik |
 | ID-KMK-1080 | Keputusan Menteri Kesehatan 1080/2024 (Indonesia), on orthotics and prosthetics education: two institutions; read through the search engine's copy | https://jdih.kemkes.go.id/storage/documents/pdfs/2024kepmenkes1080.pdf |
+| FR-UFOP | UFOP (French union of orthoprosthetists), Formation | https://www.ufop-ortho.fr/la-profession/formation/ |
+| FR-FC-40038 | France compétences, RNCP40038 BTS Orthoprothésiste | https://www.francecompetences.fr/recherche/rncp/40038/ |
 
 ## Rows
 
@@ -48,7 +49,7 @@ scale found (the physiotherapist's pay is shown).
 | prosor:uk-unis | UK: undergraduate degrees at the University of Salford and the University of Strathclyde (BSc Hons Prosthetics and Orthotics, four years in Scotland); HCPC registration after the degree | 2 | universities | UK-UCAS-PO | 2026-12-12 |
 | prosor:fr-bts | France: BTS orthoprothésiste, RNCP40038, level 5, created by the arrêté of 27 November 2024, first session 2028, replaces the BTS prothésiste-orthésiste; gives access to a regulated job; activities include diagnosis in orthoprosthetics, design, making, fitting and follow-up of made-to-measure devices; sectors: health establishments (physical medicine and rehabilitation), private companies, social security bodies, associations | 5; 2024; 2028 | level; year; year | FR-RNCP40038 | 2026-12-12 |
 | prosor:fr-law | France: orthoprothésiste is a health profession regulated by the public health code (art. L4364-1 to L4364-8); practice needs the required diploma (the BTS prothésiste-orthésiste also gives access) | L4364 | article | FR-BPI-ORTHO | 2026-12-12 |
-| prosor:fr-3y | France: the BTS orthoprothésiste is prepared in three years; graduates work in health establishments, private companies, social security bodies or associations | 3 | years | FR-ONISEP-BTSOP | 2026-12-12 |
+| prosor:fr-3y | France: the BTS orthoprothésiste is prepared in three years; graduates work in health establishments (rehabilitation departments), private companies and associations | 3 | years | FR-UFOP; FR-FC-40038 | 2026-12-27 |
 | prosor:fr-433c | INSEE PCS 433c ``other specialists of medical devices'' (not hearing or optical): design, make or adapt prostheses or orthoses on prescription; titles include orthopédiste, mécanicien orthopédiste and dental prosthetists | 433c | code | FR-INSEE-433C | 2026-12-12 |
 | prosor:fr-insee | INSEE BTS 2023, PCS-ESE 433C ``Autres spécialistes de l'appareillage médical salariés'', full-time jobs held all year, median band of gross annual pay: ages 19--22 24,000--25,999; 23--26 28,000--29,999; 31--34 35,000--39,999; all ages 30,000--34,999 | 24000-25999; 28000-29999; 35000-39999; 30000-34999 | EUR a year | INSEE-BTS2023 | 2026-12-12 |
 | prosor:fr-est-0 | Estimate, France entry (three-year BTS after the baccalauréat: entry at about 21, band 19--22) = INSEE-BTS2023 433C ages 19--22 | 24000-25999 | EUR a year | INSEE-BTS2023 | 2026-12-12 |

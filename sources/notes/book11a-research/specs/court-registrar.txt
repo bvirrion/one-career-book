@@ -1,0 +1,194 @@
+META court-registrar|Court registrar|26|courreg
+SHARED lawapay, lawasch, scipay, lawbpay, stmed, scideg, dev, prosec, courcle, judge
+CODES O*NET-SOC 23-1099.00 (11-9199.00); ISCO-08 2619; SOC 2020 2419; ROME K1902; CNO-11 2599; CBO 2410
+IMG court-registrar-registry|A court registrar and an assistant check a file in the registry.
+PROMPT In the registry of a Spanish courthouse, a court registrar in his forties, a man with short grey hair, dark suit and no tie, stands at a high counter with a younger woman assistant of North African origin and points at one page of an open paper file between them; rows of plain cardboard file boxes on metal shelves behind, a rubber stamp and a stack of files on the counter, a closed laptop, cool daylight from a high window, calm and careful mood, no readable text, no emblem, nobody else in the picture.
+ART a court registrar
+PEOPLE court registrars|28/70/50, 60/92/80, 30/72/52, 34/74/55, 16/54/34|108 11 114 10
+GL The job|Heads the registry of a court: the procedure, the records, the staff and the money.|courreg:fr-role, courreg:es-lopj, courreg:us-va
+GL Route in|A competition for graduates in France, Spain and Brazil; promotion from court clerk in Portugal and Indonesia; an ordinary application in the Netherlands, the United Kingdom and the United States.|courreg:fr-conc, courreg:es-conv, courcle:br-entry, courreg:pt-role, courreg:id-law, courreg:nl-post, courreg:uk-pack, courreg:us-mi
+GL Licence|None apart from the appointment. In France an oath, in Spain a law degree and the state course.|courreg:fr-eng, courreg:es-lopj, courreg:es-conv
+GL Pay|On appointment from about \usd{5400} a year in Indonesia to \usd{59700} in the United States; ten years on, from \usd{6900} in Indonesia to between \usd{117000} and \usd{153000} in the United States.|courreg:id-est, courreg:us-est
+GL Hours|35 a week in Scotland, 36 in the Netherlands, 40 for most clerks asked in the United States.|courreg:uk-pack, courreg:nl-post, courcle:us-hours
+GL Status|Senior civil servant or employee of a court.|courreg:fr-role, courreg:es-lopj, courreg:uk-pack
+SEC job
+I A court registrar makes sure that the court can work: files complete, hearings listed, records correct, staff in the right place. In some countries the registrar also decides on parts of the procedure.|courreg:fr-role, courreg:es-lopj, courreg:us-ca5
+P Running the registry|The French director of a registry organises its services around the flow of cases and shares out the staff after weighing the workload and the skills. The staff include clerks, administrative and technical employees and people on contract.|courreg:fr-notice
+P Moving the case on|In Spain the registrar, called \loc{letrado de la Administración de Justicia}, drives the procedure forward and signs the orders that it needs. A reasoned order of the registrar, the \loc{decreto}, can admit a claim or close a case.|courreg:es-lopj
+P The record|The Spanish registrar alone certifies what happened in court. Hearings may be recorded without the registrar in the room, but the registrar guarantees that the recording is genuine and complete.|courreg:es-lopj
+P Decisions of their own|Spanish registrars handle enforcement, conciliation, uncontested matters and orders for payment. A French director issues certificates of nationality and checks the accounts of people under guardianship.|courreg:es-lopj, courreg:fr-role
+P Money and buildings|The clerk of an American court prepares the yearly budget, is responsible for all the funds paid in and looks after rooms, equipment and computer systems. The French director buys supplies and builds and carries out the budget.|courreg:us-va, courreg:fr-notice
+P Figures|Registrars report how many cases came in, how many were decided and how long they took. In Spain the statistics of the court are their responsibility.|courreg:es-lopj, courreg:es-moj, courreg:us-mi
+P Archives and evidence|Finished judgments are kept in the original. Objects seized in criminal cases, deposits and bail money must be stored and accounted for.|courreg:fr-role, courreg:es-moj
+P Beside the judge|A Dutch \loc{gerechtsjurist} studies the file, searches for earlier decisions, takes part in the hearing as clerk and writes the draft of the judgment.|courreg:nl-post
+P In the hearing|In Scotland the clerk of court supports the judge with the law and the rules of procedure during the hearing. Afterwards the clerk writes the minutes and issues the orders within the time limits, and answers questions from lawyers and the public.|courreg:uk-pack
+P Not the same as|A court clerk (\cref{ch:court-clerk}) registers, notes and sends; the registrar answers for the whole service. The judge (\cref{ch:judge}) decides the case itself.|courcle:fr-tasks, courreg:fr-notice, judge:fr-siege
+SEC day
+P 8.00, who is here|Two clerks are ill. The registrar moves one person from the archive to the criminal section, so that no hearing is without a clerk.|courreg:fr-notice, courreg:us-mi
+P 9.15, a defective claim|A claim has come in without the power of attorney. The registrar signs an order that gives the lawyer ten days to send it.|courreg:es-lopj
+P 11.00, the president's request|The president of the court wants an extra hearing day in March. The registrar shows what that means in clerks, rooms and money.|courreg:fr-notice, courreg:us-ca5
+P 13.30, conciliation|Two former partners in a shop sit in the registrar's office. After an hour they agree on dates for the payments, and the registrar puts the agreement in an order.|courreg:es-lopj
+P 15.00, a new system|The staff try the next version of the case software. Someone has found that it prints the wrong date on summonses; the start is put off by a week.|courreg:us-ca5, courreg:us-mi
+P 16.30, the month in figures|The number of open cases has risen for the third month. The registrar checks the figures before they go to the ministry.|courreg:es-moj, courreg:us-mi
+SEC routes
+I In southern Europe and Brazil the post is reached by a state competition. In the other countries people apply for a post, often after years in the courts or in administration.|courreg:fr-conc, courreg:es-conv, courcle:br-entry, courreg:us-va, courreg:uk-pack
+P France|A diploma of three years after the \loc{baccalauréat}, the competition and a paid training of 12 to 18 months at the national school for court registries in Dijon and in courts. Public servants with four years of service have a competition of their own.|courreg:fr-conc, courreg:fr-eng
+P Spain|A law degree and a competition: a test of 100 questions, then four topics presented orally in at most 60 minutes. The selective course includes theory and practice in a court. A third of the places of 2026 were kept for promotion from the body below.|courreg:es-conv, courreg:es-lopj
+P Portugal|Since July 2025 there are two grades of court officer. The higher one, \loc{escrivão}, heads the units of the registry and is reached from the lower.|courreg:pt-role
+P Brazil|A completed degree and the competition of a court for the post of \loc{analista judiciário}.|courcle:br-entry, courreg:br-pay
+P Netherlands|A law degree, or a shorter professional law degree with some years of experience, and an application to the court.|courreg:nl-post
+P India|Courts recruit for the higher posts of the registry from people with years of service. The Supreme Court asks its new court masters for a degree, five years in a similar post and shorthand at 120 words a minute.|courreg:in-cm
+P Indonesia|The \loc{panitera} of a district court needs a law degree and three years as deputy, or five years as head of a section of the registry.|courreg:id-law
+P Scotland|Executive officers who act as clerk of court follow a training programme of 12 months. No degree is asked for in the notice of 2026, and experience of leading people is only an advantage.|courreg:uk-pack
+P United States|Supervisors need two years of specialised experience. The clerk of a federal court must show ten years in administration, at least three of them as a senior manager; years as a practising lawyer can count.|courreg:us-mi, courreg:us-va
+P Saudi Arabia|No official text on the post could be opened. The table therefore shows the general civil service.|courreg:sa-est
+D1 Degree,/ 3 years;Competition;School,/ Dijon;Registry/ director|Public/ servants@1;Head of/ service@3|a>b,b>c,c>d,e~>b,d~>f|France. The training lasts 12 to 18 months. Dashed: the competition for public servants, and the next post.|courreg:fr-conc, courreg:fr-notice
+ROUTE France|any degree, \loc{directeur des services de greffe}|3 years + 12 to 18 months|public competition|courreg:fr-conc
+ROUTE Netherlands|law, \loc{gerechtsjurist}|4 years|application|courreg:nl-post, lawasch:nl-lei
+ROUTE Spain|law, \loc{letrado de la Administración de Justicia}|4 years + preparation + course|public competition, 179 places|courreg:es-conv, courreg:es-lopj
+ROUTE Portugal|court officer, \loc{escrivão}|degree + years in post|promotion|courreg:pt-role, courcle:pt-entry
+ROUTE Brazil|degree, \loc{analista judiciário}|4 to 5 years|public competition|courcle:br-entry, lawasch:br-dir
+ROUTE India|degree, court master|3 years + 5|tests and interview|courreg:in-cm
+ROUTE Indonesia|law, \loc{panitera}|4 years + 3 to 5|appointment|courreg:id-law
+ROUTE Saudi Arabia|law or sharia|4 years|civil service|dev:sa-bach
+ROUTE United States|degree, court administration|4 years + 2 to 10|application|courreg:us-mi, courreg:us-va
+ROUTE United Kingdom|executive officer, then clerk of court|12 months in the post|application|courreg:uk-pack
+SEC moving
+P Moving between countries|Procedure differs from state to state and so do the posts. Spain asks for Spanish nationality. France admits other Europeans except to posts that share in the power of the state. The Supreme Court of India takes Indian citizens.|courreg:es-lopj, courreg:fr-notice, courreg:in-cm
+SEC select
+P France|In 2025 the external competition had 961 candidates; 465 sat the papers and 52 were admitted. The number of places has fallen from 123 in 2023 to 28 for the session of 2027.|courreg:fr-stat
+P Spain|The call of February 2026 offered 179 places, 119 of them open to all and 60 for internal promotion.|courreg:es-conv
+P India|In October 2026 the Supreme Court announced about 20 posts of court master. After the test on general knowledge, the constitution and the court's rules come shorthand, typing and an interview.|courreg:in-cm
+P Scotland|The notice of June 2026 had six posts in five towns. Candidates show that they can set priorities, stay calm and explain things clearly.|courreg:uk-pack
+P Who suits the work|An organiser who likes rules, notices small errors and can lead a team of very different people. The French ministry adds tact and ease in speaking.|courreg:fr-notice, courreg:us-va
+SCH France|\loc{École nationale des greffes}, Dijon|52 admitted of 465 who sat (2025)|courreg:fr-stat
+SCH Netherlands|Universiteit Leiden, law|open to those with the right diploma|lawasch:nl-lei
+SCH Spain|\loc{Centro de Estudios Jurídicos}, Madrid|179 places (2026)|courreg:es-conv
+SCH Portugal|Courts, from the lower grade|\nodata|courreg:pt-role
+SCH Brazil|Federal courts|\nodata|courreg:br-pay
+SCH India|Supreme Court of India|about 20 posts (2026)|courreg:in-cm
+SCH Indonesia|Universitas Gadjah Mada, law|320 places|lawasch:id-ugm
+SCH Saudi Arabia|Public universities, sharia and law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|Federal district courts|one post each time|courreg:us-mi
+SCH United Kingdom|Scottish Courts and Tribunals Service|6 posts (2026)|courreg:uk-pack
+SEC pay
+MEASURE Pay before tax, counted from the appointment to the post, not from the first job in a court. Bonuses are left out in France; Spain, Brazil and India include the fixed supplements. Indonesia and Saudi Arabia: estimates from general scales.|courreg:fr-grid, courreg:es-calc, courreg:br-pay, courreg:in-pay, courreg:id-est, courreg:sa-est
+P France|Trainees are paid \eur{2005} a month at the school. The scale of 2026 starts at \eur{2194} and rises a step every two years, to \eur{3951} at the last step of the first grade.|courreg:fr-conc, courreg:fr-grid
+P Netherlands|Courts advertise the post on scale 9 of the central government, up to \eur{4999} a month, and the senior post on scale 10, up to \eur{5535}.|courreg:nl-post
+P Spain|A first post in a small district is worth about \eur{49200} a year, and one in a larger town \eur{56800}. The supplements for the post make up more than half of it.|courreg:es-calc
+P Portugal|The higher grade of court officer goes from \eur{2517} to \eur{3827} a month, paid 14 times, plus \eur{180} for being available.|lawapay:pt-escr
+P Brazil|An analyst of the federal courts starts at \brl{16041} a month, of which the judicial bonus is \brl{9357}, and rises one step a year.|courreg:br-pay
+P United States|Supervisors in the federal court of Detroit were offered \usd{78958} to \usd{117402}. The clerk who heads a whole federal court earns far more: a court of appeals advertised \usd{199275} to \usd{230842} in 2026.|courreg:us-mi, courreg:us-ca5
+P United Kingdom|Scottish courts pay \gbp{31236} to \gbp{38404} for the first managerial grade. In England the legal advisers of the magistrates' courts, who are lawyers, reach about \gbp{53000}.|courreg:uk-post, courreg:uk-ncs
+SEC conditions
+COND Always on site.|Scottish clerks of court work in the building every day, 35 hours a week, with 25 days of leave at first and 30 after two years.|courreg:uk-pack
+COND Between the judges and the staff.|The French director carries out what the president and the prosecutor of the court have decided and at the same time manages and checks the work of the staff.|courreg:fr-notice
+COND Deadlines.|Appeals, summonses and payments run on fixed time limits. Of the clerks asked in the United States, 60~\% have strict deadlines every day.|courreg:uk-pack, courcle:us-press
+COND People in distress.|Many who come to court have lived through trauma. The Scottish service trains its staff to recognise it and to look after themselves.|courreg:uk-pack
+COND Travel.|The clerk of the federal court in Virginia, which has four divisions, moves between them often. A supervisor in Detroit travels occasionally.|courreg:us-va, courreg:us-mi
+SEC leads
+D2 Clerk of/ court;Section/ supervisor;Chief/ deputy;Head of/ registry|Ministry/ of justice;Regional/ office|d|Posts in court registries. Dashed: other employers of experienced registrars in France.|courreg:us-mi, courreg:us-va, courreg:fr-notice
+P Up the grades|Spanish registrars belong to one of three categories. Five years without a break in a post of a category make it personal, and so does the pay that goes with it. France has three grades, the highest ending at an index more than double the starting one.|courreg:es-lopj, courreg:fr-notice
+P Larger courts and ministries|French directors also work in the regional offices that run the courts' budgets and computers, in the ministry and as teachers at the school.|courreg:fr-notice
+P Other careers|An American clerk of court may come from the law, from business or from public administration. Practice of law counts towards the ten years.|courreg:us-va
+REL Court clerk|(\cref{ch:court-clerk})|the daily records and letters of the court.
+REL Judge|(\cref{ch:judge})|the decision in the case.
+REL Bailiff|(\cref{ch:bailiff})|service and enforcement outside the court.
+REL Notary|(\cref{ch:notary})|authentic documents between private people.
+REL Paralegal|(\cref{ch:paralegal})|files and research in a law office.
+S CREG-FR-MJ|Ministère de la justice, Les personnels de greffe|https://www.justice.gouv.fr/justice-france/acteurs-justice/personnels-greffe
+S CREG-FR-CONC|Ministère de la justice, competition for directors of court registries (September 2026)|https://www.justice.gouv.fr/actualites/actualite/devenez-directeur-directrice-services-greffe-inscriptions-au-concours-sont-ouvertes
+S CREG-FR-AVIS|Direction des services judiciaires, recruitment notice for directors of court registries, 2026|https://www.fonction-publique.gouv.fr/files/files/Devenir%20agent%20public/Handicap/2026/Avis-recrutement-justice-DSGJ-BOETH-2026.pdf
+S CREG-FR-ENG|École nationale des greffes, training of the directors of court registries|https://www.eng.justice.fr/se-former-au-metier-directeur-services-greffe-judiciaires
+S CREG-FR-UNSA|UNSa Services judiciaires, pay grid of the directors of court registries from 1 January 2026|https://www.unsasj.fr/grilles-indiciaires/directeurs-des-services-de-greffe-judiciaires/
+S CREG-FR-AD|AdmissionDroit, competition for directors of court registries, figures of the reports of the juries|https://admissiondroit.fr/concours/directeur-des-services-de-greffe/
+S CREG-NL-9|De Rechtspraak, gerechtsjurist rekestenkamer, Den Haag 2026 (archived vacancy at Magnet.me)|https://magnet.me/nl-NL/vacature/1058422/gerechtsjurist-rekestenkamer
+S CREG-NL-10|De Rechtspraak, senior gerechtsjurist familie, Den Haag 2026 (archived vacancy at Magnet.me)|https://magnet.me/nl-NL/vacature/1058403/senior-gerechtsjurist-familie
+S CREG-ES-LOPJ|Ley Orgánica 6/1985 del Poder Judicial, articles 440 to 456|https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666
+S CREG-ES-CONV|Orden PJC/144/2026, competition for letrados de la Administración de Justicia|https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4685
+S CREG-ES-MJ|Ministerio de Justicia, Letradas y letrados de la Administración de Justicia|https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-convocatorias-perfiles/secretarios-judiciales
+S CREG-ES-L31|Ley 31/2022, budget of 2023, article 28|https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128
+S CREG-ES-R24|Resolutions of 5 October 2023 and 7 February 2024, the two further rises of 0.5 % for 2023|https://www.boe.es/buscar/doc.php?id=BOE-A-2024-2324
+S CREG-ES-RD26|Real Decreto 1039/2026, specific supplements of the letrados|https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24911
+S CREG-ES-RD09|Real Decreto 2033/2009, types of post of the letrados|https://www.boe.es/buscar/act.php?id=BOE-A-2010-884
+S CREG-PT|Simula.pt, Oficiais de justiça: tabela salarial 2026|https://simula.pt/artigos/oficiais-justica-salario-2026/
+S CREG-BR|Câmara dos Deputados (Brazil), Lei 15.293 of 19 December 2025, annex I|https://www2.camara.leg.br/legin/fed/lei/2025/lei-15293-19-dezembro-2025-798505-anexo-pl.pdf
+S CREG-IN|Supreme Court of India, advertisement for court master (shorthand), 15 October 2026|https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/10/2026101664.pdf
+S CREG-ID|Undang-Undang 49/2009, general courts, article 28|https://peraturan.bpk.go.id/Download/28123/UU%20Nomor%2049%20Tahun%202009.pdf
+S CREG-US-MI|United States District Court, Eastern District of Michigan, operations supervisor, vacancy 2026-03|https://www.mied.uscourts.gov/PDFFIles/26-03%20Operations%20Supervisor%20CL%2028-29%201-20-2026.pdf
+S CREG-US-VA|United States District Court, Eastern District of Virginia, clerk of court, FY 25-024|https://www.vaed.uscourts.gov/sites/vaed/files/Vacancy%20Announcement_Clerk%20of%20Court_0.pdf
+S CREG-US-CA5|United States Court of Appeals, Fifth Circuit, clerk of court, announcement 2026-02|https://www.ca5.uscourts.gov/docs/d2b7c613-fe96-4978-90c3-b5724d550c07/clerk-of-the-court-of-appeals.pdf
+S CREG-US-CPS|United States Courts, Court Personnel System, pay table for the rest of the United States, 2026|https://www.uscourts.gov/sites/default/files/document/cps_rest_of_the_us_2026.pdf
+S CREG-UK-JOB|Scottish Courts and Tribunals Service, direct entrant executive officer, 479210 (2026)|https://myjobscotland.gov.uk/organisations/scottish-courts-tribunals/jobs/direct-entrant-executive-officer-479210
+S CREG-UK-PACK|Scottish Courts and Tribunals Service, job information pack, executive officer, June 2026|https://myjobscotland.gov.uk/sites/default/files/job-files/2026-07/DEEO%20June%2026%20Job%20Pack%20External_0.docx
+S CREG-UK-NCS|National Careers Service, Court legal adviser|https://nationalcareers.service.gov.uk/job-profiles/court-legal-adviser
+R fr-role|France, director of court registries: responsible for all the services of a court's registry, staff who are not judges, budget; certificates of nationality, declarations of parental authority, proxies for votes, checking the accounts of guardianships; keeps the originals of the judgments and the archives|list|text|CREG-FR-MJ
+R fr-notice|France, director of court registries: organises the registry around the flow of cases, assigns staff after weighing workload and skills, team of clerks, administrative, technical and contract staff; main partner of the president and the prosecutor; purchases, budget, statistics; posts in regional offices, the ministry and the school; tact, ease in speaking; French or, except for posts of public power, European citizens; three grades, index 446 to 803 in the first, up to 1,072 in the highest; first pay a year without bonuses|26346|EUR a year|CREG-FR-AVIS
+R fr-conc|France, competition of 2026: diploma of three years after the baccalauréat, or four years as a public servant; pay during training; training of 12 to 18 months in Dijon|3; 4; 2005; 12--18|years; years; EUR a month; months|CREG-FR-CONC
+R fr-eng|France, training of the directors: theory at the school and practice in courts in turn; oath on taking up the post|20; 50|weeks of theory; weeks of practice|CREG-FR-ENG
+R fr-grid|France, directors of court registries from 1 January 2026, first grade, a month, steps of two years: 1; 2; 3; 6; 14|2194.32; 2351.76; 2519.04; 3011.04; 3950.76|EUR a month|CREG-FR-UNSA
+R fr-stat|France, external competition: candidates of 2025; sat; admitted; places 2023; places 2027|961; 465; 52; 123; 28|people; people; people; places; places|CREG-FR-AD
+R nl-post|Netherlands, court of The Hague 2026: gerechtsjurist, scale 9, 3,579.02 to 4,999.46; senior gerechtsjurist, scale 10, 3,496.31 to 5,535.40, for 36 hours; prepares cases, research, forms a first opinion, clerk at the hearing, drafts decisions; law degree of a university, or professional law degree with some years of experience|3579.02--4999.46; 3496.31--5535.40; 36|EUR a month; EUR a month; hours a week|CREG-NL-9;CREG-NL-10
+R es-lopj|Spain, letrados de la Administración de Justicia: sole certifying officers of the court; recordings; drive the procedure, orders and decretos that admit a claim or end a case; enforcement, uncontested matters, conciliation, orders for payment; direct the staff in matters of procedure; Spanish, law degree, competition and course; three categories, personal after five years without a break|5|years|CREG-ES-LOPJ
+R es-moj|Spain, letrados: archive of open files, registers, objects of evidence, sums deposited, statistics of the court|list|text|CREG-ES-MJ
+R es-conv|Spain, call of 24 February 2026: places; open; internal promotion; test of 100 questions in 120 minutes; oral, four topics in at most 60 minutes; selective course at the Centro de Estudios Jurídicos with theory and practice|179; 119; 60; 100; 60|places; places; places; questions; minutes|CREG-ES-CONV
+R es-in|Spain, letrados, in twelve months: base pay 2023 of the second and third category 19,844.52 and 18,437.52; general supplement 2023 of posts of type III and V 15,259.56 and 10,951.08; specific supplement 2026 of a post without a section to head 17,230.08 and 14,242.08|see quantity|EUR a year|CREG-ES-L31;CREG-ES-RD26;CREG-ES-RD09
+R es-calc|Spain, computed for 2026 (from courreg:es-in): amounts of 2023 x (1.035/1.025) x 1.025 x 1.025 x 1.015, base pay 14 times, supplements as given: third category, type V 49,196.26; third category, type III 56,823.58; second category, type III 58,591.12; without supplements for length of service|49196.26; 56823.58; 58591.12|EUR a year|CREG-ES-L31;CREG-ES-R24;CREG-ES-RD26
+R pt-role|Portugal, court officers since July 2025: two categories; the escrivão heads the units of the registry and coordinates the cases; the former secretary of the court is now an escrivão in a post of command|2|categories|CREG-PT
+R pt-calc|Portugal, computed (from lawapay:pt-escr): 14 x position 1, 2, 3 + 12 x 180|37391.42; 39668.38; 42021.50|EUR a year|CREG-PT
+R br-pay|Brazil, federal courts, analista judiciário from 1 July 2026: basic pay steps 1; 3; 4; 6; 11: 6,683.70; 7,090.74; 7,494.93; 7,951.36; 9,459.43; with the judicial bonus of 140 % (courcle:br-gaj); bonus at step 1 9,357.18|16040.88; 17017.78; 17987.83; 19083.26; 22702.63|BRL a month|CREG-BR
+R in-cm|India, Supreme Court, court master (shorthand), October 2026: about 20 posts, pay level 11; degree, five years in a similar post, shorthand 120 words a minute, typing 40, age 30 to 45, Indian citizens; test of 100 questions, shorthand, typing, interview|20; 67700; 5; 120|posts; INR a month; years; words a minute|CREG-IN
+R in-pay|India, computed (from stmed:in-l11, lawbpay:in-da): level 11, cells 1; 3; 4; 6; 11 with a dearness allowance of 63 %|110351; 117034; 120620; 127955; 148493|INR a month|CREG-IN
+R id-law|Indonesia, head of the registry (panitera) of a district court: law degree; three years as deputy or five years as junior registrar|3; 5|years|CREG-ID
+R id-est|Indonesia, estimate: basic pay (scipay:id-pns3) and the performance allowance of a ministry for job class 8, 9 and 10 (lawbpay:id-tukin), assumed for a registry officer|7380850; 7468650; 8168500; 9513100|IDR a month|ID-PERPRES54
+R sa-est|Saudi Arabia, estimate: general civil-service scale, grade 9 (scipay:sa-g9), assumed for a senior registry officer; no official text on the post opened|9275; 10215--10685; 11625; 13975|SAR a month|SA-PSAU-GEN
+R us-mi|United States, federal court in Detroit, operations supervisor, January 2026: starting pay on level 28; on level 29; high school and two years of specialised experience; leads staff, statistics, checks work, operational or systems problems; occasional travel and work outside office hours; United States citizen or permanent resident|78958--98729; 93913--117402; 2|USD a year; USD a year; years|CREG-US-MI
+R us-cps|United States, federal courts 2026, rest of the country, level 27, step 1|59732|USD a year|CREG-US-CPS
+R us-est|United States, estimate: level 27, step 1; supervisor's starting pay on level 29 after five years; from its highest starting pay to the end of the range after ten (from courreg:us-cps, courreg:us-mi)|59732; 93913--117402; 117402--152637|USD a year|CREG-US-MI;CREG-US-CPS
+R us-va|United States, federal court in Virginia, clerk of court: filings and official records, budget, sole custodian of the funds, staff, rooms, technology, juries; ten years of administration, three at senior level, practice of law can count; frequent travel between courthouses|10; 3|years; years|CREG-US-VA
+R us-ca5|United States, court of appeals, clerk of court 2026: calendars, records, statistics, technology, decides some motions; pay|199275--230842|USD a year|CREG-US-CA5
+R uk-post|United Kingdom, Scottish courts, executive officer 2026: pay|31236--38404|GBP a year|CREG-UK-JOB
+R uk-pack|United Kingdom, Scottish courts, executive officer 2026: acts as clerk of court; training of 12 months; six posts in Glasgow, Oban, Dundee, Airdrie or Hamilton and Portree; 35 hours; no work from home; may lead a team; statutory time limits; leave of 25 days, 30 after two years; supports the sheriffs on legislation, rules and procedure, minutes, orders, statistics, advice to solicitors and the public; training on trauma; experience of leading people desirable|12; 6; 35; 25; 30|months; posts; hours a week; days; days|CREG-UK-PACK
+R uk-ncs|United Kingdom, court legal adviser: starter; experienced; a lawyer who advises magistrates|32000; 53000|GBP a year|CREG-UK-NCS
+R uk-est|United Kingdom, estimate: top of the grade after five years (from courreg:uk-post)|38404|GBP a year|CREG-UK-JOB
+CSV
+fr,0,2194.32,2194.32,month,12,2026,S,base,courreg:fr-grid courreg:fr-notice,"Director of court registries, first grade, one step every two years, without bonuses.",
+fr,2-3,2351.76,2351.76,month,12,2026,S,base,courreg:fr-grid,,
+fr,5,2519.04,2519.04,month,12,2026,S,base,courreg:fr-grid,,
+fr,10,3011.04,3011.04,month,12,2026,S,base,courreg:fr-grid,,
+nl,0,3579.02,3579.02,month,12,2026,S,base,courreg:nl-post scipay:nl-rijk,"\emph{Gerechtsjurist}, scale 9, then scales 9 and 10; without holiday and year-end pay.",
+nl,2-3,3741.48,3854.80,month,12,2026,S,base,courreg:nl-post scipay:nl-rijk,,
+nl,5,4132.76,4636.63,month,12,2026,S,base,courreg:nl-post scipay:nl-rijk,,
+nl,10,4999.46,5535.40,month,12,2026,S,base,courreg:nl-post scipay:nl-rijk,,
+es,0,49196.26,49196.26,year,,2026,S,total,courreg:es-calc courreg:es-in,"\emph{Letrado} of the third category in a small district, then in a larger town; second category after ten years.",
+es,2-3,49196.26,56823.58,year,,2026,S,total,courreg:es-calc courreg:es-in,,
+es,5,56823.58,56823.58,year,,2026,S,total,courreg:es-calc courreg:es-in,,
+es,10,56823.58,58591.12,year,,2026,S,total,courreg:es-calc courreg:es-in courreg:es-lopj,,
+pt,0,37391.42,37391.42,year,,2026,S,total,courreg:pt-calc lawapay:pt-escr,"\emph{Escrivão}, first positions, 14 payments, with the availability supplement.",
+pt,2-3,37391.42,37391.42,year,,2026,S,total,courreg:pt-calc lawapay:pt-escr,,
+pt,5,39668.38,39668.38,year,,2026,E,total,courreg:pt-calc lawapay:pt-escr,,second position assumed
+pt,10,42021.50,42021.50,year,,2026,E,total,courreg:pt-calc lawapay:pt-escr,,third position assumed
+br,0,16040.88,16040.88,month,13,2026,S,base,courreg:br-pay courcle:br-gaj,"Federal courts, \emph{analista judiciário}: basic pay and judicial bonus, one step a year.",
+br,2-3,17017.78,17987.83,month,13,2026,S,base,courreg:br-pay courcle:br-gaj,,
+br,5,19083.26,19083.26,month,13,2026,S,base,courreg:br-pay courcle:br-gaj,,
+br,10,22702.63,22702.63,month,13,2026,S,base,courreg:br-pay courcle:br-gaj,,
+in,0,110351,110351,month,12,2026,S,base,courreg:in-pay courreg:in-cm lawbpay:in-da,"Court master of the Supreme Court, pay level 11 with the dearness allowance.",
+in,2-3,117034,120620,month,12,2026,S,base,courreg:in-pay courreg:in-cm lawbpay:in-da,,
+in,5,127955,127955,month,12,2026,S,base,courreg:in-pay courreg:in-cm lawbpay:in-da,,
+in,10,148493,148493,month,12,2026,S,base,courreg:in-pay courreg:in-cm lawbpay:in-da,,
+id,0,7380850,7380850,month,12,2024,E,base,courreg:id-est scipay:id-pns3 lawbpay:id-tukin,"Basic pay and the allowance of a ministry; the job class is assumed.",job class 8 assumed
+id,2-3,7468650,7468650,month,12,2024,E,base,courreg:id-est scipay:id-pns3 lawbpay:id-tukin,,job class 8 assumed
+id,5,8168500,8168500,month,12,2024,E,base,courreg:id-est scipay:id-pns3 lawbpay:id-tukin,,job class 9 assumed
+id,10,9513100,9513100,month,12,2024,E,base,courreg:id-est scipay:id-pns3 lawbpay:id-tukin,,job class 10 assumed
+sa,0,9275,9275,month,12,2026,E,base,courreg:sa-est scipay:sa-g9,"General civil-service scale, grade 9; allowances left out.",grade 9 assumed
+sa,2-3,10215,10685,month,12,2026,E,base,courreg:sa-est scipay:sa-g9,,grade 9 assumed
+sa,5,11625,11625,month,12,2026,E,base,courreg:sa-est scipay:sa-g9,,grade 9 assumed
+sa,10,13975,13975,month,12,2026,E,base,courreg:sa-est scipay:sa-g9,,grade 9 assumed
+us,0,59732,59732,year,,2026,E,base,courreg:us-est courreg:us-cps,"Supervisors in the registries of federal courts.",first step of the level below supervisor
+us,2-3,78958,98729,year,,2026,S,base,courreg:us-mi,,
+us,5,93913,117402,year,,2026,E,base,courreg:us-est courreg:us-mi,,the next level of the same post
+us,10,117402,152637,year,,2026,E,base,courreg:us-est courreg:us-mi,,upper part of that level
+uk,0,31236,31236,year,,2026,S,base,courreg:uk-post courreg:uk-pack,"Clerk of court in Scotland; after ten years, legal advisers of magistrates' courts in England.",
+uk,2-3,31236,38404,year,,2026,S,base,courreg:uk-post,,
+uk,5,38404,38404,year,,2026,E,base,courreg:uk-est courreg:uk-post,,top of the grade assumed
+uk,10,53000,53000,year,,2026,G,base,courreg:uk-ncs,,

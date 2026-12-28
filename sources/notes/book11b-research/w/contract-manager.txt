@@ -1,0 +1,157 @@
+!title Contract manager
+!cap A contract manager discusses the contract for a bridge with the builder.
+!job Looks after contracts from the draft to the last invoice: checks that suppliers keep to the agreed terms and resolves shortcomings. §uk-task
+!route Degree in law, business or engineering, then a post in purchasing, a legal department or on a project. §us-1102,in-nic,fr-lille
+!lic None. Federal contracting staff in the US need a degree or a fixed number of study hours. §us-1102
+!pay At the start {{id0}} a year in Indonesia and {{us0}} in the United States; ten years on, {{id10}} in Indonesia and {{us10}} in the United States. §minw:id-ump,contman:id-calc,scipay:us-gs,us-usaj,us-1102
+!hours Office hours, 36 to 40 a week, longer before a deadline. §uk-hours,nl-utr,br-infra
+!status Employee of a firm or of a public body, on the side of the buyer or of the supplier. §uk-task,uk-cmcp,lawbpay:fr-mpg
+# The job
+A contract manager looks after the contracts of a firm or a public body with its suppliers or clients. The work begins before the signature and ends when the contract is renewed or closed. §uk-task,uk-cmcp2
+
+**Before the signature.** In Dutch towns the contract manager leads tenders with a buyer and a project group. At a steel works in Indonesia a contract officer plans the work, checks bidders, compares offers, negotiates and drafts contracts with their service levels. §nl-til2,id-posco
+
+**The register.** All contracts are kept in a register with their prices and documents. For those due for renewal there is a process, and the contract manager writes a recommendation. §uk-task
+
+**Performance.** The manager makes sure that suppliers keep to the contract terms, service levels and indicators. Supplier reviews and reports show how a contract is going, and contractors are evaluated. §uk-task,id-posco
+
+**Invoices and budget.** Invoices are checked, and so is how much of the budget has been used. Agreements are turned into processes that work in daily practice, and the management gets a report. §nl-til2
+
+**Risks and changes.** Risks and issues are managed throughout the contract. In Utrecht the contract manager for computing writes management plans with the owners of the contracts, which cover performance, risks and changes. §uk-task,nl-utr
+
+**Shortcomings.** When a supplier does not deliver what was promised, the contract manager holds progress talks and, if needed, escalation talks at a higher level. Utrecht asks for somebody who stays calm under pressure and speaks to suppliers about promises not kept. §nl-til2,nl-utr
+
+**Public contracts.** In Spain every contracting body has to name a person responsible for each contract. This person supervises the execution, takes decisions and gives instructions so that the work is done as agreed. For building works it is the director of works. §es-62
+
+**Buying side in the United States.** The American list of tasks for this group includes evaluating and monitoring the performance of contracts, and negotiating, renegotiating and administering contracts with suppliers. §us-onet
+
+**Neighbouring jobs.** A purchasing officer looks for suppliers and prices, while the contract manager is responsible for what follows. In small teams one person does both. An in-house lawyer advises on the law of the contract and is less concerned with deliveries. §nl-til2,uk-task,us-onet
+
+@people
+
+# A working day
+**8.30.** The monthly report of the cleaning firm arrives. The contract manager compares it with the service levels and asks the supplier in writing about the rooms that were done late. §uk-task
+
+**9.15.** Invoices are checked against the contract. One month has been charged twice, and the invoice goes back. §nl-til2
+
+**10.00.** Progress meeting with the supplier of the personnel software. The new version is late; both sides agree on a date and on what happens if it is missed. §nl-til2,nl-utr
+
+**11.30.** A department wants to renew a contract. The register shows when it ends, and the officer notes how the supplier has performed so far. §uk-task
+
+**13.30.** Visit to a building site with the director of works. Extra work on the foundations has to be described and priced before the change is signed. §es-62,uk-exp
+
+**15.30.** With a buyer, the contract manager plans the tenders of the coming year. Before leaving, the register is updated and the report for the management finished. §nl-til2,uk-task
+
+# Routes in
+People enter from law, business and engineering. The right background depends on the subject of the contracts, for example building work, computing or staff services. §us-1102,in-nic,fr-lille,nl-til,nl-utr
+
+**From law.** The University of Lille has a master in contract management and debt recovery for law graduates. One year of it can alternate with work. At Paris-Panthéon-Assas contract management is a course of 25 hours in the master in contract engineering. §fr-lille,fr-assas
+
+**From building.** In Pune engineers, architects and planners take a diploma of one year in quantity surveying and contract management. §in-nic
+
+**From purchasing.** The British professional institute suggests its level 4 diploma in procurement and supply as a start, followed by levels 5 and 6 up to membership. §uk-cips
+
+**In the public service.** The American government asks its contracting staff for a bachelor's degree or 24 semester hours in business, law or related fields. New staff start at GS-7 with developmental assignments and can rise to GS-11 or GS-12. §us-1102,us-usaj,us-usaj7
+
+**Beside another job.** Many people in British public bodies manage contracts as part of another main job. More than 20,000 have passed the foundation level of the government programme. Staff of over 700 public bodies have enrolled, and 11,875 of those who passed work in central government. §uk-cmcp
+
+@flow The usual ways in. Certificates come later, and none is compulsory. §us-1102,uk-cips,us-cpcm,in-nic
+a 0 0 Upper secondary
+b 1 1.2 Degree in law\\ or business
+c 1 -1.2 Degree in\\ engineering
+d 2 1.2 Purchasing,\\ legal department
+e 2 -1.2 Project,\\ building site
+f 3 0 Contract manager
+a>b
+a>c
+b>d
+c>e
+d>f
+e>f
+
+@routes
+France | \loc{licence} and \loc{master} in contract or business law | 5 years | \loc{Parcoursup}; file for the master | scideg:fr-lic, quant:fr-master, fr-lille
+Netherlands | applied bachelor, for example business or facility management | 4 years | \loc{havo} or \loc{vwo} | nl-til, scideg:nl-ba
+Spain | \loc{grado} in law, business or engineering | 4 years | \loc{Bachillerato} and entrance exam | scideg:es-ba, lawbpay:es-lhhc
+Portugal | \loc{licenciatura}, often in law or civil engineering | 3 to 4 years | national access contest | dev:pt-lic, pt-adec
+Brazil | degree in administration, law or engineering | 4 to 5 years | \loc{Enem} or \loc{vestibular} | br-infra, scideg:br-enem, scideg:br-bio
+India | bachelor in engineering or architecture, then a diploma | 4 to 5 years + 1 | class 12 and entrance tests | in-nic, scideg:in-12
+Indonesia | \loc{sarjana} in law, engineering or management | 4 years | school record, national test or own test | dev:id-s1, id-posco
+Saudi Arabia | bachelor in law, business or engineering | 4 to 5 years | school marks and national tests | dev:sa-bach, scideg:sa-ksu
+United States | bachelor in any subject, or 24 semester hours in business fields | 4 years | own selection by each university | us-1102, dev:us-bach-years
+United Kingdom | diploma of the institute beside a job, or a degree | level 4 to 6 | a post in purchasing, or A levels | uk-cips, scideg:uk-york
+
+**Moving between countries.** Contract law differs from country to country. The American certificate accepts degrees from outside the United States after an independent evaluation of equivalence. §us-foreign,us-cpcm
+
+# How selective it is, and where to study
+**Lille.** The master in contract management has 20 places. Candidates need a law degree and are chosen on their file, possibly with an interview. §fr-lille
+
+**Pune.** The diploma at NICMAR University asks for at least 50 \% in a bachelor's degree. Candidates are ranked on 250 marks: 150 for the admission test, 50 for the interview and 50 for the file. §in-nic
+
+**United Kingdom.** The government programme has a foundation, a practitioner and an expert level. The expert level consists of modules of seven hours, for example on mobilisation, risk and change, and exit. It costs \gbp{3700} alone and \gbp{7700} with the practitioner part. §uk-exp,uk-cmcp3
+
+**The American certificate.** The CPCM requires a bachelor's degree and five years of experience. The examination has 180 multiple-choice questions, and the pass mark is 72.2 \%. A second attempt is possible after ten days. §us-cpcm,us-cpcm2
+
+**Brazil.** The public transport company Infra S.A. offered 11 posts for analysts with a degree in administration in 2026. The examination covered tenders and the management of contracts. §br-infra
+
+@schools
+France | Université de Lille, master in contract management | 20 places, law degree, file | fr-lille
+Netherlands | Towns and cities, posts in scales 9 to 12 | applied degree and some years of work | nl-til, nl-utr
+Spain | Universidad Complutense de Madrid, law | admission mark 8.154 | lawasch:es-ucm
+Portugal | national access contest, degrees in law and engineering | ranking by marks | dev:pt-lic
+Brazil | Infra S.A., competition of 2026 | 11 posts, \brl{10800.82} a month | br-infra
+India | NICMAR University, Pune, diploma | 50 % in the first degree, test, interview | in-nic
+Indonesia | Universitas Indonesia, law | 125 of 4,127 in the university's own test (2026) | lawasch:id-ui
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | certificate \loc{CPCM} | degree, 5 years of work, pass mark 72.2 % | us-cpcm
+United Kingdom | Government programme for contract managers | more than 20,000 passed the first level | uk-cmcp
+
+# Pay by experience
+@measure Pay before tax, without bonus, counted from the first post in contracts. France is the Paris region; India and the later Portuguese points come from building and property, the Saudi ones from purchasing; the American figures are those of federal contract specialists, the British ones those of all buying staff. {{E}} (\textsf{E}) are estimates.
+
+@chart Pay of a contract manager at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**France.** Contract managers in legal departments of Paris start at \eur{45000} to \eur{55000} and earn \eur{100000} to \eur{130000} after ten years. In logistics the range goes from \eur{53000} to \eur{75000} at the start to \eur{70000} to \eur{100000}. §lawbpay:fr-mpg
+
+**Netherlands.** Tilburg offered \eur{3625} to \eur{5714} a month in 2026, scales 9 and 10, and Utrecht \eur{5369} to \eur{7253} for a senior post in computing. A personal budget of 17.05 \% comes on top. §nl-til,nl-utr
+
+**Saudi Arabia.** No open figure for contract managers was found. Procurement managers with three to seven years of experience earn \sar{15000} to \sar{33000} a month in a guide of 2025, with a median of \sar{22000}. §bizbpay:sa-zen-proc
+
+**India.** In property and construction the guide gives 15 to 30 lakh rupees a year with five to ten years of experience and 25 to 70 lakh with ten to fifteen. §in-page
+
+**Portugal.** Contract and project managers in construction earn \eur{40000} to \eur{80000} in Lisbon and \eur{35000} to \eur{60000} in Porto. §pt-adec
+
+**Indonesia.** The steel works in Cilegon offered Rp~9.5 to 10.5~million a month at the end of 2026 to a contract officer with experience in procurement. §id-posco
+
+**United Kingdom.** The professional institute gave an average of \gbp{48965} for contract managers in its guide of 2023. The median of buyers and procurement officers was \gbp{37404} in 2025. §uk-cips,uk-ashe
+
+**United States.** Federal contract specialists are hired from \usd{50460} at GS-7. The notices allow promotion up to GS-12, where pay ends at \usd{116362} without the supplement of expensive cities. §us-usaj
+
+# Working conditions
+- Place: Mostly an office, with visits to suppliers. Dutch towns allow a part of the work at home. §uk-hours,nl-til
+- Hours: 36 a week in Dutch towns, 37 to 40 in Britain and 40 in the Brazilian company. Extra hours fall before deadlines or for other time zones. §nl-utr,uk-hours,br-infra
+- Leave: 201.6 hours a year in Tilburg for a full post. §nl-til
+- Contacts: Suppliers, internal clients, buyers and the management. §nl-til2
+- Several contracts: The post in Tilburg covers temporary workers, personnel software and occupational health. §nl-til
+- Conflicts: The contract manager calls suppliers to account and must stay calm under pressure. §nl-utr
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §nl-til,nl-utr,uk-exp,uk-ashe
+Contract\\ officer | Contract\\ manager | Senior contract\\ manager | Head of contracts\\ or purchasing
+Purchasing | Project\\ management | Legal department | Compliance
+
+**Larger contracts.** The British foundation level is meant for contracts of lower value, complexity or risk; the higher levels prepare for the large ones. American staff need at least four years of experience in contracting for GS-13. §uk-cmcp3,uk-exp,us-1102
+
+**Head of purchasing.** Purchasing managers and directors in the United Kingdom had a median of \gbp{57997} in 2025. §uk-ashe
+
+**Specialisation.** Many posts belong to one field, such as computing in Utrecht or construction in Lisbon and India, and pay differs between fields. §nl-utr,in-page,pt-adec
+
+**Compliance or data protection.** Spanish recruiters give the same pay for contract managers, compliance officers and data protection officers in large firms. §lawbpay:es-lhhc
+
+# Related careers
+- > Purchasing officer (Book 10) :: looks for suppliers and compares prices.
+- > Procurement manager (Book 10) :: directs all the purchasing of an organisation.
+- > \cref{ch:compliance-officer} :: checks that laws and internal rules are kept.
+- > \cref{ch:data-protection-officer} :: advises on contracts in which personal data are processed.
+- > In-house counsel :: gives legal advice to a firm.
+- > Quantity surveyor (Book 1) :: measures building work and calculates its cost.

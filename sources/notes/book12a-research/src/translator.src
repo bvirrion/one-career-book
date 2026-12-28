@@ -1,0 +1,89 @@
+H translator | transl | Translator | ISCO-08 2643; O*NET-SOC 27-3091.00; SOC 2020 3412; PCS-ESE 464B | occupational-therapist.md (occth), study-sciences-pay.md (scipay), study-12b-pay.md (humbpay), teacher.md (teach), agronomist.md (agron)
+M office | A translator works with the original and the translation side by side.
+G The job | Writes in one language what a text says in another, for books, companies, courts and public offices. | transl:uk-ncs, transl:br-post, transl:us-tasks
+G Route in | A degree or a master's in translation or in languages, then work for agencies. | transl:uk-ncs, transl:fr-who, transl:br-post
+G Licence | None; an oath and a register for sworn translations, for example in the Netherlands. | transl:nl-reg, transl:uk-ncs
+G Pay | From \usd{2029} a year (Indonesia) to \usd{45206} (the Netherlands) at the start; after ten years, from \usd{2369} to \usd{60446}. | teach:id-3a, teach:id-3a-mkg10, scipay:nl-rijk
+G Hours | Under 40 a week for 45~\% in the United States, together with interpreters. | transl:us-ctx
+G Status | Nine in ten French translators are self-employed; public offices have employees. | transl:fr-who, transl:es-comp
+S The job
+X A translator works with written texts and carries them from one language into another. An interpreter does this with speech, at the moment it is spoken. A localisation specialist adapts software and web sites as a whole; a translator supplies the text for them. | transl:uk-ncs, transl:us-tasks, transl:fr-serv
+P Reading first. | The translator reads the whole text and asks who will use it. A manual for a pump, a contract and a children's book need three different kinds of language. Unclear places are marked at once, because the question to the author takes time. | transl:us-tasks, transl:uk-ncs, transl:uk-nhs
+P Writing the translation. | The meaning has to stay the same, and the new text must sound as if it had been written in the new language. The translators of the Welsh health service write 3,500 to 5,000 words on a working day. | transl:uk-ncs, transl:uk-nhs, transl:us-tasks
+P Looking for the right term. | Legal, technical and medical texts are full of terms that allow one translation only. The translator looks in terminology banks, reads texts on the same subject and asks experts. Each solution goes into a list of terms, so that the same word is used on page 3 and on page 90. | transl:us-tasks, transl:uk-ncs
+P Software with a memory. | Three out of four French translators work with a program that stores every sentence they have translated. When a similar sentence comes back, the program shows the old translation. Half of the translators give a lower price for such repeated sentences. | transl:fr-tools, transl:fr-rates, transl:uk-omb
+P Machine translation. | For some orders a machine makes the first draft, and a translator corrects it. In France 43~\% accept this work, called post-editing; for them it makes up a fifth of the work on average. The others refuse it, mostly because the rates are too low. | transl:fr-tools, transl:uk-ncs
+P Reading again. | Every text is compared with the original at the end, sentence by sentence. In a team a colleague reads it too. Correction and revision of other people's texts are the most common side services of French translators, offered by 79~\% and 64~\%. | transl:fr-serv, transl:uk-nhs
+P Films, games and books. | Subtitles, dubbing and computer games are part of the work for 21~\%. Literary translators are paid as authors by publishers. | transl:fr-serv, transl:uk-ncs, transl:fr-who
+P Sworn translations. | Offices ask for sworn translations of diplomas, driving licences, birth papers and wills. In the Netherlands only a translator who is on the state register and has sworn an oath before a court can make them. | transl:nl-reg
+W
+S A working day
+P Half past eight. | A freelance translator reads the messages of the night. An agency asks whether 2,400 words on heat pumps can be ready by tomorrow at noon, and the translator accepts. | transl:fr-who, transl:fr-rates
+P Nine o'clock. | The best hours go to the difficult text, a contract of 11 pages. The memory program recognises a third of the sentences from last year's contract. | transl:fr-tools, transl:us-tasks
+P Half past eleven. | One sentence can be read in two ways. The translator writes to the client, copies the sentence and explains both readings in three lines. | transl:uk-nhs, transl:us-tasks
+P Half past one. | The manual for the heat pumps is next. The names of 40 parts are checked in the term list of the manufacturer and in a technical dictionary. | transl:us-tasks, transl:uk-ncs
+P Four o'clock. | A colleague has sent a leaflet for a museum, and the two read each other's work. Six changes are proposed, four are taken over. | transl:fr-serv
+P Half past five. | The contract is read once more against the original and sent. The translator writes the bill and notes the number of words. | transl:fr-rates, transl:fr-who
+S Routes in
+X Ordinary translation needs no licence, only sworn translation does. In practice three out of four French translators have a diploma in translation, and public offices ask for a degree. | transl:fr-who, transl:es-comp, transl:br-post
+P A degree in translation. | Bachelor's courses combine two foreign languages with the first language and with practice in translation. The one at King Saud University has 137 credit hours in eight terms. | transl:sa-ksu, transl:uk-ncs
+P A master's. | It teaches one field, such as law, medicine or literature, and the software. In the United States 28~\% of the interpreters and translators asked said that a new colleague needs a master's, 55~\% named a bachelor's. | transl:us-ctx, transl:fr-inal
+P Another field first. | 29~\% of the French translators have no diploma in translation, and nearly all of these studied something else, for instance literature, economics, science or medicine. Three quarters had another job before. | transl:fr-who
+P Life in the other language. | A long stay in the country is the usual way to learn its culture. | transl:uk-ncs
+P Certificates. | British translators can take the certificate and the diploma in translation of the Chartered Institute of Linguists without a course at a university. | transl:uk-ncs
+D a@0,0 School-leaving\\ certificate ;; b@4.2,0.9 Bachelor's\\ in translation ;; c@4.2,-0.9 Degree or work\\ in another field ;; d@8.4,0.9 Master's\\ in translation ;; e@8.4,-0.9 Diploma in\\ translation ;; f@12.6,0 Translator ;; a.east>b.west a.east>c.west b.east>d.west c.east>e.west d.east>f.west e.east>f.west | By studies in translation (above) or from another field with a diploma of a professional body (below). | transl:uk-ncs, transl:fr-who
+R France | master's in translation | 5 years | application, own clients | transl:fr-who, transl:fr-inal
+R Netherlands | free; register for sworn work | -- | language level C1 or B2, oath | transl:nl-reg
+R Spain | \loc{grado}; state corps of translators | -- | national competition | transl:es-comp
+R Portugal | -- | -- | -- | scipay:pt-ts
+R Brazil | \loc{Letras}; \loc{tradutor e intérprete} | -- | competition of a university | transl:br-post
+R India | -- | -- | examination in two papers | transl:in-comp
+R Indonesia | \loc{S1} in the language; \loc{penerjemah} | -- | civil-service selection | transl:id-post
+R Saudi Arabia | bachelor's in translation | 8 terms | -- | transl:sa-ksu
+R United States | bachelor's, for some posts a master's | -- | application | transl:us-ctx
+R United Kingdom | degree in translation or languages | -- | application, agencies | transl:uk-ncs
+S How selective it is, and where to study
+P France. | At the Inalco in Paris the master's in specialised translation had 16 places for 2026, of which 12 were open on the national site, and the one in literary translation 20. Marks of at least 13 out of 20 are expected, and two letters, one of them in the foreign language. | transl:fr-inal
+P Spain. | The state corps of translators and interpreters offered 29 places at the end of 2025, divided by language. The first exercise has 50 questions in 90 minutes and a translation without a dictionary in one hour. Three more exercises and six months of paid practice follow. The province of Valencia offered four posts of its own in April 2026. | transl:es-comp, transl:es-val
+P India. | The central government announced 84 posts for Hindi translators in May 2026. Candidates first sit a test in Hindi and English with 200 marks, then write a translation and an essay for 200 more. | transl:in-comp
+P Indonesia. | The state secretariat looked for four translators in 2024: two for English, one for Korean and one for French. | transl:id-post
+P On the market. | In the United States 65~\% of the interpreters and translators asked call their work highly or extremely competitive. For 45~\% of the French translators recommendation is the main way to new clients. | transl:us-ctx, transl:fr-rates
+T France | Inalco, specialised translation | 16 places (2026) | transl:fr-inal
+T Netherlands | Register of sworn translators | level C1 or B2 | transl:nl-reg
+T Spain | State corps of translators | 29 places (2025) | transl:es-comp
+T Portugal | -- | -- | scipay:pt-ts
+T Brazil | Federal universities, degree in \loc{Letras} | -- | transl:br-post
+T India | Central government, Hindi translators | 84 posts (2026) | transl:in-comp
+T Indonesia | State secretariat | 4 posts (2024) | transl:id-post
+T Saudi Arabia | King Saud University, bachelor's | 137 credit hours | transl:sa-ksu
+T United States | Universities, bachelor's or master's | bachelor's asked by 55~\% | transl:us-ctx
+T United Kingdom | Chartered Institute of Linguists, diploma | open without a degree course | transl:uk-ncs
+S Pay by experience
+E Pay before tax of employees at full time; the years begin with the first post as a translator. Public scales in Spain, Brazil, India, Indonesia and the United Kingdom, the pay band of all employed translators and interpreters in France, national wages read as steps of experience in the United States. The Spanish figures leave out the supplement of the single post. Self-employed translators, nine out of ten in France, are not in the table. NE cells (\textsf{E}) are estimates. | Pay of a translator at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P Freelancers in France. | The rates of 2022 lay between \eur{0.10} and \eur{0.15} a word on average, with publishers at the bottom and sworn translations at the top. Work by the hour cost \eur{41} to \eur{88}. Insurance, pension, software and the days without orders have to be paid from it. | transl:fr-rates, transl:fr-who
+P Share of the income. | Translation is the only income of the household for 27~\% of the French translators asked. | transl:fr-ins
+P Books. | A page of a novel from English brought \eur{21.2} on average in 2018. Many complain of irregular orders, and many literary translators also teach. | transl:fr-lit
+P United Kingdom. | The ombudsman for Wales offered \gbp{32064} to \gbp{33699} at full time for a post of 21 hours a week. A translator in the Welsh health service is paid on band 5. | transl:uk-omb, transl:uk-nhs
+P United States. | Half of all interpreters and translators earn less than \usd{60170} a year. The upper quarter earns more than \usd{80830}. | transl:us-pay
+P Indonesia. | With allowances the state secretariat pays its translators \idr{3233120} to \idr{10707120} a month; the table shows the basic pay only. | transl:id-post
+S Working conditions
+I Hours. | Three quarters of the French translators work at full time. In the United States 45~\% have less than 40 hours a week and 26~\% more. | transl:fr-who, transl:us-ctx
+I Place. | 91~\% of the French translators work at home. Offices offer some days at home. | transl:fr-who, transl:uk-nhs
+I Deadlines. | 72~\% of the Americans asked have time pressure every day. Work in the evening or at the weekend depends on the customers. | transl:us-ctx, transl:uk-ncs
+I Responsibility. | For 51~\% an error can have extremely serious results, for instance in a contract or a text for patients. | transl:us-ctx, transl:uk-nhs
+I Safety net. | The self-employed insure themselves. In France 44~\% have a liability insurance, 26~\% are covered if they cannot work, and 31~\% have no extra insurance at all. | transl:fr-ins
+I Secrecy. | Letters, contracts and complaints of private persons must not be passed on. | transl:uk-omb, transl:us-tasks
+I Freedom. | 32~\% decide freely about their work and 56~\% with some limits. | transl:us-ctx
+S Where it leads
+L Freelance or\\ junior translator ; Translator in\\ a special field ; Reviser ; Head of a\\ translation service // 1 // Localisation\\ specialist ; Interpreter ; Language\\ teacher ; Editor | Steps in translation (solid) and moves to neighbouring fields (dashed). | transl:uk-ncs, transl:fr-serv
+P A special field. | Law, business and medicine are the best-known fields. The share of translators with a special field grows with the years of experience. | transl:uk-ncs, transl:fr-serv
+P Revision and projects. | With experience a translator can move into the coordination and management of translation projects. In the Welsh health service the translators also read the work of the other members of the team. | transl:uk-ncs, transl:uk-nhs
+P An agency. | Some set up their own agency; the British careers service names this as one of the next steps. | transl:uk-ncs
+P Teaching. | Many combine translation with lessons, at a language school or at a university. | transl:uk-ncs, transl:fr-lit
+S Related careers
+C Interpreter | interpreter | translates speech at the moment it is spoken.
+C Localisation specialist | localisation-specialist | adapts software and web sites to another country.
+C Proofreader | proofreader | checks a finished text for errors.
+C Editor | editor | prepares texts for publication.
+C Technical writer | technical-writer | writes manuals and instructions.
+C Language teacher | language-teacher | teaches a foreign language to classes.

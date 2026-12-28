@@ -1,0 +1,59 @@
+# Ledger --- DJs (prefix `dj`), Book 13, no. 32 of half B, written 2026-12-23
+
+Pay counts from the first paid post in the job. Shared rows: study-13b-pay.md (`artbpay`), study-13b-schools.md (`artbsch`), study-sciences-pay.md (`scipay`), study-science-degrees.md (`scideg`), study-us-bls-9-14.md (`bls`), study-hospitality-pay.md (`hosp`).
+Codes (not printed): SOC 27-2091; ISCO-08 2656; SOC 2020 3413; ROME L1101; CBO 3741-45.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| US-ONET-DJ | O*NET OnLine, 27-2091.00, disc jockeys, except radio | https://www.onetonline.org/link/details/27-2091.00 |
+| US-ONET-DJW | O*NET OnLine, national wages, 27-2091.00 | https://www.onetonline.org/link/localwages/27-2091.00 |
+| UK-NCS-DJ | National Careers Service, DJ | https://nationalcareers.service.gov.uk/job-profiles/dj |
+| UK-HSE-EV | Health and Safety Executive, noise at events | https://www.hse.gov.uk/event-safety/noise.htm |
+| IE-HSA-NOM | Health and Safety Authority, Ireland, The Noise of Music | https://www.hsa.ie/eng/Publications_and_Forms/Publications/Occupational_Health/The_Noise_of_Music.pdf |
+| FR-RNCP28717 | France compétences, animateur musical et scénique (RNCP 28717) | https://certifpro.francecompetences.fr/api/fiches/downloadAncFormat/4099 |
+| FR-CIF83192 | Réseau des Carif-Oref, DJ producteur de musiques actuelles, sheet 83192 | https://www.intercariforef.org/certification/83192/printable/customprint |
+| ES-RD-556 | Spain, Real Decreto 556/2012, title of Técnico en Vídeo Disc-jockey y Sonido | https://www.boe.es/boe/dias/2012/04/18/pdfs/BOE-A-2012-5239.pdf |
+| NL-CVA-AEMA | Conservatorium van Amsterdam, Electronic Music (AEMA) | https://www.conservatoriumvanamsterdam.nl/studie/aema/ |
+| NL-CVA-AEMAX | The same, entrance examination | https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/aema-entrance-exam/ |
+| B13B-SHARED | rows of other ledgers named in the quantity column | sources/ledger/study-13b-pay.md |
+| FR-JUR-CASINO | Juristique, minimum pay of the national agreement of casinos (IDCC 2257), grid of January 2026 | https://www.juristique.org/conventionnel/salaires-casinos-2026 |
+| PT-MAD-SIM26 | Região Autónoma da Madeira, Jornal Oficial, 5 May 2026: collective agreement of restaurants, bars and similar houses, pay table of 9 March 2026 | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/CCT%20-%20SIMILARES%20-%20Revis%C3%A3o%20salarial%20e%20outra%202026.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| dj:tasks | United States, O*NET, tasks: works the controller, players, mixer and microphone; talks with clients or owners about music, times and guests; keeps the event on schedule; collects payments; writes contracts and invoices; sets up audio and video equipment and checks the sound; chooses music by the mood of the crowd; makes playlists and listens to new music; mixes, cuts and samples; accepts requests; lights, fog and laser; party games; advertising | list | text | US-ONET-DJ | 2026-12-23 |
+| dj:work | United States, same page, share of DJs: extremely competitive 40 %, highly 36 %, moderately 20 %; fewer than 40 hours in a typical week 72 %, 40 hours 20 %; loud or distracting sound every day 20 %, every week 32 %; irregular schedule 60 %, seasonal 24 %, regular 16 % | 40; 36; 20; 72; 20; 20; 32; 60; 24; 16 | % | US-ONET-DJ | 2026-12-23 |
+| dj:us-lwp | United States 2025, disc jockeys except radio, an hour: 10th percentile 13.50; 25th 16.91; median 21.61; 75th 37.50; 90th 60.17 | 13.50; 16.91; 21.61; 37.50; 60.17 | USD an hour | US-ONET-DJW | 2026-12-23 |
+| dj:ncs-tasks | United Kingdom, careers service, club DJ: plays and mixes music in clubs and bars, chooses it by the audience and the policy of the venue, controls lights and visual effects, makes loops, adds samples and effects, works with an MC, streams or records sets; radio DJ: selects music, speaks, talks with listeners and guests, keeps the time, works the studio, prepares scripts and playlists with the producer | list | text | UK-NCS-DJ | 2026-12-23 |
+| dj:ncs-route | United Kingdom, same page: college course in music technology or media, short workshops, own practice; student, community, hospital and internet radio; parties, weddings, charity events; help for an experienced DJ; mixes on streaming sites; direct contact with bars and clubs with a demo that fits their music | list | text | UK-NCS-DJ | 2026-12-23 |
+| dj:ncs-life | United Kingdom, same page: events, festival sites, venues, studio; hot, noisy, frequent travel; freelance; later music production, promotion of events, work for a label or an own one, production at a radio station, television | list | text | UK-NCS-DJ | 2026-12-23 |
+| dj:noise | Ireland, health authority: DJs are exposed to 95 to 100 dB(A); dance floors often over 100; though they work less than twenty hours a week, a daily exposure of 96 dB(A) was found; risk to hearing from 85 dB(A); no worker may be exposed to more than 87 dB(A) on average, hearing protection counted | 95-100; 100; 20; 96; 85; 87 | dB(A); hours | IE-HSA-NOM | 2026-12-23 |
+| dj:hse | United Kingdom, events: average sound in the audience at most 107 dB(A), advice to warn the audience from 96 | 107; 96 | dB(A) | UK-HSE-EV | 2026-12-23 |
+| dj:fr-ams | France, title animateur musical et scénique, former certificate of a holiday-centre association (level 5): preparation of evenings, music and voice, light and video, running a business; jobs: resident DJ, light jockey, organiser of evenings, artistic director; discotheques, bars, holiday clubs, events; also upkeep of the equipment, advertising and booking of guest artists | 5 | level | FR-RNCP28717 | 2026-12-23 |
+| dj:fr-djp | France, title DJ producteur de musiques actuelles (level 5, archived): performance, own tracks and remixes, sound design, mixing, mastering, business side; work in clubs, bars, hotels, radio, studios, private and commercial events | 5 | level | FR-CIF83192 | 2026-12-23 |
+| dj:es-rd | Spain, técnico en vídeo disc-jockey y sonido, intermediate vocational level, 2,000 hours: musical and visual shows live, and recording, live mixing and playback of sound; jobs: disc jockey, video jockey, light jockey, sound assistant in television, microphone operator | 2000 | hours | ES-RD-556 | 2026-12-23 |
+| dj:es-rights | Spain, same decree: the DJ keeps the catalogue of music and pictures up to date, respects the rules of intellectual property and uses proper channels to obtain them | text | text | ES-RD-556 | 2026-12-23 |
+| dj:es-live | Spain, same decree: the DJ mixes music, still and moving pictures live, following the plan, and changes it by the reaction of the audience in the room | text | text | ES-RD-556 | 2026-12-23 |
+| dj:es-next | Spain, same decree: the title gives access to every kind of baccalaureate, and by a test or a course to the higher vocational titles of the same family | list | text | ES-RD-556 | 2026-12-23 |
+| dj:ncs-skills | United Kingdom, careers service: understands how people react, works well under pressure, accepts criticism, uses the own initiative, attention to detail, knowledge of broadcasting and streaming, computer skills | list | text | UK-NCS-DJ | 2026-12-23 |
+| dj:nl-aema | Netherlands, Amsterdam, associate degree in electronic music for producers, DJs and musicians, two years, in English: mixing, sound design, remixing, stage performance, promotion | 2 | years | NL-CVA-AEMA | 2026-12-23 |
+| dj:nl-aemax | Netherlands, same course, admission: havo or intermediate music diploma; three own tracks, a video that explains one of the projects, letter of motivation, a DJ set of at most ten minutes if wished; then an audition day in March | 3; 10 | tracks; minutes | NL-CVA-AEMAX | 2026-12-23 |
+| dj:nl-est | Estimate, Netherlands: scale V, technicians of the theatre companies (artbpay:nl-td), as a salaried neighbour | 2897; 3075-3164; 3342; 3802 | EUR a month | B13B-SHARED | 2026-12-23 |
+| dj:br-est | Estimate, Brazil: sound technicians at hiring (artbpay:br-cg-snd): lowest tenth, lowest quarter, median, highest quarter; the DJ has no page of its own in the source | 1667; 2110; 2750; 3495 | BRL a month | B13B-SHARED | 2026-12-23 |
+| dj:in-est | Estimate, India: compere booked by public television, 84 assignments a year (artbpay:in-ddanchor), then an anchor of grade III (artbpay:in-anchor) | 21000; 35000 | INR a month | B13B-SHARED | 2026-12-23 |
+| dj:uk-est | Estimate, United Kingdom, from artbpay:uk-mu-gig, recommended fee for a musician in a club up to three hours, 167.16: three evenings a week in 52 weeks 3 x 52 x 167.16 = 26,076.96; from 5 years four evenings 4 x 52 x 167.16 = 34,769.28; the numbers of evenings are assumed, costs are not deducted | 26076.96; 34769.28 | GBP a year | B13B-SHARED | 2026-12-23 |
+| dj:id-est-0 | Estimate, Indonesia, 0 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.714, the American ratio of the two occupations (44949 / 62960) (artapay:id-kk-gd minw:id-ump artapay:us-lw-graph dj:us-lwp) | 5729876 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dj:id-est-2-3 | Estimate, Indonesia, 2--3 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.714, the American ratio of the two occupations (44949 / 62960) (artapay:id-kk-gd minw:id-ump artapay:us-lw-graph dj:us-lwp) | 5729876; 6070000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dj:id-est-5 | Estimate, Indonesia, 5 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.714, the American ratio of the two occupations (44949 / 62960) (artapay:id-kk-gd minw:id-ump artapay:us-lw-graph dj:us-lwp) | 5729876; 7140000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dj:id-est-10 | Estimate, Indonesia, 10 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.714, the American ratio of the two occupations (44949 / 62960) (artapay:id-kk-gd minw:id-ump artapay:us-lw-graph dj:us-lwp) | 7140000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dj:sa-est-0 | Estimate, Saudi Arabia 0 years: no published pay found; general civil-service scale, grade 3, step 1 (scipay:sa-g3), assumed for a public leisure venue | 3945 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dj:sa-est-2-3 | Estimate, Saudi Arabia 2-3 years: no published pay found; general civil-service scale, grade 3, step 3 and 4 (scipay:sa-g3), assumed for a public leisure venue | 4325-4515 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dj:sa-est-5 | Estimate, Saudi Arabia 5 years: no published pay found; general civil-service scale, grade 3, step 6 (scipay:sa-g3), assumed for a public leisure venue | 4895 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dj:sa-est-10 | Estimate, Saudi Arabia 10 years: no published pay found; general civil-service scale, grade 3, step 11 (scipay:sa-g3), assumed for a public leisure venue | 5845 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dj:us-est | Estimate, United States, disc jockeys except radio (dj:us-lwp): entry the 10th percentile 13.5; 2--3 years the 25th 16.91; 5 years the median 21.61; 10 years the 75th 37.5; placing as in every chapter of the book | 13.5; 16.91; 21.61; 37.5 | USD an hour | B13B-SHARED | 2026-12-24 |
+| dj:fr-casino | France, national agreement of the casinos, minimum gross pay a month for 35 hours, January 2026, level 3, line for the show staff: entertainer, disc jockey, musician, artist | 1959 | EUR a month | FR-JUR-CASINO | 2026-12-23 |
+| dj:pt-mad | Portugal, Madeira only, agreement of restaurants, bars and similar houses, minimum a month 2026, level E, which names the disc jockey, by group of house I / II / III: 1,055.11 / 987.00 / 982.00; 89 employers and 4,297 workers covered; the group of a discotheque is not stated in the text read | 1055.11; 987.00; 982.00; 4297 | EUR a month; people | PT-MAD-SIM26 | 2026-12-23 |

@@ -10,7 +10,6 @@ Facts printed in `parts/book4/careers/mental-health-nurse.tex`. Shared rows cite
 |---|---|---|
 | ES-IBSALUT-2026 | Servei de Salut de les Illes Balears (IB-Salut), ``Tablas retributivas 2026'', Tabla I and Tabla II (01-01-2026) | https://ibsalut.es/docs/rrhh/normativa/instrucciones%20y%20circulares/es/Tablas%20retributivas_2026_ESP.pdf |
 | NL-CAO-ZKH | Cao Ziekenhuizen 2025--2027 (1 February 2025 to 31 January 2027), text of 24 July 2025 as published by FNV, a signatory union | https://www.fnv.nl/getmedia/f920eb0e-c6c2-4fe0-a943-ad54741630f9/1158-ziekenhuizen-cao-1-2-2025-tm-31-1-2027-v24072025.pdf?ext=.pdf |
-| NHS-HC-MHN | NHS Health Careers (NHS England), role page ``Mental health nurse'' | https://www.healthcareers.nhs.uk/explore-roles/nursing/roles-nursing/mental-health-nurse |
 | UK-NCS-MHN | National Careers Service (UK Department for Education), job profile Mental health nurse | https://nationalcareers.service.gov.uk/job-profiles/mental-health-nurse |
 | UK-LEEDS-MHN | University of Leeds, Nursing (Mental Health) BSc, 2027 entry (UCAS B760) | https://courses.leeds.ac.uk/h818/nursing-mental-health-bsc |
 | UK-RCN-NSS25 | Royal College of Nursing, press release ``NHS Staff Survey lifts lid on torrent of abuse'', 12 March 2026 (NHS Staff Survey 2025, England) | https://www.rcn.org.uk/news-and-events/Press-Releases/NHS-Staff-Survey-lifts-lid-on-torrent-of-abuse-says-Royal-College-of-Nursing-of-Nursing |
@@ -19,18 +18,21 @@ Facts printed in `parts/book4/careers/mental-health-nurse.tex`. Shared rows cite
 | ES-CSIF-FSE27 | CSIF (public-sector union), ``Sanidad convoca 12.850 plazas de Formación Sanitaria Especializada para 2027'', 10 August 2026: EIR places by specialty (Orden SND/854/2026, BOE 10 August 2026) | https://www.csif.es/es/articulo/nacional/sanidad/95364 |
 | NL-CAO-GGZ | Cao Geestelijke Gezondheidszorg 2025--2026 (1 January 2025 to 31 July 2026), text v02022026 as published by FNV: arts. on periodic steps, Bijlage VI salary tables (1 December 2025, 36 hours a week), agreement on scales from 1 January 2026 and the rise of 1 July 2026 | https://www.fnv.nl/getmedia/eaac7ec4-fdb8-425e-9f6f-da415ba034d7/1089-geestelijke-gezondheidszorg-ggz-cao-2025-2026-v02022026.pdf?ext=.pdf |
 | IN-IHBAS-25 | Institute of Human Behaviour and Allied Sciences (IHBAS, Government of NCT of Delhi), College of Nursing, prospectus M.Sc. Psychiatric (Mental Health) Nursing and Post Basic Diploma in Psychiatric Nursing, session 2025--26 | https://ihbas.delhi.gov.in/sites/default/files/ihbas/circulars-orders/prospectus_m_sc_and_dpn_nursing_2025_session.pdf |
+| UK-NHS-LSF | NHS Business Services Authority, NHS Learning Support Fund: training grant | https://www.nhsbsa.nhs.uk/nhs-learning-support-fund-lsf/training-grant |
+| UK-NJP-NURSING | NHS Employers, National job profiles: nursing (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2026-07/national-profiles-nursing.pdf |
+| UK-NHS-TCH | NHS Employers, NHS Terms and Conditions of Service Handbook (hours section 10, leave section 13, unsocial hours section 2) | https://www.nhsemployers.org/publications/tchandbook |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| mhn:uk-tasks | Mental health nurse: supports recovery so that people can live independently; builds relationships with service users, relatives and carers; helps with medication and advises on therapies and social activities; assesses the risk of harm to self or others; works within the legal framework of mental health care | rule | text | NHS-HC-MHN | 2026-12-12 |
-| mhn:uk-where | Hospitals (psychiatric wards, specialist units); community settings (community health centres, people's homes); residential settings, some with 24-hour shifts | rule | text | NHS-HC-MHN | 2026-12-12 |
-| mhn:uk-route | Main route a degree; entry typically five GCSEs at 4/C and two A levels or a level 3 equivalent (some ask three A levels); also nurse degree apprenticeships and nursing associate apprenticeships; postgraduate route for graduates | 5; 2 | GCSEs; A levels | NHS-HC-MHN | 2026-12-12 |
-| mhn:uk-funding | Eligible students receive at least 6,000 GBP a year, not repaid | 6000 | GBP a year | NHS-HC-MHN | 2026-12-12 |
-| mhn:uk-band | Mental health nurses typically start at Agenda for Change band 5 | 5 | band | NHS-HC-MHN | 2026-12-12 |
-| mhn:uk-hours | Standard week about 37.5 hours on shifts (nights, early starts, evenings, weekends, bank holidays); 27 days of leave plus bank holidays | 37.5; 27 | hours a week; days | NHS-HC-MHN | 2026-12-12 |
-| mhn:uk-spec | Specialisms: children and adolescents, primary mental health, women's mental health, transcultural psychiatry; also management, teaching, research | rule | text | NHS-HC-MHN | 2026-12-12 |
+| mhn:uk-tasks | Mental health nurse: assesses patients with doctors and draws up care plans; identifies people at risk and responds to those in distress; encourages therapies and social activities; gives medication; builds relationships with patients and families; works with community mental health services | rule | text | UK-NCS-MHN | 2026-12-27 |
+| mhn:uk-where | Health centres, adult care homes, NHS and private hospitals, clients' homes, GP practices, prisons | rule | text | UK-NCS-MHN | 2026-12-27 |
+| mhn:uk-route | Main route a degree approved by the NMC, usually 3 years; 4 or 5 GCSEs at grades 9 to 4 and 2 or 3 A levels including a science, or a level 3 equivalent; degree apprenticeship of about 4 years; shortened degree for nursing associates; graduates of a related subject may join the second year | 4--5; 2--3 | GCSEs; A levels | UK-NCS-MHN | 2026-12-27 |
+| mhn:uk-funding | NHS Learning Support Fund: training grant 5,000 GBP a year plus 1,000 GBP for mental health nursing, not repaid | 6000 | GBP a year | UK-NHS-LSF | 2026-12-27 |
+| mhn:uk-band | Entry-level registered nurses are on Agenda for Change band 5 | 5 | band | UK-NJP-NURSING | 2026-12-27 |
+| mhn:uk-hours | Standard NHS working week 37.5 hours, meal breaks excluded; higher rates for nights, evenings, weekends and public holidays where services run round the clock; 27 days of leave plus 8 public holidays on appointment | 37.5; 27 | hours a week; days | UK-NHS-TCH | 2026-12-27 |
+| mhn:uk-spec | Specialisms: eating disorders, anxiety, depression; also ward manager, health visitor, matron, advanced practice, research and training | rule | text | UK-NCS-MHN | 2026-12-27 |
 | mhn:uk-ncs-pay | National Careers Service, mental health nurse: starter; experienced | 32000; 48000 | GBP a year | UK-NCS-MHN | 2026-12-12 |
 | mhn:uk-ncs-hours | National Careers Service: 37 to 40 hours a week, evenings, weekends and bank holidays | 37; 40 | hours a week | UK-NCS-MHN | 2026-12-12 |
 | mhn:uk-ncs-routes | Degree in mental health nursing approved by the NMC, usually 3 years; Registered Nurse Level 6 Degree Apprenticeship, about 4 years; assistant practitioner or nursing associate then a shortened degree; conversion course of 1 to 2 years for nurses of another field | 3; 4; 1; 2 | years | UK-NCS-MHN | 2026-12-12 |

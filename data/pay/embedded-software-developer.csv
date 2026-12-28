@@ -3,9 +3,9 @@ fr,0,29940,38922,year,,2026,A,base,embed:fr-smh,"Industry collective agreement (
 fr,2-3,31437,40868,year,,2026,A,base,embed:fr-smh,,
 fr,5,33952,44138,year,,2026,A,base,embed:fr-smh,,
 fr,10,37000,48100,year,,2026,A,base,embed:fr-smh,,
-nl,0,3380,4272,month,12,2026,R,base,embed:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of the occupation, all ages (38-hour week, without holiday allowance).",
-nl,2-3,3650,4690,month,12,2026,E,base,embed:nl-est-2-3,,geometric mean of the entry and 5-year figures
-nl,5,3942,5145,month,12,2026,R,base,embed:nl-wi,,
+nl,0,3350,4600,month,12,2026,E,base,embed:nl-est-0 dev:nl-g-0 uscomp:sd,,"developer pay here, unchanged: the US survey counts both in one occupation"
+nl,2-3,3650,5000,month,12,2026,E,base,embed:nl-est-2-3 dev:nl-g-2 uscomp:sd,,"developer pay here, unchanged: the US survey counts both in one occupation"
+nl,5,4550,6200,month,12,2026,E,base,embed:nl-est-5 dev:nl-g-5 uscomp:sd,,"developer pay here, unchanged: the US survey counts both in one occupation"
 nl,10,5697,5697,month,12,2025,O,base,embed:nl-cbs,,
 es,0,28000,38000,year,,2026,G,base,embed:es-g-1,"C and C++ developers, recruiter's guide: 1--3 (entry and 2--3 years), 4--7, 8+ years.",
 es,2-3,28000,38000,year,,2026,G,base,embed:es-g-1,,
@@ -15,11 +15,11 @@ pt,0,31200,31200,year,,2025,E,base,embed:pt-est-0,,developer pay here $\times$ S
 pt,2-3,31200,31200,year,,2025,E,base,embed:pt-est-2-3,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
 pt,5,39200,39200,year,,2025,E,base,embed:pt-est-5,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
 pt,10,59000,59000,year,,2025,E,base,embed:pt-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
-br,0,9530,9530,month,13,2026,E,base,embed:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
-br,2-3,11300,11300,month,13,2026,E,base,embed:br-est-2-3,,official average x US growth of the career from 5 years to this point
-br,5,14267.24,14267.24,month,13,2026,O,base,embed:br-caged,,
-br,10,16900,16900,month,13,2026,E,base,embed:br-est-10,,official average x US growth of the career from 5 years to this point
-in,0,386000,849000,year,,2025,E,base,embed:in-est-0,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio (an estimate built on an estimate)
+br,0,5788,8614,month,13,2026,G,base,embed:br-est-0 brpay:engenheiro-de-hardware dev:br-13th,"Job board's figures from the register of employment for the \loc{engenheiro de hardware}: junior, pleno, senior.",
+br,2-3,8614,18838,month,13,2026,G,base,embed:br-est-2-3 brpay:engenheiro-de-hardware dev:br-13th,,
+br,5,8614,18838,month,13,2026,G,base,embed:br-est-5 brpay:engenheiro-de-hardware dev:br-13th,,
+br,10,18838,28062,month,13,2026,G,base,embed:br-est-10 brpay:engenheiro-de-hardware dev:br-13th,,
+in,0,398000,875000,year,,2025,E,base,embed:in-est-0 dev:in-est-0,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio (an estimate built on an estimate)
 in,2-3,508000,1120000,year,,2025,E,base,embed:in-est-2-3,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
 in,5,980000,1960000,year,,2025,E,base,embed:in-est-5,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
 in,10,2700000,3630000,year,,2025,E,base,embed:in-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
@@ -30,11 +30,11 @@ id,10,18700000,36300000,month,12,2026,E,base,embed:id-est-10,,developer pay here
 sa,0,12200,18300,month,12,2025,E,base,embed:sa-est-0,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
 sa,2-3,12200,18300,month,12,2025,E,base,embed:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
 sa,5,17600,27400,month,12,2025,E,base,embed:sa-est-5,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio
-sa,10,24800,38600,month,12,2025,E,base,embed:sa-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio (an estimate built on an estimate)
-us,0,80013,80013,year,,2026,G,base,embed:us-g-0,"Embedded software engineers, averages by level of a salary-data firm: 0--2, 2--4, 4--7, 7+ years.",
-us,2-3,94762,94762,year,,2026,G,base,embed:us-g-2,,
-us,5,119752,119752,year,,2026,G,base,embed:us-g-5,,
-us,10,141506,141506,year,,2026,G,base,embed:us-g-10,,
+sa,10,23700,36800,month,12,2025,E,base,embed:sa-est-10 dev:sa-est-10,,developer pay here $\times$ Spanish recruiter (C and C++ to Java developer) ratio (an estimate built on an estimate)
+us,0,82460,82460,year,,2025,E,base,embed:us-est-0 uscomp:sd,"National wages of May 2025 for software developers: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,105210,105210,year,,2025,E,base,embed:us-est-2-3 uscomp:sd,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,135980,135980,year,,2025,E,base,embed:us-est-5 uscomp:sd,,"national median, taken as pay after 5 years"
+us,10,171980,171980,year,,2025,E,base,embed:us-est-10 uscomp:sd,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,34000,41900,year,,2025,E,base,embed:uk-est,"Official median of the occupation (SOC 2134, Programmers and software development professionals, all ages, 56,770 a year) moved to each point by the age profile of its group (graduates enter at about 22).","ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 p25 to median, route entry at 22"
 uk,2-3,41900,41900,year,,2025,E,base,embed:uk-est,,"ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 median, route entry at 22"
 uk,5,41900,56400,year,,2025,E,base,embed:uk-est,,"ONS-ASHE-T14 SOC 2134 median x ONS-ASHE-T20 group 21 age profile, ages 22-29 to 30-39 medians, route entry at 22"

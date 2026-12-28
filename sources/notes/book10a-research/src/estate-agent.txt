@@ -1,0 +1,155 @@
+@@meta
+prefix=estaage
+group=property
+title=Estate agent
+plural=estate agents
+codes=ISCO-08 3334; O*NET-SOC 41-9022.00, 41-9021.00; SOC 2020 3555; ROME C1504.
+img=estate-agent-stairwell
+caption=An estate agent shows a young family the kitchen of an old flat.
+paycap=Pay of an estate agent at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.
+@@ledger
+S | UK-NCS-EA | National Careers Service (England), Estate agent | https://nationalcareers.service.gov.uk/job-profiles/estate-agent
+S | US-ONET-419022 | O*NET OnLine, 41-9022.00 Real Estate Sales Agents (updated 2026) | https://www.onetonline.org/link/details/41-9022.00
+S | FR-SP-IMMO2 | Service Public Entreprendre, Devenir agent immobilier (F32244) | https://entreprendre.service-public.gouv.fr/vosdroits/F32244
+R | uk-what | England, estate agent, tasks: values properties and advises on rents; arranges viewings and shows people round; negotiates between buyers and sellers; works with surveyors and solicitors; organises repairs and cleaning; sees that sale and letting follow the law; at an office, at a client's home, partly outdoors | text | text | UK-NCS-EA
+R | uk-route | England, the same, ways in: degree or higher diploma in surveying, business, estate management; apprenticeships of level 2 or 3, of 12 to 18 months; work as a trainee negotiator or assistant; courses of professional bodies; driving licence | 2; 3; 12--18 | level; level; months | UK-NCS-EA
+R | uk-hours | England, the same: hours a week; weekends in turn; pay a year of beginners; of the experienced; often a basic salary and a share of the price of each sale or letting | 35--40; 23000; 40000 | hours; GBP; GBP | UK-NCS-EA
+R | uk-skill | England, the same, asked: persuading and negotiating, exactness, determination, calm under criticism and pressure; later senior negotiator, branch manager or lettings manager; commercial property, holiday homes or homes for students; partner in a firm or own agency | text | text | UK-NCS-EA
+R | us-what | United States, real estate sales agents, tasks: purchase offers brought to the seller; comparison with similar properties sold lately to find the price; talks with lenders and home inspectors before the closing date; advice on mortgages, prices and law; lists of homes that suit a buyer; open houses; advice to sellers on making a home more attractive; contact with owners to win new properties; contracts, deeds and leases | text | text | US-ONET-419022
+R | us-new | United States, the same: reviews plans for new construction with clients, lists and recommends options and features; inspects premises, arranges maintenance; evaluates mortgage options | text | text | US-ONET-419022
+R | us-week | United States, the same: more than 40 hours a week; 40 hours; less | 52; 26; 22 | % of workers | US-ONET-419022
+R | us-ctx | United States, the same: a lot of freedom to decide and to set tasks; telephone every day; in a vehicle every day; field extremely competitive; outdoors every day; every week | 91; 86; 64; 74; 13; 39 | % of workers | US-ONET-419022
+R | us-ctx2 | United States, the same: exactness extremely important; very important; time pressure every day; every week; conflicts every day; every week | 32; 50; 26; 43; 13; 17 | % of workers | US-ONET-419022
+R | us-edu | United States, the same, education asked of a new hire: secondary school; less; a certificate after school | 52; 22; 13 | % of answers | US-ONET-419022
+R | fr-what | France, estate agent: intermediary between seller and buyer or owner and tenant; may work who has an agency, as an independent commercial agent for an agency or network, paid only by commission, or as an employee; sale, letting, management of buildings; a notary gives the sale its safety | 3 | ways of working | FR-SP-IMMO2
+R | fr-sal | France, agreement for property firms (bizapay:fr-immo-neg): negotiator who travels, 1,540 euros a month for thirteen months; then estimates, least pay of the lower two grades of cadres (bizapay:fr-immo) | 20020; 28333; 36932 | EUR a year | B10-SHARED
+R | es-sal | Spain, agreement for property firms (bizapay:es-inmo; bizapay:es-inmo-tri), sales agent, least pay without commission: legal minimum of 2026; table pay with one extra for three years of service; with three | 17094; 17268.50; 18103.46 | EUR a year | B10-SHARED
+S | ES-INMO24-Q | VIII Convenio colectivo estatal para las empresas de gestión y mediación inmobiliaria, BOE-A-2024-19363 | https://boe.es/boe/dias/2024/09/26/pdfs/BOE-A-2024-19363.pdf
+R | es-qual | Spain, the agreement for property firms: vocational qualification in property sales, Gestión comercial inmobiliaria, level 3, recommended for the management of an agency | 3 | level | ES-INMO24-Q
+R | nl-est | Estimate, Netherlands, official pay of call centre staff and other sellers (bizapay:nl-334-y), assumed for estate agents | 32406; 35370; 38334; 48017 | EUR a year | B10-SHARED
+R | pt-est | Estimate, Portugal, guide without years for estate agents (bizapay:pt-ad-rea): least in Porto; first third; two thirds; most in Lisbon | 20000; 27000; 34000; 41000 | EUR a year | B10-SHARED
+R | in-est | Estimate, India: legal minimum for sales staff in shops and offices in Tamil Nadu (bizapay:in-tn-man), twelve months; legal minimum for graduates in Delhi (bizapay:in-dl); basic pay in a public company for the letting of land and shops (markexe:in-kmrl); marketing post in a public institute (markexe:in-iiml) | 168528; 292272; 360000; 480000 | INR a year | B10-SHARED
+R | id-est | Estimate, Indonesia, guide for marketing staff (bizapay:id-kk-ms): fresh graduate; 1 to 3 years; 3 to 5; over 5 | 3700000--4500000; 4500000--6500000; 6500000--10000000; 10000000--15000000 | IDR a month | B10-SHARED
+R | sa-est | Estimate, Saudi Arabia, guide for sales representatives (bizapay:sa-zen-sal): least; between least and median; median; most | 6000; 7500; 9000; 15000 | SAR a month | B10-SHARED
+R | us-est | Estimate, United States: percentiles of real estate sales agents, placed by bizapay:place (bizapay:us-419022) | 32970; 40040; 52830; 82020 | USD a year | B10-SHARED
+R | uk-est | Estimate, United Kingdom: percentiles of estate agents and auctioneers, placed by bizapay:place (bizapay:uk-3555) | 23678; 26132.10; 30921.90; 38242.70 | GBP a year | B10-SHARED
+@@pay
+fr ;; year ;;  ;; 2026 ;; base ;; A,A,E,E ;; 20020|20020|28333|36932 ;; :fr-sal bizapay:fr-immo-neg bizapay:fr-immo ;; Agreement for property firms from April 2026, least pay of a negotiator who travels to customers; commission comes on top. ;; ||agreement, least pay of the lowest grade of cadres|agreement, least pay of the second grade of cadres
+nl ;; year ;;  ;; 2025 ;; base ;; E ;; 32406|35370|38334|48017 ;; :nl-est bizapay:nl-334-y bizapay:place ;; Official wages of sellers who are not in shops, 2025, for 38 hours a week, without holiday allowance. ;; lowest quarter|halfway to the median|median|highest quarter
+es ;; year ;;  ;; 2026 ;; base ;; A ;; 17094|17094|17268.5|18103.46 ;; :es-sal bizapay:es-inmo bizapay:es-inmo-tri ;; Agreement for property firms, least pay of a sales agent with the extra for years of service; commission above it is kept.
+pt ;; year ;;  ;; 2026 ;; base ;; E ;; 20000|27000|34000|41000 ;; :pt-est bizapay:pt-ad-rea ;; Recruiter's guide for estate agents, which gives no years. ;; Adecco guide, least|Adecco guide, first third of the range|Adecco guide, two thirds of the range|Adecco guide, most
+br ;; month ;; 13 ;; 2026 ;; base ;; G ;; 1651-1942|1942-3605|3605-6390|3605-6390 ;; bizapay:br-emp-corretor-de-imoveis ;; Job board's guide of 2026 for the \loc{corretor de imóveis}: junior, pleno, senior.
+in ;; year ;;  ;; 2026 ;; base ;; E ;; 168528|292272|360000|480000 ;; :in-est bizapay:in-tn-man bizapay:in-dl markexe:in-kmrl markexe:in-iiml ;; Legal minimum pay in two states, then posts of public bodies for letting and marketing. ;; legal minimum for sales staff in Tamil Nadu|legal minimum for graduates in Delhi|pay of a letting and marketing post in a public company|pay of a marketing post in a public institute
+id ;; month ;; 12 ;; 2026 ;; base ;; E ;; 3700000-4500000|4500000-6500000|6500000-10000000|10000000-15000000 ;; :id-est bizapay:id-kk-ms ;; Pay guide of an HR software firm for marketing staff, 2026, without commission. ;; guide, marketing staff, fresh graduate|guide, marketing staff, 1 to 3 years|guide, marketing staff, 3 to 5 years|guide, marketing staff, over 5 years
+sa ;; month ;; 12 ;; 2025 ;; base ;; E ;; 6000|7500|9000|15000 ;; :sa-est bizapay:sa-zen-sal ;; Payroll firm's guide of 2025 for sales representatives. ;; guide, sales representative, least|guide, between least and median|guide, sales representative, median|guide, sales representative, most
+us ;; year ;;  ;; 2025 ;; total ;; E ;; 32970|40040|52830|82020 ;; :us-est bizapay:us-419022 bizapay:place ;; National wages of employed real estate sales agents, commission included, 2025. ;; lowest tenth|lowest quarter|median|highest quarter
+uk ;; year ;;  ;; 2025 ;; total ;; E ;; 23678|26132.1|30921.9|38242.7 ;; :uk-est bizapay:uk-3555 bizapay:place ;; National earnings of estate agents and auctioneers in full-time jobs, 2025. ;; lowest tenth|lowest quarter|median|highest quarter
+@@people
+outgoing, persistent and hard to discourage; both reasoning scores near the average adult.
+33/74/54, 42/82/63, 58/92/77, 28/70/49, 17/55/34
+103 12 105 12
+@@prompt
+A bright empty kitchen in an old city flat, with green wall tiles, a tall window and bare floorboards: an estate agent, a woman of about forty with a North African face, long dark-brown hair in a low bun, a camel-coloured coat and a bunch of old keys in her hand, opens the door of a built-in cupboard;
+a young couple look inside, the man broad-shouldered with a dark blond beard and a checked shirt, the woman with black braids and a yellow raincoat, a toddler on her arm reaching for the door handle.
+Realistic; ordinary natural faces, not any real people, no readable text, no screens, no logo.
+@@glance
+The job::Finds buyers or tenants for homes, shows them round and brings both sides to an agreement. ## :uk-what :fr-what
+Route in::Often straight into an agency as an assistant; some countries ask for a course and an examination. ## :uk-route :us-edu bizart:us-ca
+Licence::Needed in Brazil, India, Saudi Arabia and the United States; for the owner of an agency in France and Portugal. ## bizart:in-rera bizart:br-cor bizart:sa-fal bizart:us-ca bizart:fr-immo bizart:pt-med
+Pay::From {{in,0,low}} a year (India) to {{nl,0,high}} (Netherlands) at entry; from {{in,10,low}} (India) to {{us,10,high}} (US) after ten years; commission often decides. ## :in-est :nl-est :us-est :uk-hours
+Hours::35 to 40 a week in England, weekends in turn. ## :uk-hours
+Status::Employee of an agency, independent agent paid by commission, or owner of an agency. ## :fr-what
+@@job
+An estate agent stands between a person who wants to sell or let a home and a person who looks for one. The agent sets a price with the owner, makes the home known, shows it, and carries offers and answers to and fro until both sign. ## :uk-what :us-what
+* Winning homes:: letters and calls to owners, and old customers who recommend the agent. ## :us-what
+* Valuing:: a comparison with similar homes sold lately in the same streets. ## :us-what :uk-what
+* Presenting:: photographs, a plan of the rooms and a description. ## bizart:uk-aml :us-what
+* Viewings:: appointments, keys, questions about neighbours, heating and damp. ## :uk-what :us-what
+* Negotiating:: every offer goes to the seller, also the low one. ## :us-what :uk-what
+* Until the signature:: the bank, the surveyor and the lawyer or notary. ## :uk-what :us-what :fr-what
+P What separates it from its neighbours:: The letting agent (\cref{ch:letting-agent}) finds tenants. The property manager (\cref{ch:property-manager}) looks after a building and its tenants for years. The commercial property surveyor (\cref{ch:commercial-property-surveyor}) values and lets shops, offices and halls. In a small agency one person does several of these jobs. ## :uk-what :uk-skill
+P For whom the agent works:: In most sales the owner gives the order and pays. In France the two sign a mandate, usually for three months at most, which gives the length, the task and the pay, and says whether other agents may try as well. In America an agent often stands for one side only, the seller or the buyer. ## bizart:fr-immo-man :us-what
+P Three ways of working:: The French authorities describe them: a person who has an agency, an independent agent who works for an agency or a network and lives from commission alone, and an employee. Employees represent the agency and may not build up customers of their own. ## :fr-what bizart:fr-immo-emp
+P Ranks in an office:: A Dutch register shows how the work is shared. An assistant agent plans viewings, collects the papers and keeps the files. A candidate agent guides sales alone. A register agent has the final responsibility, negotiates and checks the contracts. ## bizart:nl-reg
+P New buildings:: Agents also sell homes that are not yet built. They go through the plans with the buyer, count the options and explain what is included. In India the law of 2016 allows this only for projects and agents that are registered with the authority of the state. ## :us-new bizart:in-rera
+P Dirty money:: Homes are used to hide the origin of money. A British agency must be registered with the tax authority for this reason, and trading without the registration is a criminal offence. The agent asks for papers of identity and sometimes for the source of the money. ## bizart:uk-aml
+@@day
+P A quarter to nine:: The estate agent checks the appointments. A seller has written at night that the dog will be at home after all. ## :uk-what
+P Ten o'clock:: A house is measured, room by room. The owner wants forty thousand more than the neighbour got. The agent lays the last five sales in the street on the kitchen table. ## :us-what
+P Noon:: A viewing with a young family. The child likes the cupboard, the father asks about the damp corner behind it. The agent does not know its cause and says that a surveyor should look at it. ## :uk-what :us-what
+P Two o'clock:: Two offers for a small flat, one higher, one without a loan. Both go to the seller by telephone and then in writing. ## :us-what
+P Four o'clock:: A buyer's bank wants another paper. The notary's date is in eight days, and three people have to hear about it. ## :us-what :fr-what
+P Half past six:: The last viewing, after the working day of the customers. The agent turns off the lights, locks two locks and drives home. ## :uk-hours :us-ctx
+@@routes
+In many countries people start as an assistant or trainee negotiator and learn beside experienced colleagues. A person who opens an agency has to meet stricter rules. ## :uk-route bizart:fr-immo bizart:pt-med
+@@routemap
+\node[box] (sch) at (0,1.4) {Secondary\\ school};
+\node[box] (deg) at (3.7,2.6) {Diploma or degree:\\ property, business};
+\node[box] (app) at (3.7,1.1) {Apprenticeship,\\ 12--18 months};
+\node[box] (cou) at (3.7,-0.3) {Course and\\ examination for\\ the licence};
+\node[box] (tra) at (7.6,1.4) {Assistant or\\ trainee negotiator};
+\node[box] (age) at (11.3,1.4) {Estate\\ agent};
+\draw[->, omCard] (sch) -- (deg); \draw[->, omCard] (sch) -- (app); \draw[->, omCard] (sch) -- (cou); \draw[->, omCard] (deg) -- (tra); \draw[->, omCard] (app) -- (tra); \draw[->, omCard] (cou) -- (tra); \draw[->, omCard] (tra) -- (age);
+CAP The usual ways to the post. The course is compulsory where a licence is needed.
+IDS :uk-route bizart:us-ca bizart:br-cor bizart:sa-fal
+@@table
+fr ;; \loc{BTS Professions immobilières} (property) or a degree of three years, for the owner of an agency ;; 2--3 ;; professional card; employees need its holder's attestation ;; bizart:fr-immo bizart:fr-immo-emp
+nl ;; \loc{Kandidaat-Makelaar} (candidate agent) ;; -- ;; none; private registers show the training ;; bizart:nl-reg bizart:nl-reg-rm
+es ;; \loc{Gestión comercial inmobiliaria} (property sales), recommended by the agreement ;; -- ;; no national rule found ;; bizapay:es-inmo-com :es-qual
+pt ;; none named ;; -- ;; licence of the firm and insurance ;; bizart:pt-med
+br ;; \loc{Técnico em Transações Imobiliárias} (technician in property transactions) ;; -- ;; entry with the regional council ;; bizart:br-cor
+in ;; none named by the authority ;; -- ;; registration with the authority of the state for five years ;; bizart:in-rera
+id ;; none named by the guide ;; -- ;; none found ;; bizapay:id-kk-ms
+sa ;; qualification programme of the authority ;; -- ;; licence \loc{FAL}, from 18 years ;; bizart:sa-fal
+us ;; courses of the state, in California three of 45 hours ;; under 1 ;; licence of the state, examination ;; bizart:us-ca
+uk ;; none compulsory; apprenticeship of level 2 or 3 ;; 1--2 ;; the agency joins a complaints scheme ;; :uk-route bizart:uk-red
+@@moving
+P Moving between countries:: Property law, taxes and the way to a signature are national, and in America they change from state to state. A licence of one country does not hold in another. Agents who move start again as an assistant or work with buyers from their former country. In Saudi Arabia property trade is reserved for Saudis. ## bizart:us-ca bizart:br-cor bizart:sa-re
+@@study
+The work is open to people without a degree. In the American survey of sales agents 52\,\% name secondary school as the education of a new hire, 22\,\% less than that and 13\,\% a certificate after school. ## :us-edu
+P United Kingdom:: No examination is compulsory. Apprenticeships of level 2 or 3 take 12 to 18 months, and professional bodies offer courses. A driving licence is needed, and knowledge of the area helps. The agency must join one of two complaints schemes. ## :uk-route bizart:uk-red
+P United States:: In California a person of 18 years or more takes three courses of at least 45 hours each, on the principles and the practice of property and on one more subject, and then sits the examination of the state. ## bizart:us-ca
+P France:: The owner of an agency needs a diploma in property, law, economics or trade, or three years of work in an agency after a suitable baccalauréat, and ten years without one. Employees follow 42 hours of courses in three years, or their attestation is not renewed. ## bizart:fr-immo bizart:fr-immo-exp bizart:fr-immo-emp
+P Netherlands:: The examination for homes asks for a brochure, a sales plan, a negotiation, a contract that the candidate explains, and a talk with a customer. The way to the highest register goes on with a file of the candidate's own work and a talk with assessors. No schooling is asked before the examination. ## bizart:nl-reg-rm
+P India:: Agents who help to sell homes in registered projects need a registration with the authority of their state, which holds for five years. Without it they are liable to a penalty of \inr{10000} for every day. The page of the authority in Telangana names papers and a fee, but no examination. ## bizart:in-rera bizart:in-rera-f
+P Brazil:: The law opens the profession to people with the title of technician in property transactions, who are entered with a regional council. Before this work 9\,\% of the agents on a job board were sellers and 9\,\% office assistants; 43\,\% are women. ## bizart:br-cor bizapay:br-vag-corretor-de-imoveis
+@@measure
+Years are counted from the first post in an agency. Many agents live from commission, and the figures show it only in part. The Spanish and the first French figures are the least that the agreements guarantee when no sale is made. The British and American ones are official earnings of employees with commission; independent agents are missing from them. Brazil has a guide with years, Portugal one without. In the Netherlands, India, Indonesia and Saudi Arabia the pay of sellers and marketing staff was assumed, and the later French figures are the least pay of cadres in property firms. Figures marked \textsf{E} are estimates; all are for full-time work, before tax. ## :es-sal :fr-sal :uk-est :us-est bizapay:br-emp-corretor-de-imoveis :pt-est :nl-est :in-est :id-est :sa-est
+@@payx
+P Spain:: The agreement gives a sales agent at least 5\,\% of the net fee that the firm receives for a sale. If the commission stays below the legal minimum, \eur{17094} a year in 2026, the firm pays the difference. ## bizapay:es-inmo-com bizapay:es-inmo
+P France:: A negotiator who travels to customers has a guaranteed pay of \eur{1540} a month, thirteen times a year. Commission counts against it, and only what is above it is paid in addition. ## bizapay:fr-immo-neg bizart:fr-immo-emp
+P United Kingdom:: Half of the estate agents and auctioneers in full-time jobs earned more than \gbp{30921} in 2025. The careers service names \gbp{23000} for beginners and \gbp{40000} for the experienced. ## bizapay:uk-3555 :uk-hours
+P United States:: The range is wide. A tenth of the employed sales agents earned less than \usd{32970} in 2025 and a tenth more than \usd{123590}; brokers, who may run an office, had a median of \usd{73220}. ## bizapay:us-419022 bizapay:us-419021
+P Portugal:: The guide gives \eur{21000} to \eur{41000} in Lisbon and \eur{20000} to \eur{40000} in Porto. ## bizapay:pt-ad-rea
+P Brazil:: The guide begins at \brl{1651} a month and ends at \brl{6390}, almost four times as much. ## bizapay:br-emp-corretor-de-imoveis
+@@cond
+* Hours::: 35 to 40 a week in England; 52\,\% of American agents work more than 40, 22\,\% less. ## :uk-hours :us-week
+* Weekends::: viewings on Saturdays, in turn with colleagues. ## :uk-hours
+* On the road::: 64\,\% of American agents are in a car every day; 13\,\% are outdoors every day and 39\,\% every week. ## :us-ctx
+P Uncertain income:: Weeks of work on a sale bring nothing if the buyer gets no loan. Independent agents have no salary in between, and in France the authorities describe them as paid by commission. Employees have a guaranteed minimum. ## :fr-what :us-what bizapay:fr-immo-neg
+P Competition:: The field is extremely competitive for 74\,\% of American agents. Several agencies often work in the same street, and an owner may give a home to more than one of them. ## :us-ctx bizart:fr-immo-man
+P Freedom:: A lot of freedom to decide is reported by 91\,\% of American agents, and as many set their own tasks. The telephone rings every day for 86\,\%. ## :us-ctx
+P Strong feelings:: Sellers have often lived in the home for many years, and two parties want opposite things from the same agent. The careers service asks for calm under criticism and pressure. Conflicts come every day for 13\,\% of American agents and every week for 17\,\%. ## :uk-skill :us-ctx2
+P Truth about the home:: A leak or a planned road has to be named even if the price falls. Exactness is called very or extremely important by 82\,\%, and a wrong statement can end before a complaints scheme. ## :us-ctx2 bizart:uk-red
+@@leads0
+A good record of sales counts more than a diploma for the next step. ## :uk-skill
+@@leadmap
+\node[role] (tra) at (0,0) {Assistant,\\ trainee};
+\node[role] (age) at (3.7,0) {Estate\\ agent};
+\node[role] (sen) at (7.4,0) {Senior\\ negotiator};
+\node[role] (bra) at (11.1,0) {Branch\\ manager};
+\node[lat] (let) at (1.8,-2.6) {Letting,\\ management};
+\node[lat] (com) at (5.5,-2.6) {Commercial\\ property};
+\node[lat] (own) at (9.2,-2.6) {Partner or\\ own agency};
+\draw[->, omCard] (tra) -- (age); \draw[->, omCard] (age) -- (sen); \draw[->, omCard] (sen) -- (bra);
+\draw[->, omCard, dashed] (age.south) -- (3.7,-1.6) -| (let.north); \draw[->, omCard, dashed] (3.7,-1.6) -| (com.north); \draw[->, omCard, dashed] (sen.south) -- (7.4,-1.6) -| (own.north);
+CAP Solid: the ladder in an agency; dashed: other fields.
+IDS :uk-skill bizart:nl-reg
+@@leads
+P Senior and branch manager:: The careers service names the senior negotiator, then the head of a branch or of the letting department. In a Dutch office the register agent also guides colleagues in their work. ## :uk-skill bizart:nl-reg
+P Own agency:: Many become a partner or open an office. In France this needs the professional card, insurance and a financial guarantee of \eur{30000} in the first two years and \eur{110000} afterwards; in Portugal a licence and insurance of at least \eur{150000}. ## :uk-skill bizart:fr-immo bizart:pt-med
+P Other fields:: Homes for students, holiday homes, shops and offices are special fields. Others change to the management of buildings or to valuation. ## :uk-skill
+@@related
+* Letting agent and property manager:: (\cref{ch:letting-agent} and \cref{ch:property-manager}), often in the same office. ## :uk-what
+* Commercial property surveyor:: (\cref{ch:commercial-property-surveyor}), who values business property. ## :uk-skill
+* Sales representative:: (\cref{ch:sales-representative}), who also lives partly from commission. ## bizapay:sa-zen-sal

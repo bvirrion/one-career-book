@@ -8,14 +8,12 @@ Ids of other ledgers (dev:, deng:, stmaths:, stcomp:, fx:, ppp:) are cited direc
 |---|---|---|
 | BLS-OOH-DS | US Bureau of Labor Statistics, Occupational Outlook Handbook, Data Scientists (pay of May 2025) | https://www.bls.gov/ooh/math/data-scientists.htm |
 | NCS-DS | National Careers Service (Department for Education), job profile Data scientist | https://nationalcareers.service.gov.uk/job-profiles/data-scientist |
-| SAL-DS | Salary.com, Data Scientist I salary in the United States (``as of December 01, 2026''; table of salary by experience level) | https://www.salary.com/research/salary/benchmark/data-scientist-i-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | ID-ANIDAY | Aniday (recruitment platform), Indonesia salary benchmarks 2026, 9 October 2026, updated 12 October 2026 (no data source stated for the role table) | https://aniday.com/zh/blog/indonesia-salary-benchmarks-3366 |
 | SA-NEXTWO | Nextwo (tech staffing firm), Tech Talent Salary Benchmarks: Saudi Arabia vs. Jordan vs. Egypt in 2025, 1 July 2025 (monthly compensation, SAR) | https://nextwo.com/blog/tech-talent-salary-benchmarks-saudi-arabia-mena-2025 |
 | MP-FR-TECH | Michael Page (PageGroup France), Étude de rémunérations 2026, Technology grids (fixed gross annual salary, Paris region, by years of experience in the post: 0--2, 2--5, 5--10, 10--15 and more), pp.\ 77--78 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
 | NBG-DSCI | Nationale Beroepengids, Salaris data scientist (updated 26 November 2024) | https://www.nationaleberoepengids.nl/salaris/data-scientist |
-| SAL-BR-CDADOS | Portal Salário, Cientista de dados (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/cientista-de-dados-data-scientist/ |
 | DSCI-US-ONET-EDU | O*NET OnLine, Data Scientists 15-2051.00 summary (Site updated October 6, 2026) | https://www.onetonline.org/link/summary/15-2051.00 |
 | DSCI-US-WC-HOURS | O*NET, Data Scientists details (2026) | https://www.onetonline.org/link/details/15-2051.00 |
 | DSCI-US-TELEWORK | BLS, CPS Table 42 (November 2026) | https://www.bls.gov/web/empsit/cpseea42.htm |
@@ -28,13 +26,14 @@ Ids of other ledgers (dev:, deng:, stmaths:, stcomp:, fx:, ppp:) are cited direc
 | DSCI-UK-FASTSTREAM-GSS | Cabinet Office, Fast Stream recruitment data 2025, Table 1 (25 September 2025) | https://www.gov.uk/government/publications/civil-service-fast-stream-recruitment-data-2025/civil-service-fast-stream-recruitment-data-2025-html |
 | DSCI-FR-APEC-BIGDATA | Apec, Apec 111 familles 2025, p. 62 (Décembre 2025) | https://corporate.apec.fr/files/live/sites/corporate/files/Nos%20etudes/PDF/Les%20remunerations%20des%20cadres%20dans%20111%20familles%20de%20metiers%202025.pdf |
 | DSCI-FR-FT-RANGE | France Travail, Les métiers de l'IA et de la Data en 2026 | https://www.francetravail.fr/actualites/le-dossier/les-metiers-de-demain/les-metiers-de-la-data.html |
-| DSCI-BR-CBO | Salario.com.br (reproduces CBO text; official site mtecbo.gov.br not fetched), CBO 2112-20 -- Cientista de dados | https://www.salario.com.br/ocupacao/cargos/cbo-211220/ |
 | DSCI-IN-QP | NQR / NCVET, Qualification file, Data Scientist, QG-06-IT-045952025-V2-NASSCOM (07 October 2025) | https://www.nqr.gov.in/qualification/file/SSC%20Q8104_Data%20Scientist_V4%20Final.pdf |
 | DSCI-ID-SKKNI | Kemnaker JDIH, Keputusan Menteri Ketenagakerjaan Nomor 299 Tahun 2020 (03 Agustus 2020) | https://jdih.kemnaker.go.id/peraturan/detail/1979/keputusan-menaker-nomor-299-tahun-2020 |
 | DSCI-SA-TECH-WOMEN | MCIT, MCIT news (09/07/2025) | https://mcit.gov.sa/en/news/deputy-minister-communications-investing-nation%E2%80%99s-talent-cornerstone-building-thriving-digital |
 | DSCI-EU-ICT | Eurostat, ICT specialists in employment (data extracted April 2026) | https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT_specialists_in_employment |
 | DSCI-FR-NUM-STATUS | Insee, Métiers du numérique, figure 2 (14/10/2025) | https://www.insee.fr/fr/statistiques/8616855 |
 | DSCI-NL-COUNT | UWV (CBS data), ICT-beroepen in beeld (27 mei 2025) | https://www.uwv.nl/assets-kai/files/7bb39f40-eed5-4c0f-a869-c417416f0bf4/ICT-beroepen-in-beeld.pdf |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -51,10 +50,6 @@ Ids of other ledgers (dev:, deng:, stmaths:, stcomp:, fx:, ppp:) are cited direc
 | dsci:uk-routes | Routes: degree in mathematics, statistics, data science, computer science or operational research (physics, engineering and psychology may help); postgraduate master's conversion course for graduates of other subjects; apprenticeships: data engineer (level 5), data scientist (level 6), digital and technology solutions specialist (level 7), AI data specialist (level 7); direct application to the NHS, financial and professional services, IT companies, retail, government; Civil Service Fast Stream | list | text | NCS-DS | 2026-12-11 |
 | dsci:uk-tasks | Duties: gather data from different sources to build models and test ideas; analyse patterns for insights and policy recommendations; set up automated data systems; meet data security and quality standards; explain to different audiences how AI and data science can help | list | text | NCS-DS | 2026-12-11 |
 | dsci:uk-prog | Career path: specialise in AI, machine learning, data engineering or database management; senior or principal data scientist; strategy manager; academic research and university teaching; satellite and telescope data for the space industry; freelance data consultancy | list | text | NCS-DS | 2026-12-11 |
-| dsci:us-g-0 | Average salary, Data Scientist I (0--2 years), US, December 2026 (median 73,810; 25th--75th percentile 68,635--80,766) | 73810 | USD a year | SAL-DS | 2026-12-11 |
-| dsci:us-g-2 | Average salary, Data Scientist II (2--4 years), US, December 2026 | 94080 | USD a year | SAL-DS | 2026-12-11 |
-| dsci:us-g-5 | Average salary, Data Scientist III (4--7 years), US, December 2026 | 115548 | USD a year | SAL-DS | 2026-12-11 |
-| dsci:us-g-10 | Average salary, Data Scientist IV (7+ years), US, December 2026 (level V, 7--10 years: 176,594) | 131663 | USD a year | SAL-DS | 2026-12-11 |
 | dsci:uk-g-3 | Data Scientist, London, permanent, 0--3 years (2026) | 65000--85000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | dsci:uk-g-5 | Data Scientist, London, permanent, 3--5 years (2026) | 85000--100000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | dsci:uk-g-10 | Data Scientist, London, permanent, 5+ years (2026) | 100000--140000 | GBP a year | MM-UK-PERM | 2026-12-11 |
@@ -67,7 +62,6 @@ Ids of other ledgers (dev:, deng:, stmaths:, stcomp:, fx:, ppp:) are cited direc
 | dsci:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000 a month) $\times$ (dsci:es-g-8 mid 80000 / dev:es-g-10 mid 65000 = 1.2308), rounded to three significant figures | 22200000--43100000 | IDR a month | ES-MP-2026 | 2026-12-11 |
 | dsci:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (dsci:es-g-1 mid 42500 / dev:es-g-2 mid 32500 = 1.3077), rounded to three significant figures | 15700--23500 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | dsci:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (dsci:es-g-1 mid 42500 / dev:es-g-2 mid 32500 = 1.3077), rounded to three significant figures | 15700--23500 | SAR a month | ES-MP-2026 | 2026-12-11 |
-| dsci:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (dsci:es-g-8 mid 80000 / dev:es-g-10 mid 65000 = 1.2308), rounded to three significant figures | 29400--45800 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | dsci:fr-g-0 | Data engineer/Data scientist, Paris region, fixed gross, 0--2 years (2026) | 45000--50000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | dsci:fr-g-2 | Data engineer/Data scientist, Paris region, fixed gross, 2--5 years (2026) | 50000--60000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | dsci:fr-g-5 | Data engineer/Data scientist, Paris region, fixed gross, 5--10 years (2026) | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
@@ -75,10 +69,6 @@ Ids of other ledgers (dev:, deng:, stmaths:, stcomp:, fx:, ppp:) are cited direc
 | dsci:fr-g-dev | Ingénieur d'études et développement (C\#/.Net, Java, PHP, JS), Paris region, fixed gross, 5--10 years (2026) | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | dsci:fr-est-10 | Estimate (E): dev:fr-est-10 (75600--94500 a year) $\times$ (dsci:fr-g-5 mid 67500 / dsci:fr-g-dev mid 67500 = 1.0000), rounded to three significant figures; the guide gives only a floor (dsci:fr-g-10) | 75600--94500 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | dsci:nl-nbg | Nationale Beroepengids, Salaris data scientist (updated 26 November 2024), careers guide (editorial salary ranges): junior (0-2 years) 4500-5000 a month; medior (3-5 years) 5000-6500; senior (over 5 years) 6500-7000 | 4500-5000; 5000-6500; 6500-7000 | EUR a month | NBG-DSCI | 2026-12-11 |
-| dsci:br-caged | Cientista de dados, average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 10,763.70 (2,296 workers; 42 hours a week) | 10763.70 | BRL a month | SAL-BR-CDADOS | 2026-12-11 |
-| dsci:br-est-0 | Estimate (E): dsci:br-caged (10763.70, taken as 5 years) x US growth of the career from 5 years to 0 (dsci:us-g-0 73810 / dsci:us-g-5 115548 = 0.6388), rounded | 6880 | BRL a month | SAL-BR-CDADOS | 2026-12-11 |
-| dsci:br-est-2-3 | Estimate (E): dsci:br-caged (10763.70, taken as 5 years) x US growth of the career from 5 years to 2-3 (dsci:us-g-2 94080 / dsci:us-g-5 115548 = 0.8142), rounded | 8760 | BRL a month | SAL-BR-CDADOS | 2026-12-11 |
-| dsci:br-est-10 | Estimate (E): dsci:br-caged (10763.70, taken as 5 years) x US growth of the career from 5 years to 10 (dsci:us-g-10 131663 / dsci:us-g-5 115548 = 1.1395), rounded | 12300 | BRL a month | SAL-BR-CDADOS | 2026-12-11 |
 | dsci:es-ine-27 | gross annual pay, CNO-11 27 Profesionales de las tecnologías de la información, 2022: mean; p25; median; p75; p90 | 45093.97; 32763.0; 41845.95; 54730.64; 67741.25 | EUR a year | INE-EES-OCC | 2026-12-11 |
 | dsci:nl-cbs-08 | employees' gross hourly pay, BRC 08 ICT occupations, 2025 (479 thousand employees; excluding special payments): p25; median; p75; and 0813 systems analysts and ICT advisers median | 27.0; 34.9; 43.6; 39.4 | EUR an hour | CBS-86355 | 2026-12-11 |
 | dsci:fr-insee | Median band of gross annual pay of full-time jobs held all year, 2023, PCS 388A IT study and development engineers and managers: ages 19-22; 23-26; 27-30; 31-34 and every older band | 30000-34999; 40000-49999; 40000-49999; 50000 or more | EUR a year | INSEE-BTS2023 | 2026-12-11 |
@@ -109,7 +99,6 @@ Ids of other ledgers (dev:, deng:, stmaths:, stcomp:, fx:, ppp:) are cited direc
 | dsci:fr-apec-bigdata | Big Data family (data scientist listed), 2025: median 54 k€, deciles 40--98 k€; under 35 median 48 k€; 35--45 58 k€; over 45 70 k€ (chart) | 54; 40; 98; 48; 58; 70 | k EUR a year | DSCI-FR-APEC-BIGDATA | 2026-12-11 |
 | dsci:fr-ft-range | Data scientist, France: 43,000 to 55,000 € gross a year, up to 80,000 € for experts | 43000--55000; 80000 | EUR a year | DSCI-FR-FT-RANGE | 2026-12-11 |
 | dsci:fr-ft-selftaught | ''Près de 40 % des professionnels de l'IA sont aujourd'hui autodidactes ou issus de formations accélérées'' (France Travail citing Orange, 2026) | 40 | % | DSCI-FR-FT-RANGE | 2026-12-11 |
-| dsci:br-cbo | Brazilian occupation code CBO 2112-20 ''Cientista de dados'' in family 2112 ''Profissionais de estatística e afins''; higher education required; 3 to 4 years' experience for full exercise (CBO description) | 2112-20; 3--4 | code; years | DSCI-BR-CBO | 2026-12-11 |
 | dsci:in-qp | Data Scientist qualification (SSC NASSCOM), NCrF/NSQF level 6, 21 credits, 630 hours (188 theory, 322 practical, 120 OJT); entry: 4-year UG degree, or 3-year UG degree + 1.5 years' relevant experience, or NSQF 5.5 + 1.5 years; NCO-2015: NIL (no national occupation code); approved 7 October 2025, valid 3 years | 6; 630; 21 | level; hours; credits | DSCI-IN-QP | 2026-12-11 |
 | dsci:in-qp-next | Progression in same file: Data Sciences Consultant, Product Manager (same level); Chief Data Officer (next level) | list | text | DSCI-IN-QP | 2026-12-11 |
 | dsci:id-skkni | SKKNI for data science (field Artificial Intelligence, sub-field Data Science): Kepmenaker No. 299 of 2020, issued 3 August 2020, in force; LSP schemes ''Ilmuwan Data'' and ''Ilmuwan Data Madya'' are built on it | 299/2020 | decree | DSCI-ID-SKKNI | 2026-12-11 |
@@ -119,4 +108,12 @@ Ids of other ledgers (dev:, deng:, stmaths:, stcomp:, fx:, ppp:) are cited direc
 | dsci:fr-num-tele | Teleworked at least once in the last 4 weeks, digital occupations, France, 2023 (other jobs 18) | 74 | % | DSCI-FR-NUM-STATUS | 2026-12-11 |
 | dsci:nl-count | People working in an ICT occupation, Netherlands, Q1 2025 (+164,000 on Q1 2020, +41 %; ICT managers excluded) | 560000 | people | DSCI-NL-COUNT | 2026-12-11 |
 | dsci:nl-selfemp | Self-employed among people working as ICT workers, Netherlands, 2025 | 15 | % | DSCI-NL-COUNT | 2026-12-11 |
-| dsci:br-caged-med | Cientista de dados, official hiring records (Novo CAGED) via the same portal, 12 months: median 9,323; floor 6,764; ceiling 19,605 a month; São Paulo state mean 12,765; median as a yearly amount 9,323 x 13 payments (dev:br-13th) = 121,199 | 9323; 121199 | BRL a month; BRL a year | SAL-BR-CDADOS | 2026-12-11 |
+| dsci:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of data scientists (uscomp:ds) | 67240 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dsci:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of data scientists (uscomp:ds) | 85660 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dsci:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of data scientists (uscomp:ds) | 120230 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dsci:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of data scientists (uscomp:ds) | 158880 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dsci:br-est-0 | Brazil, 0 years: junior level of the occupation cientista de dados on the job board (brpay:cientista-de-dados) | 3759--5903 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dsci:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation cientista de dados on the job board (brpay:cientista-de-dados) | 5903--14278 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dsci:br-est-5 | Brazil, 5 years: pleno level of the occupation cientista de dados on the job board (brpay:cientista-de-dados) | 5903--14278 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dsci:br-est-10 | Brazil, 10 years: senior level of the occupation cientista de dados on the job board (brpay:cientista-de-dados) | 14278--19654 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dsci:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (dsci:es-g-8 mid 80000 / dev:es-g-10 mid 65000 = 1.2308), rounded to three significant figures | 28100--43600 | SAR a month | ES-MP-2026 | 2026-12-27 |

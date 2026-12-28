@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,35000,39999,year,,2023,O,total,acaapay:fr-531a,"National table of state police constables by age, investigators among them; first post as investigator at about 27; bonuses included.",
+fr,2-3,35000,39999,year,,2023,O,total,acaapay:fr-531a,,
+fr,5,35000,39999,year,,2023,O,total,acaapay:fr-531a,,
+fr,10,40000,49999,year,,2023,O,total,acaapay:fr-531a,,
+nl,0,2749.76,2749.76,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,"Investigation: scale 7 of the \loc{generalist}, then scale 8 of the \loc{senior}; irregular hours left out.",
+nl,2-3,3028.91,3207.45,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+nl,5,3469.6,3469.6,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+nl,10,4511.11,4511.11,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+es,0,36044,36044,year,,2022,E,total,detect:es-est-0 acaapay:es-ine59,"Upper half of all workers in protection and security, for an inspector of the national police.",half way from the median to the highest quarter
+es,2-3,39216,39216,year,,2022,E,total,detect:es-est-2-3 acaapay:es-ine59,,three quarters of the way
+es,5,42388,42388,year,,2022,E,total,detect:es-est-5 acaapay:es-ine59,,highest quarter
+es,10,46778,46778,year,,2022,E,total,detect:es-est-10 acaapay:es-ine59,,half way to the highest tenth
+pt,0,1974.41,1974.41,month,14,2026,S,base,acaapay:pt-pj,"Inspector of the \loc{Polícia Judiciária}, base pay without supplements.",
+pt,2-3,1974.41,1974.41,month,14,2026,E,base,detect:pt-est-2-3 acaapay:pt-pj,,first pay position kept
+pt,5,2082.84,2082.84,month,14,2026,E,base,detect:pt-est-5 acaapay:pt-pj,,second pay position assumed
+pt,10,2191.27,2191.27,month,14,2026,E,base,detect:pt-est-10 acaapay:pt-pj,,fourth pay position assumed
+br,0,8539.34,8539.34,month,13,2025,S,base,detect:br-oip occth:br-13,Investigator of the civil police of the state of Espírito Santo; the later cells take the steps between the classes of the federal police.,
+br,2-3,8539.34,8539.34,month,13,2025,E,base,detect:br-est-2-3 detect:br-oip occth:br-13,,entry pay kept
+br,5,9729.96,9729.96,month,13,2026,E,base,detect:br-est-5 detect:br-oip acaapay:br-pf acaapay:br-prom occth:br-13,,entry pay times the federal police's step to the second class
+br,10,11388.01,11388.01,month,13,2026,E,base,detect:br-est-10 detect:br-oip acaapay:br-pf acaapay:br-prom occth:br-13,,entry pay times the federal police's step to the first class
+in,0,57702,57702,month,12,2026,S,base,acaasch:in-si scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,"Sub-inspector of the Delhi Police, level 6 of the public pay table; dearness allowance of 63~\% included, other allowances left out.",
+in,2-3,61288,63081,month,12,2026,S,base,acaasch:in-si scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,,
+in,5,66993,66993,month,12,2026,S,base,acaasch:in-si scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,,
+in,10,77588,77588,month,12,2026,S,base,acaasch:in-si scipay:in-l6 acaapay:in-da-l6 acaapay:in-da,,
+id,0,2954200,2954200,month,12,2024,S,base,acaapay:id-pol acaasch:id-akpol,"Officer from the police academy, rank of \loc{Inspektur Dua}, basic pay; allowances left out.",
+id,2-3,3094600,3094600,month,12,2024,S,base,acaapay:id-pol acaasch:id-akpol,,
+id,5,3192200,3192200,month,12,2024,S,base,acaapay:id-pol acaasch:id-akpol,,
+id,10,3558200,3558200,month,12,2024,E,base,detect:id-est-10 acaapay:id-pol,,rank of Inspektur Satu assumed
+sa,0,7010,7010,month,12,2025,E,base,detect:sa-est-0 scipay:sa-g7,"General civil-service scale, assumed: no police scale could be read; allowances left out.",civil-service grade 7 assumed
+sa,2-3,7740,8105,month,12,2025,E,base,detect:sa-est-2-3 scipay:sa-g7,,civil-service grade 7 assumed
+sa,5,8835,8835,month,12,2025,E,base,detect:sa-est-5 scipay:sa-g7,,civil-service grade 7 assumed
+sa,10,10660,10660,month,12,2025,E,base,detect:sa-est-10 scipay:sa-g7,,civil-service grade 7 assumed
+us,0,58427,58427,year,,2025,E,total,detect:us-est-0 bls:police-types bls:police-and-detectives,National median of detectives at ten years; the other points from the spread among all police.,the median times the ratio of the lowest tenth among all police
+us,2-3,67267,67267,year,,2025,E,total,detect:us-est-2-3 bls:police-types bls:police-and-detectives,,a quarter of the way to the median
+us,5,76108,76108,year,,2025,E,total,detect:us-est-5 bls:police-types bls:police-and-detectives,,half way to the median
+us,10,93790,93790,year,,2025,E,total,detect:us-est-10 bls:police-types bls:police-and-detectives,,median of detectives
+uk,0,35106,35106,year,,2026,S,base,acaapay:uk-pol-f,"The scale of all constables, joined after three years in uniform; a promotion to detective sergeant is left out.",
+uk,2-3,43038,50256,year,,2026,S,base,acaapay:uk-pol-f,,
+uk,5,50256,50256,year,,2026,S,base,acaapay:uk-pol-f,,
+uk,10,50256,50256,year,,2026,S,base,acaapay:uk-pol-f,,

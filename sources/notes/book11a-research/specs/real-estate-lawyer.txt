@@ -1,0 +1,164 @@
+META real-estate-lawyer|Real estate lawyer|20|reallaw
+SHARED lawapay, lawasch, busilaw, minw, scideg, dev, convey, notary
+CODES O*NET-SOC 23-1011.00; ISCO-08 2611; SOC 2020 2412; ROME K1903; CNO-11 2511; CBO 2410
+IMG real-estate-lawyer-site-visit|A real estate lawyer and a client look at the plan of a building under conversion.
+PROMPT Inside an old brick warehouse being converted into offices, a lawyer of about forty-five in a plain coat and white safety helmet and a client of about sixty in a work jacket and helmet hold a large folded floor plan between them; scaffolding and bare walls behind, winter daylight through tall windows, ordinary faces, no readable text, no logo.
+ART a real estate lawyer
+PEOPLE real estate lawyers|38/74/56, 60/89/77, 44/81/64, 26/66/46, 24/64/44|110 11 114 10
+GL The job|Handles the purchase, letting, financing and building of offices, shops, land and housing projects for companies, investors and public bodies.|reallaw:uk-tj, reallaw:uk-comm, reallaw:fr-assas
+GL Route in|A law degree and the training of a lawyer, often with a master's in property or building law.|lawasch:uk-qual, reallaw:fr-assas, reallaw:nl-vu
+GL Licence|Admission as a lawyer. In France and the Netherlands the transfer itself also needs a notary.|lawasch:uk-qual, convey:fr-mono, convey:nl-deed
+GL Pay|Beginners: about \usd{4200} a year in Indonesia, \usd{36700} in France, \usd{90000} to \usd{125000} in American firms of 26 to 50 lawyers. Ten years on: \usd{10900} to \usd{198140}.|reallaw:id-est, lawapay:fr-cnbf-sal, lawapay:us-nalp-firm, lawapay:id-kk, reallaw:us-usps
+GL Hours|35 to 40 hours for British solicitors, longer in large firms.|lawasch:uk-hours
+GL Status|Employee or partner of a law firm, lawyer of a property company, or lawyer of a public landowner.|reallaw:fr-saclay, reallaw:us-usps, reallaw:in-tasks
+SEC job
+I A real estate lawyer looks after contracts and disputes about land and buildings. Most of the work is for companies and concerns offices, shops, hotels, farms and housing projects.|reallaw:uk-tj, reallaw:uk-comm
+P Buying and selling|The lawyer checks who owns the building and which rights others have over it, drafts and negotiates the contract and reports to the client. In the United Kingdom about 11,050 commercial and other non-residential sales were registered for tax in October 2026.|reallaw:uk-trainee, reallaw:uk-hmrc
+P Leases|For the owner of a building the rent is the income, for a shop the lease is the right to stay. The lawyer negotiates its length, the rent, repairs and what happens at the end. The land office in Delhi, which lets land of the state, employs lawyers for the administration of its leases and the recovery of unpaid sums.|reallaw:uk-tj, reallaw:uk-comm, reallaw:in-tasks
+P Building projects|A development joins several fields: planning rules, tax, contracts with builders, bank loans, sales before completion. French master's programmes teach the public and the private side together for this reason.|reallaw:fr-assas, reallaw:fr-saclay, reallaw:uk-fields
+P Disputes|Quarrels over unpaid rent, defects in a new building or the use of public land can end in court. The lawyers of India's land office draft the replies in such cases and follow them until the judgment.|reallaw:uk-fields, reallaw:in-tasks, reallaw:fr-saclay
+P Public owners|States own much property. The American postal service has 33,500 owned and rented buildings and keeps its own real estate lawyers. In the British defence ministry a team of ten lawyers handled land and buildings in 2019.|reallaw:us-usps, reallaw:uk-mod
+P Beside the conveyancer|A conveyancer (\cref{ch:conveyancer}) carries out the sale of homes, a defined task with its own licence in England. The notary (\cref{ch:notary}) writes the deed as a public officer, for both sides. The real estate lawyer acts for one side only, and also negotiates, structures and disputes.|convey:uk-tasks, convey:uk-qual, notary:fr-tasks, reallaw:uk-tj, reallaw:uk-fields
+SEC day
+P 9.00, open files|Fifteen or twenty transactions may run at the same time. The lawyer goes through the list with a trainee and decides which documents to ask for today.|reallaw:uk-tj
+P 9.45, the title|The lawyer reads the documents on an office block that a client wants to buy, notes a right of way across the car park and writes a question to the seller.|reallaw:uk-trainee, reallaw:us-army
+P 11.30, a lease|A chain of bakeries and the owner of a shop negotiate. The lawyer explains the clause on repairs in plain words and sends a new draft.|reallaw:uk-tj, reallaw:uk-trainee
+P 14.00, a building project|A client wants to turn a former factory into flats. The lawyer meets the client, the architect and the bank, and they go through the permits, the contract with the builder and the taxes.|reallaw:uk-tj, reallaw:fr-assas, reallaw:uk-fields
+P 16.00, the bank|The bank of the buyer asks for proof that nobody else has a claim on the land. The lawyer collects the papers.|convey:us-tasks, reallaw:uk-fields
+P 17.30, an estate agent|The lawyer meets an agent who handles business property. Contacts in the trade are part of the work.|reallaw:uk-tj
+SEC routes
+I The way in is that of a lawyer. The field is learnt in the property department of a firm, and several countries have master's programmes for it.|reallaw:uk-tj, reallaw:fr-assas, reallaw:nl-vu, reallaw:us-stj
+P France|The University of Paris-Panthéon-Assas has a master's in property and building law in two years; in the second, students spend half of each week in a law firm, a notary's office or a company. Paris-Saclay takes 26 students into the second year of a similar course. Lawyers then need the bar school.|reallaw:fr-assas, reallaw:fr-saclay, lawasch:fr-school
+P Netherlands|The Vrije Universiteit in Amsterdam offers building law as a specialisation of its master's in law. Everybody with a university bachelor in law is admitted. Lawyers then train for three years in a firm.|reallaw:nl-vu, lawasch:nl-stage
+P Spain|After degree, master's and state examination come courses in town planning law, such as the one of the Autonomous University of Madrid: 60 credits over two years, 20 places, \eur{4020}.|lawasch:es-access, reallaw:es-uam
+P United Kingdom|Solicitors spend part of their two years of practice in a property department, where trainees soon handle small files alone. Many come from housing or care work.|reallaw:uk-tj, reallaw:uk-way, lawasch:uk-qual
+P United States|No special licence exists. St. John's University in New York has a master's in real estate law of 24 credits, up to 15 of which can be earned during the J.D.; Miami's has 30 credits.|reallaw:us-stj, reallaw:us-miami, lawasch:us-jd
+P India|The land office in Delhi wants a law degree, registration with a bar council and more than two years in court, preferably in cases about land.|lawapay:in-mohua, lawasch:in-aibe
+D1 Law degree;Master's in/ property or/ building law;Bar training/ or traineeship;Real estate/ lawyer|Work in housing/ or a paralegal post@1;Public/ landowner@3|a>b,b>c,c>d,e~>c,d~>f|The usual way (top). Dashed: from a job in housing or a law office, and a post with a public landowner.|reallaw:uk-way, reallaw:fr-assas, reallaw:us-usps, lawasch:uk-qual
+ROUTE France|law, \loc{master} in property law, \loc{CAPA}|5 years + 18 months|entrance examination: 4,331 admitted in 2025|lawasch:fr-school, lawasch:fr-crfpa, reallaw:fr-assas
+ROUTE Netherlands|law, \loc{advocaat}|4 years + 3|law degree, then a post in a law firm|lawasch:nl-lei, lawasch:nl-stage
+ROUTE Spain|law, \loc{máster de acceso}|4 years + the courses|state examination|lawasch:es-access
+ROUTE Portugal|law, \loc{advogado}|4 years + 18 months|examination of the bar|lawasch:pt-lawyer, lawasch:pt-ul
+ROUTE Brazil|law, \loc{advogado}|5 years|examination of the bar (OAB)|lawasch:br-dir
+ROUTE India|BA LLB or LLB, advocate|5 years|All India Bar Examination|lawasch:in-nls, lawasch:in-aibe
+ROUTE Indonesia|law, \loc{advokat}|4 years + 2|course and examination of the bar|lawasch:id-adv
+ROUTE Saudi Arabia|law or sharia, licensed lawyer|4 years + 2|two years of experience|lawasch:sa-lic
+ROUTE United States|J.D. and bar|7 years|law school and bar examination|lawasch:us-jd, lawasch:us-bar
+ROUTE United Kingdom|degree, SQE, solicitor|3 years + 2 and more|SQE1: 42~\% passed in July 2026|lawasch:uk-qual, lawasch:uk-sqe1
+SEC moving
+P Moving between countries|Land law differs from one country to the next: the deed of a notary, the entry in a register or the contract decides who is the owner. A foreign lawyer therefore starts again with local law, or works for investors who buy abroad beside a local colleague. St. John's requires a base of knowledge of American law from lawyers trained elsewhere.|convey:nl-deed, convey:fr-mono, convey:uk-contract, reallaw:us-stj, reallaw:uk-comm
+SEC select
+P France|Assas looks for good results in the third year, a consistent choice of courses and placements in the property trade; some applicants are interviewed. At Paris-Saclay a master's in private law and good English are required.|reallaw:fr-assas, reallaw:fr-saclay
+P United States|St. John's admits on law school results, experience and written work, with two letters of recommendation. The first step is harder: in the July bar examination of 2026, 67~\% passed in New York and 48~\% in California.|reallaw:us-stj, lawasch:us-bar
+P India|The National Law School in Bengaluru has 310 places a year, given by a common test after class 12. The land office offered ten posts in July 2026, two of them senior.|lawasch:in-nls, lawapay:in-mohua, reallaw:in-tasks
+P Portugal|Lisbon's law faculty has 445 places; the last student admitted had 153 of 200 points.|lawasch:pt-ul
+SCH France|University of Paris-Saclay, second master's year|26 places|reallaw:fr-saclay
+SCH Netherlands|Vrije Universiteit Amsterdam, building law|open to university bachelors in law|reallaw:nl-vu
+SCH Spain|Universidad Autónoma de Madrid, planning law|20 places, 60 credits|reallaw:es-uam
+SCH Portugal|University of Lisbon, law|445 places; last admitted 153.0 of 200|lawasch:pt-ul
+SCH Brazil|Public universities, law|national test Enem or own examination|scideg:br-enem
+SCH India|National Law School, Bengaluru|310 places, common test CLAT|lawasch:in-nls
+SCH Indonesia|Universitas Indonesia, law|4.16~\% admitted by the national test (2026)|lawasch:id-ui
+SCH Saudi Arabia|Public universities, law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|St. John's University, New York, LL.M.|J.D. or foreign law degree; 24 credits|reallaw:us-stj
+SCH United Kingdom|University of Cambridge, law|A*AA and the test LNAT|lawasch:uk-cam
+SEC pay
+MEASURE Pay before tax. India: contract posts at the government's land office. United States: starting pay in firms of 26 to 50 lawyers, then posts for real estate lawyers in the army and the postal service. United Kingdom: a guide for solicitors outside London, lowest to highest region. France: median pay of salaried lawyers by years of practice. Netherlands: rates published by 20 large and mid-sized firms. Portugal: a guide for Lisbon and Porto. Indonesia: a guide for lawyers of all fields. Brazil: lowest rates agreed for employed lawyers in São Paulo. The cells marked \textsf{E} are estimates; Spain's rest on the national pay of legal professionals.|lawapay:in-mohua, lawapay:us-nalp-firm, reallaw:us-army, reallaw:us-usps, lawapay:uk-hs-reg, lawapay:fr-cnbf-sal, lawapay:nl-firm, lawapay:pt-ade, lawapay:pt-ade-porto, lawapay:id-kk, lawapay:br-adv, reallaw:es-est, reallaw:uk-est
+P United States|In December 2026 the postal service offered \usd{130570} to \usd{198140} for a real estate lawyer with at least three years of practice. The army paid \usd{135522} to \usd{176183} in Portland for a senior adviser on the purchase of land.|reallaw:us-usps, reallaw:us-army
+P United Kingdom|In firms outside London new solicitors start between \gbp{40000} and \gbp{85000}, depending on region and firm. British careers advisers name \gbp{50000} for trainees in their first year as not uncommon in this field, and more than \gbp{100000} at qualification in some firms.|lawapay:uk-hs-reg, reallaw:uk-tj
+P France|Among salaried lawyers the median was \eur{32519} in the first two years, \eur{49953} up to ten years and \eur{76215} later.|lawapay:fr-cnbf-sal
+P Spain and Portugal|Half of all employed legal professionals in Spain earned less than \eur{38640} in 2022 and a quarter more than \eur{55640}. In Lisbon a recruiter puts senior associates with four to ten years at \eur{25000} to \eur{75000} a year and heads of a practice at \eur{47000} to \eur{150000}; Porto is lower, at \eur{31000} to \eur{100000} for the heads.|lawapay:es-25, lawapay:pt-ade, lawapay:pt-ade-porto
+P India|The land office pays 60,000 to 80,000 rupees a month after two years, 80,000 to 120,000 after four and 120,000 to 200,000 after eight.|lawapay:in-mohua
+SEC conditions
+COND Many files at once.|Up to 15 or 20 transactions run side by side, often in teams of only two lawyers.|reallaw:uk-tj
+COND Deadlines.|Property transactions have few rigid dates, but clients want them finished quickly. Among American lawyers of all fields 62~\% have a strict deadline at least once a week, a further 28~\% every day.|reallaw:uk-tj, busilaw:us-press
+COND Hours.|British solicitors work 35 to 40 hours, longer in large firms.|lawasch:uk-hours
+COND Desk and meetings.|The work is done at a desk; 65~\% of American lawyers sit almost all the time. Meetings with clients and estate agents interrupt it.|busilaw:us-sit, reallaw:uk-tj
+COND Tied to the market.|The number of files follows the number of sales. In Spain 1,375,494 properties were sold in 2025, 11.4~\% more than the year before. In the United Kingdom the number of homes sold in October 2026 was 8~\% lower than a year earlier.|reallaw:es-ine, reallaw:uk-hmrc
+SEC leads
+D2 Trainee or/ junior lawyer;Associate/;Senior associate/ or counsel;Partner|Property/ company;Public/ landowner;Bank or/ investor;University/ teaching|b|The steps in a law firm. Dashed: other employers of real estate lawyers.|reallaw:fr-saclay, reallaw:us-usps, reallaw:us-miami, lawasch:uk-partner
+P Specialising|Within the field lawyers choose leases, finance, planning, construction or housing associations. Planning and building law also lead to town halls and public builders.|reallaw:uk-fields, reallaw:es-uam, reallaw:fr-assas
+P Into companies|Developers, managers of buildings and associations of flat owners employ their own lawyers. Miami's programme is also meant for lawyers who want to become owners or developers.|reallaw:fr-saclay, reallaw:us-miami
+P Senior posts with the state|The lead lawyer for property in an American army district advises on the most difficult purchases of land and reviews the work of paralegals.|reallaw:us-army
+REL Conveyancer|(\cref{ch:conveyancer})|the sale of homes, step by step.
+REL Notary|(\cref{ch:notary})|the public deed that makes the transfer valid.
+REL Business lawyer|(\cref{ch:business-lawyer})|contracts and purchases of whole companies.
+REL Urban planner|(this book, part Public administration)|what may be built where.
+REL Trial lawyer|(\cref{ch:trial-lawyer})|disputes of all kinds in court.
+S REAL-UK-TJ|targetjobs, What is real estate law? A guide for aspiring solicitors|https://targetjobs.co.uk/careers-advice/law/what-real-estate-law-guide-aspiring-solicitors
+S REAL-UK-ULAW|University of Law, What is property law?|https://www.law.ac.uk/employability/legal-practice-areas/property-law/
+S REAL-UK-HMRC|HM Revenue and Customs, UK monthly property transactions commentary, October 2026|https://www.gov.uk/government/statistics/monthly-property-transactions-completed-in-the-uk-with-value-40000-or-above/uk-monthly-property-transactions-commentary--2
+S REAL-UK-MOD|Government Legal Department, property lawyer vacancies, Ministry of Defence legal advisers, Bristol, 2019 (withdrawn page)|https://www.gov.uk/guidance/property-lawyer-vacancies-in-the-government-legal-department-mod-legal-advisers-division
+S REAL-FR-ASSAS|Université Paris-Panthéon-Assas, Master Droit de l'immobilier, Droit immobilier et de la construction|https://www.assas-universite.fr/fr/master-droit-limmobilier-parcours-droit-immobilier-construction
+S REAL-FR-SACLAY|Université Paris-Saclay, M2 Droit de l'immobilier des affaires|https://www.universite-paris-saclay.fr/en/education/masters-degree/business-law/m2-droit-de-limmobilier-des-affaires
+S REAL-NL-VU|Vrije Universiteit Amsterdam, Master Rechtsgeleerdheid, Bouwrecht|https://vu.nl/nl/onderwijs/master/rechtsgeleerdheid-bouwrecht
+S REAL-NL-VUT|Vrije Universiteit Amsterdam, the same, admission|https://vu.nl/nl/onderwijs/master/rechtsgeleerdheid-bouwrecht/toelating
+S REAL-ES-UAM|Universidad Autónoma de Madrid, Máster de Formación Permanente en Derecho Urbanístico y Territorial de la Comunidad de Madrid|https://www.uam.es/uam/master-formacion-permanente-derecho-urbanistico-madrid
+S REAL-ES-INE|Instituto Nacional de Estadística, transfers of property rights, December 2025 and year 2025|https://www.ine.es/dyngs/Prensa/ETDP1225.htm
+S REAL-US-USPS|USAJOBS, United States Postal Service, Attorney (Facilities Law), real estate group, December 2026|https://www.usajobs.gov/job/892950500
+S REAL-US-ARMY|USAJOBS, Department of the Army, Lead Attorney-Advisor (Real Property), Portland, October 2026|https://www.usajobs.gov/job/885248500
+S REAL-US-STJ|St. John's University School of Law, Real Estate LL.M.|https://www.stjohns.edu/law/academics/programs/real-estate-llm
+S REAL-US-MIAMI|University of Miami, bulletin 2026--2027, LL.M. in Real Property Development|https://bulletin.miami.edu/law-academic-programs/llm/real-property-development-llm/
+R uk-tj|England, real estate solicitors: buying, occupying, managing and selling business premises; letting for landlords; retail shops, offices, mixed-use buildings; sometimes 15 or 20 transactions at once; teams as small as two; few rigid deadlines, but proactive; meeting clients, brokers and others of the trade; plain English; early responsibility for trainees; a seat of the training contract; trainees 50,000 not uncommon, up to and above 100,000 on qualification|15--20; 2; 50000; 100000|transactions; lawyers; GBP a year; GBP a year|REAL-UK-TJ
+R uk-trainee|England, trainees: review of the landlord's title and of the replies to standard enquiries, negotiation and drafting, reports to the client|list|text|REAL-UK-TJ
+R uk-comm|England, commercial property: business properties and land, clients such as farmers, hotel owners, charities; land contracts, commercial leases, due diligence; clients at home or abroad|list|text|REAL-UK-ULAW
+R uk-fields|England: mainly transactions, with a litigation side; property finance, mortgage lending, social housing, landlord and tenant, construction, planning|list|text|REAL-UK-ULAW
+R uk-way|England: experience that is not legal also counts; many come from the housing and care industry|rule|text|REAL-UK-ULAW
+R uk-hmrc|United Kingdom, October 2026, provisional, seasonally adjusted: non-residential transactions of 40,000 pounds or more; change of residential transactions in a year|11050; -8|transactions; %|REAL-UK-HMRC
+R uk-mod|United Kingdom, Ministry of Defence, property law team in Bristol, 2019|10|lawyers|REAL-UK-MOD
+R fr-assas|France, Assas, two-year master's: public law (planning, tax, procurement) and private law (building, development, leases, co-ownership); second year with half of the week in law firms, notaries' offices or companies; selection on the file (results of the third year, consistency, placements), interview possible|2|years|REAL-FR-ASSAS
+R fr-saclay|France, Paris-Saclay, second master's year: places; property development, contracts, leases, tax, building law; for notaries, lawyers, company lawyers (development, management, co-ownership); master's in private law or equivalent, good English|26|places|REAL-FR-SACLAY
+R nl-vu|Netherlands, Vrije Universiteit, building law, specialisation of the master's in law; a university bachelor in law gives direct admission|rule|text|REAL-NL-VU; REAL-NL-VUT
+R es-uam|Spain, Autonomous University of Madrid, planning law of the region: credits; places; price; September 2026 to September 2028; for local authorities and professionals|60; 20; 4020|credits; places; EUR|REAL-ES-UAM
+R es-ine|Spain 2025: properties sold, entered in the property registers; rise in a year|1375494; 11.4|properties; %|REAL-ES-INE
+R us-usps|United States, Postal Service, lawyer of the real estate group 2026: leases, purchases and sales, disputes; at least 3 years of practice; more than 33,500 owned and leased properties|130570--198140; 3; 33500|USD a year; years; properties|REAL-US-USPS
+R us-army|United States, Army, lead lawyer for real property, grade 14, Portland 2026: most difficult purchases of land, leases, easements; reviews documents of paralegals; three or more years of experience|135522--176183; 3|USD a year; years|REAL-US-ARMY
+R us-stj|United States, St. John's, LL.M. in real estate law: credits; credits that count from the J.D.; J.D. or foreign training with experience and a base of knowledge of American law; law school results, practice, written work, two letters|24; 15|credits|REAL-US-STJ
+R us-miami|United States, Miami, LL.M. in real property development: credits; for practitioners, owners or developers; finance of projects|30|credits|REAL-US-MIAMI
+R in-tasks|India, land office, legal consultants: drafts replies, statements and appeals, coordinates with government counsel, follows court cases; lease administration, recovery of dues; posts senior; middle; junior|2; 3; 5|posts|LAW-IN-MOHUA
+R in-est|India, estimate for the start (from lawapay:in-moef, lawapay:in-mohua): from the entry pay of a legal assistant of a ministry to the lowest pay of the land office after two years|44900--60000|INR a month|LAW-IN-MOEF; LAW-IN-MOHUA
+R es-est|Spain, estimate of the years (from lawapay:es-25): lowest quarter of all legal professionals; (29,483.39 + 38,640) / 2; median; highest quarter|29483.39; 34062; 38640; 55639.92|EUR a year|INE-EES-OCC
+R id-est|Indonesia, estimate for the first year (from lawapay:id-kk, minw:id-ump): the guide's range above the minimum wage of Jakarta|5729876--6500000|IDR a month|LAW-ID-KK
+R br-est|Brazil, estimate for 10 years (from lawapay:br-adv): last step of the agreement, a floor|6500|BRL a month|LAW-BR-SINSA
+R uk-est|United Kingdom, estimate for 10 years (from lawapay:uk-hs-reg): regions outside London, the step of 3 to 5 years kept, because the guide's figure for senior associates starts lower|50000--98000|GBP a year|LAW-UK-HS
+CSV
+fr,0,32519,32519,year,,2023,O,base,lawapay:fr-cnbf-sal,"Median pay of salaried lawyers of all fields, by years of practice: under 2, 2 to 10, over 10.",
+fr,2-3,49953,49953,year,,2023,O,base,lawapay:fr-cnbf-sal,,
+fr,5,49953,49953,year,,2023,O,base,lawapay:fr-cnbf-sal,,
+fr,10,76215,76215,year,,2023,O,base,lawapay:fr-cnbf-sal,,
+nl,0,3353,5713,month,12,2026,G,base,lawapay:nl-firm,"Lowest and highest of 20 published pay tables of law firms, all fields; without holiday pay.",
+nl,2-3,4748,7678,month,12,2026,G,base,lawapay:nl-firm,,
+nl,5,5497,9799,month,12,2026,E,base,busilaw:nl-est lawapay:nl-firm,,half way between the fourth and the seventh year
+nl,10,8166.91,11919,month,12,2026,E,base,busilaw:nl-est lawapay:nl-firm,,middle to highest rate of the seventh year
+es,0,29483.39,29483.39,year,,2022,E,base,reallaw:es-est lawapay:es-25,"National pay of legal professionals in employment, all fields.",lowest quarter
+es,2-3,34062,34062,year,,2022,E,base,reallaw:es-est lawapay:es-25,,half way to the median
+es,5,38640,38640,year,,2022,E,base,reallaw:es-est lawapay:es-25,,median
+es,10,55639.92,55639.92,year,,2022,E,base,reallaw:es-est lawapay:es-25,,highest quarter
+pt,0,14000,36000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,"Guide for lawyers of all fields in Lisbon and Porto: trainee, junior, senior, head of a practice.",
+pt,2-3,20000,48000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+pt,5,25000,75000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+pt,10,31000,150000,year,,2026,G,base,lawapay:pt-ade lawapay:pt-ade-porto,,
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Lowest rates agreed for employed lawyers in the State of São Paulo.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,E,base,reallaw:br-est lawapay:br-adv,,last step of the agreement
+in,0,44900,60000,month,12,2026,E,base,reallaw:in-est lawapay:in-moef lawapay:in-mohua,"Then contract posts of the government's land office in Delhi, by least years of experience.",from a ministry's entry pay to the lowest pay after two years
+in,2-3,60000,80000,month,12,2026,S,base,lawapay:in-mohua,,
+in,5,80000,120000,month,12,2026,S,base,lawapay:in-mohua,,
+in,10,120000,200000,month,12,2026,S,base,lawapay:in-mohua,,
+id,0,5729876,6500000,month,12,2026,E,base,reallaw:id-est lawapay:id-kk minw:id-ump,"Guide for legal staff of all fields.",not below the legal minimum of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,8500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the ratio"
+sa,2-3,9500,9500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the ratio"
+sa,5,13500,13500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the ratio"
+sa,10,21600,21600,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the ratio"
+us,0,90000,125000,year,,2025,G,base,lawapay:us-nalp-firm,"Graduates of 2025 in firms of 26 to 50 lawyers, middle half; then real estate posts of the army and the postal service, open after three years.",
+us,2-3,135522,176183,year,,2026,S,base,reallaw:us-army,,
+us,5,130570,198140,year,,2026,S,base,reallaw:us-usps,,
+us,10,130570,198140,year,,2026,S,base,reallaw:us-usps,,
+uk,0,40000,85000,year,,2026,G,base,lawapay:uk-hs-reg,"Guide for solicitors of all fields outside London, lowest to highest region.",
+uk,2-3,45000,88000,year,,2026,G,base,lawapay:uk-hs-reg,,
+uk,5,50000,98000,year,,2026,G,base,lawapay:uk-hs-reg,,
+uk,10,50000,98000,year,,2026,E,base,reallaw:uk-est lawapay:uk-hs-reg,,step of 3 to 5 years kept

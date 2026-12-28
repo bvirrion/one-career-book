@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,3780,3780,month,12,2022,O,base,entrep:fr-age entrep:place,"Average income of the self-employed (no agriculture, no micro-enterprises) by age: 30 to 44, then 45 to 59.",
+fr,2-3,3780,3780,month,12,2022,O,base,entrep:fr-age entrep:place,,
+fr,5,3780,3780,month,12,2022,O,base,entrep:fr-age entrep:place,,
+fr,10,4440,4440,month,12,2022,O,base,entrep:fr-age entrep:place,,
+nl,0,60900,60900,year,,2025,O,base,entrep:nl-age entrep:place,"Median income of entrepreneurs with employees, by age: 35, 38, 40 and 45.",
+nl,2-3,65000,65000,year,,2025,O,base,entrep:nl-age entrep:place,,
+nl,5,67100,67100,year,,2025,O,base,entrep:nl-age entrep:place,,
+nl,10,68600,68600,year,,2025,O,base,entrep:nl-age entrep:place,,
+es,0,16200,16200,year,,2023,O,base,entrep:es-26 entrep:place,"Average income from the business, sole owners with employees, by age: 26 to 35, then 36 to 45.",
+es,2-3,20773,20773,year,,2023,O,base,entrep:es-36 entrep:place,,
+es,5,20773,20773,year,,2023,O,base,entrep:es-36 entrep:place,,
+es,10,20773,20773,year,,2023,O,base,entrep:es-36 entrep:place,,
+pt,0,12880,12880,year,,2023,E,base,entrep:pt-est-0 entrep:es-26 entrep:es-36 minw:pt-rmmg minw:es-smi,"Spanish income of owners with employees, brought to the level of Portuguese pay.","Spanish income of owners aged 26 to 35 times 0.753, the ratio of the two legal minimum wages, raised to the Portuguese minimum"
+pt,2-3,15650,15650,year,,2023,E,base,entrep:pt-est-2-3 entrep:es-26 entrep:es-36 minw:pt-rmmg minw:es-smi,,"Spanish income of owners aged 36 to 45 times 0.753, the ratio of the two legal minimum wages"
+pt,5,15650,15650,year,,2023,E,base,entrep:pt-est-5 entrep:es-26 entrep:es-36 minw:pt-rmmg minw:es-smi,,"Spanish income of owners aged 36 to 45 times 0.753, the ratio of the two legal minimum wages"
+pt,10,15650,15650,year,,2023,E,base,entrep:pt-est-10 entrep:es-26 entrep:es-36 minw:pt-rmmg minw:es-smi,,"Spanish income of owners aged 36 to 45 times 0.753, the ratio of the two legal minimum wages"
+br,0,2576,2576,month,12,2025,E,base,entrep:br-est-0 entrep:br-inc entrep:br-young,"Average incomes of owners of businesses, national household survey.",average of the owners up to 29 years of age
+br,2-3,6409,6409,month,12,2025,E,base,entrep:br-est-2-3 entrep:br-inc entrep:br-young,,average of the owners of registered businesses
+br,5,6409,6409,month,12,2025,E,base,entrep:br-est-5 entrep:br-inc entrep:br-young,,average of the owners of registered businesses
+br,10,9666,9666,month,12,2025,E,base,entrep:br-est-10 entrep:br-inc entrep:br-young,,average of the employers with a registered business
+in,0,17914,17914,month,12,2025,E,base,entrep:in-est-0 entrep:in-inc,"Average earnings of self-employed men, national survey.","one national average of self-employed men, not published by years"
+in,2-3,17914,17914,month,12,2025,E,base,entrep:in-est-2-3 entrep:in-inc,,"one national average of self-employed men, not published by years"
+in,5,17914,17914,month,12,2025,E,base,entrep:in-est-5 entrep:in-inc,,"one national average of self-employed men, not published by years"
+in,10,17914,17914,month,12,2025,E,base,entrep:in-est-10 entrep:in-inc,,"one national average of self-employed men, not published by years"
+id,0,5729876,5729876,month,12,2026,E,base,entrep:id-est-0 bizbpay:id-kk-sto minw:id-ump,"Pay of a shop manager, for want of an income of owners.",minimum wage of Jakarta
+id,2-3,5729876,5729876,month,12,2026,E,base,entrep:id-est-2-3 bizbpay:id-kk-sto minw:id-ump,,minimum wage of Jakarta
+id,5,10000000,10000000,month,12,2026,E,base,entrep:id-est-5 bizbpay:id-kk-sto minw:id-ump,,"KantorKu guide, shop manager, least"
+id,10,15000000,15000000,month,12,2026,E,base,entrep:id-est-10 bizbpay:id-kk-sto minw:id-ump,,"KantorKu guide, shop manager, halfway"
+sa,0,4400,4400,month,12,2025,E,base,entrep:sa-est-0 bizbpay:sa-zen-sm bizbpay:sa-ratio-sto bizbpay:place-sa,"Pay of the head of a shop, for want of an income of owners.","ZenHR guide, sales manager times the ratio for heads of shops, minimum less a tenth"
+sa,2-3,4900,4900,month,12,2025,E,base,entrep:sa-est-2-3 bizbpay:sa-zen-sm bizbpay:sa-ratio-sto bizbpay:place-sa,,"the same, minimum"
+sa,5,7200,7200,month,12,2025,E,base,entrep:sa-est-5 bizbpay:sa-zen-sm bizbpay:sa-ratio-sto bizbpay:place-sa,,"the same, median"
+sa,10,11400,11400,month,12,2025,E,base,entrep:sa-est-10 bizbpay:sa-zen-sm bizbpay:sa-ratio-sto bizbpay:place-sa,,"the same, maximum"
+us,0,50090,50090,year,,2025,E,base,entrep:us-est-0 bizbpay:us-onw-gom bizbpay:place,"Wages of general and operations managers, for want of an income of owners.","national wages of general managers, lowest tenth"
+us,2-3,72320,72320,year,,2025,E,base,entrep:us-est-2-3 bizbpay:us-onw-gom bizbpay:place,,"national wages of general managers, lowest quarter"
+us,5,72320,72320,year,,2025,E,base,entrep:us-est-5 bizbpay:us-onw-gom bizbpay:place,,"national wages of general managers, lowest quarter"
+us,10,105770,105770,year,,2025,E,base,entrep:us-est-10 bizbpay:us-onw-gom bizbpay:place,,"national wages of general managers, median"
+uk,0,39552,39552,year,,2025,O,base,entrep:uk-soc12 entrep:place,"Median pay of managers and proprietors of small firms who are on a payroll, by age: 30 to 39, then 40 to 49.",
+uk,2-3,39552,39552,year,,2025,O,base,entrep:uk-soc12 entrep:place,,
+uk,5,44452,44452,year,,2025,O,base,entrep:uk-soc12 entrep:place,,
+uk,10,44452,44452,year,,2025,O,base,entrep:uk-soc12 entrep:place,,

@@ -25,7 +25,7 @@ this file holds the few comparisons the chapter adds.
 | ID-UI-UKT24 | Universitas Indonesia, Tarif UKT Program Sarjana jalur SNBP, SNBT dan Seleksi Mandiri, tahun akademik 2024/2025 (rector's tariff, copy on the Faculty of Law site) | https://law.ui.ac.id/wp-content/uploads/2024/07/Tarif-UKT-Sarjana-dari-jalur-SNBP-SNBT-Mandiri-2024.pdf |
 | SA-KSU-ADM27 | King Saud University, Deanship of Admission and Registration, Undergraduate Programs, Academic Year 2026--2027 (admission guide) | https://dar.ksu.edu.sa/sites/dar.ksu.edu.sa/files/2026-06/admgen.pdf |
 | SA-KSU-STIP | King Saud University, Deanship of Admission and Registration, ``Stipend'' | https://dar.ksu.edu.sa/en/stipend |
-| BR-CF88 | Constituição da República Federativa do Brasil de 1988, art. 206, IV (free public education in official institutions), Planalto | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm |
+| BR-CF88 | Constituição da República Federativa do Brasil de 1988, art. 206, IV (free public education in official institutions), Planalto | https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html |
 | NL-SK-34570 | Studiekeuze123, Fysiotherapie (hbo bachelor), national study page: labour-market figures (graduates about 1.5 years after the diploma, HBO-Monitor and CBS) | https://www.studiekeuze123.nl/studies/34570-fysiotherapie-hbo-bachelor |
 | NL-SK-34574 | Studiekeuze123, Ergotherapie (hbo bachelor), national study page: labour-market figures | https://www.studiekeuze123.nl/studies/34574-ergotherapie-hbo-bachelor |
 | NL-SK-34578 | Studiekeuze123, Logopedie (hbo bachelor), national study page: labour-market figures | https://www.studiekeuze123.nl/studies/34578-logopedie-hbo-bachelor |

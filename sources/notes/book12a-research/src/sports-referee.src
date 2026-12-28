@@ -1,0 +1,89 @@
+H sports-referee | sporref | Sports referee | O*NET-SOC 27-2023.00; SOC 2020 3433 | study-us-bls-9-14.md (bls), shared ledgers (hrec, minw)
+M whistle | A referee stops a game of basketball in a municipal hall.
+G The job | Applies the rules in a match or competition and reports on it afterwards. | sporref:us-task, sporref:uk-task
+G Route in | A course of the federation, often from 14, then matches of children and juniors. | sporref:uk-ncs, sporref:pt-cur, sporref:in-cur
+G Licence | Certificate and yearly registration with the federation of the sport. | sporref:uk-lev, sporref:id-law, sporref:in-cur
+G Pay | For 40 matches a season, from \usd{485} (Indonesia) to \usd{3436} (Brazil) at the start; after ten years, from \usd{485} to \usd{9944} (Spain). | sporref:id-day, sporref:br-day, sporref:es-fee
+G Hours | A few hours at a time, mostly in the evening and at weekends. | sporref:uk-ncs, sporref:us-onet
+G Status | A paid activity beside another job; a few dozen professionals in rich sports. | sporref:fr-nba, sporref:br-pro, sporref:us-onet
+S The job
+X A sports referee leads a match, a race or a tournament and applies the rules of the sport. Football and basketball have referees, baseball and badminton have umpires, and gymnastics has judges. For nearly all of them it is a paid activity beside another job. | sporref:us-task, sporref:fr-soc, sporref:in-day
+P Before the match. | The referee inspects the pitch or hall and the equipment, and checks who may play. In football there is a meeting with the managers of both teams and a briefing of the assistants. An unsafe pitch means no match. | sporref:uk-task, sporref:us-task
+P During the match. | Officials keep the time, signal infringements to players and to each other, and set the penalty that the rules name. A football referee also stops the game after a head injury. 38~\% of American officials call exactness extremely important in their work. | sporref:uk-task, sporref:us-task, sporref:us-onet
+P Dealing with people. | Players, coaches and spectators complain. The referee hears the complaint, decides, and keeps the players' behaviour in hand. 38~\% of American officials have a conflict every week and 14~\% every day. | sporref:us-task, sporref:us-onet
+P The report. | After the match the referee writes down the result, the cautions and dismissals, the complaints and the injuries. The federation bases fines and suspensions on this report. | sporref:uk-task, sporref:us-task
+P Working in a team. | A football match of the higher leagues has a referee, two assistants and a fourth official, and the richest leagues add video referees. Baseball in France uses two to four umpires. In futsal two referees share the hall. | sporref:es-fee, sporref:br-pro, sporref:fr-bas, sporref:br-day
+P Following games on video. | The project of the French basketball federation asks the best referees to watch their whole game again within 72 hours and to assess themselves. They also cut out scenes for a shared platform and discuss them with colleagues. | sporref:fr-nbo
+P Teaching the rules. | Experienced officials explain the rules to players, train beginners and observe younger referees. In Dutch football an experienced referee looks after a small group of beginners during their first year. | sporref:us-task, sporref:nl-edu
+W
+S A working day
+P Saturday, nine o'clock. | A football referee with an office job during the week packs the kit, two whistles, the cards and a spare watch. The rules of the competition are read once more. | sporref:uk-ncs
+P Quarter past ten. | At the ground the referee walks over the pitch and looks at the nets and the corner flags. One goal net has a hole, and the home club ties it up. | sporref:uk-task, sporref:us-task
+P Half past ten. | Meeting with the two managers, then a short briefing of the two assistants. | sporref:uk-task
+P Eleven o'clock. | Kick-off of an under-18 match. In the first half there is one caution. After the break two players collide with their heads; the referee stops the game at once, and one of them does not go on. | sporref:uk-task, sporref:uk-fee
+P One o'clock. | A manager complains about a penalty. The referee explains the decision in two sentences. | sporref:us-task
+P Two o'clock. | The match report goes to the federation with the result, the caution and the injury. The fee and the mileage are entered. | sporref:uk-task, sporref:nl-fee
+P Tuesday evening. | Training for the yearly fitness test, with short sprints and longer runs. | sporref:uk-lev, sporref:in-fit
+S Routes in
+X No country in the table asks for a study programme. The federation of each sport trains its own referees in courses of a few days or weeks. After that they begin with children and juniors and move up by marks, tests and age. | sporref:uk-ncs, sporref:pt-cur, sporref:in-cur
+P United Kingdom. | In England a beginner registers with the county football association. The course has an online part with a unit on protecting children, then 11 hours face to face, and five matches under the eye of a mentor. The minimum age is 14. Below 16, referees lead only matches of players at least a year younger. | sporref:uk-ncs, sporref:uk-lev
+P Portugal. | The football association of Porto has the longest course found: 40 hours of theory and practice, then a placement of 100 hours with at least 15 matches. Adults need twelve years of school. | sporref:pt-cur
+P Spain. | A course in volleyball in Castile and León has 22 hours online, five of practice and three of examination, followed by five practice matches. The futsal course of the Valencian federation costs \eur{100}, of which \eur{70} are due only after passing. | sporref:es-vol, sporref:es-cur
+P Netherlands. | Football referees take course III, are placed in a group and spend a first year with a mentor. Course II opens the middle leagues and course I the highest amateur groups. A promoted referee without the right diploma goes down again at the end of the season. | sporref:nl-edu
+P India. | The entry course in football lasts three to five days and is free. It ends with a fitness test and three examinations. Eight levels lead from there to the world list. | sporref:in-cur
+P Brazil. | Cities train referees for their own championships. São José dos Campos offered 60 free places in 2026, with six hours of theory and twelve of practice. | sporref:br-cur
+P Indonesia. | The law on sport of 2022 counts referees and judges among the sports staff. Whoever serves in a sports organisation must hold a certificate of competence, usually from the national federation of the sport. | sporref:id-law
+D a@0,0 Course of the\\ federation, from 14 ;; b@4.2,0 Children and\\ junior matches ;; c@8.4,0.9 Regional leagues ;; d@8.4,-0.9 Assistant in a\\ higher league ;; e@12.6,0 National leagues ;; a.east>b.west b.east>c.west b.east>d.west c.east>e.west d.east>e.west | From the first course to the national leagues; each step needs good marks and a fitness test. | sporref:uk-ncs, sporref:uk-lev, sporref:nl-pro
+R France | \loc{arbitre fédéral} (baseball) | not fixed | federal grade | sporref:fr-lic
+R Netherlands | \loc{scheidsrechtersopleiding III} | 1st year with mentor | course | sporref:nl-edu
+R Spain | \loc{curso de árbitro} | 30 hours, 5 matches | age 14 or 16 | sporref:es-vol, sporref:es-cur
+R Portugal | \loc{curso de formação inicial} | 40 + 100 hours | age 14 | sporref:pt-cur
+R Brazil | \loc{curso de arbitragem} | 18 hours | resident of the city | sporref:br-cur
+R India | referee course, level 8 | 3--5 days | age 14, four tests | sporref:in-cur
+R Indonesia | certificate of the federation | not fixed | course | sporref:id-law
+R Saudi Arabia | course for new referees | not fixed | national, tests | sporref:sa-cur
+R United States | \loc{high-school diploma} | training on the job | rules, fitness | sporref:us-onet, bls:umpires-referees-and-other-sports-officials
+R United Kingdom | \loc{FA Referee Course} | 11 hours, 5 matches | age 14, checks | sporref:uk-ncs
+S How selective it is, and where to train
+P The entry is open, the top is narrow. | England had 39,926 registered officials in football in 2024/25, a record, and 10,860 of them were new. 82~\% had stayed from the season before. 3,425 were women. | sporref:uk-num
+P The professional groups. | The first professional programme in Brazil took 72 officials in 2026: 20 referees, 40 assistants and 12 video referees. At least two of each group go down at the end of the year. The French basketball project planned for 24 to 30 referees in the first division. | sporref:br-pro, sporref:fr-nba
+P Fitness tests. | The best male referees in India run six sprints of 40 metres in six seconds each. Then come forty runs of 75 metres in 15 seconds, with 18 seconds of rest after each. The Dutch test for the higher football groups has the same two parts, and medical staff are present. | sporref:in-fit, sporref:nl-pro
+P Age limits. | They matter more than school marks. The Saudi course of 2026 took men born from 2006 to 2012 and at least 170 centimetres tall, and women born from 1996 to 2006. In Porto referees of the lowest class stop at 45, but observers may go on until 70. | sporref:sa-cur, sporref:pt-age
+T France | Basketball, first division | 24 to 30 referees | sporref:fr-nba
+T Netherlands | Football federation, course III | ranking each season | sporref:nl-pro
+T Spain | Valencian federation, futsal | course \eur{100}, age 14 to 55 | sporref:es-cur
+T Portugal | Football association of Porto | placement by rank | sporref:pt-cur
+T Brazil | São José dos Campos | 60 places, 18 hours | sporref:br-cur
+T India | State football associations | four tests, no fee | sporref:in-cur
+T Indonesia | National federations | certificate by law | sporref:id-law
+T Saudi Arabia | Football federation | courses in 13 regions | sporref:sa-cur
+T United States | Federations and schools | 18,200 jobs | bls:umpires-referees-and-other-sports-officials
+T United Kingdom | County football associations | 10,860 new in 2024/25 | sporref:uk-num
+S Pay by experience
+E Most referees are paid by the match and have another job. The table therefore does not show a full-time wage. It shows what 40 matches or days in one season bring before tax, about one a week for ten months. Each country has one sport with a published fee: football in the Netherlands, Spain and the United Kingdom, baseball in France, table tennis in Portugal, futsal in Brazil, badminton in India and any competition in Indonesia. For the United States and Saudi Arabia we took 200 hours, or five hours a match with travel, at an hourly wage. Travel money is left out. NE cells (\textsf{E}) are estimates, mostly because we chose the years after which a referee reaches a higher league. | Pay of a sports referee for 40 matches or days in a season at the start and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P Spain. | The fee rises steeply with the league. In 2026/27 a referee receives \eur{35} for a match of the national youth league, \eur{220} in the fourth level of men's football and \eur{325} in the third. In the first two levels below the women's top league the fees are \eur{325} and \eur{80}. | sporref:es-fee, sporref:es-wom
+P Netherlands. | Amateur football pays one fee at all levels: \eur{28.90} a match, with \eur{0.40} a kilometre. Those who observe or coach referees receive \eur{12.20}. | sporref:nl-fee
+P United Kingdom. | In the county cups of Wiltshire the fee runs from \gbp{22} for players under 12 to \gbp{75} in the first cup. | sporref:uk-fee
+P France. | In basketball the project of 2024 set \eur{660} net for a game of the first division and \eur{440} for the second. The best group was to receive \eur{1500} net a month as well for its preparation. Fees of up to \eur{6968.70} in a year are free of social contributions. | sporref:fr-nba, sporref:fr-soc
+P India. | A badminton umpire of a state receives \inr{1200} a day, an international umpire \inr{1900} and a referee \inr{2300}. Board, lodging and travel are free. | sporref:in-day
+P United States. | Counted as a full year, the median wage of officials is \usd{40710}. One in ten earns less than \usd{26540}, one in ten more than \usd{82960}. In schools the median is \usd{35310}, in professional sport \usd{52790}. | bls:umpires-referees-and-other-sports-officials
+S Working conditions
+I Hours. | 86~\% of American officials work less than 40 hours a week. 55~\% have seasonal work and 35~\% irregular hours. | sporref:us-onet
+I Weekends. | Matches are played in the evening, at weekends and on public holidays. | sporref:uk-ncs
+I On the feet. | 57~\% stand almost all the time. Three in ten are outdoors every day. | sporref:us-onet
+I Insults and attacks. | In a Welsh survey of 282 officials 88~\% had been insulted and one in four had been attacked. More than half said that behaviour was getting worse. | sporref:uk-wal
+I Protection. | England tried cameras on the referee's chest in 4,500 matches. 15,000 officials under 18 received armbands that show their age. | sporref:uk-cam
+I Travel. | The best basketball referees in France arrive at least four hours before the start and arrange the journey themselves. | sporref:fr-nbo
+I Contract. | Few have one. The Brazilian professionals receive a monthly salary, match fees and bonuses, but may keep a second job. | sporref:br-pro
+S Where it leads
+L Course and\\ junior matches ; Regional\\ leagues ; National\\ leagues ; World list // 1 // Observer ; Instructor ; Development\\ officer ; Sports coach | From junior matches to the world list (solid), with roles beside the pitch (dashed). | sporref:uk-task, sporref:in-cur, sporref:nl-pro
+P Promotion. | Observers mark the referee. The marks give a ranking; the best move up and the last go down. In England a referee climbs from trainee to level 1 in this way, and women can follow a pathway of their own. | sporref:uk-lev, sporref:nl-pro
+P Assistant or referee. | In football many specialise as assistants or video referees. In Spain an assistant in the third level of men's football receives \eur{180} a match. | sporref:es-fee, sporref:br-pro
+P Observer and instructor. | Former referees assess and train others, in Porto up to the age of 70. | sporref:uk-task, sporref:pt-age
+P A post in a federation. | Some become referee development officers, who recruit and train officials, or work in community sports development. | sporref:uk-task
+S Related careers
+C Sports coach | sports-coach | prepares the team that the referee controls.
+C Professional athlete | professional-athlete | is paid to compete under the same rules.
+C Physical education teacher | physical-education-teacher | teaches rules and fair play to all pupils.
+C Sports development officer | sports-development-officer | organises sport for a district.
+C Sports analyst | Book 7 | works with the figures of the same matches.

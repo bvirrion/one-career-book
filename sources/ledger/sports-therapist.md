@@ -16,7 +16,7 @@ therapist and the US athletic trainer; elsewhere sports injuries are treated by 
 | UK-PROSP-ST | Prospects (Graduate Futures Institute), job profile ``Sports therapist'' (March 2025) | https://prospects.ac.uk/job-profiles/sports-therapist |
 | UK-SHU-ST | Sheffield Hallam University, BSc (Honours) Sports Therapy, full time, 2027/28 entry | https://www.shu.ac.uk/courses/sport-and-physical-activity/bsc-honours-sports-therapy/full-time/2027 |
 | UK-WORC-ST | University of Worcester, Sport and Exercise Therapy BSc (Hons) | https://www.worc.ac.uk/courses/sports-therapy-bsc-hons.html |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 
 ## Rows
 
@@ -47,4 +47,4 @@ therapist and the US athletic trainer; elsewhere sports injuries are treated by 
 | spt:uk-shu | Sheffield Hallam, BSc Sports Therapy, 2027/28: 3 years (4 with a placement year); offer 112 UCAS points (contextual 96), e.g. BBC at A level with PE, sports studies or a science; home fee 10,050 a year; accredited by The Society of Sports Therapists; 250 hours of practice-based learning in the final year | 3; 112; 96; 10050; 250 | years; points; points; GBP; hours | UK-SHU-ST | 2026-12-12 |
 | spt:uk-shu-jobs | Sheffield Hallam: careers listed include sport at all levels, private practice and clinics, NHS posts such as rehabilitation assistant or musculoskeletal therapist, armed forces and emergency services, performing arts, education and research | list | text | UK-SHU-ST | 2026-12-12 |
 | spt:uk-worc | Worcester, Sport and Exercise Therapy BSc: 3 years full time; 112 UCAS points (BBC at A level); home fee 10,050 a year (2027/28); accredited by the Society; at least 200 hours of clinical placement | 3; 112; 10050; 200 | years; points; GBP; hours | UK-WORC-ST | 2026-12-12 |
-| spt:uk-b4 | NHS band 4 (sports therapist posts at band 4 or 5, spt:uk-pay), April 2026: under 3 years; 3 years and more | 28392; 31157 | GBP a year | NHS-HC-AFC | 2026-12-12 |
+| spt:uk-b4 | NHS band 4 (sports therapist posts at band 4 or 5, spt:uk-pay), April 2026: under 3 years; 3 years and more | 28392; 31157 | GBP a year | NHS-HC-AFC | 2026-12-27 |

@@ -1,0 +1,159 @@
+!title Think-tank researcher
+!cap A researcher presents a first result to colleagues.
+!job Studies a public question and publishes reports and proposals for governments and the public. §uk-task,fr-cae,es-elc
+!route A master's degree in economics, politics or a related field, often after an internship. §fr-jr,es-elc,uk-int,in-idsa
+!lic None. §uk-26,us-wri
+!pay From {{id0}} a year (Indonesia) to {{us0r}} (United States) at the start; ten years on, from {{id10r}} (Indonesia) to {{us10r}} (United States). §scipay:id-pns3b,us-wri,us-piie,us-nisk,us-calc
+!hours 35 to 37.5 a week in British contracts; often more than 40 in the United States. §uk-26,uk-csj,us-onet
+!status Employee of a foundation or an institute; some contracts last one or two years. §fr-cae,in-idsa,uk-26
+
+# The job
+A think-tank researcher works for an institute that studies public questions outside the universities. The subjects are taxes, schools, energy, defence or the work of ministers. The researcher collects facts, writes them up for people without time and discusses the results in public. §uk-task,es-elc,fr-cae
+
+**From question to report.** A project starts with a question, such as the cost of preparing a town for floods. The researcher reads what is known, finds data, interviews people and drafts the report. §fr-jr,uk-task,us-wri
+
+**Numbers.** At an institute for economics in Washington analysts write code, keep databases and estimate models for senior scholars. They also check every new set of data. At the World Resources Institute they follow the plans of electricity companies and the decisions of regulators, draw charts and check facts in the texts of others. §us-piie,us-wri
+
+**Interviews.** Researchers of the Institute for Government in London interview members of parliament and civil servants. Other institutes run discussion groups or prepare surveys and train the interviewers. When a ministry does not publish a figure, researchers in Britain can ask for it under the rules on freedom of information. §uk-task,uk-csj,in-ceda,uk-foi
+
+**Short texts.** Only part of the work ends in long reports. Researchers write notes of a few pages, comments, blog articles, charts and podcasts. At the institute for defence studies in Delhi an analyst writes a book review or a web commentary every three months and is encouraged to publish one paper a year. §fr-cae,es-elc,us-piie,in-task
+
+**Speaking.** They organise debates and round tables, present results at seminars and answer journalists. After publication some institutes run a campaign for their proposals and look for support among members of parliament. Senior staff brief lawmakers and write model laws. §es-elc,uk-comm,uk-csj,uk-foi,us-nisk
+
+**Raising money.** Many institutes depend on money for projects. Researchers help to write proposals, take part in the meetings of international projects and report to those who pay. §uk-task,es-elc,fr-jr
+
+**Different kinds of institute.** Some are private foundations, others are public. The French council of economic analysis is attached to the prime minister, and the Brazilian institute of applied economics belongs to the State. Some state their own point of view, others stress that they are non-partisan. §fr-cae,br-ipea,us-nisk,uk-task
+
+@people
+
+# A working day
+**9.00.** The researcher reads the news on energy policy and a new report of a ministry. The useful figures go into the file of the current project. §fr-jr,fr-cae
+
+**10.00.** Interview by video with an official who prepares towns for floods. The researcher asks about costs and obstacles and takes notes. §uk-task,fr-jr
+
+**11.30.** Back to the data. The researcher checks a new table against its source, corrects the code and draws the chart again. §us-piie,us-wri
+
+**14.00.** Meeting on the draft report. A senior colleague finds one proposal too vague and asks what it would cost. §uk-task,fr-cae
+
+**15.30.** The researcher writes a short article on one result of the report for the website. The communications team reads it before it goes online. §uk-task,uk-int
+
+**18.00.** Public debate at the institute, with officials, journalists and other researchers. The researcher presents the main chart and answers questions. §uk-task,es-elc
+
+# Routes in
+Most institutes ask for a master's degree. Economics, political science, international relations, public policy and statistics are the usual subjects. Clear writing counts as much as method. §fr-jr,es-elc,in-idsa,uk-26
+
+**Internships.** The Institute for Government takes interns for a full year on a salary. In Indonesia the institute SMERU takes students in their last year and graduates for at least six weeks. §uk-int,id-sme
+
+**United States.** Many institutes hire research analysts with a bachelor's degree. They work for senior scholars, and a doctorate is the usual condition for the posts of political scientists. §us-piie,us-wri,us-onet
+
+**France and Spain.** A climate institute in Paris hires beginners with a master's degree and professional English. The Elcano institute in Madrid prefers candidates who are working on a doctorate or know another research institute. §fr-jr,es-elc
+
+**Brazil.** The federal institute of applied economics chooses its researchers by competition. In 2024 it had 80 posts in ten specialities, 45 of them for research on public policy. §br-ipea,br-stay
+
+**India.** The institute for defence studies asks for a master's degree with a first division and offers two years. At Ashoka University associates learn to run surveys before a doctorate. §in-idsa,in-ceda
+
+**From another job.** The Institute for Government also looks for people from government, consulting, charities or journalism. Colleagues help them to learn the research skills that they lack. §uk-from
+
+**Learning on the job.** The defence institute in Delhi holds workshops on writing and research and offers language training. In France the junior researcher works under the head of the subject and with colleagues of the European team. The Rathenau institute gives its staff a budget for courses. §in-task,fr-jrc,nl-rat
+
+**What helps an application.** Institutes ask for a sample of writing, for experience of interviews or data, and for fluent English. Knowledge of R, Python or Stata is required at the French council and an advantage elsewhere. §us-samp,fr-jr,fr-cae,us-wri
+
+@flow The usual ways in. §fr-jr,uk-int,us-piie,uk-from,in-ceda
+a 0 0 Bachelor's\\ degree
+b 1 1.2 Master's degree
+c 1 -1.2 Research analyst\\ or intern
+d 2 1.2 Doctorate
+e 2 -1.2 Work in government\\ or the press
+f 3 0 Researcher
+a>b
+a>c
+b>d
+b>f
+c>e
+d>f
+e>f
+
+@routes
+France | \loc{master}, then a post of \loc{chargé d'études} | 5 years | application, often for 1 or 2 years | fr-jr,fr-cae
+Netherlands | master, then a research institute | 4 to 5 years | university agreement, scale 10 | nl-rat,quant:nl-master,airs:nl-scales
+Spain | \loc{grado} and \loc{máster} | 5 years | application with a letter | es-elc,scideg:es-ba
+Portugal | \loc{licenciatura} and \loc{mestrado} | 5 years | \loc{técnico superior} or project | dev:pt-lic,scipay:pt-ts
+Brazil | degree, then the federal institute | 4 years or more | competition, 80 posts (2024) | br-ipea,bizbsch:br-fgv
+India | master with a first division | 5 years | two-year term | in-idsa,scideg:in-12
+Indonesia | \loc{sarjana} or \loc{magister} | 4 to 6 years | internship or civil service test | id-sme,dev:id-s1,scipay:id-pns3b
+Saudi Arabia | bachelor or master, then a graduate programme | 4 to 6 years, then 1 | mean grade of 4 of 5, IELTS 6.5 | sa-kap,dev:sa-bach
+United States | bachelor, then research analyst | 4 years | application | us-piie,us-wri
+United Kingdom | degree, then internship or first post | 3 years, then 1 | application | uk-int,uk-26,quant:uk-bachelor
+
+**Moving between countries.** English is the working language of many projects, so a move is easier than in most public posts. The right to work still counts. One institute in London and one in Washington state that they do not sponsor visas. §fr-jr,es-elc,visa
+
+# How selective it is, and where to study
+**A competition with crowds.** More than 26,000 people sat the tests of the Brazilian institute in January 2024 for 80 posts. The competition before that one dates from 2008. §br-ipea,br-hist
+
+**Few posts elsewhere.** The Indian institute for defence studies had 5 posts for research analysts in 2026, and the Institute for Government advertised two. The French council of economic analysis has four such economists in all. §in-idsa,uk-26,fr-cae
+
+**What is judged.** The Niskanen Center in Washington wants a letter, a résumé and a text of up to 2,500 words, if possible a published one. The Indonesian research agency reviews a research proposal and then holds an interview for its places in doctoral studies. §us-samp,id-brins
+
+**The degrees behind the job.** The London School of Economics took 37 of 319 applicants in politics. In Indonesia the national test admitted 24 of 737 candidates to political science at the Universitas Indonesia in 2026. §lawbsch:uk-lse-pol,lawbsch:id-pol
+
+@schools
+France | Toulouse School of Economics, first degree | 300 places, 4,491 applicants (2026) | bizbsch:fr-tse
+Netherlands | Leiden University in The Hague, public administration | open with any \loc{vwo} profile, matching procedure | lawbsch:nl-lei
+Spain | Universidad Autónoma de Madrid, politics and administration | last mark 8.886 of 14 | humbsch:es-mad2
+Portugal | Universidade de Lisboa, political science | last mark 159.5 of 200, 44 places (2026) | humbsch:pt-ul-ciencia-politica
+Brazil | competition of the institute of applied economics | 80 posts, over 26,000 at the tests (2024) | br-ipea
+India | Institute for defence studies, research analysts | 5 posts (2026) | in-idsa
+Indonesia | Universitas Indonesia, political science | 24 of 737 in the national test (2026) | lawbsch:id-pol
+Saudi Arabia | KAPSARC in Riyadh, graduate programme | mean grade of 4 of 5, IELTS 6.5 | sa-kap
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | London School of Economics, politics | 37 of 319 applicants | lawbsch:uk-lse-pol
+
+# Pay by experience
+@measure Pay before tax from notices of institutes, public scales and one agreement. {{E}} are estimates, because few institutes publish more than the pay of the post they want to fill.
+
+@chart Pay of a think-tank researcher at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**United States.** Two institutes in Washington offered beginners \usd{57000} to \usd{68000} and \usd{63000} to \usd{66000}. A third offered \usd{80000} to \usd{150000} for 3 to more than 10 years of experience. §us-wri,us-piie,us-nisk
+
+**United Kingdom.** The Institute for Government pays interns \gbp{32000} and researchers \gbp{34000} to \gbp{37000}. In 2024 senior researchers there earned \gbp{39000} to \gbp{53000}. §uk-int,uk-26,uk-24
+
+**France.** I4CE offered \eur{38000} to \eur{43000} to a beginner and \eur{61000} to \eur{70000} to a team leader with ten years of experience. §fr-jr,fr-sr
+
+**Netherlands.** The Rathenau institute pays by the agreement of the universities. Scale 10 of that agreement starts at \eur{3706} a month. §nl-rat,airs:nl-scales
+
+**Brazil.** Researchers of the federal institute start at \brl{20000} a month and can reach \brl{36694}. §br-scale
+
+**India.** The institute for defence studies pays \inr{35400} a month and allowances. At Ashoka University an associate earns \inr{50000} to \inr{65000} all included. §in-idsa,in-ceda
+
+# Working conditions
+- Hours: 35 or 37.5 a week in two British contracts. In the United States 77 \% of political scientists work more than 40. §uk-csj,uk-26,us-onet
+- Place: An office in the capital. The institutes quoted here allow part of the week at home, two days in London and in Washington. §uk-26,us-piie
+- Contracts: Permanent at the Institute for Government, two years at the French council and at the Indian institute, twelve months for the beginner at I4CE. §uk-26,fr-cae,in-idsa,fr-jrc
+- Accuracy: Checking facts is a task of its own at the World Resources Institute. The British centre asks for quality control and close attention to detail. §us-wri,uk-foi
+- Benefits: Thirty days of leave at the Institute for Government; lodging on the campus of the Indian institute; most of the travel card and the health insurance at I4CE. §uk-26,in-task,fr-jrc
+- Deadlines: The Institute for Government expects careful work to tight deadlines. The Elcano institute asks for people who can handle several tasks at once. §uk-26,es-elc
+- Freedom: Analysts at the Peterson institute work on the projects of senior scholars. At I4CE a team leader chooses new subjects and raises the money for them. §us-piie,fr-sr
+- Public side: Researchers speak for the Elcano institute in the press, on radio and on television, and travel for it in Spain and abroad. §es-elc
+
+# Where it leads
+@map From the first post. Dashed: neighbouring posts. §uk-24,fr-sr,us-nisk,uk-from
+Intern or\\research analyst | Researcher | Senior\\researcher | Director of a\\programme
+Ministry or\\parliament | University | Consulting | International\\organisation
+
+**Leading projects.** Senior researchers at the Institute for Government lead projects and manage younger colleagues. Associate directors come next. They shape a whole programme, lead a small team and speak for the institute in the press. §uk-task,uk-24,uk-comm
+
+**Building a team.** The senior post at I4CE includes the choice of new subjects, a network abroad and the search for funds. The leader manages two experienced colleagues. §fr-sr
+
+**A doctorate.** In the United States most posts of political scientists require one. The Indonesian research agency lets its staff take a master's degree or a doctorate while they work and pays the tuition. §us-onet,id-brin,id-brins
+
+**Staying.** The Brazilian institute keeps most of its researchers. Three quarters of the posts that it filled in 2004 were still held by the same people when it studied the question, almost twenty years later. §br-stay
+
+**Into government and back.** Senior staff keep contacts in government, because they advise officials and lawmakers. The Institute for Government in turn hires people who come from public service. §uk-from,uk-comm,us-nisk
+
+# Related careers
+- > \cref{ch:policy-analyst} :: prepares the choices of a government inside the administration.
+- > \cref{ch:political-adviser} :: works for one politician and defends that person's line.
+- > \cref{ch:parliamentary-assistant} :: prepares questions, speeches and amendments for a member of parliament.
+- > \cref{ch:public-affairs-adviser} :: speaks for an organisation to public authorities.
+- > Social researcher (Book 12) :: studies how people live and think, with surveys and interviews.
+- > Economist (Book 10) :: explains and forecasts the economy with models and data.

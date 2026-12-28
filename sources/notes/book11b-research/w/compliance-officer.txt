@@ -1,0 +1,156 @@
+!title Compliance officer
+!cap A compliance officer explains a new rule to colleagues from the sales team.
+!job Makes sure that an organisation keeps to the laws and to its own rules, and reports to the management when it does not. §uk-tasks
+!route Degree, often in law, finance or business, then a first post in compliance, audit or operations. §uk-route
+!lic None in most firms. Capital-market firms need an approved officer or an examination in France, India, Saudi Arabia and the US. §fr-rcci,in-nism,sa-cme,us-s14
+!pay At the start {{id0}} a year in Indonesia and {{us0}} in the United States; ten years on, {{id10}} in Indonesia and {{us10}} in the United States. §minw:id-ump,finapay:id-jt,finapay:id-samp,compoff:us-w
+!hours Office hours, 36 to 40 a week, with urgent projects at short notice. §uk-hours,nl-abn,br-funp
+!status Employee of a bank, an insurer, a manufacturer, a charity or an authority. §uk-area
+# The job
+A compliance officer checks from inside a firm or public body that laws, regulations and internal policies are followed. Organisations that breach the rules may have to pay fines, and the work also protects them against fraud and other financial crime. §uk-tasks,uk-breach
+
+**Following the law.** The officer keeps up with changes in laws and regulations, works out what they mean for the business and updates the internal policies. In the United States the task is described in three steps: verify that policies have been documented, put into practice and communicated. §uk-tasks,us-tasks
+
+**Risk assessments and audits.** Compliance officers assess risks and carry out compliance audits. A Dutch bank employs specialists in financial crime who design thematic reviews, test the controls and track the findings until they are solved. They also assess the risks of new products. §uk-tasks,nl-abn
+
+**Reports and corrections.** The officer reports to the business on risk and performance and escalates areas of concern. With the managers concerned, solutions and corrective measures are worked out. Plans for violations and crises are prepared in advance. §uk-tasks
+
+**Review of texts.** Marketing material, presentations and websites are read before they are used, and so are the ways in which data are collected. §uk-tasks
+
+**Training.** Employees are taught the rules and what a breach costs. This asks for the ability to explain technical matters to people without the background. §uk-tasks,uk-skill
+
+**Investigations.** Officers investigate irregularities and identify issues that need a follow-up. They examine financial records, handle complaints and prepare the reports. Violations are reported to the authorities when the law requires it. §uk-tasks,us-tasks,us-act
+
+**Outside contacts.** Compliance works with external auditors and collects the information that regulators ask for. At the Dutch bank the department is in contact with the central bank and the ministry of finance. §uk-tasks,nl-abnw
+
+**Team and employers.** Large firms have a team under a compliance manager, while a small company may have one officer alone. Banks and insurers employ many, and so do energy and gaming firms, pharmaceutical companies, health and care, charities, retailers and councils. §uk-team,uk-area
+
+**Neighbouring jobs.** Internal auditors examine at intervals and independently, and compliance officers assist them. The officer advises managers during the daily business. In American statistics the title also covers public officers who issue licences, test applicants and warn violators. §uk-tasks,us-tasks
+
+@people
+
+# A working day
+**9.00.** The officer reads the notices of the regulator and the changes in the law. One change concerns the firm: it is entered in the list with the policy to be updated and a date. §uk-tasks
+
+**9.45.** Meeting on a new savings product with the marketing department. The officer checks the brochure against the rules on advertising and asks for two statements to be corrected. §uk-tasks,nl-abn
+
+**11.00.** Review of a sample of client files from last month. Expired proofs of identity are noted, and the branch receives a list with a deadline. §us-act,nl-abn
+
+**13.30.** Training for new employees on gifts, conflicts of interest and money laundering, with a test at the end. §uk-tasks,uk-area
+
+**15.00.** The external auditors ask for minutes and for earlier versions of a policy. The officer collects the documents and answers their questions. §uk-tasks,us-tasks
+
+**16.00.** Work on the quarterly report to the board: findings, corrective measures, points still open. An urgent question about a stopped payment is dealt with before the end of the day. §uk-tasks,uk-hours
+
+# Routes in
+Law, business, economics, finance, accountancy and computing are the useful degrees, but most British employers accept any subject. §uk-route
+
+**University programmes.** Some law schools have courses for this field. At Paris-Saclay the second year of a master's combines business criminal law and compliance. §fr-m2
+
+**From other posts.** People move into compliance from administration, customer service, financial analysis or paralegal work. England also has an apprenticeship for compliance and risk officers at level 3 and one for senior specialists at level 6. §uk-route
+
+**Examinations in the United States.** Compliance officials of securities firms take the Series 14 examination, with 110 questions in three hours. A member firm has to sponsor the candidate. §us-s14
+
+**India.** In a listed company the compliance officer must be a qualified company secretary and stand not more than one level below the board. §in-lodr
+
+@flow The usual ways in. In capital-market firms an examination or an approval comes before the head of compliance may act. §uk-route,uk-lead,fr-rcci
+a 0 0 Upper secondary
+b 1 1.2 Degree in law,\\ finance, business
+c 1 -1.2 Apprenticeship,\\ office post
+d 2 0 Junior compliance\\ officer
+e 3 1.2 Certificate or\\ examination
+f 3 -1.2 Senior officer,\\ manager
+a>b
+a>c
+b>d
+c>d
+d>e
+e>f
+
+@routes
+France | \loc{licence} and \loc{master} in law, finance or audit | 5 years | \loc{Parcoursup}; file for the master | scideg:fr-lic, quant:fr-master, fr-m2
+Netherlands | bachelor and master in law, business or finance | 4 to 5 years | \loc{vwo}, or \loc{havo} for applied degrees | scideg:nl-ba, quant:nl-master, nl-vu
+Spain | \loc{grado} in law, business or economics, often with a certificate | 4 years | \loc{Bachillerato} and entrance exam | scideg:es-ba, es-cescom
+Portugal | \loc{licenciatura} in law or management, then a postgraduate course | 3 to 4 years + course | national access contest | dev:pt-lic, pt-nova
+Brazil | degree in law, administration, accounting or economics | 4 to 5 years | \loc{Enem} or \loc{vestibular} | br-funp, scideg:br-enem, scideg:br-bio
+India | company secretary, or a degree and the market examination | 3 years + examinations | class 12 | in-lodr, in-nism, scideg:in-12
+Indonesia | \loc{sarjana} in law, economics or accounting | 4 years | school record, national test or own test | dev:id-s1, lawasch:id-ui
+Saudi Arabia | bachelor in law, finance or business, then the market examinations | 4 years + examinations | school marks and national tests | dev:sa-bach, sa-cme, scideg:sa-ksu
+United States | bachelor in business, finance or law-related subjects | 4 years | own selection by each university | dev:us-bach-years, us-s14
+United Kingdom | degree in any subject, or an apprenticeship | 3 years | A levels, or a contract with an employer | uk-route, scideg:uk-york
+
+**Moving between countries.** Each securities market sets its own examination. The Saudi one has a global part and a national part; the national part can be taken in English or Arabic and asks for no earlier certificate. The American examination is open only to candidates sponsored by a member firm. §sa-cme,sa-2b,us-s14
+
+# How selective it is, and where to study
+**Paris-Saclay.** The master's year in business criminal law and compliance has twenty places. Candidates come from the first year in business law or criminal law and are chosen on their file. §fr-m2
+
+**Professional card in France.** The head of compliance and internal control in asset management holds a professional card of the market authority. The authority holds two sessions a year. A course of six days exists, which is not compulsory for all. §fr-rcci
+
+**Amsterdam.** A programme of two years beside the job takes graduates with at least two years of practice and costs \eur{20995}. Other candidates are invited to an interview first. §nl-vu
+
+**Spain and Portugal.** The certificate of the Spanish association is based on 800 to 900 pages of material; the association sets the examination and leaves teaching to others. The online course against corruption at NOVA in Lisbon has 20 to 70 students. §es-cescom,pt-nova
+
+**India.** Compliance officers of brokers, merchant bankers and similar firms pass the Series III-A examination. The pass mark is 60 \%, and a wrong answer costs a quarter of a mark. §in-nism
+
+**United States.** The pass mark of the Series 14 is 70. From 19 January 2027 the waiting time after a failed attempt is 15 days instead of 30. §us-s14,us-s14w
+
+@schools
+France | Université Paris-Saclay, second-year master in business criminal law and compliance | 20 places | fr-m2
+Netherlands | Vrije Universiteit Amsterdam, Compliance and Integrity Management | degree and 2 years of experience, \eur{20995} | nl-vu
+Spain | Association of compliance professionals, certificate \loc{CESCOM} | examination twice a year, \eur{500} | es-cescom
+Portugal | NOVA School of Law, Lisbon, compliance against corruption | 20 to 70 students, 12 credits | pt-nova
+Brazil | \loc{CPC-A}, certificate run with the foundation \loc{FGV} | any degree, examination | br-cpca
+India | National Institute of Securities Markets, Series III-A | 100 questions, pass at 60 % | in-nism
+Indonesia | Universitas Indonesia, law | 125 of 4,127 in the university's own test (2026) | lawasch:id-ui
+Saudi Arabia | The Financial Academy, examination \loc{CME-2B} | 30 minutes, \sar{1700}, no entry condition | sa-2b
+United States | Securities industry, Series 14 | sponsored candidates only, pass mark 70 | us-s14
+United Kingdom | International Compliance Association, diploma | 9 months, \gbp{4500}, three years of work first | uk-ica
+
+# Pay by experience
+@measure Pay before tax, without bonus, counted from the first post in compliance. The French, Spanish, Portuguese and Indian figures come from the guides of recruiters; the French ones are for Paris. The American figures cover all compliance officers, public staff included. Brazil starts with the post of a public pension fund, Indonesia with the legal minimum. {{E}} (\textsf{E}) are estimates.
+
+@chart Pay of a compliance officer at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**France.** Banks in Paris pay \eur{40000} to \eur{45000} in the first two years and \eur{70000} to \eur{95000} after ten. The head of compliance starts at \eur{90000}. §lawbpay:fr-mpg
+
+**Spain.** Up to the third year small firms pay \eur{25000} to \eur{35000} and large ones \eur{30000} to \eur{40000}. In banks the guide gives \eur{60000} after five years and \eur{90000} after ten, with a bonus of a quarter to a third. §lawbpay:es-lhhc,lawbpay:es-lhhb
+
+**United Kingdom.** Compliance officers earn \gbp{27000} to \gbp{46000}, senior officers and managers up to \gbp{65000}. Monitoring officers of financial firms in London get \gbp{50000} to \gbp{60000} in the first three years. §uk-pay,lawbpay:uk-mmc
+
+**Netherlands.** One large bank offered \eur{7048} to \eur{10068} a month in 2026 for a specialist in financial crime with at least twelve years of experience. §nl-abn
+
+**India.** Assistant vice-presidents for compliance in banks get 15 to 25 lakh rupees a year, vice-presidents 50 to 75 lakh. §lawbpay:in-mpb
+
+**Brazil.** The pension fund of the federal judiciary offered \brl{10364.94} a month in 2026 to an analyst for audit and internal control, whose tasks include the integrity programme. §br-funp
+
+**United States.** The median of all compliance officers is \usd{80730}, and one in ten earns more than \usd{133720}. §us-w
+
+# Working conditions
+- Place: Offices, sometimes partly at home. §uk-hours
+- Hours: 37.5 a week in Britain, 36 in the Dutch bank and 40 in the Brazilian pension fund. Urgent projects can come at short notice. §uk-hours,nl-abn,br-funp
+- Holiday: Five weeks at the Dutch bank, with the right to buy up to four more. §nl-abn
+- Demands: The Dutch notice asks for persuasion, resilience and the confidence to challenge others, because the officer works with the units that are being checked. §nl-abnw
+- Detail: Laws and regulations are examined closely, and decisions are based on information that may be open to interpretation. Several projects run side by side. §uk-skill
+- Learning: Training is mostly on the job, with short courses and conferences. Some employers support a professional qualification or a master's. §uk-learn
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §uk-lead,uk-route,lawbpay:fr-mpg
+Compliance\\ assistant | Compliance\\ officer | Compliance\\ manager | Head of\\ compliance
+Internal audit | Risk consulting | Data protection | Cybersecurity
+
+**Promotion.** In Britain many junior officers are promoted within two to four years. Managers typically have more than five years of experience, senior managers often more than ten. §uk-lead
+
+**Head of compliance.** The post brings strategy and leadership. French banks pay \eur{90000} to \eur{110000} in the first two years of it and more than \eur{150000} at the end, London firms \gbp{100000} and more. §uk-lead,lawbpay:fr-mpg,lawbpay:uk-mmc
+
+**Specialist areas.** Money laundering, cybersecurity, data protection, financial crime, monitoring, trade surveillance and training are separate fields in large organisations. The financial crime department of the Dutch bank has about 90 specialists. §uk-area,nl-abn
+
+**Other fields.** Compliance officers move to auditing, cybersecurity or risk consulting. §uk-lead
+
+# Related careers
+- > \cref{ch:data-protection-officer} :: checks one field of law, the use of personal data.
+- > \cref{ch:company-secretary} :: works for the board; in India often also the compliance officer.
+- > \cref{ch:regulatory-affairs-lawyer} :: deals with the regulator on questions of law.
+- > Internal auditor (Book 9) :: examines controls at intervals and independently.
+- > Anti-money-laundering analyst (Book 9) :: examines suspicious payments and clients.
+- > \cref{ch:labour-inspector} :: checks firms on behalf of the state.
+- > Quality technician (Book 2) :: checks products against standards.

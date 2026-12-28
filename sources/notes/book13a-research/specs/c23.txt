@@ -1,0 +1,88 @@
+META 3d-modeller | dmod | 23 | 3D modeller | cranemodel | ISCO-08 2166; SOC 2020 3429; O*NET-SOC 27-1014.00; ROME E1205
+CAP A 3D modeller shapes a harbour crane on the screen, with a drawing of the crane beside the keyboard.
+G Builds objects, figures and places as three-dimensional computer models. ## fr-what
+G Two to five years of study in games, animation or design; a portfolio. ## fr-path, fr-study
+G None in the ten countries. ## uk-groute, fr-study
+G From \usd{3772} a year (Brazil) to \usd{58600} (the US) at the start; after ten years from \usd{9598} (Brazil) to \usd{139130} (the US). ## dmod:br-est-0, artapay:br-cg-mm, dmod:us-est-0, artapay:us-lw-anim, dmod:br-est-10, dmod:us-est-10
+G 35 to 40 hours a week, more before a deadline. ## uk-ghours
+G Employee of a studio, an agency or an industrial company; some freelance. ## fr-where, uk-ghours
+S The job
+I A 3D modeller builds figures, objects and places on the computer in three dimensions. Film and game studios use the models, but so do car makers, architects and firms for medical imaging. ## fr-what, fr-where
+P Starting point :: The modeller receives a drawing, called the concept, or a plan. First comes a check of the look of the object and of what is technically possible. In a game the modeller also studies the engine and its memory. ## fr-voice, fr-what, fr-steps
+P Shaping :: The object is built from many small flat faces, called polygons. Programs such as Maya and 3ds Max are used for hard objects, and ZBrush works more like sculpture in clay. Some objects are scanned from real ones with an optical device. ## fr-voice, fr-skill, us-tasks
+P Surface :: The model then receives its materials. The surface is unfolded into a flat picture, and several layers give colour, shine and relief. Metal, skin and wet stone react differently to light. ## fr-steps, us-tasks
+P Limits :: A model for an animated film can have a great deal of detail. A model for a game has a limited number of polygons, because the game has to run without delay. It must also be able to move and to take light. ## fr-voice
+P Handing over :: The finished file is exported for the next colleague: a rigger who adds the skeleton, an animator, or a level designer. In industry the file can go to a computer-controlled machine that cuts the part. The modeller reports the progress to a superior. ## fr-steps, fr-use, us-jobs
+P Difference from neighbours :: A concept artist draws the object, and the modeller builds it. A game artist does modelling as one of several tasks and works for games only. A model maker builds real models in clay, wood or silicone. ## fr-voice, fr-where, uk-mm
+P From screen to material :: Some models leave the computer. A 3D printer makes a prototype from the file, or a machine tool cuts the part out of metal or plastic. In industry the modeller therefore checks early whether the object can be made at all. In simulation and training the same kind of file becomes a place in which people move with a headset. ## fr-use, fr-what, uk-mm
+P Branches :: Modellers work in game studios, in animation and effects, in agencies for design, and in the development departments of car, aircraft and household appliance makers. Architecture and medical imaging need them too. Each branch asks for its own knowledge, such as anatomy or physics. ## fr-where, fr-know
+PEOPLE
+S A working day
+P 9.30 :: The team tells the lead artist what is finished. The modeller has a harbour crane to complete by the end of the week. ## fr-steps, fr-path
+P 10.00 :: Work on the crane from a concept drawing with front and side views. The large forms are finished first, and the bolts and cables follow. ## fr-voice, fr-steps
+P 12.00 :: The number of polygons is above the limit for this scene. The modeller removes faces on the back that the player never sees. ## fr-voice, fr-steps
+P 14.00 :: The surface of the crane is unfolded, and rust and old paint are added in the texture program. ## fr-steps, fr-voice
+P 16.00 :: The lead artist looks at the model in the engine under the light of the scene. The paint shines too much, and the modeller corrects the layer. ## fr-steps, us-tasks
+P 17.30 :: The animator says that the arm of the crane does not turn correctly. The modeller moves the axis and exports the file again. ## fr-voice, fr-steps
+S Routes in
+I Employers judge a portfolio of finished models. Most modellers have studied for two to five years after secondary school, in games, animation, design or computing with digital images. ## uk-groute, fr-path, fr-study
+P Two or three years :: In France a two-year audiovisual diploma, a three-year technical degree in computing with digital images or a vocational degree can lead to the job. The Cnam-Enjmin in Angoulême trains apprentices for three years in modelling, animation and effects, partly in a company. ## fr-study, artasch:fr-enj-lp
+P Vocational diploma in Spain :: The higher diploma in 3D animation, games and interactive places has 2{,}000 hours. Students take a project through design and modelling, textures, light, animation and rendering. A further course in games and virtual reality can follow. ## es-fp
+P Degree :: At Ravensbourne in London the students of games art learn Maya, Unreal Engine and Substance Painter, then character modelling and digital sculpture. The Rochester Institute of Technology in the United States has a degree in 3D digital design with two options, game arts and visualisation. Its students work with engineers, scientists and medical staff. ## uk-rav, us-prog
+P Learning to see :: One French film and game school begins with a year of drawing, clay sculpture and photography, before any work in 3D. The students learn anatomy, volume and light. After that they work in teams on a film or a game. ## fr-school
+P Knowledge :: A modeller reads architectural plans and knows the anatomy of people and animals and the basics of architecture and art history. Employers ask for rigour, patience and teamwork. New programs appear all the time, and modellers have to follow them. ## fr-skill, fr-know
+P Outside entertainment :: Students with an interest in medicine, engineering or buildings can take that direction during the degree. The visualisation option in Rochester is about places and objects for virtual spaces, and paid work periods with companies are strongly encouraged. A post in industry asks for knowledge of the branch as well as of the programs. ## us-prog, us-coop, fr-know
+P First post :: Competition for the first posts in games is strong. Competitions, events in which a team makes a game in a short time, and work periods in a company help. The French apprenticeship already includes three years with an employer. ## uk-groute, us-coop, artasch:fr-enj-lp
+ROUTE Upper secondary;Diploma,/ 2 years;Degree or art/ school, 3--5 years;Portfolio;Placement in/ a company;Junior/ modeller;3D/ modeller :: ab ac bd ce cd be- df ef fg :: Common ways into the job. ## fr-study, uk-groute, us-coop
+TR
+France | diploma, vocational degree or game school | 2 to 5 years | \loc{baccalauréat}, \loc{Parcoursup}, portfolio ## fr-study, fr-path, gallman:fr-p1
+Netherlands | bachelor in animation or game art | 4 years | \loc{havo} or \loc{mbo 4}, portfolio ## artasch:nl-artez-an, scideg:nl-ba
+Spain | higher diploma in 3D animation and games | 2 years | \loc{Bachillerato}, diploma or test ## es-fp
+Portugal | \loc{licenciatura} in design or animation | 3 years | national access contest ## artasch:pt-ipcb-int, artbsch:pt-lic
+Brazil | degree in \loc{design} or visual arts | 4 years | \loc{Enem} or \loc{vestibular} ## artasch:br-usp, scideg:br-enem, artasch:br-len
+India | bachelor of design or of fine arts | 4 years | national design test (UCEED) ## artasch:in-uceed, artasch:in-bdes, artasch:in-bfa
+Indonesia | \loc{sarjana} in animation or visual communication | 4 years | school record, national or own test ## artasch:id-isi-an, dev:id-s1
+Saudi Arabia | bachelor in design or computing | 4 to 5 years | school marks and national tests ## dev:sa-bach
+United States | bachelor's degree in 3D design or animation | 4 years | portfolio ## artasch:us-rit-3d, bls:multimedia-artists-and-animators, scideg:us-wisc
+United Kingdom | degree in games art or 3D, not required | 3 years | 112 points or portfolio ## uk-rav, uk-groute, scideg:uk-york
+S How selective it is, and where to study
+P France :: The Lycée Estienne in Paris, a public school, had 1{,}371 candidates for the 12 places of its course in 3D animated film in 2026. The school ranked 75 of them, and 20 received an offer. ## artasch:fr-anim-est
+P United Kingdom and United States :: Ravensbourne asks for three A levels at BBC or 112 points for games art. Students need a strong laptop, for which the school names a budget of \gbp{800} to \gbp{1500}. The Rochester Institute asks for experience in studio art and a portfolio of original work. ## uk-rav, uk-laptop, us-prog
+P Spain :: The higher diploma is open to holders of the \loc{Bachillerato}, of a middle vocational diploma or of a passed access test. The degree in video games of the Universitat Politècnica de Catalunya has 40 new places, and its cut-off was the lowest possible mark, 5.000 out of 14. ## es-fp, artasch:es-upc-vj
+TS School or exam
+France | Lycée Estienne, Paris, 3D animated film | 12 places, 1,371 candidates (2026) ## artasch:fr-anim-est
+Netherlands | ArtEZ, Zwolle, animation design | portfolio, three rounds ## artasch:nl-artez-an
+Spain | Universitat Politècnica de Catalunya, video games | 40 places, cut-off 5.000 out of 14 ## artasch:es-upc-vj
+Portugal | Polytechnic of Castelo Branco, communication design | last mark 125.3 out of 200 ## artasch:pt-ipcb-int
+Brazil | Universidade de São Paulo, design | 40 places (2026) ## artasch:br-usp
+India | National design test (UCEED) | 245 places ## artasch:in-uceed
+Indonesia | Institut Seni Indonesia, Yogyakarta, animation | 120 places, 48 by the national test ## artasch:id-isi-an
+Saudi Arabia | Public universities | school marks and national tests ## dev:sa-bach
+United States | Rochester Institute of Technology, 3D digital design | studio art and portfolio ## artasch:us-rit-3d
+United Kingdom | Ravensbourne University London, games art | BBC or 112 points ## uk-rav
+S Pay by experience
+M Pay before tax for employees; freelancers are left out. The French row is the minimum of the agreement of animated film for modellers: assistant, confirmed, chief. The Netherlands and Spain are averages of a survey of people who work in games, all jobs together. The British row is a guide for game artists, 3D artists among them. The American row is the official survey of effects artists and animators. Portugal takes the scenery technicians of the public broadcaster, Brazil multimedia developers and India posts of public bodies. Indonesia and Saudi Arabia take graphic designers, times a ratio. #E cells marked \textsf{E} are estimates.
+P France :: The minimum in animated film from October 2026 is \eur{22852.32} a year for an assistant, \eur{25196.64} for a confirmed modeller and \eur{33179.40} for a chief modeller. The youth information service gives up to \eur{2000} a month for beginners in all branches. In game companies the median for beginners was \eur{28500} to \eur{31000} in 2024. ## fr-year, fr-start, artapay:fr-snjv-3d
+P Los Angeles :: The union scale has four classes for computer animators and modellers. Class 1 earns at least \usd{2597.60} a week, or \usd{135075.20} for 52 weeks. Class 4 earns \usd{1880.40} a week after 18 months, or \usd{97780.80} a year. ## artapay:us-tag-cgi, us-year
+P Speciality :: A survey of games jobs in the world gave 3D artists \usd{50827} a year in 2026, character artists \usd{52970} and lighting artists \usd{63899}. ## artapay:sk-w-types
+P United Kingdom :: Beginners earn \gbp{22000} to \gbp{30000}; the table starts at the legal minimum for a full week. Experienced artists earn \gbp{35000} to \gbp{50000}, and lead artists up to \gbp{70000}. ## uk-gpay, indpay:uk-floor
+S Working conditions
+B Place :: At a desk in a studio, an agency or the development department of a factory. ## fr-where
+B Hours :: 35 to 40 hours a week, with evenings and weekends before a deadline. ## uk-ghours
+B Contracts :: Mostly full-time employment in games; some contracts end with the project, and experienced artists also work freelance. ## uk-ghours
+B Body :: 69~\% of American effects artists and animators sit almost all the time. ## us-cont
+B Exactness :: 72~\% of them call exactness extremely important. ## us-cont
+B Team :: 73~\% talk with others in person every day. ## us-cont
+S Where it leads
+MAP Junior/ modeller;3D/ modeller;Lead/ artist;Art director :: 3D animation;Technical/ art;Architectural/ visualisation;Product/ design :: Common moves. The dashed boxes are neighbouring fields. ## fr-path, fr-next, us-jobs, fr-where
+P Lead artist :: The next post in a game studio is lead artist, who divides the work and checks the models of the team. In animated film the agreement names a chief modeller and a supervisor, whose minimum is \eur{3255.39} a month. ## fr-path, artapay:fr-an-model
+P Speciality :: Modellers can concentrate on figures, on places, on surfaces or on the skeletons for animation. The course in Rochester also names jobs outside entertainment, such as forensic artist, architectural modeller and visualisation artist. ## us-jobs
+P Animation :: With further training in art, a modeller can become a 3D animator. ## fr-next
+P Industry :: The same skills are used for cars, aircraft, luxury goods and medical pictures. A change of branch needs knowledge of the new field, for example how a part is made. ## fr-where, fr-know, fr-use
+REL Concept artist | concept-artist | draws the object before it is built.
+REL Game artist | game-artist | makes figures, places and surfaces for games.
+REL Animator | animator | makes the finished models move.
+REL Visual effects artist | visual-effects-artist | adds computer pictures to film.
+REL Product designer | product-designer | decides on the form of objects for industry.
+BIG5 3D modellers | 74 60 36 50 52 | 108 12 103 12 | sense of space, patience, exact work at a screen
+IMG A bright studio desk by a window: a 3D modeller, a woman in her late twenties of Mediterranean appearance with short dark hair and a mustard jumper, works with a mouse and a small keypad; the screen shows a grey three-dimensional harbour crane with a visible wire mesh, no text; beside the keyboard lies a pencil drawing of the same crane, a small toy crane and a cup of tea.

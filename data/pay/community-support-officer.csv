@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,O,total,commoff:fr-pay,"National table of municipal police officers by age, bonuses included; first post at about 27.",
+fr,2-3,30000,34999,year,,2023,O,total,commoff:fr-pay,,
+fr,5,35000,39999,year,,2023,O,total,commoff:fr-pay,,
+fr,10,35000,39999,year,,2023,O,total,commoff:fr-pay,,
+nl,0,2596,2596,month,12,2026,A,base,commoff:nl-cao commoff:nl-tilpay,"Municipal agreement: scale 6 at the start, then scale 7; allowances for irregular hours left out.",
+nl,2-3,2804,3199,month,12,2026,A,base,commoff:nl-cao commoff:nl-tilpay,,
+nl,5,3416,3416,month,12,2026,A,base,commoff:nl-cao commoff:nl-tilpay,,
+nl,10,3957,3957,month,12,2026,A,base,commoff:nl-cao commoff:nl-tilpay,,
+es,0,17094,17094,year,,2026,E,total,commoff:es-est-0 commoff:es-group commoff:es-amt,"Civic agent of a town, group without required degree; the supplement of the post is not published, so the legal minimum wage is the floor.",legal minimum wage assumed
+es,2-3,17094,17094,year,,2026,E,total,commoff:es-est-2-3 commoff:es-group commoff:es-amt,,legal minimum wage assumed
+es,5,17330,17330,year,,2026,E,total,commoff:es-est-5 commoff:es-group commoff:es-amt,,legal minimum plus one seniority step
+es,10,17804,17804,year,,2026,E,total,commoff:es-est-10 commoff:es-group commoff:es-amt,,legal minimum plus three seniority steps
+pt,0,1035.63,1035.63,month,14,2026,S,base,commoff:pt-pay,"Agent of the municipal police, second class; pay in the year of training is lower; supplements left out.",
+pt,2-3,1035.63,1035.63,month,14,2026,E,base,commoff:pt-est-2-3 commoff:pt-pay scipay:pt-at,,first pay kept
+pt,5,1074.56,1074.56,month,14,2026,E,base,commoff:pt-est-5 commoff:pt-pay scipay:pt-at,,next step of the general scale assumed
+pt,10,1130.72,1130.72,month,14,2026,E,base,commoff:pt-est-10 commoff:pt-pay scipay:pt-at,,third step of the general scale assumed
+br,0,3491.71,3546.42,month,13,2026,S,base,commoff:br-san commoff:br-ssa,"Municipal guard: Santos and, in the first three years, Salvador with its supplements; food allowance left out.",
+br,2-3,3546.42,3546.42,month,13,2026,S,base,commoff:br-ssa,,
+br,5,3782.98,3782.98,month,13,2026,E,base,commoff:br-est-5 commoff:br-san,,next grade (GMII) assumed
+br,10,4101.84,4101.84,month,13,2026,E,base,commoff:br-est-10 commoff:br-san,,grade GMI assumed
+in,0,35371,35371,month,12,2026,E,base,commoff:in-est-0 polioff:in-dp scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,Constable of the Delhi Police: the home guards who do this work are volunteers and receive an allowance for each day of duty.,"pay of a police constable, the lowest rank of the police"
+in,2-3,37653,38794,month,12,2026,E,base,commoff:in-est-2-3 polioff:in-dp scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,,"pay of a police constable, the lowest rank of the police"
+in,5,41076,41076,month,12,2026,E,base,commoff:in-est-5 polioff:in-dp scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,,"pay of a police constable, the lowest rank of the police"
+in,10,47759,47759,month,12,2026,E,base,commoff:in-est-10 scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,,"pay of a police constable, the lowest rank of the police"
+id,0,2184000,2184000,month,12,2024,S,base,commoff:id-entry scipay:id-pns2a,"Officer of \loc{Satpol PP}, civil-service grade II/a, basic pay; regional allowances left out.",
+id,2-3,2288200,2288200,month,12,2024,S,base,commoff:id-entry scipay:id-pns2a,,
+id,5,2360300,2360300,month,12,2024,S,base,commoff:id-entry scipay:id-pns2a,,
+id,10,2511300,2511300,month,12,2024,S,base,commoff:id-entry scipay:id-pns2a,,
+sa,0,4530,4530,month,12,2025,E,base,commoff:sa-est-0 scipay:sa-g4,"General civil-service scale for a holder of a secondary certificate, assumed: no post of this kind with a published pay was found.",civil-service grade 4 assumed
+sa,2-3,4990,5220,month,12,2025,E,base,commoff:sa-est-2-3 scipay:sa-g4,,civil-service grade 4 assumed
+sa,5,5680,5680,month,12,2025,E,base,commoff:sa-est-5 scipay:sa-g4,,civil-service grade 4 assumed
+sa,10,6830,6830,month,12,2025,E,base,commoff:sa-est-10 scipay:sa-g4,,civil-service grade 4 assumed
+us,0,69861,69861,year,,2026,A,base,commoff:us-she commoff:us-shea,"Agreement of the town of Sherwood in Oregon, 2026 to 2027: one step for each year of service, six steps.",
+us,2-3,77022,80873,year,,2026,A,base,commoff:us-she commoff:us-shea,,
+us,5,89163,89163,year,,2026,A,base,commoff:us-she commoff:us-shea,,
+us,10,89163,89163,year,,2026,A,base,commoff:us-she commoff:us-shea,,
+uk,0,26106,26106,year,,2026,S,base,commoff:as-pay,"Starting pay of one force before shift allowances; later points from the national table of full-time officers, allowances included.",
+uk,2-3,33553,33553,year,,2025,E,total,commoff:uk-est-2-3 commoff:uk-ashe,,"pay exceeded by four fifths, assumed"
+uk,5,35728,35728,year,,2025,E,total,commoff:uk-est-5 commoff:uk-ashe,,national median assumed
+uk,10,36346,36346,year,,2025,E,total,commoff:uk-est-10 commoff:uk-ashe,,"pay exceeded by three tenths, assumed"

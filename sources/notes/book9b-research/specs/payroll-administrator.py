@@ -1,0 +1,42 @@
+HEAD = '''# Ledger --- payroll administrator (prefix `payradm`), Book 9, half B, no. 9, written 2026-12-23
+
+Pay counts from the first post. Shared rows: study-9b-accounting.md (`finacc`), study-9b-schools.md (`finbsch`), study-science-degrees.md (`scideg`), software developer (`dev`), minimum pay (`minw`).
+Codes (not printed): O*NET-SOC 43-3051.00; ISCO-08 4313; SOC 2020 4122; ROME M1203; CBO 4131-05.
+Not read or not used: michaelpage.fr job pages (on-line terms), indeed, hellowork.com (403), apply.workable.com/foodics (404), vagas.com.br (script only).'''
+SOURCES = {
+'AT-UU-PAY': ('AcademicTransfer, vacancy 364193, Universiteit Utrecht, medewerker salarisadministratie', 'https://www.academictransfer.com/en/jobs/364193/medewerker-salarisadministratie/'),
+'FR-RNCP-GP': ('France compétences, RNCP37948, titre professionnel gestionnaire de paie', 'https://www.francecompetences.fr/recherche/rncp/37948/'),
+'US-HAMPTON': ('City of Hampton (Virginia), vacancy, payroll specialist / senior payroll specialist, December 2026 (GovernmentJobs.com)', 'https://www.governmentjobs.com/jobs/5566988-0/payroll-specialist-senior-payroll-specialist-finance'),
+'US-PALM': ('Clerk of the Circuit Court & Comptroller, Palm Beach County (Florida), vacancy, payroll specialist, December 2026 (GovernmentJobs.com)', 'https://www.governmentjobs.com/jobs/5493188-0/payroll-specialist-payroll-hybrid-after-6-months'),
+'US-GJ': ('GovernmentJobs.com, list of vacancies, payroll clerk, December 2026', 'https://www.governmentjobs.com/jobs?keyword=payroll+clerk'),
+'UK-PAYE': ('GOV.UK, running payroll', 'https://www.gov.uk/running-payroll'),
+'UK-P60': ('GOV.UK, payroll: annual reporting and tasks', 'https://www.gov.uk/payroll-annual-reporting'),
+'SA-WPP': ('Ministry of Human Resources and Social Development, Saudi Arabia, Wage Protection Program, a strategic tool', 'https://www.hrsd.gov.sa/en/media-center/news/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D9%88%D8%B1'),
+'US-MNM-PAY': ('My Next Move (US Department of Labor), payroll and timekeeping clerks, 43-3051.00', 'https://www.mynextmove.org/profile/summary/43-3051.00'),
+}
+ROWS = [
+('nl-uu', 'Netherlands, Universiteit Utrecht, vacancy of a payroll clerk (medewerker salarisadministratie), autumn 2026: payroll data of more than 9,000 employees checked in SAP, trial calculations, questions of staff, reports; scale 8 of the universities, 3,537 to 4,673 a month; vocational diploma (mbo) and the payroll diploma PDL, or gained within a year', '8; 3537; 4673; 9000', 'scale; EUR a month; employees', 'AT-UU-PAY'),
+('fr-job', 'France, gestionnaire de paie: every month collects lasting data (parameters) and variable data (hours, absences, bonuses), produces the pay slips and the social declarations; writes common employment contracts now and then; works in middle-sized and large firms, accountancy practices or payroll companies', 'list', 'text', 'FR-RNCP-GP'),
+('fr-peak', 'France, same title: peaks usually in the second half of the month, deadlines, stress now and then; seated work on two or three large screens, on site or from home; rigour and confidentiality; constant updating of legal knowledge', 'list', 'text', 'FR-RNCP-GP'),
+('fr-exam', 'France, titre professionnel gestionnaire de paie, level 5: examination of 5 hours 5 minutes, with a case study of 4 hours, half an hour of technical interview and a final interview of 20 minutes', '5 h 05; 4', 'hours', 'FR-RNCP-GP'),
+('us-ham', 'United States, Hampton (Virginia), city payroll: pay every two weeks and in between; new and leaving employees; garnishments, bankruptcies, child support and tax liens; payroll taxes; time records; yearly W-2 forms; senior specialists look into the harder discrepancies, guide the clerks of the departments, test the system; high school diploma and three years in accounting, bookkeeping or payroll', '3', 'years', 'US-HAMPTON'),
+('us-hampay', 'United States, Hampton, the same post: 47,427 to 65,000 a year', '47427--65000', 'USD a year', 'US-HAMPTON'),
+('us-palm', 'United States, Palm Beach County: payroll for almost 8,000 employees; adjustments, garnishments, corrections, stopped payments, manual cheques, back pay, last pay; audits of the register; answers to staff; cross-training; partly from home after six months', '8000; 6', 'employees; months', 'US-PALM'),
+('us-palmpay', 'United States, Palm Beach County, payroll specialist: 22.94 an hour; City of Phenix City (Alabama), payroll clerk: 16.65 an hour; Moorpark school district (California), principal payroll clerk: 5,356 to 6,027 a month; Hacienda La Puente school district (California), payroll supervisor: 78,236.16 to 104,972.76 a year', '22.94; 16.65; 5356--6027; 78236--104973', 'USD', 'US-GJ'),
+('us-mnm', 'United States, payroll and timekeeping clerks: median 58,260; lowest tenth 39,500; highest tenth 81,350', '58260; 39500; 81350', 'USD a year', 'US-MNM-PAY'),
+('fr-cab', 'France, recruiter\'s guide 2026, accountancy practices, payroll assistant (collaborateur paie), fixed pay with 0--2 / 2--5 / 5--10 years: 32,000 to 35,000 / 35,000 to 45,000 / more than 45,000', '32000--45000', 'EUR a year', 'MP-FR'),
+('uk-mgr', 'United Kingdom, London, recruiter guide 2026, payroll manager in large corporations: 0--3 years 45,000 to 50,000; 3--5 years 50,000 to 60,000; more 60,000 to 65,000', '45000--65000', 'GBP a year', 'MM-UK-ACC'),
+('uk-paye', 'United Kingdom, at every payday: record pay, work out tax and National Insurance, the employer\'s contribution, produce pay slips, report to the tax office on or before payday; pay the tax office by the 22nd of the next month; a late or wrong report can bring a penalty and can change an employee\'s benefits', '22', 'day of the month', 'UK-PAYE'),
+('uk-p60', 'United Kingdom: the tax year ends on 5 April; every employee gets a yearly statement (P60) by 31 May', '5 April; 31 May', 'date', 'UK-P60'),
+('sa-wpp', 'Saudi Arabia, Wage Protection Program since 2013: wages paid through banks and the Mudad platform, compared with the contracts; more than 1 million establishments in 2025, 94 % of the private sector; more than 85 % comply', '2013; 1000000; 94; 85', 'year; establishments; %; %', 'SA-WPP'),
+]
+fr_mp('payroll accountant or administrator (comptable/gestionnaire paie)', [(28,32),(32,36),(36,45),(45,50)], 'Recruiter\'s guide, Paris region, fixed pay of the payroll administrator in a firm.')
+nl_univ(8, f'{P}:nl-uu', 'Agreement of the universities, scale 8, in which Utrecht hires payroll staff; monthly pay, 12 payments.')
+es_ine('41', 'Earnings survey 2022, clerks in accounting, finance, stock and transport offices; quartiles stand for years.')
+pt_adecco('payroll specialist', (25,35), (23,32), 'Recruiter\'s guide: payroll specialists, Porto and Lisbon.')
+br_catho([('assistente de departamento pessoal',2545.22),('analista de departamento pessoal',3578.60),('analista de folha de pagamento',3830.50),('analista de folha de pagamento',3830.50)], 'Averages of a job board: assistant, then analyst of the personnel department, then payroll analyst; 13 payments.')
+manual('in', [(25500*1.63,25500*1.63,'E','first cell of level 4 with the dearness allowance of 63 %'),(27100*1.63,27900*1.63,'E','third and fourth cell'),(29600*1.63,29600*1.63,'E','sixth cell'),(34300*1.63,34300*1.63,'E','eleventh cell')], 'month', 12, 2026, 'IP-IN-7CPC', 'INR a month', 'indpay:in-l4 lawbpay:in-da', 'Level 4 of the central pay matrix with dearness allowance, assumed here for a payroll clerk in public service; private firms publish only the pay of managers.')
+id_kk('acc', 'Pay guide of 2026 for accounting staff by years of work, the nearest job in it.')
+sa_zen('payroll specialist', 7000, 10000, 15000, 'Salary guide: payroll specialist with 3 to 7 years.')
+manual('us', [(39500,39500,'E','lowest tenth of payroll and timekeeping clerks'),(48880,48880,'E','half way from the lowest tenth to the median of payroll and timekeeping clerks'),(43980,57252,'S',''),(48324,63252,'S','')], 'year', '', 2025, 'US-MNM-PAY', 'USD a year', f'{P}:us-mnm finwa:payroll-coordinator finwa:payroll-supervisor', 'National wages of payroll clerks, then the pay ranges of a payroll coordinator (four years wanted) and of a payroll supervisor in the State of Washington.')
+uk_mm('payroll specialist in large corporations', [(30,35),(35,40),(40,45)], 'Recruiter\'s guide, London, payroll specialists in large corporations.', 'accounting-finance')

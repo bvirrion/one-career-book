@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2086.2,2086.2,month,12,2026,S,base,laboins:fr-pay,"Trainee and then inspector, index pay and the usual bonus outside the Paris region.",
+fr,2-3,3105.02,3252.7,month,12,2026,S,base,laboins:fr-calc laboins:fr-pay lawbpay:fr-it,,
+fr,5,3400.39,3400.39,month,12,2026,S,base,laboins:fr-calc lawbpay:fr-it,,
+fr,10,3676.06,3676.06,month,12,2026,S,base,laboins:fr-calc lawbpay:fr-it,,
+nl,0,3579.02,3579.02,month,12,2026,E,base,laboins:nl-est-0 scipay:nl-rijk,"Central government, 36 hours, scale 9 for five years and then scale 10 assumed; the inspectorate belongs to a ministry.","scale 9 assumed, start"
+nl,2-3,3741.48,3854.8,month,12,2026,E,base,laboins:nl-est-2-3 scipay:nl-rijk,,"scale 9 assumed, after 2 and 3 years"
+nl,5,4132.76,4132.76,month,12,2026,E,base,laboins:nl-est-5 scipay:nl-rijk,,"scale 9 assumed, after 5 years"
+nl,10,5535.4,5535.4,month,12,2026,E,base,laboins:nl-est-10 scipay:nl-rijk,,"scale 10 assumed, after 10 years"
+es,0,46268.82,46268.82,year,,2026,S,base,lawbpay:es-insp laboins:es-calc,"Posts of labour inspector as printed in a competition: level 26 with its supplement, then level 27.",
+es,2-3,46268.82,46975.42,year,,2026,S,base,lawbpay:es-insp laboins:es-calc,,
+es,5,46975.42,46975.42,year,,2026,S,base,lawbpay:es-insp laboins:es-calc,,
+es,10,52612.14,52612.14,year,,2026,E,base,laboins:es-est-10 lawbpay:es-insp laboins:es-calc,,"level 27 assumed, three supplements"
+pt,0,1499.15,1499.15,month,14,2026,S,base,lawbpay:pt-insp,"Inspection career, which includes labour, 14 payments; later positions assumed.",
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,laboins:pt-est-2-3 lawbpay:pt-insp,,first position assumed
+pt,5,1709.68,1709.68,month,14,2026,E,base,laboins:pt-est-5 lawbpay:pt-insp,,second position assumed
+pt,10,1920.2,1920.2,month,14,2026,E,base,laboins:pt-est-10 lawbpay:pt-insp,,third position assumed
+br,0,22921.71,22921.71,month,13,2026,S,base,lawbpay:br-lab,"Federal labour auditor, the scale of the tax auditors, basic pay without the efficiency bonus; one step a year assumed.",
+br,2-3,24324.71,25297.7,month,13,2026,E,base,laboins:br-est-2-3 taxins:br-calc lawbpay:br-lab,,one step a year
+br,5,26846.11,26846.11,month,13,2026,E,base,laboins:br-est-5 taxins:br-calc lawbpay:br-lab,,one step a year
+br,10,32504.91,32504.91,month,13,2026,E,base,laboins:br-est-10 taxins:br-calc lawbpay:br-lab,,"last step, reached after eight steps"
+in,0,73187,73187,month,12,2026,E,base,laboins:in-est-0 taxins:in-calc scipay:in-l7 lawbpay:in-da,Level 7 of the pay matrix of the central government with the allowance for prices of 63 %; level assumed.,"level 7 assumed, start"
+in,2-3,77588,79870,month,12,2026,E,base,laboins:in-est-2-3 taxins:in-calc scipay:in-l7 lawbpay:in-da,,"level 7 assumed, after 2 and 3 years"
+in,5,84760,84760,month,12,2026,E,base,laboins:in-est-5 taxins:in-calc scipay:in-l7 lawbpay:in-da,,"level 7 assumed, after 5 years"
+in,10,98452,98452,month,12,2026,E,base,laboins:in-est-10 taxins:in-calc scipay:in-l7 lawbpay:in-da,,"level 7 assumed, after 10 years"
+id,0,7135120,7135120,month,12,2024,E,base,laboins:id-est-0 laboins:id-calc lawbpay:id-setneg,"Middle of the range that one ministry printed for graduate experts, with the growth of the basic pay.",middle of the range
+id,2-3,7360000,7360000,month,12,2024,E,base,laboins:id-est-2-3 laboins:id-calc scipay:id-pns3,,grown like the basic pay
+id,5,7591800,7591800,month,12,2024,E,base,laboins:id-est-5 laboins:id-calc scipay:id-pns3,,grown like the basic pay
+id,10,8684200,8684200,month,12,2024,E,base,laboins:id-est-10 laboins:id-calc scipay:id-pns3,,grown like the basic pay
+sa,0,7010,7010,month,12,2026,E,base,laboins:sa-est-0 scipay:sa-g7,"General civil-service scale, grade 7 assumed, basic pay without allowances.","grade 7 assumed, start"
+sa,2-3,7740,8105,month,12,2026,E,base,laboins:sa-est-2-3 scipay:sa-g7,,"grade 7 assumed, after 2 and 3 years"
+sa,5,8835,8835,month,12,2026,E,base,laboins:sa-est-5 scipay:sa-g7,,"grade 7 assumed, after 5 years"
+sa,10,10660,10660,month,12,2026,E,base,laboins:sa-est-10 scipay:sa-g7,,"grade 7 assumed, after 10 years"
+us,0,50460,50460,year,,2026,S,base,laboins:us-whi scipay:us-gs,"Federal wage and hour investigators, scale for the rest of the country; grade 7 at the start, grade 12 as the usual end.",
+us,2-3,61722,61722,year,,2026,S,base,laboins:us-whi scipay:us-gs,,
+us,5,89508,89508,year,,2026,E,base,laboins:us-est-5 laboins:us-whi scipay:us-gs,,grade 12 assumed after 5 years
+us,10,104427,104427,year,,2026,E,base,laboins:us-est-10 laboins:us-whi scipay:us-gs,,"grade 12, sixth step, assumed after 10 years"
+uk,0,38000,42000,year,,2026,G,base,laboins:uk-pay,"Health and safety inspectors as described by the graduate careers service; one amount after training, a range for senior posts.",
+uk,2-3,38000,42000,year,,2026,G,base,laboins:uk-pay,,
+uk,5,47686,47686,year,,2026,G,base,laboins:uk-pay,,
+uk,10,55000,77000,year,,2026,G,base,laboins:uk-pay,,

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,32000,35000,year,,2026,G,base,bookke:fr-guide,"Recruiter's guide, Paris region, fixed pay of the sole accountant of a small firm.",
+fr,2-3,35000,40000,year,,2026,G,base,bookke:fr-guide,,
+fr,5,40000,50000,year,,2026,G,base,bookke:fr-guide,,
+fr,10,50000,60000,year,,2026,G,base,bookke:fr-guide,,
+nl,0,47008,47008,year,,2025,E,base,bookke:nl-est-0 bookke:nl-cbs,"Hourly pay of employed bookkeepers, times 2,080 hours; quartiles stand for years.",lower quartile
+nl,2-3,53248,53248,year,,2025,E,base,bookke:nl-est-2-3 bookke:nl-cbs,,half way from the lower quartile to the median
+nl,5,59488,59488,year,,2025,E,base,bookke:nl-est-5 bookke:nl-cbs,,median
+nl,10,67600,67600,year,,2025,E,base,bookke:nl-est-10 bookke:nl-cbs,,half way from the median to the upper quartile
+es,0,25000,35000,year,,2026,G,base,bookke:es-guide,"Recruiter's guide, contable in small and medium firms.",
+es,2-3,25000,35000,year,,2026,G,base,bookke:es-guide,,
+es,5,35000,42000,year,,2026,G,base,bookke:es-guide,,
+es,10,42000,48000,year,,2026,G,base,bookke:es-guide,,
+pt,0,21000,25200,year,,2026,E,base,bookke:pt-est-0 bookke:pt-guide,"Recruiter's guide: accountants without the certified title, Porto and Lisbon.",lower end of the band
+pt,2-3,24500,28900,year,,2026,E,base,bookke:pt-est-2-3 bookke:pt-guide,,a quarter of the way up the band
+pt,5,28000,32600,year,,2026,E,base,bookke:pt-est-5 bookke:pt-guide,,middle of the band
+pt,10,35000,40000,year,,2026,E,base,bookke:pt-est-10 bookke:pt-guide,,upper end of the band
+br,0,2231.52,2231.52,month,13,2026,E,base,bookke:br-est-0 bookke:br-catho,"Averages of a job board, from accounting technician to accountant and analyst; 13 payments.",average of the title técnico contábil
+br,2-3,2712.02,2712.02,month,13,2026,E,base,bookke:br-est-2-3 bookke:br-catho,,average of the title assistente contábil
+br,5,3356.02,3356.02,month,13,2026,E,base,bookke:br-est-5 bookke:br-catho,,average of the title contador
+br,10,4024.13,4024.13,month,13,2026,E,base,bookke:br-est-10 bookke:br-catho,,average of the title analista contábil
+in,0,47596,47596,month,12,2026,E,base,bookke:in-est-0 humbpay:in-l5 lawbpay:in-da,"Level 5 of the central pay matrix with dearness allowance, assumed here for a bookkeeper in public service; small firms publish nothing.",first cell of level 5 with the dearness allowance of 63 %
+in,2-3,50530,51997,month,12,2026,E,base,bookke:in-est-2-3 humbpay:in-l5 lawbpay:in-da,,third and fourth cell
+in,5,55257,55257,month,12,2026,E,base,bookke:in-est-5 humbpay:in-l5 lawbpay:in-da,,sixth cell
+in,10,63895,63895,month,12,2026,E,base,bookke:in-est-10 humbpay:in-l5 lawbpay:in-da,,eleventh cell
+id,0,5729876,5729876,month,13,2026,E,base,bookke:id-est-0 bookke:id-guide minw:id-ump,"Salary guide, accountants with 2 to 5 years; the first and the last point are estimates.","legal minimum of Jakarta, assumed for a beginner"
+id,2-3,6000000,10000000,month,13,2026,E,base,bookke:id-guide minw:id-ump bookke:id-est-near,,"pay of accountants, the nearest job in the guide"
+id,5,6000000,10000000,month,13,2026,E,base,bookke:id-guide minw:id-ump bookke:id-est-near,,"pay of accountants, the nearest job in the guide"
+id,10,12500000,16000000,month,13,2026,E,base,bookke:id-est-10 bookke:id-guide minw:id-ump,,upper half of the middle band of professional services
+sa,0,6000,6000,month,12,2025,E,base,bookke:sa-est-0 finacc:sa-hrsd bookke:sa-guide,"Legal minimum of the localisation rule for graduates, then a salary guide for accountants.",legal minimum for accounting posts with a bachelor's degree
+sa,2-3,7000,7000,month,12,2025,E,base,bookke:sa-est-2-3 finacc:sa-hrsd bookke:sa-guide,,lowest pay of an accountant with 3 to 7 years
+sa,5,8500,8500,month,12,2025,E,base,bookke:sa-est-5 finacc:sa-hrsd bookke:sa-guide,,half way from that lowest pay to the median
+sa,10,10000,10000,month,12,2025,E,base,bookke:sa-est-10 finacc:sa-hrsd bookke:sa-guide,,median of an accountant with 3 to 7 years
+us,0,36000,36000,year,,2025,E,base,bookke:us-est-0 bookke:us-onet,"National wages of bookkeeping, accounting and auditing clerks; the statistics give shares of the group and no years.","lowest tenth of the national wages, placed on the years by this book"
+us,2-3,43520,43520,year,,2025,E,base,bookke:us-est-2-3 bookke:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,50670,50670,year,,2025,E,base,bookke:us-est-5 bookke:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,61470,61470,year,,2025,E,base,bookke:us-est-10 bookke:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,28000,32000,year,,2026,G,base,bookke:uk-mm,"Recruiter's guide, London, bookkeepers in small and medium firms; the band after more than five years stands at five and at ten years.",
+uk,2-3,28000,32000,year,,2026,G,base,bookke:uk-mm,,
+uk,5,35000,40000,year,,2026,G,base,bookke:uk-mm,,
+uk,10,35000,40000,year,,2026,G,base,bookke:uk-mm,,

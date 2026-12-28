@@ -1,0 +1,93 @@
+META jeweller | jewell | 27 | Jeweller | benchring | ISCO-08 7313; SOC 2020 5449; O*NET-SOC 51-9071.00
+CAP A jeweller sets a stone in a ring that is held in a small wooden clamp at the bench.
+G Makes, repairs and changes jewellery of gold, silver and other materials. ## fr-job, us-tasks
+G Vocational school or apprenticeship of two to four years; also a design degree. ## fr-train, nl-school, uk-app
+G None in the ten countries for the work at the bench. ## uk-app, fr-own
+G From \usd{2586} a year (India) to \usd{39513} (the Netherlands) at the start; after ten years from \usd{3475} (India) to \usd{69810} (the US). ## jewell:in-mint, jewell:nl-est-0, jewell:nl-pay, jewell:in-est-10, jewell:us-est-10, artapay:us-lw-jew
+G In the UK 40 to 42 a week, with weekends in the shop. ## uk-hours
+G Self-employed in many cases, or employee of a small workshop. ## uk-self, uk-emp, nl-firms
+S The job
+I A jeweller makes rings, chains, brooches and earrings, and repairs the ones people bring in. The usual materials are gold, silver, platinum and stones. Goldsmith is another name for the same trade; a silversmith makes mostly larger objects such as bowls and cutlery. ## fr-job, nl-ctx, us-tasks
+P Repairs :: In the Netherlands most of the work of a goldsmith consists of repairs. Rings are made larger or smaller, broken clasps are replaced and loose stones are fixed again. The piece must look as it did before, or better. ## nl-ctx, us-tasks
+P Drawing and price :: A new piece begins with a sketch and a calculation. The jeweller talks with the customer about shape, stone and price. The drawing is made by hand or on the computer. ## fr-steps, uk-tasks
+P Metal :: The metal is melted, mixed to an alloy, rolled and drawn to wire or sheet. Then it is sawn, filed, bent and soldered. Gold is weighed before and after the work, and the weight is written down. ## fr-steps, us-tasks
+P Casting :: Many pieces are cast. A model of wax is carved or printed, a mould is made around it, and the metal takes its place. ## us-tasks, nl-new, uk-gcm
+P Setting and polishing :: The stone needs a seat that holds it firmly and lets light in. Filing, sandpaper and polishing wheels give the shine at the end, and each piece is checked under a magnifying glass. ## uk-tasks, us-tasks, fr-steps
+P For whom :: Goldsmiths work in different ways. Some own a workshop with a shop and staff, others work alone. Some are employed by a jeweller as repairers or as sellers. Others keep a small workshop beside another job. ## nl-ctx
+P Specialists :: Large workshops divide the work. The lapidary cuts coloured stones, the setter fixes them, the engraver and the enameller decorate, and the polisher finishes. Small workshops send such steps to outside specialists. In France setters and polishers are much sought. ## fr-spec, uk-tasks
+P By hand and by machine :: Computer drawing and printed models are used more and more, also in small workshops. The surface, the setting and the repair are still done by hand. Recycled gold and silver are part of the offer of some makers, and materials such as plastic and ceramics are combined with metal. ## nl-new, uk-green, uk-tasks
+P The shop :: Many jewellers also sell. They advise customers, value stones and buy metal, and in France some repair watches as well. ## fr-own, us-tasks, fr-job
+PEOPLE
+S A working day
+P 9.00 :: Four repairs lie in small bags on the bench. The first is a silver chain with a broken clasp. ## us-tasks, nl-ctx
+P 10.00 :: A wedding ring has become too tight. The jeweller saws it open, puts in a small piece of gold, solders it and files the joint until it cannot be seen. ## us-tasks
+P 11.30 :: A couple comes to talk about rings. The jeweller draws three shapes on paper and writes the weight and the price beside them. ## fr-steps, uk-tasks
+P 14.00 :: Casting. The wax models have been melted out of the mould, and liquid silver is poured in. The fan runs, and the jeweller wears gloves and glasses. ## us-tasks, fr-cond
+P 15.30 :: Setting of a blue stone. The four claws are pressed down one after another, and the light has to be good for this. ## uk-tasks
+P 17.00 :: The filings are swept from the bench into a tray, because they contain gold and are melted again. Then the day's weights are noted. ## us-tasks, uk-green
+S Routes in
+I Jewellers learn at a vocational school, as an apprentice or on a design course. In the United States most start with a high-school diploma and a long training on the job. The foundation course in London looks for people who like to repeat a task until it is right. ## uk-gcm, fr-train, uk-app, bls:jewelers-and-precious-stone-and-metal-workers
+P Vocational school :: The Netherlands has one school for goldsmiths, in Schoonhoven, with a course of four years. In France the \loc{CAP} for jewellery comes first. A further year for fine jewellery or a longer craft diploma can follow. ## nl-school, fr-train
+P Apprenticeship :: England has an apprenticeship at level 3 for jewellery, silversmithing and related trades. In Brazil apprentices between 18 and 24 learn the trade in 800 to 1280 hours. In Portugal the centre for goldsmiths in Gondomar combines school and firm over 3875 hours. ## uk-app, br-app, pt-course
+P Design course :: Universities and art schools teach jewellery as a design subject. The diploma in Birmingham is taught in workshops with a laser welder and tools for stone setting. The Spanish diploma in artistic jewellery lasts 1875 hours and ends with a project. ## uk-bcu2, es-dip
+P Trade courses :: Short courses teach one technique, such as setting, engraving, enamelling or computer drawing. The Gemological Institute of America gives a diploma for work at the bench, with ring making, setting and repair. ## fr-train, us-gia
+P What helps :: A steady hand, good eyes for detail and patience. Those who sell their own work need a sense for prices, because many goldsmiths find it hard to calculate a fair one. ## uk-gcm, nl-price, us-cont
+ROUTE Lower secondary;Upper secondary;Vocational/ school;Design/ course;Apprenticeship,/ further year;Bench jeweller;Setter, own/ workshop :: ab ac bd ce df- ef fg- :: Common ways into the job. ## fr-train, uk-app, nl-next
+TR
+France | \loc{CAP} in jewellery, then a further year or a craft diploma | 2 years, then 1 to 2 | end of lower secondary ## fr-train
+Netherlands | \loc{mbo 4}, goldsmith, Schoonhoven | 4 years | \loc{vmbo} diploma ## nl-school
+Spain | \loc{técnico superior} in artistic jewellery | 1875 hours | \loc{Bachillerato} or access test, and an art test ## es-dip, es-acc
+Portugal | \loc{técnico de ourivesaria e joalharia}, Gondomar | 3875 hours | nine school years, up to 29 years old ## pt-course
+Brazil | apprenticeship as \loc{ourives} | 800 to 1280 hours | age 18 to 24 ## br-app
+India | goldsmith trade at an industrial training institute, then apprenticeship | 2 years, then 1 | school certificate ## in-iti
+Indonesia | crafts at an art institute, or training in a workshop | 4 years | school record or entrance test ## artasch:id-isi-des, dev:id-s1
+Saudi Arabia | courses in jewellery at the institute of traditional arts, or training in a workshop | 225 hours | earlier levels and a portfolio ## artasch:sa-wrth-j1
+United States | training on the job, or a bench diploma | over a year | none, or high-school diploma ## bls:jewelers-and-precious-stone-and-metal-workers, us-gia
+United Kingdom | level 3 apprenticeship, or a diploma in jewellery | 2 to 3 years | GCSEs, or 64 points for the diploma ## uk-app, uk-bcu
+S How selective it is, and where to study
+P United Kingdom :: The Goldsmiths' Centre in London takes ten students a year for a full-time programme of ten months. It costs nothing, the minimum age is 18, and there are interviews. The Goldsmiths' Company offers about ten apprenticeships a year. Birmingham City University asks for 64 points for its diploma. Its school of jewellery dates from 1890. ## uk-gc, uk-gcm, uk-app10, uk-bcu, uk-bcu2
+P Netherlands :: The school in Schoonhoven had 188 students on the goldsmith course in 2021, 61 on the basic course and 12 future silversmiths. After the diploma 85~\% go straight to work. ## nl-stud, nl-school
+P France :: The three-year state course in metal at the ENSAAMA in Paris had 308 candidates for 7 places in 2026. Saumur and Paris have schools of the trade. ## artasch:fr-metal-aama, fr-train
+P Portugal :: Trainees in Gondomar receive a food allowance of \eur{6.15} a day and money for travel. The course gives the school certificate of the 12th year as well as the trade certificate. ## pt-grant, pt-course
+TS School or exam
+France | ENSAAMA, Paris, creation in metal | 7 places, 308 candidates (2026) ## artasch:fr-metal-aama
+Netherlands | Vakschool Schoonhoven | the only school for goldsmiths; 188 students (2021) ## nl-school, nl-stud
+Spain | Schools of art, artistic jewellery | specific entrance test ## es-dip, es-acc
+Portugal | CINDOR, Gondomar | nine school years, up to 29 years old ## pt-course
+Brazil | Apprenticeship with an employer | age 18 to 24 ## br-app
+India | Industrial training institutes, goldsmith trade | two-year certificate ## in-iti
+Indonesia | Institut Seni Indonesia, Yogyakarta, crafts | national or own test ## artasch:id-isi-des
+Saudi Arabia | Royal Institute of Traditional Arts, Riyadh | 10 to 12 seats in a course ## artasch:sa-wrth-j1, artasch:sa-wrth-j2
+United States | Gemological Institute of America | diploma with one's own workstation ## us-gia
+United Kingdom | Goldsmiths' Centre, London | 10 students a year, free of charge ## uk-gc
+S Pay by experience
+M Pay before tax for employees. Many jewellers are self-employed, and their profit is not in the table. Portugal has an agreement that names the classes of the trade. The first Indian figure is a post for a goldsmith at the government mint. The Netherlands and Spain show agreements of the branch, with groups chosen by this book. France is official pay of craft workers in the arts by age, Brazil official wages at hiring, the United States the official survey for all ages. The British row is a guide for employed designers. Indonesia and Saudi Arabia are ratios on graphic designers. #E cells marked \textsf{E} are estimates.
+P Portugal :: In 2026 a jeweller of the third class has at least \eur{1055} a month, one of the first class \eur{1240} and the principal \eur{1300}. ## artapay:pt-jew
+P France :: The lowest pay in the trade was \eur{1900} a month in July 2026. The second level begins at \eur{2030} and the third at \eur{2205}. ## fr-min
+P United States :: Half of the jewellers on a payroll earned more than \usd{52540} in 2025, and one in ten more than \usd{87540}. ## artapay:us-lw-jew
+P India :: The government mint in Hyderabad advertised for a goldsmith in 2026 with a scale that starts at \inr{18780} a month. The engraver, who needs a degree in fine arts, starts at \inr{23910}. ## in-mint, in-engr
+P Where the work is :: In the United States the median was \usd{58320} in wholesale firms, \usd{53990} in jewellery shops and \usd{48800} in factories. About \num{32800} people had the job, and 32~\% of them were self-employed. ## bls:jewelers-and-precious-stone-and-metal-workers
+P Brazil :: Goldsmiths were hired at a median of \brl{2094} a month in October 2026. A quarter received \brl{2651} or more. ## artapay:br-cg-gold
+P United Kingdom :: Designers in a company begin at \gbp{22000} to \gbp{25000} and have \gbp{35000} to \gbp{40000} with experience. ## uk-pay
+P Self-employed :: Fees are asked per piece, per day or per hour. Many need a second income in the first years. In the Netherlands the shop that orders a repair often sets the price. ## uk-self, nl-price
+S Working conditions
+B Place :: A workshop with a bench, a shop, a factory or a room at home. Firms often have fewer than 20 people. ## fr-cond, uk-emp
+B Position :: Mostly sitting: 66~\% of the American jewellers sit more than half the time, and 62~\% use their hands almost without a break. ## us-cont
+B Exactness :: 78~\% call it extremely important. ## us-cont
+B Time pressure :: Every day for 64~\%. 47~\% work more than 40 hours a week. ## us-cont
+B Fumes and dust :: Melting, plating and polishing need a fan, gloves or a mask. ## fr-cond
+B Alone or with others :: Two in three Dutch firms consist of the owner only. ## nl-firms
+B Freedom :: 71~\% of the American jewellers have a lot of freedom in their decisions. ## us-free
+S Where it leads
+MAP Apprentice;Bench/ jeweller;Setter or/ master jeweller;Workshop/ head :: Jewellery/ design;Valuer, gem/ expert;Teacher;Own shop/ or brand :: Common moves. The dashed boxes are neighbouring fields. ## nl-next, uk-next
+P Speciality :: With practice and courses a goldsmith can become a setter, a silversmith or an engraver. Such specialists work for several workshops. ## nl-next, uk-tasks
+P Own workshop :: The Netherlands had about 1168 firms of gold- and silversmiths in 2021, and 2729 people worked in them. Opening a business is therefore a common step. The owner also buys, sells and keeps the accounts. ## nl-firms, fr-own
+P Stones and values :: Some learn to judge stones and to value jewellery and to follow the market prices. A valuer uses price guides and looks at colour, cut and purity. ## nl-next, us-tasks
+P Large houses :: Companies employ lead designers, master jewellers and creative directors. Others move to buying, galleries or teaching. ## uk-next
+REL Watchmaker | 2 | repairs and adjusts watches.
+REL Fashion designer | fashion-designer | designs clothes and accessories.
+REL Ceramicist | ceramicist | shapes and fires clay.
+REL Sculptor | sculptor | makes objects of metal, stone and wood.
+REL Product designer | product-designer | designs objects made in series.
+BIG5 jewellers | 62 66 40 50 48 | 101 13 100 13 | fine handwork, patience, contact with customers in the shop
+IMG A small jewellery workshop in soft daylight: a jeweller, a woman in her fifties of Indian appearance with short grey hair, a magnifying visor pushed over her eyes and a brown leather apron, sits at a wooden workbench with a half-round cut-out and presses the claws of a ring over a small blue stone; the ring is held in a wooden hand clamp; on the bench pliers, files, a small gas torch and a leather skin hung below the edge to catch filings; on the wall a rack of hammers. No text, no brand.

@@ -15,11 +15,11 @@ pt,0,22500,22500,year,,2025,R,base,scrum:pt-r-0,"A self-reported survey of IT pr
 pt,2-3,22500,22500,year,,2025,R,base,scrum:pt-r-0,,
 pt,5,58750,58750,year,,2025,R,base,scrum:pt-r-3,,
 pt,10,47250,47250,year,,2025,R,base,scrum:pt-r-6,,
-br,0,4070,4070,month,13,2023,E,base,scrum:br-est-0,Same estimate as the Netherlands.,developer pay here $\times$ French recruiter's scrum master/developer ratio
-br,2-3,6540,6540,month,13,2023,E,base,scrum:br-est-2-3,,developer pay here $\times$ French recruiter's scrum master/developer ratio
-br,5,8800,8800,month,13,2023,E,base,scrum:br-est-5,,developer pay here $\times$ French recruiter's scrum master/developer ratio
-br,10,11100,11100,month,13,2023,E,base,scrum:br-est-10,,developer pay here $\times$ French recruiter's scrum master/developer ratio
-in,0,351000,772000,year,,2025,E,base,scrum:in-est-0,Same estimate.,developer pay here $\times$ French recruiter's scrum master/developer ratio (an estimate built on an estimate)
+br,0,3230,5220,month,13,2026,E,base,scrum:br-est-0 dev:br-est-0,Same estimate as the Netherlands.,developer pay here $\times$ French recruiter's scrum master/developer ratio
+br,2-3,5280,13200,month,13,2026,E,base,scrum:br-est-2-3 dev:br-est-2-3,,developer pay here $\times$ French recruiter's scrum master/developer ratio
+br,5,5280,13200,month,13,2026,E,base,scrum:br-est-5 dev:br-est-5,,developer pay here $\times$ French recruiter's scrum master/developer ratio
+br,10,13100,18000,month,13,2026,E,base,scrum:br-est-10 dev:br-est-10,,developer pay here $\times$ French recruiter's scrum master/developer ratio
+in,0,362000,796000,year,,2025,E,base,scrum:in-est-0 dev:in-est-0,Same estimate.,developer pay here $\times$ French recruiter's scrum master/developer ratio (an estimate built on an estimate)
 in,2-3,467000,1030000,year,,2025,E,base,scrum:in-est-2-3,,developer pay here $\times$ French recruiter's scrum master/developer ratio
 in,5,926000,1850000,year,,2025,E,base,scrum:in-est-5,,developer pay here $\times$ French recruiter's scrum master/developer ratio
 in,10,2410000,3240000,year,,2025,E,base,scrum:in-est-10,,developer pay here $\times$ French recruiter's scrum master/developer ratio
@@ -30,11 +30,11 @@ id,10,16700000,32400000,month,12,2026,E,base,scrum:id-est-10,,developer pay here
 sa,0,11100,16600,month,12,2025,E,base,scrum:sa-est-0,Same estimate.,developer pay here $\times$ French recruiter's scrum master/developer ratio
 sa,2-3,11200,16800,month,12,2025,E,base,scrum:sa-est-2-3,,developer pay here $\times$ French recruiter's scrum master/developer ratio
 sa,5,16700,25900,month,12,2025,E,base,scrum:sa-est-5,,developer pay here $\times$ French recruiter's scrum master/developer ratio
-sa,10,22100,34400,month,12,2025,E,base,scrum:sa-est-10,,developer pay here $\times$ French recruiter's scrum master/developer ratio (an estimate built on an estimate)
-us,0,93459,93459,year,,2026,G,base,scrum:us-g-1,"A salary-data firm's medians for scrum master levels I to IV (0--2, 2--4, 4--7, 7 or more years).",
-us,2-3,110131,110131,year,,2026,G,base,scrum:us-g-2,,
-us,5,127807,127807,year,,2026,G,base,scrum:us-g-3,,
-us,10,141357,141357,year,,2026,G,base,scrum:us-g-4,,
+sa,10,21100,32800,month,12,2025,E,base,scrum:sa-est-10 dev:sa-est-10,,developer pay here $\times$ French recruiter's scrum master/developer ratio (an estimate built on an estimate)
+us,0,61580,61580,year,,2025,E,base,scrum:us-est-0 uscomp:pm,"National wages of May 2025 for project management specialists: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,78440,78440,year,,2025,E,base,scrum:us-est-2-3 uscomp:pm,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,102320,102320,year,,2025,E,base,scrum:us-est-5 uscomp:pm,,"national median, taken as pay after 5 years"
+us,10,133100,133100,year,,2025,E,base,scrum:us-est-10 uscomp:pm,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,43860,43860,year,,2025,E,base,scrum:uk-est-ashe scrum:uk-ashe scrum:uk-ashe-age,"Estimates: the official median of IT project managers, the occupation that includes scrum masters, times the age profile of their occupation group (entry at about 22).","ASHE 2025 SOC 2131 median x group 21 age profile, age 22"
 uk,2-3,43860,43860,year,,2025,E,base,scrum:uk-est-ashe scrum:uk-ashe scrum:uk-ashe-age,,"ASHE 2025 SOC 2131 median x group 21 age profile, age 24.5"
 uk,5,45540,45540,year,,2025,E,base,scrum:uk-est-ashe scrum:uk-ashe scrum:uk-ashe-age,,"ASHE 2025 SOC 2131 median x group 21 age profile, age 27"

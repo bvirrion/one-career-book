@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,35000,39999,year,,2023,O,base,mortund:fr-insee,"Median pay of technicians for bank operations by age. INSEE band at the age reached, first post at about 23.",
+fr,2-3,35000,39999,year,,2023,O,base,mortund:fr-insee,,
+fr,5,40000,49999,year,,2023,O,base,mortund:fr-insee,,
+fr,10,40000,49999,year,,2023,O,base,mortund:fr-insee,,
+nl,0,33049.08,33049.08,year,,2026,A,base,finapay:nl-cao mortund:nl-asn finanl:asn-acc,"Scale 7 of the bank agreement, the scale which one bank prints for this post.",
+nl,2-3,35341.94,36488.75,year,,2026,A,base,finapay:nl-cao mortund:nl-asn finanl:asn-acc,,
+nl,5,38781.61,38781.61,year,,2026,A,base,finapay:nl-cao mortund:nl-asn finanl:asn-acc,,
+nl,10,44559.60,44559.60,year,,2026,A,base,finapay:nl-cao mortund:nl-asn finanl:asn-acc,,
+es,0,21966.99,21966.99,year,,2026,A,base,mortund:es-lev finapay:es-access finapay:es-lev finapay:es-rule,"Bank agreement: entry pay, then the levels of trained staff.",
+es,2-3,24417.80,26089.70,year,,2026,A,base,mortund:es-lev finapay:es-access finapay:es-lev finapay:es-rule,,
+es,5,31883.52,34143.42,year,,2026,E,base,mortund:es-est-5 mortund:es-lev finapay:es-access finapay:es-lev finapay:es-rule,,level of specialists with autonomy
+es,10,33540.47,35800.37,year,,2026,E,base,mortund:es-est-10 mortund:es-lev finapay:es-access finapay:es-lev finapay:es-rule,,the same level with seniority supplements
+pt,0,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev finapay:pt-cat mortadv:pt-calc loanoff:pt-calc,"Bank agreement: specialist, level 8, with seniority supplements after five and ten years.",
+pt,2-3,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev finapay:pt-cat mortadv:pt-calc loanoff:pt-calc,,
+pt,5,1321,1321,month,14,2025,A,base,finapay:pt-lev finapay:pt-cat mortadv:pt-calc loanoff:pt-calc,,
+pt,10,1368.29,1368.29,month,14,2025,A,base,finapay:pt-lev finapay:pt-cat mortadv:pt-calc loanoff:pt-calc,,
+br,0,1700,1700,month,13,2026,R,base,mortund:br-map,"Pay that home-loan analysts stated in their CVs on a job portal: beginner, national median, experienced; 13 payments.",
+br,2-3,2000,2000,month,13,2026,E,base,mortund:br-map mortund:br-map-est,,midway between the beginners and the median of the career map
+br,5,2300,2300,month,13,2026,E,base,mortund:br-map mortund:br-map-est,,"national median of the career map, which is not given by years"
+br,10,3200,3200,month,13,2026,R,base,mortund:br-map,,
+in,0,80900,80900,month,12,2026,E,base,mortund:in-est-0 finmeth:in-off-y finapay:in-po finins:in-gic,"Officers of the public banks, with allowances estimated from another public scale.","officers of the public banks, with allowances at the rate of the state reinsurer, at the start"
+in,2-3,87600,90900,month,12,2026,E,base,mortund:in-est-2-3 finmeth:in-off-y finapay:in-po finins:in-gic,,"officers of the public banks, with allowances at the rate of the state reinsurer, after two and three years"
+in,5,97600,97600,month,12,2026,E,base,mortund:in-est-5 finmeth:in-off-y finapay:in-po finins:in-gic,,"officers of the public banks, with allowances at the rate of the state reinsurer, after five years"
+in,10,116600,116600,month,12,2026,E,base,mortund:in-est-10 finmeth:in-off-y finapay:in-po finins:in-gic,,"officers of the public banks, with allowances at the rate of the state reinsurer, after ten years"
+id,0,9000000,9000000,month,12,2026,E,base,mortund:id-est-0 finagui:id-cap credana:id-gui,"Survey of bank pay: credit analysts at a private bank, who also judge home loans.",lower end of the band of credit analysts
+id,2-3,10200000,10800000,month,12,2026,E,base,mortund:id-est-2-3 finagui:id-cap credana:id-gui,,a tenth of the difference added for each year
+id,5,12000000,12000000,month,12,2026,E,base,mortund:id-est-5 finagui:id-cap credana:id-gui,,middle of the band
+id,10,15000000,15000000,month,12,2026,E,base,mortund:id-est-10 finagui:id-cap credana:id-gui,,upper end of the band
+sa,0,5867,5867,month,12,2025,E,total,mortund:sa-est-0 finapay:sa-grad,"Average pay of the ordinary staff of one bank group, spread over the years with the steps of the civil service.",civil-service steps applied to the average of bank staff: start
+sa,2-3,6457,6752,month,12,2025,E,total,mortund:sa-est-2-3 finapay:sa-grad,,"the same, two to three years"
+sa,5,7342,7342,month,12,2025,E,total,mortund:sa-est-5 finapay:sa-grad,,average pay of ordinary staff of one bank group
+sa,10,8817,8817,month,12,2025,E,total,mortund:sa-est-10 finapay:sa-grad,,"civil-service steps, ten years"
+us,0,39430,39430,year,,2025,E,base,mortund:us-est-0 mortund:us-onet,National wages of loan officers; the statistics give shares of the group and no years.,"lowest tenth of the national wages, placed on the years by this book"
+us,2-3,52730,52730,year,,2025,E,base,mortund:us-est-2-3 mortund:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,76690,76690,year,,2025,E,base,mortund:us-est-5 mortund:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,104080,104080,year,,2025,E,base,mortund:us-est-10 mortund:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,26586,26586,year,,2026,E,base,mortund:uk-est-0 mortund:uk-ver mortund:uk-ashe,Offer of a building society for staff with two years or more; national figures for the start and for ten years.,lower quartile of bank clerks
+uk,2-3,35000,35000,year,,2026,G,base,mortund:uk-ver mortund:uk-ashe,,
+uk,5,35000,35000,year,,2026,E,base,mortund:uk-ver mortund:uk-ashe mortund:uk-est-near,,"the offer for two years or more kept, since no later pay is printed"
+uk,10,41999,41999,year,,2026,E,base,mortund:uk-est-10 mortund:uk-ver mortund:uk-ashe,,"median of insurance underwriters, the nearest group that decides on risks"

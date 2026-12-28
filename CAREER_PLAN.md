@@ -210,8 +210,8 @@ secondary-school teacher (Book 11).
 - **Books 2, 3 and 8 were written 2026-12-22/23 (closed "verified, not read")**: Book 2 Industrial Trades 84 careers, 677 pp;
   Book 3 Service Trades 74, 565 pp; Book 8 Sciences 86, 683 pp; all careers of the list kept (no merges, user); every page
   looked at by one read-only reader per book, then corrected; PDFs in `draft/` (run file `sources/BATCH_BOOKS_2_3_8.md`).
-  **Eight of the fourteen books now exist**: Finance 9, Business and Management 10, Law 11, Humanities 12, Arts and Design 13 and
-  Academies 14 are still to write (the table above has the numbering before the split of Business).
+- **Books 9 to 14 were written 2026-12-23/27 (closed "verified, not read")**: 409 careers, 3,280 pp (run file
+  `sources/BATCH_BOOKS_9-14.md`). **All fourteen books exist: 1,000 careers** (the table above has the numbering before the split of Business).
 - Three merges proposed in Book 1, awaiting the user: water well driller + site investigation driller; sprinkler fitter
   into pipefitter; concrete pump operator into construction plant operator.
 - Whether to read the three books with fresh readers before the next books, and which books come next.

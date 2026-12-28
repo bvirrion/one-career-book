@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,59774,60463,year,,2026,A,total,airpil:fr-pay airpil:fr-payy helipil:fr-sen,"Lowest pay of a pilot in command with the medical flight supplement, 13 payments.",
+fr,2-3,60711,61400,year,,2026,A,total,airpil:fr-pay airpil:fr-payy helipil:fr-sen,,
+fr,5,62116,62805,year,,2026,A,total,airpil:fr-pay airpil:fr-payy helipil:fr-sen,,
+fr,10,64458,65147,year,,2026,A,total,airpil:fr-pay airpil:fr-payy helipil:fr-sen,,
+nl,0,71620,72450,year,,2026,E,total,airpil:nl-est-0 airpil:fr-payy minw:nl-hour minw:fr-smic,No Dutch scale could be read.,French minimum pay on medical flights times the ratio of the two hourly minimum wages
+nl,2-3,72750,73570,year,,2026,E,total,airpil:nl-est-2-3 airpil:fr-payy minw:nl-hour minw:fr-smic,,French minimum pay on medical flights times the ratio of the two hourly minimum wages
+nl,5,74430,75260,year,,2026,E,total,airpil:nl-est-5 airpil:fr-payy minw:nl-hour minw:fr-smic,,French minimum pay on medical flights times the ratio of the two hourly minimum wages
+nl,10,77240,78060,year,,2026,E,total,airpil:nl-est-10 airpil:fr-payy minw:nl-hour minw:fr-smic,,French minimum pay on medical flights times the ratio of the two hourly minimum wages
+es,0,33300,33300,year,,2020,A,total,helipil:es-pay helipil:es-group,Lowest pay of professional group 4 in the helicopter sector in 2020; companies pay more by their own agreements.,
+es,2-3,33300,33300,year,,2020,A,total,helipil:es-pay helipil:es-group,,
+es,5,33300,33300,year,,2020,A,total,helipil:es-pay helipil:es-group,,
+es,10,33300,33300,year,,2020,A,total,helipil:es-pay helipil:es-group,,
+pt,0,33810,34200,year,,2026,E,total,airpil:pt-est-0 airpil:fr-payy minw:pt-rmmg minw:fr-smic,No Portuguese scale could be read.,French minimum pay on medical flights times the ratio of the two yearly minimum wages
+pt,2-3,34340,34730,year,,2026,E,total,airpil:pt-est-2-3 airpil:fr-payy minw:pt-rmmg minw:fr-smic,,French minimum pay on medical flights times the ratio of the two yearly minimum wages
+pt,5,35140,35530,year,,2026,E,total,airpil:pt-est-5 airpil:fr-payy minw:pt-rmmg minw:fr-smic,,French minimum pay on medical flights times the ratio of the two yearly minimum wages
+pt,10,36460,36850,year,,2026,E,total,airpil:pt-est-10 airpil:fr-payy minw:pt-rmmg minw:fr-smic,,French minimum pay on medical flights times the ratio of the two yearly minimum wages
+br,0,2185.68,3119.26,month,13,2025,A,base,airpil:br-pay,"Lowest pay in air taxi: co-pilot or captain on one engine, then captain on two engines; flight hours come on top.",
+br,2-3,4678.78,4678.78,month,13,2025,A,base,airpil:br-pay,,
+br,5,4678.78,4678.78,month,13,2025,A,base,airpil:br-pay,,
+br,10,4678.78,4678.78,month,13,2025,A,base,airpil:br-pay,,
+in,0,387500,387500,month,12,2026,E,total,airpil:in-est-0 airpil:in-pay,"A state helicopter company; the medical flights need experience, so the start is taken at its level of 2,000 flight hours.","flight hours (2,000 at the start, 250 a year) read on the levels of the company, pay in equal steps from its lowest to its highest amount"
+in,2-3,387500,387500,month,12,2026,E,total,airpil:in-est-2-3 airpil:in-pay helipil:in-lev,,"flight hours (2,000 at the start, 250 a year) read on the levels of the company, pay in equal steps from its lowest to its highest amount"
+in,5,467000,467000,month,12,2026,E,total,airpil:in-est-5 airpil:in-pay helipil:in-lev,,"flight hours (2,000 at the start, 250 a year) read on the levels of the company, pay in equal steps from its lowest to its highest amount"
+in,10,546000,546000,month,12,2026,E,total,airpil:in-est-10 airpil:in-pay helipil:in-lev,,"flight hours (2,000 at the start, 250 a year) read on the levels of the company, pay in equal steps from its lowest to its highest amount"
+id,0,11720000,11720000,month,13,2026,E,base,airpil:id-est-0 finapay:id-grad airpil:us-scale teach:us-cps-prof,No published pay could be read.,pay of a graduate in a bank times the ratio of Maryland rescue pilots to American professionals
+id,2-3,12090000,12470000,month,13,2026,E,base,airpil:id-est-2-3 finapay:id-grad airpil:us-scale teach:us-cps-prof,,pay of a graduate in a bank times the ratio of Maryland rescue pilots to American professionals
+id,5,12470000,13000000,month,13,2026,E,base,airpil:id-est-5 finapay:id-grad airpil:us-scale teach:us-cps-prof,,pay of a graduate in a bank times the ratio of Maryland rescue pilots to American professionals
+id,10,14260000,14870000,month,13,2026,E,base,airpil:id-est-10 finapay:id-grad airpil:us-scale teach:us-cps-prof,,pay of a graduate in a bank times the ratio of Maryland rescue pilots to American professionals
+sa,0,13500,13500,month,12,2026,E,total,airpil:sa-est-0 teach:sa-prof-wage teach:us-cps-prof airpil:us-scale scipay:sa-g8,No published pay could be read.,average pay of Saudi professionals times the ratio of Maryland rescue pilots to American professionals
+sa,2-3,14900,15600,month,12,2026,E,total,airpil:sa-est-2-3 teach:sa-prof-wage teach:us-cps-prof airpil:us-scale scipay:sa-g8,,average pay of Saudi professionals times the ratio of Maryland rescue pilots to American professionals
+sa,5,17000,17000,month,12,2026,E,total,airpil:sa-est-5 teach:sa-prof-wage teach:us-cps-prof airpil:us-scale scipay:sa-g8,,average pay of Saudi professionals times the ratio of Maryland rescue pilots to American professionals
+sa,10,20500,20500,month,12,2026,E,total,airpil:sa-est-10 teach:sa-prof-wage teach:us-cps-prof airpil:us-scale scipay:sa-g8,,average pay of Saudi professionals times the ratio of Maryland rescue pilots to American professionals
+us,0,113880,113880,year,,2026,S,base,airpil:us-scale airpil:us-rank,"Pilot in command of the state police of Maryland, one step a year.",
+us,2-3,118495,125604,year,,2026,S,base,airpil:us-scale airpil:us-rank,,
+us,5,130679,130679,year,,2026,S,base,airpil:us-scale airpil:us-rank,,
+us,10,152956,152956,year,,2026,S,base,airpil:us-scale airpil:us-rank,,
+uk,0,65000,65000,year,,2024,G,base,airpil:uk-cop,"Vacancies of the charities in London and Yorkshire: co-pilot, new captain, line pilot, highest captain.",
+uk,2-3,80000,80000,year,,2026,G,base,airpil:uk-cap,,
+uk,5,83769,83769,year,,2026,G,base,airpil:uk-pay1,,
+uk,10,90000,90000,year,,2026,G,base,airpil:uk-cap,,

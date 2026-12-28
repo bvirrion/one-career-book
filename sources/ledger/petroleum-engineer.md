@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Petroleum Engineers | https://www.onetonline.org/link/summary/17-2171.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| Guide | Salary.com, US salary by experience, Petroleum Engineer, 2026 | https://www.salary.com/research/salary/recruiting/petroleum-engineer-salary |
-| BR | Portal Salário, Engenheiro Químico, CLT pay from CAGED records | https://www.salario.com.br/profissao/engenheiro-quimico-cbo-214505/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, petroleum engineer | https://www.naukrigulf.com/salaries/petroleum-engineer-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, petroleum engineer | https://www.naukrigulf.com/salaries/petroleum-engineer-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, petroleum engineer | https://www.naukrigulf.com/salaries/petroleum-engineer-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, petroleum engineer | https://www.naukrigulf.com/salaries/petroleum-engineer-salary-in-saudi-arabia |
-| WIin | WageIndicator chemical engineers, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-chemical-engineers |
-| WIpt | WageIndicator chemical engineers, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/engenheiros-quimicos |
-| WIid | WageIndicator chemical engineers, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-insinyur-bidang-kima |
+| EP-PT-ANI | CCT ANIMEE, setor elétrico e eletrónico, from 1 April 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-PT-APCOR | Agreement of the cork industry, BTE 30/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-IN-PG | Power Grid Corporation of India, engineer trainees 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
 
 ## Rows
 
@@ -54,7 +48,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engci:us-sector4 | Engineering services, median May 2025 | 96040 | USD a year | BLS | 2026-12-16 |
 | engci:uk-hours | Chemical engineer typical week, evenings / weekends / bank holidays on shifts | 39 to 41 | hours | NCS | 2026-12-16 |
 | engci:uk-exp | Chemical engineer, experienced | 65000 | GBP a year | NCS | 2026-12-16 |
-| engci:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engci:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engci:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engci:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engci:es-ad | Ingeniería en Tecnología Minera / Ing. Geológica / Ing. Mineralúrgica y Metalúrgica de las Materias Primas / Ing. en Recursos Energéticos, Combustibles y Explosivos, 2025/26 ordinary group 1 | 8.390 | cut-off | esr | 2026-12-16 |
@@ -83,14 +77,6 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engci:us-lo | US May 2025 Petroleum engineers 10th percentile | 81440 | USD a year | BLS | 2026-12-16 |
 | engci:us-med | US May 2025 Petroleum engineers median | 144910 | USD a year | BLS | 2026-12-16 |
 | engci:us-hi | US May 2025 Petroleum engineers 90th percentile | 253200 | USD a year | BLS | 2026-12-16 |
-| engci:us-guide0 | Petroleum Engineer less than 1 year | 117514 | USD per year | Guide | 2026-12-16 |
-| engci:us-pay-0 | less than 1 year from engci:us-guide0 | 117514.0 | USD per year | Guide | 2026-12-16 |
-| engci:us-guide1 | Petroleum Engineer 2-4 years | 171406 | USD per year | Guide | 2026-12-16 |
-| engci:us-pay-2-3 | 2-4 years from engci:us-guide1 | 171406.0 | USD per year | Guide | 2026-12-16 |
-| engci:us-guide2 | Petroleum Engineer 5-8 years | 190709 | USD per year | Guide | 2026-12-16 |
-| engci:us-pay-5 | 5-8 years from engci:us-guide2 | 190709.0 | USD per year | Guide | 2026-12-16 |
-| engci:us-guide3 | Petroleum Engineer over 8 years | 227708 | USD per year | Guide | 2026-12-16 |
-| engci:us-pay-10 | over 8 years from engci:us-guide3 | 227708.0 | USD per year | Guide | 2026-12-16 |
 | engci:uk-p10 | Engineering professionals n.e.c. full time, p10 | 32464.7 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engci:uk-p25 | Engineering professionals n.e.c. full time, p25 | 40000.0 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engci:uk-median | Engineering professionals n.e.c. full time, median | 49152.6 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
@@ -127,38 +113,20 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engci:es-est-2-3 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engci:es-sub, engci:es-age2, engci:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engci:es-est-5 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engci:es-sub, engci:es-age2, engci:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engci:es-est-10 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engci:es-sub, engci:es-age2, engci:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engci:br-mean | Engenheiro Químico, Brazilian monthly mean | 12072.2 | BRL per month | BR | 2026-12-16 |
-| engci:br-pivot | US median benchmark in comparison group, used for ratios | 144910 | USD per year | BLS | 2026-12-16 |
-| engci:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engci:br-mean, elec:br-13, engci:us-lo, engci:us-med, engci:us-hi, engci:br-pivot | 88200.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engci:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engci:br-mean, elec:br-13, engci:us-lo, engci:us-med, engci:us-hi, engci:br-pivot | 122569.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engci:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engci:br-mean, elec:br-13, engci:us-lo, engci:us-med, engci:us-hi, engci:br-pivot | 156939.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engci:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engci:br-mean, elec:br-13, engci:us-lo, engci:us-med, engci:us-hi, engci:br-pivot | 215578.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engci:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engci:sa-band0 | petroleum engineer, Saudi Arabia, 0-1 years, self-report | 8101 | SAR per month | NG0 | 2026-12-16 |
-| engci:sa-pay-0 | Naukrigulf petroleum engineer monthly average for 0-1 years x 12 from engci:sa-band0 | 97212.0 | SAR per year | NG0 | 2026-12-16 |
-| engci:sa-band1 | petroleum engineer, Saudi Arabia, 1-3 years, self-report | 6951 | SAR per month | NG1 | 2026-12-16 |
-| engci:sa-pay-2-3 | Naukrigulf petroleum engineer monthly average for 1-3 years x 12 from engci:sa-band1 | 83412.0 | SAR per year | NG1 | 2026-12-16 |
-| engci:sa-band2 | petroleum engineer, Saudi Arabia, 3-6 years, self-report | 7333 | SAR per month | NG2 | 2026-12-16 |
-| engci:sa-pay-5 | Naukrigulf petroleum engineer monthly average for 3-6 years x 12 from engci:sa-band2 | 87996.0 | SAR per year | NG2 | 2026-12-16 |
-| engci:sa-band3 | petroleum engineer, Saudi Arabia, 9-12 years, self-report | 9829 | SAR per month | NG3 | 2026-12-16 |
-| engci:sa-pay-10 | Naukrigulf petroleum engineer monthly average for 9-12 years x 12 from engci:sa-band3 | 117948.0 | SAR per year | NG3 | 2026-12-16 |
-| engci:in-entry | chemical engineers entry, take-home monthly | [31172, 83227] | INR per month | WIin | 2026-12-16 |
-| engci:in-five | chemical engineers five, take-home monthly | [56765, 138873] | INR per month | WIin | 2026-12-16 |
-| engci:in-est-0 | chemical engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax from engci:in-entry, engci:in-model | 395664.0 to 1020324.0 | INR per year | WIin | 2026-12-16 |
-| engci:in-est-2-3 | chemical engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engci:in-entry, engci:in-five, engci:in-model | 549222.0 to 1354200.0 | INR per year | WIin | 2026-12-16 |
-| engci:in-est-5 | chemical engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engci:in-five, engci:in-model | 702780.0 to 1688076.0 | INR per year | WIin | 2026-12-16 |
-| engci:in-est-10 | chemical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engci:in-five, engci:in-model, engci:growth | 945153.0 to 2270255.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engci:pt-entry | chemical engineers entry, gross monthly | [1140, 1831] | EUR per month | WIpt | 2026-12-16 |
-| engci:pt-five | chemical engineers five, gross monthly | [1354, 2353] | EUR per month | WIpt | 2026-12-16 |
-| engci:pt-est-0 | chemical engineers, entry x 14 from engci:pt-entry, elec:pt-14 | 15960.0 to 25634.0 | EUR per year | WIpt | 2026-12-16 |
-| engci:pt-est-2-3 | chemical engineers, (entry + five-year) / 2 x 14 from engci:pt-entry, engci:pt-five, elec:pt-14 | 17458.0 to 29288.0 | EUR per year | WIpt | 2026-12-16 |
-| engci:pt-est-5 | chemical engineers, five-year x 14 from engci:pt-five, elec:pt-14 | 18956.0 to 32942.0 | EUR per year | WIpt | 2026-12-16 |
-| engci:pt-est-10 | chemical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engci:pt-five, elec:pt-14, engci:growth | 25493.0 to 44303.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engci:id-entry | chemical engineers entry, take-home monthly | [4866918, 10244868] | IDR per month | WIid | 2026-12-16 |
-| engci:id-five | chemical engineers five, take-home monthly | [6395201, 17606754] | IDR per month | WIid | 2026-12-16 |
-| engci:id-est-0 | chemical engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engci:id-entry, elec:id-jht, elec:id-jp | 60209295.0 to 126740635.0 | IDR per year | WIid | 2026-12-16 |
-| engci:id-est-2-3 | chemical engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engci:id-entry, engci:id-five, elec:id-jht, elec:id-jp | 69662592.0 to 172278074.0 | IDR per year | WIid | 2026-12-16 |
-| engci:id-est-5 | chemical engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engci:id-five, elec:id-jht, elec:id-jp | 79115889.0 to 217815513.0 | IDR per year | WIid | 2026-12-16 |
-| engci:id-est-10 | chemical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engci:id-five, elec:id-jht, elec:id-jp, engci:growth | 106401167.0 to 292935153.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engci:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
 | engci:alternative | Training route for Chemical engineer | The English Level 6 apprenticeship for a science industry process engineer takes about five years, split between the workplace and a training provider. | example | NCS | 2026-12-16 |
+| engci:pt-est-0 | Estimate, Portugal 0 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1373--1557 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engci:pt-est-2-3 | Estimate, Portugal 2--3 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1455--1739 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engci:pt-est-5 | Estimate, Portugal 5 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1560--1891 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engci:pt-est-10 | Estimate, Portugal 10 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1764--2261 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engci:in-est-0 | Estimate, India 0 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 763680 | INR a year | EP-IN-PG | 2026-12-27 |
+| engci:in-est-2-3 | Estimate, India 2--3 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 983240--1012740 | INR a year | EP-IN-PG | 2026-12-27 |
+| engci:in-est-5 | Estimate, India 5 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1074410 | INR a year | EP-IN-PG | 2026-12-27 |
+| engci:in-est-10 | Estimate, India 10 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1245540 | INR a year | EP-IN-PG | 2026-12-27 |
+| engci:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 6540000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engci:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 7080000--7620000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engci:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 8700000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engci:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 11430000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engci:us-est-0 | US distribution proxy, P10 from engci:us-lo, engci:us-med, engci:us-hi | 81440.0 | USD per year | BLS | 2026-12-27 |
+| engci:us-est-2-3 | US distribution proxy, (P10 + median) / 2 from engci:us-lo, engci:us-med, engci:us-hi | 113175.0 | USD per year | BLS | 2026-12-27 |
+| engci:us-est-5 | US distribution proxy, median from engci:us-lo, engci:us-med, engci:us-hi | 144910.0 | USD per year | BLS | 2026-12-27 |
+| engci:us-est-10 | US distribution proxy, (median + P90) / 2 from engci:us-lo, engci:us-med, engci:us-hi | 199055.0 | USD per year | BLS | 2026-12-27 |

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,32000,35000,year,,2026,E,base,finagui:fr-part mortadv:fr-est-near,"Advisers for private customers of banks in the Paris region, fixed pay by years of experience in a recruiter's guide; the last value is the lower end of an open band.","pay of bank advisers for private customers, the nearest post in the guide"
+fr,2-3,35000,40000,year,,2026,E,base,finagui:fr-part mortadv:fr-est-near,,"pay of bank advisers for private customers, the nearest post in the guide"
+fr,5,38000,44000,year,,2026,E,base,finagui:fr-part mortadv:fr-est-near,,"pay of bank advisers for private customers, the nearest post in the guide"
+fr,10,45000,45000,year,,2026,E,base,finagui:fr-part mortadv:fr-est-near,,"pay of bank advisers for private customers, the nearest post in the guide"
+nl,0,3000,3000,month,12,2026,E,base,mortadv:nl-shop mortadv:nl-est,"Range printed by one independent office, without bonus and holiday allowance.","the lowest value at entry, the highest after ten years, the steps of the bank agreement between"
+nl,2-3,3400,3600,month,12,2026,E,base,mortadv:nl-shop mortadv:nl-est,,"the lowest value at entry, the highest after ten years, the steps of the bank agreement between"
+nl,5,4000,4000,month,12,2026,E,base,mortadv:nl-shop mortadv:nl-est,,"the lowest value at entry, the highest after ten years, the steps of the bank agreement between"
+nl,10,5000,5000,month,12,2026,E,base,mortadv:nl-shop mortadv:nl-est,,"the lowest value at entry, the highest after ten years, the steps of the bank agreement between"
+es,0,21966.99,21966.99,year,,2026,A,base,finapay:es-access finapay:es-lev mortadv:es-calc,"Agreement of the banks: entry level, level 11, then level 8 for specialised commercial staff.",
+es,2-3,24417.80,26089.70,year,,2026,A,base,finapay:es-access finapay:es-lev mortadv:es-calc,,
+es,5,31883.52,34143.42,year,,2026,E,base,finapay:es-access finapay:es-lev mortadv:es-calc mortadv:es-est-near,,"level 8 of the agreement, assumed for specialised commercial staff"
+es,10,33540.47,35800.37,year,,2026,E,base,finapay:es-access finapay:es-lev mortadv:es-calc,,level 8 with the seniority supplements
+pt,0,1120.09,1120.09,month,14,2025,E,base,finapay:pt-lev mortadv:pt-calc mortadv:pt-est-near,"Agreement of several banks: client manager, level 6, then specialist, level 8.","grade of a client manager in the agreement of the banks, which does not name the adviser for home loans"
+pt,2-3,1120.09,1120.09,month,14,2025,E,base,finapay:pt-lev mortadv:pt-calc mortadv:pt-est-near,,"grade of a client manager in the agreement of the banks, which does not name the adviser for home loans"
+pt,5,1167.38,1167.38,month,14,2025,E,base,finapay:pt-lev mortadv:pt-calc mortadv:pt-est-near,,"grade of a client manager in the agreement of the banks, which does not name the adviser for home loans"
+pt,10,1368.29,1368.29,month,14,2025,E,base,finapay:pt-lev mortadv:pt-calc,,the move to specialist assumed after ten years
+br,0,3081.95,3081.95,month,13,2026,A,base,finapay:br-floor finabr:contas mortadv:br-est,"Office floor of the banks' agreement, then new contracts of account managers for persons and firms: lowest quarter, median, highest quarter.",
+br,2-3,5000,5000,month,13,2026,E,base,finapay:br-floor finabr:contas mortadv:br-est,,points of the distribution stand for years of experience
+br,5,6000,6000,month,13,2026,E,base,finapay:br-floor finabr:contas mortadv:br-est mortadv:br-med,,the national median stands for this number of years
+br,10,8500,8500,month,13,2026,E,base,finapay:br-floor finabr:contas mortadv:br-est,,points of the distribution stand for years of experience
+in,0,30000,32800,month,12,2026,S,base,mortadv:in-lic mortadv:in-est,"Gross pay of junior assistants at a housing finance company, with its yearly increment of up to a tenth of the basic pay.",
+in,2-3,32050,39420,month,12,2026,E,base,mortadv:in-lic mortadv:in-est,,basic pay growing by 5 to 10 \% a year
+in,5,35530,45010,month,12,2026,E,base,mortadv:in-lic mortadv:in-est,,basic pay growing by 5 to 10 \% a year
+in,10,42580,64680,month,12,2026,E,base,mortadv:in-lic mortadv:in-est,,basic pay growing by 5 to 10 \% a year
+id,0,6000000,6000000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,"Relationship officers at a private bank, a survey of bank pay, range without years.",range that a survey gives for relationship officers at a private bank
+id,2-3,6600000,6900000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,,range that a survey gives for relationship officers at a private bank
+id,5,7500000,7500000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,,range that a survey gives for relationship officers at a private bank
+id,10,9000000,9000000,month,12,2026,E,base,finagui:id-ro loanoff:id-gui,,range that a survey gives for relationship officers at a private bank
+sa,0,5867,5867,month,12,2025,E,total,finapay:sa-grad,Average pay of the largest staff group of one bank at five years.,the bank's average times the steps of grade 6 of the civil service
+sa,2-3,6457,6752,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+sa,5,7342,7342,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+sa,10,8817,8817,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+us,0,39430,39430,year,,2025,E,base,mortadv:us-pct,"National wages of loan officers: lowest tenth, lowest quarter, median, highest quarter.",national percentile placed on the years by this book
+us,2-3,52730,52730,year,,2025,E,base,mortadv:us-pct,,national percentile placed on the years by this book
+us,5,76690,76690,year,,2025,E,base,mortadv:us-pct,,national percentile placed on the years by this book
+us,10,104080,104080,year,,2025,E,base,mortadv:us-pct,,national percentile placed on the years by this book
+uk,0,27000,27000,year,,2026,G,base,mortadv:uk-pay finapay:uk-2422 mortadv:uk-est,"Careers service for starters and the experienced; between them finance and investment analysts and advisers, full-time.",
+uk,2-3,36888.9,36888.9,year,,2026,E,total,mortadv:uk-pay finapay:uk-2422 mortadv:uk-est,,the lowest quarter placed after two to three years
+uk,5,50578.1,50578.1,year,,2026,E,total,mortadv:uk-pay finapay:uk-2422 mortadv:uk-est mortadv:uk-med,,the national median stands for this number of years
+uk,10,70000,70000,year,,2026,G,base,mortadv:uk-pay finapay:uk-2422 mortadv:uk-est,,

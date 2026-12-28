@@ -1,0 +1,55 @@
+# Ledger: Media planner (Book 10, half A)
+
+Shared rows: `study-10a-pay.md` (bizapay), `study-10a-routes.md` (bizart), `study-minimum-wage.md`, `study-us-bls-9-14.md`.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-NCS-MP | National Careers Service (England), advertising media planner | https://nationalcareers.service.gov.uk/job-profiles/advertising-media-planner |
+| UK-NCS-MB | National Careers Service (England), advertising media buyer | https://nationalcareers.service.gov.uk/job-profiles/advertising-media-buyer |
+| UK-IPA-MP | Institute of Practitioners in Advertising, media planner | https://ipa.co.uk/knowledge/careers-in-advertising/the-right-role-for-you/strategic-planning/media-planner/ |
+| UK-PROSP-MP | Prospects (British graduate careers service), media planner | https://www.prospects.ac.uk/job-profiles/media-planner |
+| UK-RAJAR | RAJAR (British radio audience research), the process | https://www.rajar.co.uk/content.php?page=about_process |
+| UK-BARB | Barb Audiences, about us | https://www.barb.co.uk/about-us/ |
+| US-ONET-131161 | O*NET OnLine, 13-1161.00 Market Research Analysts and Marketing Specialists (updated 2026) | https://www.onetonline.org/link/details/13-1161.00 |
+| FR-RNCP41540 | France compétences, RNCP41540, BUT Information-Communication: Publicité, level 6 | https://www.francecompetences.fr/recherche/rncp/41540/ |
+| ES-UCM360 | Universidad Complutense de Madrid, leaflet of the master in media planning | https://www.ucm.es/eg/file/19-triptico-mfp-en-medios-360 |
+| IN-BECIL-438 | Broadcast Engineering Consultants India, vacancy notice 438, 11 March 2024 | https://becil.com/uploads/topics/17194907787113.pdf |
+| B10-SHARED | Rows of the shared ledgers named in the claim | the URLs are in those ledgers |
+
+## Rows
+
+| id | claim | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| medipla:uk-ncs | England, careers service, media planner: learns what clients want, studies the audience, draws up a plan of how, when and where to advertise, picks media and platforms, presents plans and costs, follows the campaign and reports to account managers, works with buyers and creative staff; office or the client's business | text | text | UK-NCS-MP | 2026-12-23 |
+| medipla:uk-ncs-w | England, the same: hours a week; pay of beginners; of experienced staff; evenings now and then | 37--40; 24000; 50000 | hours; GBP a year; GBP a year | UK-NCS-MP | 2026-12-23 |
+| medipla:uk-ncs-r | England, the same, routes: degree in advertising, statistics, media, business or psychology with two or three A levels; apprenticeship of level 3 up to two years; assistant in an agency; trainee schemes for graduates; some employers join planner and buyer | 2--3; 3; 2 | A levels; level; years | UK-NCS-MP | 2026-12-23 |
+| medipla:uk-ncs-n | England, the same, later: digital advertising or another speciality; senior planner or account manager; market research and data analysis | text | text | UK-NCS-MP | 2026-12-23 |
+| medipla:uk-buy | England, careers service, media buyer: finds space, negotiates prices and packages with media suppliers, uses software to bid for space and to watch its cost, manages the buying budget; pay of beginners; of experienced staff | 24000; 40000 | GBP a year | UK-NCS-MB | 2026-12-23 |
+| medipla:uk-ipa | United Kingdom, association of agencies, media planner: strategy of channels that follows from the communication strategy of the brand, often made with the creative agency; plans based on figures and on interviews; checks with buyers that a plan can be carried out; presents it, reports on the campaign and its effect; follows competitors, media research and new openings; works in media agencies, sometimes in creative agencies; in large agencies planning and buying are two departments; estimates the carbon of a plan with a calculator | text | text | UK-IPA-MP | 2026-12-23 |
+| medipla:uk-ipa-s | United Kingdom, the same, wanted: numerate, able to read many kinds of data, able to explain a complicated plan simply, organised, exact, good with spreadsheets | text | text | UK-IPA-MP | 2026-12-23 |
+| medipla:uk-ipa-r | United Kingdom, the same, routes: graduates of media agencies, larger ones hiring once a year; apprentices with A levels and no degree; many begin as junior planner and buyer in one and change departments; reports to a planning director or account director | 1 | time a year | UK-IPA-MP | 2026-12-23 |
+| medipla:uk-ipa-n | United Kingdom, the same, later: senior planner, media account director, planning director; or research on audiences; or strategic planning in another kind of agency | text | text | UK-IPA-MP | 2026-12-23 |
+| medipla:uk-pr | United Kingdom, graduate careers service, media planner: average pay of juniors; pay with three to five years; average of seniors; directors | 26000; 37000--46000; 55000; 100000 | GBP a year | UK-PROSP-MP | 2026-12-23 |
+| medipla:uk-pr-w | United Kingdom, the same: cinema, digital, outdoor, radio, press, television; hours beyond nine to five before deadlines; several projects at once; travel to clients, most at the beginning; jobs in London and other large cities | text | text | UK-PROSP-MP | 2026-12-23 |
+| medipla:uk-pr-e | United Kingdom, the same, employers: media agencies, agencies for new media, full-service agencies, specialists for posters or direct marketing, marketing departments of some large firms; planner and buyer joined in some small agencies | text | text | UK-PROSP-MP | 2026-12-23 |
+| medipla:uk-pr-t | United Kingdom, the same, training: mostly on the job; reading of audience figures for television, press, posters, radio and websites; foundation certificate for people with less than a year in the trade; open to all graduates, no postgraduate course asked | 1 | year | UK-PROSP-MP | 2026-12-23 |
+| medipla:uk-rajar | United Kingdom, radio audience survey: all year except Christmas and New Year, 50 weeks; diary of seven days filled in by one person of 15 or over in each chosen household; results every quarter | 50; 7; 15 | weeks; days; years of age | UK-RAJAR | 2026-12-23 |
+| medipla:uk-barb | United Kingdom: advertisers, agencies and media owners together own the surveys that supply audience numbers for each medium, among them those for television, radio, press and posters; the numbers are used for trading in advertising | text | text | UK-BARB | 2026-12-23 |
+| medipla:us-week | United States, market research analysts and marketing specialists: more than 40 hours a week; 40 hours; less | 32; 58; 11 | % of workers | US-ONET-131161 | 2026-12-23 |
+| medipla:us-ctx | United States, the same: time pressure every week; every month; sitting nearly all the time; e-mail every day; telephone every day | 60; 30; 75; 90; 40 | % of workers | US-ONET-131161 | 2026-12-23 |
+| medipla:us-ctx2 | United States, the same: exactness extremely important; very important; field highly competitive; moderately competitive; some freedom to set tasks; a lot | 45; 55; 15; 70; 55; 40 | % of workers | US-ONET-131161 | 2026-12-23 |
+| medipla:us-edu | United States, the same, education asked of a new hire: bachelor's degree; master's degree | 70; 30 | % of answers | US-ONET-131161 | 2026-12-23 |
+| medipla:fr-what | France, university title BUT in information and communication, branch advertising, level 6: posts at the end chargé de plan média, media buyer, assistant chef de publicité; after two or three years média planneur, chef de publicité, traffic manager; strategy of advertising is one of its fields, with the sale and use of space in a media agency | 6; 2--3 | level; years | FR-RNCP41540 | 2026-12-23 |
+| medipla:es-ucm | Spain, university master in media planning, Madrid: credits; October to June, evenings Monday to Thursday; modules on digital and older media, strategy, media plan, new ideas, evaluation, work; placements in agencies; own title of the university, not an official master | 60; 6 | credits; modules | ES-UCM360 | 2026-12-23 |
+| medipla:in-becil | India, state company, media planner and liaison officer for the Ministry of Rural Development, Delhi, 2024: postgraduate diploma in mass communication, three to five years in a media agency or public body with own responsibility for planning; draws up the yearly media plan with every division, picks media by the national system of consumer classes, checks how the plan is carried out; pay a month | 70000; 3--5 | INR a month; years | IN-BECIL-438 | 2026-12-23 |
+| medipla:nl-est | Estimate, Netherlands: beginner = scale 8 of the central government for communication staff (bizapay:nl-rijk-8), 3,333.81 a month times 12; then all marketing and public relations advisers (bizapay:nl-311-y), of whom this post is a junior one: lowest quarter; halfway to the median; median | 40006; 48807; 57008; 65208 | EUR a year | B10-SHARED | 2026-12-24 |
+| medipla:es-sal | Spain, agreement for advertising firms, level 5, media planner (bizapay:es-pub; bizapay:es-pub-jobs), at entry and after 2 to 3 years; then estimates on the national survey of 2022 for specialists in organisation and marketing (bizapay:es-ine26): lowest quarter; median | 22582.63; 27624.21; 40187.32 | EUR a year | B10-SHARED | 2026-12-23 |
+| medipla:pt-est | Estimate, Portugal, guide without years for account staff in agencies (bizapay:pt-ad-acc): least of the two cities; first third of the range; two thirds; most | 17000; 20700; 24300; 28000 | EUR a year | B10-SHARED | 2026-12-23 |
+| medipla:in-est | Estimate, India: entry on the marketing post of an incubation centre (markexe:in-iiml); 2 to 3 years on two media contracts of the same state company (sociman:in-becil; sociman:in-becil1); 5 years, the post of media planner; 10 years, from the post of media planner to the higher of the two media contracts | 360000--480000; 480000--960000; 840000; 840000--960000 | INR a year | B10-SHARED | 2026-12-23 |
+| medipla:id-est | Estimate, Indonesia, digital marketing staff (bizapay:id-kk-dm): 0--2; 3--5; over 5 years, lower half of the band | 4500000--7500000; 8000000--14000000; 15000000--22500000 | IDR a month | B10-SHARED | 2026-12-23 |
+| medipla:sa-est | Estimate, Saudi Arabia: lowest pay at which a Saudi counts for the quota in marketing (bizart:sa-mk22); guide for digital marketing specialists (bizapay:sa-zen-dms), least; median; most | 5500; 7000; 11000; 18000 | SAR a month | B10-SHARED | 2026-12-23 |
+| medipla:us-est | Estimate, United States: percentiles of marketing specialists, placed by bizapay:place (bizapay:us-131161) | 43390; 58350; 78760; 108310 | USD a year | B10-SHARED | 2026-12-23 |
+| medipla:uk-est | Estimate, United Kingdom, 2 to 3 years: from the average of juniors to the least with three to five years (medipla:uk-pr) | 26000--37000 | GBP a year | B10-SHARED | 2026-12-23 |
+| medipla:fr-est | France, cadres of advertising (bizapay:fr-375a): ages 23 to 26 at the first two points; 27 to 30; at 31 to 34 the open band above 50,000 is not printed: from its lower end to the median of all cadres, 54,000 (bizapay:fr-ap-m) | 35000--39999; 35000--39999; 40000--49999; 50000--54000 | EUR a year | B10-SHARED | 2026-12-24 |

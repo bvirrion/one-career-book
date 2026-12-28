@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,36739,36739,year,,2025,A,total,shipoff:fr-pay,"Agreement for officers of maritime transport, ocean trade: engineer in charge of a watch, then second engineer on larger ships.",
+fr,2-3,36739,40061,year,,2025,A,total,shipoff:fr-pay,,
+fr,5,41108,43748,year,,2025,A,total,shipoff:fr-pay,,
+fr,10,43748,45968,year,,2025,A,total,shipoff:fr-pay,,
+nl,0,2983,2983,month,12,2026,A,base,shipoff:nl-scale,"Agreement of the merchant navy: fourth engineer above 9,000 gross tonnage, third engineer after about three years, second engineer after about eight.",
+nl,2-3,3213,3326,month,12,2026,A,base,shipoff:nl-scale,,
+nl,5,3621,3621,month,12,2026,A,base,shipoff:nl-scale,,
+nl,10,4258,4596,month,12,2026,A,base,shipoff:nl-scale,,
+es,0,38988,38988,year,,2025,A,total,shipoff:es-calc shipoff:es-pay,"Agreement of a tug company, ships for salvage and the open sea: first engineer officer, the only rank below the chief engineer.",
+es,2-3,38988,38988,year,,2025,A,total,shipoff:es-calc shipoff:es-pay,,
+es,5,38988,38988,year,,2025,A,total,shipoff:es-calc shipoff:es-pay,,
+es,10,38988,38988,year,,2025,A,total,shipoff:es-calc shipoff:es-pay,,
+pt,0,1477.02,1477.02,month,14,2026,A,base,shipoff:pt-pay,"Agreement of a ferry line in Madeira: engineer in charge of a watch, second engineer.",
+pt,2-3,1477.02,1477.02,month,14,2026,A,base,shipoff:pt-pay,,
+pt,5,1477.02,1477.02,month,14,2026,A,base,shipoff:pt-pay,,
+pt,10,2248.49,2248.49,month,14,2026,A,base,shipoff:pt-pay,,
+br,0,6480,6480,month,12,2026,E,base,shipoff:br-est-0 shipoff:itf-pay,The agreements of shipping companies could not be read; these are the lowest amounts of the international scale.,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+br,2-3,6720,6720,month,12,2026,E,base,shipoff:br-est-2-3 shipoff:itf-pay,,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+br,5,6720,6720,month,12,2026,E,base,shipoff:br-est-5 shipoff:itf-pay,,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+br,10,8390,8390,month,12,2026,E,base,shipoff:br-est-10 shipoff:itf-pay,,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+in,0,120000,200000,month,8,2026,E,total,shipoff:in-est-0 deckoff:in-pay shipoff:itf-same deckha:uk-nlb,Guide of the shipping authority for deck officers of the same rank; eight months on board a year assumed.,published monthly pay times eight assumed months on board
+in,2-3,200000,350000,month,8,2026,E,total,shipoff:in-est-2-3 deckoff:in-pay shipoff:itf-same deckha:uk-nlb,,published monthly pay times eight assumed months on board
+in,5,200000,350000,month,8,2026,E,total,shipoff:in-est-5 deckoff:in-pay shipoff:itf-same deckha:uk-nlb,,published monthly pay times eight assumed months on board
+in,10,350000,550000,month,8,2026,E,total,shipoff:in-est-10 deckoff:in-pay shipoff:itf-same deckha:uk-nlb,,published monthly pay times eight assumed months on board
+id,0,19098000,19098000,month,12,2026,E,base,shipoff:id-est-0 shipoff:itf-pay,No published scale could be read; pay on domestic ships may be lower.,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+id,2-3,19806000,19806000,month,12,2026,E,base,shipoff:id-est-2-3 shipoff:itf-pay,,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+id,5,19806000,19806000,month,12,2026,E,base,shipoff:id-est-5 shipoff:itf-pay,,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+id,10,24733000,24733000,month,12,2026,E,base,shipoff:id-est-10 shipoff:itf-pay,,"international minimum for the rank (third, second, first engineer) at the official exchange rate, 12 months"
+sa,0,11320,11320,month,12,2026,E,total,shipoff:sa-est-0 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof shipoff:us-wage,No published pay could be read.,pay of Saudi professionals times the American ratio of ship engineers to professionals
+sa,2-3,12490,13080,month,12,2026,E,total,shipoff:sa-est-2-3 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof shipoff:us-wage,,pay of Saudi professionals times the American ratio of ship engineers to professionals
+sa,5,14250,14250,month,12,2026,E,total,shipoff:sa-est-5 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof shipoff:us-wage,,pay of Saudi professionals times the American ratio of ship engineers to professionals
+sa,10,17180,17180,month,12,2026,E,total,shipoff:sa-est-10 teach:sa-prof-wage scipay:sa-g8 teach:us-cps-prof shipoff:us-wage,,pay of Saudi professionals times the American ratio of ship engineers to professionals
+us,0,57870,57870,year,,2025,E,total,shipoff:us-est-0 shipoff:us-wage,"Ship engineers: lowest tenth, lowest quarter, median, highest quarter.","published percentile, median or mean of the occupation, placed on this year of experience by us"
+us,2-3,82130,82130,year,,2025,E,total,shipoff:us-est-2-3 shipoff:us-wage,,"published percentile, median or mean of the occupation, placed on this year of experience by us"
+us,5,109530,109530,year,,2025,E,total,shipoff:us-est-5 shipoff:us-wage,,"published percentile, median or mean of the occupation, placed on this year of experience by us"
+us,10,135760,135760,year,,2025,E,total,shipoff:us-est-10 shipoff:us-wage,,"published percentile, median or mean of the occupation, placed on this year of experience by us"
+uk,0,30000,30000,year,,2026,G,total,shipoff:uk-ncs,National guide; after five years the mean of all full-time ship officers.,
+uk,2-3,42580,42580,year,,2025,E,total,shipoff:uk-est-2-3 shipoff:uk-ncs shipoff:uk-ashe,,middle between the pay of beginners in the guide and the mean of ship officers
+uk,5,55167,55167,year,,2025,E,total,shipoff:uk-est-5 shipoff:uk-ashe,,"published percentile, median or mean of the occupation, placed on this year of experience by us"
+uk,10,80000,80000,year,,2026,G,total,shipoff:uk-ncs,,

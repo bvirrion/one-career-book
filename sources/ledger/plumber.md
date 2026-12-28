@@ -16,14 +16,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | SE-ST0303 | Skills England, apprenticeship standard ST0303 Plumbing and domestic heating technician, version 1.2 | https://skillsengland.education.gov.uk/apprenticeships/st0303-v1-2 |
 | HSE-GASSAFE | Health and Safety Executive (UK), ``Gas Safe Register'' | https://www.hse.gov.uk/gas/domestic/newschemecontract.htm |
 | HO-ASO | UK Home Office, Immigration Rules, Appendix Skilled Occupations, Table 1a, going rates based on median ASHE pay for 37.5 hours a week (additional codes, for applicants granted before 22 July 2025) | https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations |
-| WI-FR-PLUMB | WageIndicator Foundation, France, ``Plombiers et tuyauteurs'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-plombiers-et-tuyauteurs |
-| WI-ES-PLUMB | WageIndicator Foundation, Spain, ``Fontaneros e instaladores de tuberías'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/fontaneros-o-plomeros-e-instaladores-de-tuberias/ |
-| WI-PT-PLUMB | WageIndicator Foundation, Portugal, ``Canalizadores e instaladores de tubagens'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/canalizadores-e-instaladores-de-canos/ |
-| WI-IN-PLUMB | WageIndicator Foundation, India, ``Plumbers and pipe fitters'', job and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-plumbers-and-pipe-fitters/ |
-| WI-ID-PLUMB | WageIndicator Foundation, Indonesia, ``Pekerja Perpipaan'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-tukang-pipa-ledeng-dan-pemasang-pipa/ |
-| WI-US-PLUMB | WageIndicator Foundation, United States, ``Plumbers and pipe fitters'', job description and salary (figures labelled 2026) | https://wageindicator.org/en-us/work-in-usa/job-description-and-salary/plumbers-and-pipe-fitters |
-| WI-UK-PLUMB | WageIndicator Foundation, United Kingdom, ``Plumbers and pipe fitters'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/plumbers-and-pipe-fitters/ |
-| WI-BR-PLUMB | WageIndicator Foundation, Brazil, ``Canalizadores e instaladores de tubagens'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-encanadores-e-instaladores-de-tubulacoes/ |
 | BR-CCT-MA | Convenção coletiva de trabalho 2024/2025 (Ministry of Labour registration MA000147/2025, 11 June 2025) between SINICON (national heavy-construction employers' union) and the construction workers' union of Açailândia e Região, Maranhão; copy attached to a federal procurement file on gov.br | https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/maranhao/inexigibilidade-de-licitacao/pregao-eletronico-90001-2026/cct-edificacaoes-e-of-manute.pdf |
 | BLS-CFOI24 | US Bureau of Labor Statistics, Census of Fatal Occupational Injuries, chart: rate and number of fatal work injuries in selected occupations, 2024 | https://www.bls.gov/charts/census-of-fatal-occupational-injuries/rate-and-number-of-fatal-work-injuries-in-selected-occupations.htm |
 | BR-FIC13 | Ministério da Educação, Guia Pronatec de Cursos FIC, 3rd edition (Portaria MEC nº 899, 20 September 2013), copy hosted by the Instituto Federal Fluminense | https://portal2015.iff.edu.br/reitoria/arquivo/arquivos-2016/guia-pronatec-de-cursos-fic-3a-edicao-portaria-mec-899-2013.pdf |
@@ -36,6 +28,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | ONET-PLUMB-D | O*NET OnLine, 47-2152.00 Plumbers, Pipefitters, and Steamfitters, details report (work context) | https://www.onetonline.org/link/details/47-2152.00 |
 | ONET-SUPV | O*NET OnLine, 47-1011.00 First-Line Supervisors of Construction Trades and Extraction Workers, summary report (median wage 2025) | https://www.onetonline.org/link/summary/47-1011.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| BP-IN-MW | India, central minimum wages for construction (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -82,47 +78,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | plumb:uk-gas | Great Britain: a gas engineering business must be on the Gas Safe Register to do gas work lawfully (Gas Safety (Installation and Use) Regulations 1998) | rule | text | HSE-GASSAFE | 2026-12-11 |
 | plumb:uk-going | UK, SOC 5315 plumbers and heating and ventilating installers and repairers: going rate for a skilled-worker visa (Table 1a, based on median ASHE pay, with a floor of GBP 33,400; for applicants granted before 22 July 2025) | 38100 | GBP a year (37.5 h) | HO-ASO | 2026-12-11 |
 | plumb:br-cct-cat | Açailândia construction agreement: bombeiro hidráulico (plumber) is listed in the Oficial category | rule | text | BR-CCT-MA | 2026-12-11 |
-| plumb:fr-wi-start | WageIndicator, France, Plombiers et tuyauteurs: gross monthly pay at the start | 2,195--2,721 | EUR a month | WI-FR-PLUMB | 2026-12-11 |
-| plumb:fr-wi-5y | Same, after 5 years, 35-hour week | 2,333--2,970 | EUR a month | WI-FR-PLUMB | 2026-12-11 |
-| plumb:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-d-share = 0.507: 2,195 + 0.507 x 138; 2,721 + 0.507 x 249, rounded | 2,260--2,850 | EUR a month | WI-FR-PLUMB | 2026-12-11 |
-| plumb:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-d-r = 2,333 x 1.0298; 2,970 x 1.0298, rounded | 2,400--3,060 | EUR a month | WI-FR-PLUMB | 2026-12-11 |
-| plumb:es-wi-start | WageIndicator, Spain, Fontaneros e instaladores de tuberías: gross monthly pay at the start | 1,378--1,767 | EUR a month | WI-ES-PLUMB | 2026-12-11 |
-| plumb:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,445--1,870 | EUR a month | WI-ES-PLUMB | 2026-12-11 |
-| plumb:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-d-share = 0.507: 1,378 + 0.507 x 67; 1,767 + 0.507 x 103, rounded | 1,410--1,820 | EUR a month | WI-ES-PLUMB | 2026-12-11 |
-| plumb:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-d-r = 1,445 x 1.0298; 1,870 x 1.0298, rounded | 1,490--1,930 | EUR a month | WI-ES-PLUMB | 2026-12-11 |
-| plumb:pt-wi-start | WageIndicator, Portugal, Canalizadores e instaladores de tubagens: gross monthly pay at the start | 926--1,145 | EUR a month | WI-PT-PLUMB | 2026-12-11 |
-| plumb:pt-wi-5y | Same, after 5 years, 40-hour week | 942--1,175 | EUR a month | WI-PT-PLUMB | 2026-12-11 |
-| plumb:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-d-share = 0.507: 926 + 0.507 x 16; 1,145 + 0.507 x 30, rounded | 934--1,160 | EUR a month | WI-PT-PLUMB | 2026-12-11 |
-| plumb:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-d-r = 942 x 1.0298; 1,175 x 1.0298, rounded | 970--1,210 | EUR a month | WI-PT-PLUMB | 2026-12-11 |
-| plumb:in-wi-start | WageIndicator, India, Plumbers and pipe fitters: net monthly pay at the start | 21,182--64,663 | INR a month, net | WI-IN-PLUMB | 2026-12-11 |
-| plumb:in-wi-5y | Same, after 5 years, 48-hour week | 25,754--87,919 | INR a month | WI-IN-PLUMB | 2026-12-11 |
-| plumb:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 64,663 x 12 is below in-87a (no income tax); provident fund not added; rounded | 21,200--64,700 | INR a month | WI-IN-PLUMB | 2026-12-11 |
-| plumb:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 87,919 x 12 below in-87a; rounded | 25,800--87,900 | INR a month | WI-IN-PLUMB | 2026-12-11 |
-| plumb:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.507: 21,182 + 0.507 x 4,572; 64,663 + 0.507 x 23,256, rounded | 23,500--76,500 | INR a month | WI-IN-PLUMB | 2026-12-11 |
-| plumb:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-d-r = 25,754 x 1.0298; 87,919 x 1.0298, rounded | 26,500--90,500 | INR a month | WI-IN-PLUMB | 2026-12-11 |
-| plumb:id-wi-start | WageIndicator, Indonesia, Pekerja Perpipaan: net monthly pay at the start | 3,583,926--8,714,390 | IDR a month, net | WI-ID-PLUMB | 2026-12-11 |
-| plumb:id-wi-5y | Same, after 5 years, 40-hour week | 4,042,595--10,149,242 | IDR a month | WI-ID-PLUMB | 2026-12-11 |
-| plumb:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,583,926 -> 3,694,769; 8,714,390 -> 9,227,598; rounded | 3,690,000--9,230,000 | IDR a month | WI-ID-PLUMB | 2026-12-11 |
-| plumb:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,042,595 -> 4,167,624; 10,149,242 -> 10,944,198; rounded | 4,170,000--10,900,000 | IDR a month | WI-ID-PLUMB | 2026-12-11 |
-| plumb:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.507: 3,694,769 + 0.507 x 472,855; 9,227,598 + 0.507 x 1,716,600, rounded | 3,930,000--10,100,000 | IDR a month | WI-ID-PLUMB | 2026-12-11 |
-| plumb:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-d-r = 4,167,624 x 1.0298; 10,944,198 x 1.0298, rounded | 4,290,000--11,300,000 | IDR a month | WI-ID-PLUMB | 2026-12-11 |
-| plumb:us-wi-start | WageIndicator, United States, Plumbers and pipe fitters: gross monthly pay at the start | 2,924--5,471 | USD a month | WI-US-PLUMB | 2026-12-11 |
-| plumb:us-wi-5y | Same, after 5 years, 40-hour week | 3,018--6,184 | USD a month | WI-US-PLUMB | 2026-12-11 |
-| plumb:us-est-2-3 | Estimate, United States 2--3 years: us-wi-start + share x (us-wi-5y -- us-wi-start), share = nl-d-share = 0.507: 2,924 + 0.507 x 94; 5,471 + 0.507 x 713, rounded | 2,970--5,830 | USD a month | WI-US-PLUMB | 2026-12-11 |
-| plumb:us-est-10 | Estimate, United States 10 years: us-wi-5y x nl-d-r = 3,018 x 1.0298; 6,184 x 1.0298, rounded | 3,110--6,370 | USD a month | WI-US-PLUMB | 2026-12-11 |
-| plumb:uk-wi-start | WageIndicator, United Kingdom, Plumbers and pipe fitters: gross monthly pay at the start | 2,645--4,085 | GBP a month | WI-UK-PLUMB | 2026-12-11 |
-| plumb:uk-wi-5y | Same, after 5 years, 38-hour week | 2,700--4,121 | GBP a month | WI-UK-PLUMB | 2026-12-11 |
-| plumb:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-d-share = 0.507: 2,645 + 0.507 x 55; 4,085 + 0.507 x 36, rounded | 2,670--4,100 | GBP a month | WI-UK-PLUMB | 2026-12-11 |
-| plumb:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-d-r = 2,700 x 1.0298; 4,121 x 1.0298, rounded | 2,780--4,240 | GBP a month | WI-UK-PLUMB | 2026-12-11 |
-| plumb:br-wi-start | WageIndicator, Brazil, Canalizadores e instaladores de tubagens: net monthly pay at the start | 2,172--3,990 | BRL a month, net | WI-BR-PLUMB | 2026-12-11 |
-| plumb:br-wi-5y | Same, after 5 years, 44-hour week | 2,434--4,641 | BRL a month | WI-BR-PLUMB | 2026-12-11 |
-| plumb:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 1,749 x 2,434/2,172 = 1,960; (high ends) 2,422.2 x 4,641/3,990 = 2,817.4; rounded (2024 pay) | 1,960--2,820 | BRL a month | WI-BR-PLUMB | 2026-12-11 |
-| plumb:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.507: 1,749 + 0.507 x 211; 2,422.2 + 0.507 x 395.2, rounded | 1,860--2,620 | BRL a month | WI-BR-PLUMB | 2026-12-11 |
-| plumb:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-d-r = 1,960 x 1.0298; 2,817.4 x 1.0298, rounded | 2,020--2,900 | BRL a month | WI-BR-PLUMB | 2026-12-11 |
-| plumb:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-wi-start x 12)/us-allocc-mean = 3933 x 35,088/69770; 3933 x 65,652/69770, rounded | 1,980--3,700 | SAR a month | WI-US-PLUMB | 2026-12-11 |
-| plumb:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3 x 12)/us-allocc-mean = 3933 x 35,640/69770; 3933 x 69,960/69770, rounded | 2,010--3,940 | SAR a month | WI-US-PLUMB | 2026-12-11 |
-| plumb:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-wi-5y x 12)/us-allocc-mean = 3933 x 36,216/69770; 3933 x 74,208/69770, rounded | 2,040--4,180 | SAR a month | WI-US-PLUMB | 2026-12-11 |
-| plumb:sa-est-10 | Estimate, Saudi Arabia 10 years: sa-expat-wage x (us-est-10 x 12)/us-allocc-mean = 3933 x 37,320/69770; 3933 x 76,440/69770, rounded | 2,100--4,310 | SAR a month | WI-US-PLUMB | 2026-12-11 |
 | plumb:uk-ashe | UK, ASHE 2025 Table 14, SOC 2020 5315 Plumbers & heating and ventilating installers and repairers, full-time employee jobs: median gross annual pay (p10 24,494, 54 thousand jobs) | 38009 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
 | plumb:uk-ashe-age | UK, ASHE 2025 Table 20, SOC 2020 group 53, full-time median gross annual pay by age: 18-21 21,459, 22-29 32,182, 30-39 39,025, 40-49 39,150; all ages 35,837 (Table 14) | 21459--39025 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
 | plumb:uk-est-ashe | Estimate, UK: the occupation median (plumb:uk-ashe) times its group's age-band median over the all-ages median, read linearly between band midpoints (22-29 at age 26, 30-39 at 35) and held at the 22-29 value below 26; the 18-21 band, which counts apprentices, is left out; work as a qualified worker assumed to start at about 22, so entry is age 22, 2-3 years 24.5, 5 years 27, 10 years 32: entry 34,130, 2-3 years 34,130, 5 years 34,940, 10 years 38,970 | 34130--38970 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
@@ -189,3 +144,27 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | plumb:br-fic | Brazil, Guia Pronatec de Cursos FIC: Encanador Instalador Predial (building plumber), 200 hours, minimum schooling: early primary school not completed | 200 | hours | BR-FIC13 | 2026-12-11 |
 | plumb:br-fic2 | Brazil, Guia Pronatec de Cursos FIC: Instalador Hidráulico Residencial, 200 hours | 200 | hours | BR-FIC13 | 2026-12-11 |
 | plumb:us-fatal-lab | US fatal work injury rate, construction laborers, 2024 (334 deaths) | 15.8 | per 100,000 full-time equivalent workers | BLS-CFOI24 | 2026-12-11 |
+| plumb:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 940 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| plumb:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 949 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| plumb:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| plumb:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983--1,008 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| plumb:in-est-0 | Estimate, India 0 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 17,190--24,260 | INR a month | BP-IN-MW | 2026-12-27 |
+| plumb:in-est-2-3 | Estimate, India 2--3 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| plumb:in-est-5 | Estimate, India 5 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| plumb:in-est-10 | Estimate, India 10 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 24,260--28,890 | INR a month | BP-IN-MW | 2026-12-27 |
+| plumb:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| plumb:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| plumb:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| plumb:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| plumb:br-est-0 | Brazil, 0 years: junior level of the occupation encanador on the job board (brpay:encanador) | 1,857--2,291 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| plumb:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation encanador on the job board (brpay:encanador) | 2,291--3,815 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| plumb:br-est-5 | Brazil, 5 years: pleno level of the occupation encanador on the job board (brpay:encanador) | 2,291--3,815 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| plumb:br-est-10 | Brazil, 10 years: senior level of the occupation encanador on the job board (brpay:encanador) | 3,815--5,153 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| plumb:us-est-0 | Estimate, United States 0 years: the 10th percentile of annual wages, taken as entry pay (plumb:us-pay-p10, plumb:us-pay-p50) | 44,150 | USD a year | BLS-OOH-PLUMB | 2026-12-27 |
+| plumb:us-est-2-3 | Estimate, United States 2--3 years: halfway from the 10th percentile to the median (Dutch scale) (plumb:us-pay-p10, plumb:us-pay-p50, ststfi:nl-share) | 54,090 | USD a year | BLS-OOH-PLUMB | 2026-12-27 |
+| plumb:us-est-5 | Estimate, United States 5 years: the median annual wage (plumb:us-pay-p10, plumb:us-pay-p50) | 63,800 | USD a year | BLS-OOH-PLUMB | 2026-12-27 |
+| plumb:us-est-10 | Estimate, United States 10 years: the median times the Dutch 5-to-10-year rise (plumb:us-pay-p10, plumb:us-pay-p50, ststfi:nl-r) | 68,550 | USD a year | BLS-OOH-PLUMB | 2026-12-27 |
+| plumb:sa-est-0 | Estimate, Saudi Arabia 0 years: elec:sa-expat-wage x plumb:us-est-0 / elec:us-allocc-mean = 3933 x 44150 / 69770, three significant figures | 2,490 | SAR a month | BLS-OOH-PLUMB | 2026-12-27 |
+| plumb:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: elec:sa-expat-wage x plumb:us-est-2-3 / elec:us-allocc-mean = 3933 x 54090 / 69770, three significant figures | 3,050 | SAR a month | BLS-OOH-PLUMB | 2026-12-27 |
+| plumb:sa-est-5 | Estimate, Saudi Arabia 5 years: elec:sa-expat-wage x plumb:us-est-5 / elec:us-allocc-mean = 3933 x 63800 / 69770, three significant figures | 3,600 | SAR a month | BLS-OOH-PLUMB | 2026-12-27 |
+| plumb:sa-est-10 | Estimate, Saudi Arabia 10 years: elec:sa-expat-wage x plumb:us-est-10 / elec:us-allocc-mean = 3933 x 68550 / 69770, three significant figures | 3,860 | SAR a month | BLS-OOH-PLUMB | 2026-12-27 |

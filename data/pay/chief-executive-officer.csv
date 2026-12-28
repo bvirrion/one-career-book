@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,68000,68000,year,,2026,G,total,bizbpay:fr-ap-dg chieoffice:fr-place,"Survey of the French agency for managers, directors of companies of all sizes, by age, with bonus.",
+fr,2-3,68000,68000,year,,2026,G,total,bizbpay:fr-ap-dg chieoffice:fr-place,,
+fr,5,83000,83000,year,,2026,G,total,bizbpay:fr-ap-dg chieoffice:fr-place,,
+fr,10,83000,83000,year,,2026,G,total,bizbpay:fr-ap-dg chieoffice:fr-place,,
+nl,0,40.3,40.3,hour,2080,2025,E,base,chieoffice:nl-est-0 chieoffice:nl-0611 bizbpay:place ststfi:nl-bi-week,"Heads of public bodies, as no figure is printed for heads of companies; no holiday allowance added.","CBS 0611, lowest quarter, 40 x 52 hours"
+nl,2-3,46.5,46.5,hour,2080,2025,E,base,chieoffice:nl-est-2-3 chieoffice:nl-0611 bizbpay:place ststfi:nl-bi-week,,"CBS 0611, halfway from the lowest quarter to the median, 40 x 52 hours"
+nl,5,52.7,52.7,hour,2080,2025,E,base,chieoffice:nl-est-5 chieoffice:nl-0611 bizbpay:place ststfi:nl-bi-week,,"CBS 0611, median, 40 x 52 hours"
+nl,10,61.4,61.4,hour,2080,2025,E,base,chieoffice:nl-est-10 chieoffice:nl-0611 bizbpay:place ststfi:nl-bi-week,,"CBS 0611, highest quarter, 40 x 52 hours"
+es,0,63226,63226,year,,2022,O,base,bizbpay:es-dir-age chieoffice:es-place,"Official averages of directors and managers of all kinds by age, 2022: ages 45 to 54, then 55 and over.",
+es,2-3,63226,63226,year,,2022,O,base,bizbpay:es-dir-age chieoffice:es-place,,
+es,5,63226,63226,year,,2022,O,base,bizbpay:es-dir-age chieoffice:es-place,,
+es,10,61584,61584,year,,2022,O,base,bizbpay:es-dir-age chieoffice:es-place,,
+pt,0,4184.17,4184.17,month,14,2026,S,base,lawbpay:pt-dir,"Public service, director-general: one amount, whatever the years in the post.",
+pt,2-3,4184.17,4184.17,month,14,2026,S,base,lawbpay:pt-dir,,
+pt,5,4184.17,4184.17,month,14,2026,S,base,lawbpay:pt-dir,,
+pt,10,4184.17,4184.17,month,14,2026,S,base,lawbpay:pt-dir,,
+br,0,15000,18000,month,13,2026,G,base,bizbpay:br-em-dge bizbpay:place-em,"Job board's guide of 2026, general directors, by level.",
+br,2-3,18000,26500,month,13,2026,G,base,bizbpay:br-em-dge bizbpay:place-em,,
+br,5,18000,26500,month,13,2026,G,base,bizbpay:br-em-dge bizbpay:place-em,,
+br,10,26500,32000,month,13,2026,G,base,bizbpay:br-em-dge bizbpay:place-em,,
+in,0,318200,318200,month,12,2025,S,base,chieoffice:in-nsil chieoffice:in-pay indpay:in-ida,"State space company, scale of its chief executive: basic pay with the dearness allowance, 3 percent more a year.",
+in,2-3,337578,337578,month,12,2025,S,base,chieoffice:in-nsil chieoffice:in-pay indpay:in-ida,,
+in,5,368881,368881,month,12,2025,S,base,chieoffice:in-nsil chieoffice:in-pay indpay:in-ida,,
+in,10,427634,427634,month,12,2025,S,base,chieoffice:in-nsil chieoffice:in-pay indpay:in-ida,,
+id,0,30000000,70000000,month,12,2026,E,base,chieoffice:id-est-0 chieoff:id-size chieoffice:id-place,"Guide by size of company for heads of finance, the nearest post: small, then medium-sized companies.","guide for heads of finance, small companies"
+id,2-3,70000000,120000000,month,12,2026,E,base,chieoffice:id-est-2-3 chieoff:id-size chieoffice:id-place,,"guide for heads of finance, medium-sized companies"
+id,5,70000000,120000000,month,12,2026,E,base,chieoffice:id-est-5 chieoff:id-size chieoffice:id-place,,"guide for heads of finance, medium-sized companies"
+id,10,70000000,120000000,month,12,2026,E,base,chieoffice:id-est-10 chieoff:id-size chieoffice:id-place,,"guide for heads of finance, medium-sized companies"
+sa,0,35000,35000,month,12,2025,E,base,chieoffice:sa-est-0 bizbpay:sa-zen-cfo chieoffice:sa-place,"Guide of an HR software firm for chief financial officers, the only head of a company it names.","ZenHR guide, chief financial officers, minimum"
+sa,2-3,45000,45000,month,12,2025,E,base,chieoffice:sa-est-2-3 bizbpay:sa-zen-cfo chieoffice:sa-place,,"ZenHR guide, half way from minimum to median"
+sa,5,55000,55000,month,12,2025,E,base,chieoffice:sa-est-5 bizbpay:sa-zen-cfo chieoffice:sa-place,,"ZenHR guide, median"
+sa,10,85000,85000,month,12,2025,E,base,chieoffice:sa-est-10 bizbpay:sa-zen-cfo chieoffice:sa-place,,"ZenHR guide, maximum"
+us,0,75700,75700,year,,2025,E,base,chieoffice:us-est-0 bizbpay:us-onw-ce bizbpay:place,Chief executives of all kinds.,"national wages, lowest tenth"
+us,2-3,129540,129540,year,,2025,E,base,chieoffice:us-est-2-3 bizbpay:us-onw-ce bizbpay:place,,"national wages, lowest quarter"
+us,5,213990,213990,year,,2025,E,base,chieoffice:us-est-5 bizbpay:us-onw-ce bizbpay:place,,"national wages, median"
+us,10,356200,356200,year,,2025,E,base,chieoffice:us-est-10 bizbpay:us-onw-ce bizbpay:place,,"national wages, highest quarter"
+uk,0,42577,42577,year,,2025,E,base,chieoffice:uk-est-0 bizbpay:uk-ashe-1111 bizbpay:place,"Chief executives and senior officials, organisations of all sizes.","ASHE SOC 1111, full-time, lowest tenth"
+uk,2-3,64640,64640,year,,2025,E,base,chieoffice:uk-est-2-3 bizbpay:uk-ashe-1111 bizbpay:place,,"ASHE SOC 1111, full-time, lowest quarter"
+uk,5,100598,100598,year,,2025,E,base,chieoffice:uk-est-5 bizbpay:uk-ashe-1111 bizbpay:place,,"ASHE SOC 1111, full-time, median"
+uk,10,154554,154554,year,,2025,E,base,chieoffice:uk-est-10 bizbpay:uk-ashe-1111 bizbpay:place,,"ASHE SOC 1111, full-time, highest quarter"

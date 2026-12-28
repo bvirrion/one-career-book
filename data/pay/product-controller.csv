@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,45000,55000,year,,2026,G,base,prodcon:fr-guide,"Recruiter's guide, Paris region, fixed pay of financial controllers in the support functions of banks.",
+fr,2-3,55000,65000,year,,2026,G,base,prodcon:fr-guide,,
+fr,5,60000,80000,year,,2026,G,base,prodcon:fr-guide,,
+fr,10,80000,90000,year,,2026,G,base,prodcon:fr-guide,,
+nl,0,60944,60944,year,,2025,E,base,prodcon:nl-est-0 prodcon:nl-cbs,"Hourly pay of employed accountants, times 2,080 hours; quartiles stand for years.",lower quartile
+nl,2-3,69992,69992,year,,2025,E,base,prodcon:nl-est-2-3 prodcon:nl-cbs,,half way from the lower quartile to the median
+nl,5,79040,79040,year,,2025,E,base,prodcon:nl-est-5 prodcon:nl-cbs,,median
+nl,10,88816,88816,year,,2025,E,base,prodcon:nl-est-10 prodcon:nl-cbs,,half way from the median to the upper quartile
+es,0,30000,45000,year,,2026,E,base,prodcon:es-guide prodcon:es-est-near,"Recruiter's guide, market risk control in banks, the nearest control job in the guide: junior band, then senior band from five years; bonus left out.","pay of market risk control staff, the nearest control job in the guide"
+es,2-3,30000,45000,year,,2026,E,base,prodcon:es-guide prodcon:es-est-near,,"pay of market risk control staff, the nearest control job in the guide"
+es,5,45000,70000,year,,2026,E,base,prodcon:es-guide prodcon:es-est-near,,"pay of market risk control staff, the nearest control job in the guide"
+es,10,45000,70000,year,,2026,E,base,prodcon:es-guide prodcon:es-est-near,,"pay of market risk control staff, the nearest control job in the guide"
+pt,0,26000,28000,year,,2026,E,base,prodcon:pt-est-0 prodcon:pt-guide,"Recruiter's guide: financial controllers, Porto and Lisbon.",lower end of the band
+pt,2-3,31500,34750,year,,2026,E,base,prodcon:pt-est-2-3 prodcon:pt-guide,,a quarter of the way up the band
+pt,5,37000,41500,year,,2026,E,base,prodcon:pt-est-5 prodcon:pt-guide,,middle of the band
+pt,10,48000,55000,year,,2026,E,base,prodcon:pt-est-10 prodcon:pt-guide,,upper end of the band
+br,0,3496.37,3496.37,month,13,2026,E,base,prodcon:br-est-0 prodcon:br-catho,Averages of a job board for analysts and controllers in finance; 13 payments.,average of the title analista financeiro
+br,2-3,4024.13,4024.13,month,13,2026,E,base,prodcon:br-est-2-3 prodcon:br-catho,,average of the title analista contábil
+br,5,4649.67,4649.67,month,13,2026,E,base,prodcon:br-est-5 prodcon:br-catho,,average of the title analista de controladoria
+br,10,6164.21,6164.21,month,13,2026,E,base,prodcon:br-est-10 prodcon:br-catho,,average of the title controller
+in,0,970800,970800,year,,2026,E,base,prodcon:in-est-0 finmeth:in-off-y finapay:in-po finins:in-gic,Officers of public banks at the start; at ten years the lowest pay of an assistant vice-president in product control.,"officer of a public bank at the start, with allowances, twelve months"
+in,2-3,1178000,1178000,year,,2026,E,base,prodcon:in-est-2-3 prodcon:in-guide finmeth:in-off-y finapay:in-po finins:in-gic,,a quarter of the way from the start to the ten-year figure
+in,5,1385000,1385000,year,,2026,E,base,prodcon:in-est-5 prodcon:in-guide finmeth:in-off-y finapay:in-po finins:in-gic,,half way from the start to the ten-year figure
+in,10,1800000,1800000,year,,2026,E,base,prodcon:in-est-10 prodcon:in-guide,,"lowest pay of the grade of assistant vice-president, placed at ten years by this book"
+id,0,5729876,6500000,month,12,2026,E,base,prodcon:id-est-0 finbpay:id-kk-akt minw:id-ump,"Pay guide of 2026 for accountants by years of work, the nearest job in it.",band of the guide raised to the legal minimum of Jakarta
+id,2-3,7000000,12000000,month,12,2026,E,base,finbpay:id-kk-akt prodcon:id-est-near,,"pay of accountants, the nearest job in the guide"
+id,5,7000000,12000000,month,12,2026,E,base,finbpay:id-kk-akt prodcon:id-est-near,,"pay of accountants, the nearest job in the guide"
+id,10,13000000,25000000,month,12,2026,E,base,finbpay:id-kk-akt prodcon:id-est-near,,"pay of accountants, the nearest job in the guide"
+sa,0,14100,14100,month,12,2025,E,total,prodcon:sa-est-0 finapay:sa-ctrl,"Average pay of the control staff of one bank, spread over the years with the steps of the civil service.",civil-service steps applied to the average of control staff: start
+sa,2-3,15560,16290,month,12,2025,E,total,prodcon:sa-est-2-3 finapay:sa-ctrl,,"the same, two to three years"
+sa,5,17740,17740,month,12,2025,E,total,prodcon:sa-est-5 finapay:sa-ctrl,,"the same, five years"
+sa,10,21400,21400,month,12,2025,E,total,prodcon:sa-est-10 finapay:sa-ctrl,,average pay of staff in control functions of one bank
+us,0,63720,63720,year,,2025,E,base,prodcon:us-est-0 prodcon:us-onet,National wages of financial and investment analysts; the statistics give shares of the group and no years.,"lowest tenth of the national wages, placed on the years by this book"
+us,2-3,79290,79290,year,,2025,E,base,prodcon:us-est-2-3 prodcon:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,102740,102740,year,,2025,E,base,prodcon:us-est-5 prodcon:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,133340,133340,year,,2025,E,base,prodcon:us-est-10 prodcon:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,50000,55000,year,,2026,G,base,prodcon:uk-mm,"Recruiter's guide for London, product control analysts in banks; the first band covers the first three years; the band after more than five years stands at five and at ten years.",
+uk,2-3,50000,55000,year,,2026,G,base,prodcon:uk-mm,,
+uk,5,65000,70000,year,,2026,G,base,prodcon:uk-mm,,
+uk,10,65000,70000,year,,2026,G,base,prodcon:uk-mm,,

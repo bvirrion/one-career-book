@@ -1,0 +1,84 @@
+# Ledger --- loss adjuster (prefix `lossadj`), Book 9, half B, no. 31, written 2026-12-23
+
+The expert who inspects large or disputed damage for insurers, finds the cause and calculates the amount. Claims handlers, who manage the file inside the insurer, are career 30; appraisers of damaged cars are treated as a branch. Years count from the first post as an adjuster or assistant. Shared rows: study-9b-insurance.md (`finins`), study-9b-onet2.md (`finons`), study-9b-pay.md (`finbpay`), study-us-bls-9-14.md (`bls`), study-science-degrees.md (`scideg`), software developer (`dev`).
+Codes (not printed): O*NET-SOC 13-1031.00, 13-1032.00; ISCO-08 3315; SOC 2020 3541; ROME C1106; CBO 3517-30.
+Not read or not used: policyholder.gov.in, irdai.gov.in, rulebook.sama.gov.sa (closed to automated readers), ia.gov.sa (401), pbpartners.com, hfw.com, welcometothejungle.com (403), insuranceinstituteofindia.com (404), candidat.francetravail.fr offers 5734236, 5489125, 5149845 (404), onisep.fr, salario.com.br, jooble.org (terms). The recruiters' guides for France and Spain behind a form are not used.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, gross annual pay by PCS-ESE and age, via data/derived/fr_insee_bts2023.csv | data/derived/PAY_DATA.md |
+| NL-RSP | Randstad Professional, vacancy, schade-expert brand & varia | https://www.randstad.nl/vacatures/9220702/schade-expert-brand-%26-varia |
+| ES-MP-SEN | Michael Page (recruiter), vacancy, perito senior daños materiales, Madrid, November 2026 | https://www.michaelpage.es/job-detail/perito-senior-danos-materiales-madrid-broker-de-seguros/ref/jn-112026-7140812 |
+| BR-CAGED | Numerando, wages of new formal contracts by occupation, October 2026, from the register Novo CAGED of the Ministry of Labour (page of each occupation: /salarios/<occupation>) | https://numerando.com.br/salarios |
+| ID-KK-BANK | KantorKu, gaji banker | https://kantorku.id/blog/gaji-banker/ |
+| SA-WDEF | Wdeftksa (job board), pay in the insurance sector in Saudi Arabia 2026, 20 July 2026 | https://www.wdeftksa.com/sa/blog/insurance-sector-salaries-saudi |
+| BLS-CLAIMS-ADJUSTERS-APPRAISERS-EXAMINERS-AND-INVESTIGATORS | U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, ``claims adjusters appraisers examiners and investigators'' (pay May 2025, jobs 2025) | https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm |
+| UK-PROS-LA | Prospects (United Kingdom), chartered loss adjuster | https://www.prospects.ac.uk/job-profiles/chartered-loss-adjuster |
+| UK-NCS-LA | National Careers Service (United Kingdom), insurance loss adjuster | https://nationalcareers.service.gov.uk/job-profiles/insurance-loss-adjuster |
+| UK-TJ-LA | targetjobs (United Kingdom), insurance loss adjuster, job description | https://targetjobs.co.uk/careers-advice/job-descriptions/insurance-loss-adjuster-job-description |
+| UK-CILA | Chartered Institute of Loss Adjusters, careers | https://cila.co.uk/membership/careers/ |
+| NL-NIV-F | NIVRE, frequently asked questions | https://nivre.nl/over-het-nivre/veelgestelde-vragen/ |
+| NL-NIV-B | NIVRE (Netherlands, register of damage experts), basic course | https://nivre.nl/nivre-basisopleiding/ |
+| NL-NIV-BR | NIVRE, branch fire | https://nivre.nl/branche/brand/ |
+| NL-YC | YoungCapital (recruiter), vacancy, traineeship schade-expert, Rotterdam | https://www.youngcapital.nl/vacatures/9596763-begin-deze-traineeship-als-schade-expert-in-rotterdam |
+| FR-MP-EEA | Michael Page (recruiter), vacancy, expert assurance confirmé certifié EEA, Toulouse, October 2026 | https://www.michaelpage.fr/job-detail/expert-assurance-confirm%C3%A9certifi%C3%A9-eea-hf/ref/jn-102026-7131524 |
+| ES-MP-JUN | Michael Page (recruiter), vacancy, perito riesgos diversos (junior), Elche, Alicante and Denia, October 2026 | https://www.michaelpage.es/job-detail/perito-riesgos-diversos-junior-elche-alicante-y-denia/ref/jn-102026-7126643 |
+| IN-TAXG | Insurance authority of India, regulations on surveyors and loss assessors, amendment of 2020 (copy of the institute of surveyors) | https://iiisla.co.in/downloads/Survey_Regulation_2020.pdf |
+| US-ONET-LW | O*NET OnLine, national wages by occupation, wage data of 2025 (pages of 11-9013, 45-2091, 45-1011, 45-3031, 45-4022, 45-4021, 45-4011, 37-3011, 37-3013, 37-1012, 19-1032, 19-1013, 19-1011, 19-4012, 39-2021, 39-2011, 53-5021) (shared key) | https://www.onetonline.org/link/localwages/11-9013.00 |
+| IN-GICRE | General Insurance Corporation of India, advertisement of December 2024 (shared key) | sources/ledger/study-9b-insurance.md |
+| ES-MP-CLA | Michael Page (recruiter), vacancy, tramitador/a de siniestros senior, Madrid, November 2026 | https://www.michaelpage.es/job-detail/tramitador-siniestros-senior/ref/jn-112026-7154242 |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| lossadj:uk-what | United Kingdom: loss adjusters investigate large, complex or disputed claims, establish what happened, whether the policy covers it and how large the loss is, and recommend a settlement; impartial, usually instructed by the insurer, sometimes by the policyholder | list | text | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-kinds | United Kingdom, fields: aviation, interruption of business, construction, engineering and energy, cyber, fraud, liability, marine, property, subsidence of the ground | 9 | fields | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-tasks | United Kingdom, tasks: visit the place or review evidence at a distance; interview policyholders and others; photographs, camera recordings, police reports; commission surveyors, engineers, forensic investigators; check the policy; measures against further damage, salvage, repairs; negotiate; reports with estimated losses and recommendations; evidence in court | list | text | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-pay | United Kingdom, pay a year, from data of the Chartered Institute of Loss Adjusters: trainees 25,000--35,000; experienced 40,000--60,000; complex and major claims 60,000--90,000; management 65,000 to over 100,000; often a company car | 25000--35000; 40000--60000; 60000--90000; 65000--100000 | GBP a year | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-hours | United Kingdom: office hours, now and then calls in the evening or at the weekend after emergencies; time split between home, office and visits | list | text | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-way | United Kingdom: no special degree needed; useful are construction, engineering, surveying, law, finance, business; graduate programmes with at least a lower second class degree; or from claims handling or as an assistant; often a second career after engineering, accountancy, law or surveying | list | text | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-bi | United Kingdom: interruption of business, financial losses when activities are disrupted; the adjuster assesses them and recommends ways to reduce the risk of future losses | list | text | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-cila | United Kingdom: certificate, diploma and advanced diploma of the Chartered Institute of Loss Adjusters; chartered title with associate membership, further assessment and experience; not needed for entry | list | text | UK-PROS-LA | 2026-12-23 |
+| lossadj:uk-app | United Kingdom: apprenticeships of one to three years; five GCSEs at grades 9 to 4 for level 3; or from claims handler or assistant; protective clothing at some places, emotionally demanding, frequent travel | 1--3; 5 | years; GCSEs | UK-NCS-LA | 2026-12-23 |
+| lossadj:uk-tj | United Kingdom: about 40 hours a week between office and visits, some evenings and weekends; called when a claim passes a certain value, when many claims arrive at once or when a claim seems doubtful; loss assessors do similar work for the claimant; most work for specialised firms, experienced ones can be self-employed | 40 | hours | UK-TJ-LA | 2026-12-23 |
+| lossadj:uk-second | United Kingdom: after police, ambulance and fire brigade the loss adjuster is often the next to arrive; most insurers have a list of adjusting firms, some have their own team; work with firms for drying, restoration and construction | list | text | UK-CILA | 2026-12-23 |
+| lossadj:nl-reg | Netherlands: outside the basic course of the register NIVRE there is no school for damage experts, so firms train their staff themselves; for the certificate a basic course, a central examination and a technical course; most registered experts work for expert firms | list | text | NL-NIV-F | 2026-12-23 |
+| lossadj:nl-course | Netherlands, basic course: insurance and practice, written reports, conversation, investigation, integrity; the central examination is an assessment by an independent office; candidates register first | list | text | NL-NIV-B | 2026-12-23 |
+| lossadj:nl-contra | Netherlands: a client may choose a second expert of their own, the counter-expert, in the branches fire and motor vehicles | list | text | NL-NIV-F | 2026-12-23 |
+| lossadj:nl-fire | Netherlands, branch fire: also water, burglary, theft of contents and vandalism, for firms and private persons | list | text | NL-NIV-BR | 2026-12-23 |
+| lossadj:nl-yc | Netherlands, Rotterdam, trainee damage expert: 3,200 to 5,000 a month for 40 hours; higher vocational degree and Wft Basis; two more Wft diplomas at the start; up to three days a week at home | 3200--5000 | EUR a month | NL-YC | 2026-12-23 |
+| lossadj:nl-rsp | Netherlands, damage expert for fire and general claims at a recruiter: 4,500 to 5,000 a month for 36 hours; at least 3 years as an expert, registered with NIVRE or a candidate; 25 days of leave | 4500--5000; 36; 3; 25 | EUR a month; hours; years; days | NL-RSP | 2026-12-23 |
+| lossadj:fr-eea | France, region Occitanie, confirmed insurance expert: 90,000 to 120,000 a year; at least 8 years; the certificate EEA (European expert in insurance) is compulsory; causes, responsibilities, estimates, reports; company car, regular journeys | 90000--120000; 8 | EUR a year; years | FR-MP-EEA | 2026-12-23 |
+| lossadj:es-jun | Spain, province of Alicante, junior damage expert at an expert firm, self-employed under a commercial contract: 27,000 to 33,000 a year; degree in engineering, architecture or building, or a technical vocational diploma; homes, buildings, building works; driving licence; training beside experienced experts | 27000--33000 | EUR a year | ES-MP-JUN | 2026-12-23 |
+| lossadj:es-sen | Spain, Madrid, senior expert for damage to property at a broker: 60,000 to 80,000 a year; civil engineer with 4 to 6 years in building or infrastructure; roads, tunnels, dams, ports, energy plants; causes such as floods, design errors, moving ground; delay of the works; negotiates with the experts of the insurers; journeys at home and abroad | 60000--80000; 4--6 | EUR a year; years | ES-MP-SEN | 2026-12-23 |
+| lossadj:in-lic | India, surveyor and loss assessor: licence of the insurance authority, renewed for three years at a time; membership of the institute of surveyors; examination of the Insurance Institute of India; practical training, all within three years; degree or three-year diploma in engineering, or accountancy, naval architecture, agriculture and other approved subjects; licence for fire, engineering, marine cargo, marine hull, loss of profit, motor, crop and miscellaneous | 3; 8 | years; classes | IN-TAXG | 2026-12-23 |
+| lossadj:id-guide | Indonesia, pay guide 2026 for bank staff in credit, operations and analysis 6 to 12 million a month, assistant managers 11 to 15 million | 6000000--12000000; 11000000--15000000 | IDR a month | ID-KK-BANK | 2026-12-23 |
+| lossadj:fr-insee | France, Professions intermédiaires techniques et commerciales des assurances (PCS 467C), full-time jobs held all year, 2023, band of the median gross pay a year: ages 19--22 26000--27999; ages 23--26 35000--39999; ages 27--30 35000--39999; ages 31--34 35000--39999; ages 35--38 40000--49999; ages 39--42 40000--49999; ages 43--46 40000--49999; ages 47--50 40000--49999 | see quantity | EUR a year | INSEE-BTS2023 | 2026-12-23 |
+| lossadj:nl-est-10 | Estimate, Netherlands, 10 years: upper end of the offer for experts with three years or more (lossadj:nl-yc lossadj:nl-rsp) | 60000 | EUR a year | NL-RSP | 2026-12-23 |
+| lossadj:es-est-2-3 | Estimate, Spain, 2 to 3 years: upper end of the junior offer (lossadj:es-jun lossadj:es-sen) | 33000 | EUR a year | ES-MP-SEN | 2026-12-23 |
+| lossadj:es-est-10 | Estimate, Spain, 10 years: upper end of the pay of senior claims handlers after five years (claihan:es-sen) | 42000 | EUR a year | ES-MP-SEN | 2026-12-24 |
+| lossadj:br-est-0 | Estimate, Brazil, 0 years: lowest tenth of the new contracts (finbpay:br-cg-inspetor-de-sinistros bizapay:num-place) | 1725 | BRL a month | BR-CAGED | 2026-12-23 |
+| lossadj:br-est-2-3 | Estimate, Brazil, 2 to 3 years: lowest quarter (finbpay:br-cg-inspetor-de-sinistros bizapay:num-place) | 2100 | BRL a month | BR-CAGED | 2026-12-23 |
+| lossadj:br-est-5 | Estimate, Brazil, 5 years: median (finbpay:br-cg-inspetor-de-sinistros bizapay:num-place) | 2295 | BRL a month | BR-CAGED | 2026-12-23 |
+| lossadj:br-est-10 | Estimate, Brazil, 10 years: highest quarter (finbpay:br-cg-inspetor-de-sinistros bizapay:num-place) | 2522 | BRL a month | BR-CAGED | 2026-12-23 |
+| lossadj:id-est-0 | Estimate, Indonesia, 0 years: lower end of the pay of bank staff in credit and analysis (lossadj:id-guide) | 6000000 | IDR a month | ID-KK-BANK | 2026-12-23 |
+| lossadj:id-est-2-3 | Estimate, Indonesia, 2 to 3 years: whole band of bank staff in credit and analysis (lossadj:id-guide) | 6000000--12000000 | IDR a month | ID-KK-BANK | 2026-12-23 |
+| lossadj:id-est-5 | Estimate, Indonesia, 5 years: upper end of the same band (lossadj:id-guide) | 12000000 | IDR a month | ID-KK-BANK | 2026-12-23 |
+| lossadj:id-est-10 | Estimate, Indonesia, 10 years: band of assistant managers (lossadj:id-guide) | 11000000--15000000 | IDR a month | ID-KK-BANK | 2026-12-23 |
+| lossadj:sa-est-2-3 | Estimate, Saudi Arabia, 2 to 3 years: half way from the upper end of the entry pay to the average (finins:sa-pay) | 8750 | SAR a month | SA-WDEF | 2026-12-23 |
+| lossadj:sa-est-5 | Estimate, Saudi Arabia, 5 years: average pay of accident surveyors (finins:sa-pay) | 9500 | SAR a month | SA-WDEF | 2026-12-23 |
+| lossadj:sa-est-10 | Estimate, Saudi Arabia, 10 years: half way between the average and the highest pay of the job board (finins:sa-pay) | 11250 | SAR a month | SA-WDEF | 2026-12-24 |
+| lossadj:us-est-0 | Estimate, United States, 0 years: lowest tenth of the national wages, placed on the years by this book (lossadj:us-onet) | 48850 | USD a year | US-ONET-LW | 2026-12-24 |
+| lossadj:us-est-2-3 | Estimate, United States, 2 to 3 years: lowest quarter of the national wages, placed on the years by this book (lossadj:us-onet) | 61160 | USD a year | US-ONET-LW | 2026-12-24 |
+| lossadj:us-est-5 | Estimate, United States, 5 years: median of the national wages, placed on the years by this book (lossadj:us-onet) | 78000 | USD a year | US-ONET-LW | 2026-12-24 |
+| lossadj:us-est-10 | Estimate, United States, 10 years: point where the highest quarter begins of the national wages, placed on the years by this book (lossadj:us-onet) | 98030 | USD a year | US-ONET-LW | 2026-12-24 |
+| lossadj:uk-est-2-3 | Estimate, United Kingdom, 2 to 3 years: upper end of the trainee pay (lossadj:uk-pay) | 35000 | GBP a year | UK-PROS-LA | 2026-12-23 |
+| lossadj:us-onet | United States 2025, claims adjusters, examiners and investigators (O*NET page 13-1031.00), yearly wages: lowest tenth; lowest quarter; median; highest quarter | 48850; 61160; 78000; 98030 | USD a year | US-ONET-LW | 2026-12-24 |
+| lossadj:in-est-0 | Estimate, India, 0 years: officers of the state reinsurer, with the allowances that it prints for the start, at the start (finmeth:in-gic-y finins:in-gic) | 85000 | INR a month | IN-GICRE | 2026-12-24 |
+| lossadj:in-est-2-3 | Estimate, India, 2 to 3 years: officers of the state reinsurer, with the allowances that it prints for the start, after two and three years (finmeth:in-gic-y finins:in-gic) | 93300--97500 | INR a month | IN-GICRE | 2026-12-24 |
+| lossadj:in-est-5 | Estimate, India, 5 years: officers of the state reinsurer, with the allowances that it prints for the start, after five years (finmeth:in-gic-y finins:in-gic) | 105900 | INR a month | IN-GICRE | 2026-12-24 |
+| lossadj:in-est-10 | Estimate, India, 10 years: officers of the state reinsurer, with the allowances that it prints for the start, after ten years (finmeth:in-gic-y finins:in-gic) | 126700 | INR a month | IN-GICRE | 2026-12-24 |
+| lossadj:es-est-5 | Estimate, Spain, 5 years: lower end of the pay of senior claims handlers after five years (claihan:es-sen) | 38000 | EUR a year | ES-MP-SEN | 2026-12-24 |

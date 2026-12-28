@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,50000,50000,year,,2023,E,base,educins:fr-est-0 schohea:fr-insee,"Inspectors of the ministry, allowances included.",lower end of the usual band of heads and inspectors aged 43 and over
+fr,2-3,5148,5148,month,12,2024,E,total,educins:fr-est-2-3 educins:fr-pay schohea:fr-insee,,halfway between the entry value and the average of all inspectors in 2024
+fr,5,6130,6130,month,12,2024,E,total,educins:fr-est-5 educins:fr-pay,,the average of all inspectors in 2024
+fr,10,6290,6290,month,12,2024,E,total,educins:fr-est-10 educins:fr-pay,,the average of inspectors aged 50 or more in 2024
+nl,0,5769.16,5769.16,month,12,2026,E,base,educins:nl-est-0 scipay:nl-rijk,"Scale 12 of the central government, 36 hours, assumed for the inspectors.","step 5, for somebody with years of work in schools"
+nl,2-3,6299.17,6564.17,month,12,2026,E,base,educins:nl-est-2-3 scipay:nl-rijk,,"between steps 5 and 10, one step a year"
+nl,5,7094.18,7094.18,month,12,2026,E,base,educins:nl-est-5 scipay:nl-rijk,,"step 10, one step a year"
+nl,10,7094.18,7094.18,month,12,2026,E,base,educins:nl-est-10 scipay:nl-rijk,,"still step 10, taken as the last"
+es,0,53112.00,53112.00,year,,2026,S,total,educins:es-calc humapay:es-i humapay:es-s,"Castile and León, with the supplement of the inspector's post, 12 years of service on appointment.",
+es,2-3,53818.60,53818.60,year,,2026,S,total,educins:es-calc humapay:es-i humapay:es-s,,
+es,5,53818.60,53818.60,year,,2026,S,total,educins:es-calc humapay:es-i humapay:es-s,,
+es,10,55231.80,55231.80,year,,2026,S,total,educins:es-calc humapay:es-i humapay:es-s,,
+pt,0,1499.15,1499.15,month,14,2026,S,base,humapay:pt-insp,"Scale of the State's inspectors, first position, without the supplement for inspection.",
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,educins:pt-est-2-3 humapay:pt-insp,,"still the first position, the next one coming after several yearly assessments"
+pt,5,1709.68,1709.68,month,14,2026,E,base,educins:pt-est-5 humapay:pt-insp,,"second position, one about every five years assumed"
+pt,10,1920.20,1920.20,month,14,2026,E,base,educins:pt-est-10 humapay:pt-insp,,"third position, one about every five years assumed"
+br,0,7234.50,7234.50,month,13,2025,S,base,humapay:br-sp-sup,"\loc{Supervisor educacional} of the State of São Paulo, 40 hours, scale for a teaching degree.",
+br,2-3,7234.50,7234.50,month,13,2025,S,base,humapay:br-sp-sup humapay:br-sp-rule,,
+br,5,7957.95,7957.95,month,13,2025,E,base,educins:br-est-5 humapay:br-sp-sup humapay:br-sp-rule,,"second step of the scale, the first assessment coming after three years of probation"
+br,10,8442.59,8442.59,month,13,2025,E,base,educins:br-est-10 humapay:br-sp-sup humapay:br-sp-rule,,"fourth step of the scale, a step at every second assessment assumed"
+in,0,86100,86100,month,12,2026,S,base,educins:in-l12 educins:in-req humapay:in-kvs-pay,"Assistant commissioner of the central schools, pay level 12, after three years as a principal on the same level, without allowances.",
+in,2-3,91400,91400,month,12,2026,S,base,educins:in-l12 humapay:in-kvs-pay,,
+in,5,99800,99800,month,12,2026,S,base,educins:in-l12 humapay:in-kvs-pay,,
+in,10,115800,115800,month,12,2026,S,base,educins:in-l12 humapay:in-kvs-pay,,
+id,0,3533900,3533900,month,12,2024,S,base,schohea:id-3c educins:id-level addicou:id-job,"Civil servant of grade III/c, the lowest of the supervisors, after 10 years of service, basic pay only.",
+id,2-3,3645200,3645200,month,12,2024,S,base,schohea:id-3c educins:id-level addicou:id-job,,
+id,5,3760100,3760100,month,12,2024,S,base,schohea:id-3c educins:id-level addicou:id-job,,
+id,10,4126600,4126600,month,12,2024,S,base,schohea:id-3c educins:id-level addicou:id-job,,
+sa,0,12070,12070,month,12,2026,S,total,educins:sa-calc humapay:sa-adv educins:sa-rule,"Scale of the advanced teacher after three years in the rank, and the monthly 500 of a supervisor.",
+sa,2-3,13150,13150,month,12,2026,S,total,educins:sa-calc humapay:sa-adv educins:sa-rule,,
+sa,5,13750,13750,month,12,2026,E,total,educins:sa-est-5 humapay:sa-exp educins:sa-rule,,"expert, level 1, step 2, and 500; a promotion is assumed"
+sa,10,16150,16150,month,12,2026,E,total,educins:sa-est-10 humapay:sa-exp educins:sa-rule,,"expert, level 1, step 6, and 500"
+us,0,55712,55712,year,,2025,E,base,educins:us-est-0 educins:us-nat educins:us-gov,"Instructional coordinators in government, the nearest American occupation.","national percentile placed on the years by this book: lowest tenth, raised by a sixth, as the median in government is higher by that much"
+us,2-3,70575,70575,year,,2025,E,base,educins:us-est-2-3 educins:us-nat educins:us-gov,,"national percentile placed on the years by this book: lowest quarter, raised by a sixth, as the median in government is higher by that much"
+us,5,89920,89920,year,,2025,E,base,educins:us-est-5 educins:us-nat educins:us-gov,,"national percentile placed on the years by this book: median, raised by a sixth, as the median in government is higher by that much"
+us,10,114746,114746,year,,2025,E,base,educins:us-est-10 educins:us-nat educins:us-gov,,"national percentile placed on the years by this book: start of the highest quarter, raised by a sixth, as the median in government is higher by that much"
+uk,0,84774,84774,year,,2026,S,base,educins:uk-hmi,"His Majesty's Inspector of schools, England; the second rate comes after probation.",
+uk,2-3,90323,90323,year,,2026,S,base,educins:uk-hmi,,
+uk,5,90323,90323,year,,2026,E,base,educins:uk-est-5 educins:uk-hmi,,the same rate; no further step is published
+uk,10,90323,90323,year,,2026,E,base,educins:uk-est-10 educins:uk-hmi,,the same rate; no further step is published

@@ -14,14 +14,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | HO-ASO | UK Home Office, Immigration Rules, Appendix Skilled Occupations, Table 1a, going rates based on median ASHE pay for 37.5 hours a week (additional codes, for applicants granted before 22 July 2025) | https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations |
 | BR-CCT-MA | Convenção coletiva de trabalho 2024/2025 (Ministry of Labour registration MA000147/2025, 11 June 2025) between SINICON (national heavy-construction employers' union) and the construction workers' union of Açailândia e Região, Maranhão; copy attached to a federal procurement file on gov.br | https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/maranhao/inexigibilidade-de-licitacao/pregao-eletronico-90001-2026/cct-edificacaoes-e-of-manute.pdf |
 | CAO-BIT | Cao Bouw & Infra 2025--2027, wage tables for site workers (loontabellen bouwplaatswerknemer), FNV, November 2025 | https://www.fnv.nl/getmedia/500f216c-e65c-474c-98ae-c8254037be43/488-loontabellen-bouwplaatswerknemer-cao-2025-2027-bouw-en-infra-v17102025.pdf |
-| WI-FR-CARP | WageIndicator Foundation, France, ``Charpentiers en bois et menuisiers du bâtiment'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-charpentiers-en-bois-et-menuisiers-du-batiment/ |
-| WI-ES-CARP | WageIndicator Foundation, Spain, ``Carpinteros de armar y de obra blanca'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/carpinteros-y-ebanistas/ |
-| WI-PT-CARP | WageIndicator Foundation, Portugal, ``Carpinteiros e marceneiros'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/carpinteiros-e-marceneiros/ |
-| WI-IN-CARP | WageIndicator Foundation, India, ``Carpenters and joiners'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-carpenters-and-joiners/ |
-| WI-ID-CARP | WageIndicator Foundation, Indonesia, ``Tukang Kayu Bangunan'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-tukang-kayu-dan-pembuat-mebel/ |
-| WI-US-CARP | WageIndicator Foundation, United States, ``Carpenters and joiners'', job description and salary (figures labelled 2026) | https://wageindicator.org/en-us/work-in-usa/job-description-and-salary/carpenters-and-joiners |
-| WI-UK-CARP | WageIndicator Foundation, United Kingdom, ``Carpenters and joiners'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/carpenters-and-joiners/ |
-| WI-BR-CARP | WageIndicator Foundation, Brazil, ``Carpinteiros e marceneiros'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-carpinteiros-e-marceneiros/ |
 | BLS-CFOI24 | US Bureau of Labor Statistics, Census of Fatal Occupational Injuries, chart: rate and number of fatal work injuries in selected occupations, 2024 | https://www.bls.gov/charts/census-of-fatal-occupational-injuries/rate-and-number-of-fatal-work-injuries-in-selected-occupations.htm |
 | BR-FIC13 | Ministério da Educação, Guia Pronatec de Cursos FIC, 3rd edition (Portaria MEC nº 899, 20 September 2013), copy hosted by the Instituto Federal Fluminense | https://portal2015.iff.edu.br/reitoria/arquivo/arquivos-2016/guia-pronatec-de-cursos-fic-3a-edicao-portaria-mec-899-2013.pdf |
 | FFB-ATMP24 | Fédération Française du Bâtiment, Sinistralité AT/MP 2024 dans le BTP (19 January 2026; Assurance Maladie figures for 2024) | https://www.ffbatiment.fr/actualites-batiment/actualite-ba/sinistralite-at-mp-2024-btp-baisse-at-risques-majeurs-persistants |
@@ -33,6 +25,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | ONET-CARP-D | O*NET OnLine, 47-2031.01 Construction Carpenters, details report (work context) | https://www.onetonline.org/link/details/47-2031.01 |
 | ONET-SUPV | O*NET OnLine, 47-1011.00 First-Line Supervisors of Construction Trades and Extraction Workers, summary report (median wage 2025) | https://www.onetonline.org/link/summary/47-1011.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| BP-IN-MW | India, central minimum wages for construction (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -59,47 +55,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | carp:uk-going | UK, SOC 5316 carpenters and joiners: going rate for a skilled-worker visa (Table 1a, the floor of GBP 33,400; for applicants granted before 22 July 2025) | 33400 | GBP a year (37.5 h) | HO-ASO | 2026-12-11 |
 | carp:br-cct-cat | Açailândia construction agreement: carpinteiro (carpenter) is listed in the Oficial category | rule | text | BR-CCT-MA | 2026-12-11 |
 | carp:nl-est | Estimate, Netherlands after entry: the construction agreement has one wage per group and no steps; the move from Timmerman II (group B) to Timmerman I (group D) is assumed between 2 and 5 years; times 2,080 hours (40 x 52) | 20.02--22.68 | EUR an hour | CAO-BIT | 2026-12-11 |
-| carp:fr-wi-start | WageIndicator, France, Charpentiers en bois et menuisiers du bâtiment: gross monthly pay at the start | 2,186--2,751 | EUR a month | WI-FR-CARP | 2026-12-11 |
-| carp:fr-wi-5y | Same, after 5 years, 35-hour week | 2,292--3,005 | EUR a month | WI-FR-CARP | 2026-12-11 |
-| carp:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5056: 2,186 + 0.5056 x 106; 2,751 + 0.5056 x 254, rounded | 2,240--2,880 | EUR a month | WI-FR-CARP | 2026-12-11 |
-| carp:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r = 2,292 x 1.0745; 3,005 x 1.0745, rounded | 2,460--3,230 | EUR a month | WI-FR-CARP | 2026-12-11 |
-| carp:es-wi-start | WageIndicator, Spain, Carpinteros de armar y de obra blanca: gross monthly pay at the start | 1,343--1,744 | EUR a month | WI-ES-CARP | 2026-12-11 |
-| carp:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,409--1,839 | EUR a month | WI-ES-CARP | 2026-12-11 |
-| carp:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5056: 1,343 + 0.5056 x 66; 1,744 + 0.5056 x 95, rounded | 1,380--1,790 | EUR a month | WI-ES-CARP | 2026-12-11 |
-| carp:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r = 1,409 x 1.0745; 1,839 x 1.0745, rounded | 1,510--1,980 | EUR a month | WI-ES-CARP | 2026-12-11 |
-| carp:pt-wi-start | WageIndicator, Portugal, Carpinteiros e marceneiros: gross monthly pay at the start | 953--1,470 | EUR a month | WI-PT-CARP | 2026-12-11 |
-| carp:pt-wi-5y | Same, after 5 years, 40-hour week | 960--1,450 | EUR a month | WI-PT-CARP | 2026-12-11 |
-| carp:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5056: 953 + 0.5056 x 7; 1,470 + 0.5056 x -20, rounded | 957--1,460 | EUR a month | WI-PT-CARP | 2026-12-11 |
-| carp:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r = 960 x 1.0745; 1,450 x 1.0745, rounded | 1,030--1,560 | EUR a month | WI-PT-CARP | 2026-12-11 |
-| carp:in-wi-start | WageIndicator, India, Carpenters and joiners: net monthly pay at the start | 14,348--36,539 | INR a month, net | WI-IN-CARP | 2026-12-11 |
-| carp:in-wi-5y | Same, after 5 years, 48-hour week | 20,154--60,429 | INR a month | WI-IN-CARP | 2026-12-11 |
-| carp:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 36,539 x 12 is below in-87a (no income tax); provident fund not added; rounded | 14,300--36,500 | INR a month | WI-IN-CARP | 2026-12-11 |
-| carp:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 60,429 x 12 below in-87a; rounded | 20,200--60,400 | INR a month | WI-IN-CARP | 2026-12-11 |
-| carp:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.5056: 14,348 + 0.5056 x 5,806; 36,539 + 0.5056 x 23,890, rounded | 17,300--48,600 | INR a month | WI-IN-CARP | 2026-12-11 |
-| carp:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r = 20,154 x 1.0745; 60,429 x 1.0745, rounded | 21,700--64,900 | INR a month | WI-IN-CARP | 2026-12-11 |
-| carp:id-wi-start | WageIndicator, Indonesia, Tukang Kayu Bangunan: net monthly pay at the start | 3,826,376--8,768,117 | IDR a month, net | WI-ID-CARP | 2026-12-11 |
-| carp:id-wi-5y | Same, after 5 years, 40-hour week | 4,064,784--8,729,280 | IDR a month | WI-ID-CARP | 2026-12-11 |
-| carp:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,826,376 -> 3,944,718; 8,768,117 -> 9,285,997; rounded | 3,940,000--9,290,000 | IDR a month | WI-ID-CARP | 2026-12-11 |
-| carp:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,064,784 -> 4,190,499; 8,729,280 -> 9,243,783; rounded | 4,190,000--9,240,000 | IDR a month | WI-ID-CARP | 2026-12-11 |
-| carp:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5056: 3,944,718 + 0.5056 x 245,781; 9,285,997 + 0.5056 x -42,214, rounded | 4,070,000--9,260,000 | IDR a month | WI-ID-CARP | 2026-12-11 |
-| carp:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r = 4,190,499 x 1.0745; 9,243,783 x 1.0745, rounded | 4,500,000--9,930,000 | IDR a month | WI-ID-CARP | 2026-12-11 |
-| carp:us-wi-start | WageIndicator, United States, Carpenters and joiners: gross monthly pay at the start | 2,916--4,308 | USD a month | WI-US-CARP | 2026-12-11 |
-| carp:us-wi-5y | Same, after 5 years, 40-hour week | 3,136--4,917 | USD a month | WI-US-CARP | 2026-12-11 |
-| carp:us-est-2-3 | Estimate, United States 2--3 years: us-wi-start + share x (us-wi-5y -- us-wi-start), share = nl-share = 0.5056: 2,916 + 0.5056 x 220; 4,308 + 0.5056 x 609, rounded | 3,030--4,620 | USD a month | WI-US-CARP | 2026-12-11 |
-| carp:us-est-10 | Estimate, United States 10 years: us-wi-5y x nl-r = 3,136 x 1.0745; 4,917 x 1.0745, rounded | 3,370--5,280 | USD a month | WI-US-CARP | 2026-12-11 |
-| carp:uk-wi-start | WageIndicator, United Kingdom, Carpenters and joiners: gross monthly pay at the start | 2,311--3,538 | GBP a month | WI-UK-CARP | 2026-12-11 |
-| carp:uk-wi-5y | Same, after 5 years, 38-hour week | 2,390--3,634 | GBP a month | WI-UK-CARP | 2026-12-11 |
-| carp:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5056: 2,311 + 0.5056 x 79; 3,538 + 0.5056 x 96, rounded | 2,350--3,590 | GBP a month | WI-UK-CARP | 2026-12-11 |
-| carp:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r = 2,390 x 1.0745; 3,634 x 1.0745, rounded | 2,570--3,900 | GBP a month | WI-UK-CARP | 2026-12-11 |
-| carp:br-wi-start | WageIndicator, Brazil, Carpinteiros e marceneiros: net monthly pay at the start | 2,085--5,371 | BRL a month, net | WI-BR-CARP | 2026-12-11 |
-| carp:br-wi-5y | Same, after 5 years, 44-hour week | 2,339--6,670 | BRL a month | WI-BR-CARP | 2026-12-11 |
-| carp:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 1,749 x 2,339/2,085 = 1,962.1; (high ends) 2,422.2 x 6,670/5,371 = 3,008; rounded (2024 pay) | 1,960--3,010 | BRL a month | WI-BR-CARP | 2026-12-11 |
-| carp:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5056: 1,749 + 0.5056 x 213.1; 2,422.2 + 0.5056 x 585.8, rounded | 1,860--2,720 | BRL a month | WI-BR-CARP | 2026-12-11 |
-| carp:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r = 1,962.1 x 1.0745; 3,008 x 1.0745, rounded | 2,110--3,230 | BRL a month | WI-BR-CARP | 2026-12-11 |
-| carp:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-wi-start x 12)/us-allocc-mean = 3933 x 34,992/69770; 3933 x 51,696/69770, rounded | 1,970--2,910 | SAR a month | WI-US-CARP | 2026-12-11 |
-| carp:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3 x 12)/us-allocc-mean = 3933 x 36,360/69770; 3933 x 55,440/69770, rounded | 2,050--3,130 | SAR a month | WI-US-CARP | 2026-12-11 |
-| carp:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-wi-5y x 12)/us-allocc-mean = 3933 x 37,632/69770; 3933 x 59,004/69770, rounded | 2,120--3,330 | SAR a month | WI-US-CARP | 2026-12-11 |
-| carp:sa-est-10 | Estimate, Saudi Arabia 10 years: sa-expat-wage x (us-est-10 x 12)/us-allocc-mean = 3933 x 40,440/69770; 3933 x 63,360/69770, rounded | 2,280--3,570 | SAR a month | WI-US-CARP | 2026-12-11 |
 | carp:uk-ashe | UK, ASHE 2025 Table 14, SOC 2020 5316 Carpenters and joiners, full-time employee jobs: median gross annual pay (p10 23,407, 51 thousand jobs) | 34005 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
 | carp:uk-ashe-age | UK, ASHE 2025 Table 20, SOC 2020 group 53, full-time median gross annual pay by age: 18-21 21,459, 22-29 32,182, 30-39 39,025, 40-49 39,150; all ages 35,837 (Table 14) | 21459--39025 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
 | carp:uk-est-ashe | Estimate, UK: the occupation median (carp:uk-ashe) times its group's age-band median over the all-ages median, read linearly between band midpoints (22-29 at age 26, 30-39 at 35) and held at the 22-29 value below 26; the 18-21 band, which counts apprentices, is left out; work as a qualified worker assumed to start at about 22, so entry is age 22, 2-3 years 24.5, 5 years 27, 10 years 32: entry 30,540, 2-3 years 30,540, 5 years 31,260, 10 years 34,870 | 30540--34870 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
@@ -156,3 +111,27 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | carp:next-nl-0722-y | next-nl-0722 x 2,080 hours (40 a week, cao Bouw & Infra) | 65312 | EUR a year | CBS-86355 | 2026-12-11 |
 | carp:next-nl-0722-usd | next-nl-0722-y / fx:nl-2025 | 73801 | USD a year | CBS-86355 | 2026-12-11 |
 | carp:next-us-supv | US first-line supervisors of construction trades and extraction workers, 2025: median annual wage (913,300 jobs) | 79920 | USD a year | ONET-SUPV | 2026-12-11 |
+| carp:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 940 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| carp:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 949 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| carp:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| carp:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983--1,008 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| carp:in-est-0 | Estimate, India 0 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 17,190--24,260 | INR a month | BP-IN-MW | 2026-12-27 |
+| carp:in-est-2-3 | Estimate, India 2--3 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| carp:in-est-5 | Estimate, India 5 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| carp:in-est-10 | Estimate, India 10 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 24,260--28,890 | INR a month | BP-IN-MW | 2026-12-27 |
+| carp:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| carp:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| carp:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| carp:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| carp:br-est-0 | Brazil, 0 years: junior level of the occupation carpinteiro on the job board (brpay:carpinteiro) | 1,843--2,226 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| carp:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation carpinteiro on the job board (brpay:carpinteiro) | 2,226--3,198 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| carp:br-est-5 | Brazil, 5 years: pleno level of the occupation carpinteiro on the job board (brpay:carpinteiro) | 2,226--3,198 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| carp:br-est-10 | Brazil, 10 years: senior level of the occupation carpinteiro on the job board (brpay:carpinteiro) | 3,198--3,937 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| carp:us-est-0 | Estimate, United States 0 years: the 10th percentile of annual wages, taken as entry pay (carp:us-pay-p10, carp:us-pay-p50) | 40,410 | USD a year | BLS-OOH-CARP | 2026-12-27 |
+| carp:us-est-2-3 | Estimate, United States 2--3 years: halfway from the 10th percentile to the median (Dutch scale) (carp:us-pay-p10, carp:us-pay-p50, ststfi:nl-share) | 50,610 | USD a year | BLS-OOH-CARP | 2026-12-27 |
+| carp:us-est-5 | Estimate, United States 5 years: the median annual wage (carp:us-pay-p10, carp:us-pay-p50) | 60,580 | USD a year | BLS-OOH-CARP | 2026-12-27 |
+| carp:us-est-10 | Estimate, United States 10 years: the median times the Dutch 5-to-10-year rise (carp:us-pay-p10, carp:us-pay-p50, ststfi:nl-r) | 65,090 | USD a year | BLS-OOH-CARP | 2026-12-27 |
+| carp:sa-est-0 | Estimate, Saudi Arabia 0 years: elec:sa-expat-wage x carp:us-est-0 / elec:us-allocc-mean = 3933 x 40410 / 69770, three significant figures | 2,280 | SAR a month | BLS-OOH-CARP | 2026-12-27 |
+| carp:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: elec:sa-expat-wage x carp:us-est-2-3 / elec:us-allocc-mean = 3933 x 50610 / 69770, three significant figures | 2,850 | SAR a month | BLS-OOH-CARP | 2026-12-27 |
+| carp:sa-est-5 | Estimate, Saudi Arabia 5 years: elec:sa-expat-wage x carp:us-est-5 / elec:us-allocc-mean = 3933 x 60580 / 69770, three significant figures | 3,410 | SAR a month | BLS-OOH-CARP | 2026-12-27 |
+| carp:sa-est-10 | Estimate, Saudi Arabia 10 years: elec:sa-expat-wage x carp:us-est-10 / elec:us-allocc-mean = 3933 x 65090 / 69770, three significant figures | 3,670 | SAR a month | BLS-OOH-CARP | 2026-12-27 |

@@ -1,0 +1,196 @@
+=head
+slug: fixed-income-analyst
+name: fixed-income analyst
+plural: fixed-income analysts
+prefix: fixeana
+date: 2026-12-23
+codes: ISCO-08 2413; SOC 2020 2422; SOC 13-2051; PCS 376A.
+scene: bond-notes
+caption: A fixed-income analyst compares the terms of two bonds.
+big5: 42/85/64, 56/94/79, 20/66/42, 28/74/50, 16/57/36
+reason: 118 11 115 12
+why: yields and durations calculated all day, long contract texts read closely, small differences between borrowers noticed.
+prompt: In a bright office of a pension fund in Lisbon, a fixed-income analyst, a woman of about forty with short dark curly hair, a dark green blouse and reading glasses, sits at a wide wooden desk and compares two thick stapled contracts, one finger on a line of each; next to them a pocket calculator, a pencil and a cup of coffee; on the screen behind only blurred curved lines; morning light from a tall window with tiled roofs outside; no readable text anywhere.
+=glance
+The job: Judges whether the borrower behind a bond will pay and whether the price of the bond is right. %% fixeana:fr-role, fixeana:us-pool, fixeana:in-spread
+Route in: A degree in finance, economics or mathematics, then research or credit work. %% fixeana:fr-dip, finainv:us-io1q, finainv:br-fun
+Licence: None for analysis inside a US pension fund; an exam for posts in fund management in the UK and Indonesia. %% finainv:us-io2, finainv:uk-cert, finainv:id-pur
+Hours: 35 to 40 a week in public funds. %% fixeana:us-njcond, finainv:br-fun, finainv:nl-pggmx
+Status: Employee of a fund, bank, insurer or broker. %% fixeana:fr-role, fixeana:us-pool, inveana:us-where
+=job
+A fixed-income analyst studies bonds. A bond is a loan that an investor can sell on: a state, a town or a company borrows the money, pays interest and gives the sum back on a set day. The analyst judges the borrower and works out what the bond is worth. %% fixeana:us-bond, fixeana:fr-role
+* Judge: whether the borrower can pay. %% fixeana:us-risk, fixeana:fr-role
+* Calculate: yield, duration and price. %% fixeana:in-dur, fixeana:in-spread
+* Compare: new and older bonds of a sector. %% fixeana:us-pool
+* Follow: interest rates, sectors and ratings. %% fixeana:us-pool, fixeana:us-hy
+* Recommend: to buy, hold or sell. %% finainv:us-io2, equiana:us-report
+* Report: gains, losses and their causes. %% fixeana:us-hy, finainv:br-funjob
+P Credit. The first question is whether interest and principal will arrive in time. Bonds with a high rating carry less of this risk. High-yield bonds have a lower rating and pay more interest in return. The analyst reads the accounts of the company and does not rely on the rating alone. %% fixeana:us-risk, fixeana:us-grade, fixeana:us-hy
+P Interest rates. When rates in the market rise, older bonds lose value, because new ones pay more. Duration measures this effect. The Reserve Bank of India gives an example: a bond with a duration of seven years falls by about 7\,\% when the interest rate rises by one percentage point. %% fixeana:us-risk, fixeana:in-dur
+P Price. A company has to pay more interest than its government, and the difference is called the spread. To value a company bond, the analyst takes the yield of the government bond with the same term, adds the spread for the rating and calculates the price from the sum. %% fixeana:in-spread
+P New bonds. Governments sell most of their bonds at auctions. In India the central bank publishes a calendar for each half-year and holds the auctions on an electronic platform. Banks, insurers and funds bid a price or a yield, and only bids up to the limit receive bonds. %% fixeana:in-auct, fixeana:in-bid
+P Loans in a pool. Some bonds are backed by thousands of home loans, car loans or company loans. At the pension fund of California's public employees one team works on these alone. Its officers compare deals, look after a database and take part in the negotiation of new ones. %% fixeana:us-pool
+P The contract. Two bonds of the same borrower can differ in the date of repayment, the kind of interest and the rights of the investor. Some may be paid back early by the issuer, usually when interest rates have fallen. Others follow the rate of inflation. The analyst has to find such clauses before the purchase. %% fixeana:us-risk, fixeana:in-kinds
+P Selling a bond. For many bonds there is no buyer on every day. An investor may then be unable to sell at the time or price that was planned. The analyst therefore notes how often a bond is traded and who deals in it. %% fixeana:us-risk, fixeana:in-otc
+P Advice and decision. In many funds the analyst proposes and the portfolio manager decides. In New Jersey one person does both for a portfolio of more than 3 billion dollars in high-yield bonds: research on credit, purchases and sales, and control of the risk. %% finainv:us-io2, fixeana:us-hy
+P Neighbouring jobs. A credit analyst in a bank judges loans that the bank keeps itself. A rating analyst publishes a grade for every investor. An equity research analyst asks how far profit can grow, while the holder of a bond never receives more than the agreed sum. %% fixeana:us-bond, credana:us-tasks, equiana:in-def
+=day
+P Morning. The analyst looks at the interest rates of the night and at news about the borrowers on the list. The rating of a railway company has been lowered, and the price of its bond has fallen. A short note goes to the portfolio manager. %% fixeana:us-hy, fixeana:us-pool
+P Late morning. A supermarket chain offers a new bond for seven years. The analyst reads the accounts and the contract, compares the yield with four similar bonds and writes down the points for and against. %% fixeana:us-pool, fixeana:in-spread
+P Midday. The team for interest rates and credit meets. Each member speaks about one sector, and they discuss whether the portfolio should hold longer or shorter bonds. %% fixeana:us-pool, fixeana:in-dur
+P Afternoon. The analyst corrects a formula in a large table and checks the price of a purchase against the message of the bank. A settlement question is answered by telephone. %% fixeana:us-hy, fixeana:us-soft
+P End of the day. The monthly report is due. The analyst explains which bonds did better than the index and which did worse, and sends the draft to a colleague for control. %% fixeana:us-hy, finainv:br-funjob
+=routesintro
+Most fixed-income analysts have a degree with much finance or mathematics. Many start as analysts for all kinds of investments or in the credit department of a bank and choose bonds later. %% fixeana:fr-dip, finainv:us-io1q, finainv:br-fun
+=route
+Finance,/ economics or/ mathematics ; Internship or/ first post in/ analysis ; Professional/ title such/ as the CFA ; Fixed-income/ analyst %% fixeana:fr-dip, finainv:us-io1q, finainv:uk-cert
+The public pension fund of California asks beginners for six months of investment analysis or an internship of 500 hours.
+=rules
+France | master finance or master in banking and finance (master's degree) | 5 | none named; AMF exam listed as further training %% fixeana:fr-dip
+Netherlands | master in economics, finance or mathematics (master's degree) | 4--5 | none named in the agreement of the pension manager %% finamkt:nl-trad-req, finainv:nl-pggmp
+Spain | grado (bachelor's degree) for specialists in banks | 4 | none for work inside a fund; 80 hours of training to inform clients %% finapay:es-rule, stockb:es-cnmv
+Portugal | none named by the guide | -- | none named by the guide %% finagui:pt-smia
+Brazil | bacharelado in economics, engineering, mathematics or similar (bachelor's degree) | 4 | certificate CNPI to publish analyses for others %% finainv:br-fun, equiana:br-cnpi
+India | chartered accountant, MBA or CFA | -- | registration with SEBI to sell research %% finainv:in-ana, equiana:in-rules
+Indonesia | S1 (bachelor's degree) | 4 | licence WMI for posts in fund management %% finainv:id-pur
+Saudi Arabia | bachelor's or master's degree for the exchange's programme | 4; 6 | CME-1, two exams, for most regulated posts %% finapay:sa-tad, finalic:sa-cme1
+United States | college degree, best in business, economics, finance or mathematics | 4 | six months of analysis or an internship %% finainv:us-io1q
+United Kingdom | bachelor's degree | 3 | Investment Management Certificate expected in fund firms %% finainv:uk-cert
+=routes
+P Degree. The French job sheet for analysts of shares, bonds and credit names master's degrees in finance, banking, econometrics and statistics. It also lists two certificates of business and engineering schools. Accounting, law at an international level and general economics belong to the knowledge that employers want. %% fixeana:fr-dip, fixeana:fr-skill
+P First post. A pension fund in California takes beginners into the lowest class of investment officer under supervision. After three years of analysis they can reach the second class. The master's degree or the CFA title can replace one of these years. %% finainv:us-io1q, finainv:us-io2
+P Exams on the job. In the United Kingdom firms expect the Investment Management Certificate or the first level of the CFA programme. All three levels take three to four years beside work. In California a professional title can add 5\,\% to the base pay. %% finainv:uk-cert, fixeana:us-hybrid
+P From credit work. Whoever has judged company loans in a bank already knows accounts, contracts and the signs of late payment. New Jersey counts years in a bank, an insurer, a pension plan or a consulting firm as experience for its bond team. Work with private savers does not count. %% fixeana:us-njq, credana:us-tasks
+P Skills. Employers name advanced spreadsheets, attention to detail and several projects at once. New Jersey also prefers people who can program and who know the bond functions of the common data system. Clear writing is needed for the notes to managers and boards. %% fixeana:us-soft, fixeana:us-njsoft
+=select
+P United States. The pension fund of California's public employees chooses the best applications and then invites people to an interview. Applicants must first pass an examination of the state. The fund does not sponsor visas for this post. %% fixeana:us-apply, fixeana:us-hybrid
+P Brazil. The pension foundation of the federal courts takes its investment analysts by public competition. The exam covers economics, statistics, econometrics, financial mathematics, portfolio theory and programming. No experience is asked for. %% finainv:br-funex, finainv:br-fun
+P India. The trust of the national pension system wants a chartered accountant, an MBA, or a holder of the CFA or FRM title. A senior analyst needs three years of work after that. A separate exam of the National Institute of Securities Markets for bonds existed from 2021 and was ended in October 2024. %% finainv:in-ana, fixeana:in-nism
+P United Kingdom. London firms often recruit from abroad. Background checks belong to the selection, and trainees are expected to pass their first certificate in about a year. %% inveana:uk-abroad, equiana:uk-check, finainv:uk-cert
+P Netherlands. The agreement of the pension manager PGGM places its investment staff in six pay scales. New employees start in the lower ones and move up with their assessment. A promotion adds at least a fixed step to the pay. %% finainv:nl-pggmp, finainv:nl-pggmx
+=measure
+Fixed pay of \textbf{employees}, full-time, without bonus. The United States shows three ranks of one public pension fund, for which six months, three years and five years of analysis are asked. The United Kingdom uses a recruiter's guide for portfolio analysts in London by years of experience. India begins with contract posts at a public pension trust. France, Spain and Portugal start with the minimum pay in the agreements of market firms and banks, and actual pay in funds is often higher; the later points come from a guide for Paris, official figures for finance specialists and a guide for Lisbon. The Netherlands uses the agreement of one pension manager, without holiday pay. Brazil uses the pay that investment analysts gave in their CVs. Indonesia is one advertisement, and Saudi Arabia is derived from one bank and one graduate programme. Figures marked \textsf{E} are estimates. %% finainv:us-io1y, finainv:us-io2, finainv:us-io3, finapay:uk-mmbank, finainv:in-ana, stockb:fr-min, finapay:es-access, finapay:pt-lev, finafr:mp-marche, finamkt:es-26, finagui:pt-smia, finainv:nl-pggm, fixeana:br-vagas, finainv:id-pur, finapay:sa-tad, finapay:sa-ctrl, fixeana:fr-est, fixeana:nl-est, fixeana:es-est, fixeana:pt-est, fixeana:br-est, fixeana:in-est, fixeana:id-est, fixeana:us-est
+=pay
+P United States. The Californian fund pays its first class of investment officers \usd{52380} to \usd{65568} a year at the start. The class for bond pools begins at \usd{95916}, and the next one ends at \usd{152856}. Half of all financial and investment analysts in the country earn more than \usd{102740}. %% finainv:us-io1y, finainv:us-io2, finainv:us-io3, finamkt:us-fin
+P United Kingdom. Portfolio analysts in London have \gbp{45000} to \gbp{55000} in the first three years. The guide gives \gbp{55000} to \gbp{75000} until the fifth year and \gbp{75000} to \gbp{95000} afterwards. %% finapay:uk-mmbank
+P France. Market analysts in the Paris region have \eur{40000} as low, \eur{67500} as average and \eur{95000} as high fixed pay. The agreement of the financial markets firms sets \eur{36852} as the minimum for staff with higher education. %% finafr:mp-marche, stockb:fr-min, stockb:fr-class
+P Brazil. Investment analysts in a career portal have a middle value of \brl{5300} a month. Beginners and small firms are near \brl{3600}, experienced staff and large firms near \brl{8000}. The pension foundation of the federal courts pays \brl{11495.66} from the first day. %% fixeana:br-vagas, finainv:br-fun
+P Bonus. In the Californian fund an officer can receive up to 10\,\% of the yearly pay on top, by the results of the fund and the assessment. The Dutch pension manager PGGM has a separate table for investment staff who can receive variable pay. %% fixeana:us-hybrid, finainv:nl-pggm
+=cond
+* Place. An office, partly at home. %% fixeana:us-hybrid, fixeana:us-njcond
+* Hours. 35 a week in New Jersey, 36 at PGGM. %% fixeana:us-njcond, finainv:nl-pggmx
+* Team. Analysts, managers and traders. %% fixeana:us-pool, fixeana:us-hy
+* Tools. Spreadsheets, data systems, programs. %% fixeana:us-soft, fixeana:us-njsoft
+P Screen and paper. Most of the day is spent with tables, contracts and reports at a desk. The Californian fund allows two days at home and wants three in the office. New Jersey permits up to two days a week at home. %% fixeana:us-hybrid, fixeana:us-njcond
+P Calls. Banks that sell bonds telephone with offers and prices. The analyst also speaks to outside fund managers, and in New Jersey their results are examined every quarter. A good relation with several dealers helps to compare prices. %% fixeana:us-hy
+P Own money. Staff who know what a fund will buy could profit from it. The Californian fund therefore checks the private trades of its investment staff. They may use only certain brokers and must disclose their interests. %% finainv:us-cpmrule
+P Pressure. Several projects run at the same time, and errors in a table can cost money. The advertisement in California speaks of a fast environment and of many tasks at once. Care with details and silence about the plans of the fund are expected. %% fixeana:us-soft
+P Holidays and extras. In the Netherlands 8\,\% holiday pay and a further 8.33\,\% at the end of the year come on top of the scale. New Jersey names health insurance, paid leave and a pension among the benefits. %% finainv:nl-pggmx, fixeana:us-njcond
+=leadintro
+Analysts first take over more sectors, then decide on purchases themselves. Others move to a bank, a rating agency or a trading desk. %% finainv:us-io2, finainv:us-io3, fixeana:fr-next
+=lead
+Junior analyst;Fixed-income/ analyst;Senior analyst;Manager of a/ bond portfolio
+Credit/ analyst;Trader;Rating/ analyst;Economist or/ strategist
+1 %% finainv:us-io2, finainv:us-io3, fixeana:us-njq, fixeana:fr-next
+Usual moves of a fixed-income analyst; dashed: neighbouring work.
+=next
+P Lead analyst. The third class of officer in California needs five years of analysis or one year in the class below. This person has wide authority over purchases and sales. The post in New Jersey asks for ten years in institutional investing. %% finainv:us-io3, fixeana:us-njq
+P Portfolio manager. A manager for mortgage bonds and government bonds in California oversees inside and outside portfolios and leads a team. The pay is \usd{15250} to \usd{25416.67} a month. An MBA or the CFA title is welcome. %% fixeana:us-mbs
+P Other posts. The French job sheet names strategist, economist, dealer, sales trader and broker as next occupations. Knowledge of duration and spreads is useful on a trading desk as well. %% fixeana:fr-next, fixeana:in-spread
+P The borrower's side. Large companies and public bodies issue bonds themselves and need staff who know what investors ask. The Reserve Bank of India, for example, keeps the register of the government's bonds and pays their interest. %% fixeana:us-bond, fixeana:in-auct
+=related
+Equity research analyst @equity-research-analyst: studies shares and recommends purchases and sales.
+Portfolio manager @portfolio-manager: decides what a fund buys and sells.
+Credit rating analyst @credit-rating-analyst: works at an agency that gives marks to bonds.
+Credit analyst @credit-analyst: judges loans that a bank wants to grant.
+Trader @trader: sets prices for bonds and other securities.
+=csv
+fr,0,36852,36852,year,,2026,A,base,stockb:fr-min stockb:fr-class,"Minimum pay in the agreement of the financial markets firms, then market analysts in the Paris region, a recruiter's page.",
+fr,2-3,36852,36852,year,,2026,A,base,stockb:fr-min stockb:fr-class,,
+fr,5,67500,67500,year,,2027,E,base,finafr:mp-marche fixeana:fr-est,,the average value of the recruiter's page
+fr,10,95000,95000,year,,2027,E,base,finafr:mp-marche fixeana:fr-est,,the high value of the recruiter's page
+nl,0,4327,4327,month,12,2026,A,base,finainv:nl-pggm finainv:nl-pggmp,"Agreement of one pension manager for its investment teams, 36 hours, without holiday and year-end pay: lowest scale, then scales 15 and 16.",
+nl,2-3,4670,4670,month,12,2026,E,base,finainv:nl-pggm fixeana:nl-est,,the lowest value of scale 15
+nl,5,6671,6671,month,12,2026,E,base,finainv:nl-pggm fixeana:nl-est,,the full value of scale 15
+nl,10,7310,7310,month,12,2026,E,base,finainv:nl-pggm fixeana:nl-est,,the full value of scale 16
+es,0,21966.99,21966.99,year,,2026,A,base,finapay:es-access finapay:es-lev,"Agreement of the banks: entry level, level 11 after two years; then all specialists in administration, finance and marketing.",
+es,2-3,24417.80,26089.70,year,,2026,A,base,finapay:es-access finapay:es-lev,,
+es,5,40187.32,40187.32,year,,2022,E,base,finamkt:es-26 fixeana:es-est,,the national median stands for this number of years
+es,10,55152.30,55152.30,year,,2022,E,base,finamkt:es-26 fixeana:es-est,,the highest quarter begins here
+pt,0,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev,"Agreement of several banks, specialists of level 8, then market analysts in Lisbon, a recruiter's guide.",
+pt,2-3,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev,,
+pt,5,42000,42000,year,,2026,E,base,finagui:pt-mia fixeana:pt-est,,the highest value for market analysts
+pt,10,55000,55000,year,,2026,E,base,finagui:pt-smia fixeana:pt-est,,the middle of the range for senior market analysts
+br,0,3600,3600,month,13,2026,R,base,fixeana:br-vagas,"Investment analysts who gave their pay in a career portal: beginners, middle value, experienced staff.",
+br,2-3,4450,4450,month,13,2026,E,base,fixeana:br-vagas fixeana:br-est,,midway between beginners and the middle value
+br,5,5300,5300,month,13,2026,E,base,fixeana:br-vagas fixeana:br-est,,the middle value stands for this number of years
+br,10,8000,8000,month,13,2026,R,base,fixeana:br-vagas,,
+in,0,100000,100000,month,12,2026,S,base,finainv:in-ana,"Contract posts at the trust of the national pension system, analyst and senior analyst; then the highest fixed pay of two posts at a public bank.",
+in,2-3,150000,150000,month,12,2026,S,base,finainv:in-ana,,
+in,5,1800000,1800000,year,,2026,G,base,finaprg:in-wmpay finaprg:in-wmis,,
+in,10,3000000,3000000,year,,2026,E,base,finaprg:in-wmpay finaprg:in-wmis fixeana:in-est,,the highest fixed pay of a post that asks for six years
+id,0,7308500,7308500,month,12,2026,E,base,finapay:id-grad,"Graduates in banks of Jakarta, then one advertisement of a fund company for three to five years of experience.",the minimum wage times the graduates' step
+id,2-3,10154250,10154250,month,12,2026,E,base,finapay:id-grad finainv:id-pur fixeana:id-est,,midway between a graduate and the advertisement
+id,5,13000000,21000000,month,12,2026,G,base,finainv:id-pur,,
+id,10,21000000,21000000,month,12,2026,E,base,finainv:id-pur fixeana:id-est,,the highest value of the advertisement
+sa,0,12350,14000,month,12,2025,E,base,finapay:sa-tad,"Graduate programme of the stock exchange group, then the average of specialist staff at one bank.",the pay of the exchange group's graduate programme
+sa,2-3,15560,16290,month,12,2025,E,base,finapay:sa-ctrl,,the bank's average times the steps of the civil service
+sa,5,17740,17740,month,12,2025,E,base,finapay:sa-ctrl,,the bank's average times the steps of the civil service
+sa,10,21400,21400,month,12,2025,E,base,finapay:sa-ctrl,,the bank's average times the steps of the civil service
+us,0,52380,65568,year,,2026,S,base,finainv:us-io1y,"Pay scales of a public pension fund in California: investment officers I, II and III.",
+us,2-3,95916,120048,year,,2026,S,base,finainv:us-io2,,
+us,5,128172,152856,year,,2026,S,base,finainv:us-io3,,
+us,10,152856,152856,year,,2026,E,base,finainv:us-io3 fixeana:us-est,,the highest value of the third class
+uk,0,45000,55000,year,,2026,G,base,finapay:uk-mmbank,"Portfolio analysts in London, a recruiter's guide by years of experience.",
+uk,2-3,45000,55000,year,,2026,G,base,finapay:uk-mmbank,,
+uk,5,55000,75000,year,,2026,G,base,finapay:uk-mmbank,,
+uk,10,75000,95000,year,,2026,G,base,finapay:uk-mmbank,,
+=sources
+| FX-US-SCA | California Public Employees' Retirement System, vacancy Structured Credit Analyst (Investment Officer II), JC-538721, December 2026 | https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538721 |
+| FX-US-MBS | California Public Employees' Retirement System, vacancy Mortgage and Treasury Investment Manager, JC-541048, December 2026 | https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541048 |
+| FX-US-NJ | New Jersey, Department of the Treasury, Division of Investment, posting 2026-064-B, Senior Portfolio Manager, Fixed Income, July 2026 | https://www.nj.gov/treasury/administration/job-op/postings/2026/2026-064-B-SeniorPortfolioManagerInvestments-FixedIncomeEXT.pdf |
+| FX-US-INV | US Securities and Exchange Commission, Investor.gov, Bonds | https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds |
+| FX-IN-RBI | Reserve Bank of India, Government Securities Market in India -- A Primer (questions and answers) | https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=711 |
+| FX-IN-NISM | National Institute of Securities Markets, Certifications | https://nism.ac.in/certifications |
+| FX-FR-ATLAS | Atlas (skills fund of the financial services) and AMAFI, Fiche métier Marchés financiers, Analyste financier/crédit, October 2022 | https://www.amafi.fr/wp-content/uploads/2024/10/OPCO-FICHE-METIER_Marches-financiers-A4_V08HD_Q13_J.pdf |
+| FX-BR-VAG | VAGAS.com.br, Mapa VAGAS de Carreiras, Analista de Investimentos | https://www.vagas.com.br/mapa-de-carreiras/cargos/analista-de-investimentos |
+| FF-MP-MARCHE | Michael Page, Grilles de salaires 2027, banque: market analyst, buy side and sell side (analyste marché) (Paris region) (shared key) | https://www.michaelpage.fr/grilles-de-salaires/banque/march%C3%A9-financement-analyste-march%C3%A9-buy-side-sell-side |
+| FI-NL-PGGM | FNV, collective agreement PGGM, 1 January 2026 to 31 December 2027, articles 3.2, 5.5 to 5.7 (shared key) | https://www.fnv.nl/getmedia/8fb157b5-ac4f-4b41-bd79-37a2589e7704/814-pggm-cao-01-01-2026-tm-31-12-2027-v10112026.pdf?ext=.pdf |
+| FM-ES-INE | INE, Encuesta de Estructura Salarial 2022, by occupation (CNO-11), via data/derived/es_ine_ees2022_occ.csv (shared key) | data/derived/PAY_DATA.md |
+| FG-PT-AD | Adecco, Guia Salarial 2026, Portugal, pp. 7--8, Banking and Financial Services (shared key) | https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-pt.pdf |
+| FI-ID-PUR | Dealls, advertisement Investment (Research) Manager, a fund company in South Jakarta (shared key) | https://dealls.com/en/loker/investment-research-manager~pt-purwanto-asset-management |
+| FG-IN-SBIW2 | State Bank of India, wealth management posts on contract, 30 September 2026 (shared key) | https://sbi.bank.in/documents/77530/57941334/1_Advertisement+_Wealth+MGMT_30.09.2026.pdf/ed836f34-1d3a-408a-f3a5-09005623781a?t=1790692625089 |
+| FI-US-IO3 | The same, Investment Officer III (shared key) | https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1768 |
+=rows
+| fixeana:us-pool | California, pension fund of public employees, structured credit analyst, December 2026: complex research, findings and recommendations for the investment team; analysis of bonds backed by home loans, commercial mortgages, other assets and company loans on the primary and secondary market; database, comparison of deals, negotiation; research on the economy, the market and sectors for the position of the portfolio | text | text | FX-US-SCA | 2026-12-23 |
+| fixeana:us-hybrid | The same: up to two days at home and at least three in the office; yearly incentive 0 to 10 % of pay by several measures; 5 % more base pay for holders of the CFA title; no sponsorship of visas | 2; 3; 10; 5 | days; percent | FX-US-SCA | 2026-12-23 |
+| fixeana:us-soft | The same, wished: advanced spreadsheets, initiative, confidentiality in a fast environment, attention to detail, several tasks and projects at once; a business degree or a title such as CFA, CPA or CAIA is a bonus | text | text | FX-US-SCA | 2026-12-23 |
+| fixeana:us-apply | The same: an examination of the state may have to be passed before an offer; only the best-qualified applicants move forward; interviews in person about two weeks after the closing date | text | text | FX-US-SCA | 2026-12-23 |
+| fixeana:us-mbs | California, the same fund, investment manager for mortgage and government bonds, 2026: 15,250 to 25,416.67 a month; oversight of portfolios managed inside and outside; moderate travel; experience in leading a team and presenting to senior managers wished; MBA or CFA wished | 15250; 25416.67 | USD a month | FX-US-MBS | 2026-12-23 |
+| fixeana:us-hy | New Jersey, state treasury, senior portfolio manager for high-yield bonds, 2026: more than 3 billion dollars; research on credit by numbers and by judgement, portfolio, risk, trading; valuation model; follows the market; reports events and the difference from the index; price checks, booking and settlement questions; oversight of outside advisers with more than 2 billion dollars, monthly reports and quarterly reviews; relations with dealers; explains the causes of better or worse results | 3; 2 | billion USD | FX-US-NJ | 2026-12-23 |
+| fixeana:us-njq | The same, requirements: ten years of professional institutional investing at an investing body, a pension plan, bank, insurer, consultant or money manager; bachelor's degree with six years or master's with five also named; work with private investors does not count | 10; 6; 5 | years | FX-US-NJ | 2026-12-23 |
+| fixeana:us-njcond | The same: 147,906.01 to 219,389.01 a year; 35 hours a week; up to two days a week at home; health cover, leave, paid holidays, pension | 147906.01--219389.01; 35; 2 | USD a year; hours; days | FX-US-NJ | 2026-12-23 |
+| fixeana:us-njsoft | The same: preference for people who have presented to boards and clients, have strong spreadsheet skills, can program (such as Python) and know the bond functions of the data system Bloomberg | text | text | FX-US-NJ | 2026-12-23 |
+| fixeana:us-bond | A bond is a loan to a government, a town or a company; the issuer pays a set rate of interest during its life and gives back the principal when it matures; bonds can be sold before | text | text | FX-US-INV | 2026-12-23 |
+| fixeana:us-risk | Risks of bonds: credit risk (no payment in time), interest rate risk (rising rates make older bonds worth less), inflation risk, liquidity risk (no market when the holder wants to sell), call risk (early repayment by the issuer, often when rates fall) | text | text | FX-US-INV | 2026-12-23 |
+| fixeana:us-grade | Investment-grade bonds have a higher credit rating and less credit risk; high-yield bonds a lower rating, more risk and higher interest in return | text | text | FX-US-INV | 2026-12-23 |
+| fixeana:in-dur | India, central bank: duration measures how strongly the price of a bond reacts to interest rates; a 15-year bond with a duration of seven years falls by about 7 % if the rate rises by 1 % a year; works for small changes only | 7; 1 | years; percent | FX-IN-RBI | 2026-12-23 |
+| fixeana:in-spread | India, central bank: a company bond is valued with the yield of the government bond plus a spread, published by rating; the price follows from the usual formula | text | text | FX-IN-RBI | 2026-12-23 |
+| fixeana:in-auct | India: government bonds are issued by auctions of the Reserve Bank on an electronic platform, with a published half-yearly calendar; bidders are banks, primary dealers, insurers and funds; the Public Debt Office of the bank keeps the register and handles issue, interest and repayment | text | text | FX-IN-RBI | 2026-12-23 |
+| fixeana:in-bid | India: well-informed institutions bid a price or a yield and receive securities if the bid lies within the cut-off | text | text | FX-IN-RBI | 2026-12-23 |
+| fixeana:in-kinds | India: bonds with a fixed rate, a floating rate, protection against inflation, an option of early repayment, or separated interest and principal | text | text | FX-IN-RBI | 2026-12-23 |
+| fixeana:in-otc | India: government bonds are traded on an anonymous electronic system or directly between two parties (over the counter) with a report of the trade | text | text | FX-IN-RBI | 2026-12-23 |
+| fixeana:in-nism | India: exam NISM Series XXII, fixed income securities, launched in June 2021, discontinued from 1 October 2024 | 2021; 2024 | year | FX-IN-NISM | 2026-12-23 |
+| fixeana:fr-role | France, financial and credit analyst: works in all firms of the financial markets, credit institutions, investment advisers; analyses and values products (shares, bonds and others) and risks; judges the ability of a firm to repay; recommends to clients, managers of portfolios and account managers; writes summaries, follows operations with tools built with the computer teams | text | text | FX-FR-ATLAS | 2026-12-23 |
+| fixeana:fr-dip | France, the same: master's in finance, in money, banking, finance and insurance, in econometrics or statistics; certificate as expert in financial analysis or international financial analyst of a business school, expert in financial engineering; further training: market abuse, AMF certification, European market rules | 5 | years | FX-FR-ATLAS | 2026-12-23 |
+| fixeana:fr-skill | France, the same: sound knowledge of finance, analysis, international accounting and law, ease in speech and writing, general economic and financial knowledge; synthesis, rigour, good with people, curiosity, resistance to stress | text | text | FX-FR-ATLAS | 2026-12-23 |
+| fixeana:fr-next | France, the same, possible next posts: structurer, strategist or economist, dealer, management controller, sales trader, broker | text | text | FX-FR-ATLAS | 2026-12-23 |
+| fixeana:br-vagas | Brazil, investment analyst, pay a month that people gave in their CVs on a career portal: small town, beginner or small firm 3,600; middle value 5,300; large city, experienced or large firm 8,000 | 3600; 5300; 8000 | BRL a month | FX-BR-VAG | 2026-12-23 |
+| fixeana:br-est | Estimate, Brazil: midway between beginners and the middle value of fixeana:br-vagas after two to three years; the middle value at five | 4450; 5300 | BRL a month | FX-BR-VAG | 2026-12-23 |
+| fixeana:fr-est | Estimate, France: average and high value for market analysts (finafr:mp-marche) after five and ten years | 67500; 95000 | EUR a year | FF-MP-MARCHE | 2026-12-23 |
+| fixeana:nl-est | Estimate, Netherlands, from finainv:nl-pggm: lowest value of scale 15 after two to three years, its full value after five, the full value of scale 16 after ten | 4670; 6671; 7310 | EUR a month | FI-NL-PGGM | 2026-12-23 |
+| fixeana:es-est | Estimate, Spain, from finamkt:es-26: median after five years, start of the highest quarter after ten | 40187.32; 55152.30 | EUR a year | FM-ES-INE | 2026-12-23 |
+| fixeana:pt-est | Estimate, Portugal: highest value of the market information analyst (finagui:pt-mia) after five years, middle of the senior analyst (finagui:pt-smia) after ten | 42000; 55000 | EUR a year | FG-PT-AD | 2026-12-23 |
+| fixeana:in-est | Estimate, India: highest fixed pay of the investment specialist of a public bank, for whom six years are asked (finaprg:in-wmpay, in-wmis), after ten years | 3000000 | INR a year | FG-IN-SBIW2 | 2026-12-23 |
+| fixeana:id-est | Estimate, Indonesia: middle between a graduate in a bank (finapay:id-grad) and the lowest value of the advertisement (finainv:id-pur) after two to three years; its highest value after ten | 10154250; 21000000 | IDR a month | FI-ID-PUR | 2026-12-23 |
+| fixeana:us-est | Estimate, United States: the highest value of the investment officer III (finainv:us-io3) after ten years | 152856 | USD a year | FI-US-IO3 | 2026-12-23 |

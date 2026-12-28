@@ -1,0 +1,88 @@
+H court-interpreter | courint | Court interpreter | ISCO-08 2643; O*NET-SOC 27-3091.00; SOC 2020 2492 | interpreter.md (interp), translator.md (transl), study-sciences-pay.md (scipay), teacher.md (teach), study-12b-pay.md (humbpay)
+M whisper | An interpreter whispers the words of the court to a man who does not speak its language.
+G The job | Interprets in court, at the police and in prison between the authorities and people who do not speak the language. | courint:uk-ncs, courint:nl-rate
+G Route in | Two languages at a very high level, a course or test in interpreting, then entry in a register. | courint:nl-reg, courint:us-exam
+G Licence | Register or list and an oath in most countries; in Brazil an examination of the state. | courint:nl-reg, courint:br-ex, courint:fr-list
+G Pay | From \usd{2029} a year (Indonesia) to \usd{85946} (the United States) at the start; after ten years, from \usd{2369} to \usd{104478}. | teach:id-3a, courint:us-pay
+G Hours | By assignment, from half an hour to a whole day; calls at short notice. | courint:uk-ncs, courint:us-fed
+G Status | Mostly freelance; employees of the courts in California, Bombay and the Basque Country. | courint:us-force, courint:in-bom, courint:es-eus
+S The job
+X A person accused of a crime has to understand every word of the trial, and the judge has to understand the answers. Where they have no common language, a court interpreter stands between them. General interpreters also work at conferences and in hospitals; court interpreters know criminal law, procedure and the language of the police. | courint:us-exam, courint:uk-ncs
+P Hearing. | During the hearing the interpreter sits next to the accused and whispers what the judge, the lawyers and the witnesses say. When the accused answers, the interpreter speaks aloud for the whole room. | interp:uk-moj, courint:us-exam
+P Three techniques. | Whispering is simultaneous work: listening and speaking at the same time. Questions to witnesses are interpreted sentence by sentence, with notes. Papers such as a charge or a medical report are read aloud at once in the other language. | courint:us-exam, interp:uk-moj
+P Nothing added. | The rules of the American federal courts ask for a complete and exact interpretation at the same level of language. Nothing may be changed, left out, added or explained, so rude words stay rude. Interpreters correct their own errors during the hearing and tell the judge when they doubt that they can do the work. | courint:us-std
+P At the police. | Many assignments begin before the trial. The police call for an interview at short notice. In the Netherlands interpreters also listen to recorded telephone calls. | courint:uk-ncs, courint:nl-rate
+P Lawyers and prisons. | The interpreter goes with a lawyer to a client in prison or works at a hearing on asylum. The rules forbid legal advice, gifts and any public opinion about the case, and everything confidential stays secret. | courint:uk-ncs, courint:nl-rate, courint:us-std
+P Languages. | Demand follows migration. In the Netherlands Syrian and Lebanese Arabic came first in 2025 with 226,575 orders, then Tigrinya with 107,665, Turkish with 71,117 and Polish with 64,562. | courint:nl-lang
+W
+S A working day
+P Half past eight. | The interpreter reads the charge on the train: theft from a warehouse, two accused, one of them speaks only Romanian. Three terms go into the notebook. | interp:uk-moj
+P Half past nine. | In front of the lawyer the interpreter exchanges a few sentences with the accused, to be sure that they understand each other. The case itself is not discussed. | courint:us-std
+P Ten o'clock. | The hearing begins. For fifty minutes the interpreter whispers the charge and the questions of the judge. | courint:us-exam
+P Eleven o'clock. | A witness describes a lifting truck with a word from the workshop. The interpreter tells the judge that the word is not clear, and the witness is asked to describe the machine. | courint:us-std
+P One o'clock. | The lawyer needs a talk with the client in the cells. It lasts half an hour. | courint:uk-ncs
+P Three o'clock. | A police station forty kilometres away asks for an interpreter by video. The interview lasts until five, and every page of the record is read back. | courint:uk-ncs, courint:us-mode
+S Routes in
+X Speaking two languages is the condition and not the qualification. Registers ask for proof that somebody can interpret, and courts for an oath. | courint:nl-reg
+P The register. | In the Netherlands courts, police and immigration service must use interpreters from the state register, at level C1. Applicants prove training and experience, bring a certificate of conduct and take an oath before the judge. After five years the entry has to be renewed, with further training. | courint:nl-rate, courint:nl-reg
+P The list of the court. | Each French court of appeal keeps a list of experts, with a heading for interpreters. Applicants must be under 70, show their competence and pass an official inquiry into their character. The first entry is on trial for three years, later ones last five. | courint:fr-list, courint:fr-h
+P Examination of the state. | Brazil examines public translators and interpreters in 33 foreign languages. Candidates translate legal texts in both directions and then take an oral test; they need 7 points in each part. | courint:br-ex, courint:br-ex2
+P Hours of practice. | The courts of England ask for a diploma in public service interpreting and 200 hours of experience, 100 of them in the law. Holders of a degree in languages alone need 400 hours. | interp:uk-moj
+P Post at a court. | The High Court of Bombay and the Basque justice department employ people who both translate and interpret. In Bombay a degree in languages is required, and a law degree is an advantage. In the Basque Country candidates also need the licence as sworn interpreters. | courint:in-bom, courint:es-eus
+D a@0,0 Two languages\\ at level C1 ;; b@4.2,0.9 Degree in\\ interpreting ;; c@4.2,-0.9 Test in\\ interpreting ;; d@8.4,0 Certificate of\\ conduct, oath ;; e@12.6,0 Register or\\ list ;; a.east>b.west a.east>c.west b.east>d.west c.east>d.west d.east>e.west | The way into a register, with a degree (above) or with a test (below). | courint:nl-reg, courint:us-exam
+R France | list of a court of appeal | 3 years on trial | proof of competence, inquiry | courint:fr-list
+R Netherlands | state register, level C1 | -- | training or test, certificate of conduct | courint:nl-reg
+R Spain | degree, licence as sworn interpreter | 4 years | competition of the region | courint:es-eus
+R Portugal | \loc{mestrado} in translation | 5 years | called by the court | transl:pt-fcsh, courint:pt-cost
+R Brazil | \loc{tradutor e intérprete público} | -- | examination, then registration | courint:br-ex
+R India | degree in languages | 3 years | test and interview of the court | courint:in-bom
+R Indonesia | \loc{sarjana}, certificate of competence | 4 years | 25 years old, oath | courint:id-reg
+R Saudi Arabia | \loc{bachelor's} in translation | 4 years | -- | transl:sa-ksu
+R United States | certificate of the state or the federation | -- | written test, then oral test | courint:us-exam, courint:us-fedex
+R United Kingdom | diploma in public service interpreting | 200 hours | examination, hours in the law | interp:uk-moj
+S How selective it is, and where to study
+P United States. | The examination of California has four parts, and all four must be passed on the same day with 70 points. Fewer than one in ten managed this on average; after a preparatory course it was 21~\%. The simultaneous part is the hardest. | courint:us-exam
+P Federal courts. | In 2027 there are 400 places in the written part and 340 in the oral part of the federal examination. The oral part is open only to those who have passed the written one. | courint:us-fedex
+P India. | For ten posts at the bench in Aurangabad the High Court of Bombay sets a paper of three hours and 100 marks. A translation into two Indian languages counts for 40, and 50 marks are needed to be invited to the interview. | courint:in-bom
+P Spain. | The Basque justice department has eight posts for translators and interpreters, in Bilbao, San Sebastián and Vitoria. | courint:es-eus
+P Brazil. | The examination of 2026 cost \brl{290} and was taken at a distance. A pass opens registration with the commercial board of the state. | courint:br-ex
+P Indonesia. | The regulation of 2025 asks sworn translators for a bachelor's degree, a certificate of competence and an age of at least 25. A prison sentence for a serious crime excludes the candidate. | courint:id-reg
+P France. | A master's in Paris trains mediators and interpreters for public services, with 12 places in the first year. | interp:fr-inalisp
+T France | Inalco, Paris, public service interpreting | 12 places | interp:fr-inalisp
+T Netherlands | State register, level C1 | training or test, oath | courint:nl-reg
+T Spain | Basque justice department | 8 posts | courint:es-eus
+T Portugal | Universidade NOVA de Lisboa, translation | marks, curriculum vitae, interview | transl:pt-fcsh
+T Brazil | National examination 2026 | 33 languages; 7 points in each part | courint:br-ex2
+T India | High Court of Bombay, Aurangabad | 10 posts; 50 of 100 marks | courint:in-bom
+T Indonesia | Certificate as sworn translator | bachelor's degree, 25 years old | courint:id-reg
+T Saudi Arabia | King Saud University, translation | 8 terms | transl:sa-ksu
+T United States | Certification in California | fewer than 10~\% passed on average | courint:us-exam
+T United Kingdom | Diploma in public service interpreting, law | 200 hours, 100 in the law | interp:uk-moj
+S Pay by experience
+E Pay before tax at full time. The American cells are the pay of interpreters employed by the courts of California, the Indian ones the scale of a post at the High Court of Bombay. Most court interpreters elsewhere are freelance and paid by the hour, and their income depends on the number of assignments; for them the table uses general scales of the state or, in Brazil, the wages of all interpreters. The British cells for 5 and 10 years are takings before costs. NE cells (\textsf{E}) are estimates. | Pay of a court interpreter at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United States. | Courts in California pay employed interpreters \usd{85946} to \usd{104478} a year. In New Jersey the range is \usd{74455} to \usd{105726}. Federal courts give certified freelances \usd{617} a day and \usd{349} for half a day, others \usd{382} a day. | courint:us-pay, courint:us-oth, courint:us-fed
+P Netherlands. | Freelances who work for the state get at least \eur{64.66} an hour in 2026. From this they pay their own insurance, pension and holidays. | courint:nl-rate, interp:nl-min
+P United Kingdom. | The prosecution service pays \gbp{85} for a booking of up to three hours, and \gbp{7.50} for each further quarter of an hour. | interp:uk-cps
+P Indonesia. | The table shows the basic pay of a state translator of grade III/a, since no fee for interpreters in court was found. A sworn translator may not be a civil servant, a notary or a lawyer. | courint:id-reg, transl:id-post
+P India. | The post in Bombay begins at \inr{49100} a month and can reach \inr{155800}; allowances come on top. | courint:in-bom
+P Portugal. | The party to the case normally pays the interpreter. With legal aid the state pays. | courint:pt-cost
+P Brazil. | Half of the 36 interpreters in the register of new contracts got less than \brl{4028} a month, and a quarter more than \brl{5477}. | courint:br-num
+S Working conditions
+I Place. | 96~\% of the interpreting in Californian courts takes place in person, 3~\% by video and 1~\% by telephone. | courint:us-mode
+I Days and half days. | The half day at an American federal court covers up to four hours, the full day more than four and up to eight. After that each hour is paid at \usd{87}. Police interviews come at short notice. | courint:us-fed, courint:uk-ncs
+I Waiting. | The Dutch ministry decided in 2026 to pay gaps of up to one hour between two assignments at the same court. | courint:nl-wait
+I Heavy cases. | Some of the material is distressing. Under the contracts of October 2026 interpreters in England and Wales may refuse certain kinds of cases, and all of them attend an introduction to the justice system. | courint:uk-new
+I Neutral. | Interpreters do not talk with parties, witnesses or jurors beyond the work. Whoever has had anything to do with the case or the people in it must say so and may not take it. | courint:us-std
+I Demand. | Dutch public bodies placed 1,266,195 orders for interpreters in 2025, 12~\% more than the year before. 98.5~\% were served, but only 83.6~\% at the level of language asked for. | courint:nl-orders
+S Where it leads
+L Community\\ interpreter ; Registered court\\ interpreter ; Employed by\\ a court ; Coordinator // 1 // Conference\\ interpreter ; Sworn\\ translator ; Trainer of\\ interpreters ; Paralegal | From the first assignments to a post at a court (solid), and moves to neighbouring fields (dashed). | courint:nl-reg, courint:us-force, courint:es-coord
+P Employed interpreter. | California has over 1,800 certified and registered court interpreters, and the courts employ 673 of them. About 30~\% of the posts are vacant. | courint:us-force
+P Coordinator. | The Basque Country has one coordinator for its court translators and interpreters, one pay category higher than they are. Experience in the job, internal courses of the justice department and a master's count. | courint:es-coord, courint:es-eus
+P Rare languages. | For some languages the Dutch register has too few people at level C1, and interpreters of a lower level or from an emergency list have to be used. | courint:nl-list
+P Sworn translator. | In the Netherlands the same register is open to sworn translators, who translate diplomas, certificates and judgments in writing. | transl:nl-reg
+S Related careers
+C Interpreter | interpreter | works at conferences, in companies and in hospitals.
+C Sign-language interpreter | sign-language-interpreter | interprets for deaf people, also in court.
+C Translator | translator | works in writing.
+C Paralegal | Book 11 | prepares cases in a law firm.
+C Court clerk | Book 11 | keeps the record of the hearing.

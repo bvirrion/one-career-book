@@ -1,0 +1,89 @@
+# Ledger --- chartered accountant (prefix `characc`), Book 9, half B, no. 13, written 2026-12-23
+
+Accountants in practice, for clients, qualified or in the last stage of qualifying. Years count from the first post in an accountancy practice after the degree; in India from the admission as a chartered accountant. Shared rows: study-9b-accounting.md (`finacc`), study-9b-schools.md (`finbsch`), bookkeeper (`bookke`), study-science-degrees.md (`scideg`), software developer (`dev`).
+Codes (not printed): O*NET-SOC 13-2011.00; ISCO-08 2411; SOC 2020 2421; ROME M1202; CBO 2522-10.
+Not read or not used: icaew.com training pages (404), occ.pt general admission page (404; the page of the second way was read), nba.nl/opleiding/accountantsopleiding (404), jobs.accaglobal.com (403), cfc.org.br (403). ICAI's list of the stipend in force at icai.org/post/781 has other town classes than the frequently asked questions; only the latter's figures are used.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| CBS-86355 | CBS StatLine 86355, employees' hourly pay by occupation (BRC 2014), 2025, via data/derived/nl_cbs_86355.csv | data/derived/PAY_DATA.md |
+| ES-MP-2026 | Michael Page Spain, Estudio de Remuneración 2026 (PDF copy hosted by a graduate school) | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
+| PT-ADECCO | Adecco Portugal, Guia Salarial 2026 (PDF) | https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-pt.pdf |
+| IN-MP-2025 | Michael Page India, Salary Guide 2025 (PDF copy hosted by a university's careers service) | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
+| IN-ICAI-CAMP | Institute of Chartered Accountants of India, report on the 62nd campus placement programme, August--September 2025 | https://icaiplacements.icai.org/api/v1.0/GetAllImages?filename=campus_638972269633954908.pdf&amp=&type=documentuploads |
+| ID-ANIDAY | Aniday, Indonesia salary benchmarks 2026 | https://aniday.com/en/blog/indonesia-salary-benchmarks-3366 |
+| SA-ZENHR | ZenHR, Salary Guide KSA 2024--2025 | https://www.zenhr.com/en/salary-guide-ksa |
+| MM-UK-ACC | Morgan McKinley (recruiter), 2026 UK permanent salaries, accounting finance, London | https://www.morganmckinley.com/uk/salary-guide/accounting-finance/permanent-salaries |
+| BR-UFSC | Universidade Federal de Santa Catarina, call 001/DDP/2026 for technical-administrative staff | https://001ddp2026.concursos.ufsc.br/files/2026/02/Edital-001DDP2026-TAE-Site.pdf |
+| FR-CIDJ-EC | CIDJ (youth information centre, France), expert-comptable | https://www.cidj.com/metiers/expert-comptable-experte-comptable |
+| FA-FR-JUST | Justice.fr (French ministry of justice), expert-comptable: conditions d'accès et d'exercice en France | https://www.justice.fr/fiche/expert-comptable-conditions-acces-exercice-france |
+| UK-PROS-CA | Prospects (Jisc), job profile, chartered accountant | https://www.prospects.ac.uk/job-profiles/chartered-accountant |
+| UK-NCS-PPA | National Careers Service (England), private practice accountant | https://nationalcareers.service.gov.uk/job-profiles/private-practice-accountant |
+| NL-NBA | NBA, Royal Netherlands Institute of Chartered Accountants, chart of the training routes, 2024 | https://www.nba.nl/siteassets/afbeeldingen/opleidingen/acountant-worden/2024025_nba-opleidingsschema_2024_2.pdf |
+| IN-ICAI-ART | Institute of Chartered Accountants of India, articleship, frequently asked questions, August 2024 | https://icai-call-sahayata.icai.org/wp-content/uploads/2024/10/Articleship-FAQ-NEW-20-08-2024-1.pdf |
+| PT-OCC | Ordem dos Contabilistas Certificados, admission, option 2, professional training or experience | https://www.occ.pt/pt-pt/inscricao/opcao-2-estagio-profissional-ou-experiencia-profissional-0 |
+| US-OOH-ACC | US Bureau of Labor Statistics, Occupational Outlook Handbook, accountants and auditors | https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm |
+| MP-FR | Michael Page (PageGroup France), Étude de rémunérations 2026 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
+| US-ONET-LW | O*NET OnLine, national wages by occupation, wage data of 2025 (pages of 11-9013, 45-2091, 45-1011, 45-3031, 45-4022, 45-4021, 45-4011, 37-3011, 37-3013, 37-1012, 19-1032, 19-1013, 19-1011, 19-4012, 39-2021, 39-2011, 53-5021) (shared key) | https://www.onetonline.org/link/localwages/11-9013.00 |
+| ID-PMK216 | Indonesia, Minister of Finance, rule 216/PMK.01/2017 on registered accountants, article 2 (register of accountants) | https://jdih.kemenkeu.go.id/dok/216-pmk-01-2017/view |
+| SA-WAFEQ | Wafeq, guide to the examination of SOCPA, the Saudi organisation of accountants | https://www.wafeq.com/en/learn-accounting/accounting-certifications/a-practical-guide-to-the-socpa-certification |
+| US-TX-CPA | Texas State Board of Public Accountancy, questions on the two pathways to the CPA certificate | https://www.tsbpa.texas.gov/news/cpa-certification-frequent/ |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| characc:br-ufsc | Brazil, Universidade Federal de Santa Catarina, 2026: accountant (contador), class E: degree in accounting and registration with the regional council; auditor, class E, is a separate post | 1 | class | BR-UFSC | 2026-12-23 |
+| characc:fr-cidj | France, chartered accountant: sworn in and on the register; three kinds of work: opinion on accounts, making and consolidating accounts, advice in organisation, law, tax, employment, systems, banks; in a small firm a bit of everything, in a large one a team of lawyers, IT and tax people; most are also statutory auditors | list | text | FR-CIDJ-EC | 2026-12-23 |
+| characc:fr-cidjself | France: 90 % work on their own account, many having begun as employees; an employed one can buy shares of the firm and become a partner, or become chief accountant or finance director in a company | 90 | % | FR-CIDJ-EC | 2026-12-23 |
+| characc:fr-cidjpay | France, beginner: 4,000 a month gross, 5,000 on one's own account | 4000; 5000 | EUR a month | FR-CIDJ-EC | 2026-12-23 |
+| characc:fr-cidjhours | France: frequent travel to clients, hours often irregular, weekends possible above all at the time of the annual accounts | rule | text | FR-CIDJ-EC | 2026-12-23 |
+| characc:fr-cidjroute | France: three diplomas in a row, DCG (three years), DSCG (five years), DEC (eight years); a paid training period of three years; final examination: case in auditing in 4 h 30, multiple-choice paper on rules and ethics, defence of a thesis; a master in accounting, control and auditing also joins the route | 3; 5; 8 | years | FR-CIDJ-EC | 2026-12-23 |
+| characc:fr-reg | France: practising without being on the register: up to one year in prison and a fine of 15,000; admission without the diploma from the age of 40 with 15 years of accounting work, five of them in posts of high responsibility | 1; 15000; 40; 15; 5 | year; EUR; age; years | FA-FR-JUST | 2026-12-23 |
+| characc:uk-pros | United Kingdom, chartered accountant: accounts and management information for small firms, audits, tax planning, mergers, insolvency, fraud, financial systems, reports; in practice, industry, public and charitable bodies | list | text | UK-PROS-CA | 2026-12-23 |
+| characc:uk-prospay | United Kingdom, same page: 25,000 to 30,000 at the start, about 40,000 during training, up to 65,000 when qualified, more in banking | 25000--30000; 40000; 65000 | GBP a year | UK-PROS-CA | 2026-12-23 |
+| characc:uk-proswork | United Kingdom, same page: hours not nine to five as a rule; evenings and weekends quite common before deadlines, more in the larger firms; trainees usually get time off in return; flexible work often possible after qualification; sole practice possible; formal dress; travel in auditing | rule | text | UK-PROS-CA | 2026-12-23 |
+| characc:uk-prosway | United Kingdom, same page: training agreement open to graduates of any subject; possible without a degree; three institutes award the title: England and Wales (ACA), Scotland and Ireland (CA) | 3 | institutes | UK-PROS-CA | 2026-12-23 |
+| characc:uk-abroad | United Kingdom, same page: posts exist overseas after qualification; the ICAEW also offers training abroad; jobs in most areas, more in cities, where pay is higher | rule | text | UK-PROS-CA | 2026-12-23 |
+| characc:uk-ncs | England, private practice accountant: degree and graduate scheme, or apprenticeships of levels 3, 4 and 7, or start as an accounting assistant and train on the job; bodies ICAEW, ACCA, AIA | 3; 4; 7 | level | UK-NCS-PPA | 2026-12-23 |
+| characc:nl-nba | Netherlands, two titles: registeraccountant (RA), stress on auditing: bachelor, one year of master, postmaster of about two years, practical training of three years; accountant-administratieconsulent (AA), stress on advice: applied bachelor of four years, post-bachelor course of about two years, practical training of three years | 1; 2; 3; 4; 2; 3 | years | NL-NBA | 2026-12-23 |
+| characc:in-art | India, articleship under the new scheme: two years (three before); minimum pay a month in towns of two million people and more 4,000 in the first year and 5,000 in the second; in towns below 500,000 people 2,000 and 3,000; at least 15,000 for trainees in industry; 12 days of leave a year | 2; 4000; 5000; 2000; 3000; 15000; 12 | years; INR a month; days | IN-ICAI-ART | 2026-12-23 |
+| characc:in-campus | India, campus programme for newly qualified chartered accountants, August--September 2025: 157 organisations, 3,795 jobs offered, 2,931 accepted, average pay (cost to the company) 1,288,000 a year, highest for a post in the country 2,660,000 | 157; 3795; 2931; 1288000; 2660000 | posts; INR a year | IN-ICAI-CAMP | 2026-12-23 |
+| characc:pt-occ | Portugal, certified accountant: practical training of at least 700 hours, or three years of experience in accounting or tax within the last ten; then an examination of four hours in two parts on ethics, cost accounting, financial accounting and tax | 700; 3; 4 | hours; years; hours | PT-OCC | 2026-12-23 |
+| characc:us-ooh | United States: CPAs are licensed by the board of accountancy of their state; national examination; all states ask for 150 semester hours of study, 30 more than the usual degree of four years; who files a report with the securities regulator must be a CPA; public accountants have their own business or work for accounting firms | 150; 30 | semester hours | US-OOH-ACC | 2026-12-23 |
+| characc:us-oohpay | United States, accountants and auditors, May 2025: median 83,680, in accounting, tax preparation and payroll firms 81,490, lowest tenth below 56,020, highest tenth above 144,090; overtime usual at certain times, such as tax season | 83680; 81490; 56020; 144090 | USD a year | US-OOH-ACC | 2026-12-23 |
+| characc:fr-mpcab | France, recruiter's guide 2026, accountancy practices, staff, by years in the post (0--2, 2--5, 5--10): accounting associate 30,000 to 35,000 / 35,000 to 50,000 / 42,000 to 55,000; head of assignments 42,000 to 45,000 / 45,000 to 55,000 / 55,000 to 65,000; director of assignments 65,000 to 75,000 / 75,000 to 80,000 / above 80,000 | 30000--80000 | EUR a year | MP-FR | 2026-12-23 |
+| characc:nl-cbs | Netherlands, 0411 Accountants, employees, 2025, gross hourly pay: lower quartile / median / upper quartile | 29.3; 38.0; 47.4 | EUR an hour | CBS-86355 | 2026-12-23 |
+| characc:nl-cbs2 | Netherlands, 0421 Boekhouders, employees, 2025, gross hourly pay: lower quartile / median / upper quartile | 22.6; 28.6; 36.4 | EUR an hour | CBS-86355 | 2026-12-23 |
+| characc:nl-est-0 | Estimate, Netherlands, 0 years: lower quartile of group 0421, times 2,080 hours (characc:nl-cbs characc:nl-cbs2) | 47008 | EUR a year | CBS-86355 | 2026-12-23 |
+| characc:nl-est-2-3 | Estimate, Netherlands, 2 to 3 years: median of group 0421, times 2,080 hours (characc:nl-cbs characc:nl-cbs2) | 59488 | EUR a year | CBS-86355 | 2026-12-23 |
+| characc:nl-est-5 | Estimate, Netherlands, 5 years: lower quartile of group 0411, times 2,080 hours (characc:nl-cbs characc:nl-cbs2) | 60944 | EUR a year | CBS-86355 | 2026-12-23 |
+| characc:nl-est-10 | Estimate, Netherlands, 10 years: median of group 0411, times 2,080 hours (characc:nl-cbs characc:nl-cbs2) | 79040 | EUR a year | CBS-86355 | 2026-12-23 |
+| characc:es-guide | Spain, recruiter's guide 2026, accountant (contable), gross pay a year with up to 5 / 6--10 / 11 and more years in the post: small and medium firms 25000--35000 / 35000--42000 / 42000--48000; large firms 35000--42000 / 42000--45000 / 45000--55000 | 25000--55000 | EUR a year | ES-MP-2026 | 2026-12-23 |
+| characc:pt-guide | Portugal, recruiter's guide 2026, certified accountant, base pay a year, lowest to highest: Lisbon 32000--65000, Porto 28000--50000 | 28000--65000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| characc:pt-est-0 | Estimate, Portugal, 0 years: lower end of the band (characc:pt-guide) | 28000--32000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| characc:pt-est-2-3 | Estimate, Portugal, 2 to 3 years: a quarter of the way up the band (characc:pt-guide) | 33500--40250 | EUR a year | PT-ADECCO | 2026-12-23 |
+| characc:pt-est-5 | Estimate, Portugal, 5 years: middle of the band (characc:pt-guide) | 39000--48500 | EUR a year | PT-ADECCO | 2026-12-23 |
+| characc:pt-est-10 | Estimate, Portugal, 10 years: upper end of the band (characc:pt-guide) | 50000--65000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| characc:in-guide | India, recruiter's guide 2025, financial accounting, consolidation and statutory reporting, a year after 3--5 / 5--10 / 10--15 years: 1200000--2000000 / 2200000--4000000 / 3500000--7000000 | 1200000--7000000 | INR a year | IN-MP-2025 | 2026-12-23 |
+| characc:in-est-0 | Estimate, India, 0 years: average offer to newly qualified members in the campus programme of the institute (characc:in-campus) | 1288000 | INR a year | IN-ICAI-CAMP | 2026-12-23 |
+| characc:id-guide | Indonesia, salary guide 2026, pay a month: accountant with 2 to 5 years 6 to 10 million; professional services, entry level 5 to 8 million, senior level 16 to 30 million | 6000000--30000000 | IDR a month | ID-ANIDAY | 2026-12-23 |
+| characc:id-est-0 | Estimate, Indonesia, 0 years: legal minimum of Jakarta, assumed for a beginner (characc:id-guide minw:id-ump) | 5729876 | IDR a month | ID-ANIDAY | 2026-12-23 |
+| characc:id-est-10 | Estimate, Indonesia, 10 years: senior band of professional services (characc:id-guide minw:id-ump) | 16000000--30000000 | IDR a month | ID-ANIDAY | 2026-12-23 |
+| characc:sa-guide | Saudi Arabia, salary guide 2024--2025, accountant, middle level (3 to 7 years), gross pay a month: lowest / median / highest | 7000; 10000; 16000 | SAR a month | SA-ZENHR | 2026-12-23 |
+| characc:sa-est-0 | Estimate, Saudi Arabia, 0 years: lowest pay of the middle level (characc:sa-guide) | 7000 | SAR a month | SA-ZENHR | 2026-12-23 |
+| characc:sa-est-2-3 | Estimate, Saudi Arabia, 2 to 3 years: half way from the lowest to the median (characc:sa-guide) | 8500 | SAR a month | SA-ZENHR | 2026-12-23 |
+| characc:sa-est-10 | Estimate, Saudi Arabia, 10 years: highest pay of the middle level (characc:sa-guide) | 16000 | SAR a month | SA-ZENHR | 2026-12-23 |
+| characc:uk-mm | United Kingdom, London, recruiter guide 2026, financial accountant in smaller firms: 0--3, 3--5 and 5+ years | 50000--60000; 55000--65000; 65000--75000 | GBP a year | MM-UK-ACC | 2026-12-23 |
+| characc:us-onet | United States 2025, accountants and auditors (O*NET page 13-2011.00), yearly wages: lowest tenth; lowest quarter; median; highest quarter | 56020; 67020; 83680; 109810 | USD a year | US-ONET-LW | 2026-12-24 |
+| characc:us-est-0 | Estimate, United States, 0 years: lowest tenth of the national wages, placed on the years by this book (characc:us-onet) | 56020 | USD a year | US-ONET-LW | 2026-12-24 |
+| characc:us-est-2-3 | Estimate, United States, 2 to 3 years: lowest quarter of the national wages, placed on the years by this book (characc:us-onet) | 67020 | USD a year | US-ONET-LW | 2026-12-24 |
+| characc:us-est-5 | Estimate, United States, 5 years: median of the national wages, placed on the years by this book (characc:us-onet) | 83680 | USD a year | US-ONET-LW | 2026-12-24 |
+| characc:us-est-10 | Estimate, United States, 10 years: point where the highest quarter begins of the national wages, placed on the years by this book (characc:us-onet) | 109810 | USD a year | US-ONET-LW | 2026-12-24 |
+| characc:in-est-5 | Estimate, India, 5 years: half way from the middle of the band for 3 to 5 years to the lowest value of the next band (characc:in-guide) | 1900000 | INR a year | IN-MP-2025 | 2026-12-24 |
+| characc:in-est-10 | Estimate, India, 10 years: lowest value of the band for 5 to 10 years of work (characc:in-guide) | 2200000 | INR a year | IN-MP-2025 | 2026-12-24 |
+| characc:id-reg | Indonesia, state register of accountants (Akuntan Beregister): a pass in the certification examination of a recognised professional association, membership of the association, at least three years of practice in accounting | 3 | years | ID-PMK216 | 2026-12-24 |
+| characc:sa-socpa | Saudi Arabia, examination of SOCPA, the national organisation of accountants: open to holders of a bachelor in accounting, or in administration with at least 15 hours of accounting | 15 | hours | SA-WAFEQ | 2026-12-24 |
+| characc:us-tx | United States, Texas, certificate of certified public accountant: (A) bachelor or graduate degree, 150 semester hours and one year of work experience; (B) from 1 August 2026, bachelor, 120 semester hours and two years of work experience under a CPA | 150; 1; 120; 2 | semester hours; years | US-TX-CPA | 2026-12-24 |

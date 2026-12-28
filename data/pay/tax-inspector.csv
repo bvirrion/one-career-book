@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,33796,33796,year,,2023,S,base,taxins:fr-gross taxins:fr-net,"Higher staff of taxes, treasury and customs by age, bonuses included, median band; the first point is a beginner of 2021 in the Paris region.",
+fr,2-3,40000,49999,year,,2023,O,base,taxins:fr-333b,,
+fr,5,40000,49999,year,,2023,O,base,taxins:fr-333b,,
+fr,10,40000,49999,year,,2023,O,base,taxins:fr-333b,,
+nl,0,3496.31,3496.31,month,12,2026,S,base,taxins:nl-pay scipay:nl-rijk,"Scale 10 and then 11 of the central government, 36 hours; the vacancies of the tax service print 3,496 to 6,275 a month.",
+nl,2-3,3854.8,4132.76,month,12,2026,S,base,taxins:nl-pay scipay:nl-rijk,,
+nl,5,4636.63,4636.63,month,12,2026,S,base,taxins:nl-pay scipay:nl-rijk,,
+nl,10,6275.94,6275.94,month,12,2026,E,base,taxins:nl-est-10 taxins:nl-pay scipay:nl-rijk,,scale 11 assumed after ten years
+es,0,43821.06,43821.06,year,,2026,E,base,taxins:es-est-0 lawbpay:es-n26,"Higher corps, post on level 26 with the supplement of another ministry assumed; after ten years the printed supplement of an inspector of class A in the tax agency.",level 26 assumed
+es,2-3,43821.06,44527.66,year,,2026,E,base,taxins:es-est-2-3 lawbpay:es-n26 taxins:es-calc,,"level 26 assumed, one supplement after 3 years"
+es,5,44527.66,44527.66,year,,2026,E,base,taxins:es-est-5 lawbpay:es-n26 taxins:es-calc,,level 26 assumed
+es,10,68389.16,68389.16,year,,2026,E,base,taxins:es-est-10 lawbpay:es-hac taxins:es-calc,,"post of class A on level 28 assumed, three supplements"
+pt,0,1709.68,1709.68,month,14,2026,S,base,lawbpay:pt-tax,"Inspector of the tax and customs authority, 14 payments; later positions assumed.",
+pt,2-3,1709.68,1709.68,month,14,2026,E,base,taxins:pt-est-2-3 lawbpay:pt-tax,,first position assumed
+pt,5,1974.41,1974.41,month,14,2026,E,base,taxins:pt-est-5 lawbpay:pt-tax,,second position assumed
+pt,10,2191.27,2191.27,month,14,2026,E,base,taxins:pt-est-10 lawbpay:pt-tax,,third position assumed
+br,0,22921.71,22921.71,month,13,2026,S,base,lawbpay:br-tax,"Federal tax auditor, basic pay without the efficiency bonus; one step a year assumed.",
+br,2-3,24324.71,25297.7,month,13,2026,E,base,taxins:br-est-2-3 taxins:br-calc lawbpay:br-tax,,one step a year
+br,5,26846.11,26846.11,month,13,2026,E,base,taxins:br-est-5 taxins:br-calc lawbpay:br-tax,,one step a year
+br,10,32504.91,32504.91,month,13,2026,E,base,taxins:br-est-10 taxins:br-calc lawbpay:br-tax,,"last step, reached after eight steps"
+in,0,73187,73187,month,12,2026,E,base,taxins:in-est-0 taxins:in-calc scipay:in-l7 lawbpay:in-da,Level 7 of the pay matrix of the central government with the allowance for prices of 63 %; level assumed.,"level 7 assumed, start"
+in,2-3,77588,79870,month,12,2026,E,base,taxins:in-est-2-3 taxins:in-calc scipay:in-l7 lawbpay:in-da,,"level 7 assumed, after 2 and 3 years"
+in,5,84760,84760,month,12,2026,E,base,taxins:in-est-5 taxins:in-calc scipay:in-l7 lawbpay:in-da,,"level 7 assumed, after 5 years"
+in,10,98452,98452,month,12,2026,E,base,taxins:in-est-10 taxins:in-calc scipay:in-l7 lawbpay:in-da,,"level 7 assumed, after 10 years"
+id,0,9779075,9779075,month,12,2026,E,base,taxins:id-est-0 taxins:id-calc taxins:id-tuk scipay:id-pns3,"Basic pay of a graduate plus the allowance printed for one grade of tax staff, half of it in the first years.",half of the allowance assumed
+id,2-3,9866875,9866875,month,12,2026,E,base,taxins:id-est-2-3 taxins:id-calc taxins:id-tuk scipay:id-pns3,,half of the allowance assumed
+id,5,17076050,17076050,month,12,2026,E,base,taxins:id-est-5 taxins:id-calc taxins:id-tuk scipay:id-pns3b,,whole allowance of grade 10
+id,10,17520650,17520650,month,12,2026,E,base,taxins:id-est-10 taxins:id-calc taxins:id-tuk scipay:id-pns3,,whole allowance of grade 10
+sa,0,7010,7010,month,12,2026,E,base,taxins:sa-est-0 scipay:sa-g7,"General civil-service scale, grade 7 assumed, basic pay without allowances; the authority does not print its own.","grade 7 assumed, start"
+sa,2-3,7740,8105,month,12,2026,E,base,taxins:sa-est-2-3 scipay:sa-g7,,"grade 7 assumed, after 2 and 3 years"
+sa,5,8835,8835,month,12,2026,E,base,taxins:sa-est-5 scipay:sa-g7,,"grade 7 assumed, after 5 years"
+sa,10,10660,10660,month,12,2026,E,base,taxins:sa-est-10 scipay:sa-g7,,"grade 7 assumed, after 10 years"
+us,0,40736,50460,year,,2026,S,base,taxins:us-grade scipay:us-gs,"Federal scale for the rest of the country; grades 5 or 7 at the start as printed by the tax service, the speed of the rise is assumed.",
+us,2-3,61722,61722,year,,2026,E,base,taxins:us-est-2-3 taxins:us-grade scipay:us-gs,,grade 9 assumed after 2 to 3 years
+us,5,89508,89508,year,,2026,E,base,taxins:us-est-5-10 taxins:us-grade scipay:us-gs,,grade 12 assumed
+us,10,106437,106437,year,,2026,E,base,taxins:us-est-5-10 taxins:us-grade scipay:us-gs,,grade 13 assumed
+uk,0,36320,36320,year,,2026,S,base,taxins:uk-pay,Specialist programme of the tax administration outside London; after three to four years a guaranteed amount.,
+uk,2-3,36320,36320,year,,2026,E,base,taxins:uk-est-2-3 taxins:uk-pay,,still in the programme
+uk,5,56344,56344,year,,2026,S,base,taxins:uk-pay taxins:uk-prog,,
+uk,10,56344,56344,year,,2026,E,base,taxins:uk-est-10 taxins:uk-pay,,same grade assumed

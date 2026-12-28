@@ -1,0 +1,103 @@
+META architect | archit | 3 | Architect | model | O*NET-SOC 17-1011.00; ISCO-08 2161; SOC 2020 2451; ROME F1101; CBO 2141-05; SBC (IBGE) 2141
+CAP The whole house on a table. A wall costs nothing here and takes a minute to move.
+G Designs buildings, gets them approved, and watches over them until the keys are handed over. ## uk-tasks, us-tasks
+G Five years or more at university, then practice under supervision. ## uk-ncs, us-naab, fr-adm
+G A protected title or a licence almost everywhere. ## uk-reg, us-naab, es-loe, artasch:nl-title, id-lic
+G From \usd{2029} a year (Indonesia) to \usd{62300} (the US) at the start; ten years on, from \usd{2469} to \usd{99280}. ## id-est-0, us-est-0, id-est-10, us-est-10
+G 40 to 42 a week for employees in Europe, 47 for the owners of small practices. ## eu-hours
+G Employee of a practice at first; later often a partner, or alone. ## uk-emp, uk-lead, bls:architects
+S The job
+I A family wants four rooms, a garden and a kitchen for ten, on a plot that slopes, for a sum that would pay for three. The architect listens, goes home and draws a house that stands on the slope as if it had grown there, with a kitchen for eight. The rest of the work is to turn this drawing into a building: past the planning office, past the engineer's beams, past the bill of the roofer. ## uk-tasks, us-tasks
+P Finding out :: How do the people live or work, what may be built on the plot, what can be paid? Sometimes the honest answer is that the old building needs only a new staircase. ## uk-tasks, us-tasks
+P Designing :: Sketches, models of card, models on the screen. Ten versions are drawn, one is kept. ## uk-tasks, us-tasks
+P Getting permission :: Plans go to the planning and building offices with everything they ask for, from escape routes to insulation. ## uk-tasks
+P Drawing the details :: How does the window sit in the wall so that no rain comes in? Hundreds of sheets answer questions like this one, and the builders work from them. ## us-tasks, uk-tasks
+P Working with engineers :: Beams, pipes, air and cables must all find their place. The architect fits them into one building and tries to keep the ceiling where it was. ## us-tasks
+P On the site :: Regular visits and meetings while the building goes up. Is it built as drawn? If not, who pays? ## uk-tasks, us-tasks
+P Saving energy :: Daylight, green roofs, rainwater, an old frame used again. The energy a design will need is estimated and compared before the first stone. ## us-tasks
+P Choosing the builder :: The contract papers say what is to be built, from which material and by when. The architect helps the client to compare the offers and to see why the cheapest one is so cheap. ## us-tasks
+P Kinds of buildings :: Houses and flats, schools, hospitals, offices, factories, theatres. Many practices live on two or three of these and dream of a museum. ## us-tasks, uk-emp
+P Old buildings :: Restoring a mill or a school is a field of its own, with its own surprises behind the plaster. ## uk-tasks, uk-lead
+PEOPLE
+S A working day
+P 8.15 :: Building site of a primary school. The windows have arrived, twelve of them two centimetres too wide. Phone call, silence at the other end, new windows in three weeks. ## uk-tasks, us-tasks
+P 10.30 :: Office. The planning department asks for one more parking space. The bicycle shed gets smaller. ## uk-tasks
+P 11.30 :: Meeting with the structural engineer. She needs a column in the middle of the library. After an hour the column has moved into a bookshelf. ## us-tasks
+P 13.00 :: Sandwich over a cardboard model. Somebody has put a tiny dog on the roof. ## uk-folio
+P 14.00 :: Drawings: section through the staircase, scale one to twenty. ## us-tasks
+P 16.00 :: Clients. The couple has seen a glass wall in a magazine. The architect shows what it costs, and then what the July sun does behind it. ## uk-tasks, us-tasks
+P 17.45 :: Plans for a competition, due on Friday. There are forty other practices in it, and somebody orders pizza. ## us-tasks, us-cont, uk-hours
+S Routes in
+I Long, in every country. Five years at university are the rule, and after them comes a time in which the graduate draws for others and is not yet allowed to sign. ## uk-ncs, us-naab, artapay:nl-cao-bep
+P France :: The holder of any \loc{baccalauréat} may apply to the schools of architecture, and an interview with a jury decides. The state diploma takes five years. To sign plans in one's own name one more qualification follows. ## fr-adm, artasch:fr-belleville
+P Britain :: Three parts: a degree, two years of further study, and a final examination on practice, with a year in an office after each of the first two. A new system is replacing this one. It asks for a qualification at master's level and one in practice. ## uk-ncs, uk-reg
+P The United States :: An accredited degree of 5 to 7 years, recorded practice, and an examination in six parts. Those who got their licence in 2025 had needed 12.3 years on average from the start. ## us-naab, us-exam, us-lic
+P India :: Five years of BArch after a national aptitude test in drawing and reasoning. Then registration with the Council of Architecture. ## in-nata, in-elig
+P The Netherlands :: Degree, two years of supervised work, then the register. The agreement of the offices gives a better scale from that day. ## artasch:nl-title, artapay:nl-cao-bep
+P Indonesia :: The provinces give the licences. By June 2026 sixteen of them had issued 1,843, for a country of many islands. ## id-lic
+P Working and learning :: British apprentices earn while they study: up to four years to the first part, and up to four more to the end. ## uk-app
+ROUTE Upper secondary,/ drawings;Bachelor,/ 3--4 years;Five-year/ degree;Master's,/ 2 years;Office work under/ supervision;Examination or/ practice diploma;Register,/ licence :: ab ac bd de ce df ef fg :: The long way to one's own signature. In Spain the master itself opens the profession. ## uk-ncs, us-naab, fr-adm, artapay:es-ing
+TR
+France | \loc{diplôme d'État d'architecte}, then a licence to practise in one's own name | 5 + 1 years | \loc{Parcoursup}, interview ## fr-adm, artasch:fr-belleville
+Netherlands | bachelor and master in \loc{bouwkunde}, then the professional experience period | 5 + 2 years | \loc{vwo} ## artasch:nl-title, artapay:nl-cao-bep, scideg:nl-ba
+Spain | \loc{grado} and \loc{máster habilitante} in architecture | 6 years | \loc{Bachillerato} and entrance exam ## artasch:es-upm-arch, artapay:es-ing, scideg:es-ba
+Portugal | integrated master in \loc{Arquitetura} | 5 years | national access contest ## scideg:pt-phd, scipay:pt-ts, artasch:pt-arch
+Brazil | degree in \loc{Arquitetura e Urbanismo} | 5 years | \loc{Enem} or \loc{vestibular} ## artasch:br-usp, scideg:br-enem, artasch:br-len
+India | BArch, then registration | 5 years | aptitude test, mathematics in class 12 ## in-nata, in-elig, artasch:in-barch
+Indonesia | \loc{sarjana arsitektur}, professional course, licence of the province | 4 + 1 years | school record or national test ## artasch:id-ui-arch, id-lic
+Saudi Arabia | bachelor in architecture | 5 years | school marks and national tests ## artasch:sa-ksu, dev:sa-bach
+United States | accredited degree, recorded practice, six-part examination | 5 to 7 years + 3 | own selection of each university ## us-naab, us-exam
+United Kingdom | Parts 1, 2 and 3 | 5 + 2 years | 2 to 3 A levels, portfolio ## uk-ncs, uk-folio
+S How selective it is, and where to study
+P Paris-Belleville :: 3,047 candidates for 135 places in 2026. The school ranked 400 of them and made 247 offers. ## artasch:fr-belleville
+P Jakarta :: Universitas Indonesia had 646 applicants for 25 places through the national test, fewer than four in a hundred. ## artasch:id-ui-arch
+P Madrid :: The Universidad Politécnica closed at 10.800 out of 14 in 2026. A double degree with mathematics or business stands higher. ## artasch:es-upm-arch
+P São Paulo :: 150 places in the capital and 45 in São Carlos. ## artasch:br-usp
+P India's test :: Three drawings on paper in 90 minutes for 80 marks, then 50 questions for 120. One of the drawings is a model: a kit of shapes, and a subject to build with it. ## in-nata
+P The American examination :: In 2025 the candidates passed 55~\% of the parts they sat. The part on planning and design was the hardest, at 48~\%. The average new architect had needed nine attempts for the six parts. ## us-pass, us-exam
+P Giving up :: More than a third of the Americans who set out for a licence stop on the way. The part most of them leave behind is the supervised practice or the examination. ## us-lic, us-naab
+P The portfolio :: British schools want sketches, photographs and models, and hands count as much as programs. ## uk-folio, uk-ncs
+TS School or exam
+France | ENSA Paris-Belleville | 135 places, 3,047 candidates (2026) ## artasch:fr-belleville
+Netherlands | Register of architects | degree and two years of practice ## artasch:nl-title, artapay:nl-cao-title
+Spain | Universidad Politécnica de Madrid | cut-off 10.800 out of 14 (2026) ## artasch:es-upm-arch
+Portugal | Public universities | national access contest ## scideg:pt-phd
+Brazil | Universidade de São Paulo, two campuses | 150 and 45 places (2026) ## artasch:br-usp
+India | National aptitude test (NATA) | 200 marks, needed for every BArch ## in-nata
+Indonesia | Universitas Indonesia | 646 applicants, 25 places, 3.87~\% ## artasch:id-ui-arch
+Saudi Arabia | King Saud University, Riyadh | two departments ## artasch:sa-ksu
+United States | Six-part registration examination | 55~\% passed (2025) ## us-pass
+United Kingdom | Schools recognised by the register | 2 to 3 A levels, portfolio, interview ## uk-ncs
+S Pay by experience
+M Pay before tax for architects on a payroll, counted from the first post after the last diploma. The British and American rows come from official surveys of architects, the French one from the official pay statistics by age, the Dutch and Spanish ones from the agreements of the offices. The other rows are public scales without their allowances. What owners of practices take home is left out. #E cells (\textsf{E}) are estimates.
+P Across Europe :: One survey of the profession asked the same question in many countries. Full-time architects earned \eur{53694} in the middle in Britain, \eur{35000} in France, \eur{25608} in Spain and \eur{14400} in Portugal. That is a ratio of 3.7 between the two ends. ## artapay:ace-pay, es-gap
+P United States :: Half earn more than \usd{99280}, a tenth more than \usd{161420}. Public employers pay a little better than practices. ## bls:architects
+P The years of study :: A British assistant earns \gbp{24500} to \gbp{28000} after the first part and \gbp{28000} to \gbp{38000} after the second. ## uk-pay
+P Seniors :: Up to about \gbp{80000} in Britain. In Riyadh a recruiter puts the average package of a senior architect at \sar{456000} a year, housing included. ## uk-pay, sa-year, artapay:sa-besp-arch
+P São Paulo :: The town-planning company of the city pays its architects and other graduates \brl{110125} a year at the start, far more than a university does. ## br-year, artapay:br-spurb
+P France :: The median band of salaried architects climbs from \eur{30000}--34,999 in the mid-twenties to \eur{50000} and more from the age of 35. ## artapay:fr-382B
+S Working conditions
+B Where :: At a desk. Two in three American architects sit almost all the time. Site visits bring air, noise and a helmet. ## us-cont, uk-hours
+B Hours :: Spanish sole owners report 47.8 hours a week, their salaried colleagues 42.1. In France it is 44.9 and 40.6. ## eu-hours
+B Deadlines :: Extra hours are common before a submission, evenings and weekends included. ## uk-hours
+B Competition :: Nearly half of the Americans call their field highly competitive. Work is won with proposals, and many proposals win nothing. ## us-cont, us-tasks
+B Responsibility :: What is signed is answered for, for years. In Spain only an architect may sign the plans of a house, a school or a hospital. ## es-loe
+B Further training :: At least 35 hours a year for a chartered member in Britain. ## uk-cpd
+B Talking :: Telephone every day for 83~\% of the Americans, e-mail for all of them. The quiet hour for drawing has to be defended. ## us-cont
+B What people like :: Walking past a building and knowing where every pipe runs. ## us-tasks
+S Where it leads
+MAP Assistant in/ an office;Architect,/ registered;Project or senior/ architect;Associate,/ partner, owner :: Conservation;Urban design;Client's side:/ developer, city;Teaching and/ research :: Common moves. Dashed: neighbouring fields. ## uk-lead, uk-emp
+P Project architect :: Leads one building from the first sketch to the last defect, with a small team. ## uk-lead
+P Partner or director :: Looks for clients, signs contracts, and draws on Sundays. In larger firms the ladder has more rungs. ## uk-lead
+P Alone :: One American architect in seven is self-employed. In Europe the owners of one-person practices work the longest weeks. ## bls:architects, eu-hours
+P The client's side :: Developers, housing associations, hospitals and cities need people who can read a plan and say no. ## uk-emp
+P Specialities :: Old buildings, energy, schools, hospitals, urban design. ## uk-lead, uk-emp
+P Abroad :: Possible, with a new registration in most countries. ## uk-reg, us-naab
+REL Interior designer | interior-designer | the rooms, once the walls stand.
+REL Landscape architect | landscape-architect | everything outside the door.
+REL Urban designer | urban-designer | the street and the block around the house.
+REL Structural engineer | 6 | makes sure it stands.
+REL Architectural technologist | 1 | the details and the drawings behind the design.
+REL Building surveyor | 1 | finds out why the old roof leaks.
+BIG5 architects | 77 63 56 52 50 | 111 12 113 11 | buildings held in the head and turned; long study, exact drawings, clients every day
+IMG An architecture office in an old workshop with tall windows: a woman in her forties of East African appearance with short grey hair and a dark blue shirt bends over a white cardboard model of a small school on a large table and lifts off the roof with two fingers, while a young man of European appearance with glasses holds a wooden ruler and looks inside. Rolls of paper, samples of brick and wood and a cup of coffee lie around the model. Soft morning light.

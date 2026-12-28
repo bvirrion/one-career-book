@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Sales Engineers | https://www.onetonline.org/link/summary/41-9031.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| Guide | Salary.com, US salary by experience, Sales Engineer, 2026 | https://www.salary.com/research/salary/recruiting/sales-engineer-salary |
-| BR | Portal Salário, Engenheiro Mecânico, CLT pay from CAGED records | https://www.salario.com.br/profissao/engenheiro-mecanico-cbo-214405/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, sales engineer | https://www.naukrigulf.com/salaries/sales-engineer-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, sales engineer | https://www.naukrigulf.com/salaries/sales-engineer-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, sales engineer | https://www.naukrigulf.com/salaries/sales-engineer-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, sales engineer | https://www.naukrigulf.com/salaries/sales-engineer-salary-in-saudi-arabia |
-| WIin | WageIndicator mechanical engineers, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-mechanical-engineers |
-| WIpt | WageIndicator mechanical engineers, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/engenheiros-mecanicos |
-| WIid | WageIndicator mechanical engineers, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-insinyur-bidang-mesin |
+| EP-PT-ANI | CCT ANIMEE, setor elétrico e eletrónico, from 1 April 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-PT-APCOR | Agreement of the cork industry, BTE 30/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-IN-PG | Power Grid Corporation of India, engineer trainees 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
 
 ## Rows
 
@@ -54,7 +48,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbn:us-sector4 | Manufacturing, median May 2025 | 103140 | USD a year | BLS | 2026-12-16 |
 | engbn:uk-hours | Mechanical engineer typical week, evenings / weekends on shifts | 37 to 40 | hours | NCS | 2026-12-16 |
 | engbn:uk-exp | Mechanical engineer, experienced | 60000 | GBP a year | NCS | 2026-12-16 |
-| engbn:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engbn:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engbn:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engbn:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engbn:es-ad | Ingeniería Mecánica, 2025/26 ordinary group 1 | 11.867 | cut-off | esr | 2026-12-16 |
@@ -83,14 +77,6 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbn:us-lo | US May 2025 Sales engineers 10th percentile | 73870 | USD a year | BLS | 2026-12-16 |
 | engbn:us-med | US May 2025 Sales engineers median | 124900 | USD a year | BLS | 2026-12-16 |
 | engbn:us-hi | US May 2025 Sales engineers 90th percentile | 195270 | USD a year | BLS | 2026-12-16 |
-| engbn:us-guide0 | Sales Engineer less than 1 year | 80351 | USD per year | Guide | 2026-12-16 |
-| engbn:us-pay-0 | less than 1 year from engbn:us-guide0 | 80351.0 | USD per year | Guide | 2026-12-16 |
-| engbn:us-guide1 | Sales Engineer 2-4 years | 110968 | USD per year | Guide | 2026-12-16 |
-| engbn:us-pay-2-3 | 2-4 years from engbn:us-guide1 | 110968.0 | USD per year | Guide | 2026-12-16 |
-| engbn:us-guide2 | Sales Engineer 5-8 years | 137879 | USD per year | Guide | 2026-12-16 |
-| engbn:us-pay-5 | 5-8 years from engbn:us-guide2 | 137879.0 | USD per year | Guide | 2026-12-16 |
-| engbn:us-guide3 | Sales Engineer over 8 years | 163865 | USD per year | Guide | 2026-12-16 |
-| engbn:us-pay-10 | over 8 years from engbn:us-guide3 | 163865.0 | USD per year | Guide | 2026-12-16 |
 | engbn:uk-p10 | Engineering professionals n.e.c. full time, p10 | 32464.7 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engbn:uk-p25 | Engineering professionals n.e.c. full time, p25 | 40000.0 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engbn:uk-median | Engineering professionals n.e.c. full time, median | 49152.6 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
@@ -127,38 +113,20 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbn:es-est-2-3 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engbn:es-sub, engbn:es-age2, engbn:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engbn:es-est-5 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engbn:es-sub, engbn:es-age2, engbn:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engbn:es-est-10 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engbn:es-sub, engbn:es-age2, engbn:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engbn:br-mean | Engenheiro Mecânico, Brazilian monthly mean | 11954.44 | BRL per month | BR | 2026-12-16 |
-| engbn:br-pivot | US median benchmark in comparison group, used for ratios | 124900 | USD per year | BLS | 2026-12-16 |
-| engbn:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbn:br-mean, elec:br-13, engbn:us-lo, engbn:us-med, engbn:us-hi, engbn:br-pivot | 91913.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbn:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbn:br-mean, elec:br-13, engbn:us-lo, engbn:us-med, engbn:us-hi, engbn:br-pivot | 123660.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbn:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbn:br-mean, elec:br-13, engbn:us-lo, engbn:us-med, engbn:us-hi, engbn:br-pivot | 155408.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbn:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbn:br-mean, elec:br-13, engbn:us-lo, engbn:us-med, engbn:us-hi, engbn:br-pivot | 199187.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbn:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engbn:sa-band0 | sales engineer, Saudi Arabia, 0-1 years, self-report | 5952 | SAR per month | NG0 | 2026-12-16 |
-| engbn:sa-pay-0 | Naukrigulf sales engineer monthly average for 0-1 years x 12 from engbn:sa-band0 | 71424.0 | SAR per year | NG0 | 2026-12-16 |
-| engbn:sa-band1 | sales engineer, Saudi Arabia, 1-3 years, self-report | 6389 | SAR per month | NG1 | 2026-12-16 |
-| engbn:sa-pay-2-3 | Naukrigulf sales engineer monthly average for 1-3 years x 12 from engbn:sa-band1 | 76668.0 | SAR per year | NG1 | 2026-12-16 |
-| engbn:sa-band2 | sales engineer, Saudi Arabia, 3-6 years, self-report | 6808 | SAR per month | NG2 | 2026-12-16 |
-| engbn:sa-pay-5 | Naukrigulf sales engineer monthly average for 3-6 years x 12 from engbn:sa-band2 | 81696.0 | SAR per year | NG2 | 2026-12-16 |
-| engbn:sa-band3 | sales engineer, Saudi Arabia, 9-12 years, self-report | 7657 | SAR per month | NG3 | 2026-12-16 |
-| engbn:sa-pay-10 | Naukrigulf sales engineer monthly average for 9-12 years x 12 from engbn:sa-band3 | 91884.0 | SAR per year | NG3 | 2026-12-16 |
-| engbn:in-entry | mechanical engineers entry, take-home monthly | [29940, 68456] | INR per month | WIin | 2026-12-16 |
-| engbn:in-five | mechanical engineers five, take-home monthly | [54128, 112011] | INR per month | WIin | 2026-12-16 |
-| engbn:in-est-0 | mechanical engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax from engbn:in-entry, engbn:in-model | 380880.0 to 843072.0 | INR per year | WIin | 2026-12-16 |
-| engbn:in-est-2-3 | mechanical engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engbn:in-entry, engbn:in-five, engbn:in-model | 526008.0 to 1104402.0 | INR per year | WIin | 2026-12-16 |
-| engbn:in-est-5 | mechanical engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engbn:in-five, engbn:in-model | 671136.0 to 1365732.0 | INR per year | WIin | 2026-12-16 |
-| engbn:in-est-10 | mechanical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engbn:in-five, engbn:in-model, engbn:growth | 902596.0 to 1836742.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engbn:pt-entry | mechanical engineers entry, gross monthly | [1153, 1724] | EUR per month | WIpt | 2026-12-16 |
-| engbn:pt-five | mechanical engineers five, gross monthly | [1359, 2167] | EUR per month | WIpt | 2026-12-16 |
-| engbn:pt-est-0 | mechanical engineers, entry x 14 from engbn:pt-entry, elec:pt-14 | 16142.0 to 24136.0 | EUR per year | WIpt | 2026-12-16 |
-| engbn:pt-est-2-3 | mechanical engineers, (entry + five-year) / 2 x 14 from engbn:pt-entry, engbn:pt-five, elec:pt-14 | 17584.0 to 27237.0 | EUR per year | WIpt | 2026-12-16 |
-| engbn:pt-est-5 | mechanical engineers, five-year x 14 from engbn:pt-five, elec:pt-14 | 19026.0 to 30338.0 | EUR per year | WIpt | 2026-12-16 |
-| engbn:pt-est-10 | mechanical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engbn:pt-five, elec:pt-14, engbn:growth | 25588.0 to 40801.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engbn:id-entry | mechanical engineers entry, take-home monthly | [5299487, 8614639] | IDR per month | WIid | 2026-12-16 |
-| engbn:id-five | mechanical engineers five, take-home monthly | [6366176, 13878126] | IDR per month | WIid | 2026-12-16 |
-| engbn:id-est-0 | mechanical engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbn:id-entry, elec:id-jht, elec:id-jp | 65560664.0 to 106572854.0 | IDR per year | WIid | 2026-12-16 |
-| engbn:id-est-2-3 | mechanical engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbn:id-entry, engbn:id-five, elec:id-jht, elec:id-jp | 72158740.0 to 139130505.0 | IDR per year | WIid | 2026-12-16 |
-| engbn:id-est-5 | mechanical engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbn:id-five, elec:id-jht, elec:id-jp | 78756816.0 to 171688157.0 | IDR per year | WIid | 2026-12-16 |
-| engbn:id-est-10 | mechanical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbn:id-five, elec:id-jht, elec:id-jp, engbn:growth | 105918259.0 to 230899515.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engbn:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
 | engbn:alternative | Training route for Mechanical engineer | The English Level 6 routes include manufacturing and electromechanical engineering. A college qualification can also precede an apprenticeship. | example | NCS | 2026-12-16 |
+| engbn:pt-est-0 | Estimate, Portugal 0 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1373--1557 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbn:pt-est-2-3 | Estimate, Portugal 2--3 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1455--1739 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbn:pt-est-5 | Estimate, Portugal 5 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1560--1891 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbn:pt-est-10 | Estimate, Portugal 10 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1764--2261 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engbn:in-est-0 | Estimate, India 0 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 763680 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbn:in-est-2-3 | Estimate, India 2--3 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 983240--1012740 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbn:in-est-5 | Estimate, India 5 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1074410 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbn:in-est-10 | Estimate, India 10 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1245540 | INR a year | EP-IN-PG | 2026-12-27 |
+| engbn:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 6540000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engbn:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 7080000--7620000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engbn:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 8700000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engbn:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 11430000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engbn:us-est-0 | US distribution proxy, P10 from engbn:us-lo, engbn:us-med, engbn:us-hi | 73870.0 | USD per year | BLS | 2026-12-27 |
+| engbn:us-est-2-3 | US distribution proxy, (P10 + median) / 2 from engbn:us-lo, engbn:us-med, engbn:us-hi | 99385.0 | USD per year | BLS | 2026-12-27 |
+| engbn:us-est-5 | US distribution proxy, median from engbn:us-lo, engbn:us-med, engbn:us-hi | 124900.0 | USD per year | BLS | 2026-12-27 |
+| engbn:us-est-10 | US distribution proxy, (median + P90) / 2 from engbn:us-lo, engbn:us-med, engbn:us-hi | 160085.0 | USD per year | BLS | 2026-12-27 |

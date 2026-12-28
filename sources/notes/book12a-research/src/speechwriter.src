@@ -1,0 +1,87 @@
+H speechwriter | speech | Speechwriter | ISCO-08 2641; O*NET-SOC 27-3043.00; SOC 2020 3412 | study-sciences-pay.md (scipay), agronomist.md (agron), translator.md (transl), copywriter.md (copywr), journalist.md (journa), study-10a-pay.md (bizapay)
+M rehearsal | A speechwriter listens to a passage of the speech during a rehearsal.
+G The job | Writes speeches and other texts for ministers, mayors, presidents of associations and heads of firms. | speech:nl-12, speech:us-afs
+G Route in | A degree in any subject, then some years in journalism or communication. | speech:us-nym, speech:us-nyp, speech:nl-need
+G Licence | None. | speech:nl-need, speech:us-nym
+G Pay | From \usd{3641} a year (Indonesia) to \usd{56260} (the United States) at the start; after ten years, from \usd{6554} (India) to \usd{162815}. | bizapay:id-kk-pr, bizapay:us-273031, scipay:in-l6, speech:us-afs
+G Hours | Full time; evenings and weekends when the speaker has engagements. | speech:us-afs
+G Status | Employees of ministries, cities, associations and firms; some are independent. | speech:fr-min, speech:us-nyp, speech:us-psa
+S The job
+X A speechwriter writes texts that another person will speak. The aim, as the Dutch state puts it in its job descriptions, is a text the speaker would like to have written. For this the writer adapts to the vocabulary, the convictions and the interests of very different speakers. The profession is small, and those who work on their own account are fewer still. | speech:nl-how, speech:us-psa
+P Finding the message. | The work begins with questions. What does the speaker want to say, who will be listening, and what do these people think about the subject? The writer looks for the one message that matters to both sides. | speech:nl-how
+P Collecting material. | Policy staff supply the facts, the spokesperson knows what the media are asking, and protocol knows the programme of the day. The writer also interviews the speaker, to learn words, convictions and stories of their own. | speech:nl-11, speech:nl-need, speech:us-uf
+P Writing for the ear. | A speech has to be understood at the first hearing. A dry subject becomes concrete through a story or a comparison, and wording and form follow the occasion, from a toast to a policy speech. | speech:us-uf, speech:nl-how
+P Different occasions. | The president of the American union gives keynote addresses, policy speeches, ceremonial remarks and short general talks. The research for them uses official reports, publications of the unions, interviews and meetings with people who know the subject. | speech:us-afs
+P Checking. | Every figure is checked. Colleagues and policy departments read the draft and often disagree with each other, so the writer looks for words which all of them can accept. | speech:us-nym, speech:nl-how
+P Beside the speech. | Editorials, letters, talking points, video scripts and messages for social media come from the same desk. In a French minister's office letters and editorials are part of the post. | speech:fr-min, speech:us-nyp, speech:nl-chg
+P At the lectern. | Speechwriters often coach the speaker too. After the event they go over the performance together. | speech:nl-chg, speech:nl-how
+W
+S A working day
+P Half past eight. | The speechwriter of a ministry reads the news of the morning. On Thursday the minister opens a training centre for care workers, and a report on their pay has just come out. | speech:nl-how
+P Half past nine. | At a short meeting with the spokesperson and the policy department the writer asks which figure is certain and which is still being checked. | speech:nl-11, speech:us-nym
+P Eleven o'clock. | The minister has fifteen minutes. The writer asks about a stay in hospital mentioned the week before, and the minister agrees that it may be used. | speech:nl-12, speech:nl-need
+P Two o'clock. | The first draft is ready: six minutes, one story and two figures. Read aloud, one sentence is too long and becomes two. | speech:us-uf
+P Four o'clock. | The policy department wants three more programmes named. The writer takes one of them and explains why the others would be lost on the audience. | speech:nl-need, speech:nl-how
+P Half past five. | The text goes to the minister's office. A video message of one minute for the evening is written last. | speech:nl-chg
+S Routes in
+X The job has no licence and no fixed training. Employers ask for a degree and for years of writing. | speech:us-nym, speech:us-nyp, speech:nl-need
+P From journalism. | The Dutch state names experience in journalism and skill in interviewing among its demands. The police department of New York accepts two years in speechwriting or in journalism. Its speechwriter also prepares briefings, statements, quotations and articles for newspapers. | speech:nl-need, speech:us-nyp
+P From communication. | An American association of manufacturers asks for five to seven years in communication, two of them with speeches. The mayor's office in New York counts two years in political communication, journalism, speechwriting or another post with a lot of writing. | speech:us-man, speech:us-nym
+P Through the public service. | Dutch ministries place the job in scales 11, 12 and 13. The French post is open to civil servants of the highest category and to people on contract. | speech:nl-11, speech:nl-12, speech:fr-min
+P By competition. | The Brazilian Senate chooses its consultants by examination. A degree in any subject is enough to take part. | speech:br-ex
+P Courses. | A university in Florida teaches speechwriting for 50 minutes a week during one term. Students write four short speeches, deliver them and hear the opinion of the group; texts written with artificial intelligence are not allowed. The Indonesian state secretariat has a course at its own training centre. | speech:us-uf, speech:id-set
+D a@0,0 Degree in\\ any subject ;; b@4.2,0.9 Journalism,\\ 2 years ;; c@4.2,-0.9 Press office,\\ 2 years ;; d@8.4,0 Speechwriter,\\ smaller speeches ;; e@12.6,0 Speechwriter\\ to a minister ;; a.east>b.west a.east>c.west b.east>d.west c.east>d.west d.east>e.west | The usual way in, through journalism (above) or a press office (below). | speech:us-nyp, speech:us-nym, speech:nl-11, speech:nl-12
+R France | \loc{licence} or \loc{master} | 3--5 years | open to contract staff | speech:fr-min
+R Netherlands | degree, journalism | 4 years | writing, interviewing | speech:nl-need, journa:nl-hu
+R Spain | \loc{grado} in communication | 4 years | mark for admission | copywr:es-ucm
+R Portugal | \loc{mestrado} in journalism | 5 years | marks and publications | journa:pt-nova
+R Brazil | any degree | 4 years | examination of the Senate | speech:br-ex
+R India | degree, diploma in journalism | 3 + 1 years | entrance test | journa:in-iimc
+R Indonesia | \loc{sarjana} | 4 years | course of the state secretariat | speech:id-set
+R Saudi Arabia | \loc{bachelor's} in communication | 4 years | -- | copywr:sa-kau
+R United States | \loc{bachelor's}, any subject | 4 years | 2 years of writing | speech:us-nym
+R United Kingdom | degree or apprenticeship in journalism | 1--3 years | -- | journa:uk-ncs
+S How selective it is, and where to study
+P Brazil. | The call of 2022 offered no immediate post for speeches, only three names on the reserve list. The written test lasted eight hours. Candidates wrote a summary, a translation from English, an essay and two speeches on the same subject, one in favour and one against. The speeches counted for 80 of 150 points. | speech:br-ex
+P United States. | An assistant in the mayor's office in New York needs two years of experience, the speechwriter to the president of a union seven, five of them with speeches. | speech:us-nym, speech:us-afs
+P Netherlands. | Ministries look for people who are curious and ready to contradict. They also need a thick skin, because a text may be spoken differently or not at all. | speech:nl-need
+P Portugal. | A master's in journalism in Lisbon has 25 places. Marks count for 40~\%, the curriculum vitae with publications for 40~\% and a letter for 20~\%. | journa:pt-nova
+P Indonesia. | The state secretariat names four conditions for a good speech: a team, reliable data, a clear division of work and coordination. The press office of Central Java came to the capital to learn the method. | speech:id-set
+P India. | The national institute of mass communication has 68 seats in New Delhi for its diploma in English journalism, and 128 for Hindi on three campuses. | journa:in-iimc
+T France | 16 recognised schools of journalism | an entrance test at each school | journa:fr-eco
+T Netherlands | Hogeschool Utrecht, journalism | secondary certificate or test | journa:nl-hu
+T Spain | Universidad Complutense, Madrid, advertising and public relations | 225 places | copywr:es-ucm
+T Portugal | Universidade NOVA de Lisboa, journalism | 25 places | journa:pt-nova
+T Brazil | Senate, consultant for speeches, 2022 | 3 names on the reserve list | speech:br-ex
+T India | Indian Institute of Mass Communication | 68 seats in New Delhi (English) | journa:in-iimc
+T Indonesia | Training centre of the state secretariat | course in writing speeches | speech:id-set
+T Saudi Arabia | King Abdulaziz University, Jeddah, marketing communication | courses in Arabic writing | copywr:sa-kau
+T United States | University of Florida, introduction to speechwriting | one credit | speech:us-uf
+T United Kingdom | Apprenticeships in journalism | levels 5 and 6 | journa:uk-ncs
+S Pay by experience
+E Pay before tax at full time. The Dutch cells are the scale which the state's job description names for speechwriters. The American cells from 2--3 years are three offers in New York and Washington, placed by the years of experience they ask for. No pay of speechwriters was found in the other countries: the cells there use the pay of public relations and communication staff or general scales of the state. NE cells (\textsf{E}) are estimates. | Pay of a speechwriter at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United States. | The mayor's office in New York offers an associate \usd{80000} to \usd{90000} a year, the city's police a speechwriter \usd{80000} to \usd{125000}. A large union in Washington pays the speechwriter to its president \usd{120938} to \usd{162815}. | speech:us-nym, speech:us-nyp, speech:us-afs
+P Netherlands. | Scale 11 begins at \eur{4132.76} a month, scale 12, for speeches with a political charge, at \eur{4818.39}. | scipay:nl-rijk, speech:nl-11, speech:nl-12
+P Brazil. | The Senate pays its consultants \brl{46314} a month at the start and \brl{48523} in the last standard. This is far above the pay of communication staff in firms, which the table shows. | speech:br-pay, bizapay:br-emp-analista-de-comunicacao-interna
+P Independent writers. | In a survey of the professional association in 2024 a speech of twenty minutes brought \usd{2000} to \usd{5000} for a third of the writers, up to \usd{10000} for another third and up to \usd{20000} for the rest. Most hourly rates lay between \usd{100} and \usd{400}. The association warns that the group is too small for exact statistics. | speech:us-psa
+P Men and women. | For a speech of ten minutes 56~\% of the men in the survey asked for \usd{5000} or more, but only 25~\% of the women. | speech:us-psa2
+S Working conditions
+I Time. | News changes the plan at short notice. Texts have become shorter because there is less time for them, and there are more of them, for debates, press conferences and video. | speech:nl-chg
+I Hours. | Of American writers 53~\% work 40 hours a week and 29~\% more. The union's speechwriter must expect evenings, weekends and much travel. | copywr:us-ctx, speech:us-afs
+I Place. | The office, near the speaker. The French post does not allow work from home, and Dutch speechwriters find that working at a distance makes the personal contact harder. | speech:fr-min, speech:nl-chg
+I Team. | A ministry has several speechwriters, who read each other's texts. Doubtful cases go to the senior writer. The speechwriters of the Dutch ministries also have a network of their own across departments. | speech:nl-11, speech:nl-how
+I Politics. | The subjects of a minister's speeches carry political risk. Dutch job descriptions ask the writer to see both the risk of a text and the chance it gives in the media. | speech:nl-12, speech:nl-how
+I Independent work. | 40~\% of the independent writers in the survey do best with a price for each project, 26~\% with a monthly fee and 15~\% with an hourly rate. 85~\% are satisfied with their income. | speech:us-psa, speech:us-psa2
+S Where it leads
+L Press officer\\ or journalist ; Speechwriter ; Speechwriter\\ to a minister ; Chief\\ speechwriter // 1 // Communications\\ adviser ; Independent\\ speechwriter ; Spokesperson ; Teacher of\\ writing | From first texts to the speeches of a minister (solid), and moves to neighbouring fields (dashed). | speech:nl-11, speech:nl-12, speech:us-man, speech:us-psa
+P Higher scales. | In scale 11 a Dutch speechwriter writes for senior officials on limited subjects. In scale 12 the speeches are for ministers, and the writer has direct access to them. A third description, for scale 13, follows. | speech:nl-11, speech:nl-12
+P A post in an association. | The deputy speechwriter of the American manufacturers writes for the president and other leaders of the association: remarks, talking points, articles and texts for the internet. The post is under a chief speechwriter. | speech:us-man
+P Leading others. | The speechwriter to the president of the American union plans all speeches, keeps the timetable and leads a second speechwriter. | speech:us-afs
+P Independence. | Some speechwriters work on their own account for several clients. A subject or an industry of their own helps most of them to ask for higher prices. | speech:us-psa3
+P Training others. | Dutch speechwriters also give language training to their colleagues and help them to write clearly. | speech:nl-chg, speech:nl-how
+S Related careers
+C Journalist | journalist | writes for readers and signs the text.
+C Copywriter | copywriter | writes advertising for products and brands.
+C Editor | editor | works on the texts of authors.
+C Foreign correspondent | foreign-correspondent | reports from another country.
+C Public relations officer | Book 10 | plans how an organisation presents itself and answers the media.

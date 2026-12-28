@@ -1,0 +1,61 @@
+import sys; sys.path.insert(0,'../scripts'); from mk import *
+from pay12 import *
+S={
+'FR-CIDJ-EM':("CIDJ (Info Jeunes), fiche métier, Concepteur / Conceptrice d'emballages",'https://www.cidj.com/s-orienter/metiers/concepteur-conceptrice-d-emballages'),
+'FR-RNCP41591':('France compétences, RNCP 41591, BUT Packaging, emballage et conditionnement, éco-conception et industrialisation','https://www.francecompetences.fr/recherche/rncp/41591'),
+'PS-EVREUX':('Parcoursup, sheet of the BUT Packaging, IUT Évreux, session 2026','https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=3717'),
+'FR-CARTON':('Juristique, minimum pay of the cardboard packaging industry (IDCC 489) from 1 May 2025, amendment no. 166 of 12 March 2025','https://www.juristique.org/conventionnel/salaires-industries-cartonnage-2025'),
+'NL-KFV-26':('FNV, CAO Kartonnage- en Flexibele Verpakkingenbedrijf, 1 May 2026 to 30 April 2028 (PDF)','https://www.fnv.nl/getmedia/353644b5-5cfb-44c0-b737-c3991d876ff1/392-kartonnage-en-flexibele-verpakkingenbedrijf-cao-01-05-2026-tm-30-04-2028-v09112026.pdf?ext=.pdf'),
+'UK-NCS-PT':('National Careers Service, job profile, packaging technologist','https://nationalcareers.service.gov.uk/job-profiles/packaging-technologist'),
+'UK-NCS-GD':('National Careers Service, job profile, graphic designer','https://nationalcareers.service.gov.uk/job-profiles/graphic-designer'),
+'US-FIT-PK':('Fashion Institute of Technology, New York, Packaging Design BFA','https://www.fitnyc.edu/academics/academic-divisions/art-and-design/packaging-design/index.php'),
+'US-RIT-PK':('Rochester Institute of Technology, Packaging Science BS','https://www.rit.edu/study/packaging-science-bs'),
+'FR-ESEPAC':('Esepac, school of packaging, courses','https://www.esepac.com/'),
+'US-NCSU':('North Carolina State University, Online and Distance Education, career page Packaging Designer (job advertisements of the past year, data of Lightcast)','https://online-distance.ncsu.edu/career/packaging-designer/'),
+}
+R_=[
+('fr-what','France, information service for young people, packaging designer: thinks out packages that protect, attract and sell and that can be made in series on a machine; limits are cost, materials, rules of safety and hygiene, environment and looks; tells the marketing department what is possible','text','text','FR-CIDJ-EM'),
+('fr-kinds','France, the same page: bags, boxes, gift boxes, bottles, cardboard, plastic shells and foam for all branches that make consumer goods','text','text','FR-CIDJ-EM'),
+('fr-tool','France, the same page: work in a team; computer-aided drawing in three dimensions and digital models that show solutions quickly; technical knowledge and imagination','text','text','FR-CIDJ-EM'),
+('fr-hours','France, the same page: rather regular hours; team leaders may travel in France and abroad','text','text','FR-CIDJ-EM'),
+('fr-start','France, the same page: gross pay of a beginner a month, from the legal minimum to','1900','EUR a month','FR-CIDJ-EM'),
+('fr-study','France, the same page, studies of three to five years: DN MADE in graphic design or in objects, BUT in packaging, vocational degrees in packaging, school of packaging Esepac, engineering schools; some belong to applied arts, others to the paper and cardboard industry','3--5','years','FR-CIDJ-EM'),
+('fr-next','France, the same page: head of the design office, methods office of the company, or own company with services for industry','text','text','FR-CIDJ-EM'),
+('fr-but','France, national diploma in packaging (BUT): list of requirements from the need of the client; technical and graphic design suited to manufacture, filling and transport; estimate of the effect on the environment; prototypes; technical documents for production; tests and written approval','text','text','FR-RNCP41591'),
+('fr-jobs','France, jobs after the same diploma: designer of packages from information of the sales department or the client, technician for computer-aided design, model maker, development technician; also displays for shops','text','text','FR-RNCP41591'),
+('fr-evr','France, BUT in packaging, IUT Évreux, 2026: places; candidates; ranked; received an offer; joined','56; 167; 120; 120; 34','persons','PS-EVREUX'),
+('fr-car','France, cardboard packaging industry, minimum a month for 35 hours from 1 May 2025, coefficients 260; 275; 290; 315; 350','2202.25; 2309.93; 2411.55; 2582.94; 2822.58','EUR a month','FR-CARTON'),
+('nl-kfv','Netherlands, cardboard and flexible packaging companies, monthly pay from 1 May 2026, function group 7 after 0; 1; 2; 3; 4; 5; 6 years','2961; 3045; 3131; 3224; 3305; 3393; 3488','EUR a month','NL-KFV-26'),
+('nl-week','Netherlands, the same agreement: average working week over the year','36','hours','NL-KFV-26'),
+('uk-tasks','United Kingdom, packaging technologist: develops packages with attention to sustainability, brand and safety; sample packages to test materials and designs; quality and safety; work with product designers and production engineers; ways to make packages better for the environment','text','text','UK-NCS-PT'),
+('uk-pay','United Kingdom, state careers service, packaging technologist: starter; experienced','25000; 40000','GBP a year','UK-NCS-PT'),
+('uk-hours','United Kingdom, the same page: 40 to 42 hours a week; factory, workshop, laboratory or office','40--42','hours','UK-NCS-PT'),
+('uk-route','United Kingdom, the same page: foundation degree, higher national diploma or degree in product or graphic design; degree apprenticeship of four years; start as assistant technologist or designer','4','years','UK-NCS-PT'),
+('uk-green','United Kingdom, the same page: packages that can be used many times, less packaging, clear labels on recycling','text','text','UK-NCS-PT'),
+('uk-free','United Kingdom, the same page: freelance work as a packaging consultant','text','text','UK-NCS-PT'),
+('uk-gd','United Kingdom, state careers service, graphic designer: starter; experienced','25000; 40000','GBP a year','UK-NCS-GD'),
+('us-fit','United States, Fashion Institute of Technology, New York, bachelor in packaging design: brand and design strategy, sustainability, online trade; required internship; portfolio; applicants already hold an associate degree in communication design; the school calls it the only one in the country','text','text','US-FIT-PK'),
+('us-fitjobs','United States, graduates of the same course: agencies and consumer goods companies; owners, creative directors, art directors, strategists, brand designers, production managers','text','text','US-FIT-PK'),
+('us-rit','United States, Rochester Institute of Technology, bachelor in packaging science: design and test of packages for food, medicine and consumer goods; two blocks of paid work; damage in transport, above all in online trade; reuse and recycling; size, shape, graphics and colour; jobs such as packaging designer and structural designer','2','blocks','US-RIT-PK'),
+('us-ads','United States, advertisements for packaging designers in the past year: number; average pay; lowest quarter below','3693; 55402; 38316','posts; USD a year','US-NCSU'),
+('us-adexp','United States, the same advertisements, experience asked: 0 to 2 years 21.25; 3 to 5 years 58.04; 6 to 8 years 17.37; nine or more 3.34; bachelor degree asked in 41.65','21.25; 58.04; 17.37; 3.34; 41.65','%','US-NCSU'),
+('us-adskill','United States, the same advertisements, skills named: Adobe Illustrator 51.38; Photoshop 46.55; attention to detail 43.73; project management 28.09; typography 26.81','51.38; 46.55; 43.73; 28.09; 26.81','%','US-NCSU'),
+('us-adsoft','United States, the same advertisements: communication 50.85; presentations 25.64; meeting of deadlines 15.57; SolidWorks 6.16','50.85; 25.64; 15.57; 6.16','%','US-NCSU'),
+('fr-ese','France, Esepac, packaging school: three courses, one of them a master; full time or alternately in a company, with internships in France and abroad; practice on real projects and machines; one course for heads of design and production of cardboard packages; ecological design and knowledge of materials; since 1991, with a network of more than 300 companies','3; 1991; 300','courses; year; companies','FR-ESEPAC'),
+('us-def','United States, the same page: responsible for the graphic design of packages that attract the eye of the consumer and preserve the product, and that help to sell it','text','text','US-NCSU'),
+]
+C=['coefficient %s of the agreement assumed'%c for c in (260,275,290,350)]
+G7=['start of function group 7 assumed','function group 7 after two and three years assumed','function group 7 after five years assumed','top of function group 7 assumed']
+pay=[
+ P('fr','E',[2202.25,2309.93,2411.55,2822.58],'packdes:fr-car',period='month',per=12,year=2025,src='FR-CARTON',note='Agreement of the cardboard packaging industry, minimum for 35 hours; the coefficients of a designer are placed by this book.',method=C,q=['minimum of the cardboard industry (packdes:fr-car), %s for a packaging designer'%c for c in C]),
+ P('nl','E',[2961,(3131,3224),3393,3488],'packdes:nl-kfv',period='month',per=12,year=2026,src='NL-KFV-26',note='Agreement of the cardboard and flexible packaging companies, 36 hours; the function group of a designer is placed by this book; holiday pay left out.',method=G7,q=['pay of the cardboard and flexible packaging companies (packdes:nl-kfv), %s for a packaging designer'%c for c in G7]),
+ P('es','A',[19073.28,21284.70,23938.37,25707.52],A+'es-graf',note='Agreement of the graphic arts, paper and cardboard, packages included; technical prepress staff, whose services include graphic design: officer, specialist, qualified officer, team leader.'),
+ ptavE('a packaging designer'),
+ P('br','E',[1758,2000,2340,2900],A+'br-cg-drart',period='month',per=13,src='BR-CAGED',note='Wages at hiring in the official job register, draughtspersons in graphic arts, the line nearest to a designer of packages.',method=['%s at hiring, draughtspersons in graphic arts'%l for l in PC],q=['wages at hiring of draughtspersons in graphic arts (artapay:br-cg-drart), %s, assumed for a packaging designer'%l for l in PC]),
+ inn('',[35400,(45000,50000),60000,70000],['E']*4,['scipay:in-l6',A+'in-iith-code',A+'in-pb-ge',A+'in-pb-ge '+A+'in-pb-cd'],'Contract posts of public bodies: product and visual designer with two years of experience, graphic editor with five, creative designer with eight.',[m6,'pay of a visual or product designer with two years of experience assumed','pay of a graphic editor with five years of experience assumed','halfway from the graphic editor to the creative designer with eight years'],[L6%'a beginner','post of a designer (visual, product) of a national institute of technology with two years of experience (artapay:in-iith-code), assumed','post of the graphic editor of the public broadcaster (artapay:in-pb-ge), assumed','halfway between the graphic editor (artapay:in-pb-ge, 60000) and the creative designer (artapay:in-pb-cd, 80000)']),
+ idr('graph','a packaging designer',1.0,'the British careers service, which gives graphic designers and packaging technologists the same range','packdes:uk-pay packdes:uk-gd'),
+ sar('graph','a packaging designer',1.0,'the British careers service, which gives graphic designers and packaging technologists the same range','packdes:uk-pay packdes:uk-gd'),
+ usr('graph','graphic designers'),
+ P('uk',['G','E','E','G'],[25000,30000,35000,40000],'packdes:uk-pay',year=2026,src='UK-NCS-PT',note='State careers service, packaging technologist: starter and experienced.',method=['','a third of the way from starter to experienced','two thirds of the way from starter to experienced',''],q=['','a third of the way from the starter to the experienced figure (packdes:uk-pay)','two thirds of the way from the starter to the experienced figure (packdes:uk-pay)','']),
+]
+career('packaging-designer','packdes','packaging-designer (prefix `packdes`), Book 13 no. 24, written 2026-12-23',S,R_,pay)

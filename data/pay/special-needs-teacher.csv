@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,32280,32280,year,,2025,S,total,humapay:fr-pe-start,"Primary-school teacher in a special class: statutory pay at the start with the allowances of every teacher, then the usual pay band by age (27 to 30, 27 to 34, 35 to 38, for a first post at about 25).",
+fr,2-3,30000,34999,year,,2023,O,total,primtea:fr-insee,,
+fr,5,30000,34999,year,,2023,O,total,primtea:fr-insee,,
+fr,10,35000,39999,year,,2023,O,total,primtea:fr-insee,,
+nl,0,3665,3665,month,12,2026,A,base,humapay:nl-po-l,"Special school, under the agreement of primary education: scale LB, one step a year; the higher scale LC ends at \eur{6509}.",
+nl,2-3,3867,3980,month,12,2026,A,base,humapay:nl-po-l,,
+nl,5,4235,4235,month,12,2026,A,base,humapay:nl-po-l,,
+nl,10,5296,5296,month,12,2026,A,base,humapay:nl-po-l,,
+es,0,34783.78,34783.78,year,,2026,S,base,humapay:es-m,"State teacher in Castile and León, speciality special education, all fourteen payments.",
+es,2-3,34783.78,35369.74,year,,2026,S,base,humapay:es-m humapay:es-m-yr,,
+es,5,35369.74,35369.74,year,,2026,S,base,humapay:es-m-yr,,
+es,10,37524.60,37524.60,year,,2026,S,base,humapay:es-m-yr,,
+pt,0,1770.69,1770.69,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,The one scale of all state teachers.,
+pt,2-3,1770.69,1770.69,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,5,1967.25,1967.25,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,10,2130.01,2130.01,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+br,0,6397.19,6397.19,month,13,2026,S,base,humapay:br-ebtt,"Teacher of a federal school with exclusive dedication, first degree only; a master's adds about half.",
+br,2-3,6781.02,6781.02,month,13,2026,S,base,humapay:br-ebtt,,
+br,5,7120.07,7120.07,month,13,2026,E,base,spectea:br-est-5 humapay:br-ebtt,,"class B1 plus one step, at the 5\,\% of the scale with a master's"
+br,10,7849.88,7849.88,month,13,2026,E,base,spectea:br-est-10 humapay:br-ebtt,,"class B1 plus three steps, at the 5\,\% of the scale with a master's"
+in,0,44900,44900,month,12,2026,S,base,humapay:in-kvs-pay scipay:in-l7,"Special educator for the secondary classes of the central schools, level 7; for the primary classes level 6, \inr{35400}.",
+in,2-3,47600,49000,month,12,2026,S,base,scipay:in-l7,,
+in,5,52000,52000,month,12,2026,S,base,scipay:in-l7,,
+in,10,60400,60400,month,12,2026,S,base,scipay:in-l7,,
+id,0,2785700,2785700,month,12,2024,S,base,teach:id-3a,Civil-service teacher with a degree; certified teachers add an allowance equal to the basic pay.,
+id,2-3,2873500,2873500,month,12,2024,S,base,teach:id-3a-mkg2,,
+id,5,2964000,2964000,month,12,2024,S,base,teach:id-3a-mkg5,,
+id,10,3252900,3252900,month,12,2024,S,base,teach:id-3a-mkg10 teach:id-allow,,
+sa,0,8070,8070,month,12,2026,S,base,humapay:sa-prac teach:sa-entry,"Practitioner with a degree in education (from step 2), one step a year.",
+sa,2-3,9070,9570,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+sa,5,10570,10570,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+sa,10,13170,13170,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+us,0,49350,49350,year,,2025,E,base,spectea:us-est-0 spectea:us-nat,National wages of special education teachers in elementary schools.,national percentile placed on the years by this book: lowest tenth
+us,2-3,59710,59710,year,,2025,E,base,spectea:us-est-2-3 spectea:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,65120,65120,year,,2025,E,base,spectea:us-est-5 spectea:us-nat,,national percentile placed on the years by this book: median
+us,10,80280,80280,year,,2025,E,base,spectea:us-est-10 spectea:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,36954,36954,year,,2026,S,base,teach:uk-m1-26 humapay:uk-sen,"England outside London: teacher's scale plus the lowest allowance for special needs, \gbp{2885}.",
+uk,2-3,41285,41285,year,,2026,S,base,teach:uk-m3-26 humapay:uk-sen,,
+uk,5,49825,49825,year,,2026,S,base,teach:uk-m6-26 humapay:uk-sen,,
+uk,10,52019,55720,year,,2026,S,base,teach:uk-upr-26 teach:uk-upr-apply humapay:uk-sen,,

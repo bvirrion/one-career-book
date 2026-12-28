@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Environmental Engineers | https://www.onetonline.org/link/summary/17-2081.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| Guide | Salary.com, US salary by experience, Environmental Engineer, 2026 | https://www.salary.com/research/salary/listing/environmental-engineer-salary |
-| BR | Portal Salário, Engenheiro Ambiental, CLT pay from CAGED records | https://www.salario.com.br/profissao/engenheiro-ambiental-cbo-214005/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, environmental engineer | https://www.naukrigulf.com/salaries/environmental-engineer-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, environmental engineer | https://www.naukrigulf.com/salaries/environmental-engineer-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, environmental engineer | https://www.naukrigulf.com/salaries/environmental-engineer-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, environmental engineer | https://www.naukrigulf.com/salaries/environmental-engineer-salary-in-saudi-arabia |
-| WIin | WageIndicator environmental engineers, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-environmental-engineers |
-| WIpt | WageIndicator civil engineers, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/engenheiros-civis |
-| WIid | WageIndicator environmental engineers, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-insinyur-bidang-lingkungan |
+| EP-PT-ANI | CCT ANIMEE, setor elétrico e eletrónico, from 1 April 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-PT-APCOR | Agreement of the cork industry, BTE 30/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-IN-PG | Power Grid Corporation of India, engineer trainees 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
 
 ## Rows
 
@@ -54,7 +48,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engaj:us-sector4 | Management, scientific, and technical consulting services, median May 2025 | 101840 | USD a year | BLS | 2026-12-16 |
 | engaj:uk-hours | Civil engineer typical week, evenings / weekends occasionally | 40 to 42 | hours | NCS | 2026-12-16 |
 | engaj:uk-exp | Civil engineer, experienced | 63000 | GBP a year | NCS | 2026-12-16 |
-| engaj:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engaj:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engaj:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engaj:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engaj:es-ad | Ingeniería en Tecnologías Ambientales, 2025/26 ordinary group 1 | 6.464 | cut-off | esr | 2026-12-16 |
@@ -85,14 +79,6 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engaj:us-lo | US May 2025 Environmental engineers 10th percentile | 69990 | USD a year | BLS | 2026-12-16 |
 | engaj:us-med | US May 2025 Environmental engineers median | 107110 | USD a year | BLS | 2026-12-16 |
 | engaj:us-hi | US May 2025 Environmental engineers 90th percentile | 162220 | USD a year | BLS | 2026-12-16 |
-| engaj:us-guide0 | Environmental Engineer less than 1 year | 76109 | USD per year | Guide | 2026-12-16 |
-| engaj:us-pay-0 | less than 1 year from engaj:us-guide0 | 76109.0 | USD per year | Guide | 2026-12-16 |
-| engaj:us-guide1 | Environmental Engineer 2-4 years | 102411 | USD per year | Guide | 2026-12-16 |
-| engaj:us-pay-2-3 | 2-4 years from engaj:us-guide1 | 102411.0 | USD per year | Guide | 2026-12-16 |
-| engaj:us-guide2 | Environmental Engineer 5-8 years | 125245 | USD per year | Guide | 2026-12-16 |
-| engaj:us-pay-5 | 5-8 years from engaj:us-guide2 | 125245.0 | USD per year | Guide | 2026-12-16 |
-| engaj:us-guide3 | Environmental Engineer over 8 years | 152895 | USD per year | Guide | 2026-12-16 |
-| engaj:us-pay-10 | over 8 years from engaj:us-guide3 | 152895.0 | USD per year | Guide | 2026-12-16 |
 | engaj:uk-p10 | Engineering professionals n.e.c. full time, p10 | 32464.7 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engaj:uk-p25 | Engineering professionals n.e.c. full time, p25 | 40000.0 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engaj:uk-median | Engineering professionals n.e.c. full time, median | 49152.6 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
@@ -129,38 +115,20 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engaj:es-est-2-3 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engaj:es-sub, engaj:es-age2, engaj:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engaj:es-est-5 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engaj:es-sub, engaj:es-age2, engaj:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engaj:es-est-10 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engaj:es-sub, engaj:es-age2, engaj:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engaj:br-mean | Engenheiro Ambiental, Brazilian monthly mean | 9948.9 | BRL per month | BR | 2026-12-16 |
-| engaj:br-pivot | US median benchmark in comparison group, used for ratios | 107110 | USD per year | BLS | 2026-12-16 |
-| engaj:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaj:br-mean, elec:br-13, engaj:us-lo, engaj:us-med, engaj:us-hi, engaj:br-pivot | 84513.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaj:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaj:br-mean, elec:br-13, engaj:us-lo, engaj:us-med, engaj:us-hi, engaj:br-pivot | 106924.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaj:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaj:br-mean, elec:br-13, engaj:us-lo, engaj:us-med, engaj:us-hi, engaj:br-pivot | 129336.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaj:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaj:br-mean, elec:br-13, engaj:us-lo, engaj:us-med, engaj:us-hi, engaj:br-pivot | 162608.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaj:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engaj:sa-band0 | environmental engineer, Saudi Arabia, 0-1 years, self-report | 6916 | SAR per month | NG0 | 2026-12-16 |
-| engaj:sa-pay-0 | Naukrigulf environmental engineer monthly average for 0-1 years x 12 from engaj:sa-band0 | 82992.0 | SAR per year | NG0 | 2026-12-16 |
-| engaj:sa-band1 | environmental engineer, Saudi Arabia, 1-3 years, self-report | 8722 | SAR per month | NG1 | 2026-12-16 |
-| engaj:sa-pay-2-3 | Naukrigulf environmental engineer monthly average for 1-3 years x 12 from engaj:sa-band1 | 104664.0 | SAR per year | NG1 | 2026-12-16 |
-| engaj:sa-band2 | environmental engineer, Saudi Arabia, 3-6 years, self-report | 8429 | SAR per month | NG2 | 2026-12-16 |
-| engaj:sa-pay-5 | Naukrigulf environmental engineer monthly average for 3-6 years x 12 from engaj:sa-band2 | 101148.0 | SAR per year | NG2 | 2026-12-16 |
-| engaj:sa-band3 | environmental engineer, Saudi Arabia, 9-12 years, self-report | 10921 | SAR per month | NG3 | 2026-12-16 |
-| engaj:sa-pay-10 | Naukrigulf environmental engineer monthly average for 9-12 years x 12 from engaj:sa-band3 | 131052.0 | SAR per year | NG3 | 2026-12-16 |
-| engaj:in-entry | environmental engineers entry, take-home monthly | [27917, 80896] | INR per month | WIin | 2026-12-16 |
-| engaj:in-five | environmental engineers five, take-home monthly | [56360, 146331] | INR per month | WIin | 2026-12-16 |
-| engaj:in-est-0 | environmental engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax from engaj:in-entry, engaj:in-model | 356604.0 to 992352.0 | INR per year | WIin | 2026-12-16 |
-| engaj:in-est-2-3 | environmental engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engaj:in-entry, engaj:in-five, engaj:in-model | 527262.0 to 1384962.0 | INR per year | WIin | 2026-12-16 |
-| engaj:in-est-5 | environmental engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engaj:in-five, engaj:in-model | 697920.0 to 1777572.0 | INR per year | WIin | 2026-12-16 |
-| engaj:in-est-10 | environmental engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engaj:in-five, engaj:in-model, engaj:growth | 938617.0 to 2390616.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engaj:pt-entry | civil engineers entry, gross monthly | [1096, 1730] | EUR per month | WIpt | 2026-12-16 |
-| engaj:pt-five | civil engineers five, gross monthly | [1281, 2150] | EUR per month | WIpt | 2026-12-16 |
-| engaj:pt-est-0 | civil engineers, entry x 14 from engaj:pt-entry, elec:pt-14 | 15344.0 to 24220.0 | EUR per year | WIpt | 2026-12-16 |
-| engaj:pt-est-2-3 | civil engineers, (entry + five-year) / 2 x 14 from engaj:pt-entry, engaj:pt-five, elec:pt-14 | 16639.0 to 27160.0 | EUR per year | WIpt | 2026-12-16 |
-| engaj:pt-est-5 | civil engineers, five-year x 14 from engaj:pt-five, elec:pt-14 | 17934.0 to 30100.0 | EUR per year | WIpt | 2026-12-16 |
-| engaj:pt-est-10 | civil engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engaj:pt-five, elec:pt-14, engaj:growth | 24119.0 to 40481.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engaj:id-entry | environmental engineers entry, take-home monthly | [4866918, 10244868] | IDR per month | WIid | 2026-12-16 |
-| engaj:id-five | environmental engineers five, take-home monthly | [6395201, 17606754] | IDR per month | WIid | 2026-12-16 |
-| engaj:id-est-0 | environmental engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaj:id-entry, elec:id-jht, elec:id-jp | 60209295.0 to 126740635.0 | IDR per year | WIid | 2026-12-16 |
-| engaj:id-est-2-3 | environmental engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaj:id-entry, engaj:id-five, elec:id-jht, elec:id-jp | 69662592.0 to 172278074.0 | IDR per year | WIid | 2026-12-16 |
-| engaj:id-est-5 | environmental engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaj:id-five, elec:id-jht, elec:id-jp | 79115889.0 to 217815513.0 | IDR per year | WIid | 2026-12-16 |
-| engaj:id-est-10 | environmental engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaj:id-five, elec:id-jht, elec:id-jp, engaj:growth | 106401167.0 to 292935153.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engaj:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
 | engaj:alternative | Training route for Civil engineer | A civil engineering degree apprenticeship at Level 6 in England takes about five years. A trainee works for an engineering or construction firm while studying. | example | NCS | 2026-12-16 |
+| engaj:pt-est-0 | Estimate, Portugal 0 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1373--1557 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engaj:pt-est-2-3 | Estimate, Portugal 2--3 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1455--1739 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engaj:pt-est-5 | Estimate, Portugal 5 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1560--1891 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engaj:pt-est-10 | Estimate, Portugal 10 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1764--2261 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engaj:in-est-0 | Estimate, India 0 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 763680 | INR a year | EP-IN-PG | 2026-12-27 |
+| engaj:in-est-2-3 | Estimate, India 2--3 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 983240--1012740 | INR a year | EP-IN-PG | 2026-12-27 |
+| engaj:in-est-5 | Estimate, India 5 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1074410 | INR a year | EP-IN-PG | 2026-12-27 |
+| engaj:in-est-10 | Estimate, India 10 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1245540 | INR a year | EP-IN-PG | 2026-12-27 |
+| engaj:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 6540000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engaj:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 7080000--7620000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engaj:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 8700000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engaj:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 11430000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engaj:us-est-0 | US distribution proxy, P10 from engaj:us-lo, engaj:us-med, engaj:us-hi | 69990.0 | USD per year | BLS | 2026-12-27 |
+| engaj:us-est-2-3 | US distribution proxy, (P10 + median) / 2 from engaj:us-lo, engaj:us-med, engaj:us-hi | 88550.0 | USD per year | BLS | 2026-12-27 |
+| engaj:us-est-5 | US distribution proxy, median from engaj:us-lo, engaj:us-med, engaj:us-hi | 107110.0 | USD per year | BLS | 2026-12-27 |
+| engaj:us-est-10 | US distribution proxy, (median + P90) / 2 from engaj:us-lo, engaj:us-med, engaj:us-hi | 134665.0 | USD per year | BLS | 2026-12-27 |

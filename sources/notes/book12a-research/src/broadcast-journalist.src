@@ -1,0 +1,89 @@
+H broadcast-journalist | broajou | Broadcast journalist | ISCO-08 2642, 2656; O*NET-SOC 27-3023.00, 27-3011.00; SOC 2020 2492, 3413 | study-business-pay-a.md (bizapay), study-arts-pay-b.md (artbpay), study-sciences-pay.md (scipay), journalist.md (journa)
+M live | A reporter reads the notes once more while the camera operator sets up for the live report.
+G The job | Finds, checks and tells the news for radio, television and online programmes, often live. | broajou:uk-task, broajou:uk-kinds
+G Route in | A degree or a postgraduate course in journalism; also traineeships and a change from the press. | broajou:uk-route
+G Licence | None in most countries; in Portugal the professional card. | broajou:pt-class
+G Pay | From \usd{2913} a year (Indonesia) to \usd{47087} (the Netherlands) at the start; after ten years, from \usd{8011} to \usd{98450}. | bizapay:id-kk-cw, broajou:nl-pay, journa:us-pay
+G Hours | 36 a week in Dutch public broadcasting; shifts from early morning to late evening, weekends too. | broajou:nl-pay, broajou:uk-cond
+G Status | Employees of public and private stations; many on short contracts or freelance. | broajou:uk-cond
+S The job
+X A broadcast journalist reports for people who listen and watch. The work begins like that of a newspaper journalist, with questions and checks. Then sound, pictures and the clock are added: every item has a fixed length, and the bulletin has to end on time. | broajou:uk-task
+P Reporter. | Reporters go to the place, speak to witnesses and record. Some have a camera crew, whom they tell what to film. Others film with a small camera, record the sound and cut the piece themselves. | broajou:uk-task
+P Scripts. | The journalist writes the script for the report, the headlines and the bulletin and speaks the text over the recorded pictures. Each item is timed, and the times are checked again during the broadcast. The same material is prepared in other forms for the web site. | broajou:uk-task, broajou:uk-work
+P Live. | In a live report nothing can be taken back. The reporter speaks from notes, answers the questions of the studio and has to leave out what is not yet certain. 85~\% of the American announcers asked have strict deadlines every day. | broajou:uk-task, broajou:us-ctx
+P Presenter. | The presenter leads through the programme, interviews guests and reads the news. In India the public broadcaster asks presenters for a clear voice, correct pronunciation and eight years of practice. Presenters also write part of their texts. | broajou:in-dd1, broajou:uk-task
+P Producer and editor of the day. | Somebody has to decide which item comes first and how long it lasts. The editor of the day sets the running order and changes it while the programme is on the air. | broajou:uk-task
+P Radio. | At a small station one person researches, records, cuts, reads the news and works the desk. The agreement of a Spanish radio network expects every news writer to use the simple studio equipment. | broajou:uk-kinds, broajou:es-class
+P Rules. | Every report has to meet the law and the standards for broadcasting before it goes out. At the Portuguese public broadcaster debates on sensitive political and social subjects are led only by journalists of the third of five levels or above. In Britain recognised courses teach media law. | broajou:uk-work, broajou:pt-class, journa:uk-train
+W
+S A working day
+P Five o'clock. | The early shift of a regional radio station begins. The journalist reads the reports of the night and calls the police and the traffic centre. | broajou:uk-cond, broajou:uk-task
+P Six o'clock. | The first news is on the air: five items in three minutes. A lorry has overturned on the ring road, and this item comes first. | broajou:uk-task
+P Half past seven. | The mayor is on the line for a live interview about the closed swimming pool. The answer to the second question is longer than planned, and the weather report is shortened. | broajou:uk-task
+P Nine o'clock. | At the meeting the team shares out the subjects of the day. The journalist takes the swimming pool. | broajou:uk-task
+P Half past ten. | At the pool a school class and the caretaker speak into the microphone. The sound of the empty hall is recorded too. | broajou:uk-work, broajou:uk-task
+P Noon. | Twenty minutes of recording become two and a half. The piece goes to the midday programme, and the shift ends an hour later. | broajou:uk-task, broajou:uk-cond
+S Routes in
+X The usual way is through a degree and a course in journalism with practice in radio and television. Stations ask applicants for a tape with reports of their own. | broajou:uk-route
+P Course after a degree. | In Britain a postgraduate course is the most common way in. Two training councils recognise courses with practice in the studio. Graduates of any subject are accepted; business, finance, economics, politics or journalism improve the chances of becoming a special correspondent. | broajou:uk-route
+P Journalism from the start. | In Lisbon a degree of six semesters prepares for press, radio, television and news agencies. The Indian national institute has a one-year diploma in radio and television journalism. | broajou:pt-escs, broajou:in-iimc
+P From the press. | Newspaper reporters change to radio or television, usually after several years in the press. In France the points for pay count only the years at the station, so a reporter from a newspaper starts again at 131 points. | broajou:uk-route, broajou:fr-idx
+P Without a degree. | In England there are apprenticeships at levels 5 and 6, and some begin as researcher or production assistant. At the Portuguese public broadcaster reporters with a camera need a school certificate or a vocational course; news writers need a degree. | broajou:uk-app, broajou:pt-class
+P Practice. | Student stations, community stations and hospital radio take beginners. A television channel in Jakarta accepts placements in place of the year of experience it asks for. | broajou:uk-route, broajou:id-ktv
+D a@0,0 Degree in\\ any subject ;; b@4.2,0.9 Course in\\ broadcasting ;; c@4.2,-0.9 Newspaper\\ reporter ;; d@8.4,0.9 Traineeship ;; e@8.4,-0.9 Freelance\\ reports ;; f@12.6,0 Broadcast\\ journalist ;; a.east>b.west a.east>c.west b.east>d.west c.east>e.west d.east>f.west e.east>f.west | Through a course and a traineeship (above) or from the press (below). | broajou:uk-route
+R France | \loc{licence}, then a recognised school | 5 years | file, tests, interviews | journa:fr-eco
+R Netherlands | \loc{hbo-bachelor Journalistiek} | 4 years | \loc{havo}, \loc{vwo} or \loc{mbo 4} | journa:nl-hu
+R Spain | \loc{grado en Periodismo} | 4 years | entrance test, mark | journa:es-ucm, scideg:es-ba
+R Portugal | \loc{licenciatura em Jornalismo} | 3 years | school marks and tests | broajou:pt-escs
+R Brazil | \loc{bacharelado em Jornalismo} | 4 years | \loc{Enem} or \loc{vestibular} | journa:br-usp, scideg:br-enem
+R India | degree, then a diploma in radio and TV | 3 years, then 1 | national test (CUET-PG) | broajou:in-iimc, journa:in-iimc
+R Indonesia | \loc{sarjana}, any subject | 4 years | application, placements | broajou:id-ktv
+R Saudi Arabia | competition of the broadcaster | -- | interview and tests | broajou:sa-sba
+R United States | bachelor's degree | 4 years | application, own reports | journa:us-ctx
+R United Kingdom | degree and course; apprenticeship | 3 years, then 1 | tape with own reports | broajou:uk-route, broajou:uk-app
+S How selective it is, and where to study
+P Spain. | The public broadcaster of Andalusia announced 61 posts for news writers in 2026, 29 of them in Seville, first for its own staff and then for others. Candidates need a degree in journalism, or one in audiovisual communication with a master's. They study 30 subjects and pass a written and a practical test. | broajou:es-and
+P Portugal. | The degree in Lisbon has 61 places. In 2026 the last student admitted had 158 points out of 200. | broajou:pt-escs
+P India. | The national institute has 51 seats for radio and television journalism, all in New Delhi. The course is taught in English and Hindi. | broajou:in-iimc
+P Saudi Arabia. | In April 2020 the public broadcasting authority advertised 100 posts in Riyadh. Among them were 41 news editors, 11 correspondents and 4 presenters. Applicants had to be Saudi citizens and pass an interview and tests. | broajou:sa-sba
+P United Kingdom. | Traineeships and placements at the large stations are hard to get. Regional and local stations offer more openings, and most posts at national networks are in London or in the regional centres. Applicants often write to the editors of a local station directly. | broajou:uk-route, broajou:uk-cond
+T France | Recognised courses | 16 courses, each with its own test | journa:fr-eco
+T Netherlands | Hogeschool Utrecht | \loc{havo}, \loc{vwo} or \loc{mbo 4} | journa:nl-hu
+T Spain | Public broadcaster of Andalusia | 61 posts, two tests | broajou:es-and
+T Portugal | Escola Superior de Comunicação Social, Lisbon | 61 places; last mark 158 of 200 | broajou:pt-escs
+T Brazil | Universidade de São Paulo | 60 places | journa:br-usp
+T India | Indian Institute of Mass Communication | 51 seats for radio and television | broajou:in-iimc
+T Indonesia | Television channel in Jakarta | any degree; 1 year or placements | broajou:id-ktv
+T Saudi Arabia | Public broadcasting authority, Riyadh | 100 posts in 2020 | broajou:sa-sba
+T United States | Universities, bachelor's degree | named by 84~\% of journalists | journa:us-ctx
+T United Kingdom | Recognised postgraduate courses | degree in any subject | broajou:uk-route
+S Pay by experience
+E Pay before tax at full time; the years begin with the first post in broadcasting. The agreements for radio in France and Spain, for the public broadcasters in the Netherlands and Portugal and for radio and television in São Paulo name the job. India shows contracts of the public broadcaster. The American figures cover broadcast and press together. For Indonesia and Saudi Arabia nothing was found that names the job. NE cells (\textsf{E}) are estimates. | Pay of a broadcast journalist at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P Netherlands. | Public broadcasters place writers and reporters in four groups, from \eur{3032.79} a month at the bottom of the first to \eur{7491.57} at the top of the fourth. Holiday pay of 8~\% and December pay of 6~\% come on top. | broajou:nl-class, broajou:nl-pay
+P Portugal. | A news writer at the public broadcaster began at \eur{1385} a month in 2025. The next step comes after six years at the latest; whoever presents programmes is at the third level, from \eur{1959}. | broajou:pt-pay, broajou:pt-class
+P Spain. | A national radio network pays writers \eur{22124.03} a year and writers of the first class \eur{23696.29}. A head writer, who organises and checks the work of the others, gets \eur{24883.80}. Every five years of service add \eur{1609.92}, and work between 22 and 6 o'clock is paid 25~\% higher. | broajou:es-pay, broajou:es-class
+P Brazil. | In the city of São Paulo the lowest pay for a day of five hours is \brl{3670.96} a month, in small towns \brl{2372.00}. Up to two more hours a day can be agreed and are paid extra. The pay rises by 3~\% after five years in the same firm and by 6~\% after ten. | broajou:br-floor
+P France. | In radio a trainee with a diploma gets at least \eur{1888.13} a month, a reporter \eur{1928.89} and after six years at the same station \eur{2122.50}. The table is made of points: 120 points at \eur{15.14} and each further point at \eur{10.19}. | broajou:fr-calc, broajou:fr-idx, broajou:fr-pt
+P India. | Grade I presenters of the public news channel received \inr{80000} to \inr{120000} a month in 2026, grade III presenters \inr{35000} the year before. | broajou:in-dd1, artbpay:in-anchor
+P United Kingdom. | Pay runs from \gbp{27000} for starters to \gbp{50000} with experience. Very few reach \gbp{80000}. | broajou:uk-pay, broajou:uk-pay2
+S Working conditions
+I Shifts. | Breakfast programmes need people from the early morning, evening news until late at night. Presenters have more regular hours than reporters. | broajou:uk-cond
+I Weekends. | The agreement for São Paulo counts five hours a day. A full weekend at work is followed by a free one. In Britain most stations do not stop on public holidays. | broajou:br-week, broajou:br-floor, broajou:uk-cond
+I Night work. | The Spanish network adds 25~\% between 22 and 6 o'clock and counts 1,554 hours a year. | broajou:es-pay
+I Contracts. | Many contracts are short. The Indian public broadcaster engages presenters for one year at a time. | broajou:uk-cond, broajou:in-dd1
+I Outside. | Reporters work in all weathers, travel often and sometimes spend the night away from home. | broajou:uk-work, broajou:uk-cond
+I Hard moments. | The British careers site calls the work stressful: reporters speak with people in a crisis or after a death, under a deadline. Among American announcers 42~\% work more than 40 hours a week. | broajou:uk-cond, broajou:us-ctx
+S Where it leads
+L Trainee ; Reporter ; Presenter or\\ specialist ; Editor of the day // 1 // Journalist ; Foreign\\ correspondent ; Producer ; Press officer | The steps at a station (solid) and moves to neighbouring fields (dashed). | broajou:nl-class, broajou:es-class, broajou:pt-class
+P Special correspondent. | Special correspondents follow one field, such as politics, business or finance, for years. They work abroad more often than other reporters. | broajou:uk-route, broajou:uk-cond
+P Presenter. | At the Portuguese public broadcaster a beginner at the first level may present short news items of little weight. Larger programmes and debates are led by journalists of the third level and above, and those of the fourth level direct whole news programmes. | broajou:pt-class
+P Editor of the day. | Final editors in Dutch public broadcasting are in the groups H, J and K. The highest of these begins above the first three groups of reporters. | broajou:nl-class
+P Head writer. | At the Spanish network the head writer organises the work of the others, checks it and can be responsible for part of the programme, at \eur{24883.80} a year. | broajou:es-class, broajou:es-pay
+P Own programmes. | Some leave the station and plan and produce programmes as freelances. | broajou:uk-work
+S Related careers
+C Journalist | journalist | writes for newspapers and news sites.
+C Foreign correspondent | foreign-correspondent | reports from another country.
+C Interpreter | interpreter | also speaks live, in another language.
+C Radio and TV presenter | Book 13 | leads through entertainment and music programmes.
+C Sound engineer | Book 13 | records and mixes the sound.
+C Public relations officer | Book 10 | speaks for an organisation.

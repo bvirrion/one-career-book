@@ -12,13 +12,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | SE-ST0652 | Skills England, apprenticeship standard ST0652 Building control surveyor (integrated degree), level 6 | https://skillsengland.education.gov.uk/apprenticeship-standards/st0652-v1-0 |
 | HO-ASO | UK Home Office, Immigration Rules, Appendix Skilled Occupations, Table 1a, going rates based on median ASHE pay for 37.5 hours a week (additional codes, for applicants granted before 22 July 2025) | https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations |
 | CAO-BI | Cao Bouw & Infra 2025--2027, consolidated text of 17 November 2026 (final), FNV; appendix 1, function lists | https://www.fnv.nl/getmedia/0477f2bb-04f6-4a98-b3cb-6e5f85d736fe/488-bouw-en-infra-cao-01-01-2025-tm-31-03-2027-v18112026.pdf |
-| WI-FR-BSURV | WageIndicator Foundation, France, ``Techniciens du génie civil'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-techniciens-du-genie-civil/ |
-| WI-ES-BSURV | WageIndicator Foundation, Spain, ``Técnicos en ingeniería civil'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/tecnicos-en-ingenieria-civil/ |
-| WI-PT-BSURV | WageIndicator Foundation, Portugal, ``Técnicos de engenharia civil'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/tecnicos-de-engenharia-civil/ |
-| WI-IN-BSURV | WageIndicator Foundation, India, ``Civil engineering technicians'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-civil-engineering-technicians/ |
-| WI-ID-BSURV | WageIndicator Foundation, Indonesia, ``Teknisi Teknik Bangunan'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-ahli-ahli-teknik-sipil/ |
-| WI-UK-BSURV | WageIndicator Foundation, United Kingdom, ``Civil engineering technicians'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/civil-engineering-technicians/ |
-| WI-BR-BSURV | WageIndicator Foundation, Brazil, ``Técnicos de engenharia civil'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-tecnicos-de-engenharia-civil/ |
 | BLS-CFOI24 | US Bureau of Labor Statistics, Census of Fatal Occupational Injuries, chart: rate and number of fatal work injuries in selected occupations, 2024 | https://www.bls.gov/charts/census-of-fatal-occupational-injuries/rate-and-number-of-fatal-work-injuries-in-selected-occupations.htm |
 | BLS-OOH-CMGR | US Bureau of Labor Statistics, Occupational Outlook Handbook, Construction Managers (pay May 2025, jobs 2025) | https://www.bls.gov/ooh/management/construction-managers.htm |
 | FFB-ATMP24 | Fédération Française du Bâtiment, Sinistralité AT/MP 2024 dans le BTP (19 January 2026; Assurance Maladie figures for 2024) | https://www.ffbatiment.fr/actualites-batiment/actualite-ba/sinistralite-at-mp-2024-btp-baisse-at-risques-majeurs-persistants |
@@ -29,6 +22,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | NCS-BSURV | National Careers Service (England), job profile: Building surveyor | https://nationalcareers.service.gov.uk/job-profiles/building-surveyor |
 | ONET-INSP-D | O*NET OnLine, 47-4011.00 Construction and Building Inspectors, details report (work context) | https://www.onetonline.org/link/details/47-4011.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| SSC-JE25 | India, junior engineers of central government bodies (as read for `cinsp`) | sources/ledger/construction-inspector.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -54,40 +51,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | bsurv:us-est-2-3 | Estimate, United States 2--3 years: 47,140 + 0.5056 x (74,690 -- 47,140) = 61,069, rounded | 61,100 | USD a year | BLS-OOH-INSP | 2026-12-11 |
 | bsurv:us-est-5 | Estimate, United States 5 years: bsurv:us-pay-p50 = 74,690 | 74,690 | USD a year | BLS-OOH-INSP | 2026-12-11 |
 | bsurv:us-est-10 | Estimate, United States 10 years: 74,690 x 1.0745 (ststfi:nl-r) = 80,254, rounded | 80,300 | USD a year | BLS-OOH-INSP | 2026-12-11 |
-| bsurv:br-est-0 | Estimate, Brazil entry: the construction agreement's floors for meio oficial and oficial (1,749.00--2,422.20) times the ratio of WageIndicator take-home pay at the start, civil engineering technicians to building electricians, midpoints (4,425/4,144 = 1.0678) | 1870--2590 | BRL a month | WI-BR-BSURV | 2026-12-11 |
-| bsurv:fr-wi-start | WageIndicator, France, Techniciens du génie civil: gross monthly pay at the start | 2,385--2,969 | EUR a month | WI-FR-BSURV | 2026-12-11 |
-| bsurv:fr-wi-5y | Same, after 5 years, 35-hour week | 2,500--3,148 | EUR a month | WI-FR-BSURV | 2026-12-11 |
-| bsurv:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5056: 2,385 + 0.5056 x 115; 2,969 + 0.5056 x 179, rounded | 2,440--3,060 | EUR a month | WI-FR-BSURV | 2026-12-11 |
-| bsurv:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r = 2,500 x 1.0745; 3,148 x 1.0745, rounded | 2,690--3,380 | EUR a month | WI-FR-BSURV | 2026-12-11 |
-| bsurv:es-wi-start | WageIndicator, Spain, Técnicos en ingeniería civil: gross monthly pay at the start | 1,531--2,531 | EUR a month | WI-ES-BSURV | 2026-12-11 |
-| bsurv:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,669--2,854 | EUR a month | WI-ES-BSURV | 2026-12-11 |
-| bsurv:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5056: 1,531 + 0.5056 x 138; 2,531 + 0.5056 x 323, rounded | 1,600--2,690 | EUR a month | WI-ES-BSURV | 2026-12-11 |
-| bsurv:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r = 1,669 x 1.0745; 2,854 x 1.0745, rounded | 1,790--3,070 | EUR a month | WI-ES-BSURV | 2026-12-11 |
-| bsurv:pt-wi-start | WageIndicator, Portugal, Técnicos de engenharia civil: gross monthly pay at the start | 1,090--1,599 | EUR a month | WI-PT-BSURV | 2026-12-11 |
-| bsurv:pt-wi-5y | Same, after 5 years, 40-hour week | 1,132--1,771 | EUR a month | WI-PT-BSURV | 2026-12-11 |
-| bsurv:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5056: 1,090 + 0.5056 x 42; 1,599 + 0.5056 x 172, rounded | 1,110--1,690 | EUR a month | WI-PT-BSURV | 2026-12-11 |
-| bsurv:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r = 1,132 x 1.0745; 1,771 x 1.0745, rounded | 1,220--1,900 | EUR a month | WI-PT-BSURV | 2026-12-11 |
-| bsurv:in-wi-start | WageIndicator, India, Civil engineering technicians: net monthly pay at the start | 18,015--42,162 | INR a month, net | WI-IN-BSURV | 2026-12-11 |
-| bsurv:in-wi-5y | Same, after 5 years, 48-hour week | 27,248--70,111 | INR a month | WI-IN-BSURV | 2026-12-11 |
-| bsurv:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 42,162 x 12 is below in-87a (no income tax); provident fund not added; rounded | 18,000--42,200 | INR a month | WI-IN-BSURV | 2026-12-11 |
-| bsurv:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 70,111 x 12 below in-87a; rounded | 27,200--70,100 | INR a month | WI-IN-BSURV | 2026-12-11 |
-| bsurv:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.5056: 18,015 + 0.5056 x 9,233; 42,162 + 0.5056 x 27,949, rounded | 22,700--56,300 | INR a month | WI-IN-BSURV | 2026-12-11 |
-| bsurv:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r = 27,248 x 1.0745; 70,111 x 1.0745, rounded | 29,300--75,300 | INR a month | WI-IN-BSURV | 2026-12-11 |
-| bsurv:id-wi-start | WageIndicator, Indonesia, Teknisi Teknik Bangunan: net monthly pay at the start | 3,605,282--8,069,061 | IDR a month, net | WI-ID-BSURV | 2026-12-11 |
-| bsurv:id-wi-5y | Same, after 5 years, 40-hour week | 4,506,649--11,806,165 | IDR a month | WI-ID-BSURV | 2026-12-11 |
-| bsurv:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,605,282 -> 3,716,786; 8,069,061 -> 8,526,153; rounded | 3,720,000--8,530,000 | IDR a month | WI-ID-BSURV | 2026-12-11 |
-| bsurv:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,506,649 -> 4,653,966; 11,806,165 -> 12,964,835; rounded | 4,650,000--13,000,000 | IDR a month | WI-ID-BSURV | 2026-12-11 |
-| bsurv:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5056: 3,716,786 + 0.5056 x 937,181; 8,526,153 + 0.5056 x 4,438,682, rounded | 4,190,000--10,800,000 | IDR a month | WI-ID-BSURV | 2026-12-11 |
-| bsurv:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r = 4,653,966 x 1.0745; 12,964,835 x 1.0745, rounded | 5,000,000--13,900,000 | IDR a month | WI-ID-BSURV | 2026-12-11 |
-| bsurv:uk-wi-start | WageIndicator, United Kingdom, Civil engineering technicians: gross monthly pay at the start | 2,295--3,492 | GBP a month | WI-UK-BSURV | 2026-12-11 |
-| bsurv:uk-wi-5y | Same, after 5 years, 38-hour week | 2,415--3,613 | GBP a month | WI-UK-BSURV | 2026-12-11 |
-| bsurv:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5056: 2,295 + 0.5056 x 120; 3,492 + 0.5056 x 121, rounded | 2,360--3,550 | GBP a month | WI-UK-BSURV | 2026-12-11 |
-| bsurv:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r = 2,415 x 1.0745; 3,613 x 1.0745, rounded | 2,590--3,880 | GBP a month | WI-UK-BSURV | 2026-12-11 |
-| bsurv:br-wi-start | WageIndicator, Brazil, Técnicos de engenharia civil: net monthly pay at the start | 2,992--5,858 | BRL a month, net | WI-BR-BSURV | 2026-12-11 |
-| bsurv:br-wi-5y | Same, after 5 years, 44-hour week | 3,557--7,242 | BRL a month | WI-BR-BSURV | 2026-12-11 |
-| bsurv:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 1,870 x 3,557/2,992 = 2,223.1; (high ends) 2,590 x 7,242/5,858 = 3,201.9; rounded (2024 pay) | 2,220--3,200 | BRL a month | WI-BR-BSURV | 2026-12-11 |
-| bsurv:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5056: 1,870 + 0.5056 x 353.1; 2,590 + 0.5056 x 611.9, rounded | 2,050--2,900 | BRL a month | WI-BR-BSURV | 2026-12-11 |
-| bsurv:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r = 2,223.1 x 1.0745; 3,201.9 x 1.0745, rounded | 2,390--3,440 | BRL a month | WI-BR-BSURV | 2026-12-11 |
 | bsurv:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-est-0, a year)/us-allocc-mean = 3933 x 47,140/69770; 3933 x 47,140/69770, rounded | 2,660 | SAR a month | BLS-OOH-INSP | 2026-12-11 |
 | bsurv:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3, a year)/us-allocc-mean = 3933 x 61,100/69770; 3933 x 61,100/69770, rounded | 3,440 | SAR a month | BLS-OOH-INSP | 2026-12-11 |
 | bsurv:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-est-5, a year)/us-allocc-mean = 3933 x 74,690/69770; 3933 x 74,690/69770, rounded | 4,210 | SAR a month | BLS-OOH-INSP | 2026-12-11 |
@@ -139,3 +102,19 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | bsurv:uk-bs-hours | England, National Careers Service, building surveyor: 37 to 40 hours a week, between 8 a.m. and 6 p.m., some nights away | 37--40 | hours a week | NCS-BSURV | 2026-12-11 |
 | bsurv:uk-bs-route | England: a RICS-approved degree (2 to 3 A levels) or a postgraduate conversion course; Chartered Surveyor degree apprenticeship (level 6) or Surveying Technician apprenticeship (level 3, 5 GCSEs) then further training; chartered status through the RICS Assessment of Professional Competence | rule | text | NCS-BSURV | 2026-12-11 |
 | bsurv:uk-bs-prog | England, National Careers Service, building surveyor: project or senior management, partnership in private practice, self-employed consultant, building control | rule | text | NCS-BSURV | 2026-12-11 |
+| bsurv:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,288 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bsurv:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,288 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bsurv:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,298 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bsurv:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,405 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bsurv:in-est-0 | Estimate, India 0 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 55,932 | INR a month | SSC-JE25 | 2026-12-27 |
+| bsurv:in-est-2-3 | Estimate, India 2--3 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 59,408--61,146 | INR a month | SSC-JE25 | 2026-12-27 |
+| bsurv:in-est-5 | Estimate, India 5 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 64,938 | INR a month | SSC-JE25 | 2026-12-27 |
+| bsurv:in-est-10 | Estimate, India 10 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 75,208 | INR a month | SSC-JE25 | 2026-12-27 |
+| bsurv:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 6,540,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| bsurv:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 7,080,000--7,620,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| bsurv:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 8,700,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| bsurv:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 11,430,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| bsurv:br-est-0 | Brazil, 0 years: junior level of the occupation técnico em edificações on the job board (brpay:tecnico-em-edificacoes) | 2,045--2,712 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bsurv:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation técnico em edificações on the job board (brpay:tecnico-em-edificacoes) | 2,712--5,756 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bsurv:br-est-5 | Brazil, 5 years: pleno level of the occupation técnico em edificações on the job board (brpay:tecnico-em-edificacoes) | 2,712--5,756 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bsurv:br-est-10 | Brazil, 10 years: senior level of the occupation técnico em edificações on the job board (brpay:tecnico-em-edificacoes) | 5,756--8,717 | BRL a month | BR-EMPREGOS | 2026-12-27 |

@@ -1,0 +1,67 @@
+import sys; sys.path.insert(0,'../scripts'); from mk import *
+from pay13 import *
+S={
+'FR-ISF-RE':('Institut pour les savoir-faire français, Relieur, cartonnier','https://www.institut-savoirfaire.fr/les-metiers-dart/papier-graphisme-et-impression/relieur-cartonnier'),
+'FR-ISF-DO':('Institut pour les savoir-faire français, Doreur sur cuir, doreur sur tranche','https://www.institut-savoirfaire.fr/les-metiers-dart/papier-graphisme-et-impression/doreur-sur-cuir-doreur-sur-tranche'),
+'US-ONET-BB':('O*NET OnLine, summary report 51-5113.00, Print Binding and Finishing Workers','https://www.onetonline.org/link/summary/51-5113.00'),
+'US-NBSS-B':('North Bennet Street School, Boston, bookbinding','https://nbss.edu/full-time-programs/bookbinding/'),
+'US-NBSS-BC':('North Bennet Street School, Boston, bookbinding curriculum','https://nbss.edu/full-time-programs/bookbinding/curriculum/'),
+'ES-GRAF':('BOE, state agreement of graphic arts, paper and cardboard and publishing, BOE-A-2026-19751, 23 September 2026','https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19751'),
+'ES-RD1009':('Real Decreto 1009/2026 of 19 November, higher diploma in artistic bookbinding (BOE-A-2026-24613)','https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24613'),
+'UK-IFATE-B':('Institute for Apprenticeships and Technical Education (England), standard for the bookbinder','https://www.instituteforapprenticeships.org/apprenticeship-standards/bookbinder-v1-0'),
+'UK-WD-B':('West Dean, foundation degree in books and bindings','https://www.westdean.ac.uk/degrees-and-diplomas/fda-books-binding'),
+'UK-SOB':('Society of Bookbinders (United Kingdom), questions and answers','https://www.societyofbookbinders.com/pages/faqs-frequently-asked-questions'),
+'UK-SOB-E':('Society of Bookbinders (United Kingdom), education','https://www.societyofbookbinders.com/pages/education'),
+'NL-GRAFI':('FNV, agreement of the graphic industry (Grafimedia), 1 January 2026 to 31 December 2027 (PDF)','https://www.fnv.nl/getmedia/f5548170-e3cd-4025-9be7-d989bd1da898/385-grafimedia-cao-01-01-2026-tm-31-12-2027-v20082026.pdf?ext=.pdf'),
+'BR-CONAP':('Brazil, ministry of labour, national catalogue of apprenticeships, January 2021 (PDF)','https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/aprendizagem-profissional/arquivos-aprendizagem-profissional/conap-janeiro-2021-v-1-1.pdf'),
+'PT-CASC':('Câmara Municipal de Cascais, workshop in bookbinding, first module, programme (PDF)','https://www.cascais.pt/sites/default/files/anexos/gerais/new/oficina_modulo_i_programacao.pdf'),
+}
+R_=[
+('us-day', 'United States, North Bennet Street School, Boston: lessons from 8 to 15 hours, Monday to Friday, September to May; each student photographs the work for a portfolio', '8--15', 'hours of the day', 'US-NBSS-B'),
+('us-trips', 'United States, the same school: guests teach paper making and marbling; visits to binderies, tanneries and printing shops; in the second year students choose projects in conservation or fine binding', 'text', 'text', 'US-NBSS-BC'),
+('uk-wd2', "United Kingdom, West Dean, the same degree: 18 to 19 hours of teaching a week in the first year, 16 to 17 in the second; pricing, records, tax, insurance and marketing are taught; most students do a work placement; a further year leads to a bachelor's degree", '18--19; 16--17', 'hours a week', 'UK-WD-B'),
+('fr-box', 'France: the maker of luxury boxes and slip-cases cuts board with a guillotine, folds it and covers it with paper, leather, silk, velvet or satin', 'text', 'text', 'FR-ISF-RE'),
+('fr-work','France: the binder dresses the book for its future use; sews the sections, covers them with boards and leather or paper, titles in gold; the box maker folds or cuts board and covers it with paper, leather, silk or velvet','text','text','FR-ISF-RE'),
+('fr-size','France: about 240 workshops for binding by hand with 1,800 jobs; 400 workshops in the whole trade, with four or five of about 35 people; share of binders who work alone','240; 1800; 400; 65','workshops; jobs; workshops; %','FR-ISF-RE'),
+('fr-kinds','France: everyday binding, sober and solid, for private people, libraries, archives, ministries and town halls, is the most common; art binding, for collectors of rare books and some public libraries, is a small part; the price follows the size and the work','text','text','FR-ISF-RE'),
+('fr-public','France: the national library, the parliament and some museums have their own workshops; public posts by competition from the CAP certificate on','text','text','FR-ISF-RE'),
+('fr-route','France: CAP in the arts of binding, two years; BMA in binding and gilding, two more years; short courses that prepare outside candidates for the CAP','2; 2','years','FR-ISF-RE'),
+('fr-gild','France: the gilder titles and decorates leather with heated brass tools and gold leaf, inlays leather or paper; the edge gilder presses, smooths and polishes the edges before laying gold leaf; own workshop, employee or public servant','text','text','FR-ISF-DO'),
+('us-tasks','United States, tasks: fold and sew printed sheets, put them in order; press; trim edges; cut boards and cover material, fit and glue; repair, restore or rebind old, rare or damaged books with hand tools; design special bindings for limited editions; stamp letters in gold; talk with clients, printers or designers','text','text','US-ONET-BB'),
+('us-mach','United States, tasks: read the work order; set up, watch, clean and mend folding, sewing, glueing and trimming machines; check samples for loose pages; keep production records; pack; train others','text','text','US-ONET-BB'),
+('us-cont','United States, binding and finishing workers: stand almost all the time; hands used almost all the time; same movements almost all the time; talks face to face every day; team work extremely important','82; 69; 53; 83; 72','%','US-ONET-BB'),
+('us-cont2','United States, the same: distracting noise every day; dangerous machines every day; safety equipment every day; dust, fumes or other contaminants every day; time pressure every day','56; 54; 50; 49; 45','%','US-ONET-BB'),
+('us-nbss','United States, North Bennet Street School, Boston, bookbinding: length; class hours; many applicants for few places','2; 2340','years; hours','US-NBSS-B'),
+('us-nbssjob','United States, the same school: graduates work in binderies, conservation laboratories, university and public libraries','text','text','US-NBSS-B'),
+('us-nbsscur','United States, the same school, programme: blank books, cloth and paper cases, small editions, mending of paper, boxes, repair of spines and corners with written and photographic records, leather bindings, blind and gold tooling; rules of conservation','text','text','US-NBSS-BC'),
+('es-graf','Spain, state agreement of graphic arts, 2026, minimum a year, handmade bookbinding: craftsperson without full autonomy (level 18); specialist (level 15); fully qualified (level 13)','17215.71; 19073.28; 20400.13','EUR a year','ES-GRAF'),
+('es-def','Spain, the same agreement: a fully qualified handmade bookbinder masters the whole technique and answers fully for the work','text','text','ES-GRAF'),
+('es-title','Spain, new state higher diploma of November 2026 in artistic bookbinding, family of the arts of the book: length','2000','hours','ES-RD1009'),
+('es-skill','Spain, the same diploma: projects, choice and treatment of papers, leathers, textiles and glues, sewing, decoration and lettering, artists\' books, preventive conservation and basic restoration with reversible methods, running of a studio, budgets, sales, copyright','text','text','ES-RD1009'),
+('es-jobs','Spain, the same diploma, jobs: art binder, binder of single works and special editions, maker of boxes and storage for libraries, assistant in conservation, maker of prototypes and models, organiser of cultural activities','text','text','ES-RD1009'),
+('uk-app','United Kingdom (England), apprenticeship of the bookbinder: level; typical length; largest funding; starts wait for an approved examining body','2; 24; 10000','level; months; GBP','UK-IFATE-B'),
+('uk-desc','United Kingdom, the same: cuts, stitches and glues with hand tools; knows types, cost and strength of paper, cloth and leather; checks that the book is complete before it is taken apart; works alone or in a small team under an experienced binder; time sheets, costs and limits of time and quality in runs of equal books','text','text','UK-IFATE-B'),
+('uk-eth','United Kingdom, the same: explains to customers what a method can do, its cost and its time; keeps the integrity of old books; works in craft firms, museums, libraries and conservation','text','text','UK-IFATE-B'),
+('uk-wd','United Kingdom, West Dean, foundation degree in books and bindings: length; portfolio or practical test; paper, cloth and leather; workshops open seven days a week; then own workshop, further study or conservation','2','years','UK-WD-B'),
+('uk-sob','United Kingdom, society of bookbinders: videos do not replace a tutor who sees and hears the learner; list of tutors and courses; first step for beginners','text','text','UK-SOB'),
+('uk-sob2','United Kingdom, the same society: many full-time courses have closed; workshops at weekends, a seminar every two years, certificates of competence, grants','2','years','UK-SOB-E'),
+('uk-5423','United Kingdom, 2025, full-time pay a year, all ages, print finishing and binding workers (SOC 5423): 40th percentile; median; 60th percentile; mean','25542.9; 27242.1; 27876.6; 28868.1','GBP a year','ONS-ASHE-T14'),
+('nl-scope','Netherlands, agreement of the graphic industry: covers firms for finishing after printing, among them binderies and hand binderies; 36 hours a week','36','hours a week','NL-GRAFI'),
+('nl-scale','Netherlands, the same agreement, hourly pay from 1 July 2026, lowest and highest step: level 4 16.16 and 19.01; level 5 16.93 and 20.29; level 6 17.78 and 21.94','16.16; 19.01; 16.93; 20.29; 17.78; 21.94','EUR an hour','NL-GRAFI'),
+('br-app','Brazil, national catalogue of apprenticeships: bookbinder (CBO 768705), age; length of the course, minimum to maximum','18--24; 1104--1840','years of age; hours','BR-CONAP'),
+('pt-casc','Portugal, town of Cascais, workshop in handmade bookbinding, first module: hours; fee; no previous knowledge; taking apart, sewing, rounding, pressing, cloth cover','20; 270','hours; EUR','PT-CASC'),
+]
+N4=[16.16,16.93,(17.78,19.01),21.94]; NM=['lowest step of level 4, assumed','lowest step of level 5, assumed','lowest step of level 6 to highest step of level 4, assumed','highest step of level 6, assumed']
+PTV=[1035.63,1074.56,1130.72,1183.35]; PTN=['position 1','position 2','position 3','position 4']
+UQ=['legal minimum for a full week','40th percentile of all ages','median of all ages','60th percentile to mean of all ages']
+pay=[
+ fr637('the art bookbinder'),
+ P('nl','E',N4,'bookbi:nl-scale',period='hour',per=1872,year=2026,src='NL-GRAFI',note='Agreement of the graphic industry, which covers hand binderies: hourly pay of levels 4 to 6, the levels assumed; 36 hours a week.',method=NM,q=['agreement of the graphic industry (bookbi:nl-scale), %s for a hand bookbinder'%x for x in NM]),
+ P('es','A',[17215.71,19073.28,20400.13,20400.13],'bookbi:es-graf',year=2026,src='ES-GRAF',note='National agreement of graphic arts, handmade bookbinding: craftsperson, then specialist, then fully qualified.'),
+ P('pt','E',PTV,'scipay:pt-at',period='month',per=14,year=2026,src='DGAEP-SRAP',note='Public pay scale of posts for holders of the upper-secondary diploma, assumed for the binder of a public library or archive.',method=['%s, assumed'%x for x in PTN],q=['%s of the public scale of upper-secondary posts (scipay:pt-at), assumed for the binder of a public library'%x for x in PTN]),
+ P('br','S',[2607.70,(2825.91,2941.77),3187.95,3897.31],'artapay:br-pcc-c artbpay:br-tae',period='month',per=13,year=2026,src='BR-TAE-26',note='Bookbinder of a federal university, class C, 40 hours: steps 1, 3 and 4, 6 and 11 from April 2026.'),
+ inn('',[19900,(21100,21700),23100,26800],'S','artapay:in-du-bind scipay:in-l2','Binder of the University of Delhi, grade II, grade pay 1900 of 2011, which is level 2 of today\'s public pay table; allowances left out.','','','IN-7CPC-RULES',2026),
+ idr('bind','a bookbinder'), sar('bind','a bookbinder'), usr('bind','print binding and finishing workers'),
+ P('uk','E',[FL,25543,27242,(27877,28868)],['indpay:uk-floor bookbi:uk-5423','bookbi:uk-5423','bookbi:uk-5423','bookbi:uk-5423'],year=2025,src='ONS-ASHE-T14',note='Official survey of print finishing and binding workers, full time, all ages; no figure is published above the 60th percentile, so the mean closes the last cell.',method=UQ,q=['legal minimum for a full-time year (indpay:uk-floor)','40th percentile of the group (bookbi:uk-5423), placed on the years by this book','median of the group (bookbi:uk-5423), placed on the years by this book','60th percentile and mean of the group (bookbi:uk-5423), placed on the years by this book']),
+]
+career('bookbinder','bookbi','bookbinder (prefix `bookbi`), Book 13 no. 32, written 2026-12-23',S,R_,pay)

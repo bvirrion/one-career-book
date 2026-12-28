@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,42000,45000,year,,2026,G,base,finagui:fr-caff,"Business bankers for firms in the Paris region, fixed pay by years of experience in a recruiter's guide; the last value is the lower end of an open band.",
+fr,2-3,45000,50000,year,,2026,G,base,finagui:fr-caff,,
+fr,5,55000,60000,year,,2026,G,base,finagui:fr-caff,,
+fr,10,60000,60000,year,,2026,G,base,finagui:fr-caff,,
+nl,0,37089.37,37089.37,year,,2026,A,base,finapay:nl-cao finabr:nl-abn8 finanl:hb-zak relaman:nl-est,"Scale 8 of the banks' agreement, printed by one bank for a junior relationship manager; then the range of another bank for an account manager for firms.",
+nl,2-3,39671.88,40974.11,year,,2026,A,base,finapay:nl-cao finabr:nl-abn8 finanl:hb-zak relaman:nl-est,,
+nl,5,50967.48,50967.48,year,,2026,E,base,finanl:hb-zak relaman:nl-est-b,,lowest value and middle of the range of one bank
+nl,10,69927.60,69927.60,year,,2026,E,base,finanl:hb-zak relaman:nl-est-b,,lowest value and middle of the range of one bank
+es,0,21966.99,21966.99,year,,2026,A,base,finapay:es-access finapay:es-lev relaman:es-calc,"Agreement of the banks: entry level, level 11, level 8 for specialised commercial managers; then managers for business customers in multinational firms, a recruiter's guide.",
+es,2-3,24417.80,26089.70,year,,2026,A,base,finapay:es-access finapay:es-lev relaman:es-calc,,
+es,5,31883.52,34143.42,year,,2026,E,base,finapay:es-access finapay:es-lev relaman:es-calc relaman:es-est-near,,"level 8 of the agreement, assumed for specialised commercial staff"
+es,10,33487.09,35872.27,year,,2026,E,base,finapay:es-lev relaman:es-est-b,,level 7 of the agreement assumed
+pt,0,1120.09,1120.09,month,14,2025,A,base,finapay:pt-lev relaman:pt-calc,"Agreement of several banks: client manager, level 6, its lowest pay; then managers of business customers in Lisbon, a recruiter's guide.",
+pt,2-3,1120.09,1120.09,month,14,2025,A,base,finapay:pt-lev relaman:pt-calc,,
+pt,5,35000,35000,year,,2026,E,base,finagui:pt-firms relaman:pt-gui,,"the lowest value of the guide's range after five years, its middle after ten"
+pt,10,45000,45000,year,,2026,E,base,finagui:pt-firms relaman:pt-gui,,"the lowest value of the guide's range after five years, its middle after ten"
+br,0,4900,4900,month,13,2026,R,base,relaman:br-map,"Pay that bank managers for business customers stated in their CVs on a job portal: beginner, national median, experienced; 13 payments.",
+br,2-3,5200,5200,month,13,2026,E,base,relaman:br-map relaman:br-map-est,,midway between the beginners and the median of the career map
+br,5,5500,5500,month,13,2026,E,base,relaman:br-map relaman:br-map-est,,"national median of the career map, which is not given by years"
+br,10,6600,6600,month,13,2026,R,base,relaman:br-map,,
+in,0,83390,83390,month,12,2026,E,base,finapay:in-po finabr:in-iobcr finaprg:in-sbi banktel:in-tot relaman:in-whole,"Basic pay in public banks, without allowances: officer of scale I, then credit officer for firms, scale III, who needs six years of experience.","basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,2-3,90270,93710,month,12,2026,E,base,finapay:in-po finabr:in-iobcr finaprg:in-sbi banktel:in-tot relaman:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,5,100590,100590,month,12,2026,E,base,finapay:in-po finabr:in-iobcr finaprg:in-sbi banktel:in-tot relaman:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,10,147780,157000,month,12,2026,E,base,finapay:in-po finabr:in-iobcr finaprg:in-sbi banktel:in-tot relaman:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+id,0,9000000,9000000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,"Relationship managers of two state banks, a payroll firm's survey of bank pay.","the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,2-3,10400000,11100000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,5,12500000,12500000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,10,16000000,16000000,month,12,2026,E,base,finagui:id-rm relaman:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+sa,0,5867,5867,month,12,2025,E,total,finapay:sa-grad,Average pay of the largest staff group of one bank at five years.,the bank's average times the steps of grade 6 of the civil service
+sa,2-3,6457,6752,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+sa,5,7342,7342,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+sa,10,8817,8817,month,12,2025,E,total,finapay:sa-grad,,the bank's average times the steps of grade 6 of the civil service
+us,0,39430,39430,year,,2025,E,base,relaman:us-pct,"National wages of loan officers: lowest tenth, lowest quarter, median, highest quarter.",national percentile placed on the years by this book
+us,2-3,52730,52730,year,,2025,E,base,relaman:us-pct,,national percentile placed on the years by this book
+us,5,76690,76690,year,,2025,E,base,relaman:us-pct,,national percentile placed on the years by this book
+us,10,104080,104080,year,,2025,E,base,relaman:us-pct,,national percentile placed on the years by this book
+uk,0,29802.3,29802.3,year,,2025,E,total,finapay:uk-3534 relaman:uk-est,"Financial accounts managers, full-time: lowest tenth, lowest quarter, median and highest quarter.",a point of the national distribution placed at this experience
+uk,2-3,37836.9,37836.9,year,,2025,E,total,finapay:uk-3534 relaman:uk-est,,a point of the national distribution placed at this experience
+uk,5,49088.7,49088.7,year,,2025,E,total,finapay:uk-3534 relaman:uk-est relaman:uk-med,,the national median stands for this number of years
+uk,10,64799.8,64799.8,year,,2025,E,total,finapay:uk-3534 relaman:uk-est,,a point of the national distribution placed at this experience

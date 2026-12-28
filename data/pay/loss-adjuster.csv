@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,35000,39999,year,,2023,O,base,lossadj:fr-insee,"Median pay of intermediate staff in insurance by age. INSEE band at the age reached, first post at about 23.",
+fr,2-3,35000,39999,year,,2023,O,base,lossadj:fr-insee,,
+fr,5,35000,39999,year,,2023,O,base,lossadj:fr-insee,,
+fr,10,35000,39999,year,,2023,O,base,lossadj:fr-insee,,
+nl,0,38400,60000,year,,2026,G,base,lossadj:nl-yc lossadj:nl-rsp,"Pay offered in two vacancies, a trainee post and a post for registered experts, twelve months.",
+nl,2-3,54000,60000,year,,2026,G,base,lossadj:nl-yc lossadj:nl-rsp,,
+nl,5,54000,60000,year,,2026,G,base,lossadj:nl-yc lossadj:nl-rsp,,
+nl,10,60000,60000,year,,2026,E,base,lossadj:nl-est-10 lossadj:nl-yc lossadj:nl-rsp,,upper end of the offer for experts with three years or more
+es,0,27000,33000,year,,2026,G,base,lossadj:es-jun lossadj:es-sen,"A vacancy for a junior expert for homes and buildings, then the pay of senior claims handlers; the offer for a senior expert in civil engineering is left out.",
+es,2-3,33000,33000,year,,2026,E,base,lossadj:es-est-2-3 lossadj:es-jun lossadj:es-sen,,upper end of the junior offer
+es,5,38000,38000,year,,2026,E,base,lossadj:es-est-5 claihan:es-sen,,lower end of the pay of senior claims handlers after five years
+es,10,42000,42000,year,,2026,E,base,lossadj:es-est-10 claihan:es-sen,,upper end of the pay of senior claims handlers after five years
+pt,0,1305,1305,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,"Lowest pay of technicians who give expert opinions at one large insurer, steps after three and six years.",
+pt,2-3,1305,1305,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,,
+pt,5,1422,1422,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,,
+pt,10,1558.42,1558.42,month,14,2026,A,base,finins:pt-zur finins:pt-zurway,,
+br,0,1725,1725,month,13,2026,E,base,lossadj:br-est-0 finbpay:br-cg-inspetor-de-sinistros bizapay:num-place,New contracts of claims inspectors in October 2026.,lowest tenth of the new contracts
+br,2-3,2100,2100,month,13,2026,E,base,lossadj:br-est-2-3 finbpay:br-cg-inspetor-de-sinistros bizapay:num-place,,lowest quarter
+br,5,2295,2295,month,13,2026,E,base,lossadj:br-est-5 finbpay:br-cg-inspetor-de-sinistros bizapay:num-place,,median
+br,10,2522,2522,month,13,2026,E,base,lossadj:br-est-10 finbpay:br-cg-inspetor-de-sinistros bizapay:num-place,,highest quarter
+in,0,85000,85000,month,12,2026,E,base,lossadj:in-est-0 finmeth:in-gic-y finins:in-gic,"Officers of the state reinsurer, with allowances.","officers of the state reinsurer, with the allowances that it prints for the start, at the start"
+in,2-3,93300,97500,month,12,2026,E,base,lossadj:in-est-2-3 finmeth:in-gic-y finins:in-gic,,"officers of the state reinsurer, with the allowances that it prints for the start, after two and three years"
+in,5,105900,105900,month,12,2026,E,base,lossadj:in-est-5 finmeth:in-gic-y finins:in-gic,,"officers of the state reinsurer, with the allowances that it prints for the start, after five years"
+in,10,126700,126700,month,12,2026,E,base,lossadj:in-est-10 finmeth:in-gic-y finins:in-gic,,"officers of the state reinsurer, with the allowances that it prints for the start, after ten years"
+id,0,6000000,6000000,month,12,2026,E,base,lossadj:id-est-0 lossadj:id-guide,No pay of adjusters could be read; bank staff in credit and analysis are taken instead.,lower end of the pay of bank staff in credit and analysis
+id,2-3,6000000,12000000,month,12,2026,E,base,lossadj:id-est-2-3 lossadj:id-guide,,whole band of bank staff in credit and analysis
+id,5,12000000,12000000,month,12,2026,E,base,lossadj:id-est-5 lossadj:id-guide,,upper end of the same band
+id,10,11000000,15000000,month,12,2026,E,base,lossadj:id-est-10 lossadj:id-guide,,band of assistant managers
+sa,0,6000,8000,month,12,2026,G,base,finins:sa-pay,Market averages of a job board for accident surveyors.,
+sa,2-3,8750,8750,month,12,2026,E,base,lossadj:sa-est-2-3 finins:sa-pay,,half way from the upper end of the entry pay to the average
+sa,5,9500,9500,month,12,2026,E,base,lossadj:sa-est-5 finins:sa-pay,,average pay of accident surveyors
+sa,10,11250,11250,month,12,2026,E,base,lossadj:sa-est-10 finins:sa-pay,,half way between the average and the highest pay of the job board
+us,0,48850,48850,year,,2025,E,base,lossadj:us-est-0 lossadj:us-onet,"National wages of claims adjusters, examiners and investigators; the statistics give shares of the group and no years.","lowest tenth of the national wages, placed on the years by this book"
+us,2-3,61160,61160,year,,2025,E,base,lossadj:us-est-2-3 lossadj:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,78000,78000,year,,2025,E,base,lossadj:us-est-5 lossadj:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,98030,98030,year,,2025,E,base,lossadj:us-est-10 lossadj:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,25000,35000,year,,2026,G,base,lossadj:uk-pay,"Careers service with data of the professional institute: trainees, experienced adjusters, major claims.",
+uk,2-3,35000,35000,year,,2026,E,base,lossadj:uk-est-2-3 lossadj:uk-pay,,upper end of the trainee pay
+uk,5,40000,60000,year,,2026,G,base,lossadj:uk-pay,,
+uk,10,60000,90000,year,,2026,G,base,lossadj:uk-pay,,

@@ -11,30 +11,30 @@ es,0,16690,16690,year,,2022,E,base,brick:es-est-ees brick:es-ees brick:es-ees-ag
 es,2-3,16850,16850,year,,2022,E,base,brick:es-est-ees brick:es-ees brick:es-ees-age,,"EES 2022 subgroup 71 median x major group 7 age profile, age 22.5"
 es,5,17610,17610,year,,2022,E,base,brick:es-est-ees brick:es-ees brick:es-ees-age,,"EES 2022 subgroup 71 median x major group 7 age profile, age 25"
 es,10,19130,19130,year,,2022,E,base,brick:es-est-ees brick:es-ees brick:es-ees-age,,"EES 2022 subgroup 71 median x major group 7 age profile, age 30"
-pt,0,1012,1683,month,14,2026,R,base,brick:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
-pt,2-3,1020,1720,month,14,2026,E,base,brick:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-pt,5,1034,1748,month,14,2026,R,base,brick:pt-wi-5y elec:pt-14,,
-pt,10,1110,1880,month,14,2026,E,base,brick:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-br,0,1749.0,2422.2,month,13,2024,A,base,elec:br-cct-meio elec:br-cct-oficial brick:br-cct-cat elec:br-13,"Minimum of one regional construction agreement (Maranhão, 2024), \loc{meio oficial} to \loc{oficial}; 13 payments.",
-br,2-3,1860,2720,month,13,2024,E,base,brick:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-br,5,1960,3010,month,13,2024,E,base,brick:br-est-5 brick:br-wi-start brick:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
-br,10,2110,3230,month,13,2024,E,base,brick:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-in,0,14300,36500,month,12,2026,E,base,brick:in-est-0 brick:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,2-3,17300,48600,month,12,2026,E,base,brick:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-in,5,20200,60400,month,12,2026,E,base,brick:in-est-5 brick:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,10,21700,64900,month,12,2026,E,base,brick:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-id,0,3940000,9290000,month,12,2026,E,base,brick:id-est-0 brick:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,2-3,4070000,9260000,month,12,2026,E,base,brick:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-id,5,4190000,9240000,month,12,2026,E,base,brick:id-est-5 brick:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,10,4500000,9930000,month,12,2026,E,base,brick:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-sa,0,1440,3040,month,12,2025,E,base,brick:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean brick:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,2-3,1480,3220,month,12,2025,E,base,brick:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean brick:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,5,1520,3400,month,12,2025,E,base,brick:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean brick:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,10,1640,3650,month,12,2025,E,base,brick:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean brick:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-us,0,2128,4488,month,12,2026,R,base,brick:us-wi-start,"WageIndicator survey, month times 12.",
-us,2-3,2190,4760,month,12,2026,E,base,brick:us-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-us,5,2252,5024,month,12,2026,R,base,brick:us-wi-5y,,
-us,10,2420,5400,month,12,2026,E,base,brick:us-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+pt,0,940,940,month,14,2026,E,base,brick:pt-est-0 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,2-3,949,949,month,14,2026,E,base,brick:pt-est-2-3 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,5,983,983,month,14,2026,E,base,brick:pt-est-5 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,10,983,1008,month,14,2026,E,base,brick:pt-est-10 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+br,0,1836,2178,month,13,2026,G,base,brick:br-est-0 brpay:pedreiro elec:br-13,"Job board's figures from the register of employment for the \loc{pedreiro}: junior, pleno, senior.",
+br,2-3,2178,3045,month,13,2026,G,base,brick:br-est-2-3 brpay:pedreiro elec:br-13,,
+br,5,2178,3045,month,13,2026,G,base,brick:br-est-5 brpay:pedreiro elec:br-13,,
+br,10,3045,3776,month,13,2026,G,base,brick:br-est-10 brpay:pedreiro elec:br-13,,
+in,0,17190,24260,month,12,2026,E,base,brick:in-est-0 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,2-3,20640,26620,month,12,2026,E,base,brick:in-est-2-3 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,5,20640,26620,month,12,2026,E,base,brick:in-est-5 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,10,24260,28890,month,12,2026,E,base,brick:in-est-10 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+id,0,5730000,5730000,month,12,2026,E,base,brick:id-est-0 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,brick:id-est-2-3 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,brick:id-est-5 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,brick:id-est-10 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,2240,2240,month,12,2025,E,base,brick:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean brick:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,2880,2880,month,12,2025,E,base,brick:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean brick:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,3500,3500,month,12,2025,E,base,brick:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean brick:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,3760,3760,month,12,2025,E,base,brick:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean brick:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,39670,39670,year,,2025,E,base,brick:us-est-0 brick:us-pay-p10 brick:us-pay-p50,,"the 10th percentile of annual wages, taken as entry pay"
+us,2-3,51020,51020,year,,2025,E,base,brick:us-est-2-3 brick:us-pay-p10 brick:us-pay-p50 ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,62120,62120,year,,2025,E,base,brick:us-est-5 brick:us-pay-p10 brick:us-pay-p50,,the median annual wage
+us,10,66750,66750,year,,2025,E,base,brick:us-est-10 brick:us-pay-p10 brick:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
 uk,0,29660,29660,year,,2025,E,base,brick:uk-est-ashe brick:uk-ashe brick:uk-ashe-age,,"ASHE 2025 SOC 5313 median x group 53 age profile, age 22"
 uk,2-3,29660,29660,year,,2025,E,base,brick:uk-est-ashe brick:uk-ashe brick:uk-ashe-age,,"ASHE 2025 SOC 5313 median x group 53 age profile, age 24.5"
 uk,5,30360,30360,year,,2025,E,base,brick:uk-est-ashe brick:uk-ashe brick:uk-ashe-age,,"ASHE 2025 SOC 5313 median x group 53 age profile, age 27"

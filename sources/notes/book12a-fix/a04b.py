@@ -1,0 +1,66 @@
+from fx import *
+def band():
+    """France: the pay band of translators and interpreters of all ages in all four cells"""
+    p=PRE[e.cur]
+    k=re.search(r'\| '+p+r':fr-est-0 \|.*\| ([\w.-]+) \| [\d-]+ \|',open(f'{R}/sources/ledger/{e.cur}.md',encoding='utf8').read()).group(1)
+    for pt in PTS: E('fr',pt,30000,34999,'the usual band of employed translators and interpreters of all ages','transl:fr-insee',k,'the usual band of all ages; no figure by age is published',year=2023,basis='base',pre=p)
+G=r' The Dutch and Saudi grades are our choice, so the order of the rows between this chapter and its neighbours says nothing about the professions. The Dutch holiday and year-end pay is left out.'
+SAME='the lowest tenth, the lowest quarter, the median and the beginning of the highest quarter of the national wages of all interpreters and translators'
+S('school-librarian')
+para(r'\paragraph{United Kingdom.} The careers service gives \gbp{25000}',re.search(r'\\paragraph\{United Kingdom\.\} The careers service gives \\gbp\{25000\}.*?(?= % ledger)',e._get(),re.S).group(0),'scholib:uk-ncs, scholib:uk-hatton, scholib:uk-bham')
+nosel('Spain','Saudi Arabia'); fin()
+# 18
+S('proofreader'); us('43-9081.00',note_='National wages of proofreaders and copy markers.')
+E('pt','5',1762.31,1762.31,'second position of the public scale for graduates, one step in about five years','scipay:pt-ts','DGAEP-SRAP','second position, one step in about five years assumed',per='month',n=14,year=2026,basis='base')
+E('pt','10',2028.62,2028.62,'third position of the public scale for graduates, one step in about five years','scipay:pt-ts','DGAEP-SRAP','third position',per='month',n=14,year=2026,basis='base')
+x('National wages are read as steps of experience in the United States.','National wages in the United States.')
+x('The Portuguese and Saudi cells are the first grades for graduates in the public service, since no pay for the job was found there.','The Portuguese and Saudi cells are grades for graduates in the public service, since no pay for the job was found there; in Portugal we count one step in about five years.')
+x('in Indonesia the offer was raised as civil-service pay rises.','in Indonesia the offer was raised as civil-service pay rises, while the chapter on the editor passes to a guide for writers of web texts, so that the two rows do not compare after the start.')
+x('The American cells climb from the lowest tenth of the national wages to the median;','The American cells are '+USQ+' of proofreaders;')
+fin()
+# 19
+S('translator'); us('27-3091.00',note_='National wages of interpreters and translators.'); band(); note('fr','Pay band of employed interpreters and translators of all ages.')
+x('national wages read as steps of experience in the United States.','national wages in the United States.')
+x('among them the French ones, which stand for all ages.','among them the French ones: one band for all ages stands in all four columns.')
+x('The American cells climb from the lowest tenth of the national wages to the median after ten years.','The American cells are '+SAME+r', the same official group as in \cref{ch:interpreter,ch:localisation-specialist,ch:court-interpreter}. Indonesia is basic pay without allowances.'+G)
+fin()
+# 20
+S('interpreter'); us('27-3091.00',note_='National wages of interpreters and translators.'); band(); note('fr','Pay band of employed interpreters and translators of all ages.')
+x('national wages read as steps of experience in the United States.','national wages in the United States.')
+x('among them the French ones, which stand for all ages.','among them the French ones: one band for all ages stands in all four columns.')
+x('The American cells climb from the lowest tenth of the national wages to the upper quarter, where we place conference interpreters after ten years.','The American cells are '+SAME+r', the same official group as in \cref{ch:translator}. Indonesia is basic pay without allowances.'+G)
+w('At six paid hours on 107 days this would be about \\eur{41512} a year, before costs.','Insurance, holidays and the hours without orders have to be paid from it.')
+w('in the year that a report describes.','in 2018.')
+para(r'\paragraph{By experience.} Courts',r'\paragraph{By experience.} Courts count hours of practice before they give the full professional level; the conditions are told in \cref{ch:court-interpreter}.')
+para(r'\paragraph{United Kingdom.} An interpreter for witnesses',r'\paragraph{United Kingdom.} The hospital interpreters of the table are employees on the scale of the health service. Freelance interpreters are paid by the booking; the rates of the courts are given in \cref{ch:court-interpreter}.','interp:uk-bwc, interp:uk-cps')
+w('The English prosecution service still pays the \\gbp{85} if it cancels a booking after ten o\'clock on the day before.','The English prosecution service still pays the full fee if it cancels a booking after ten o\'clock on the day before.')
+w('In Birmingham interpreters for Arabic and Urdu accompany patients','Interpreters employed by hospitals accompany patients')
+para(r'\paragraph{France.} At the Inalco the master\'s'.replace("\\'","'"),None)
+para(r'\paragraph{Netherlands.} The one bachelor',r"\paragraph{Netherlands.} The one bachelor's course for translators, in Maastricht, has a branch for interpreting at congresses, in courts and in hospitals; its numbers are in \cref{ch:translator}.")
+para(r'\paragraph{Spain.} The state corps',r'\paragraph{Spain.} The state corps of translators and interpreters is described in \cref{ch:translator}. The later exercises depend on the post and are interpreting tests for the interpreters.')
+nosel('Indonesia','Saudi Arabia','United States','United Kingdom'); fin()
+# 21
+S('sign-language-interpreter'); us('27-3091.00',note_='National wages of interpreters and translators of all kinds; sign language is not shown apart.'); band(); note('fr','Pay band of employed interpreters and translators of all ages; sign language is not shown apart.')
+x('Scales that name the job in Brazil, India, the United Kingdom and the United States,','Scales that name the job in Brazil, India and the United Kingdom, there the band of one secure hospital near Retford,')
+x('the pay band of all interpreters and translators in France. The American figures are those of one state, Washington, and the Brazilian ones those of one town, Niterói;','the pay band of all interpreters and translators in France, their national wages in the United States. The Brazilian figures are those of one town, Niterói;')
+x('among them the French ones, which stand for all ages.','among them the French ones: one band for all ages stands in all four columns and does not separate sign language from other interpreting. The American cells are '+SAME+'.')
+x('assumed for want of a published figure for this work.','assumed for want of a published figure for this work; in Indonesia it is basic pay without allowances.'+G+r' Nor does the British row: other hospitals put interpreters of spoken languages two bands lower (\cref{ch:interpreter}).')
+w('Sign language interpreters earn about 40~\\% less than the average of all interpreters who answered the French survey.','In the French survey, most of whose members are freelance, sign language interpreters earn about 40~\\% less than the average of all interpreters. The band in the table, for employees, does not show them apart.')
+w('In Andalusia the hours at public schools are bought from companies, and each school certifies what was worked.','In parts of Spain the hours at public schools are bought from companies, and each school certifies what was worked.')
+w('A secure hospital near Retford in England employs interpreters of its own for its deaf patients.','Some hospitals employ interpreters of their own for their deaf patients.')
+w('The University of Brasília asks its interpreters for tactile signing too, in which the other person feels the signs with the hands. They also guide deafblind students across the campus.','Universities ask for tactile signing too, in which the other person feels the signs with the hands. The interpreters also guide deafblind students across the campus.')
+w('In Washington State it is part of the job to explain to them what the interpreter does and what not.','It is part of the job to explain to them what the interpreter does and what not.')
+w('The University of Brasília asks for a degree and for a course','Federal universities ask for a degree and for a course')
+para(r'\paragraph{Brazil.} The University of Brasília looked',None)
+w('When a class travels, an interpreter in Andalusia works at most','When a class travels, the interpreter works, by the rules of one Spanish region, at most')
+w('In Brasília the post brought','At the University of Brasília the post brought')
+fin(names={1:'a hospital in the UK',3:'the US'})
+# 28
+S('court-interpreter'); us('27-3091.00',note_='National wages of interpreters and translators of all kinds.'); band(); note('fr','No pay found for the courts alone; band of employed interpreters and translators of all ages.')
+x('The American cells are the pay of interpreters employed by the courts of California, the Indian ones the scale of a post at the High Court of Bombay.','The Indian cells are the scale of a post at the High Court of Bombay.')
+x('In France they are the band of employed translators of all ages;','In France they are the band of employed translators of all ages, the same in all four columns; in the United States '+SAME+';')
+x('the American one is a single employer, and in Brazil','the courts of California, for example, pay their employees more than the American cells show, and in Brazil')
+x('scales of the state, with the steps by years.','scales of the state, with the steps by years, in Indonesia without allowances.')
+w('and tells nobody','and tells nobody') if False else None
+fin()
+done()

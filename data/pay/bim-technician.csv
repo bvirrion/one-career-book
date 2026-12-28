@@ -11,22 +11,22 @@ es,0,15420,15420,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EE
 es,2-3,15990,15990,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 22.5"
 es,5,18830,18830,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 25"
 es,10,24520,24520,year,,2022,E,base,bim:es-est-ees bim:es-ees bim:es-ees-age,,"EES 2022 subgroup 31 median x major group 3 age profile, age 30"
-pt,0,985,1351,month,14,2026,R,base,bim:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
-pt,2-3,999,1400,month,14,2026,E,base,bim:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-pt,5,1012,1449,month,14,2026,R,base,bim:pt-wi-5y elec:pt-14,,
-pt,10,1090,1560,month,14,2026,E,base,bim:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-br,0,1790,2480,month,13,2024,E,base,bim:br-est-0 elec:br-cct-meio elec:br-cct-oficial elec:br-wi-start elec:br-13,,agreement floors times the WageIndicator ratio of drafters to electricians
-br,2-3,1980,2840,month,13,2024,E,base,bim:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-br,5,2160,3190,month,13,2024,E,base,bim:br-est-5 bim:br-wi-start bim:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
-br,10,2320,3420,month,13,2024,E,base,bim:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-in,0,19900,42700,month,12,2026,E,base,bim:in-est-0 bim:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,2-3,24400,55500,month,12,2026,E,base,bim:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-in,5,28900,68000,month,12,2026,E,base,bim:in-est-5 bim:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,10,31000,73100,month,12,2026,E,base,bim:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-id,0,3700000,6390000,month,12,2026,E,base,bim:id-est-0 bim:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,2-3,4200000,8000000,month,12,2026,E,base,bim:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-id,5,4690000,9580000,month,12,2026,E,base,bim:id-est-5 bim:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,10,5040000,10300000,month,12,2026,E,base,bim:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+pt,0,1039,1039,month,14,2026,E,base,bim:pt-est-0 buildpay:pt-draw elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,2-3,1039,1056,month,14,2026,E,base,bim:pt-est-2-3 buildpay:pt-draw elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,5,1298,1298,month,14,2026,E,base,bim:pt-est-5 buildpay:pt-draw elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,10,1405,1405,month,14,2026,E,base,bim:pt-est-10 buildpay:pt-draw elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+br,0,1854,2388,month,13,2026,G,base,bim:br-est-0 brpay:desenhista-tecnico elec:br-13,"Job board's figures from the register of employment for the \loc{desenhista técnico}: junior, pleno, senior.",
+br,2-3,2388,5271,month,13,2026,G,base,bim:br-est-2-3 brpay:desenhista-tecnico elec:br-13,,
+br,5,2388,5271,month,13,2026,G,base,bim:br-est-5 brpay:desenhista-tecnico elec:br-13,,
+br,10,5271,8429,month,13,2026,G,base,bim:br-est-10 brpay:desenhista-tecnico elec:br-13,,
+in,0,41570,41570,month,12,2026,E,base,bim:in-est-0 buildpay:in-draw indpay:in-l4 indpay:in-da,,"pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance"
+in,2-3,44170,45480,month,12,2026,E,base,bim:in-est-2-3 buildpay:in-draw indpay:in-l4 indpay:in-da,,"pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance"
+in,5,48250,48250,month,12,2026,E,base,bim:in-est-5 buildpay:in-draw indpay:in-l4 indpay:in-da,,"pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance"
+in,10,55910,55910,month,12,2026,E,base,bim:in-est-10 buildpay:in-draw indpay:in-l4 indpay:in-da,,"pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance"
+id,0,5730000,5730000,month,12,2026,E,base,bim:id-est-0 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,bim:id-est-2-3 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,bim:id-est-5 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,bim:id-est-10 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
 sa,0,2630,2630,month,12,2025,E,base,bim:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean bim:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
 sa,2-3,3180,3180,month,12,2025,E,base,bim:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean bim:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
 sa,5,3730,3730,month,12,2025,E,base,bim:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean bim:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage

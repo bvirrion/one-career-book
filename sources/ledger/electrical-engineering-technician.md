@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Electrical and Electronic Engineering Technologists and Technicians | https://www.onetonline.org/link/summary/17-3023.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,11 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| BR | Portal Salário, Técnico Mecânico, CLT pay from CAGED records | https://www.salario.com.br/profissao/tecnico-mecanico-cbo-314110/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, electrical engineering technician | https://www.naukrigulf.com/salaries/electrical-engineering-technician-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, electrical engineering technician | https://www.naukrigulf.com/salaries/electrical-engineering-technician-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, electrical engineering technician | https://www.naukrigulf.com/salaries/electrical-engineering-technician-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, electrical engineering technician | https://www.naukrigulf.com/salaries/electrical-engineering-technician-salary-in-saudi-arabia |
-| WIin | WageIndicator electrical engineering technicians, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-electrical-engineering-technicians |
-| WIpt | WageIndicator electrical engineering technicians, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/tecnicos-de-engenharia-electrica |
-| WIid | WageIndicator electrical engineering technicians, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-ahli-ahli-teknik-listrik |
+| SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
 | next | BLS Electrical engineers | https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm |
+| MW-UK-NMW | GOV.UK, ``National Minimum Wage and National Living Wage rates'' | https://www.gov.uk/national-minimum-wage-rates |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| IP-IN-HAL | Hindustan Aeronautics Limited, operators on tenure, notification of 20 December 2025 (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
 
 ## Rows
 
@@ -50,7 +45,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbr:us-ind2 | Semiconductor and other electronic component manufacturing | 10 | % of jobs | BLS | 2026-12-16 |
 | engbr:uk-hours | Electrical engineering technician typical week, on call as customers demand | 40 to 42 | hours | NCS | 2026-12-16 |
 | engbr:uk-exp | Electrical engineering technician, experienced | 48000 | GBP a year | NCS | 2026-12-16 |
-| engbr:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engbr:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engbr:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engbr:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engbr:es-ad | Ingeniería Eléctrica, 2025/26 ordinary group 1 | 10.450 | cut-off | esr | 2026-12-16 |
@@ -89,10 +84,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbr:uk-median | Engineering technicians full time, median | 44889.7 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engbr:uk-p75 | Engineering technicians full time, p75 | 56434.9 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engbr:uk-start | Electrical engineering technician starter estimate from the careers service | 24000 | GBP a year | NCS | 2026-12-16 |
+| engbr:uk-est-0 | Estimate, United Kingdom 0 years: starting pay of the careers service (engbr:uk-start, 24,000) raised where it lies below a full-time year at the legal minimum of 2026 (indpay:uk-floor, 24,780) | 24780 | GBP a year | NCS; MW-UK-NMW | 2026-12-27 |
 | engbr:uk-age22-29 | 31 ages 22-29 | 30944.8 | GBP a year | ONS-ASHE-T20 | 2026-12-16 |
 | engbr:uk-age30-39 | 31 ages 30-39 | 36507.6 | GBP a year | ONS-ASHE-T20 | 2026-12-16 |
 | engbr:uk-all | 31 all ages, median full time | 35948.4 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
-| engbr:uk-pay-0 | NCS starter from engbr:uk-start | 24000.0 | GBP per year | NCS | 2026-12-16 |
 | engbr:uk-est-2-3 | ASHE 3113 median times 31 ages 22-29 median / all ages median, assumed start at 22 from engbr:uk-median, engbr:uk-age22-29, engbr:uk-all | 38642.0 | GBP per year | ONS-ASHE-T14;ONS-ASHE-T20 | 2026-12-16 |
 | engbr:uk-est-5 | ASHE 3113 median times 31 ages 22-29 median / all ages median, assumed start at 22 from engbr:uk-median, engbr:uk-age22-29, engbr:uk-all | 38642.0 | GBP per year | ONS-ASHE-T14;ONS-ASHE-T20 | 2026-12-16 |
 | engbr:uk-est-10 | ASHE 3113 median times 31 ages 30-39 median / all ages median, assumed start at 22 from engbr:uk-median, engbr:uk-age30-39, engbr:uk-all | 45588.0 | GBP per year | ONS-ASHE-T14;ONS-ASHE-T20 | 2026-12-16 |
@@ -120,39 +115,17 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engbr:es-est-2-3 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engbr:es-sub, engbr:es-age1, engbr:es-age0 | 17353.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engbr:es-est-5 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engbr:es-sub, engbr:es-age2, engbr:es-age0 | 27587.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engbr:es-est-10 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engbr:es-sub, engbr:es-age2, engbr:es-age0 | 27587.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engbr:br-mean | Técnico Mecânico, Brazilian monthly mean | 3760.27 | BRL per month | BR | 2026-12-16 |
-| engbr:br-pivot | US median benchmark in comparison group, used for ratios | 78190 | USD per year | BLS | 2026-12-16 |
-| engbr:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbr:br-mean, elec:br-13, engbr:us-lo, engbr:us-med, engbr:us-hi, engbr:br-pivot | 30953.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbr:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbr:br-mean, elec:br-13, engbr:us-lo, engbr:us-med, engbr:us-hi, engbr:br-pivot | 39918.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbr:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbr:br-mean, elec:br-13, engbr:us-lo, engbr:us-med, engbr:us-hi, engbr:br-pivot | 48884.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbr:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engbr:br-mean, elec:br-13, engbr:us-lo, engbr:us-med, engbr:us-hi, engbr:br-pivot | 60609.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engbr:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engbr:sa-band0 | electrical engineering technician, Saudi Arabia, 0-1 years, self-report | 4300 | SAR per month | NG0 | 2026-12-16 |
-| engbr:sa-pay-0 | Naukrigulf electrical engineering technician monthly average for 0-1 years x 12 from engbr:sa-band0 | 51600.0 | SAR per year | NG0 | 2026-12-16 |
-| engbr:sa-band1 | electrical engineering technician, Saudi Arabia, 1-3 years, self-report | 3933 | SAR per month | NG1 | 2026-12-16 |
-| engbr:sa-pay-2-3 | Naukrigulf electrical engineering technician monthly average for 1-3 years x 12 from engbr:sa-band1 | 47196.0 | SAR per year | NG1 | 2026-12-16 |
-| engbr:sa-band2 | electrical engineering technician, Saudi Arabia, 3-6 years, self-report | 4109 | SAR per month | NG2 | 2026-12-16 |
-| engbr:sa-pay-5 | Naukrigulf electrical engineering technician monthly average for 3-6 years x 12 from engbr:sa-band2 | 49308.0 | SAR per year | NG2 | 2026-12-16 |
-| engbr:sa-band3 | electrical engineering technician, Saudi Arabia, 9-12 years, self-report | 5715 | SAR per month | NG3 | 2026-12-16 |
-| engbr:sa-pay-10 | Naukrigulf electrical engineering technician monthly average for 9-12 years x 12 from engbr:sa-band3 | 68580.0 | SAR per year | NG3 | 2026-12-16 |
-| engbr:in-entry | electrical engineering technicians entry, take-home monthly | [16612, 38912] | INR per month | WIin | 2026-12-16 |
-| engbr:in-five | electrical engineering technicians five, take-home monthly | [26293, 67867] | INR per month | WIin | 2026-12-16 |
-| engbr:in-est-0 | electrical engineering technicians, entry x 12, plus INR 21600 model member contribution, omitting income tax from engbr:in-entry, engbr:in-model | 220944.0 to 488544.0 | INR per year | WIin | 2026-12-16 |
-| engbr:in-est-2-3 | electrical engineering technicians, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engbr:in-entry, engbr:in-five, engbr:in-model | 279030.0 to 662274.0 | INR per year | WIin | 2026-12-16 |
-| engbr:in-est-5 | electrical engineering technicians, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engbr:in-five, engbr:in-model | 337116.0 to 836004.0 | INR per year | WIin | 2026-12-16 |
-| engbr:in-est-10 | electrical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engbr:in-five, engbr:in-model, engbr:growth | 453380.0 to 1124323.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engbr:pt-entry | electrical engineering technicians entry, gross monthly | [1020, 1661] | EUR per month | WIpt | 2026-12-16 |
-| engbr:pt-five | electrical engineering technicians five, gross monthly | [1061, 1846] | EUR per month | WIpt | 2026-12-16 |
-| engbr:pt-pay-0 | electrical engineering technicians, entry x 14 from engbr:pt-entry, elec:pt-14 | 14280.0 to 23254.0 | EUR per year | WIpt | 2026-12-16 |
-| engbr:pt-est-2-3 | electrical engineering technicians, (entry + five-year) / 2 x 14 from engbr:pt-entry, engbr:pt-five, elec:pt-14 | 14567.0 to 24549.0 | EUR per year | WIpt | 2026-12-16 |
-| engbr:pt-pay-5 | electrical engineering technicians, five-year x 14 from engbr:pt-five, elec:pt-14 | 14854.0 to 25844.0 | EUR per year | WIpt | 2026-12-16 |
-| engbr:pt-est-10 | electrical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engbr:pt-five, elec:pt-14, engbr:growth | 19977.0 to 34757.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engbr:id-entry | electrical engineering technicians entry, take-home monthly | [3947771, 6621713] | IDR per month | WIid | 2026-12-16 |
-| engbr:id-five | electrical engineering technicians five, take-home monthly | [4646422, 8801514] | IDR per month | WIid | 2026-12-16 |
-| engbr:id-est-0 | electrical engineering technicians, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbr:id-entry, elec:id-jht, elec:id-jp | 48838404.0 to 81918099.0 | IDR per year | WIid | 2026-12-16 |
-| engbr:id-est-2-3 | electrical engineering technicians, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbr:id-entry, engbr:id-five, elec:id-jht, elec:id-jp | 53159957.0 to 95401404.0 | IDR per year | WIid | 2026-12-16 |
-| engbr:id-est-5 | electrical engineering technicians, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbr:id-five, elec:id-jht, elec:id-jp | 57481509.0 to 108884709.0 | IDR per year | WIid | 2026-12-16 |
-| engbr:id-est-10 | electrical engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engbr:id-five, elec:id-jht, elec:id-jp, engbr:growth | 77305580.0 to 146436580.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engbr:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
+| engbr:sa-est-0 | Estimate, Saudi Arabia 0 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 5240 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engbr:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 5770; 6035 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engbr:sa-est-5 | Estimate, Saudi Arabia 5 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 6565 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engbr:sa-est-10 | Estimate, Saudi Arabia 10 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 7890 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
 | engbr:alternative | Training route for Electrical engineering technician | In England, engineering maintenance and substation fitting are among the Level 3 options. The advanced apprenticeship route usually calls for five GCSEs including English and mathematics, or equivalent. | example | NCS | 2026-12-16 |
 | engbr:next | Electrical engineers US median May 2025 | 120630 | USD per year | next | 2026-12-16 |
+| engbr:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 5730000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engbr:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 5910000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engbr:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 6100000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engbr:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 6690000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engbr:in-est-0 | Estimate, India 0 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 508116 | INR a year | IP-IN-HAL | 2026-12-27 |
+| engbr:in-est-2-3 | Estimate, India 2--3 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 547090 | INR a year | IP-IN-HAL | 2026-12-27 |
+| engbr:in-est-5 | Estimate, India 5 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 589050 | INR a year | IP-IN-HAL | 2026-12-27 |
+| engbr:in-est-10 | Estimate, India 10 years: first pay of an operator with an engineering diploma at the public aircraft maker HAL, with allowances, raised by 3 % a year (qtech:in-hal-y) | 682870 | INR a year | IP-IN-HAL | 2026-12-27 |

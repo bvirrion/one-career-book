@@ -17,7 +17,6 @@ Not read or not used: magnet.me 1055960, 1061645, 1061644 (410), 1054728 (404), 
 | NL-HURACAN | Huracan Technical Advisory, vacancy, sustainability adviser, on Magnet.me, 2026 | https://magnet.me/nl-NL/vacature/1053365/adviseur-duurzaamheid |
 | ES-BOE-17058 | Boletín Oficial del Estado, pay tables 2025 and 2026 of the agreement of property agencies, July 2026 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17058 |
 | US-NYC-SUS | New York City, Department of Design and Construction, vacancy, coordinator (sustainability), 2026 | https://cityjobs.nyc.gov/job/788527 |
-| US-DURANGO | City of Durango, vacancy, sustainability program manager, 2026 | https://www.governmentjobs.com/careers/durangoco/jobs/newprint/5583183 |
 | FR-PAYFIT | PayFit, minimum pay of the Syntec agreement, 2026 | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | NL-SWECO | Sweco Nederland, collective agreement 1 April 2025 to 1 October 2026, pay scales of 1 March 2026 (FNV) | https://www.fnv.nl/getmedia/6887f81d-134d-4704-a0fc-98eb7e1f4038/799-sweco-cao-01-04-2025-tm-30-09-2026-v23022026.pdf?ext=.pdf |
 | ES-ING-24 | BOE-A-2024-5873, pay tables 2024 of the same agreement | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
@@ -26,6 +25,7 @@ Not read or not used: magnet.me 1055960, 1061645, 1061644 (410), 1054728 (404), 
 | IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India, and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024, lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024 | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
 | SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
+| US-ONET-W-131199x05 | O*NET OnLine, national wages, Sustainability Specialists (13-1199.05), wage data of 2025 | https://www.onetonline.org/link/localwages/13-1199.05 |
 
 ## Rows
 
@@ -49,7 +49,6 @@ Not read or not used: magnet.me 1055960, 1061645, 1061644 (410), 1054728 (404), 
 | susc:nl-hur | Netherlands, Amsterdam, consultancy for towns and provinces, 2026: 3,200 to 5,500 a month; at least five years of experience; turns abstract goals into plans that can be carried out, for example electric boats; talks with outside parties until a timetable stands | 3200-5500; 5 | EUR a month; years | NL-HURACAN | 2026-12-22 |
 | susc:es-imm | Spain, agreement of property agencies, 2026: technician for sustainability, certification and energy efficiency, at least 19,396.14 a year | 19396.14 | EUR a year | ES-BOE-17058 | 2026-12-22 |
 | susc:us-nyc | United States, New York, 2026: coordinator for sustainability in the department that builds streets and sewers, 66,330 to 76,279 a year; data, tools, guidelines, workshops, certificates for projects; degree in civil engineering and one year of experience or a master's | 66330-76279; 1 | USD a year; year | US-NYC-SUS | 2026-12-22 |
-| susc:us-dur | United States, Durango, Colorado, 2026: sustainability program manager, 80,385 to 90,000 a year at the start, up to 112,538 later; at least five years of experience, a master's counts for up to two; grants, contractors, talks to the city council, some evenings and weekends | 80385-90000; 112538; 5; 2 | USD a year; USD a year; years; years | US-DURANGO | 2026-12-22 |
 | susc:fr-est-5 | Estimate, France 5 years: position 2.2 of the agreement (envc:fr-syntec) assumed | 2850 | EUR a month | FR-PAYFIT | 2026-12-22 |
 | susc:fr-est-10 | Estimate, France 10 years: positions 2.3 to 3.1 of the agreement (envc:fr-syntec) assumed | 3275; 3650 | EUR a month | FR-PAYFIT | 2026-12-22 |
 | susc:nl-est-0 | Estimate, Netherlands 0 years: scale 8 of an engineering consultancy, lowest pay (envc:nl-sweco), assumed | 3110 | EUR a month | NL-SWECO | 2026-12-22 |
@@ -74,8 +73,10 @@ Not read or not used: magnet.me 1055960, 1061645, 1061644 (410), 1054728 (404), 
 | susc:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: no published pay found; general civil-service scale, grade 7 (scipay:sa-g7), one step a year, assumed no published pay found | 7740; 8105 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
 | susc:sa-est-5 | Estimate, Saudi Arabia 5 years: no published pay found; general civil-service scale, grade 7 (scipay:sa-g7), one step a year, assumed no published pay found | 8835 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
 | susc:sa-est-10 | Estimate, Saudi Arabia 10 years: no published pay found; general civil-service scale, grade 7 (scipay:sa-g7), one step a year, assumed no published pay found | 10660 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
-| susc:us-est-0 | Estimate, United States 0 years: a tenth of all sustainability specialists earn less than this (scipay:us-131199x05); taken as entry pay | 47880 | USD a year | US-DURANGO | 2026-12-22 |
-| susc:us-est-10 | Estimate, United States 10 years: top of the range of the post in Durango (susc:us-dur), assumed after five more years | 112538 | USD a year | US-DURANGO | 2026-12-22 |
+| susc:us-est-0 | Estimate, United States 0 years: a tenth of all sustainability specialists earn less than this (scipay:us-131199x05); taken as entry pay | 47880 | USD a year | US-ONET-W-131199x05 | 2026-12-27 |
+| susc:us-est-10 | Estimate, United States 10 years: upper quarter of sustainability specialists (susc:us-w) | 114010 | USD a year | US-ONET-W-131199x05 | 2026-12-27 |
 | susc:uk-comp2 | United Kingdom, same page: volunteering on a conservation or community energy project; in applications explain what was measured, how the data were checked, what was recommended | rule | text | UK-PROSP-SUS | 2026-12-22 |
 | susc:uk-skill | United Kingdom, same page, skills: communication and negotiation, to agree priorities and handle differences between project teams and clients | list | text | UK-PROSP-SUS | 2026-12-22 |
 | susc:nl-est-5 | Estimate, Netherlands 5 years: normal pay of scale 10 of an engineering consultancy (envc:nl-sweco), assumed | 4575 | EUR a month | NL-SWECO | 2026-12-23 |
+| susc:us-w | United States 2025, sustainability specialists (group: business operations specialists, all other), wages a year, 10th, 25th, 50th, 75th and 90th percentile | 47880; 62640; 83050; 114010; 150010 | USD a year | US-ONET-W-131199x05 | 2026-12-27 |
+| susc:us-est-5 | Estimate, United States 5 years: median of sustainability specialists (susc:us-w) | 83050 | USD a year | US-ONET-W-131199x05 | 2026-12-27 |

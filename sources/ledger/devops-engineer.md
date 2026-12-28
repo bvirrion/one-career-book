@@ -7,7 +7,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | key | source | URL |
 |---|---|---|
 | UK-SE-ST0825 | Skills England, apprenticeship standard ST0825 DevOps engineer, version 1.1 (level 4) | https://skillsengland.education.gov.uk/apprenticeships/st0825-v1-1 |
-| SAL-DEVOPS | Salary.com, DevOps Engineer I salary in the United States (``as of December 01, 2026''; table of salary by experience level; job description) | https://www.salary.com/research/salary/benchmark/devops-engineer-i-salary |
 | BLS-OOH-SD | US Bureau of Labor Statistics, Occupational Outlook Handbook, Software Developers, Quality Assurance Analysts, and Testers (pay of May 2025) | https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm |
 | FR-TPC-DEVOPS | The Product Crew (recruitment firm), salary study 2026, DevOps (updated March 2026; 86 respondents; medians, fixed plus variable) | https://tpc-recrutement.com/ressources/salaires/tech/devops |
 | NL-WR-DEVOPS | WR (recruiter), Salarisgids ICT 2026, DevOps engineer (own vacancies December 2023 to December 2026; 40 hours; without holiday pay) | https://www.wr.nl/salarisgids-per-functie/devops-engineer |
@@ -18,7 +17,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | IN-MP-2025 | Michael Page (recruiter), India Salary Guide 2025, Contracting, Corporate IT Centres, base salary range for 12 months (INR lakh); copy hosted by a university careers service | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
 | SA-NEXTWO | Nextwo (tech staffing firm), Tech Talent Salary Benchmarks: Saudi Arabia vs. Jordan vs. Egypt in 2025, 1 July 2025 (monthly compensation, SAR) | https://nextwo.com/blog/tech-talent-salary-benchmarks-saudi-arabia-mena-2025 |
 | MP-FR-TECH | Michael Page (PageGroup France), Étude de rémunérations 2026, Technology grids (fixed gross annual salary, Paris region, by years of experience in the post: 0--2, 2--5, 5--10, 10--15 and more), pp.\ 77--78 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
-| SAL-BR-ENGSW | Portal Salário, Engenheiro de software, CBO 2122-15, the occupation closest to DevOps engineers (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/engenheiro-de-software-computacional-basico-cbo-212215/ |
 | ID-PP5-2024 | Peraturan Pemerintah No. 5 Tahun 2024, Lampiran: Daftar gaji pokok pegawai negeri sipil (in force from 1 January 2024; certified copy hosted by Universitas Gadjah Mada) | https://luk.tsipil.ugm.ac.id/atur/PP5-2024GajiPNS.pdf |
 | ID-PERPRES9-2017 | Peraturan Presiden No. 9 Tahun 2017 tentang Tunjangan Jabatan Fungsional Pranata Komputer (copy hosted by the Ministry of Defence) | https://www.kemhan.go.id/itjen/wp-content/uploads/2017/08/ps9-2017.pdf |
 | ONET-1299-08 | O*NET OnLine, 15-1299.08 Computer Systems Engineers/Architects, work context and education (US Department of Labor; updated 2026) | https://www.onetonline.org/link/details/15-1299.08 |
@@ -33,6 +31,8 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | INSEE-RECR | Insee, Insee Références, Recrutements dans les métiers du numérique (14 October 2025) | https://www.insee.fr/fr/statistiques/8616805 |
 | UWV-ICT25 | UWV, ICT-beroepen in beeld (27 May 2025) | https://www.uwv.nl/assets-kai/files/7bb39f40-eed5-4c0f-a869-c417416f0bf4/ICT-beroepen-in-beeld.pdf |
 | UWV-ICT | UWV, Arbeidsmarktinformatie sector ICT (figures to July 2026) | https://www.uwv.nl/nl/arbeidsmarktinformatie/sector/ict |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -42,12 +42,7 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | devops:uk-titles | Typical job titles: automation engineer, build and release engineer, deployment engineer, DevOps engineer, full stack developer, infrastructure engineer, platform engineer, reliability engineer, site reliability engineer | list | text | UK-SE-ST0825 | 2026-12-11 |
 | devops:uk-appr | Apprenticeship ST0825 DevOps engineer: level 4, typical duration 24 months; employers set entry requirements, typically A levels, a level 3 apprenticeship or other relevant qualification, relevant experience or an aptitude test | 24 | months | UK-SE-ST0825 | 2026-12-11 |
 | devops:uk-duties | Duties include: write code to orchestrate infrastructure, test-driven; build and run continuous integration on version-controlled code; automate releases for fast and safe deployment; provision cloud infrastructure through APIs and improve infrastructure as code; evolve the architecture for scalability, security, availability and performance; apply security practices throughout; set up monitoring of metrics and logs so that alerts are actionable; automate repeated manual tasks; work in agile teams, pair or mob programming; keep learning | list | text | UK-SE-ST0825 | 2026-12-11 |
-| devops:us-desc | DevOps engineer I: manages the development, testing, deployment and maintenance of applications and infrastructure; improves build, packaging and deployment; automated backups, security tools and monitoring; tools such as Jenkins, Ansible and Git, Linux or Windows, AWS, scripting languages; typically requires a bachelor's degree | statement | text | SAL-DEVOPS | 2026-12-11 |
 | devops:us-sd-pay | Median annual wage, software developers, US, May 2025 (DevOps engineers have no occupation of their own in the handbook) | 135980 | USD a year | BLS-OOH-SD | 2026-12-11 |
-| devops:us-g-0 | Average salary, DevOps Engineer I (0--2 years), US, December 2026 (median 83,429; 25th--75th percentile 75,493--89,873) | 83429 | USD a year | SAL-DEVOPS | 2026-12-11 |
-| devops:us-g-2 | Average salary, DevOps Engineer II (2--4 years), US, December 2026 | 101213 | USD a year | SAL-DEVOPS | 2026-12-11 |
-| devops:us-g-5 | Average salary, DevOps Engineer III (4--7 years), US, December 2026 | 135753 | USD a year | SAL-DEVOPS | 2026-12-11 |
-| devops:us-g-10 | Average salary, DevOps Engineer IV (7+ years), US, December 2026 (level V, 7--10 years: 172,219) | 151858 | USD a year | SAL-DEVOPS | 2026-12-11 |
 | devops:fr-r-0 | DevOps, juniors, Paris: start at 47,000 gross a year (median, 2026) | 47000 | EUR a year | FR-TPC-DEVOPS | 2026-12-11 |
 | devops:fr-r-5 | DevOps, 3--5 years: median 43,000 (regions) and 53,000 (Paris), 2026 | 43000--53000 | EUR a year | FR-TPC-DEVOPS | 2026-12-11 |
 | devops:fr-r-10 | DevOps, median 53,000 for 10 years or more in the regions and 65,000 for 6--9 years in Paris (Paris 10+ not published), 2026 | 53000--65000 | EUR a year | FR-TPC-DEVOPS | 2026-12-11 |
@@ -71,17 +66,12 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | devops:sa-g-5 | DevOps engineer (mid-level), monthly compensation, Saudi Arabia, 2025; mid-level cloud engineer 22,000--35,000; senior site reliability engineer 35,000--50,000 | 20000--32000 | SAR a month | SA-NEXTWO | 2026-12-11 |
 | devops:id-est-0 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (devops:es-g-1 mid 52500 / dev:es-g-2 mid 32500 = 1.6154), rounded to three significant figures | 8080000--12900000 | IDR a month | ES-MP-2026 | 2026-12-11 |
 | devops:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000 a month) $\times$ (devops:es-g-8 mid 80000 / dev:es-g-10 mid 65000 = 1.2308), rounded to three significant figures | 22200000--43100000 | IDR a month | ES-MP-2026 | 2026-12-11 |
-| devops:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (devops:es-g-8 mid 80000 / dev:es-g-10 mid 65000 = 1.2308), rounded to three significant figures | 29400--45800 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | devops:uk-sa | Solutions architect, UK: starter 36,000, experienced 85,000 a year; 37 to 40 hours; relevant degree subjects include computer science and cloud computing; direct entry with experience in software development; specialisms include cloud computing; progression to enterprise architect | 36000; 85000 | GBP a year | NCS-SA | 2026-12-11 |
 | devops:uk-sa-usd | devops:uk-sa / fx:uk-2025 (0.759474): 36,000 = USD 47,400; 85,000 = USD 111,900 | 47400; 111900 | USD a year | NCS-SA | 2026-12-11 |
 | devops:fr-g-0 | Ingénieur DevOps/SRE, Paris region, fixed gross, 0--2 years (2026) | 45000--50000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | devops:fr-g-2 | Ingénieur DevOps/SRE, Paris region, fixed gross, 2--5 years (2026) | 50000--65000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | devops:fr-g-5 | Ingénieur DevOps/SRE, Paris region, fixed gross, 5--10 years (2026) | 65000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | devops:fr-g-10 | Ingénieur DevOps/SRE, Paris region, fixed gross, 10--15 and more years (2026) | 65000--85000 | EUR a year | MP-FR-TECH | 2026-12-11 |
-| devops:br-caged | Engenheiro de software, CBO 2122-15, the occupation closest to DevOps engineers, average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 14,805.43 (6,369 workers; 41 hours a week) | 14805.43 | BRL a month | SAL-BR-ENGSW | 2026-12-11 |
-| devops:br-est-0 | Estimate (E): devops:br-caged (14805.43, taken as 5 years) x US growth of the career from 5 years to 0 (devops:us-g-0 83429 / devops:us-g-5 135753 = 0.6146), rounded | 9100 | BRL a month | SAL-BR-ENGSW | 2026-12-11 |
-| devops:br-est-2-3 | Estimate (E): devops:br-caged (14805.43, taken as 5 years) x US growth of the career from 5 years to 2-3 (devops:us-g-2 101213 / devops:us-g-5 135753 = 0.7456), rounded | 11000 | BRL a month | SAL-BR-ENGSW | 2026-12-11 |
-| devops:br-est-10 | Estimate (E): devops:br-caged (14805.43, taken as 5 years) x US growth of the career from 5 years to 10 (devops:us-g-10 151858 / devops:us-g-5 135753 = 1.1186), rounded | 16600 | BRL a month | SAL-BR-ENGSW | 2026-12-11 |
 | devops:id-pns | Civil-service basic pay a month (PP 5/2024): III/a MKG 0 2,785,700; MKG 2 2,873,500; MKG 4 2,964,000; III/b MKG 4 3,089,300; III/b MKG 10 3,390,500; III/c MKG 10 3,533,900; a pay step every 2 years | 2785700; 2873500; 2964000; 3089300; 3390500; 3533900 | IDR a month | ID-PP5-2024 | 2026-12-11 |
 | devops:id-tf | Functional allowance of government computer staff (Pranata Komputer) a month: Ahli Pertama 540,000; Ahli Muda 960,000 | 540000; 960000 | IDR a month | ID-PERPRES9-2017 | 2026-12-11 |
 | devops:us-onet-zone | O*NET 15-1299.08 Computer Systems Engineers/Architects (sample titles include infrastructure engineer, solutions architect, systems engineer): job zone | Job Zone Three: Medium Preparation Needed | text | ONET-1299-08 | 2026-12-11 |
@@ -140,3 +130,12 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, netadm:, fx:, ppp:) are cited dir
 | devops:es-ine | Gross annual pay 2022, CNO-11 subgroup 27 IT professionals: mean; 25th percentile; median; 75th percentile | 45093.97; 32763.00; 41845.95; 54730.64 | EUR a year | INE-EES-OCC | 2026-12-11 |
 | devops:nl-cbs | Gross hourly pay 2025 (excluding special payments), median: system administrators and network specialists (BRC 0812); software and application developers (BRC 0814) | 34.9; 34.6 | EUR an hour | CBS-86355 | 2026-12-11 |
 | devops:fr-insee | Median band of gross annual pay of full-time jobs held all year, 2023, PCS 388A IT study and development engineers and managers: ages 23-26; 27-30; 31-34 | 40000-49999; 40000-49999; 50000 or more | EUR a year | INSEE-BTS2023 | 2026-12-11 |
+| devops:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of software developers (uscomp:sd) | 82460 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| devops:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of software developers (uscomp:sd) | 105210 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| devops:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of software developers (uscomp:sd) | 135980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| devops:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of software developers (uscomp:sd) | 171980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| devops:br-est-0 | Brazil, 0 years: junior level of the occupation engenheiro de software on the job board (brpay:engenheiro-de-software) | 5596--8877 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| devops:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation engenheiro de software on the job board (brpay:engenheiro-de-software) | 8877--21360 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| devops:br-est-5 | Brazil, 5 years: pleno level of the occupation engenheiro de software on the job board (brpay:engenheiro-de-software) | 8877--21360 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| devops:br-est-10 | Brazil, 10 years: senior level of the occupation engenheiro de software on the job board (brpay:engenheiro-de-software) | 21360--36425 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| devops:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (devops:es-g-8 mid 80000 / dev:es-g-10 mid 65000 = 1.2308), rounded to three significant figures | 28100--43600 | SAR a month | ES-MP-2026 | 2026-12-27 |

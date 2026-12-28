@@ -14,7 +14,6 @@ supervisor. Shared rows used: `indpay`, `indrt`, `minw`, `elec`, `plineop` (the 
 | IP-ES-QUIG | XXI Convenio general de la industria química, group definitions (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
 | IP-BR-IMB | IMBEL, pay table of April 2026 (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
 | UK-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025, Table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md |
-| IP-NL-KRLI | CNV, cao Kunststof-, Rubber- en Lijmindustrie 2026--2028 (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
 | IP-PT-QUI | Governo Regional da Madeira, CCT APQuímica 2026 (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
 | IP-IN-SPM | Currency Note Press, Nashik (SPMCIL), detailed advertisement for various posts, April 2026 | https://cnpnashik.spmcil.com/wp-content/uploads/2026/04/Detailed-Advt.-for-Recruitment-of-Various-Posts-CNP.pdf |
 | US-ONET-SUP | O*NET OnLine, First-Line Supervisors of Production and Operating Workers 51-1011.00 | https://www.onetonline.org/link/details/51-1011.00 |
@@ -29,6 +28,8 @@ supervisor. Shared rows used: `indpay`, `indrt`, `minw`, `elec`, `plineop` (the 
 | UK-ST0695 | Skills England, ST0695 Process leader, version 1.1 | https://skillsengland.education.gov.uk/apprenticeships/st0695-v1-1 |
 | UK-HSE-SUP | HSE, human factors: supervision | https://www.hse.gov.uk/humanfactors/topics/supervision.htm |
 | UK-HSE-FAT | HSE, human factors: fatigue | https://www.hse.gov.uk/humanfactors/topics/fatigue.htm |
+| IP-NL-KRLI-FNV | FNV, cao Kunststof-, Rubber- en Lijmindustrie 2025--2026 (scales, reference posts, shift allowances; as read for `indpay`) | https://www.fnv.nl/ (see sources/ledger/study-industrial-pay.md) |
+| IP-NL-KRLI-CNV | CNV, Cao KRLI definitief (scales raised by 2.5 % from 1 September 2026; as read for `indpay`) | https://www.cnv.nl/ (see sources/ledger/study-industrial-pay.md) |
 
 ## Rows
 
@@ -54,9 +55,9 @@ supervisor. Shared rows used: `indpay`, `indrt`, `minw`, `elec`, `plineop` (the 
 | prsup:in-est-2-3 | Estimate, India, 2--3 years: the first step (prsup:in-s1-y) raised by the 3 % yearly increment of central public companies (indpay:in-beml, indpay:in-bhel): 526,939 x 1.03^2.5 | 567350 | INR a year | IP-IN-SPM | 2026-12-22 |
 | prsup:in-est-5 | Estimate, India, 5 years: the first step (prsup:in-s1-y) raised by the 3 % yearly increment of central public companies (indpay:in-beml, indpay:in-bhel): 526,939 x 1.03^5 | 610870 | INR a year | IP-IN-SPM | 2026-12-22 |
 | prsup:in-est-10 | Estimate, India, 10 years: the first step (prsup:in-s1-y) raised by the 3 % yearly increment of central public companies (indpay:in-beml, indpay:in-bhel): 526,939 x 1.03^10 | 708160 | INR a year | IP-IN-SPM | 2026-12-22 |
-| prsup:nl-h | Netherlands, plastics, rubber and glue agreement, September 2026, group H, steps 0 to 8: 3,143.02; 3,203.61; 3,261.07; 3,326.27; 3,385.31; 3,445.07; 3,500.22; 3,563.85; 3,621.31 | 3143.02--3621.31 | EUR a month | IP-NL-KRLI | 2026-12-22 |
-| prsup:nl-i | Netherlands, same agreement: shift leader of a foam works, team leader of film extrusion and head of production in the next group, I | 1 | group | IP-NL-KRLI | 2026-12-22 |
-| prsup:nl-shift | Netherlands, same agreement, shift allowance: two crews 13; three crews 21; four crews 23; five crews 28 | 13--28 | % | IP-NL-KRLI | 2026-12-22 |
+| prsup:nl-h | Netherlands, plastics, rubber and glue agreement, September 2026, group H, steps 0 to 8: 3,143.02; 3,203.61; 3,261.07; 3,326.27; 3,385.31; 3,445.07; 3,500.22; 3,563.85; 3,621.31 | 3143.02--3621.31 | EUR a month | IP-NL-KRLI-FNV; IP-NL-KRLI-CNV | 2026-12-27 |
+| prsup:nl-i | Netherlands, same agreement: shift leader of a foam works, team leader of film extrusion and head of production in the next group, I | 1 | group | IP-NL-KRLI-FNV | 2026-12-27 |
+| prsup:nl-shift | Netherlands, same agreement, shift allowance: two crews 13; three crews 21; four crews 23; five crews 28 | 13--28 | % | IP-NL-KRLI-FNV | 2026-12-27 |
 | prsup:nl-lta | Netherlands, mbo level 4 Leidinggevende team/afdeling/project: plans and shares out the work, guides staff, follows progress, keeps records, advises on staff needs, hiring and appraisal; usually a leader who also works at the job | 4 | level | NL-SBB-LTA | 2026-12-22 |
 | prsup:nl-tl | Netherlands, mbo level 4 Technisch Leidinggevende: the same direct leadership, plus ordering materials, arranging preventive maintenance and the final check; metal, electrical, wood and furniture work among its fields | 4 | level | NL-SBB-TL | 2026-12-22 |
 | prsup:es-g5 | Spain, chemical industry agreement, group 5: coordinates and supervises similar tasks and orders the work of a group; examples: direct command of a group of tradespeople, responsibility for a shift or a production unit; upper-secondary schooling with experience or a higher vocational diploma | 5 | group | IP-ES-QUIG | 2026-12-22 |

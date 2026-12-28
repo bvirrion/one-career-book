@@ -20,7 +20,6 @@ Codes (not printed): O*NET-SOC 39-2021.00; ISCO-08 5164; SOC 2020 6129.
 | EU-EPZQF | European Professional Zookeeper Qualification Framework, guidance document (Portuguese text) | https://www.zookeepers.eu/wp-content/uploads/2019/10/Guidance-doc-Portuguese-14102019.pdf |
 | IN-NZP-RR18 | Ministry of Environment, Forest and Climate Change, circular of 5 December 2018 with draft recruitment rules, National Zoological Park (text hosted by GKToday) | https://www.gktoday.in/wp-content/uploads/2018/12/Notification-Ministry-of-Environment-Forest-Climate-Change-MTS-Posts.pdf |
 | SA-WZC | European Association of Zoos and Aquaria, vacancy of Worldwide Zoo Consultants, animal trainer, Diriyah, 2024 | https://strapi.eaza.net/uploads/2024_Animal_Trainer_Riyadh_Saudi_Arabia_d0b60df090.pdf |
-| US-ABQ | City of Albuquerque, vacancy Zookeeper I, II, III, December 2026 | https://www.governmentjobs.com/careers/cabq/jobs/newprint/5571381 |
 | US-ATAS | City of Atascadero (California), salary schedule from 1 July 2026 | https://www.atascadero.org/sites/default/files/2024-2027%20FT%20Salary%20Schedule%207.14.2026.pdf |
 | US-USAJ-KEEP | USAJOBS, Smithsonian Institution, Animal Keeper, Front Royal (Virginia), May 2026 | https://www.usajobs.gov/job/867236800 |
 | US-USAJ-ASC | USAJOBS, Smithsonian Institution, Biologist (Animal Care), April 2026 | https://www.usajobs.gov/job/865284200 |
@@ -40,6 +39,8 @@ Codes (not printed): O*NET-SOC 39-2021.00; ISCO-08 5164; SOC 2020 6129.
 | BR-PCCTAE-2026 | Universidade Federal de São Carlos, pay tables in force from 1 April 2026, including the basic pay of the PCCTAE (Lei n.º 15.141, de 2 de junho de 2025) | https://www.progpe.ufscar.br/arquivos/transparencia/tabela-salarial-vigencia-a-partir-de-01_04_2026.pdf |
 | MW-ID-UMP | Kementerian Ketenagakerjaan (Indonesia), ``Wamenaker Apresiasi Paket Kebijakan Kesejahteraan Pekerja DKI Pascapenetapan UMP 2026'', 8 January 2026 | https://kemnaker.go.id/news/detail/wamenaker-apresiasi-paket-kebijakan-kesejahteraan-pekerja-dki-pascapenetapan-ump-2026-bisa-dicontoh-oleh-daerah-lain |
 | SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
+| US-ONET-W-392021x00 | O*NET OnLine, national wages, Animal Caretakers (39-2021.00), wage data of 2025 | https://www.onetonline.org/link/localwages/39-2021.00 |
+| US-ONET-D-392021 | O*NET OnLine, Animal Caretakers (39-2021.00), details: tasks, work context, education | https://www.onetonline.org/link/details/39-2021.00 |
 
 ## Rows
 
@@ -66,8 +67,6 @@ Codes (not printed): O*NET-SOC 39-2021.00; ISCO-08 5164; SOC 2020 6129.
 | zook:eu-levels | Europe, framework for zookeepers: three levels, Competent, Proficient and Expert; Expert covers team leaders, who train others | 3 | levels | EU-EPZQF | 2026-12-22 |
 | zook:in-posts | India, National Zoological Park (Delhi), draft rules of 2018: 24 posts of zoo keeper, 48 of assistant keeper, 3 of mahout, all in pay level 1 (18,000 to 56,900); matriculation or a pass of an industrial training institute; 18 to 25 years old; two years of probation; direct recruitment | 24; 48; 3; 1; 18-25; 2 | posts; level; years | IN-NZP-RR18 | 2026-12-22 |
 | zook:sa-wzc | Saudi Arabia, Diriyah, private animal collection of 2024: trainer wanted for hoofed animals, reptiles, insects, birds and fish: training with rewards, records, enrichment, visitors | 2024 | year | SA-WZC | 2026-12-22 |
-| zook:us-abq | United States, Albuquerque, December 2026, an hour: Zookeeper I 19.51 to 20.49 (two years of experience); II 20.59 to 21.62 (three years); III 22.27 to 23.32 (four years and 30 college credits); the whole range 40,580.80 to 48,505.60 a year; high school diploma; two years of schooling can stand for two of experience | 19.51-20.49; 20.59-21.62; 22.27-23.32; 40580.80; 48505.60 | USD an hour; USD a year | US-ABQ | 2026-12-22 |
-| zook:us-abq-year | United States, same post, a year of 2,080 hours, computed: II 42,827 to 44,970; III 46,322 to 48,506 | 42827; 44970; 46322; 48506 | USD a year | US-ABQ | 2026-12-22 |
 | zook:us-atas | United States, Atascadero (California), from July 2026, a month, five steps: Zookeeper I 4,085.39 to 4,965.82; Lead Zookeeper 5,089.99 to 6,186.92 | 4085.39-4965.82; 5089.99-6186.92 | USD a month | US-ATAS | 2026-12-22 |
 | zook:us-smith | United States, Smithsonian, breeding centre in Front Royal, animal keeper, 2026, WG 07: 29.02 to 33.82 an hour; feeding, cleaning, weighing, observation of courtship and nesting, training; objects of up to 100 pounds (45 kg); volunteer work counts as experience | 29.02-33.82; 100; 45 | USD an hour; pounds; kg | US-USAJ-KEEP | 2026-12-22 |
 | zook:us-asc | United States, National Zoo, Washington, assistant curator (biologist, animal care), 2026, GS-09: 70,623 to 91,815 a year; degree in biology or a related subject; supervises keepers, keeps the inventory; shifts, weekends and holidays | 70623-91815 | USD a year | US-USAJ-ASC | 2026-12-22 |
@@ -84,8 +83,6 @@ Codes (not printed): O*NET-SOC 39-2021.00; ISCO-08 5164; SOC 2020 6129.
 | zook:uk-zims | Records of the animals in the database ZIMS, asked for by Twycross Zoo (England) and Fota Wildlife Park (Ireland) | ZIMS | text | UK-TWY; IE-FOTA | 2026-12-22 |
 | zook:uk-ele-visa | United Kingdom, Zoological Society of London (London Zoo and Whipsnade): no visa sponsorship for the post of keeper; full manual driving licence | rule | text | UK-ZSL-ELE | 2026-12-22 |
 | zook:uk-ncs | United Kingdom, zookeepers: routes by college (animal care, animal management), apprenticeship, degree or volunteering; with experience and a degree collections curator, or conservation education, breeding programmes, research; animal sanctuaries and rescue centres as other employers | list | text | UK-NCS-KEEP | 2026-12-22 |
-| zook:us-abq-lic | United States, Albuquerque: driving licence of the state within 90 days; training and certification programme of the zoo, level 1 or 15 college credits for class II, level 2 for class III | 90; 15; 2 | days; credits; level | US-ABQ | 2026-12-22 |
-| zook:us-abq-env | United States, Albuquerque: noise, body fluids of animals, bad weather, work in or around water; long standing, bending, kneeling, climbing, lifting | list | text | US-ABQ | 2026-12-22 |
 | zook:us-clean | United States, Smithsonian: enclosures hosed, swept, scrubbed and raked; dung and food left over taken away | list | text | US-USAJ-KEEP | 2026-12-22 |
 | zook:ie-lead | Ireland, Fota Wildlife Park, lead ranger for carnivores, December 2026: eight to ten years with zoo animals, diploma, leads a team, rota planning, breeding programmes, plans for escapes | 8-10 | years | IE-FOTA | 2026-12-22 |
 | zook:fr-est-10 | Estimate, France 10 years: legal minimum (coefficient 160) to coefficient 175 (zook:fr-coef), assumed by the tenth year | 1897.35; 2049.02 | EUR a month | FR-IDCC7017 | 2026-12-22 |
@@ -106,7 +103,10 @@ Codes (not printed): O*NET-SOC 39-2021.00; ISCO-08 5164; SOC 2020 6129.
 | zook:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: no published pay found; general civil-service scale, grade 3 (scipay:sa-g3), one step a year, assumed for a post below the degree | 4325; 4515 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
 | zook:sa-est-5 | Estimate, Saudi Arabia 5 years: no published pay found; general civil-service scale, grade 3 (scipay:sa-g3), one step a year, assumed for a post below the degree | 4895 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
 | zook:sa-est-10 | Estimate, Saudi Arabia 10 years: no published pay found; general civil-service scale, grade 3 (scipay:sa-g3), one step a year, assumed for a post below the degree | 5845 | SAR a month | SA-PSAU-GEN | 2026-12-22 |
-| zook:us-est-0 | Estimate, United States 0 years: foot of class I (zook:us-abq), the two years of experience replaced by schooling | 40581 | USD a year | US-ABQ | 2026-12-22 |
-| zook:us-est-10 | Estimate, United States 10 years: top of class III (zook:us-abq), assumed reached | 48506 | USD a year | US-ABQ | 2026-12-22 |
+| zook:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages (animal caretakers, farmp:us-w3) | 27250 | USD a year | US-ONET-W-392021x00 | 2026-12-27 |
+| zook:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages (animal caretakers, farmp:us-w3) | 40050 | USD a year | US-ONET-W-392021x00 | 2026-12-27 |
 | zook:uk-est-0 | Estimate, United Kingdom 0 years: legal minimum for 37.5 hours (zook:uk-min) | 24785 | GBP a year | MW-UK-NMW | 2026-12-22 |
 | zook:uk-est-5 | Estimate, United Kingdom 5 years: pay of a bird keeper with experience (zook:uk-bird) | 28763 | GBP a year | MW-UK-NMW | 2026-12-22 |
+| zook:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages (animal caretakers, farmp:us-w3) | 29820 | USD a year | US-ONET-W-392021x00 | 2026-12-27 |
+| zook:us-est-5 | Estimate (E): United States, 5 years: median of the national wages (animal caretakers, farmp:us-w3) | 35360 | USD a year | US-ONET-W-392021x00 | 2026-12-27 |
+| zook:us-onet | United States, animal caretakers asked (zoos, kennels, shelters, stables): 56 % outdoors in all weather every day; 63 % exposed to dust, gases or smells every day; needed for a new post: high school diploma 64 %, two-year degree 14 %, bachelor's degree 13 % | 56; 63; 64; 14; 13 | % | US-ONET-D-392021 | 2026-12-27 |

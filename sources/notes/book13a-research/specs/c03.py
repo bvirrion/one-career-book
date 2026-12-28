@@ -1,0 +1,43 @@
+import sys; sys.path.insert(0,'../scripts'); from mk import *
+S={
+'UK-PROSP':('Prospects (Jisc), job profile, Architect, 2026','https://www.prospects.ac.uk/job-profiles/architect'),
+'UK-NCS':('National Careers Service, job profile, architect','https://nationalcareers.service.gov.uk/job-profiles/architect'),
+'US-ONET':('O*NET OnLine, summary report 17-1011.00, Architects, Except Landscape and Naval','https://www.onetonline.org/link/summary/17-1011.00'),
+'US-NCARB-ST':('NCARB by the Numbers 2026, state of licensure','https://www.ncarb.org/nbtn2026/state-of-licensure'),
+'US-NCARB-EX':('NCARB by the Numbers 2026, examination','https://www.ncarb.org/nbtn2026/examination'),
+'US-NCARB-PA':('NCARB by the Numbers 2026, pathways to practice','https://www.ncarb.org/nbtn2026/pathways-to-practice'),
+'US-NCARB-PR':('NCARB, pass rates of the Architect Registration Examination','https://www.ncarb.org/pass-the-are/pass-rates'),
+'FR-MC':("Ministère de la Culture, les formations d'architecte et de paysagiste",'https://www.culture.gouv.fr/fr/thematiques/architecture/formations-recherche-et-metiers/les-formations-d-architecte-et-de-paysagiste'),
+'ES-LOE':('BOE, Ley 38/1999 de Ordenación de la Edificación','https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567'),
+'IN-NATA':('Council of Architecture, NATA 2026 brochure (PDF)','https://coa.gov.in/showfile.php?lang=1&level=1&sublinkid=1624&lid=1503'),
+'ID-IAI':('Ikatan Arsitek Indonesia, home page','https://www.iai.or.id/'),
+}
+R_=[
+('uk-tasks','United Kingdom, duties: aims and budget with the client, choice of site, feasibility, designs, detailed drawings and models by computer, applications for planning and building control, work with engineers and surveyors, budget and timetable, site visits and meetings, problems as they arise; restoration of historic buildings','text','text','UK-PROSP'),
+('uk-pay','United Kingdom, guide of the careers service of the universities: assistant after Part 1; assistant after Part 2; architect; senior, up to about','24500--28000; 28000--38000; 36000--50000; 80000','GBP a year','UK-PROSP'),
+('uk-hours','United Kingdom: a standard week on paper, extra hours with some evenings and weekends common; mostly office, visits to clients and sites','text','text','UK-PROSP'),
+('uk-reg','United Kingdom: architect is a protected title, only for those on the register; under the new system an accredited qualification at master\'s level and an accredited practice qualification','text','text','UK-PROSP'),
+('uk-cpd','United Kingdom: a chartered member does at least 35 hours of further training a year','35','hours a year','UK-PROSP'),
+('uk-emp','United Kingdom: mostly private practices; also engineering firms, housing associations, developers, construction companies, councils, government, hospitals, universities','text','text','UK-PROSP'),
+('uk-lead','United Kingdom: project architect, senior architect, associate, director or partner, own practice; specialities conservation, sustainability, urban design, project management, education','text','text','UK-PROSP'),
+('uk-folio','United Kingdom: portfolio with sketches, digital drawings, photographs and models; work placements in practices valued','text','text','UK-PROSP'),
+('uk-ncs','United Kingdom, state careers service: 31000 to 58000 GBP a year; 35 to 40 hours a week; degree, one year of practice, 2 years of further study, another year of practice, final examination; 2 to 3 A levels','35--40','hours a week','UK-NCS'),
+('uk-app','United Kingdom: apprenticeships of up to 4 years each lead first to Part 1 and then to Parts 2 and 3','4','years','UK-NCS'),
+('us-tasks','United States, tasks: drawings, meetings with clients, contract documents, observation on site, integration of the engineering, cost and time, direction of drawing staff, green roofs and energy savings, feasibility studies, proposals to win work','23','tasks','US-ONET'),
+('us-cont','United States, share of architects: e-mail every day 100; telephone every day 83; sitting almost all the time 65; more than 40 hours a week 57; highly competitive 48','100; 83; 65; 57; 48','%','US-ONET'),
+('us-lic','United States 2025: average time from start to licence; new architects; candidates; share who give up over the years','12.3; 3500; 39000; 36--38','years; persons; persons; %','US-NCARB-ST'),
+('us-exam','United States, registration examination: six parts; average time to pass them all 2 years; average number of attempts 9; nearly a third pass every part at the first try','6; 2; 9','parts; years; attempts','US-NCARB-EX'),
+('us-pass','United States, pass rate of the registration examination 2025: overall; project planning and design; project management','55; 48; 63','%','US-NCARB-PR'),
+('us-naab','United States: 36 of 55 jurisdictions required an accredited degree in 2025; such a degree takes 5 to 7 years','36; 55; 5--7','jurisdictions; jurisdictions; years','US-NCARB-PA'),
+('fr-adm','France: 23 establishments teach architecture; the holder of any baccalauréat may apply through Parcoursup; an interview with a jury for all those admitted to it','23','schools','FR-MC'),
+('es-loe','Spain: the project of a building for dwellings, offices, teaching, health, culture or religion must be signed by an architect','a','group of buildings','ES-LOE'),
+('in-nata','India, aptitude test in architecture 2026: drawing and composition on paper 90 minutes and 80 marks; 50 questions for 120 marks; needed for every BArch','90; 80; 50; 120','minutes; marks; questions; marks','IN-NATA'),
+('in-elig','India: BArch open after class 12 with mathematics and at least 45 per cent of the marks, or a three-year diploma with mathematics','45','%','IN-NATA'),
+('id-lic','Indonesia: 16 provinces had issued 1,843 architect licences by June 2026','16; 1843','provinces; licences','ID-IAI'),
+('eu-hours',"Europe 2022, average weekly hours of sole principals and of salaried architects in practices: France 44.9 and 40.6; Portugal 45.6 and 42.3; Spain 47.8 and 42.1; United Kingdom 46.8 and 39.8; 26 countries 47.4 and 42.5",'44.9; 40.6; 47.8; 42.1; 47.4; 42.5','hours a week','ACE-2022'),
+('sa-year','Saudi Arabia, calculation: average monthly package of an architect in the Riyadh guide (artapay:sa-besp-arch) times 12: with some experience; senior','360000; 456000','SAR a year','BESPOKE-RUH'),
+('br-year','Brazil, calculation: first and last first-level steps of SP Urbanismo (artapay:br-spurb) times 13','110124.95; 139342.45','BRL a year','BR-SPURB'),
+('es-gap','calculation: ratio of the median earnings of the United Kingdom and of Portugal in the same survey (artapay:ace-pay), 53,694 / 14,400','3.7','ratio','ACE-2022'),
+]
+from more11 import MORE; R_+=MORE.get('architect',[]); from pay11 import PAY; pay=PAY['architect']
+career('architect','archit','architect (prefix `archit`), Book 13 no. 3, written 2026-12-23\n\nNot readable: op.nysed.gov (certificate error), caubr.gov.br and saudieng.sa (403), ordemdosarquitectos.org (robots), peraturan.bpk.go.id (403).',S,R_,pay)

@@ -1,0 +1,163 @@
+!title Political adviser
+!cap An adviser and a politician go through a point on the way to a meeting.
+!job Advises one politician in office and links that person with the party, parliament and the press. §uk-role,nl-role
+!route No fixed route; work for a party, a member of parliament or a ministry comes first. §nl-from,uk-n
+!lic None; security screening is usual for advisers of ministers. §nl-rule,uk-con
+!pay From {{in0}} a year (India) to {{us0r}} (United States) at the start; ten years on, from {{in10}} (India) to {{uk10}} (United Kingdom). §parlass:in-fel,us-wi,in-calc,scipay:in-l12,lawbpay:in-da,uk-mid
+!hours At least 37 a week in the British contract, and more when needed, without extra pay. §uk-con
+!status Temporary public employee; the post ends with that of the politician. §uk-end,es-status,id-staf
+
+# The job
+A political adviser works for one person in office, such as a minister, a governor or a mayor. Officials prepare the decision itself. The adviser looks at what it means for the party, for parliament and for the public. §uk-role,nl-role,es-task
+
+**Reading.** The adviser reads the papers that go to the minister and comments on them. In the United Kingdom the adviser may ask officials for information, but may not suppress their advice. §uk-role,nl-role
+
+**Contact with parliament.** In the Netherlands assistants of ministers often spend half of their time or more in the lower house. They find out what members think of a bill and which changes they will ask for. §nl-role
+
+**Coalitions.** Where several parties govern together, the advisers of the ministers talk first. They test whether a proposal can pass before it reaches the meeting of ministers. §nl-role
+
+**Texts.** Advisers write speeches, letters and short lists of arguments, often at short notice. They add the political part to the material of the civil servants. §uk-role,us-wi
+
+**The press.** Some advisers explain the view of the minister to journalists. British rules ask them to stay out of public debate themselves. §uk-role,uk-n
+
+**Delicate matters.** The special adviser of a Brazilian minister helps with problems that need tact and discretion. In Indonesia special staff advise on matters that no department covers. §br-task,id-staf
+
+**In towns.** The assistant to a political group in a council prepares agendas, press releases, questions and motions. The head of a mayor's office in Spain also checks the mail and coordinates protocol. §uk-loc,es-task
+
+**Following up.** Advisers in a Californian county check that the departments carry out what the board has voted. They also meet the groups concerned and collect their views. §us-sd
+
+**A small team.** A French minister's office has a director, a head of cabinet and advisers, each with a field. In July 2025 there were 379 advisers in all these offices, and 2,220 other people worked for them as secretaries, drivers, guards and cooks. §fr-n
+
+**Limits.** Advisers have no power of their own. In the British government they cannot spend public money or manage civil servants. §uk-role
+
+@people
+
+# A working day
+**7.45.** The adviser reads the press on the way to the ministry and sends the minister a short message on two articles about schools. §uk-role,nl-role
+
+**9.00.** Meeting with officials on a bill. The adviser asks which groups will object and requests a table for the minister. §uk-role
+
+**11.00.** In parliament. The adviser talks in the corridor with staff of two parties about an amendment and notes what they want in exchange. §nl-role
+
+**14.00.** Back at the desk to rewrite the end of a speech. The civil servants check the figures, and the adviser changes the political part. §uk-role
+
+**16.30.** A journalist calls about the bill. The adviser gives the view of the minister, as agreed that morning. §uk-role
+
+**19.30.** Evening meeting with local members of the party. The adviser answers questions and reports back to the minister in a few lines. §uk-role,uk-loc
+
+# Routes in
+No diploma opens this job, and few posts are advertised. Politicians choose people whom they know or who are recommended to them. §uk-n,fr-free
+
+**From the party or the public service.** A Dutch study looked at 112 former assistants of ministers. Before the post 44 \% of them had worked for a party, 23 \% in a ministry and 20 \% outside the public sector. §nl-from
+
+**Through parliament.** Staff of members of parliament move to the office of a minister, and back again. In India a fellowship places graduates of up to 25 years with a member of parliament for almost a year. §nl-next,parlass:in-fel
+
+**Through local politics.** British councils do advertise the post of assistant to a political group. They ask for experience of research, reports, meetings and public bodies. §uk-loc,uk-want
+
+**From the public service.** In France almost half of the members of ministers' offices came from the administration in 2025. The other 275 of 521 were hired on contract. §fr-n
+
+**As an expert.** Some advisers are chosen for their knowledge of a field, others for their experience with the media. A Brazilian ministry wants a degree, six years of related work and a postgraduate title for its special adviser. §uk-n,br-task
+
+**In the United States.** Federal agencies fill posts of a confidential nature without a competition. The holder works for a political appointee and can be dismissed at any time. Governors and county boards also publish notices of their own. §us-c,us-wi,us-sd
+
+**What is asked.** The office of a governor wanted people with experience of policy or law-making who write well and work to short deadlines. The county in California looked for good judgement and discretion. A council in London asked for knowledge of election campaigns and of the party. §us-wi,us-sd2,uk-want
+
+**Studies.** Law, economics, political science and public administration are common subjects among people who enter through parliament. A bachelor's degree or a master's degree is usual, although no rule asks for it in most countries. §parlass:fr-who,parlass:uk-route,br-rule
+
+**Checks before the start.** The security service screens Dutch assistants, who then take an oath or make a promise. British advisers need clearance within four months and the approval of the prime minister. §nl-rule,uk-con,uk-n
+
+@flow The usual ways in. §nl-from,nl-next,uk-n,fr-n
+a 0 0 Bachelor's or\\ master's degree
+b 1 1.2 Staff of a member\\ of parliament
+c 1 0 Party office\\ or campaign
+d 1 -1.2 Ministry, press\\ or research
+e 2.4 0 Political\\ adviser
+a>b
+a>c
+a>d
+b>e
+c>e
+d>e
+
+@routes
+France | \loc{licence} or master's, then \loc{conseiller} in a \loc{cabinet} | 3 to 5 years | free choice of the minister or mayor | fr-n,fr-free,fr-loc,scideg:fr-lic
+Netherlands | master, then \loc{politiek assistent} | 4 to 5 years | choice of the minister, screening | nl-role,nl-rule,quant:nl-master
+Spain | \loc{grado}, then \loc{personal eventual} | 4 years | appointed freely, ends with the mandate | es-status,scideg:es-ba
+Portugal | \loc{licenciatura}, then the office of a minister | 3 years | contest for the public service, or appointment | dev:pt-lic,scipay:pt-ts,pt-law
+Brazil | degree, then \loc{assessor} | 4 years | post of trust, one of four conditions | br-rule,bizbsch:br-fgv
+India | degree, then fellowship with a member | 3 years, then 1 | test and interview, up to 25 years old | parlass:in-fel,scideg:in-12
+Indonesia | \loc{sarjana}, then \loc{staf khusus} | 4 years | decree of the minister, five at most | id-staf,dev:id-s1
+Saudi Arabia | bachelor, then a post in the public service | 4 years | Saudi nationals | dev:sa-bach,lawbpay:sa-app
+United States | bachelor, then staff of a governor or an agency | 4 years | application or direct choice | us-wi,us-c,dev:us-bach-years
+United Kingdom | degree, then party, council or press work | 3 years | choice of the minister, approved by the prime minister | uk-n,quant:uk-bachelor
+
+**Moving between countries.** Advisers know one political system and its people from the inside. The work is hard to take abroad, and posts close to a government need a security check. §nl-rule,uk-con
+
+# How selective it is, and where to study
+**Very few posts.** The British government had 159 special advisers in March 2026, and 54 of them worked for the prime minister. In France the offices of all ministers had 521 members in July 2025. §uk-n,fr-n
+
+**Ceilings.** A French minister may have 15 members in the office, and a delegate minister 10. An Indonesian minister of finance may have five special staff. Dutch ministers may have one political assistant each. §fr-n,id-staf,nl-role
+
+**More posts in towns and parliaments.** Offices of mayors, groups in councils and members of parliament offer more first posts. The city of Córdoba in Spain pays advisers for the mayor and for each political group. §es-pay,uk-loc,parlass:br-n
+
+@schools
+France | Université Paris Nanterre, political science | 130 places, 6,407 applications (2026) | lawbsch:fr-nan
+Netherlands | Leiden University in The Hague, public administration | open with any \loc{vwo} profile, matching procedure | lawbsch:nl-lei
+Spain | Universidad Autónoma de Madrid, politics and administration | last mark 8.886 of 14 | humbsch:es-mad2
+Portugal | Universidade de Lisboa, political science | last mark 159.5 of 200, 44 places (2026) | humbsch:pt-ul-ciencia-politica
+Brazil | federal posts of trust | free choice under four conditions | br-rule
+India | fellowship with members of parliament | graduates up to 25; test and interview | parlass:in-fel
+Indonesia | Universitas Indonesia, political science | 24 of 737 in the national test (2026) | lawbsch:id-pol
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | London School of Economics, politics | 37 of 319 applicants | lawbsch:uk-lse-pol
+
+# Pay by experience
+@measure Pay before tax. Several governments publish the pay of advisers only beside their names; such lists are not used here. The table takes scales, ceilings and notices without names, and {{E}} are estimates.
+
+@chart Pay of a political adviser at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**United Kingdom.** Special advisers earned \gbp{47525} to \gbp{160000} in 2025/26. A mayor offered an assistant up to \gbp{42500}. §uk-n,uk-wat
+
+**United States.** The office of a governor offered \usd{45000} to \usd{60000} to advisers and \usd{60000} to \usd{80000} to senior advisers. A county office in California offered \usd{100000} to \usd{115000}. §us-wi,us-sd
+
+**Netherlands.** The assistant of a minister is paid on scale 13 in principle. That scale starts at \eur{5353.68} a month. §nl-pay,lawbpay:nl-rijkhi
+
+**Spain.** The city of Córdoba pays \eur{35598.64} a year to the adviser of a political group and \eur{56510.72} to the head of the mayor's office. §es-pay
+
+**France.** Mayors and presidents of regions set the pay of their staff. In towns of up to 40,000 people it may not exceed 90 \% of the highest administrative post. §fr-loc
+
+**Indonesia.** Special staff of the minister of finance may receive at most the pay and benefits of officials of echelon I.b, one of the highest levels. The estimate in the table adds the basic pay and the allowances of that level. §id-staf,id-top
+
+**Brazil.** The adviser of a minister on level 13 earns \brl{14419.69} a month, the special adviser on level 15 \brl{20327.48}. §lawbpay:br-cce,br-rule,br-task
+
+# Working conditions
+- Hours: The British contract names 37 hours as the minimum. Evening and weekend meetings are part of the work in councils. §uk-con,uk-loc
+- Security of the post: The post ends when the politician leaves. British advisers then receive three to six months of pay; Indonesian special staff receive nothing. §uk-end,id-staf
+- Length: Dutch assistants of ministers stayed 2.8 years on average at the end of the period studied, against 4.3 years at its beginning. §nl-time
+- Place: Offices of the ministry, parliament, and places where the politician or the party meets the public. §nl-role,uk-role
+- Secrecy: Advisers see confidential papers. They keep them secret, report gifts and declare their interests. §uk-role2,nl-rule
+- Pressure: Lobbyists and journalists look for contact with advisers, and the office of a governor needs letters and arguments at short notice. §nl-role,us-wi
+- First months: The British contract begins with four months of probation. The adviser must receive security clearance in the same time. §uk-con
+- Leave: 25 to 30 days a year in the British government, 15 days in the Californian county. §uk-con,us-sd
+
+# Where it leads
+@map From the first post. Dashed: neighbouring posts. §nl-from,nl-next,uk-end,uk-n
+Assistant to\\a politician | Political\\adviser | Senior adviser | Head of the\\office
+Ministry | Company or\\public affairs | Party office | Elected office
+
+**Inside politics.** British advisers often follow their minister to the next post. Some stay in government and work for another minister. The most senior advisers in London lead the office of the prime minister, its press team or its policy unit. §uk-n2,uk-end
+
+**After the post.** In the Dutch study 36 \% went to companies, 35 \% to a ministry and 19 \% to bodies close to the State. Another count found that 22 \% ended up in public affairs. §nl-from,nl-time
+
+**Elected office.** Some advisers stand for election themselves. More than a quarter of the members of the Dutch lower house had once been such an assistant, a commission found in 2018. §uk-end,nl-mp
+
+**Rules on the next job.** Senior British advisers need advice from a committee before they accept a new employer. Dutch assistants follow the integrity rules of the public service. §uk-end,nl-rule
+
+# Related careers
+- > \cref{ch:parliamentary-assistant} :: works for one member of parliament.
+- > \cref{ch:public-affairs-adviser} :: speaks for an organisation to politicians and officials.
+- > \cref{ch:policy-analyst} :: prepares the choices of a government without party politics.
+- > \cref{ch:think-tank-researcher} :: studies public questions and publishes proposals.
+- > \cref{ch:senior-civil-servant} :: leads a department and serves every government.
+- > Journalist (Book 12) :: reports on politics for the public.

@@ -1,0 +1,207 @@
+META mediator|Mediator|15|mediat
+SHARED lawapay, scipay, minw, crimlaw
+CODES O*NET-SOC 23-1022.00; ISCO-08 2619, 2635; SOC 2020 3229; ROME K1301; CNO-11 2823; CBO 3514-35
+IMG mediator-family-session|A mediator listens to two parents at a round table. A mediation session in France lasts one and a half to two hours on average.
+PROMPT A mediator of about forty-five with rolled-up sleeves sits at a small round table between two parents who look tense but attentive; a plain room with two empty chairs, a box of tissues, a jug of water and a flip chart turned away from the viewer.
+ART a mediator
+PEOPLE mediators|48/84/67, 40/78/60, 38/76/58, 58/91/77, 18/54/34|104 12 115 10
+GL The job|Helps people in a conflict to find an agreement of their own, without taking sides and without deciding for them.|mediat:uk-what, mediat:fr-role
+GL Route in|A first profession in law, social work or psychology, then a course of 40 to about 600 hours and supervised cases.|mediat:fr-train, mediat:uk-course, mediat:br-cond, mediat:us-rule
+GL Licence|No general licence. Courts and public services accept only certified or registered mediators.|mediat:uk-what, mediat:nl-cond, mediat:id-cert, mediat:pt-list
+GL Pay|At the start from about \usd{3300} a year in India to between \usd{84800} and \usd{98100} for a trainee in the State of Minnesota; often paid by the hour or the case.|mediat:in-est, mediat:us-mn, mediat:uk-self
+GL Hours|24 to 37 a week in the United Kingdom, some of them in the evening or on Saturday. Part-time work is common.|mediat:uk-ncs, mediat:uk-self, mediat:fr-jobs
+GL Status|Employee of an association, a court or a public service, or self-employed beside another profession.|mediat:fr-jobs, mediat:uk-self
+SEC job
+I A mediator is a neutral person who leads the talks between people in a conflict. The two sides look for a solution themselves; the mediator arranges the conversation and has no power to decide.|mediat:uk-what, mediat:fr-role
+P Mediator, arbitrator, judge|An arbitrator (\cref{ch:arbitrator}) hears both sides and gives a decision, like a private judge. A mediator gives none. If no agreement is found, both sides are free to go to court.|mediat:us-diff
+P Families|Family mediators work with parents who separate, with heirs, or with grandparents who no longer see their grandchildren. The talks are about where the children live, the home and money. In France sessions last one and a half to two hours on average.|mediat:uk-what, mediat:fr-role, mediat:fr-caf
+P Companies and neighbours|Civil and commercial mediators deal with contracts, disputes between landlord and tenant, boundaries and professional mistakes. Others work in companies after a quarrel between colleagues, or in a district between neighbours or between schools and parents.|mediat:uk-fields
+P Mediation at court|In Indonesia a civil case must go through mediation before the judge examines it. In India a mediation should end within 120 days of the first meeting. In California family courts have mediators of their own for disputes about children.|mediat:id-duty, mediat:in-act, mediat:us-job
+P The course of a case|First the mediator speaks with each side, explains the rules and has an agreement to mediate signed. Then the subjects are listed, interests are named and options compared. The result is written down so that everyone understands it.|mediat:uk-tasks, mediat:id-tasks
+P Limits|What is said in the room stays confidential. A mediator stops when one side is under pressure or when a child may be in danger. In Spain mediation is forbidden in cases of violence against women.|mediat:in-act, mediat:us-rule, mediat:es-law
+SEC day
+P 9.00, first interview|A mother and a father come one after the other. The mediator explains what mediation is, asks about violence and fear, and finds out whether both really wish to take part.|mediat:uk-tasks, mediat:fr-caf
+P 10.30, session with parents|Two separated parents talk about the weeks and holidays of their children. The mediator lets one speak after the other, repeats the main points and writes the open questions on a board.|mediat:fr-role, mediat:uk-tasks
+P 13.30, notes and telephone calls|Neutral notes are written on the morning's session. A solicitor asks on the telephone whether an agreement is near; the mediator may only say that the talks go on.|mediat:uk-tasks, mediat:in-act
+P 14.30, dispute between two firms|A builder and a customer disagree about an unpaid bill. The mediator speaks with each side separately and asks what a lawsuit would cost them.|mediat:uk-fields, mediat:id-tasks
+P 16.30, supervision|The mediators of the service discuss a difficult case with one another. In French services this takes at least 20 hours a year.|mediat:uk-course, mediat:fr-caf
+P 18.00, evening session|Some people can come only after work. An agreement reached last week is read aloud and signed.|mediat:uk-self, mediat:uk-tasks
+SEC routes
+I Few people begin their working life as mediators. Most have worked as lawyers, social workers, psychologists or managers before they take the course.|mediat:uk-self, mediat:us-diff, mediat:fr-train
+P France|The state diploma of family mediator (\loc{DEMF}) takes 595 hours, 105 of them in a mediation service, within three years at most. It is open to people with a diploma in social work or health care, or a degree in law, psychology or sociology. Services paid by the family allowance offices must employ holders of it.|mediat:fr-train, mediat:fr-caf
+P United Kingdom|A family mediator attends an approved course of eight days with study at home. Then come at least ten hours of support by an experienced mediator, three or four completed cases and a portfolio, normally within three years. Civil and workplace mediators have separate registers.|mediat:uk-course, mediat:uk-cost, mediat:uk-what
+P Netherlands|Quality registers ask for a recognised course, a theory examination, an assessment and a certificate of good conduct. For cases paid by legal aid a mediator must be in the register of the federation MfN, have completed nine mediations in three years and have been observed by a colleague.|mediat:nl-reg, mediat:nl-cond
+P Spain and Portugal|Spain requires a university degree or higher vocational diploma, at least 100 hours of special training and an insurance. In Portugal private institutes certified by the ministry of justice give the course; agreements can be enforced directly if the mediator is on the ministry's list.|mediat:es-reg, mediat:pt-list
+P Brazil|Mediators at court must have finished a degree in any subject at least two years before. A course follows, in Santa Catarina 48 hours of theory and 60 hours of supervised practice, and then entry in a national register.|mediat:br-cond, mediat:br-sc
+P India and Indonesia|The Indian courts use mediators from their own panels who have done a training of 40 hours; the High Court of Uttarakhand calls on advocates to take part. In Indonesia a certificate from the Supreme Court or one of about 27 accredited institutes is required.|mediat:in-train, mediat:in-uttar, mediat:id-cert
+P United States|There is no national licence, and each state or court has its own rules. Mediators in the family courts of California need 40 hours of training in their first six months and eight hours a year afterwards. Private mediators are mostly lawyers or people with long experience in a field such as building or insurance.|mediat:us-diff, mediat:us-rule
+D1 Degree in law,/ social work,/ psychology;Years in that/ profession;Mediation/ course;Register or/ accreditation|Management or/ technical career@1;Supervised/ cases@2;Judge or/ lawyer@3|a>b,b>c,c>d,e>c,c>f,f>d,g~>d|Two first careers lead to the course; the register follows after supervised cases. Dashed: lawyers and judges who mediate beside their work.|mediat:uk-course, mediat:uk-self, mediat:fr-train, mediat:in-train, mediat:id-cert
+ROUTE France|\loc{diplôme d'État de médiateur familial}|2 to 3 years + 595 hours|file and interview|mediat:fr-train
+ROUTE Netherlands|degree, basic course, MfN register|course + 9 cases|examination and assessment|mediat:nl-reg, mediat:nl-cond
+ROUTE Spain|degree or \loc{FP superior} + course|2 to 4 years + 100 hours|register of the ministry, voluntary|mediat:es-reg
+ROUTE Portugal|certified course, \loc{mediador de conflitos}|course|list of the ministry of justice|mediat:pt-list
+ROUTE Brazil|any degree + court course|4 years + 2 years' wait|degree held for two years|mediat:br-cond
+ROUTE India|advocate + training|40 hours|panel of a court or centre|mediat:in-train, mediat:in-act
+ROUTE Indonesia|\loc{sertifikat mediator}|short course|certificate of an accredited body|mediat:id-cert
+ROUTE Saudi Arabia|panel of the arbitration centre SCCA|not found|application to the centre|mediat:sa-scca
+ROUTE United States|degree + mediation training|4 years + 40 hours (California courts)|depends on state and court|mediat:us-rule, mediat:us-diff
+ROUTE United Kingdom|course + portfolio, FMCA|8 days + up to 3 years|experience with people in conflict|mediat:uk-course, mediat:uk-cost
+SEC moving
+P Moving between countries|There is no common certificate. The training rules, registers and language of each country apply, and family mediators must know the family law of the place. The Indian law allows foreign mediators if they meet conditions that are to be laid down. An agreement on which a mediator of the Portuguese list has worked can be enforced in Portugal without a judge.|mediat:in-act, mediat:pt-list, mediat:nl-reg, mediat:uk-tasks
+SEC select
+P The training|Entry is by file and interview in France, where most candidates are social workers. In Britain the course of eight days cost 2,000 to 3,000 pounds in 2019, and passing it is not guaranteed. Finding three suitable cases afterwards is described as the hard part.|mediat:fr-train, mediat:fr-jobs, mediat:uk-cost
+P The number of posts|France has about 2,000 family mediators, most of them women, and most work part-time. In the United States about 10,500 people were employed as mediators, conciliators or arbitrators in 2025.|mediat:fr-jobs, mediat:us-diff
+P Registers|The Dutch register MfN reached 4,930 names in 2005 and had about 2,500 in 2024. Its mediators are checked by an observing colleague; in a few per cent of cases the result was removal from the register.|mediat:nl-number
+SCH France|State diploma in 595 hours, several institutes|file and interview|mediat:fr-train
+SCH Netherlands|Basic course for the register|theory examination and assessment|mediat:nl-reg
+SCH Spain|Course of an accredited institute, 100 hours|degree or \loc{FP superior}|mediat:es-reg
+SCH Portugal|Private institutes certified by the ministry|certificate for the ministry's list|mediat:pt-list
+SCH Brazil|Judicial Academy of Santa Catarina|48 + 60 hours; degree two years old|mediat:br-sc
+SCH India|Training of the Supreme Court's committee|40 hours; chosen by the courts|mediat:in-train
+SCH Indonesia|Institutes accredited by the Supreme Court|about 27 in 2025|mediat:id-cert
+SCH Saudi Arabia|Arbitration centre SCCA, panel of mediators|conditions not found|mediat:sa-scca
+SCH United States|Court training, California|40 hours in the first six months|mediat:us-rule
+SCH United Kingdom|Approved foundation courses|8 days; 2,000 to 3,000 pounds (2019)|mediat:uk-cost
+MEASURE Pay before tax for full-time work, counted from the first year as a mediator. United Kingdom: a public careers service and a graduate careers site. Spain: agreement of the social services, group for complex work with a degree. United States: posts in the State of Minnesota. The other cells are estimates (\textsf{E}) from wages of legal professionals, public scales and fees per case, because few mediators are employed full-time.|mediat:uk-ncs, mediat:uk-self, mediat:es-min, mediat:us-mn, mediat:fr-est, mediat:nl-est, mediat:pt-est, mediat:br-est, mediat:in-est, mediat:id-est, mediat:sa-est
+SEC pay
+P France|A careers dossier of June 2026 puts the first pay at the legal minimum. The distance-learning institute CNED names \eur{2500} a month with experience. The families pay between \eur{2} and \eur{131} a session according to their income.|mediat:fr-start, mediat:fr-exp
+P United Kingdom|The public careers service names \gbp{25000} at the start and \gbp{38000} with experience; the graduate site Prospects goes up to \gbp{50000} for senior mediators. Self-employed family mediators charge about \gbp{130} to \gbp{170} an hour. Specialists in commercial disputes may ask more than \gbp{2500} a day.|mediat:uk-ncs, mediat:uk-self
+P Netherlands|A mediator charges about \eur{150} an hour on average, before value added tax. For clients with legal aid the state pays by points: a point is worth \eur{143.04} since February 2026. Out of these fees a self-employed mediator pays for rent, insurance and training.|mediat:nl-fee, mediat:nl-points, mediat:nl-reg
+P Fees per case|In Kerala a court mediator receives 4,500 rupees for a case that is settled and 1,500 for one that is not; in Uttarakhand it is 7,000 and at least 2,500. The courts of the Brazilian state of Ceará pay \brl{88} for a session.|mediat:in-kerala, mediat:in-uttar, mediat:br-fee
+P United States|Half of all arbitrators, mediators and conciliators earned more than \usd{75530} in 2025. Public posts can pay better: the State of Minnesota has \usd{84835} to \usd{98052} for a trainee and up to \usd{145283} for a mediator. The court of San Luis Obispo in California pays family mediators \usd{3307} to \usd{4797} every two weeks.|lawapay:us-231022, mediat:us-mn, mediat:us-court
+COND Emotional strain.|Among American mediators and arbitrators 45 % meet conflict every day. The British careers service calls the work emotionally demanding.|mediat:us-onet, mediat:uk-ncs
+COND Hours.|47 % of the Americans asked work more than 40 hours a week and 21 % less than 40. Self-employed mediators also need time for accounts, advertising and enquiries.|mediat:us-onet, mediat:uk-self
+COND Freedom.|85 % have a lot of freedom in their decisions. 80 % sit almost all the time.|mediat:us-onet
+COND Quantity.|A full-time family mediator in a service supported by the French family allowance offices handles at least 50 mediations and 320 interviews a year.|mediat:fr-caf
+COND Place.|Quiet offices and meeting rooms, more and more often also a video call.|mediat:us-diff, mediat:uk-fields
+COND Uncertain work.|Few organisations employ mediators, and many mediators keep another job.|mediat:uk-self, mediat:fr-jobs
+SEC leads
+D2 Mediator in/ training;Accredited/ mediator;Specialist or/ supervisor;Head of a/ service|Arbitrator;Social worker,/ counsellor;Staff/ manager;Trainer of/ mediators|b|The steps of a mediator. Dashed: neighbouring careers.|mediat:uk-leads, mediat:uk-course
+P Specialising|With experience mediators take on more complex disputes, and some keep to one field such as family property or adoption. Some learn to include children in the talks, for which there is a separate training.|mediat:uk-leads, mediat:uk-cost, mediat:fr-exp
+P Supervision and management|Experienced mediators support beginners one to one and observe their sessions. Others lead a mediation service with its staff and budget.|mediat:uk-course, mediat:uk-leads
+P An own practice|Many go into business for themselves, often on the basis of their first profession. Lawyers add mediation to their practice; in the Netherlands their association of family lawyers and mediators had about 850 members in 2024.|mediat:uk-self, mediat:nl-number
+REL Family lawyer|(\cref{ch:family-lawyer})|represents one of the two sides.
+REL Notary|(\cref{ch:notary})|neutral too, and turns an agreement into a deed.
+REL Arbitrator|(\cref{ch:arbitrator})|decides a dispute in place of a court.
+REL Employment lawyer|(\cref{ch:employment-lawyer})|conflicts at work, on one side.
+REL Social worker|(Book 12)|help for families over a longer time.
+S MEDI-FR-SOL|French ministry for solidarity, Médiateur familial|https://solidarites.gouv.fr/mediateur-familial
+S MEDI-FR-CNED|CNED, Devenir médiateur familial|https://www.cned.fr/metiers/social-services-a-la-personne/devenir-mediateur-familial-metier-formation-salaire
+S MEDI-FR-CIDJ|Université de Montpellier 3, careers dossier 2.763, Les métiers de la médiation, June 2026|https://scuio-univ-montp3.centredoc.fr/doc_num.php?explnum_id=1094
+S MEDI-FR-CAF|Caisse nationale des allocations familiales, reference document on family mediation|https://www.caf.fr/sites/default/files/medias/521/partenaires/enfance%20et%20jeunesse/r%C3%A9f%C3%A9rentiel%20MF.pdf
+S MEDI-UK-PRO|Prospects, Mediator|https://www.prospects.ac.uk/job-profiles/mediator
+S MEDI-UK-NCS|National Careers Service, Family mediator|https://nationalcareers.service.gov.uk/job-profiles/family-mediator
+S MEDI-UK-FMC|Family Mediation Council, Accreditation scheme, version 5.2, March 2023|https://www.familymediationcouncil.org.uk/wp-content/uploads/2023/04/FMC-Accreditation-Scheme-v.5.2-March-23.pdf
+S MEDI-UK-COST|Family Mediation Council, Mediation training timelines and costs, 2019|https://www.familymediationcouncil.org.uk/wp-content/uploads/2019/10/Mediation-training-timelines-and-costs.pdf
+S MEDI-NL-EJ|European e-Justice portal, Mediation in EU countries, Netherlands|https://e-justice.europa.eu/topics/taking-legal-action/mediation/mediation-eu-countries/nl_nl
+S MEDI-NL-RVR|Legal Aid Board, conditions for mediators 2026, Staatscourant 2025, 40480|https://zoek.officielebekendmakingen.nl/stcrt-2025-40480.pdf
+S MEDI-NL-STB|Decree of 4 December 2025, Staatsblad 2025, 415|https://zoek.officielebekendmakingen.nl/stb-2025-415.pdf
+S MEDI-NL-REP|Report Mediation in Nederland, part 2, conclusions, 2026|https://mediatorsvereniging.nl/wp-content/uploads/2026/09/Deel-2-conclusie-rapport-mediation-in-nederland.pdf
+S MEDI-ES-EJ|European e-Justice portal, Mediation in EU countries, Spain|https://e-justice.europa.eu/topics/taking-legal-action/mediation/mediation-eu-countries/es_es
+S MEDI-ES-EJ2|European e-Justice portal, Find a mediator, Spain|https://e-justice.europa.eu/topics/find-legal-professional/mediators/es_es
+S MEDI-ES-CONV|BOE-A-2026-4641, III Convenio de acción e intervención social 2026--2029|https://www.boe.es/boe/dias/2026/02/27/pdfs/BOE-A-2026-4641.pdf
+S MEDI-PT-EJ|European e-Justice portal, Mediation in EU countries, Portugal|https://e-justice.europa.eu/topics/taking-legal-action/mediation/mediation-eu-countries/pt_pt
+S MEDI-BR-CNJ|Conselho Nacional de Justiça, Quero ser um conciliador ou mediador|https://www.cnj.jus.br/quero-ser-um-conciliador-mediador/
+S MEDI-BR-SC|Tribunal de Justiça de Santa Catarina, Capacitação|https://www.tjsc.jus.br/web/conciliacao-e-mediacao/capacitacao
+S MEDI-BR-CE|Tribunal de Justiça do Ceará, Portaria 970/2026|https://portal.tjce.jus.br/uploads/2026/05/Portaria-no-970_2026-atualiza-o-valor-da-remuneracao-dos-mediadores-conciliadores-facilitadores-da-Justica-Restaurativa-1778247062.pdf
+S MEDI-IN-ACT|Mediation Act 2023, text on the site of the High Court of Andhra Pradesh|https://aphc.gov.in/docs/1_20250118112233.pdf
+S MEDI-IN-JK|High Court of Jammu & Kashmir, notice 1789 of August 2026|https://jkhighcourt.nic.in/upload/notices/noti_1789_12082026.pdf
+S MEDI-IN-KL|High Court of Kerala, order of October 2026 on mediators' honorarium|https://www.livelaw.in/pdf_upload/2026/10/19/21570042844202514-707244.pdf
+S MEDI-IN-UK|High Court of Uttarakhand, Civil Procedure Mediation (Amendment) Rules 2023|https://cdnbbsr.s3waas.gov.in/s325c08ba53006ff57306395a81da24638/uploads/2025/02/2025020781723498.pdf
+S MEDI-ID-1|Hukumonline, Apa itu mediator dan tugas-tugasnya|https://www.hukumonline.com/klinik/a/apa-itu-mediator-dan-tugas-tugasnya-cl1945/
+S MEDI-ID-2|Hukumonline, Aturan mediasi di pengadilan perlu direvisi, 2025|https://www.hukumonline.com/berita/a/aturan-mediasi-di-pengadilan-perlu-direvisi-lt683d078f25a5a
+S MEDI-SA-SCCA|Saudi Center for Commercial Arbitration, Mediation|https://scca.org.sa/en/services/mediation
+S MEDI-US-OOH|US Bureau of Labor Statistics, Arbitrators, mediators and conciliators|https://www.bls.gov/ooh/legal/arbitrators-mediators-and-conciliators.htm
+S MEDI-US-ONET|O*NET OnLine, 23-1022.00|https://www.onetonline.org/link/details/23-1022.00
+S MEDI-US-RULE|California Rules of Court, rule 5.210|https://courts.ca.gov/cms/rules/index/five/rule5_210
+S MEDI-US-JD|Superior Court of San Luis Obispo, Family Court Services Mediator I, II|https://www.slo.courts.ca.gov/documents/san-luis-obispo/JD_Family_Court_Services_Mediator_I_II.pdf
+S MEDI-US-SLO|Superior Court of San Luis Obispo, job class and salary listing|https://www.slo.courts.ca.gov/system/files/general/job-class-and-salary-listing_4.pdf
+S MEDI-US-MN|Minnesota Management and Budget, classifications and salary ranges as of 1 December 2026|https://mn.gov/mmb-stat/hr-toolbox/002-class-and-compensation/003-compensation/current-class-and-salary-range-report.pdf
+R fr-role|France, family mediator: impartial third person in conflicts or separation in the family; restores dialogue, helps people to find solutions themselves, no judgement and no power of decision; separations, inheritances, grandparents who do not see their grandchildren|list|text|MEDI-FR-SOL; MEDI-FR-CIDJ
+R fr-train|France, diplôme d'État de médiateur familial: hours; of which practical; within at most three years; for holders of a diploma in social work or health care, a degree in law, psychology or sociology, or a shorter diploma with three years of experience; admission by file and interview|595; 105; 3|hours; years|MEDI-FR-SOL
+R fr-jobs|France, 2026: about 2,000 family mediators, most of them women, most part-time, often beside another occupation; employers are associations, town halls, family allowance offices; most candidates for the diploma are social workers|2000|people|MEDI-FR-CIDJ; MEDI-FR-CNED
+R fr-start|France, family mediator, gross monthly pay at the start: the legal minimum (Smic)|Smic|EUR a month|MEDI-FR-CIDJ
+R fr-exp|France, family mediator with experience, up to; price of a session for the family, by income; some mediators specialise, for example in family property or adoption|2500; 2--131|EUR a month; EUR|MEDI-FR-CNED
+R fr-caf|France, services supported by the family allowance offices: state diploma required; at least 50 mediations and 320 interviews a year for a full-time post; sessions of 1.5 to 2 hours on average; preliminary interviews with each person; at least 20 hours a year of discussing one's practice with others|50; 320; 1.5--2; 20|cases; interviews; hours|MEDI-FR-CAF
+R uk-what|United Kingdom, mediator: neutral, helps people in dispute to reach an agreement themselves; family mediators help separating couples with children, property and money; no statutory regulation of mediators; membership bodies and registers for civil, workplace and family mediation|list|text|MEDI-UK-PRO; MEDI-UK-NCS
+R uk-fields|United Kingdom, fields: civil and commercial (contracts, landlord and tenant, boundaries, professional negligence), community (neighbours, schools), family, workplace; online and video mediation have become established|list|text|MEDI-UK-PRO
+R uk-tasks|United Kingdom, tasks: first meetings with everyone, explains the process, written agreement to take part, leads sessions, impartial notes, recognises when the process does not help, writes down the final agreement; keeps confidentiality; works with solicitors and courts; stays up to date with family law|list|text|MEDI-UK-PRO; MEDI-UK-NCS
+R uk-ncs|United Kingdom, family mediator: starter; experienced; hours a week; evenings and weekends possible; the work may be emotionally demanding|25000; 38000; 24--37|GBP a year; hours|MEDI-UK-NCS
+R uk-self|United Kingdom: while working towards accreditation 25,000 to 30,000; with experience 32,000 to 40,000; senior 40,000 to 50,000 a year; self-employed family mediators 130 to 170 an hour; day rates 500 to more than 2,500; few employed posts; mostly a second career or beside another occupation; part-time possible, some evening and Saturday work; self-employed need time for administration and enquiries|25--30; 32--40; 40--50|thousand GBP a year|MEDI-UK-PRO
+R uk-leads|United Kingdom: with experience specialised and more complex disputes, management of a mediation service (staff, quality, budget), own practice, support of other mediators|list|text|MEDI-UK-PRO
+R uk-course|England and Wales, accreditation of family mediators (FMCA): approved foundation course, at least ten hours of one-to-one support from an experienced mediator (PPC), one session observed, three or four completed cases, portfolio assessed|10; 3--4|hours; cases|MEDI-UK-FMC
+R uk-cost|England and Wales, foundation course: 8 days and remote study; approximate cost 2019; passing is not guaranteed; portfolio within 3 years; finding mediation work can be particularly difficult for some; training on including children in mediation|8; 2000--3000; 3|days; GBP; years|MEDI-UK-COST
+R nl-reg|Netherlands: several registers of mediators; conditions may include a recognised basic course, a theory examination, an assessment and a certificate of good conduct; afterwards cases every year and training; register mediators keep to rules of conduct|list|text|MEDI-NL-EJ
+R nl-fee|Netherlands, a mediator costs on average, before value added tax|150|EUR an hour|MEDI-NL-EJ
+R nl-cond|Netherlands, legal aid cases: mediator in the MfN register, peer review passed, nine mediations in the three years before registration|9; 3|cases; years|MEDI-NL-RVR
+R nl-points|Netherlands, legal aid, payment for lawyers and mediators by points: value of a point from 1 February 2026|143.04|EUR|MEDI-NL-STB
+R nl-number|Netherlands, MfN (formerly NMI) register: 4,930 in 2005; about 2,500 in 2024; association of family lawyers and mediators vFAS about 850 members in 2024; peer review led to removal in a few per cent of cases|4930; 2500; 850|people|MEDI-NL-REP
+R es-reg|Spain, mediator: official university degree or higher vocational diploma, at least 100 hours of special training, insurance; register of the ministry of justice is not compulsory|100|hours|MEDI-ES-EJ2
+R es-law|Spain: mediation is expressly forbidden in cases of violence against women (Organic Law 1/2004)|rule|text|MEDI-ES-EJ
+R es-min|Spain, agreement of social action and intervention 2026, professional group 1 (complex tasks, high autonomy), base pay a year; supplement after three years of experience, once; mediation services belong to the scope of the agreement|26284.42; 938.73|EUR a year|MEDI-ES-CONV
+R pt-list|Portugal: courses by private bodies certified by the ministry of justice; agreements reached with a mediator on the ministry's list can be enforced without a court's approval; 50 a person for the public family mediation|50|EUR|MEDI-PT-EJ
+R br-cond|Brazil, mediator at court: graduate of any subject for at least two years, course recognised by the training school of the judges, national register|2|years|MEDI-BR-CNJ
+R br-sc|Brazil, Santa Catarina, course for mediators and conciliators at court: theory; supervised practice|48; 60|hours|MEDI-BR-SC
+R br-fee|Brazil, State of Ceará, pay of mediators and conciliators at court from 1 June 2026, applied to the sessions held|88.00|BRL|MEDI-BR-CE
+R in-act|India, Mediation Act 2023: mediator of any nationality, foreign mediators with qualifications to be specified; mediation to be completed within 120 days from the first appearance; everything said is confidential; panels of courts and mediation service providers|120|days|MEDI-IN-ACT
+R in-train|India: courts use the mediators of their panels who have done the 40-hour training of the Mediation and Conciliation Project Committee of the Supreme Court|40|hours|MEDI-IN-JK
+R in-kerala|India, Kerala, rates from the order of 30 September 2026: settled case; connected cases; no settlement|4500; 750; 1500|INR a case|MEDI-IN-KL
+R in-uttar|India, Uttarakhand, fee of a mediator since 2023: settled case; no settlement, at least; advocates are encouraged to come forward for the training|7000; 2500|INR a case|MEDI-IN-UK
+R id-duty|Indonesia, Supreme Court rule 1 of 2016: judge, mediator and parties must follow the mediation procedure in civil cases; a judgment must state that mediation was tried|rule|text|MEDI-ID-2
+R id-tasks|Indonesia, tasks of a mediator: explains purpose and neutral role, may meet one side alone (caucus), lists the problems, looks for options, helps to write the agreement, reports to the judge|list|text|MEDI-ID-1
+R id-cert|Indonesia: every mediator needs a certificate from training by the Supreme Court or an accredited institute; about 27 accredited institutes in 2025; judges without certificate only where mediators are lacking|27|institutes|MEDI-ID-1; MEDI-ID-2
+R sa-scca|Saudi Arabia: the Saudi Center for Commercial Arbitration offers mediation under its own rules and keeps a panel of mediators and a list for small and medium cases|rule|text|MEDI-SA-SCCA
+R us-diff|United States: arbitrators hear and decide disputes, mediators do not make binding decisions, the sides are free to go on if there is no settlement; usually lawyers or professionals with experience in a field; bachelor's degree at least; no national licence, rules by state and court; private offices and meeting rooms; 10,500 jobs in 2025|10500|jobs|MEDI-US-OOH
+R us-rule|California, court mediators in custody cases: at least 40 hours of training in the first six months, 8 hours a year afterwards; mediation is interrupted if abuse of a child is alleged and ended if a balanced discussion is impossible|40; 8|hours|MEDI-US-RULE
+R us-job|California, San Luis Obispo, family court mediator: holds mediation conferences on custody, interviews family members, writes agreements and reports to the court|list|text|MEDI-US-JD
+R us-court|California, San Luis Obispo, pay every two weeks: Mediator I, first and last step; Mediator II, first and last step|3307.32; 4020.99; 3945.54; 4796.84|USD every two weeks|MEDI-US-SLO
+R us-onet|United States, arbitrators, mediators and conciliators: conflict situations every day 45 %; more than 40 hours a week 47 %, less than 40 21 %; a lot of freedom to decide 85 %; sitting almost all the time 80 %|45; 47; 21; 85; 80|%|MEDI-US-ONET
+R fr-est|France, estimate for 0, 2--3 and 5 years (from minw:fr-smic, mediat:fr-start, mediat:fr-exp): legal minimum of December 2026; a quarter and half of the way to 2,500|1897.35; 2048.01; 2198.68|EUR a month|MW-FR-F2300; MEDI-FR-CNED
+R nl-est|Netherlands, estimate for 0, 2--3, 5 and 10 years (from lawapay:nl-jur): lowest quarter of legal professionals; a quarter of the way to their median; half way; median; 36 hours a week|4305.60; 4719; 5132.40; 5959.20|EUR a month|CBS-86355
+R pt-est|Portugal, estimate for 0, 2--3, 5 and 10 years (from scipay:pt-ts): graduates in the public service, first position, second position assumed from the fifth year|1499.15; 1499.15; 1762.31; 1762.31|EUR a month|DGAEP-SRAP
+R br-est|Brazil, estimate for 0, 2--3, 5 and 10 years (from mediat:br-fee): 88 a session times 40, 50, 60 and 80 sessions a month, numbers assumed by this book|3520; 4400; 5280; 7040|BRL a month|MEDI-BR-CE
+R in-est|India, estimate for 0, 2--3, 5 and 10 years (from mediat:in-kerala, mediat:in-uttar): 8 cases a month, half of them settled, at the rates of Kerala, then of Uttarakhand; 12 and 16 cases at the rates of Uttarakhand; numbers assumed by this book|24000; 38000; 57000; 76000|INR a month|MEDI-IN-KL; MEDI-IN-UK
+R id-est|Indonesia, estimate for 0, 2--3, 5 and 10 years (from lawapay:id-kk, minw:id-ump): minimum wage of Jakarta, then low ends of the guide for legal staff|5729876; 6000000; 8500000; 15000000|IDR a month|LAW-ID-KK
+R sa-est|Saudi Arabia, estimate for 0, 2--3, 5 and 10 years (from scipay:sa-g8): grade 8 of the general civil-service scale, steps 1, 3 and 4, 6, 11|8010; 8840; 9255; 10085; 12160|SAR a month|SA-PSAU-GEN
+R us-mn|United States, State of Minnesota, pay ranges of 1 December 2026: trainee mediator; mediator|84835--98052; 98052--145283|USD a year|MEDI-US-MN
+CSV
+fr,0,1897.35,1897.35,month,12,2026,E,base,mediat:fr-est mediat:fr-start minw:fr-smic,"From the legal minimum to the figure of a public institute for mediators with experience.",legal minimum
+fr,2-3,2048.01,2048.01,month,12,2026,E,base,mediat:fr-est mediat:fr-exp,,a quarter of the way
+fr,5,2198.68,2198.68,month,12,2026,E,base,mediat:fr-est mediat:fr-exp,,half way
+fr,10,2500,2500,month,12,2026,G,base,mediat:fr-exp,,
+nl,0,4305.60,4305.60,month,12,2025,E,base,mediat:nl-est lawapay:nl-jur,"Lower half of national wages of legal professionals, 36 hours a week.",lowest quarter of legal professionals
+nl,2-3,4719,4719,month,12,2025,E,base,mediat:nl-est lawapay:nl-jur,,a quarter of the way to their median
+nl,5,5132.40,5132.40,month,12,2025,E,base,mediat:nl-est lawapay:nl-jur,,half way to their median
+nl,10,5959.20,5959.20,month,12,2025,E,base,mediat:nl-est lawapay:nl-jur,,median
+es,0,26284.42,26284.42,year,,2026,A,base,mediat:es-min,"Agreement of the social services, group 1, with the supplement for experience.",
+es,2-3,27223.15,27223.15,year,,2026,A,base,mediat:es-min,,
+es,5,27223.15,27223.15,year,,2026,A,base,mediat:es-min,,
+es,10,27223.15,27223.15,year,,2026,A,base,mediat:es-min,,
+pt,0,1499.15,1499.15,month,14,2026,E,base,mediat:pt-est scipay:pt-ts,"Public scale for graduates, 14 payments.",first position assumed
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,mediat:pt-est scipay:pt-ts,,first position assumed
+pt,5,1762.31,1762.31,month,14,2026,E,base,mediat:pt-est scipay:pt-ts,,second position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,mediat:pt-est scipay:pt-ts,,second position assumed
+br,0,3520,3520,month,12,2026,E,base,mediat:br-est mediat:br-fee,"Court fee of 88 reais a session in Ceará, number of sessions assumed.",40 sessions a month assumed
+br,2-3,4400,4400,month,12,2026,E,base,mediat:br-est mediat:br-fee,,50 sessions a month assumed
+br,5,5280,5280,month,12,2026,E,base,mediat:br-est mediat:br-fee,,60 sessions a month assumed
+br,10,7040,7040,month,12,2026,E,base,mediat:br-est mediat:br-fee,,80 sessions a month assumed
+in,0,24000,24000,month,12,2026,E,base,mediat:in-est mediat:in-kerala,"Court fees per case in Kerala, then Uttarakhand, half of the cases settled, number of cases assumed.",8 cases a month assumed
+in,2-3,38000,38000,month,12,2026,E,base,mediat:in-est mediat:in-uttar,,8 cases a month assumed
+in,5,57000,57000,month,12,2026,E,base,mediat:in-est mediat:in-uttar,,12 cases a month assumed
+in,10,76000,76000,month,12,2026,E,base,mediat:in-est mediat:in-uttar,,16 cases a month assumed
+id,0,5729876,5729876,month,12,2026,E,base,mediat:id-est minw:id-ump,"Pay guide for legal staff, low ends, not below the minimum wage of Jakarta.",minimum wage of Jakarta
+id,2-3,6000000,6000000,month,12,2026,E,base,mediat:id-est lawapay:id-kk,,low end for 1--3 years
+id,5,8500000,8500000,month,12,2026,E,base,mediat:id-est lawapay:id-kk,,low end for 3--5 years
+id,10,15000000,15000000,month,12,2026,E,base,mediat:id-est lawapay:id-kk,,low end for more than 5 years
+sa,0,8010,8010,month,12,2026,E,base,mediat:sa-est scipay:sa-g8,"General civil-service scale, grade 8, assumed; allowances left out.",grade 8 assumed
+sa,2-3,8840,9255,month,12,2026,E,base,mediat:sa-est scipay:sa-g8,,grade 8 assumed
+sa,5,10085,10085,month,12,2026,E,base,mediat:sa-est scipay:sa-g8,,grade 8 assumed
+sa,10,12160,12160,month,12,2026,E,base,mediat:sa-est scipay:sa-g8,,grade 8 assumed
+us,0,84835,98052,year,,2026,S,base,mediat:us-mn,"State of Minnesota, trainee mediator, then mediator from the first to the last rate.",
+us,2-3,98052,98052,year,,2026,S,base,mediat:us-mn,,
+us,5,98052,145283,year,,2026,S,base,mediat:us-mn,,
+us,10,98052,145283,year,,2026,S,base,mediat:us-mn,,
+uk,0,25000,30000,year,,2026,G,base,mediat:uk-ncs mediat:uk-self,"A graduate careers site and the public careers service.",
+uk,2-3,32000,40000,year,,2026,G,base,mediat:uk-self,,
+uk,5,38000,38000,year,,2026,G,base,mediat:uk-ncs,,
+uk,10,40000,50000,year,,2026,G,base,mediat:uk-self,,

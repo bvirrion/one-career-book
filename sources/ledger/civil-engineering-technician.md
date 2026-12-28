@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Civil Engineering Technologists and Technicians | https://www.onetonline.org/link/summary/17-3022.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| BR | Portal Salário, Técnico em Desenho de Construção Civil, CLT pay from CAGED records | https://www.salario.com.br/profissao/tecnico-em-desenho-de-construcao-civil-cbo-312105/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, electrical engineering technician | https://www.naukrigulf.com/salaries/electrical-engineering-technician-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, civil engineering technician | https://www.naukrigulf.com/salaries/civil-engineering-technician-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, civil engineering technician | https://www.naukrigulf.com/salaries/civil-engineering-technician-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, civil engineering technician | https://www.naukrigulf.com/salaries/civil-engineering-technician-salary-in-saudi-arabia |
-| WIin | WageIndicator civil engineering technicians, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-civil-engineering-technicians |
-| WIpt | WageIndicator civil engineering technicians, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/tecnicos-de-engenharia-civil |
-| WIid | WageIndicator civil engineering technicians, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-ahli-ahli-teknik-sipil |
+| SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
 | next | BLS Civil engineers | https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| SSC-JE25 | India, junior engineers of central government bodies, examination of 2025 (as read for `cinsp`) | sources/ledger/construction-inspector.md |
 
 ## Rows
 
@@ -54,7 +48,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engaa:us-sector3 | State government, excluding education and hospitals, median May 2025 | 61950 | USD a year | BLS | 2026-12-16 |
 | engaa:uk-hours | Civil engineering technician typical week, evenings / weekends flexibly | 37 to 42 | hours | NCS | 2026-12-16 |
 | engaa:uk-exp | Civil engineering technician, experienced | 42000 | GBP a year | NCS | 2026-12-16 |
-| engaa:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engaa:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engaa:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engaa:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engaa:es-ad | Ingeniería Civil y Territorial (Moncloa), 2025/26 ordinary group 1 | 10.053 | cut-off | esr | 2026-12-16 |
@@ -122,40 +116,18 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engaa:es-est-2-3 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engaa:es-sub, engaa:es-age1, engaa:es-age0 | 17353.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engaa:es-est-5 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engaa:es-sub, engaa:es-age2, engaa:es-age0 | 27587.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engaa:es-est-10 | INE 31 mean times 3 age mean / overall mean, starting age 20 from engaa:es-sub, engaa:es-age2, engaa:es-age0 | 27587.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engaa:br-mean | Técnico em Desenho de Construção Civil, Brazilian monthly mean | 3729.1 | BRL per month | BR | 2026-12-16 |
-| engaa:br-pivot | US median benchmark in comparison group, used for ratios | 64950 | USD per year | BLS | 2026-12-16 |
-| engaa:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaa:br-mean, elec:br-13, engaa:us-lo, engaa:us-med, engaa:us-hi, engaa:br-pivot | 33006.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaa:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaa:br-mean, elec:br-13, engaa:us-lo, engaa:us-med, engaa:us-hi, engaa:br-pivot | 40742.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaa:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaa:br-mean, elec:br-13, engaa:us-lo, engaa:us-med, engaa:us-hi, engaa:br-pivot | 48478.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaa:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engaa:br-mean, elec:br-13, engaa:us-lo, engaa:us-med, engaa:us-hi, engaa:br-pivot | 61178.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engaa:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engaa:sa-band0 | electrical engineering technician, Saudi Arabia, 0-1 years, self-report | 4300 | SAR per month | NG0 | 2026-12-16 |
-| engaa:sa-est-0 | Naukrigulf electrical engineering technician monthly average for 0-1 years x 12 from engaa:sa-band0 | 51600.0 | SAR per year | NG0 | 2026-12-16 |
-| engaa:sa-band1 | civil engineering technician, Saudi Arabia, 1-3 years, self-report | 6559 | SAR per month | NG1 | 2026-12-16 |
-| engaa:sa-pay-2-3 | Naukrigulf civil engineering technician monthly average for 1-3 years x 12 from engaa:sa-band1 | 78708.0 | SAR per year | NG1 | 2026-12-16 |
-| engaa:sa-band2 | civil engineering technician, Saudi Arabia, 3-6 years, self-report | 4920 | SAR per month | NG2 | 2026-12-16 |
-| engaa:sa-pay-5 | Naukrigulf civil engineering technician monthly average for 3-6 years x 12 from engaa:sa-band2 | 59040.0 | SAR per year | NG2 | 2026-12-16 |
-| engaa:sa-band3 | civil engineering technician, Saudi Arabia, 9-12 years, self-report | 7407 | SAR per month | NG3 | 2026-12-16 |
-| engaa:sa-pay-10 | Naukrigulf civil engineering technician monthly average for 9-12 years x 12 from engaa:sa-band3 | 88884.0 | SAR per year | NG3 | 2026-12-16 |
-| engaa:in-entry | civil engineering technicians entry, take-home monthly | [18015, 42162] | INR per month | WIin | 2026-12-16 |
-| engaa:in-five | civil engineering technicians five, take-home monthly | [27248, 70111] | INR per month | WIin | 2026-12-16 |
-| engaa:in-est-0 | civil engineering technicians, entry x 12, plus INR 21600 model member contribution, omitting income tax from engaa:in-entry, engaa:in-model | 237780.0 to 527544.0 | INR per year | WIin | 2026-12-16 |
-| engaa:in-est-2-3 | civil engineering technicians, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engaa:in-entry, engaa:in-five, engaa:in-model | 293178.0 to 695238.0 | INR per year | WIin | 2026-12-16 |
-| engaa:in-est-5 | civil engineering technicians, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engaa:in-five, engaa:in-model | 348576.0 to 862932.0 | INR per year | WIin | 2026-12-16 |
-| engaa:in-est-10 | civil engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engaa:in-five, engaa:in-model, engaa:growth | 468792.0 to 1160538.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engaa:pt-entry | civil engineering technicians entry, gross monthly | [1090, 1599] | EUR per month | WIpt | 2026-12-16 |
-| engaa:pt-five | civil engineering technicians five, gross monthly | [1132, 1771] | EUR per month | WIpt | 2026-12-16 |
-| engaa:pt-pay-0 | civil engineering technicians, entry x 14 from engaa:pt-entry, elec:pt-14 | 15260.0 to 22386.0 | EUR per year | WIpt | 2026-12-16 |
-| engaa:pt-est-2-3 | civil engineering technicians, (entry + five-year) / 2 x 14 from engaa:pt-entry, engaa:pt-five, elec:pt-14 | 15554.0 to 23590.0 | EUR per year | WIpt | 2026-12-16 |
-| engaa:pt-pay-5 | civil engineering technicians, five-year x 14 from engaa:pt-five, elec:pt-14 | 15848.0 to 24794.0 | EUR per year | WIpt | 2026-12-16 |
-| engaa:pt-est-10 | civil engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engaa:pt-five, elec:pt-14, engaa:growth | 21314.0 to 33345.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engaa:id-entry | civil engineering technicians entry, take-home monthly | [3605282, 8069061] | IDR per month | WIid | 2026-12-16 |
-| engaa:id-five | civil engineering technicians five, take-home monthly | [4506649, 11806165] | IDR per month | WIid | 2026-12-16 |
-| engaa:id-est-0 | civil engineering technicians, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaa:id-entry, elec:id-jht, elec:id-jp | 44601427.0 to 99823435.0 | IDR per year | WIid | 2026-12-16 |
-| engaa:id-est-2-3 | civil engineering technicians, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaa:id-entry, engaa:id-five, elec:id-jht, elec:id-jp | 50176893.0 to 122939542.0 | IDR per year | WIid | 2026-12-16 |
-| engaa:id-est-5 | civil engineering technicians, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaa:id-five, elec:id-jht, elec:id-jp | 55752359.0 to 146055649.0 | IDR per year | WIid | 2026-12-16 |
-| engaa:id-est-10 | civil engineering technicians, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engaa:id-five, elec:id-jht, elec:id-jp, engaa:growth | 74980085.0 to 196426936.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engaa:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
+| engaa:sa-est-0 | Estimate, Saudi Arabia 0 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 5240 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engaa:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 5770; 6035 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engaa:sa-est-5 | Estimate, Saudi Arabia 5 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 6565 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
+| engaa:sa-est-10 | Estimate, Saudi Arabia 10 years: no pay of the job found in an open source; general civil-service scale, grade 5 (scipay:sa-g5), one step a year, assumed for a two-and-a-half-year diploma | 7890 | SAR a month | SA-PSAU-GEN | 2026-12-27 |
 | engaa:alternative | Training route for Civil engineering technician | In England a Level 3 civil engineering technician apprenticeship and the Level 4 senior technician route each take about three years. Both combine paid work with study. | example | NCS | 2026-12-16 |
 | engaa:es-ret | Civil y Territorial, Retiro 2025/26 | 9.675 | cut-off | esr | 2026-12-16 |
 | engaa:next | Civil engineers US median May 2025 | 100840 | USD per year | next | 2026-12-16 |
+| engaa:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 5730000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engaa:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 5910000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engaa:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 6100000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engaa:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage of 2026 times the seniority growth of the civil service (indpay:id-sen) | 6690000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| engaa:in-est-0 | Estimate, India 0 years: pay of a junior engineer (civil) in central government bodies, a post for holders of a diploma, with dearness allowance and 3 % a year (cinsp:in-est-0) | 55932 | INR a month | SSC-JE25 | 2026-12-27 |
+| engaa:in-est-2-3 | Estimate, India 2--3 years: pay of a junior engineer (civil) in central government bodies, a post for holders of a diploma, with dearness allowance and 3 % a year (cinsp:in-est-0) | 59408--61146 | INR a month | SSC-JE25 | 2026-12-27 |
+| engaa:in-est-5 | Estimate, India 5 years: pay of a junior engineer (civil) in central government bodies, a post for holders of a diploma, with dearness allowance and 3 % a year (cinsp:in-est-0) | 64938 | INR a month | SSC-JE25 | 2026-12-27 |
+| engaa:in-est-10 | Estimate, India 10 years: pay of a junior engineer (civil) in central government bodies, a post for holders of a diploma, with dearness allowance and 3 % a year (cinsp:in-est-0) | 75208 | INR a month | SSC-JE25 | 2026-12-27 |

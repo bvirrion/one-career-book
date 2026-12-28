@@ -1,40 +1,40 @@
 cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
-fr,0,35400,45500,year,,2026,E,base,crypto:fr-est-0,"Estimates: the software developer's pay here times the US salary-data firm's cryptologist/developer ratio (1.01 at entry, 1.12 at 2--3 and 5 years, 0.96 at 10 years); no guide of these countries has a cryptography row.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-fr,2-3,50500,61700,year,,2026,E,base,crypto:fr-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-fr,5,67200,84000,year,,2026,E,base,crypto:fr-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-fr,10,72900,91200,year,,2026,E,base,crypto:fr-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio (an estimate built on an estimate)
-nl,0,3390,4660,month,12,2026,E,base,crypto:nl-est-0,"Estimates, as for France.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-nl,2-3,4100,5610,month,12,2026,E,base,crypto:nl-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-nl,5,5100,6950,month,12,2026,E,base,crypto:nl-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-nl,10,5400,6180,month,12,2026,E,base,crypto:nl-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-es,0,20200,30400,year,,2026,E,base,crypto:es-est-0,"Estimates, as for France.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-es,2-3,28100,44900,year,,2026,E,base,crypto:es-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-es,5,44800,67200,year,,2026,E,base,crypto:es-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-es,10,57900,67500,year,,2026,E,base,crypto:es-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-pt,0,31100,31100,year,,2025,E,base,crypto:pt-est-0,"Estimates, as for France.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-pt,2-3,34500,34500,year,,2025,E,base,crypto:pt-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-pt,5,44800,44800,year,,2025,E,base,crypto:pt-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-pt,10,54800,54800,year,,2025,E,base,crypto:pt-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-br,0,4450,4450,month,13,2023,E,base,crypto:br-est-0,"Estimates, as for France.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-br,2-3,7860,7860,month,13,2023,E,base,crypto:br-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-br,5,10600,10600,month,13,2023,E,base,crypto:br-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-br,10,11600,11600,month,13,2023,E,base,crypto:br-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-in,0,385000,846000,year,,2025,E,base,crypto:in-est-0,"Estimates, as for France.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio (an estimate built on an estimate)
-in,2-3,561000,1230000,year,,2025,E,base,crypto:in-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-in,5,1120000,2240000,year,,2025,E,base,crypto:in-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-in,10,2510000,3380000,year,,2025,E,base,crypto:in-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-id,0,5060000,8100000,month,12,2026,E,base,crypto:id-est-0,"Estimates, as for France.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-id,2-3,5610000,8980000,month,12,2026,E,base,crypto:id-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-id,5,11200000,20200000,month,12,2026,E,base,crypto:id-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-id,10,17400000,33800000,month,12,2026,E,base,crypto:id-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-sa,0,12100,18200,month,12,2025,E,base,crypto:sa-est-0,"Estimates, as for France.",developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-sa,2-3,13500,20200,month,12,2025,E,base,crypto:sa-est-2-3,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-sa,5,20200,31400,month,12,2025,E,base,crypto:sa-est-5,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio
-sa,10,23100,35900,month,12,2025,E,base,crypto:sa-est-10,,developer pay here $\times$ US salary-data firm's cryptologist/developer ratio (an estimate built on an estimate)
-us,0,82682,82682,year,,2026,G,base,crypto:us-g-0,"A salary-data firm's cryptologist pay by years of experience: less than 1, 2--4, 5--8, over 8.",
-us,2-3,120622,120622,year,,2026,G,base,crypto:us-g-2,,
-us,5,144165,144165,year,,2026,G,base,crypto:us-g-5,,
-us,10,165146,165146,year,,2026,G,base,crypto:us-g-10,,
+fr,0,32600,41900,year,,2026,E,base,crypto:fr-est-0 dev:fr-g-0 uscomp:math,Estimates: the software developer's pay here times the ratio of the two occupations' median pay in the United States (0.93).,developer pay here $\times$ US ratio of the two occupations' median pay
+fr,2-3,41900,51300,year,,2026,E,base,crypto:fr-est-2-3 dev:fr-g-2 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+fr,5,55900,69900,year,,2026,E,base,crypto:fr-est-5 dev:fr-g-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+fr,10,70400,88100,year,,2026,E,base,crypto:fr-est-10 dev:fr-est-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+nl,0,3120,4290,month,12,2026,E,base,crypto:nl-est-0 dev:nl-g-0 uscomp:math,"Estimates, as for France.",developer pay here $\times$ US ratio of the two occupations' median pay
+nl,2-3,3400,4660,month,12,2026,E,base,crypto:nl-est-2-3 dev:nl-g-2 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,5,4240,5780,month,12,2026,E,base,crypto:nl-est-5 dev:nl-g-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,10,5220,5960,month,12,2026,E,base,crypto:nl-est-10 dev:nl-g-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+es,0,18600,28000,year,,2026,E,base,crypto:es-est-0 dev:es-r-0 uscomp:math,"Estimates, as for France.",developer pay here $\times$ US ratio of the two occupations' median pay
+es,2-3,23300,37300,year,,2026,E,base,crypto:es-est-2-3 dev:es-g-2 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+es,5,37300,55900,year,,2026,E,base,crypto:es-est-5 dev:es-g-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+es,10,55900,65200,year,,2026,E,base,crypto:es-est-10 dev:es-g-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,0,28600,28600,year,,2025,E,base,crypto:pt-est-0 dev:pt-r-0 uscomp:math,"Estimates, as for France.",developer pay here $\times$ US ratio of the two occupations' median pay
+pt,2-3,28600,28600,year,,2025,E,base,crypto:pt-est-2-3 dev:pt-r-0 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,5,37300,37300,year,,2025,E,base,crypto:pt-est-5 dev:pt-r-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+pt,10,52900,52900,year,,2025,E,base,crypto:pt-est-10 dev:pt-r-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,0,3260,5260,month,13,2026,E,base,crypto:br-est-0 dev:br-est-0 uscomp:math,"Estimates, as for France.",developer pay here $\times$ US ratio of the two occupations' median pay
+br,2-3,5260,13200,month,13,2026,E,base,crypto:br-est-2-3 dev:br-est-2-3 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,5,5260,13200,month,13,2026,E,base,crypto:br-est-5 dev:br-est-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+br,10,13200,18100,month,13,2026,E,base,crypto:br-est-10 dev:br-est-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,0,365000,803000,year,,2025,E,base,crypto:in-est-0 dev:in-est-0 uscomp:math,"Estimates, as for France.",developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+in,2-3,466000,1030000,year,,2025,E,base,crypto:in-est-2-3 dev:in-g-2 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,5,932000,1860000,year,,2025,E,base,crypto:in-est-5 dev:in-g-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+in,10,2420000,3260000,year,,2025,E,base,crypto:in-est-10 dev:in-g-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,0,4660000,7450000,month,12,2026,E,base,crypto:id-est-0 dev:id-g-0 uscomp:math,"Estimates, as for France.",developer pay here $\times$ US ratio of the two occupations' median pay
+id,2-3,4660000,7450000,month,12,2026,E,base,crypto:id-est-2-3 dev:id-g-0 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,5,9320000,16800000,month,12,2026,E,base,crypto:id-est-5 dev:id-g-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+id,10,16800000,3.26e+07,month,12,2026,E,base,crypto:id-est-10 dev:id-g-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,0,11200,16800,month,12,2025,E,base,crypto:sa-est-0 dev:sa-g-0 uscomp:math,"Estimates, as for France.",developer pay here $\times$ US ratio of the two occupations' median pay
+sa,2-3,11200,16800,month,12,2025,E,base,crypto:sa-est-2-3 dev:sa-g-0 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,5,16800,26100,month,12,2025,E,base,crypto:sa-est-5 dev:sa-g-5 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay
+sa,10,21200,33000,month,12,2025,E,base,crypto:sa-est-10 dev:sa-est-10 uscomp:math,,developer pay here $\times$ US ratio of the two occupations' median pay (an estimate built on an estimate)
+us,0,69240,69240,year,,2025,E,base,crypto:us-est-0 uscomp:math,"National wages of May 2025 for mathematicians: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,88570,88570,year,,2025,E,base,crypto:us-est-2-3 uscomp:math,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,126710,126710,year,,2025,E,base,crypto:us-est-5 uscomp:math,,"national median, taken as pay after 5 years"
+us,10,157020,157020,year,,2025,E,base,crypto:us-est-10 uscomp:math,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,40750,40750,year,,2025,E,base,crypto:uk-est-ashe crypto:uk-ashe crypto:uk-ashe-age,"An official median, cyber security professionals, along the age profile of the professional group: no UK source gives the cryptographer's pay.","ASHE 2025 SOC 2135 median x group 21 age profile, age 22"
 uk,2-3,40750,40750,year,,2025,E,base,crypto:uk-est-ashe crypto:uk-ashe crypto:uk-ashe-age,,"ASHE 2025 SOC 2135 median x group 21 age profile, age 24.5"
 uk,5,42310,42310,year,,2025,E,base,crypto:uk-est-ashe crypto:uk-ashe crypto:uk-ashe-age,,"ASHE 2025 SOC 2135 median x group 21 age profile, age 27"

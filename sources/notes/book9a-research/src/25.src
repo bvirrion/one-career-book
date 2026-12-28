@@ -1,0 +1,206 @@
+=head
+slug: sales-trader
+name: sales trader
+plural: sales traders
+prefix: saletra
+date: 2026-12-23
+codes: ISCO-08 3311; SOC 2020 3531; SOC 41-3031; PCS 376A.
+scene: desk
+caption: A sales trader takes an order by telephone and enters it.
+big5: 45/88/68, 50/92/74, 56/94/79, 30/76/53, 16/56/35
+reason: 113 11 116 12
+why: several orders held in mind at once, quick and friendly on the telephone, exact with numbers under time pressure.
+prompt: In a modern market room in a tall building in Jakarta, a sales trader, a man of about thirty-five of Indonesian looks in a white shirt and grey waistcoat, sits at a long desk with a telephone handset held between shoulder and ear and types on a keyboard; beside him a colleague, a woman in a hijab, leans over with a pencil and a sheet of paper; the screens show only blurred coloured shapes; tropical midday light through high windows.
+=glance
+The job: Takes the orders of large investors, carries them out on the market and keeps the clients informed. %% saletra:fr-job, saletra:uk-role
+Route in: A degree, often a master's in finance, then training on several desks of a bank. %% saletra:fr-dip, saletra:uk-train
+Licence: AMF exam in France, a certificate of the exchange in Brazil, SIE and Series 7 in the US. %% finalic:fr-amf, saletra:br-cert, finamkt:us-s7
+Hours: Often from 7:00 to 18:30 in the UK. %% saletra:uk-hours
+Status: Employee of a bank or broker. %% finamkt:fr-op, saletra:uk-where
+=job
+A sales trader takes the buying and selling orders of clients and carries them out on the financial markets. The clients are mostly institutions, such as funds and insurers, and the sales trader also tells them what is happening on the market. %% saletra:fr-job, saletra:uk-role, saletra:br-words
+* Take: orders by telephone, message or program. %% saletra:fr-job, saletra:br-voice
+* Execute: at once, or a large order in parts. %% saletra:fr-job, saletra:us-block
+* Inform: clients about prices and news. %% saletra:fr-job, saletra:uk-act
+* Propose: trades that may suit a client. %% saletra:uk-act, saletra:br-xp
+* Pass on: what clients want to the traders of the bank. %% saletra:uk-act
+* Record: every order in the file of the client. %% saletra:fr-file
+P Between client and trader. The British careers service calls sales traders the link between clients and the people who set the prices. A trader of the bank takes a risk with each position and hopes for a gain. The work of a sales trader is to understand what the client needs and to arrange a suitable trade. %% saletra:uk-role, saletra:uk-focus
+P An order. A client wants to sell a large number of shares and names a limit for the price. The sales trader looks at the market, proposes a way to sell and enters the order. During the day the client hears how much has been sold and at which prices. %% saletra:fr-job, saletra:uk-act, stockb:us-onet
+P Large blocks. A very large order can move the price of a share, also when it is carried out in parts. American rules speak of a block from about \num{10000} shares. Whoever knows of such an order before the public may not trade on this knowledge, neither for the firm nor for another client. %% saletra:us-block, saletra:us-ahead
+P A good result. European law asks the firm for the best possible result for the client. Price, costs, speed, the size of the order and the chance that it is completed all count. If the client has given a precise instruction, the instruction comes first. %% saletra:eu-exec
+P In the order of arrival. Comparable orders are carried out in the sequence in which they came in, promptly and fairly. In Brazil the orders of clients go before those of the firm itself and of its staff. %% saletra:eu-order, saletra:br-first
+P Baskets. Some clients trade a list of many shares at once. An Indian securities company asked its dealer for such baskets as well as for single orders. The same dealer learns what each client prefers, recommends trades and looks after confirmation and settlement every day. %% stockb:in-dealer
+P Market watch. The French job sheet describes sales traders as constantly alert. They follow news from the economy, politics and finance, because it can change prices. From this they form a plan for each client and adapt it when the market moves. %% saletra:fr-job, saletra:fr-watch
+P Active clients. A Brazilian broker employs senior sales traders for its largest customers in shares. They pass on recommendations for the short, middle and long term, trade in the cash, futures and forward markets and help to build structured trades. They also contact customers on their own initiative when a position needs attention. %% saletra:br-xp
+P Passing on information. Each completed trade is written into the file of the client. The middle and back office need these data for the settlement. The traders of the bank hear which products clients ask for and which problems they have. %% saletra:fr-file, saletra:uk-act
+P Neighbouring jobs. A trader sets prices and keeps the risk. An institutional salesperson looks after the whole relation with an investor and brings new orders, but does not carry them out. A stockbroker often serves private clients and may advise them or manage their money. %% finamkt:fr-op-sale, saletra:uk-role, stockb:uk-pros, stockb:uk-serv
+=day
+P Seven o'clock. The sales trader reads the news from Asia and the notes of the analysts. A short message with the main points goes to the clients. %% saletra:uk-hours, saletra:fr-watch, finamkt:fr-op-day
+P Eight o'clock. The London market opens. Orders have arrived during the night, and the first ones are entered. A fund wants to buy a large number of shares without a rise in the price, so its order is carried out in parts. %% stockb:uk-hours, saletra:fr-job, saletra:us-block
+P Midday. A company publishes a warning about its profit and its share falls. Two clients telephone at once. The sales trader gives the latest price, takes both orders and enters them. The calls are recorded. %% saletra:fr-job, saletra:eu-tape, stockb:us-onet
+P Early afternoon. The sales trader tells a trader of the bank that several clients ask about the same bond. The trader names a price, and one client accepts it. %% saletra:uk-act, finamkt:fr-op-work
+P After the close. Trading ends at 16:30. Each client receives the list of the trades of the day, the files are completed, and the settlement staff ask about one number. The day ends at about half past six. %% stockb:uk-hours, saletra:uk-hours, saletra:fr-file, stockb:in-dealer
+=routesintro
+Most sales traders have a university degree. Banks train graduates on several desks before they choose one, and the exam for the licence is taken in the first months. %% saletra:uk-deg, saletra:uk-train, finalic:fr-amf
+=route
+Finance,/ economics or/ mathematics ; Internship in a/ market room ; Graduate/ programme/ and exams ; Sales trader %% saletra:uk-deg, finamkt:fr-op-exp, saletra:uk-train
+In the United Kingdom graduates of any subject may apply; finance and mathematics are named as useful.
+=rules
+France | licence professionnelle in banking or master in finance (bachelor's or master's level) | 3; 5 | AMF exam within six months of the start %% saletra:fr-dip, finalic:fr-amf
+Netherlands | master in economics, finance or mathematics (master's degree) | 4--5 | register for securities traders at DSI %% finamkt:nl-trad-req, stockb:nl-dsi
+Spain | none named by the supervisor | -- | 80 hours of training to inform clients, 150 to advise; six months of experience %% stockb:es-cnmv, stockb:es-exp
+Portugal | none named in the agreement | -- | none named in the agreement %% finapay:pt-cat
+Brazil | graduação em administração (bachelor's degree), the most frequent one | 4 | certificate of the exchange for operators %% saletra:br-words, saletra:br-cert
+India | degree in any subject with 50\,\% of the marks | 3 | NISM Series VIII exam for equity derivatives %% stockb:in-dealer, stockb:in-nism
+Indonesia | D3 (three-year diploma), or upper secondary school with three years of work | 3 | WPPE certificate %% stockb:id-wppe
+Saudi Arabia | bachelor's or master's degree for the exchange's programme | 4; 6 | CME-1, two exams %% finapay:sa-tad, finalic:sa-cme1
+United States | bachelor's degree wanted by 55\,\% of those asked | 4 | SIE and Series 7 exams %% finamkt:us-sec-edu, finamkt:us-s7
+United Kingdom | bachelor's degree, 2:1, any subject | 3 | approval under the rules of the FCA %% saletra:uk-deg, saletra:uk-train
+=routes
+P Degree. The French job sheet names a professional bachelor's degree for customer advisers in banking, a master's degree in finance or economics and specialised masters in banking. British banks take graduates of all subjects, but commonly expect an upper second-class degree. Entry without a degree is difficult. %% saletra:fr-dip, saletra:uk-deg
+P Internship. French market rooms are open to graduates who have spent a long internship there. In the United Kingdom the applications for the programmes of the large banks often close in October or November of the year before. Interviews and tests can take place on the same day. %% finamkt:fr-op-exp, saletra:uk-apply, saletra:uk-deg
+P Training. A new employee spends about two years as a trainee, moves between desks and watches experienced colleagues. The trainee also prepares data and does administration. The employer often pays the fees of the exams, but the study itself is mostly the task of the employee. %% saletra:uk-train, saletra:uk-years
+P Another way in. Some people begin in the administration of a bank, learn how trades are settled and apply for the market room later. An Indian securities company wanted three to five years at the dealing desk of a brokerage firm for its institutional dealer. %% saletra:uk-deg, stockb:in-dealer
+P Skills. French employers look for a talent for sales, analysis, sound knowledge of the markets and good English. Ease in speaking, quick reactions, rigour and a sense of responsibility are named as personal qualities. Further languages help with clients abroad. %% saletra:fr-skill, saletra:uk-deg
+=select
+P Brazil. Orders of clients may only be received by a person who holds a certificate of the exchange. The person enters offers, explains the rules to clients and gives other departments the data of each trade. Every broker must register its certified staff with the exchange. %% saletra:br-cert, saletra:br-role
+P France. The exam of the market supervisor has 120 questions, and 80\,\% of the answers must be right in each of two groups. Sales staff and traders both need it. A person who starts without it works under supervision and has six months to pass. %% finalic:fr-amfx, finalic:fr-amf
+P United States. The Series 7 exam has 125 questions and lasts 3 hours and 45 minutes. It covers the sale of shares, bonds, funds and options. The candidate needs a firm as sponsor and must pass the shorter SIE exam as well. %% finamkt:us-s7, saletra:us-spon
+P India. Dealers in equity derivatives and the sales staff of brokers need the Series VIII exam of the National Institute of Securities Markets. It has 100 questions in two hours. The pass mark is 60\,\%, and a quarter of a mark is lost for each wrong answer. %% stockb:in-nism
+P Saudi Arabia. Most posts that the Capital Market Authority regulates need the two CME-1 exams. The first is about securities in general, the second about the Saudi rules. Each lasts 60 minutes and costs \num{1100} riyals. %% finalic:sa-cme1
+=measure
+Fixed pay of \textbf{employees}, full-time, without bonus. The bonus can be a large part of income in this job, so the table shows only the secure part. France uses the minimum pay in the agreement of the financial markets firms; actual pay in Paris is often higher. The Netherlands, Spain and Portugal use the agreements of the banks, with the level assumed. Brazil uses the pay that sales traders gave in their CVs on a career portal. India uses one bank's securities company; from five years on the values are the whole yearly cost of a post, with allowances. The United Kingdom uses a careers service, and the United States official statistics for a group of similar occupations. Indonesia and Saudi Arabia are estimates from nearby posts. %% stockb:fr-min, stockb:fr-class, finamkt:fr-op-pay, saletra:nl-est, saletra:es-est, saletra:pt-est, saletra:br-vagas, stockb:in-pay, finagui:uk-tra, saletra:us-est, finapay:id-grad, finapay:sa-tad, finapay:sa-risk
+=pay
+P United Kingdom. Beginners receive \gbp{30000} to \gbp{50000} in London and \gbp{25000} to \gbp{40000} elsewhere. After a few years \gbp{60000} to \gbp{120000} are usual. A bonus comes on top. These figures cover all kinds of financial traders. %% finagui:uk-tra
+P Brazil. Sales traders who named their pay in a career portal have a middle value of \brl{7000} a month. Beginners and small firms are below \brl{4100}, experienced staff and large firms above \brl{9600}. For desk operators in general the middle value is only \brl{3600}. %% saletra:br-vagas, saletra:br-desk
+P France. The agreement of the branch sets a minimum of \eur{36852} a year for staff with higher education in grade III.A, and \eur{52668} for the highest grade. A handbook of 2012 gave \eur{40000} to \eur{60000} for young market operators, sales traders among them. It named \eur{60000} to \eur{100000} for experienced ones. %% stockb:fr-min, stockb:fr-class, finamkt:fr-op-pay, finamkt:fr-op
+P United States. Sales agents for securities, a group that includes traders, have a median of \usd{78660} a year. The highest quarter earns more than \usd{129950}, and the highest tenth more than \usd{212880}. %% finamkt:us-sec
+P India. The securities company of Canara Bank pays a junior officer on contract \inr{34800} a month in the first year and \inr{40800} in the third. An assistant manager costs the company about \inr{700000} a year, with an incentive on top. %% stockb:in-pay
+=cond
+* Place. A market room, at a desk with several screens. %% saletra:uk-where, finamkt:us-sec-ctx
+* Hours. Often 7:00 to 18:30 in the UK. %% saletra:uk-hours
+* Pace. Time pressure every day for 30\,\% in the US. %% finamkt:us-sec-ctx
+* Contacts. Clients, traders, analysts, back office. %% saletra:uk-act, saletra:fr-file, finamkt:fr-op-team
+P Hours of each market. The working day depends on the market. In London a currency desk may work from 6:30 to 17:00, and an oil desk from 9:30 to 20:00. New staff often stay longer than experienced colleagues. Part-time work is rare. %% saletra:uk-hours, saletra:uk-where
+P Recorded calls. In the European Union the firm records telephone calls and messages about orders and keeps them for five years. Clients must be told about it. Employees may not take orders on a private telephone that the firm cannot record. Brazil has a similar rule. %% saletra:eu-tape, saletra:br-voice
+P Telephone and e-mail. In the United States 97\,\% of those who sell securities use both every day, and 82\,\% talk with others face to face every day. Half call the competition in their work high, and a further 24\,\% extremely high. %% finamkt:us-sec-ctx
+P Errors. Half of the American sales agents for securities say that an error would have very or extremely serious results. In Brazil the firm keeps a list of all trades that arose from errors, with the reasons. %% finamkt:us-sec-ctx, saletra:br-error
+P Limits of the role. In Brazil the operator may not hold money or securities of clients, use their passwords, manage their portfolio or write analyses. %% saletra:br-limits
+P Travel. Sales traders with clients abroad travel to them from time to time. Apart from that most of the work takes place in the office, and in the United Kingdom above all in London. %% saletra:uk-where
+=leadintro
+Sales traders gain larger clients and later lead a desk. Some move to selling, to trading or to the client side. %% saletra:uk-years, finamkt:fr-op-move, saletra:fr-dip
+=lead
+Trainee;Sales trader;Senior/ sales trader;Head of/ a desk
+Institutional/ salesperson;Trader;Stockbroker;Portfolio/ manager
+1 %% saletra:uk-years, finamkt:fr-op-move
+Usual moves of a sales trader; dashed: neighbouring work.
+=next
+P Steps in a bank. The usual ranks are analyst, associate, vice-president and managing director. The rank of associate is often reached two to three years after the degree. Results, the product and the employer decide about the next steps. %% saletra:uk-years
+P Leading a desk. After about five years a trader may lead a small team or build up a new desk. In France the head of the front office or of the middle office is a usual later post. Many stay in the room and change the product. %% saletra:uk-years, finamkt:fr-op-move
+P Other firms. A change of bank can help a career, and international banks offer posts in other countries. The French job sheet names the broker as the next occupation. Other market operators move to risk control or compliance. %% saletra:uk-years, saletra:fr-dip, finamkt:fr-op-move
+P Further study. British employers support the diploma of the Chartered Institute for Securities \& Investment or the CFA programme. In France courses on market abuse, the European market rules and the fight against money laundering or corruption belong to the usual training. %% saletra:uk-train, saletra:fr-course
+=related
+Trader @trader: sets prices and keeps the risk for the bank.
+Institutional salesperson @institutional-salesperson: advises large investors and brings their orders.
+Stockbroker @stockbroker: buys and sells shares for private and other clients.
+Portfolio manager @portfolio-manager: decides what a fund buys and gives the orders.
+=csv
+fr,0,36852,36852,year,,2026,A,base,stockb:fr-min stockb:fr-class,"Minimum pay in the agreement of the financial markets firms: grade III.A for staff with higher education, then III.B and III.C.",
+fr,2-3,36852,36852,year,,2026,A,base,stockb:fr-min stockb:fr-class,,
+fr,5,42900,42900,year,,2026,E,base,stockb:fr-min saletra:fr-est,,the minimum of the grade that asks for long experience
+fr,10,52668,52668,year,,2026,E,base,stockb:fr-min saletra:fr-est,,the minimum of the highest grade
+nl,0,37089.37,37089.37,year,,2026,E,base,finapay:nl-cao saletra:nl-est,"Agreement of the banks, 36 hours a week, scales 8 to 11.",the scale assumed below that of a senior trader
+nl,2-3,44677.29,46148.26,year,,2026,E,base,finapay:nl-cao saletra:nl-est,,the scale assumed below that of a senior trader
+nl,5,56204.14,56204.14,year,,2026,E,base,finapay:nl-cao saletra:nl-est,,the scale assumed below that of a senior trader
+nl,10,73864.31,73864.31,year,,2026,E,base,finapay:nl-cao saletra:nl-est,,the scale assumed below that of a senior trader
+es,0,21966.99,21966.99,year,,2026,A,base,finapay:es-access finapay:es-lev,"Agreement of the banks: entry level, level 11 after two years, then levels 6 and 5.",
+es,2-3,24417.80,26089.70,year,,2026,A,base,finapay:es-access finapay:es-lev,,
+es,5,35090.06,37600.46,year,,2026,E,base,finapay:es-lev saletra:es-est,,level 6 of the bank agreement assumed for a specialist
+es,10,37275.09,39956.19,year,,2026,E,base,finapay:es-lev saletra:es-est,,level 5 of the bank agreement assumed for a specialist
+pt,0,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev,"Agreement of several banks, specialists of level 8, then staff for debt markets in Lisbon, a recruiter's guide.",
+pt,2-3,1273.71,1273.71,month,14,2025,A,base,finapay:pt-lev,,
+pt,5,33500,33500,year,,2026,E,base,finagui:pt-dcm saletra:pt-est,,the middle of the range for a nearby post
+pt,10,42000,42000,year,,2026,E,base,finagui:pt-dcm saletra:pt-est,,the highest value of the range for a nearby post
+br,0,4100,4100,month,13,2026,R,base,saletra:br-vagas,"Sales traders who gave their pay in a career portal: beginners, middle value, experienced staff.",
+br,2-3,5550,5550,month,13,2026,E,base,saletra:br-vagas saletra:br-est,,midway between beginners and the middle value
+br,5,7000,7000,month,13,2026,E,base,saletra:br-vagas saletra:br-est,,the middle value stands for this number of years
+br,10,9600,9600,month,13,2026,R,base,saletra:br-vagas,,
+in,0,34800,34800,month,12,2025,S,total,stockb:in-pay,"The securities company of one public bank: junior officer on contract in the first and third year, then the yearly cost of an assistant manager and a deputy manager.",
+in,2-3,40800,40800,month,12,2025,S,total,stockb:in-pay,,
+in,5,700000,700000,year,,2025,S,total,stockb:in-pay stockb:in-dealer,,
+in,10,1100000,1100000,year,,2025,E,total,stockb:in-pay stockb:in-est,,the rank of deputy manager assumed after ten years
+id,0,7308500,7308500,month,12,2026,E,base,finapay:id-grad,"Graduates in banks of Jakarta, with the growth of the civil service.",the minimum wage times the graduates' step
+id,2-3,7538700,7776200,month,12,2026,E,base,finapay:id-grad,,the minimum wage times the graduates' step and growth
+id,5,7776200,8105100,month,12,2026,E,base,finapay:id-grad,,the minimum wage times the graduates' step and growth
+id,10,8894400,9274500,month,12,2026,E,base,finapay:id-grad,,the minimum wage times the graduates' step and growth
+sa,0,12350,14000,month,12,2025,E,base,finapay:sa-tad,"Graduate programme of the stock exchange group, then the average of the staff who take risks for one bank.",the pay of the exchange group's graduate programme
+sa,2-3,20650,21580,month,12,2025,E,base,finapay:sa-risk,,the bank's average times the steps of the civil service
+sa,5,23440,23440,month,12,2025,E,base,finapay:sa-risk,,the bank's average times the steps of the civil service
+sa,10,28100,28100,month,12,2025,E,base,finapay:sa-risk,,the bank's average times the steps of the civil service
+us,0,56540,56540,year,,2025,E,base,finamkt:us-sec saletra:us-est,"Sales agents for securities and financial services, the group that holds sales traders.",points of the distribution stand for years of experience
+us,2-3,67600,67600,year,,2025,E,base,finamkt:us-sec saletra:us-est,,points of the distribution stand for years of experience
+us,5,78660,78660,year,,2025,E,base,finamkt:us-sec saletra:us-est,,the national median stands for this number of years
+us,10,129950,129950,year,,2025,E,base,finamkt:us-sec saletra:us-est,,points of the distribution stand for years of experience
+uk,0,30000,50000,year,,2026,G,base,finagui:uk-tra,"Careers service, all kinds of financial traders: beginners in London, then traders with a few years of experience.",
+uk,2-3,60000,120000,year,,2026,G,base,finagui:uk-tra,,
+uk,5,60000,120000,year,,2026,E,base,finagui:uk-tra saletra:uk-est,,the range for a few years of experience kept
+uk,10,120000,120000,year,,2026,E,base,finagui:uk-tra saletra:uk-est,,the highest value of that range
+=sources
+| ST-FR-ATLAS | Atlas (skills fund of the financial services) and AMAFI, Fiche métier Marchés financiers, Sales trader, October 2022 | https://www.amafi.fr/wp-content/uploads/2024/10/OPCO-FICHE-METIER_Marches-financiers-A4_V08HD_Q13_J.pdf |
+| ST-UK-PROS | Prospects, Financial trader | https://www.prospects.ac.uk/job-profiles/financial-trader |
+| ST-EU-27 | European Securities and Markets Authority, Interactive Single Rulebook, MiFID II, article 27 | https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mifid-ii/article-27-obligation-execute-orders |
+| ST-EU-28 | The same, article 28 | https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mifid-ii/article-28-client-order-handling-rules |
+| ST-EU-16 | The same, article 16 | https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mifid-ii/article-16-organisational-requirements |
+| ST-US-5270 | FINRA, Rule 5270, Front Running of Block Transactions | https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270 |
+| ST-BR-PQO | B3, Roteiro Básico do Programa de Qualificação Operacional (PQO), 2026 | https://www.b3.com.br/data/files/D2/C6/EB/BC/70C3E91064BF82E9AC094EA8/Roteiro%20PQO%202026_.pdf |
+| ST-BR-XP | XP Inc., vacancy Sênior Sales Trader Renda Variável, São Paulo | https://job-boards.greenhouse.io/xpinc/jobs/5826027002 |
+| ST-BR-VAG | VAGAS.com.br, Mapa VAGAS de Carreiras, Sales Trader | https://www.vagas.com.br/mapa-de-carreiras/cargos/sales-trader |
+| ST-BR-VAGO | VAGAS.com.br, Mapa VAGAS de Carreiras, Operador de Mesa | https://www.vagas.com.br/mapa-de-carreiras/cargos/operador-de-mesa |
+| FP-NL-CAO | CAO Banken 2025--2026 (shared key) | https://www.fnv.nl/getmedia/560414b5-516d-4124-aed3-b4c96341e6cb/866-banken-cao-01-01-2025-tm-31-12-2026-v16042025.pdf?ext=.pdf |
+| FP-ES-TAB | Pay tables of the Spanish bank agreement 2026 (shared key) | https://ccoo-servicios.es/archivos/260424_tablas_salariales_Banca_2024-2026.pdf |
+| FG-PT-AD | Adecco, Guia Salarial 2026, Portugal, pp. 7--8 (shared key) | https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-pt.pdf |
+| FG-UK-TRA | Prospects, Financial trader (shared key) | https://www.prospects.ac.uk/job-profiles/financial-trader |
+| FM-FR-APEC4 | Apec, Référentiel des métiers cadres du secteur de la banque (2012), sheet 4 (shared key) | https://www.observatoire-metiers-banque.fr/wp-content/uploads/2022/11/Referentieldesmetierscadresdanslabanque_apec.pdf |
+| FM-US-ONW | O*NET OnLine, national wages by occupation, 2025 data (shared key) | https://www.onetonline.org/link/localwages/41-3031.00 |
+| FM-US-S7 | FINRA, Series 7, General Securities Representative Exam | https://www.finra.org/registration-exams-ce/qualification-exams/series7 |
+| SB-FR-MIN | Agreement of 17 June 2026 on minimum pay, collective agreement of the financial markets activities (IDCC 2931) (shared key) | https://www.juristique.org/wp-content/uploads/2026/09/accord-17-juin-2026-salaires-marches-financiers.pdf |
+=rows
+| saletra:fr-job | France, sales trader: constantly alert; takes the buying and selling requests of clients and carries them out on the financial markets; keeps up a relation of trust, proposes the most fitting strategy of investment or arbitrage, tells clients how the exchange develops; adapts the strategy to the movements of the market | text | text | ST-FR-ATLAS | 2026-12-23 |
+| saletra:fr-watch | France, sales trader: follows economic, political, financial and general subjects that can influence the markets; works out the strategy for the client from this information, an analysis of the market and the risks expected | text | text | ST-FR-ATLAS | 2026-12-23 |
+| saletra:fr-file | France, sales trader: updates the file of each client with each operation as it is made, to pass the information on to the middle and back office | text | text | ST-FR-ATLAS | 2026-12-23 |
+| saletra:fr-skill | France, sales trader: talent for sales, analysis and synthesis, team work, sharp knowledge of the financial markets, advice, computer tools, management, good level of English; good with people, ease in speaking, quick reaction, rigour, anticipation, responsibility | text | text | ST-FR-ATLAS | 2026-12-23 |
+| saletra:fr-dip | France, sales trader: professional bachelor's degree in banking for customer advisers, university diploma in wealth management, master in finance or economics and finance, specialised masters in wealth management or banking and financial engineering; next occupation: broker | text | text | ST-FR-ATLAS | 2026-12-23 |
+| saletra:fr-course | France, courses for sales traders: AMF certificate, internal and external fraud, data protection, MiFID 2, prevention of corruption, market abuse, money laundering and the financing of terrorism | text | text | ST-FR-ATLAS | 2026-12-23 |
+| saletra:fr-est | Estimate, France, from stockb:fr-min and stockb:fr-class: grade III.B (long professional experience and real expertise) after five years, grade III.C, the highest, after ten | 42900; 52668 | EUR a year | SB-FR-MIN | 2026-12-23 |
+| saletra:uk-role | United Kingdom, sales traders act between clients and market makers: take the instructions of clients and pass them to the people who execute trades; build relations with clients and present ideas | text | text | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-focus | United Kingdom, flow traders take calculated market risk to seek returns, sales traders focus on the needs of clients and arrange suitable trades | text | text | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-act | United Kingdom, activities: finds products or opportunities that may suit the clients, sees issues that may affect them, keeps the market-making traders informed about clients and products; tells clients and colleagues about market movements and key trades; executes trades by program or telephone | text | text | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-hours | United Kingdom, traders: experienced ones commonly 7 am to 6.30 pm, new entrants may work longer; foreign exchange 6.30 am to 5 pm; oil 8 am to 6.30 pm or 9.30 am to 8 pm | 7:00--18:30; 6:30--17:00; 9:30--20:00 | time | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-where | United Kingdom: part-time work uncommon, most posts office-based and many in London; travel abroad above all for sales traders with international clients; employers are investment banks, asset managers, insurers; decisions about large sums under pressure | text | text | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-deg | United Kingdom: open to graduates of any subject, employers commonly expect at least a 2:1; interviews and psychometric tests, sometimes on the same day; foreign languages useful; entry without a degree or HND difficult, one way is an administrative post first | 2:1 | degree class | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-apply | United Kingdom, graduate programmes of large banks: deadlines often in late October or early November for a start in the following summer or autumn | text | text | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-train | United Kingdom: training on the job, rotation between desks, watching experienced traders, support with data analysis and administration; approval under the rules of the FCA before regulated work; CISI certificate, later CISI diploma or CFA; employers often pay the exam fees, study is usually independent | text | text | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-years | United Kingdom: usually two years as trainee; then analyst or trader, associate (two to three years after the degree), senior associate, vice-president or executive director, managing director; with about five years a small team or a new desk; changes between banks and posts in other countries help | 2; 2--3; 5 | years | ST-UK-PROS | 2026-12-23 |
+| saletra:uk-est | Estimate, United Kingdom, from finagui:uk-tra: the band for a few years of experience kept after five years, its highest value after ten (as in trader:uk-gui) | 60000--120000; 120000 | GBP a year | FG-UK-TRA | 2026-12-23 |
+| saletra:eu-exec | European Union, article 27: firms take all sufficient steps to obtain the best possible result for the client when executing orders, by price, costs, speed, likelihood of execution and settlement, size, nature of the order; a specific instruction of the client is followed | text | text | ST-EU-27 | 2026-12-23 |
+| saletra:eu-order | European Union, article 28: prompt, fair and expeditious execution of client orders relative to other clients and to the firm's own trading; comparable orders in the order of their reception | text | text | ST-EU-28 | 2026-12-23 |
+| saletra:eu-tape | European Union, article 16(7): telephone conversations and electronic messages about client orders are recorded, clients are told so, records kept for five years and up to seven at the request of the authority; the firm prevents such calls on private equipment that it cannot record | 5; 7 | years | ST-EU-16 | 2026-12-23 |
+| saletra:us-block | United States: a transaction of 10,000 shares or more is generally deemed a block; it stays a block when it is carried out in parts, if the whole may have a material impact on the market | 10000 | shares | ST-US-5270 | 2026-12-23 |
+| saletra:us-ahead | United States: no trade in a security, for the own account or for accounts of other customers told of it, with non-public knowledge of an imminent block transaction in it | text | text | ST-US-5270 | 2026-12-23 |
+| saletra:us-spon | United States, Series 7: the candidate must be sponsored by a member firm | text | text | FM-US-S7 | 2026-12-23 |
+| saletra:us-est | Estimate, United States, sales agents for securities (finamkt:us-sec): lowest quarter at the start, middle between it and the median after two to three years, median after five, highest quarter after ten | 56540; 67600; 78660; 129950 | USD a year | FM-US-ONW | 2026-12-23 |
+| saletra:br-cert | Brazil: orders must be received by a professional certified by the exchange and tied to the broker (except orders that the client enters directly); brokers register all such staff with the date and validity of the certificate | text | text | ST-BR-PQO | 2026-12-23 |
+| saletra:br-role | Brazil, operator: receives or passes on orders, enters offers and registers trades in the systems, guides clients on the trades, gives other departments the data of trades and orders, explains the rules; all must be certified by the exchange | text | text | ST-BR-PQO | 2026-12-23 |
+| saletra:br-limits | Brazil, forbidden to the operator: taking or handing over money or securities of clients, representing them, managing portfolios or analysing securities, using their passwords | text | text | ST-BR-PQO | 2026-12-23 |
+| saletra:br-voice | Brazil: all orders by telephone, voice system or instant message are recorded, with date, time and extension; dialogues about recommendations are kept for five years | 5 | years | ST-BR-PQO | 2026-12-23 |
+| saletra:br-first | Brazil: when orders compete, those of clients go before trades for the firm's own portfolio and for persons tied to it | text | text | ST-BR-PQO | 2026-12-23 |
+| saletra:br-error | Brazil: the broker registers all trades that arose from operational errors, with the reasons | text | text | ST-BR-PQO | 2026-12-23 |
+| saletra:br-xp | Brazil, senior sales trader for shares at a large broker in São Paulo: passes on recommendations for the short, middle and long term by the profile of the client, trades in the cash, futures and forward markets, helps to build structured trades, active contact with the largest customers in shares about their positions and the market; experience at a dealing desk | text | text | ST-BR-XP | 2026-12-23 |
+| saletra:br-words | Brazil, sales traders, from CVs in a career portal: frequent words dealing desk, structured trades, institutional clients, fixed income, currencies, derivatives; most frequent degree business administration | text | text | ST-BR-VAG | 2026-12-23 |
+| saletra:br-vagas | Brazil, sales traders, pay a month from CVs in the same portal: beginners or small firms below 4,100, middle value 7,000, experienced staff or large firms above 9,600 | 4100; 7000; 9600 | BRL a month | ST-BR-VAG | 2026-12-23 |
+| saletra:br-desk | Brazil, desk operators (operador de mesa), same portal: below 2,300, middle value 3,600, above 5,400 | 2300; 3600; 5400 | BRL a month | ST-BR-VAGO | 2026-12-23 |
+| saletra:br-est | Estimate, Brazil, from br-vagas: midway between beginners and the middle value after two to three years, the middle value after five | 5550; 7000 | BRL a month | ST-BR-VAG | 2026-12-23 |
+| saletra:nl-est | Estimate, Netherlands, from finapay:nl-cao: scale 8 at the start, scale 9 after two to three years, scale 10 after five, scale 11 after ten; a senior trader at one bank is in scale 12 to 13 (finamkt:nl-trad-pay) | 37089.37; 44677.29--46148.26; 56204.14; 73864.31 | EUR a year | FP-NL-CAO | 2026-12-23 |
+| saletra:es-est | Estimate, Spain, from finapay:es-lev: levels 6 and 5, for specialists with autonomy, after five and ten years | 35090.06--37600.46; 37275.09--39956.19 | EUR a year | FP-ES-TAB | 2026-12-23 |
+| saletra:pt-est | Estimate, Portugal, from finagui:pt-dcm (25,000 to 42,000, a post in the same room): the middle after five years, the highest value after ten | 33500; 42000 | EUR a year | FG-PT-AD | 2026-12-23 |

@@ -1,0 +1,99 @@
+# Ledger --- police-officer (prefix `polioff`), Book 14, half A, no. 1, written 2026-12-23
+
+Pay counts from the first post after the basic course. Shared rows: study-14a-pay.md (`acaapay`), study-sciences-pay.md (`scipay`), study-us-bls-9-14.md (`bls`), study-14b-pay.md (`acabpay:br-pr`), `occth:br-13`.
+Codes (not printed): ISCO-08 5412; O*NET-SOC 33-3051.00; SOC 2020 3312; PCS 531A; ROME K1706; CBO 0212.
+Not read or not used: police-nationale.interieur.gouv.fr, politie.nl, college.police.uk, vunesp.com.br and senado.es (403); interior.gob.es, spa.gov.sa (closed by robots.txt); penerimaan.polri.go.id, ssc.gov.in, psp.pt, kfsc.edu.sa, jobs.sa, concursos.policiamilitar.sp.gov.br (no answer); humas.polri.go.id, slprbassam.in, bprd.nic.in (certificate error).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-NCS-PO | National Careers Service (England), job profile, police officer | https://nationalcareers.service.gov.uk/job-profiles/police-officer |
+| UK-JOIN | Joining the Police (England and Wales), ways in to policing | https://www.joiningthepolice.co.uk/application-process/ways-in-to-policing |
+| UK-HO-WF26 | Home Office, Police workforce, England and Wales, 31 March 2026 | https://www.gov.uk/government/statistics/police-workforce-england-and-wales-31-march-2026/police-workforce-england-and-wales-31-march-2026 |
+| ONET-PO | O*NET OnLine, 33-3051.00 Police and Sheriff's Patrol Officers (updated 2026) | https://www.onetonline.org/link/details/33-3051.00 |
+| US-CAPOST | California Commission on Peace Officer Standards and Training, Regular Basic Course | https://post.ca.gov/regular-basic-course |
+| US-CAPOST2 | The same commission, peace officer basic training | https://post.ca.gov/peace-officer-basic-training |
+| FR-AN-1684 | Assemblée nationale, written question 1684 (17th legislature) and the minister's answer | https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1684.pdf |
+| FR-DGAFP-24 | DGAFP, Stats rapides, Les recrutements externes de fonctionnaires de l'État en 2024 | https://www.fonction-publique.gouv.fr/files/files/publications/stats-rapides/les-recrutements-externes-de-fonctionnaires-de-letat-en-2024.pdf |
+| FR-FT-GPX | France Travail, La Police nationale recrute de futurs gardiens de la paix (2026) | https://www.francetravail.fr/actualites/le-dossier/fonction-publique/concours-recrutements-fonction-p/la-police-nationale-recrute-plus.html |
+| NL-PA-GGP | Politieacademie, course Politieagent GGP | https://www.politieacademie.nl/opleidingen/overzicht-opleidingen/politieagent-ggp |
+| NL-PA-FAQ | Politieacademie, frequently asked questions | https://www.politieacademie.nl/over-ons/veelgestelde-vragen |
+| NL-AH-2659 | Tweede Kamer 2024--2025, answers no. 2659 on police training | https://zoek.officielebekendmakingen.nl/ah-tk-20242025-2659.pdf |
+| ES-BOE-15055 | Boletín Oficial del Estado, 10 July 2026, BOE-A-2026-15055, competition for the basic scale of the Policía Nacional | https://www.boe.es/boe/dias/2026/07/10/pdfs/BOE-A-2026-15055.pdf |
+| PT-AV-1922A | Diário da República, Aviso n.º 1922-A/2025/2 of 21 January 2025, competition for the training course of PSP officers | https://files.diariodarepublica.pt/2s/2025/01/014000001/0000300025.pdf |
+| BR-ES-26 | Polícia Militar do Espírito Santo, notice of the competition for the soldier training course 2026 | https://pm.es.gov.br/Media/PMES/Concursos/CFSd2026/EDITAL%20DE%20ABERTURA%20-%20CFSD%20COMBATENTE%202026.pdf |
+| BR-SP-26 | Agência SP (government of the State of São Paulo), the military police has 2,000 places for student soldiers, 2026 | https://www.agenciasp.sp.gov.br/seguranca-publica/policia-militar-de-sp-inscreve-para-2-mil-vagas-de-soldados-ate-agosto-veja-requisitos-e-etapas-do-concurso/ |
+| IN-DP-25 | Staff Selection Commission, notice of the Constable (Executive) Male and Female in Delhi Police Examination, 2025 | https://delhipolice.gov.in/RecruitmentFile/63193_NoticeConstable2025.pdf |
+| ID-TRIB-23 | Tribratanews (Indonesian national police), conditions to join the police, 2023 | https://tribratanews.polri.go.id/article/ketahui-syarat-jadi-anggota-polri-tahun-ini-56465 |
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, gross annual pay by PCS-ESE and age, via data/derived/fr_insee_bts2023.csv | data/derived/PAY_DATA.md |
+| INE-EES-OCC | INE, Encuesta de Estructura Salarial 2022, pay by occupation (CNO-11 subgroup), via data/derived/es_ine_ees2022_occ.csv | data/derived/PAY_DATA.md |
+| NL-AMB-POL | Ambtenarensalaris.nl, Salarisschalen Politie 2026, from 1 September 2026 (updated 23 October 2026; collective agreement Politie 2025--2027) | https://ambtenarensalaris.nl/salarisschalen-politie/ |
+| PT-SRAP | Direção-Geral da Administração e do Emprego Público, SRAP 2026 (pay by career, position and level) | https://www.dgaep.gov.pt/srap/index.htm |
+| IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India, and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
+| ID-PP7 | Peraturan Pemerintah Nomor 7 Tahun 2024, annex: basic pay of the members of the national police (legal documents site of the town of Tanjungpinang) | https://jdih.tanjungpinangkota.go.id/data_file/3190/2024-007.pdf |
+| SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
+| BLS-POLICE-AND-DETECTIVES | U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, ``police and detectives'' (pay May 2025, jobs 2025) | https://www.bls.gov/ooh/protective-service/police-and-detectives.htm |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| polioff:uk-tasks | England, police officers: respond to calls for help; investigate incidents, crimes and offences; collect witness statements, intelligence and evidence; interview suspects and make arrests; give evidence in court; control traffic and crowds at large events; advise the public on safety and crime prevention | list | text | UK-NCS-PO | 2026-12-23 |
+| polioff:uk-cond | England: 37 to 40 hours a week, evenings, weekends and bank holidays on shifts; on patrol or at a station; outdoors in all weathers; physically and emotionally demanding; a uniform | 37--40 | hours a week | UK-NCS-PO | 2026-12-23 |
+| polioff:uk-day | England, an officer describes the work: no usual day; missing persons, threats to life and mental-health calls; own workload of investigations; talking and listening as the main skill; assessing risk all the time | text | text | UK-NCS-PO | 2026-12-23 |
+| polioff:uk-need | England: enhanced background check, over 18, a fitness test; usually GCSEs in English and maths and 1 or 2 A levels or equivalent for the entry programme; assessment centre with written tests and an interview | 18 | years | UK-NCS-PO | 2026-12-23 |
+| polioff:uk-career | England: probation as a constable, then specialisation (criminal investigation, road traffic, drugs or firearms, counter-terrorism, air support, underwater search, dogs, horses); promotion to sergeant, inspector, chief inspector; in criminal investigation the word detective is added to the rank | list | text | UK-NCS-PO | 2026-12-23 |
+| polioff:uk-routes | England and Wales: no degree needed; degree apprenticeship of three years, entry programme of two years, degree-holder programme of two years, professional policing degree paid by the student; a salary as constable from the first day; special constables are volunteers with at least four hours a week | 3; 2; 2; 4 | years; hours | UK-JOIN | 2026-12-23 |
+| polioff:uk-num | England and Wales, 31 March 2026: police officers in the 43 territorial forces, full-time equivalents; share of women, the highest since comparable records began in March 2003; officers in neighbourhood roles; special constables (people) | 145886; 36.8; 14599; 5196 | FTE; %; FTE; people | UK-HO-WF26 | 2026-12-23 |
+| polioff:uk-leave | England and Wales, year ending 31 March 2026: officers leaving as a share of those in post; share of officers with less than five years of service; share of the leavers with less than five years | 6.3; 29.4; 34.0 | % | UK-HO-WF26 | 2026-12-23 |
+| polioff:us-tasks | United States, patrol officers, tasks: maintain order and respond to emergencies; arrest suspects; first aid to accident survivors; reports; patrol on foot, horseback or by vehicle; traffic stops and accident investigations; testify in court; drive prisoners to court; evaluate complaints and emergency requests; direct traffic; inform citizens of community services; speak in community programmes | list | text | ONET-PO | 2026-12-23 |
+| polioff:us-cond | United States, patrol officers asked: more than 40 hours a week 68 %; in a closed vehicle every day 89 %; outdoors in all weathers every day 77 %; unpleasant or angry people every day 53 %; violent people every day 32 %, once a week or more 35 % | 68; 89; 77; 53; 32; 35 | % of answers | ONET-PO | 2026-12-23 |
+| polioff:us-write | United States, patrol officers: documenting and recording information, and dealing directly with the public, are the two most important activities, each with 98 of 100 points; recording facts for reports 87 | 98; 98; 87 | points of 100 | ONET-PO | 2026-12-23 |
+| polioff:us-ca | California: regular basic course of the police, at least 680 hours, full-time Monday to Friday; in three modules at least 750 hours | 680; 750 | hours | US-CAPOST | 2026-12-23 |
+| polioff:us-ca2 | California: 41 certified academies; recruits hired by a department usually receive a trainee salary, others pay themselves | 41 | academies | US-CAPOST2 | 2026-12-23 |
+| polioff:fr-cond | France, gardien de la paix: French nationality, 17 to under 45 years, baccalauréat or three years of work in security; first tests of the session on 22 September 2026 | 17; 45; 3 | years | FR-FT-GPX | 2026-12-23 |
+| polioff:fr-school | France: 12 months in a national police school with work placements, free lodging, 1,570 to 1,617 euros net a month | 12; 1570; 1617 | months; EUR net a month | FR-FT-GPX | 2026-12-23 |
+| polioff:fr-net | France, net pay a month: provinces, 1 January 2024, 2,162 once confirmed in post, 3,704 at the end of the career; Île-de-France, 1 January 2026, 2,344 and 3,917 | 2162; 3704; 2344; 3917 | EUR net a month | FR-FT-GPX | 2026-12-23 |
+| polioff:fr-job | France: a generalist close to the public, who helps people, prevents crime and pursues offenders; works in stations, investigation and intelligence services and special units such as motorcyclists | text | text | FR-FT-GPX | 2026-12-23 |
+| polioff:fr-pool | France: people registered for the competition for gardien de la paix fell from 23,000 to a little over 12,590 (September 2024) in five years; about 2.45 % of the pupils resign during the school; two sessions a year since March 2023 | 23000; 12590; 2.45 | people; people; % | FR-AN-1684 | 2026-12-23 |
+| polioff:fr-adj | France: police assistants who passed the common first part less than two years earlier have a shorter school of 8 months; pupils can train for the qualification of judicial police officer; the police has over 152,000 staff | 8; 152000 | months; people | FR-AN-1684 | 2026-12-23 |
+| polioff:fr-posts | France 2024: posts of gardien de la paix offered in the external competition, all filled | 2600; 100 | posts; % | FR-DGAFP-24 | 2026-12-23 |
+| polioff:nl-course | Netherlands, police officer for community policing: two years, dual, level 4, eight quarters: school in the first three, then practice in a team; portfolio examinations after quarters 3, 5 and 8 and a theory test in quarter 4; tests of resuscitation, self-defence, shooting, physical skill and driving | 2 | years | NL-PA-GGP | 2026-12-23 |
+| polioff:nl-entry | Netherlands: vmbo diploma of the mixed or theoretical path, or admission to the fourth year of havo or vwo, or mbo level 3 or 4; driving licence B with half a year of experience before the driving course | 0.5 | years | NL-PA-GGP | 2026-12-23 |
+| polioff:nl-pays | Netherlands: at least 18; pupils are employed by the police from the first day, paid, the course is paid by the police; duty in evenings, weekends and nights in the practice periods; equipment includes pistol, pepper spray, baton and stun device | 18 | years | NL-PA-FAQ | 2026-12-23 |
+| polioff:nl-intake | Netherlands: pupils who began the basic police course in 2022; 2023; 2024 | 2194; 2093; 2102 | pupils | NL-AH-2659 | 2026-12-23 |
+| polioff:es-comp | Spain 2026: 2,704 places as pupils of the national police school, 541 of them kept for professional soldiers and sailors with five years of service; the examining board may not pass more people than places | 2704; 541 | places | ES-BOE-15055 | 2026-12-23 |
+| polioff:es-cond | Spain: Spanish nationality, 18 or older, Bachillerato, English or French at level A2, driving licence B, commitment to carry weapons | 18 | years | ES-BOE-15055 | 2026-12-23 |
+| polioff:es-test | Spain, physical tests: a timed course (0 points for men from 11.7 seconds, for women from 12.8), pull-ups for men and a hang with bent arms for women, a run of 1,000 metres; one attempt each | 1000; 11.7; 12.8 | metres; seconds | ES-BOE-15055 | 2026-12-23 |
+| polioff:es-school | Spain: an academic year at the national police school, as a boarder, every subject to be passed, then a period of practice in a post | 1 | academic year | ES-BOE-15055 | 2026-12-23 |
+| polioff:pt-cond | Portugal: Portuguese nationality, 18 to 30 years, at least 1.60 m (women) or 1.65 m (men); 15 % of the places for former contract soldiers | 18; 30; 1.60; 1.65; 15 | years; metres; % | PT-AV-1922A | 2026-12-23 |
+| polioff:pt-school | Portugal: training course at Torres Novas as a boarder, then a trial period of one year; tasks: patrol, public order, prevention and criminal investigation | 1 | year | PT-AV-1922A | 2026-12-23 |
+| polioff:pt-calc | Portugal, total a month = base pay x 1.2 + 400, 14 times a year (acaapay:pt-psp, pt-sup, pt-sup14): first position 1,074.56 gives 23,652.61 a year; second 1,130.72 gives 24,596.10; third 1,236.00 gives 26,364.80 | 23652.61; 24596.10; 26364.80 | EUR a year | PT-SRAP | 2026-12-23 |
+| polioff:br-es | Brazil, Espírito Santo: 1,000 places for soldiers of the military police (750 open, 200 for black, 50 for indigenous candidates); pay 2,010.40 a month as a pupil and 5,713.99 as a soldier, plus 800 for food; course of at least 1,600 hours, 360 of them practice, full time | 1000; 2010.40; 5713.99; 800; 1600; 360 | places; BRL a month; hours | BR-ES-26 | 2026-12-23 |
+| polioff:br-escond | Brazil, Espírito Santo: upper secondary, 18 to 28 years, 1.60 m (men) or 1.55 m (women), driving licence B; eight stages, among them a written test, fitness, psychology, social investigation and health | 18; 28; 8 | years; stages | BR-ES-26 | 2026-12-23 |
+| polioff:br-sp | Brazil, São Paulo 2026: 2,000 places for student soldiers of the military police, 5,482.51 a month, 17 to 30 years; trial period of three years that includes the training course | 2000; 5482.51; 3 | places; BRL a month; years | BR-SP-26 | 2026-12-23 |
+| polioff:in-dp | India, Delhi Police 2025: 7,565 posts of constable, 2,496 of them for women; pay level 3 (21,700 to 69,100); 18 to 25 years; class 12 | 7565; 2496 | posts | IN-DP-25 | 2026-12-23 |
+| polioff:in-test | India, Delhi Police: computer test of 100 questions; men up to 30 run 1,600 metres in 6 minutes, women in 8; long jump 14 and 10 feet; high jump; at least 170 cm (men) and 157 cm (women), with exceptions; driving licence for men | 1600; 6; 8; 170; 157 | metres; minutes; cm | IN-DP-25 | 2026-12-23 |
+| polioff:id-cond | Indonesia 2023, entry as bintara: 17 years and 7 months to 21 years, upper secondary, 165 cm (men) or 160 cm (women); five months of training at the police school of the province, for women at the school for policewomen; first rank Brigadir Dua | 5; 165; 160 | months; cm | ID-TRIB-23 | 2026-12-23 |
+| polioff:uk-back | England and Wales: former officers can rejoin at their existing rank or at a higher one, for experience gained outside policing | rule | text | UK-JOIN | 2026-12-23 |
+| polioff:nl-foreign | Netherlands: admission looks at the highest completed diploma, also when it was obtained abroad; it can be valued | rule | text | NL-PA-FAQ | 2026-12-23 |
+| polioff:sa-gap | Saudi Arabia: no official page on entry to the police could be read (spa.gov.sa closed by robots.txt; jobs.sa, moi.gov.sa and kfsc.edu.sa without an answer; my.gov.sa 403) | no figure | text | SA-PSAU-GEN | 2026-12-23 |
+| polioff:id-num | Indonesia 2023: recruits planned as bintara; as cadets of the police academy | 11531; 175 | people | ID-TRIB-23 | 2026-12-23 |
+| polioff:es-est-0 | Estimate, Spain, 0 years: median of subgroup 59 (acaapay:es-ine59) | 29700 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| polioff:es-est-2-3 | Estimate, Spain, 2--3 years: 29,700 + (42,387.97 - 29,700) / 8 (acaapay:es-ine59) | 31286 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| polioff:es-est-5 | Estimate, Spain, 5 years: 29,700 + (42,387.97 - 29,700) / 4 (acaapay:es-ine59) | 32872 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| polioff:es-est-10 | Estimate, Spain, 10 years: 29,700 + (42,387.97 - 29,700) / 2 (acaapay:es-ine59) | 36044 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| polioff:br-est-2-3 | Estimate, Brazil, 2--3 years: entry pay kept (polioff:br-es acabpay:br-pr occth:br-13) | 5713.99 | BRL a month | BR-ES-26 | 2026-12-23 |
+| polioff:br-est-5 | Estimate, Brazil, 5 years: entry pay kept (polioff:br-es acabpay:br-pr occth:br-13) | 5713.99 | BRL a month | BR-ES-26 | 2026-12-23 |
+| polioff:br-est-10 | Estimate, Brazil, 10 years: 5,713.99 x 6,597.95 / 6,101.87, the next class of a soldier in Paraná (polioff:br-es acabpay:br-pr occth:br-13) | 6178.54 | BRL a month | BR-ES-26 | 2026-12-23 |
+| polioff:id-est-5 | Estimate, Indonesia, 5 years: Brigadir Satu with 4 years assumed (acaapay:id-pol) | 2493200 | IDR a month | ID-PP7 | 2026-12-23 |
+| polioff:id-est-10 | Estimate, Indonesia, 10 years: Brigadir with 10 years assumed (acaapay:id-pol) | 2822200 | IDR a month | ID-PP7 | 2026-12-23 |
+| polioff:sa-est-0 | Estimate, Saudi Arabia, 0 years: grade 4 of the general scale assumed, step 1 (scipay:sa-g4) | 4530 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| polioff:sa-est-2-3 | Estimate, Saudi Arabia, 2--3 years: grade 4 of the general scale assumed, step 3 to 4 (scipay:sa-g4) | 4990; 5220 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| polioff:sa-est-5 | Estimate, Saudi Arabia, 5 years: grade 4 of the general scale assumed, step 6 (scipay:sa-g4) | 5680 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| polioff:sa-est-10 | Estimate, Saudi Arabia, 10 years: grade 4 of the general scale assumed, step 11 (scipay:sa-g4) | 6830 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| polioff:us-est-0 | Estimate, United States, 0 years: 10th percentile of all police and detectives (bls:police-and-detectives) | 48160 | USD a year | BLS-POLICE-AND-DETECTIVES | 2026-12-23 |
+| polioff:us-est-2-3 | Estimate, United States, 2--3 years: 48,160 + (76,210 - 48,160) / 4 (bls:police-and-detectives bls:police-types) | 55173 | USD a year | BLS-POLICE-AND-DETECTIVES | 2026-12-23 |
+| polioff:us-est-5 | Estimate, United States, 5 years: 48,160 + (76,210 - 48,160) / 2 (bls:police-and-detectives bls:police-types) | 62185 | USD a year | BLS-POLICE-AND-DETECTIVES | 2026-12-23 |
+| polioff:us-est-10 | Estimate, United States, 10 years: median of patrol officers (bls:police-and-detectives bls:police-types) | 76210 | USD a year | BLS-POLICE-AND-DETECTIVES | 2026-12-23 |

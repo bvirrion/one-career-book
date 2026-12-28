@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# src.sh pros ncs onet : compact text of a Prospects page, an NCS page and the O*NET lists
+cd /tmp/claude-1000/s/970553487341/scratchpad/book13a/dl
+[ "$1" != - ] && { echo "=== PROSPECTS $1"; grep -v '^\s*$' $1/page.txt | cut -c1-250 | sed -n '/^ *Responsibilities\|^What does an\? /,/Written by/p' | awk '/^ *(Skills|Key skills)/{s=1} /^ *(Work experience|Employers|Who employs|.*work experience$)/{s=0} !s' | grep -E ".{38}" | grep -v -i "related case\|^Find out more\|Written by\|RSS\|on social\|intended as a guide\|^Search \|look for job" ; }
+[ "$2" != - ] && { echo "=== NCS $2"; grep -v '^\s*$' $2/page.txt | cut -c1-170 | sed -n '/Average salary/,/Current opportunities/p' | awk '/Skills and knowledge/{s=1} /Day-to-day/{s=0} !s' | grep -v -i "guide to\|search for\|equivalent entry\|student finance\|More Information\|university courses and\|View transcript\|How to become\|What it takes\|Entry requirements\|What you.ll do\|Discover the day\|You.ll usually need\|Find out what\|Explore the different\|professional and industry\|You can find out more\|Look at prog\|Current opp\|Average sal\|^ *to *$" ; }
+[ "$3" != - ] && { echo "=== ONET $3"; python3 -I ../scripts/on.py $3/page.txt 60 2>/dev/null | grep "^T\|^C" | grep -v "Related occ\|displayed\|multiple tasks\|Work Context$" | cut -c1-170 | awk '/^T/{t++; if(t>20)next} {print}' ; }

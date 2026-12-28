@@ -6,24 +6,18 @@ Ids of other ledgers (dev:, act:, itba:, erp:, stcomp:, fx:, ppp:) are cited dir
 
 | key | source | URL |
 |---|---|---|
-| SAL-ITPM | Salary.com, IT Project Manager, salary listing, United States (``as of December 1, 2026''; average, percentiles, averages by years of experience, levels I--V) | https://www.salary.com/research/salary/listing/it-project-manager-salary |
 | MP-FR-TECH | Michael Page France, Étude de rémunérations 2026, Technologies grids (fixed gross, Paris region, bands 0--2, 2--5, 5--10, 10--15+ years) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal, 7th edition (survey; gross annual salaries, full-time employees) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | NCS-ITPM | National Careers Service (England), IT project manager job profile | https://nationalcareers.service.gov.uk/job-profiles/it-project-manager |
 | BLS-OOH-PMS | US Bureau of Labor Statistics, Occupational Outlook Handbook, Project Management Specialists | https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm |
 | ONET-ITPM | O*NET OnLine, Information Technology Project Managers 15-1299.09 (updated 6 October 2026) | https://www.onetonline.org/link/summary/15-1299.09 |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| itpm:us-g-0 | Average salary, IT project managers, US, less than 1 year | 82391 | USD a year | SAL-ITPM | 2026-12-12 |
-| itpm:us-g-1 | Same, 1--2 years | 98386 | USD a year | SAL-ITPM | 2026-12-12 |
-| itpm:us-g-2 | Same, 2--4 years | 120139 | USD a year | SAL-ITPM | 2026-12-12 |
-| itpm:us-g-5 | Same, 5--8 years | 139901 | USD a year | SAL-ITPM | 2026-12-12 |
-| itpm:us-g-10 | Same, more than 8 years | 155623 | USD a year | SAL-ITPM | 2026-12-12 |
-| itpm:us-g-all | Average base salary, IT project managers, US, December 2026 (25th--75th percentile 89,619--106,876); levels: I 82,805, II 98,880, III 120,743, IV 140,604, V 156,405; IT project management and delivery manager 150,682 | 98967 | USD a year | SAL-ITPM | 2026-12-12 |
 | itpm:fr-g-0 | Chef de projet applicatif (application project manager), Paris region, fixed gross, 0--2 years (2026) | 45000--50000 | EUR a year | MP-FR-TECH | 2026-12-12 |
 | itpm:fr-g-2 | Same, 2--5 years | 50000--65000 | EUR a year | MP-FR-TECH | 2026-12-12 |
 | itpm:fr-g-5 | Same, 5--10 years | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-12 |
@@ -56,11 +50,6 @@ Ids of other ledgers (dev:, act:, itba:, erp:, stcomp:, fx:, ppp:) are cited dir
 | itpm:nl-est-2-3 | Estimate (E): dev:nl-g-2 (3650--5000 a month) $\times$ (itpm:fr-g-2 mid 57.5 / act:fr-g-dev mid 53.5 = 1.0748), rounded to three significant figures | 3920--5370 | EUR a month | MP-FR-TECH | 2026-12-12 |
 | itpm:nl-est-5 | Estimate (E): dev:nl-g-5 (4550--6200 a month) $\times$ (itpm:fr-g-5 mid 67.5 / act:fr-g-dev mid 67.5 = 1.0000), rounded to three significant figures | 4550--6200 | EUR a month | MP-FR-TECH | 2026-12-12 |
 | itpm:nl-est-10 | Estimate (E): dev:nl-g-10 (5600--6400 a month) $\times$ (itpm:fr-g-10 mid 82.5 / act:fr-g-dev mid 80 = 1.0312), rounded to three significant figures | 5780--6600 | EUR a month | MP-FR-TECH | 2026-12-12 |
-| itpm:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 a month) $\times$ (itpm:fr-g-0 mid 47.5 / act:fr-g-dev mid 46 = 1.0326), rounded to three significant figures | 4540--4540 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itpm:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 a month) $\times$ (itpm:fr-g-2 mid 57.5 / act:fr-g-dev mid 53.5 = 1.0748), rounded to three significant figures | 7520--7520 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itpm:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 a month) $\times$ (itpm:fr-g-5 mid 67.5 / act:fr-g-dev mid 67.5 = 1.0000), rounded to three significant figures | 9500--9500 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itpm:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 a month) $\times$ (itpm:fr-g-10 mid 82.5 / act:fr-g-dev mid 80 = 1.0312), rounded to three significant figures | 12400--12400 | BRL a month | MP-FR-TECH | 2026-12-12 |
-| itpm:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (itpm:fr-g-0 mid 47.5 / act:fr-g-dev mid 46 = 1.0326), rounded to three significant figures | 392000--863000 | INR a year | MP-FR-TECH | 2026-12-12 |
 | itpm:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (itpm:fr-g-2 mid 57.5 / act:fr-g-dev mid 53.5 = 1.0748), rounded to three significant figures | 537000--1180000 | INR a year | MP-FR-TECH | 2026-12-12 |
 | itpm:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (itpm:fr-g-5 mid 67.5 / act:fr-g-dev mid 67.5 = 1.0000), rounded to three significant figures | 1000000--2000000 | INR a year | MP-FR-TECH | 2026-12-12 |
 | itpm:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (itpm:fr-g-10 mid 82.5 / act:fr-g-dev mid 80 = 1.0312), rounded to three significant figures | 2680000--3610000 | INR a year | MP-FR-TECH | 2026-12-12 |
@@ -71,5 +60,14 @@ Ids of other ledgers (dev:, act:, itba:, erp:, stcomp:, fx:, ppp:) are cited dir
 | itpm:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (itpm:fr-g-0 mid 47.5 / act:fr-g-dev mid 46 = 1.0326), rounded to three significant figures | 12400--18600 | SAR a month | MP-FR-TECH | 2026-12-12 |
 | itpm:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (itpm:fr-g-2 mid 57.5 / act:fr-g-dev mid 53.5 = 1.0748), rounded to three significant figures | 12900--19300 | SAR a month | MP-FR-TECH | 2026-12-12 |
 | itpm:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (itpm:fr-g-5 mid 67.5 / act:fr-g-dev mid 67.5 = 1.0000), rounded to three significant figures | 18000--28000 | SAR a month | MP-FR-TECH | 2026-12-12 |
-| itpm:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (itpm:fr-g-10 mid 82.5 / act:fr-g-dev mid 80 = 1.0312), rounded to three significant figures | 24600--38400 | SAR a month | MP-FR-TECH | 2026-12-12 |
 | itpm:es-est-0 | Estimate (E): dev:es-r-0 (20000--30000 a year) $\times$ (itpm:es-g-1 mid 47.5 / dev:es-g-2 mid 32.5 = 1.4615), rounded to three significant figures | 29200--43800 | EUR a year | ES-MP-2026 | 2026-12-12 |
+| itpm:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of project management specialists (uscomp:pm) | 61580 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itpm:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of project management specialists (uscomp:pm) | 78440 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itpm:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of project management specialists (uscomp:pm) | 102320 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itpm:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of project management specialists (uscomp:pm) | 133100 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| itpm:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) $\times$ (itpm:fr-g-0 mid 47.5 / act:fr-g-dev mid 46 = 1.0326), rounded to three significant figures | 3620--5830 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itpm:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) $\times$ (itpm:fr-g-2 mid 57.5 / act:fr-g-dev mid 53.5 = 1.0748), rounded to three significant figures | 6070--15200 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itpm:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) $\times$ (itpm:fr-g-5 mid 67.5 / act:fr-g-dev mid 67.5 = 1.0000), rounded to three significant figures; under the 2--3-year figure, which is printed for both points (itpm:br-est-2-3) | 6070--15200 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itpm:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) $\times$ (itpm:fr-g-10 mid 82.5 / act:fr-g-dev mid 80 = 1.0312), rounded to three significant figures | 14600--20000 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| itpm:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (itpm:fr-g-0 mid 47.5 / act:fr-g-dev mid 46 = 1.0326), rounded to three significant figures | 405000--890000 | INR a year | MP-FR-TECH | 2026-12-27 |
+| itpm:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (itpm:fr-g-10 mid 82.5 / act:fr-g-dev mid 80 = 1.0312), rounded to three significant figures | 23500--36500 | SAR a month | MP-FR-TECH | 2026-12-27 |

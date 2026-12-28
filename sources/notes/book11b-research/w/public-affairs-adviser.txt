@@ -1,0 +1,150 @@
+!title Public affairs adviser
+!cap An adviser explains a position paper to a local councillor.
+!job Follows laws and politics for a firm, an association or a region, and explains its interests to those who decide. §uk-task,es-task
+!route Degree, often in politics or law, then work in politics, an association or a consultancy: four to seven years. §es-deg,uk-route
+!lic None. Lobbyists enter their names or their organisation in a public register in the United States and the European Union. §us-law,eu-reg
+!pay From {{id0r}} a year (Indonesia) to {{us0}} (United States) at the start; ten years on, from {{id10r}} (Indonesia) to {{uk10r}} (United Kingdom). §bizapay:id-kk-pr,bizapay:us-273031,uk-pay
+!hours Around 45 a week in British consultancies; calmer when parliament is in recess. §uk-cond
+!status Employee of a company, association, public body or consultancy; self-employed after some years. §es-who,uk-cond
+
+# The job
+A public affairs adviser is the link between an organisation and politics. The adviser tells the organisation what governments and parliaments are planning, and tells them what the organisation needs and why. §uk-task,nl-vac
+
+**Monitoring.** The first task is to know what is coming. British advisers follow debates, inquiries, reports, regulations and laws, as well as parties and think tanks. In Spain professionals name this as one of their three main tasks, with direct contact and strategic advice. §uk-task,es-task
+
+**Judging the effect.** Of a long bill perhaps two articles touch the organisation. The adviser finds them, estimates their effect with colleagues and proposes what to do. The province of Gelderland asks its adviser in Brussels to translate European proposals into consequences for the province. §uk-task,nl-vac
+
+**Position papers.** Governments ask for opinions before they decide. Advisers draft the answers to such consultations, statements for inquiries, briefings and letters. The text says who is speaking, which rule is meant, what it would cost or change, and which wording would be better. §uk-task,nl-vac
+
+**Meetings.** The Spanish profession works mainly face to face: meetings are the most used instrument, followed by events and written communication. Campaigns in public play a small part. Advisers prepare a director for a meeting with a member of parliament and take notes on what was promised. §es-task,us-task
+
+**Alliances.** Several organisations with the same interest often speak together. The Dutch provinces share a house in Brussels and prepare common positions in working groups. Trade associations do this for the companies of a sector. §nl-vac,uk-emp
+
+**Rules.** In the United States a person who spends at least 20 \% of the time for a client on lobbying, with more than one contact, has to be registered. The organisation reports every quarter. The European Union keeps a public register with a code of conduct, and anyone can file a complaint. §us-law,eu-reg
+
+**For whom.** In Spain 64 \% work for one organisation, such as a company or an association, and 36 \% for agencies and consultancies with several clients. Health, energy, finance and food are the largest fields. §es-who
+
+**Under other names.** Lobbyist is the everyday word. Job notices speak of public affairs, government relations, institutional relations or legislative affairs. In France the statistics count these people with communication, in Brazil the name is \loc{relações institucionais e governamentais}. §es-who,us-task,bizapay:fr-375b,br-who
+
+@people
+
+# A working day
+**8.30.** The adviser reads the order of business of the parliament, two newspapers and the alerts on new documents. Three lines go to the board: a consultation on packaging has opened and will close in six weeks. §uk-task
+
+**9.30.** Call with the technical department. The adviser asks which machines the new rule would affect, how many sites have them and what a change would cost. §uk-task,nl-vac
+
+**11.00.** Hearing in a committee. The adviser sits in the public seats and notes which members ask about costs and which about waste. §uk-task,nl-vac
+
+**13.00.** Lunch meeting of a trade association with an official of the ministry. The questions were agreed beforehand; the official explains the timetable. §es-task,uk-emp
+
+**14.30.** Writing the position paper. The first page holds the request and three figures, the annex the calculation and the sources. A lawyer checks the proposed wording. §uk-task,nl-vac
+
+**16.30.** Preparation of a visit: a member of parliament will see the factory on Friday. The adviser writes a page with the route, the names of the functions present and the two points to raise. §us-task,nl-vac
+
+**18.00.** Reception of a think tank, with short talks to people from other organisations. Afterwards the contacts of the day are entered in the file for the register. §es-task,us-law
+
+# Routes in
+Almost everyone in the profession has a degree, and nobody needs a particular one. In Spain 99 \% hold a university degree. Political science and law are the most frequent subjects, with about a quarter each. §es-deg
+
+**From politics.** Work for a member of parliament, a party or a campaign gives the knowledge of procedures that employers want. British guides also name student politics, internships and placements in the European institutions. One American notice counts six years of experience and asks for work in Congress. §uk-route,us-task
+
+**From the administration or a company.** Of the Spanish professionals who came from other work, many had been in business management, public administration or politics. In Brazil 36 \% had never worked in the public service. §es-deg,br-who
+
+**Graduate programmes.** Large British consultancies run graduate programmes of three months to a year; competition for places is strong. Newcomers do research and monitoring first and join meetings with clients beside older colleagues. §uk-route,uk-up
+
+**Further training.** About half of the Spanish professionals have had training in public affairs or lobbying. In Brazil 90 \% hold a postgraduate degree and 73 \% speak another language fluently. §es-deg,br-who
+
+@flow The usual ways in. §es-deg,uk-route,us-task
+a 0 0 Upper secondary
+b 1 0 Degree, often\\ politics or law
+c 2 1.2 Post in politics or\\ the administration
+d 2 -1.2 Internship in a\\ consultancy
+e 3 0 Public affairs\\ adviser
+a>b
+b>c
+b>d
+c>e
+d>e
+
+@routes
+France | \loc{licence} and master's, often political science | 5 years | public platform or application to an institute | scideg:fr-lic,quant:fr-master,lawbsch:fr-nan
+Netherlands | university bachelor and master's | 4 to 5 years | \loc{vwo} diploma | quant:nl-master,lawbsch:nl-lei
+Spain | \loc{grado}, often politics or law, and a master's | 5 years | mark out of 14 | scideg:es-ba,es-deg,lawasch:es-ucm
+Portugal | \loc{licenciatura}, often a master's | 3 to 5 years | national access contest | dev:pt-lic,humbsch:pt-ul-ciencia-politica
+Brazil | degree in law, communication or international relations, then a specialisation | 4 years or more | national exam | br-who,scideg:br-enem
+India | bachelor, often a master's | 3 to 5 years | class 12, entrance tests | scideg:in-12,poliana:in-qual
+Indonesia | \loc{sarjana} in politics, law or communication | 4 years | school record, national test or own test | dev:id-s1,lawbsch:id-pol
+Saudi Arabia | bachelor | 4 years | school marks and two national tests | dev:sa-bach,scideg:sa-ksu
+United States | bachelor in politics, policy or economics | 4 years | application with college marks | us-task,dev:us-bach-years
+United Kingdom | degree in any subject | 3 years | A-levels; internships count | uk-route,lawbsch:uk-lse-pol
+
+**Moving between countries.** The knowledge of one parliament does not travel, but Brussels is a second labour market for all Europeans. Regions, companies and associations of the member states keep offices there, and almost 13,000 organisations are in the European register. The province of Gelderland asks its adviser in Brussels to spend at least one day a week in Arnhem. §es-reg,nl-vac
+
+# How selective it is, and where to study
+**Competition for the first post.** British guides call it fierce. An internship with a member of parliament, a consultancy, a party or a think tank is the usual advantage. In Spain 23 \% of the profession have one to three years of experience, 5 \% less than one. §uk-route,es-exp
+
+**Political science.** Paris Nanterre has 130 places and received 6,407 applications for 2026. In Lisbon the last student admitted to the 44 places had 159.5 of 200 points. The London School of Economics usually asks for AAA. §lawbsch:fr-nan,humbsch:pt-ul-ciencia-politica,lawbsch:uk-lse-pol
+
+**Law.** The Complutense in Madrid admitted students with 8.154 of 14 points or more in 2026. §lawasch:es-ucm
+
+**How the profession looks.** In the Spanish survey 53 \% had between 4 and 15 years of experience and 19 \% more than 15. The skills named most often were strategic thinking, analysis and knowledge of the political system. §es-exp,es-task
+
+@schools
+France | Université Paris Nanterre, political science | 130 places, 6,407 applications (2026) | lawbsch:fr-nan
+Netherlands | Universiteit Leiden in The Hague, public administration | open with any \loc{vwo} profile, after a matching procedure | lawbsch:nl-lei
+Spain | Universidad Autónoma de Madrid, political science and public administration | cut-off mark 8.886 of 14 | humbsch:es-mad2
+Portugal | Universidade de Lisboa, political science | 44 places, last mark 159.5 of 200 | humbsch:pt-ul-ciencia-politica
+Brazil | Fundação Getulio Vargas, São Paulo, business administration | four years, own selection | bizbsch:br-fgv
+India | National Law School of India University, Bengaluru | entry through the common law test | lawasch:in-nls
+Indonesia | Universitas Indonesia, political science | 28 of 1,073 in its own test (2026) | lawbsch:id-pol
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | London School of Economics, politics | 319 applications, intake 37, AAA | lawbsch:uk-lse-pol
+
+# Pay by experience
+@measure Pay before tax. The Netherlands, the first three Brazilian figures and the United States are statistics on public relations, the nearest group. France comes from a recruiter, Spain from a survey of 331 professionals, Saudi Arabia from the pay of marketing managers. {{E}} are estimates.
+
+@chart Pay of a public affairs adviser at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**France.** In associations and professional bodies public affairs pays \eur{40000} to \eur{45000} a year with less than three years of experience, \eur{47000} to \eur{55000} with three to five years and \eur{60000} to \eur{90000} with five to ten. §lawbpay:fr-mpa
+
+**Spain.** The pay differs widely: 18 \% earn up to \eur{30000}, 27 \% more than \eur{80000}. The authors of the survey calculate an average of \eur{41220} for people under 35 and \eur{67320} from 35 to 54. §es-pay
+
+**United Kingdom.** Consultancies pay graduates \gbp{25000} to \gbp{30000}. Account managers have \gbp{35000} to \gbp{55000}, managing directors from \gbp{60000} to more than \gbp{100000}. §uk-pay
+
+**Netherlands.** Advisers in marketing and public relations have a median of 33 euros an hour. The province of Gelderland offered \eur{5246} to \eur{7414} a month for its adviser in Brussels. §bizapay:nl-311,nl-vac
+
+**United States.** Public relations specialists have a median of \usd{74750} a year; the highest tenth earns \usd{135150} or more. §bizapay:us-273031
+
+**Brazil.** In a survey of the profession 29 \% had an income between \brl{10000} and \brl{20000} a month and 18 \% more than \brl{40000}. New contracts in public relations have a median of \brl{4021}. §br-pay,bizapay:br-cg-rp
+
+**Saudi Arabia.** No open figure for public affairs was found. Marketing managers with three to seven years of experience earn \sar{12000} to \sar{28000} a month in a guide of 2025, with a median of \sar{18000}. §bizapay:sa-zen-mm
+
+**Portugal, India, Indonesia.** The Portuguese and Indonesian figures come from guides for agencies and public relations. For India contracts for policy work are used, as no pay for public affairs was found. §bizapay:pt-ad-hoc,bizapay:id-kk-pr,poliana:in-yp
+
+# Working conditions
+- Hours: Around 45 a week are common in Britain, with firm deadlines. The recess of parliament is calmer, except for the party conferences in September and October. §uk-cond
+- Place: The office, parliament, ministries and clients. In Britain most consultancies are in London, in Brazil 42 \% of the profession works in Brasília. §uk-cond,br-who
+- Travel: Visits to clients, factories and events; the adviser of Gelderland travels between Brussels and Arnhem every week. §uk-cond,nl-vac
+- Openness: Contacts have to be recorded where a register exists. In Spain the national register is voluntary. §us-law,es-reg
+- Reputation: Spanish professionals see the public image of the sector and more transparency as their main challenges. §es-img
+- Benefits: Flexible work is the benefit Brazilian professionals value most. §br-ben
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §uk-up
+Account executive | Account manager | Account director | Associate director
+Company or\\association | Political adviser | Communication | Own consultancy
+
+**In a consultancy.** The usual path goes from account executive to account manager, who leads a small team for a group of clients. Account directors and associate directors give strategic advice and bring in new business. §uk-up
+
+**To an organisation.** Many advisers leave a consultancy for a company, a charity or an association. British guides call this direction easier than the opposite one. The team is smaller there, the knowledge of the sector deeper. §uk-up
+
+**Into politics and back.** Some take a post with a party or as an adviser to a politician for a few years. Others found a consultancy of their own. §uk-up,uk-cond
+
+# Related careers
+- > \cref{ch:parliamentary-assistant} :: works for a member of parliament or a group.
+- > \cref{ch:political-adviser} :: serves a minister, a mayor or a party.
+- > \cref{ch:policy-analyst} :: prepares public decisions inside the government.
+- > \cref{ch:compliance-officer} :: checks that a company obeys the rules in force.
+- > Public relations officer (Book 10) :: speaks to the press and the public.
+- > \cref{ch:regulatory-affairs-lawyer} :: advises on the rules of one sector.

@@ -1,0 +1,207 @@
+% Profile: inventory controller (Book 10B, written 2026-12-23). Facts: sources/ledger/inventory-controller.md and the shared rows named there.
+% Codes (not printed): ISCO-08 4321; ROME N1303, UK SOC 4133, US SOC 43-5061/43-5071.
+\chapter{Inventory controller}\label{ch:inventory-controller}
+\omimg{book10/ai/inventory-controller-shelf.jpg}{0.82\linewidth}{An inventory controller counts boxes on a shelf and compares them with the record.}
+
+\begin{ataglance}
+\glance{The job}{Makes sure that the stock on the shelves and the stock in the system are the same.}% ledger: invecon:nl-rs, invecon:nl-yc
+\glance{Route in}{School or vocational course in logistics; often from a job in the warehouse.}% ledger: invecon:fr-in, invecon:uk-in, invecon:nl-yc-in
+\glance{Licence}{None; a certificate where a forklift truck is driven.}% ledger: invecon:uk-in, invecon:nl-rs
+\glance{Pay}{From about \usd{3772} a year (Brazil) to about \usd{40080} (the US) at the start; after ten years from about \usd{5098} (Indonesia) to about \usd{75000} (the US).}% ledger: invecon:br-est-0, bizbpay:br-em-est, bizbpay:place-em, invecon:us-est-0, bizbpay:us-onw-ppc, bizbpay:place, invecon:id-est-10, bizbpay:id-kk-wh, minw:id-ump, invecon:us-est-10
+\glance{Hours}{About 40 a week; in shifts in many warehouses.}% ledger: invecon:nl-yc-size, invecon:us-ctx, invecon:nl-ha
+\glance{Status}{Employee of a factory, wholesaler, shop chain, logistics firm or hospital.}% ledger: invecon:nl-yc-size, invecon:fr-cond
+\end{ataglance}
+
+\section{The job}
+An inventory controller keeps the records of a firm's stock correct. The controller counts goods, compares the result with the computer, finds the reason for each difference and says when something has to be ordered. % ledger: invecon:nl-rs, invecon:nl-yc, invecon:uk-tasks
+
+\begin{itemize}[nosep]
+\item \textbf{Counting:} checks a part of the shelves regularly. % ledger: invecon:nl-rs, invecon:uk-tasks
+\item \textbf{Differences:} looks for missing goods and wrong entries. % ledger: invecon:nl-rs
+\item \textbf{Levels:} warns or orders when stock becomes low. % ledger: invecon:nl-yc, invecon:uk-tasks
+\item \textbf{Deliveries:} compares what has arrived with the order. % ledger: invecon:nl-yc, invecon:uk-tasks
+\item \textbf{Dates:} takes out goods that are too old to use. % ledger: invecon:uk-tasks
+\item \textbf{Reports:} shows the state of the stock in figures. % ledger: invecon:nl-rs, invecon:us-title
+\end{itemize}
+
+\paragraph{Counting a little all the time.} A large warehouse is not counted as a whole each time. The controller picks out articles that are almost gone and articles whose number in the system looks doubtful. All the others are followed in the computer, where each arrival and each sale changes the figure. % ledger: invecon:nl-yc
+
+\paragraph{Looking for the difference.} When the count and the system disagree, the goods may stand in the wrong place, may have been counted wrongly, or may never have arrived. The controller goes through deliveries, orders and earlier counts until the cause is found, and then corrects the record. % ledger: invecon:nl-rs, invecon:us-inv
+
+\paragraph{Not too much, not too little.} If an article is missing, the firm loses a sale or a production line waits. If there is too much of it, storage costs money and goods grow old. For each article the controller knows a lowest and a highest quantity, and orders more or informs the buyer in time. % ledger: invecon:fr-job, invecon:nl-yc, invecon:uk-don
+
+\paragraph{Some goods matter more than others.} Controllers sort goods by importance. The result shows where each product should stand in the warehouse. What leaves every day gets a place that is easy to reach. % ledger: invecon:nl-rs
+
+\paragraph{In a hospital.} Hospitals employ inventory controllers for medicines and medical supplies. The controller visits the wards by a fixed schedule, counts what is there and fills the shelves. Some products used in operating theatres are tracked to the patient who received them. % ledger: invecon:uk-ward, invecon:uk-cor
+
+\paragraph{In a pharmacy store.} Where a hospital prepares sterile medicines, a controller looks after the store. The purchase must fit the need, so that little is wasted and nothing is missing. When a supplier cannot deliver, the controller reports it and helps to find another product. % ledger: invecon:uk-leeds
+
+\paragraph{In a garage or a factory.} In a car firm the controller hands parts to the mechanics from a counter and checks new deliveries and their invoices. In American factories inventory control specialists see to it that the material for each production order is there. % ledger: invecon:nl-ha, invecon:us-title
+
+\paragraph{Making the process better.} A mistake that comes back every week has a cause in the way of working. The controller reports it with figures and proposes a change, for example another layout of the shelves. Hospitals in England are bringing in new systems with scanners, and their inventory staff help the wards to get used to them. % ledger: invecon:nl-rs, invecon:nl-yc, invecon:uk-cor, invecon:uk-dor
+
+\paragraph{Neighbouring jobs.} The warehouse operative moves and packs the goods. The warehouse manager (\cref{ch:warehouse-manager}) is responsible for the building, the staff and the work of the day. The demand planner (\cref{ch:demand-planner}) calculates what customers will want in the coming months, while the inventory controller answers for what is there today. % ledger: invecon:nl-yc-size, wareh:uk-tasks, demapla:nl-yc
+
+\input{parts/book10/people/inventory-controller} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+The day is divided between the shelves and the desk. % ledger: invecon:nl-rs, invecon:nl-yc
+
+\paragraph{7.30.} The system prints the articles that fell below their lowest level in the night. The controller checks two of them on the shelf before ordering. % ledger: invecon:nl-yc, invecon:uk-tasks
+
+\paragraph{8.30.} With a scanner in hand the controller counts one row of shelves. One place that should be full is empty, and the boxes turn up two metres further on. % ledger: invecon:nl-rs
+
+\paragraph{10.30.} A lorry brings 30 boxes, but the paper says 32. The controller notes the difference, takes a picture of a damaged box and informs the supplier. % ledger: invecon:us-inv, invecon:uk-tasks
+
+\paragraph{13.00.} A customer says that an article was missing from the parcel. The controller compares the order with the count of the day before and gives the answer to customer service. % ledger: invecon:nl-rs
+
+\paragraph{14.30.} A few packs will reach their last date next month. They are moved to the front so that they leave first. % ledger: invecon:uk-tasks, invecon:uk-leeds
+
+\paragraph{16.00.} At the end of the day the controller enters the corrections and writes down their causes. Three mistakes came from the same place, so the team leader hears about it. % ledger: invecon:nl-rs, invecon:us-title
+
+\section{Routes in}
+A vocational course in logistics is the usual base, and some employers train people without one. Many controllers have first worked in the warehouse or in a shop. Posts with responsibility for purchasing or staff sometimes ask for a higher vocational degree. % ledger: invecon:nl-yc-in, invecon:fr-in, invecon:uk-in
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.60cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (n00) at (0.00,0) {Vocational course\\ in logistics};
+\node[box] (n01) at (0.00,-1.8) {Work in a\\ warehouse or shop};
+\node[box] (n10) at (5.25,0) {Stock\\ clerk};
+\node[box] (n11) at (5.25,-1.8) {Training on the\\ stock system};
+\node[box] (n20) at (10.50,-0.9) {Inventory\\ controller};
+\draw[->, omCard] (n00) -- (n10);
+\draw[->, omCard] (n01) -- (n11);
+\draw[->, omCard] (n10) -| (n20);
+\draw[->, omCard] (n11) -| (n20);
+\end{tikzpicture}% ledger: invecon:nl-yc-in, invecon:uk-in
+\par\smallskip{\small From a course or from the warehouse.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Entry condition or rule \\
+\midrule
+France & \loc{Bac pro} in logistics, or \loc{BTS} two years after it & 3--5 & school record \\% ledger: invecon:fr-in, bizbsch:fr-gtl-che
+Netherlands & \loc{Logistiek supervisor}, mbo level 4 & 3--4 & -- \\% ledger: bizbrt:nl-km-sup, invecon:nl-yc-in, scideg:nl-ba
+Spain & \loc{Técnico Superior en Transporte y Logística} & 2 & \loc{Bachillerato} or a vocational course \\% ledger: offiman:es-af, bizbsch:es-ts-tl
+Portugal & logistics technician, course for adults & 1--2 & after the 9th class \\% ledger: bizbrt:pt-tl
+Brazil & \loc{Técnico em Logística} (technical course) & 1--1.5 & -- \\% ledger: bizbrt:br-tec-log
+India & degree and diploma in materials management, or engineering diploma & 3--4 & -- \\% ledger: invecon:in-csl
+Indonesia & senior secondary school; training in the firm & 3 & -- \\% ledger: bizbpay:id-kk-wh
+Saudi Arabia & bachelor in operations and supply chain & 3--4 & -- \\% ledger: operman:sa-kfupm, dev:sa-bach
+United States & high school; training at work & 4 & no fixed rule \\% ledger: invecon:us-title
+United Kingdom & apprenticeship at level 2, or training at work & 1--2 & some employers ask for GCSEs in mathematics and English \\% ledger: invecon:uk-in
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Counting, checking deliveries and keeping a stock system are the same tasks in all the countries looked at here. The language of the country is needed for labels, papers and contact with drivers and colleagues. % ledger: invecon:nl-rs, invecon:uk-tasks
+
+\section{How selective it is, and where to study}
+Training at work and short vocational courses are the usual ways in. Two-year higher courses in logistics have more applicants than places. % ledger: invecon:fr-in, invecon:uk-in, bizbsch:fr-gtl-che
+
+\paragraph{France.} The \loc{BTS} in transport and logistics takes two years. How hard it is to enter depends on the town: the chapters on freight forwarders and transport planners give the figures of three schools (\cref{ch:freight-forwarder}, \cref{ch:transport-planner}). % ledger: bizbsch:fr-gtl-che, bizbsch:fr-gtl-mar, bizbsch:fr-gtl-can
+
+\paragraph{Netherlands.} The course for logistics supervisors at level 4 covers stock, plans for incoming and outgoing goods and the administration. % ledger: bizbrt:nl-km-sup
+
+\paragraph{Portugal.} Adults can become logistics technicians in 1,920 hours, 210 of them in a firm. The course covers stock, the flow of goods and information, quality and safety. % ledger: bizbrt:pt-tl
+
+\paragraph{India.} A state shipyard looked for a store keeper at the end of 2025. It asked for a degree with a diploma in materials management or for an engineering diploma, and for four years in storekeeping. The highest age was 35, and a written test decided. % ledger: invecon:in-csl
+
+\paragraph{Spain.} The course for higher technicians in transport and logistics has 2,000 hours and leads to jobs such as logistics operator. % ledger: bizbsch:es-ts-tl
+
+\paragraph{Brazil.} A technical course in logistics of 800 hours covers purchasing, receipt, storage and dispatch. The technologist degree in the same field has 1,600 hours and adds customers, suppliers and the management of processes. % ledger: bizbrt:br-tec-log, bizbrt:br-cst-log
+
+\paragraph{United Kingdom.} There are no fixed entry requirements. Employers teach the use of their stock system when people start. Apprenticeships at level 2 exist in warehouses and in shops, and people also come from a supermarket, a parts department or a depot by training and promotion. % ledger: invecon:uk-in
+
+\Needspace*{0.25\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+The figures are the pay of \textbf{employees}, without extra pay for shifts, counted from the first post in stock control. The Dutch ones are the least pay of the keeper of a technical storeroom in the agreement of the dairy industry. France and Spain have official medians by age for wider groups: technicians in logistics and planning, and office staff (Spain in 2022). A Brazilian job board gives the job at three levels. The first Indian figure is the pay of a store keeper in a state shipyard, a post that asks for \textbf{four years} of work in a store.
+
+\textbf{Estimates.} 24 cells (\textsf{E}). The British ones are points of the national wages of stock control clerks, the American ones those of clerks for production and planning: from the bottom of the spread to the median at 5 years and the highest quarter at 10. The Portuguese ones run from the least to the most of a guide. The later Indian ones add 3\,\% a year, and the first Brazilian one is raised to the minimum wage of 2026. The Indonesian and Saudi rows are those of staff in logistics. The Indonesian figures up to 5 years are raised to the legal minimum in Jakarta. A row that belongs to a neighbouring job counts as an estimate too.
+% ledger: bizbpay:fr-477a, bizapay:place-insee, bizbpay:nl-dairy-iv, bizbpay:es-adm-age, bizbpay:es-age-place, bizbpay:pt-ad-sto, bizbpay:place-pt, bizbpay:br-em-est, bizbpay:place-em, invecon:in-csl, invecon:in-csl-pay, indpay:in-bhel, bizbpay:id-kk-wh, minw:id-ump, bizbpay:sa-zen-lc, bizbpay:place-sa, bizbpay:us-onw-ppc, bizbpay:place, bizbpay:uk-ashe-4133, minw:uk-nlw
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/inventory-controller_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{inventory-controller}{Pay of inventory controllers at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Netherlands.} A logistics firm offered \eur{2500} to \eur{3300} a month in 2026 and a car firm \eur{2600} to \eur{3000}. Pay starts near the minimum wage for people without experience. % ledger: invecon:nl-rs, invecon:nl-ha
+
+\paragraph{United Kingdom.} Hospitals in England pay inventory controllers in band 3 or band 4 of the health service's scale. Band 4 runs from \gbp{28392} to \gbp{31157} a year, around the national median of the table. % ledger: bizbpay:uk-ashe-4133, invecon:uk-cor, invecon:uk-ward
+
+\paragraph{India.} The store keeper of the shipyard starts at \inr{23500} of basic pay. With a dearness allowance of 51.8\,\%, housing and other allowances this makes \inr{45623} a month in Mumbai. % ledger: invecon:in-csl-pay
+
+\paragraph{Brazil.} The median in the state of Santa Catarina is \brl{2303} a month, in Alagoas \brl{1607}. % ledger: invecon:br-next
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Hours.} 40 a week or more; 71\,\% of the American group work more. % ledger: invecon:us-ctx
+\item \textbf{Shifts.} Often in warehouses; daytime in hospitals and garages. % ledger: invecon:nl-yc-size, invecon:uk-cor, invecon:nl-ha
+\item \textbf{Place.} Between the desk and the shelves; noise and cold in some buildings. % ledger: invecon:fr-cond, invecon:nl-rs
+\item \textbf{Protection.} Safety shoes or glasses every day for 73\,\%. % ledger: invecon:us-ctx
+\item \textbf{Contacts.} Warehouse, purchasing, drivers, suppliers, customers. % ledger: invecon:nl-rs, invecon:fr-job
+\end{itemize}
+
+\paragraph{Exact work with interruptions.} 95\,\% of the American group call exactness extremely or very important. For 67\,\% there is a strict deadline every day. The work needs long periods of concentration, and at the same time quick answers when something urgent comes up. % ledger: invecon:us-res, invecon:uk-cor
+
+\paragraph{Standing, walking, lifting.} A part of the work is physical. Some controllers are on the floor every day and move goods with a reach truck or a forklift. In France goods are often moved with pallet trucks, and some warehouses are kept cold. In the American group 83\,\% still sit for more than half of their time. % ledger: invecon:nl-rs, invecon:fr-cond, invecon:us-res
+
+\paragraph{Hours in shifts.} Large warehouses work early, late and at night, and some at weekends. The French careers service names shifted hours and work on public holidays. A post in a hospital or a garage usually has daytime hours from Monday to Friday. % ledger: invecon:fr-cond, invecon:uk-cor, invecon:nl-ha, invecon:nl-yc-size
+
+\paragraph{Other people's mistakes.} Missing goods and wrong counts often lead back to the work of a colleague, a carrier or a supplier. The controller has to ask about them politely and still get an answer. 40\,\% of the American group meet conflicts at least once a week. % ledger: invecon:nl-rs, invecon:us-res
+
+\section{Where it leads}
+Controllers move up in the warehouse, or to purchasing and planning. % ledger: invecon:nl-yc-in, invecon:fr-in, invecon:br-next
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {Inventory\\ controller};
+\node[role] (m1) at (4,0) {Head of\\ stock};
+\node[role] (m2) at (8,0) {Warehouse\\ manager};
+\node[role] (m3) at (12,0) {Logistics\\ manager};
+\node[lat] (l0) at (0,-2.8) {Purchasing\\ officer};
+\node[lat] (l1) at (6,-2.8) {Production or\\ demand planner};
+\node[lat] (l2) at (12,-2.8) {Logistics\\ coordinator};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m0.south) -- (0,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (6,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l2.north);
+\end{tikzpicture}% ledger: invecon:nl-yc-in, invecon:fr-in, invecon:br-next, invecon:uk-in
+\par\smallskip{\small Usual steps (solid) and side moves (dashed).}
+\end{omfigure}
+
+\paragraph{Leading a team.} A stock supervisor divides the counts among several people and works closely with suppliers. In a hospital a team leader looks after the stock of the whole building. % ledger: invecon:uk-in, invecon:uk-don
+
+\paragraph{Warehouse.} The next step is often head of the warehouse, with responsibility for staff and for every process in the building. % ledger: invecon:nl-yc-in, invecon:fr-in
+
+\paragraph{Purchasing.} Controllers know the articles and the suppliers. Those who like to negotiate can become purchasing officers. % ledger: invecon:nl-yc-in, invecon:uk-in
+
+\paragraph{Analysis.} In Brazil the stock analyst is a step of its own. The guide puts the pay of experienced analysts at \brl{4800} to 6792 a month, about twice that of experienced controllers. % ledger: invecon:br-next, bizbpay:br-em-aes, bizbpay:br-em-est
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Warehouse manager} (\cref{ch:warehouse-manager}): runs the warehouse and its staff.
+\item \textbf{Demand planner} (\cref{ch:demand-planner}): forecasts what customers will order.
+\item \textbf{Purchasing officer} (\cref{ch:purchasing-officer}): chooses suppliers and orders goods.
+\item \textbf{Production planner} (\cref{ch:production-planner}): plans what the factory makes and when.
+\item \textbf{Logistics coordinator} (\cref{ch:logistics-coordinator}): arranges the transport of goods.
+\item \textbf{Warehouse operative}: receives, stores and packs goods (Book 2).
+\end{itemize}% ledger: invecon:nl-yc-in, invecon:br-next
+\label{ch:inventory-controller:end}

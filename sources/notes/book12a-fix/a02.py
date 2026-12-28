@@ -1,0 +1,57 @@
+from fx import *
+def ed(**k): pass
+# 6 vocational teacher
+S('vocational-teacher'); us('25-2032.00',note_='National wages of career and technical education teachers in secondary schools.'); sa2('E')
+fr('vocatea:fr-insee',['2-3','5','10'],note_=r'Teacher of a \loc{lycée professionnel}: the start of all secondary teachers with their allowances, then the usual pay band of these teachers by age (31 to 34, 35 to 38, 39 to 42, for a first post at about 30, after some years in the trade).'); cells('fr',['0'],basis='total')
+x('bands by age for France.','official pay bands by age for France, for a first post at about 30, after some years in the trade; that is why the French cell at ten years is higher than that of other teachers. The Spanish row is the scale of one region, Castile and León.')
+x('The American and British cells climb from the lowest tenth or fifth of the national wages to the median after ten years.','The American cells are '+USQ+' of these teachers in secondary schools, the British ones climb from the lowest fifth to the median after ten years.')
+fin()
+# 7 language teacher
+S('language-teacher'); us('25-3011.00',note_='National wages of teachers of adults and of English as a second language.'); sa2()
+note('sa','Teacher of English in a state school with a teaching degree or diploma (from step 2), one step a year.')
+fr('langtea:fr-insee',['0','2-3','5','10'],note_='Teacher in a private language school or training firm: usual pay band of trainers in adult education by age (23 to 26, 27 to 30, 27 to 34, 35 to 38, for a first post at about 23); a state school pays as in the chapter on secondary-school teachers.')
+x('Many teachers work part-time, for less than the table shows.',r'These are different employers, so the rows do not rank the countries: a university or a state school pays more than an academy. The Dutch holiday and year-end pay, the Indian allowances and the Indonesian allowance for certified teachers are left out. Many teachers work part-time, for less than the table shows. France and the United States show the same official group as \cref{ch:adult-education-tutor}, trainers and teachers of adults in all subjects.')
+x('In France they are the usual pay band of trainers in adult education by age, for a first post at about 23; in Brazil the','In Brazil they are the')
+x('The American and British cells climb from the lowest tenth or fifth of the national wages to the median after ten years.','The American cells are '+USQ+', and the British ones climb from the lowest fifth to the median after ten years.')
+w('many freelances.','many are freelance.')
+w('The careers service gives no figure, because pay varies. % ledger: langtea:uk-ashe, langtea:uk-job','% ledger: langtea:uk-ashe')
+nosel('Saudi Arabia'); fin(names={1:'a Dutch university'})
+# 8 school counsellor
+S('school-counsellor'); us('21-1012.00',note_=r'National wages of school, career and university counsellors; in state schools the median is higher, \usd{77800}.'); sa2('E')
+cells('fr',['10'],kind='O',basis='total',method='',ledger='schocou:fr-insee'); cells('fr',['0','2-3','5'],basis='total')
+note('fr',r"\loc{Conseiller principal d'éducation}: the start of secondary-school teachers with their allowances, then the usual pay band of the profession by age (35 to 38 after ten years, for a first post at about 28).")
+cells('uk',['0'],low=25000,high=25000,kind='G',method='',ledger='schocou:uk-job')
+cells('uk',['10'],low=48000,high=48000,kind='G',method='',ledger='schocou:uk-job')
+for pt,v,m in (('2-3',32667,'a third of the way from the starting to the experienced pay of the careers service'),('5',40333,'two thirds of the way from the starting to the experienced pay of the careers service')):
+    E('uk',pt,v,v,m,'schocou:uk-job','SC-NCS',m,year=2026,basis='base')
+note('uk','Careers service, counsellors in all kinds of places, from the start to experienced; many school posts are for the school weeks only and pay less.')
+x('all four of them in the United States, the United Kingdom and Saudi Arabia. In France they are the pay band of the profession by age, in Portugal one position of the scale about every five years; the Indian contract has one rate. Saudi Arabia is the scale of state school teachers, Britain the pay points 17 to 23 of the councils. The American cells climb from the lowest tenth of the national wages to the median after ten years.',
+ 'among them all the cells of the United States and Saudi Arabia. In France the starting pay was kept for the second cell and the pay band of those aged 35 to 46 taken for the third; the last is the official band by age. In Portugal the row climbs one position of the scale about every five years. India is a contract of one year with one rate. Saudi Arabia is the scale of state school teachers. Britain shows the figures of the careers service for counsellors in all places, with two cells in equal steps between them. The American cells are '+USQ+' of all school and career counsellors, for whom no wage by years is published. Spain is the scale of one region, Castile and León.')
+para(r'\paragraph{Portugal.} The guidance in schools is',r"\paragraph{Portugal.} The guidance in schools is done by psychologists. They have a master's in psychology and are members of the \loc{Ordem dos Psicólogos}, after its traineeship.",'schocou:pt-role, educpsy:pt-spo')
+tab('Portugal',4,1,r"\loc{mestrado} in psychology, then the traineeship of the \loc{Ordem}"); ln('Portugal','5 years + 1','educpsy:pt-spo, dev:pt-lic, teach:pt-master, psycho:pt-year'); 
+sel('Portugal',r"master's and membership of the \loc{Ordem} required",'educpsy:pt-spo')
+sel('United Kingdom',"interview; counselling of one's own during the course")
+para(r'\paragraph{Saudi Arabia.} For a bachelor',None)
+nosel('Saudi Arabia'); fin()
+# 14 coordinator
+S('special-educational-needs-coordinator'); us('25-9031.00',note_='National wages of all instructional coordinators, a wider group, beginners included.')
+fr('primtea:fr-insee',['0','2-3','5','10'],note_='Specialised primary-school teacher in charge of a sector: usual pay band of primary-school teachers by age (27 to 34 at first, 35 to 46 later), premium not counted.')
+cells('br',['0'],low=5130.63,high=5130.63,basis='base',kind='S',ledger='humasel:br-salv-pay')
+for pt,v,m in (('2-3',5130.63,'starting pay, no step yet'),('5',5643.69,'10 % more after five years, as in the scale of Niterói'),('10',6208.06,'10 % more after five and again after ten years, as in the scale of Niterói')):
+    E('br',pt,v,v,m,'humasel:br-salv-pay humapay:br-nit-ped' if pt!='2-3' else 'humasel:br-salv-pay','FGV-SALVED',m,per='month',n=13,year=2026,basis='base')
+note('br','Pedagogical coordinator of the city of Salvador, 40 hours, recruited by a competition of his or her own at the starting pay of a teacher; the allowance of 20~\\% is left out.')
+note('br','Pedagogical coordinator of the city of Salvador, 40 hours, at the starting pay of a teacher; the allowance of 20~\\% is left out.')
+x('for which we assume five years of teaching before; the first cell is therefore the pay of a teacher in the sixth year.','for which we assume five years of teaching before; the first cell is therefore the pay of a teacher in the sixth year, except in Brazil, where the city of Salvador recruits coordinators directly at the starting pay of a teacher.')
+x('with the responsibility payment in England and without any supplement elsewhere; the usual band of primary teachers in France;','with the responsibility payment in England and without any supplement elsewhere, the 20~\\% that Salvador adds for teachers and coordinators left out; the official pay band of primary teachers by age in France;')
+x('In France they are the pay band of primary teachers by age, in Brazil the town\'s starting pay with the yearly steps of another city, in','In Brazil they are the city\'s starting pay with a tenth more after five and again after ten years, as in another city, Niterói, in')
+x('The American cells climb from half way below the national median to half way between the median and the highest tenth.','The American cells are '+USQ+r' of instructional coordinators, the group of \cref{ch:instructional-designer}; it counts beginners too, so that its first cells lie below the pay of an experienced teacher. Spain is the scale of one region, Castile and León.')
+para(r'\paragraph{The first gate.}',r'\paragraph{The first gate.} The hard selection is that for teachers, described in \cref{ch:primary-school-teacher,ch:special-needs-teacher}. The coordinator has passed it some years before.','humasel:fr-crpe5, humasel:es-clm-pt, speccoo:uk-spec')
+para(r'\paragraph{Spain.} Castile-La Mancha had 51',None); para(r'\paragraph{Indonesia.} The state university',None)
+para(r'\paragraph{Brazil.} The city of Salvador looked',r'\paragraph{Brazil.} The city of Salvador looked for 60 pedagogical coordinators in 2026 and received \num{1287} applications, or 21 for each post.')
+para(r'\paragraph{The second gate.}',r'\paragraph{The second gate.} For the post itself schools look at experience. In England they ask for work with pupils of different needs, a good knowledge of the rules and skill in writing applications for support.')
+w('A district in California wants a credential','Districts in California ask for a credential')
+nosel('Spain','Indonesia','Saudi Arabia','India')
+w(r'Full-time teachers in English primary schools worked 51.2 hours in the survey week of 2026. The French post counts \num{1607} hours a year. % ledger: humasel:h-uk, speccoo:fr-ref',r'The French post counts \num{1607} hours a year. English coordinators have the hours of teachers. % ledger: speccoo:fr-ref, speccoo:uk-duty')
+w(r'Records, applications and reports take a large share of the time. 71~\% of English teachers find that they spend too much time on general administration. % ledger: speccoo:uk-duty, humasel:uk-toomuch',r'Records, applications for support and reports for the yearly review of each plan are part of the duties. % ledger: speccoo:uk-duty, speccoo:uk-wals')
+fin()
+done()

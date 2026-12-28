@@ -6,20 +6,15 @@ Ids of other ledgers (dev:, embed:, devops:, stcomp:, fx:, ppp:) are cited direc
 
 | key | source | URL |
 |---|---|---|
-| SAL-SYSSW | Salary.com, Systems Software Developer salary in the United States (``as of December 01, 2026''; average by years of experience) | https://www.salary.com/research/salary/position/systems-software-developer-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | KERNEL-PROC | The Linux kernel documentation, A guide to the Kernel Development Process, 2. How the development process works (docs.kernel.org) | https://docs.kernel.org/process/2.Process.html |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| syssw:us-g-0 | Average salary, systems software developers, US, less than 1 year | 71766 | USD a year | SAL-SYSSW | 2026-12-12 |
-| syssw:us-g-1 | Same, 1--2 years | 100317 | USD a year | SAL-SYSSW | 2026-12-12 |
-| syssw:us-g-2 | Same, 2--4 years | 115605 | USD a year | SAL-SYSSW | 2026-12-12 |
-| syssw:us-g-5 | Same, 5--8 years | 136160 | USD a year | SAL-SYSSW | 2026-12-12 |
-| syssw:us-g-10 | Same, over 8 years; all levels 99,531 | 147871 | USD a year | SAL-SYSSW | 2026-12-12 |
 | syssw:uk-g-3 | C++ Developer, London, permanent, 0--3 years (2026) | 45000--80000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | syssw:uk-g-5 | C++ Developer, London, permanent, 3--5 years (2026) | 80000--100000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | syssw:uk-g-10 | C++ Developer, London, permanent, 5+ years (2026) | 95000--140000 | GBP a year | MM-UK-PERM | 2026-12-12 |
@@ -36,15 +31,19 @@ Ids of other ledgers (dev:, embed:, devops:, stcomp:, fx:, ppp:) are cited direc
 | syssw:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 31200--31200 | EUR a year | ES-MP-2026 | 2026-12-12 |
 | syssw:pt-est-5 | Estimate (E): dev:pt-r-5 (40035--40035 a year) $\times$ (embed:es-g-4 mid 49 / dev:es-g-5 mid 50 = 0.9800), rounded to three significant figures | 39200--39200 | EUR a year | ES-MP-2026 | 2026-12-12 |
 | syssw:pt-est-10 | Estimate (E): dev:pt-r-10 (56771--56771 a year) $\times$ (embed:es-g-8 mid 67.5 / dev:es-g-10 mid 65 = 1.0385), rounded to three significant figures | 59000--59000 | EUR a year | ES-MP-2026 | 2026-12-12 |
-| syssw:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 a month) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 4470--4470 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| syssw:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 a month) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 7110--7110 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| syssw:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 a month) $\times$ (embed:es-g-4 mid 49 / dev:es-g-5 mid 50 = 0.9800), rounded to three significant figures | 9310--9310 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| syssw:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 a month) $\times$ (embed:es-g-8 mid 67.5 / dev:es-g-10 mid 65 = 1.0385), rounded to three significant figures | 12500--12500 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| syssw:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 386000--849000 | INR a year | ES-MP-2026 | 2026-12-12 |
 | syssw:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 508000--1120000 | INR a year | ES-MP-2026 | 2026-12-12 |
 | syssw:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (embed:es-g-4 mid 49 / dev:es-g-5 mid 50 = 0.9800), rounded to three significant figures | 980000--1960000 | INR a year | ES-MP-2026 | 2026-12-12 |
 | syssw:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (embed:es-g-8 mid 67.5 / dev:es-g-10 mid 65 = 1.0385), rounded to three significant figures | 2700000--3630000 | INR a year | ES-MP-2026 | 2026-12-12 |
 | syssw:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 12200--18300 | SAR a month | ES-MP-2026 | 2026-12-12 |
 | syssw:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 12200--18300 | SAR a month | ES-MP-2026 | 2026-12-12 |
 | syssw:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (embed:es-g-4 mid 49 / dev:es-g-5 mid 50 = 0.9800), rounded to three significant figures | 17600--27400 | SAR a month | ES-MP-2026 | 2026-12-12 |
-| syssw:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (embed:es-g-8 mid 67.5 / dev:es-g-10 mid 65 = 1.0385), rounded to three significant figures | 24800--38600 | SAR a month | ES-MP-2026 | 2026-12-12 |
+| syssw:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of software developers (uscomp:sd) | 82460 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| syssw:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of software developers (uscomp:sd) | 105210 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| syssw:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of software developers (uscomp:sd) | 135980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| syssw:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of software developers (uscomp:sd) | 171980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| syssw:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 3550--5740 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| syssw:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 5740--14400 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| syssw:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) $\times$ (embed:es-g-4 mid 49 / dev:es-g-5 mid 50 = 0.9800), rounded to three significant figures; under the 2--3-year figure, which is printed for both points (syssw:br-est-2-3) | 5740--14400 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| syssw:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) $\times$ (embed:es-g-8 mid 67.5 / dev:es-g-10 mid 65 = 1.0385), rounded to three significant figures | 14700--20200 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| syssw:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (embed:es-g-1 mid 33 / dev:es-g-2 mid 32.5 = 1.0154), rounded to three significant figures | 398000--875000 | INR a year | ES-MP-2026 | 2026-12-27 |
+| syssw:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (embed:es-g-8 mid 67.5 / dev:es-g-10 mid 65 = 1.0385), rounded to three significant figures | 23700--36800 | SAR a month | ES-MP-2026 | 2026-12-27 |

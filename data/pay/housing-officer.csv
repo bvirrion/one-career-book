@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2100,2200,month,13,2026,S,base,housoff:fr-bea,"Social landlords, fixed offers of December 2026.",
+fr,2-3,2100,2250,month,13,2026,S,base,housoff:fr-plu,,
+fr,5,28000,32000,year,,2026,S,base,housoff:fr-gra,,
+fr,10,32000,32000,year,,2026,E,base,housoff:fr-est-10 housoff:fr-gra,,upper end of the range offered from five years of experience
+nl,0,3998,3998,month,12,2026,A,base,housoff:nl-sal housoff:nl-joi,"Housing associations, scale H, 36 hours; holiday and year-end pay on top.",
+nl,2-3,4200,4301,month,12,2026,A,base,housoff:nl-sal housoff:nl-joi,,
+nl,5,4503,4503,month,12,2026,A,base,housoff:nl-sal housoff:nl-joi,,
+nl,10,5008,5008,month,12,2026,A,base,housoff:nl-sal housoff:nl-joi,,
+es,0,34186.12,34186.12,year,,2026,E,base,housoff:es-est-0 humbpay:es-cat-a2 humbpay:es-cat-tri housoff:es-zgz,"Town housing company, group A2.","post of group A2 at level 21, as in Zaragoza, on the Catalan scale, with three-year supplements"
+es,2-3,34186.12,34186.12,year,,2026,E,base,housoff:es-est-2-3 humbpay:es-cat-a2 humbpay:es-cat-tri housoff:es-zgz,,"post of group A2 at level 21, as in Zaragoza, on the Catalan scale, with three-year supplements"
+es,5,34772.08,34772.08,year,,2026,E,base,housoff:es-est-5 humbpay:es-cat-a2 humbpay:es-cat-tri housoff:es-zgz,,"post of group A2 at level 21, as in Zaragoza, on the Catalan scale, with three-year supplements"
+es,10,35944.0,35944.0,year,,2026,E,base,housoff:es-est-10 humbpay:es-cat-a2 humbpay:es-cat-tri housoff:es-zgz,,"post of group A2 at level 21, as in Zaragoza, on the Catalan scale, with three-year supplements"
+pt,0,1499.15,1499.15,month,14,2026,S,base,housoff:pt-evo scipay:pt-ts occth:pt-14,"Town, degree post in the housing unit.",
+pt,2-3,1499.15,1499.15,month,14,2026,S,base,housoff:pt-evo scipay:pt-ts occth:pt-14,,
+pt,5,1499.15,1499.15,month,14,2026,E,base,housoff:pt-est-5 housoff:pt-evo scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,housoff:pt-est-10 housoff:pt-evo scipay:pt-ts occth:pt-14,,second position assumed
+br,0,2081,2081,month,13,2026,E,base,housoff:br-est-0 housoff:br-pct occth:br-13,Wages at hiring of social workers in the whole country.,"national percentile of the wages at hiring, placed on the years by this book"
+br,2-3,2800,2800,month,13,2026,E,base,housoff:br-est-2-3 housoff:br-pct occth:br-13,,"national percentile of the wages at hiring, placed on the years by this book"
+br,5,3560,3560,month,13,2026,E,base,housoff:br-est-5 housoff:br-pct occth:br-13,,"national percentile of the wages at hiring, placed on the years by this book"
+br,10,4391,4391,month,13,2026,E,base,housoff:br-est-10 housoff:br-pct occth:br-13,,"national percentile of the wages at hiring, placed on the years by this book"
+in,0,29200,29200,month,12,2026,E,base,housoff:in-est-0 humbpay:in-l5 housoff:in-mha,State housing board; basic pay without allowances.,level 5 of the central pay matrix assumed for an estate office
+in,2-3,31000,31900,month,12,2026,E,base,housoff:in-est-2-3 humbpay:in-l5 housoff:in-mha,,level 5 of the central pay matrix assumed for an estate office
+in,5,33900,33900,month,12,2026,E,base,housoff:in-est-5 humbpay:in-l5 housoff:in-mha,,level 5 of the central pay matrix assumed for an estate office
+in,10,39200,39200,month,12,2026,E,base,housoff:in-est-10 humbpay:in-l5 housoff:in-mha,,level 5 of the central pay matrix assumed for an estate office
+id,0,2485900,2485900,month,12,2026,E,base,housoff:id-est-0 scipay:id-pns2c housoff:id-rus,Office for rental flats; basic pay without allowances.,"civil-service grade II/c, entry with a three-year diploma, assumed"
+id,2-3,2564200,2564200,month,12,2026,E,base,housoff:id-est-2-3 scipay:id-pns2c housoff:id-rus,,"civil-service grade II/c, entry with a three-year diploma, assumed"
+id,5,2645000,2645000,month,12,2026,E,base,housoff:id-est-5 scipay:id-pns2c housoff:id-rus,,"civil-service grade II/c, entry with a three-year diploma, assumed"
+id,10,2902800,2902800,month,12,2026,E,base,housoff:id-est-10 scipay:id-pns2c housoff:id-rus,,"civil-service grade II/c, entry with a three-year diploma, assumed"
+sa,0,7010,7010,month,12,2026,E,base,housoff:sa-est-0 scipay:sa-g7 housoff:sa-dev,"Public service, basic pay.",grade 7 of the civil service assumed for a graduate in a housing office
+sa,2-3,7740,8105,month,12,2026,E,base,housoff:sa-est-2-3 scipay:sa-g7 housoff:sa-dev,,grade 7 of the civil service assumed for a graduate in a housing office
+sa,5,8835,8835,month,12,2026,E,base,housoff:sa-est-5 scipay:sa-g7 housoff:sa-dev,,grade 7 of the civil service assumed for a graduate in a housing office
+sa,10,10660,10660,month,12,2026,E,base,housoff:sa-est-10 scipay:sa-g7 housoff:sa-dev,,grade 7 of the civil service assumed for a graduate in a housing office
+us,0,38900,38900,year,,2025,E,base,housoff:us-est-0 housoff:us-pct,"National wages of the staff who decide on claims to public programmes, housing among them.",national percentile placed on the years by this book
+us,2-3,45910,45910,year,,2025,E,base,housoff:us-est-2-3 housoff:us-pct,,national percentile placed on the years by this book
+us,5,54210,54210,year,,2025,E,base,housoff:us-est-5 housoff:us-pct,,national percentile placed on the years by this book
+us,10,63610,63610,year,,2025,E,base,housoff:us-est-10 housoff:us-pct,,national percentile placed on the years by this book
+uk,0,27061,27061,year,,2025,E,base,housoff:uk-est-0 housoff:uk-pct,National wages of housing officers in full-time work.,national percentile placed on the years by this book
+uk,2-3,28666,28666,year,,2025,E,base,housoff:uk-est-2-3 housoff:uk-pct,,national percentile placed on the years by this book
+uk,5,34549,34549,year,,2025,E,base,housoff:uk-est-5 housoff:uk-pct,,national percentile placed on the years by this book
+uk,10,39083,39083,year,,2025,E,base,housoff:uk-est-10 housoff:uk-pct,,national percentile placed on the years by this book

@@ -13,13 +13,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | DGT-SURV | Directorate General of Training, India, Surveyor trade, competency-based curriculum, Craftsmen Training Scheme, NSQF level 4 (CTS 2.0) | https://dgt.gov.in/sites/default/files/2023-12/Surveyor_CTS2.0_NSQF-4.pdf |
 | SE-ST0491 | Skills England, apprenticeship standard ST0491 Geospatial survey technician, level 3 (retired) | https://skillsengland.education.gov.uk/apprenticeship-standards/st0491-v1-0 |
 | CAO-BI | Cao Bouw & Infra 2025--2027, consolidated text of 17 November 2026 (final), FNV; appendix 1, function lists | https://www.fnv.nl/getmedia/0477f2bb-04f6-4a98-b3cb-6e5f85d736fe/488-bouw-en-infra-cao-01-01-2025-tm-31-03-2027-v18112026.pdf |
-| WI-FR-LSURV | WageIndicator Foundation, France, ``Cartographes et géomètres'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-cartographes-et-geometres/ |
-| WI-ES-LSURV | WageIndicator Foundation, Spain, ``Cartógrafos y agrimensores'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/cartografos-y-agrimensores-o-topografos/ |
-| WI-PT-LSURV | WageIndicator Foundation, Portugal, ``Cartógrafos e agrimensores'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/cartografos-e-agrimensores/ |
-| WI-IN-LSURV | WageIndicator Foundation, India, ``Cartographers and surveyors'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-cartographers-and-surveyors/ |
-| WI-ID-LSURV | WageIndicator Foundation, Indonesia, ``Ahli Pemetaan dan Surveyor'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-pembuat-peta-dan-juru-ukur-tanah/ |
-| WI-UK-LSURV | WageIndicator Foundation, United Kingdom, ``Cartographers and surveyors'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/cartographers-and-surveyors/ |
-| WI-BR-LSURV | WageIndicator Foundation, Brazil, ``Cartógrafos e agrimensores'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-cartografos-e-agrimensores/ |
 | BLS-OOH-SURV | US Bureau of Labor Statistics, Occupational Outlook Handbook, Surveyors (pay May 2025, jobs 2025) | https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm |
 | BR-FIC13 | Ministério da Educação, Guia Pronatec de Cursos FIC, 3rd edition (Portaria MEC nº 899, 20 September 2013), copy hosted by the Instituto Federal Fluminense | https://portal2015.iff.edu.br/reitoria/arquivo/arquivos-2016/guia-pronatec-de-cursos-fic-3a-edicao-portaria-mec-899-2013.pdf |
 | FFB-ATMP24 | Fédération Française du Bâtiment, Sinistralité AT/MP 2024 dans le BTP (19 January 2026; Assurance Maladie figures for 2024) | https://www.ffbatiment.fr/actualites-batiment/actualite-ba/sinistralite-at-mp-2024-btp-baisse-at-risques-majeurs-persistants |
@@ -30,6 +23,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | NCS-LSURV | National Careers Service (England), job profile: Land surveyor | https://nationalcareers.service.gov.uk/job-profiles/land-surveyor |
 | ONET-SMT-D | O*NET OnLine, 17-3031.00 Surveying and Mapping Technicians, details report (work context) | https://www.onetonline.org/link/details/17-3031.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| SSC-JE25 | India, junior engineers of central government bodies (as read for `cinsp`) | sources/ledger/construction-inspector.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -57,40 +54,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | lsurv:us-est-2-3 | Estimate, United States 2--3 years: 37,520 + 0.5056 x (54,240 -- 37,520) = 45,974, rounded | 46,000 | USD a year | BLS-OOH-SMT | 2026-12-11 |
 | lsurv:us-est-5 | Estimate, United States 5 years: lsurv:us-pay-p50 = 54,240 | 54,240 | USD a year | BLS-OOH-SMT | 2026-12-11 |
 | lsurv:us-est-10 | Estimate, United States 10 years: 54,240 x 1.0745 (ststfi:nl-r) = 58,281, rounded | 58,300 | USD a year | BLS-OOH-SMT | 2026-12-11 |
-| lsurv:br-est-0 | Estimate, Brazil entry: the construction agreement's floors for meio oficial and oficial (1,749.00--2,422.20) times the ratio of WageIndicator take-home pay at the start, cartographers and surveyors to building electricians, midpoints (4,656/4,144 = 1.1236) | 1970--2720 | BRL a month | WI-BR-LSURV | 2026-12-11 |
-| lsurv:fr-wi-start | WageIndicator, France, Cartographes et géomètres: gross monthly pay at the start | 2,389--3,370 | EUR a month | WI-FR-LSURV | 2026-12-11 |
-| lsurv:fr-wi-5y | Same, after 5 years, 35-hour week | 2,646--3,776 | EUR a month | WI-FR-LSURV | 2026-12-11 |
-| lsurv:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5056: 2,389 + 0.5056 x 257; 3,370 + 0.5056 x 406, rounded | 2,520--3,580 | EUR a month | WI-FR-LSURV | 2026-12-11 |
-| lsurv:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r = 2,646 x 1.0745; 3,776 x 1.0745, rounded | 2,840--4,060 | EUR a month | WI-FR-LSURV | 2026-12-11 |
-| lsurv:es-wi-start | WageIndicator, Spain, Cartógrafos y agrimensores: gross monthly pay at the start | 1,522--2,623 | EUR a month | WI-ES-LSURV | 2026-12-11 |
-| lsurv:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,836--3,162 | EUR a month | WI-ES-LSURV | 2026-12-11 |
-| lsurv:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5056: 1,522 + 0.5056 x 314; 2,623 + 0.5056 x 539, rounded | 1,680--2,900 | EUR a month | WI-ES-LSURV | 2026-12-11 |
-| lsurv:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r = 1,836 x 1.0745; 3,162 x 1.0745, rounded | 1,970--3,400 | EUR a month | WI-ES-LSURV | 2026-12-11 |
-| lsurv:pt-wi-start | WageIndicator, Portugal, Cartógrafos e agrimensores: gross monthly pay at the start | 909--1,383 | EUR a month | WI-PT-LSURV | 2026-12-11 |
-| lsurv:pt-wi-5y | Same, after 5 years, 40-hour week | 1,023--1,622 | EUR a month | WI-PT-LSURV | 2026-12-11 |
-| lsurv:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5056: 909 + 0.5056 x 114; 1,383 + 0.5056 x 239, rounded | 967--1,500 | EUR a month | WI-PT-LSURV | 2026-12-11 |
-| lsurv:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r = 1,023 x 1.0745; 1,622 x 1.0745, rounded | 1,100--1,740 | EUR a month | WI-PT-LSURV | 2026-12-11 |
-| lsurv:in-wi-start | WageIndicator, India, Cartographers and surveyors: net monthly pay at the start | 25,885--65,277 | INR a month, net | WI-IN-LSURV | 2026-12-11 |
-| lsurv:in-wi-5y | Same, after 5 years, 48-hour week | 47,602--107,937 | INR a month | WI-IN-LSURV | 2026-12-11 |
-| lsurv:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 65,277 x 12 is below in-87a (no income tax); provident fund not added; rounded | 25,900--65,300 | INR a month | WI-IN-LSURV | 2026-12-11 |
-| lsurv:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home); where take-home x 12 exceeds INR 12 lakh, grossed up with the new-regime slabs and 4 % cess (elec:in-87a; slabs 5 % from 4 to 8 lakh, 10 % to 12, 15 % to 16, 20 % to 20, 25 % to 24, 30 % above; standard deduction and marginal relief ignored); rounded | 47,600--116,000 | INR a month | WI-IN-LSURV | 2026-12-11 |
-| lsurv:in-est-2-3 | Estimate, India 2--3 years: entry + share x (in-est-5 -- entry), on gross pay (unrounded), share = 0.5056; rounded | 36,900--90,700 | INR a month | WI-IN-LSURV | 2026-12-11 |
-| lsurv:in-est-10 | Estimate, India 10 years: in-est-5 (gross, unrounded) x nl-r (1.0745); rounded | 51,100--124,000 | INR a month | WI-IN-LSURV | 2026-12-11 |
-| lsurv:id-wi-start | WageIndicator, Indonesia, Ahli Pemetaan dan Surveyor: net monthly pay at the start | 4,059,925--7,509,491 | IDR a month, net | WI-ID-LSURV | 2026-12-11 |
-| lsurv:id-wi-5y | Same, after 5 years, 40-hour week | 4,761,693--11,506,072 | IDR a month | WI-ID-LSURV | 2026-12-11 |
-| lsurv:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 4,059,925 -> 4,185,490; 7,509,491 -> 7,917,925; rounded | 4,190,000--7,920,000 | IDR a month | WI-ID-LSURV | 2026-12-11 |
-| lsurv:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,761,693 -> 4,931,188; 11,506,072 -> 12,598,868; rounded | 4,930,000--12,600,000 | IDR a month | WI-ID-LSURV | 2026-12-11 |
-| lsurv:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5056: 4,185,490 + 0.5056 x 745,698; 7,917,925 + 0.5056 x 4,680,943, rounded | 4,560,000--10,300,000 | IDR a month | WI-ID-LSURV | 2026-12-11 |
-| lsurv:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r = 4,931,188 x 1.0745; 12,598,868 x 1.0745, rounded | 5,300,000--13,500,000 | IDR a month | WI-ID-LSURV | 2026-12-11 |
-| lsurv:uk-wi-start | WageIndicator, United Kingdom, Cartographers and surveyors: gross monthly pay at the start | 2,279--2,889 | GBP a month | WI-UK-LSURV | 2026-12-11 |
-| lsurv:uk-wi-5y | Same, after 5 years, 38-hour week | 2,657--3,454 | GBP a month | WI-UK-LSURV | 2026-12-11 |
-| lsurv:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5056: 2,279 + 0.5056 x 378; 2,889 + 0.5056 x 565, rounded | 2,470--3,170 | GBP a month | WI-UK-LSURV | 2026-12-11 |
-| lsurv:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r = 2,657 x 1.0745; 3,454 x 1.0745, rounded | 2,850--3,710 | GBP a month | WI-UK-LSURV | 2026-12-11 |
-| lsurv:br-wi-start | WageIndicator, Brazil, Cartógrafos e agrimensores: net monthly pay at the start | 2,705--6,607 | BRL a month, net | WI-BR-LSURV | 2026-12-11 |
-| lsurv:br-wi-5y | Same, after 5 years, 44-hour week | 3,834--9,219 | BRL a month | WI-BR-LSURV | 2026-12-11 |
-| lsurv:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 1,970 x 3,834/2,705 = 2,792.2; (high ends) 2,720 x 9,219/6,607 = 3,795.3; rounded (2024 pay) | 2,790--3,800 | BRL a month | WI-BR-LSURV | 2026-12-11 |
-| lsurv:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5056: 1,970 + 0.5056 x 822.2; 2,720 + 0.5056 x 1,075.3, rounded | 2,390--3,260 | BRL a month | WI-BR-LSURV | 2026-12-11 |
-| lsurv:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r = 2,792.2 x 1.0745; 3,795.3 x 1.0745, rounded | 3,000--4,080 | BRL a month | WI-BR-LSURV | 2026-12-11 |
 | lsurv:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-est-0, a year)/us-allocc-mean = 3933 x 37,520/69770; 3933 x 37,520/69770, rounded | 2,120 | SAR a month | BLS-OOH-SMT | 2026-12-11 |
 | lsurv:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3, a year)/us-allocc-mean = 3933 x 46,000/69770; 3933 x 46,000/69770, rounded | 2,590 | SAR a month | BLS-OOH-SMT | 2026-12-11 |
 | lsurv:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-est-5, a year)/us-allocc-mean = 3933 x 54,240/69770; 3933 x 54,240/69770, rounded | 3,060 | SAR a month | BLS-OOH-SMT | 2026-12-11 |
@@ -131,3 +94,19 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | lsurv:us-surv-pay | US surveyors (licensed), May 2025: median annual wage (10th percentile 46,880; 90th 125,590) | 75440 | USD a year | BLS-OOH-SURV | 2026-12-11 |
 | lsurv:us-surv-jobs | US surveyors: jobs in 2025 (71 % in architectural and engineering services; 2 % self-employed) | 52000 | jobs | BLS-OOH-SURV | 2026-12-11 |
 | lsurv:us-surv-lic | US: all 50 states and the District of Columbia require surveyors to be licensed before serving the public; typically a bachelor's degree and several years under a licensed surveyor | rule | text | BLS-OOH-SURV | 2026-12-11 |
+| lsurv:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,288 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| lsurv:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,288 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| lsurv:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,298 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| lsurv:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-surv) | 1,405 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| lsurv:in-est-0 | Estimate, India 0 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 55,932 | INR a month | SSC-JE25 | 2026-12-27 |
+| lsurv:in-est-2-3 | Estimate, India 2--3 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 59,408--61,146 | INR a month | SSC-JE25 | 2026-12-27 |
+| lsurv:in-est-5 | Estimate, India 5 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 64,938 | INR a month | SSC-JE25 | 2026-12-27 |
+| lsurv:in-est-10 | Estimate, India 10 years: junior engineer (civil) of central government, first step and yearly rises, with dearness allowance (cinsp:in-je) | 75,208 | INR a month | SSC-JE25 | 2026-12-27 |
+| lsurv:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 6,540,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| lsurv:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 7,080,000--7,620,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| lsurv:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 8,700,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| lsurv:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta by years of experience (engpay:id) | 11,430,000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| lsurv:br-est-0 | Brazil, 0 years: junior level of the occupation topógrafo on the job board (brpay:topografo) | 1,669--2,097 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| lsurv:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation topógrafo on the job board (brpay:topografo) | 2,097--4,475 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| lsurv:br-est-5 | Brazil, 5 years: pleno level of the occupation topógrafo on the job board (brpay:topografo) | 2,097--4,475 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| lsurv:br-est-10 | Brazil, 10 years: senior level of the occupation topógrafo on the job board (brpay:topografo) | 4,475--6,921 | BRL a month | BR-EMPREGOS | 2026-12-27 |

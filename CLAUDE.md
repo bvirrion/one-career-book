@@ -43,8 +43,15 @@ Kingdom). Plan of record: the Careers row of `../future_books.md`. Size estimate
   pay figures go before one employer's scale; neighbouring careers stand on the same kind of source; no British cell below
   24,780 pounds for a full-time year; no source closed by robots.txt. New checks: `tools/pattern_check.py`, `pay_check.py`,
   `pay_twins.py`, `number_check.py`, `bookref_check.py`, `profile_size.py`, `robots_ok.py` (book number as argument).
-  Open for the user: older books cite wageindicator.org, Salary.com, salario.com.br, healthcareers.nhs.uk, Onisep and
-  sepg.pap.hacienda.gob.es, and two spreadsheets await a yes (list in the run file).
+  Two spreadsheets still await a yes (list in the run file). The closed sources of the older books were replaced on 27 December 2026. Falling pay in Books 5, 6 and 7 and the pay lines of Books 5 and 6 were corrected the same evening (`sources/CLOSED_SOURCES_RUN.md`, last section).
+- **Books 9 to 14 (2026-12-23/27, CLOSED "verified, not read")**: Finance 65 careers 536 pp, Business and Management 80, 664 pp, Law 50,
+  397 pp, Humanities 79, 619 pp, Arts and Design 77, 601 pp, Academies 58, 463 pp; all 409 careers kept (user); 0/0/0, gates green,
+  PDFs in `draft/`. Two Opus 5.6 writers per book, a closing pass, two page readers and fixers per book; every picture looked at. Run file
+  `sources/BATCH_BOOKS_9-14.md`. **The series is complete: 14 books, 1,000 careers**; `tools/gates.sh all --log` exits 0. New checks:
+  `tools/glance_check.py`, `colour_check.py`; `pay_check.py` repaired (it reads the group files). Open for the user: many estimated pay cells (marked E), the reading by fresh readers.
+- **Closed sources replaced (2026-12-27, user):** every figure and fact of Books 1 to 8 that rested on a site barring robots or AI has an open
+  source or is gone (about 370 careers), and nine British starting salaries were corrected; rules, barred hosts and good hosts in
+  `sources/CLOSED_SOURCES_RUN.md`. **After deleting ledger rows, compare `tools/number_check.py` before and after**: sentences outlive their row.
 - **User decisions (2026-12-10):** the ten countries above (personal finance's list); a reference book, no exercises;
   samples first; profiles only (cards dropped); pay in local currency + USD; schools named with their selectivity.
 - **Data:** every figure in `sources/ledger/<slug>.md`; pay from any published source, each cell labelled by kind, and

@@ -1,0 +1,86 @@
+H school-librarian | scholib | School librarian | ISCO-08 2622; O*NET-SOC 25-4022.00; SOC 2020 2471; PCS-ESE 341A | teacher.md (teach), study-12a-teachpay.md (humapay), study-12a-teachsel.md (humasel), study-sciences-pay.md (scipay), study-us-bls-9-14.md (bls)
+M library | A school librarian recommends a book during the lunch break.
+G The job | Runs the library of a school and teaches pupils to find, judge and use what they read. | scholib:fr-tasks, scholib:uk-hatton, scholib:us-tasks
+G Route in | A degree in library science, or teacher training with a further course. | scholib:in-kv, scholib:us-tx, scholib:pt-role, scholib:uk-ncs
+G Licence | Teaching competition in France, certificate in Texas; none in the United Kingdom. | scholib:fr-capes, scholib:us-tx, scholib:uk-hatton
+G Pay | From \usd{2029} a year (Indonesia) to \usd{43660} (the United States) at the start; after ten years, from \usd{2369} to \usd{74710}. | teach:id-3a, teach:id-3a-mkg10, bls:librarians
+G Hours | About 37 a week in England, in term time; 40 for most American librarians. | scholib:uk-bham, scholib:uk-hatton, scholib:us-ctx
+G Status | Employee or civil servant of a school, a town or the state. | scholib:fr-tasks, scholib:in-kv, scholib:uk-salford
+S The job
+X A school librarian looks after the books and media of a school and brings pupils to read. In France, Portugal and parts of the United States the librarian is also a trained teacher. A librarian in a public library serves the whole town; this one serves pupils and their teachers. | scholib:fr-tasks, scholib:pt-role, scholib:us-tx, scholib:uk-ncs
+P Finding the right book. | Pupils come with a wish or with none. The librarian asks what they liked before and hands over two or three books to choose from. This needs constant reading of books for young people. | scholib:uk-ncs, scholib:nl-work
+P Choosing and ordering. | Reviews, wishes of the teachers and the budget decide what is bought. New books are entered in the catalogue, covered and put in place, and old ones are taken out. At 94~\% of the Dutch schools with a librarian the collection is this person's task, at 82~\% the budget too. | scholib:us-tasks, scholib:nl-work, scholib:uk-hatton
+P Teaching research. | Classes come to learn how a catalogue works, how to search online and how to judge whether a page can be trusted. In France teacher-librarians teach this to all pupils, alone or together with another teacher. | scholib:fr-tasks, scholib:us-tasks
+P Reading help. | English schools often join the library to reading lessons. In Salford the librarian tests pupils, teaches small groups who are behind and chooses books at their level. | scholib:uk-salford, scholib:uk-hatton
+P Events. | Author visits, book weeks, reading clubs and the press week fill the calendar. A newsletter tells the parents and the staff about them. | scholib:uk-hatton, scholib:uk-salford, scholib:fr-tasks
+P A place to be. | The library is open before school, at breaks and after the last lesson. Pupils read, draw, do homework or look for a quiet corner, and the librarian keeps an eye on them. | scholib:uk-hatton, scholib:uk-ncs, scholib:uk-bham
+P Advice to teachers. | Teachers ask for books for a topic or for a class set. At 68~\% of the Dutch schools asked, the librarian advises them on reading, at 29~\% on digital skills. | scholib:nl-work, scholib:us-tasks
+P How many schools have one. | Brazil has asked every school since 2010 to keep a library, with at least one book for each pupil. In the Netherlands school libraries with a librarian fell from 709 in 2012 to 427 in 2022, which is 27~\% of the secondary schools. | scholib:br-law, scholib:nl-stock
+W
+S A working day
+P A quarter past eight. | The librarian opens the door, switches on the computers and takes back eleven books from pupils on their way to class. | scholib:uk-bham, scholib:us-tasks
+P Nine o'clock. | A class of twelve-year-olds learns to search the catalogue. Each pair gets a question about volcanoes and must bring back one book and one web page. | scholib:fr-tasks, scholib:us-tasks
+P Half past ten. | A box with new books has arrived. The librarian checks the bill, enters the titles and puts three of them on the table for new books. | scholib:us-tasks, scholib:uk-salford
+P A quarter to one. | Lunch break. Forty pupils are in the room, and a boy who says he hates reading leaves with a comic about football. | scholib:uk-hatton, scholib:uk-ncs
+P Two o'clock. | Reading lesson with four pupils who are behind. They take turns to read a page, and the librarian writes down which words stop them. | scholib:uk-salford
+P Three o'clock. | A talk with the history teacher about sources for a class project, then two e-mails to a writer who will visit in March. The library stays open until a quarter past four. | scholib:us-tasks, scholib:uk-hatton, scholib:uk-bham
+S Routes in
+X Two kinds of training lead to this work: library science, and teaching. Which one counts depends on the country. | scholib:in-kv, scholib:fr-capes, scholib:pt-role
+P Through library science. | India asks for a bachelor's degree in library science, with half of the marks, and for knowledge of computers. In England a degree in any subject and a postgraduate course accredited by the professional body are the usual way. | scholib:in-kv, scholib:uk-ncs
+P Through teaching. | In France future teacher-librarians study for five years and sit the competition for teachers in the subject \loc{documentation}. Portugal chooses its teacher-librarians among the teachers of the school, for four years at a time. | scholib:fr-capes, scholib:pt-role
+P Both in the United States. | Nearly all librarians asked have to hold a master's. Texas adds two years as a classroom teacher, a preparation course and an examination. | scholib:us-ctx, scholib:us-tx
+P Without special training. | English and Dutch schools also take people with other backgrounds. A quarter of the Dutch school librarians asked had no training for the job. | scholib:nl-work, scholib:uk-hatton
+P From assistant. | Others begin as a library assistant and take a course while they work. Graduate trainee schemes in English libraries give a first year of practice. | scholib:uk-ncs
+D a@0,0 School-leaving\\ certificate ;; b@4.2,0.9 Degree in\\ library science ;; c@4.2,-0.9 Degree in\\ another subject ;; d@8.4,-0.9 Teacher training\\ or library course ;; e@12.6,0 School librarian ;; a.east>b.west a.east>c.west c.east>d.west b.east>e.west d.east>e.west | By a degree in library science (above) or by teacher training or a postgraduate course (below). | scholib:in-kv, scholib:fr-capes, scholib:uk-ncs
+R France | master's, then \loc{CAPES} \loc{documentation} | 5 years | national competition | scholib:fr-capes
+R Netherlands | course for librarians; also other training | -- | application | scholib:nl-work, scholib:nl-pay
+R Spain | \loc{maestro}, who also looks after the library | -- | state competition | humapay:es-m, humasel:es-clm-pri
+R Portugal | teacher with a course; \loc{professor bibliotecário} | -- | named by the school for 4 years | scholib:pt-role
+R Brazil | \loc{bacharelado} in library science | -- | town competition | scholib:br-law, humapay:br-nit-ped
+R India | \loc{B.Lib.Sc.} | -- | national examination | scholib:in-kv
+R Indonesia | \loc{S1}; \loc{pustakawan} | -- | civil-service selection | teach:id-3a
+R Saudi Arabia | teaching degree | -- | selection by the ministry | humapay:sa-prac
+R United States | master's, in part of the states a teacher's certificate | -- | certificate, application | scholib:us-ctx, scholib:us-tx
+R United Kingdom | any degree, postgraduate library course | -- | application | scholib:uk-ncs
+S How selective it is, and where to study
+P France. | The external competition of 2026 had 120 posts for teacher-librarians. Of 1,052 people who registered, 508 sat it and 120 were admitted, which is 23.62~\%. The internal one, for people already in the service, took 30 of 391, or 7.67~\%. | scholib:fr-capes
+P India. | The central schools announced 147 posts of librarian in November 2025, 61 of them without a quota. The residential schools of the state added 134 posts for the library. | scholib:in-kv
+P Portugal. | Points decide between several teachers who would like the post: for courses in school libraries and for each year of experience. After the appointment 50 hours of further training in four years are required. | scholib:pt-role2, scholib:pt-role
+P United Kingdom. | Schools look for experience in a library or with young people and for a love of books. Posts for the full school week are advertised by single schools. | scholib:uk-hatton, scholib:uk-bham
+T France | \loc{CAPES} \loc{documentation}, external | 120 posts, 508 present (2026) | scholib:fr-capes
+T Netherlands | Course of the library academy | held by 27~\% of school librarians | scholib:nl-work
+T Spain | Castile-La Mancha, competition for primary teachers | 174 posts, 2,271 present (2026) | humasel:es-clm-pri
+T Portugal | Appointment in the group of schools | points for courses and experience | scholib:pt-role
+T Brazil | City of Salvador, teacher of the first years | 21 posts, 2,595 candidates (2026) | humasel:br-salv
+T India | Central schools, librarians | 147 posts (2025) | scholib:in-kv
+T Indonesia | Civil-service selection | -- | teach:id-3a
+T Saudi Arabia | King Saud University, teacher education | school marks and two national tests | teach:sa-sel-ksu
+T United States | Universities, master's in library science | two years of teaching for a Texan certificate | scholib:us-tx
+T United Kingdom | Courses accredited by the professional body | a degree in any subject | scholib:uk-ncs
+S Pay by experience
+E Pay before tax at full time; the years begin with the first post in a school library. Teachers' scales where the librarian is a teacher (France at the start, Spain, Portugal), librarians' scales of the state in Brazil, India and Indonesia, the range offered by a recruiter in the Netherlands and the local-government scale in England. Brazilian librarians of this scale work 20 hours a week. Many English schools pay for term time only, which takes off 14 to 16~\%. NE cells (\textsf{E}) are estimates. | Pay of a school librarian at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United Kingdom. | A school in Northamptonshire offered \gbp{28598} to \gbp{31022} at full time, and \gbp{24688} to \gbp{26781} for the 39 weeks it needed. One in Birmingham offered \gbp{35713}, or \gbp{30201} for term time. | scholib:uk-hatton, scholib:uk-bham
+P United States. | Librarians earn a median of \usd{68270} a year, those in local schools \usd{74710}. The highest tenth earns more than \usd{103990}. | bls:librarians
+P Netherlands. | A recruiter in Harlingen offered an adviser on reading and media \eur{2841} to \eur{3722} a month at full time, for a post of 16 to 18 hours a week. | scholib:nl-pay
+P France. | A teacher-librarian starts at about \eur{2910} a month with allowances, like other secondary teachers. From the age of 39 the usual band for these teachers lies between \eur{40000} and \eur{49999} a year. | teach:fr-pay-start, teach:fr-insee
+P India. | The central schools pay their librarians on level 7, from \inr{44900} a month, like teachers of the middle classes. | humapay:in-kvs-pay
+S Working conditions
+I Hours. | In Birmingham the week has 37 hours, from 8.15 to 16.15 and on Friday to 17.00. Many English posts run for the school terms and one more week. | scholib:uk-bham, scholib:uk-hatton
+I Part of a post. | Dutch school librarians spend 25.5 hours a week in the library on average; many do other work at the school as well. | scholib:nl-work
+I One class to teach. | The Portuguese teacher-librarian keeps one class of pupils. | scholib:pt-role
+I Busy breaks. | Dutch schools with a library have 42.6 paid hours a week for it on average, from one person or two. Lending and supervision fall into the same breaks. | scholib:nl-work, scholib:uk-hatton
+I Freedom. | 30~\% of American librarians have a lot of freedom in their decisions and 56~\% some. | scholib:us-ctx
+I Bearing. | A school library is not silent. 19~\% of American librarians have a conflict once a week or more, about half only once a year. | scholib:uk-ncs, scholib:us-ctx
+S Where it leads
+L Library\\ assistant ; School librarian ; Head of a school\\ media centre ; Head of library\\ services // 1 // Public\\ librarian ; Teacher ; Curriculum\\ developer ; Bookseller,\\ publisher | Steps in the libraries (solid) and moves to neighbouring fields (dashed). | scholib:uk-ncs, scholib:pt-role, scholib:us-tasks
+P More schools. | A Portuguese teacher-librarian runs all the libraries of a group of schools, and coordinators support the libraries of several towns. | scholib:pt-role2
+P Other libraries. | The training is the same as for public and university libraries, so a change is open. A Dutch recruiter in Harlingen looked for an adviser on reading and media, a post between library and school. | scholib:uk-ncs, scholib:nl-pay
+P Reading in the whole school. | In England the librarian may lead the reading programme together with the teacher in charge of literacy. | scholib:uk-hatton, scholib:uk-salford
+P Teaching. | Librarians with teacher training can return to a class or lead a department. | scholib:fr-tasks, scholib:us-tx
+S Related careers
+C Teacher | teacher | teaches a subject to classes in secondary school.
+C Librarian | 12B | runs a public or university library.
+C Archivist | 12B | keeps and opens historical documents.
+C Private tutor | private-tutor | teaches one pupil at a time.
+C Curriculum developer | curriculum-developer | writes programmes and material for schools.
+C Editor | editor | prepares texts for publication.

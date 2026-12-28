@@ -1,0 +1,154 @@
+!title Economic development officer
+!cap An officer shows an empty plot to the owner of a growing firm.
+!job Helps firms to start, grow and settle in a town, a region or a country. §fr-task,nl-task,es-task
+!route A degree in economics, business, public administration or planning, then a post in a council or an agency. §nl-need,us-ark,fr-cond
+!lic None; public bodies often choose by competition. §es-post,br-atds,uk-task
+!pay From {{id0}} a year (Indonesia) to {{us0}} (United States) at the start; ten years on, from {{id10r}} (Indonesia) to {{us10}} (United States). §id-post,scipay:id-pns3,us-ark,us-grade
+!hours 35 to 36 a week in Britain and the Netherlands, some meetings in the evening. §uk-slan,nl-vac,fr-cond
+!status Public employee, permanent or on contract. §fr-cond,es-post
+
+# The job
+An economic development officer works for a town, a region or a state agency and tries to bring work and firms to the area. The officer advises founders and employers, finds sites and money for their projects, and prepares the plans of the council for the local economy. §fr-task,es-task,uk-task
+
+**First contact for firms.** A Dutch town calls the post account manager. Entrepreneurs come with questions about permits, space or neighbours, and the officer brings them to the right colleague in the town hall. The officer also reports back what firms need. §nl-task
+
+**Finding a site.** French officers keep a list of empty buildings and building land. When a firm wants to move or grow, they propose places that fit and help to look for money. §fr-task,fr-mont
+
+**Help for founders.** In Spain the agent explains formalities and aid, helps to write a business plan and to test whether the idea can work, and follows the project after the opening. Indian officers guide founders on schemes, registration and incentives, and work with the banks. §es-task,in-task
+
+**Winning money.** Towns compete for grants. Officers look for programmes, write the applications and account for the money afterwards. The officer in Torbay also tells local firms which funds they can ask for. In Amarante in Portugal, a unit of the town hall manages European and other funds. §pt-task,uk-task
+
+**Attracting investors.** An American specialist organises site tours and presentations for firms that think of coming to the city, together with estate agents and developers. Valenciennes in the north of France has one contact for foreign firms, who prepares their visits. §us-phx,fr-task
+
+**Facts about the local economy.** The officer collects figures, runs surveys and writes reports for the council. §uk-task,es-task,us-ark
+
+**Business parks.** In Katwijk the officer works on the renewal of older business parks with the owners and with neighbouring towns, and looks after the interest of the economy when a new district is planned. §nl-need,nl-need2
+
+**People and skills.** Spanish agents find out which training is missing, organise courses and arrange placements in local firms. In Blaby in England the officer builds a forum on work and skills. §es-task2,uk-blaby
+
+**Shops and town centres.** The work also covers local shops, markets and fairs, and in some towns tourism and local products. §es-task,pt-task
+
+@people
+
+# A working day
+**8.30.** The officer opens a business breakfast in the council's hub. The theme is energy costs; a banker and a heating engineer speak, and twenty owners ask questions. §uk-blaby
+
+**10.15.** Visit to a maker of kitchen furniture who needs a larger hall. The officer notes the floor space, the power supply and the date, and promises three addresses. §fr-task,uk-task
+
+**11.30.** Back in the office. The list of empty buildings shows two halls that fit. For a third, on public land, the officer asks the planning department what may be built there. §fr-task,nl-task
+
+**13.30.** A founder brings the draft of a business plan for a bicycle repair shop. They go through the sales figures together, and the officer explains which aid can be asked for before the opening. §es-task
+
+**15.00.** Work on an application for a grant that is to renew an old business park. The figures on jobs are still missing, so the officer writes to six firms. §uk-task,nl-need
+
+**17.30.** Meeting of the shopkeepers about the winter market. Some want longer hours, others do not. The officer writes down both views for the council. §es-task,fr-cond
+
+# Routes in
+A degree is the usual start, but its subject is open. Economics, business, public administration, planning, geography and law all lead to the work. Experience with firms or with projects counts as much. §nl-need,uk-task2,fr-cond,id-post
+
+**France.** Large communities of towns employ officers of category A, as civil servants or on contract. Valenciennes asks for at least four years of study, experience in similar work and professional English. §fr-cond
+
+**Netherlands.** Towns look for a degree from a research university or a university of applied sciences. Katwijk also asks for about three years of experience in a public body and knowledge of business parks. §nl-need
+
+**United Kingdom.** Torbay accepts either a year of experience or a relevant degree. A council in the Outer Hebrides takes a degree or three years of experience in economic development or project management. §uk-task,uk-cnes
+
+**United States.** The State of Arkansas keeps its first grade for recent graduates and people early in their career. Long Beach asks for a degree and two years of experience, of which a master's degree replaces one. §us-ark,us-lb
+
+**India.** An Industries Promotion Officer needs a master's degree in economics, commerce, mathematics or business, or a bachelor's degree with a postgraduate diploma. The posts of 2026 in the Andaman Islands were open to people already in public service. §in-post
+
+**Brazil.** The federal government created a career for economic and social development in 2025. Any degree is enough, and the officers may work in many ministries. §br-atds
+
+**Skills asked for.** Torbay wants people who can speak to many kinds of audience, read economic statistics and write clear reports. They should be able to manage a project and to set priorities when several things are urgent. Experience in writing applications for funds is an advantage. §uk-skill
+
+@flow The usual ways in. §nl-need,us-ark,uk-task,es-post,fr-cond
+a 0 0 Upper secondary
+b 1 1.2 Degree, for example\\ economics or planning
+c 1 -1.2 Work in a firm,\\ a bank or a chamber
+d 2 1.2 Competition of a\\ town or a state
+e 2 -1.2 Application to a\\ council or agency
+f 3 0 Officer for\\ local firms
+a>b
+a>c
+b>d
+b>e
+c>e
+d>f
+e>f
+
+@routes
+France | four years of study or more, then a post of \loc{attaché} | 4 to 5 years | civil servant or contract | fr-cond,fr-mont
+Netherlands | bachelor or master, then a town hall | 3 to 5 years, then about 3 | application | nl-need,nl-vac
+Spain | \loc{grado}, then the competition of a town | 4 years, then the preparation | subgroup A2 | es-post,scideg:es-ba
+Portugal | \loc{licenciatura}, then \loc{técnico superior} | 3 to 4 years | degree post of a town | dev:pt-lic,scipay:pt-ts
+Brazil | degree in any subject, then the unified competition | 4 years or more | 250 places (2025) | br-atds,bizbsch:br-fgv
+India | master, or bachelor and a diploma | 4 to 5 years | posts of the district centre | in-post,scideg:in-12
+Indonesia | \loc{sarjana}, then the civil service test | 4 years | licensing office of a district | id-post,dev:id-s1
+Saudi Arabia | bachelor, then a post in the civil service | 3 to 4 years | open to nationals | dev:sa-bach,lawbpay:sa-app
+United States | bachelor in business, economics or administration | 4 years | first grade for graduates | us-ark
+United Kingdom | degree, or experience in the field | 3 years, or 1 to 3 of work | application to a council | uk-task,uk-cnes
+
+**Moving between countries.** The method is much the same everywhere, but the work depends on local rules and contacts. English is required in some French posts, because officers receive foreign firms. §fr-cond,fr-task
+
+# How selective it is, and where to study
+**One post at a time.** Towns often look for a single officer. The district of Temanggung in Indonesia had one place in 2024, and the Spanish town in the Balearic Islands one, with a list for later vacancies. §id-post,es-post
+
+**Large competitions.** The Brazilian career had 250 places in the unified competition of 2025, out of 285 in its block. In all, 761,545 people registered for the 3,652 posts of that competition. §br-atds,br-b6,lawbsch:br-cpnu
+
+**Economics as a way in.** The Toulouse School of Economics had 4,491 applicants for 300 places in 2026. The London School of Economics took 217 of 2,885 in 2025, and the Universitas Indonesia 45 of 1,102 through the national test. §bizbsch:fr-tse,bizbsch:uk-lse,lawbsch:id-pol
+
+@schools
+France | Toulouse School of Economics, first degree | 300 places, 4,491 applicants (2026) | bizbsch:fr-tse
+Netherlands | Leiden University in The Hague, public administration | open with any \loc{vwo} profile, matching procedure | lawbsch:nl-lei
+Spain | Universidad Autónoma de Madrid, politics and administration | last mark 8.886 of 14 | humbsch:es-mad2
+Portugal | Universidade de Lisboa, political science | last mark 159.5 of 200, 44 places (2026) | humbsch:pt-ul-ciencia-politica
+Brazil | FGV EAESP, business administration, four years | own selection | bizbsch:br-fgv
+India | Indian Institute of Management Kozhikode | under 1 \% selected, common test CAT | bizbsch:in-iimk
+Indonesia | Universitas Indonesia, economics | 45 of 1,102 in the national test (2026) | lawbsch:id-pol
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | London School of Economics, economics | 217 of 2,885 applicants (2025) | bizbsch:uk-lse
+
+# Pay by experience
+@measure Pay before tax from public scales, notices of councils and French statistics by age. {{E}} are estimates, mostly on the first grade and on how fast an officer rises.
+
+@chart Pay of an economic development officer at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**United States.** Arkansas has four grades on one path. A specialist earns \usd{64570} to \usd{95564} a year, a coordinator at least \usd{78130}, a project consultant \usd{94537} and a supervisor \usd{103991}. §us-grade
+
+**Netherlands.** Zaanstad and Katwijk both put the post in scale 11, from \eur{4520} to \eur{6422} a month for 36 hours. A personal budget of 17.05 \% comes on top. §nl-vac
+
+**Spain.** The town in the Balearic Islands pays a supplement for the post of \eur{13668.06} a year. It is added to the base pay of the group and to the part for the level. §es-post,es-calc
+
+**United Kingdom.** The Outer Hebrides offered \gbp{48622} to \gbp{52635}, with an island allowance of \gbp{2997} included. South Lanarkshire offered \gbp{50622} to \gbp{51370} for 35 hours. §uk-cnes,uk-slan
+
+**France.** In 2023 the middle pay of administrators of this category in towns and public hospitals was \eur{30000} to \eur{34999} a year at 23 to 26. It passed \eur{40000} from the age of 35. §fr-333f
+
+**Brazil.** The new federal career begins at \brl{9711} a month and ends at \brl{21070}. §br-atds
+
+**India.** The post is on level 6 of the pay matrix, which begins at \inr{35400} a month before allowances. §in-post,in-calc
+
+# Working conditions
+- Hours: 35 a week in South Lanarkshire, 36 in Dutch towns. Meetings with firms and elected members can fall in the evening. §uk-slan,nl-vac,fr-cond
+- Place: An office in the town hall or in a business centre, and many visits outside. Part of the work can often be done at home. §nl-task,nl-vac,uk-cond
+- Travel: Frequent trips in the area, and fairs further away. §fr-cond,fr-task
+- Team: Small. Five people work in the department of Valenciennes that accompanies firms. §fr-cond
+- Partners: Chambers of commerce, business clubs, banks, estate agents and other authorities. §fr-task2,in-task,us-phx
+- Politics: Officers advise the elected members, who take the decisions. They have to weigh different interests without taking the side of one firm. §fr-mont,uk-cond,nl-side
+
+# Where it leads
+@map From the first post. Dashed: neighbouring posts. §us-lb,us-grade,uk-blaby,fr-mont
+Officer or\\specialist | Senior officer\\or coordinator | Head of\\economic service | Director of\\a town or agency
+Chamber of\\commerce | Real estate\\and sites | Regional or\\European funds | Consulting
+
+**From programme to policy.** In Long Beach a first-level specialist runs one major programme. The second level leads staff on several, and the third helps to shape policy and heads a section. §us-lb
+
+**A career path in grades.** Arkansas describes specialist, coordinator, project consultant and supervisor as steps of one path. Promotion is not automatic and depends on more than years of service. §us-grade,us-ark2
+
+**Outside the town hall.** The same tasks exist in state agencies for investors. In Saudi Arabia the municipalities offer sites and buildings through one national portal and look for firms that will use them. §us-phx,sa-fursah
+
+# Related careers
+- > \cref{ch:local-government-officer} :: carries out the everyday services of a town.
+- > \cref{ch:policy-analyst} :: compares the choices of a government before they are decided.
+- > \cref{ch:administrative-civil-servant} :: handles files in a ministry or a national agency.
+- > \cref{ch:ngo-programme-officer} :: plans and follows projects paid for by donors.
+- > \cref{ch:public-affairs-adviser} :: speaks for an organisation to public authorities.

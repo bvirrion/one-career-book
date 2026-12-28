@@ -1,0 +1,68 @@
+H localisation-specialist | locaspe | Localisation specialist | 22 | `transl` (translator.md), `bizapay`, `artapay`, `artbpay`, `scipay` (study files of the pay sources)
+S LS-W3C | World Wide Web Consortium, Localization vs. internationalization | https://www.w3.org/International/questions/qa-i18n
+S LS-MS | Microsoft, Localize your product | https://learn.microsoft.com/en-us/globalization/localization/localization-overview
+S LS-MOZ | Mozilla, Localization best practices for developers | https://mozilla-l10n.github.io/documentation/localization/dev_best_practices.html
+S LS-SML | Smartling, Localisation Project Manager, Ireland or United Kingdom, open in December 2026 | https://job-boards.greenhouse.io/smartling/jobs/8257343
+S LS-FLO | Flo Health, Senior Localization Project Manager, London, open in December 2026 | https://job-boards.greenhouse.io/flohealth/jobs/8222139003
+S LS-LQA | 2K, Localization Quality Assurance Analyst, open in December 2026 | https://job-boards.greenhouse.io/2k/jobs/7964894003
+S LS-COO | 2K, Localization Coordinator, Simplified Chinese, open in December 2026 | https://job-boards.greenhouse.io/2k/jobs/8181262003
+S LS-UBE | France, Université Bourgogne Europe, master's in multimedia translation, 2026--2027 | https://formations.ube.fr/fr/offre-de-formation/master-XB/master-traduction-et-interpretation-LMGC24IY/traduction-multimedia-LMGEPBP6.html
+S LS-STR | France, Université de Strasbourg, master's in translation and interpreting, 2026--2027 | https://langues.unistra.fr/formation/masters/master-traduction-et-interpretation/
+S LS-UCM | Spain, Universidad Complutense de Madrid, master's in audiovisual translation and localisation, places 2026--2027 | https://www.ucm.es/estudios/2026-27/master-traducaudiovisual-plazas
+S LS-UCMG | Spain, Universidad Complutense and Universidad Autónoma de Madrid, course guide Localisation of video games | https://www.ucm.es/travloc/file/guia-33222-609275-localizacio-n-de-videojuegos-2023-2024
+S LS-BOE | Spain, pay tables 2026 of the national agreement for consultancies and information technology, BOE-A-2026-9024 | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9024
+R w3-def | Localisation is the adaptation of a product, application or document to the language, culture and other needs of a target market: forms of numbers, dates and times, currency, keyboard, sorting, symbols, icons and colours, legal rules, forms of address; written l10n, because there are 10 letters between l and n; internationalisation (i18n) is the design that makes it easy | 10; 18 | letters | LS-W3C
+R ms-steps | Adapting a product: texts, images, videos, marketing, help pages, sample data; currency, calendar, measures, longer texts, writing from right to left, keyboards, data protection; first find out what has to be translated, check the source text, take the texts out of the program and put them back; software before manuals, so that lists of terms and translation memories exist; choice between freelancers and agencies | text | text | LS-MS
+R ms-uk | Localisation without translation: a product in American English for the United Kingdom | text | text | LS-MS
+R moz-30 | Rules for programmers: leave at least 30 % more room for longer translations; use the right plural forms; do not build sentences from pieces; explain each variable in a comment, because an English word such as "bookmark" can be a noun or a verb; test | 30 | % | LS-MOZ
+R sml | Project manager at a localisation company, Ireland or United Kingdom: contact of several large clients, improves workflows, uses artificial intelligence and automation; at least 2 to 3 years in managing localisation or translation; file formats, translation tools, project tools; across time zones; from home; a second language wished for, not required | 2--3 | years | LS-SML
+R flo | Senior project manager at a health app, London, 6-month contract: more than 20 languages; machine and artificial-intelligence translation with checks by people; quality scores, prompts, glossaries, style guides; freelancers and agencies; texts go out with each release of the app; at least 5 years; within three months up to 15 languages at once | 20; 6; 5; 15 | languages; months; years | LS-FLO
+R lqa | Language tester at a video-game company: first level; plays unpublished versions in the own first language; checks spelling, tone, terms, variables, screens; reports faults step by step; corrects texts; 1 to 3 years of testing, degree or the same experience; rules of the console makers; age ratings | 1--3 | years | LS-LQA
+R coo | Coordinator at the same company: tracks files, contact of the developers during their working hours, points out risks in culture and language, checks the requirements of the platforms, works with agencies; 4 to 6 years or more; first language at native level | 4--6 | years | LS-COO
+R fr-ube | France, Dijon, master's in multimedia translation, 2026--2027: 24 students; localisation of web sites, applications and games, subtitles, specialised translation, translation tools, correction of machine translation, programming, project management, a student agency; placement of 4 to 6 months in each year | 24; 4--6 | students; months | LS-UBE
+R fr-str | France, Strasbourg, master's in translation and interpreting, 2 years, 120 credits: one branch in technical communication and localisation, at a distance | 2; 120 | years; credits | LS-STR
+R es-ucm | Spain, Madrid, master's in audiovisual translation and localisation, 2026--2027: 25 places, 60 credits | 25; 60 | places; credits | LS-UCM
+R es-ucmg | Spain, the same, course on video games: people and tasks in the trade, kinds of games and platforms, age ratings, parts of a game, classes of errors, access for people with disabilities, correction of machine translation, project management; examination by translation from English | text | text | LS-UCMG
+R es-tic | Spain, national agreement for consultancies and information technology, minimum a year 2026, area 3: D1 20,436.01; C3 24,105.37; C2 26,576.62; C1 28,423.34 | 20436.01; 24105.37; 26576.62; 28423.34 | EUR a year | LS-BOE
+P fr | 0 | 30000 | 30000 | year | | 2023 | E | base | transl:fr-insee | Pay band of employed translators of all ages, then the median of managers and specialists in writing, publishing and translation aged 35 to 45. | bottom of the usual band of all ages
+P fr | 2-3 | 30000 | 30000 | year | | 2023 | E | base | transl:fr-insee | | bottom of the usual band of all ages
+P fr | 5 | 30000 | 34999 | year | | 2023 | O | base | transl:fr-insee | |
+P fr | 10 | 46000 | 46000 | year | | 2026 | G | total | bizapay:fr-ap-red | |
+P nl | 0 | 3333.81 | 3333.81 | month | 12 | 2026 | E | base | scipay:nl-rijk | No published pay of employees found; central government, scale 8. | scale 8, first step
+P nl | 2-3 | 3496.31 | 3579.02 | month | 12 | 2026 | E | base | scipay:nl-rijk | | scale 8, after two and three steps
+P nl | 5 | 3741.48 | 3741.48 | month | 12 | 2026 | E | base | scipay:nl-rijk | | scale 8, after five steps
+P nl | 10 | 4457.77 | 4457.77 | month | 12 | 2026 | E | base | scipay:nl-rijk | | scale 8, after ten steps
+P es | 0 | 20436.01 | 20436.01 | year | | 2026 | A | base | :es-tic | National agreement for consultancies and information technology, software area, levels D1, C3, C2 and C1; the levels were chosen for this table. |
+P es | 2-3 | 24105.37 | 24105.37 | year | | 2026 | A | base | :es-tic | |
+P es | 5 | 26576.62 | 26576.62 | year | | 2026 | A | base | :es-tic | |
+P es | 10 | 28423.34 | 28423.34 | year | | 2026 | A | base | :es-tic | |
+P pt | 0 | 1392.67 | 1392.67 | month | 14 | 2026 | E | base | artapay:pt-aveiro-web artapay:pt-aveiro-d | Agreement of Aveiro, web and multimedia programmer, with the supplement for years of service. | the minimum of the nearest job in an agreement
+P pt | 2-3 | 1407.67 | 1407.67 | month | 14 | 2026 | E | base | artapay:pt-aveiro-web artapay:pt-aveiro-d | | the same with one supplement
+P pt | 5 | 1422.67 | 1422.67 | month | 14 | 2026 | E | base | artapay:pt-aveiro-web artapay:pt-aveiro-d | | the same with two supplements
+P pt | 10 | 1467.67 | 1467.67 | month | 14 | 2026 | E | base | artapay:pt-aveiro-web artapay:pt-aveiro-d | | the same with five supplements
+P br | 0 | 1621 | 1621 | month | 13 | 2026 | E | base | artapay:br-cg-mm | Wages at hiring of multimedia developers, formal contracts. | lowest quarter
+P br | 2-3 | 2289 | 2289 | month | 13 | 2026 | E | base | artapay:br-cg-mm | | median
+P br | 5 | 4125 | 4125 | month | 13 | 2026 | E | base | artapay:br-cg-mm | | highest quarter
+P br | 10 | 6550 | 6550 | month | 13 | 2026 | E | base | artapay:br-cg-mm | | highest tenth
+P in | 0 | 35000 | 35000 | month | 12 | 2025 | E | total | artbpay:in-copy | Pay of neighbouring posts in public bodies: copy editor, designer, multimedia, film editor. | pay of a copy editor on contract
+P in | 2-3 | 45000 | 50000 | month | 12 | 2026 | E | total | artapay:in-iith-code | | pay of a designer with two years
+P in | 5 | 60000 | 60000 | month | 12 | 2025 | E | total | artapay:in-iith-mm | | pay of a multimedia post with five years
+P in | 10 | 70200 | 70200 | month | 12 | 2026 | E | total | artbpay:in-srfti | | pay of a film editor with experience
+P id | 0 | 4000000 | 5500000 | month | 12 | 2026 | E | base | bizapay:id-kk-cw | Pay guide of an HR software firm for content writers. | the range of a content writer with up to two years
+P id | 2-3 | 5500000 | 6500000 | month | 12 | 2026 | E | base | bizapay:id-kk-cw | | between the first and the second range
+P id | 5 | 6500000 | 10000000 | month | 12 | 2026 | E | base | bizapay:id-kk-cw | | the range for three to five years
+P id | 10 | 11000000 | 18000000 | month | 12 | 2026 | E | base | bizapay:id-kk-cw | | the range for more than five years
+P sa | 0 | 7010 | 7010 | month | 12 | 2026 | E | base | scipay:sa-g7 | No published pay found; general civil-service scale, grade 7. | grade 7, first step
+P sa | 2-3 | 7740 | 8105 | month | 12 | 2026 | E | base | scipay:sa-g7 | | grade 7, third and fourth step
+P sa | 5 | 8835 | 8835 | month | 12 | 2026 | E | base | scipay:sa-g7 | | grade 7, sixth step
+P sa | 10 | 10660 | 10660 | month | 12 | 2026 | E | base | scipay:sa-g7 | | grade 7, eleventh step
+P us | 0 | 46530 | 46530 | year | | 2025 | E | base | transl:us-pay | National wages of interpreters and translators, read as steps of experience. | lower quarter of the national wages
+P us | 2-3 | 60170 | 60170 | year | | 2025 | E | base | transl:us-pay | | median of the national wages
+P us | 5 | 70500 | 70500 | year | | 2025 | E | base | transl:us-pay | | halfway from the median to the upper quarter
+P us | 10 | 80830 | 80830 | year | | 2025 | E | base | transl:us-pay | | upper quarter of the national wages
+P uk | 0 | 32027.3 | 32027.3 | year | | 2025 | E | base | artapay:uk-3412 | Pay of full-time authors, writers and translators, read as steps of experience. | lower quarter of the group
+P uk | 2-3 | 35679 | 35679 | year | | 2025 | E | base | artapay:uk-3412 | | halfway from the lower quarter to the median
+P uk | 5 | 39331 | 39331 | year | | 2025 | E | base | artapay:uk-3412 | | median of the group
+P uk | 10 | 45946.6 | 45946.6 | year | | 2025 | E | base | artapay:uk-3412 | | 70th percentile of the group
+O localisation specialists | localisation specialists | 75 65 48 56 48 | 108 12 117 11 | languages and software together, more technical than translators
+I screens | A localisation specialist at a desk in an open office: a man of about thirty-five of Vietnamese origin in a green sweatshirt compares the same mobile application on two phones held side by side, one showing a longer text than the other; on his monitor a table of short text rows, blurred and unreadable; behind him a colleague of about forty of Turkish origin with curly hair stands at a white board with coloured paper notes.

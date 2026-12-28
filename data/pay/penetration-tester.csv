@@ -7,7 +7,7 @@ nl,0,3460,4750,month,12,2026,E,base,pentest:nl-est-0,"Estimates: the software de
 nl,2-3,3920,5370,month,12,2026,E,base,pentest:nl-est-2-3,,software developer pay here $\times$ French guide's pentester/developer ratio
 nl,5,4890,6660,month,12,2026,E,base,pentest:nl-est-5,,software developer pay here $\times$ French guide's pentester/developer ratio
 nl,10,6010,6870,month,12,2026,E,base,pentest:nl-est-10,,software developer pay here $\times$ French guide's pentester/developer ratio
-es,0,24900,33200,year,,2026,E,base,pentest:es-est-0,"A recruiter's guide, pentester: 1--3, 4--7 and 8+ years in the post; entry from the 1--3-year band along the US growth of the career.",the career's own published point here $\times$ US growth of the career (salary-data firm)
+es,0,21100,28200,year,,2026,E,base,pentest:es-est-0 pentest:es-g-1 uscomp:oth,"A recruiter's guide, pentester: 1--3, 4--7 and 8+ years in the post; entry from the 1--3-year band along the US growth of the career.",the source's nearest band here $\times$ the US step between the pay percentiles of the occupation
 es,2-3,30000,40000,year,,2026,G,base,pentest:es-g-1,,
 es,5,40000,55000,year,,2026,G,base,pentest:es-g-4,,
 es,10,55000,70000,year,,2026,G,base,pentest:es-g-8,,
@@ -15,11 +15,11 @@ pt,0,31700,31700,year,,2025,E,base,pentest:pt-est-0,"Estimates: the software dev
 pt,2-3,33000,33000,year,,2025,E,base,pentest:pt-est-2-3,,software developer pay here $\times$ French guide's pentester/developer ratio
 pt,5,43000,43000,year,,2025,E,base,pentest:pt-est-5,,software developer pay here $\times$ French guide's pentester/developer ratio
 pt,10,61000,61000,year,,2025,E,base,pentest:pt-est-10,,software developer pay here $\times$ French guide's pentester/developer ratio
-br,0,4540,4540,month,13,2023,E,base,pentest:br-est-0,"Estimates: the software developer's pay here times the French recruiter's pentester/developer ratio (1.03 at entry, 1.07 after).",software developer pay here $\times$ French guide's pentester/developer ratio
-br,2-3,7520,7520,month,13,2023,E,base,pentest:br-est-2-3,,software developer pay here $\times$ French guide's pentester/developer ratio
-br,5,10200,10200,month,13,2023,E,base,pentest:br-est-5,,software developer pay here $\times$ French guide's pentester/developer ratio
-br,10,12900,12900,month,13,2023,E,base,pentest:br-est-10,,software developer pay here $\times$ French guide's pentester/developer ratio
-in,0,392000,863000,year,,2025,E,base,pentest:in-est-0,"Estimates: the software developer's pay here times the French recruiter's pentester/developer ratio (1.03 at entry, 1.07 after).",software developer pay here $\times$ French guide's pentester/developer ratio (an estimate built on an estimate)
+br,0,3620,5830,month,13,2026,E,base,pentest:br-est-0 dev:br-est-0,"Estimates: the software developer's pay here times the French recruiter's pentester/developer ratio (1.03 at entry, 1.07 after).",software developer pay here $\times$ French guide's pentester/developer ratio
+br,2-3,6070,15200,month,13,2026,E,base,pentest:br-est-2-3 dev:br-est-2-3,,software developer pay here $\times$ French guide's pentester/developer ratio
+br,5,6070,15200,month,13,2026,E,base,pentest:br-est-5 dev:br-est-5,,software developer pay here $\times$ French guide's pentester/developer ratio
+br,10,15200,20900,month,13,2026,E,base,pentest:br-est-10 dev:br-est-10,,software developer pay here $\times$ French guide's pentester/developer ratio
+in,0,405000,890000,year,,2025,E,base,pentest:in-est-0 dev:in-est-0,"Estimates: the software developer's pay here times the French recruiter's pentester/developer ratio (1.03 at entry, 1.07 after).",software developer pay here $\times$ French guide's pentester/developer ratio (an estimate built on an estimate)
 in,2-3,537000,1180000,year,,2025,E,base,pentest:in-est-2-3,,software developer pay here $\times$ French guide's pentester/developer ratio
 in,5,1070000,2150000,year,,2025,E,base,pentest:in-est-5,,software developer pay here $\times$ French guide's pentester/developer ratio
 in,10,2790000,3760000,year,,2025,E,base,pentest:in-est-10,,software developer pay here $\times$ French guide's pentester/developer ratio
@@ -27,15 +27,15 @@ id,0,5160000,8260000,month,12,2026,E,base,pentest:id-est-0,"Estimates: the softw
 id,2-3,5370000,8600000,month,12,2026,E,base,pentest:id-est-2-3,,software developer pay here $\times$ French guide's pentester/developer ratio
 id,5,10700000,19300000,month,12,2026,E,base,pentest:id-est-5,,software developer pay here $\times$ French guide's pentester/developer ratio
 id,10,19300000,37600000,month,12,2026,E,base,pentest:id-est-10,,software developer pay here $\times$ French guide's pentester/developer ratio
-sa,0,16200,24600,month,12,2025,E,base,pentest:sa-est-0,"A staffing firm's monthly band for a mid-level pentester (3--5 years); the other points from it along the US growth of the career.",the career's own published point here $\times$ US growth of the career (salary-data firm)
-sa,2-3,19500,29600,month,12,2025,E,base,pentest:sa-est-2-3,,the career's own published point here $\times$ US growth of the career (salary-data firm)
+sa,0,12000,18200,month,12,2025,E,base,pentest:sa-est-0 pentest:sa-g-5 uscomp:oth,A staffing firm's monthly band for a mid-level pentester (3--5 years); the other points from it along the US growth of the career.,the source's nearest band here $\times$ the US step between the pay percentiles of the occupation
+sa,2-3,17000,25900,month,12,2025,E,base,pentest:sa-est-2-3 pentest:sa-g-5 uscomp:oth,,the source's nearest band here $\times$ the US step between the pay percentiles of the occupation
 sa,5,25000,38000,month,12,2025,G,base,pentest:sa-g-5,,
-sa,10,28700,43700,month,12,2025,E,base,pentest:sa-est-10,,the career's own published point here $\times$ US growth of the career (salary-data firm)
-us,0,84546,84546,year,,2026,G,base,pentest:us-g-0,"A salary-data firm's levels I--IV: 0--2, 2--4, 4--7 and 7+ years.",
-us,2-3,101756,101756,year,,2026,G,base,pentest:us-g-2,,
-us,5,130505,130505,year,,2026,G,base,pentest:us-g-5,,
-us,10,149993,149993,year,,2026,G,base,pentest:us-g-10,,
-uk,0,24000,41000,year,,2026,G,base,pentest:uk-pay,"Starting salary from the graduate careers service; the later points from it along the US growth of the career.",
-uk,2-3,28900,49300,year,,2026,E,base,pentest:uk-est-2-3,,the career's own published point here $\times$ US growth of the career (salary-data firm)
-uk,5,37000,63300,year,,2026,E,base,pentest:uk-est-5,,the career's own published point here $\times$ US growth of the career (salary-data firm)
-uk,10,42600,72700,year,,2026,E,base,pentest:uk-est-10,,the career's own published point here $\times$ US growth of the career (salary-data firm)
+sa,10,33800,51300,month,12,2025,E,base,pentest:sa-est-10 pentest:sa-g-5 uscomp:oth,,the source's nearest band here $\times$ the US step between the pay percentiles of the occupation
+us,0,55940,55940,year,,2025,E,base,pentest:us-est-0 uscomp:oth,"National wages of May 2025 for computer occupations, all other (a group that holds computer systems engineers, penetration testers, security engineers and digital forensics analysts): lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,79370,79370,year,,2025,E,base,pentest:us-est-2-3 uscomp:oth,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,116580,116580,year,,2025,E,base,pentest:us-est-5 uscomp:oth,,"national median, taken as pay after 5 years"
+us,10,157500,157500,year,,2025,E,base,pentest:us-est-10 uscomp:oth,,"highest quarter of the national wages, taken as pay after 10 years"
+uk,0,24780,41000,year,,2026,E,base,pentest:uk-est-0 pentest:uk-pay indpay:uk-floor,"Starting salary of the graduate careers service, its lower end raised to the legal minimum for a full-time year; 10 years: its average for experienced testers; between them, a straight line.","the starting range, its lower end raised to the legal minimum of 2026"
+uk,2-3,32100,44800,year,,2026,E,base,pentest:uk-est-2-3 pentest:uk-pay,,"a quarter of the way from the starting to the experienced pay"
+uk,5,39400,48500,year,,2026,E,base,pentest:uk-est-5 pentest:uk-pay,,"half of the way from the starting to the experienced pay"
+uk,10,54000,56000,year,,2026,E,base,pentest:uk-est-10 pentest:uk-pay,,"average pay of experienced testers, taken as 10 years"

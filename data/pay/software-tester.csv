@@ -3,9 +3,9 @@ fr,0,38000,43000,year,,2026,G,base,tester:fr-g-0,"Recruiter's guide, Paris regio
 fr,2-3,43000,48000,year,,2026,G,base,tester:fr-g-2,,
 fr,5,48000,60000,year,,2026,G,base,tester:fr-g-5,,
 fr,10,60500,75600,year,,2026,E,base,tester:fr-est-10 tester:fr-g-10,,developer pay here $\times$ the same French guide's ratio of this job to developers at 5--10 years (an estimate built on an estimate); the guide gives only a floor at 10--15 years
-nl,0,3111,3868,month,12,2026,R,base,tester:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of the occupation, all ages (38-hour week, without holiday allowance).",
-nl,2-3,3350,4240,month,12,2026,E,base,tester:nl-est-2-3,,geometric mean of the entry and 5-year figures
-nl,5,3616,4640,month,12,2026,R,base,tester:nl-wi,,
+nl,0,2570,3530,month,12,2026,E,base,tester:nl-est-0 dev:nl-g-0 uscomp:qa,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,2-3,2800,3840,month,12,2026,E,base,tester:nl-est-2-3 dev:nl-g-2 uscomp:qa,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,5,3490,4760,month,12,2026,E,base,tester:nl-est-5 dev:nl-g-5 uscomp:qa,,developer pay here $\times$ US ratio of the two occupations' median pay
 nl,10,5697,5697,month,12,2025,O,base,tester:nl-cbs,,
 es,0,25000,45000,year,,2026,G,base,tester:es-g-1,"QA testers, recruiter's guide, from manual testing (low) to test automation (high): 1--3 (entry and 2--3 years), 4--7, 8+ years.",
 es,2-3,25000,45000,year,,2026,G,base,tester:es-g-1,,
@@ -15,11 +15,11 @@ pt,0,26726,26726,year,,2025,R,base,tester:pt-r-0,"Survey averages, QA and testin
 pt,2-3,26726,26726,year,,2025,R,base,tester:pt-r-0,,
 pt,5,38125,38125,year,,2025,R,base,tester:pt-r-5,,
 pt,10,44868,44868,year,,2025,R,base,tester:pt-r-10,,
-br,0,4340,4340,month,13,2026,E,base,tester:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
-br,2-3,5270,5270,month,13,2026,E,base,tester:br-est-2-3,,official average x US growth of the career from 5 years to this point
-br,5,6383.61,6383.61,month,13,2026,O,base,tester:br-caged,,
-br,10,7960,7960,month,13,2026,E,base,tester:br-est-10,,official average x US growth of the career from 5 years to this point
-in,0,409000,900000,year,,2025,E,base,tester:in-est-0,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio (an estimate built on an estimate)
+br,0,2948,4152,month,13,2026,G,base,tester:br-est-0 brpay:analista-de-qa dev:br-13th,"Job board's figures from the register of employment for the \loc{analista de qa}: junior, pleno, senior.",
+br,2-3,4152,8681,month,13,2026,G,base,tester:br-est-2-3 brpay:analista-de-qa dev:br-13th,,
+br,5,4152,8681,month,13,2026,G,base,tester:br-est-5 brpay:analista-de-qa dev:br-13th,,
+br,10,8681,11787,month,13,2026,G,base,tester:br-est-10 brpay:analista-de-qa dev:br-13th,,
+in,0,422000,928000,year,,2025,E,base,tester:in-est-0 dev:in-est-0,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio (an estimate built on an estimate)
 in,2-3,538000,1180000,year,,2025,E,base,tester:in-est-2-3,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio
 in,5,1000000,2000000,year,,2025,E,base,tester:in-est-5,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio
 in,10,2500000,3370000,year,,2025,E,base,tester:in-est-10,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio
@@ -30,11 +30,11 @@ id,10,3930500,4493900,month,12,2026,S,base,tester:id-pns tester:id-tf,,
 sa,0,12900,19400,month,12,2025,E,base,tester:sa-est-0,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio
 sa,2-3,12900,19400,month,12,2025,E,base,tester:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio
 sa,5,18000,28000,month,12,2025,E,base,tester:sa-est-5,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio
-sa,10,23000,35800,month,12,2025,E,base,tester:sa-est-10,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio (an estimate built on an estimate)
-us,0,68608,68608,year,,2026,G,base,tester:us-g-0,"QA analysts, averages by level of a salary-data firm: 0--2, 2--4, 4--7, 7+ years.",
-us,2-3,83402,83402,year,,2026,G,base,tester:us-g-2,,
-us,5,100938,100938,year,,2026,G,base,tester:us-g-5,,
-us,10,125919,125919,year,,2026,G,base,tester:us-g-10,,
+sa,10,21900,34000,month,12,2025,E,base,tester:sa-est-10 dev:sa-est-10,,developer pay here $\times$ Spanish recruiter (QA tester to Java developer) ratio (an estimate built on an estimate)
+us,0,61440,61440,year,,2025,E,base,tester:us-est-0 uscomp:qa,"National wages of May 2025 for software quality assurance analysts and testers: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,80310,80310,year,,2025,E,base,tester:us-est-2-3 uscomp:qa,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,104300,104300,year,,2025,E,base,tester:us-est-5 uscomp:qa,,"national median, taken as pay after 5 years"
+us,10,133180,133180,year,,2025,E,base,tester:us-est-10 uscomp:qa,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,25000,25000,year,,2026,G,base,tester:uk-pay,"Entry: a graduate careers service, whole UK; then a recruiter's London bands for QA and test engineers: 0--3, 3--5, 5+ years.",
 uk,2-3,45000,60000,year,,2026,G,base,tester:uk-g-3,,
 uk,5,60000,70000,year,,2026,G,base,tester:uk-g-5,,

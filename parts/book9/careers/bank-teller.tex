@@ -1,0 +1,233 @@
+% Profile: bank teller (Book 9, half A, written 2026-12-23). Facts: sources/ledger/bank-teller.md and the shared rows named there.
+% Codes (not printed): ISCO-08 4211 Bank tellers and related clerks; PCS 545B; SOC 2020 4123; SOC 43-3071.
+\chapter{Bank teller}\label{ch:bank-teller}
+\omimg{book9/ai/bank-teller-counter-cash.jpg}{0.82\linewidth}{A teller counts out banknotes for a customer.}
+
+\begin{ataglance}
+\glance{The job}{Serves customers at the counter of a bank: cash, cheques, cards, questions.}% ledger: banktel:us-tasks, banktel:fr-tasks
+\glance{Route in}{School leaving certificate and training on the job; a degree for India's public banks.}% ledger: banktel:us-edu, banktel:in-elig, banktel:uk-route
+\glance{Licence}{None in most countries; a compulsory exam in Saudi Arabia.}% ledger: finalic:sa-rbf, banktel:uk-route, banktel:us-edu
+\glance{Pay}{From about \usd{4173} a year (Indonesia, estimate) to \usd{35161} (the Netherlands) at the start; after ten years from about \usd{4873} (Indonesia, estimate) to \usd{56498} (France, all bank staff in sales).}% ledger: banktel:id-est, banktel:nl-pay, banktel:nl-est, finapay:nl-cao, finapay:fr-545b
+\glance{Hours}{35 to 40 a week by day; some evenings and weekends.}% ledger: banktel:us-time, banktel:uk-pay, finapay:pt-hours
+\glance{Status}{Employee of a bank; fixed-term contracts are common at the start in France.}% ledger: banktel:fr-hire
+\end{ataglance}
+
+\section{The job}
+A bank teller works at the counter of a bank branch. Customers pay money in and take it out there, and most of their other questions are asked there first. % ledger: banktel:us-tasks, banktel:fr-tasks
+
+\begin{itemize}[nosep]
+\item \textbf{Cash:} take deposits, pay out money, count notes and coins by hand or machine. % ledger: banktel:us-tasks
+\item \textbf{Cheques:} check the amount, the signature and the funds before paying. % ledger: banktel:us-tasks
+\item \textbf{Records:} enter every transaction in the computer and give a receipt. % ledger: banktel:us-tasks
+\item \textbf{The drawer:} balance cash and cheques at the end of the shift, look for the cause of a difference. % ledger: banktel:us-tasks
+\item \textbf{Help:} explain cards, transfers and the bank's app, make appointments, take complaints. % ledger: banktel:fr-tasks, banktel:uk-tasks
+\item \textbf{Sales:} mention other products and pass interested customers on. % ledger: banktel:uk-tasks, banktel:us-tasks
+\end{itemize}
+
+\paragraph{First stop.} French banks sum up the reception in one line: find out what the customer needs, then settle it, refuse it or hand it to an adviser. The adviser has a portfolio of customers; the teller has whoever comes through the door. % ledger: banktel:fr-tasks, banktel:fr-models
+
+\paragraph{Less cash, more questions.} At a Dutch bank the same employee spends some days in the bank hall and others on the telephone, partly from home, in a team of about 25. Customers come with payments, complaints and questions about digital banking. % ledger: banktel:nl-job
+
+\paragraph{Three kinds of counter.} Some French branches keep a fixed desk with machines beside it. Others mix the post with that of an adviser who has a small portfolio (\cref{ch:personal-banker}). In a third group nobody is the teller: all take turns. % ledger: banktel:fr-models
+
+\paragraph{Fraud.} Reception staff in France deal with suspected fraud and warn customers about it. They also block lost cards and cheques. In the US a cheque is examined for its endorsement, its date and the name of the bank before it is accepted. % ledger: banktel:fr-tasks, banktel:us-tasks
+
+\paragraph{Foreign money.} Quoting exchange rates, working out fees and interest and opening accounts belong to the job in the US, too. Tellers there order the cash that the branch will need. % ledger: banktel:us-tasks
+
+\paragraph{The Portuguese definition.} The Portuguese bank agreement calls a cashier somebody whose main work is moving cash, taking deposits and paying cheques. A colleague who only stands in gets a part of the cash supplement. % ledger: banktel:pt-caixa
+
+\paragraph{Numbers.} The US counts 339,200 tellers. In the commercial banks of France there were 8,600 in 2020 and 7,500 two years later. % ledger: bls:tellers, banktel:fr-num, banktel:fr-num22
+
+
+\input{parts/book9/people/bank-teller} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{8.30.} Before the branch opens, the bank teller prepares the drawer and counts the notes and coins in it. The machines in the lobby are checked, because looking after them belongs to the reception of the branch. % ledger: banktel:us-tasks, banktel:fr-tasks
+
+\paragraph{9.00.} Deposits come first: shops bring their takings, others bring cheques. The teller counts by hand or machine, compares the total with the deposit slip, enters the transaction in the computer and prints a receipt. % ledger: banktel:us-tasks
+
+\paragraph{12.00.} Customers come in with questions about cards, transfers and the bank's app. The teller answers, shows how the digital tools work, or makes an appointment with an adviser. % ledger: banktel:fr-tasks, banktel:nl-job
+
+\paragraph{14.00.} Cheques are paid after a look at the signature, the amount in words and figures, and the funds on the account. A complaint is written down and passed on. In between the teller answers the telephone and handles the mail. % ledger: banktel:us-tasks, banktel:fr-tasks
+
+\paragraph{17.00.} Cash and cheques are added up and compared with the records of the computer. When the totals differ, the teller looks for the cause before going home. % ledger: banktel:us-tasks
+
+\section{Routes in}
+In the US 73\,\% of employers ask for a high school diploma and 8\,\% for a bachelor's degree. The rest is learned on the job. % ledger: banktel:us-edu, bls:tellers
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b00) at (0.00,0.95) {Secondary\\ school};
+\node[box] (b01) at (0.00,-0.95) {Vocational\\ course or degree};
+\node[box] (b10) at (3.40,0) {Test and\\ background\\ check};
+\node[box] (b20) at (6.80,0) {Training in\\ the branch};
+\node[box] (b30) at (10.20,0) {Bank\\ teller};
+\draw[->, omCard] (b00) -| (b10);
+\draw[->, omCard] (b01) -| (b10);
+\draw[->, omCard] (b10) -- (b20);
+\draw[->, omCard] (b20) -- (b30);
+\end{tikzpicture}% ledger: banktel:us-edu, banktel:uk-route, banktel:uk-check, banktel:nl-train
+\par\smallskip{\small Two ways to the counter: straight from school, or after a course or degree.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.75cm}>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+Country & Usual route (local name) & Length & Rule or requirement \\
+\midrule
+France & \loc{BTS Banque} (higher technician in banking) & 2 years & none; the AMF certificate is often taken in the first month \\% ledger: banktel:fr-bts, banktel:fr-train, dev:fr-bts-years
+Netherlands & ability of vocational level 4 & -- & training of 10 to 12 weeks, first \loc{Wft} certificate within 6 months at one bank \\% ledger: banktel:nl-train
+Spain & \loc{Técnico Superior en Administración y Finanzas} (administration and finance) & 2,000 hours & two years at the entry level of the agreement \\% ledger: banktel:es-ts, finapay:es-access
+Portugal & none named & -- & commercial assistant, level 5, as lowest grade \\% ledger: finapay:pt-cat, finapay:pt-def
+Brazil & none named & -- & higher floor after 90 days \\% ledger: finapay:br-floor
+India & any bachelor's degree & 3 to 4 years & written exams and a test of the local language; age 20 to 28 \\% ledger: banktel:in-elig, banktel:in-exam, dev:in-ug
+Indonesia & upper secondary school or a diploma & -- & one bank takes trainees aged 18 to 24 for one year \\% ledger: banktel:id-bca
+Saudi Arabia & none named & -- & \loc{Retail Banking Foundations} exam of the central bank \\% ledger: finalic:sa-rbf
+United States & high school diploma & -- & short training on the job \\% ledger: bls:tellers, banktel:us-edu
+United Kingdom & GCSEs, or an apprenticeship of level 2 or 3 & about 1 year & background and credit checks \\% ledger: banktel:uk-route, banktel:uk-check
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Counting money is the same everywhere, but the rules, the language and the checks are national. A Dutch bank asks for Dutch at the highest level, an Indian public bank for the language of the state. In Saudi Arabia people who enter for the compulsory exam on their own have to be Saudis, citizens of a Gulf state or treated as such. % ledger: banktel:nl-train, banktel:in-elig, finalic:sa-rbf
+
+\section{How selective it is, and where to study}
+The checks go beyond diplomas. British employers run background checks and usually look at the applicant's credit history, to make sure that no debts stand in the way. % ledger: banktel:uk-check
+
+\paragraph{India.} The public banks recruit together. For 2026 the notice lists 11,403 posts for customer service associates in eleven banks. The first exam has 100 questions in 60 minutes, on English, numbers and reasoning. The second has 160 in 125 minutes. A test of the local language follows. Each candidate applies in one state only. % ledger: banktel:in-posts, banktel:in-exam, banktel:in-elig
+
+\paragraph{Indonesia.} Bank Central Asia trains tellers and customer service staff for a year. School leavers need an average mark of 70 in their last two terms, graduates a grade average of 2.50. The trainees get a monthly allowance and, at the end, a certificate and a grant for further study. They must be unmarried and stay so during the programme. % ledger: banktel:id-bca
+
+\paragraph{France.} In 2020 the commercial banks hired 460 reception staff on permanent contracts and 1,340 on fixed-term ones. The two-year \loc{BTS Banque} covers the welcome of customers, accounts, means of payment, savings, insurance and credit, and also how to handle rudeness and conflict. % ledger: banktel:fr-hire, banktel:fr-bts
+
+\paragraph{Netherlands.} Rabobank offers this work for 24 to 36 hours a week. New staff train for 10 to 12 weeks and pass the certificate \loc{Wft Basis} within half a year; one on private insurance follows. The bank checks the reliability of applicants. % ledger: banktel:nl-train
+
+\paragraph{Saudi Arabia.} The exam for front-line staff costs \sar{550} and has ten chapters. Products and services weigh most, with 25\,\%. Money laundering and terrorist financing make up 13\,\%, Sharia principles and customer protection 11\,\% each. % ledger: finalic:sa-rbf, finalic:sa-rbfx
+
+\paragraph{United Kingdom.} Two apprenticeships, of levels 2 and 3, last about a year. The higher one usually asks for five GCSEs at grades 9 to 4, English and maths among them. Others apply straight to a bank; experience in shops, hotels or restaurants helps. % ledger: banktel:uk-route
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & School or examination & Places, applicants or marks \\
+\midrule
+France & Colleges with the \loc{BTS Banque} & -- \\% ledger: banktel:fr-bts
+Netherlands & Exam \loc{Wft Basis} & 42 questions, 68~\% of the points to pass \\% ledger: finalic:nl-wftx
+Spain & \loc{Técnico Superior en Administración y Finanzas}, vocational colleges & 2,000 hours of training \\% ledger: banktel:es-ts
+Portugal & Universidade de Lisboa, economics & 132 places, last mark 164.8 of 200 (2026) \\% ledger: bizbrt:pt-ul-econ
+Brazil & UFSC Florianópolis, administration, evening & 193 applicants for 70 places (2026) \\% ledger: finbsch:br-ufsc
+India & Common selection of the public banks, customer service & 11,403 posts (2026) \\% ledger: banktel:in-posts
+Indonesia & Bank Central Asia, one-year programme for tellers & average mark of 70 at school \\% ledger: banktel:id-bca
+Saudi Arabia & King Saud University & 30~\% school marks, 70~\% tests \\% ledger: scideg:sa-ksu
+United States & Training on the job & high school diploma \\% ledger: bls:tellers, banktel:us-edu
+United Kingdom & Banks, apprenticeships of levels 2 and 3 & five \loc{GCSE}s at grades 9 to 4 for level 3 \\% ledger: banktel:uk-route
+\bottomrule
+\end{tabularx}}
+\par\smallskip{\small Examples of exams, posts and selective courses that can lead to the job. None is required.}
+\end{datedfloat}
+\end{figure}
+
+\Needspace*{0.22\textheight}
+\section{Pay by experience}
+\begin{measure}
+Pay before tax of \textbf{employees}, full-time. France uses a national table by age for all commercial employees of banks, a wider group than tellers; its first band contains apprentices. Spain, Portugal and Brazil show agreements of the banks. The Netherlands starts from the scale that one bank prints for this job and goes up the steps of the bank agreement. The American figures are national ones for tellers: the lowest tenth, the lowest quarter, the median and the foot of the highest quarter stand at the four points. The British figures at the start and after ten years come from the careers service, those between them are the lowest quarter and the median of bank and post office clerks. India shows the whole pay that State Bank of India states for new clerks, then the same ratio to the basic pay on the common scale. Indonesia is built from the lowest pay of two banks, Saudi Arabia from the average pay of the largest staff group of one bank, placed at ten years, bonus included. Bonus and commission are in the figures of France and Saudi Arabia, and the middle ones of the UK; the American ones count commissions but not year-end bonuses. The other figures leave bonuses out. 20 cells (\textsf{E}) are estimates.
+% ledger: finapay:fr-545b, banktel:fr-titles, banktel:nl-pay, banktel:nl-est, finapay:nl-cao, finapay:es-access, finapay:es-lev, banktel:es-calc, finapay:pt-lev, banktel:pt-calc, finapay:br-floor, banktel:in-tot, finapay:in-csa, banktel:in-whole, banktel:id-est, banktel:sa-est, banktel:us-pct, banktel:uk-pay, banktel:uk-ashe, banktel:uk-med, loanoff:us-method, loanoff:uk-method, banktel:fr-method
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/bank-teller_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{bank-teller}{Pay of a bank teller at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Extra for handling cash.} Portuguese banks pay everyone at the till a supplement for cash shortages, \eur{152.23} a month in 2024. In Brazil the cashier's bonus of \brl{804.91} a month lifts the floor well above that of other office staff. % ledger: finapay:pt-falhas, finapay:br-floor
+
+\paragraph{On top of the salary.} A Dutch teller at Rabobank has a thirteenth month, 8\,\% holiday allowance and a budget of 10\,\% for benefits on top of \eur{2593} to \eur{3704} a month. Brazilian bank workers receive \brl{53.33} for meals each working day and \brl{924.47} a month for food. % ledger: banktel:nl-pay, finapay:br-help
+
+\paragraph{Slow steps in Spain.} The first two years are paid at an entry level. Level 11 comes next. After four years there a worker moves up to level 10, and after six more to level 9. % ledger: finapay:es-access, finapay:es-rule
+
+\paragraph{The spread is narrow.} In the US the best-paid tenth of tellers earned more than \usd{49680} in 2025, the lowest tenth less than \usd{34360}. The British careers service gives \gbp{25000} for starters and \gbp{31000} for the experienced. % ledger: bls:tellers, banktel:uk-pay
+
+\paragraph{Regional minimums in Indonesia.} One bank's lowest salary in Jakarta was \idr{5656761} a month in 2025, 5\,\% above the provincial minimum wage. In Central Java the same bank started at \idr{5000000}. % ledger: finapay:id-jt
+
+\Needspace*{0.22\textheight}
+\section{Working conditions}
+\begin{itemize}[nosep]
+\item \textbf{Exactness.} It is extremely important for 82\,\% of US tellers. % ledger: banktel:us-work
+\item \textbf{Repetition.} For 76\,\% repeating the same tasks is extremely important. % ledger: banktel:us-work
+\item \textbf{People.} 96\,\% are in constant contact with others, and 91\,\% talk face to face every day. % ledger: banktel:us-people
+\item \textbf{Standing.} 61\,\% stand for about half of the time, 25\,\% almost all day. % ledger: banktel:us-time
+\item \textbf{Regular days.} 92\,\% have a fixed schedule. % ledger: banktel:us-time
+\end{itemize}
+
+\paragraph{Short days in Brazil.} The normal day of a bank worker is six hours, Monday to Friday. Those with a bonus for a position of trust work eight. In Portugal it is seven hours a day. % ledger: finapay:br-func, finapay:pt-hours
+
+\paragraph{Late and at weekends.} British banks may ask for evenings, weekends and bank holidays on shifts. The 36 to 40 hours a week are worked in a branch or in a contact centre, sometimes in uniform. % ledger: banktel:uk-pay, banktel:uk-check
+
+\paragraph{Angry customers.} 38\,\% of US tellers meet unpleasant or angry people every day, another 19\,\% every week. Conflicts come up at least weekly for 52\,\%. % ledger: banktel:us-people
+
+\paragraph{Robberies.} Completed robberies of Brazilian bank branches fell from 450 in 2013 to 10 in 2024. After one, everybody who was there has a right to medical or psychological care, and the bank considers a move to another branch. Where cash is kept, at least two guards are on duty during opening hours. % ledger: banktel:br-rob, banktel:br-guard
+
+\paragraph{Mistakes.} An error would have extremely or very serious results for 47\,\% of US tellers. Differences in the drawer are traced and settled. % ledger: banktel:us-work, banktel:us-tasks
+
+\paragraph{Pressure.} It depends on the branch. A third of US tellers work under time pressure every day, while 29\,\% feel it less than once a month. % ledger: banktel:us-work
+
+\paragraph{Targets.} The British job profile lists working to targets and promoting products. In France a teller who hears of a need may propose a product or call customers. % ledger: banktel:uk-tasks, banktel:fr-tasks
+
+\paragraph{Limited room.} 54\,\% of US tellers have some freedom in their decisions, 14\,\% a lot.
+Seven in ten work 40 hours a week. % ledger: banktel:us-time
+
+\paragraph{Long careers.} French reception staff were 44.7 years old on average in 2020 and had been with their group for 18.7 years. 76\,\% of them were women. Each had 14.8 hours of paid training that year. % ledger: banktel:fr-num
+
+\Needspace*{0.22\textheight}
+\section{Where it leads}
+The French study of the job shows the usual moves, and adds that they stay few: a wish to change, the skills and a free post have to come together. % ledger: banktel:fr-up
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0.00,0) {Bank teller};
+\node[role] (m1) at (6.00,0) {Personal\\ banker};
+\node[role] (m2) at (12.00,0) {Branch\\ manager};
+\node[lat] (l0) at (0.00,-2.7) {Mortgage\\ advice};
+\node[lat] (l1) at (4.00,-2.7) {Insurance};
+\node[lat] (l2) at (8.00,-2.7) {Business\\ customers};
+\node[lat] (l3) at (12.00,-2.7) {Contact centre\\ supervisor};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[omCard, dashed] (m0.south) -- (0.00,-1.5);
+\draw[omCard, dashed] (0,-1.5) -- (12,-1.5);
+\draw[->, omCard, dashed] (0.00,-1.5) -- (l0.north);
+\draw[->, omCard, dashed] (4.00,-1.5) -- (l1.north);
+\draw[->, omCard, dashed] (8.00,-1.5) -- (l2.north);
+\draw[->, omCard, dashed] (12.00,-1.5) -- (l3.north);
+\end{tikzpicture}% ledger: banktel:fr-up, banktel:uk-up
+\par\smallskip{\small Usual moves of a bank teller; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Adviser.} The first step in France is a portfolio of private customers. Later come wealthier customers, professionals or firms, or a branch to run. % ledger: banktel:fr-up
+
+\paragraph{Specialist.} British advisers move into mortgages, insurance, pensions or investments after further exams, or lead a team.
+A supervisor leads the counter staff, and a later step is the post of branch manager. % ledger: banktel:uk-up
+
+\paragraph{Level by level.} The Dutch bank widens the tasks as certificates and experience are added. In Spain a specialised commercial post begins at level 8 of the agreement, once a worker has five years in the bank. % ledger: banktel:nl-train, finapay:es-rule
+
+\paragraph{Coming from elsewhere.} The French study names shops, telephone sales and after-sales service as earlier jobs of reception staff.
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Personal banker} (\cref{ch:personal-banker}): advises a portfolio of private customers.
+\item \textbf{Branch manager} (\cref{ch:branch-manager}): runs the branch and its staff.
+\item \textbf{Cashier} (Book 3): takes payments in a shop.
+\item \textbf{Bookkeeper} (\cref{ch:bookkeeper}): records the payments and receipts of a firm.
+\item \textbf{Accounts clerk} (\cref{ch:accounts-clerk}): records invoices and payments.
+\end{itemize}% ledger: banktel:fr-up, banktel:uk-up, banktel:us-tasks
+\label{ch:bank-teller:end}

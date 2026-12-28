@@ -7,12 +7,8 @@ Ids of other ledgers (dev:, gamep:, quant:, stphys:, fx:, ppp:) are cited direct
 | key | source | URL |
 |---|---|---|
 | NCS-MEDPHYS | National Careers Service (Department for Education), job profile Medical physicist | https://nationalcareers.service.gov.uk/job-profiles/medical-physicist |
-| NHS-HC-IMG | NHS Health Careers, Imaging (ionising), clinical scientists in medical physics | https://www.healthcareers.nhs.uk/explore-roles/healthcare-science/roles-healthcare-science/physical-sciences-and-biomedical-engineering/imaging-ionising/imaging-ionising |
 | NSHCS-STP | National School of Healthcare Science, About the Scientist Training Programme | https://nshcs.hee.nhs.uk/programmes/stp/applicants/introducing-the-scientist-training-programme/about-the-stp/ |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
-| SAL-CMP-TX | Salary.com, Clinical Medical Physicist salary in Texas (``as of December 01, 2026''; salary by experience) | https://www1.salary.com/job/clinical-medical-physicist-salary/tx |
-| SAL-CMP-NY | Salary.com, Clinical Medical Physicist salary in New York (``as of December 1, 2026''; salary by experience) | https://www1.salary.com/job/clinical-medical-physicist-salary/ny |
-| SAL-CMP-CA | Salary.com, Clinical Medical Physicist salary in California (``as of December 01, 2026''; salary by experience) | https://www1.salary.com/job/clinical-medical-physicist-salary/ca |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 | ABR-MP | American Board of Radiology, Get Certified in Medical Physics (initial certification) | https://www.theabr.org/medical-physics/initial-certification |
 | INSTN-DQPRM | INSTN (CEA), Diplôme de qualification en physique radiologique et médicale (updated 2 October 2026) | https://instn.cea.fr/formation/diplome-de-qualification-en-physique-radiologique-et-medicale/ |
 | DGAEP-SRAP | Direção-Geral da Administração e do Emprego Público, SRAP 2026, tabelas remuneratórias (10 April 2026) | https://www.dgaep.gov.pt/upload/catalogo/SRAP_2026.pdf |
@@ -40,7 +36,6 @@ Ids of other ledgers (dev:, gamep:, quant:, stphys:, fx:, ppp:) are cited direct
 | IPEM-HSST | IPEM Workforce Intelligence Unit, Higher Specialist Scientist Training and the Consultant Clinical Scientist Workforce (2024) | https://ipem.ac.uk/media/qhtjpuji/hsst-and-the-consultant-clinical-scientist-workforce-final1-1.pdf |
 | UK-IRR17 | The Ionising Radiations Regulations 2017 (SI 2017/1075), Schedule 3, dose limits (legislation.gov.uk) | https://www.legislation.gov.uk/uksi/2017/1075/schedule/3 |
 | ASN-2022-7 | ASN, Rapport annuel 2022, chapitre 7, Les utilisations médicales des rayonnements ionisants (2023) | https://www.asn.fr/content/download/189741/file/Ch07%20-%20Les%20utilisations%20m%C3%A9dicales%20des%20rayonnements%20ionisants%20-%20Rapport%20annuel%20de%20l%27ASN%202022.pdf |
-| NVKF-2025 | NVKF (Dutch society of clinical physics), zienswijze on placing the klinisch fysicus in article 3 of the Wet BIG (internetconsultatie, Utrecht, 12 February 2025) | https://internetconsultatie.nl/r/reactie/268317/bestand |
 | STCRT-19056 | Staatscourant 2026 nr. 19056, Aanwijzing beschikbaarheidbijdrage (medische) vervolgopleidingen 2024 en 2025, bijlage A (28 May 2026) | https://zoek.officielebekendmakingen.nl/stcrt-2026-19056.pdf |
 | BOE-FSE-2025 | BOE-A-2025-17059, Orden de oferta de plazas y convocatoria de pruebas selectivas 2025 para el acceso en el año 2026 a plazas de formación sanitaria especializada (21 August 2025) | https://www.boe.es/boe/dias/2025/08/21/pdfs/BOE-A-2025-17059.pdf |
 | CSIF-FSE-2026 | CSIF (union), Sanidad publica el listado definitivo de admitidos/as a las pruebas de Formación Sanitaria Especializada 2026 (15 January 2026) | https://www.csif.es/es/articulo/nacional/sanidad/83791 |
@@ -53,6 +48,10 @@ Ids of other ledgers (dev:, gamep:, quant:, stphys:, fx:, ppp:) are cited direct
 | SCFHS-EXEC | Saudi Commission for Health Specialties, executive rules of the general regulation of professional classification and registration (1438H; file of June 2022) | https://scfhs.org.sa/sites/default/files/2022-06/executive%20roles%20of%20general%20classification%20%26%20regestration%20(1).pdf |
 | IOMP-2018 | Tsapaki, Tabakov and Rehani (IOMP), Medical physics workforce: a global perspective, Physica Medica 55:33-39 (November 2018; abstract on Duke Scholars) | https://scholars.duke.edu/publication/1356113 |
 | IOMP-2023 | IOMP, Global status of medical physics human resource: the IOMP survey report, Physica Medica 113:102670 (2023; abstract on Duke Scholars) | https://scholars.duke.edu/publication/1595319 |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| UK-NJP-HCS | NHS Employers, National job profiles: hcs (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2026-10/healthcare-science-oct-2026.pdf |
+| UK-NHSS-MEDICAL-PHYSIC | NHS Scotland Careers, ``Medical physicist'' | https://www.careers.nhs.scot/explore-careers/healthcare-science/physical-and-imaging-sciences/medical-physicist/ |
+| NL-CAPO-KF22 | Capaciteitsorgaan, Infographics per specialisme, October 2022 (klinisch fysicus) | https://capaciteitsorgaan.nl/app/uploads/2022/10/2022-10-14_Deel-II_infographics-per-specialisme.pdf |
 
 ## Rows
 
@@ -64,17 +63,14 @@ Ids of other ledgers (dev:, gamep:, quant:, stphys:, fx:, ppp:) are cited direct
 | medphys:uk-tasks | Duties: design and develop systems for diagnosis and treatment; check that equipment is accurate, safe and maintained; plan treatment programmes and explain procedures to patients; carry out procedures and analyse results; research with computer simulation and mathematical modelling; write reports; train hospital staff in the safe use of equipment | list | text | NCS-MEDPHYS | 2026-12-11 |
 | medphys:uk-env | NHS or private hospitals or laboratories; protective clothing may be needed | list | text | NCS-MEDPHYS | 2026-12-11 |
 | medphys:uk-prog | Career path: principal medical physicist; manager of a hospital department; higher education and research; medical equipment manufacturing | list | text | NCS-MEDPHYS | 2026-12-11 |
-| medphys:uk-img | Clinical scientists in imaging with ionising radiation advise clinical staff on producing the best images while limiting the radiation dose; quality assurance and safety testing of imaging systems; may act as medical physics experts, radiation protection advisers and radioactive waste advisers (legal roles); pay between bands 6 and 9; trainees on band 6, qualified clinical scientists generally appointed at band 7, posts up to band 9 with experience and further qualifications; 6,123 clinical scientists registered with the HCPC in November 2018 | list | text | NHS-HC-IMG | 2026-12-11 |
+| medphys:uk-img | Medical physicists in NHS hospitals: radiotherapy, nuclear medicine, imaging, radiation protection, non-ionising radiation, equipment management; plan treatments so that the dose to surrounding tissue is as small as possible, calibrate and check equipment; graduate trainee scientist band 6, healthcare scientist band 7, specialist bands 8a--b, consultant bands 8d--9; HCPC registration as clinical scientist | list | text | UK-NHSS-MEDICAL-PHYSIC; UK-NJP-HCS; NCS-MEDPHYS | 2026-12-27 |
 | medphys:uk-stp | Scientist Training Programme: 3-year training post in a scientific department, normally in the NHS, on Agenda for Change band 6, with a fully funded part-time master's degree; graduates eligible for statutory registration as a clinical scientist with the Health and Care Professions Council | 3 | years | NSHCS-STP | 2026-12-11 |
-| medphys:uk-b6-1 | Agenda for Change band 6, under 2 years, England, from April 2026 | 39959 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:uk-b6-2 | Band 6, 2--5 years | 42170 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:uk-b7-1 | Band 7, under 2 years | 49387 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:uk-b7-2 | Band 7, 2--5 years | 51932 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:uk-b7-3 | Band 7, 5+ years | 56515 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:uk-b8a-3 | Band 8a, 5+ years (8b: 66,582--77,368) | 64750 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:us-tx | Clinical medical physicist, Texas, December 2026: entry (under 1 year) 107,405; mid-level (2--4 years) 110,164; senior (5--8 years) 112,135; expert (over 8 years) 114,106; average 117,984 | 107405; 110164; 112135; 114106 | USD a year | SAL-CMP-TX | 2026-12-11 |
-| medphys:us-ny | Clinical medical physicist, New York, December 2026: entry 117,062; mid-level 120,069; senior 122,217; expert 124,365; average 128,593 | 117062; 120069; 122217; 124365 | USD a year | SAL-CMP-NY | 2026-12-11 |
-| medphys:us-ca | Clinical medical physicist, California, December 2026: entry 121,456; mid-level 124,576; senior 126,804; expert 129,033; average 133,419 | 121456; 124576; 126804; 129033 | USD a year | SAL-CMP-CA | 2026-12-11 |
+| medphys:uk-b6-1 | Agenda for Change band 6, under 2 years, England, from April 2026 | 39959 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| medphys:uk-b6-2 | Band 6, 2--5 years | 42170 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| medphys:uk-b7-1 | Band 7, under 2 years | 49387 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| medphys:uk-b7-2 | Band 7, 2--5 years | 51932 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| medphys:uk-b7-3 | Band 7, 5+ years | 56515 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| medphys:uk-b8a-3 | Band 8a, 5+ years (8b: 66,582--77,368) | 64750 | GBP a year | NHS-HC-AFC | 2026-12-27 |
 | medphys:us-abr | ABR initial certification in medical physics: Part 1 (general and clinical), Part 2 (specialty: diagnostic, therapeutic or nuclear medical physics), Part 3 (oral); Part 1 open to students or graduates of CAMPEP-accredited graduate programmes, residents, or those enrolled in an ABR-approved structured mentorship programme; Part 2 requires a CAMPEP-accredited residency or doctor of medical physics programme | rule | text | ABR-MP | 2026-12-11 |
 | medphys:fr-dqprm | France: DQPRM, awarded by INSTN, trains medical physicists to ensure the quality and safety of the medical uses of ionising radiation; entry by competitive examination after a listed master's (medical radiophysics or medical physics); 30 months, 435.5 hours of courses and four placements of 910 hours; meets the order of 6 December 2011 and allows work in hospitals as a specialist in medical radiophysics | 30 | months | INSTN-DQPRM | 2026-12-11 |
 | medphys:fr-grid | Contractual medical physicists (radiophysiciens) of public hospitals, monthly gross base pay by step: step 1 2,461.39; steps 2-3 2,574.62-2,687.84; step 4 2,815.83; step 7 3,263.81; a specific premium of up to 45 % comes on top | 2461.39; 2574.62-2687.84; 2815.83; 3263.81 | EUR a month | JURI-FPH | 2026-12-11 |
@@ -122,9 +118,9 @@ Ids of other ledgers (dev:, gamep:, quant:, stphys:, fx:, ppp:) are cited direct
 | medphys:uk-ccs | A consultant clinical scientist in medical physics sits at Agenda for Change band 8c, 8d or 9; Higher Specialist Scientist Training (HSST) is a five-year doctoral-level programme | 8c-9; 5 | band; years | IPEM-HSST | 2026-12-11 |
 | medphys:uk-ccs-age | Consultant clinical scientists aged 55 or over; departments saying their consultant staffing is insufficient | 36; 54 | % | IPEM-HSST | 2026-12-11 |
 | medphys:uk-hsst-n | Staff in HSST or on track for equivalence: radiotherapy 74, nuclear medicine 20, diagnostic radiology and radiation protection 14; recently filled consultant posts that went to an HSST graduate 30 % | 74; 20; 14; 30 | people / % | IPEM-HSST | 2026-12-11 |
-| medphys:uk-b8c | Agenda for Change band 8c, England, from April 2026: under 2 years; 2-5; 5 and over | 79504; 84346; 91609 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:uk-b8d | Band 8d, from April 2026 | 94356; 100140; 108814 | GBP a year | NHS-HC-AFC | 2026-12-11 |
-| medphys:uk-b9 | Band 9, from April 2026 | 112782; 119583; 129783 | GBP a year | NHS-HC-AFC | 2026-12-11 |
+| medphys:uk-b8c | Agenda for Change band 8c, England, from April 2026: under 2 years; 2-5; 5 and over | 79504; 84346; 91609 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| medphys:uk-b8d | Band 8d, from April 2026 | 94356; 100140; 108814 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| medphys:uk-b9 | Band 9, from April 2026 | 112782; 119583; 129783 | GBP a year | NHS-HC-AFC | 2026-12-27 |
 | medphys:uk-dose | UK dose limit for employees aged 18 and over: effective dose 20 mSv a calendar year; lens of the eye 20 mSv; skin and extremities 500 mSv | 20; 20; 500 | mSv a year | UK-IRR17 | 2026-12-11 |
 | medphys:fr-dqprm-h | DQPRM: 435.5 hours of teaching and four hospital placements of 910 hours (30 months) | 435.5; 4; 30 | hours; placements; months | INSTN-DQPRM | 2026-12-11 |
 | medphys:fr-dqprm-fee | DQPRM fees: first year 2,700; second year 2,200 | 2700; 2200 | EUR | INSTN-DQPRM | 2026-12-11 |
@@ -135,8 +131,7 @@ Ids of other ledgers (dev:, gamep:, quant:, stphys:, fx:, ppp:) are cited direct
 | medphys:fr-dose-extr | Extremity dose monitoring: 17,252 workers, mean 14.9 mSv; no case above the 500 mSv extremity limit in 2021 | 17252; 14.9; 500 | workers / mSv | ASN-2022-7 | 2026-12-11 |
 | medphys:fr-grid-top | Radiophysicien grid, later steps a month: step 8 3,445.95; step 9 3,637.94; step 10 (3 years) 3,879.15; step 11 4,066.22; then the HEA letter scale | 3445.95; 3637.94; 3879.15; 4066.22 | EUR a month | JURI-FPH | 2026-12-11 |
 | medphys:fr-prime | Specific premium of hospital medical physicists: up to 45 % of base pay | 45 | % | JURI-FPH | 2026-12-11 |
-| medphys:nl-count | Registered clinical physicists (klinisch fysici) in the Netherlands | 450 | people | NVKF-2025 | 2026-12-11 |
-| medphys:nl-title | Klinisch fysicus: protected training title since 2009 (art. 34 Wet BIG); register kept by the OKF foundation, re-registration by the NVKF | 2009 | year | NVKF-2025 | 2026-12-11 |
+| medphys:nl-count | Netherlands: clinical physicists (klinisch fysici) at work on 1 January 2022; 72 more in training | 496; 72 | people | NL-CAPO-KF22 | 2026-12-27 |
 | medphys:nl-instroom | Funded training places in clinical physics, 2024 and 2025 | 25; 25 | trainees a year | STCRT-19056 | 2026-12-11 |
 | medphys:nl-kf-top | Registered clinical physicist, scale 13, top of the advertised range | 8288 | EUR a month | RUMC-KF | 2026-12-11 |
 | medphys:es-plazas | Radiofísica Hospitalaria (RFIR) residency places in the 2025 call (training from 2026): 57, of which 55 public and 2 private; 6 reserved for people with a disability | 57; 55; 2; 6 | places | BOE-FSE-2025 | 2026-12-11 |
@@ -161,3 +156,7 @@ Ids of other ledgers (dev:, gamep:, quant:, stphys:, fx:, ppp:) are cited direct
 | medphys:sa-consult | Health-practitioner scale, consultant specialist: level 1 step 1 10,535; level 7 step 4 27,185 a month | 10535; 27185 | SAR a month | QU-HEALTH | 2026-12-11 |
 | medphys:glob-2018 | IOMP survey 2018: 29,179 medical physicists reported by 93 countries, 29.8 % women; Europe 34 %, North America 33 %, Asia and Oceania 24 % | 29179; 29.8 | people / % | IOMP-2018 | 2026-12-11 |
 | medphys:glob-2023 | IOMP survey report 2023: responding countries reporting shortages of medical physicists; with an official training programme | 73; 69 | % | IOMP-2023 | 2026-12-11 |
+| medphys:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of physicists (uscomp:phys) | 82110 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| medphys:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of physicists (uscomp:phys) | 111720 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| medphys:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of physicists (uscomp:phys) | 172250 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| medphys:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of physicists (uscomp:phys) | 222760 | USD a year | US-ONET-WAGES | 2026-12-27 |

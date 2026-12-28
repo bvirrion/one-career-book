@@ -1,0 +1,29 @@
+% ============================================================================
+% One Career Book 9: Finance
+% Build:  PATH=~/texlive/2026/bin/x86_64-linux:$PATH nice -n 19 latexmk -outdir=build/book9 one_career_book_9_finance.tex
+% Gates:  tools/gates.sh book9 --log
+% ============================================================================
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\usepackage{styles/onecareer}
+\hyphenation{Chapter Chapters}
+\setlength{\emergencystretch}{1.5em}% Book 9: lets lines with unbreakable "Chapter N" references stretch instead of overflowing
+\ombrandheader
+\newcommand{\bookdate}{\today}
+\newcommand{\bookversion}{}
+\IfFileExists{version.tex}{\input{version.tex}}{}
+\newcommand{\bookline}{Book 9: Finance}
+\title{One Career Book 9: Finance}
+\author{The One Career Book contributors}
+\date{\bookdate}
+
+\begin{document}
+\frontmatter
+\input{frontmatter/titlepage}
+\input{frontmatter/colophon}
+\input{frontmatter/book9-preface}
+\tableofcontents
+\mainmatter
+\providecommand{\bookparts}{parts/book9/book}% tools/build_half.sh sets it to one half or one chapter
+\input{\bookparts}
+
+\end{document}

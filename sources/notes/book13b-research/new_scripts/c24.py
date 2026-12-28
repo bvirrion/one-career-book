@@ -1,0 +1,128 @@
+from career import *; import tex as T, sys
+if 'nosh' not in sys.argv:
+    shared('schools',[
+('NL-COD-CL','Codarts, Rotterdam, bachelor classical music, admission','https://www.codarts.nl/en/education/bachelors/classical-music/admission/'),
+('US-IU-MUS','Indiana University, Jacobs School of Music, auditions and prescreening','https://music.indiana.edu/admissions/auditions/index.html'),
+],[
+('nl-cod-cl','Netherlands, Codarts, Rotterdam, bachelor classical music: secondary diploma (havo or equal); musical CV and at least three videos in contrasting styles for the pre-selection, then an entrance exam; own rules for each instrument','3','videos','NL-COD-CL'),
+('us-iu-mus','United States, Indiana University, Jacobs School of Music: most courses ask for recordings by 1 December, then an audition on set weekends or a final recording by 15 February; decisions by 1 April','1 December; 15 February','dates','US-IU-MUS'),
+])
+c=C('orchestral-musician','orchmus',24,'orchestral musicians','SOC 27-2042; ISCO-08 2652; ROME L1202; CBO 2627-10','')
+c.source('UK-PRO-MUS','Prospects (Graduate Futures Institute and Jisc), musician','https://www.prospects.ac.uk/job-profiles/musician')
+c.source('US-ONET-MUS','O*NET OnLine, 27-2042.00, musicians and singers','https://www.onetonline.org/link/details/27-2042.00')
+c.source('NL-ORK-26','Collective agreement of the Dutch orchestras, 1 July 2025 to 31 December 2026 (FNV)','https://www.fnv.nl/getmedia/616256ba-eebe-4abc-81f5-95eb098deb23/359-nederlandse-orkesten-cao-01-07-2025-tm-31-12-2026-v29082025.pdf')
+c.source('ES-ROSS-9','Real Orquesta Sinfónica de Sevilla, ninth collective agreement','https://rossevilla.es/wp-content/uploads/2024/06/IX-Convenio-colectivo-ORQUESTA-DE-SEVILLA.pdf')
+c.source('ES-BOS-25','Bilbao Symphony Orchestra, call for a tutti viola, December 2025','https://www.bilbaorkestra.eus/wp-content/uploads/2025/12/1ENT202507-Viola-tutti-deftvas.pdf')
+c.source('PT-OML-26','Orquestra Metropolitana de Lisboa, audition for two tutti violins, January 2026','https://www.metropolitana.pt/wp-content/uploads/2025/11/Regulamento-Audicao-Violino-Tutti-2026.pdf')
+c.source('BR-PP-26','PalcoParaná, notice 01/2026, musicians of the Orquestra Sinfônica do Paraná','https://www.palcoparana.pr.gov.br/sites/palco-parana/arquivos_restritos/files/documento/2026-04/edital_musicos_0.pdf')
+c.source('BR-ICAC-V','Instituto Curitiba de Arte e Cultura, notice 011/2025, violin and cello of the Camerata Antiqua','https://icac.org.br/wp-content/uploads/2025/06/Edital-011.2025-Orquestra-Violino-e-Violoncelo-1-1.pdf')
+c.source('US-BSO-25','Baltimore Symphony Orchestra, new three-year agreement with its musicians, September 2025','https://www.bsomusic.org/?p=30366')
+c.source('US-ORS-26','Oregon Symphony, new agreement with its musicians, July 2026','https://orsymphony.org/press/oregon-symphony-and-its-musicians-reach-new-collective-bargaining-agreement-six-months-ahead-of-schedule')
+c.source('IN-SOI','Symphony Orchestra of India, Mumbai, applications','https://soimumbai.com/joinus')
+c.source('IN-SOI-A','Symphony Orchestra of India, Mumbai, about the orchestra','https://soimumbai.com/about_us')
+r=c.row
+c.source('UK-MU-SCR','Musicians\' Union, screened auditions','https://musiciansunion.org.uk/working-performing/orchestral-work/orchestral-auditions/screened-auditions')
+c.source('UK-HSE-SND','Health and Safety Executive, Sound advice: control of noise at work in music and entertainment','https://www.hse.gov.uk/pubns/books/hsg260.htm')
+r('onet','United States, O*NET: plays an instrument as soloist or member of an orchestra; practises, studies and rehearses the music, sight-reads, follows the conductor; records and broadcasts; auditions; teaches','list','text','US-ONET-MUS')
+r('pro','United Kingdom, Prospects: rehearsals by day, performances in the evening, practice at any time; long tours; classical players take graded exams from an early age, then a conservatoire of three or four years by audition; pay by orchestra, grade and years of service; extra pay for overtime, recordings, large instruments and travel','rule','text','UK-PRO-MUS')
+r('pro-bbc','United Kingdom, same page: salaries of players in the BBC orchestras 41,104 to 64,674; freelance players there at least 187.50 to 214.50 a concert','41104-64674; 187.50-214.50','GBP a year; GBP a concert','UK-PRO-MUS')
+r('pro-leads','United Kingdom, same page: conductor, own ensemble, music education, orchestral management and administration, producer','list','text','UK-PRO-MUS')
+r('nl-rule','Netherlands, agreement of the orchestras: 37 hours a week on average over the year, at most 218 working days, 12 hours a day; playing and other tasks; season plan by 15 March, final times 14 days before each month; one week without rehearsals after the summer to get back into playing; 26 days of holiday and 7 for public holidays; players attend auditions; hearing damage, injuries of muscles and joints and work pressure named as risks','37; 218; 26','hours a week; days; days','NL-ORK-26')
+r('nl-job','Netherlands, same agreement, job descriptions: tutti musician plays the main instrument in rehearsals, concerts, educational and social projects and recordings, studies, prepares parts, maintains the instrument, attends auditions, meetings and publicity; section leader plays the solos, coaches the group, gives technical directions, sees to tuning, rehearsals of the group and marked parts before the first rehearsal; harp, tuba, timpani and piano as leaders without a group; leader of the orchestra responsible for discipline and tuning, supports the conductor','list','text','NL-ORK-26')
+r('es-ross','Spain, Seville: 37.5 hours a week, 26 of them for work together and 11.5 for private practice; a service is a concert or a rehearsal of three hours, at most nine a week and two a day; posts of leader, soloist, assistant soloist and tutti; basic pay equal for all, supplement for seniority every three years (3 %, then 2 %) and for artistic responsibility; tail coat provided','37.5; 26; 11.5; 9','hours a week; services','ES-ROSS-9')
+r('es-bos','Spain, Bilbao, December 2025: one permanent post of tutti viola, about 50,500 gross a year; intermediate degree in music; recording, then audition of several rounds, then a trial in the orchestra; candidates who pass the first round enter a list of substitutes; the player brings an instrument of the highest quality','50500','EUR a year','ES-BOS-25')
+r('pt-oml','Portugal, Lisbon, two permanent posts of tutti violin from September 2026: 1,576.50 a month in the trial of 180 days, then 1,927.89 a month or 26,990.46 a year, with allowances for instrument, clothing and broadcasts; three eliminating rounds in one day after a selection by CV, the first two behind a curtain: Mozart concerto, romantic concerto, orchestral excerpts','1576.50; 1927.89; 26990.46','EUR a month; EUR a year','PT-OML-26')
+r('br-pp','Brazil, Orquestra Sinfônica do Paraná, 2026: 7,512.87 a month for 30 hours a week, formal contract; secondary school; three rounds of at most ten minutes, two behind screens; five judges mark intonation, technique, musicality and rhythm, at least 7 of 10 to pass; posts for violin 3, cello 2, oboe, trumpet, trombone and horn; travel, weekends','7512.87; 30; 7','BRL a month; hours a week; mark','BR-PP-26')
+r('br-icac','Brazil, chamber orchestra of the Camerata Antiqua, Curitiba, 2025: 6,300.88 a month, 25 hours a week','6300.88; 25','BRL a month; hours a week','BR-ICAC-V')
+r('us-bso','United States, Baltimore, 2025-28: minimum 92,811 a year in the first season, 101,350 in the third; 85 full-time musicians with two librarians; 11 weeks of paid holiday; all applicants invited to a live audition, all rounds behind a screen, no trial weeks','92811; 101350; 85; 11','USD a year; people; weeks','US-BSO-25')
+r('us-ors','United States, Oregon Symphony, 2026-30: yearly rises of about 4 %, basic pay of 80,000 a year at the end','80000','USD a year','US-ORS-26')
+r('in-soi','India, Mumbai: the Symphony Orchestra of India, founded in 2006, calls itself the only professional orchestra of the country; takes applications for all symphonic instruments, all year or by the season, from 18 years, with CV and recordings; players also give chamber music and educational programmes; no salary printed','2006; 18','year; years of age','IN-SOI')
+r('in-soi-a','India, same orchestra: housed at the National Centre for the Performing Arts, Mumbai, founded in 2006','2006','year','IN-SOI-A')
+r('screen','United Kingdom, union: supports auditions behind a screen before the trial period, so that only the playing is judged','rule','text','UK-MU-SCR')
+r('noise','United Kingdom, health and safety authority: noise rules for music and entertainment since 2008, with guidance for concert halls; hearing damage is irreversible','2008','year','UK-HSE-SND')
+r('in-est','Estimate, India: contract posts of public institutes near the job (artbpay:in-dd-calc, artbpay:in-ftii-rec, artbpay:in-nsd-brm); the orchestra in Mumbai prints no pay','35000; 35000; 61240; 75000','INR a month','B13B-SHARED')
+c.pay('fr',[3250.97,3250.97,3364.52,3580.29],'month',12,2026,'A','artbpay:fr-mus','Agreement of the subsidised companies, orchestras with fixed parts: section player, soloist, section leader.')
+c.pay('nl',[3207,(3431,3543),3779,4124],'month',12,2026,'A','artbpay:nl-ork','Agreement of the orchestras, lowest category, section player, steps 0 to 10; holiday pay left out.')
+c.pay('es',[50500]*4,'year','',2025,'S','orchmus:es-bos','Bilbao Symphony Orchestra, tutti viola, figure of the call; supplements for seniority not published.')
+c.pay('pt',[(22071,22071),26990.46,26990.46,26990.46] if 0 else [22071,26990.46,26990.46,26990.46],'year','',2026,'S','orchmus:pt-oml','Orquestra Metropolitana de Lisboa, tutti violin: pay of the trial period (14 payments), then the fixed pay.')
+c.pay('br',[7512.87]*4,'month',13,2026,'S','orchmus:br-pp','State orchestra of Paraná, 30 hours a week; one rate for all; 13 payments.')
+c.pay('in',[35000,35000,61240,75000],'month',12,2026,'E','in-est artbpay:in-dd-calc artbpay:in-ftii-rec artbpay:in-nsd-brm','Contract posts of public institutes near the job.',['assistant by the assignment assumed','assistant by the assignment assumed','coordinator assumed','technical coordinator assumed'])
+c.idn('3a','assumed for a cultural centre with a bachelor\'s degree')
+c.sa(6,'assumed for a public orchestra')
+c.pay('us',[92811]*4,'year','',2026,'A','orchmus:us-bso','Baltimore Symphony Orchestra, lowest pay of the first season; larger parts and long service are paid more.')
+c.pay('uk',[41104,41104,(41104,64674),(41104,64674)],'year','',2026,'G','orchmus:pro-bbc','Range for players in the BBC orchestras by orchestra, grade and years of service.')
+c.save()
+T.people('orchestral-musician','orchestral musicians','exact; listens to others; steady before an audience',T.oc(74,72,46,56,58),107,110)
+T.prompt('orchestral-musician','orchestra-rehearsal-violas','''A bright rehearsal hall with a wooden floor: four musicians of a symphony orchestra sit in a half circle behind music stands with blurred sheets. In front a viola player, a man of about forty of South Asian origin in a dark blue shirt, plays with the bow on the string; beside him a woman of about fifty with red hair in a green pullover plays the viola too. Behind them a cello player and a horn player. Everyday clothes, soft daylight; no readable text and no logo.''')
+T.write('orchestral-musician','Orchestral musician',24,c.codes,'orchestra-rehearsal-violas','Orchestral musicians at a rehearsal.',
+'''The job | Plays one instrument in an orchestra, in concerts, opera, ballet and recordings. @ orchmus:onet, orchmus:es-ross
+Route in | Lessons from childhood, conservatoire, then an audition for a post. @ orchmus:pro, orchmus:pt-oml
+Licence | None. @ orchmus:br-pp
+Pay | Employees: <<PAY>>. @ orchmus:in-est, orchmus:id-est-0
+Hours | 30 to 37.5 hours a week with private practice; many evenings and weekends. @ orchmus:es-ross, orchmus:nl-rule, orchmus:br-pp
+Status | Employees with a permanent contract after a trial, or freelance substitutes. @ orchmus:pt-oml, orchmus:pro-bbc''',
+'''An orchestral musician plays one instrument in a symphony, opera or chamber orchestra. The orchestra prepares one programme after another during a season. Many players have a permanent post, which they win at an audition. @ orchmus:onet, orchmus:es-ross, orchmus:pt-oml
+Rehearsals | A normal rehearsal lasts three hours. The conductor works on tempo, balance and expression, and the players follow the gestures. The leader of a section settles questions of technique and has the parts marked before the first rehearsal. Separate rehearsals for one group are held when a work is difficult. @ orchmus:onet, orchmus:es-ross, orchmus:nl-job
+Private practice | Players prepare their part, practise the instrument and maintain it. The Dutch agreement counts this as work. In Seville 11.5 of the 37.5 weekly hours are reserved for practice at home. The rest is work together. @ orchmus:es-ross
+Concerts and recordings | A concert counts as one service, like a rehearsal of three hours. Orchestras also record and broadcast. Some accompany opera and ballet from the pit, where the same work is played on several evenings. @ orchmus:es-ross, orchmus:onet
+Playing in a section | String players sit in groups that play the same part. The leader sees to the common tuning and the style of the group. Harp, tuba, timpani and piano have no group, and their players have the duties and the pay of a leader. @ orchmus:nl-job, orchmus:es-ross
+Titles in the orchestra | The leader of the first violins is responsible for the tuning and the discipline of the whole orchestra. Soloists or section leaders play the solo passages and coach their group. Assistants replace them. The other string players are called tutti. @ orchmus:es-ross, orchmus:nl-job
+Work outside the hall | Dutch players also take part in educational and social projects, publicity and meetings of the orchestra. They sit in the panel when a new colleague is chosen. In Mumbai players give chamber music and teach in the educational programme. The orchestra there was founded in 2006 and is housed in a national centre for the performing arts. @ orchmus:nl-job, orchmus:in-soi, orchmus:in-soi-a
+Tours | An orchestra also plays in other cities and countries. The musicians of the orchestra in Paraná need a valid passport and must accept work at weekends. In Seville a long journey counts as a service. @ orchmus:br-pp, orchmus:es-ross
+Substitutes | When a player is ill or the score needs more instruments, the orchestra calls freelance musicians. They are paid by the concert or by the rehearsal. The BBC orchestras pay them at least \\gbp{187.50} to \\gbp{214.50} a concert. @ orchmus:pro-bbc, artbpay:fr-mus
+Orchestral musician and neighbours | The conductor chooses the interpretation and leads the rehearsals. The musician in a band or studio works from one engagement to the next. The librarian of the orchestra provides the parts. The orchestra manager plans the season and the tours. @ orchmus:onet, orchmus:pro-leads, orchmus:us-bso''',
+'''09.00 | A viola player warms up at home with scales. A difficult passage from the new symphony is practised slowly. @ orchmus:onet, orchmus:es-ross
+10.30 | The rehearsal begins with tuning. The conductor works on the first movement, and two bowings are changed. @ orchmus:onet, orchmus:es-ross
+12.00 | After a break the wind players rehearse with the strings. The section leader asks for a shorter note at the end of a phrase. @ orchmus:onet, orchmus:es-ross
+13.30 | The rehearsal ends after three hours. The player notes the changes and has lunch with colleagues. @ orchmus:es-ross
+15.30 | Two pupils have lessons at a music school. One prepares for a graded exam and plays the piece from memory. @ orchmus:onet, orchmus:pro
+19.00 | The musicians change into concert clothes. The leader of the orchestra sees that all instruments have the same pitch. @ orchmus:es-ross
+20.00 | The concert contains an overture, a piano concerto and a symphony. The viola group plays a short solo passage in the symphony. The evening ends shortly after ten. @ orchmus:onet, orchmus:es-ross''',
+'''The usual way is an early start on the instrument, a conservatoire and then an audition. The post is given for the playing. In Paraná the notice asks only for a secondary diploma, although candidates play concertos and orchestral excerpts. @ orchmus:pro, orchmus:br-pp
+Childhood and youth | Classical musicians usually begin at an early age. Graded exams in playing and theory follow. France recommends a diploma of a regional conservatoire before the higher schools. @ orchmus:pro, artbsch:fr-dnsp
+Conservatoire | The bachelor's course lasts three or four years, and a master's degree can follow. At the Guildhall School the main subject fills at least two-thirds of the course. Classes and ensembles add over 100 hours a year. @ artbsch:uk-gs-mus, orchmus:pro
+Substitute work | Some players work as freelance substitutes before they have a post. In Bilbao candidates who pass the first round of an audition are put on a list and can be called when a player is missing. @ orchmus:pro-bbc, orchmus:es-bos
+Audition | An orchestra announces a post for one instrument. The candidates play a set concerto and short excerpts from the orchestral repertoire. In Lisbon three rounds are held in one day. The first two take place behind a curtain, so that the jury hears only the playing. The pieces are a concerto by Mozart, a later concerto and a list of orchestral excerpts. @ orchmus:pt-oml, orchmus:screen
+Trial | The winner plays with the orchestra for a trial period before the post becomes permanent. It lasts 180 days in Lisbon. In Bilbao the jury again gives marks at this stage. Baltimore no longer has trial weeks before the decision. @ orchmus:pt-oml, orchmus:us-bso
+Moving between countries | Orchestras announce their auditions in several languages. The call from Bilbao is printed in Basque, Spanish and English. Players from outside the European Union need a residence and work permit in Lisbon before the contract starts. @ orchmus:es-bos, orchmus:pt-oml''',
+T.route([['Early lessons,\\\\ youth orchestra'],['Conservatoire'],['Substitute in\\\\ orchestras','Audition behind\\\\ a screen'],['Trial, then\\\\ permanent post']],None,'Common route into an orchestra.','orchmus:pro, orchmus:pt-oml, orchmus:es-bos'),
+T.tab('routes',['\\loc{DNSP de musicien}, instrument & 3 years & \\loc{bac}, entrance competition @ artbsch:fr-dnsp, artbsch:fr-ps93',
+'\\loc{bachelor klassieke muziek} & 4 years & videos, then entrance exam @ artbsch:nl-cod-cl, scideg:nl-ba',
+'\\loc{título superior de música}, performance & 4 years & \\loc{Bachillerato} and specific test @ artbsch:es-rd631',
+'\\loc{licenciatura} in music, instrument & 3 years & practical and written test @ artbsch:pt-esmae-p, artbsch:pt-lic',
+'\\loc{bacharelado} in music, instrument & 4 years & recorded test, then entrance exam @ artbsch:br-ufrgs-m, scideg:br-bio',
+'none found for the symphony orchestra & -- & CV and recordings @ orchmus:in-soi',
+'bachelor in music, Yogyakarta & 4 years & school record, national or own test @ artbsch:id-isi, artbsch:id-isi-all',
+'none found & -- & -- @ dev:sa-bach',
+'bachelor of music, instrument & 4 years & recordings, then audition @ artbsch:us-iu-mus, scideg:us-wisc',
+'bachelor of music, instrument & 4 years & audition @ artbsch:uk-gs-mus, orchmus:pro']),
+'''Porto | The higher school of music has 73 places for instrument and voice in 2026/27. Twelve are for the violin, nine for the piano and four each for viola and cello. @ artbsch:pt-esmae-v
+France | In the entrance test near Paris instrumentalists play for 20 minutes. A written commentary on a piece of music and an interview follow. @ artbsch:fr-ps93
+Rotterdam | Applicants send at least three videos in contrasting styles. Those who pass are invited to an entrance exam. Violinists have separate rules. @ artbsch:nl-cod-cl
+Indiana | The Jacobs School of Music asks most applicants for recordings by 1 December. Auditions are held on set weekends. The answer comes by 1 April. @ artbsch:us-iu-mus
+Posts in orchestras | One call often concerns a single post: Bilbao looked for one viola, Lisbon for two violins. In Paraná five judges gave marks for intonation, technique, musicality and rhythm. Candidates with less than 7 of 10 points left after each round. In Baltimore every applicant is invited to play, and no one is rejected on the curriculum vitae alone. @ orchmus:es-bos, orchmus:pt-oml, orchmus:br-pp''',
+T.tab('sel',["Pôle Sup'93, Aubervilliers & programme of 20 minutes, commentary, interview @ artbsch:fr-ps93",'Codarts, Rotterdam, classical music & three videos, entrance exam @ artbsch:nl-cod-cl','Bilbao Symphony Orchestra, call 2025 & one post of tutti viola @ orchmus:es-bos',
+'ESMAE, Porto & 12 places for violin, 4 for cello @ artbsch:pt-esmae-v','Orquestra Sinfônica do Paraná, 2026 & 3 posts for violin, 2 for cello @ orchmus:br-pp','Symphony Orchestra of India, Mumbai & CV and recordings, from 18 years @ orchmus:in-soi',
+'ISI Yogyakarta, all bachelors & 1,453 enrolled of 7,739 applicants (2024) @ artbsch:id-isi-all','none found & -- @ dev:sa-bach','Indiana University, Jacobs School & recordings, then audition @ artbsch:us-iu-mus','Guildhall School, London & audition @ artbsch:uk-gs-mus']),
+'''Gross pay of a full-time player with a permanent post. The French and Dutch cells are the minimum pay of collective agreements. The Spanish, Portuguese and Brazilian cells come from calls for a post, which print one figure. The American cells are the lowest salary in Baltimore, an orchestra with 85 full-time musicians. The British range covers the orchestras of the BBC. <<NN>> cells (\\textsf{E}) are estimates. @ orchmus:es-bos, orchmus:us-bso, orchmus:pro-bbc''',
+'a player with a permanent post',
+'''Netherlands | A section player starts at \\eur{3207} a month and has \\eur{4124} after ten years. Section leaders have \\eur{3663} to \\eur{4582}. The best-paid orchestras are one fifth higher. @ artbpay:nl-ork
+France | Orchestras with fixed parts pay a section player at least \\eur{3250.97} a month. A section leader has \\eur{3580.29}. Freelance players have \\eur{116.34} for a rehearsal of three hours. @ artbpay:fr-mus
+United States | The lowest salary in Baltimore is \\usd{92811} in 2025/26 and rises to \\usd{101350} in 2027/28. The Oregon Symphony agreed on basic pay of \\usd{80000} in the last season of its contract, 2029/30. @ orchmus:us-bso, orchmus:us-ors
+Spain and Portugal | Bilbao names about \\eur{50500} a year for a viola player. In Lisbon the monthly pay is \\eur{1576.50} during the trial and \\eur{1927.89} afterwards. Allowances for the instrument, clothing and broadcasts are added. @ orchmus:es-bos, orchmus:pt-oml
+Brazil | The state orchestra of Paraná pays \\brl{7512.87} a month for 30 hours a week. The chamber orchestra in Curitiba offered \\brl{6300.88} for 25 hours in 2025. @ orchmus:br-pp, orchmus:br-icac
+Britain | Players in the BBC orchestras have \\gbp{41104} to \\gbp{64674} a year, depending on the orchestra, the grade and the years of service. @ orchmus:pro-bbc''',
+'''Hours | In Seville a week has at most nine services, and a day at most two. Concerts are in the evening and at weekends. The Dutch agreement sets the average at 37 hours a week. @ orchmus:es-ross, orchmus:nl-rule
+Planning | The Dutch season plan is published by 15 March. Exact times are fixed two weeks before each month. Players have 26 days of holiday and 7 days for public holidays. Baltimore gives 11 weeks of paid holiday. @ orchmus:nl-rule, orchmus:us-bso
+Body | The Dutch agreement names injuries of muscles and joints as a risk of the occupation. It also mentions pressure of work and money worries. After the summer break players have a week without rehearsals to get back into form. @ orchmus:nl-rule
+Hearing | Damage to the hearing is another risk in the Dutch agreement. British noise rules cover concert halls, because such damage is permanent. @ orchmus:noise, orchmus:nl-rule
+Clothing and instrument | In Seville the orchestra provides the tail coat. The instrument is usually the property of the player. Bilbao asks for one of the highest possible quality. @ orchmus:es-ross, orchmus:es-bos''',
+T.mp(['Substitute','Section player\\\\ (tutti)','Assistant or\\\\ section leader','Leader of\\\\ the orchestra'],['Instrument\\\\ teacher','Conductor','Orchestra\\\\ management'],1,'Common moves. Dashed: neighbouring fields.','orchmus:es-ross, orchmus:pro-leads'),
+'''Section leader | Section leaders coach the group and advise the management on its members. The leader of a section plays the solos and is paid a supplement for artistic responsibility. @ orchmus:es-ross, orchmus:nl-job
+Teaching | Musicians also teach their instrument, privately or at a school. Some move completely into music education. @ orchmus:onet, orchmus:pro-leads
+Chamber music | Players form their own ensembles or play in small groups of the orchestra. In Mumbai chamber music is part of the post. @ orchmus:pro-leads, orchmus:in-soi
+Conducting and management | A few become conductors after further study. Others work in the planning, the library or the management of an orchestra. @ orchmus:pro-leads, orchmus:us-bso, artbsch:es-rd631''',
+'''Musician | plays in bands, theatres and studios, mostly freelance.
+Instrument teacher | teaches children and adults to play.
+Conductor (this book) | leads the rehearsals and concerts of an orchestra.
+Stage manager | runs performances behind the stage.''')

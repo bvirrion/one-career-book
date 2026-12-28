@@ -63,7 +63,6 @@ user is asked to confirm each such reuse (see `sources/notes/quant.md`).
 | BARUCH | Baruch College, CUNY, MFE programme home page | https://mfe.baruch.cuny.edu/ |
 | BERK-EMP | UC Berkeley Haas, MFE employment report (Class of 2025) | https://mfe.haas.berkeley.edu/careers/mfe-placements |
 | BERK-CLASS | UC Berkeley Haas, MFE class profile | https://mfe.haas.berkeley.edu/admissions/class-profile |
-| MIT-MFIN | MIT Sloan Career Development Office, 2025 MFin Employment Report (PDF) | https://cdo.mit.edu/wp-content/uploads/sites/67/2026/02/2025-MFin-Employment-Report.pdf |
 | JS-INT | Jane Street, internships and interviewing pages | https://www.janestreet.com/join-jane-street/internships/ |
 | OPT-GQR | Optiver, Graduate Quantitative Researcher (2027 start), Amsterdam | https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/amsterdam/graduate-quantitative-researcher-2027-start/ |
 | GR-QRI | G-Research, Quant Research Internship 2027 | https://www.gresearch.com/vacancies/quant-research-internship/ |
@@ -111,6 +110,7 @@ user is asked to confirm each such reuse (see `sources/notes/quant.md`).
 | NYSE-HRS | NYSE, Hours and calendars (cited in the One Quant Book ledger, Markets III ch. 29) | https://www.nyse.com/markets/hours-calendars |
 | EUREX-SX5E | Eurex, EURO STOXX 50 Index Futures product page (cited in the One Quant Book ledger, Book 17 ch. 26, F8) | https://www.eurex.com/ex-en/markets/idx/stx/euro-stoxx-50-derivatives/products/EURO-STOXX-50-Index-Futures-160088 |
 | SEC-ADV | Millennium Management LLC, Form ADV Part 2A brochure of 25 August 2026, via SEC IAPD (cited in the One Quant Book ledger, Book 17 ch. 22, F1) | https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1056038 |
+| MIT-MFIN-CL | MIT Sloan, Master of Finance, meet the class: latest employment outcomes (2025) | https://mitsloan.mit.edu/mfin/meet-class |
 
 ## Rows
 
@@ -223,10 +223,6 @@ user is asked to confirm each such reuse (see `sources/notes/quant.md`).
 | quant:pt-est-0 | Estimate (E): dev:pt-r-0 (30700--30700) $\times$ (quant:fr-g0 mid 48500 / quant:fr-g-dev mid 46000 at the same point = 1.0543), rounded to three significant figures | 32400 | EUR a year | MP-FR | 2026-12-10 |
 | quant:pt-est-5 | Estimate (E): dev:pt-r-5 (40000--40000) $\times$ (quant:fr-g5 mid 77500 / quant:fr-g-dev mid 67500 at the same point = 1.1481), rounded to three significant figures | 46000 | EUR a year | MP-FR | 2026-12-10 |
 | quant:pt-est-10 | Estimate (E): dev:pt-r-10 (56800--56800) $\times$ (quant:fr-g10 mid 95000 / quant:fr-g-dev mid 80000 at the same point = 1.1875), rounded to three significant figures | 67400 | EUR a year | MP-FR | 2026-12-10 |
-| quant:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 $\times$ 13 payments) $\times$ (quant:fr-g0 mid 48500 / quant:fr-g-dev mid 46000 at the same point = 1.0543), rounded to three significant figures | 60300 | BRL a year | MP-FR | 2026-12-10 |
-| quant:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 $\times$ 13 payments) $\times$ (quant:fr-g2 mid 57500 / quant:fr-g-dev mid 53500 at the same point = 1.0748), rounded to three significant figures | 97800 | BRL a year | MP-FR | 2026-12-10 |
-| quant:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 $\times$ 13 payments) $\times$ (quant:fr-g5 mid 77500 / quant:fr-g-dev mid 67500 at the same point = 1.1481), rounded to three significant figures | 142000 | BRL a year | MP-FR | 2026-12-10 |
-| quant:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 $\times$ 13 payments) $\times$ (quant:fr-g10 mid 95000 / quant:fr-g-dev mid 80000 at the same point = 1.1875), rounded to three significant figures | 185000 | BRL a year | MP-FR | 2026-12-10 |
 | quant:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000) $\times$ (quant:fr-g2 mid 57500 / quant:fr-g-dev mid 53500 at the same point = 1.0748), rounded to three significant figures | 537000--1180000 | INR a year | MP-FR | 2026-12-10 |
 | quant:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000) $\times$ (quant:fr-g5 mid 77500 / quant:fr-g-dev mid 67500 at the same point = 1.1481), rounded to three significant figures | 1150000--2300000 | INR a year | MP-FR | 2026-12-10 |
 | quant:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000) $\times$ (quant:fr-g10 mid 95000 / quant:fr-g-dev mid 80000 at the same point = 1.1875), rounded to three significant figures | 3090000--4160000 | INR a year | MP-FR | 2026-12-10 |
@@ -266,7 +262,7 @@ user is asked to confirm each such reuse (see `sources/notes/quant.md`).
 | quant:us-prin | Princeton Master in Finance: ``approximately 40 students each year out of around 1,000 applicants''; the apply page says more than 800 | 40; 1000 | students; applicants | PRIN-MF | 2026-12-10 |
 | quant:us-baruch | Baruch MFE, Fall 2026: 561 applicants, 25 admitted; placement 22 of 22 (December 2025--May 2026), median first-year guaranteed pay \usd{275000} | 561; 25; 275000 | applicants; admitted; USD | BARUCH | 2026-12-10 |
 | quant:us-berk | Berkeley MFE: 84 enrolled (class entering 2025); Class of 2025 median base salary \usd{150000}; portfolio management, quant research and analysis 55 \% | 84; 150000 | students; USD a year | BERK-EMP | 2026-12-10 |
-| quant:us-mit | MIT MFin Class of 2025: 117 students; 97.1 \% of job seekers with an offer within six months; median base salary \usd{125000} | 117; 125000 | students; USD a year | MIT-MFIN | 2026-12-10 |
+| quant:us-mit | MIT Master of Finance, class of 2025: 97 \% with job offers within six months of graduation; median base salary \usd{125000} | 97; 125000 | %; USD a year | MIT-MFIN-CL | 2026-12-27 |
 | quant:all-js | a market maker's internship page: internships of 10--12 weeks between May and September; for quantitative trading ``We won't test you on knowledge of finance or economics'' | 10--12 | weeks | JS-INT | 2026-12-10 |
 | quant:all-opt | a market maker's graduate quant researcher posting (Amsterdam): online assessments after the first selection; re-application after an 8-month cool-off | 8 | months | OPT-GQR | 2026-12-10 |
 | quant:all-gr | a quant fund's research internship: final or penultimate year of a master's or PhD, ``with a PhD preferred''; ``Previous experience in finance is not required'' | rule | text | GR-QRI | 2026-12-10 |
@@ -308,3 +304,7 @@ user is asked to confirm each such reuse (see `sources/notes/quant.md`).
 | quant:nl-fin-jobs | Dutch financial services sector: ``bijna 217.000 werknemers'' in March 2026 | 217000 | employees | UWV-FIN | 2026-12-10 |
 | quant:fr-cedefop | Cedefop: in France, business and administration professionals 8 \% of all job openings 2022--35 | 8 | \% | CEDEFOP-FR | 2026-12-10 |
 | quant:open-method | chart method, openings a year: US growth = (143.4 - 137.8 thousand)/10 = 560, replacement = 9,400 - 560 = 8,840; France = 2019--30 totals/11 (growth 91, departures 7,000; departures count retirements only); UK = 2020--35 totals/15 (growth 29,067, replacement 89,200) | 560; 8840; 91; 7000; 29067; 89200 | openings a year (derived) | BLS-EP-T12 | 2026-12-10 |
+| quant:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650 a month, 13 payments) $\times$ (quant:fr-g0 mid 48500 / quant:fr-g-dev mid 46000 at the same point = 1.0543), rounded to three significant figures | 3690--5960 | BRL a month | MP-FR | 2026-12-27 |
+| quant:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159 a month, 13 payments) $\times$ (quant:fr-g2 mid 57500 / quant:fr-g-dev mid 53500 at the same point = 1.0748), rounded to three significant figures | 6070--15200 | BRL a month | MP-FR | 2026-12-27 |
+| quant:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159 a month, 13 payments) $\times$ (quant:fr-g5 mid 77500 / quant:fr-g-dev mid 67500 at the same point = 1.1481), rounded to three significant figures | 6490--16300 | BRL a month | MP-FR | 2026-12-27 |
+| quant:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438 a month, 13 payments) $\times$ (quant:fr-g10 mid 95000 / quant:fr-g-dev mid 80000 at the same point = 1.1875), rounded to three significant figures | 16800--23100 | BRL a month | MP-FR | 2026-12-27 |

@@ -7,14 +7,12 @@ Ids of other ledgers (dev:, dsci:, deng:, quant:, fx:, ppp:) are cited directly 
 | key | source | URL |
 |---|---|---|
 | NCS-AIE | National Careers Service (Department for Education), job profile Artificial intelligence (AI) engineer (alternative title: machine learning engineer) | https://nationalcareers.service.gov.uk/job-profiles/artificial-intelligence-ai-engineer |
-| SAL-MLE | Salary.com, Machine Learning Engineer I salary in the United States (``as of December 01, 2026''; table of salary by experience level, upper levels titled algorithm engineer) | https://www.salary.com/research/salary/alternate/machine-learning-engineer-i-salary |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | IN-MP-2025 | Michael Page (recruiter), India Salary Guide 2025, Contracting, Corporate IT Centres, base salary range for 12 months (INR lakh); copy hosted by a university careers service | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
 | SA-NEXTWO | Nextwo (tech staffing firm), Tech Talent Salary Benchmarks: Saudi Arabia vs. Jordan vs. Egypt in 2025, 1 July 2025 (monthly compensation, SAR) | https://nextwo.com/blog/tech-talent-salary-benchmarks-saudi-arabia-mena-2025 |
 | MP-FR-TECH | Michael Page (recruiter), Étude de rémunération 2026, France, Technologies de l'information (fixed gross, Paris region; bands 0--2, 2--5, 5--10, 10--15 years and more), pp.\ 77--78; copy hosted by a university alumni service | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
 | NBG-MLE | Nationale Beroepengids, Salaris machine learning engineer (updated 26 November 2024) | https://www.nationaleberoepengids.nl/salaris/machine-learning-engineer |
-| HAYS-ES | Hays España, Guía del Mercado Laboral 2025, tabla salarial TI (copy hosted by IE University) | https://static.ie.edu/CMC/Career%20Education/Career%20Website/HAYS_Spain_Guia-del-Mercado-Laboral-2025.pdf |
 | ONET-DSCI | O*NET OnLine, 15-2051.00 Data Scientists, details (work context, education, job zone; survey of incumbents, no date shown) | https://www.onetonline.org/link/details/15-2051.00 |
 | ONET-DSCI-W | O*NET OnLine, National wages, 15-2051.00 Data Scientists (2025 wage data from the Bureau of Labor Statistics) | https://www.onetonline.org/link/localwages/15-2051.00?p=annual |
 | BLS-OOH-DSCI | US Bureau of Labor Statistics, Occupational Outlook Handbook, Data Scientists (pay of May 2025) | https://www.bls.gov/ooh/math/data-scientists.htm |
@@ -27,6 +25,7 @@ Ids of other ledgers (dev:, dsci:, deng:, quant:, fx:, ppp:) are cited directly 
 | ESTAT-ICT | Eurostat, Statistics Explained, ICT specialists in employment (2025 data) | https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT_specialists_in_employment |
 | BCS-ST1398 | BCS, The Chartered Institute for IT, Machine learning engineer (level 6) apprenticeship standard, end-point assessment page | https://www.bcs.org/deliver-and-teach-qualifications/training-providers-and-adult-education-centres/deliver-digital-it-apprenticeships/deliver-our-apprenticeship-standards/machine-learning-engineer |
 | GC-MLOPS | Google Cloud, Architecture Center, MLOps: Continuous delivery and automation pipelines in machine learning | https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
@@ -39,11 +38,6 @@ Ids of other ledgers (dev:, dsci:, deng:, quant:, fx:, ppp:) are cited directly 
 | mle:uk-tasks | Duties: work with businesses to define the problems to solve; develop machine-learning models and algorithms; test prototypes and analyse data to improve them; find and fix bugs; assess the risks of new machine-learning programs; deploy AI solutions in a team; keep up to date with AI advances | list | text | NCS-AIE | 2026-12-11 |
 | mle:uk-skills | Skills: maths and analytical thinking; attention to detail; engineering science and technology; programming; problem-solving; systems analysis; persistence; understanding of computer systems | list | text | NCS-AIE | 2026-12-11 |
 | mle:uk-prog | Career path: a more senior role; responsibility for a team or project; own business; consultant; work overseas or remote roles | list | text | NCS-AIE | 2026-12-11 |
-| mle:us-g-0 | Average salary, Machine Learning Engineer I (0--2 years), US, December 2026 | 103759 | USD a year | SAL-MLE | 2026-12-11 |
-| mle:us-g-2 | Average salary, Algorithm Engineer II (2--4 years), US, December 2026 | 115366 | USD a year | SAL-MLE | 2026-12-11 |
-| mle:us-g-5 | Average salary, Senior Algorithm Engineer (4--7 years), US, December 2026 | 139059 | USD a year | SAL-MLE | 2026-12-11 |
-| mle:us-g-10 | Average salary, Principal Algorithm Engineer (7+ years), US, December 2026 (Lead Algorithm Engineer, 7--10 years: 193,386) | 163060 | USD a year | SAL-MLE | 2026-12-11 |
-| mle:us-g-lead | Average salary, Lead Algorithm Engineer (7--10 years), US, December 2026 | 193386 | USD a year | SAL-MLE | 2026-12-11 |
 | mle:uk-g-3 | AI/ML Specialist, London, permanent, 0--3 years (2026) | 65000--75000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | mle:uk-g-5 | AI/ML Specialist, London, permanent, 3--5 years (2026) | 75000--90000 | GBP a year | MM-UK-PERM | 2026-12-11 |
 | mle:uk-g-10 | AI/ML Specialist, London, permanent, 5+ years (2026) | 90000--110000 | GBP a year | MM-UK-PERM | 2026-12-11 |
@@ -59,24 +53,19 @@ Ids of other ledgers (dev:, dsci:, deng:, quant:, fx:, ppp:) are cited directly 
 | mle:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (mle:fr-g-2 mid 55000 / mle:fr-g-dev mid 53500 = 1.0280), rounded to three significant figures | 31600--31600 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | mle:pt-est-5 | Estimate (E): dev:pt-r-5 (40035--40035 a year) $\times$ (mle:fr-g-5 mid 67500 / mle:fr-g-dev mid 67500 = 1.0000), rounded to three significant figures | 40000--40000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | mle:pt-est-10 | Estimate (E): dev:pt-r-10 (56771--56771 a year) $\times$ (mle:fr-g-10 mid 82500 / mle:fr-g-dev mid 80000 = 1.0312), rounded to three significant figures | 58500--58500 | EUR a year | MP-FR-TECH | 2026-12-11 |
-| mle:br-est-0 | Estimate (E): dev:br-g-0 (4400--4400 a month) $\times$ (mle:fr-g-0 mid 47500 / mle:fr-g-dev mid 46000 = 1.0326), rounded to three significant figures | 4540--4540 | BRL a month | MP-FR-TECH | 2026-12-11 |
-| mle:br-est-2-3 | Estimate (E): dev:br-g-2 (7000--7000 a month) $\times$ (mle:fr-g-2 mid 55000 / mle:fr-g-dev mid 53500 = 1.0280), rounded to three significant figures | 7200--7200 | BRL a month | MP-FR-TECH | 2026-12-11 |
-| mle:br-est-5 | Estimate (E): dev:br-g-5 (9500--9500 a month) $\times$ (mle:fr-g-5 mid 67500 / mle:fr-g-dev mid 67500 = 1.0000), rounded to three significant figures | 9500--9500 | BRL a month | MP-FR-TECH | 2026-12-11 |
-| mle:br-est-10 | Estimate (E): dev:br-g-10 (12000--12000 a month) $\times$ (mle:fr-g-10 mid 82500 / mle:fr-g-dev mid 80000 = 1.0312), rounded to three significant figures | 12400--12400 | BRL a month | MP-FR-TECH | 2026-12-11 |
 | mle:id-est-0 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (mle:fr-g-0 mid 47500 / mle:fr-g-dev mid 46000 = 1.0326), rounded to three significant figures | 5160000--8260000 | IDR a month | MP-FR-TECH | 2026-12-11 |
 | mle:id-est-2-3 | Estimate (E): dev:id-g-0 (5000000--8000000 a month) $\times$ (mle:fr-g-2 mid 55000 / mle:fr-g-dev mid 53500 = 1.0280), rounded to three significant figures | 5140000--8220000 | IDR a month | MP-FR-TECH | 2026-12-11 |
 | mle:id-est-5 | Estimate (E): dev:id-g-5 (10000000--18000000 a month) $\times$ (mle:fr-g-5 mid 67500 / mle:fr-g-dev mid 67500 = 1.0000), rounded to three significant figures | 10000000--18000000 | IDR a month | MP-FR-TECH | 2026-12-11 |
 | mle:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000 a month) $\times$ (mle:fr-g-10 mid 82500 / mle:fr-g-dev mid 80000 = 1.0312), rounded to three significant figures | 18600000--36100000 | IDR a month | MP-FR-TECH | 2026-12-11 |
 | mle:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (mle:fr-g-0 mid 47500 / mle:fr-g-dev mid 46000 = 1.0326), rounded to three significant figures | 12400--18600 | SAR a month | MP-FR-TECH | 2026-12-11 |
-| mle:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (mle:fr-g-2 mid 55000 / mle:fr-g-dev mid 53500 = 1.0280), rounded to three significant figures | 12300--18500 | SAR a month | MP-FR-TECH | 2026-12-11 |
-| mle:es-est-10 | Estimate (E): dev:es-g-10 (60000--70000 a year) $\times$ (mle:es-g-4 mid 77500 / dev:es-g-5 mid 50000 = 1.5500), rounded to three significant figures | 93000--108000 | EUR a year | ES-MP-2026 | 2026-12-11 |
+| mle:sa-est-2-3 | Estimate (E): mle:sa-est-0 taken as under 3 years, because the developer figure behind it is one for all the first three years | 12400--18600 | SAR a month | MP-FR-TECH | 2026-12-27 |
+| mle:es-est-10 | Estimate (E): mle:es-g-4 (65000--90000) $\times$ the step from the median to the highest quarter of the national wages in the United States (uscomp:ds 158880 / 120230 = 1.3215), rounded to three significant figures | 85900--119000 | EUR a year | US-ONET-WAGES | 2026-12-27 |
 | mle:fr-g-0 | Machine learning engineer, Paris region, fixed gross, 0--2 years (2026) | 45000--50000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | mle:fr-g-2 | Machine learning engineer, Paris region, fixed gross, 2--5 years (2026) | 50000--60000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | mle:fr-g-5 | Machine learning engineer, Paris region, fixed gross, 5--10 years (2026) | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | mle:fr-g-10 | Machine learning engineer, Paris region, fixed gross, 10--15 and more years (2026) | 75000--90000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | mle:fr-g-dev | Ingénieur d'études et développement (C\#/.Net, Java, PHP, JS), Paris region, fixed gross, 2026: 0--2 years 42,000--50,000; 2--5 years 47,000--60,000; 5--10 years 60,000--75,000; 10--15 years and more 70,000--90,000 | 42000--50000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | mle:nl-nbg | Nationale Beroepengids, Salaris machine learning engineer (updated 26 November 2024), careers guide (editorial salary ranges): junior (0-2 years) 3900-4620 a month; medior (3-5 years) 4620-6780; senior (over 5 years) 6780-7500 | 3900-4620; 4620-6780; 6780-7500 | EUR a month | NBG-MLE | 2026-12-11 |
-| mle:es-hays10 | Machine Learning Engineer / AI Engineer, recruiter's guide 2025, over 5 years: 70,000-72,500 a year by city (variable pay of 10 % shown separately) | 70000-72500 | EUR a year | HAYS-ES | 2026-12-11 |
 | mle:us-dsci-pct | Annual wage percentiles, data scientists (15-2051, the closest US occupation), 2025: 10th 67,240; 25th 85,660; median 120,230; 75th 158,880; 90th 199,130 | 67240; 85660; 120230; 158880; 199130 | USD a year | ONET-DSCI-W | 2026-12-11 |
 | mle:us-dsci-jobs | Jobs held by data scientists, US, 2025 | 275600 | jobs | BLS-OOH-DSCI | 2026-12-11 |
 | mle:us-dsci-ind | Largest employers of data scientists, share of jobs, 2025: publishing, broadcasting and content providers 12 %; insurance carriers 10 %; computer systems design 10 %; management of companies 10 %; credit intermediation 6 %; most work full time | 12; 10; 10; 10; 6 | % | BLS-OOH-DSCI | 2026-12-11 |
@@ -133,3 +122,11 @@ Ids of other ledgers (dev:, dsci:, deng:, quant:, fx:, ppp:) are cited directly 
 | mle:nl-cbs-0814-n | Employees in BRC 0814 software and application developers, Netherlands: 89,000 (2015), 123,000 (2020), 176,000 (2025) | 89000; 123000; 176000 | employees | CBS-86355 | 2026-12-11 |
 | mle:es-ine-all | Mean gross annual pay, Spain, 2022, all occupations | 26949 | EUR a year | INE-EES-OCC | 2026-12-11 |
 | mle:all-mlops | MLOps: ``an ML engineering culture and practice that aims at unifying ML system development (Dev) and ML system operation (Ops)''; ``only a small fraction of a real-world ML system is composed of the ML code'' | text | text | GC-MLOPS | 2026-12-12 |
+| mle:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of data scientists (uscomp:ds) | 67240 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mle:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of data scientists (uscomp:ds) | 85660 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mle:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of data scientists (uscomp:ds) | 120230 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mle:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of data scientists (uscomp:ds) | 158880 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| mle:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) $\times$ (mle:fr-g-0 mid 47500 / mle:fr-g-dev mid 46000 = 1.0326), rounded to three significant figures | 3620--5830 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| mle:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) $\times$ (mle:fr-g-2 mid 55000 / mle:fr-g-dev mid 53500 = 1.0280), rounded to three significant figures | 5810--14600 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| mle:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) $\times$ (mle:fr-g-5 mid 67500 / mle:fr-g-dev mid 67500 = 1.0000), rounded to three significant figures; under the 2--3-year figure, which is printed for both points (mle:br-est-2-3) | 5810--14600 | BRL a month | MP-FR-TECH | 2026-12-27 |
+| mle:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) $\times$ (mle:fr-g-10 mid 82500 / mle:fr-g-dev mid 80000 = 1.0312), rounded to three significant figures | 14600--20000 | BRL a month | MP-FR-TECH | 2026-12-27 |

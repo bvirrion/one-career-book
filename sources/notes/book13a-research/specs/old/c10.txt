@@ -1,0 +1,110 @@
+META ux-and-ui-designer | uxdes | 10 | UX and UI designer | usertest | O*NET-SOC 15-1255.00; ISCO-08 2166, 2513; SOC 2020 2141; ROME E1210
+CAP The person testing is never wrong. If the button was not found, it is in the wrong place.
+G Studies what people try to do with a program or a machine, and designs the way they do it. ## uk-tasks, uk-gdd
+G Usually a degree, in design, computing or another field; a portfolio of tested work. ## uk-route
+G None. ## uk-route
+G From \usd{2029} a year (Indonesia) to \usd{63460} (the Netherlands) at the start; ten years on, up to \usd{104000}. ## id-est-0, nl-est-0, us-est-10
+G 37 to 39 a week in Britain; eight Americans in ten call team work extremely important. ## uk-hours, us-cont
+G Employed in every kind of firm and in government; many freelancers. ## uk-emp, uk-freew
+S The job
+I A ticket machine in a railway station. A man of seventy stands before it, the train leaves in four minutes, the machine asks him to choose a ``product''. He wants to go to his daughter. Behind the glass, in a way, sits the person who chose that word. UX is short for user experience, UI for user interface. The first is about what the man is trying to do; the second about what he sees and touches. In small firms one designer does both. In large ones there are two, and they share a table. ## uk-tasks, uk-gdd, us-tasks
+P Watching :: At the start there is no drawing. The designer visits people at the counter, in the ward, at home, and looks at what they do now, with paper and tricks of their own. ## uk-tasks, uk-hours
+P Two or three people who do not exist :: From many conversations come a few invented persons with a name, an age and a hurry. The team asks what each of them would do. ## uk-tasks
+P The journey :: Every step on a wall: before, during, after. The trouble is usually between two steps, where nobody felt responsible. ## uk-tasks
+P Grey boxes :: The first screens have no colours and no pictures, only boxes and words. People criticise a grey box freely. They are polite to a beautiful picture. ## uk-tasks
+P Something to click on :: Then a model that seems to work, though nothing is behind it. It can be tested on Thursday and thrown away on Friday. ## uk-tasks, uk-gdd-a
+P The test :: Somebody who has never seen it is given a task and is asked to think aloud. The designer keeps quiet, which takes practice. ## uk-tasks, us-tasks
+P Surface :: Letters, colours, distances, the small movement that says ``received''. All of it is collected in a library, so that every button in the house behaves alike. ## us-tasks, uk-gdd
+P Access for all :: Some users cannot see, some cannot hold a mouse, some read slowly. Their needs are studied from the beginning. ## uk-gdd-a, webdes:w3c
+P Every size :: The same task must work on a telephone in the rain, on a tablet and on a desk. An old site is often redrawn only for this. ## uk-tasks
+P Hypotheses :: A good designer does not say ``I like it''. The sentence goes: if this button moves up, more people will finish. Then it is tried. ## uk-gdd-a, uk-tasks
+P With the builders :: Developers say what is possible, what is slow and what will take a year. ## uk-tasks, us-tasks
+P Convincing :: Workshops, reports, and a film of forty seconds in which a real customer gives up. The film is the best argument. ## uk-tasks, uk-senior
+PEOPLE
+S A working day
+P 9.15 :: Short meeting of the team, standing. The payment page is late. Everybody knows why and somebody says it. ## us-cont, uk-tasks
+P 9.45 :: Notes from yesterday's five tests go on the wall. Four people out of five looked for the invoice under their own name. It is under ``Documents''. ## uk-tasks
+P 11.00 :: Drawing. Three versions of one screen, in grey. ## uk-tasks
+P 12.30 :: Lunch with a developer, who explains with two forks why the list cannot be sorted so fast. ## uk-tasks
+P 14.00 :: Call to a nurse in another town. She shares her screen and shows how she enters a medicine: eleven clicks, and a paper list beside the keyboard. The list is photographed. It is the real program. ## uk-tasks, uk-hours
+P 15.30 :: Workshop with the sales department. They would like a larger logo. ## uk-tasks
+P 17.00 :: Version two goes into the model for the next test. ## uk-tasks, uk-gdd-a
+S Routes in
+I People come into it from many sides: from graphic design, from computing, from marketing, from product design. A degree is usual. Practical experience is called vital. ## uk-route, uk-lead
+P Design :: Graphic, digital, product. The interaction course at the French public schools takes three years. ## artasch:fr-num-aama, uk-route
+P Computing and media :: Computer science, media technology or digital marketing, best with a course on interaction in the timetable. ## uk-route
+P Master's degree :: Human-computer interaction is the usual subject for those whose first degree was in something else. ## uk-route
+P Short courses :: They bring the methods to people with another degree. The careers service advises research before paying. ## uk-courses
+P Apprenticeship :: In Britain there is one for this very job, up to degree level, with wages. ## uk-route
+P Self-taught :: A person who masters the code of web pages and the drawing programs can do without the diploma. ## uk-route
+P Portfolio :: It shows the road and not only the result: the first question, the sketches, the failed test, the version after it. ## uk-route
+ROUTE Upper secondary;Design degree;Computing or/ media degree;Master or/ short course;Placement,/ portfolio;Junior/ designer;UX and UI/ designer :: ab ac cd be de ef fg :: Common ways in. The junior years are short, about two. ## uk-route, uk-lead
+TR
+France | \loc{DN MADE mention numérique}, then often a master or a design school | 3 or 5 years | \loc{Parcoursup}, file ## artasch:fr-num-aama, artasch:fr-gra-init, gallman:fr-p1
+Netherlands | bachelor in design or in interaction | 4 years | \loc{havo} or \loc{mbo 4}, portfolio ## artasch:nl-rietv, scideg:nl-ba
+Spain | \loc{grado} in design, then a master | 4 to 5 years | \loc{Bachillerato} and entrance test ## artasch:es-ucm-dis, scideg:es-ba
+Portugal | \loc{licenciatura} in communication design | 3 years | national access contest ## artasch:pt-ipcb-int, artbsch:pt-lic
+Brazil | degree in \loc{design} | 4 years | \loc{Enem} or \loc{vestibular} ## artasch:br-usp, scideg:br-enem, artasch:br-len
+India | bachelor of design, interaction among its fields | 4 years | national design test (UCEED) ## artasch:in-uceed, artasch:in-bdes
+Indonesia | \loc{sarjana} in design or computing | 4 years | school record or national test ## dev:id-s1
+Saudi Arabia | bachelor in design or computing | 4 to 5 years | school marks and national tests ## dev:sa-bach
+United States | bachelor's degree in design, art or computing | 4 years | own selection ## bls:web-developers, scideg:us-wisc
+United Kingdom | degree in any field that helps, or degree apprenticeship | 3 to 4 years | portfolio ## uk-route, scideg:uk-york
+S How selective it is, and where to study
+P Paris :: Narrative and interactive design at the applied arts school had 619 candidates for 15 places in 2026. ## artasch:fr-num-aama
+P A quieter door :: The interactive course at the Lycée L'Initiative had 221 candidates. It ranked 86, made 66 offers and filled 16 seats. ## artasch:fr-gra-init
+P India :: The design institutes share one test and offer 245 places. The largest group is at Jabalpur, with 66, and the institute in Mumbai, which runs the test, has 37. ## artasch:in-uceed
+P Madrid :: Design closed at 11.137 out of 14 at the Complutense in 2026. ## artasch:es-ucm-dis
+P São Paulo :: The state university has 40 places a year in design. ## artasch:br-usp
+P The first post :: This is the narrow place. The careers service calls the field competitive and tells students to collect placements early. ## uk-route
+P Castelo Branco :: Not every door is narrow. Communication design at the Portuguese polytechnic was open from 125.3 out of 200 in 2025. ## artasch:pt-ipcb-int
+P In government :: The British state has written down what it expects of its designers at six levels, from trainee to head. Anyone can read the list and see what is missing. ## uk-gdd, uk-gdd-j
+TS School or exam
+France | ENSAAMA, Paris, digital design | 15 places, 619 candidates (2026) ## artasch:fr-num-aama
+Netherlands | Arts academies, own selection | portfolio and interview ## artasch:nl-rietv
+Spain | Universidad Complutense, design | cut-off 11.137 out of 14 (2026) ## artasch:es-ucm-dis
+Portugal | Polytechnic of Castelo Branco, communication design | last mark 125.3 out of 200 ## artasch:pt-ipcb-int
+Brazil | Universidade de São Paulo, design | 40 places (2026) ## artasch:br-usp
+India | National design test (UCEED) | 245 places ## artasch:in-uceed
+Indonesia | Universities, design or computing | national test ## dev:id-s1
+Saudi Arabia | Public universities | school marks and national tests ## dev:sa-bach
+United States | Own selection of each college | school file ## bls:web-developers
+United Kingdom | Degrees and degree apprenticeships | portfolio and marks ## uk-route
+S Pay by experience
+M Pay before tax for employees, counted from the first post. Two rows rest on figures for this very job: a recruiter's guide in Spain and the guide of the university careers service in Britain. The American row is the official survey of web and interface designers. The Dutch row is the official pay of computer professionals together, the French one of designers. In Portugal, Brazil, India, Indonesia and Saudi Arabia a state scale is used, which is below what software firms are likely to pay. #E cells (\textsf{E}) are estimates.
+P Britain :: \gbp{29000} to \gbp{38000} for a junior, over \gbp{49000} with experience, about \gbp{61000} for a senior and nearly \gbp{80000} for some in London. ## uk-pay
+P Spain :: After five years a recruiter's guide gives \eur{45000} to \eur{46000}, after ten \eur{55000} to \eur{60000}, and a variable part of 20~\% on top. ## es-lhh
+P United States :: Half of the web and interface designers earn more than \usd{104000}, and a tenth more than \usd{201550}. ## bls:web-designers
+P Freelance :: In Britain \gbp{210} a day for a junior and up to \gbp{700} for a senior. The rates are good and the calendar has holes. ## uk-free, uk-freew
+P Against the poster :: The same careers service gives a senior graphic designer \gbp{35000} to \gbp{50000}. The screen pays better than paper. ## grapdes:uk-pay, uk-pay
+P The public scale :: A Portuguese graduate in public service starts at \eur{20988} a year, whatever the subject of the degree. Private firms set their own. ## pt-year
+P The Netherlands :: Half of all computer professionals earn more than \eur{34.9} an hour, a quarter less than \eur{27}. ## deng:nl-cbs-08
+S Working conditions
+B Where :: An office or at home, and now and then in somebody else's workplace with a notebook. ## uk-hours
+B Hours :: 37 to 39 a week, longer before a launch. ## uk-hours
+B Company :: Developers, product managers, researchers, sellers. A person who wants to draw alone will be unhappy. ## uk-tasks, us-cont
+B Pace :: Half of the Americans feel time pressure every day. ## us-cont
+B Being contradicted :: By colleagues, by the figures, and by a lady of eighty who cannot find the button. The last one is right. ## uk-tasks, uk-gdd-a
+B Sitting :: Seven in ten do it almost all day. ## us-cont
+B Leading without rank :: Half of the Americans call coordinating others very important. A designer has no power over the developers, only sketches and good reasons. ## us-cont, uk-tasks
+B Visits :: A morning in a warehouse, a clinic or a call centre, with a visitor's badge, watching. ## uk-hours, uk-tasks
+B Tools :: They change constantly, and programs that draw screens from a sentence are now among them. ## uk-tools
+B What people like :: The moment when somebody finishes the task without noticing that it was designed. ## uk-tasks
+S Where it leads
+MAP Junior,/ researcher;UX and UI/ designer;Senior/ designer;Head of/ design :: Product/ management;User research;Content/ strategy;Consultant :: Common moves. Dashed: neighbouring fields. ## uk-lead, uk-gdd
+P After two years :: The word ``junior'' usually disappears. ## uk-lead
+P After five :: Senior posts: harder services, younger colleagues to guide, and more talks with directors. ## uk-lead, uk-gdd-j
+P Head of design :: Leads a team of designers. In government it is the sixth level. ## uk-lead, uk-gdd
+P Other countries :: The careers service calls it a worldwide profession. The programs are the same everywhere, the language of the users is not. ## uk-abroad
+P Research only :: Some stop drawing and keep the part they like best, the conversations and tests. ## uk-lead
+P Creative director :: A further step for those who came from graphic design and still love pictures. ## uk-lead
+P Consultant :: Called in when a program has been bought, paid for and is hated by everyone. ## uk-lead
+P Words :: Content strategists decide what the screens say, and in what order. ## uk-lead
+REL Web designer | web-designer | draws the site, and often builds it.
+REL Product designer | product-designer | the same questions, with objects in the hand.
+REL Graphic designer | graphic-designer | letters, colours, signs.
+REL Software developer | 7 | makes the model work.
+REL Product manager | 10 | decides what is built next.
+REL Market research analyst | 10 | asks people what they want; here they are watched.
+BIG5 UX and UI designers | 74 55 52 57 50 | 108 12 110 12 | sketches and systems, patient interviews, tests and arguments with evidence
+IMG A usability test in a small bright room: an elderly man of European appearance with glasses and a flat cap sits at a table and touches a large tablet with one finger, slightly puzzled, the screen shows only simple blank rounded boxes; beside him a UX designer, a woman in her thirties of Black African appearance with braids and a mustard blouse, holds a notebook and watches in silence with a kind face; behind them a wall with rows of plain coloured sticky notes. No readable text anywhere.

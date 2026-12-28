@@ -16,14 +16,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | SE-ST0322 | Skills England, apprenticeship standard ST0322 Refrigeration air conditioning and heat pump engineering technician, version 1.0 | https://skillsengland.education.gov.uk/apprenticeships/st0322-v1-0 |
 | HO-ASO-H | UK Home Office, Immigration Rules, Appendix Skilled Occupations, Table 1a (going rates based on median ASHE pay, for applicants granted before 22 July 2025) | https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations |
 | BR-CCT-MA | Convenção coletiva de trabalho 2024/2025 (Ministry of Labour registration MA000147/2025, 11 June 2025) between SINICON (national heavy-construction employers' union) and the construction workers' union of Açailândia e Região, Maranhão; copy attached to a federal procurement file on gov.br | https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/maranhao/inexigibilidade-de-licitacao/pregao-eletronico-90001-2026/cct-edificacaoes-e-of-manute.pdf |
-| WI-FR-HVAC | WageIndicator Foundation, France, ``Mécaniciens-installateurs réfrigération et climatisation'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-mecaniciens-installateurs-refrigeration-et-climatisation/ |
-| WI-ES-HVAC | WageIndicator Foundation, Spain, ``Mecánicos-montadores de instalaciones de refrigeración y climatización'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/mecanicos-de-aire-acondicionado-y-refrigeracion/ |
-| WI-PT-HVAC | WageIndicator Foundation, Portugal, ``Instaladores de ar condicionado e de sistemas de refrigeração'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/mecanicos-de-ar-condicionado-e-refrigeracao/ |
-| WI-IN-HVAC | WageIndicator Foundation, India, ``Air conditioning and refrigeration mechanics'', job and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-air-conditioning-and-refrigeration-mechanics/ |
-| WI-ID-HVAC | WageIndicator Foundation, Indonesia, ``Mekanik Pendingin Udara dan Lemari Pendingin'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-mekanik-ac-dan-alat-pendingin |
-| WI-US-HVAC | WageIndicator Foundation, United States, ``Air conditioning and refrigeration mechanics'', job description and salary (figures labelled 2026) | https://wageindicator.org/en-us/work-in-usa/job-description-and-salary/air-conditioning-and-refrigeration-mechanics/ |
-| WI-UK-HVAC | WageIndicator Foundation, United Kingdom, ``Air conditioning and refrigeration mechanics'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/air-conditioning-and-refrigeration-mechanics/ |
-| WI-BR-HVAC | WageIndicator Foundation, Brazil, ``Instaladores de ar condicionado e de sistemas de refrigeração'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-mecanicos-de-ar-condicionado-e-refrigeracao/ |
 | CAO-TI | Cao Technisch Installatiebedrijf, 1 February 2026 to 31 January 2028, text as published by the signatory union FNV (version of 20 November 2026) | https://www.fnv.nl/getmedia/eee67fd3-e806-40f4-9c45-e3e75488dce4/525-metaal-en-techniek-technisch-installatiebedrijf-cao-01-02-2026-tm-31-01-2028-v20112026.pdf?ext=.pdf |
 | BLS-CFOI24 | US Bureau of Labor Statistics, Census of Fatal Occupational Injuries, chart: rate and number of fatal work injuries in selected occupations, 2024 | https://www.bls.gov/charts/census-of-fatal-occupational-injuries/rate-and-number-of-fatal-work-injuries-in-selected-occupations.htm |
 | BR-FIC13 | Ministério da Educação, Guia Pronatec de Cursos FIC, 3rd edition (Portaria MEC nº 899, 20 September 2013), copy hosted by the Instituto Federal Fluminense | https://portal2015.iff.edu.br/reitoria/arquivo/arquivos-2016/guia-pronatec-de-cursos-fic-3a-edicao-portaria-mec-899-2013.pdf |
@@ -36,6 +28,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | ONET-HVAC-D | O*NET OnLine, 49-9021.01 Heating and Air Conditioning Mechanics and Installers, details report (work context) | https://www.onetonline.org/link/details/49-9021.01 |
 | ONET-SUPV | O*NET OnLine, 47-1011.00 First-Line Supervisors of Construction Trades and Extraction Workers, summary report (median wage 2025) | https://www.onetonline.org/link/summary/47-1011.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| BP-IN-MW | India, central minimum wages for construction (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -72,47 +68,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | hvac:uk-std-len | Same: typical duration, excluding the assessment period | 36 | months | SE-ST0322 | 2026-12-11 |
 | hvac:uk-going | UK, SOC 5225 air-conditioning and refrigeration installers and repairers: going rate (Table 1a, median-based) | 41100 | GBP a year (21.08 an hour) | HO-ASO-H | 2026-12-11 |
 | hvac:br-cct-cat | Açailândia construction agreement: mecânico de refrigeração is listed in the Qualificado I category | rule | text | BR-CCT-MA | 2026-12-11 |
-| hvac:fr-wi-start | WageIndicator, France, Mécaniciens-installateurs réfrigération et climatisation: gross monthly pay at the start | 2,195--2,721 | EUR a month | WI-FR-HVAC | 2026-12-11 |
-| hvac:fr-wi-5y | Same, after 5 years, 35-hour week | 2,333--2,970 | EUR a month | WI-FR-HVAC | 2026-12-11 |
-| hvac:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5: 2,195 + 0.5 x 138; 2,721 + 0.5 x 249, rounded | 2,260--2,850 | EUR a month | WI-FR-HVAC | 2026-12-11 |
-| hvac:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r105 = 2,333 x 1.04536; 2,970 x 1.04536, rounded | 2,440--3,100 | EUR a month | WI-FR-HVAC | 2026-12-11 |
-| hvac:es-wi-start | WageIndicator, Spain, Mecánicos-montadores de instalaciones de refrigeración y climatización: gross monthly pay at the start | 1,537--1,996 | EUR a month | WI-ES-HVAC | 2026-12-11 |
-| hvac:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,591--2,070 | EUR a month | WI-ES-HVAC | 2026-12-11 |
-| hvac:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5: 1,537 + 0.5 x 54; 1,996 + 0.5 x 74, rounded | 1,560--2,030 | EUR a month | WI-ES-HVAC | 2026-12-11 |
-| hvac:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r105 = 1,591 x 1.04536; 2,070 x 1.04536, rounded | 1,660--2,160 | EUR a month | WI-ES-HVAC | 2026-12-11 |
-| hvac:pt-wi-start | WageIndicator, Portugal, Instaladores de ar condicionado e de sistemas de refrigeração: gross monthly pay at the start | 987--1,341 | EUR a month | WI-PT-HVAC | 2026-12-11 |
-| hvac:pt-wi-5y | Same, after 5 years, 40-hour week | 1,015--1,421 | EUR a month | WI-PT-HVAC | 2026-12-11 |
-| hvac:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5: 987 + 0.5 x 28; 1,341 + 0.5 x 80, rounded | 1,000--1,380 | EUR a month | WI-PT-HVAC | 2026-12-11 |
-| hvac:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r105 = 1,015 x 1.04536; 1,421 x 1.04536, rounded | 1,060--1,490 | EUR a month | WI-PT-HVAC | 2026-12-11 |
-| hvac:in-wi-start | WageIndicator, India, Air conditioning and refrigeration mechanics: net monthly pay at the start | 20,908--62,325 | INR a month, net | WI-IN-HVAC | 2026-12-11 |
-| hvac:in-wi-5y | Same, after 5 years, 48-hour week | 24,070--81,690 | INR a month | WI-IN-HVAC | 2026-12-11 |
-| hvac:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 62,325 x 12 is below in-87a (no income tax); provident fund not added; rounded | 20,900--62,300 | INR a month | WI-IN-HVAC | 2026-12-11 |
-| hvac:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 81,690 x 12 below in-87a; rounded | 24,100--81,700 | INR a month | WI-IN-HVAC | 2026-12-11 |
-| hvac:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.5: 20,908 + 0.5 x 3,162; 62,325 + 0.5 x 19,365, rounded | 22,500--72,000 | INR a month | WI-IN-HVAC | 2026-12-11 |
-| hvac:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r105 = 24,070 x 1.04536; 81,690 x 1.04536, rounded | 25,200--85,400 | INR a month | WI-IN-HVAC | 2026-12-11 |
-| hvac:id-wi-start | WageIndicator, Indonesia, Mekanik Pendingin Udara dan Lemari Pendingin: net monthly pay at the start | 3,583,926--8,714,390 | IDR a month, net | WI-ID-HVAC | 2026-12-11 |
-| hvac:id-wi-5y | Same, after 5 years, 40-hour week | 4,042,595--10,149,242 | IDR a month | WI-ID-HVAC | 2026-12-11 |
-| hvac:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,583,926 -> 3,694,769; 8,714,390 -> 9,227,598; rounded | 3,690,000--9,230,000 | IDR a month | WI-ID-HVAC | 2026-12-11 |
-| hvac:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,042,595 -> 4,167,624; 10,149,242 -> 10,944,198; rounded | 4,170,000--10,900,000 | IDR a month | WI-ID-HVAC | 2026-12-11 |
-| hvac:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5: 3,694,769 + 0.5 x 472,855; 9,227,598 + 0.5 x 1,716,600, rounded | 3,930,000--10,100,000 | IDR a month | WI-ID-HVAC | 2026-12-11 |
-| hvac:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r105 = 4,167,624 x 1.04536; 10,944,198 x 1.04536, rounded | 4,360,000--11,400,000 | IDR a month | WI-ID-HVAC | 2026-12-11 |
-| hvac:us-wi-start | WageIndicator, United States, Air conditioning and refrigeration mechanics: gross monthly pay at the start | 2,924--5,471 | USD a month | WI-US-HVAC | 2026-12-11 |
-| hvac:us-wi-5y | Same, after 5 years, 40-hour week | 3,018--6,184 | USD a month | WI-US-HVAC | 2026-12-11 |
-| hvac:us-est-2-3 | Estimate, United States 2--3 years: us-wi-start + share x (us-wi-5y -- us-wi-start), share = nl-share = 0.5: 2,924 + 0.5 x 94; 5,471 + 0.5 x 713, rounded | 2,970--5,830 | USD a month | WI-US-HVAC | 2026-12-11 |
-| hvac:us-est-10 | Estimate, United States 10 years: us-wi-5y x nl-r105 = 3,018 x 1.04536; 6,184 x 1.04536, rounded | 3,150--6,460 | USD a month | WI-US-HVAC | 2026-12-11 |
-| hvac:uk-wi-start | WageIndicator, United Kingdom, Air conditioning and refrigeration mechanics: gross monthly pay at the start | 2,640--4,839 | GBP a month | WI-UK-HVAC | 2026-12-11 |
-| hvac:uk-wi-5y | Same, after 5 years, 38-hour week | 2,687--4,803 | GBP a month | WI-UK-HVAC | 2026-12-11 |
-| hvac:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5: 2,640 + 0.5 x 47; 4,839 + 0.5 x -36, rounded | 2,660--4,820 | GBP a month | WI-UK-HVAC | 2026-12-11 |
-| hvac:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r105 = 2,687 x 1.04536; 4,803 x 1.04536, rounded | 2,810--5,020 | GBP a month | WI-UK-HVAC | 2026-12-11 |
-| hvac:br-wi-start | WageIndicator, Brazil, Instaladores de ar condicionado e de sistemas de refrigeração: net monthly pay at the start | 2,211--4,344 | BRL a month, net | WI-BR-HVAC | 2026-12-11 |
-| hvac:br-wi-5y | Same, after 5 years, 44-hour week | 2,434--4,873 | BRL a month | WI-BR-HVAC | 2026-12-11 |
-| hvac:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 2,677.4 x 2,434/2,211 = 2,947.4; (high ends) 2,677.4 x 4,873/4,344 = 3,003.4; rounded (2024 pay) | 2,950--3,000 | BRL a month | WI-BR-HVAC | 2026-12-11 |
-| hvac:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5: 2,677.4 + 0.5 x 270; 2,677.4 + 0.5 x 326, rounded | 2,810--2,840 | BRL a month | WI-BR-HVAC | 2026-12-11 |
-| hvac:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r105 = 2,947.4 x 1.04536; 3,003.4 x 1.04536, rounded | 3,080--3,140 | BRL a month | WI-BR-HVAC | 2026-12-11 |
-| hvac:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-wi-start x 12)/us-allocc-mean = 3933 x 35,088/69770; 3933 x 65,652/69770, rounded | 1,980--3,700 | SAR a month | WI-US-HVAC | 2026-12-11 |
-| hvac:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3 x 12)/us-allocc-mean = 3933 x 35,640/69770; 3933 x 69,960/69770, rounded | 2,010--3,940 | SAR a month | WI-US-HVAC | 2026-12-11 |
-| hvac:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-wi-5y x 12)/us-allocc-mean = 3933 x 36,216/69770; 3933 x 74,208/69770, rounded | 2,040--4,180 | SAR a month | WI-US-HVAC | 2026-12-11 |
-| hvac:sa-est-10 | Estimate, Saudi Arabia 10 years: sa-expat-wage x (us-est-10 x 12)/us-allocc-mean = 3933 x 37,800/69770; 3933 x 77,520/69770, rounded | 2,130--4,370 | SAR a month | WI-US-HVAC | 2026-12-11 |
 | hvac:nl-e0-y | Cao TI group E at 0 function years, a year = elec:nl-pay-e0 x 12 = 3002 x 12 (holiday allowance not included) | 36024 | EUR a year | CAO-TI | 2026-12-11 |
 | hvac:uk-ashe | UK, ASHE 2025 Table 14, SOC 2020 5225 Air-conditioning and refrigeration installers and repairers, full-time employee jobs: median gross annual pay (6 thousand jobs) | 41188 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
 | hvac:uk-ashe-age | UK, ASHE 2025 Table 20, SOC 2020 group 52, full-time median gross annual pay by age: 18-21 23,719, 22-29 36,630, 30-39 42,046, 40-49 41,836; all ages 39,899 (Table 14) | 23719--42046 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
@@ -173,3 +128,27 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | hvac:fr-self | France, plumbers and heating fitters: self-employed share (all occupations 12 %) | 42 | % | FT-ES79 | 2026-12-11 |
 | hvac:fr-dipl | France, skilled plumbers and heating fitters recruited in the last seven years: no diploma / CAP, BEP or baccalauréat / higher education | 11 / 86 / 3 | % | FT-ES79 | 2026-12-11 |
 | hvac:br-fic | Brazil, Guia Pronatec de Cursos FIC: Instalador de Refrigeração e Climatização Doméstica, 160 hours, minimum schooling: lower secondary (ensino fundamental II) not completed | 160 | hours | BR-FIC13 | 2026-12-11 |
+| hvac:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 940 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| hvac:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 949 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| hvac:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| hvac:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983--1,039 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| hvac:in-est-0 | Estimate, India 0 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 17,190--24,260 | INR a month | BP-IN-MW | 2026-12-27 |
+| hvac:in-est-2-3 | Estimate, India 2--3 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| hvac:in-est-5 | Estimate, India 5 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| hvac:in-est-10 | Estimate, India 10 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 24,260--28,890 | INR a month | BP-IN-MW | 2026-12-27 |
+| hvac:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| hvac:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| hvac:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| hvac:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| hvac:br-est-0 | Brazil, 0 years: junior level of the occupation mecânico de refrigeração on the job board (brpay:mecanico-de-refrigeracao) | 1,678--2,082 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| hvac:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation mecânico de refrigeração on the job board (brpay:mecanico-de-refrigeracao) | 2,082--3,618 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| hvac:br-est-5 | Brazil, 5 years: pleno level of the occupation mecânico de refrigeração on the job board (brpay:mecanico-de-refrigeracao) | 2,082--3,618 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| hvac:br-est-10 | Brazil, 10 years: senior level of the occupation mecânico de refrigeração on the job board (brpay:mecanico-de-refrigeracao) | 3,618--4,778 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| hvac:us-est-0 | Estimate, United States 0 years: the 10th percentile of annual wages, taken as entry pay (hvac:us-pay-p10, hvac:us-pay-p50) | 40,050 | USD a year | BLS-OOH-HVAC | 2026-12-27 |
+| hvac:us-est-2-3 | Estimate, United States 2--3 years: halfway from the 10th percentile to the median (Dutch scale) (hvac:us-pay-p10, hvac:us-pay-p50, ststfi:nl-share) | 50,650 | USD a year | BLS-OOH-HVAC | 2026-12-27 |
+| hvac:us-est-5 | Estimate, United States 5 years: the median annual wage (hvac:us-pay-p10, hvac:us-pay-p50) | 61,010 | USD a year | BLS-OOH-HVAC | 2026-12-27 |
+| hvac:us-est-10 | Estimate, United States 10 years: the median times the Dutch 5-to-10-year rise (hvac:us-pay-p10, hvac:us-pay-p50, ststfi:nl-r) | 65,560 | USD a year | BLS-OOH-HVAC | 2026-12-27 |
+| hvac:sa-est-0 | Estimate, Saudi Arabia 0 years: elec:sa-expat-wage x hvac:us-est-0 / elec:us-allocc-mean = 3933 x 40050 / 69770, three significant figures | 2,260 | SAR a month | BLS-OOH-HVAC | 2026-12-27 |
+| hvac:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: elec:sa-expat-wage x hvac:us-est-2-3 / elec:us-allocc-mean = 3933 x 50650 / 69770, three significant figures | 2,860 | SAR a month | BLS-OOH-HVAC | 2026-12-27 |
+| hvac:sa-est-5 | Estimate, Saudi Arabia 5 years: elec:sa-expat-wage x hvac:us-est-5 / elec:us-allocc-mean = 3933 x 61010 / 69770, three significant figures | 3,440 | SAR a month | BLS-OOH-HVAC | 2026-12-27 |
+| hvac:sa-est-10 | Estimate, Saudi Arabia 10 years: elec:sa-expat-wage x hvac:us-est-10 / elec:us-allocc-mean = 3933 x 65560 / 69770, three significant figures | 3,700 | SAR a month | BLS-OOH-HVAC | 2026-12-27 |

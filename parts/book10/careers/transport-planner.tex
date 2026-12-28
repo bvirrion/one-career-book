@@ -1,0 +1,205 @@
+% Profile: transport planner (Book 10B, written 2026-12-23). Facts: sources/ledger/transport-planner.md and the shared rows named there.
+% Codes (not printed): ISCO-08 4323; ROME N4201-N4203 (exploitation transport), UK SOC 4134, US SOC 43-5032 (dispatchers).
+\chapter{Transport planner}\label{ch:transport-planner}
+\omimg{book10/ai/transport-planner-depot.jpg}{0.82\linewidth}{A transport planner gives a driver the route for the day in a haulage depot.}
+
+\begin{ataglance}
+\glance{The job}{Decides which lorry and driver take which goods, and in what order.}% ledger: tranpla:fr-tasks, tranpla:nl-gen
+\glance{Route in}{A course in transport of up to three years, an apprenticeship, or a move from driving or the transport office.}% ledger: tranpla:fr-in, tranpla:uk-mgr
+\glance{Licence}{None found for the planner; in the UK a haulier needs a transport manager with a certificate.}% ledger: tranpla:uk-mgr, freifor:es-lic
+\glance{Pay}{From \usd{3914} a year (Brazil) to \usd{41151} (the Netherlands) at the start; after ten years from about \usd{6601} (India) to about \usd{62450} (the US).}% ledger: bizapay:br-emp-analista-de-transportes, bizbpay:place-em, bizbpay:nl-tln-E, bizbpay:place-tln, bizbpay:nl-stl-plan, tranpla:in-est-10, invecon:in-csl-pay, invecon:in-csl, indpay:in-bhel, tranpla:us-est-10, bizbpay:us-onw-disp, bizbpay:place
+\glance{Hours}{Early and late shifts, sometimes duty by telephone at night.}% ledger: tranpla:fr-cond, tranpla:nl-ind, tranpla:nl-cont
+\glance{Status}{Employee of a haulier, a logistics firm or a retailer with its own lorries.}% ledger: tranpla:fr-where
+\end{ataglance}
+
+\section{The job}
+A transport planner decides which lorry and which driver take which goods, in what order and at what time. The planner then follows the journeys and changes the plan when needed. % ledger: tranpla:fr-tasks, tranpla:nl-gen
+
+\begin{itemize}[nosep]
+\item \textbf{Orders:} takes in the transport orders and checks what they need. % ledger: tranpla:nl-ass, tranpla:nl-gen
+\item \textbf{Rounds:} joins loads and stops into a route for each lorry. % ledger: tranpla:fr-tasks
+\item \textbf{Drivers:} gives them their journeys, papers and instructions. % ledger: tranpla:fr-tasks, tranpla:nl-ind
+\item \textbf{Rules:} keeps within the legal driving and rest times. % ledger: tranpla:fr-tasks, tranpla:nl-ind
+\item \textbf{Hired lorries:} finds other hauliers when the fleet is full. % ledger: tranpla:nl-gen, tranpla:nl-ass
+\item \textbf{Follow-up:} watches the journeys, solves problems and informs customers. % ledger: tranpla:fr-tasks, tranpla:us-tasks
+\end{itemize}
+
+\paragraph{A daily puzzle.} A Dutch planner of general cargo sends out 25 to 30 lorries a day, at times 40. Each has its own size and equipment, and each load has its own address and time. The best plan uses the lorries fully and still arrives on time. % ledger: tranpla:nl-gen, tranpla:nl-head
+
+\paragraph{Empty kilometres.} A lorry that drives home empty costs money and earns nothing. Planners therefore look for a return load near the place of delivery. Assistants already learn to combine demand and supply in this way. % ledger: tranpla:nl-ass, tranpla:nl-cont, tranpla:nl-head
+
+\paragraph{Hours of the drivers.} The law limits the plan. In the UK, under rules taken over from the European Union, a driver may drive nine hours a day, or ten twice a week, and not more than 56 hours in a week. After four and a half hours a break of 45 minutes is due, and each day needs eleven hours of rest. % ledger: tranpla:uk-hours
+
+\paragraph{Own and hired lorries.} Dutch planners work with hired hauliers beside the lorries of their own firm. The planner knows what each of them can do, agrees the price and checks the bill. The prices are confidential. % ledger: tranpla:nl-gen, tranpla:nl-ass
+
+\paragraph{Planner and forwarder.} A freight forwarder (\cref{ch:freight-forwarder}) organises a whole journey, often by ship or plane, and buys the transport. The planner works on the road side and moves the lorries themselves. In the UK the same title also names people who plan road and rail networks for the public, which is a different job. % ledger: tranpla:uk-other, freifor:fr-def, tranpla:nl-cont
+
+\paragraph{Kinds of transport.} Containers go to and from the port and depend on the terminal. Couriers carry small parcels at short notice. Tank transport needs the right tank for each product, food or chemicals, and the planner chooses it by class of danger. General cargo consists of single packages and part loads that have to be combined. % ledger: tranpla:nl-cont, tranpla:nl-cour, tranpla:nl-tank, tranpla:nl-mgr, tranpla:nl-gen
+
+\paragraph{Dividing the drivers.} In some firms one person plans the lorries and another the drivers. This second planner gives several tens of drivers a day their journeys and keeps a list of their hours. When somebody is ill or on leave, the work is spread as evenly as possible. % ledger: tranpla:nl-ind
+
+\paragraph{Between office and road.} The planner stands between the customer and the driver. Customers change their wishes and drivers meet delays, and both call the planner. American dispatchers also warn drivers of accidents, traffic and bad weather. % ledger: tranpla:nl-cont, tranpla:us-tasks, tranpla:nl-gen
+
+\input{parts/book10/people/transport-planner} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+Many planning offices have an early and a late shift. % ledger: tranpla:fr-cond, tranpla:nl-ind
+
+\paragraph{6.00.} The early shift checks that all drivers and lorries are there and finds a replacement when somebody is ill. Drivers get their route sheets, papers and instructions. % ledger: tranpla:nl-ind, tranpla:fr-tasks
+
+\paragraph{7.30.} A lorry stands in a traffic jam, or a customer is not ready to load. The planner changes the order of the stops or sends another lorry, and tells the customers who are waiting. % ledger: tranpla:fr-tasks, tranpla:nl-gen
+
+\paragraph{10.00.} During the day new orders come in by telephone, by e-mail or in the system. The planner checks the kind of goods, the size and the time, and agrees a price within the limits of the firm. % ledger: tranpla:nl-ass, tranpla:nl-cour, tranpla:nl-gen
+
+\paragraph{12.00.} Loads are combined into rounds. The software works out distances and routes, and the planner decides. The hours that each driver has left are part of the plan. % ledger: tranpla:nl-cour, tranpla:nl-ind, tranpla:fr-tasks
+
+\paragraph{13.30.} Orders that do not fit go to other firms. The planner calls hauliers, bargains over the rate and confirms the order in writing. % ledger: tranpla:nl-gen, tranpla:nl-ass
+
+\paragraph{14.30.} Delivery notes and driving data are checked. They go to the accounts for the invoices and to the wages office. % ledger: tranpla:nl-ind, tranpla:fr-tasks
+
+\section{Routes in}
+None of the sources read names a licence for planners. Courses in transport lead to the job, and so does work as a driver or in the transport office. % ledger: tranpla:fr-in, tranpla:uk-mgr
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.60cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (n00) at (0.00,-0.9) {Secondary\\ school};
+\node[box] (n10) at (3.50,0) {Transport\\ course};
+\node[box] (n11) at (3.50,-1.8) {Driver or\\ transport clerk};
+\node[box] (n20) at (7.00,-0.9) {Assistant\\ planner};
+\node[box] (n30) at (10.50,-0.9) {Transport\\ planner};
+\draw[->, omCard] (n00) |- (n10);
+\draw[->, omCard] (n00) |- (n11);
+\draw[->, omCard] (n10) -| (n20);
+\draw[->, omCard] (n11) -| (n20);
+\draw[->, omCard] (n20) -- (n30);
+\end{tikzpicture}% ledger: tranpla:fr-in, tranpla:uk-mgr, tranpla:nl-ass
+\par\smallskip{\small Two ways into the planning office.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+Country & Usual qualification (local name, English gloss) & Years & Entry condition or rule \\
+\midrule
+France & \loc{BTS GTLA} or \loc{bac pro} in transport & 0--3 & school record \\% ledger: tranpla:fr-in, bizbrt:fr-gtla
+Netherlands & \loc{Specialist transport en logistiek} (mbo, level 4) & 3--4 & no rule \\% ledger: bizbrt:nl-km-tl, scideg:nl-ba
+Spain & \loc{Técnico superior en Transporte y Logística} (transport) & 2 & no rule for employees \\% ledger: bizbsch:es-ts-tl
+Portugal & \loc{Técnico de Logística} (upper secondary level) & 1--2 & after class 9 (course for adults) \\% ledger: bizbrt:pt-tl
+Brazil & \loc{Técnico} or \loc{Tecnólogo em Logística} (logistics) & 1--2 & -- \\% ledger: bizbrt:br-tec-log, bizbrt:br-cst-log
+India & apprenticeship in procurement and order fulfilment & 1.25 & after class 12; 15 months \\% ledger: tranpla:in-app
+Indonesia & \loc{Sarjana Administrasi Niaga} (commerce) & 4 & national test or school record \\% ledger: bizbsch:id-ui-nia, dev:id-s1
+Saudi Arabia & degree in business administration & 3--4 & -- \\% ledger: bizbrt:sa-ksu-mgt, dev:sa-bach
+United States & high school diploma, training on the job & 0 & no rule \\% ledger: tranpla:us-tasks
+United Kingdom & level 3 apprenticeship, transport and warehouse supervisor & 1 & no rule for planners \\% ledger: bizbrt:uk-se-tws
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Planners need the language of their drivers and customers and a good knowledge of the roads in their area. Dutch planners of container transport speak German and English as well. The rules on driving time are common to the European Union. % ledger: tranpla:nl-cont, tranpla:nl-gen, tranpla:uk-hours
+
+\section{How selective it is, and where to study}
+Some courses in transport take every candidate they rank, others choose among many. The French figures show both. % ledger: bizbsch:fr-mlt-cha, bizbsch:fr-mlt-bro, bizbsch:fr-gtl-can, bizbsch:fr-gtl-che
+
+\paragraph{France.} The three-year \loc{BUT} in logistics and transport teaches transport plans and the management of flows. In Bron near Lyon there were 1,188 applications for 58 places in 2026 and 137 offers. In Chalon-sur-Saône 424 people applied for 74 places, and all 290 who were ranked received an offer. % ledger: bizbsch:fr-mlt-bro, bizbsch:fr-mlt-cha, bizbrt:fr-mlt
+
+\paragraph{France, shorter.} The \loc{BTS} in transport management takes two years. The Lycée Bristol in Cannes had 219 applications for 25 places in 2026 and made 104 offers. Its graduates start as transport operators or assistants to the head of operations. % ledger: bizbsch:fr-gtl-can, bizbrt:fr-gtla-jobs
+
+\paragraph{Netherlands.} The level 4 course covers storage and transport, the cost price of a journey, administration and working conditions. 80\,\% of the students passed in the last school year, and 27\,\% went on to higher vocational education. % ledger: bizbrt:nl-km-tl
+
+\paragraph{Spain.} The higher technician in transport and logistics studies for 2,000 hours and can become head of road transport. % ledger: bizbsch:es-ts-tl
+
+\paragraph{Brazil.} The technical course in logistics lasts 800 hours, the technologist degree 1,600. Both teach transport, storage and distribution; the degree adds routes and documents. % ledger: bizbrt:br-tec-log, bizbrt:br-cst-log
+
+\paragraph{United Kingdom.} The level 3 apprenticeship for supervisors in transport and warehousing takes about 12 months. Lorry drivers and transport clerks can also move up inside a firm. % ledger: bizbrt:uk-se-tws, tranpla:uk-mgr
+
+\Needspace*{0.25\textheight}
+\section{Pay by experience}
+\begin{measure}[what the figures measure]
+The figures are the pay of \textbf{employees}, without bonus or pay for night duty, counted from the first post as planner. The French ones are official medians by age for \textbf{heads} of transport operations, a step above the planner. The Dutch and Portuguese ones come from collective agreements and are the least a firm may pay. Spain has a recruiter's guide for traffic operators, and a Brazilian job board gives transport analysts at three levels.
+
+\textbf{Estimates.} 21 cells (\textsf{E}). The British ones are points of the national wages of transport and distribution clerks, the American ones those of dispatchers: from the lowest fifth or tenth to the median at 5 years and the highest quarter at 10. India has no open pay for this job, so the store keeper of a state shipyard stands in, with allowances and a rise of 3\,\% a year. The Indonesian and Saudi rows are those of logistics staff and logistics coordinators. The Spanish cell at 5 years lies halfway between two steps of the guide. The Indonesian start is raised to the legal minimum in Jakarta. A row that belongs to a neighbouring job counts as an estimate too.
+% ledger: bizbpay:fr-466c, bizapay:place-insee, bizbpay:nl-tln-E, bizbpay:place-tln, bizbpay:nl-stl-plan, bizbpay:es-mp-tra, bizbpay:place-mp, bizbpay:pt-apat-op, bizbpay:pt-apat-def, bizapay:br-emp-analista-de-transportes, bizbpay:place-em, invecon:in-csl-pay, invecon:in-csl, indpay:in-bhel, bizbpay:id-kk-log, minw:id-ump, bizbpay:sa-zen-lc, bizbpay:place-sa, bizbpay:us-onw-disp, bizbpay:place, bizbpay:uk-ashe-4134
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/transport-planner_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{transport-planner}{Pay of transport planners at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{Netherlands.} The agreement gives planners four scales. Assistants are in C, planners of containers or couriers in E, planners of general cargo in F and heads of planning in G. Scale G goes from \eur{3351} to \eur{4586} a month. % ledger: bizbpay:nl-stl-plan, bizbpay:nl-tln-G
+
+\paragraph{France.} Young people start at the legal minimum wage, below the first figure of the table, which belongs to heads of operations. % ledger: tranpla:fr-start, bizbpay:fr-466c
+
+\paragraph{Brazil.} The guide of the job board has \brl{1682} to \brl{2416} a month for beginners in transport analysis and up to \brl{8943} for people with more than five years. Logistics analysts hired in October 2026 had a middle wage of \brl{3500}. % ledger: bizapay:br-emp-analista-de-transportes, bizbpay:br-cg-alog
+
+\paragraph{Spain.} Heads of traffic earn \eur{35000} to \eur{40000} with more than three years of experience and \eur{60000} to \eur{65000} with more than ten. % ledger: bizbpay:es-lhh-traf
+
+\paragraph{United Kingdom.} Managers in transport and distribution, the step after planning, had a median of \gbp{47653} a year in 2025 in full-time work. A quarter earned less than \gbp{38059} and a quarter more than \gbp{63102}. % ledger: bizbpay:uk-ashe-1241
+
+\Needspace*{0.2\textheight}
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Hours.} Offices open early and close late. 75\,\% of American dispatchers work more than 40 hours a week. % ledger: tranpla:fr-cond, tranpla:us-cond
+\item \textbf{Duty.} Dutch container planners take evening duty in turn and can be called at night. % ledger: tranpla:nl-cont
+\item \textbf{Deadlines.} 76\,\% of American dispatchers have strict deadlines every day. % ledger: tranpla:us-cond
+\item \textbf{Contact.} 92\,\% are in constant contact with others, nearly all by telephone too. % ledger: tranpla:us-cond
+\item \textbf{Place.} A desk with a computer, often within hearing of telephones and lorries. % ledger: tranpla:nl-cour, tranpla:nl-ind
+\end{itemize}
+
+\paragraph{Constant change.} Dutch job descriptions call the course of the day unpredictable. Customers change their wishes and drivers are held up, and a plan is hard to correct once the lorries are on the road. The planner has to decide quickly and stay orderly. % ledger: tranpla:nl-gen, tranpla:nl-cont
+
+\paragraph{Conflicts.} 30\,\% of American dispatchers face a conflict every day. Dutch planners handle the complaints of customers and calm them when necessary. Good relations with the drivers matter too, and work is shared fairly when someone is ill or on leave. % ledger: tranpla:us-cond, tranpla:nl-ind, tranpla:nl-cour
+
+\paragraph{Interruptions.} The head of a planning office for tank transport is asked questions all the time, also while planning. The room is noisy. Even so, the instructions for the drivers have to be complete and up to date. % ledger: tranpla:nl-tank
+
+\paragraph{Accidents and breakdowns.} When a lorry breaks down or has an accident, the planner acts first: help for the driver, repair, another lorry for the goods. Drivers on long journeys reach the planner at night as well. % ledger: tranpla:nl-cont, tranpla:us-tasks
+
+\section{Where it leads}
+Planners start with simple journeys and small fleets and later lead a planning office. % ledger: tranpla:nl-ass, tranpla:nl-head
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0,0) {Assistant\\ planner};
+\node[role] (m1) at (4,0) {Transport\\ planner};
+\node[role] (m2) at (8,0) {Head\\ planner};
+\node[role] (m3) at (12,0) {Transport\\ manager};
+\node[lat] (l0) at (0,-2.8) {Freight\\ forwarder};
+\node[lat] (l1) at (6,-2.8) {Customs\\ specialist};
+\node[lat] (l2) at (12,-2.8) {Head of\\ logistics};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4,-1.6);
+\draw[omCard, dashed] (0,-1.6) -- (12,-1.6);
+\draw[->, omCard, dashed] (0,-1.6) -- (l0.north);
+\draw[->, omCard, dashed] (6,-1.6) -- (l1.north);
+\draw[->, omCard, dashed] (12,-1.6) -- (l2.north);
+\end{tikzpicture}% ledger: tranpla:nl-ass, tranpla:nl-head, tranpla:fr-next, tranpla:uk-mgr
+\par\smallskip{\small Usual steps (solid) and side moves (dashed).}
+\end{omfigure}
+
+\paragraph{First steps.} A Dutch assistant works under supervision, gives about 15 journeys a day to hired hauliers and leaves special transport to the planner. The next posts ask for more languages: German and English for containers, French as well for international transport. % ledger: tranpla:nl-ass, tranpla:nl-cont, tranpla:nl-int
+
+\paragraph{Head of planning.} A Dutch head planner leads some planners and about sixty drivers and meets the other departments every day. The leader of international transport has about 75 drivers and deals with dangerous goods, permits and customs. Heads of planning also recruit drivers and send them to courses and medical checks. % ledger: tranpla:nl-head, tranpla:nl-int, tranpla:nl-tank
+
+\paragraph{Transport manager.} This manager answers for the drivers, the vehicles and the contracts. In a Dutch firm the work includes hiring lorries, ordering repairs, following guarantee periods and keeping the hours of the drivers for the wages office. A haulier in the UK needs one with a certificate of professional competence, and Spain asks for the same certificate from forwarders and transport agencies. % ledger: tranpla:uk-mgr, tranpla:nl-mgr, freifor:es-lic
+
+\paragraph{Other fields.} French planners also specialise in one kind of transport, in journeys that join road, rail and ship, or in customs rules. Some become heads of logistics. % ledger: tranpla:fr-next
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Freight forwarder} (\cref{ch:freight-forwarder}): organises whole journeys and buys the transport.
+\item \textbf{Logistics coordinator} (\cref{ch:logistics-coordinator}): follows goods from the supplier to the customer.
+\item \textbf{Warehouse manager} (\cref{ch:warehouse-manager}): runs the place where the goods are stored and loaded.
+\item \textbf{Production planner} (\cref{ch:production-planner}): plans machines and materials in a factory.
+\item \textbf{Lorry driver}: drives the rounds (Book 2).
+\end{itemize}% ledger: tranpla:fr-tasks, tranpla:nl-gen
+\label{ch:transport-planner:end}

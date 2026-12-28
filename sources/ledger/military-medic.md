@@ -1,0 +1,104 @@
+# Ledger --- military-medic (prefix `milimed`), Book 14, half A, no. 24, written 2026-12-23
+
+Enlisted members trained as medics, not military doctors or nurses with a degree; pay counts from the end of the training. Shared rows: study-14a-pay.md (`acaapay`), study-sciences-pay.md (`scipay`).
+Codes (not printed): ISCO-08 0310; O*NET-SOC 31-9099.00; SOC 2020 3311; PCS 532; CNO-11 0021; CBO 0211-10.
+Not read or not used: metc.mil and jbsa.mil (403); army.mod.uk (403); comum.rcaap.pt (robots.txt closed); psmchs.edu.sa (connection reset); joinindianarmy.nic.in (no answer); tripura.gov.in and tn.gov.in (time out); goarmy.com page of the job (only its first sentence is in the page).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| FR-SENG-AUX | Armée de Terre, sengager.fr, Combattant auxiliaire sanitaire | https://www.sengager.fr/tous-nos-postes/combattant-auxiliaire-sanitaire |
+| FR-SENG-RMED | Armée de Terre, sengager.fr, Régiment médical | https://www.sengager.fr/tous-nos-regiments/regiment-medical |
+| FR-AAE-SOI | Armée de l'Air et de l'Espace, Aide-soignant | https://devenir-aviateur.gouv.fr/choisir-votre-metier/tous-nos-domaines-et-metiers/sante-et-sport/aide-soignant |
+| NL-WBD-GVZ | Defensie, vacancy Soldaat Geneeskundig Verzorger | https://werkenbijdefensie.nl/vacatures/militaire-vacatures/soldaat-geneeskundig-verzorger-e15861 |
+| NL-WBD-GVV | Defensie, vacancy VeVa Soldaat Geneeskundig Verzorger, January 2025 | https://werkenbijdefensie.nl/vacatures/militaire-vacatures/veva-soldaat-geneeskundig-verzorger-e12802 |
+| NL-WBD-GVK | Defensie, vacancy Korporaal Geneeskundig Verzorger | https://werkenbijdefensie.nl/vacatures/militaire-vacatures/korporaal-geneeskundig-verzorger-e15442 |
+| NL-WBD-VPL | Defensie, vacancy Onderofficier Militair Verpleegkundige | https://werkenbijdefensie.nl/vacatures/militaire-vacatures/onderofficier-militair-verpleegkundige-e16302 |
+| NL-WBD-VPM | Defensie, vacancy Onderofficier Verpleegkundige, navy | https://werkenbijdefensie.nl/vacatures/militaire-vacatures/onderofficier-verpleegkundige-e12294 |
+| NL-DEF-OPL | Ministerie van Defensie, Medische opleidingen | https://www.defensie.nl/onderwerpen/g/gezondheidszorg/medische-opleidingen |
+| ES-BOE-22247 | Boletín Oficial del Estado, BOE-A-2025-22247, curriculum of the soldiers of the army, November 2025 | https://boe.es/boe/dias/2025/11/04/pdfs/BOE-A-2025-22247.pdf |
+| PT-FAP-CFP26 | Força Aérea, Portugal, notice for the course of enlisted members on contract, 2026 | https://crfa.emfa.pt/paginas/especialidades1668762193_pracas1659013759_rc1643805130_802crfa2021/ficheiros/complementos/destaques/2026/Aviso%20de%20Abertura_Pra%C3%A7as.pdf |
+| PT-DGRDN-FSM | Direção-Geral de Recursos da Defesa Nacional, Portugal, courses in military health of the Portuguese forces | https://dgrdn.gov.pt/component/docman/doc_view/497-levantamento-oferta-e-procura-formacao-fas-portuguesas.html?Itemid=177 |
+| BR-GOV-ESA | Governo do Brasil, service page: entering the schools for career sergeants of the army | https://www.gov.br/pt-br/servicos/ingressar-na-escola-de-formacao-de-sargentos-de-carreira |
+| IN-IAF-MED | Indian Air Force, advertisement for airmen, Medical Assistant trade, intake 02/2026 | https://rojgaarsangam.up.gov.in/Upload/UserManual/MarqueeDocument/AV_Medical_Asst_02-2026.pdf |
+| IN-ARMY-AN | Indian Army, recruitment notice for the Andaman and Nicobar Islands, March 2025 | https://andamannicobar.gov.in/admin-pannel/vacancy/1-679-armyan.pdf |
+| ID-KEMHAN-BT | Kementerian Pertahanan, Indonesia, course in trauma and cardiac life support, 5 July 2024 | https://www.kemhan.go.id/bpsdmhan/2024/07/05/upacara-pembukaan-pelatihan-basic-trauma-cardiac-life-support-btcls-ta-2024.html |
+| ID-KEMHAN-EV | Kementerian Pertahanan, Indonesia, simulation of air medical evacuation, 23 October 2026 | https://www.kemhan.go.id/2026/10/23/kemhan-kemenkes-dan-tni-gelar-simulasi-evakuasi-medik-udara-di-rsppn-soedirman.html |
+| ID-KEMHAN-XT | Kementerian Pertahanan, Indonesia, military medicine exercise in Banten, 25 September 2026 | https://www.kemhan.go.id/2026/09/25/latihan-kedokteran-militer-xtr-2026-di-banten-isi-kegiatan-dengan-bakti-kesehatan-dan-edukasi-masyarakat.html |
+| US-DHA-MED | Defense Health Agency, United States, From battlefield to bedside, 25 August 2025 | https://www.dha.mil/News/2025/08/25/13/26/From-battlefield-to-bedside-Military-medics-bridge-combat-and-clinical-care |
+| US-ACT-68W | Hawaii Army National Guard, career map of the combat medic specialist, January 2026 | https://dod.hawaii.gov/hiarng/files/2026/01/ACT-Career-Maps-Enlisted-68W.pdf |
+| US-AF-AMS | U.S. Air Force, Aerospace Medical Service | https://www.airforce.com/careers/healthcare/aerospace-medical-service |
+| US-GOARMY-68W | U.S. Army, Combat Medic Specialist | https://www.goarmy.com/careers-and-jobs/science-medicine/intensive-care/68w-combat-medic-specialist |
+| UK-DMA-22 | Defence Medical Academy, United Kingdom, course prospectus, April 2022 | https://assets.publishing.service.gov.uk/media/62556a48d3bf7f600e76d984/DMA_Prospectus_April_2022_43_.pdf |
+| FR-HCECM25 | Haut Comité d’évaluation de la condition militaire, Revue annuelle de la condition militaire, 19e rapport, 2025 (figures of 2024), on vie-publique.fr | https://www.vie-publique.fr/files/rapport/pdf/301864.pdf |
+| PT-SRAP | Direção-Geral da Administração e do Emprego Público, SRAP 2026 (pay by career, position and level) | https://www.dgaep.gov.pt/srap/index.htm |
+| BR-L15167 | Câmara dos Deputados, Lei no. 15.167 of 17 July 2025, annex: soldos of the armed forces | https://www2.camara.leg.br/legin/fed/lei/2025/lei-15167-17-julho-2025-797750-anexo-pl.pdf |
+| ID-PP6 | Peraturan Pemerintah Nomor 6 Tahun 2024, annex: basic pay of the members of the armed forces (same site) | https://jdih.tanjungpinangkota.go.id/data_file/3188/2024-006.pdf |
+| SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
+| US-AK-PAY | State of Alaska, Department of Military and Veterans' Affairs, 2026 State Active Duty memo, with the monthly active component basic pay table effective 1 January 2026 | https://dmva.alaska.gov/media/0bun1bmx/2026-state-active-duty-memo.pdf |
+| NL-AMB-DEF | Ambtenarensalaris.nl, Salarisschalen Defensie militairen 2026, from 1 September 2026 (updated 23 October 2026; agreement of the defence sector 2026--2028) | https://ambtenarensalaris.nl/salarisschalen-defensie-militairen/ |
+| UK-NCS-SOLD | National Careers Service (England), job profile, Army soldier | https://nationalcareers.service.gov.uk/job-profiles/army-soldier |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| milimed:fr-job | France, army, combattant auxiliaire sanitaire: supports the medical teams; first aid in exercises and operations, carries medical equipment, stretcher-bearing to evacuate the injured; in barracks helps to keep the regiment healthy; also trained as a soldier of the regiment; no diploma required | text | text | FR-SENG-AUX | 2026-12-23 |
+| milimed:fr-train | France, army, auxiliaire sanitaire: nine weeks of basic training, then one month at the training centre of La Valbonne | 9; 1 | weeks; month | FR-SENG-AUX | 2026-12-23 |
+| milimed:fr-pay | France, army, auxiliaire sanitaire: 1,982 euros gross a month after the first year of service, single, without bonuses; up to 2.5 times on operations abroad | 1982; 2.5 | EUR a month; times | FR-SENG-AUX | 2026-12-23 |
+| milimed:fr-units | France, army: regiments that employ auxiliaires sanitaires, among them infantry, engineers, artillery, signals, parachute and civil security regiments | text | text | FR-SENG-AUX | 2026-12-23 |
+| milimed:fr-rmed | France: medical regiment at La Valbonne with 1,100 men and women; also a training centre for health support | 1100 | people | FR-SENG-RMED | 2026-12-23 |
+| milimed:fr-air | France, air force, aide-soignant: works with the nurse, assesses patients, gives care, drives ambulances, manages medical equipment and files; six weeks of military training at Orange and two weeks at La Valbonne | 6; 2 | weeks | FR-AAE-SOI | 2026-12-23 |
+| milimed:nl-sold | Netherlands, army, soldaat geneeskundig verzorger: works in a field hospital or drives a military ambulance; supports nurses, cares for the injured and prepares them for transport; maintains material; sets up and takes down a hospital with operating rooms, treatment rooms and intensive care | text | text | NL-WBD-GVZ | 2026-12-23 |
+| milimed:nl-entry | Netherlands, soldaat geneeskundig verzorger: vocational diploma of level 2 and a car driving licence; psychological test, medical examination and security check; 3,000 to 3,400 euros a month advertised | 2; 3000; 3400 | level; EUR a month | NL-WBD-GVZ | 2026-12-23 |
+| milimed:nl-train | Netherlands, soldaat geneeskundig verzorger: basic training of four months, then the medical training institute in Hollandsche Rading; about ten months in all; also protection and camouflage of the post | 4; 10 | months | NL-WBD-GVV | 2026-12-23 |
+| milimed:nl-units | Netherlands: medical companies of brigades at Oirschot and Havelte; a medical battalion at Ermelo that serves all the forces, from first aid to surgery and intensive care in mobile hospitals | text | text | NL-WBD-GVK | 2026-12-23 |
+| milimed:nl-corp | Netherlands, korporaal geneeskundig verzorger: vocational diploma of level 3 in care; in a first aid post with a team of seven; assists the doctor and the nurse; 3,200 to 3,800 euros a month advertised | 3; 7; 3200; 3800 | level; people; EUR a month | NL-WBD-GVK | 2026-12-23 |
+| milimed:nl-nurse | Netherlands, onderofficier militair verpleegkundige: right hand of a military doctor; leads a team of four and teaches them; training for sergeants at Ermelo, then medical training at Hilversum; fewer means of diagnosis than in a hospital; 3,400 to 4,250 euros a month advertised | 4; 3400; 4250 | people; EUR a month | NL-WBD-VPL | 2026-12-23 |
+| milimed:nl-navy | Netherlands, navy, onderofficier verpleegkundige: starts as a corporal in the fleet or with the marines; examines patients, treats the most common complaints alone, emergency care; ships, submarines, exercises with a medical rucksack | text | text | NL-WBD-VPM | 2026-12-23 |
+| milimed:nl-recog | Netherlands: medical courses of the forces given where possible with civilian schools, recognised in civilian health care and often giving exemptions in further studies | text | text | NL-DEF-OPL | 2026-12-23 |
+| milimed:es-course | Spain, army, curriculum of 2025: two weeks of adaptation, eight weeks of general military training with 280 hours, thirty weeks for the technical specialities with 1,020 hours; health support is one of them and leads to the vocational title of technician in medical emergencies | 2; 8; 280; 30; 1020 | weeks; hours | ES-BOE-22247 | 2026-12-23 |
+| milimed:es-task | Spain, army, speciality health support: care, evacuation and transport of patients in units and bases; course contents: upkeep of the ambulance and its equipment, stocks, sterilising of material, documents, first care of injuries by accidents, cold, heat and chemicals, organisation of military health care | text | text | ES-BOE-22247 | 2026-12-23 |
+| milimed:pt-air | Portugal, air force 2026, enlisted members in the health service: 2 places, contract of at least four years, twelve years of school, English of at least 31 per cent, driving licence preferred; rank of second corporal; age 18 to 24 | 2; 4; 12; 31; 18; 24 | places; years; %; age | PT-FAP-CFP26 | 2026-12-23 |
+| milimed:pt-course | Portugal, armed forces, list of health courses: ambulance crew 7 days, combat first-aider 5 to 7 days, first-aider specialised in health 30 days with ambulance transport and health in hostile surroundings | 7; 5--7; 30 | days | PT-DGRDN-FSM | 2026-12-23 |
+| milimed:br-esa | Brazil, army, sergeants of the health area: 17 to 26 years, completed upper secondary school, registration with the regional nursing council; women and men; written examination in six parts, medical inspection, fitness test | 17; 26; 6 | age; parts | BR-GOV-ESA | 2026-12-23 |
+| milimed:in-iaf | India, air force, medical assistant: class 12 with physics, chemistry, biology and English and at least 50 per cent, or a diploma or degree in pharmacy; unmarried men; age limit 21, or 24 with a pharmacy qualification; first engagement of 20 years, extendable to the age of 57 | 50; 21; 24; 20; 57 | %; age; years | IN-IAF-MED | 2026-12-23 |
+| milimed:in-task | India, air force, medical assistant: trained in nursing and first aid; management of medical stores, dispensaries and wards, and other duties of the air force | text | text | IN-IAF-MED | 2026-12-23 |
+| milimed:in-pay | India, air force, medical assistant: 14,600 rupees a month during the training; then 26,900 with military service pay, dearness allowance on top; 60 days of annual leave and 30 of casual leave | 14600; 26900; 60; 30 | INR a month; days | IN-IAF-MED | 2026-12-23 |
+| milimed:in-calc | India, level 3 with military service pay of 5,200 and dearness allowance of 63 %: cell 1 (21,700 + 5,200) x 1.63 = 43,847; cells 3 and 4: 46,129 and 47,270; cell 6: 49,552; cell 11: (29,300 + 5,200) x 1.63 = 56,235 | 43847; 46129; 47270; 49552; 56235 | INR a month | IN-IAF-MED | 2026-12-23 |
+| milimed:in-army | India, army: soldier technical nursing assistant recruited beside the four-year entry; computer test, then a rally with a run of 1.6 km in at most 6 minutes 15 seconds and at least six pull-ups | 1.6; 6.25; 6 | km; minutes; pull-ups | IN-ARMY-AN | 2026-12-23 |
+| milimed:id-course | Indonesia, course in trauma and cardiac life support, July 2024: two weeks, 25 participants from the health units of the ministry and the armed forces | 2; 25 | weeks; people | ID-KEMHAN-BT | 2026-12-23 |
+| milimed:id-evac | Indonesia, October 2026: simulation of an air evacuation by helicopter to the defence hospital in Jakarta with a patient with a broken bone and one with cardiac arrest | 2 | patients | ID-KEMHAN-EV | 2026-12-23 |
+| milimed:id-xtr | Indonesia, September 2026: exercise in military medicine in Banten with members from the United States, Brunei, Singapore, the Philippines, Timor-Leste, China and others; care for 25 small children and 25 older people; life support taught to 50 teachers | 25; 25; 50 | people | ID-KEMHAN-XT | 2026-12-23 |
+| milimed:id-gap | Indonesia: no page on the entry rank and first training of enlisted medics could be read; the rank of second sergeant is assumed for the pay | none | text | ID-PP6 | 2026-12-23 |
+| milimed:us-train | United States, army medics: 16 weeks, six for the certificate as emergency medical technician and ten for the care of casualties in combat | 16; 6; 10 | weeks | US-DHA-MED | 2026-12-23 |
+| milimed:us-clinic | United States: medics work in front-line units, military hospitals and clinics; screening of patients, taking blood, immunisations, help in physical therapy; health assessments, eye and hearing tests keep soldiers fit for missions | text | text | US-DHA-MED | 2026-12-23 |
+| milimed:us-moral | United States: a medic says that moral support is part of the job and that the training teaches it | text | text | US-DHA-MED | 2026-12-23 |
+| milimed:us-next | United States: further training as paramedic, flight medic, licensed practical nurse or physician assistant; paramedics can work outside the forces | text | text | US-DHA-MED | 2026-12-23 |
+| milimed:us-ranks | United States, army, career map of the combat medic: posts from ambulance driver and medic over flight paramedic and ward master to platoon sergeant and first sergeant; certificates for emergency medical technician and paramedic | text | text | US-ACT-68W | 2026-12-23 |
+| milimed:us-air | United States Air Force, aerospace medical service: immunisations, dialysis, medicines under a doctor or nurse, preparation for surgery, medical equipment, evacuation by air; 7.5 weeks of basic training; training at Fort Sam Houston, Texas; 17 to 42 years, US citizen; national register of emergency medical technicians | 7.5; 17; 42 | weeks; age | US-AF-AMS | 2026-12-23 |
+| milimed:us-goal | United States, army, combat medic: emergency medical care in the field in combat and humanitarian situations; trains other soldiers in first response | text | text | US-GOARMY-68W | 2026-12-23 |
+| milimed:uk-class | Britain, army, combat medical technician: apprenticeship of level 3 before the course for class 1; that course lasts six weeks at Lichfield and stresses the leading of care for several casualties; also hygiene, drinking water and pest control | 3; 6 | level; weeks | UK-DMA-22 | 2026-12-23 |
+| milimed:uk-res | Britain, army reserve: course of 14 days to become combat medical technician class 3 after the first military training, and one of 14 days for class 1 | 14; 14 | days | UK-DMA-22 | 2026-12-23 |
+| milimed:uk-join | Britain: the army has units that support medical and veterinary services; entry at 16 to 36 years | 16; 36 | age | UK-NCS-SOLD | 2026-12-23 |
+| milimed:sa-gap | Saudi Arabia: the pages of the military college of health sciences could not be read; no other official page on the training or pay of medics found | none | text | SA-PSAU-GEN | 2026-12-23 |
+| milimed:fr-est-2-3 | Estimate, France, 2--3 years: lowest quarter of the enlisted members of all forces (acaapay:fr-hc-calc acaapay:fr-hc-net acaapay:fr-hc-gross) | 26974 | EUR a year | FR-HCECM25 | 2026-12-23 |
+| milimed:fr-est-5 | Estimate, France, 5 years: lowest quarter to median of the enlisted members of all forces (acaapay:fr-hc-calc acaapay:fr-hc-net acaapay:fr-hc-gross) | 26974; 31513 | EUR a year | FR-HCECM25 | 2026-12-23 |
+| milimed:fr-est-10 | Estimate, France, 10 years: median to highest quarter of the enlisted members of all forces (acaapay:fr-hc-calc acaapay:fr-hc-net acaapay:fr-hc-gross) | 31513; 37351 | EUR a year | FR-HCECM25 | 2026-12-23 |
+| milimed:nl-est-10 | Estimate, Netherlands, 10 years: corporal, top step, assumed (acaapay:nl-mil-ranks milimed:nl-corp) | 3798.8 | EUR a month | NL-AMB-DEF | 2026-12-23 |
+| milimed:pt-est-5 | Estimate, Portugal, 5 years: cabo-adjunto, first pay position, assumed (acaapay:pt-nav-calc acaapay:pt-scm acaapay:pt-scm14 acaapay:pt-mil) | 1954.34 | EUR a month | PT-SRAP | 2026-12-23 |
+| milimed:pt-est-10 | Estimate, Portugal, 10 years: cabo-adjunto, third pay position, assumed (acaapay:pt-nav-calc acaapay:pt-scm acaapay:pt-scm14 acaapay:pt-mil) | 2080.66 | EUR a month | PT-SRAP | 2026-12-23 |
+| milimed:br-est-5 | Estimate, Brazil, 5 years: second sergeant assumed (acaapay:br-mil) | 5209 | BRL a month | BR-L15167 | 2026-12-23 |
+| milimed:br-est-10 | Estimate, Brazil, 10 years: second or first sergeant assumed (acaapay:br-mil) | 5209; 5988 | BRL a month | BR-L15167 | 2026-12-23 |
+| milimed:id-est-0 | Estimate, Indonesia, 0 years: rank of second sergeant assumed (acaapay:id-mil) | 2272100 | IDR a month | ID-PP6 | 2026-12-23 |
+| milimed:id-est-2-3 | Estimate, Indonesia, 2--3 years: rank of second sergeant with 2 years assumed (acaapay:id-mil) | 2343700 | IDR a month | ID-PP6 | 2026-12-23 |
+| milimed:id-est-5 | Estimate, Indonesia, 5 years: rank of first sergeant with 6 years assumed (acaapay:id-mil) | 2571800 | IDR a month | ID-PP6 | 2026-12-23 |
+| milimed:id-est-10 | Estimate, Indonesia, 10 years: rank of first sergeant with 10 years assumed (acaapay:id-mil) | 2736600 | IDR a month | ID-PP6 | 2026-12-23 |
+| milimed:sa-est-0 | Estimate, Saudi Arabia, 0 years: grade 3 of the general scale assumed, step 1 (scipay:sa-g3) | 3945 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| milimed:sa-est-2-3 | Estimate, Saudi Arabia, 2--3 years: grade 3 of the general scale assumed, step 3 to 4 (scipay:sa-g3) | 4325; 4515 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| milimed:sa-est-5 | Estimate, Saudi Arabia, 5 years: grade 3 of the general scale assumed, step 6 (scipay:sa-g3) | 4895 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| milimed:sa-est-10 | Estimate, Saudi Arabia, 10 years: grade 3 of the general scale assumed, step 11 (scipay:sa-g3) | 5845 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| milimed:us-est-5 | Estimate, United States, 5 years: rank E-4 with more than four years assumed (acaapay:us-enl) | 3658.5 | USD a month | US-AK-PAY | 2026-12-23 |
+| milimed:us-est-10 | Estimate, United States, 10 years: rank E-5 (sergeant) with more than ten years assumed (acaapay:us-enl) | 4395.3 | USD a month | US-AK-PAY | 2026-12-23 |
+| milimed:fr-est-0 | Estimate, France, 0 years: lowest tenth of the enlisted members of all forces (acaapay:fr-hc-calc acaapay:fr-hc-net acaapay:fr-hc-gross) | 24565 | EUR a year | FR-HCECM25 | 2026-12-23 |

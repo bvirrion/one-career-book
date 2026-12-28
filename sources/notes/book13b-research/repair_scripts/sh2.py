@@ -1,0 +1,24 @@
+from career import shared
+shared('schools',[
+('PT-ESTC-ACT','Escola Superior de Teatro e Cinema, Lisbon, rules of the entrance competition, degree in theatre, actors, 2026/27','https://www.estc.ipl.pt/sites/default/files/2026-03/edital_act_26_27_site_0.pdf'),
+('PT-ESTC-PROD','Escola Superior de Teatro e Cinema, Lisbon, rules of the entrance competition, degree in theatre, production, 2026/27','https://www.estc.ipl.pt/sites/default/files/2026-03/edital_prod_26_27_site.pdf'),
+('PT-ESD-26','Escola Superior de Dança, Lisbon, rules of the local entrance competition, degree in dance, 2026/27','https://www.esd.ipl.pt/sites/default/files/docs/Candidaturas/LED/03_LED%20Edital%20Cand%20Conc%20Local%201e%202%20fase%202026_27.pdf'),
+('ID-ISI-LAKIN24','Institut Seni Indonesia Yogyakarta, performance report 2024 (LAKIN)','https://isi.ac.id/wp-content/uploads/2025/02/Lakin-ISI-Yogyakarta-2024.pdf'),
+('UK-GSMD-27','Guildhall School of Music & Drama, London, prospectus 2027','https://www.gsmd.ac.uk/sites/default/files/2026-06/Prospectus%202027.pdf'),
+('US-UCF-SM','University of Central Florida, theatre, BFA stage management track','https://cah.ucf.edu/performingarts/program/theatre-bachelor-stage-management/'),
+('US-DEPAUL-SM','DePaul University, Chicago, The Theatre School, how to apply, stage management','https://www.depaul.edu/academics/programs/stage-management/how-to-apply'),
+('ES-TODOFP-PRO','Ministry of Education, TodoFP, técnico superior en producción de audiovisuales y espectáculos','https://www.todofp.es/que-estudiar/familias-profesionales/imagen-sonido/produccion-audiovisuales-espectaculos.html'),
+('FR-RNCP36531','France compétences, RNCP 36531, régisseur de spectacle et d\'évènement','https://www.francecompetences.fr/recherche/RNCP/36531'),
+('FR-RNCP39397','France compétences, RNCP 39397, régisseur de spectacle et d\'évènement (in force)','https://www.francecompetences.fr/recherche/RNCP/39397'),
+],[
+('pt-estc-act','Portugal, Escola Superior de Teatro e Cinema, Lisbon, degree in theatre, actors, 2026/27: 30 places in the general competition, 3 for people over 23, 3 for graduates, 2 for foreign students; tests of body, voice (with one of three set songs), theory (an individual interview) and acting (a monologue learnt by heart from a set list, and an improvisation)','30; 3; 3; 2','places','PT-ESTC-ACT'),
+('pt-estc-prod','Portugal, the same school, degree in theatre, production, 2026/27: 17 places in the general competition; an interview (35 %) and a written test on the production, staging and management of shows (65 %)','17; 35; 65','places; %','PT-ESTC-PROD'),
+('pt-esd','Portugal, Escola Superior de Dança, Lisbon, degree in dance 2026/27: 58 places in the local competition','58','places','PT-ESD-26'),
+('id-isi-all','Indonesia, ISI Yogyakarta 2024/25, all bachelor\'s programmes: 7,739 applicants, 1,453 enrolled; four-year applied degrees: 2,014 applicants, 297 enrolled; faculties of performing arts, visual arts and recorded media','7739; 1453; 2014; 297','people','ID-ISI-LAKIN24'),
+('uk-gs-prod','United Kingdom, Guildhall School, London, BA production arts: three years full time; pathways stage management, costume, theatre technology, design realisation; stage-management students learn prop sourcing, show calling, scheduling, score reading, work with children and on tour, event and music management, and work on the drama, opera and short-film productions of the school','3','years','UK-GSMD-27'),
+('us-ucf-sm','United States, University of Central Florida, BFA stage management: audition or interview for most programmes; first year as production assistant or crew, later assistant stage manager and stage manager; at least six productions during the course; an internship','6','productions','US-UCF-SM'),
+('us-depaul-sm','United States, DePaul University, Chicago, BFA stage management: a first selection on the file by 1 December: a one-page text and a portfolio of paperwork such as pages of a prompt book, blocking notes, call sheets and rehearsal reports; then an interview with one teacher in January','rule','text','US-DEPAUL-SM'),
+('es-prodesp','Spain, técnico superior en producción de audiovisuales y espectáculos: after the Bachillerato, a técnico title or an entrance test; planning of productions, budgets, hiring, logistics for film, television, theatre, music and events; includes a period in a firm','rule','text','ES-TODOFP-PRO'),
+('fr-regis','France, title régisseur de spectacle et d\'évènement, level bac + 2, option stage, light, sound or video: runs and conducts shows, coordinates people and equipment; by apprenticeship after the baccalauréat or an equal title, or by continuing training; related jobs named: orchestra stage manager, ballet stage manager, head stagehand','rule','text','FR-RNCP36531'),
+('fr-regis2','France, the same title in its present registration (RNCP 39397): active, level 5 (bac + 2)','5','level','FR-RNCP39397'),
+])

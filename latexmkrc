@@ -5,14 +5,21 @@ $out_dir = 'build';
 # (build/one_career_book_<slug>.pdf).
 @default_files = (
     # one_career_book_samples.tex retired 2026-12-11: its careers now live in Books 1, 4, 7 and
-    # cross-reference those books' study chapters; build the teacher with its own sample entry.
+    # cross-reference those books' study chapters; the teacher is chapter 4 of Book 12.
     'one_career_book_1_building-trades.tex',
     'one_career_book_2_industrial-trades.tex',
     'one_career_book_3_service-trades.tex',
     'one_career_book_4_nursing-and-therapy.tex',
+    'one_career_book_5_medicine.tex',
     'one_career_book_6_engineering.tex',
     'one_career_book_7_maths-and-computing.tex',
     'one_career_book_8_sciences.tex',
+    'one_career_book_9_finance.tex',
+    'one_career_book_10_business-and-management.tex',
+    'one_career_book_11_law.tex',
+    'one_career_book_12_humanities.tex',
+    'one_career_book_13_arts-and-design.tex',
+    'one_career_book_14_academies.tex',
 );
 # Hindi editions (*_hi.tex) need XeLaTeX for OpenType Devanagari, and Arabic
 # editions (*_ar.tex) need LuaLaTeX for babel's Lua bidi engine (bidi=basic); every other

@@ -1,0 +1,94 @@
+META glassblower | glassb | 29 | Glassblower | hotglass | ISCO-08 7315; SOC 2020 5441; O*NET-SOC 51-9195.04
+CAP A glassblower turns a pipe with a glowing ball of glass in front of a furnace.
+G Shapes hot glass into vessels, lamps, art objects or laboratory equipment. ## uk-prod, us-salem
+G Craft certificate, apprenticeship or art degree, then years at the furnace. ## fr-cerfav, uk-route
+G None in the ten countries. ## uk-route
+G From \usd{3781} a year (Brazil) to \usd{40426} (the Netherlands) at the start; after ten years from \usd{4660} (Brazil) to \usd{60404} (the Netherlands). ## glassb:br-est-0, glassb:br-mold, glassb:nl-est-0, artapay:nl-075, bizbpay:place, ststfi:nl-bi-week, glassb:br-est-10, glassb:nl-est-10
+G In the UK 36 to 39 a week when employed; larger firms work in shifts. ## uk-week, uk-hours
+G Employee of a glassworks or laboratory, or self-employed in a studio. ## uk-emp, uk-self, fr-work
+S The job
+I A glassblower shapes glass while it is hot and soft. The work is done with a pipe at a furnace, or with a flame at a table. The results are drinking glasses, vases, lamps, ornaments and art objects, but also flasks and coils for laboratories. ## fr-kinds, uk-prod, us-salem
+P At the furnace :: The blower dips the end of a long pipe into the molten glass and turns it, so that a ball of glass gathers on it. Then a first bubble is blown, by mouth or with compressed air. The pipe keeps turning, so that the heat spreads evenly. ## uk-tasks, us-tasks
+P Shaping :: Paddles, cork and other hand tools give the form, and some pieces are blown into a mould. As soon as the glass gets stiff, it goes back into the heat. At the end a light stroke on the neck frees the piece from the pipe. ## us-tasks
+P Cooling :: Glass that cools too fast breaks. The finished piece is therefore put into a special oven, where the temperature falls slowly. ## fr-steps
+P At the torch :: Tubes and rods are heated in a gas flame, bent, blown and joined. Ornaments, luminous signs and laboratory glass are made in this way. ## fr-kinds, us-tasks
+P Scientific glass :: Universities and companies need apparatus made to measure. The glassblower reads the drawing, talks with the researcher, builds the piece and repairs it later. Sizes are checked with a micrometer. The apparatus serves chemistry, biology, medicine, food science and aerospace. ## us-salem, us-salem3, us-draw, us-tasks, uk-emp
+P Design and mixture :: New pieces begin with sketches. The glassblower turns them into a drawing with measures and works out which glass is needed, and how much. In small studios the maker also mixes the ingredients and the colours. Clean scraps are melted again. ## us-draw, uk-mix, uk-tasks
+P Cold work :: Cold glass is cut, ground, engraved, etched with acid or blown with sand. In large workshops separate craftspeople do this: a cutter puts patterns on glasses and carafes with turning wheels. French crystal makers work for the table, for decoration, for jewellers and for perfume houses. ## fr-steps, uk-tasks, fr-kinds, fr-names
+P Selling :: Orders come from private persons, companies and public bodies, and the maker follows a piece from the first idea to the delivery. Studios sell from their own gallery, at fairs and on order. Many show the work at the furnace to visitors, who then buy in the shop. ## uk-prod, uk-self, uk-order
+PEOPLE
+S A working day
+P 7.00 :: The furnace has kept the glass liquid during the night. The team checks the temperature and warms the pipes. ## uk-hours, us-tasks
+P 7.30 :: A series of sixty water jugs begins. The gatherer takes the glass, the blower forms the body and a third person brings the handle. ## uk-hours, us-tasks
+P 9.00 :: A jug is two millimetres too wide for its lid. The mould is oiled again, and the next ones fit. ## us-tasks, us-cont
+P 11.00 :: The rhythm stops for a moment, because one of the team has touched a hot pipe. The burn is small and is cooled with water. ## us-cont
+P 12.30 :: Visitors come in, and the blower makes a paperweight with coloured threads while a colleague explains each step. ## uk-prod
+P 14.00 :: The jugs of the day before come out of the cooling oven. Each one is held against the light. Three with bubbles go back to be melted. ## fr-steps, us-tasks, uk-tasks
+S Routes in
+I Glass takes years to learn, since the hands must react before the glass cools. Beginners start with simple steps, such as fetching the hot glass, and are often called gatherers. Schools and studios with a furnace are few, and many students move or travel to one. ## uk-hours, uk-travel, fr-cerfav, us-salem
+P Apprenticeship :: In France the Cerfav at Vannes-le-Châtel is the only centre that teaches all four certificates of the trade: blowing, scientific glass, decoration and stained glass. An apprentice is between 16 and 30, signs a contract with a workshop and is paid by it. The course takes two years. ## fr-cerfav, fr-cap
+P Craft or art school :: The Dutch course for creative craftspeople covers glass beside leather, wood and ceramics. British universities teach glass and ceramics together. Students draw, build a portfolio and try blowing, casting and kiln work. ## nl-craft, uk-uca, uk-tasks
+P Scientific glass :: Salem Community College in New Jersey has the only American degree in scientific glass technology. It combines work at the torch with technical drawing and chemistry. Drawing by computer and business writing are also taught. Its graduates are hired by universities and by industry. ## us-salem, us-salem3
+P On the job :: Glass factories train their own people. British employees can take certificates at levels 2 and 3 while they work. ## uk-route
+P Stained glass :: In England there is an apprenticeship of about three years for stained glass, with painting, enamelling and etching. ## uk-stained
+P Short courses :: Studios and colleges give classes in the evening, at weekends and in the holidays. A first day at the furnace shows whether somebody can stand the heat. Salem has courses from one day to five days, for beginners as well as professionals. ## uk-short, us-salem2
+P What helps :: Good coordination of both hands, calm in the heat and trust in the team. An artistic sense is needed for design, and chemistry helps with technical glass. ## fr-work, us-salem, us-cont
+ROUTE Lower secondary;Upper secondary;Craft certificate/ or factory;Art or glass/ degree;Gatherer,/ assistant;Glassblower;Master, own/ studio :: ab ac bd ce de- ef fg- :: Common ways into the job. ## fr-cerfav, uk-route, uk-hours, fr-own
+TR
+France | \loc{CAP Arts du verre et du cristal}, apprenticeship | 2 years | age 16 to 30, contract with a workshop ## fr-cerfav
+Netherlands | \loc{mbo 4}, \loc{creatief vakman} | 3 to 4 years | \loc{vmbo} diploma ## nl-craft
+Spain | training in a workshop, or a school of art | varies | none, or \loc{Bachillerato} and an art test ## es-acc
+Portugal | courses of CENCAL, Marinha Grande, or training in a glassworks | up to 3 years | from nine school years ## pt-cencal
+Brazil | training in a glassworks | varies | none ## br-mold
+India | training in the glass workshop of a university or a firm | varies | school certificate ## artapay:in-du-glass
+Indonesia | crafts at an art institute, or training in a workshop | 4 years | school record or entrance test ## artasch:id-isi-des, dev:id-s1
+Saudi Arabia | bachelor in visual arts, or training in a workshop | about 4 years | secondary school, tests and interview ## artasch:sa-ksu-va, artasch:sa-ksu-art
+United States | training on the job, or an associate degree | about 2 years | high-school diploma ## bls:nc-molders, us-salem
+United Kingdom | training in a glassworks, or a degree with glass | about 3 years | none; 112 points and a portfolio ## uk-route, uk-uca
+S How selective it is, and where to study
+P France :: The state course in glass at the ENSAAMA in Paris had 339 candidates for 6 places in 2026. At the Cerfav the condition is a contract with a workshop, and the centre helps to find one. ## artasch:fr-vit-aama, fr-cerfav
+P United Kingdom :: The University for the Creative Arts asks for 112 points and a portfolio for ceramics and glass, and has eleven glass kilns. The National Glass Centre in Sunderland closed for good in July 2026. ## uk-uca, uk-ngc
+P United States :: Salem Community College offers one degree in scientific glass and one in glass art, and workshops of one to five days for beginners and professionals. Its centre has about 1860 square metres for glass alone. A conference on work at the flame takes place there every spring. ## us-salem, us-salem2, us-salem3
+P Portugal :: Marinha Grande is one of the three sites of CENCAL, the public training centre for ceramics and glass. ## pt-cencal
+TS School or exam
+France | ENSAAMA, Paris, glass | 6 places, 339 candidates (2026) ## artasch:fr-vit-aama
+Netherlands | SintLucas, creative craft | \loc{vmbo} diploma ## nl-craft
+Spain | Schools of art | specific entrance test ## es-acc
+Portugal | CENCAL, Marinha Grande | training centre of the industry ## pt-cencal
+Brazil | Universidade de São Paulo, visual arts | 30 places a year ## artasch:br-usp
+India | Common entrance test for fine art, Maharashtra | four papers ## artasch:in-mahaac
+Indonesia | Institut Seni Indonesia, Yogyakarta, crafts | national or own test ## artasch:id-isi-des
+Saudi Arabia | King Saud University, visual arts | interview, portfolio and marks ## artasch:sa-ksu-art
+United States | Salem Community College, New Jersey | the only degree in scientific glass ## us-salem
+United Kingdom | University for the Creative Arts | 112 points and a portfolio ## uk-uca
+S Pay by experience
+M Pay before tax for employees. Studio owners live from sales, which are not in the table. The Spanish agreement and the pay scale in Delhi name a glassblower. France and the United States are official statistics for groups that include glassblowers, the Dutch figure covers all crafts, and Brazil shows official wages at hiring of glass moulders. Portugal is the agreement of the potters. The British row is a careers guide. Indonesia and Saudi Arabia are ratios on graphic designers. #E cells marked \textsf{E} are estimates.
+P France :: The agreement of the crystal and glass makers sets a minimum for each class. In 2026 it went from \eur{1837.53} a month at coefficient 115 to \eur{2010.52} at 220 and \eur{2864.63} at 315. ## fr-min
+P India :: The University of Delhi has the post of glass blower at grade pay 2800. In today's public pay table this is level 5, which starts at \inr{29200} a month before allowances. ## artapay:in-du-glass, artapay:in-l5
+P Spain :: A blower of glass for luminous signs had at least \eur{18904.20} in 2026. ## artapay:es-gla, artapay:es-cer
+P United States :: Half of the moulders, potters and glassblowers earned more than \usd{46170} in 2025, and one in ten more than \usd{61530}. ## artapay:us-lw-mold
+P Brazil :: Few glass moulders are hired. The register shows 32 contracts, at a median of \brl{1765} a month. ## br-mold
+P Portugal :: The estimate uses the potters' agreement, since no recent one was found for glass. It gives a skilled thrower \eur{995} a month, fourteen times a year. ## artapay:pt-pot
+P United Kingdom :: Pay starts at about \gbp{20000} and passes \gbp{35000} with experience or in a larger firm. Many self-employed makers also teach. ## uk-pay, uk-self
+S Working conditions
+B Heat :: 50~\% of the American glassblowers meet great heat or cold every day. ## us-cont
+B Protection :: 96~\% wear glasses, gloves or other safety equipment every day. ## us-cont
+B Burns and cuts :: 70~\% have small ones every day. ## us-cont
+B Pace :: The glass sets the time. 43~\% repeat the same movements more than half the day. ## us-cont2
+B Team or alone :: Factories work in small teams. Studio makers often work alone, or share a furnace to divide the cost. ## uk-self, uk-team
+B Hours :: Shifts in large firms, often with an early start for beginners. ## uk-hours
+B Travel :: There are few hot workshops, so many rent time in one far from home. ## uk-travel
+S Where it leads
+MAP Gatherer;Glassblower;Master of/ a team;Workshop/ head :: Laboratory/ glass;Glass design;Teacher;Own studio :: Common moves. The dashed boxes are neighbouring fields. ## uk-hours, uk-emp, fr-own
+P In the glassworks :: New staff learn from a more experienced craftsperson. Gatherers carry the hot glass to the blower at first, and later blow, finish or lead a small team. ## uk-hours, uk-team, us-tasks
+P Laboratories :: Larger companies offer more job security than a studio of one's own. In laboratory glass a mistake can be serious. In Salem former students found work in chemistry, electronics and at universities. ## us-salem, us-cont2, uk-self
+P Own studio :: After some years a glassmaker can open a workshop. Some makers form a cooperative and share the furnace, the tools and the running costs. ## fr-own, uk-team
+P The industry :: French makers of crystal reported lower sales in 2025 and high energy prices. ## fr-2025
+P Repair and teaching :: Others repair old glass and windows, or teach at a school and in weekend courses. ## uk-tasks, uk-self
+REL Ceramicist | ceramicist | shapes and fires clay.
+REL Jeweller | jeweller | makes jewellery of metal and stones.
+REL Sculptor | sculptor | makes figures and objects for exhibitions and public places.
+REL Lighting designer | lighting-designer | plans the light of buildings and stages.
+REL Glazier | 1 | fits glass into windows and buildings.
+BIG5 glassblowers | 66 56 46 50 42 | 100 13 98 13 | quick handwork in a team, calm near the heat, new forms
+IMG A glass workshop with a brick floor: a glassblower, a woman in her forties of East Asian appearance with a short ponytail, protective glasses and a cotton shirt with rolled sleeves, turns a long steel pipe with a glowing orange bubble of glass on a metal bench; behind the bench a round furnace opening shines, a younger man with dark skin holds a wooden paddle to shield the heat; on a shelf clear and blue vases. No text, no brand.

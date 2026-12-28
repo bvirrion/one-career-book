@@ -1,0 +1,89 @@
+# Ledger --- customs-officer (prefix `custoff`), Book 14, half A, no. 5, written 2026-12-23
+
+Pay counts from the first post, training included where it is paid. Shared rows: study-14a-pay.md (`acaapay`), study-sciences-pay.md (`scipay`), study-us-bls-9-14.md (`bls`), `lawbpay:pt-tax`, `occth:br-13`.
+Codes (not printed): ISCO-08 3351; O*NET-SOC 33-3051.04; SOC 2020 3319; PCS 451C; CNO-11 3621; CBO 2544.
+Not read or not used: ssc.gov.in, nacin.gov.in, rekrutmen.kemenkeu.go.id, old.cbic.gov.in (no answer); careers.homeoffice.gov.uk, economie.gouv.fr, cbp.gov (403); findajob.dwp.gov.uk (no text).
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| ONET-CBP | O*NET OnLine, 33-3051.04 Customs and Border Protection Officers | https://www.onetonline.org/link/details/33-3051.04 |
+| US-CBPO-27 | USAJOBS, announcement CBPO DH 27-3, Customs and Border Protection Officer | https://www.usajobs.gov/job/894080700 |
+| FR-DOU-B | Douane française, Contrôleur des douanes, catégorie B | https://www.douane.gouv.fr/fiche/controleur-des-douanes-categorie-b |
+| FR-DOU-FM | Douane française, fiche métier, contrôleur des douanes | https://www.douane.gouv.fr/sites/default/files/uploads/files/douane/recrutement/fiches-metier/Fiche-m%C3%A9tier%20Controleur-des-douanes.pdf |
+| FR-DOU-27 | Douane française, inscriptions aux concours de contrôleur des douanes 2027 | https://www.douane.gouv.fr/actualites/inscriptions-aux-concours-de-controleur-des-douanes-2027 |
+| FR-DOU-RES | Douane française, results of the year 2025 | https://www.douane.gouv.fr/actualites/les-resultats-de-la-douane-francaise-pour-lannee-2025 |
+| NL-DOU-OPL | Douane (Netherlands), Douaneopleiding | https://werken.douane.nl/douaneopleiding |
+| NL-DOU-FAQ | Douane (Netherlands), questions about working there | https://werken.douane.nl/contact-vragen/veelgestelde-vragen |
+| NL-DOU-WERK | Douane (Netherlands), Ons werk | https://werken.douane.nl/ons-werk |
+| NL-DOU-WHY | Douane (Netherlands), Daarom de Douane | https://werken.douane.nl/daarom-de-douane |
+| ES-BOE-27143 | Boletín Oficial del Estado, BOE-A-2025-27143, competition for the Cuerpo de Agentes del Servicio de Vigilancia Aduanera | https://www.boe.es/boe/dias/2025/12/31/pdfs/BOE-A-2025-27143.pdf |
+| PT-BEP-ITA | Bolsa de Emprego Público, 116 posts of inspetor tributário e aduaneiro | https://www.bep.gov.pt/pages/oferta/Oferta_Detalhes.aspx?CodOferta=130788 |
+| PT-SRAP26 | DGAEP, Sistema remuneratório da Administração Pública 2026 | https://www.dgaep.gov.pt/srap/index.htm |
+| BR-RFB-NOT | Receita Federal, competition of the Carreira Tributária e Aduaneira, December 2026 | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira |
+| BR-RFB-ED | Receita Federal, edital of the competition, December 2026 | https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira/edital.pdf |
+| IN-RR-PO | Directorate General of Human Resource Development (CBIC), Recruitment Rules of Preventive Officer, 2016 | https://dghrdcbic.gov.in/Admin/Pdf//699846553bfeb7.51923472.pdf |
+| IN-KOL | Kolkata Customs, disclosure under the Right to Information Act | https://kolkatacustoms.gov.in/page/port-rti-disclosure |
+| ID-BC-24 | Bea Cukai Aceh, press release PERS-13/WBC.013/2024 | https://oneweb-file.beacukai.go.id/cdn/download/file/66f6768f515c2f8c6942f816 |
+| SA-ZATCA-23 | Zakat, Tax and Customs Authority, programmes for new graduates 2023 | https://zatca.gov.sa/ar/MediaCenter/News/Pages/news-1075.aspx |
+| UK-NCS-BFO | National Careers Service (England), job profile, Border Force officer | https://nationalcareers.service.gov.uk/job-profiles/border-force-officer |
+| UK-HO-BF | Home Office jobs, Border Force, overview of roles | https://homeofficejobs-sscl.co.uk/bf-role-overview.html |
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, gross annual pay by PCS-ESE and age, via data/derived/fr_insee_bts2023.csv | data/derived/PAY_DATA.md |
+| INE-EES-OCC | INE, Encuesta de Estructura Salarial 2022, pay by occupation (CNO-11 subgroup), via data/derived/es_ine_ees2022_occ.csv | data/derived/PAY_DATA.md |
+| ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024, lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024 | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
+| SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
+| IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India, and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
+| BR-T91 | Ministério da Gestão e da Inovação em Serviços Públicos, Tabela de remuneração dos servidores públicos federais no. 91 (May 2026) | https://www.gov.br/servidor/pt-br/observatorio-de-pessoal-govbr/arquivos-tabelas/tabelas-remun-no-91-sub-cargos-mai26-matriz-2.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| custoff:us-tasks | United States, customs and border protection officers, importance of tasks: immigration papers 94; detaining persons in violation 91; inspecting cargo and baggage 90; seizing contraband 89; explaining laws to travellers, shippers and manufacturers 86; testifying 81; reports 80; duty and taxes to be paid 75; samples for testing 69 | 94; 91; 90; 89; 86; 81; 80; 75; 69 | points of 100 | ONET-CBP | 2026-12-23 |
+| custoff:us-cond | United States, the same officers asked: more than 40 hours a week 63 %; unpleasant or angry people every day 59 %; all weather every day 59 %; exposed to contaminants every day 62 %; exposed to disease every day 52 %; indoors every day 83 %; consequence of an error extremely serious 67 %; regular schedule 75 % | 63; 59; 59; 62; 52; 83; 67; 75 | % of answers | ONET-CBP | 2026-12-23 |
+| custoff:us-edu | United States, education a new officer needs, answers: high school diploma 39 %; bachelor 27 %; some college 14 % | 39; 27; 14 | % of answers | ONET-CBP | 2026-12-23 |
+| custoff:us-job | United States 2026: entry at GS-5, 7 or 9, promotion potential to GS-11 and 12; bachelor in any field or three years of experience for GS-5; entrance exam for GS-5 and 7, fitness and medical tests, polygraph; under 40; firearm; 103 days at the academy in Glynco; one year of probation; up to 45,000 dollars of overtime | 5; 12; 40; 103; 45000 | grades; years; days; USD a year | US-CBPO-27 | 2026-12-23 |
+| custoff:fr-job | France, contrôleur des douanes: two branches; commercial operations (goods, duties, checks in companies and on documents), surveillance (uniform, service weapon, travellers, baggage, means of transport on roads, rails, in ports and airports, everywhere in the country); expert posts at the headquarters in Montreuil or in the regions | 2 | branches | FR-DOU-B | 2026-12-23 |
+| custoff:fr-spec | France, surveillance: dog handler, motorcyclist, chief engineer of a coastguard launch, air brigade, customs sailor; nights, Saturdays, Sundays and public holidays; good physical condition; later inspecteur by competition or merit | list | text | FR-DOU-FM | 2026-12-23 |
+| custoff:fr-train | France: 12 months of paid training, about 18 weeks of theory at the customs school of La Rochelle, then practice in the services; the place depends on the needs of the service and on the final ranking | 12; 18 | months; weeks | FR-DOU-B | 2026-12-23 |
+| custoff:fr-pay | France 2026, first post after the school, gross a year with bonuses, outside the Paris region: surveillance 34,239; commercial operations 32,753; in the Paris region 35,098 and 33,668 | 34239; 32753; 35098; 33668 | EUR a year | FR-DOU-B | 2026-12-23 |
+| custoff:fr-need | France: baccalauréat or equivalent, or 3 years of experience at that level; French or a citizen of the European Union; no age limit any more (45 before); background inquiry; fit for active service in the surveillance branch | 3; 45 | years | FR-DOU-FM | 2026-12-23 |
+| custoff:fr-exam | France, external competition, commercial branch: multiple-choice test of 1 h 30 (general knowledge, French, mathematics, logic), two papers of 3 hours, interview of 25 minutes, oral in a foreign language of 15 minutes; German, English, Arabic, Chinese, Spanish, Italian or Russian | 1.5; 3; 25; 15 | hours; hours; minutes; minutes | FR-DOU-FM | 2026-12-23 |
+| custoff:fr-27 | France, competition of 2027: applications from 7 August to 21 September 2026, level baccalauréat | 2027 | year | FR-DOU-27 | 2026-12-23 |
+| custoff:fr-res | France 2025: 108.81 tonnes of drugs seized, 31.26 of them cocaine; 20.22 million counterfeit articles withdrawn, toys, medicines and perfumes among them; an explosion of small parcels worth less than 150 euros | 108.81; 31.26; 20.22; 150 | tonnes; million articles; EUR | FR-DOU-RES | 2026-12-23 |
+| custoff:nl-num | Netherlands: more than 6,000 customs staff, about half of them special investigating officers who check on the spot, in uniform and sometimes armed; own laboratory, boats, dogs, scanners, drone team and diving team | 6000 | people | NL-DOU-WHY | 2026-12-23 |
+| custoff:nl-why | Netherlands: customs supervise goods that cross the outer border of the European Union, mainly for safety, health and the environment; some goods only with the right papers, such as meat, animals and plants, some never | list | text | NL-DOU-WHY | 2026-12-23 |
+| custoff:nl-work | Netherlands: physical checks of goods in ships, planes and trains, handling of declarations, contact with companies, risk analysis at the national tactical centre, which sends check orders to the colleagues outside | 4 | fields of work | NL-DOU-WERK | 2026-12-23 |
+| custoff:nl-need | Netherlands, medewerker toezicht: level of vmbo or mbo 3; at least 18 years; driving licence; movement and fitness test of 1.5 to 2 hours, which also looks at posture, behaviour and perseverance; stability test for those who will carry a weapon; work outside office hours, nights included | 18; 1.5--2 | years; hours | NL-DOU-FAQ | 2026-12-23 |
+| custoff:nl-train | Netherlands: starting course in two parts, first theory every day from 9.00 to 16.00 with about 2.5 hours of study at home, then work and learning together; it has to be passed; a post at mbo level at Schiphol advertised in December 2026 with 3,097 to 3,984 euros a month | 2.5; 3097; 3984 | hours a day; EUR a month | NL-DOU-OPL | 2026-12-23 |
+| custoff:es-26 | Spain, Agentes del Servicio de Vigilancia Aduanera, competition of December 2025: 120 places, specialities Investigación and Marítima; Bachiller or Técnico; from 16 years; driving licence B; professional title of sailor for the maritime speciality; commitment to carry weapons; paper on customs law, physical, psychological and medical tests, practical case; practice period of at most 5 months | 120; 16; 5 | places; years; months | ES-BOE-27143 | 2026-12-23 |
+| custoff:pt-26 | Portugal, inspetor tributário e aduaneiro: 116 posts; degree in economics, finance, accounting or management; training course of at least 12 months during probation; five years of service afterwards; entry at the 3rd pay position, 1,969.68 euros a month at the end of 2024 | 116; 12; 5; 1969.68 | posts; months; years; EUR a month | PT-BEP-ITA | 2026-12-23 |
+| custoff:br-26 | Brazil, Receita Federal, competition of December 2026: 116 posts of Analista-Tributário and 30 of Auditor-Fiscal; tests on 21 March 2027; higher education in any field; 12,735.99 reais a month at the start for the analyst, 22,921.71 for the auditor; professional course of 160 hours for the analyst; place of work chosen by the administration | 116; 30; 12735.99; 22921.71; 160 | posts; BRL a month; hours | BR-RFB-ED | 2026-12-23 |
+| custoff:br-new | Brazil, the same competition: extra correction of the written papers of women who passed the objective test; new content on data analysis and artificial intelligence | list | text | BR-RFB-NOT | 2026-12-23 |
+| custoff:in-rr | India, Inspector (Preventive Officer): degree; not over 30 years; 90 % by direct recruitment, 10 % by promotion; probation of 2 years; pay level 7; men 157.5 cm and a walk of 1,600 metres in 15 minutes, women 152 cm and 1 km in 20 minutes; also a cycling test; 2,970 posts in 2016, 1,595 for examiners | 30; 90; 2; 7; 1600; 15; 1; 20; 2970; 1595 | years; %; years; level; metres; minutes; km; minutes; posts | IN-RR-PO | 2026-12-23 |
+| custoff:in-kol | India, custom house of Kolkata: the basic executive work is done by examiners and preventive officers, under superintendents and appraisers; pay level 7, 44,900 to 142,400 rupees a month; appraiser level 8, level 9 after four years | 44900; 142400 | INR a month | IN-KOL | 2026-12-23 |
+| custoff:id-24 | Indonesia 2024: 435 posts at Bea Cukai among 1,230 of the ministry of finance; upper secondary school, Diploma III or degree; upper-secondary posts as ship engineer 93, deckhand 114, operations and maintenance 107, dog handler 35 | 435; 1230; 93; 114; 107; 35 | posts | ID-BC-24 | 2026-12-23 |
+| custoff:sa-amin | Saudi Arabia: programme Amin of the academy of the Zakat, Tax and Customs Authority, for holders of a bachelor in certain fields, on customs work; monthly allowance and medical insurance; 2023 its fourth edition | 4 | edition | SA-ZATCA-23 | 2026-12-23 |
+| custoff:uk-role | United Kingdom: a Border Force officer does customs and immigration controls; searches people, goods and vehicles, arrests, preserves evidence; in international trade also clears imports and exports | list | text | UK-HO-BF | 2026-12-23 |
+| custoff:uk-pay | United Kingdom: starting salary of 28,000 pounds (Gatwick 29,000, London 32,000), plus an allowance for shifts; training of about 5 to 8 weeks in the classroom from Monday to Friday, then on the job with a mentor; personal safety training every year | 28000; 29000; 32000; 5--8 | GBP a year; weeks | UK-HO-BF | 2026-12-23 |
+| custoff:uk-ncs | England, Border Force officer: 28,000 (starter) to 37,000 pounds (experienced); 38 to 42 hours a week, evenings, weekends, bank holidays; five GCSEs; over 18, British, five years of residence, driving licence; or an apprenticeship of level 3 of up to 18 months; later senior officer, team leader | 28000; 37000; 38--42; 5; 18 | GBP a year; hours; GCSEs; months | UK-NCS-BFO | 2026-12-23 |
+| custoff:fr-est-2-3 | Estimate, France, 2--3 years: from 32,753--34,239 a quarter of the way to 37,500, the middle of the INSEE band; rounded (custoff:fr-pay) | 33900; 35200 | EUR a year | INSEE-BTS2023 | 2026-12-23 |
+| custoff:fr-est-5 | Estimate, France, 5 years: half way from 32,753--34,239 to 37,500; rounded (custoff:fr-pay) | 35100; 35900 | EUR a year | INSEE-BTS2023 | 2026-12-23 |
+| custoff:es-est-0 | Estimate, Spain, 0 years: (21,075.88 + 28,103.76) / 2 (acaapay:es-ine59) | 24590 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| custoff:es-est-2-3 | Estimate, Spain, 2--3 years: 21,075.88 + (28,103.76 - 21,075.88) x 3 / 4 (acaapay:es-ine59) | 26347 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| custoff:es-est-5 | Estimate, Spain, 5 years: median of subgroup 36 (acaapay:es-ine59) | 28104 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| custoff:es-est-10 | Estimate, Spain, 10 years: (28,103.76 + 37,295.10) / 2 (acaapay:es-ine59) | 32699 | EUR a year | INE-EES-OCC | 2026-12-23 |
+| custoff:pt-est-2-3 | Estimate, Portugal, 2--3 years: third pay position of 2026 kept (lawbpay:pt-tax) | 2191.27 | EUR a month | PT-SRAP26 | 2026-12-23 |
+| custoff:pt-est-5 | Estimate, Portugal, 5 years: fourth pay position assumed (lawbpay:pt-tax) | 2408.11 | EUR a month | PT-SRAP26 | 2026-12-23 |
+| custoff:pt-est-10 | Estimate, Portugal, 10 years: fifth pay position assumed (lawbpay:pt-tax) | 2624.97 | EUR a month | PT-SRAP26 | 2026-12-23 |
+| custoff:br-est-2-3 | Estimate, Brazil, 2--3 years: second and third step of the first class (acaapay:br-rf occth:br-13) | 13250.52; 13515.52 | BRL a month | BR-T91 | 2026-12-23 |
+| custoff:br-est-5 | Estimate, Brazil, 5 years: first step of the next class (acaapay:br-rf occth:br-13) | 14056.15 | BRL a month | BR-T91 | 2026-12-23 |
+| custoff:br-est-10 | Estimate, Brazil, 10 years: last step of that class (acaapay:br-rf occth:br-13) | 15811.26 | BRL a month | BR-T91 | 2026-12-23 |
+| custoff:sa-est-0 | Estimate, Saudi Arabia, 0 years: grade 6 of the general scale assumed, step 1 (scipay:sa-g6) | 6065 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| custoff:sa-est-2-3 | Estimate, Saudi Arabia, 2--3 years: grade 6 of the general scale assumed, step 3 to 4 (scipay:sa-g6) | 6675; 6980 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| custoff:sa-est-5 | Estimate, Saudi Arabia, 5 years: grade 6 of the general scale assumed, step 6 (scipay:sa-g6) | 7590 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| custoff:sa-est-10 | Estimate, Saudi Arabia, 10 years: grade 6 of the general scale assumed, step 11 (scipay:sa-g6) | 9115 | SAR a month | SA-PSAU-GEN | 2026-12-23 |
+| custoff:uk-est-2-3 | Estimate, United Kingdom, 2--3 years: a quarter of the way from starter to experienced (custoff:uk-ncs) | 30250 | GBP a year | UK-NCS-BFO | 2026-12-23 |
+| custoff:uk-est-5 | Estimate, United Kingdom, 5 years: half way from starter to experienced (custoff:uk-ncs) | 32500 | GBP a year | UK-NCS-BFO | 2026-12-23 |
+| custoff:uk-est-10 | Estimate, United Kingdom, 10 years: experienced officer of the careers service (custoff:uk-ncs) | 37000 | GBP a year | UK-NCS-BFO | 2026-12-23 |

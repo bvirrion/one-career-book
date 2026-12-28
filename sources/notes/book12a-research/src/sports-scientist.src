@@ -1,0 +1,88 @@
+H sports-scientist | sporsci | Sports scientist | O*NET-SOC 29-1128.00; SOC 2020 2119 | study-sciences-pay.md (scipay), physicist.md (phys), education-researcher.md (educres), study-12a-teachsel.md (humasel), occupational-therapist.md (occth), teacher.md (teach), study-us-bls.md (bls)
+M treadmill | A sports scientist measures a runner's use of oxygen on a treadmill.
+G The job | Measures what training does to the body and turns the figures into advice for athletes and coaches. | sporsci:uk-ncs, sporsci:uk-pro
+G Route in | A degree in sport or human movement sciences; often a master's as well. | sporsci:uk-ncs, sporsci:all-wom
+G Licence | None in most countries; the profession itself accredits its members in Britain. | sporsci:uk-acad, sporsci:uk-pro
+G Pay | From \usd{2029} a year (Indonesia) to \usd{48083} (Netherlands) at the start; after ten years, from \usd{2369} to \usd{70687}. | teach:id-3a, teach:id-3a-mkg10, educres:nl-s10
+G Hours | 37 to 39 a week on paper in Britain; far more at many football clubs. | sporsci:uk-ncs, sporsci:uk-acad
+G Status | Employee of a club, federation, national institute or university, often on a contract for a project. | sporsci:uk-pro, sporsci:fr-ins
+S The job
+X A sports scientist measures how athletes train, recover and compete, and explains the results. The work combines tests in a laboratory, data from training and competition, and research. The coach receives the advice and decides about the training. | sporsci:uk-pro, sporsci:uk-ncs
+P Tests in the laboratory. | On a treadmill or a bicycle the athlete works harder every few minutes. The scientist measures oxygen, heart rate and lung function, explains the test beforehand and calibrates the instruments. From the results comes a profile of the athlete's fitness. | sporsci:us-onet, sporsci:uk-pro
+P Training and competition. | The scientist also works beside the track or the pitch, with electronic timing and heart-rate belts. The data of training and competition are analysed to find what an athlete or a team can improve. From this comes a plan for development, which is checked and changed at regular intervals. | sporsci:uk-ncs, sporsci:uk-pro
+P Three sciences. | The main subjects are physiology, biomechanics and psychology, and a good degree contains all three. Later many people choose one. The Sports Authority of India hires separately for seven fields: anthropometry, biomechanics, nutrition, physiotherapy, physiology, psychology, and strength and conditioning. | sporsci:uk-ncs, sporsci:in-fields
+P Advice. | Athletes and coaches ask about heart rate, recovery, drinking, overtraining and getting used to heat or altitude. The scientist teaches them what the measurements mean. Physiotherapists, conditioning coaches, dietitians and psychologists work on the same athlete, so the advice has to fit together. | sporsci:uk-pro
+P Research. | The French national institute of sport has a laboratory with three tasks: research, teaching and scientific support for athletes. Its subjects come from the needs of top sport. One study in several European countries asks how women athletes combine sport with their studies and a job. For it the institute looked for a person who can design questionnaires, build a database and write reports in French and English. | sporsci:fr-ins, sporsci:fr-doc
+P Health and industry. | Sports scientists also study how exercise prevents or treats diabetes, heart disease and cancer. Others advise on the design and manufacture of sports equipment. People who mainly treat patients are exercise physiologists, a job of its own in Book 4. | sporsci:uk-ncs, sporsci:uk-pro
+P Two jobs in one. | In smaller teams the scientist is also the conditioning coach. Of 52 people asked in women's football, 15~\% were sports scientists only, while 23~\% held both jobs. Others looked after injured players as well. | sporsci:all-staff, sporsci:all-wom
+W
+S A working day
+P Half past seven. | The scientist calibrates the gas analyser and lays out small needles for blood samples. | sporsci:us-onet
+P Eight o'clock. | Two rowers come for a step test. Every four minutes the machine sets a higher load, and a drop of blood is taken from the ear. | sporsci:us-onet, sporsci:uk-pro
+P Half past ten. | One curve looks strange. The heart-rate belt had slipped, so part of the test is repeated on Thursday. | sporsci:uk-pro
+P Midday. | Meeting with the coach and the physiotherapist. The scientist advises two easier days before the training camp. | sporsci:uk-pro
+P Three o'clock. | Training on the water, with electronic timing over 500 metres and heart-rate belts. | sporsci:uk-pro
+P Five o'clock. | Writing: a page for the coach with one graph, and the statistics for an article with a university. | sporsci:uk-ncs, sporsci:fr-ins
+S Routes in
+X The way in is a degree of three or four years in sport, human movement or a natural science. Then come a master's and practical experience with a team. | sporsci:uk-ncs, sporsci:uk-pro
+P Netherlands. | Human movement sciences is a university subject of its own. In Groningen the bachelor's includes mathematics, programming, biomechanics, physiology and the anatomy of the nervous system. A master's of one year follows, or a research master's of two years. The right subjects at school are needed, or a certificate that makes up for them. | sporsci:nl-rug
+P France. | The degree in sport has several branches, among them training and ergonomics. Most graduates who continue choose a master's. For a post in the laboratory of the national institute a doctorate in sport science or a neighbouring science is required. | sporsci:fr-mes, sporsci:fr-doc
+P Practical experience. | Teams, gyms and research projects take students for placements. In a survey of performance staff in women's football, 58~\% had done two or more internships before their first paid post, and 85~\% had a master's or a doctorate. | sporsci:all-wom, sporsci:uk-pro
+P Spain. | The sports medicine centre of the state trains graduates. For 2026 and 2027 it offered eight grants, three of them in the unit that monitors performance and open to graduates in physical activity and sport. | sporsci:es-csd, sporsci:es-csc
+P India. | For biomechanics the Sports Authority accepts degrees in biomechanics, human movement, sports sciences or biophysics, and for physiology degrees in physiology or biology. A person with a master's needs one year of experience. | sporsci:in-fields, sporsci:in-sac
+P Accreditation. | In Britain the professional association accredits sports scientists after a programme of supervised work. They may then apply for the status of Chartered Scientist. Accreditation is voluntary: 49~\% of the staff asked in football academies did not have it. | sporsci:uk-acc, sporsci:uk-acad
+D a@0,0 School leaving\\ certificate ;; b@4.2,0.9 Degree in sport\\ or movement ;; c@4.2,-0.9 Degree in a\\ natural science ;; d@8.4,0.9 Internship\\ in a team ;; e@8.4,-0.9 Master's in\\ sports science ;; f@12.6,0 Sports scientist ;; a.east>b.west a.east>c.west b.east>d.west b.east>e.west c.east>e.west d.east>f.west e.east>f.west | A degree, a master's and practice with a team lead to the job. | sporsci:uk-ncs, sporsci:uk-pro, sporsci:all-wom
+R France | \loc{licence STAPS}, master's | 5 years | national platform | sporsci:fr-par, sporsci:fr-mes
+R Netherlands | \loc{Bewegingswetenschappen}, master's | 4--5 years | \loc{vwo} | sporsci:nl-rug
+R Spain | \loc{grado} in sport, \loc{máster} | 5 years | marks, fitness test in Madrid | phystea:es-inef, sporsci:es-csd
+R Portugal | \loc{Ciências do Desporto}, \loc{mestrado} | 5 years | marks, physical requirements | phystea:pt-ipp, phys:pt-grant
+R Brazil | \loc{Ciências do Esporte} | 4 years | \loc{vestibular} | sporsci:br-uni
+R India | bachelor's or master's in one sports science | 3--5 years | computer test | sporsci:in-sai, sporsci:in-sac
+R Indonesia | \loc{S1 Ilmu Keolahragaan} | 4 years | national or own test | humasel:id-uny-sport
+R Saudi Arabia | bachelor's in sports science | 4 years | fitness test, interview | phystea:sa-ju
+R United States | bachelor's or master's degree | 4--6 years | application | sporsci:us-onet
+R United Kingdom | \loc{BSc}, often \loc{MSc} | 3--4 years | 2--3 A levels | sporsci:uk-ncs
+S How selective it is, and where to study
+P The degree. | Sport is a popular subject. In Saint-Brieuc in Brittany 1,948 candidates applied for 200 places in 2026, and 1,128 of them could receive an offer. In São Paulo state the sports science degree of Unicamp had 289 candidates for 46 places, or 6.3 for each. | sporsci:fr-par, sporsci:br-uni
+P Indonesia. | The state university in Yogyakarta took 120 students for sports science from 1,009 applicants. | humasel:id-uny-sport
+P The posts. | The Sports Authority of India advertised 48 posts for performance analysts in 2026. Only one was for biomechanics and four were for physiology. Candidates may be at most 30 years old and answer 100 questions in two hours at a computer. | sporsci:in-sai, sporsci:in-sac
+P Netherlands. | Human movement sciences had no fixed number of places in the national list for 2026--2027. Entry needs the right school certificate. | sporsci:nl-list, sporsci:nl-rug
+P Britain. | There are more graduates in sport and exercise science than posts, and the careers service calls the competition intense. Certificates in first aid, gym instruction and the protection of children help applicants. In women's football 35~\% of the staff had found their post through an advertisement and 29~\% through a recommendation. | sporsci:uk-pro, sporsci:uk-ncs, sporsci:all-staff
+T France | Université Rennes 2, Saint-Brieuc | 200 places, 1,948 candidates | sporsci:fr-par
+T Netherlands | University of Groningen | \loc{vwo}, mathematics | sporsci:nl-rug
+T Spain | \loc{INEF}, Madrid | 200 places, mark 8.253 | phystea:es-inef, phystea:es-upm
+T Portugal | Politécnico do Porto | swimming, 1,000 m, gymnastics | phystea:pt-ipp
+T Brazil | Unicamp | 6.3 candidates for each place | sporsci:br-uni
+T India | Sports Authority of India | 48 posts | sporsci:in-sai
+T Indonesia | Universitas Negeri Yogyakarta | 120 places, 1,009 applicants | humasel:id-uny-sport
+T Saudi Arabia | Jouf University | tests of fitness, interview | phystea:sa-ju
+T United States | Universities | 42~\% need a master's | sporsci:us-onet
+T United Kingdom | Universities | 2--3 A levels | sporsci:uk-ncs
+S Pay by experience
+E Pay before tax for full-time work. Clubs rarely publish what they pay, so most figures come from public laboratories and universities. The Dutch, Spanish and Portuguese ones follow a researcher at a university. The Indian ones belong to posts for sports sciences at the national sports authority. For France, Brazil, Indonesia and Saudi Arabia we chose a general scale or the pay of a wider group. The American figures cover all exercise physiologists, including those who treat patients. NE cells (\textsf{E}) are estimates. | Pay of a sports scientist at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United Kingdom. | In the sports sector beginners get \gbp{25000} to \gbp{31000} a year and senior staff \gbp{40000} to \gbp{55000}. A few people in top sport earn more than \gbp{70000}. The average of 138 people in football academies was \gbp{28900}. | sporsci:uk-pro, sporsci:uk-emp, sporsci:uk-acad
+P Women's football. | The median was \gbp{32100}: about \gbp{30000} in England and \gbp{62600} in the United States. By contract that was \gbp{16.80} an hour, but only \gbp{12.90} for the hours that people said they worked. | sporsci:all-wom, sporsci:all-staff, sporsci:all-hour
+P Netherlands. | Amsterdam offered \eur{3706} to \eur{5760} a month in November 2026 for a teacher of human movement sciences with knowledge of exercise physiology. | sporsci:nl-vu
+P India. | A performance analyst begins at \inr{35400} a month, the same level as an assistant coach. Allowances are added. | sporsci:in-sai, sporcoa:in-sai
+P Spain. | The eight grants of the state centre cost \eur{115200} in all for 2026 and 2027. They pay for training, not for a post. Graduates in psychology, physiotherapy and nutrition compete for the other five. | sporsci:es-csd
+S Working conditions
+I Hours. | 75~\% of the staff asked in women's football work 40 to 60 hours a week, and 21~\% work 60 to 80. | sporsci:all-wom, sporsci:all-staff
+I Travel. | Evenings and weekends are normal, and the days are long on tour and at training camps. | sporsci:uk-pro
+I Places. | Laboratory, sports field, hospital, fitness centre and training camp. | sporsci:uk-ncs, sporsci:uk-pro
+I Age. | 76~\% of them are under 35, and 66~\% have worked in sport for six years or less. | sporsci:all-wom, sporsci:all-staff
+I Privacy. | Test results are personal data of the athlete and stay confidential. | sporsci:fr-doc
+I Contracts. | Research is paid by the project: the European study at the French institute is planned for its first 15 months. | sporsci:fr-ins15
+S Where it leads
+L Intern ; Sports scientist ; Head of sports\\ science ; Performance\\ director // 1 // Researcher ; Exercise\\ physiologist ; Sports analyst ; Conditioning\\ coach | From the first internship to the direction of performance (solid) and moves to neighbouring fields (dashed). | sporsci:uk-pro, sporsci:all-wom
+P Head of sports science. | In Britain senior staff in the sports sector earn \gbp{40000} to \gbp{55000}. There is no fixed ladder: progress depends on accreditation, a specialisation and the person's own initiative. | sporsci:uk-pro, sporsci:uk-acc
+P University. | Universities need teachers and researchers. The teacher whom Amsterdam was looking for gives practical lessons in anatomy and lectures on exercise physiology. In Britain lecturers earn \gbp{39000} to \gbp{50000}. | sporsci:nl-vu, sporsci:uk-emp
+P Health. | Hospitals employ clinical exercise physiologists for the heart, the lungs and cancer patients. This path needs further training and in Britain a register. | sporsci:uk-pro, exph:uk-reg
+P Teaching and sports development. | Graduates in sport can train as teachers of physical education or work for a town's sports service. Ergonomics, which fits work and tools to the body, is another neighbouring field. | sporsci:uk-ncs, phystea:uk-ncs
+P Own practice. | Accredited scientists with experience can work for themselves and advise several teams, federations or makers of equipment. | sporsci:uk-emp, sporsci:uk-pro, sporsci:uk-ncs
+S Related careers
+C Sports coach | sports-coach | uses the results in training and decides.
+C Physical education teacher | physical-education-teacher | teaches movement at school.
+C Athletic trainer | athletic-trainer | cares for injuries.
+C Exercise physiologist | Book 4 | tests and trains patients.
+C Sports analyst | Book 7 | studies matches with data.
+C Dietitian | Book 4 | plans what athletes and patients eat.

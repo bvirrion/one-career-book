@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,49999,year,,2023,O,base,bizbpay:fr-373d bizapay:place-insee,"Official median bands of managers in the administrative services of small and medium firms, by age; the last band is 50,000 or more.",
+fr,2-3,40000,49999,year,,2023,O,base,bizbpay:fr-373d bizapay:place-insee,,
+fr,5,40000,49999,year,,2023,O,base,bizbpay:fr-373d bizapay:place-insee,,
+fr,10,50000,50000,year,,2023,E,base,operman:fr-est-10 bizbpay:fr-373d bizapay:place-insee,,"lower limit of the open band of 50,000 euros or more"
+nl,0,34.8,34.8,hour,2080,2025,E,base,operman:nl-est-0 bizbpay:nl-053 bizbpay:place ststfi:nl-bi-week,National wages of managers in production and specialised services; no holiday allowance added.,"CBS 053, lowest quarter, 40 x 52 hours"
+nl,2-3,39.7,39.7,hour,2080,2025,E,base,operman:nl-est-2-3 bizbpay:nl-053 bizbpay:place ststfi:nl-bi-week,,"CBS 053, halfway from the lowest quarter to the median, 40 x 52 hours"
+nl,5,44.6,44.6,hour,2080,2025,E,base,operman:nl-est-5 bizbpay:nl-053 bizbpay:place ststfi:nl-bi-week,,"CBS 053, median, 40 x 52 hours"
+nl,10,54.9,54.9,hour,2080,2025,E,base,operman:nl-est-10 bizbpay:nl-053 bizbpay:place ststfi:nl-bi-week,,"CBS 053, highest quarter, 40 x 52 hours"
+es,0,41647,41647,year,,2022,O,base,bizbpay:es-dir-age bizbpay:es-dir-place,"Official averages of directors and managers of all kinds by age, 2022: ages 25 to 34, then 35 to 44.",
+es,2-3,41647,41647,year,,2022,O,base,bizbpay:es-dir-age bizbpay:es-dir-place,,
+es,5,57607,57607,year,,2022,O,base,bizbpay:es-dir-age bizbpay:es-dir-place,,
+es,10,57607,57607,year,,2022,O,base,bizbpay:es-dir-age bizbpay:es-dir-place,,
+pt,0,38000,45000,year,,2026,E,base,operman:pt-est-0 bizbpay:pt-ad-rprod bizbpay:place-pt,"Recruiter's guide, heads of production, the nearest title.","Adecco guide, least, Porto and Lisbon"
+pt,2-3,47000,53300,year,,2026,E,base,operman:pt-est-2-3 bizbpay:pt-ad-rprod bizbpay:place-pt,,"Adecco guide, a third of the way from least to most"
+pt,5,51500,57500,year,,2026,E,base,operman:pt-est-5 bizbpay:pt-ad-rprod bizbpay:place-pt,,"Adecco guide, halfway from least to most"
+pt,10,65000,70000,year,,2026,E,base,operman:pt-est-10 bizbpay:pt-ad-rprod bizbpay:place-pt,,"Adecco guide, most, Porto and Lisbon"
+br,0,2357,3271,month,13,2026,G,base,bizbpay:br-em-ops bizbpay:place-em,"Job board's guide of 2026, operations managers.",
+br,2-3,3271,13271,month,13,2026,G,base,bizbpay:br-em-ops bizbpay:place-em,,
+br,5,3271,13271,month,13,2026,G,base,bizbpay:br-em-ops bizbpay:place-em,,
+br,10,13271,24897,month,13,2026,G,base,bizbpay:br-em-ops bizbpay:place-em,,
+in,0,63640,63640,month,12,2026,E,base,operman:in-est-0 bizbpay:in-cwc bizbpay:in-cwc-am,"State companies: assistant manager of a warehousing company, then officers of a metro company; basic pay with the dearness allowance.","assistant manager of the state warehousing company, first step"
+in,2-3,67516,67516,month,12,2026,E,base,operman:in-est-2-3 bizbpay:in-cwc bizbpay:in-cwc-am,,"the same, 2 years"
+in,5,79550,79550,month,12,2026,E,base,operman:in-est-5 operman:in-nmrc-am operman:in-e2,,"assistant manager of a metro company, six years of supervision, first step"
+in,10,111370,111370,month,12,2026,S,base,operman:in-nmrc operman:in-e4,,
+id,0,8000000,8000000,month,12,2026,E,base,operman:id-est-0 bizbpay:id-kk-ops,"Guide of an HR software firm, operations managers.","KantorKu guide, least for 1 to 3 years"
+id,2-3,8000000,12000000,month,12,2026,G,base,bizbpay:id-kk-ops,,
+id,5,13000000,22000000,month,12,2026,G,base,bizbpay:id-kk-ops,,
+id,10,25000000,50000000,month,12,2026,G,base,bizbpay:id-kk-ops,,
+sa,0,13500,13500,month,12,2025,E,base,operman:sa-est-0 bizbpay:sa-zen-ops bizbpay:place-sa,"Guide of an HR software firm, operations managers.","ZenHR guide, minimum less a tenth"
+sa,2-3,15000,15000,month,12,2025,E,base,operman:sa-est-2-3 bizbpay:sa-zen-ops bizbpay:place-sa,,"ZenHR guide, minimum"
+sa,5,15000,35000,month,12,2025,G,base,bizbpay:sa-zen-ops bizbpay:place-sa,,
+sa,10,35000,35000,month,12,2025,E,base,operman:sa-est-10 bizbpay:sa-zen-ops bizbpay:place-sa,,"ZenHR guide, maximum"
+us,0,50090,50090,year,,2025,E,base,operman:us-est-0 bizbpay:us-onw-gom bizbpay:place,General and operations managers.,"national wages, lowest tenth"
+us,2-3,72320,72320,year,,2025,E,base,operman:us-est-2-3 bizbpay:us-onw-gom bizbpay:place,,"national wages, lowest quarter"
+us,5,105770,105770,year,,2025,E,base,operman:us-est-5 bizbpay:us-onw-gom bizbpay:place,,"national wages, median"
+us,10,167280,167280,year,,2025,E,base,operman:us-est-10 bizbpay:us-onw-gom bizbpay:place,,"national wages, highest quarter"
+uk,0,31459,31459,year,,2025,E,base,operman:uk-est-0 bizbpay:uk-ashe-1121 bizbpay:place,"Production managers and directors in manufacturing, full-time.","ASHE SOC 1121, full-time, lowest tenth"
+uk,2-3,42861,42861,year,,2025,E,base,operman:uk-est-2-3 bizbpay:uk-ashe-1121 bizbpay:place,,"ASHE SOC 1121, full-time, lowest quarter"
+uk,5,58530,58530,year,,2025,E,base,operman:uk-est-5 bizbpay:uk-ashe-1121 bizbpay:place,,"ASHE SOC 1121, full-time, median"
+uk,10,84768,84768,year,,2025,E,base,operman:uk-est-10 bizbpay:uk-ashe-1121 bizbpay:place,,"ASHE SOC 1121, full-time, highest quarter"

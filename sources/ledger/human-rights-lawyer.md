@@ -1,0 +1,64 @@
+# Ledger --- human rights lawyer (Book 11, no. 22; prefix `humalaw`), written 2026-12-23
+
+Shared rows used: `lawapay`, `lawasch`, `immilaw`, `lawbpay`, `minw`, `scideg`, `dev` and the others cited in the profile.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| HUMA-UK-ULAW | University of Law, What is human rights law? | https://www.law.ac.uk/employability/legal-practice-areas/human-rights-law/ |
+| HUMA-UK-LLM | University of Law, LLM International Human Rights Law | https://www.law.ac.uk/study/postgraduate/law/llm-international-human-rights-law/ |
+| HUMA-UK-BRIS | University of Bristol Law School, Careers in Human Rights Law | https://www.bristol.ac.uk/law/careers-and-employability/careers-in-human-rights-law/ |
+| HUMA-UK-LIB | Liberty, Legal Team Manager, recruitment pack, May 2026 | https://www.libertyhumanrights.org.uk/wp-content/uploads/2026/05/May-26-Legal-Team-Manager-Recruitment-Pack.pdf |
+| HUMA-UK-LIBW | Liberty, Work with us (December 2026) | https://www.libertyhumanrights.org.uk/work-with-us/ |
+| HUMA-UK-REP | Reprieve, Strategic Litigation Team Manager, job description, May 2026 | https://reprieve.org/wp-content/uploads/sites/2/2026/05/2605-Strategic-Litigation-Team-Manager-JDPS.pdf |
+| HUMA-US-GEO | Georgetown Law, Explore your career options, Human Rights Law | https://www.law.georgetown.edu/your-life-career/career-exploration-professional-development/for-ll-m-students/starting-your-job-search/explore-your-career-options/practice-areas/human-rights-law/ |
+| HUMA-US-LADC | Legal Aid DC, Salary, benefits and leave (scale of 2026, agreed with UAW Local 2023) | https://www.legalaiddc.org/salary-benefits |
+| HUMA-US-HRW | Human Rights Watch, Careers | https://www.hrw.org/careers |
+| HUMA-COE-LAW | Council of Europe, vacancy 1289/2026, Lawyer, registry of the European Court of Human Rights | https://talents.coe.int/en_GB/careersmarketplace/JobDetail/Lawyer-Turkish-Law/1289 |
+| HUMA-COE-ASS | Council of Europe, vacancy 1294, Assistant lawyer (Junior Professionals Programme) | https://talents.coe.int/en_GB/careersmarketplace/JobDetail/Assistant-Lawyer-Greek-Law/1294 |
+| HUMA-FR-DDD | Choisir le service public, Défenseur des droits, Juriste, pôle déontologie de la sécurité, December 2026 | https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2499537/ |
+| HUMA-IN-JRC | National Human Rights Commission (India), Procedure and guidelines for Junior Research Consultants, 6 November 2023 (in force for the notice of May 2026) | https://nhrc.nic.in/assets/uploads/vacancies_results/Procedure_Guidelines_engagement_JRCRecruitment_Nov2023.pdf |
+| HUMA-IN-REG | National Human Rights Commission (India), Deputation vacancy notice 03/2026, 18 February 2026 | https://nhrc.nic.in/assets/uploads/vacancies_results/1771424146_e8ad22a122af16c14fd2.pdf |
+| HUMA-NL-LEI | Leiden University, European and International Human Rights Law, Advanced LL.M. | https://www.universiteitleiden.nl/en/education/study-programmes/master/european-and-international-human-rights-law |
+| HUMA-NL-UU | Utrecht University, Public International Law, master's | https://www.uu.nl/en/masters/public-international-law |
+| HUMA-NL-CAO | FNV, CAO Rechtsbijstand 1 January to 31 December 2026, annexes III and IV | https://www.fnv.nl/getmedia/4bb26e24-553b-4206-bd16-3b035d9a5677/1183-rechtsbijstand-cao-010126-311226-v170926.pdf?ext=.pdf |
+| HUMA-ES-AIS | BOE-A-2026-4641, III Convenio colectivo estatal de acción e intervención social 2026-2029 | https://www.boe.es/boe/dias/2026/02/27/pdfs/BOE-A-2026-4641.pdf |
+| HUMA-BR-14522 | Law 14.522 of 9 January 2023, pay of the members of the Defensoria Pública da União (Senado Federal) | https://legis.senado.leg.br/norma/36753608/publicacao/36754628 |
+| HUMA-BR-15500 | Law 15.500 of 4 September 2026, fund of the Defensoria Pública da União (Senado Federal) | https://legis.senado.leg.br/norma/43756104/publicacao/43756662 |
+| LAW-ID-KK | KantorKu HRIS, Gaji legal staff di Indonesia, 2026 | https://kantorku.id/blog/gaji-legal-staff/ |
+| LAW-PT-ADE | Adecco Portugal, Guia Salarial 2026, Tax \& Legal, p. 14 (gross a year, minimum and maximum) | https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-pt.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| humalaw:uk-ulaw | England: rights of the Human Rights Act 1998 (life, liberty, privacy, thought, expression, property, education), some absolute, others limited and in conflict; public law, data protection, immigration, civil and criminal law; actions against the police, miscarriages of justice, judicial review; large caseloads, large amounts of data, law that changes and is sometimes unclear; satisfying but potentially very distressing; law firms, chambers, companies, courts; work experience at a legal charity; solicitor or barrister | 1998 | year; list | HUMA-UK-ULAW | 2026-12-23 |
+| humalaw:uk-llm | England, master's in international human rights law: full-time; entry with a degree of 2:2; leads to judicial review, immigration, charities, international organisations, policy work | 12 | months | HUMA-UK-LLM | 2026-12-23 |
+| humalaw:uk-bris | England, Bristol: no single route; people often start and continue with paid and voluntary posts together; civil society, state bodies, universities, international organisations; human rights law clinic for students; master's in human rights | rule | text | HUMA-UK-BRIS | 2026-12-23 |
+| humalaw:uk-lib | England, London, association, legal team manager: pay; hours; least years after qualification; two days a week in the office; small caseload of strategic cases, interventions, advice; looks into practices of public bodies, merits and risks, instructs counsel and experts, legal aid, other funding and costs protection, accounts of the cases; manages a lawyer and a paralegal; occasional duties outside office hours | 67586; 35; 6 | GBP a year; hours; years | HUMA-UK-LIB | 2026-12-23 |
+| humalaw:uk-para | England, London, the same association, December 2026: paralegal for a fixed term, a step towards barrister, trainee solicitor or the solicitors' examination; team of five lawyers | 2 | years | HUMA-UK-LIBW | 2026-12-23 |
+| humalaw:uk-rep | England, London, association, strategic litigation team manager: pay; least hours, core time 9.30 to 17.30; least years of legal experience; public and civil claims, interventions, complaints to tribunals, submissions to United Nations bodies; work with media, policy and casework teams; work outside the hours and travel possible | 52088; 37.5; 5 | GBP a year; hours; years | HUMA-UK-REP | 2026-12-23 |
+| humalaw:us-roles | United States, law school guide: human rights law regulates the relationship between states and individuals; lawyers support strategic cases, also together with local partners, and spread information on the use of the law; they work in associations, intergovernmental organisations such as the United Nations and federal agencies | list | text | HUMA-US-GEO | 2026-12-23 |
+| humalaw:us-ladc | United States, Washington, legal aid organisation 2026, staff attorney by full years of experience, step 0; 1; 2; 3; 5; 10; senior staff attorney step 5; 10 | 72830; 75431; 77646; 80234; 87998; 95763; 92127; 106230 | USD a year | HUMA-US-LADC | 2026-12-23 |
+| humalaw:us-hrw | United States, large human rights organisation: country experts, lawyers, journalists and academics of many nationalities; work on close to | 100 | countries | HUMA-US-HRW | 2026-12-23 |
+| humalaw:all-court | Strasbourg, registry of the European Court of Human Rights: complaints after all national appeals; units by country with lawyers and assistant lawyers; lawyer (grade A1/A2): examines applications, writes to applicants and governments, prepares files for the judge rapporteur, drafts judgments and decisions, research; law degree of the country, at least 2 years of experience, very good English or French; reports to a senior legal adviser | 2 | years | HUMA-COE-LAW | 2026-12-23 |
+| humalaw:all-asst | Strasbourg, the same court, assistant lawyer: under 35; at most 2 years of experience after the degree; limited to 4 years | 35; 2; 4 | years | HUMA-COE-ASS | 2026-12-23 |
+| humalaw:fr-ddd | France, Défenseur des droits, lawyer in the unit for the conduct of police, gendarmerie and prison staff, notice open until January 2027: pay of contract staff by diploma and experience; contract of 5 months; 11 lawyers in the unit; examines complaints, asks prosecutors and authorities for documents, drafts decisions; second master's year in criminal or private law; possible travel within 24 hours | 33000--48000; 5; 11 | EUR a year; months; lawyers | HUMA-FR-DDD | 2026-12-23 |
+| humalaw:in-jrc | India, National Human Rights Commission, junior research consultant: pay a month; yearly increase of up to; first contract; longest; law degree or master's in a social science with 60 %; one year of legal or research experience; below 32; research, reports, notes, follow-up; interview by a committee | 70000; 5000; 2; 5 | INR a month; INR; years; years | HUMA-IN-JRC | 2026-12-23 |
+| humalaw:in-reg | India, the same commission, assistant registrar, 5 posts: pay level 11 (from 67,700); law degree; public servants of the same level or with eight years on level 8 | 67700 | INR a month, basic | HUMA-IN-REG | 2026-12-23 |
+| humalaw:in-pay | Computed: first cell of level 11 (humalaw:in-reg) with the dearness allowance of 63 % (lawbpay:in-da): 67,700 x 1.63 | 110351 | INR a month | HUMA-IN-REG | 2026-12-23 |
+| humalaw:in-est | India, estimate for 5 years (from humalaw:in-jrc): pay of the fifth and last contract year, 70,000 + 4 x 5,000 | 90000 | INR a month | HUMA-IN-JRC | 2026-12-23 |
+| humalaw:nl-lei | Netherlands, Leiden, advanced master's in English: full law degree; at least six months of work, internship or voluntary work in the field; leads to the United Nations, regional courts, associations | 6 | months | HUMA-NL-LEI | 2026-12-23 |
+| humalaw:nl-uu | Netherlands, Utrecht, public international law: teachers from the Netherlands Institute for Human Rights; actual cases, moot courts | rule | text | HUMA-NL-UU | 2026-12-23 |
+| humalaw:nl-cao | Netherlands, public legal advice centres (Juridisch Loket), legal adviser, scale I from 1 July 2026, 36 hours, one step a year, steps 0; 2; 3; 5; 9 (last) | 3950; 4252; 4406; 4715; 5332 | EUR a month | HUMA-NL-CAO | 2026-12-23 |
+| humalaw:es-ais | Spain, associations of social action 2026, group 1 (university graduates: economist, social educator, psychologist, social worker and others): base; supplement after three years; supplement for a post with responsibility | 26284.42; 938.73; 4531.80 | EUR a year | HUMA-ES-AIS | 2026-12-23 |
+| humalaw:es-est | Spain, estimate for 10 years (from humalaw:es-ais): base, experience and responsibility: 26,284.42 + 938.73 + 4,531.80 | 31754.95 | EUR a year | HUMA-ES-AIS | 2026-12-23 |
+| humalaw:es-3 | Computed (from humalaw:es-ais): 26,284.42 + 938.73 | 27223.15 | EUR a year | HUMA-ES-AIS | 2026-12-23 |
+| humalaw:br-dpu | Brazil, federal public defenders from 1 February 2025: head of the office 37,628.65 a month; special class 95 % of it, each class below 10 % less: special 35,747.22; first 32,172.50; second (entry) 28,955.25 | 28955.25; 32172.50; 35747.22 | BRL a month | HUMA-BR-14522 | 2026-12-23 |
+| humalaw:br-task | Brazil: the federal public defenders' office gives legal guidance, promotes human rights and defends individual and collective rights, free of charge, for people in need | rule | text | HUMA-BR-15500 | 2026-12-23 |
+| humalaw:uk-est | United Kingdom, estimate of the first years (from lawapay:uk-2412): lowest tenth and lowest quarter of employed solicitors and lawyers | 29385.60; 42054.70 | GBP a year | ONS-ASHE-T14 | 2026-12-23 |
+| humalaw:id-est | Indonesia, estimate for the first year (from lawapay:id-kk, minw:id-ump): the guide's range above the minimum wage of Jakarta | 5729876--6500000 | IDR a month | LAW-ID-KK | 2026-12-23 |
+| humalaw:br-est | Brazil, the classes of the federal public defenders (humalaw:br-dpu) placed on the years by this book: 5 years second or first class; 10 years first class | 28955.25-32172.50; 32172.50 | BRL a month | HUMA-BR-14522 | 2026-12-23 |
+| humalaw:pt-est | Portugal, estimate, since much of the work is paid by the state or by private persons: lower ends in Lisbon for a trainee, a junior and a senior associate (from lawapay:pt-ade); after ten years the middle of the range of a senior associate in Porto, (25,000 + 48,000) / 2 (from lawapay:pt-ade-porto) | 14400; 20000; 25000; 36500 | EUR a year | LAW-PT-ADE | 2026-12-23 |
+| humalaw:uk-est-late | United Kingdom, estimate for 5 and 10 years: pay of single posts of two London associations that ask for five and for six years of experience (from humalaw:uk-rep, humalaw:uk-lib) | 52088; 67586 | GBP a year | HUMA-UK-REP | 2026-12-23 |

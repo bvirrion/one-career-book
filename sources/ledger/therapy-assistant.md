@@ -19,7 +19,7 @@ fetcher's saved copy.
 | UK-NCS-PTA | National Careers Service (England), job profile ``Physiotherapy assistant'' | https://nationalcareers.service.gov.uk/job-profiles/physiotherapy-assistant |
 | UK-CSP-SW | Chartered Society of Physiotherapy, ``Become a support worker'' (page last reviewed 12 August 2019) | https://www.csp.org.uk/careers-jobs/become-support-worker |
 | UK-SE-ST0217 | Skills England, apprenticeship standard ST0217 Senior healthcare support worker, version 1.6 (last updated 16 October 2024) | https://www.skillsengland.education.gov.uk/apprenticeships/st0217-v1-6 |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 
 ## Rows
 
@@ -71,5 +71,5 @@ fetcher's saved copy.
 | tha:uk-ncs-moves | UK progression: senior physiotherapy support worker; assistant practitioner with training; occupational therapy support worker; physiotherapist through an accredited degree or a degree apprenticeship | list | text | UK-NCS-PTA | 2026-12-12 |
 | tha:uk-csp-bands | UK, Chartered Society of Physiotherapy: support workers work under the direction of a registered professional, usually in bands 2--4, and are not regulated; band 2 personal care and administration; band 3 supports clinical interventions (mobility practice, exercises, walking aids); band 4 parts of assessment and coordination, within protocols, usually in one area; no nationally recognised entry qualification | 2; 4 | band | UK-CSP-SW | 2026-12-12 |
 | tha:uk-st0217 | UK apprenticeship ST0217 Senior healthcare support worker, v1.6: Level 3; typical duration 24 months; maximum funding 9,000; option ``Allied health profession therapy support''; ``therapy assistant'' among the job titles; Level 3 Diploma in Healthcare Support mandatory | 3; 24; 9000 | level; months; GBP | UK-SE-ST0217 | 2026-12-12 |
-| tha:uk-est-5 | Estimate, UK 5 years: a band 4 post (CSP: band 4 assesses within protocols) assumed by 5 years, under 3 years in band (phtech:uk-b4) | 28392 | GBP a year | NHS-HC-AFC | 2026-12-12 |
-| tha:uk-est-10 | Estimate, UK 10 years: band 4, 3 years and more in band (phtech:uk-b4) | 31157 | GBP a year | NHS-HC-AFC | 2026-12-12 |
+| tha:uk-est-5 | Estimate, UK 5 years: a band 4 post (CSP: band 4 assesses within protocols) assumed by 5 years, under 3 years in band (phtech:uk-b4) | 28392 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| tha:uk-est-10 | Estimate, UK 10 years: band 4, 3 years and more in band (phtech:uk-b4) | 31157 | GBP a year | NHS-HC-AFC | 2026-12-27 |

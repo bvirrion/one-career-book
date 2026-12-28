@@ -1,0 +1,26 @@
+import sys,csv; sys.path.insert(0,'/tmp/claude-1000/s/970553487341/scratchpad/book12a/scripts')
+from P import *
+s='private-tutor'
+rep(s,"The largest employers are firms for educational support, which pay a median of \\usd{43070} a year, and schools, which pay \\usd{49380}.","Firms for educational support pay them a median of \\usd{43070} a year, public schools \\usd{49380}. Most tutors work part time, and evenings and weekends are common.")
+after(s,'Netherlands.',"Brazil. | The agency for small businesses puts the average of private teachers at up to \\brl{39} an hour. With 120 hours of lessons this is \\brl{4680} a month, before costs. Place, subject, experience and demand change it.",'privtut:br-seb',sec='Pay by')
+f='data/pay/private-tutor.csv'; R=list(csv.DictReader(open(f))); H=list(R[0])
+for r in R:
+    if r['cc']=='br':
+        r['note']='Four fifths of the floor for teachers; at five years the hourly average named by the small-business agency.' if r['point']=='0' else ''
+        if r['point']=='5': r.update(low='4680',high='4680',per_year='12',ledger='privtut:br-est-5 privtut:br-seb',method='average of 39 an hour for 120 hours a month')
+with open(f,'w',newline='') as o: w=csv.writer(o,lineterminator='\n'); w.writerow(H); w.writerows([[r[h] for h in H] for r in R])
+s='school-librarian'
+src(s,'SL-ES','Spain, Ministry of Education, statistics of school libraries 2023--2024, summary','https://www.educacionfpydeportes.gob.es/dam/jcr:9806111c-5e09-496c-8457-41a1d70d4e7d/nota-resumen2023-24.pdf')
+src(s,'SL-ID','Indonesia, National Library, journal Media Pustakawan, article on the training of heads of school libraries under ministerial rule 25 of 2008','https://ejournal.perpusnas.go.id/md/article/view/698/690')
+src(s,'SL-UFG','Brazil, Universidade Federal de Goiás, plan of the distance course in library science','https://files.cercomp.ufg.br/weby/up/75/o/Projeto_pedag%C3%B3gico_vers%C3%A3o_novembro_2025.pdf')
+row(s,'scholib:es-stat','Spain, school year 2023--2024: 82.5 % of the schools have a school library in operation; 21.8 % of the libraries are looked after by one person, 51.5 % by a team of two to five, 25.1 % by more; teachers take part in 95.9 %, specialised staff in 4.7 %, pupils in 15.7 %; the person in charge has special training in 53.5 % and had a course in the last year in 40.6 %','82.5; 21.8; 51.5; 25.1; 95.9; 4.7; 15.7; 53.5; 40.6','%','SL-ES')
+row(s,'scholib:es-act','Spain, the same: 83.9 % lend books to take home; activities to promote reading in 78.5 %, to support the lessons in 74.1 %, cultural events and meetings with writers in 51.1 %; 13.5 % have electronic books','83.9; 78.5; 74.1; 51.1; 13.5','%','SL-ES')
+row(s,'scholib:id-rule','Indonesia, rule of 2008: the head of a school library comes from the teachers with a degree (D4 or S1), a certificate in running a school library from an institution named by the state and three years of service, or from the library staff with a two-year diploma (D2) in library science and four years of service; in practice most come from the teachers and lack the certificate','3; 2; 4','years','SL-ID')
+row(s,'scholib:br-ufg','Brazil, Goiás, bachelor in library science at a distance: 270 places in five towns, four years or eight semesters, at most seven years; entry by the examination of the university','270; 5; 4; 8; 7','places; towns; years; semesters; years','SL-UFG')
+after(s,'How many schools have one.',"In Spain. | 82.5~\\% of the Spanish schools had a library in operation in 2023--2024. Teachers look after it nearly everywhere; specialised staff take part in only 4.7~\\% of the schools. 78.5~\\% of the libraries organise activities to promote reading, and 51.1~\\% invite writers or hold cultural events.",'scholib:es-stat, scholib:es-act')
+after(s,'Both in the United States.',"Two ways in Indonesia. | A rule of 2008 lets teachers with a degree, three years of service and a state certificate become head of a school library. Library staff need a diploma of two years in library science and four years of service. An article of the national library says that most heads come from the teachers and lack the certificate.",'scholib:id-rule',sec='Routes in')
+after(s,'India.',"Brazil. | The federal university in Goiás planned 270 places for a distance course in library science in five towns. It leads to the bachelor's degree in eight semesters, and the university selects by its own examination.",'scholib:br-ufg',sec='How selective')
+after(s,'Part of a post.',"Alone or in a team. | One person looks after the library in 21.8~\\% of the Spanish schools, a team of two to five in 51.5~\\%. Just over half of those in charge have a special training for it.",'scholib:es-stat',item=True,sec='Working')
+srow(s,1,'Brazil',"\\loc{bacharelado} in library science & 8 semesters & town competition",'scholib:br-ufg, scholib:br-law, humapay:br-nit-ped')
+srow(s,1,'Indonesia',"teacher with a certificate, or library diploma & 2--4 years & civil-service selection",'scholib:id-rule, teach:id-3a') if 0 else srow(s,1,'Indonesia',"degree and state certificate, or library diploma (\\loc{D2}) & -- & 3 or 4 years of service for a head",'scholib:id-rule')
+srow(s,2,'Brazil','Universidade Federal de Goiás, distance course & 270 places in five towns','scholib:br-ufg')

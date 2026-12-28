@@ -6,13 +6,10 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 
 | key | source | URL |
 |---|---|---|
-| SAL-EMB | Salary.com, Embedded Software Engineer I salary in the United States (``as of December 01, 2026''; table of salary by experience level; job description) | https://www.salary.com/research/salary/benchmark/embedded-software-engineer-i-salary |
 | FR-TPC-EMB | The Product Crew (recruitment firm), salary study 2026, Embedded Systems Engineer (updated March 2026; 41 respondents) | https://tpc-recrutement.com/ressources/salaires/tech/embedded-systems-engineer |
 | PROSP-EE | Prospects (Graduate Futures Institute), job profile Electronics engineer (January 2026) | https://www.prospects.ac.uk/job-profiles/electronics-engineer |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
 | UIMM-SMH-2026 | UIMM, Avenant du 20 février 2026 à la convention collective nationale de la métallurgie du 7 février 2022, salaires minima hiérarchiques 2026 | https://uimm.lafabriquedelavenir.fr/wp-content/uploads/2026/03/Avenant-accord-SMH-2026-a-la-CCN-du-07.02.2022_VA.pdf |
-| WI-NL-SWDEV | WageIndicator Netherlands (Loonwijzer), Softwareontwikkelaars (the occupation that holds embedded developers, 2026) | https://wageindicator.org/nl-nl/werk-in-nederland/functie-en-salaris/software-ontwikkelaars/ |
-| SAL-BR-HW | Portal Salário, Engenheiro de hardware computacional, CBO 2122-10, the occupation closest to embedded developers (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/engenheiro-de-hardware-computacional-cbo-212210/ |
 | EMBED-US-HW-PAY | BLS, Computer Hardware Engineers, OOH (Last Modified Date August 27, 2026) | https://www.bls.gov/ooh/architecture-and-engineering/computer-hardware-engineers.htm |
 | EMBED-US-ONET-HW-HOURS | O*NET OnLine, Computer Hardware Engineers 17-2061.00 summary/details (Site updated October 6, 2026) | https://www.onetonline.org/link/details/17-2061.00 |
 | EMBED-US-ONET-HW-CTX | O*NET, summary (2026) | https://www.onetonline.org/link/summary/17-2061.00 |
@@ -33,16 +30,13 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | EMBED-EU-ICT | Eurostat, ICT specialists in employment (data extracted April 2026) | https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT_specialists_in_employment |
 | EMBED-FR-NUM-STATUS | Insee, Métiers du numérique, figure 2 (14/10/2025) | https://www.insee.fr/fr/statistiques/8616855 |
 | EMBED-NL-COUNT | UWV (CBS data), ICT-beroepen in beeld (27 mei 2025) | https://www.uwv.nl/assets-kai/files/7bb39f40-eed5-4c0f-a869-c417416f0bf4/ICT-beroepen-in-beeld.pdf |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| embed:us-desc | Embedded software engineer I: designs, develops, tests, debugs and implements embedded software and systems; writes firmware in C/C++ and embedded C; uses communication interfaces such as SPI, I2C, USB and UART; version control, simulation and debugging tools; works with hardware engineers; supports testing, deployment and updates; typically requires a bachelor's degree in computer science, electrical engineering or a related field | statement | text | SAL-EMB | 2026-12-11 |
-| embed:us-g-0 | Average salary, Embedded Software Engineer I (0--2 years), US, December 2026 (median 80,013; 25th--75th percentile 73,985--86,992) | 80013 | USD a year | SAL-EMB | 2026-12-11 |
-| embed:us-g-2 | Average salary, Embedded Software Engineer II (2--4 years), US, December 2026 | 94762 | USD a year | SAL-EMB | 2026-12-11 |
-| embed:us-g-5 | Average salary, Embedded Software Engineer III (4--7 years), US, December 2026 | 119752 | USD a year | SAL-EMB | 2026-12-11 |
-| embed:us-g-10 | Average salary, Embedded Software Engineer IV (7+ years), US, December 2026 (level V, 7--10 years: 160,516) | 141506 | USD a year | SAL-EMB | 2026-12-11 |
 | embed:fr-r-all | Embedded systems engineers, France, all levels, 2026: median 48,000, 25th percentile 44,000, 90th percentile 60,000; no variable pay on average; software for embedded and real-time systems in connected objects, robotics, consumer electronics and industry | 48000 | EUR a year | FR-TPC-EMB | 2026-12-11 |
 | embed:fr-r-usd | embed:fr-r-all / fx:eur-2025 (0.884969) | 54200 | USD a year | FR-TPC-EMB | 2026-12-11 |
 | embed:uk-titles | Electronics engineering roles may have titles such as control and instrumentation engineer or embedded systems engineer; level 6 degree apprenticeship: embedded electronic systems design and development engineer | list | text | PROSP-EE | 2026-12-11 |
@@ -57,7 +51,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | embed:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (embed:es-g-1 mid 33000 / dev:es-g-2 mid 32500 = 1.0154), rounded to three significant figures | 31200--31200 | EUR a year | ES-MP-2026 | 2026-12-11 |
 | embed:pt-est-5 | Estimate (E): dev:pt-r-5 (40035--40035 a year) $\times$ (embed:es-g-4 mid 49000 / dev:es-g-5 mid 50000 = 0.9800), rounded to three significant figures | 39200--39200 | EUR a year | ES-MP-2026 | 2026-12-11 |
 | embed:pt-est-10 | Estimate (E): dev:pt-r-10 (56771--56771 a year) $\times$ (embed:es-g-8 mid 67500 / dev:es-g-10 mid 65000 = 1.0385), rounded to three significant figures | 59000--59000 | EUR a year | ES-MP-2026 | 2026-12-11 |
-| embed:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (embed:es-g-1 mid 33000 / dev:es-g-2 mid 32500 = 1.0154), rounded to three significant figures | 386000--849000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | embed:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (embed:es-g-1 mid 33000 / dev:es-g-2 mid 32500 = 1.0154), rounded to three significant figures | 508000--1120000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | embed:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (embed:es-g-4 mid 49000 / dev:es-g-5 mid 50000 = 0.9800), rounded to three significant figures | 980000--1960000 | INR a year | ES-MP-2026 | 2026-12-11 |
 | embed:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (embed:es-g-8 mid 67500 / dev:es-g-10 mid 65000 = 1.0385), rounded to three significant figures | 2700000--3630000 | INR a year | ES-MP-2026 | 2026-12-11 |
@@ -68,15 +61,8 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | embed:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (embed:es-g-1 mid 33000 / dev:es-g-2 mid 32500 = 1.0154), rounded to three significant figures | 12200--18300 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | embed:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (embed:es-g-1 mid 33000 / dev:es-g-2 mid 32500 = 1.0154), rounded to three significant figures | 12200--18300 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | embed:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (embed:es-g-4 mid 49000 / dev:es-g-5 mid 50000 = 0.9800), rounded to three significant figures | 17600--27400 | SAR a month | ES-MP-2026 | 2026-12-11 |
-| embed:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (embed:es-g-8 mid 67500 / dev:es-g-10 mid 65000 = 1.0385), rounded to three significant figures | 24800--38600 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | embed:fr-smh | Metalworking industry agreement, yearly minimum pay 2026, class 12 (group F, engineers and managers), base 35 hours to forfait-jours (+30 %): under 2 years 29,940-38,922; 2 to under 4 years 31,437-40,868; 4 to 6 years 33,952-44,138; after 6 years the class minimum 37,000-48,100 | 29940-38922; 31437-40868; 33952-44138; 37000-48100 | EUR a year | UIMM-SMH-2026 | 2026-12-11 |
-| embed:nl-wi | 2026), self-reported (WageIndicator): starting pay usually 3380-4272 a month; after 5 years 3942-5145 a month | 3380-4272; 3942-5145 | EUR a month | WI-NL-SWDEV | 2026-12-11 |
-| embed:nl-est-2-3 | Estimate (E): geometric mean of embed:nl-wi at entry (3380-4272) and at 5 years (3942-5145), rounded | 3650-4690 | EUR a month | WI-NL-SWDEV | 2026-12-11 |
 | embed:nl-cbs | CBS, employees' hourly pay 2025, 0814 Software- en applicatieontwikkel...: p25 26.9, median 34.6, p75 42.6 an hour (excluding special payments); median x 38 hours x 52 weeks / 12 = 5697 a month | 5697 | EUR a month | CBS-86355 | 2026-12-11 |
-| embed:br-caged | Engenheiro de hardware computacional, CBO 2122-10, the occupation closest to embedded developers, average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 14,267.24 (406 workers; 41 hours a week) | 14267.24 | BRL a month | SAL-BR-HW | 2026-12-11 |
-| embed:br-est-0 | Estimate (E): embed:br-caged (14267.24, taken as 5 years) x US growth of the career from 5 years to 0 (embed:us-g-0 80013 / embed:us-g-5 119752 = 0.6682), rounded | 9530 | BRL a month | SAL-BR-HW | 2026-12-11 |
-| embed:br-est-2-3 | Estimate (E): embed:br-caged (14267.24, taken as 5 years) x US growth of the career from 5 years to 2-3 (embed:us-g-2 94762 / embed:us-g-5 119752 = 0.7913), rounded | 11300 | BRL a month | SAL-BR-HW | 2026-12-11 |
-| embed:br-est-10 | Estimate (E): embed:br-caged (14267.24, taken as 5 years) x US growth of the career from 5 years to 10 (embed:us-g-10 141506 / embed:us-g-5 119752 = 1.1817), rounded | 16900 | BRL a month | SAL-BR-HW | 2026-12-11 |
 | embed:uk-ashe-median | gross annual pay, SOC 2134 Programmers and software development professionals, full-time jobs, median, 2025 | 56770.3 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
 | embed:uk-ashe-age | gross annual pay, SOC 21 Science, research, engineering and technology professionals, full-time, by age, 2025: all ages median 52541.3; ages 22-29 p25 31460.7, median 38796.4; ages 30-39 median 52176.4 | 31460.7; 38796.4; 52176.4 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
 | embed:uk-est | Estimate (E): the occupation's median (embed:uk-ashe-median 56770.3) x the age profile of group 21 (age band / all-ages median 52541.3): ages 22-29 p25 34000, median 41900; ages 30-39 median 56400 (entry at about 22: 22-29 covers 0 to 7 years, 30-39 8 to 17) | 34000; 41900; 56400 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
@@ -122,3 +108,16 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | embed:nl-count | People working in an ICT occupation, Netherlands, Q1 2025 (+164,000 on Q1 2020, +41 %; ICT managers excluded) | 560000 | people | EMBED-NL-COUNT | 2026-12-11 |
 | embed:nl-selfemp | Self-employed among people working as ICT workers, Netherlands, 2025 | 15 | % | EMBED-NL-COUNT | 2026-12-11 |
 | embed:nl-fulltime | Full-time among ICT workers, Netherlands (all workers: 52 %) | 77 | % | EMBED-NL-COUNT | 2026-12-11 |
+| embed:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of software developers (uscomp:sd) | 82460 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| embed:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of software developers (uscomp:sd) | 105210 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| embed:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of software developers (uscomp:sd) | 135980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| embed:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of software developers (uscomp:sd) | 171980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| embed:br-est-0 | Brazil, 0 years: junior level of the occupation engenheiro de hardware on the job board (brpay:engenheiro-de-hardware) | 5788--8614 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| embed:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation engenheiro de hardware on the job board (brpay:engenheiro-de-hardware) | 8614--18838 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| embed:br-est-5 | Brazil, 5 years: pleno level of the occupation engenheiro de hardware on the job board (brpay:engenheiro-de-hardware) | 8614--18838 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| embed:br-est-10 | Brazil, 10 years: senior level of the occupation engenheiro de hardware on the job board (brpay:engenheiro-de-hardware) | 18838--28062 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| embed:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (embed:es-g-1 mid 33000 / dev:es-g-2 mid 32500 = 1.0154), rounded to three significant figures | 398000--875000 | INR a year | ES-MP-2026 | 2026-12-27 |
+| embed:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (embed:es-g-8 mid 67500 / dev:es-g-10 mid 65000 = 1.0385), rounded to three significant figures | 23700--36800 | SAR a month | ES-MP-2026 | 2026-12-27 |
+| embed:nl-est-0 | Estimate (E): dev:nl-g-0 (3350--4600) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 3350--4600 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| embed:nl-est-2-3 | Estimate (E): dev:nl-g-2 (3650--5000) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 3650--5000 | EUR a month | US-ONET-WAGES | 2026-12-27 |
+| embed:nl-est-5 | Estimate (E): dev:nl-g-5 (4550--6200) taken unchanged, as the United States counts both in one occupation (uscomp:sd) | 4550--6200 | EUR a month | US-ONET-WAGES | 2026-12-27 |

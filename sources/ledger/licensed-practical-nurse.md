@@ -9,11 +9,11 @@ Pages read on 2026-12-12; PDFs read with `pdftotext` from the fetcher's saved co
 | key | source | URL |
 |---|---|---|
 | ILO-ISCO | International Labour Office, ISCO-08 Volume I, structure, group definitions and correspondence tables (2012): unit group 2221 Nursing Professionals | https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/@publ/documents/publication/wcms_172572.pdf |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 | US-OPM-RUS26 | US Office of Personnel Management, Salary Table 2026-RUS (Rest of U.S., General Schedule, effective January 2026) | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/RUS.aspx |
 | US-OPM-WGI | US Office of Personnel Management, fact sheet ``Within-Grade Increases'' (waiting periods) | https://www.opm.gov/policy-data-oversight/pay-leave/pay-administration/fact-sheets/within-grade-increases/ |
-| BR-L7498 | Lei n.º 7.498, de 25 de junho de 1986 (practice of nursing), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l7498.htm |
-| BR-L14434 | Lei n.º 14.434, de 4 de agosto de 2022 (national pay floor of nursing), Planalto | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14434.htm |
+| BR-L7498 | Lei n.º 7.498, de 25 de junho de 1986 (practice of nursing), Planalto | https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7498-25-junho-1986-368005-normaatualizada-pl.html |
+| BR-L14434 | Lei n.º 14.434, de 4 de agosto de 2022 (national pay floor of nursing), Planalto | https://www2.camara.leg.br/legin/fed/lei/2022/lei-14434-4-agosto-2022-793073-publicacaooriginal-165862-pl.html |
 | BR-PCCTAE-2026 | Universidade Federal de São Carlos, pay tables in force from 1 April 2026, including the basic pay of the PCCTAE (Lei n.º 15.141, de 2 de junho de 2025) | https://www.progpe.ufscar.br/arquivos/transparencia/tabela-salarial-vigencia-a-partir-de-01_04_2026.pdf |
 | BR-EBSERH-PCCS | HU Brasil (Empresa Brasileira de Serviços Hospitalares, Ebserh), Plano de Cargos, Carreiras e Salários, July 2026, Annex II (pay structure from October 2026) | https://www.gov.br/hubrasil/pt-br/acesso-a-informacao/agentes-publicos/legislacao-e-normas-de-gestao-de-pessoas/carreira/plano-de-cargos-carreiras-e-salarios-07.2026 |
 | IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India: rule 10 and the Pay Matrix (Schedule Part A), as reproduced in a compilation of 7th CPC government orders on the National Institute of Immunology's site | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
@@ -28,12 +28,15 @@ Pages read on 2026-12-12; PDFs read with `pdftotext` from the fetcher's saved co
 | ONET-LPN-D | O*NET OnLine, 29-2061.00 Licensed Practical and Licensed Vocational Nurses, details page (tasks, education, work context) | https://www.onetonline.org/link/details/29-2061.00 |
 | US-VA-LPN | USAJOBS announcement, Licensed Practical Nurse (LPN), Cardiology, Nursing Service, Cincinnati VA Medical Center, Department of Veterans Affairs, GS-3 to GS-6, open 22 to 29 October 2026 (shown as cancelled) | https://www.usajobs.gov/job/889619900 |
 | NCSBN-STATS25 | National Council of State Boards of Nursing, ``2025 NCLEX Examination Statistics'' (Research Brief vol. 96), tables 12--14 | https://www.ncsbn.org/public-files/2025_NCLEXExamStats_Final.pdf |
-| NHS-HC-NA | NHS Health Careers (NHS England), role page ``Nursing associate'' | https://www.healthcareers.nhs.uk/explore-roles/nursing/roles-nursing/nursing-associate |
 | NL-DELTION-MBOV | Deltion College (Zwolle), brochure ``Mbo-Verpleegkundige'' (BOL and BBL, level 4; dates and fees for 2027--2028) | https://www.deltion.nl/brochure/download/197 |
 | BR-COFEN-P34 | Conselho Federal de Enfermagem, Parecer n.º 34/2025/Câmaras Técnicas de Enfermagem, 19 September 2025 | https://www.cofen.gov.br/parecer-no-34-2025-camaras-tecnicas-de-enfermagem/ |
 | IN-LHMC-ANM | Gazette of India, 19 January 2019, G.S.R. 21 of 9 January 2019: Lady Hardinge Medical College and Smt. Sucheta Kripalani Hospital, New Delhi (Auxiliary Nurse Midwife) Recruitment Rules, 2018 | https://lhmc-hosp.gov.in/WriteReadData/RecruitmentRules/AuxiliaryNurseMidwife.pdf |
 | IN-INC-ANM | Indian Nursing Council, ``Amendments for Auxiliary Nurses and Midwives syllabus and regulation'' | https://www.indiannursingcouncil.org/uploads/pdf/15993067772699902415f537c1986719.pdf |
 | SA-SCFHS-PRACT | Saudi Commission for Health Specialties, ``Practitioner'' (professional classification: specialisations and their minimum requirements), page 2 | https://scfhs.org.sa/en/practitioner?page=1 |
+| UK-NCS-P-NURSING-ASSOCI | National Careers Service (UK Department for Education), job profile ``Nursing associate'' | https://nationalcareers.service.gov.uk/job-profiles/nursing-associate |
+| UK-NJP-NURSING | NHS Employers, National job profiles: nursing (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2026-07/national-profiles-nursing.pdf |
+| UK-NHS-TCH | NHS Employers, NHS Terms and Conditions of Service Handbook (hours section 10, leave section 13, unsocial hours section 2) | https://www.nhsemployers.org/publications/tchandbook |
+| UK-NCS-P-NURSE | National Careers Service (UK Department for Education), job profile ``Nurse'' | https://nationalcareers.service.gov.uk/job-profiles/nurse |
 
 ## Rows
 
@@ -71,13 +74,13 @@ Pages read on 2026-12-12; PDFs read with `pdftotext` from the fetcher's saved co
 | lpn:us-gs6 | General Schedule 2026, Rest of U.S., GS-6: steps 1, 3 and 6 | 45409; 48436; 52977 | USD a year | US-OPM-RUS26 | 2026-12-12 |
 | lpn:us-path | US path (S): GS-3 step 1 at entry (hca:us-gs3), GS-4 at 1 year, GS-5 at 2, GS-6 step 1 at 3 (lpn:us-va-qual); then within-grade steps after 52 weeks (step 2) and 104 weeks (steps 3--6): step 3 at 5 years, step 6 at 10 | 32435; 45409; 48436; 52977 | USD a year | US-OPM-WGI | 2026-12-12 |
 | lpn:us-nclex | NCLEX-PN, first-time US-educated candidates, 2025: candidates; passed; pass rate. Exam of 85 to 150 items, 5 hours | 54818; 47470; 86.6 | candidates; candidates; % | NCSBN-STATS25 | 2026-12-12 |
-| lpn:uk-tasks | Nursing associate: works with support workers and registered nurses; clinical tasks such as venepuncture and ECGs; records observations; supports patients and families | rule | text | NHS-HC-NA | 2026-12-12 |
-| lpn:uk-route | Training combines study and work, employed in a care setting; foundation degree (FdSc), usually full time, two years; entry GCSEs 9--4 in mathematics and English or Functional Skills Level 2, some employers a Level 3; Nursing Associate Apprenticeship; places on NHS Jobs, some university places self-funded | 2 | years | NHS-HC-NA | 2026-12-12 |
-| lpn:uk-nmc | The Nursing and Midwifery Council registers and regulates nursing associates | rule | text | NHS-HC-NA | 2026-12-12 |
-| lpn:uk-band | Student nursing associates usually band 3; registered nursing associates usually band 4 | 3; 4 | band | NHS-HC-NA | 2026-12-12 |
-| lpn:uk-hours | Standard week about 37.5 hours; nights, early starts, evenings and weekends | 37.5 | hours a week | NHS-HC-NA | 2026-12-12 |
-| lpn:uk-where | Across adult, children's, mental health and learning disability nursing; acute, community and mental health hospitals, care homes, hospices | rule | text | NHS-HC-NA | 2026-12-12 |
-| lpn:uk-topup | Registered nursing associates can become registered nurses by a shortened degree or a registered nurse degree apprenticeship, which may then take two years; employers may ask for a year as a nursing associate first | 2; 1 | years | NHS-HC-NA | 2026-12-12 |
+| lpn:uk-tasks | Nursing associate: supports patients and families, sets up drips and takes blood samples, records observations, cleans injuries, gives injections and certain medicines, helps with personal care, reports to registered nurses | rule | text | UK-NCS-P-NURSING-ASSOCI | 2026-12-27 |
+| lpn:uk-route | A foundation degree approved by the NMC, usually 2 years full time, at least 1 A level or equivalent; or the Nursing Associate level 5 apprenticeship, 2 years of study and training on the job, 2 or more GCSEs at grades 9 to 4 including English and maths | 2; 1; 2 | years; A level; GCSEs | UK-NCS-P-NURSING-ASSOCI | 2026-12-27 |
+| lpn:uk-nmc | Nursing associates register with the Nursing and Midwifery Council | rule | text | UK-NCS-P-NURSING-ASSOCI | 2026-12-27 |
+| lpn:uk-band | NHS job profiles: support worker higher level band 3, nursing associate band 4 | 3; 4 | band | UK-NJP-NURSING | 2026-12-27 |
+| lpn:uk-hours | Standard NHS working week 37.5 hours, meal breaks excluded; higher rates for nights, evenings, weekends and public holidays where services run round the clock | 37.5 | hours a week | UK-NHS-TCH | 2026-12-27 |
+| lpn:uk-where | NHS and private hospitals, hospices and the community; patients with mental health conditions or learning disabilities too | rule | text | UK-NCS-P-NURSING-ASSOCI | 2026-12-27 |
+| lpn:uk-topup | Nursing associates can study for a shortened nursing degree, or take the registered nurse degree apprenticeship, to qualify as registered nurses | rule | text | UK-NCS-P-NURSE | 2026-12-27 |
 | lpn:nl-mbov | Deltion, Mbo-Verpleegkundige level 4: school and placement (BOL) 4 years; work and school (BBL) 3 years, or 2 years with a Verzorgende IG diploma; BBL needs a learning workplace of at least 20 hours a week (3 years) or 16 (2 years) besides the school day | 4; 3; 2; 20; 16 | years; years; years; hours a week; hours a week | NL-DELTION-MBOV | 2026-12-12 |
 | lpn:nl-mbov-bpv | BOL placements: 12 hours a week (with 18 of lessons) in the second half of year 1 and first half of year 2; 24 hours a week all year in years 3 and 4 (with 12 of lessons) | 12; 18; 24; 12 | hours a week | NL-DELTION-MBOV | 2026-12-12 |
 | lpn:nl-mbov-adm | Entry: vmbo diploma (kader, gemengde or theoretische leerweg), transfer certificate to havo 4 or vwo 4, or an mbo diploma at level 2 or 3; certificate of conduct (VOG) for placements; fees 2027--2028: BOL 1,554, BBL 784 | 1554; 784 | EUR a year | NL-DELTION-MBOV | 2026-12-12 |
@@ -86,23 +89,23 @@ Pages read on 2026-12-12; PDFs read with `pdftotext` from the fetcher's saved co
 | lpn:nl-est-2-3 | Estimate, Netherlands 3 years: FWG 45 step 3 (nurse:nl-fwg45-3, one step a year nurse:nl-periodiek) | 3548 | EUR a month | NL-CAO-ZKH | 2026-12-12 |
 | lpn:nl-est-5 | Estimate, Netherlands 5 years: FWG 45 step 5 (nurse:nl-fwg45-5) | 3724 | EUR a month | NL-CAO-ZKH | 2026-12-12 |
 | lpn:nl-est-10 | Estimate, Netherlands 10 years: FWG 45 step 10 (nurse:nl-fwg45-10) | 4158 | EUR a month | NL-CAO-ZKH | 2026-12-12 |
-| lpn:all-ratio | Ratio used for countries with no nurse below the degree: UK band 4 (nursing associate) to band 5 (newly registered nurse) at entry, phtech:uk-b4 / nurse:uk-b5-1 = 28392 / 32073 | 0.8852 | ratio | NHS-HC-AFC | 2026-12-12 |
-| lpn:fr-est-0 | Estimate, France entry: no nurse below the state diploma; the hospital nurse's grade 1 step 1 (nurse:fr-s1, 1944.50) x lpn:all-ratio | 1721.33 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-12 |
-| lpn:fr-est-2-3 | Estimate, France 2.5 years: nurse grade 1 step 3 (nurse:fr-s3, 2200.48) x lpn:all-ratio | 1947.93 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-12 |
-| lpn:fr-est-5 | Estimate, France 5 years: nurse grade 1 step 4 (nurse:fr-s4, 2303.86) x lpn:all-ratio | 2039.45 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-12 |
-| lpn:fr-est-10 | Estimate, France 10 years: nurse grade 1 step 6 (nurse:fr-s6, 2550.00) x lpn:all-ratio | 2257.34 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-12 |
-| lpn:es-est-0 | Estimate, Spain entry: no nurse below the degree; the Balearic hospital nurse (nurse:es-ib-entry, 34603.10) x lpn:all-ratio | 30632 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-12 |
-| lpn:es-est-2-3 | Estimate, Spain 3 years: nurse:es-est-2-3 (35200) x lpn:all-ratio | 31160 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-12 |
-| lpn:es-est-5 | Estimate, Spain 5 years: nurse:es-est-5 (35200) x lpn:all-ratio | 31160 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-12 |
-| lpn:es-est-10 | Estimate, Spain 10 years: nurse:es-est-10 (36400) x lpn:all-ratio | 32222 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-12 |
-| lpn:pt-est-0 | Estimate, Portugal entry: no nurse below the licenciatura; the nurse's first position (nurse:pt-tru-19, 1657.04 x 14 = 23198.56) x lpn:all-ratio | 20536 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-12 |
-| lpn:pt-est-2-3 | Estimate, Portugal 3 years: still the first position, as lpn:pt-est-0 | 20536 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-12 |
-| lpn:pt-est-5 | Estimate, Portugal 5 years: nurse:pt-est-5 (23200) x lpn:all-ratio | 20537 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-12 |
-| lpn:pt-est-10 | Estimate, Portugal 10 years: nurse:pt-est-10 (26100) x lpn:all-ratio | 23105 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-12 |
-| lpn:br-def | Brazil, Lei 7.498/1986: nursing is practised only by the enfermeiro, the técnico de enfermagem, the auxiliar de enfermagem and the parteira (art. 2); the técnico holds the technician's diploma or certificate (art. 7), works at secondary level, guides and follows the auxiliaries' work, takes part in planning care and carries out care except what is reserved to the nurse (art. 12), under the nurse's guidance and supervision in health institutions (art. 15) | rule | text | BR-L7498 | 2026-12-12 |
+| lpn:all-ratio | Ratio used for countries with no nurse below the degree: UK band 4 (nursing associate) to band 5 (newly registered nurse) at entry, phtech:uk-b4 / nurse:uk-b5-1 = 28392 / 32073 | 0.8852 | ratio | NHS-HC-AFC | 2026-12-27 |
+| lpn:fr-est-0 | Estimate, France entry: no nurse below the state diploma; the hospital nurse's grade 1 step 1 (nurse:fr-s1, 1944.50) x lpn:all-ratio | 1721.33 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-27 |
+| lpn:fr-est-2-3 | Estimate, France 2.5 years: nurse grade 1 step 3 (nurse:fr-s3, 2200.48) x lpn:all-ratio | 1947.93 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-27 |
+| lpn:fr-est-5 | Estimate, France 5 years: nurse grade 1 step 4 (nurse:fr-s4, 2303.86) x lpn:all-ratio | 2039.45 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-27 |
+| lpn:fr-est-10 | Estimate, France 10 years: nurse grade 1 step 6 (nurse:fr-s6, 2550.00) x lpn:all-ratio | 2257.34 | EUR a month | FR-CDG31-2024; NHS-HC-AFC | 2026-12-27 |
+| lpn:es-est-0 | Estimate, Spain entry: no nurse below the degree; the Balearic hospital nurse (nurse:es-ib-entry, 34603.10) x lpn:all-ratio | 30632 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-27 |
+| lpn:es-est-2-3 | Estimate, Spain 3 years: nurse:es-est-2-3 (35200) x lpn:all-ratio | 31160 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-27 |
+| lpn:es-est-5 | Estimate, Spain 5 years: nurse:es-est-5 (35200) x lpn:all-ratio | 31160 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-27 |
+| lpn:es-est-10 | Estimate, Spain 10 years: nurse:es-est-10 (36400) x lpn:all-ratio | 32222 | EUR a year | ES-IBSALUT-2026; NHS-HC-AFC | 2026-12-27 |
+| lpn:pt-est-0 | Estimate, Portugal entry: no nurse below the licenciatura; the nurse's first position (nurse:pt-tru-19, 1657.04 x 14 = 23198.56) x lpn:all-ratio | 20536 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-27 |
+| lpn:pt-est-2-3 | Estimate, Portugal 3 years: still the first position, as lpn:pt-est-0 | 20536 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-27 |
+| lpn:pt-est-5 | Estimate, Portugal 5 years: nurse:pt-est-5 (23200) x lpn:all-ratio | 20537 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-27 |
+| lpn:pt-est-10 | Estimate, Portugal 10 years: nurse:pt-est-10 (26100) x lpn:all-ratio | 23105 | EUR a year | PT-DL29A; NHS-HC-AFC | 2026-12-27 |
+| lpn:br-def | Brazil, Lei 7.498/1986: nursing is practised only by the enfermeiro, the técnico de enfermagem, the auxiliar de enfermagem and the parteira (art. 2); the técnico holds the technician's diploma or certificate (art. 7), works at secondary level, guides and follows the auxiliaries' work, takes part in planning care and carries out care except what is reserved to the nurse (art. 12), under the nurse's guidance and supervision in health institutions (art. 15) | rule | text | BR-L7498 | 2026-12-27 |
 | lpn:br-course | Brazil: national catalogue of technical courses, técnico em enfermagem: at least 1,200 hours in person, plus the supervised placement | 1200 | hours | BR-COFEN-P34 | 2026-12-12 |
 | lpn:br-pcctae-d | PCCTAE basic pay from 1 April 2026, class D (nursing technician among its posts, occth:br-pcctae-cargos), steps 1, 4, 6, 11 and 19 | 3181.39; 3588.97; 3889.29; 4754.71; 6557.38 | BRL a month | BR-PCCTAE-2026 | 2026-12-12 |
-| lpn:br-floor | Brazil: national floor of the nursing technician, 70 % of the nurse's 4,750 (nurse:br-piso, nurse:br-piso-tec) | 3325 | BRL a month | BR-L14434 | 2026-12-12 |
+| lpn:br-floor | Brazil: national floor of the nursing technician, 70 % of the nurse's 4,750 (nurse:br-piso, nurse:br-piso-tec) | 3325 | BRL a month | BR-L14434 | 2026-12-27 |
 | lpn:br-ebserh | HU Brasil (Ebserh) pay structure from October 2026: nursing technician (técnico), level I: 36 hours a week; 40 hours | 4506.53; 5007.89 | BRL a month | BR-EBSERH-PCCS | 2026-12-12 |
 | lpn:in-rr | India, LHMC New Delhi ANM recruitment rules 2018: General Central Service Group C, pay matrix level 4 (25,500--81,100), age 21 to 25, 12th standard and the ANM certificate of an institute recognised by the State Nursing Council with registration as ANM; probation two years; direct recruitment | 4; 21; 25; 2 | level; years; years; years | IN-LHMC-ANM | 2026-12-12 |
 | lpn:in-l4 | Pay matrix level 4, cells 1, 4, 6 and 11 | 25500; 27900; 29600; 34300 | INR a month | IN-7CPC-RULES | 2026-12-12 |

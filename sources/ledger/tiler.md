@@ -14,14 +14,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | HO-ASO | UK Home Office, Immigration Rules, Appendix Skilled Occupations, Table 1a, going rates based on median ASHE pay for 37.5 hours a week (additional codes, for applicants granted before 22 July 2025) | https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations |
 | BR-CCT-MA | Convenção coletiva de trabalho 2024/2025 (Ministry of Labour registration MA000147/2025, 11 June 2025) between SINICON (national heavy-construction employers' union) and the construction workers' union of Açailândia e Região, Maranhão; copy attached to a federal procurement file on gov.br | https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/maranhao/inexigibilidade-de-licitacao/pregao-eletronico-90001-2026/cct-edificacaoes-e-of-manute.pdf |
 | CAO-AFB26 | Cao Afbouw 1 January 2026 to 31 December 2027, appendix 2 wage tables (FNV, version 17 February 2026) | https://www.fnv.nl/getmedia/5ab08dde-a8ee-4998-a47c-a676cfd556c4/493-loontabellen-cao-afbouw-2026-2027-v17022026.pdf |
-| WI-FR-TILE | WageIndicator Foundation, France, ``Poseurs de revêtements de sol et carreleurs'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-poseurs-de-revetements-de-sol-et-carreleurs/ |
-| WI-ES-TILE | WageIndicator Foundation, Spain, ``Parqueteros y colocadores de suelos'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/colocadores-de-pisos-y-baldosas/ |
-| WI-PT-TILE | WageIndicator Foundation, Portugal, ``Assentadores de revestimentos e ladrilhadores'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/instaladores-de-chaos-e-azulejos/ |
-| WI-IN-TILE | WageIndicator Foundation, India, ``Floor layers and tile setters'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-floor-layers-and-tile-setters/ |
-| WI-ID-TILE | WageIndicator Foundation, Indonesia, ``Pekerja Lantai dan Ubin'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-pemasang-lapisan-lantai-dan-ubin/ |
-| WI-US-TILE | WageIndicator Foundation, United States, ``Floor layers and tile setters'', job description and salary (figures labelled 2026) | https://wageindicator.org/en-us/work-in-usa/job-description-and-salary/floor-layers-and-tile-setters |
-| WI-UK-TILE | WageIndicator Foundation, United Kingdom, ``Floor layers and tile setters'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/floor-layers-and-tile-setters/ |
-| WI-BR-TILE | WageIndicator Foundation, Brazil, ``Assentadores de revestimentos e ladrilhadores'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-ladrilheiros/ |
 | BR-FIC13 | Ministério da Educação, Guia Pronatec de Cursos FIC, 3rd edition (Portaria MEC nº 899, 20 September 2013), copy hosted by the Instituto Federal Fluminense | https://portal2015.iff.edu.br/reitoria/arquivo/arquivos-2016/guia-pronatec-de-cursos-fic-3a-edicao-portaria-mec-899-2013.pdf |
 | FFB-ATMP24 | Fédération Française du Bâtiment, Sinistralité AT/MP 2024 dans le BTP (19 January 2026; Assurance Maladie figures for 2024) | https://www.ffbatiment.fr/actualites-batiment/actualite-ba/sinistralite-at-mp-2024-btp-baisse-at-risques-majeurs-persistants |
 | FT-ES79 | France Travail (Pôle emploi), Éclairages et synthèses n°79, Les métiers du bâtiment et des travaux publics (October 2023; INSEE Enquête Emploi 2016--2020, Pôle emploi data 2022--2023) | https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/E%26S/es_79_Les%20metiers%20du%20batiment%20et%20des%20travaux%20publics.pdf |
@@ -32,6 +24,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | ONET-SUPV | O*NET OnLine, 47-1011.00 First-Line Supervisors of Construction Trades and Extraction Workers, summary report (median wage 2025) | https://www.onetonline.org/link/summary/47-1011.00 |
 | ONET-TILE-D | O*NET OnLine, 47-2044.00 Tile and Stone Setters, details report (work context) | https://www.onetonline.org/link/details/47-2044.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| BP-IN-MW | India, central minimum wages for construction (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -55,48 +51,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | tile:uk-std | England: apprenticeship standard ST0368 Wall and floor tiler, level 2, typical duration excluding assessment (30 to 36 months); at least 20 % off-the-job training | 30 | months | SE-ST0368 | 2026-12-11 |
 | tile:uk-going | UK, SOC 5322 floorers and wall tilers: going rate for a skilled-worker visa (Table 1a, the floor of GBP 33,400; for applicants granted before 22 July 2025) | 33400 | GBP a year (37.5 h) | HO-ASO | 2026-12-11 |
 | tile:nl-est | Estimate, Netherlands, all points: the Dutch finishing agreement (cao Afbouw) covers tiling firms but names no tiler grade; its group 4b, that of the skilled plasterer, is taken (ststfi:nl-afb-4b-0 to -4), times 1,950 hours (37.5 x 52) | 19.21--23.31 | EUR an hour | CAO-AFB26 | 2026-12-11 |
-| tile:br-est-0 | Estimate, Brazil entry: the Açailândia construction agreement does not list the tiler; its meio oficial to oficial range is taken (elec:br-cct-meio, elec:br-cct-oficial) | 1,749--2,422.20 | BRL a month | BR-CCT-MA | 2026-12-11 |
-| tile:fr-wi-start | WageIndicator, France, Poseurs de revêtements de sol et carreleurs: gross monthly pay at the start | 2,195--2,721 | EUR a month | WI-FR-TILE | 2026-12-11 |
-| tile:fr-wi-5y | Same, after 5 years, 35-hour week | 2,333--2,970 | EUR a month | WI-FR-TILE | 2026-12-11 |
-| tile:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5056: 2,195 + 0.5056 x 138; 2,721 + 0.5056 x 249, rounded | 2,260--2,850 | EUR a month | WI-FR-TILE | 2026-12-11 |
-| tile:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r = 2,333 x 1.0745; 2,970 x 1.0745, rounded | 2,510--3,190 | EUR a month | WI-FR-TILE | 2026-12-11 |
-| tile:es-wi-start | WageIndicator, Spain, Parqueteros y colocadores de suelos: gross monthly pay at the start | 1,473--1,864 | EUR a month | WI-ES-TILE | 2026-12-11 |
-| tile:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,524--1,947 | EUR a month | WI-ES-TILE | 2026-12-11 |
-| tile:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5056: 1,473 + 0.5056 x 51; 1,864 + 0.5056 x 83, rounded | 1,500--1,910 | EUR a month | WI-ES-TILE | 2026-12-11 |
-| tile:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r = 1,524 x 1.0745; 1,947 x 1.0745, rounded | 1,640--2,090 | EUR a month | WI-ES-TILE | 2026-12-11 |
-| tile:pt-wi-start | WageIndicator, Portugal, Assentadores de revestimentos e ladrilhadores: gross monthly pay at the start | 1,128--2,240 | EUR a month | WI-PT-TILE | 2026-12-11 |
-| tile:pt-wi-5y | Same, after 5 years, 40-hour week | 1,149--2,321 | EUR a month | WI-PT-TILE | 2026-12-11 |
-| tile:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5056: 1,128 + 0.5056 x 21; 2,240 + 0.5056 x 81, rounded | 1,140--2,280 | EUR a month | WI-PT-TILE | 2026-12-11 |
-| tile:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r = 1,149 x 1.0745; 2,321 x 1.0745, rounded | 1,230--2,490 | EUR a month | WI-PT-TILE | 2026-12-11 |
-| tile:in-wi-start | WageIndicator, India, Floor layers and tile setters: net monthly pay at the start | 21,182--64,663 | INR a month, net | WI-IN-TILE | 2026-12-11 |
-| tile:in-wi-5y | Same, after 5 years, 48-hour week | 25,754--87,919 | INR a month | WI-IN-TILE | 2026-12-11 |
-| tile:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 64,663 x 12 is below in-87a (no income tax); provident fund not added; rounded | 21,200--64,700 | INR a month | WI-IN-TILE | 2026-12-11 |
-| tile:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 87,919 x 12 below in-87a; rounded | 25,800--87,900 | INR a month | WI-IN-TILE | 2026-12-11 |
-| tile:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.5056: 21,182 + 0.5056 x 4,572; 64,663 + 0.5056 x 23,256, rounded | 23,500--76,400 | INR a month | WI-IN-TILE | 2026-12-11 |
-| tile:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r = 25,754 x 1.0745; 87,919 x 1.0745, rounded | 27,700--94,500 | INR a month | WI-IN-TILE | 2026-12-11 |
-| tile:id-wi-start | WageIndicator, Indonesia, Pekerja Lantai dan Ubin: net monthly pay at the start | 3,583,926--8,714,390 | IDR a month, net | WI-ID-TILE | 2026-12-11 |
-| tile:id-wi-5y | Same, after 5 years, 40-hour week | 4,042,595--10,149,242 | IDR a month | WI-ID-TILE | 2026-12-11 |
-| tile:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,583,926 -> 3,694,769; 8,714,390 -> 9,227,598; rounded | 3,690,000--9,230,000 | IDR a month | WI-ID-TILE | 2026-12-11 |
-| tile:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,042,595 -> 4,167,624; 10,149,242 -> 10,944,198; rounded | 4,170,000--10,900,000 | IDR a month | WI-ID-TILE | 2026-12-11 |
-| tile:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5056: 3,694,769 + 0.5056 x 472,855; 9,227,598 + 0.5056 x 1,716,600, rounded | 3,930,000--10,100,000 | IDR a month | WI-ID-TILE | 2026-12-11 |
-| tile:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r = 4,167,624 x 1.0745; 10,944,198 x 1.0745, rounded | 4,480,000--11,800,000 | IDR a month | WI-ID-TILE | 2026-12-11 |
-| tile:us-wi-start | WageIndicator, United States, Floor layers and tile setters: gross monthly pay at the start | 2,924--5,471 | USD a month | WI-US-TILE | 2026-12-11 |
-| tile:us-wi-5y | Same, after 5 years, 40-hour week | 3,018--6,184 | USD a month | WI-US-TILE | 2026-12-11 |
-| tile:us-est-2-3 | Estimate, United States 2--3 years: us-wi-start + share x (us-wi-5y -- us-wi-start), share = nl-share = 0.5056: 2,924 + 0.5056 x 94; 5,471 + 0.5056 x 713, rounded | 2,970--5,830 | USD a month | WI-US-TILE | 2026-12-11 |
-| tile:us-est-10 | Estimate, United States 10 years: us-wi-5y x nl-r = 3,018 x 1.0745; 6,184 x 1.0745, rounded | 3,240--6,640 | USD a month | WI-US-TILE | 2026-12-11 |
-| tile:uk-wi-start | WageIndicator, United Kingdom, Floor layers and tile setters: gross monthly pay at the start | 2,640--4,839 | GBP a month | WI-UK-TILE | 2026-12-11 |
-| tile:uk-wi-5y | Same, after 5 years, 38-hour week | 2,687--4,803 | GBP a month | WI-UK-TILE | 2026-12-11 |
-| tile:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5056: 2,640 + 0.5056 x 47; 4,839 + 0.5056 x -36, rounded | 2,660--4,820 | GBP a month | WI-UK-TILE | 2026-12-11 |
-| tile:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r = 2,687 x 1.0745; 4,803 x 1.0745, rounded | 2,890--5,160 | GBP a month | WI-UK-TILE | 2026-12-11 |
-| tile:br-wi-start | WageIndicator, Brazil, Assentadores de revestimentos e ladrilhadores: net monthly pay at the start | 2,172--3,990 | BRL a month, net | WI-BR-TILE | 2026-12-11 |
-| tile:br-wi-5y | Same, after 5 years, 44-hour week | 2,434--4,641 | BRL a month | WI-BR-TILE | 2026-12-11 |
-| tile:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 1,749 x 2,434/2,172 = 1,960; (high ends) 2,422.2 x 4,641/3,990 = 2,817.4; rounded (2024 pay) | 1,960--2,820 | BRL a month | WI-BR-TILE | 2026-12-11 |
-| tile:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5056: 1,749 + 0.5056 x 211; 2,422.2 + 0.5056 x 395.2, rounded | 1,860--2,620 | BRL a month | WI-BR-TILE | 2026-12-11 |
-| tile:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r = 1,960 x 1.0745; 2,817.4 x 1.0745, rounded | 2,110--3,030 | BRL a month | WI-BR-TILE | 2026-12-11 |
-| tile:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-wi-start x 12)/us-allocc-mean = 3933 x 35,088/69770; 3933 x 65,652/69770, rounded | 1,980--3,700 | SAR a month | WI-US-TILE | 2026-12-11 |
-| tile:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3 x 12)/us-allocc-mean = 3933 x 35,640/69770; 3933 x 69,960/69770, rounded | 2,010--3,940 | SAR a month | WI-US-TILE | 2026-12-11 |
-| tile:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-wi-5y x 12)/us-allocc-mean = 3933 x 36,216/69770; 3933 x 74,208/69770, rounded | 2,040--4,180 | SAR a month | WI-US-TILE | 2026-12-11 |
-| tile:sa-est-10 | Estimate, Saudi Arabia 10 years: sa-expat-wage x (us-est-10 x 12)/us-allocc-mean = 3933 x 38,880/69770; 3933 x 79,680/69770, rounded | 2,190--4,490 | SAR a month | WI-US-TILE | 2026-12-11 |
 | tile:uk-ashe | UK, ASHE 2025 Table 14, SOC 2020 5322 Floorers and wall tilers, full-time employee jobs: median gross annual pay (9 thousand jobs) | 32709 | GBP a year | ONS-ASHE-T14 | 2026-12-11 |
 | tile:uk-ashe-age | UK, ASHE 2025 Table 20, SOC 2020 group 53, full-time median gross annual pay by age: 18-21 21,459, 22-29 32,182, 30-39 39,025, 40-49 39,150; all ages 35,837 (Table 14) | 21459--39025 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
 | tile:uk-est-ashe | Estimate, UK: the occupation median (tile:uk-ashe) times its group's age-band median over the all-ages median, read linearly between band midpoints (22-29 at age 26, 30-39 at 35) and held at the 22-29 value below 26; the 18-21 band, which counts apprentices, is left out; work as a qualified worker assumed to start at about 22, so entry is age 22, 2-3 years 24.5, 5 years 27, 10 years 32: entry 29,370, 2-3 years 29,370, 5 years 30,070, 10 years 33,540 | 29370--33540 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
@@ -159,3 +113,27 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | tile:next-nl-0722-y | next-nl-0722 x 2,080 hours (40 a week, cao Bouw & Infra) | 65312 | EUR a year | CBS-86355 | 2026-12-11 |
 | tile:next-nl-0722-usd | next-nl-0722-y / fx:nl-2025 | 73801 | USD a year | CBS-86355 | 2026-12-11 |
 | tile:next-us-supv | US first-line supervisors of construction trades and extraction workers, 2025: median annual wage (913,300 jobs) | 79920 | USD a year | ONET-SUPV | 2026-12-11 |
+| tile:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 940 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| tile:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 949 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| tile:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| tile:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983--1,008 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| tile:in-est-0 | Estimate, India 0 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 17,190--24,260 | INR a month | BP-IN-MW | 2026-12-27 |
+| tile:in-est-2-3 | Estimate, India 2--3 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| tile:in-est-5 | Estimate, India 5 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| tile:in-est-10 | Estimate, India 10 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 24,260--28,890 | INR a month | BP-IN-MW | 2026-12-27 |
+| tile:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| tile:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| tile:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| tile:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| tile:br-est-0 | Brazil, 0 years: junior level of the occupation azulejista on the job board (brpay:azulejista) | 1,702--2,143 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| tile:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation azulejista on the job board (brpay:azulejista) | 2,143--2,811 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| tile:br-est-5 | Brazil, 5 years: pleno level of the occupation azulejista on the job board (brpay:azulejista) | 2,143--2,811 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| tile:br-est-10 | Brazil, 10 years: senior level of the occupation azulejista on the job board (brpay:azulejista) | 2,811--3,353 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| tile:us-est-0 | Estimate, United States 0 years: the 10th percentile of annual wages, taken as entry pay (tile:us-pay-p10, tile:us-pay-p50) | 36,910 | USD a year | BLS-OOH-TILE | 2026-12-27 |
+| tile:us-est-2-3 | Estimate, United States 2--3 years: halfway from the 10th percentile to the median (Dutch scale) (tile:us-pay-p10, tile:us-pay-p50, ststfi:nl-share) | 46,410 | USD a year | BLS-OOH-TILE | 2026-12-27 |
+| tile:us-est-5 | Estimate, United States 5 years: the median annual wage (tile:us-pay-p10, tile:us-pay-p50) | 55,690 | USD a year | BLS-OOH-TILE | 2026-12-27 |
+| tile:us-est-10 | Estimate, United States 10 years: the median times the Dutch 5-to-10-year rise (tile:us-pay-p10, tile:us-pay-p50, ststfi:nl-r) | 59,840 | USD a year | BLS-OOH-TILE | 2026-12-27 |
+| tile:sa-est-0 | Estimate, Saudi Arabia 0 years: elec:sa-expat-wage x tile:us-est-0 / elec:us-allocc-mean = 3933 x 36910 / 69770, three significant figures | 2,080 | SAR a month | BLS-OOH-TILE | 2026-12-27 |
+| tile:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: elec:sa-expat-wage x tile:us-est-2-3 / elec:us-allocc-mean = 3933 x 46410 / 69770, three significant figures | 2,620 | SAR a month | BLS-OOH-TILE | 2026-12-27 |
+| tile:sa-est-5 | Estimate, Saudi Arabia 5 years: elec:sa-expat-wage x tile:us-est-5 / elec:us-allocc-mean = 3933 x 55690 / 69770, three significant figures | 3,140 | SAR a month | BLS-OOH-TILE | 2026-12-27 |
+| tile:sa-est-10 | Estimate, Saudi Arabia 10 years: elec:sa-expat-wage x tile:us-est-10 / elec:us-allocc-mean = 3933 x 59840 / 69770, three significant figures | 3,370 | SAR a month | BLS-OOH-TILE | 2026-12-27 |

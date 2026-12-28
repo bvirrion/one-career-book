@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,90000,year,,2026,G,base,lawapay:fr-mp-firm,"Recruiter's guide, from French firms outside Paris to French firms in Paris, 0--2, 3--5 and over 8 years.",
+fr,2-3,50000,125000,year,,2026,G,base,lawapay:fr-mp-firm,,
+fr,5,50000,125000,year,,2026,G,base,lawapay:fr-mp-firm,,
+fr,10,90000,130000,year,,2026,G,base,lawapay:fr-mp-firm,,
+nl,0,3353,5713,month,12,2026,G,base,lawapay:nl-firm,"Rates published by 20 large and mid-sized firms, without holiday pay, first, fourth and seventh year.",
+nl,2-3,4748,7678,month,12,2026,G,base,lawapay:nl-firm,,
+nl,5,5497,9799,month,12,2026,E,base,busilaw:nl-est lawapay:nl-firm,,half way between the fourth and the seventh year
+nl,10,8166.91,11919,month,12,2026,E,base,busilaw:nl-est lawapay:nl-firm,,upper half of the rates for the seventh year
+es,0,35000,45000,year,,2026,G,base,busilaw:es-est lawapay:es-mp-large,"Recruiters' guides, corporate law, mid-sized to large firms; juniors of large national firms at the start.",
+es,2-3,35000,65000,year,,2026,G,base,lawapay:es-lhh-mid lawapay:es-lhh-big,,
+es,5,40000,90000,year,,2026,G,base,lawapay:es-lhh-mid lawapay:es-lhh-big,,
+es,10,85000,130000,year,,2026,G,base,lawapay:es-lhh-mid lawapay:es-lhh-big,,
+pt,0,14400,36000,year,,2026,G,base,lawapay:pt-ade,"Recruiter's guide, Lisbon; the first cell is the traineeship.",
+pt,2-3,20000,48000,year,,2026,G,base,lawapay:pt-ade,,
+pt,5,25000,75000,year,,2026,G,base,lawapay:pt-ade,,
+pt,10,47000,150000,year,,2026,G,base,lawapay:pt-ade,,
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,Minimum rates of the agreement for employed lawyers in the State of São Paulo.,
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+in,0,1200000,3200000,year,,2026,G,base,lawapay:in-firm,"Recruiter's guide, from the third to the first tier of law firms, 0--4, 4--7 and over 9 years.",
+in,2-3,1200000,3200000,year,,2026,G,base,lawapay:in-firm,,
+in,5,2200000,5800000,year,,2026,G,base,lawapay:in-firm,,
+in,10,5000000,8500000,year,,2026,G,base,lawapay:in-firm,,
+id,0,7000000,7000000,month,12,2026,E,base,busilaw:id-est lawapay:id-kk-sector,"Pay guide for legal staff, corporate law firms and all employers.",lower end for corporate law firms
+id,2-3,7000000,9500000,month,12,2026,E,base,busilaw:id-est lawapay:id-kk lawapay:id-kk-sector,,that lower end to the upper end for 1 to 3 years
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,12000,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the mean and the American ratio"
+sa,2-3,9500,13400,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the mean and the American ratio"
+sa,5,13500,19100,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the mean and the American ratio"
+sa,10,21600,30500,month,12,2025,E,base,lawapay:sa-est-bus lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the mean and the American ratio"
+us,0,84000,225000,year,,2025,G,base,lawapay:us-nalp-firm,"Starting pay by size of firm, medians of the class of 2025; afterwards national wages of all lawyers.",
+us,2-3,102990,225000,year,,2025,E,base,busilaw:us-est lawapay:us-231011 lawapay:us-nalp-firm,,lowest quarter of all lawyers to starting pay of the largest firms
+us,5,159670,225000,year,,2025,E,base,busilaw:us-est lawapay:us-231011 lawapay:us-nalp-firm,,median of all lawyers to starting pay of the largest firms
+us,10,221370,221370,year,,2025,E,base,busilaw:us-est lawapay:us-231011,,highest quarter of all lawyers
+uk,0,85000,150000,year,,2026,G,base,lawapay:uk-hs-lon,"Recruiter's guide, London, national firms to the largest British firms.",
+uk,2-3,88000,160000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,5,95000,190000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,10,95000,190000,year,,2026,E,base,busilaw:uk-est lawapay:uk-hs-lon,,last published step for 3 to 5 years

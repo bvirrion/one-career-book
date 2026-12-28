@@ -8,7 +8,6 @@ Facts printed in `parts/book4/careers/learning-disability-nurse.tex`. Shared row
 
 | key | source | URL |
 |---|---|---|
-| NHS-HC-LDN | NHS Health Careers (NHS England), role page ``Learning disability nurse'' (course finder: 56 courses) | https://www.healthcareers.nhs.uk/explore-roles/nursing/roles-nursing/learning-disability-nurse |
 | UK-NCS-LDN | National Careers Service (UK Department for Education), job profile Learning disability nurse | https://nationalcareers.service.gov.uk/job-profiles/learning-disability-nurse |
 | NMC-REG-2026 | Nursing and Midwifery Council, ``The NMC Register, 1 April 2025 -- 31 March 2026'' (UK data report) | https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/0184ca-data-report-uk-web.pdf |
 | UK-COV-LDN | Coventry University, Learning Disabilities Nursing BSc (Hons), course page for September 2027 entry | https://www.coventry.ac.uk/course-structure/ug/hls-nhs/learning-disabilities-nursing-bsc-hons/?term=2027-28 |
@@ -17,19 +16,21 @@ Facts printed in `parts/book4/careers/learning-disability-nurse.tex`. Shared row
 | NL-CAO-GHZ | Staatscourant 2025 nr. 39740 (19 December 2025): algemeenverbindendverklaring of the cao Gehandicaptenzorg 2025/2026 (Minister of Social Affairs, decision of 16 December 2025), full text with art. 4:15 pay scales from 1 July 2025, 1 May 2026 and 1 November 2026 | https://zoek.officielebekendmakingen.nl/stcrt-2025-39740.pdf |
 | ES-XVI-DISC | BOE-A-2025-7169 (BOE 9 April 2025): Resolución de 26 de marzo de 2025, XVI Convenio colectivo general de centros y servicios de atención a personas con discapacidad, with Annex salary tables 2025--2027 | https://www.boe.es/boe/dias/2025/04/09/pdfs/BOE-A-2025-7169.pdf |
 | ONET-CDDN | O*NET OnLine, certification ``Certified Developmental Disabilities Nurse (CDDN)'', Developmental Disabilities Nurses Association (page updated 6 October 2026) | https://www.onetonline.org/link/certinfo/2439-C |
+| UK-NHS-LSF | NHS Business Services Authority, NHS Learning Support Fund: training grant | https://www.nhsbsa.nhs.uk/nhs-learning-support-fund-lsf/training-grant |
+| UK-NJP-NURSING | NHS Employers, National job profiles: nursing (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2026-07/national-profiles-nursing.pdf |
+| UK-NHS-TCH | NHS Employers, NHS Terms and Conditions of Service Handbook (hours section 10, leave section 13, unsocial hours section 2) | https://www.nhsemployers.org/publications/tchandbook |
 
 ## Rows
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| ldn:uk-tasks | Learning disability nurse: specialist healthcare and support for people with a learning disability, their families and staff teams; improve or maintain physical and mental health; reduce barriers to independent living; educator, advocate and leader, the person at the centre of decisions | rule | text | NHS-HC-LDN | 2026-12-12 |
-| ldn:uk-where | People's homes, residential or nursing facilities, educational institutions, specialist units such as prisons, GP practices and hospitals | rule | text | NHS-HC-LDN | 2026-12-12 |
-| ldn:uk-route | Main route a degree; typical entry five GCSEs at 4/C (English and a science often preferred) and two A levels or level 3 equivalents (some ask three); postgraduate route for graduates; nurse degree and nursing associate apprenticeships | 5; 2 | GCSEs; A levels | NHS-HC-LDN | 2026-12-12 |
-| ldn:uk-courses | Course finder: 56 courses; examples: Chester BN (Hons) with foundation year 4 years, Chester MNurs 4 years, Edge Hill MSci adult and learning disabilities 4 years, Edge Hill MSci child and learning disabilities 4 years, University of West London PGDip 2 years | 56; 4; 2 | courses; years; years | NHS-HC-LDN | 2026-12-12 |
-| ldn:uk-funding | Eligible students receive at least 6,000 GBP a year, not repaid | 6000 | GBP a year | NHS-HC-LDN | 2026-12-12 |
-| ldn:uk-band | Learning disability nurses typically start at Agenda for Change band 5 | 5 | band | NHS-HC-LDN | 2026-12-12 |
-| ldn:uk-hours | About 37.5 hours a week on shifts (nights, early starts, evenings, weekends, bank holidays); 27 days of leave plus bank holidays | 37.5; 27 | hours a week; days | NHS-HC-LDN | 2026-12-12 |
-| ldn:uk-spec | Specialisms: education, sensory disability, service management; progression into management, teaching or clinical research; related roles: mental health nurse, high intensity therapist, children's nurse, health visitor | rule | text | NHS-HC-LDN | 2026-12-12 |
+| ldn:uk-tasks | Learning disability nurse: assesses needs and draws up care plans with doctors; helps people overcome challenges and lead fulfilling lives, and improve or keep their physical and mental health; involves people and their families in all aspects of care; manages medicines; mentors support staff | rule | text | UK-NCS-LDN | 2026-12-27 |
+| ldn:uk-where | The community, adult care homes, clients' homes, NHS and private hospitals | rule | text | UK-NCS-LDN | 2026-12-27 |
+| ldn:uk-route | Main route a degree approved by the NMC, usually 3 years; 4 or 5 GCSEs at grades 9 to 4 including English, maths and science and 2 or 3 A levels including a science, or a level 3 equivalent; extended degrees join two branches of nursing; graduates of a related subject may join the second year; degree apprenticeship of about 4 years | 4--5; 2--3; 3; 4 | GCSEs; A levels; years; years | UK-NCS-LDN | 2026-12-27 |
+| ldn:uk-funding | NHS Learning Support Fund: training grant 5,000 GBP a year plus 1,000 GBP for learning disability nursing, not repaid | 6000 | GBP a year | UK-NHS-LSF | 2026-12-27 |
+| ldn:uk-band | Entry-level registered nurses are on Agenda for Change band 5 | 5 | band | UK-NJP-NURSING | 2026-12-27 |
+| ldn:uk-hours | Standard NHS working week 37.5 hours, meal breaks excluded; higher rates for nights, evenings, weekends and public holidays where services run round the clock; 27 days of leave plus 8 public holidays on appointment | 37.5; 27 | hours a week; days | UK-NHS-TCH | 2026-12-27 |
+| ldn:uk-spec | Moves: team leader or manager of a learning disability unit, community matron, director of nursing, health visitor, advanced nurse practitioner, clinical nurse specialist or nurse consultant; teaching and research | rule | text | UK-NCS-LDN | 2026-12-27 |
 | ldn:uk-ncs-pay | National Careers Service, learning disability nurse: starter; experienced | 32000; 48000 | GBP a year | UK-NCS-LDN | 2026-12-12 |
 | ldn:uk-ncs-hours | 37 to 40 hours a week, evenings, weekends and bank holidays on shifts | 37; 40 | hours a week | UK-NCS-LDN | 2026-12-12 |
 | ldn:uk-ncs-routes | NMC-approved learning disability nursing degree, usually 3 years full time; a graduate in a health-related subject, psychology, life sciences or social work may join in year 2; Registered Nurse Level 6 Degree Apprenticeship about 4 years; assistant practitioner or nursing associate with a shortened degree; conversion course of 1 to 2 years for registered nurses | 3; 2; 4; 1; 2 | years; year of entry; years; years; years | UK-NCS-LDN | 2026-12-12 |

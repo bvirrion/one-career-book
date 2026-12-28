@@ -16,12 +16,12 @@ timed out on automated reading.
 | ES-IBSALUT-2026 | Servei de Salut de les Illes Balears (IB-Salut), ``Tablas retributivas 2026'', Tabla I and Tabla II (01-01-2026) | https://ibsalut.es/docs/rrhh/normativa/instrucciones%20y%20circulares/es/Tablas%20retributivas_2026_ESP.pdf |
 | PT-DL29A | Decreto-Lei n.º 29-A/2026, de 30 de janeiro, Diário da República 1.ª série n.º 21, suplemento (annex: amounts of the single pay table, TRU, 2026; copy hosted by a public university's HR page) | https://drh.tecnico.ulisboa.pt/files/sites/45/dl29_a_2026_brap.pdf |
 | PT-LTFP | Lei n.º 35/2014 (Lei Geral do Trabalho em Funções Públicas), consolidated text published by the Autoridade Tributária, Portal das Finanças | https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Lei_35_2014.pdf |
-| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm |
+| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4090-13-julho-1962-353863-normaatualizada-pl.html |
 | IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India: rule 10 and the Pay Matrix (Schedule Part A), as reproduced in a compilation of 7th CPC government orders on the National Institute of Immunology's site | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024 (19 February 2024), lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024, by grade and years in grade (Daftar C-1, III/a) | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
 | SA-HJ-2025 | Health Jobs Regulation (لائحة الوظائف الصحية) with its pay scale approved by Royal Order 4097/MB of 25/6/1432 H (2011), guide document posted in January 2025 by a public university (Qassim University) | https://www.qu.edu.sa/wp-content/uploads/2025/05/v1/2025-01-22-10-33-53_الوظائف-الصحية.pdf |
 | SA-MOH-LAW | Ministry of Health, Law of Practicing Healthcare Professions (Royal Decree M/59 of 04/11/1426H) and its implementing regulation (official English translation) | https://www.moh.gov.sa/en/Ministry/Rules/Documents/Law-of-Practicing-Healthcare-Professions.pdf |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 | ES-EURYDICE | Eurydice, Spain: bachelor (last update 9 December 2025) | https://eurydice.eacea.ec.europa.eu/eurypedia/spain/bachelor |
 | EC-AUTO | European Commission, DG Employment, Social Affairs and Inclusion, ``Automatic recognition'' (Directive 2005/36/EC, sectoral professions) | https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/automatic-recognition_en |
 | ID-KEMKES-2024 | Kementerian Kesehatan RI, ``Tata cara penyelenggaraan perizinan tenaga medis dan tenaga kesehatan dalam UU No. 17 tahun 2023'' (posted 17 January 2024) | https://kemkes.go.id/eng/%20tata-cara-penyelenggaraan-perizinan-tenaga-medis-dan-tenaga-kesehatan-dalam-uu-no-17-tahun-2023 |
@@ -38,13 +38,12 @@ timed out on automated reading.
 | BLS-SLP | US Bureau of Labor Statistics, Occupational Outlook Handbook, Speech-Language Pathologists (pay May 2025, employment 2025, projections 2025--35) | https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm |
 | US-VA-SLP-PHX | USAJOBS announcement, Speech-Language Pathologist, GS-11 to GS-12, Department of Veterans Affairs, Carl T. Hayden VA Medical Center, Phoenix, opened 27 May 2026 (cancelled) | https://www.usajobs.gov/job/870638300 |
 | US-VA-SLP-TOM | USAJOBS announcement, Speech-Language Pathologist, GS-12, Department of Veterans Affairs, Tomah VA Medical Center, opened 23 March 2026 (closed) | https://www.usajobs.gov/job/862090900 |
-| UK-HC-SLT | NHS Health Careers, ``Speech and language therapist'' | https://www.healthcareers.nhs.uk/explore-roles/allied-health-professionals/roles-allied-health-professions/speech-and-language-therapist |
 | FR-LILLE-ORTHO | Université de Lille, faculty of health, speech therapy training centre, open-day slides of 1 February 2025 (quoting DREES figures for 1 January 2023) | https://ufr3s.univ-lille.fr/fileufr3s/user_upload/ufr3s-formations/medecine-scolarite/paramedical/orthophonie/actualites/Journees_Portes_Ouvertes_2025_Orthophonie.pdf |
 | FR-SU-ORTHO | Sorbonne Université, certificat de capacité d'orthophoniste, programme page (last updated 15 July 2025; read through the search engine's copy) | https://fc.sorbonne-universite.fr/nos-offres/capacite-dorthophoniste/ |
 | NL-SK-LOGO | Studiekeuze123, Opleiding voor Logopedie (hbo bachelor), listings for Hogeschool Utrecht, Fontys and HAN (read through the search engine's copy) | https://www.studiekeuze123.nl/opleidingen/1417-opleiding-voor-logopedie-hogeschool-utrecht-hbo-bachelor |
 | NL-ST-LOGO | Salaristabel.nl (salary guide site), ``Salaris logopedist'', last updated 5 October 2026 | https://salaristabel.nl/salaris/logopedist |
 | PT-DGES-9890 | DGES, course pages for Terapia da Fala (course 9890) at several schools (read through the search engine's copy: the site timed out) | https://www.dges.gov.pt/guias/indcurso.asp?curso=9890 |
-| BR-L6965 | Lei nº 6.965, de 9 de dezembro de 1981 (the speech therapist's profession), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l6965.htm |
+| BR-L6965 | Lei nº 6.965, de 9 de dezembro de 1981 (the speech therapist's profession), Planalto | https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6965-9-dezembro-1981-356567-normaatualizada-pl.html |
 | IN-MANIPAL-BASLP | Manipal Academy of Higher Education, Bachelor of Audiology and Speech-Language Pathology, Kasturba Medical College Mangalore, programme page | https://www.manipal.edu/academics/programs/bachelor-audiology-speech-language-pathology-kmc-mangalore |
 | IN-AIISH-BASLP | All India Institute of Speech and Hearing, Mysuru, BASLP admission (as described on the national portal Vikaspedia and the institute's listings; read through the search engine's copy) | https://en.vikaspedia.in/viewcontent/education/career-guidance/entrance-examinations/all-india-institute-of-speech-and-hearing-entrance-examination |
 | IN-AIIMS-BTI-2026 | AIIMS Bathinda, recruitment notification AIIMS/BTI/RC/ContractualPosts/2321 of 7 May 2026 (contractual posts) | https://aiimsbathinda.edu.in/images/Reqruitment/20260507054425.pdf |
@@ -53,6 +52,8 @@ timed out on automated reading.
 | SA-KAU-SLP | King Abdulaziz University, programme ``Speech-language pathology and audiology'' (read through the search engine's copy: the page served no programme text) | https://kau.edu.sa/programs/speech-language-pathology-and-audiology |
 | ONET-SLP-D | O*NET OnLine, 29-1127.00 Speech-Language Pathologists, details page (education, work context, work schedules), updated 2026 | https://www.onetonline.org/link/details/29-1127.00 |
 | UK-NCS-SLT | National Careers Service (UK Department for Education), job profile Speech and language therapist | https://nationalcareers.service.gov.uk/job-profiles/speech-and-language-therapist |
+| UK-PROS-SPEECH-AND-LAN | Prospects (Jisc), job profile ``Speech and language therapist'' | https://www.prospects.ac.uk/job-profiles/speech-and-language-therapist |
+| UK-NJP-SLT | NHS Employers, National job profiles: slt (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2023-11/national-profiles-speech-language-therapy.pdf |
 
 ## Rows
 
@@ -79,7 +80,7 @@ timed out on automated reading.
 | slt:pt-est-5 | Estimate, Portugal 5 years: 20251.14 x 1.18481, rounded | 24000 | EUR a year | PT-DL29A; FR-CDG31-2024 | 2026-12-11 |
 | slt:pt-est-10 | Estimate, Portugal 10 years: 20251.14 x 1.31139, rounded | 26600 | EUR a year | PT-DL29A; FR-CDG31-2024 | 2026-12-11 |
 | slt:br-grad | Brazil: bachelor's in Fonoaudiologia, minimum 3,200 hours, at least four years | 3200; 4 | hours; years | BR-CNE-RES4 | 2026-12-11 |
-| slt:br-law | Brazil: the profession is recognised nationwide (1981 law); a speech therapist holds a full degree in Fonoaudiologia from an official or recognised course, taught only in higher-education institutions | 1981 | year | BR-L6965 | 2026-12-11 |
+| slt:br-law | Brazil: the profession is recognised nationwide (1981 law); a speech therapist holds a full degree in Fonoaudiologia from an official or recognised course, taught only in higher-education institutions | 1981 | year | BR-L6965 | 2026-12-27 |
 | slt:br-ebserh | Ebserh, speech therapist (fonoaudiólogo), 30-hour week, class 1 level I, from October 2026 | 6541.37 | BRL a month | BR-EBSERH-PCCS | 2026-12-11 |
 | slt:br-est-2-3 | Estimate, Brazil 3 years: 6541.37 x 13 x 1.09322, rounded (same method as occth:br-est-2-3) | 93000 | BRL a year | BR-EBSERH-PCCS; IN-7CPC-RULES | 2026-12-11 |
 | slt:br-est-5 | Estimate, Brazil 5 years: 85037.81 x 1.16102, rounded | 98700 | BRL a year | BR-EBSERH-PCCS; IN-7CPC-RULES | 2026-12-11 |
@@ -103,7 +104,7 @@ timed out on automated reading.
 | slt:us-tomah | VA Tomah: GS-12 pays 89,508 to 116,362 a year; full time, Monday to Friday, 8:00 to 16:30 | 89508; 116362 | USD a year | US-VA-SLP-TOM | 2026-12-11 |
 | slt:us-gs11-1 | GS-11 step 1, Rest of U.S., 2026 | 74678 | USD a year | US-OPM-RUS26 | 2026-12-11 |
 | slt:us-gs12 | GS-12 steps 2, 4 and 7, Rest of U.S., 2026 | 92491; 98459; 107411 | USD a year | US-OPM-RUS26 | 2026-12-11 |
-| slt:uk-route | UK: degree in speech and language therapy, three years full time (four with a placement or foundation year); two-year accelerated postgraduate course for graduates; degree apprenticeship; HCPC registration; typically starting on band 5, the pay page gives an advanced speech and language therapist as a band 7 example | 3; 4; 2; 5; 7 | years; years; years; band; band | UK-HC-SLT; NHS-HC-AFC | 2026-12-11 |
+| slt:uk-route | UK: degree in speech and language therapy, 3 or 4 years full time; 2-year pre-registration postgraduate course for graduates; degree apprenticeship of about 4 years; HCPC registration; band 5 at start, specialist band 6, highly specialist or advanced band 7 | 3; 4; 2; 5; 7 | years; years; years; band; band | UK-PROS-SPEECH-AND-LAN; UK-NCS-SLT; UK-NJP-SLT | 2026-12-27 |
 | slt:all-eu-auto | Speech therapists are not among the seven professions recognised automatically in the EU | rule | text | EC-AUTO | 2026-12-11 |
 | slt:us-edu | US: education required of new hires (O*NET): master's degree; post-master's certificate | 89; 11 | % of respondents | ONET-SLP-D | 2026-12-11 |
 | slt:us-sched | US: work schedules regular | 91 | % of respondents | ONET-SLP-D | 2026-12-11 |

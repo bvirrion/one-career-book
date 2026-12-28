@@ -1,0 +1,183 @@
+META competition-lawyer|Competition lawyer|19|complaw
+SHARED lawapay, lawasch, busilaw, minw, scideg, dev
+CODES O*NET-SOC 23-1011.00; ISCO-08 2611; SOC 2020 2412; ROME K1903; CNO-11 2511; CBO 2410
+IMG competition-lawyer-market-map|A competition lawyer and an economist compare the areas served by two supermarket chains.
+PROMPT In a plain meeting room a lawyer of about fifty in a grey cardigan and an economist of about thirty in a shirt stand at a table over a large printed road map with red and blue round stickers and no readable names; one points to an area where both colours overlap, the other holds a ruler; ring binders with blank spines on a shelf, daylight, ordinary faces, no readable text, no logo.
+ART a competition lawyer
+PEOPLE competition lawyers|48/83/66, 60/90/78, 38/77/58, 22/62/42, 24/64/44|114 10 119 10
+GL The job|Applies the rules that keep companies competing: mergers that need permission, secret agreements between rivals, and the abuse of a strong market position.|complaw:uk-three, complaw:uk-tj
+GL Route in|A law degree and the training of a lawyer, often with a master's in European or competition law.|complaw:nl-uva, complaw:fr-assas, lawasch:uk-qual
+GL Licence|Admission as a lawyer to advise clients in a law firm.|lawasch:uk-qual, lawasch:fr-school, lawasch:us-bar
+GL Pay|Beginners: about \usd{4200} a year in Indonesia, \usd{8300} at India's authority, \usd{72000} to \usd{89500} in American public service. Ten years on: \usd{10900} to about \usd{250000}.|complaw:id-est, complaw:in-yp, lawapay:us-nalp, lawapay:id-kk, complaw:uk-est
+GL Hours|35 to 40 hours for British solicitors, more in large firms when a deadline is near.|lawasch:uk-hours
+GL Status|Employee or partner of a law firm, lawyer of a competition authority, or company lawyer.|complaw:fr-saclay, complaw:nl-acm, complaw:nl-work
+SEC job
+I A competition lawyer advises companies, or an authority of the state, on the rules that keep markets open. In the United States the field is called antitrust law.|complaw:uk-three, complaw:us-doj
+P Mergers|Large purchases of companies need the permission of an authority before they are carried out. The lawyer describes the market, files the notification, answers the questions and, where necessary, negotiates conditions such as the sale of some shops. The European Commission received 384 notifications in 2025, approved nine with conditions and prohibited none.|complaw:eu-merger, complaw:uk-junior, complaw:fr-stores
+P Cartels|Rivals may not agree on prices, customers or wages. In 2025 the Commission fined 15 car manufacturers and their association about \eur{458} million over the recycling of old cars, and two delivery companies \eur{329} million, for the first time because of an agreement not to hire each other's staff.|complaw:eu-cartel, complaw:uk-tj
+P Dawn raids|A cartel investigation typically involves an unannounced visit, at which officials collect evidence. The company's lawyer attends, protects its rights, then studies the evidence and advises whether to contest the case. France's authority made three such visits in 2025.|complaw:uk-tj, complaw:fr-year
+P Strong companies|A company that dominates its market may not use this position to shut others out. In 2025 the French authority fined one for the way it had bought a competitor, the first decision of this kind, and gave out fines of \eur{379.3} million in all.|complaw:fr-abuse
+P Daily advice|Between the big cases companies ask about prices, contracts with distributors and joint projects with another business.|complaw:uk-three
+P Law and economics|Most cases turn on what the market is and who competes in it, so lawyers work with economists. At the Dutch authority lawyers lead teams of lawyers, economists, data experts and technicians.|complaw:uk-market, complaw:nl-acm, complaw:fr-saclay
+P Beside the business lawyer|A business lawyer (\cref{ch:business-lawyer}) negotiates the purchase of a company between buyer and seller. The competition lawyer deals with the authority that has to allow it. Lawyers for energy, telephone and other supervised trades work with the rules of one sector (this book, part Compliance).|busilaw:uk-ma, busilaw:uk-general, complaw:uk-three, complaw:uk-junior
+SEC day
+P 8.30, Brussels calls|Cross-border cases are common, so the lawyer starts with colleagues and clients in other time zones and goes through the timetable of a notification.|complaw:uk-tj, complaw:uk-dead
+P 9.30, a market|Two makers of building materials want to merge. A junior lawyer has collected sales figures and earlier decisions, and the lawyer uses them to write the part of the notification that describes the market.|complaw:uk-junior, complaw:uk-market
+P 11.30, a sales contract|A client wants to set the prices at which shops resell its goods. The lawyer explains which clauses are forbidden and rewrites the contract.|complaw:uk-three, complaw:es-uc3m
+P 14.00, questions|An authority has asked for documents. The team sorts e-mails, marks those that contain confidential advice from lawyers and prepares the answer.|complaw:uk-junior, complaw:uk-cma
+P 16.30, the economists|Economists explain by video call how many customers would change supplier after a rise in price. The lawyer asks which data the calculation uses.|complaw:uk-market, complaw:fr-saclay
+P 19.00, the draft|Deadlines in merger cases are fixed. The lawyer reads the whole text once more, because a small mistake in a filing can matter.|complaw:uk-dead
+SEC routes
+I The way in is that of a lawyer. The subject is taught in optional courses, master's programmes and traineeships in the competition department of a firm or at an authority.|complaw:uk-tj, complaw:uk-cma, complaw:fr-saclay
+P France|The University of Paris-Panthéon-Assas has a two-year master's in European competition and business law, with a placement of at least four months in the second year. Paris-Saclay takes 18 students into the second year of its own course and asks for a first master's year in business or European law.|complaw:fr-assas, complaw:fr-saclay
+P Netherlands|Amsterdam teaches European competition law and regulation in English, in 12 months or part-time. Of the 60 credits, 36 are compulsory courses, 12 electives and 12 the thesis. Lawyers then train for three years in a firm.|complaw:nl-uva, lawasch:nl-stage
+P Spain|After law degree, master's and state examination, the Carlos III University offers a diploma in competition law: 20 credits online in 12 weeks, with teachers from the authorities and from law firms. Economists and engineers may take it too.|lawasch:es-access, complaw:es-uc3m
+P United Kingdom|A trainee solicitor normally spends some months in the competition department and may specialise after qualifying. The Competition and Markets Authority has trained solicitors itself; they drafted requests for information, read documents and prepared interviews.|complaw:uk-tj, complaw:uk-cma
+P United States|After the J.D. and the bar examination, lawyers enter firms or the state. The Department of Justice asks for one year of legal work after the degree for its lowest grade of trial attorney in the Antitrust Division.|lawasch:us-jd, complaw:us-doj
+P India|The Competition Commission takes law graduates as young professionals for one year at a time, up to the age of 30. In October 2025 it offered nine such posts for lawyers in Delhi, Mumbai and Chennai. Knowledge of competition law is an advantage, not a condition.|complaw:in-yp, complaw:in-posts
+D1 Law degree;Master's in/ European or/ competition law;Bar training/ or traineeship;Competition/ lawyer|Trainee at an/ authority@1;Economics/ degree@2;Case officer at/ an authority@3|a>b,b>c,c>d,e~>c,f~>g,d~>g|The usual way (top). Dashed: training and posts at the competition authorities, which also take economists.|complaw:uk-cma, complaw:in-yp, complaw:in-posts, complaw:fr-saclay
+ROUTE France|law, \loc{master} in the field, \loc{CAPA}|5 years + 18 months|entrance examination: 4,331 admitted in 2025|lawasch:fr-school, lawasch:fr-crfpa, complaw:fr-assas
+ROUTE Netherlands|law, \loc{advocaat}|4 years + 3|law degree, then a post in a law firm|lawasch:nl-lei, lawasch:nl-stage
+ROUTE Spain|law, \loc{máster de acceso}|4 years + the courses|state examination|lawasch:es-access
+ROUTE Portugal|law, \loc{advogado}|4 years + 18 months|examination of the bar|lawasch:pt-lawyer, lawasch:pt-ul
+ROUTE Brazil|law, \loc{advogado}|5 years|examination of the bar (OAB)|lawasch:br-dir
+ROUTE India|BA LLB or LLB, advocate|5 years|All India Bar Examination|lawasch:in-nls, lawasch:in-aibe
+ROUTE Indonesia|law, \loc{advokat}|4 years + 2|course and examination of the bar|lawasch:id-adv
+ROUTE Saudi Arabia|law or sharia, licensed lawyer|4 years + 2|two years of experience|lawasch:sa-lic
+ROUTE United States|J.D. and bar|7 years|law school and bar examination|lawasch:us-jd, lawasch:us-bar
+ROUTE United Kingdom|degree, SQE, solicitor|3 years + 2 and more|SQE1: 42~\% passed in July 2026|lawasch:uk-qual, lawasch:uk-sqe1
+SEC moving
+P Moving between countries|The same European rules apply in France, the Netherlands, Spain and Portugal, and large mergers are notified in several countries at once, so the knowledge travels well. Lawyers from other countries of the European Union can register in Portugal under their home title. The Antitrust Division of the United States hires only American citizens.|complaw:eu-law, complaw:uk-dead, lawasch:pt-eu, complaw:us-doj
+SEC select
+P France|Assas chooses students on their file; knowledge of business law, placements and time abroad count in favour. Entrance to the bar schools comes afterwards.|complaw:fr-assas, lawasch:fr-school
+P United Kingdom|At King's College London competition law is a specialisation of the general LL.M., which students join first. The first part of the solicitors' examination was passed by 42~\% in July 2026.|complaw:uk-kcl, lawasch:uk-sqe1
+P United States|Stanford Law School made 315 offers to 5,832 applicants in 2026. At the Antitrust Division three posts for trial attorneys were open in October.|lawasch:us-stan, complaw:us-doj
+P Spain and Portugal|The Complutense University in Madrid admitted to law from 8.154 of 14 points in 2026. Lisbon has 445 places, the last filled with 153 of 200 points.|lawasch:es-ucm, lawasch:pt-ul
+SCH France|University of Paris-Saclay, second master's year|18 places|complaw:fr-saclay
+SCH Netherlands|University of Amsterdam, LL.M.|60 credits, 12 months, in English|complaw:nl-uva
+SCH Spain|Universidad Carlos III, Madrid, expert diploma|university degree; 20 credits online|complaw:es-uc3m
+SCH Portugal|University of Lisbon, law|445 places; last admitted 153.0 of 200|lawasch:pt-ul
+SCH Brazil|Public universities, law|national test Enem or own examination|scideg:br-enem
+SCH India|National Law School, Bengaluru|310 places, common test CLAT|lawasch:in-nls
+SCH Indonesia|Universitas Gadjah Mada, Yogyakarta, law|320 places|lawasch:id-ugm
+SCH Saudi Arabia|Public universities, law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|Stanford Law School|315 offers for 5,832 applications|lawasch:us-stan
+SCH United Kingdom|King's College London, LL.M.|pathway chosen after enrolment|complaw:uk-kcl
+SEC pay
+MEASURE Pay before tax. India: fixed pay of the Competition Commission for its contract lawyers. United States: starting pay of lawyers in public service, then the pay of trial attorneys of the Antitrust Division. United Kingdom: a guide for London, from national to the largest British firms. Netherlands: the upper half of the rates published by 20 large and mid-sized firms. France: median pay of salaried lawyers of all fields by years of practice. Portugal and Indonesia: guides for all fields. Brazil: lowest rates agreed for employed lawyers in São Paulo. The cells marked \textsf{E} are estimates; Spain's rest on the national pay of all legal professionals.|complaw:in-yp, lawapay:us-nalp, complaw:us-doj, complaw:us-gs14, complaw:es-est, lawapay:uk-hs-lon, lawapay:nl-firm, lawapay:fr-cnbf-sal, lawapay:pt-ade, lawapay:id-kk, lawapay:br-adv, complaw:nl-est, complaw:uk-est
+P Netherlands|The Authority for Consumers and Markets offered \eur{4818} to \eur{7094} a month in December 2026 to a senior lawyer who leads competition cases. Among the 20 firms that publish their scales, the better-paying half give \eur{8167} to \eur{11919} in the seventh year.|complaw:nl-acm, lawapay:nl-firm
+P United Kingdom|British careers advisers name \gbp{50000} for trainees in their first year as not uncommon in this field. In London the largest British firms pay about \gbp{150000} at qualification and national firms \gbp{85000} to \gbp{105000}. Lawyers of the Government Legal Department in London had \gbp{61200} to \gbp{81000}.|complaw:uk-tj, lawapay:uk-hs-lon, complaw:uk-gld
+P Spain|Legal professionals of all fields in Spain had a gross median of \eur{38640} a year in 2022. A quarter earned less than \eur{29483} and a tenth more than \eur{69807}.|lawapay:es-25
+P India|Contracts at the Competition Commission pay 60,000 rupees a month for beginners, 80,000 from three years of experience, 105,000 from five, 130,000 from ten and 155,000 from fifteen. The pay rises by a tenth each year.|complaw:in-yp
+SEC conditions
+COND Fixed deadlines.|Once a merger is notified, the clock runs. In the United Kingdom the first examination takes at most 40 working days and the second 24 weeks, both with possible extensions.|complaw:uk-time
+COND Short and long cases.|Merger cases are usually over in a couple of months, while a cartel case can last for years. In Brazil simple mergers took 16 days on average in 2026 and the others about 101.|complaw:uk-tj, complaw:br-cade
+COND Teams.|More than ten lawyers may work on a large case; a small one is done by a few juniors.|complaw:uk-tj
+COND Hours.|British solicitors work 35 to 40 hours, longer in large firms. Busy periods come with the timetable of the authority.|lawasch:uk-hours, complaw:uk-dead
+COND Desk and screen.|Among American lawyers 65~\% sit almost all the time, and 62~\% have a strict deadline at least once a week, a further 28~\% every day.|busilaw:us-sit, busilaw:us-press
+COND Few employers.|The authorities are small. France's had 206 staff of all professions in 2025, the British one about 1,000 in March 2026.|complaw:fr-year, complaw:uk-staff
+SEC leads
+D2 Trainee or/ junior lawyer;Associate/;Senior associate/ or counsel;Partner|Competition/ authority;Company legal/ department;European/ institutions;University/ teaching|b|The steps in a law firm. Dashed: other employers of competition lawyers.|complaw:nl-work, complaw:fr-saclay
+P From detail to strategy|Junior lawyers collect data, search earlier decisions and draft parts of a filing. Senior lawyers lead the case, talk to the authority and advise on the plan.|complaw:uk-junior
+P Between firm and authority|Universities train for both sides: law firms, companies, the European Commission and the national authorities. The Dutch authority gives its senior lawyers their own cases, which they also plead in court.|complaw:fr-saclay, complaw:nl-acm
+P Head of an authority|India pays the members of its Competition Commission 500,000 rupees a month. They need at least 15 years of experience in law, economics, business or a similar field.|complaw:in-member
+REL Business lawyer|(\cref{ch:business-lawyer})|purchases and contracts of companies.
+REL In-house counsel|(\cref{ch:in-house-counsel})|legal work for one company.
+REL Intellectual property lawyer|(\cref{ch:intellectual-property-lawyer})|the rights in brands, works and inventions.
+REL Regulatory affairs lawyer|(this book, part Compliance)|the rules of one supervised sector.
+REL Economist|(Book 10)|the calculations behind a case.
+S COMP-UK-TJ|targetjobs, What is competition law? A guide for aspiring solicitors, 25 June 2025|https://targetjobs.co.uk/careers-advice/law/what-competition-law-guide-aspiring-solicitors
+S COMP-UK-LCN|LawCareers.Net, practice area profile: competition and EU law|https://www.lawcareers.net/Solicitors/SolicitorPracticeAreas/Competition-EU-law
+S COMP-UK-CMAT|GOV.UK, Government Legal Profession, career insight: legal trainee at the Competition and Markets Authority, 2019|https://www.gov.uk/government/case-studies/career-insight-chantal-legal-trainee-competition-and-markets-authority
+S COMP-UK-CMAR|Competition and Markets Authority, annual report and accounts 2025 to 2026|https://www.gov.uk/government/publications/cma-annual-report-and-accounts-2025-to-2026/annual-report-and-accounts-2025-to-2026
+S COMP-UK-GLD|Government Legal Department, salary bands 2024--25 (answer 25-036)|https://assets.publishing.service.gov.uk/media/6a074b27229555d0fe8266ca/25_036_GLD_Salary_bands_during_2024-2025_Financial_Year.pdf
+S COMP-UK-KCL|King's College London, competition law pathway of the LL.M.|https://www.kcl.ac.uk/study/postgraduate-taught/courses/competition-law-llm
+S COMP-EU-SWD|European Commission, staff working document accompanying the Report on Competition Policy 2025 (Council document 8986/26 ADD 1)|https://data.consilium.europa.eu/doc/document/ST-8986-2026-ADD-1/en/pdf
+S COMP-FR-ADLC|Autorité de la concurrence, presentation of the annual report 2025, 9 July 2026|https://www.autoritedelaconcurrence.fr/en/press-release/benoit-coeure-presents-2025-annual-report-and-outlook-coming-months
+S COMP-FR-ADLS|Autorité de la concurrence, Rapport annuel 2025, slides of the press conference|https://www.autoritedelaconcurrence.fr/sites/default/files/2026-07/Slides_RA_2025_web.pdf
+S COMP-FR-ASSAS|Université Paris-Panthéon-Assas, Master Droit des affaires, Droit européen de la concurrence et des affaires|https://www.assas-universite.fr/fr/master-droit-affaires-parcours-droit-europeen-concurrence-affaires
+S COMP-FR-SACLAY|Université Paris-Saclay, M2 Droit de la concurrence et des contrats|https://www.universite-paris-saclay.fr/formation/master/droit-international-et-droit-europeen/m2-droit-de-la-concurrence-et-des-contrats
+S COMP-NL-UVA|University of Amsterdam, European Competition Law and Regulation|https://www.uva.nl/en/masters/masters-programmes/european-competition-law-and-regulation
+S COMP-NL-UVAS|University of Amsterdam, the same, study programme|https://www.uva.nl/en/masters/masters-programmes/european-competition-law-and-regulation/study-programme
+S COMP-NL-ACM|Autoriteit Consument & Markt, vacancy, Senior Jurist en Projectleider Mededinging, Diensten & Digitaal, December 2026|https://www.acm.nl/nl/govnl-jobs/382
+S COMP-ES-UC3M|Universidad Carlos III de Madrid, Diploma de Experto en Derecho de la Competencia|https://www.uc3m.es/formacion-permanente/experto/derecho-competencia
+S COMP-US-DOJ|USAJOBS, Trial Attorney, Antitrust Division, closed 14 October 2026|https://www.usajobs.gov/job/885975900
+S COMP-US-LIB|USAJOBS, Antitrust Division, post of grade 14 in Washington, November 2026|https://www.usajobs.gov/job/892040000
+S COMP-IN-REG|Competition Commission of India, Procedure for Engagement of Experts and Professionals Regulations, as amended 2022|https://www.cci.gov.in/images/legalframeworkregulation/en/regulation-experts1652516760.pdf
+S COMP-IN-YP|Competition Commission of India, engagement of young professionals, notice of 31 October 2025|https://cci.gov.in/images/whatsnew/en/engagement-of-yp1761904324.pdf
+S COMP-IN-MEM|Ministry of Corporate Affairs, vacancy circular, two members of the Competition Commission, 2026|https://cci.gov.in/images/whatsnew/en/vacancy-circular-both-english-and-hindi-140820261786697786.pdf
+S COMP-BR-CADE|CADE (Brazil), record of 24 cartel cases concluded in 2026, 15 December 2026|https://www.gov.br/cade/en/matters/news/cade-sets-new-record-with-24-cartel-cases-concluded-in-2026
+R uk-three|England: three areas: merger control; investigations of cartels and other forbidden behaviour; daily advice on pricing, distribution and work with other businesses|list|text|COMP-UK-LCN
+R uk-market|England: cases turn on economic details and how the market is defined; mixture of law, economics and commercial judgement|rule|text|COMP-UK-LCN
+R uk-junior|England: on mergers juniors gather market data, research precedents and draft sections of filings; on investigations they review documents and help to answer requests for information; seniors run the matter, deal with the authorities, advise on strategy|list|text|COMP-UK-LCN
+R uk-dead|England: timetables across several jurisdictions; fixed and unforgiving deadlines, above all in mergers and investigations; the smallest point in a filing can make a huge difference|rule|text|COMP-UK-LCN
+R uk-tj|England: merger cases usually over in a couple of months, a cartel case may last several years; it typically involves a dawn raid, at which the solicitor protects the client's rights, then reviews the evidence and advises whether to fight; large cases more than ten lawyers, smaller ones junior lawyers; cross-border cases common; a seat of the training contract; trainees 50,000 in the first year not uncommon|50000|GBP a year|COMP-UK-TJ
+R uk-cma|United Kingdom, legal trainee at the authority: requests for information, review of large volumes of documents, claims of legal professional privilege, interview plans, legal notes|list|text|COMP-UK-CMAT
+R uk-time|United Kingdom, statutory limits, extensions possible: first phase; second phase|40; 24|working days; weeks|COMP-UK-CMAR
+R uk-staff|United Kingdom, staff of the authority (full-time equivalent), 31 March 2026|1001|people|COMP-UK-CMAR
+R uk-gld|United Kingdom, Government Legal Department, lawyers in London 2024--25: grade 7, three levels; grade 6, highest level|61200--67273; 81000|GBP a year|COMP-UK-GLD
+R uk-kcl|London, King's College: applicants first apply for the general LL.M. and choose the modules of the competition law pathway after enrolment|rule|text|COMP-UK-KCL
+R eu-merger|European Commission 2025: notifications; approved with conditions; prohibited|384; 9; 0|mergers|COMP-EU-SWD
+R eu-cartel|European Commission 2025: fines on 15 car manufacturers and their association (recycling of old vehicles); on two food delivery companies (first case on the labour market, no-poach arrangement)|458; 329|million EUR|COMP-EU-SWD
+R eu-law|European Commission: national authorities of the member states apply the same European competition rules and notify envisaged decisions, 71 in 2025|71|decisions|COMP-EU-SWD
+R fr-stores|France 2025: takeovers of supermarkets cleared subject to conditions|rule|text|COMP-FR-ADLC
+R fr-abuse|France 2025: first fine on a dominant company for a predatory acquisition; all fines|379.3|million EUR|COMP-FR-ADLC
+R fr-year|France, authority in 2025: visits and seizures; decisions on mergers; staff|3; 328; 206|visits; decisions; people|COMP-FR-ADLS
+R fr-assas|France, Assas, master's in two years: selection on the file by a commission, in favour: business law, placements, Erasmus, stay abroad; placement of at least|4|months|COMP-FR-ASSAS
+R fr-saclay|France, Paris-Saclay, second master's year: places; first year in international and European business law or business law; dialogue with economists; careers in companies, law firms, European Commission, national authority|18|places|COMP-FR-SACLAY
+R nl-uva|Netherlands, Amsterdam: credits; length, full-time or part-time, in English; compulsory, elective, thesis|60; 12; 36, 12, 12|credits; months; credits|COMP-NL-UVA; COMP-NL-UVAS
+R nl-work|Netherlands, Amsterdam: prepares for legal practice, legal departments of companies, institutions of the European Union, public administrations of member states|list|text|COMP-NL-UVAS
+R nl-acm|Netherlands, authority for consumers and markets, senior lawyer and project leader for competition: scale 12; leads teams of lawyers, economists, data experts and technicians; responsible for own cases, pleads in court|4818--7094|EUR a month|COMP-NL-ACM
+R es-uc3m|Spain, Madrid, Carlos III, expert diploma: credits; weeks; online; for graduates mainly of law, business, economics, engineering; teachers from authorities and law firms; module on agreements with distributors|20; 12|credits; weeks|COMP-ES-UC3M
+R us-doj|United States, Antitrust Division, trial attorney 2026, grades 12 to 15: citizens only; J.D., bar, experience of at least 1 year (grade 12), 1.5 (13), 2.5 (14), 4 (15); posts|102415--197200; 3|USD a year; posts|COMP-US-DOJ
+R us-gs14|United States, Washington, 2026, range of grade 14|143913--187093|USD a year|COMP-US-LIB
+R in-yp|India, Competition Commission, contract staff: up to 3 years of experience, age at most 30; from 3; from 5; from 10; from 15 years; increase of 10 % a year|60000; 80000; 105000; 130000; 155000|INR a month|COMP-IN-REG
+R in-posts|India, notice of October 2025: posts for lawyers; one year, can be extended; law degree, competition law desirable; Delhi, Mumbai, Chennai; also economists|9|posts|COMP-IN-YP
+R in-member|India, member of the commission: at least 15 years of experience in law, economics, business, finance and others|500000|INR a month|COMP-IN-MEM
+R br-cade|Brazil 2026, average length of merger cases: fast track; ordinary procedure|16; 100.8|days|COMP-BR-CADE
+R nl-est|Netherlands, estimate (from lawapay:nl-firm): 5 years, half way between the fourth and the seventh year, tenth of the twenty firms to the highest: (5,985 + 8,166.91) / 2 to (7,678 + 11,919) / 2; 10 years, the seventh year|7075.96--9798.5; 8166.91--11919|EUR a month|LAW-NL-STAND
+R es-est|Spain, estimate of the years (from lawapay:es-25): lowest quarter of all legal professionals; (29,483.39 + 38,640) / 2; median; highest quarter|29483.39; 34062; 38640; 55639.92|EUR a year|INE-EES-OCC
+R id-est|Indonesia, estimate for the first year (from lawapay:id-kk, minw:id-ump): the guide's range above the minimum wage of Jakarta|5729876--6500000|IDR a month|LAW-ID-KK
+R br-est|Brazil, estimate for 10 years (from lawapay:br-adv): last step of the agreement, a floor|6500|BRL a month|LAW-BR-SINSA
+R uk-est|United Kingdom, estimate for 10 years (from lawapay:uk-hs-lon): London, last published step kept|95000--190000|GBP a year|LAW-UK-HS
+CSV
+fr,0,32519,32519,year,,2023,O,base,lawapay:fr-cnbf-sal,"Median pay of salaried lawyers of all fields, by years of practice: under 2, 2 to 10, over 10.",
+fr,2-3,49953,49953,year,,2023,O,base,lawapay:fr-cnbf-sal,,
+fr,5,49953,49953,year,,2023,O,base,lawapay:fr-cnbf-sal,,
+fr,10,76215,76215,year,,2023,O,base,lawapay:fr-cnbf-sal,,
+nl,0,3940,5713,month,12,2026,G,base,lawapay:nl-firm,"Upper half of 20 published pay tables of law firms: tenth to highest; without holiday pay.",
+nl,2-3,5985,7678,month,12,2026,G,base,lawapay:nl-firm,,
+nl,5,7075.96,9798.5,month,12,2026,E,base,complaw:nl-est lawapay:nl-firm,,half way between the fourth and the seventh year
+nl,10,8166.91,11919,month,12,2026,E,base,complaw:nl-est lawapay:nl-firm,,rates of the seventh year
+es,0,29483.39,29483.39,year,,2022,E,base,complaw:es-est lawapay:es-25,"National pay of legal professionals in employment, all fields.",lowest quarter
+es,2-3,34062,34062,year,,2022,E,base,complaw:es-est lawapay:es-25,,half way to the median
+es,5,38640,38640,year,,2022,E,base,complaw:es-est lawapay:es-25,,median
+es,10,55639.92,55639.92,year,,2022,E,base,complaw:es-est lawapay:es-25,,highest quarter
+pt,0,14400,36000,year,,2026,G,base,lawapay:pt-ade,"Guide for lawyers of all fields in Lisbon: trainee, junior, senior, head of a practice.",
+pt,2-3,20000,48000,year,,2026,G,base,lawapay:pt-ade,,
+pt,5,25000,75000,year,,2026,G,base,lawapay:pt-ade,,
+pt,10,47000,150000,year,,2026,G,base,lawapay:pt-ade,,
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Lowest rates agreed for employed lawyers in the State of São Paulo.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,E,base,complaw:br-est lawapay:br-adv,,last step of the agreement
+in,0,60000,60000,month,12,2025,S,base,complaw:in-yp,"Fixed pay of the Competition Commission for contract lawyers, by least years of experience.",
+in,2-3,80000,80000,month,12,2025,S,base,complaw:in-yp,,
+in,5,105000,105000,month,12,2025,S,base,complaw:in-yp,,
+in,10,130000,130000,month,12,2025,S,base,complaw:in-yp,,
+id,0,5729876,6500000,month,12,2026,E,base,complaw:id-est lawapay:id-kk minw:id-ump,"Guide for legal staff of all fields.",not below the legal minimum of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,8500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the ratio"
+sa,2-3,9500,9500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the ratio"
+sa,5,13500,13500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the ratio"
+sa,10,21600,21600,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the ratio"
+us,0,72000,89500,year,,2025,G,base,lawapay:us-nalp,"Graduates of 2025 as government lawyers, middle half; then trial attorneys of the Antitrust Division, grades 12 to 14 and 14 to 15.",
+us,2-3,102415,187093,year,,2026,S,base,complaw:us-doj complaw:us-gs14,,
+us,5,143913,197200,year,,2026,S,base,complaw:us-doj complaw:us-gs14,,
+us,10,143913,197200,year,,2026,S,base,complaw:us-doj complaw:us-gs14,,
+uk,0,85000,150000,year,,2026,G,base,lawapay:uk-hs-lon,"London, from national firms to the largest British firms, all fields.",
+uk,2-3,88000,160000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,5,95000,190000,year,,2026,G,base,lawapay:uk-hs-lon,,
+uk,10,95000,190000,year,,2026,E,base,complaw:uk-est lawapay:uk-hs-lon,,step of 3 to 5 years kept

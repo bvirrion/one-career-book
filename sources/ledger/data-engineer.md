@@ -7,7 +7,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, danal:, fx:, ppp:) are cited dire
 | key | source | URL |
 |---|---|---|
 | UK-SE-OCC1386 | Skills England, occupational map, Data engineer (OCC1386), level 5, approved occupation | https://occupational-maps.skillsengland.education.gov.uk/maps/occupation/OCC1386 |
-| SAL-DE | Salary.com, Data Engineer I salary in the United States (``as of December 01, 2026''; table of salary by experience level; job description) | https://www.salary.com/research/salary/benchmark/data-engineer-i-salary |
 | NL-WR-DE | WR (recruiter), Salarisgids ICT 2026, data engineer (16 own vacancies December 2023 to December 2026; 40 hours; without holiday pay) | https://www.wr.nl/salarisgids-per-functie/data-engineer |
 | MM-UK-PERM | Morgan McKinley (recruiter), 2026 Technology UK Permanent Salaries, London, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/permanent-salaries |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
@@ -15,7 +14,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, danal:, fx:, ppp:) are cited dire
 | IN-MP-2025 | Michael Page (recruiter), India Salary Guide 2025, Contracting, Corporate IT Centres, base salary range for 12 months (INR lakh); copy hosted by a university careers service | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
 | SA-NEXTWO | Nextwo (tech staffing firm), Tech Talent Salary Benchmarks: Saudi Arabia vs. Jordan vs. Egypt in 2025, 1 July 2025 (monthly compensation, SAR) | https://nextwo.com/blog/tech-talent-salary-benchmarks-saudi-arabia-mena-2025 |
 | MP-FR-TECH | Michael Page (PageGroup France), Étude de rémunérations 2026, Technology grids (fixed gross annual salary, Paris region, by years of experience in the post: 0--2, 2--5, 5--10, 10--15 and more), pp.\ 77--78 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
-| SAL-BR-ENGDADOS | Portal Salário, Engenheiro de dados, CBO 2122-05 (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/engenheiro-de-dados-cbo-212205/ |
 | DENG-US-ONET-TITLES | O*NET OnLine, Database Architects 15-1243.00 summary (Site updated October 6, 2026) | https://www.onetonline.org/link/summary/15-1243.00 |
 | DENG-US-WC-HOURS | O*NET, Database Architects details (2026) | https://www.onetonline.org/link/details/15-1243.00 |
 | DENG-US-DWS | O*NET, Data Warehousing Specialists 15-1243.01 summary (2026) | https://www.onetonline.org/link/summary/15-1243.01 |
@@ -39,6 +37,8 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, danal:, fx:, ppp:) are cited dire
 | DENG-SA-TECH-WOMEN | MCIT, MCIT news (09/07/2025) | https://mcit.gov.sa/en/news/deputy-minister-communications-investing-nation%E2%80%99s-talent-cornerstone-building-thriving-digital |
 | DENG-FR-NUM-STATUS | Insee, Métiers du numérique, figure 2 (14/10/2025) | https://www.insee.fr/fr/statistiques/8616855 |
 | DENG-SA-HRDF | Human Resources Development Fund (HRDF), 65,000 Saudi nationals hired in the ICT Sector (28 Dec 2025) | https://www.hrdf.org.sa/en/media-center/news/general/employment-65-000/ |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -46,11 +46,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, danal:, fx:, ppp:) are cited dire
 |---|---|---|---|---|---|
 | deng:uk-summary | Data engineer: builds systems that collect, manage and convert data into usable information for data scientists, data analysts and business intelligence analysts; level 5 occupation; sectors: government, the NHS, financial and professional services, IT companies, retail, education | statement | text | UK-SE-OCC1386 | 2026-12-11 |
 | deng:uk-duties | Duties: build and optimise automated data pipelines (quality, cleaning, validation, cataloguing, documentation); integrate and manage data on standalone, distributed and cloud platforms; find new data sources; choose tools for structured and unstructured data, in streams or batches, and adapt to legacy systems; build resilience and respond to incidents; recommend solutions to stakeholders; move prototypes into production; maintain data products through their life; work within data-governance and compliance rules; monitor the systems that feed analysis and dashboards; keep up to date | list | text | UK-SE-OCC1386 | 2026-12-11 |
-| deng:us-desc | Data engineer I: designs and builds systems that collect, store and process data; creates data pipelines; makes sure data are accurate and compliant; typically requires a bachelor's degree and 0--2 years of related experience | statement | text | SAL-DE | 2026-12-11 |
-| deng:us-g-0 | Average salary, Data Engineer I (0--2 years), US, December 2026 (median 77,567; 25th--75th percentile 70,810--81,112) | 77567 | USD a year | SAL-DE | 2026-12-11 |
-| deng:us-g-2 | Average salary, Data Engineer II (2--4 years), US, December 2026 | 89307 | USD a year | SAL-DE | 2026-12-11 |
-| deng:us-g-5 | Average salary, Data Engineer III (4--7 years), US, December 2026 | 104293 | USD a year | SAL-DE | 2026-12-11 |
-| deng:us-g-10 | Average salary, Data Engineer IV (7+ years), US, December 2026 (level V, 7--10 years: 157,973) | 121159 | USD a year | SAL-DE | 2026-12-11 |
 | deng:nl-g-0 | Data engineer, starter (0--1 year), gross a month, 2026 | 3550--4600 | EUR a month | NL-WR-DE | 2026-12-11 |
 | deng:nl-g-2 | Data engineer, 2 years, gross a month, 2026 | 3800--5000 | EUR a month | NL-WR-DE | 2026-12-11 |
 | deng:nl-g-5 | Data engineer, 5--7 years, gross a month, 2026 | 4850--6350 | EUR a month | NL-WR-DE | 2026-12-11 |
@@ -73,7 +68,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, danal:, fx:, ppp:) are cited dire
 | deng:id-est-5 | Estimate (E): dev:id-g-5 (10000000--18000000 a month) $\times$ (deng:es-g-4 mid 57500 / dev:es-g-5 mid 50000 = 1.1500), rounded to three significant figures | 11500000--20700000 | IDR a month | ES-MP-2026 | 2026-12-11 |
 | deng:id-est-10 | Estimate (E): dev:id-g-10 (18000000--35000000 a month) $\times$ (deng:es-g-8 mid 77500 / dev:es-g-10 mid 65000 = 1.1923), rounded to three significant figures | 21500000--41700000 | IDR a month | ES-MP-2026 | 2026-12-11 |
 | deng:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (deng:es-g-4 mid 57500 / dev:es-g-5 mid 50000 = 1.1500), rounded to three significant figures | 20700--32200 | SAR a month | ES-MP-2026 | 2026-12-11 |
-| deng:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (deng:es-g-8 mid 77500 / dev:es-g-10 mid 65000 = 1.1923), rounded to three significant figures | 28500--44400 | SAR a month | ES-MP-2026 | 2026-12-11 |
 | deng:fr-g-0 | Data engineer/Data scientist, Paris region, fixed gross, 0--2 years (2026) | 45000--50000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | deng:fr-g-2 | Data engineer/Data scientist, Paris region, fixed gross, 2--5 years (2026) | 50000--60000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | deng:fr-g-5 | Data engineer/Data scientist, Paris region, fixed gross, 5--10 years (2026) | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
@@ -81,10 +75,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, danal:, fx:, ppp:) are cited dire
 | deng:fr-g-dev | Ingénieur d'études et développement (C\#/.Net, Java, PHP, JS), Paris region, fixed gross, 5--10 years (2026) | 60000--75000 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | deng:fr-est-10 | Estimate (E): dev:fr-est-10 (75600--94500 a year) $\times$ (deng:fr-g-5 mid 67500 / deng:fr-g-dev mid 67500 = 1.0000), rounded to three significant figures; the guide gives only a floor (deng:fr-g-10) | 75600--94500 | EUR a year | MP-FR-TECH | 2026-12-11 |
 | deng:fr-arch | Architecte data, Paris region, fixed gross, 2026: 0--2 years 70,000--80,000; 2--5 years 80,000--90,000; 5--10 years 90,000--120,000; 10--15 years and more over 120,000 | 70000--80000 | EUR a year | MP-FR-TECH | 2026-12-11 |
-| deng:br-caged | Engenheiro de dados, CBO 2122-05, average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 14,719.43 (6,383 workers; 42 hours a week) | 14719.43 | BRL a month | SAL-BR-ENGDADOS | 2026-12-11 |
-| deng:br-est-0 | Estimate (E): deng:br-caged (14719.43, taken as 5 years) x US growth of the career from 5 years to 0 (deng:us-g-0 77567 / deng:us-g-5 104293 = 0.7437), rounded | 10900 | BRL a month | SAL-BR-ENGDADOS | 2026-12-11 |
-| deng:br-est-2-3 | Estimate (E): deng:br-caged (14719.43, taken as 5 years) x US growth of the career from 5 years to 2-3 (deng:us-g-2 89307 / deng:us-g-5 104293 = 0.8563), rounded | 12600 | BRL a month | SAL-BR-ENGDADOS | 2026-12-11 |
-| deng:br-est-10 | Estimate (E): deng:br-caged (14719.43, taken as 5 years) x US growth of the career from 5 years to 10 (deng:us-g-10 121159 / deng:us-g-5 104293 = 1.1617), rounded | 17100 | BRL a month | SAL-BR-ENGDADOS | 2026-12-11 |
 | deng:uk-ashe-213 | gross annual pay, SOC 2020 213 Information technology professionals, full-time jobs, 2025: jobs (thousand); median; p25; p75; p90 | 871; 56634.6; 43039.0; 75850.1; 99463.5 | thousand; GBP a year | ONS-ASHE-T14 | 2026-12-11 |
 | deng:uk-ashe-age21 | full-time gross annual pay, SOC 2020 21 Science, research, engineering and technology professionals, median by age, 2025: 22-29; 30-39; 40-49; 50-59 | 38796.4; 52176.4; 57735.2; 58615.7 | GBP a year | ONS-ASHE-T20 | 2026-12-11 |
 | deng:es-ine-27 | gross annual pay, CNO-11 27 Profesionales de las tecnologías de la información, 2022: mean; p25; median; p75; p90 | 45093.97; 32763.0; 41845.95; 54730.64; 67741.25 | EUR a year | INE-EES-OCC | 2026-12-11 |
@@ -133,3 +123,12 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, danal:, fx:, ppp:) are cited dire
 | deng:nl-fulltime | Full-time among ICT workers, Netherlands (all workers: 52 %) | 77 | % | DENG-NL-UWV-DB | 2026-12-11 |
 | deng:sa-hrdf | Saudis whose hiring in the ICT sector HRDF contributed to, 2020 to H1 2025; 3,877 trained on the job; 76 certifications funded; sustained employment 81 % (49 % in 2020) | 65000 | people | DENG-SA-HRDF | 2026-12-11 |
 | deng:nl-cbs-08-year | deng:nl-cbs-08 medians as yearly amounts: hourly x 38 hours x 52 weeks (CBS excludes special payments, so the 8 % holiday allowance is not included): BRC 08 median 34.9 -> 68,962; 0813 median 39.4 -> 77,854 | 68962; 77854 | EUR a year | CBS-86355 | 2026-12-11 |
+| deng:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of database architects (uscomp:dbarch) | 86240 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| deng:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of database architects (uscomp:dbarch) | 109370 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| deng:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of database architects (uscomp:dbarch) | 139500 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| deng:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of database architects (uscomp:dbarch) | 169290 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| deng:br-est-0 | Brazil, 0 years: junior level of the occupation engenheiro de dados on the job board (brpay:engenheiro-de-dados) | 4968--9918 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| deng:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation engenheiro de dados on the job board (brpay:engenheiro-de-dados) | 9918--19314 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| deng:br-est-5 | Brazil, 5 years: pleno level of the occupation engenheiro de dados on the job board (brpay:engenheiro-de-dados) | 9918--19314 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| deng:br-est-10 | Brazil, 10 years: senior level of the occupation engenheiro de dados on the job board (brpay:engenheiro-de-dados) | 19314--23760 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| deng:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (deng:es-g-8 mid 77500 / dev:es-g-10 mid 65000 = 1.1923), rounded to three significant figures | 27200--42200 | SAR a month | ES-MP-2026 | 2026-12-27 |

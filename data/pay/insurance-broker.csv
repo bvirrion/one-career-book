@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,O,base,insubro:fr-insee,"Median pay of intermediate staff in insurance by age. INSEE band at the age reached, first post at about 21.",
+fr,2-3,35000,39999,year,,2023,O,base,insubro:fr-insee,,
+fr,5,35000,39999,year,,2023,O,base,insubro:fr-insee,,
+fr,10,35000,39999,year,,2023,O,base,insubro:fr-insee,,
+nl,0,3000,3000,month,13,2026,E,base,insubro:nl-est-0 insubro:nl-dpa insubro:nl-lier insubro:nl-alk,Pay offered in vacancies for client managers.,lower end of the pay offered to client managers with two years of experience
+nl,2-3,3000,4500,month,13,2026,G,base,insubro:nl-dpa insubro:nl-lier insubro:nl-alk,,
+nl,5,3557,4891,month,13,2026,E,base,insubro:nl-est-5 insubro:nl-dpa insubro:nl-lier insubro:nl-alk,,"offer for people with experience in insurance, years not stated"
+nl,10,4000,5500,month,13,2026,E,base,insubro:nl-est-10 insubro:nl-dpa insubro:nl-lier insubro:nl-alk,,"offer for an adviser with all diplomas, years not stated"
+es,0,24000,28000,year,,2026,G,base,insubro:es-leo insubro:es-cta insubro:es-sev insubro:es-bcn,"Pay offered in vacancies of brokerages, without the variable part.",
+es,2-3,40000,45000,year,,2026,G,base,insubro:es-leo insubro:es-cta insubro:es-sev insubro:es-bcn,,
+es,5,40000,50000,year,,2026,G,base,insubro:es-leo insubro:es-cta insubro:es-sev insubro:es-bcn,,
+es,10,50000,60000,year,,2026,E,base,insubro:es-est-10 insubro:es-leo insubro:es-cta insubro:es-sev insubro:es-bcn,,"offer for an executive with an own portfolio, years not stated"
+pt,0,1175,1175,month,14,2026,A,base,finins:pt-pay finins:pt-bands,"Lowest pay in the agreement of agents and brokers: operational specialist, technician, commercial manager.",
+pt,2-3,1350,1350,month,14,2026,A,base,finins:pt-pay finins:pt-bands,,
+pt,5,1350,1350,month,14,2026,A,base,finins:pt-pay finins:pt-bands,,
+pt,10,1765,1765,month,14,2026,A,base,finins:pt-pay finins:pt-bands,,
+br,0,1800,1800,month,13,2026,R,base,insubro:br-vagas,"Pay stated in curricula: beginner, middle value, experienced.",
+br,2-3,2600,2600,month,13,2026,R,base,insubro:br-vagas,,
+br,5,3300,3300,month,13,2026,E,base,insubro:br-est-5 insubro:br-vagas,,half way from the middle value to experienced brokers
+br,10,4000,4000,month,13,2026,R,base,insubro:br-vagas,,
+in,0,426162,511952,year,,2026,E,base,insubro:in-est-0 persban:in-est,No pay of brokers could be read; staff of the largest private bank is taken as the nearest group.,pay of the largest private bank taken for staff of a broking firm
+in,2-3,461500,575400,year,,2026,E,base,insubro:in-est-2-3 persban:in-est,,"the same, two to three years"
+in,5,513900,617400,year,,2026,E,base,insubro:in-est-5 persban:in-est,,"the same, five years"
+in,10,614100,737700,year,,2026,E,base,insubro:in-est-10 persban:in-est,,"the same, ten years"
+id,0,5729876,6000000,month,12,2026,E,base,insubro:id-est-0 insubro:id-guide minw:id-ump,"Pay guide of 2026 for account executives of all trades, without commission.",band of the guide raised to the legal minimum of Jakarta
+id,2-3,7000000,11000000,month,12,2026,G,base,insubro:id-guide minw:id-ump,,
+id,5,7000000,11000000,month,12,2026,G,base,insubro:id-guide minw:id-ump,,
+id,10,12000000,20000000,month,12,2026,G,base,insubro:id-guide minw:id-ump,,
+sa,0,6500,8500,month,12,2026,E,base,insubro:sa-est-0 finins:sa-pay,Market averages of a job board for medical insurance staff; brokers are not listed.,"medical insurance staff at entry, the nearest title"
+sa,2-3,9750,9750,month,12,2026,E,base,insubro:sa-est-2-3 finins:sa-pay,,half way from the upper end of the entry pay to the average
+sa,5,11000,11000,month,12,2026,E,base,insubro:sa-est-5 finins:sa-pay,,average of medical insurance staff
+sa,10,13500,13500,month,12,2026,E,base,insubro:sa-est-10 finins:sa-pay,,half way between the average and the highest pay of the job board
+us,0,37330,37330,year,,2025,E,base,insubro:us-est-0 insubro:us-onet,"National wages of insurance sales agents, brokers among them; the statistics give shares of the group and no years.","lowest tenth of the national wages, placed on the years by this book"
+us,2-3,46870,46870,year,,2025,E,base,insubro:us-est-2-3 insubro:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,62280,62280,year,,2025,E,base,insubro:us-est-5 insubro:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,96950,96950,year,,2025,E,base,insubro:us-est-10 insubro:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,24780,30000,year,,2026,E,base,insubro:uk-est-0 insubro:uk-pay,"Careers service of the universities: trainees, brokers with experience, experienced specialists.","pay of trainees, its lower end raised to the legal minimum"
+uk,2-3,30000,30000,year,,2026,E,base,insubro:uk-est-2-3 insubro:uk-pay,,lower end of the pay with experience
+uk,5,30000,60000,year,,2026,G,base,insubro:uk-pay,,
+uk,10,40000,90000,year,,2026,G,base,insubro:uk-pay,,

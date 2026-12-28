@@ -1,0 +1,10 @@
+import sys,re,html
+t=open(sys.argv[1],'rb').read()
+m=re.search(rb'charset=["\']?([\w-]+)',t[:3000]); enc=(m.group(1).decode() if m else 'utf8')
+try: t=t.decode(enc,'replace')
+except LookupError: t=t.decode('utf8','replace')
+t=re.sub(r'(?is)<(script|style|svg|noscript).*?</\1>',' ',t)
+t=re.sub(r'(?i)</t[dh]>',' | ',t)
+t=re.sub(r'(?i)<(br|/p|/div|/li|/tr|/h\d|/section|/dt|/dd|/article)[^>]*>','\n',t)
+t=html.unescape(re.sub(r'<[^>]+>',' ',t))
+t=re.sub(r'[ \t\xa0\r]+',' ',t); t=re.sub(r'\n\s*\n+','\n',t); print(t)

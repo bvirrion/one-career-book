@@ -1,0 +1,56 @@
+# Ledger --- trade finance specialist (prefix `tradspe`), Book 9 half A, written 2026-12-23
+
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| FP-ES-TAB | CCOO Servicios, Tablas salariales Banca 2024--2026 (April 2026) (shared key) | https://ccoo-servicios.es/archivos/260424_tablas_salariales_Banca_2024-2026.pdf |
+| FP-NL-CAO | CAO Banken, 1 January 2025 to 31 December 2026 (FNV text of 16 April 2025) (shared key) | https://www.fnv.nl/getmedia/560414b5-516d-4124-aed3-b4c96341e6cb/866-banken-cao-01-01-2025-tm-31-12-2026-v16042025.pdf?ext=.pdf |
+| FP-PT-2025 | Governo Regional da Madeira, text of the Acordo coletivo entre várias instituições de crédito e o Mais Sindicato e outros, alteração salarial (30 January 2026) (shared key) | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/comercio%20bancario%20III.pdf |
+| ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025, Table 14 (approved data, study-uk-ashe) (shared key) | https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14 |
+| TF-US-OCC | Office of the Comptroller of the Currency, Comptroller's Handbook, Trade Finance and Services, version 1.1 | https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/trade-finance-services/pub-ch-trade-finance.pdf |
+| TF-US-LC | International Trade Administration, US Department of Commerce, Letter of Credit | https://www.trade.gov/letter-credit |
+| TF-US-DC | International Trade Administration, US Department of Commerce, Documentary Collections | https://www.trade.gov/documentary-collections |
+| TF-UK-CDCS | Walbrook Institute London (LIBF), Certificate for Documentary Credit Specialists (CDCS) | https://www.walbrook.ac.uk/libf/professional-qualifications/trade-and-transaction-banking/certificate-for-documentary-credit-specialists-cdcs/ |
+| FG-IN-SBITFO | State Bank of India, trade finance officers, 2026 (shared key) | https://sbi.bank.in/documents/77530/57941334/29082026_FINAL+ADVT+TFO+IBG_SCO+15.pdf/222db64b-91da-cbe8-c439-9af6b1dd06b2?t=1787986916149 |
+| FP-BR-CCT | Febraban, Convenções Coletivas dos Bancários 2024--2026 (shared key) | https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Conven%C3%A7%C3%B5es%20Coletivas%20dos%20Banc%C3%A1rios%202024-2026%20-%20FEBRABAN.pdf |
+| FC-US-MNMF | My Next Move, 13-2099.04 (wages 2025) (shared key) | https://www.mynextmove.org/profile/summary/13-2099.04 |
+| VG-TRADSPE | VAGAS.com.br (Brazil), Mapa VAGAS de Carreiras, analista de câmbio | https://www.vagas.com.br/mapa-de-carreiras/cargos/analista-de-cambio |
+| FM-US-ONW | O*NET OnLine, national wages by occupation, 2025 data (shared key) | https://www.onetonline.org/link/localwages/13-2051.00 |
+| BT-IN-SBIJA | State Bank of India, Junior Associates 2024 (Ladakh), detailed advertisement, 7 December 2024 (shared key) | https://sbi.co.in/documents/77530/0/07122024-JA+2024-Ladakh-Detailed+Advt.pdf/29ec9d4e-606b-59f9-b36d-56f32853005b |
+
+## Rows
+
+| id | claim | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| tradspe:us-lc | Letter of credit: a promise of the buyer's bank to pay once the exporter has shipped the goods and shown the required documents to the exporter's bank; protects seller and buyer; secure, but much work and rather costly because of bank fees; advised for new relations and higher risks | text | text | TF-US-LC | 2026-12-23 |
+| tradspe:us-steps | The same, steps: the importer applies to the bank; that bank drafts the letter from the sales contract and sends it to the exporter's bank, which reviews it and passes it on; goods are shipped; the exporter's bank checks the documents, errors must be corrected and shown again; then the importer's bank pays and gives the documents to the importer, who claims the goods at customs | text | text | TF-US-LC | 2026-12-23 |
+| tradspe:us-err | The same: the documents are detailed and prone to errors; they should be prepared by trained professionals | text | text | TF-US-LC | 2026-12-23 |
+| tradspe:us-dc | Documentary collection: the banks exchange shipping documents for payment, but do not check them and do not guarantee payment; cheaper and faster, for established relations; without payment the exporter has to find another buyer, ship the goods back or abandon them | text | text | TF-US-DC | 2026-12-23 |
+| tradspe:us-disc | United States, bank supervisor: success of a letter of credit depends on the documents; if errors are not resolved the bank may lose its protection and money; the parties are told and the documents amended; the customer decides whether to accept documents with errors, to delay or to cancel | text | text | TF-US-OCC | 2026-12-23 |
+| tradspe:us-common | The same, common errors: ports or dates of shipment that differ, goods described differently, names or quantities on the invoice that do not agree, insurance in the wrong currency, certificates of origin that do not meet the terms; a clean bill of lading bears no note of damage | text | text | TF-US-OCC | 2026-12-23 |
+| tradspe:us-ask | Letter of credit, questions for the exporter's bank before the deal: type and size of transactions that suit it, cost and who pays the fees, how disputes are resolved | text | text | TF-US-LC | 2026-12-23 |
+| tradspe:us-dual | The same handbook, examination of controls: authorisation, authentication, segregation of duties and dual controls for payments | text | text | TF-US-OCC | 2026-12-23 |
+| tradspe:us-train | The same: examiners look at expertise, number and training of the staff, and at the training programme for trade personnel | text | text | TF-US-OCC | 2026-12-23 |
+| tradspe:uk-help | Certificate for Documentary Credit Specialists: study texts, specimen paper, simulation exercises; first attempt at each exam included in the fee, resits at 175 pounds a unit | 175 | GBP | TF-UK-CDCS | 2026-12-23 |
+| tradspe:uk-cpd | The same: recertification every three years; 36 hours of continuing development count towards it | 3; 36 | years; hours | TF-UK-CDCS | 2026-12-23 |
+| tradspe:us-standby | The same: a standby letter of credit pays only if the customer fails to perform, for instance in a long project; it holds more risk for the bank than a commercial one, which gives the bank title to the goods | text | text | TF-US-OCC | 2026-12-23 |
+| tradspe:us-tech | The same: software handles documents, finds errors, compares names with lists of sanctions; an efficient back office is essential for control; banks need competent managers and experienced staff | text | text | TF-US-OCC | 2026-12-23 |
+| tradspe:uk-cdcs | Certificate for Documentary Credit Specialists: two exams, a multiple-choice test of 90 minutes and one of 105 minutes that ends with the checking of documents; at least 70 % in each; at home under remote supervision; 750 pounds; 12 months from registration | 90; 105; 70; 750; 12 | minutes; %; GBP; months | TF-UK-CDCS | 2026-12-23 |
+| tradspe:uk-open | The same: registration is open all year; the page names no diploma or experience as a condition | text | text | TF-UK-CDCS | 2026-12-23 |
+| tradspe:us-ucp | The rules for documentary credits (UCP) are published by the International Chamber of Commerce; they are not law, but the vast majority of issuers of letters of credit use them | text | text | TF-US-OCC | 2026-12-23 |
+| tradspe:uk-cont | The same, contents: documentary credits and standby letters, the rules UCP 600, ISP98, URR 725 and the trade terms Incoterms 2020, parties and their duties, transport, commercial and financial documents, money laundering and terrorist financing | text | text | TF-UK-CDCS | 2026-12-23 |
+| tradspe:in-cert | India, trade finance officers: compulsory certificate in forex operations of the Indian Institute of Banking and Finance; preferred: CDCS, the certificate for demand guarantees CSDG, certificates of the ICC Academy (CTFP, GTC) or in international trade finance; good communication skills | text | text | FG-IN-SBITFO | 2026-12-23 |
+| tradspe:in-place | India, the same: no transfer to other places than Hyderabad and Kolkata; specialist posts | 2 | places | FG-IN-SBITFO | 2026-12-23 |
+| tradspe:in-maker | India, the same: the maker (scale I) enters and scans, the checker (scale II) compares with the documents, screens against sanctions and laundering rules, releases; both have norms for the number of transactions and the time taken | text | text | FG-IN-SBITFO | 2026-12-23 |
+| tradspe:in-est | Estimate, India: scale I at the start with one year of experience, scale II after three years, then the steps of scale II (finaprg:in-sbi, finapay:in-po): 48,480; 52,480 to 64,820; 69,840; 83,240 | 48480; 52480--64820; 69840; 83240 | INR a month | FG-IN-SBITFO | 2026-12-23 |
+| tradspe:nl-est | Estimate, Netherlands: scale 8 of the bank agreement (finapay:nl-cao) at the start and after 2, 3, 5 and 10 years; the agreement names no post for it | 37089.37; 39671.88--40974.11; 43582.44; 50099.45 | EUR a year | FP-NL-CAO | 2026-12-23 |
+| tradspe:es-calc | Estimate, Spain, from finapay:es-lev and es-access: entry level, level 11 after two years, level 10 after five, level 8 after ten | 21966.99; 24417.80--26089.70; 26772.90--28633.52; 31883.52--34143.42 | EUR a year | FP-ES-TAB | 2026-12-23 |
+| tradspe:pt-calc | Estimate, Portugal, from finapay:pt-lev: level 6 at the start, 8 (specialist, grade IV) after two years, 10 (grade III) after five, 11 after ten | 1120.09; 1273.71; 1528.71; 1709.13 | EUR a month | FP-PT-2025 | 2026-12-23 |
+| tradspe:uk-est | United Kingdom, points of the national distribution for financial accounts managers (finapay:uk-3534), the nearest group; trade finance is not named in it | 29802.3; 37836.9; 49088.7; 64799.8 | GBP a year | ONS-ASHE-T14 | 2026-12-23 |
+| tradspe:us-med | Estimate, United States: the median of the national figures (finacrim:us-fpay), which are not given by years of experience, placed at five years | 81100 | USD a year | FC-US-MNMF | 2026-12-23 |
+| tradspe:br-map | Brazil, foreign-exchange analysts, who handle letters of credit (analista de câmbio), pay a month that people stated in their CVs on a career portal: beginner, small town or small firm below 2,700; national median 3,600; experienced or large firm above 4,700 | 2700; 3600; 4700 | BRL a month | VG-TRADSPE | 2026-12-23 |
+| tradspe:br-map-est | Estimate, Brazil, from tradspe:br-map: midway between beginner and median after two to three years; the median, which is not given by years, at five | 3150; 3600 | BRL a month | VG-TRADSPE | 2026-12-23 |
+| tradspe:us-pct | Estimate, United States: national wages of May 2025, financial specialists outside the other groups, fraud examiners among them (page of occupation 13-2099.00): lowest tenth at the start, lowest quarter after two to three years, median after five, highest quarter after ten; the statistics give no years of experience, this book places them (sources/notes/book9-us-placing.md) | 48460; 61290; 81100; 110410 | USD a year | FM-US-ONW | 2026-12-24 |
+| tradspe:in-whole | Estimate, India: the scales of the trade finance officers (48,480; 52,480 to 64,820; 69,840; 83,240): basic pay times 1.72, the whole pay over the basic pay that State Bank of India states for new clerks (banktel:in-tot) | 83390; 90270--111490; 120120; 143170 | INR a month | BT-IN-SBIJA | 2026-12-24 |

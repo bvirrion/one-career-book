@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1944.50,1944.50,month,12,2026,S,base,scipay:fr-ie instdes:fr-comp,"\loc{Ingénieur d'études} of a public body or university, basic pay without bonuses.",
+fr,2-3,2047.88,2106.95,month,12,2026,S,base,scipay:fr-ie instdes:fr-comp,,
+fr,5,2200.48,2200.48,month,12,2026,S,base,scipay:fr-ie instdes:fr-comp,,
+fr,10,2648.46,2648.46,month,12,2026,S,base,scipay:fr-ie instdes:fr-comp,,
+nl,0,3546,3546,month,12,2025,E,base,instdes:nl-est-0 instdes:nl-s10,"Scale 10 of the universities, assumed for the designers of courses; no holiday or year-end pay.","scale 10, step 0"
+nl,2-3,3881,4075,month,12,2025,E,base,instdes:nl-est-2-3 instdes:nl-s10,,"scale 10, steps 2 and 3, one step a year"
+nl,5,4412,4412,month,12,2025,E,base,instdes:nl-est-5 instdes:nl-s10,,"scale 10, step 5"
+nl,10,5213,5213,month,12,2025,E,base,instdes:nl-est-10 instdes:nl-s10,,"scale 10, step 10"
+es,0,18459.05,18459.05,year,,2026,A,base,instdes:es-boe,"Private training firms, graduate who does not teach; the lower grade of content designer stands at the legal minimum of \eur{17094}.",
+es,2-3,18459.05,18459.05,year,,2026,A,base,instdes:es-boe,,
+es,5,18459.05,18459.05,year,,2026,A,base,instdes:es-boe,,
+es,10,18459.05,18459.05,year,,2026,A,base,instdes:es-boe,,
+pt,0,1499.15,1499.15,month,14,2026,E,base,instdes:pt-est-0 scipay:pt-ts,"Civil-service scale for graduates, assumed for the staff of a public university.",first position
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,instdes:pt-est-2-3 scipay:pt-ts,,"still the first position, the next one coming after several yearly assessments"
+pt,5,1762.31,1762.31,month,14,2026,E,base,instdes:pt-est-5 scipay:pt-ts,,"second position, one about every five years assumed"
+pt,10,2028.62,2028.62,month,14,2026,E,base,instdes:pt-est-10 scipay:pt-ts,,"third position, one about every five years assumed"
+br,0,5215.39,5215.39,month,13,2026,E,base,instdes:br-est-0 artbpay:br-tae,"Federal universities and institutes, posts for graduates (level E), assumed for the designers of distance courses.","level E, step 1"
+br,2-3,5651.82,5883.55,month,13,2026,E,base,instdes:br-est-2-3 artbpay:br-tae,,"level E, steps 3 and 4"
+br,5,6375.89,6375.89,month,13,2026,E,base,instdes:br-est-5 artbpay:br-tae,,"level E, step 6"
+br,10,7794.61,7794.61,month,13,2026,E,base,instdes:br-est-10 artbpay:br-tae,,"level E, step 11"
+in,0,28500,28500,month,12,2026,S,base,instdes:in-nitt,"Contracts of two institutes: a national institute in Chennai, then a project of IIT Ropar, which asks for two to four years of work.",
+in,2-3,38500,43500,month,12,2026,S,base,instdes:in-nitt,,
+in,5,1000000,1200000,year,,2026,S,base,instdes:in-rop,,
+in,10,1200000,1400000,year,,2026,E,base,instdes:in-est-10 instdes:in-rop,,from the upper end of the offer to a designer to the lower end of the offer to a senior designer in the same project
+id,0,2785700,2785700,month,12,2024,S,base,teach:id-3a instdes:id-ptp,"Developer of learning technology in the civil service, basic pay; with allowances \idr{3398120} to \idr{8600528} was announced.",
+id,2-3,2873500,2873500,month,12,2024,S,base,teach:id-3a-mkg2,,
+id,5,2964000,2964000,month,12,2024,S,base,teach:id-3a-mkg5,,
+id,10,3252900,3252900,month,12,2024,S,base,teach:id-3a-mkg10,,
+sa,0,8010,8010,month,12,2026,E,base,instdes:sa-est-0 scipay:sa-g8,"General civil-service scale, grade 8, assumed for a post in a university after a master's; allowances left out.","grade 8, step 1"
+sa,2-3,8840,9255,month,12,2026,E,base,instdes:sa-est-2-3 scipay:sa-g8,,"grade 8, steps 3 and 4"
+sa,5,10085,10085,month,12,2026,E,base,instdes:sa-est-5 scipay:sa-g8,,"grade 8, step 6"
+sa,10,12160,12160,month,12,2026,E,base,instdes:sa-est-10 scipay:sa-g8,,"grade 8, step 11"
+us,0,47980,47980,year,,2025,E,base,instdes:us-est-0 instdes:us-nat,National wages of instructional coordinators.,national percentile placed on the years by this book: lowest tenth
+us,2-3,60780,60780,year,,2025,E,base,instdes:us-est-2-3 instdes:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,77440,77440,year,,2025,E,base,instdes:us-est-5 instdes:us-nat,,national percentile placed on the years by this book: median
+us,10,98820,98820,year,,2025,E,base,instdes:us-est-10 instdes:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,25000,25000,year,,2026,G,base,instdes:uk-pay,"National Careers Service, starter to experienced.",
+uk,2-3,30000,30000,year,,2026,E,base,instdes:uk-est-2-3 instdes:uk-pay,,a quarter of the way from starter to experienced
+uk,5,35000,35000,year,,2026,E,base,instdes:uk-est-5 instdes:uk-pay,,half of the way from starter to experienced
+uk,10,45000,45000,year,,2026,G,base,instdes:uk-pay,,

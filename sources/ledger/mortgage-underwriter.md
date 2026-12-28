@@ -1,0 +1,77 @@
+# Ledger --- mortgage underwriter (prefix `mortund`), Book 9, half B, no. 34, written 2026-12-23
+
+The employee of a bank, building society or lender who examines the files for home loans and decides whether the loan is granted. Mortgage advisers, who serve the buyers, and loan officers, who sell loans, belong to half A; credit analysts judge firms; insurance underwriters (career 29) accept insurance. Shared rows: mortgage-adviser.md (`mortadv`), loan-officer.md (`loanoff`), credit-analyst.md (`credana`), study-9a-credit.md (`finacre`), the shared pay ledgers of half A (`finapay`, `finanl`, `finabr`, `finagui`), study-9b-onet2.md (`finons`), study-us-bls-9-14.md (`bls`), study-science-degrees.md (`scideg`), software developer (`dev`).
+Codes (not printed): O*NET-SOC 13-2072.00; ISCO-08 3312; SOC 2020 4123; ROME C1202; CBO 2525-25.
+Not read or not used: findajob.dwp.gov.uk (error page), careers.thenottingham.com, youngcapital.uk, randstad.nl (410), thehanley.co.uk, thetipton.co.uk, newbury.co.uk, idealist.org (404), mediabistro (410), career.com, firsttechfed.com, consumerfinance.gov, economie.gouv.fr/hcsf (403), scottishbs.co.uk, blog.movement.com, eprints.upj.ac.id (closed to automated readers), handbook.fca.org.uk and vacancies.virginmoney.com (empty pages), careers-osb.icims.com, ocbc.id, careers.adityabirla.com; payscale.com, paylab.com, ambitionbox.com, apna.co, wageindicator, Robert Half, jooble, randstad.in (terms). A named contact on one vacancy page was not noted.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| INSEE-BTS2023 | INSEE, Base Tous salariés 2023, gross annual pay by PCS-ESE and age, via data/derived/fr_insee_bts2023.csv | data/derived/PAY_DATA.md |
+| FP-ES-TAB | CCOO Servicios (Spain), Tablas salariales Banca 2024--2026 (shared key) | https://ccoo-servicios.es/archivos/260424_tablas_salariales_Banca_2024-2026.pdf |
+| BR-CATHO-CI | Catho (Brazil), profession page, analista de crédito imobiliário | https://www.catho.com.br/profissoes/analista-de-credito-imobiliario |
+| FG-ID-BANK | KantorKu HRIS, Gaji Karyawan Bank, 12 March 2026 (shared key) | https://kantorku.id/blog/gaji-karyawan-bank/ |
+| FP-SA-RAJ | Al Rajhi Bank, Annual Report 2025, notes to the financial statements (shared key) | https://www.alrajhibank.com.sa/ir25/financial_statements/notes_to_the_consolidated_financial_statements.html |
+| BLS-LOAN-OFFICERS | U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, ``loan officers'' (pay May 2025, jobs 2025) | https://www.bls.gov/ooh/business-and-financial/loan-officers.htm |
+| UK-VERNON | Vernon Building Society (United Kingdom), vacancy, mortgage underwriter, Stockport, May 2026 | https://www.thevernon.co.uk/about-us/careers/vacancies/mortgage-underwriter/ |
+| UK-FCA-ST | Financial Conduct Authority (United Kingdom), interest rate stress test rule | https://www.fca.org.uk/firms/interest-rate-stress-test-rule |
+| ONS-ASHE-T14 | Office for National Statistics, Annual Survey of Hours and Earnings 2025, Table 14, via data/derived/uk_ashe2025r_t14.csv | data/derived/PAY_DATA.md |
+| NL-DPA47217 | DPA (Netherlands), vacancy, hypotheekacceptant, on banken.nl | https://www.banken.nl/vacatures/47217/dpa/hypotheekacceptant |
+| NL-DPA46644 | DPA (Netherlands), vacancy, medior hypotheekacceptant, on banken.nl | https://www.banken.nl/vacatures/46644/dpa/medior-hypotheekacceptant |
+| NL-STATERA | Statera (Netherlands), vacancy, hypotheekacceptant, on Magnet.me | https://magnet.me/nl-NL/vacature/1080169/hypotheekacceptant-bij-ing |
+| NL-WEL46529 | Welten (Netherlands), vacancy, medior hypotheekacceptant, on banken.nl | https://www.banken.nl/vacatures/46529/welten/medior-hypotheekacceptant |
+| NL-ASN47793 | ASN Bank (Netherlands), vacancy, hypotheekacceptant, Utrecht, on banken.nl | https://www.banken.nl/vacatures/47793/asn-bank/hypotheekacceptant-beheer-behoud-utrecht |
+| FR-AN2983 | Assemblée nationale (France), report no. 2983 of 24 June 2026 on the limit for home loans | https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b2983_rapport-information.pdf |
+| FR-MP-CPRO | Michael Page (recruiter), vacancy, chargé d’étude crédits professionnels, Vaucresson, October 2026 | https://www.michaelpage.fr/job-detail/charg%C3%A9-d%C3%A9tude-cr%C3%A9dits-professionnels-hf/ref/jn-102026-7132935 |
+| US-FREDDIE | Freddie Mac (United States), resources for responsible lending | https://sf.freddiemac.com/working-with-us/become-a-seller-servicer/responsible-lending |
+| VG-MORTUND | VAGAS.com.br (Brazil), Mapa VAGAS de Carreiras, analista de crédito imobiliário | https://www.vagas.com.br/mapa-de-carreiras/cargos/analista-de-credito-imobiliario |
+| US-FM-4C | Freddie Mac (United States), the four Cs of qualifying for a mortgage | https://myhome.freddiemac.com/blog/homeownership/20171204-4Cs-qualifying-mortgage |
+| FP-IN-PO | Officers of the public banks of India, recruitment notice (shared key) | sources/ledger/study-9a-bank-pay.md |
+| US-ONET-LW | O*NET OnLine, national wages by occupation, wage data of 2025 (pages of 11-9013, 45-2091, 45-1011, 45-3031, 45-4022, 45-4021, 45-4011, 37-3011, 37-3013, 37-1012, 19-1032, 19-1013, 19-1011, 19-4012, 39-2021, 39-2011, 53-5021) (shared key) | https://www.onetonline.org/link/localwages/11-9013.00 |
+| IN-GICRE | General Insurance Corporation of India, advertisement of December 2024 (shared key) | sources/ledger/study-9b-insurance.md |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| mortund:uk-ver | United Kingdom, building society in Stockport: up to 35,000 a year; assesses single applications for homes and for houses to let, by judgement within the lending policy; contact with intermediaries and customers; at least 2 years in underwriting or credit risk; the certificate CeMAP desirable, with support; competence under a training scheme; 25 days of leave; formal policy for work from home | 35000; 2; 25 | GBP a year; years; days | UK-VERNON | 2026-12-23 |
+| mortund:uk-stress | United Kingdom: lenders must take account of likely future rises of interest when they decide whether a customer can afford the loan; the firm designs the test, many add a margin to their own rate | rule | text | UK-FCA-ST | 2026-12-23 |
+| mortund:uk-ashe | United Kingdom, ASHE 2025, full-time employees, gross pay a year: bank and post office clerks (SOC 4123) lower quartile 26,586, median 30,267; insurance underwriters (SOC 3532) median 41,999 | 26586; 30267; 41999 | GBP a year | ONS-ASHE-T14 | 2026-12-23 |
+| mortund:nl-dpa | Netherlands, mortgage underwriter on assignments at banks: 2,850 to 4,000 a month for 40 hours, up to 500 more after Wft certificates; checks documents, analyses income, assets and financing, tests against law and acceptance rules, gives reasons for the decision | 2850--4000; 500 | EUR a month | NL-DPA47217 | 2026-12-23 |
+| mortund:nl-dpa2 | Netherlands, underwriter with 2 to 5 years of experience: from 3,600 a month for 40 hours; looks for solutions in applications outside the standard | 3600; 2--5 | EUR a month; years | NL-DPA46644 | 2026-12-23 |
+| mortund:nl-stat | Netherlands: 3,300 to 5,500 a month for 36 hours by client and experience; beginners with a higher vocational degree and Wft Basis learn in a training class at a bank, Wft Hypothecair Krediet needed for it; explains the decision by telephone and e-mail, also when an application is refused | 3300--5500; 36 | EUR a month; hours | NL-STATERA | 2026-12-23 |
+| mortund:nl-wel | Netherlands, underwriter with 2 to 5 years: up to 4,250 a month for 40 hours; approves files, coaches colleagues, proposes improvements; partly at the client, partly at home | 4250; 2--5 | EUR a month; years | NL-WEL46529 | 2026-12-23 |
+| mortund:nl-asn | Netherlands, bank in Utrecht: judges changes to existing loans, tailor-made after a divorce or a death; decides alone; certificates Wft Basis, Vermogen and Hypothecair Krediet; pay scale 7, 36 hours, a thirteenth month; two interviews and an assessment | 7; 36; 2 | scale; hours; interviews | NL-ASN47793 | 2026-12-23 |
+| mortund:fr-35 | France, limits for home loans: all yearly payments on loans, insurance included, at most 35 % of income; term at most 25 years, with up to 2 more when the home is not ready; exceptions for up to 20 % of the new loans of a quarter | 35; 25; 2; 20 | %; years; years; % | FR-AN2983 | 2026-12-23 |
+| mortund:fr-pro | France, near Paris, temporary post for the study of loans to professionals: 35,000 to 37,000 a year; two years of study after the baccalauréat in banking and finance, experience in credit analysis; checks that files are complete and consistent, writes summaries for the decision | 35000--37000; 2 | EUR a year; years | FR-MP-CPRO | 2026-12-23 |
+| mortund:us-auto | United States: a loan is judged with an automated underwriting system or by hand; quality checks before and after payment serve against fraud | list | text | US-FREDDIE | 2026-12-23 |
+| mortund:br-cat | Brazil, analyst for home loans (analista de crédito imobiliário), average pay 2,249.59 a month at a job board; analyses documents, registers the case, prepares the file and issues the contract | 2249.59 | BRL a month | BR-CATHO-CI | 2026-12-23 |
+| mortund:es-lev | Spain, pay of the bank agreement placed on the years: first year; level 11 after two years; level 8 (specialists with autonomy) after five; the same with seniority supplements after ten | 21966.99; 24417.80--26089.70; 31883.52--34143.42; 33540.47--35800.37 | EUR a year | FP-ES-TAB | 2026-12-23 |
+| mortund:fr-insee | France, Techniciens des opérations bancaires (PCS 467B), full-time jobs held all year, 2023, band of the median gross pay a year: ages 23--26 35000--39999; ages 27--30 40000--49999; ages 31--34 40000--49999; ages 35--38 40000--49999; ages 39--42 40000--49999; ages 43--46 40000--49999; ages 47--50 40000--49999 | see quantity | EUR a year | INSEE-BTS2023 | 2026-12-23 |
+| mortund:es-est-5 | Estimate, Spain, 5 years: level of specialists with autonomy (mortund:es-lev finapay:es-access finapay:es-lev finapay:es-rule) | 31883.52--34143.42 | EUR a year | FP-ES-TAB | 2026-12-23 |
+| mortund:es-est-10 | Estimate, Spain, 10 years: the same level with seniority supplements (mortund:es-lev finapay:es-access finapay:es-lev finapay:es-rule) | 33540.47--35800.37 | EUR a year | FP-ES-TAB | 2026-12-23 |
+| mortund:id-est-0 | Estimate, Indonesia, 0 years: lower end of the band of credit analysts (finagui:id-cap credana:id-gui) | 9000000 | IDR a month | FG-ID-BANK | 2026-12-23 |
+| mortund:id-est-2-3 | Estimate, Indonesia, 2 to 3 years: a tenth of the difference added for each year (finagui:id-cap credana:id-gui) | 10200000--10800000 | IDR a month | FG-ID-BANK | 2026-12-23 |
+| mortund:id-est-5 | Estimate, Indonesia, 5 years: middle of the band (finagui:id-cap credana:id-gui) | 12000000 | IDR a month | FG-ID-BANK | 2026-12-23 |
+| mortund:id-est-10 | Estimate, Indonesia, 10 years: upper end of the band (finagui:id-cap credana:id-gui) | 15000000 | IDR a month | FG-ID-BANK | 2026-12-23 |
+| mortund:sa-est-0 | Estimate, Saudi Arabia, 0 years: civil-service steps applied to the average of bank staff: start (finapay:sa-grad) | 5867 | SAR a month | FP-SA-RAJ | 2026-12-23 |
+| mortund:sa-est-2-3 | Estimate, Saudi Arabia, 2 to 3 years: the same, two to three years (finapay:sa-grad) | 6457--6752 | SAR a month | FP-SA-RAJ | 2026-12-23 |
+| mortund:sa-est-5 | Estimate, Saudi Arabia, 5 years: average pay of ordinary staff of one bank group (finapay:sa-grad) | 7342 | SAR a month | FP-SA-RAJ | 2026-12-23 |
+| mortund:sa-est-10 | Estimate, Saudi Arabia, 10 years: civil-service steps, ten years (finapay:sa-grad) | 8817 | SAR a month | FP-SA-RAJ | 2026-12-23 |
+| mortund:us-est-0 | Estimate, United States, 0 years: lowest tenth of the national wages, placed on the years by this book (mortund:us-onet) | 39430 | USD a year | US-ONET-LW | 2026-12-24 |
+| mortund:us-est-2-3 | Estimate, United States, 2 to 3 years: lowest quarter of the national wages, placed on the years by this book (mortund:us-onet) | 52730 | USD a year | US-ONET-LW | 2026-12-24 |
+| mortund:us-est-5 | Estimate, United States, 5 years: median of the national wages, placed on the years by this book (mortund:us-onet) | 76690 | USD a year | US-ONET-LW | 2026-12-24 |
+| mortund:us-est-10 | Estimate, United States, 10 years: point where the highest quarter begins of the national wages, placed on the years by this book (mortund:us-onet) | 104080 | USD a year | US-ONET-LW | 2026-12-24 |
+| mortund:uk-est-0 | Estimate, United Kingdom, 0 years: lower quartile of bank clerks (mortund:uk-ver mortund:uk-ashe) | 26586 | GBP a year | UK-VERNON | 2026-12-23 |
+| mortund:uk-est-10 | Estimate, United Kingdom, 10 years: median of insurance underwriters, the nearest group that decides on risks (mortund:uk-ver mortund:uk-ashe) | 41999 | GBP a year | UK-VERNON | 2026-12-23 |
+| mortund:uk-est-near | Estimate, United Kingdom (5): the offer for two years or more kept, since no later pay is printed (from mortund:uk-ver, mortund:uk-ashe) | 35000 | GBP a year | UK-VERNON | 2026-12-23 |
+| mortund:br-map | Brazil, home-loan analysts (analista de crédito imobiliário), pay a month that people stated in their CVs on a career portal: beginner, small town or small firm below 1,700; national median 2,300; experienced or large firm above 3,200 | 1700; 2300; 3200 | BRL a month | VG-MORTUND | 2026-12-23 |
+| mortund:br-map-est | Estimate, Brazil, from mortund:br-map: midway between beginner and median after two to three years; the median, which is not given by years, at five | 2000; 2300 | BRL a month | VG-MORTUND | 2026-12-23 |
+| mortund:us-4c | United States, what lenders judge before a home loan, the four Cs: capacity (income, its source and how long it will last, work, monthly debts; tax returns and payslips), capital (savings and other money that can be used quickly), collateral (the home; an appraisal compares it with similar homes nearby), credit (score and history of payments) | 4 | words | US-FM-4C | 2026-12-23 |
+| mortund:in-est | Estimate, India: officers of the public banks, who also lend for homes (finapay:in-po, finaprg:in-pogrow): start; after two and three; five; ten years | 48480; 52480; 54480; 58480; 69840 | INR a month | FP-IN-PO | 2026-12-23 |
+| mortund:us-onet | United States 2025, loan officers (O*NET page 13-2072.00), yearly wages: lowest tenth; lowest quarter; median; highest quarter | 39430; 52730; 76690; 104080 | USD a year | US-ONET-LW | 2026-12-24 |
+| mortund:in-est-0 | Estimate, India, 0 years: officers of the public banks, with allowances at the rate of the state reinsurer, at the start (finmeth:in-off-y finapay:in-po finins:in-gic) | 80900 | INR a month | IN-GICRE | 2026-12-24 |
+| mortund:in-est-2-3 | Estimate, India, 2 to 3 years: officers of the public banks, with allowances at the rate of the state reinsurer, after two and three years (finmeth:in-off-y finapay:in-po finins:in-gic) | 87600--90900 | INR a month | IN-GICRE | 2026-12-24 |
+| mortund:in-est-5 | Estimate, India, 5 years: officers of the public banks, with allowances at the rate of the state reinsurer, after five years (finmeth:in-off-y finapay:in-po finins:in-gic) | 97600 | INR a month | IN-GICRE | 2026-12-24 |
+| mortund:in-est-10 | Estimate, India, 10 years: officers of the public banks, with allowances at the rate of the state reinsurer, after ten years (finmeth:in-off-y finapay:in-po finins:in-gic) | 116600 | INR a month | IN-GICRE | 2026-12-24 |

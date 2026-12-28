@@ -1,0 +1,157 @@
+!title Regulatory affairs lawyer
+!cap A regulatory affairs lawyer speaks at a public hearing on a new power line.
+!job Advises on the law of regulated markets such as energy, telecoms, water and transport: licences, prices, investigations and appeals. §uk-task,uk-ur2
+!route Law degree, often with a master's in public or competition law; many are admitted to the bar. §fr-dau,us-tele
+!lic The lawyer's licence in court; regulators in the United States and Britain ask for it in all legal posts. §us-tele,uk-ur
+!pay From {{id0}} a year (Indonesia) to {{us0r}} (United States) at the start; ten years on, from {{id10}} (Indonesia) to {{us10r}} (United States). §minw:id-ump,us-clerk,fr-ratio,us-pay
+!hours Office hours, 36 to 40 a week. §nl-acm,br-anpd,uk-ur
+!status Employee of a regulator or a company, or lawyer in a firm. §uk-task,fr-dau
+
+# The job
+A regulatory affairs lawyer works on the rules that authorities set for markets such as energy, telecoms, water, transport or finance. Some work for the regulator, others for a regulated company or for a law firm that advises such companies. §uk-task,uk-ofcom,uk-ur2,fr-dau
+
+**Licences and authorisations.** Companies need licences to be active in these markets. A lawyer on their side prepares the applications and advises on the rules for new products. At the regulator in Northern Ireland the legal adviser drafts the changes to licences. §uk-task,uk-ur2
+
+**Rates.** At the American energy regulator one group of lawyers advises on electric utilities, pipelines and rates. Another examines witnesses in hearings on energy cases. §us-task
+
+**Investigations.** Regulators investigate the conduct of companies on their market. Lawyers for the companies answer audits and investigations and represent them in enforcement cases or before tribunals. §uk-task,us-task
+
+**Draft rules.** At the Portuguese transport regulator lawyers write opinions and draft rules and handle complaints and penalty cases. In the Brazilian state of Paraná they also take part in public hearings, consultations and mediation. §pt-amt,br-agepar
+
+**Petitions.** The law staff of the Indian electricity regulator check petitions and list what is missing. They prepare fact sheets and legal questions, attend the hearings and help to draft the orders. §in-cerc2
+
+**Court cases.** Decisions of regulators are challenged in court. The American energy regulator has a solicitor's office that defends its orders in the federal courts of appeals. At the Dutch market authority the lawyers who lead a case also plead in court. §us-task,nl-acm2
+
+**One regulator, many sectors.** The British communications regulator covers television, radio, spectrum, telecoms, network security, post and online safety, and has competition powers as well. One of its lawyers has worked on a study of the cloud market, a court case brought by the commercial radio industry and an investigation into the quality of service of a network company. §uk-ofcom,uk-ofcom3
+
+**Teams.** Dutch case teams bring together lawyers, economists, data experts and technicians. At the British communications regulator the lawyers advise economists, technologists, spectrum engineers and enforcement teams in the same building, sometimes as the only lawyer on a project. §nl-acm2,uk-ofcom2
+
+**Neighbouring jobs.** A compliance officer checks inside the firm that the rules are kept, and the regulatory lawyer deals with the authority. A regulatory affairs specialist prepares the files for new medicines and is usually a scientist. §uk-task,compoff:uk-tasks
+
+@people
+
+# A working day
+**9.00.** At an energy regulator the lawyer reads the petition of a grid company for a new tariff and lists the documents that are missing. §in-cerc2,uk-ur2
+
+**10.30.** Meeting with two economists of the case team, who explain how the company has calculated its costs. The legal questions for the hearing are agreed. §nl-acm2,in-cerc2
+
+**12.00.** A supplier asks about a change of its licence. The lawyer explains the procedure and drafts a letter. §uk-ur2
+
+**14.00.** Hearing on the tariff. The company and the consumers present their arguments, and the lawyer notes the points that the order has to answer. §in-cerc2,br-agepar
+
+**16.00.** Drafting the order with the facts, the law and the reasons. An outside lawyer who will defend an earlier decision in court calls about the file. §in-cerc2,uk-ur2
+
+# Routes in
+All these posts begin with a law degree. Knowledge of energy, telecoms, transport or health markets comes from a specialised master's course or from work in a firm, a company or an authority. §uk-ofcom,fr-assas,fr-dau
+
+**Master's courses.** Dauphine in Paris trains lawyers for companies, regulators and law firms; practitioners give 60 \% of the teaching. The master at Assas has courses on regulation in health, transport, banking, energy and digital markets. §fr-dau,fr-assas
+
+**From law firms and companies.** The British communications regulator has about 80 lawyers who came from law firms, companies and public bodies. §uk-ofcom
+
+**Posts for beginners.** The Indian electricity regulator takes research associates with up to three years of experience on contract. At the American energy regulator law clerks assist the administrative law judges for two years and must be admitted to a bar within 14 months. §in-cerc,us-clerk
+
+**Competitions.** Brazilian agencies hire their specialists in regulation by public examination, with objective and written papers and, at the data protection agency, a training course in Brasília. §br-anpd,br-agepar
+
+@flow The usual ways in. In Brazil the examination replaces the first years of practice. §uk-ofcom,br-anpd
+a 0 0 Upper secondary
+b 1 0 Law degree
+c 2 1.2 Master's,\\ law firm or company
+d 2 -1.2 Public\\ examination
+f 3 0 Lawyer at\\ a regulator
+a>b
+b>c
+b>d
+c>f
+d>f
+
+@routes
+France | \loc{licence} and \loc{master} in public or economic law | 5 years | \loc{Parcoursup}; file for the master | scideg:fr-lic,fr-dau
+Netherlands | university bachelor and master in law | 4 years | \loc{vwo} diploma | scideg:nl-ba,quant:nl-master
+Spain | \loc{grado} in law, for the bar also a master's and a state examination | 4 years or more | \loc{Bachillerato} and entrance exam | scideg:es-ba,lawasch:es-access
+Portugal | \loc{licenciatura} and \loc{mestrado} in law | 5 to 6 years | national access contest | dev:pt-lic,pt-amt
+Brazil | law degree, then the competition of an agency | 5 years | \loc{Enem} or \loc{vestibular} | lawasch:br-dir,br-anpd,scideg:br-enem
+India | five-year law degree after class 12 | 5 years | law admission test | lawasch:in-nls
+Indonesia | \loc{sarjana} in law | 4 years | school record, national test or own test | dev:id-s1,lawasch:id-ui
+Saudi Arabia | bachelor in law or \loc{sharia} | 4 to 5 years | school marks and national tests | dev:sa-bach,scideg:sa-ksu
+United States | bachelor, then law school (JD), then the bar | 4 + 3 years | law school admission test | dev:us-bach-years,us-tele,lawasch:us-stan
+United Kingdom | law degree or another, then the solicitors' or barristers' route | 3 years + training | A levels | scideg:uk-york,uk-ur
+
+**Moving between countries.** The regulator in Northern Ireland accepts an overseas qualification only if it is fully comparable and equivalent. In the European Union much of the law is common: the Dutch authority asks for experience with recent European digital legislation. §uk-ur3,nl-acm3
+
+# How selective it is, and where to study
+**Paris.** The second master year in law and regulation of markets at Dauphine has 25 places in 2026--2027. It can also be taken in alternation with work. §fr-dau
+
+**Brazil.** The data protection agency offered 25 posts for law graduates in December 2026 and 63 places on a reserve list. Only the best 150 have their written paper marked. The regulator of Paraná offered two posts and a reserve list. Its lawyers do no court work, which belongs to the state attorneys. §br-anpd,br-agepar
+
+**India.** The electricity regulator had seven law posts on contract in 2025. A master's degree in law was preferred, and experience in regulatory forums or the power sector was desirable. §in-cerc,in-cerc4
+
+**Netherlands.** The market authority asks its senior lawyers for at least six years of experience. They work as adviser, project leader and pleader on heat, electricity, gas and consumer protection. §nl-acm
+
+**Portugal.** The transport regulator asks for a degree and a master in law, at least three years of experience and English at level B2. §pt-amt
+
+**United States.** The energy regulator requires a law degree and active membership of a bar. A lawyer can apply for grade GS-13 after two years of legal work and for GS-15 after four. §us-tele,us-pay
+
+@schools
+France | Université Paris Dauphine, law and regulation of markets | 25 places (2026) | fr-dau
+Netherlands | Market authority ACM, senior lawyers | 6 years of experience | nl-acm
+Spain | Universidad Complutense de Madrid, law | admission mark 8.154 | lawasch:es-ucm
+Portugal | Universidade de Lisboa, law | 445 places, last mark 153.0 of 200 | lawasch:pt-ul
+Brazil | Data protection agency, competition of 2026 | 25 posts for lawyers | br-anpd
+India | National Law School, Bengaluru | 310 places | lawasch:in-nls
+Indonesia | Universitas Indonesia, law | 125 of 4,127 in the university's own test (2026) | lawasch:id-ui
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Stanford Law School | 315 offers to 5,832 applicants (2026) | lawasch:us-stan
+United Kingdom | London School of Economics, law | 3,102 applications, 193 places (2025) | lawasch:uk-lse
+
+# Pay by experience
+@measure Pay before tax, without bonus, counted from the first legal post after the degree or the bar. Portugal, Brazil, India and the United States show the pay of regulators themselves; France and Spain show companies and law firms, Saudi Arabia the control staff of a bank. {{E}} are estimates.
+
+@chart Pay of a regulatory affairs lawyer at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**United States.** The energy regulator in Washington pays law clerks \usd{85447} to \usd{111087}. After four years of legal work a lawyer can be hired at GS-15, with \usd{169279} to \usd{197200}. §us-clerk,us-pay
+
+**Brazil.** The specialists of all federal agencies have the same scale, from \brl{17726.42} to \brl{29119.71} a month. The regulator of Paraná offered \brl{9500}. §br-scale,br-agepar
+
+**India.** The electricity regulator pays research associates \inr{45000} to \inr{80000} a month and senior research officers with at least eight years of experience \inr{94000} to \inr{125000}. §in-cerc
+
+**Portugal.** Staff of the transport regulator start as a rule at \eur{2343} a month; level 10 of the grid is \eur{3714}. §pt-scale
+
+**Netherlands.** Senior lawyers of the market authority are paid in scale 12, \eur{4818} to \eur{7094} a month for 36 hours. §nl-acm
+
+**France.** Company lawyers for consumer and economic law start at \eur{40000} to \eur{50000} and earn \eur{90000} to \eur{110000} after ten years. §lawapay:fr-mp-house
+
+**Spain.** Administrative and competition lawyers in medium-sized firms earn \eur{35000} to \eur{40000} in the first three years and over \eur{85000} after ten. Large firms pay \eur{45000} to \eur{65000} in the first years. §lawapay:es-lhh-mid,lawapay:es-lhh-big
+
+**United Kingdom.** The regulator for electricity, gas and water in Northern Ireland offered a legal adviser \gbp{47615} to \gbp{59518} a year. Three years of experience after qualification were desirable. §uk-ur
+
+**Saudi Arabia.** No open figure for these lawyers was found. The 1,200 people in control functions at one large bank earned \sar{256800} each on average in 2025, or \sar{21400} a month. §finapay:sa-raj,finapay:sa-raj-avg
+
+# Working conditions
+- Place: Offices and hearing rooms. The Dutch and American authorities allow part of the work from home. §nl-acm,us-tele,us-task
+- Hours: 36 a week at the Dutch authority, 37 in Northern Ireland and 40 in Brazil. In Delhi staff may be called in on Saturdays, Sundays and holidays when needed. §nl-acm,uk-ur,br-anpd,in-cerc3
+- Leave: 25 days in Northern Ireland, 30 after two years, and 15 for the law staff on contract in Delhi. §uk-ur,in-cerc2
+- Travel: Occasional journeys to London and Brussels from Northern Ireland; inspection trips in Paraná. §uk-ur2,br-agepar
+- Contacts: Economists, engineers and enforcement teams in the same building, regulated companies, and outside lawyers whom the adviser supervises. §uk-ofcom2,uk-ur2
+- Contracts: Permanent in Northern Ireland, one year at first at the Dutch authority, two years and at most four in Delhi. §uk-ur3,nl-acm4,in-cerc2
+- Public interest: At the British communications regulator the work is often of political and public interest. One matter, a study of the cloud market, lasted a year. §uk-ofcom2,uk-ofcom3
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §uk-ofcom2,uk-ofcom,uk-task
+Legal adviser | Senior\\legal adviser | Principal\\legal adviser | Legal director
+Law firm | Regulated\\company | Compliance | Public affairs
+
+**Grades at a regulator.** The British communications regulator has five grades: legal adviser, senior legal adviser, principal legal adviser, legal director and general counsel. §uk-ofcom2
+
+**Leading cases.** Senior lawyers of the Dutch market authority lead case teams and projects and plead for the authority. At the British communications regulator a lawyer can follow a matter from the decision to open an investigation to the court case, for which barristers in private practice are instructed. §nl-acm,nl-acm2,uk-ofcom2
+
+**Between regulator and industry.** Regulators hire lawyers from firms and companies, and recruiters place regulatory lawyers in firms and in-house. §uk-ofcom,uk-task
+
+**Secondments.** The British communications regulator sends lawyers to other bodies for a time; one spent six months at an authority in Washington. §uk-ofcom2
+
+# Related careers
+- > \cref{ch:compliance-officer} :: checks inside the firm that rules are kept.
+- > \cref{ch:data-protection-officer} :: applies the law on personal data.
+- > In-house counsel :: advises a company on all its legal questions.
+- > Regulatory affairs specialist (Book 5) :: prepares the approval of medicines and devices.
+- > \cref{ch:public-affairs-adviser} :: represents a company before laws are made.
+- > Judge :: decides on appeals against the authority.

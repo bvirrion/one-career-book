@@ -1,0 +1,157 @@
+!title Humanitarian aid worker
+!cap A logistician and a local colleague connect a water tank in a new settlement.
+!job Brings water, shelter, care and supplies to people hit by war, epidemics and natural disasters. §uk-tj,log-all
+!route A trade or a degree, then two years of work, then a first mission: four to seven years. §nl-work,us-sup,fr-bio
+!lic None for project and logistics posts. Nurses and doctors need their licence. A driving licence is useful. §log-all-req,fr-bio
+!pay From {{in0}} a year (India) to {{nl0}} (Netherlands) at the start; ten years on, from {{id10r}} (Indonesia) to {{nl10r}} (Netherlands). §civioff:in-ddma,msf-eur,msf-fn,ngooff:id-scale
+!hours Long days with a heavy workload during a mission; 25 days of leave a year. §us-cond,msf-leave
+!status Employee on fixed terms, often 6 to 12 months for each mission. §nl-work,fr-tgh-c,fr-pui
+
+# The job
+A humanitarian aid worker is sent to a place where a war, an epidemic or a natural disaster has cut people off from water, food, shelter or care. The worker is employed by a relief organisation and spends months on the ground, together with local colleagues. §uk-tj,nl-work
+
+**Judging the needs.** The first task after a disaster is to find out who is hit and what is missing. Teams count people, look at wells, roads and clinics, and speak with residents and officials. The result decides what is sent and to whom. §uk-tj,camp
+
+**Logistics.** Somebody has to find a house, a store, vehicles, fuel, radios and a power supply before the medical team can work. In a small project one all-round logistician does all this and also keeps the accounts and the staff files. The same person may set up a runway or a shelter. §log-all,log-tech
+
+**Supply.** A supply logistician orders goods, follows them through customs, keeps the warehouse and plans the stock months ahead with the pharmacy. Vaccines and some medicines must stay cold all the way to the clinic. §us-sup,ca-sup
+
+**Camps.** In a camp many organisations work side by side, one for water, another for food, a third for schools. The coordination officer keeps the overview of who does what, where and when, and reports the gaps. Committees of residents take part in the decisions. §camp
+
+**Protection.** Some workers listen to people who suffered violence or lost their family on the way, and refer them to doctors, lawyers or shelters. In Pacaraima, on the Brazilian border with Venezuela, a protection assistant also holds information sessions in the shelters. §br-prot
+
+**Leading a team.** Most colleagues are employed in the country itself, and the person sent from abroad often leads or trains them. Many organisations prefer to employ local staff and send others only for skills that are missing. §log-all,uk-tj-in
+
+**Safety.** Every project has rules for journeys, radio contact and evacuation. The logistics coordinator writes them, checks them each day and replaces the head of mission in matters of security. §log-co
+
+@people
+
+# A working day
+**7.00.** The logistician of a small medical project listens to the radio call of the bases. A bridge north of the town is closed, and the first car has to take the longer road. §log-co,log-all
+
+**7.30.** Short meeting with the drivers, guards and technical assistants. The logistician hands out the tasks of the day and checks that each car has a radio, water and a spare wheel. §log-all,log-tech
+
+**8.30.** The generator of the clinic stopped twice in the night. The logistician and a local mechanic change the fuel filter and note the repair in the maintenance book. §log-tech
+
+**10.30.** A lorry arrives with tents, soap and medicines. The team counts the boxes against the order, puts the vaccines in the cold room and writes down what is missing. §us-sup,ca-sup
+
+**13.00.** Meeting with other organisations at the town hall. They agree who repairs which wells and share news about the roads. §camp,log-co
+
+**15.00.** Visit to the site of a new waiting room. The day workers have finished the floor, and the logistician checks the water pipe and the price of the wood for the roof. §log-all,log-tech
+
+**17.00.** Work on the monthly report and the budget. Fuel cost more than planned, and the coordinator in the capital wants to know why. §us-sup,log-co
+
+**18.30.** The cars are back. The logistician reports this on the radio and has dinner with the team in the shared house. §log-co,msf-ben
+
+# Routes in
+Relief organisations recruit people who already know a trade. The Dutch section of a large medical organisation sends out nobody with less than two years of work, and it has no internships in its projects. §nl-work
+
+**A useful trade.** Mechanics, electricians, plumbers, builders and managers of staff, stock or finance can all become logisticians. Nurses, doctors and psychologists go on missions with their own profession. A coordinator of logistics also needs a diploma in the field. §log-all-req,log-tech,msf-fn,log-sheet
+
+**Languages.** The British section asks for advanced English and basic French, the Canadian one for a good level in both. A post in Chad and Cameroon needs French and English. Spanish and Arabic are welcome. §ca-sup,log-all-req,fr-pui
+
+**Time abroad.** The British section asks for at least three months of work, volunteering or travel in low-income countries. Applicants have to show that they can live with simple conditions and with people of other customs. §log-all-req
+
+**A special school.** Bioforce near Lyon and in Dakar trains about 2,000 people a year. Its course for programme coordinators takes 650 hours in six months and then three months on a mission. Two years of study and six months of work of any kind are enough to apply. §fr-bio,fr-bio-n
+
+**A master's degree.** Several universities teach humanitarian action. The joint master of the NOHA network takes two years, with semesters in different countries. It accepts graduates in medicine, engineering, law, economics and the social sciences. §noha
+
+**Local staff.** People from the country hit by the crisis are hired on the spot, for example as supply assistants, bookkeepers, day workers or technicians. The same list of functions is used for local and for travelling staff, so local colleagues can also reach posts of coordination. §log-all,msf-fn2
+
+@flow The usual ways in. §nl-work,fr-bio,noha
+a 0 0 Upper secondary
+b 1 1.2 Trade or technical\\ diploma
+c 1 -1.2 Degree
+d 2 1.2 Two years\\ of work
+e 2 -1.2 Master's or\\ special school
+f 3 0 First\\ mission
+a>b
+a>c
+b>d
+c>d
+c>e
+d>f
+e>f
+
+@routes
+France | technical diploma or \loc{licence}, work, special course | 3 to 5 years | public platform; file and interview | fr-bio,fr-pui,scideg:fr-lic
+Netherlands | trade or bachelor, then two years of work | 5 to 6 years | school diploma; selection by the organisation | nl-work,scideg:nl-ba
+Spain | \loc{grado}, then a joint master | 5 to 6 years | mark out of 14; file | scideg:es-ba,noha
+Portugal | \loc{licenciatura}, then two years of work | 5 years | national access contest | dev:pt-lic,log-sheet
+Brazil | degree in social science or administration | 4 years or more | national exam | br-proj,scideg:br-enem
+India | bachelor and master's in social work or disaster management | 5 years | class 12, entrance tests | civioff:in-ddma,scideg:in-12
+Indonesia | \loc{sarjana}, any useful subject | 4 years | school record, national test or own test | dev:id-s1
+Saudi Arabia | bachelor | 4 years | school marks and two national tests | dev:sa-bach,scideg:sa-ksu
+United States | trade or bachelor, then two years of work | 6 years | application with college marks | us-sup,dev:us-bach-years
+United Kingdom | trade or degree, work, three months abroad | 5 years | A-levels; experience counts | log-all-req,quant:uk-bachelor
+
+**Moving between countries.** The large medical organisation has contracting offices in 19 countries. Residents of other countries receive a contract under Swiss law, on the same pay table. The French association Première Urgence Internationale has about 200 expatriates of 45 nationalities. §msf-con,fr-pui
+
+# How selective it is, and where to study
+**Entry.** Graduates seldom go directly into this work, because of the risks and the experience needed. Competition for entry posts in British organisations is described as fierce. People with a scarce skill, such as nursing or logistics, find a place more easily. §uk-tj-in
+
+**What decides.** A coordinator of logistics needs at least 18 months in the field, one of the missions in an emergency. For a first post the interview looks at skill, languages and behaviour in a team. §log-co-req,ca-sup
+
+**Special courses.** The university in Rotterdam has more applications than places and compares every file with the others. The NOHA network offers 16 European scholarships for 2027--2029 and calls the contest for them extremely competitive. At Bioforce 83 \% of the pupils who faced the jury in 2025 obtained their certificate. §nl-eur,noha,fr-bio-rate
+
+**Costs.** The joint master costs \eur{4000} a semester, and the scholarship pays \eur{1400} a month for two years. Manchester teaches disaster management online and part-time, so that students can keep their job. §noha,uk-man
+
+@schools
+France | Bioforce, Vénissieux, coordinator of humanitarian programmes | two years of study and six months of work; file and interview | fr-bio
+Netherlands | Erasmus University Rotterdam, humanitarian action and policy | more applications than places | nl-eur
+Spain | Universidad de Deusto, Bilbao, joint master in humanitarian action | \eur{4000} a semester; bachelor in a relevant subject | noha
+Portugal | Universidade de Lisboa, political science | 44 places, last mark 159.5 of 200 | humbsch:pt-ul-ciencia-politica
+Brazil | Universidade Estadual Paulista, Franca, social work | 72 places by examination (2026) | humbsch:br-unesp
+India | AIIMS New Delhi, health professions | places by rank in a national test | stmedt:in-aiims
+Indonesia | Universitas Indonesia, international relations | 19 of 1,136 in the national test (2026) | lawbsch:id-pol
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | Harvard Kennedy School, public policy, master's | two years, with a summer in practice | lawbsch:us-hks
+United Kingdom | University of Manchester, disaster management, master's | online; second-class degree or experience | uk-man
+
+# Pay by experience
+@measure Pay before tax during a mission; housing and journeys are paid on top. Médecins Sans Frontières uses one world table in euros, pounds and dollars; the function at each point is a choice made here. India, Indonesia and Saudi Arabia show local pay. {{E}} are estimates.
+
+@chart Pay of a humanitarian aid worker at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**One table for all.** Médecins Sans Frontières has eight pay levels, each with ten yearly steps of 2 \%. The amount depends on the function and on the years of experience, not on the country of origin. Work done elsewhere counts for at most five steps. §msf-one,msf-exp
+
+**In euros.** From November 2026 a specialist begins at \eur{29250} a year and a logistics manager at \eur{33500}. A team leader with five steps has \eur{41800}. Coordinators earn \eur{50000} to \eur{60000}, and heads of programmes up to \eur{78000}. §msf-eur,msf-fn
+
+**France.** Triangle Génération Humanitaire pays a project or logistics manager \eur{1957} a month at the start and \eur{2678} after five years. A field coordinator with five years has \eur{3244}. An allowance for living costs is added on the ground. §fr-tgh,fr-tgh-c
+
+**United States and United Kingdom.** The same world table starts at \usd{32559} for a specialist and reaches \usd{66786} for a coordinator on the last step. In pounds the lowest step for specialists is below the legal minimum for full-time work, so the start is raised here. §msf-usd,msf-gbp,minw:uk-nlw
+
+**Canada.** A supply logistician sent by the Canadian section earns about 3,800 to 4,350 Canadian dollars a month. §ca-sup
+
+**Brazil.** A fund of the United Nations offered \brl{5693} a month to assistants who help migrants in Roraima, and \brl{7933} to a project assistant. §br-field,br-prot,br-proj
+
+**India.** Delhi hired project officers for disasters at \inr{25000} a month. Associations pay project coordinators \inr{40500} to \inr{60000}. §civioff:in-ddma,ngooff:in-pc,ngooff:in-cft
+
+**Indonesia, Saudi Arabia.** No published pay of relief organisations was found. The figures use the legal minimum and the fees of village experts in Indonesia, and a grade of the civil service in Saudi Arabia. §ngooff:id-scale,scipay:sa-g7
+
+# Working conditions
+- Length: First missions last 9 to 12 months. Emergencies can be shorter, and French contracts run from a few weeks to a year. §nl-work,fr-tgh-c
+- Hours: Notices warn of long hours, a heavy workload and basic living conditions. A week of leave at least every three months is recommended. §us-cond,msf-leave
+- Living: The organisation provides housing, usually a shared house, and pays the journeys, the insurance and the vaccinations. Food is paid by the worker. §msf-ben
+- Family: Partners and children seldom come along. Family postings exist mostly for coordinators in safe places, and couples are not sent to the same project. §msf-ben,nl-work
+- Danger: In 2025, 350 aid workers were killed, 322 wounded and 235 kidnapped. More than a quarter of the incidents happened on the road. §danger
+- Support: Psychologists are available before, during and after the mission. In Canada the support goes on for a year after the return. §msf-ben,fr-tgh-c,ca-sup
+- Between missions: Posts have fixed terms, and there may be gaps between them. Members of the emergency team sign for a full year. §ngooff:uk-cond,msf-leave
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §fr-bio-jobs,msf-fn
+Project logistician\\or assistant | Project or logistics\\manager | Coordinator | Head of mission
+NGO head office | International\\organisation | Civil protection | Company logistics
+
+**In the field.** After one or two missions an assistant becomes a manager with a team and a budget. With at least five years of leadership people reach the posts of programme or field coordinator and head of mission. §fr-bio-jobs
+
+**At head office.** Experienced people also take a desk at head office, from which they follow the missions of several countries. Others teach what they learned at a school such as Bioforce, whose trainers come from the field. §fr-bio-jobs,fr-bio
+
+**On call.** Some organisations keep a list of standby staff, who are called at short notice and leave for an assignment. Others ask for people who will take several missions, one after another. §uk-tj-in,us-sup,nl-work
+
+# Related careers
+- > \cref{ch:ngo-programme-officer} :: finds the money for projects and follows them, mostly from an office.
+- > \cref{ch:international-organisation-officer} :: works for the United Nations and other organisations of states.
+- > Nurse (Book 4) :: cares for patients, and can join missions after two years of work.
+- > Water engineer (Book 6) :: designs wells, pipes and treatment plants.
+- > Civil protection officer (Book 14) :: prepares a region of the home country for disasters.

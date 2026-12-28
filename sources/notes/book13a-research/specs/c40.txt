@@ -1,0 +1,90 @@
+META painter-and-fine-artist | painart | 40 | Painter and fine artist | canvas | ISCO-08 2651; SOC 2020 3411; O*NET-SOC 27-1013.00
+CAP A painter works on a large canvas; the colours are mixed on a glass plate.
+G Makes paintings, drawings and prints and shows and sells them. ## illust:us-tasks, sculpt:uk-self
+G No required diploma; most have been to an art school, some are self-taught. ## sculpt:uk-route
+G None. ## sculpt:uk-route
+G From \usd{3772} a year (Brazil) to \usd{56498} (France) at the start; after ten years from \usd{6416} (Indonesia) to \usd{83200} (the US). ## painart:br-est-0, artapay:br-cg-art, artapay:br-cbo-web, painart:fr-est-0, artapay:fr-354A, painart:id-est-10, artapay:id-kk-gd, minw:id-ump, artapay:us-lw-graph, artapay:us-lw-fine, painart:us-est-10
+G Free choice of hours, long weeks before an exhibition, often beside a second job. ## sculpt:uk-self, illust:uk-long
+G Self-employed; income from sales, commissions, grants and teaching. ## sculpt:uk-self, us-norc
+S The job
+I A painter makes pictures with oil, acrylic, water colour, ink or other materials. Fine artists also draw, print, photograph, film or build installations, often several of these. The works are shown in exhibitions and sold to private people, companies and museums. ## illust:us-tasks, sculpt:uk-self, sculpt:nl-kabk
+P Ideas and studies :: Artists collect material: sketches from life, photographs, texts and visits to places and exhibitions. Small studies test the composition and the colours before the large picture is begun. ## illust:us-tasks, sculpt:uk-tasks
+P Preparing the support :: Canvas is stretched on a wooden frame, or a panel is sanded. A ground is then laid on it, white or coloured. Its tone changes the effect of every layer that is painted over it. ## uk-ground
+P Painting :: Many painters work on several pictures at once, because layers of oil paint need days to dry. Pictures are put away, looked at again and changed. Some are painted over. ## illust:us-tasks, uk-rp
+P Commissions :: A portrait begins with a meeting, a brief and a quote. Working from life takes six to ten sittings of up to two hours, and the picture is finished in three to six months. Most painters take a deposit first and the rest on completion. ## uk-rp
+P Exhibitions :: Painters look for galleries, enter competitions and take part in open exhibitions. They choose the works, set the prices, write short texts, and pack and transport the pictures. ## sculpt:uk-tasks, sculpt:uk-route, uk-comm
+P Office :: Applications for grants and residencies, photographs of works, a website, invoices and taxes take many hours. An application for a grant contains a plan for the year, pictures of recent works, a list of exhibitions, commissions and sales, and a budget. ## sculpt:uk-tasks, nl-start
+PEOPLE
+S A working day
+P 8.30 :: The painter opens the studio, looks at yesterday's work in daylight and notes what is to be changed. ## illust:us-task2
+P 9.00 :: Three hours of painting follow, first on the background of a large landscape and then on a small still life that has dried. ## illust:us-tasks
+P 12.30 :: New canvases are stretched and get their first ground. ## uk-ground
+P 14.00 :: A sitter comes for the fourth sitting of a portrait and stays an hour and a half. ## uk-rp
+P 16.00 :: The painter photographs two finished pictures and sends the files, sizes and prices to a gallery. ## uk-comm, sculpt:uk-tasks
+P 17.00 :: Brushes are cleaned and the solvent is closed in its tin. ## us-safe
+P Other days :: On Mondays and Thursdays the painter teaches drawing at an adult school. Before an exhibition the days end late, and pictures are framed, packed and hung. ## sculpt:uk-self, us-norc, illust:uk-long
+S Routes in
+I No certificate is needed to paint and sell pictures. Most professional artists have studied at an art school, where they get a studio, teachers, fellow students and first contacts. ## sculpt:uk-route, sculpt:nl-kabk
+P Preparation :: Applicants to art schools build a portfolio of drawings, paintings and sketchbooks over a year or more. British students usually take a foundation diploma first. In France many spend a year in a preparatory class. ## sculpt:uk-route, sculpt:fr-bap
+P Art degree :: A bachelor's takes three to five years. Students work in shared studios, discuss their pictures with teachers and each other, and take courses in techniques and art history. At the Royal Academy of Art in The Hague they choose a direction such as painting after the first year. ## sculpt:nl-kabk, artasch:in-colart
+P Further study :: A master's degree gives two more years with a studio and helps those who want to teach. The Royal Academy Schools in London offer a programme of three years without fees. ## uk-ras, illust:uk-route
+P Public support for beginners :: India's national academy of art pays scholars \inr{20000} a month for a year. They must work in one of its regional studios and hand in photographs of at least two works every month. ## in-lka
+P Self-taught :: Evening classes, private teachers and online courses are another way. Exhibitions and competitions then replace the diploma. The Dutch grant for beginners counts the years from the first public presentation when an artist has no degree. ## sculpt:uk-route, illust:uk-courses, nl-start
+P First years :: Graduates share a studio, work as assistants of known artists, and exhibit in small rooms run by artists. In the Netherlands an artist with one to four years of practice can ask for a grant of \eur{24900} for a year. After four years of practice they can apply for a larger one. ## sculpt:uk-path, nl-start
+ROUTE Upper/ secondary;Art school;Own practice,/ evening classes;Shared studio,/ first shows;Second job:/ teaching, studio;Gallery,/ grants;Regular/ exhibitions :: ab ac bd ce de- ed- df ef fg :: Common ways to a professional practice. The dashed arrows are optional steps. ## sculpt:uk-path, sculpt:uk-route
+TR
+France | \loc{DNA}, then \loc{DNSEP} or \loc{DNSAP} | 3 + 2 years | competition with portfolio ## sculpt:fr-bap, gallman:fr-p1
+Netherlands | \loc{hbo-bachelor} fine arts | 4 years | \loc{havo}; portfolio ## sculpt:nl-kabk, scideg:nl-ba
+Spain | \loc{grado en Bellas Artes} | 4 years | \loc{Bachillerato}; university entrance marks ## artasch:es-ucm-dis, scideg:es-ba
+Portugal | \loc{licenciatura em Pintura} | 3 years | \loc{12.º ano}; national examinations ## pt-pin, sculpt:pt-esc, artbsch:pt-lic
+Brazil | degree in visual arts | 4 years | \loc{Enem} or \loc{vestibular} ## artasch:br-usp, scideg:br-enem, artasch:br-len
+India | bachelor of fine arts, painting | 4 years | national test and practical test ## artasch:in-colart, artasch:in-bfa
+Indonesia | \loc{sarjana seni}, pure art | 4 years | national or own test ## sculpt:id-isi, dev:id-s1
+Saudi Arabia | bachelor in visual arts | 4 years | secondary certificate; common first year ## artasch:sa-ksu-va, dev:sa-bach
+United States | bachelor, then master of fine arts | 4 + 2 years | high school; portfolio ## artasch:us-rit-3d, scideg:us-wisc
+United Kingdom | bachelor's in fine art | 3 years | foundation year or A levels; portfolio ## sculpt:uk-route, scideg:uk-york
+S How selective it is, and where to study
+I Art schools choose by portfolio, practical tests and interview. The Beaux-Arts de Paris admitted 80 people in 2025 from 1,761 applications for the first year. British schools also ask for a portfolio. ## sculpt:fr-bap
+P Portugal and India :: The degree in painting in Lisbon has 50 places. The last person admitted had 165.8 points out of 200. In Delhi the College of Art calls ten candidates for each place to a practical test, which counts for half of the result. The national test CUET counts for the other half. ## pt-pin, sculpt:pt-esc2, artasch:in-colart
+P After the diploma :: Grants are chosen in the same way, by a jury that looks at pictures. India's national academy of art gives at most 75 scholarships a year to artists of 21 to 35. The Studio Museum in Harlem, New York, takes three artists a year. The Dutch fund ranks the approved plans, and some receive nothing because the money is limited. ## in-lka, us-studio, nl-start
+TS
+France | Beaux-Arts de Paris | 80 admitted of 1,761 applicants (2025) ## sculpt:fr-bap
+Netherlands | Royal Academy of Art, The Hague | portfolio; full-time or part-time ## sculpt:nl-kabk
+Spain | Universidad Complutense, Madrid, fine arts | 9.275 of 14 (2026/27) ## artasch:es-ucm-dis
+Portugal | Universidade de Lisboa, painting | 50 places; 165.8 of 200 ## pt-pin
+Brazil | Universidade de São Paulo, visual arts | 30 places (2026) ## artasch:br-usp
+India | College of Art, Delhi | national test and practical test ## artasch:in-colart
+Indonesia | Institut Seni Indonesia, Yogyakarta | painting, printmaking and sculpture ## sculpt:id-isi
+Saudi Arabia | King Saud University, Riyadh, visual arts | after a common first year ## artasch:sa-ksu-va
+United States | Rochester Institute of Technology | portfolio of original work ## artasch:us-rit-3d
+United Kingdom | Royal Academy Schools, London | postgraduate; three years, no fees ## uk-ras
+S Pay by experience
+M Pay before tax for a year. Few painters live from the sale of their pictures alone; the surveys below show it. The table stands for paid work and grants. The Netherlands and the first two figures of the United States are grants that artists receive for a year of work in the studio. India is the post of artist in the postal service, whose stamps division employs two. The Spanish agreement names the painter of artistic ceramics. France is the only band published for the small official group with the painter. Portugal is a pottery workshop, Brazil visual artists of all kinds, the United Kingdom graphic designers, and Indonesia and Saudi Arabia are graphic designers' pay times the American ratio of the two jobs. #E cells marked \textsf{E} are estimates.
+P France :: The 25,090 self-employed painters had an average artistic income of \eur{6200} in 2023. Half had \eur{100} or less, and 47~\% had none in that year. Two thirds of all artists and authors had at least one other earned income. ## artapay:fr-aa-peint, artapay:fr-aa-two
+P United Kingdom :: The median income from art was \gbp{12500} in a survey of 1,200 visual artists, 40~\% less than in 2010. ## sculpt:uk-gla
+P United States :: 54~\% of the artists in a national survey earned something from sales in the past year, 21~\% taught art for income and 20~\% had a grant or award. The median pay of their main job was \usd{15000}. ## us-norc
+P Netherlands :: Artists who had once applied for a starting grant and were self-employed in the arts had just over \eur{20000} in 2023. Those with a job outside the arts had twice as much. ## sculpt:nl-hth
+P Day rates :: The artists' union in England recommends \gbp{248} a day for new graduates and \gbp{296.80} after three years, for workshops, commissions and exhibition fees. Material and travel are paid on top. ## sculpt:uk-aue
+P Prices :: Galleries often add a third of the artist's price, or as much as the price again. The Royal Society of Portrait Painters names \gbp{1500} as the lowest price for a drawn portrait by a member. ## uk-comm, uk-rp2
+S Working conditions
+B Studio :: Studios are found in converted warehouses, lofts and office buildings, often shared by several artists. Some painters work at home or outdoors. ## sculpt:uk-self
+B Solvents and pigments :: Turpentine and thinners give off harmful vapours, and some pigments contain cadmium or lead. Closed tins, an exhaust fan and gloves protect the painter, and nobody should eat while painting. ## us-safe, us-safe2
+B Hours :: No hours are fixed. The residency at the Studio Museum in Harlem asks for at least twenty hours a week in the studio, which leaves room for another job. ## us-studio
+B Alone :: Private views, talks and networks of artists bring contact with curators, buyers and other painters. ## sculpt:uk-self, sculpt:uk-path
+B Second job :: The majority finance their art with another job, above all in the first years. ## sculpt:uk-self
+B Unstable income :: Women among the British artists earned 40~\% less than men, and artists with a disability had a median of \gbp{3750}. Over 80~\% of the British artists call their earnings unstable. ## sculpt:uk-gla
+S Where it leads
+MAP Group/ exhibitions;Own first/ exhibition;Gallery and/ collectors;Museum/ exhibitions :: Art teacher;Illustrator;Art/ conservator;Gallery/ manager :: Common moves. The dashed boxes are neighbouring fields. ## sculpt:uk-path, illust:uk-next
+P Own practice :: After five to ten years some artists have a gallery, regular exhibitions and buyers who return. The Mondriaan Fund in the Netherlands gives artists with four years of practice \eur{50000}, spread over two to four years. ## sculpt:uk-path, nl-basic
+P Residencies :: Museums, towns and foundations invite artists for some months with a studio and a payment. The Academy of Spain in Rome pays \eur{1400} a month and part of the cost of the works. ## es-roma, sculpt:uk-path
+P Commissions for buildings :: French public builders must spend a small part of the cost of a new school, police station or court on a work of art. Painters compete for these orders with sculptors and other artists, and paint walls or design glass and floors. ## sculpt:fr-1pc
+P Teaching :: Schools, art centres and universities employ artists as teachers, mostly part-time. A master's degree is an advantage. ## us-norc, sculpt:uk-self, illust:uk-route
+P Salaried posts :: They are rare. India's Department of Posts employs two artists with a diploma or degree in commercial, fine or applied art. ## in-post
+REL Illustrator | illustrator | draws pictures for books, magazines and advertising.
+REL Sculptor | sculptor | works in clay, stone, wood and metal.
+REL Art conservator | art-conservator | repairs and preserves paintings and other works.
+REL Gallery manager | gallery-manager | runs the rooms where works are shown and sold.
+REL Art dealer | art-dealer | buys and sells works of art.
+REL Photographer | | makes pictures with a camera.
+BIG5 painters and fine artists | 88 46 42 48 58 | 100 14 105 14 | new ideas, sense of colour, patience alone in the studio, irregular income
+IMG A bright shared studio with tall windows in a former warehouse: a painter, a woman in her sixties of South Asian appearance with grey hair tied back, round glasses and a paint-stained dark blue work coat, puts broad strokes of ochre and green on a large canvas that shows only loose abstract fields of colour; a glass plate with mixed paint, jars of brushes and blank stretched canvases against the wall. No text, no recognisable artwork, no brand, no real person.

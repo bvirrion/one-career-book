@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1950,1970,month,12,2026,A,base,journa:fr-phr,"Minimum of the regional weekly papers, by level of the writer.",
+fr,2-3,2000,2000,month,12,2026,A,base,journa:fr-phr,,
+fr,5,2160,2160,month,12,2026,E,base,journa:fr-est-5 journa:fr-phr,,"third level of the writer, reached in about five years by our choice"
+fr,10,2260,2260,month,12,2026,E,base,journa:fr-est-10 journa:fr-phr,,"fourth and highest level of the writer, by our choice"
+nl,0,2948.75,2948.75,month,12,2026,A,base,journa:nl-class journa:nl-pay,"Agreement for daily newspapers: beginner, then regional reporter with one standard step a year.",
+nl,2-3,3489.48,3489.48,month,12,2026,A,base,journa:nl-class journa:nl-pay,,
+nl,5,3884.22,3884.22,month,12,2026,A,base,journa:nl-class journa:nl-pay5,,
+nl,10,4542.12,4542.12,month,12,2026,A,base,journa:nl-class journa:nl-pay5,,
+es,0,20455.13,20455.13,year,,2025,A,base,journa:es-pay journa:es-class,"Agreement for the daily press, minimum of 2025: writer C, B and A.",
+es,2-3,21117.73,21117.73,year,,2025,A,base,journa:es-payb journa:es-class,,
+es,5,23464.14,23464.14,year,,2025,A,base,journa:es-pay journa:es-class,,
+es,10,23464.14,23464.14,year,,2025,A,base,journa:es-pay journa:es-class,,
+pt,0,920,920,month,14,2026,A,base,journa:pt-min journa:pt-cct,"Agreement for the press, by years in the profession; at first the national minimum wage is higher.",
+pt,2-3,920,920,month,14,2026,A,base,journa:pt-min journa:pt-cct,,
+pt,5,948,948,month,14,2026,A,base,journa:pt-cct,,
+pt,10,1095,1095,month,14,2026,A,base,journa:pt-cct,,
+br,0,2290,2290,month,13,2026,E,base,journa:br-est-0 journa:br-num,"Wages at hiring of journalists in formal contracts, read as steps of experience.",lowest tenth of the wages at hiring
+br,2-3,2909,2909,month,13,2026,E,base,journa:br-est-2-3 journa:br-num,,lower quarter of the wages at hiring
+br,5,3800,3800,month,13,2026,E,base,journa:br-est-5 journa:br-num,,median of the wages at hiring
+br,10,6422,6422,month,13,2026,E,base,journa:br-est-10 journa:br-num,,upper quarter of the wages at hiring
+in,0,24000,24000,month,12,2025,E,base,journa:in-est-0 artbpay:in-copy,"Contracts of the public broadcaster: copy editor, correspondent, senior correspondent.","seven tenths of the pay of a copy editor with three years, rounded down"
+in,2-3,35000,35000,month,12,2025,G,base,artbpay:in-copy,,
+in,5,60000,80000,month,12,2026,G,base,journa:in-corr,,
+in,10,80000,120000,month,12,2026,G,base,journa:in-sen,,
+id,0,4000000,5500000,month,12,2026,E,base,journa:id-est-0 bizapay:id-kk-cw,No pay found that names the job; pay guide of an HR software firm for content writers.,the range of a content writer with up to two years
+id,2-3,6500000,6500000,month,12,2026,E,base,journa:id-est-2-3 bizapay:id-kk-cw,,lowest pay of a content writer with three to five years
+id,5,8250000,8250000,month,12,2026,E,base,journa:id-est-5 bizapay:id-kk-cw,,middle of the range with three to five years
+id,10,11000000,11000000,month,12,2026,E,base,journa:id-est-10 bizapay:id-kk-cw,,lowest pay of a content writer with more than five years
+sa,0,8010,8010,month,12,2026,E,base,journa:sa-est-0 scipay:sa-g8,"No published pay found; general civil-service scale, grade 8.","grade 8, first step"
+sa,2-3,8840,9255,month,12,2026,E,base,journa:sa-est-2-3 scipay:sa-g8,,"grade 8, third and fourth step"
+sa,5,10085,10085,month,12,2026,E,base,journa:sa-est-5 scipay:sa-g8,,"grade 8, sixth step"
+sa,10,12160,12160,month,12,2026,E,base,journa:sa-est-10 scipay:sa-g8,,"grade 8, eleventh step"
+us,0,36240,36240,year,,2025,E,base,journa:us-est-0 journa:us-pay,National wages of reporters and journalists.,lowest tenth
+us,2-3,45370,45370,year,,2025,E,base,journa:us-est-2-3 journa:us-pay,,lowest quarter
+us,5,62200,62200,year,,2025,E,base,journa:us-est-5 journa:us-pay,,median
+us,10,98450,98450,year,,2025,E,base,journa:us-est-10 journa:us-pay,,highest quarter
+uk,0,27000,27000,year,,2026,E,base,journa:uk-est-0 broajou:uk-pay,"Careers site: up to five years, then over ten years.",starting pay of a broadcast journalist on the careers service
+uk,2-3,29500,29500,year,,2026,E,base,journa:uk-est-2-3 journa:uk-pay broajou:uk-pay,,halfway between the starting pay and the pay with up to five years
+uk,5,32000,35000,year,,2026,G,base,journa:uk-pay,,
+uk,10,40000,40000,year,,2026,G,base,journa:uk-pay,,

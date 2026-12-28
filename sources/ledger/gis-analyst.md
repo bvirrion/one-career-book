@@ -27,13 +27,14 @@ Not read or not used: choisirleservicepublic.gouv.fr (every offer opened gave an
 | ID-UGM-DT2526 | Universitas Gadjah Mada, admissions, ``Daya Tampung Program Studi'' (sarjana) | https://admissions.ugm.ac.id/v26/pendaftaran-mahasiswa-baru-wni/sarjana-sarjana-terapan/daya-tampung/ |
 | PT-EXAMES | Exames Nacionais, Engenharia Geoespacial, Universidade de Lisboa, places and marks | https://www.examesnacionais.com.pt/cursos-superiores/engenharia_geoespacial-universidade_de_lisboa_-_faculdade_de_ciencias/ |
 | ES-UPM-CORTE26 | Universidad Politécnica de Madrid, cut-off marks 2026--2027 | https://admision.upm.es/gsfs/SFS34945 |
-| BR-UNESP-MAN2026 | Universidade Estadual Paulista (Unesp), ``Vestibular Unesp 2026: Manual do Candidato'' | https://vestibular.unesp.br/Home/manualdocandidato/vestibular-unesp-2026----manual-do-candidato.pdf |
 | FR-JUR-106 | Juristique, Salaires 2026: ingénieurs d'études du CNRS (state index scale, corps 00106) | https://www.juristique.org/salaires-fonction-publique-etat/salaires-00106 |
 | NL-MAG-TWENTE | Omgevingsdienst Twente, vacancy, soil adviser (Magnet.me) | https://magnet.me/nl-NL/vacature/1056365/adviseur-c-bodem |
 | ES-ING-24 | BOE-A-2024-5873, pay tables 2024 of the same agreement | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | DGAEP-SRAP | Direção-Geral da Administração e do Emprego Público, SRAP 2026, tabelas remuneratórias (10 April 2026) | https://www.dgaep.gov.pt/upload/catalogo/SRAP_2026.pdf |
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024, lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024 | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
 | SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
+| BR-ESTR-UNESP26 | Estratégia Vestibulares, applicants and applicants a place of the first round of Unesp 2026, by course and campus (figures of Vunesp) | https://vestibulares.estrategia.com/portal/noticias/relacao-candidato-vaga-unesp-2026-concorrencia-da-1a-fase-do-vestibular/ |
+| BR-UNESP-GUIA20 | Universidade Estadual Paulista (Unesp), Guia de Profissões, tables of courses (campus, places, minimum length), 2020 | https://www.ia.unesp.br/Home/ensino/graduacao/guia_de_profissoes_encarte_unesp_set-2020.pdf |
 
 ## Rows
 
@@ -66,7 +67,7 @@ Not read or not used: choisirleservicepublic.gouv.fr (every offer opened gave an
 | gisa:id-ugm | Indonesia, Universitas Gadjah Mada: 70 places in the applied bachelor in geographic information systems, 100 in cartography and remote sensing, 115 in geodetic engineering | 70; 100; 115 | places | ID-UGM-DT2526 | 2026-12-22 |
 | gisa:pt-geo | Portugal, Universidade de Lisboa, Engenharia Geoespacial: 20 places for 2026--2027; mark of the last student placed 114.8 out of 200 | 20; 114.8 | places; marks | PT-EXAMES | 2026-12-22 |
 | gisa:es-upm | Spain, Universidad Politécnica de Madrid, cut-off marks 2026--2027 (out of 14): Ingeniería Geomática 7.280; with information technology 7.624 | 7.280; 7.624 | marks | ES-UPM-CORTE26 | 2026-12-22 |
-| gisa:br-unesp | Brazil, Unesp 2026: Geografia between 23 and 31 places a course, on three campuses; Engenharia Cartográfica e de Agrimensura 26 | 23-31; 26 | places | BR-UNESP-MAN2026 | 2026-12-22 |
+| gisa:br-unesp | Brazil, Unesp: applicants a place in 2026: geography 0.6 to 2.9 by campus and time of day (Rio Claro, Presidente Prudente, Ourinhos); cartographic engineering, Presidente Prudente, 32 applicants, 1.2 a place | 0.6-2.9; 32; 1.2 | applicants a place; applicants; applicants a place | BR-ESTR-UNESP26; BR-UNESP-GUIA20 | 2026-12-27 |
 | gisa:fr-est-5 | Estimate, France 5 years: lowest pay of the offer (gisa:fr-gres), no rise assumed | 2367.02 | EUR a month | FR-GRESI; FR-JUR-106 | 2026-12-22 |
 | gisa:fr-est-10 | Estimate, France 10 years: study engineer of a public body after ten years (scipay:fr-ie) | 2648.46 | EUR a month | FR-GRESI; FR-JUR-106 | 2026-12-22 |
 | gisa:nl-est-0 | Estimate, Netherlands 0 years: scale 10 of the councils, as printed for the environment service of Twente (soils:nl-twente), equal yearly steps, assumed | 3824 | EUR a month | NL-MAG-TWENTE | 2026-12-22 |

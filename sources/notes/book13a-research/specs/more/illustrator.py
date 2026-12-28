@@ -1,0 +1,9 @@
+[('us-task2','United States, tasks: talks with clients, editors, writers and art directors about nature and content of the work; preliminary or finished work submitted for approval and changed as necessary; reference photographs; character sketches; drawings of buildings, products and models; work with writers who supply stories and captions; project budgets with time and material; portfolio; advertising by brochures, mailings or web sites','text','text','US-ONET'),
+('us-self','United States, share of fine artists and illustrators who have a lot of freedom to set their tasks and priorities; share who say that their decisions have no results for co-workers or a company','81; 43','%','US-ONET'),
+('uk-money','United Kingdom: income depends on the number of orders and the fee agreed for each; fees are negotiated and depend on the client and on the use of the picture','text','text','UK-PROSP'),
+('uk-soft','United Kingdom: drawing and painting by hand next to programs that scan pictures and change size and colour; courses in the programs may bring more work; knowledge of digital media is useful','text','text','UK-PROSP'),
+('uk-gal','United Kingdom: illustrators look for galleries where they can exhibit, and approach possible clients without being asked','text','text','UK-PROSP'),
+('uk-assoc','United Kingdom: the association of illustrators offers members courses in business, events and a mentoring scheme, and sells directories of publishers and other clients','text','text','UK-PROSP'),
+('uk-stock','United Kingdom: some illustrators sell work through picture libraries, which take a substantial commission','text','text','UK-PROSP'),
+('uk-corp','United Kingdom: corporate communication is a competitive market in which some firms use their own staff to keep costs low','text','text','UK-PROSP'),
+]

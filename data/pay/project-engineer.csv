@@ -11,26 +11,26 @@ es,0,20259.0,20259.0,year,,2022,E,base,engcy:es-est-0 engcy:es-sub engcy:es-age1
 es,2-3,32876.0,32876.0,year,,2022,E,base,engcy:es-est-2-3 engcy:es-sub engcy:es-age2 engcy:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
 es,5,32876.0,32876.0,year,,2022,E,base,engcy:es-est-5 engcy:es-sub engcy:es-age2 engcy:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
 es,10,32876.0,32876.0,year,,2022,E,base,engcy:es-est-10 engcy:es-sub engcy:es-age2 engcy:es-age0,,"INE 24 mean times 2 age mean / overall mean, starting age 23"
-pt,0,15722.0,24318.0,year,,2026,E,base,engcy:pt-est-0 engcy:pt-entry elec:pt-14,,"industrial and production engineers, entry x 14"
-pt,2-3,17157.0,27580.0,year,,2026,E,base,engcy:pt-est-2-3 engcy:pt-entry engcy:pt-five elec:pt-14,,"industrial and production engineers, (entry + five-year) / 2 x 14"
-pt,5,18592.0,30842.0,year,,2026,E,base,engcy:pt-est-5 engcy:pt-five elec:pt-14,,"industrial and production engineers, five-year x 14"
-pt,10,25004.0,41479.0,year,,2026,E,base,engcy:pt-est-10 engcy:pt-five elec:pt-14 engcy:growth,,"industrial and production engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14"
-br,0,93449.0,93449.0,year,,2026,E,base,engcy:br-est-0 engcy:br-mean elec:br-13 engcy:us-lo engcy:us-med engcy:us-hi engcy:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-br,2-3,111085.0,111085.0,year,,2026,E,base,engcy:br-est-2-3 engcy:br-mean elec:br-13 engcy:us-lo engcy:us-med engcy:us-hi engcy:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-br,5,128720.0,128720.0,year,,2026,E,base,engcy:br-est-5 engcy:br-mean elec:br-13 engcy:us-lo engcy:us-med engcy:us-hi engcy:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-br,10,164796.0,164796.0,year,,2026,E,base,engcy:br-est-10 engcy:br-mean elec:br-13 engcy:us-lo engcy:us-med engcy:us-hi engcy:br-pivot,,"Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median"
-in,0,378540.0,1175880.0,year,,2026,E,base,engcy:in-est-0 engcy:in-entry engcy:in-model,,"industrial and production engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax"
-in,2-3,532866.0,1571904.0,year,,2026,E,base,engcy:in-est-2-3 engcy:in-entry engcy:in-five engcy:in-model,,"industrial and production engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax"
-in,5,687192.0,1967928.0,year,,2026,E,base,engcy:in-est-5 engcy:in-five engcy:in-model,,"industrial and production engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax"
-in,10,924189.0,2646622.0,year,,2026,E,base,engcy:in-est-10 engcy:in-five engcy:in-model engcy:growth,,"industrial and production engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax"
-id,0,59716590.0,158311497.0,year,,2026,E,base,engcy:id-est-0 engcy:id-entry elec:id-jht elec:id-jp,,"industrial and production engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-id,2-3,69173610.0,214665390.0,year,,2026,E,base,engcy:id-est-2-3 engcy:id-entry engcy:id-five elec:id-jht elec:id-jp,,"industrial and production engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-id,5,78630631.0,271019282.0,year,,2026,E,base,engcy:id-est-5 engcy:id-five elec:id-jht elec:id-jp,,"industrial and production engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-id,10,105748555.0,364487697.0,year,,2026,E,base,engcy:id-est-10 engcy:id-five elec:id-jht elec:id-jp engcy:growth,,"industrial and production engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy"
-sa,0,99924.0,99924.0,year,,2026,R,base,engcy:sa-pay-0 engcy:sa-band0,,
-sa,2-3,90420.0,90420.0,year,,2026,R,base,engcy:sa-pay-2-3 engcy:sa-band1,,
-sa,5,103248.0,103248.0,year,,2026,R,base,engcy:sa-pay-5 engcy:sa-band2,,
-sa,10,130896.0,130896.0,year,,2026,R,base,engcy:sa-pay-10 engcy:sa-band3,,
+pt,0,1373,1557,month,14,2026,E,base,engcy:pt-est-0 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+pt,2-3,1455,1739,month,14,2026,E,base,engcy:pt-est-2-3 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+pt,5,1560,1891,month,14,2026,E,base,engcy:pt-est-5 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+pt,10,1764,2261,month,14,2026,E,base,engcy:pt-est-10 engpay:pt elec:pt-14,,"least pay of engineers in two industrial agreements, grades placed by years"
+br,0,7083,9062,month,13,2026,G,base,brpay:engenheiro-de-projetos elec:br-13,"Job board's figures from the register of employment for the \loc{engenheiro de projetos}: junior, pleno, senior.",
+br,2-3,9062,13021,month,13,2026,G,base,brpay:engenheiro-de-projetos elec:br-13,,
+br,5,9062,13021,month,13,2026,G,base,brpay:engenheiro-de-projetos elec:br-13,,
+br,10,13021,15000,month,13,2026,G,base,brpay:engenheiro-de-projetos elec:br-13,,
+in,0,763680,763680,year,,2026,E,base,engcy:in-est-0 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+in,2-3,983240,1012740,year,,2026,E,base,engcy:in-est-2-3 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+in,5,1074410,1074410,year,,2026,E,base,engcy:in-est-5 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+in,10,1245540,1245540,year,,2026,E,base,engcy:in-est-10 engpay:in indpay:in-ida,,"scale of an engineer in a state company with dearness allowance, 3 per cent more a year, no promotion"
+id,0,6540000,6540000,month,12,2026,E,base,engcy:id-est-0 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+id,2-3,7080000,7620000,month,12,2026,E,base,engcy:id-est-2-3 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+id,5,8700000,8700000,month,12,2026,E,base,engcy:id-est-5 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+id,10,11430000,11430000,month,12,2026,E,base,engcy:id-est-10 engpay:id engpay:id-pu engpay:id-share,,least basic wage of a construction expert in Jakarta by years of experience
+sa,0,8650,8650,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,"State pay scale of engineering jobs in force since 31 December 2024, category engineer, one step a year; basic pay.",
+sa,2-3,9450,9850,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,,
+sa,5,10750,10750,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,,
+sa,10,13150,13150,month,12,2025,S,base,engpay:sa-eng engpay:sa-eng-rule,,
 us,0,74370.0,74370.0,year,,2025,E,base,engcy:us-est-0 engcy:us-lo engcy:us-med engcy:us-hi,,"US distribution proxy, P10"
 us,2-3,88405.0,88405.0,year,,2025,E,base,engcy:us-est-2-3 engcy:us-lo engcy:us-med engcy:us-hi,,"US distribution proxy, (P10 + median) / 2"
 us,5,102440.0,102440.0,year,,2025,E,base,engcy:us-est-5 engcy:us-lo engcy:us-med engcy:us-hi,,"US distribution proxy, median"

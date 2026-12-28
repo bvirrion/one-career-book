@@ -1,0 +1,69 @@
+# Ledger --- personal banker (prefix `persban`), Book 9 half A, written 2026-12-23
+
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| FG-IN-HDFC | HDFC Bank, Business Responsibility and Sustainability Report 2025-26, median remuneration by level (shared key) | https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/about-us/stakeholders-information/disclosures/other-stock-exchange-disclosure/2026/july/BRSR-2025-26.pdf |
+| FP-ES-TAB | CCOO Servicios, Tablas salariales Banca 2024--2026 (April 2026) (shared key) | https://ccoo-servicios.es/archivos/260424_tablas_salariales_Banca_2024-2026.pdf |
+| FP-PT-2025 | Governo Regional da Madeira, text of the Acordo coletivo entre várias instituições de crédito e o Mais Sindicato e outros, alteração salarial (30 January 2026) (shared key) | https://www.madeira.gov.pt//Portals/22/Documentos/AssuntosLaborais/comercio%20bancario%20III.pdf |
+| ONS-ASHE-T14 | ONS, Annual Survey of Hours and Earnings 2025, Table 14 (approved data, study-uk-ashe) (shared key) | https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14 |
+| PB-FR-GUIDE | Observatoire des métiers de la banque, Guide des métiers-repères (February 2016), Chargé de clientèle particuliers | https://www.observatoire-metiers-banque.fr/wp-content/uploads/2022/11/1624433234000.pdf |
+| PB-FR-MET | Observatoire des métiers de la banque, Métiers du client particulier | https://www.observatoire-metiers-banque.fr/nos-metiers/metiers/metiers-du-client-particulier/ |
+| PB-FR-RNCP | France compétences, RNCP38381, BTS Banque | https://www.francecompetences.fr/recherche/rncp/38381 |
+| PB-US-ONET | O*NET OnLine, 43-4141.00 New Accounts Clerks (personal banker among the job titles; updated 2026) | https://www.onetonline.org/link/details/43-4141.00 |
+| PB-US-MNM | My Next Move (US Department of Labor sponsored), New Accounts Clerks, salary panel | https://www.mynextmove.org/profile/summary/43-4141.00 |
+| PB-UK-NCS | National Careers Service, financial services customer adviser | https://nationalcareers.service.gov.uk/job-profiles/financial-services-customer-adviser |
+| FP-BR-CCT | Febraban, Convenções Coletivas dos Bancários 2024--2026 (shared key) | https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Conven%C3%A7%C3%B5es%20Coletivas%20dos%20Banc%C3%A1rios%202024-2026%20-%20FEBRABAN.pdf |
+| FP-NL-CAO | CAO Banken 2025--2026 (shared key) | https://www.fnv.nl/getmedia/560414b5-516d-4124-aed3-b4c96341e6cb/866-banken-cao-01-01-2025-tm-31-12-2026-v16042025.pdf?ext=.pdf |
+| FF-OMB-PART | Observatoire des métiers de la banque, employment figures 2025, métiers du client particulier (shared key) | https://www.observatoire-metiers-banque.fr/wp-content/uploads/dataviz/omb-JOBS-2025-2.pdf |
+| FN-HB-PART | Banken.nl, vacancy 47285, Handelsbanken, Accountmanager Particulier, Zwolle (shared key) | https://www.banken.nl/vacatures/47285/handelsbanken/accountmanager-particulier-zwolle |
+| BR-CONTAS | Numerando, salaries from CAGED, account managers (shared key) | https://numerando.com.br/salarios/gerente-de-contas-pessoa-fisica-e-juridica |
+| FG-ID-BANK | KantorKu HRIS, Gaji Karyawan Bank (12 March 2026) (shared key) | https://kantorku.id/blog/gaji-karyawan-bank/ |
+| FP-ES-BOE | BOE, XXV Convenio colectivo del sector de la banca 2024--2026 (BOE-A-2025-47) | https://www.boe.es/buscar/doc.php?id=BOE-A-2025-47 |
+| PB-FR-PCS | INSEE (France), nomenclature PCS 2003, profession 467a, staff in charge of bank customers: list of job titles | https://www.insee.fr/fr/metadonnees/pcs2003/professionRegroupee/467a |
+| VG-PERSBAN | VAGAS.com.br (Brazil), Mapa VAGAS de Carreiras, gerente pessoa física | https://www.vagas.com.br/mapa-de-carreiras/cargos/gerente-pessoa-fisica |
+| FM-US-ONW | O*NET OnLine, national wages by occupation, 2025 data (shared key) | https://www.onetonline.org/link/localwages/13-2051.00 |
+
+## Rows
+
+| id | claim | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| persban:fr-tasks | France, adviser for private customers: finds out needs and proposes financing; promotes and sells bank and insurance products; advises on investments and passes on where needed; manages and develops a portfolio; follows changes in the customer's life; spots financial risks (tax fraud, money laundering); negotiates conditions and sets up guarantees; examines loan requests and their risk; looks for new customers; does some back-office work; follows rules; updates the customer files | text | text | PB-FR-GUIDE | 2026-12-23 |
+| persban:fr-where | France: works in a branch, under the head of the private market, who may be the branch manager in a small one; job titles in the group: adviser for private customers, insurance adviser, development officer, telephone adviser | text | text | PB-FR-GUIDE | 2026-12-23 |
+| persban:fr-train | France, usual training: one to three years after the baccalauréat: BTS Banque, BTS or DUT in sales, professional bachelor (licence professionnelle) Assurance, Banque, Finance | 1--3 | years | PB-FR-GUIDE | 2026-12-23 |
+| persban:fr-skills | France, skills listed: local economy, bank law and tax, basics of wealth management, home loans, risk analysis, sales and negotiation; listening, convincing, method, teaching; handling conflicts and emergencies; digital tools and the risks of online reputation | text | text | PB-FR-GUIDE | 2026-12-23 |
+| persban:fr-up | France, moves: adviser for professional customers, wealth adviser, head of a commercial unit | text | text | PB-FR-GUIDE | 2026-12-23 |
+| persban:fr-split | France: the guide of 2016 saw two ways for the job, a specialist with expert knowledge or a super-generalist | 2 | ways | PB-FR-GUIDE | 2026-12-23 |
+| persban:fr-now | France, the site's present sheet adds as training a university bachelor of technology (BUT) in sales, bachelors in finance, banking and insurance and the master Monnaie, banque, finance, assurance | text | text | PB-FR-MET | 2026-12-23 |
+| persban:fr-bts | France, BTS Banque: opening and following accounts, savings, insurance and financing solutions, preparing and holding a sales talk; two years after the baccalauréat | 2 | years | PB-FR-RNCP | 2026-12-23 |
+| persban:us-tasks | United States, tasks: interview customers to open accounts; enter account data; explain cards, direct deposits, certificates of deposit, bonds; take deposits and fees; perform teller duties; look into errors on request and correct them; refer customers to the right staff; send wire transfers; rent out safe-deposit boxes; process loan applications and obtain credit records | text | text | PB-US-ONET | 2026-12-23 |
+| persban:us-titles | United States, job titles: personal banker, relationship banker, universal banker, new accounts representative, financial services representative | text | text | PB-US-ONET | 2026-12-23 |
+| persban:us-edu | United States, education asked: high school diploma 46 %, some college 28 %, a certificate after school 15 % | 46; 28; 15 | % | PB-US-ONET | 2026-12-23 |
+| persban:us-people | United States: constant contact 89 %; telephone every day 90 %; face to face every day 79 %; team work extremely or very important 74 %; angry people every week 28 %, every month 40 %; conflicts every week 36 % | 89; 90; 79; 74; 28; 36 | % | PB-US-ONET | 2026-12-23 |
+| persban:us-work | United States: exactness extremely important 67 %, very important 33 %; repeating the same tasks extremely important 74 %; time pressure every day 45 %; some freedom in decisions 49 %, limited 34 %; consequence of an error extremely serious 27 % | 67; 74; 45; 49; 34; 27 | % | PB-US-ONET | 2026-12-23 |
+| persban:us-time | United States: regular schedule 100 %; 40 hours 89 %, more 11 %; sitting for more than half of the time or almost always 48 % | 100; 89; 48 | % | PB-US-ONET | 2026-12-23 |
+| persban:us-pay | United States, new accounts clerks: median 47,670 a year, lowest tenth 38,180, highest tenth 60,910 | 47670; 38180; 60910 | USD a year | PB-US-MNM | 2026-12-23 |
+| persban:us-est | Derived, United States: midway between the lowest tenth and the median 42,925; midway between the median and the highest tenth 54,290 | 42925; 54290 | USD a year | PB-US-MNM | 2026-12-23 |
+| persban:uk-tasks | United Kingdom, customer adviser: explains financial products, updates account records, promotes products, works to targets, handles complaints, builds relationships, refers to specialist sales staff; 25,000 to 31,000 a year; 36 to 40 hours a week | 25000; 31000; 36--40 | GBP a year; hours | PB-UK-NCS | 2026-12-23 |
+| persban:uk-route | United Kingdom: apprenticeships of level 2 or 3, about a year; college; direct application with GCSEs in English and maths; background check, usually a credit check | 2; 3; 1 | level; year | PB-UK-NCS | 2026-12-23 |
+| persban:uk-up | United Kingdom: specialise in mortgage advice, insurance, pensions or investments; team supervisor, branch manager, financial adviser | text | text | PB-UK-NCS | 2026-12-23 |
+| persban:uk-est | United Kingdom, bank and post office clerks, full-time 2025: 40 % below 28,599.2, median 30,266.7, 60 % below 32,270.1, 80 % below 35,721.6 | 28599.2; 30266.7; 32270.1; 35721.6 | GBP a year | ONS-ASHE-T14 | 2026-12-23 |
+| persban:nl-est | Estimate, Netherlands: scale 7 of the bank agreement (finapay:nl-cao), between scale 5, printed for service staff in a bank hall (banktel:nl-pay), and scale 8, printed for a financial adviser with all mortgage certificates (finanl:rabo-fa) | 33049.08--44559.60 | EUR a year | FP-NL-CAO | 2026-12-23 |
+| persban:nl-hb | Netherlands, vacancy of the Zwolle branch of Handelsbanken (eight people), account manager for private customers: approaches prospects and brokers, advises on home finance, writes credit proposals, records agreements, notices needs for savings and wealth management, does customer checks (KYC); asks for experience with home finance and the Wft diplomas Basis, Hypothecair Krediet and Vermogen | 8 | people | FN-HB-PART | 2026-12-23 |
+| persban:es-calc | Computed from finapay:es-lev, es-rule and es-tri: entry level in the first year, level 11 after two years, level 8 as specialised commercial staff after five years in the bank, level 8 with three seniority supplements of 500 and one of 156.95 after ten | 24417.80--26089.70; 31883.52--34143.42; 33540.47--35800.37 | EUR a year | FP-ES-TAB | 2026-12-23 |
+| persban:pt-calc | Computed from finapay:pt-lev: client manager, level 6, 1,120.09; with one seniority supplement of 47.29 after five years, two after ten | 1120.09; 1167.38; 1214.67 | EUR a month | FP-PT-2025 | 2026-12-23 |
+| persban:br-rank | Brazil, bank workers' agreement: a bank may not publish an individual ranking of its employees | text | text | FP-BR-CCT | 2026-12-23 |
+| persban:fr-age | France, commercial banks, 2025, staff for private customers: 22.3 % under 30, 46.4 % aged 30 to 44, 31.3 % aged 45 or more | 22.3 | % | FF-OMB-PART | 2026-12-23 |
+| persban:fr-moves | France, commercial banks, 2025, staff for private customers: 5,620 changes of post inside the bank, 26.8 % of all | 5620; 26.8 | moves; % | FF-OMB-PART | 2026-12-23 |
+| persban:in-est | Estimate, India: median pay of non-supervisory staff at the largest private bank (finaprg:in-hdfc, 426,162 for women, 511,952 for men) at the start, then the growth of the public banks' officer scale (finaprg:in-pogrow) | 426162--511952; 461500--575400; 513900--617400; 614100--737700 | INR a year | FG-IN-HDFC | 2026-12-23 |
+| persban:id-gui | Estimate, Indonesia: range of the guide (finagui:id-pb), 7000000 to 10000000: lowest value at entry, highest after ten years, a tenth of the difference added for each year (after 2, 3 and 5 years) | 7000000; 7600000--7900000; 8500000; 10000000 | IDR a month | FG-ID-BANK | 2026-12-23 |
+| persban:br-med | Estimate, Brazil: the median of the national figures (finabr:contas), which are not given by years of experience, placed at five years | 6000 | BRL a month | BR-CONTAS | 2026-12-23 |
+| persban:us-med | Estimate, United States: the median of the national figures (persban:us-pay), which are not given by years of experience, placed at five years | 47670 | USD a year | PB-US-MNM | 2026-12-23 |
+| persban:uk-med | Estimate, United Kingdom: the median of the national figures (persban:uk-est), which are not given by years of experience, placed at two to three years | 30266.7 | GBP a year | ONS-ASHE-T14 | 2026-12-23 |
+| persban:es-est-near | Estimate, Spain (5): level 8 of the agreement, assumed for specialised commercial staff (from finapay:es-access, finapay:es-lev, persban:es-calc) | 31883.52--34143.42 | EUR a year | FP-ES-BOE | 2026-12-23 |
+| persban:fr-titles | France: the titles that INSEE counts in PCS 467A include chargé de clientèle, conseiller de clientèle and conseiller commercial below the rank of cadre | list | text | PB-FR-PCS | 2026-12-23 |
+| persban:br-map | Brazil, bank managers for private customers (gerente pessoa física), pay a month that people stated in their CVs on a career portal: beginner, small town or small firm below 3,600; national median 4,200; experienced or large firm above 4,800 | 3600; 4200; 4800 | BRL a month | VG-PERSBAN | 2026-12-23 |
+| persban:br-map-est | Estimate, Brazil, from persban:br-map: midway between beginner and median after two to three years; the median, which is not given by years, at five | 3900; 4200 | BRL a month | VG-PERSBAN | 2026-12-23 |
+| persban:us-pct | Estimate, United States: national wages of May 2025, new accounts clerks (page of occupation 43-4141.00): lowest tenth at the start, lowest quarter after two to three years, median after five, highest quarter after ten; the statistics give no years of experience, this book places them (sources/notes/book9-us-placing.md) | 38180; 43920; 47670; 55100 | USD a year | FM-US-ONW | 2026-12-24 |

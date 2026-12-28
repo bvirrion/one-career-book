@@ -15,11 +15,11 @@ pt,0,31200,31200,year,,2025,E,base,syssw:pt-est-0,"Same estimate, from a survey'
 pt,2-3,31200,31200,year,,2025,E,base,syssw:pt-est-2-3,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
 pt,5,39200,39200,year,,2025,E,base,syssw:pt-est-5,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
 pt,10,59000,59000,year,,2025,E,base,syssw:pt-est-10,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
-br,0,4470,4470,month,13,2023,E,base,syssw:br-est-0,"Same estimate, from a salary guide's developer pay (2023).",developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
-br,2-3,7110,7110,month,13,2023,E,base,syssw:br-est-2-3,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
-br,5,9310,9310,month,13,2023,E,base,syssw:br-est-5,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
-br,10,12500,12500,month,13,2023,E,base,syssw:br-est-10,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
-in,0,386000,849000,year,,2025,E,base,syssw:in-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ Spanish guide's C/C++/Java developer ratio (an estimate built on an estimate)
+br,0,3550,5740,month,13,2026,E,base,syssw:br-est-0 dev:br-est-0,"Same estimate, from a job board's developer pay.",developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
+br,2-3,5740,14400,month,13,2026,E,base,syssw:br-est-2-3 dev:br-est-2-3,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
+br,5,5740,14400,month,13,2026,E,base,syssw:br-est-5 dev:br-est-5,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
+br,10,14700,20200,month,13,2026,E,base,syssw:br-est-10 dev:br-est-10,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
+in,0,398000,875000,year,,2025,E,base,syssw:in-est-0 dev:in-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ Spanish guide's C/C++/Java developer ratio (an estimate built on an estimate)
 in,2-3,508000,1120000,year,,2025,E,base,syssw:in-est-2-3,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
 in,5,980000,1960000,year,,2025,E,base,syssw:in-est-5,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
 in,10,2700000,3630000,year,,2025,E,base,syssw:in-est-10,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
@@ -30,11 +30,11 @@ id,10,3930500,4493900,month,12,2026,S,base,devops:id-pns devops:id-tf,,
 sa,0,12200,18300,month,12,2025,E,base,syssw:sa-est-0,"Same estimate, from a staffing firm's developer bands.",developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
 sa,2-3,12200,18300,month,12,2025,E,base,syssw:sa-est-2-3,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
 sa,5,17600,27400,month,12,2025,E,base,syssw:sa-est-5,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio
-sa,10,24800,38600,month,12,2025,E,base,syssw:sa-est-10,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio (an estimate built on an estimate)
-us,0,71766,71766,year,,2026,G,base,syssw:us-g-0,"A salary-data firm's averages for systems software developers: under 1, 2--4, 5--8, over 8 years.",
-us,2-3,115605,115605,year,,2026,G,base,syssw:us-g-2,,
-us,5,136160,136160,year,,2026,G,base,syssw:us-g-5,,
-us,10,147871,147871,year,,2026,G,base,syssw:us-g-10,,
+sa,10,23700,36800,month,12,2025,E,base,syssw:sa-est-10 dev:sa-est-10,,developer pay here $\times$ Spanish guide's C/C++/Java developer ratio (an estimate built on an estimate)
+us,0,82460,82460,year,,2025,E,base,syssw:us-est-0 uscomp:sd,"National wages of May 2025 for software developers: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,105210,105210,year,,2025,E,base,syssw:us-est-2-3 uscomp:sd,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,135980,135980,year,,2025,E,base,syssw:us-est-5 uscomp:sd,,"national median, taken as pay after 5 years"
+us,10,171980,171980,year,,2025,E,base,syssw:us-est-10 uscomp:sd,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,45000,80000,year,,2026,G,base,syssw:uk-g-3,"A recruiter's London bands for C++ developers: 0--3 (entry and 2--3 years), 3--5, 5+ years.",
 uk,2-3,45000,80000,year,,2026,G,base,syssw:uk-g-3,,
 uk,5,80000,100000,year,,2026,G,base,syssw:uk-g-5,,

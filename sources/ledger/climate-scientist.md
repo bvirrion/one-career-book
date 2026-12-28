@@ -35,7 +35,7 @@ Not read or not used: bsc.es and ccmar.ualg.pt (closed to Claude by robots.txt),
 | IN-7CPC-RULES | Central Civil Services (Revised Pay) Rules, 2016, G.S.R. 721(E) of 25 July 2016, Gazette of India, and the Pay Matrix (compilation by the National Institute of Immunology) | https://www.nii.res.in/sites/default/files/2023-10/7TH_CPC_INFORMATION_%26_GOVERNMENT_ORDERS.pdf |
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024, lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024 | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
 | KSU-FAC | King Saud University, Regulation of Saudi university faculty affairs, annex: salary scale of faculty, lecturers and demonstrators after the 15 % increase of 1426H (PDF p. 33) | https://sciences.ksu.edu.sa/sites/sciences.ksu.edu.sa/files/imce_images/llwyh_lmnzm_lshwwn_d_hyy_ltdrys.pdf |
-| OPM-GS26 | US Office of Personnel Management, Salary Table 2026-GS, General Schedule base rates (incorporating the 1 % increase, January 2026) | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/GS.aspx |
+| US-OPM-RUS26 | US Office of Personnel Management, Salary Table 2026-RUS (Rest of U.S., General Schedule, effective January 2026) | https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/RUS.aspx |
 
 ## Rows
 
@@ -78,7 +78,7 @@ Not read or not used: bsc.es and ccmar.ualg.pt (closed to Claude by robots.txt),
 | clisc:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: assistant professor, then associate professor and professor on the public scale (phys:sa-fac) | 12090; 12585 | SAR a month | KSU-FAC | 2026-12-22 |
 | clisc:sa-est-5 | Estimate, Saudi Arabia 5 years: assistant professor, then associate professor and professor on the public scale (phys:sa-fac) | 13575; 14555 | SAR a month | KSU-FAC | 2026-12-22 |
 | clisc:sa-est-10 | Estimate, Saudi Arabia 10 years: assistant professor, then associate professor and professor on the public scale (phys:sa-fac) | 16050; 17920 | SAR a month | KSU-FAC | 2026-12-22 |
-| clisc:us-est-2-3 | Estimate, United States 2--3 years: first step of GS-12, the upper grade of band ZP-3 | 89508 | USD a year | OPM-GS26 | 2026-12-22 |
-| clisc:us-est-5 | Estimate, United States 5 years: first step of GS-13, the lower grade of band ZP-4 | 106437 | USD a year | OPM-GS26 | 2026-12-22 |
-| clisc:us-est-10 | Estimate, United States 10 years: GS-13 from the first to the last step | 106437; 138370 | USD a year | OPM-GS26 | 2026-12-22 |
+| clisc:us-est-2-3 | Estimate, United States 2--3 years: first step of GS-12, the upper grade of band ZP-3 | 89508 | USD a year | US-OPM-RUS26 | 2026-12-22 |
+| clisc:us-est-5 | Estimate, United States 5 years: first step of GS-13, the lower grade of band ZP-4 | 106437 | USD a year | US-OPM-RUS26 | 2026-12-22 |
+| clisc:us-est-10 | Estimate, United States 10 years: GS-13 from the first to the last step | 106437; 138370 | USD a year | US-OPM-RUS26 | 2026-12-22 |
 | clisc:uk-est-10 | Estimate, United Kingdom 10 years: senior scientist (clisc:uk-senior) up to the figure for experienced climate scientists (clisc:uk-ncs) | 41725; 58000 | GBP a year | UK-MO-848; UK-NCS-CLIM | 2026-12-22 |

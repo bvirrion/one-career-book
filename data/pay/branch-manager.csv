@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,44000,48000,year,,2026,G,base,finagui:fr-agence,"Branch managers in the Paris region, fixed pay by years of experience in a recruiter's guide; the last value is the lower end of an open band.",
+fr,2-3,46000,50000,year,,2026,G,base,finagui:fr-agence,,
+fr,5,50000,60000,year,,2026,G,base,finagui:fr-agence,,
+fr,10,60000,60000,year,,2026,G,base,finagui:fr-agence,,
+nl,0,47777.38,47777.38,year,,2026,E,base,finapay:nl-cao branman:nl-est,"Agreement of the banks, scale 10, 36 hours a week; then the range of one bank for the director of a local office, 40 hours.",scale 10 assumed; the agreement names no post
+nl,2-3,51227.72,52833.14,year,,2026,E,base,finapay:nl-cao branman:nl-est,,scale 10 assumed; the agreement names no post
+nl,5,56204.14,56204.14,year,,2026,E,base,finapay:nl-cao branman:nl-est,,scale 10 assumed; the agreement names no post
+nl,10,78024,120036,year,,2026,E,base,finagui:nl-branch branman:nl-gui,,scale 10 assumed for the first years; the range of one bank after ten
+es,0,35090.06,37600.46,year,,2026,A,base,finapay:es-lev branman:es-calc,"Agreement of the banks: head of a branch, level 6; then a recruiter's guide for multinational firms.",
+es,2-3,35090.06,37600.46,year,,2026,A,base,finapay:es-lev branman:es-calc,,
+es,5,60000,60000,year,,2026,E,base,finagui:es-lhfirm branman:es-lh,,the pay of a manager for business customers with more than five years
+es,10,90000,90000,year,,2026,G,base,finagui:es-lhbr,,
+pt,0,1709.13,1709.13,month,14,2025,A,base,finapay:pt-lev branman:pt-calc,"Agreement of several banks: branch manager, level 11, its lowest pay; then branch managers in Lisbon, a recruiter's guide.",
+pt,2-3,1709.13,1709.13,month,14,2025,A,base,finapay:pt-lev branman:pt-calc,,
+pt,5,47500,47500,year,,2026,E,base,finagui:pt-branch branman:pt-gui,,the middle and the highest value of the guide's range
+pt,10,60000,60000,year,,2026,E,base,finagui:pt-branch branman:pt-gui,,the middle and the highest value of the guide's range
+br,0,5898,5898,month,13,2026,E,base,finabr:agencia branman:br-est,"Wages of new contracts of branch managers: lowest tenth, lowest quarter, median, highest quarter.",points of the distribution stand for years of experience
+br,2-3,7600,7600,month,13,2026,E,base,finabr:agencia branman:br-est,,points of the distribution stand for years of experience
+br,5,9643,9643,month,13,2026,E,base,finabr:agencia branman:br-est branman:br-med,,the national median stands for this number of years
+br,10,12949,12949,month,13,2026,E,base,finabr:agencia branman:br-est,,points of the distribution stand for years of experience
+in,0,111490,111490,month,12,2026,E,base,finaprg:in-sbi branman:in-est banktel:in-tot branman:in-whole,"Basic pay in public banks, without allowances: the yearly steps of officer scale II.","basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,2-3,120120,124730,month,12,2026,E,base,finaprg:in-sbi branman:in-est banktel:in-tot branman:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,5,133950,133950,month,12,2026,E,base,finaprg:in-sbi branman:in-est banktel:in-tot branman:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+in,10,157000,157000,month,12,2026,E,base,finaprg:in-sbi branman:in-est banktel:in-tot branman:in-whole,,"basic pay of the public scale times 1.72 for the allowances, the ratio that State Bank of India states for its clerks"
+id,0,25000000,25000000,month,12,2026,E,base,finagui:id-bmp branman:id-gui,"Branch managers of a private bank, a payroll firm's survey of bank pay.","the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,2-3,29000000,31000000,month,12,2026,E,base,finagui:id-bmp branman:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,5,35000000,35000000,month,12,2026,E,base,finagui:id-bmp branman:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+id,10,45000000,45000000,month,12,2026,E,base,finagui:id-bmp branman:id-gui,,"the lowest pay of the range at entry, the highest after ten years, equal steps between"
+sa,0,9620,9620,month,12,2025,E,total,finapay:sa-grad branman:sa-est-b,"Customer staff of one bank, raised by the usual distance between this job and a personal banker in the other nine countries.",pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+sa,2-3,10720,11210,month,12,2025,E,total,finapay:sa-grad branman:sa-est-b,,pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+sa,5,17400,17400,month,12,2025,E,total,finapay:sa-grad branman:sa-est-b,,pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+sa,10,23810,23810,month,12,2025,E,total,finapay:sa-grad branman:sa-est-b,,pay of customer staff at one bank times the usual distance between the two jobs in the other nine countries
+us,0,94310,94310,year,,2025,E,base,branman:us-pct,"National wages of financial managers of all industries, branch and portfolio managers among them: lowest tenth, lowest quarter, median, highest quarter.",national percentile placed on the years by this book
+us,2-3,125490,125490,year,,2025,E,base,branman:us-pct,,national percentile placed on the years by this book
+us,5,166570,166570,year,,2025,E,base,branman:us-pct,,national percentile placed on the years by this book
+us,10,219980,219980,year,,2025,E,base,branman:us-pct,,national percentile placed on the years by this book
+uk,0,32000,32000,year,,2026,G,base,branman:uk-pay branman:uk-ashe,"Careers service for bank managers, starters and experienced; between them financial managers and directors, full-time.",
+uk,2-3,50209.8,50209.8,year,,2026,E,total,branman:uk-pay branman:uk-ashe,,the lowest quarter placed after two to three years
+uk,5,76533.3,76533.3,year,,2026,E,total,branman:uk-pay branman:uk-ashe branman:uk-med,,the national median stands for this number of years
+uk,10,80000,80000,year,,2026,G,base,branman:uk-pay branman:uk-ashe,,

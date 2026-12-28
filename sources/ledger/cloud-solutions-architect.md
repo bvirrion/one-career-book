@@ -6,7 +6,6 @@ Ids of other ledgers (devops:, dev:, neteng:, stitdip:, fx:, ppp:) are cited dir
 
 | key | source | URL |
 |---|---|---|
-| SAL-CLOUDARCH | Salary.com, Cloud Architect salary in the United States (``as of December 1, 2026''; average by years of experience) | https://www.salary.com/research/salary/listing/cloud-architect-salary |
 | ONET-1299-08T | O*NET OnLine, Details report 15-1299.08 Computer Systems Engineers/Architects: tasks and work context (US Department of Labor; updated 2026) | https://www.onetonline.org/link/details/15-1299.08 |
 | AWS-SAA | Amazon Web Services, AWS Certified Solutions Architect -- Associate (exam page) | https://aws.amazon.com/certification/certified-solutions-architect-associate/ |
 | NCS-SA | National Careers Service (Department for Education), job profile Solutions architect | https://nationalcareers.service.gov.uk/job-profiles/solutions-architect |
@@ -16,6 +15,7 @@ Ids of other ledgers (devops:, dev:, neteng:, stitdip:, fx:, ppp:) are cited dir
 | PT-LJ-2025 | Landing.Jobs, Tech Talent Trends Report 2025 -- Portugal (survey; average gross annual salaries by role and experience, p.\ 52) | https://campaign.landing.jobs/hubfs/Tech%20Talent%20Trends%20Report%202025.pdf?hsLang=en |
 | IN-MP-2025 | Michael Page (recruiter), India Salary Guide 2025, Contracting, Corporate IT Centres, base salary range for 12 months (INR lakh); copy hosted by a university careers service | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
 | SA-NEXTWO | Nextwo (tech staffing firm), Tech Talent Salary Benchmarks: Saudi Arabia vs. Jordan vs. Egypt in 2025, 1 July 2025 (monthly compensation, SAR) | https://nextwo.com/blog/tech-talent-salary-benchmarks-saudi-arabia-mena-2025 |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
 
 ## Rows
 
@@ -31,12 +31,6 @@ Ids of other ledgers (devops:, dev:, neteng:, stitdip:, fx:, ppp:) are cited dir
 | cloudarch:uk-g-5 | Cloud Architect, London, permanent, 3--5 years (2026) | 95000--130000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | cloudarch:uk-g-10 | Cloud Architect, London, permanent, 5+ years (2026); solutions architect 130,000--170,000; enterprise architect 130,000--180,000 | 130000--180000 | GBP a year | MM-UK-PERM | 2026-12-12 |
 | cloudarch:uk-infra | Infrastructure Architect, London, permanent: 0--3 years 75,000--80,000; 5+ years 85,000--95,000 (2026) | 75000-80000; 85000-95000 | GBP a year | MM-UK-PERM | 2026-12-12 |
-| cloudarch:us-avg | Average salary, cloud architects, US, all experience (10th percentile 108,178; 90th 142,438) | 124113 | USD a year | SAL-CLOUDARCH | 2026-12-12 |
-| cloudarch:us-g-0 | Average salary, cloud architects with less than 1 year of experience, US | 82013 | USD a year | SAL-CLOUDARCH | 2026-12-12 |
-| cloudarch:us-g-1 | Same, 1--2 years | 108191 | USD a year | SAL-CLOUDARCH | 2026-12-12 |
-| cloudarch:us-g-2 | Same, 2--4 years | 123408 | USD a year | SAL-CLOUDARCH | 2026-12-12 |
-| cloudarch:us-g-5 | Same, 5--8 years | 148643 | USD a year | SAL-CLOUDARCH | 2026-12-12 |
-| cloudarch:us-g-10 | Same, more than 8 years | 169499 | USD a year | SAL-CLOUDARCH | 2026-12-12 |
 | cloudarch:us-tasks | Most important tasks of computer systems engineers and architects (importance out of 100): understand system requirements with staff or clients 81; assess and recommend components 80; give guidelines for secure systems 80; direct the analysis, development and operation of complete systems 79; direct installation of software and hardware 77; monitor operation 77 | 81; 80; 80; 79; 77; 77 | importance | ONET-1299-08T | 2026-12-12 |
 | cloudarch:us-comm | Same occupation: e-mail every day 91 %; telephone every day 60 %; constant contact with others 36 % | 91; 60; 36 | % | ONET-1299-08T | 2026-12-12 |
 | cloudarch:us-resp | Same occupation, responsibility for the work outcomes and results of other workers: very high 15 %; moderate 55 %; limited 15 % | 15; 55; 15 | % | ONET-1299-08T | 2026-12-12 |
@@ -62,10 +56,14 @@ Ids of other ledgers (devops:, dev:, neteng:, stitdip:, fx:, ppp:) are cited dir
 | cloudarch:nl-est-2-3 | Estimate (E): DevOps engineer cell devops:nl-g-2 (3150--4150 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 1--3 years (mid 62.5 / mid 52.5 = 1.1905), rounded to three significant figures | 3750--4940 | EUR a month | ES-MP-2026 | 2026-12-12 |
 | cloudarch:nl-est-5 | Estimate (E): DevOps engineer cell devops:nl-g-5 (4150--5350 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 4--7 years (mid 80 / mid 60 = 1.3333), rounded to three significant figures | 5530--7130 | EUR a month | ES-MP-2026 | 2026-12-12 |
 | cloudarch:nl-est-10 | Estimate (E): DevOps engineer cell devops:nl-g-10 (4900--6200 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 8+ years (mid 105 / mid 80 = 1.3125), rounded to three significant figures | 6430--8140 | EUR a month | ES-MP-2026 | 2026-12-12 |
-| cloudarch:br-est-0 | Estimate (E): DevOps engineer cell devops:br-est-0 (9100--9100 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 1--3 years (mid 62.5 / mid 52.5 = 1.1905), rounded to three significant figures (an estimate built on an estimate) | 10800 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| cloudarch:br-est-2-3 | Estimate (E): DevOps engineer cell devops:br-est-2-3 (11000--11000 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 1--3 years (mid 62.5 / mid 52.5 = 1.1905), rounded to three significant figures (an estimate built on an estimate) | 13100 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| cloudarch:br-est-5 | Estimate (E): DevOps engineer cell devops:br-caged (14805.43--14805.43 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 4--7 years (mid 80 / mid 60 = 1.3333), rounded to three significant figures | 19700 | BRL a month | ES-MP-2026 | 2026-12-12 |
-| cloudarch:br-est-10 | Estimate (E): DevOps engineer cell devops:br-est-10 (16600--16600 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 8+ years (mid 105 / mid 80 = 1.3125), rounded to three significant figures (an estimate built on an estimate) | 21800 | BRL a month | ES-MP-2026 | 2026-12-12 |
 | cloudarch:sa-est-0 | Estimate (E): DevOps engineer cell devops:sa-g-0 (15000--22000 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 1--3 years (mid 62.5 / mid 52.5 = 1.1905), rounded to three significant figures | 17900--26200 | SAR a month | ES-MP-2026 | 2026-12-12 |
 | cloudarch:sa-est-2-3 | Estimate (E): DevOps engineer cell devops:sa-g-0 (15000--22000 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 1--3 years (mid 62.5 / mid 52.5 = 1.1905), rounded to three significant figures | 17900--26200 | SAR a month | ES-MP-2026 | 2026-12-12 |
 | cloudarch:sa-est-5 | Estimate (E): DevOps engineer cell devops:sa-g-5 (20000--32000 a month) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 4--7 years (mid 80 / mid 60 = 1.3333), rounded to three significant figures | 26700--42700 | SAR a month | ES-MP-2026 | 2026-12-12 |
+| cloudarch:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of computer network architects (uscomp:arch) | 79900 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cloudarch:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of computer network architects (uscomp:arch) | 104620 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cloudarch:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of computer network architects (uscomp:arch) | 134050 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cloudarch:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of computer network architects (uscomp:arch) | 168200 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| cloudarch:br-est-0 | Estimate (E): devops:br-est-0 (5596--8877) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 1--3 years (mid 62.5 / mid 52.5 = 1.1905), rounded to three significant figures | 6660--10600 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| cloudarch:br-est-2-3 | Estimate (E): devops:br-est-2-3 (8877--21360) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 1--3 years (mid 62.5 / mid 52.5 = 1.1905), rounded to three significant figures | 10600--25400 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| cloudarch:br-est-5 | Estimate (E): devops:br-est-5 (8877--21360) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 4--7 years (mid 80 / mid 60 = 1.3333), rounded to three significant figures | 11800--28500 | BRL a month | ES-MP-2026 | 2026-12-27 |
+| cloudarch:br-est-10 | Estimate (E): devops:br-est-10 (21360--36425) $\times$ Spanish recruiter's ratio of cloud architect to DevOps engineer pay, 8+ years (mid 105 / mid 80 = 1.3125), rounded to three significant figures | 28000--47800 | BRL a month | ES-MP-2026 | 2026-12-27 |

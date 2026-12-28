@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Photonics Engineers | https://www.onetonline.org/link/summary/17-2199.07 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| Guide | Salary.com, US salary by experience, Photonics Engineer, 2026 | https://www.salary.com/research/salary/recruiting/photonics-engineer-salary |
-| BR | Portal Salário, Engenheiro Eletrônico, CLT pay from CAGED records | https://www.salario.com.br/profissao/engenheiro-eletronico-cbo-214310/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, electronics engineer | https://www.naukrigulf.com/salaries/electronics-engineer-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, electronics engineer | https://www.naukrigulf.com/salaries/electronics-engineer-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, electronics engineer | https://www.naukrigulf.com/salaries/electronics-engineer-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, electronics engineer | https://www.naukrigulf.com/salaries/electronics-engineer-salary-in-saudi-arabia |
-| WIin | WageIndicator electronics engineers, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-electronics-engineers |
-| WIpt | WageIndicator electronics engineers, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/engenheiros-electronicos |
-| WIid | WageIndicator electrical engineers, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-ahli-bidang-listrik |
+| EP-PT-ANI | CCT ANIMEE, setor elétrico e eletrónico, from 1 April 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-PT-APCOR | Agreement of the cork industry, BTE 30/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-IN-PG | Power Grid Corporation of India, engineer trainees 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
 
 ## Rows
 
@@ -55,7 +49,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engca:us-sector4 | Telecommunications, median May 2025 | 109040 | USD a year | BLS | 2026-12-16 |
 | engca:uk-hours | Electronics engineer typical week, evenings occasionally | 40 to 44 | hours | NCS | 2026-12-16 |
 | engca:uk-exp | Electronics engineer, experienced | 60000 | GBP a year | NCS | 2026-12-16 |
-| engca:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engca:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engca:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engca:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engca:es-ad | Ingeniería Electrónica Industrial y Automática, 2025/26 ordinary group 1 | 10.670 | cut-off | esr | 2026-12-16 |
@@ -86,14 +80,6 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engca:us-lo | US May 2025 Electronics engineers, except computer 10th percentile | 81840 | USD a year | BLS | 2026-12-16 |
 | engca:us-med | US May 2025 Electronics engineers, except computer median | 130220 | USD a year | BLS | 2026-12-16 |
 | engca:us-hi | US May 2025 Electronics engineers, except computer 90th percentile | 206960 | USD a year | BLS | 2026-12-16 |
-| engca:us-guide0 | Photonics Engineer less than 1 year | 70101 | USD per year | Guide | 2026-12-16 |
-| engca:us-pay-0 | less than 1 year from engca:us-guide0 | 70101.0 | USD per year | Guide | 2026-12-16 |
-| engca:us-guide1 | Photonics Engineer 2-4 years | 100064 | USD per year | Guide | 2026-12-16 |
-| engca:us-pay-2-3 | 2-4 years from engca:us-guide1 | 100064.0 | USD per year | Guide | 2026-12-16 |
-| engca:us-guide2 | Photonics Engineer 5-8 years | 114980 | USD per year | Guide | 2026-12-16 |
-| engca:us-pay-5 | 5-8 years from engca:us-guide2 | 114980.0 | USD per year | Guide | 2026-12-16 |
-| engca:us-guide3 | Photonics Engineer over 8 years | 134573 | USD per year | Guide | 2026-12-16 |
-| engca:us-pay-10 | over 8 years from engca:us-guide3 | 134573.0 | USD per year | Guide | 2026-12-16 |
 | engca:uk-p25 | Electronics engineers full time, p25 | 44770.9 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engca:uk-median | Electronics engineers full time, median | 52750.5 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engca:uk-start | Electronics engineer starter estimate from the careers service | 28000 | GBP a year | NCS | 2026-12-16 |
@@ -128,38 +114,20 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engca:es-est-2-3 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engca:es-sub, engca:es-age2, engca:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engca:es-est-5 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engca:es-sub, engca:es-age2, engca:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engca:es-est-10 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engca:es-sub, engca:es-age2, engca:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engca:br-mean | Engenheiro Eletrônico, Brazilian monthly mean | 11044.12 | BRL per month | BR | 2026-12-16 |
-| engca:br-pivot | US median benchmark in comparison group, used for ratios | 130220 | USD per year | BLS | 2026-12-16 |
-| engca:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engca:br-mean, elec:br-13, engca:us-lo, engca:us-med, engca:us-hi, engca:br-pivot | 90232.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engca:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engca:br-mean, elec:br-13, engca:us-lo, engca:us-med, engca:us-hi, engca:br-pivot | 116903.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engca:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engca:br-mean, elec:br-13, engca:us-lo, engca:us-med, engca:us-hi, engca:br-pivot | 143574.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engca:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engca:br-mean, elec:br-13, engca:us-lo, engca:us-med, engca:us-hi, engca:br-pivot | 185878.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engca:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engca:sa-band0 | electronics engineer, Saudi Arabia, 0-1 years, self-report | 5771 | SAR per month | NG0 | 2026-12-16 |
-| engca:sa-est-0 | Naukrigulf electronics engineer monthly average for 0-1 years x 12 from engca:sa-band0 | 69252.0 | SAR per year | NG0 | 2026-12-16 |
-| engca:sa-band1 | electronics engineer, Saudi Arabia, 1-3 years, self-report | 6025 | SAR per month | NG1 | 2026-12-16 |
-| engca:sa-est-2-3 | Naukrigulf electronics engineer monthly average for 1-3 years x 12 from engca:sa-band1 | 72300.0 | SAR per year | NG1 | 2026-12-16 |
-| engca:sa-band2 | electronics engineer, Saudi Arabia, 3-6 years, self-report | 6536 | SAR per month | NG2 | 2026-12-16 |
-| engca:sa-est-5 | Naukrigulf electronics engineer monthly average for 3-6 years x 12 from engca:sa-band2 | 78432.0 | SAR per year | NG2 | 2026-12-16 |
-| engca:sa-band3 | electronics engineer, Saudi Arabia, 9-12 years, self-report | 6060 | SAR per month | NG3 | 2026-12-16 |
-| engca:sa-est-10 | Naukrigulf electronics engineer monthly average for 9-12 years x 12 from engca:sa-band3 | 72720.0 | SAR per year | NG3 | 2026-12-16 |
-| engca:in-entry | electronics engineers entry, take-home monthly | [28322, 91050] | INR per month | WIin | 2026-12-16 |
-| engca:in-five | electronics engineers five, take-home monthly | [51821, 150470] | INR per month | WIin | 2026-12-16 |
-| engca:in-est-0 | electronics engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax from engca:in-entry, engca:in-model | 361464.0 to 1114200.0 | INR per year | WIin | 2026-12-16 |
-| engca:in-est-2-3 | electronics engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engca:in-entry, engca:in-five, engca:in-model | 502458.0 to 1470720.0 | INR per year | WIin | 2026-12-16 |
-| engca:in-est-5 | electronics engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engca:in-five, engca:in-model | 643452.0 to 1827240.0 | INR per year | WIin | 2026-12-16 |
-| engca:in-est-10 | electronics engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engca:in-five, engca:in-model, engca:growth | 865364.0 to 2457414.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engca:pt-entry | electronics engineers entry, gross monthly | [1220, 1946] | EUR per month | WIpt | 2026-12-16 |
-| engca:pt-five | electronics engineers five, gross monthly | [1401, 2370] | EUR per month | WIpt | 2026-12-16 |
-| engca:pt-est-0 | electronics engineers, entry x 14 from engca:pt-entry, elec:pt-14 | 17080.0 to 27244.0 | EUR per year | WIpt | 2026-12-16 |
-| engca:pt-est-2-3 | electronics engineers, (entry + five-year) / 2 x 14 from engca:pt-entry, engca:pt-five, elec:pt-14 | 18347.0 to 30212.0 | EUR per year | WIpt | 2026-12-16 |
-| engca:pt-est-5 | electronics engineers, five-year x 14 from engca:pt-five, elec:pt-14 | 19614.0 to 33180.0 | EUR per year | WIpt | 2026-12-16 |
-| engca:pt-est-10 | electronics engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engca:pt-five, elec:pt-14, engca:growth | 26378.0 to 44623.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engca:id-entry | electrical engineers entry, take-home monthly | [6276233, 13177969] | IDR per month | WIid | 2026-12-16 |
-| engca:id-five | electrical engineers five, take-home monthly | [8422171, 23201310] | IDR per month | WIid | 2026-12-16 |
-| engca:id-est-0 | electrical engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engca:id-entry, elec:id-jht, elec:id-jp | 77644120.0 to 163026421.0 | IDR per year | WIid | 2026-12-16 |
-| engca:id-est-2-3 | electrical engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engca:id-entry, engca:id-five, elec:id-jht, elec:id-jp | 90917963.0 to 225026468.0 | IDR per year | WIid | 2026-12-16 |
-| engca:id-est-5 | electrical engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engca:id-five, elec:id-jht, elec:id-jp | 104191806.0 to 287026515.0 | IDR per year | WIid | 2026-12-16 |
-| engca:id-est-10 | electrical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engca:id-five, elec:id-jht, elec:id-jp, engca:growth | 140125201.0 to 386015462.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engca:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
 | engca:alternative | Training route for Electronics engineer | English degree apprenticeship options include technical support and the development of embedded electronics. Training at Level 6 can last three to five years. | example | NCS | 2026-12-16 |
+| engca:pt-est-0 | Estimate, Portugal 0 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1373--1557 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engca:pt-est-2-3 | Estimate, Portugal 2--3 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1455--1739 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engca:pt-est-5 | Estimate, Portugal 5 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1560--1891 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engca:pt-est-10 | Estimate, Portugal 10 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1764--2261 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engca:in-est-0 | Estimate, India 0 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 763680 | INR a year | EP-IN-PG | 2026-12-27 |
+| engca:in-est-2-3 | Estimate, India 2--3 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 983240--1012740 | INR a year | EP-IN-PG | 2026-12-27 |
+| engca:in-est-5 | Estimate, India 5 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1074410 | INR a year | EP-IN-PG | 2026-12-27 |
+| engca:in-est-10 | Estimate, India 10 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1245540 | INR a year | EP-IN-PG | 2026-12-27 |
+| engca:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 6540000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engca:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 7080000--7620000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engca:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 8700000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engca:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 11430000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engca:us-est-0 | US distribution proxy, P10 from engca:us-lo, engca:us-med, engca:us-hi | 81840.0 | USD per year | BLS | 2026-12-27 |
+| engca:us-est-2-3 | US distribution proxy, (P10 + median) / 2 from engca:us-lo, engca:us-med, engca:us-hi | 106030.0 | USD per year | BLS | 2026-12-27 |
+| engca:us-est-5 | US distribution proxy, median from engca:us-lo, engca:us-med, engca:us-hi | 130220.0 | USD per year | BLS | 2026-12-27 |
+| engca:us-est-10 | US distribution proxy, (median + P90) / 2 from engca:us-lo, engca:us-med, engca:us-hi | 168590.0 | USD per year | BLS | 2026-12-27 |

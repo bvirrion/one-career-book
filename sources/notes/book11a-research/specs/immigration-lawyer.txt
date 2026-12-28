@@ -1,0 +1,183 @@
+META immigration-lawyer|Immigration lawyer|21|immilaw
+SHARED lawapay, lawasch, busilaw, minw, scideg, dev
+CODES O*NET-SOC 23-1011.00; ISCO-08 2611; SOC 2020 2412; ROME K1903; CNO-11 2511; CBO 2410
+IMG immigration-lawyer-interpreter|An immigration lawyer prepares a hearing with a client and an interpreter.
+PROMPT In a plain small law office, an immigration lawyer of about thirty-five in a dark jacket sits at a round table with a client of about fifty in a warm pullover and an interpreter of about forty with a headscarf; the lawyer takes notes by hand while the client tells their story, folders and a glass of water on the table, soft grey daylight, calm attentive faces, no readable text, no logo, no screens.
+ART an immigration lawyer
+PEOPLE immigration lawyers|48/83/67, 52/83/68, 40/76/59, 42/80/62, 28/69/48|106 11 115 10
+GL The job|Helps people from abroad and their employers with visas, residence, citizenship and asylum, and represents them against decisions of the state.|immilaw:uk-ulaw, immilaw:uk-tasks
+GL Route in|A law degree and the training of a lawyer. Asylum cases paid by the state often need extra courses.|lawasch:uk-qual, immilaw:nl-start, immilaw:es-icab
+GL Licence|Admission as a lawyer. In the United Kingdom and the United States other registered advisers may also represent clients.|immilaw:uk-iaa, immilaw:us-rep
+GL Pay|Beginners: about \usd{4200} a year in Indonesia, \usd{32600} in France, \usd{63795} and more at the American agency ICE. Ten years on: \usd{10900} to \usd{169500}.|immilaw:id-est, lawapay:fr-cnbf-lib, immilaw:us-ice, immilaw:us-gs, lawapay:id-kk, lawapay:pt-ade
+GL Hours|35 to 40 hours for British solicitors; evenings and weekends are possible.|lawasch:uk-hours, immilaw:uk-work
+GL Status|Self-employed or employed in a small firm, a company practice or a charity; on the other side, lawyer of the state.|immilaw:uk-work, immilaw:uk-ulaw, immilaw:us-ice
+SEC job
+I An immigration lawyer deals with the right of people to enter a country, stay, work and become citizens. The clients are private persons and companies.|immilaw:uk-ulaw
+P Applications|Much of the work is paper: a residence permit, a visa for a spouse, a request for citizenship. The lawyer finds out the facts, explains the choices, collects certificates and fills in the forms with the client. Companies ask about permits for staff from abroad.|immilaw:uk-tasks, immilaw:uk-ulaw, immilaw:nl-vu
+P Asylum|Some clients have fled and ask for protection. In the United Kingdom 73,589 people claimed asylum in the year to September 2026. Officials decided on 95,927 people, and 38~\% of the first decisions were positive.|immilaw:uk-claims, immilaw:uk-dec
+P Appeals|Whoever is refused can go to a court. The lawyer drafts the grounds, writes down the statement of the client and speaks at the hearing. In the British tribunal for immigration 154,000 cases were open in September 2026; of those decided by a judge in that quarter 37~\% went in favour of the person who appealed. The asylum court in France received 60,065 appeals in 2025.|immilaw:uk-tasks, immilaw:uk-trib, immilaw:fr-cnda
+P On the side of the state|Immigration and Customs Enforcement (ICE), an American federal agency, employs over 2,700 lawyers. They represent the government before immigration judges, question witnesses and argue for the removal of a person or agree on a solution with the other side. About 3.3 million cases were waiting in these courts in autumn 2026.|immilaw:us-ice, immilaw:us-courts
+P Beside other jobs|Immigration advisers do part of the same work without being lawyers; the British authority registers more than 3,700 of them. A human rights lawyer takes cases of principle in many fields, an employment lawyer (\cref{ch:employment-lawyer}) deals with the contract of the foreign employee, not with the permit.|immilaw:uk-iaa, immilaw:uk-levels, immilaw:nl-vu
+SEC day
+P 9.00, the rules|The lawyer reads the changes to the immigration rules and marks which open files they touch.|immilaw:uk-tasks
+P 9.45, a statement|With an interpreter the lawyer goes through the story of an asylum seeker, from the reason for leaving to the arrival. Dates that do not fit are checked again.|immilaw:uk-tasks, immilaw:uk-ulaw
+P 11.30, a company|A hospital wants to employ a nurse from abroad. The lawyer explains the permit, the documents and how long it usually takes.|immilaw:uk-ulaw, immilaw:nl-vu
+P 13.30, the hearing|At the tribunal the lawyer asks the client questions, then answers the arguments of the official who defends the refusal.|immilaw:uk-tasks, immilaw:us-ice
+P 16.00, a family|A couple wants to bring a child to the country. The lawyer lists the certificates that are missing and writes to the authority.|immilaw:uk-ulaw, immilaw:uk-tasks
+P 17.30, the diary|One appeal has to reach the court this week. The lawyer finishes the grounds and has them sent.|immilaw:uk-ulaw, immilaw:uk-tasks
+SEC routes
+I The basic training is that of every lawyer. Several countries add conditions for asylum cases, because the state pays for many of them.|lawasch:uk-qual, immilaw:nl-start, immilaw:es-icab
+P Netherlands|The Vrije Universiteit in Amsterdam and Radboud University in Nijmegen have one-year master's programmes in migration law. A lawyer who wants to take asylum cases paid by the state needs courses in administrative and migration law and then works under an experienced asylum lawyer for at least ten cases. Later the register asks for 20 cases and six training points a year.|immilaw:nl-vu, immilaw:nl-ru, immilaw:nl-start, immilaw:nl-stay
+P France|Universities offer short diplomas in the law of foreigners and asylum. The one in Amiens has 160 hours and 20 places and asks for a master's in law, or for experience in helping foreigners. Paris-Saclay has a second master's year in human rights and humanitarian law, also with 20 places. Lawyers need the bar school as well.|immilaw:fr-amiens, immilaw:fr-saclay, lawasch:fr-school
+P Spain|In Barcelona lawyers who want to do duty work for foreigners take a course of the bar. It last ran from September to December 2025, twice a week for two hours, free for members and with a final test.|immilaw:es-icab, lawasch:es-access
+P United Kingdom|Solicitors choose the field during their two years of practice; a one-year master's in immigration law exists. There is a second way: an adviser registers with the immigration advice authority, after training and an examination. Level 1 needs three months of experience, level 3, which includes appeals, 18 months.|lawasch:uk-qual, immilaw:uk-llm, immilaw:uk-levels
+P United States|Admission to the bar of any one state is enough for the federal agency ICE. Charities can also have staff without a law licence accredited; the accreditation is valid for three years.|immilaw:us-ice, immilaw:us-rep
+D1 Law degree;Bar training/ or traineeship;Courses in/ migration law;Immigration/ lawyer|Work at a/ charity@0;Registered/ adviser (UK)@2|a>b,b>c,c>d,e~>f,f~>d|The usual way (top). Dashed: from work with migrants to registered adviser, who may later qualify as a lawyer.|immilaw:nl-start, immilaw:uk-levels, immilaw:uk-way, lawasch:uk-qual
+ROUTE France|law, \loc{CAPA}; diploma in asylum law possible|5 years + 18 months|entrance examination: 4,331 admitted in 2025|lawasch:fr-school, lawasch:fr-crfpa, immilaw:fr-amiens
+ROUTE Netherlands|law, \loc{advocaat}, asylum register|4 years + 3|post in a law firm; ten supervised cases|lawasch:nl-lei, lawasch:nl-stage, immilaw:nl-start
+ROUTE Spain|law, \loc{máster de acceso}|4 years + the courses|state examination; course of the bar for duty work|lawasch:es-access, immilaw:es-icab
+ROUTE Portugal|law, \loc{advogado}|4 years + 18 months|examination of the bar|lawasch:pt-lawyer, lawasch:pt-ul
+ROUTE Brazil|law, \loc{advogado}|5 years|examination of the bar (OAB)|lawasch:br-dir
+ROUTE India|BA LLB or LLB, advocate|5 years|All India Bar Examination|lawasch:in-nls, lawasch:in-aibe
+ROUTE Indonesia|law, \loc{advokat}|4 years + 2|course and examination of the bar|lawasch:id-adv
+ROUTE Saudi Arabia|law or sharia, licensed lawyer|4 years + 2|two years of experience|lawasch:sa-lic
+ROUTE United States|J.D. and bar|7 years|law school and bar examination|lawasch:us-jd, lawasch:us-bar
+ROUTE United Kingdom|solicitor or barrister; or registered adviser|3 years + 2 and more; adviser: months|SQE1: 42~\% passed in July 2026|lawasch:uk-qual, lawasch:uk-sqe1, immilaw:uk-levels
+SEC moving
+P Moving between countries|The protection of refugees rests on international rules, and the European Union has its own law on migration; Dutch master's programmes teach both. The master's in Nijmegen is in English. The permits, the deadlines and the courts are national. A lawyer who moves therefore has to be admitted again; the languages of the clients remain an advantage.|immilaw:br-refuge, immilaw:nl-vu, immilaw:nl-ru, lawasch:pt-eu, immilaw:uk-work
+SEC select
+P France|The two university courses named here take 20 students each on the strength of their file. The harder step is the examination for the bar schools, which fewer than 30~\% of the candidates pass.|immilaw:fr-saclay, immilaw:fr-amiens, lawasch:fr-school
+P United Kingdom|The master's in immigration law of the University of Law asks for a degree with at least a lower second (2:2). In the solicitors' examination 42~\% passed the first part in July 2026.|immilaw:uk-llm, lawasch:uk-sqe1
+P United States|The agency ICE recruits all year round. It wants a law degree, admission to a bar, American citizenship and a background check.|immilaw:us-ice
+P India|The foreign ministry looked for two lawyers in July 2026 to follow its court cases; it asked for at least five years as an advocate and offered up to 1.2 million rupees a year.|immilaw:in-mea
+SCH France|University of Picardy, Amiens, law of foreigners and asylum|20 places, 160 hours|immilaw:fr-amiens
+SCH Netherlands|Radboud University, human rights and migration|law degree|immilaw:nl-ru
+SCH Spain|Complutense University of Madrid, law|admission mark 8.154 of 14|lawasch:es-ucm
+SCH Portugal|University of Lisbon, law|445 places; last admitted 153.0 of 200|lawasch:pt-ul
+SCH Brazil|Public universities, law|national test Enem or own examination|scideg:br-enem
+SCH India|National Law School, Bengaluru|310 places, common test CLAT|lawasch:in-nls
+SCH Indonesia|Universitas Indonesia, law|4.16~\% admitted by the national test (2026)|lawasch:id-ui
+SCH Saudi Arabia|Public universities, law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|Stanford Law School|5,832 applications, 315 offers (2026)|lawasch:us-stan
+SCH United Kingdom|University of Law, immigration law, LL.M.|degree of class 2:2|immilaw:uk-llm
+SEC pay
+MEASURE Pay before tax. United States: the federal pay table for the grades in which the agency ICE employs lawyers, without the local supplement; this book has placed the grades. France: median income of self-employed lawyers of all fields, after costs. India: contract posts at a law centre of the commerce ministry. Portugal: a guide for lawyers in Lisbon. Indonesia: a guide for lawyers of all fields. Brazil: lowest rates agreed for employed lawyers in São Paulo. The cells marked \textsf{E} are estimates; the Dutch, Spanish and British ones take the lower half of the national pay of lawyers, because much of the work is paid by the state or by private persons.|immilaw:us-gs, immilaw:us-ice, lawapay:fr-cnbf-lib, lawapay:in-ctil, lawapay:pt-ade, lawapay:id-kk, lawapay:br-adv, immilaw:nl-est, immilaw:es-est, immilaw:uk-est, immilaw:nl-units
+P United States|ICE advertises \usd{63795} to \usd{139684} a year for its lawyers. The range covers four grades, and a supplement for the place of work is added.|immilaw:us-ice, immilaw:us-gs
+P France|Self-employed lawyers had a median income of \eur{28873} in the first two years, \eur{45356} up to ten years and \eur{63634} later, after costs and before income tax. Lawyers of all fields are counted.|lawapay:fr-cnbf-lib
+P United Kingdom|Registered advisers who are not lawyers start at about \gbp{24000} and reach \gbp{42000}. Half of all employed solicitors and lawyers earned more than \gbp{57060} in 2025.|immilaw:uk-pay, lawapay:uk-2412
+P Netherlands|The legal aid council limits how many cases a lawyer may take in a year: 225 units in 2026 and 200 from 2027. One asylum case counts as one unit. The limit also caps the income from such cases.|immilaw:nl-units, immilaw:nl-weight
+SEC conditions
+COND Hard stories.|Many asylum seekers have fled unstable states. British career guides ask for people who stay robust in the face of suffering and calm under stress.|immilaw:uk-ulaw, immilaw:uk-work
+COND Much at stake.|A decision can determine where a family will live. The work is done under strict deadlines.|immilaw:uk-ulaw
+COND Long waits.|An appeal took 61 weeks on average in the British tribunal in the summer of 2026, an asylum appeal 71 weeks. In France the asylum court needed five and a half months.|immilaw:uk-trib, immilaw:fr-cnda
+COND Places.|The office, the court, the home of a client, sometimes a prison. Dutch lawyers on duty at Schiphol airport meet people who have been detained at the border.|immilaw:uk-work, immilaw:nl-schiphol
+COND Changing rules.|Laws and guidelines change often, and the lawyer has to keep up with them.|immilaw:uk-tasks, immilaw:nl-stay
+COND Hours.|British solicitors work 35 to 40 hours. Advisers may work evenings and weekends when clients need it.|lawasch:uk-hours, immilaw:uk-work
+SEC leads
+D2 Trainee or/ junior lawyer;Lawyer with/ own files;Experienced/ lawyer;Partner or/ own firm|Charity or/ organisation;Company/ practice;Lawyer of/ the state;Judge|b|The steps in a law firm. Dashed: other posts in the same field.|immilaw:uk-work, immilaw:us-ice, immilaw:uk-llm, immilaw:us-judges, lawasch:uk-partner
+P Experience|After five years on their own, with at least half of their work in asylum, Dutch lawyers may guide newcomers.|immilaw:nl-start
+P Specialising|Lawyers may concentrate on children, on victims of trafficking, on border detention or on staff of companies. In the Netherlands the first three need extra courses. Charities, international organisations and policy work are further goals.|immilaw:uk-llm, immilaw:fr-amiens, immilaw:uk-work, immilaw:nl-schiphol, immilaw:uk-ulaw, immilaw:nl-vu
+P To the bench|In May 2026 the United States appointed 77 immigration judges in one ceremony; there were then nearly 700.|immilaw:us-judges
+REL Human rights lawyer|(\cref{ch:human-rights-lawyer})|cases about basic rights in all fields.
+REL Employment lawyer|(\cref{ch:employment-lawyer})|the contract and the dispute at work.
+REL Family lawyer|(\cref{ch:family-lawyer})|marriage, children and separation.
+REL Social worker|(Book 12)|housing, school and daily life of newcomers.
+REL Interpreter|(Book 12)|the languages between lawyer and client.
+S IMMI-UK-ULAW|University of Law, What is immigration and asylum law?|https://www.law.ac.uk/employability/legal-practice-areas/immigration-and-asylum-law/
+S IMMI-UK-LLM|University of Law, LLM Immigration Law|https://www.law.ac.uk/study/postgraduate/law/llm-immigration-law/
+S IMMI-UK-NCS|National Careers Service, Immigration adviser (non-government)|https://nationalcareers.service.gov.uk/job-profiles/immigration-adviser-non-government
+S IMMI-UK-IAA|Immigration Advice Authority, About us|https://www.gov.uk/government/organisations/immigration-advice-authority/about
+S IMMI-UK-CLAIM|Home Office, Immigration system statistics, year ending September 2026, How many people claim asylum in the UK?|https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-claim-asylum-in-the-uk
+S IMMI-UK-GRANT|Home Office, the same, How many people are granted asylum in the UK?|https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-are-granted-asylum-in-the-uk
+S IMMI-UK-TRIB|Ministry of Justice, Tribunal Statistics Quarterly, July to September 2026|https://www.gov.uk/government/statistics/tribunals-statistics-quarterly-july-to-september-2026/tribunal-statistics-quarterly-july-to-september-2026
+S IMMI-FR-CE|Conseil d'État, key figures of the administrative courts 2025|https://conseil-etat.fr/publications-colloques/rapports-d-activite/les-chiffres-cles-de-la-justice-administrative-pour-l-annee-2025
+S IMMI-FR-UPJV|Université de Picardie Jules Verne, DU Droit(s) des étrangers et de l'asile|https://www.u-picardie.fr/catalogue-formations/FI/co/du-dea/du-dea.pdf
+S IMMI-FR-SACLAY|Université Paris-Saclay, M2 Droits de l'homme et droit humanitaire|https://www.universite-paris-saclay.fr/en/education/masters-degree/international-law-and-european-law/m2-droits-de-lhomme-et-droit-humanitaire
+S IMMI-NL-INS|Raad voor Rechtsbijstand, conditions of registration for lawyers 2026, Staatscourant 2025, 40479|https://zoek.officielebekendmakingen.nl/stcrt-2025-40479.pdf
+S IMMI-NL-LARAV|Raad voor Rechtsbijstand, LARAV (advisory council on legal aid for asylum), annual report 2025|https://www.rvr.org/publish/pages/14459/jaarverslag_larav_2025_.pdf
+S IMMI-NL-SUB|Raad voor Rechtsbijstand, asylum: requirements and subspecialisations|https://www.rvr.org/advocaten/ingeschreven/legal-aid-asiel/deskundigheidseisen-subspecialisaties/
+S IMMI-NL-VU|Vrije Universiteit Amsterdam, Master Rechtsgeleerdheid, International Migration and Refugee Law|https://vu.nl/nl/onderwijs/master/rechtsgeleerdheid-international-migration-and-refugee-law
+S IMMI-NL-RU|Radboud University, Human Rights and Migration, master's specialisation|https://www.ru.nl/en/education/masters/human-rights-and-migration
+S IMMI-ES-ICAB|Bar of Barcelona, general course on the law of foreigners 2025|https://icab.es/es/formacion/cursos/Curso-General-de-Extranjeria-2025-Da-acceso-al-Turno-de-Oficio-Prueba-de-capacitacion-obligatoria/
+S IMMI-BR-MJ|Ministério da Justiça e Segurança Pública (Brazil), O que é refúgio?|https://www.gov.br/mj/pt-br/assuntos/seus-direitos/refugio/o-que-e-refugio
+S IMMI-IN-MEA|Ministry of External Affairs (India), advertisement for two consultants, legal cell, 28 July 2026|https://www.mea.gov.in/Portal/Vacancy/128_1_LT-II_legal_cell.pdf
+S IMMI-US-ICE|USAJOBS, Immigration and Customs Enforcement, General Attorney, open until 15 February 2027|https://www.usajobs.gov/job/888759500
+S IMMI-US-GS|Office of Personnel Management, General Schedule, salary table 2026|https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/pdf/2026/GS.pdf
+S IMMI-US-EOIR|Executive Office for Immigration Review, Pending cases, new cases and total completions, 22 October 2026|https://www.justice.gov/eoir/media/1344791/dl?inline
+S IMMI-US-JUDGE|Department of Justice, EOIR announces 77 immigration judges, May 2026|https://www.justice.gov/opa/pr/eoir-announces-77-immigration-judges-and-5-temporary-immigration-judges
+S IMMI-US-RA|Executive Office for Immigration Review, Recognition and Accreditation Program|https://www.justice.gov/eoir/recognition-and-accreditation-program
+R uk-ulaw|England, immigration lawyers act for private persons or companies: permanent residence, appeals against the Home Office, bringing the family, asylum; close to human rights, social welfare, employment, mental health; pressure and strict deadlines; robust in the face of suffering; speaking at tribunals; a decision can make or break a life|list|text|IMMI-UK-ULAW
+R uk-llm|England, master's in immigration law: 12 months full-time; degree of at least 2:2; leads to immigration practice, charities, international organisations, policy work|12|months|IMMI-UK-LLM
+R uk-tasks|United Kingdom, tasks: facts of the case, sometimes through an interpreter; forms; enquiries with authorities; explaining options; grounds of appeal and witness statements; representing at tribunals; keeping up with law and rules|list|text|IMMI-UK-NCS
+R uk-work|United Kingdom, advisers: law firms, charities, community organisations; office, client's home or business, prison; may be emotionally demanding, calm in stress; evenings and weekends possible; second language an advantage; may specialise, for example in children|list|text|IMMI-UK-NCS
+R uk-pay|United Kingdom, immigration adviser outside the government: starter; experienced|24000; 42000|GBP a year|IMMI-UK-NCS
+R uk-levels|United Kingdom, registration of advisers: training, examination; least experience for level 1; level 2; level 3, which includes appeals; no degree needed|3; 12; 18|months|IMMI-UK-NCS
+R uk-way|United Kingdom: experience or volunteering in an organisation that works with refugees and migrants is useful for posts and training|rule|text|IMMI-UK-NCS
+R uk-iaa|United Kingdom, registered immigration advisers, more than; organisations; solicitors and barristers are regulated by their own bodies|3700; 2000|people; organisations|IMMI-UK-IAA
+R uk-claims|United Kingdom, people who claimed asylum, year to September 2026|73589|people|IMMI-UK-CLAIM
+R uk-dec|United Kingdom, year to September 2026: people with a first decision on asylum; share of positive first decisions (main applicants)|95927; 38|people; %|IMMI-UK-GRANT
+R uk-trib|United Kingdom, First-tier Tribunal, immigration and asylum, July to September 2026: open cases; share allowed of 7,400 cases decided by a judge; mean time to clear, all; asylum|154000; 37; 61; 71|cases; %; weeks; weeks|IMMI-UK-TRIB
+R fr-cnda|France, national court of asylum 2025: appeals received; decided; average time|60065; 53086; 5 months 15 days|cases; cases; time|IMMI-FR-CE
+R fr-amiens|France, Amiens, university diploma: hours; places; master's in law, or a bachelor's or first master's year with experience in helping foreigners; also for posts in associations and international organisations|160; 20|hours; places|IMMI-FR-UPJV
+R fr-saclay|France, Paris-Saclay, second master's year in human rights and humanitarian law: places; admission on the file for students from elsewhere|20|places|IMMI-FR-SACLAY
+R nl-start|Netherlands, asylum register: courses in administrative and migration law; follow an experienced lawyer, then at least 10 cases under guidance; the guide has at least five years of independent experience and at least half of the practice in asylum|10; 5; 50|cases; years; %|IMMI-NL-INS
+R nl-stay|Netherlands, to stay on the asylum register: cases a year; training points a year|20; 6|cases; points|IMMI-NL-INS
+R nl-weight|Netherlands: an asylum case counts as|1|unit|IMMI-NL-INS
+R nl-units|Netherlands, most units of state-paid cases a lawyer may take in a year: 2026; from 2027|225; 200|units|IMMI-NL-LARAV
+R nl-schiphol|Netherlands: duty roster at Schiphol for asylum seekers detained at the border, after a course on border detention; separate courses for victims of trafficking and for unaccompanied minors in protected shelter|rule|text|IMMI-NL-SUB
+R nl-vu|Netherlands, Vrije Universiteit, one-year master's: work, study, family, asylum, undocumented migrants, highly skilled employee of an international company; international, European and national law; human rights; clinic on migration law|1|year|IMMI-NL-VU
+R nl-ru|Netherlands, Radboud University, specialisation of the master's in international and European law, after a law degree; taught in English|rule|text|IMMI-NL-RU
+R es-icab|Spain, Barcelona, course on the law of foreigners giving access to duty work, 8 September to 17 December 2025, Mondays and Wednesdays 15 to 17 h; obligatory test; free for members|2|hours twice a week|IMMI-ES-ICAB
+R br-refuge|Brazil: refuge is an international protection for people with a well-founded fear of persecution; a refugee may not be sent back (non-refoulement); decided by the committee Conare|rule|text|IMMI-BR-MJ
+R in-mea|India, foreign ministry, two consultants of the legal cell 2026: law degree, at least 5 years after enrolment as an advocate; follow court cases; pay at most|5; 1200000|years; INR a year|IMMI-IN-MEA
+R us-ice|United States, Immigration and Customs Enforcement: lawyers, over; pay offered, base rate; represents the government in removal proceedings, often with asylum applicants; examines witnesses, negotiates with the other side; J.D. or LL.M., bar of one state, citizenship, background check; open continuous announcement; promotion up to grade 14|2700; 63795--139684|lawyers; USD a year|IMMI-US-ICE
+R us-gs|United States, federal pay table 2026, without local supplement, first to last step: grade 11; 12; 13; 14|63795--82938; 76463--99404; 90925--118204; 107446--139684|USD a year|IMMI-US-GS
+R us-courts|United States, immigration courts, cases pending at the end of the fiscal year 2026; completed in the year|3300793; 973669|cases|IMMI-US-EOIR
+R us-judges|United States, immigration judges sworn in in May 2026; all, nearly|77; 700|people|IMMI-US-JUDGE
+R us-rep|United States: accredited representatives who are not lawyers may represent people through recognised organisations; accreditation valid for|3|years|IMMI-US-RA
+R nl-est|Netherlands, estimate of the years (from lawapay:nl-firm, lawapay:nl-jur): lowest first-year rate of 20 firms; lowest quarter of legal professionals x 156 hours; a quarter of the way to their median; half way|3353; 4305.60; 4719; 5132.40|EUR a month|LAW-NL-STAND; CBS-86355
+R es-est|Spain, estimate of the years (from lawapay:es-25): lowest tenth of legal professionals; lowest quarter; (29,483.39 + 38,640) / 2; median|19908.96; 29483.39; 34062; 38640|EUR a year|INE-EES-OCC
+R uk-est|United Kingdom, estimate of the years (from lawapay:uk-2412): lowest tenth of solicitors and lawyers; (29,385.6 + 42,054.7) / 2; lowest quarter; median|29385.60; 35720; 42054.70; 57060.40|GBP a year|ONS-ASHE-T14
+R id-est|Indonesia, estimate for the first year (from lawapay:id-kk, minw:id-ump): the guide's range above the minimum wage of Jakarta|5729876--6500000|IDR a month|LAW-ID-KK
+R br-est|Brazil, estimate for 10 years (from lawapay:br-adv): last step of the agreement, a floor|6500|BRL a month|LAW-BR-SINSA
+CSV
+fr,0,28873,28873,year,,2023,O,base,lawapay:fr-cnbf-lib,"Median income of self-employed lawyers of all fields after costs: under 2 years, 2 to 10, over 10.",
+fr,2-3,45356,45356,year,,2023,O,base,lawapay:fr-cnbf-lib,,
+fr,5,45356,45356,year,,2023,O,base,lawapay:fr-cnbf-lib,,
+fr,10,63634,63634,year,,2023,O,base,lawapay:fr-cnbf-lib,,
+nl,0,3353,3353,month,12,2026,E,base,immilaw:nl-est lawapay:nl-firm,"Lowest published rate of a first-year trainee lawyer, then the lower half of national wages of legal professionals, 36 hours a week.",lowest first-year rate of 20 firms
+nl,2-3,4305.60,4305.60,month,12,2025,E,base,immilaw:nl-est lawapay:nl-jur,,lowest quarter of legal professionals
+nl,5,4719,4719,month,12,2025,E,base,immilaw:nl-est lawapay:nl-jur,,a quarter of the way from there to their median
+nl,10,5132.40,5132.40,month,12,2025,E,base,immilaw:nl-est lawapay:nl-jur,,half way to their median
+es,0,19908.96,19908.96,year,,2022,E,base,immilaw:es-est lawapay:es-25,"National pay of legal professionals in employment.",lowest tenth
+es,2-3,29483.39,29483.39,year,,2022,E,base,immilaw:es-est lawapay:es-25,,lowest quarter
+es,5,34062,34062,year,,2022,E,base,immilaw:es-est lawapay:es-25,,half way to the median
+es,10,38640,38640,year,,2022,E,base,immilaw:es-est lawapay:es-25,,median
+pt,0,14400,36000,year,,2026,G,base,lawapay:pt-ade,"Guide for lawyers of all fields in Lisbon: trainee, junior, senior, head of a practice.",
+pt,2-3,20000,48000,year,,2026,G,base,lawapay:pt-ade,,
+pt,5,25000,75000,year,,2026,G,base,lawapay:pt-ade,,
+pt,10,47000,150000,year,,2026,G,base,lawapay:pt-ade,,
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,"Lowest rates agreed for employed lawyers in the State of São Paulo.",
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,E,base,immilaw:br-est lawapay:br-adv,,last step of the agreement
+in,0,50000,50000,month,12,2026,S,base,lawapay:in-ctil,"Contract posts at the commerce ministry's centre for trade and investment law, by least years of experience.",
+in,2-3,60000,60000,month,12,2026,S,base,lawapay:in-ctil,,
+in,5,80000,145000,month,12,2026,S,base,lawapay:in-ctil,,
+in,10,137500,265000,month,12,2026,S,base,lawapay:in-ctil,,
+id,0,5729876,6500000,month,12,2026,E,base,immilaw:id-est lawapay:id-kk minw:id-ump,"Guide for legal staff of all fields.",not below the legal minimum of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,8500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the ratio"
+sa,2-3,9500,9500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the ratio"
+sa,5,13500,13500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the ratio"
+sa,10,21600,21600,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the ratio"
+us,0,63795,82938,year,,2026,S,base,immilaw:us-gs immilaw:us-ice,"Lawyers of the federal agency ICE, grades 11 to 14, without the local supplement; grades placed by this book.",
+us,2-3,76463,99404,year,,2026,S,base,immilaw:us-gs immilaw:us-ice,,
+us,5,90925,118204,year,,2026,S,base,immilaw:us-gs immilaw:us-ice,,
+us,10,107446,139684,year,,2026,S,base,immilaw:us-gs immilaw:us-ice,,
+uk,0,29385.60,29385.60,year,,2025,E,base,immilaw:uk-est lawapay:uk-2412,"National full-time pay of solicitors and lawyers.",lowest tenth
+uk,2-3,35720,35720,year,,2025,E,base,immilaw:uk-est lawapay:uk-2412,,half way to the lowest quarter
+uk,5,42054.70,42054.70,year,,2025,E,base,immilaw:uk-est lawapay:uk-2412,,lowest quarter
+uk,10,57060.40,57060.40,year,,2025,E,base,immilaw:uk-est lawapay:uk-2412,,median

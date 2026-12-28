@@ -15,11 +15,11 @@ pt,0,26339,26339,year,,2025,R,base,itpm:pt-r-0,"A self-reported survey of IT pro
 pt,2-3,26339,26339,year,,2025,R,base,itpm:pt-r-0,,
 pt,5,30000,30000,year,,2025,R,base,itpm:pt-r-3,,
 pt,10,49698,49698,year,,2025,R,base,itpm:pt-r-6,,
-br,0,4540,4540,month,13,2023,E,base,itpm:br-est-0,Same estimate as the Netherlands.,developer pay here $\times$ French recruiter's application project manager/developer ratio
-br,2-3,7520,7520,month,13,2023,E,base,itpm:br-est-2-3,,developer pay here $\times$ French recruiter's application project manager/developer ratio
-br,5,9500,9500,month,13,2023,E,base,itpm:br-est-5,,developer pay here $\times$ French recruiter's application project manager/developer ratio
-br,10,12400,12400,month,13,2023,E,base,itpm:br-est-10,,developer pay here $\times$ French recruiter's application project manager/developer ratio
-in,0,392000,863000,year,,2025,E,base,itpm:in-est-0,Same estimate.,developer pay here $\times$ French recruiter's application project manager/developer ratio (an estimate built on an estimate)
+br,0,3620,5830,month,13,2026,E,base,itpm:br-est-0 dev:br-est-0,Same estimate as the Netherlands.,developer pay here $\times$ French recruiter's application project manager/developer ratio
+br,2-3,6070,15200,month,13,2026,E,base,itpm:br-est-2-3 dev:br-est-2-3,,developer pay here $\times$ French recruiter's application project manager/developer ratio
+br,5,6070,15200,month,13,2026,E,base,itpm:br-est-5 dev:br-est-5,,developer pay here $\times$ French recruiter's application project manager/developer ratio
+br,10,14600,20000,month,13,2026,E,base,itpm:br-est-10 dev:br-est-10,,developer pay here $\times$ French recruiter's application project manager/developer ratio
+in,0,405000,890000,year,,2025,E,base,itpm:in-est-0 dev:in-est-0,Same estimate.,developer pay here $\times$ French recruiter's application project manager/developer ratio (an estimate built on an estimate)
 in,2-3,537000,1180000,year,,2025,E,base,itpm:in-est-2-3,,developer pay here $\times$ French recruiter's application project manager/developer ratio
 in,5,1000000,2000000,year,,2025,E,base,itpm:in-est-5,,developer pay here $\times$ French recruiter's application project manager/developer ratio
 in,10,2680000,3610000,year,,2025,E,base,itpm:in-est-10,,developer pay here $\times$ French recruiter's application project manager/developer ratio
@@ -30,11 +30,11 @@ id,10,18600000,36100000,month,12,2026,E,base,itpm:id-est-10,,developer pay here 
 sa,0,12400,18600,month,12,2025,E,base,itpm:sa-est-0,Same estimate.,developer pay here $\times$ French recruiter's application project manager/developer ratio
 sa,2-3,12900,19300,month,12,2025,E,base,itpm:sa-est-2-3,,developer pay here $\times$ French recruiter's application project manager/developer ratio
 sa,5,18000,28000,month,12,2025,E,base,itpm:sa-est-5,,developer pay here $\times$ French recruiter's application project manager/developer ratio
-sa,10,24600,38400,month,12,2025,E,base,itpm:sa-est-10,,developer pay here $\times$ French recruiter's application project manager/developer ratio (an estimate built on an estimate)
-us,0,82391,82391,year,,2026,G,base,itpm:us-g-0,"A salary-data firm's averages for IT project managers by years: under 1, 2--4, 5--8, over 8 years.",
-us,2-3,120139,120139,year,,2026,G,base,itpm:us-g-2,,
-us,5,139901,139901,year,,2026,G,base,itpm:us-g-5,,
-us,10,155623,155623,year,,2026,G,base,itpm:us-g-10,,
+sa,10,23500,36500,month,12,2025,E,base,itpm:sa-est-10 dev:sa-est-10,,developer pay here $\times$ French recruiter's application project manager/developer ratio (an estimate built on an estimate)
+us,0,61580,61580,year,,2025,E,base,itpm:us-est-0 uscomp:pm,"National wages of May 2025 for project management specialists: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,78440,78440,year,,2025,E,base,itpm:us-est-2-3 uscomp:pm,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,102320,102320,year,,2025,E,base,itpm:us-est-5 uscomp:pm,,"national median, taken as pay after 5 years"
+us,10,133100,133100,year,,2025,E,base,itpm:us-est-10 uscomp:pm,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,37000,37000,year,,2025,G,base,itpm:uk-ncs,Entry: the careers service's starter salary. After: the official median of IT project managers times the age profile of their occupation group (entry at about 22).,
 uk,2-3,43860,43860,year,,2025,E,base,itpm:uk-est-ashe itpm:uk-ashe itpm:uk-ashe-age,,"ASHE 2025 SOC 2131 median x group 21 age profile, age 24.5"
 uk,5,45540,45540,year,,2025,E,base,itpm:uk-est-ashe itpm:uk-ashe itpm:uk-ashe-age,,"ASHE 2025 SOC 2131 median x group 21 age profile, age 27"

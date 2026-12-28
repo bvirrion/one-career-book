@@ -15,7 +15,6 @@ was read directly.
 | FR-DREES-ER1322 | DREES, Études et résultats n° 1322, ``Revenu des médecins libéraux : une légère hausse entre 2017 et 2021, avec de fortes disparités selon la spécialité et l'ancienneté d'installation'', December 2024 | https://drees.solidarites-sante.gouv.fr/sites/default/files/2024-12/ER1322.pdf |
 | NL-HAO | Huisartsopleiding Nederland, home page and ``Opleiding en arbeidsvoorwaarden'' (news of 10 November 2026) | https://www.huisartsopleiding.nl/huisarts-worden/opleiding-en-arbeidsvoorwaarden/ |
 | NL-HAO-STR | Huisartsopleiding Nederland, ``Opleidingsduur- en structuur'' | https://www.huisartsopleiding.nl/de-opleiding/structuur-van-de-opleiding/ |
-| NL-KNMG-TOEL | KNMG, ``Toelating tot de studie'' (medical degree) | https://www.knmg.nl/ik-ben-geneeskundestudent-1/toelating-tot-de-studie |
 | NL-LHV-HD2026 | LHV, ``Onderhandelingsresultaat Cao huisartsen in loondienst 2025--2027'', 3 July 2026 (rises); scale amounts from 1 August 2026 as reproduced by salaristabel.nl | https://www.lhv.nl/wp-content/uploads/2026/07/Onderhandelingsresultaat-Cao-huisartsen-in-loondienst-2025-2027.pdf |
 | NL-SALT-HD | salaristabel.nl, ``Huisartsen in loondienst'' salary scales (aggregator reproducing the cao table) | https://salaristabel.nl/salarisschalen/zorg/huisartsen-in-loondienst |
 | ES-PJC798 | Orden PJC/798/2024, de 26 de julio, programa formativo de Medicina Familiar y Comunitaria (BOE 30 July 2024) | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15685 |
@@ -33,7 +32,6 @@ was read directly.
 | SA-SCFHS-FM24 | Saudi Commission for Health Specialties, Saudi Board for Family Medicine curriculum, version 3, edition 3.4, 2 September 2024 | https://scfhs.org.sa/sites/default/files/2024-12/FM%20CURRICULUM%202024-compressed.pdf |
 | US-ACGME-FM26 | ACGME Program Requirements for Graduate Medical Education in Family Medicine, effective 1 July 2026 (section 4: 36 months) | https://www.acgme.org/globalassets/pfassets/programrequirements/2026-prs/120_familymedicine_2026.pdf |
 | US-BLS-OOH-PHYS | US Bureau of Labor Statistics, Occupational Outlook Handbook, Physicians and Surgeons (pay of May 2025) | https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm |
-| UK-HC-GP | NHS Health Careers, ``General practitioner: training and development'' | https://www.healthcareers.nhs.uk/explore-roles/doctors/roles-doctors/general-practice-gp/training-and-development |
 | UK-NHSE-CR2025 | NHS England, Medical Hub, ``2025 competition ratios'' | https://medical.hee.nhs.uk/medical-training-recruitment/medical-specialty-training/competition-ratios/2025-competition-ratios |
 | UK-BMA-SGP | British Medical Association, ``Salaried GP pay ranges'', table ``Pay ranges by nation 2026/27'' (the DDRB recommended range; updated 17 November 2026) | https://www.bma.org.uk/pay-and-contracts/pay/gp-pay/salaried-gp-pay-ranges |
 | US-ONET-FM | O*NET OnLine, Details report 29-1215.00 Family Medicine Physicians (tasks, work context, education) | https://www.onetonline.org/link/details/29-1215.00 |
@@ -42,6 +40,10 @@ was read directly.
 | UK-DDRB-54 | Review Body on Doctors' and Dentists' Remuneration, Fifty-Fourth Report 2026 (CP 1544, March 2026), chapter 4 (GP earnings 2023-24, from NHS England) | https://assets.publishing.service.gov.uk/media/69c40af8471d520038d0f62f/DDRB_54th_Report_2026_Web_Accessible.pdf |
 | FR-UBX-CAP2025 | Université de Bordeaux, conseil d'administration, délibération n° 2025-16 du 11 mars 2025 (capacités d'accueil en deuxième et troisième année du premier cycle des formations de santé) | https://nuxeo.u-bordeaux.fr/nuxeo/nxfile/default/54165071-f0d8-42cb-a0cb-4bad0d7fc9bf/file:content/2025-16_D%C3%A9lib%C3%A9ration%20capacit%C3%A9s%20d'accueil%20MMOP.pdf |
 | FR-UBE-DFASM | Université Bourgogne Europe, programme sheet ``Diplôme de formation approfondie en sciences médicales (DFASM)'' | https://formations.ube.fr/plugins/odf-web/odf/_content/program-diplome-de-formation-approfondie-en-sciences-medicales-dfasm/Dipl%C3%B4me%20de%20formation%20approfondie%20en%20sciences%20m%C3%A9dicales%20(DFASM).pdf |
+| UK-PROS-GENERAL-PRACTI | Prospects (Jisc), job profile ``General practice doctor'' | https://www.prospects.ac.uk/job-profiles/general-practice-doctor |
+| UK-NCS-P-GP | National Careers Service (UK Department for Education), job profile ``Gp'' | https://nationalcareers.service.gov.uk/job-profiles/gp |
+| NL-UU-MED | Universiteit Utrecht, Geneeskunde: na de opleiding | https://www.uu.nl/bachelors/geneeskunde/aansluitende-masters |
+| NL-UU-MEDM | Universiteit Utrecht, master Geneeskunde | https://www.uu.nl/masters/geneeskunde |
 
 ## Rows
 
@@ -57,7 +59,7 @@ was read directly.
 | gp:fr-inc | France 2021: general practitioners (omnipraticiens) with a self-employed activity, 51,702; 4.7 % in fee sector 2; 28.9 % with mixed activity; mean activity income after practice expenses, before income tax 98,300 (sector 1 98,800); ratio D9/D1 4.3 | 51702; 4.7; 28.9; 98300; 4.3 | people; %; %; EUR a year; ratio | FR-DREES-ER1322 | 2026-12-18 |
 | gp:nl-train | Netherlands: GP training lasts three years: two training periods in a GP practice with a GP trainer, a compulsory clinical placement, a mental-health placement and a placement in chronic complex care, and a weekly return day at the institute; full time is 38 hours a week (31.5 in the practice, 6.5 at the institute); part time is possible, on rules of each institute; trainees are employed by the SBOH under a collective agreement | 3; 38; 31.5; 6.5 | years; hours; hours; hours | NL-HAO; NL-HAO-STR | 2026-12-18 |
 | gp:nl-intake | Netherlands: 324 new GP trainees welcomed (news of 10 November 2026); applications open until 31 January | 324 | trainees | NL-HAO | 2026-12-18 |
-| gp:nl-degree | Netherlands: the medical degree lasts six years, a three-year bachelor's and a three-year master's with clinical rotations; graduates are basisarts and register in the BIG register | 6; 3; 3 | years | NL-KNMG-TOEL | 2026-12-18 |
+| gp:nl-degree | Netherlands: the medical degree lasts six years, a three-year bachelor's and a three-year master's with clinical rotations; graduates are basisarts | 6; 3; 3 | years | NL-UU-MED; NL-UU-MEDM | 2026-12-27 |
 | gp:nl-hd | Netherlands, GPs employed in a practice (cao huisartsen in loondienst), scale A (HD), a month for 40 hours from 1 August 2026, steps 1-9: 7,026; 7,290; 7,562; 7,847; 8,141; 8,446; 8,764; 9,093; 9,435; one step a year | 7026-9435 | EUR a month | NL-SALT-HD | 2026-12-18 |
 | gp:nl-hd-rise | Netherlands, cao huisartsen in loondienst 2025-2027: +3.5 % on 1 August 2026, +4 % on 1 January 2027, a one-off payment of 4.25 % in 2026 | 3.5; 4; 4.25 | % | NL-LHV-HD2026 | 2026-12-18 |
 | gp:nl-pd | Netherlands, cao huisartsen in loondienst: scale of the employed practice-holding GP (PD), a month for 40 hours from 1 August 2026, step 1 8,398 to step 7 10,177 | 8398-10177 | EUR a month | NL-SALT-HD | 2026-12-18 |
@@ -79,7 +81,7 @@ was read directly.
 | gp:sa-fm | Saudi Arabia: the Saudi Board family medicine programme lasts three years (two junior, one senior) | 3 | years | SA-SCFHS-FM24 | 2026-12-18 |
 | gp:us-fm | United States: family medicine residency lasts 36 months | 36 | months | US-ACGME-FM26 | 2026-12-18 |
 | gp:us-fmpay | United States, May 2025: family medicine physicians, median pay a year | 244180 | USD a year | US-BLS-OOH-PHYS | 2026-12-18 |
-| gp:uk-route | United Kingdom: after the medical degree, a paid two-year foundation programme, then GP specialty training of at least three years; NHS-employed GPs typically work eight sessions (four days) | 2; 3; 8 | years; years; sessions | UK-HC-GP | 2026-12-18 |
+| gp:uk-route | United Kingdom: after the medical degree, a paid two-year foundation programme, then GP specialty training of usually three years full time; two patient sessions a day, one in the morning and one in the afternoon, with appointments of about ten minutes | 2; 3; 2; 10 | years; years; sessions a day; minutes | UK-PROS-GENERAL-PRACTI; UK-NCS-P-GP | 2026-12-27 |
 | gp:uk-ratio | United Kingdom, 2025 recruitment: general practice ST1, 20,995 applications for 4,276 posts (ratio 4.91) | 20995; 4276; 4.91 | applications; posts; ratio | UK-NHSE-CR2025 | 2026-12-18 |
 | gp:uk-sal | United Kingdom (England): salaried GP pay range from 1 April 2026, minimum 78,699 and maximum 118,759 (+3.5 %) | 78699; 118759 | GBP a year | UK-BMA-SGP | 2026-12-18 |
 | gp:uk-earn | United Kingdom (England), 2023-24: average income before tax of contractor GPs (partners) 158,700 (185,300 per full-time equivalent; 31.4 % above 175,000), of salaried GPs 72,200 (employment and self-employed work after expenses); headcount averages, full and part time | 158700; 185300; 31.4; 72200 | GBP a year; GBP a year; %; GBP a year | UK-DDRB-54 | 2026-12-18 |

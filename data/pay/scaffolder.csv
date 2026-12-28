@@ -11,30 +11,30 @@ es,0,23831.20,25103.23,year,,2026,A,base,elec:es-madrid-ix elec:es-madrid-viii e
 es,2-3,23831.20,25103.23,year,,2026,E,base,scaf:es-est elec:es-madrid-ix elec:es-madrid-viii,,same levels assumed
 es,5,25103.23,25103.23,year,,2026,E,base,scaf:es-est elec:es-madrid-viii,,oficial 1.ª assumed
 es,10,25103.23,25561.46,year,,2026,E,base,scaf:es-est elec:es-madrid-viii elec:es-madrid-vii,,oficial 1.ª to level VII assumed
-pt,0,1012,1683,month,14,2026,E,base,scaf:pt-wi-start elec:pt-14 scaf:wi-proxy,"WageIndicator survey, month times 14.","survey figure for bricklayers, taken for scaffolders"
-pt,2-3,1020,1720,month,14,2026,E,base,scaf:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-pt,5,1034,1748,month,14,2026,E,base,scaf:pt-wi-5y elec:pt-14 scaf:wi-proxy,,"survey figure for bricklayers, taken for scaffolders"
-pt,10,1110,1880,month,14,2026,E,base,scaf:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-br,0,2602.6,2602.6,month,13,2024,A,base,scaf:br-cct elec:br-13,"Minimum of one regional construction agreement (Maranhão, 2024), \\loc{montador de andaime}; 13 payments.",
-br,2-3,2760,2920,month,13,2024,E,base,scaf:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-br,5,2920,3230,month,13,2024,E,base,scaf:br-est-5 scaf:br-wi-start scaf:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
-br,10,3140,3470,month,13,2024,E,base,scaf:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-in,0,14300,36500,month,12,2026,E,base,scaf:in-est-0 scaf:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,2-3,17300,48600,month,12,2026,E,base,scaf:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-in,5,20200,60400,month,12,2026,E,base,scaf:in-est-5 scaf:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,10,21700,64900,month,12,2026,E,base,scaf:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-id,0,3940000,9290000,month,12,2026,E,base,scaf:id-est-0 scaf:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,2-3,4070000,9260000,month,12,2026,E,base,scaf:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-id,5,4190000,9240000,month,12,2026,E,base,scaf:id-est-5 scaf:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,10,4500000,9930000,month,12,2026,E,base,scaf:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-sa,0,1750,2950,month,12,2025,E,base,scaf:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean scaf:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,2-3,1800,3180,month,12,2025,E,base,scaf:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean scaf:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,5,1860,3400,month,12,2025,E,base,scaf:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean scaf:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,10,2000,3660,month,12,2025,E,base,scaf:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean scaf:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-us,0,2582,4361,month,12,2026,R,base,scaf:us-wi-start,"WageIndicator survey, month times 12.",
-us,2-3,2660,4700,month,12,2026,E,base,scaf:us-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-us,5,2744,5033,month,12,2026,R,base,scaf:us-wi-5y,,
-us,10,2950,5410,month,12,2026,E,base,scaf:us-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+pt,0,940,940,month,14,2026,E,base,scaf:pt-est-0 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,2-3,949,949,month,14,2026,E,base,scaf:pt-est-2-3 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,5,983,983,month,14,2026,E,base,scaf:pt-est-5 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,10,983,1008,month,14,2026,E,base,scaf:pt-est-10 buildpay:pt-trade elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+br,0,1972,2555,month,13,2026,G,base,scaf:br-est-0 brpay:montador-de-andaimes elec:br-13,"Job board's figures from the register of employment for the \loc{montador de andaimes}: junior, pleno, senior.",
+br,2-3,2555,4180,month,13,2026,G,base,scaf:br-est-2-3 brpay:montador-de-andaimes elec:br-13,,
+br,5,2555,4180,month,13,2026,G,base,scaf:br-est-5 brpay:montador-de-andaimes elec:br-13,,
+br,10,4180,5374,month,13,2026,G,base,scaf:br-est-10 brpay:montador-de-andaimes elec:br-13,,
+in,0,17190,24260,month,12,2026,E,base,scaf:in-est-0 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,2-3,20640,26620,month,12,2026,E,base,scaf:in-est-2-3 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,5,20640,26620,month,12,2026,E,base,scaf:in-est-5 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,10,24260,28890,month,12,2026,E,base,scaf:in-est-10 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+id,0,5730000,5730000,month,12,2026,E,base,scaf:id-est-0 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,scaf:id-est-2-3 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,scaf:id-est-5 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,scaf:id-est-10 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,1960,1960,month,12,2025,E,base,scaf:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean scaf:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,2300,2300,month,12,2025,E,base,scaf:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean scaf:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,2630,2630,month,12,2025,E,base,scaf:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean scaf:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,2830,2830,month,12,2025,E,base,scaf:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean scaf:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,34820,34820,year,,2025,E,base,scaf:us-est-0 scaf:us-lab-pay,"Pay of construction laborers, the American occupation that includes scaffolders.","the 10th percentile of annual wages, taken as entry pay"
+us,2-3,40820,40820,year,,2025,E,base,scaf:us-est-2-3 scaf:us-lab-pay ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,46680,46680,year,,2025,E,base,scaf:us-est-5 scaf:us-lab-pay,,the median annual wage
+us,10,50160,50160,year,,2025,E,base,scaf:us-est-10 scaf:us-lab-pay ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
 uk,0,13.30,16.40,hour,2028,2026,A,base,scaf:uk-cijc-rates scaf:uk-wra-scaf scaf:uk-cijc-week,"CIJC Working Rule Agreement, CISRS trainee (skill rate 4) to CISRS scaffolder (craft rate).",
 uk,2-3,16.40,16.40,hour,2028,2026,E,base,scaf:uk-est scaf:uk-cijc-rates scaf:uk-wra-scaf,,CISRS scaffolder (craft rate) assumed
 uk,5,16.40,16.40,hour,2028,2026,E,base,scaf:uk-est scaf:uk-cijc-rates,,craft rate; the agreement has no steps by years

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2910,2910,month,12,2025,S,total,teach:fr-pay-start,"\loc{Conseiller principal d'éducation}: the start of secondary-school teachers with their allowances, then the usual pay band of the profession by age (35 to 38 after ten years, for a first post at about 28).",
+fr,2-3,34920,34920,year,,2025,E,total,schocou:fr-est-2-3 teach:fr-pay-start-yr schocou:fr-insee,,"the starting pay of 2025, which has overtaken the band published for those of 31 to 34 in 2023"
+fr,5,35000,39999,year,,2023,E,total,schocou:fr-est-5 schocou:fr-insee,,"the next band of the profession, that of 35 to 46, the lower one lying below the starting pay of 2025"
+fr,10,35000,39999,year,,2023,O,total,schocou:fr-insee,,
+nl,0,3366,3366,month,12,2026,A,base,schocou:nl-9 schocou:nl-jobs,"Secondary schools, support for pupils, scale 9 of the scales 9 to 12, one step a year.",
+nl,2-3,3881,4078,month,12,2026,A,base,schocou:nl-9 schocou:nl-jobs,,
+nl,5,4424,4424,month,12,2026,A,base,schocou:nl-9 schocou:nl-jobs,,
+nl,10,5086,5086,month,12,2026,A,base,schocou:nl-9 schocou:nl-jobs,,
+es,0,38957.28,38957.28,year,,2026,S,base,humapay:es-s schocou:es-role,"\loc{Orientador} of a state school in Castile and León, in the corps of secondary-school teachers.",
+es,2-3,38957.28,39663.88,year,,2026,S,base,humapay:es-s schocou:es-role,,
+es,5,39663.88,39663.88,year,,2026,S,base,humapay:es-s schocou:es-role,,
+es,10,42060.02,42060.02,year,,2026,S,base,humapay:es-s schocou:es-role,,
+pt,0,1499.15,1499.15,month,14,2026,S,base,scipay:pt-ts,"State-school psychologist on the civil-service scale for graduates, first position.",
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,schocou:pt-est-2-3 scipay:pt-ts,,"still the first position, the next one coming after several yearly assessments"
+pt,5,1762.31,1762.31,month,14,2026,E,base,schocou:pt-est-5 scipay:pt-ts,,"second position, one about every five years assumed"
+pt,10,2028.62,2028.62,month,14,2026,E,base,schocou:pt-est-10 scipay:pt-ts,,"third position, one about every five years assumed"
+br,0,5215.39,5215.39,month,13,2026,S,base,artbpay:br-tae,"Educational adviser of a federal school, degree posts, 40 hours a week.",
+br,2-3,5651.82,5883.55,month,13,2026,S,base,artbpay:br-tae,,
+br,5,6375.89,6375.89,month,13,2026,S,base,artbpay:br-tae,,
+br,10,7794.61,7794.61,month,13,2026,S,base,artbpay:br-tae,,
+in,0,26250,26250,month,12,2026,S,base,schocou:in-req humasel:in-kvc,"Counsellor on a one-year contract in a central school, one fixed rate.",
+in,2-3,26250,26250,month,12,2026,E,base,schocou:in-est-2-3 humasel:in-kvc,,the rate has no steps; assumed to stay the same
+in,5,26250,26250,month,12,2026,E,base,schocou:in-est-5 humasel:in-kvc,,the rate has no steps; assumed to stay the same
+in,10,26250,26250,month,12,2026,E,base,schocou:in-est-10 humasel:in-kvc,,the rate has no steps; assumed to stay the same
+id,0,2785700,2785700,month,12,2024,S,base,teach:id-3a,Guidance teacher (\loc{guru BK}) in the civil service; certified teachers add an allowance equal to the basic pay.,
+id,2-3,2873500,2873500,month,12,2024,S,base,teach:id-3a-mkg2,,
+id,5,2964000,2964000,month,12,2024,S,base,teach:id-3a-mkg5,,
+id,10,3252900,3252900,month,12,2024,S,base,teach:id-3a-mkg10 teach:id-allow,,
+sa,0,8070,8070,month,12,2026,E,base,schocou:sa-est-0 humapay:sa-prac teach:sa-entry,Student adviser of a state school.,"the scale of state school teachers with a teaching degree or diploma, level 1, second step"
+sa,2-3,9070,9570,month,12,2026,E,base,schocou:sa-est-2-3 humapay:sa-prac teach:sa-entry,,"the scale of state school teachers with a teaching degree or diploma, level 1, fourth and fifth step"
+sa,5,10570,10570,month,12,2026,E,base,schocou:sa-est-5 humapay:sa-prac teach:sa-entry,,"the scale of state school teachers with a teaching degree or diploma, level 2, first step"
+sa,10,13170,13170,month,12,2026,E,base,schocou:sa-est-10 humapay:sa-prac teach:sa-entry,,"the scale of state school teachers with a teaching degree or diploma, level 2, sixth step"
+us,0,45020,45020,year,,2025,E,base,schocou:us-est-0 schocou:us-nat,"National wages of school, career and university counsellors; in state schools the median is higher, \usd{77800}.",national percentile placed on the years by this book: lowest tenth
+us,2-3,51270,51270,year,,2025,E,base,schocou:us-est-2-3 schocou:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,64330,64330,year,,2025,E,base,schocou:us-est-5 schocou:us-nat,,national percentile placed on the years by this book: median
+us,10,82870,82870,year,,2025,E,base,schocou:us-est-10 schocou:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,25000,25000,year,,2026,G,base,schocou:uk-job,"Careers service, counsellors in all kinds of places, from the start to experienced; many school posts are for the school weeks only and pay less.",
+uk,2-3,32667,32667,year,,2026,E,base,schocou:uk-est-2-3 schocou:uk-job,,a third of the way from the starting to the experienced pay of the careers service
+uk,5,40333,40333,year,,2026,E,base,schocou:uk-est-5 schocou:uk-job,,two thirds of the way from the starting to the experienced pay of the careers service
+uk,10,48000,48000,year,,2026,G,base,schocou:uk-job,,

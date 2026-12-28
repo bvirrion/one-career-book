@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,38778,38778,year,,2026,A,base,occupsy:fr-min occupsy:fr-class,"Occupational health services, class J, guaranteed minimum.",
+fr,2-3,40717,40717,year,,2026,A,base,occupsy:fr-min occupsy:fr-class,,
+fr,5,42656,42656,year,,2026,A,base,occupsy:fr-min occupsy:fr-class,,
+fr,10,44595,44595,year,,2026,A,base,occupsy:fr-min occupsy:fr-class,,
+nl,0,3496.31,3496.31,month,12,2026,E,base,occupsy:nl-est-0 scipay:nl-rijk,"Central government, scale 10; holiday and year-end pay on top.","central government scale 10, one step a year, assumed for a graduate post"
+nl,2-3,3854.8,4132.76,month,12,2026,E,base,occupsy:nl-est-2-3 scipay:nl-rijk,,"central government scale 10, one step a year, assumed for a graduate post"
+nl,5,4636.63,4636.63,month,12,2026,E,base,occupsy:nl-est-5 scipay:nl-rijk,,"central government scale 10, one step a year, assumed for a graduate post"
+nl,10,5535.4,5535.4,month,12,2026,E,base,occupsy:nl-est-10 scipay:nl-rijk,,"central government scale 10, one step a year, assumed for a graduate post"
+es,0,23357.38,23357.38,year,,2024,A,base,occupsy:es-min,"External prevention services, level 3, with the yearly supplement for experience.",
+es,2-3,24146.4,24146.4,year,,2024,A,base,occupsy:es-min,,
+es,5,25329.93,25329.93,year,,2024,A,base,occupsy:es-min,,
+es,10,27302.48,27302.48,year,,2024,A,base,occupsy:es-min,,
+pt,0,1499.15,1499.15,month,14,2026,E,base,occupsy:pt-est-0 scipay:pt-ts occth:pt-14,Civil-service scale for graduates.,first position of the civil-service career
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,occupsy:pt-est-2-3 scipay:pt-ts occth:pt-14,,first position of the civil-service career
+pt,5,1499.15,1499.15,month,14,2026,E,base,occupsy:pt-est-5 scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,occupsy:pt-est-10 scipay:pt-ts occth:pt-14,,second position assumed
+br,0,7391.07,7391.07,month,13,2026,S,base,occupsy:br-grp occth:br-13,"Federal university hospitals, psychologist, 40 hours.",
+br,2-3,7612.26,7612.26,month,13,2026,E,base,occupsy:br-est-2-3 occupsy:br-grp occth:br-13,,one level every two years assumed
+br,5,7840.8,7840.8,month,13,2026,E,base,occupsy:br-est-5 occupsy:br-grp occth:br-13,,one level every two years assumed
+br,10,8568.85,8568.85,month,13,2026,E,base,occupsy:br-est-10 occupsy:br-grp occth:br-13,,one level every two years assumed
+in,0,56100,56100,month,12,2026,E,base,occupsy:in-est-0 scipay:in-l10,"Level 10, without allowances.","level 10 of the central pay matrix, one step a year, assumed"
+in,2-3,59500,61300,month,12,2026,E,base,occupsy:in-est-2-3 scipay:in-l10,,"level 10 of the central pay matrix, one step a year, assumed"
+in,5,65000,65000,month,12,2026,E,base,occupsy:in-est-5 scipay:in-l10,,"level 10 of the central pay matrix, one step a year, assumed"
+in,10,75400,75400,month,12,2026,E,base,occupsy:in-est-10 scipay:in-l10,,"level 10 of the central pay matrix, one step a year, assumed"
+id,0,3325700,3325700,month,12,2026,S,base,scipay:id-pns3 occupsy:id-asesor,"Civil service, personnel assessor, basic pay with the allowance of the job.",
+id,2-3,3413500,3413500,month,12,2026,S,base,scipay:id-pns3 occupsy:id-asesor,,
+id,5,3504000,3629300,month,12,2026,S,base,scipay:id-pns3 occupsy:id-asesor,,
+id,10,4308500,4451900,month,12,2026,S,base,scipay:id-pns3 occupsy:id-asesor,,
+sa,0,8010,8010,month,12,2026,E,base,occupsy:sa-est-0 scipay:sa-g8,"Civil service, grade 8.","general civil-service scale, grade 8, one step a year, assumed"
+sa,2-3,8840,9255,month,12,2026,E,base,occupsy:sa-est-2-3 scipay:sa-g8,,"general civil-service scale, grade 8, one step a year, assumed"
+sa,5,10085,10085,month,12,2026,E,base,occupsy:sa-est-5 scipay:sa-g8,,"general civil-service scale, grade 8, one step a year, assumed"
+sa,10,12160,12160,month,12,2026,E,base,occupsy:sa-est-10 scipay:sa-g8,,"general civil-service scale, grade 8, one step a year, assumed"
+us,0,79010,79010,year,,2025,E,base,occupsy:us-est-0 occupsy:us-pct,National wages of industrial-organizational psychologists.,national percentile placed on the years by this book
+us,2-3,107310,107310,year,,2025,E,base,occupsy:us-est-2-3 occupsy:us-pct,,national percentile placed on the years by this book
+us,5,193950,193950,year,,2025,E,base,occupsy:us-est-5 occupsy:us-pct,,national percentile placed on the years by this book
+us,10,222280,222280,year,,2025,E,base,occupsy:us-est-10 occupsy:us-pct,,national percentile placed on the years by this book
+uk,0,28000,42000,year,,2026,G,base,occupsy:uk-pay,Guide figures of a graduate careers service.,
+uk,2-3,34000,48500,year,,2026,E,base,occupsy:uk-est-2-3 occupsy:uk-pay,,half way between the entry and the experienced range of the guide
+uk,5,40000,55000,year,,2026,G,base,occupsy:uk-pay,,
+uk,10,55000,55000,year,,2026,E,base,occupsy:uk-est-10 occupsy:uk-pay,,top of the range with experience; senior posts pay more

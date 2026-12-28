@@ -1,0 +1,87 @@
+H private-tutor | privtut | Private tutor | ISCO-08 2359; O*NET-SOC 25-3041.00; SOC 2020 2319; PCS-ESE 422E, 423B | language-teacher.md (langtea), study-12a-teachpay.md (humapay), study-12a-teachsel.md (humasel), study-us-bls-9-14.md (bls)
+M lesson | A lesson at the family's kitchen table.
+G The job | Teaches one pupil, or a small group, a school subject outside the ordinary lessons. | privtut:us-tasks, privtut:fr-tasks
+G Route in | Good knowledge of a subject; many tutors are students or teachers. | privtut:us-edu, privtut:nl-yc1, privtut:uk-tes1
+G Licence | None. Indian guidelines ask tutors at coaching centres for a degree. | privtut:in-gl, privtut:us-edu
+G Pay | From \usd{2185} a year (Indonesia) to \usd{36838} (the United Kingdom) at the start; after ten years, from \usd{4199} to \usd{59202}. | privtut:id-kl1, privtut:uk-ashe, humasel:in-kvc, humapay:nl-mbo
+G Hours | Late afternoon, evening and weekend; 91~\% of American tutors work fewer than 40 hours a week. | privtut:us-ctx, privtut:nl-yc1
+G Status | Self-employed, employed by the family or by a tuition centre, often beside studies or another job. | privtut:fr-levels, privtut:nl-yc2, privtut:id-kl3
+S The job
+X A private tutor helps one pupil at a time, sometimes a small group, with a school subject. Lessons take place at the pupil's home, at the tutor's, in a library, at a tuition centre or online. | privtut:us-tasks, privtut:nl-yc2
+P First lesson. | The tutor finds out with a few exercises what the pupil can do and where the gaps are. The French agreement for this work puts this step first, before the teaching begins. A plan follows, agreed with the pupil and the parents. | privtut:fr-tasks, privtut:us-tasks
+P Explaining again. | American tutors go through the lesson from school again, solve problems with the pupil step by step and check worksheets and homework. They praise what goes well, so that the pupil gains confidence. | privtut:us-tasks, privtut:fr-tasks
+P Learning how to learn. | Tutors also teach how to study: to plan a week, take notes, make summary sheets and learn by heart. The Dutch tutors near Tilburg do this in groups of up to fifteen pupils after school. | privtut:fr-tasks, privtut:nl-yc1, privtut:us-tasks
+P Examinations. | Before the final examination or an entrance test the lessons become training with old papers against the clock. In France some tutors prepare students for the competitions of the \loc{grandes écoles}. | privtut:fr-tasks, privtut:us-tasks
+P Talking with parents. | Parents pay for the lessons and want to know what they bring. The tutor reports on progress after the lesson, by telephone or by e-mail, and sometimes talks with the teacher at school. | privtut:us-tasks, privtut:us-ctx
+P Tutors in schools. | Some schools employ tutors themselves. One in Doncaster looked for a mathematics tutor for pupils who find a busy classroom hard, and one in London for a tutor of pupils who are behind in reading. | privtut:uk-tes1, privtut:uk-tes2
+P Tuition centres. | In India and Indonesia much of the work takes place in tuition centres with classes after school. In 2025 27~\% of all Indian students had private coaching, 30.7~\% in the towns. | privtut:in-cms, privtut:id-kl1
+P How common it is. | In England 18~\% of the pupils of fifteen had lessons in mathematics with a tutor of their own in 2022. The average of the OECD countries was 20~\%. | privtut:pisa
+P Neighbouring jobs. | A teacher has whole classes and gives the marks. A teaching assistant helps in the classroom, and an adult education tutor teaches grown-ups in courses. | teach:uk-1265, adultut:uk-ncs
+W
+S A working day
+P Ten o'clock. | The tutor answers three e-mails from parents and moves a lesson from Thursday to Saturday. | privtut:us-tasks, privtut:us-ctx
+P Eleven o'clock. | Preparation at the desk. For a pupil who mixes up speed and acceleration the tutor chooses six problems, from easy to hard, and draws two graphs. | privtut:us-tasks, privtut:fr-tasks
+P Three o'clock. | A lesson online with a student in the first year of economics. They share a screen and work through an exercise in statistics. | privtut:fr-tasks, privtut:nl-yc2
+P Half past four. | The first home of the afternoon. A girl of twelve reads out her essay, finds four sentences without a verb and corrects them. | privtut:us-tasks, privtut:fr-tasks
+P Six o'clock. | A bus ride to the next pupil, who has a mathematics test on Friday. They do last year's paper in fifty minutes and mark it together. | privtut:us-tasks, privtut:fr-tasks
+P Half past seven. | In the hall the tutor tells the father which two chapters need more practice. Back at home the hours of the day go into the account for the month. | privtut:us-tasks
+S Routes in
+X There is no set training for private tutors. Families and centres look at the subject studied, at school marks and at experience. | privtut:us-edu, privtut:id-kl1, privtut:nl-yc2
+P Students. | Dutch agencies look for students and former students as tutors. At the school near Tilburg the work starts at 18 and is planned around the tutor's studies, from four hours a week. | privtut:nl-yc1
+P Teachers. | Qualified teachers give lessons beside their post or after leaving school. The school in Doncaster addressed teachers with full qualification first, but also others. | privtut:uk-tes1
+P Tuition centres. | Centres in Indonesia ask for a degree, for mathematics in that subject or in engineering, and prefer people who have taught at a centre before. Students may apply for part-time work. | privtut:id-kl1, privtut:id-kl2, privtut:id-kl3
+P Subjects in demand. | Indonesian centres put chemistry, physics, mathematics, English and the national university entrance test on their lists. | privtut:id-kl1
+P French levels. | The agreement for people employed by families knows three grades: a tutor for primary pupils, one for \loc{collège} and \loc{lycée}, and one for higher studies. The grade follows the pupil's level, not the tutor's diploma. | privtut:fr-levels
+D a@0,0 Studies in\\ a subject ;; b@4.2,0.9 Lessons beside\\ the studies ;; c@4.2,-0.9 Teacher at a school ;; d@8.4,0.9 Tutor at a\\ tuition centre ;; e@12.6,0 Tutor with\\ own pupils ;; a.east>b.west a.east>c.west b.east>d.west d.east>e.west c.east>e.west | Two ways to a tutor's work with own pupils: lessons beside the studies and a tuition centre (above), or a teaching post (below). | privtut:nl-yc1, privtut:uk-tes1, privtut:id-kl2
+R France | studies in the subject; \loc{enseignant particulier} | -- | the family or an agency | privtut:fr-levels
+R Netherlands | \loc{hogeschool} level; \loc{bijlesdocent} | -- | application to an agency | privtut:nl-yc2
+R Spain | teacher at a private academy | -- | application | langtea:es-boe
+R Portugal | none found | -- | -- | langtea:pt-cnef (teachers only)
+R Brazil | none found | -- | -- | humasel:br-lic (teachers only)
+R India | degree; tutor at a coaching centre | 3 years or more | application | privtut:in-gl
+R Indonesia | \loc{S1}; \loc{tutor bimbel} | -- | application | privtut:id-kl1
+R Saudi Arabia | none found | -- | -- | humapay:sa-prac (teachers only)
+R United States | some college or a bachelor's | -- | application or own pupils | privtut:us-edu, bls:tutors
+R United Kingdom | degree or teaching qualification | -- | application to a school or agency | privtut:uk-tes1
+S How selective it is, and where to study
+P Easy to begin. | No examination and no licence stands before the first pupil. In the United States 36~\% of tutors asked say that some time at college is enough for a new colleague, and 41~\% want a bachelor's. | privtut:us-edu
+P Hard to fill the week. | Lessons crowd into the hours after school. The post near Tilburg has from 4 to 16 hours a week, and 91~\% of the American tutors work fewer than 40. | privtut:us-ctx, privtut:nl-yc1
+P India. | The national guidelines of 2024 ask for tutors with a degree and forbid centres to promise ranks or marks. They must show the qualifications of their tutors on their website. Students under sixteen are not to be taken. | privtut:in-gl
+P Studies that lead here. | No course for private tutors was found in the ten countries. For Spain, Brazil, Indonesia and Saudi Arabia the table shows the entry to teaching or to teacher training, since many tutors are teachers. | privtut:id-kl2, privtut:uk-tes1
+T France | Any university course | studies in the subject taught | privtut:fr-levels
+T Netherlands | Any \loc{hogeschool} course | open to students from 18 | privtut:nl-yc1, privtut:nl-yc2
+T Spain | Castile-La Mancha, competition for primary teachers | 174 posts, 2,271 present (2026) | humasel:es-clm-pri
+T Portugal | -- | none found | langtea:pt-cnef (no entry figures)
+T Brazil | City of Salvador, teacher of the first years | 21 posts, 2,595 candidates (2026) | humasel:br-salv
+T India | Coaching centres | degree | privtut:in-gl
+T Indonesia | Universitas Negeri Yogyakarta, primary teaching | 280 places, 4,559 applicants (2026) | humasel:id-uny-ped
+T Saudi Arabia | King Saud University, teacher education | school marks and two national tests | teach:sa-sel-ksu
+T United States | Any college | some college or a bachelor's | privtut:us-edu
+T United Kingdom | Any university | -- | privtut:uk-tes1
+S Pay by experience
+E Pay before tax, counted as if the tutor worked full time all year, which few do. France: lowest pay of the agreement for people employed by families, by the pupil's level. Spain: agreement of private schools outside the state system. Indonesia at the start: pay offered by a tuition centre. NE cells (\textsf{E}) are estimates, because no country publishes the pay of tutors by experience; they rest on hourly rates offered, on national wage surveys and on teachers' pay. Travel and preparation of the self-employed are not counted. | Pay of a private tutor at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P France. | A family pays its tutor at least \eur{13.80} an hour before tax for a primary pupil, \eur{14.11} for a pupil of the secondary school and \eur{14.52} for a student. | privtut:fr-pay, privtut:fr-levels
+P Netherlands. | An agency near Tilburg pays \eur{13.22} an hour at the age of 18 and \eur{19.99} from 21. Another pays \eur{11.50} online and up to \eur{15} at the pupil's home. | privtut:nl-yc1, privtut:nl-yc2
+P United Kingdom. | The school in Doncaster offered from \gbp{17.83} to \gbp{35.78} an hour. The one in London paid \gbp{28301} a year for term time only, which is \gbp{32902} for a full year. | privtut:uk-tes1, privtut:uk-tes2
+P United States. | Employed tutors earn a median of \usd{43350} a year. The highest tenth earns more than \usd{75990}. | bls:tutors
+P Indonesia. | A centre in Tangerang offered \idr{3000000} to \idr{4500000} a month at full time. Another in Jakarta offered \idr{5000000} to \idr{7000000} to a tutor of mathematics with experience. | privtut:id-kl1, privtut:id-kl2
+S Working conditions
+I Hours. | Work begins when school ends. The Dutch groups meet from 14.30 to 18.30, a part-time post in Jakarta runs from three to six o'clock. | privtut:nl-yc1, privtut:id-kl3
+I Seasons. | For 14~\% of the American tutors the work is seasonal and for 18~\% irregular. | privtut:us-ctx
+I Travel. | A tutor who goes from home to home spends part of the evening on the road. Agencies may pay more for a long way. | privtut:us-tasks, privtut:nl-yc2
+I Sitting. | 86~\% sit almost all the time. | privtut:us-ctx
+I Freedom. | 45~\% have a lot of freedom in their decisions and 36~\% some. A tutor chooses the pupils, the hours and the books. | privtut:us-ctx, privtut:nl-yc2
+I Friction. | Half of those asked have a conflict about once a month, 18~\% once a week. | privtut:us-ctx
+S Where it leads
+L Student tutor ; Tutor at a centre\\ or with own pupils ; Senior tutor ; Head of a\\ tuition centre // 1 // Teacher ; Adult education\\ tutor ; Author of\\ school books ; Developer of\\ online courses | Steps from tutor beside the studies to head of a centre (solid) and moves to neighbouring fields (dashed). | privtut:us-tasks, privtut:id-kl2, privtut:nl-yc1
+P Own pupils. | A self-employed tutor finds the pupils, makes the appointments and agrees on the price. Small groups of pupils are part of the work for many American tutors, beside lessons for one. | privtut:us-tasks
+P Tuition centre. | Experienced tutors at a centre write the material, develop new courses and help their colleagues. The centre in East Jakarta lists such work beside the teaching itself. | privtut:id-kl2
+P School. | Schools take on tutors for reading and mathematics. The school in Doncaster places its tutor in a department of eight teachers. | privtut:uk-tes1, privtut:uk-tes2
+P Material. | American tutors already write exercises, tests and study material for their pupils. This leads some to publishers of school books and to firms that make lessons for the screen. | privtut:us-tasks
+S Related careers
+C Teacher | teacher | teaches whole classes and gives marks.
+C Primary school teacher | primary-school-teacher | teaches all subjects to young pupils.
+C Teaching assistant | teaching-assistant | helps pupils in the classroom.
+C Adult education tutor | adult-education-tutor | teaches grown-ups in courses.
+C Language teacher | language-teacher | teaches a foreign language, often at a private school.
+C Instructional designer | instructional-designer | develops courses for the screen.

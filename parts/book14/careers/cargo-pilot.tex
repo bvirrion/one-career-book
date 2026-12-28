@@ -1,0 +1,206 @@
+% Profile: cargo pilot (Book 14, half B, no. 14, written 2026-12-23, stint 2). Facts: sources/ledger/cargo-pilot.md (cargpil).
+% Codes (not printed): ISCO-08 3153; O*NET-SOC 53-2011; SOC 2020 3511; CBO 2153-05.
+\chapter{Cargo pilot}\label{ch:cargo-pilot}
+\omimg{book14/ai/cargo-pilot-loading.jpg}{0.72\linewidth}{A cargo pilot checks the loading of a freighter at night.}
+
+\begin{ataglance}
+\glance{The job}{Flies freight, parcels and mail between airports, often at night.}% ledger: cargpil:us-what, cargpil:us-night
+\glance{Route in}{Commercial licence from a flight school, then flight hours as an instructor or on small aircraft, then a freight airline.}% ledger: cargpil:us-route, cargpil:uk-wa
+\glance{Licence}{Required: commercial or airline transport licence, instrument rating, class 1 medical certificate.}% ledger: cargpil:uk-wa, cargpil:in-bd
+\glance{Pay}{From \usd{14122} a year (Brazil) to \usd{100000} (the US) at the start; after ten years from \usd{14122} (Brazil) to about \usd{335000} (the US).}% ledger: cargpil:br-pay, cargpil:us-pay, cargpil:us-est-10, bls:airline-and-commercial-pilots
+\glance{Hours}{Nights, blocks of duty away from home, then days off in a row.}% ledger: cargpil:uk-one, cargpil:us-work
+\glance{Status}{Employee of a freight or parcel airline.}% ledger: cargpil:us-what, cargpil:uk-one
+\end{ataglance}
+
+\section{The job}
+Cargo pilots fly parcels, mail, medical supplies and machines between airports. They hold the same licences as the pilots of passenger aircraft and carry no passengers. % ledger: cargpil:us-what, cargpil:uk-one-req
+
+\begin{itemize}
+\item \textbf{Before the flight.} The crew inspects the aircraft, studies weather and route, and calculates fuel. % ledger: cargpil:us-what
+\item \textbf{Load.} The pilots make sure that the freight is balanced and fastened. % ledger: cargpil:us-what
+\item \textbf{In flight.} One pilot flies; the other reads checklists, navigates and keeps the radio. % ledger: cargpil:in-duty, cargpil:us-what
+\item \textbf{After landing.} Flight papers are completed and technical problems are reported. % ledger: cargpil:us-what, cargpil:uk-wa3
+\end{itemize}
+
+\paragraph{Night.} Many shipping companies promise delivery by the next morning, so cargo pilots often fly at night. One French airline counts each night hour as one and a half hours in the monthly account of activity. % ledger: cargpil:us-night, cargpil:fr-night
+
+\paragraph{Aircraft.} The range goes from the single-engine Cessna Caravan and the turboprop ATR 72 to the long-haul Boeing 777. Routes are regional, national or intercontinental. Some pilots are home every day, and others travel for several days. % ledger: cargpil:us-work
+
+\paragraph{Load and balance.} Before departure the pilots check the distribution of the cargo and the amount of fuel against the limits for weight and balance. They also make sure that the freight is secured. The aircraft and its cargo stay their responsibility until the end of the flight. % ledger: cargpil:us-what, airlpil:us-task2, cargpil:uk-wa3
+
+\paragraph{First officer.} An Indian freight airline describes the post in detail. The first officer reads the checklists, keeps the radio watch, obtains the weather and reports every deviation from the route. When the commander becomes unfit, the first officer takes over. % ledger: cargpil:in-duty
+
+\paragraph{Different from the airline pilot.} The airline pilot (\cref{ch:airline-pilot}) carries passengers and works with a cabin crew (\cref{ch:cabin-crew}). The cargo pilot flies more at night and deals with loaders instead. % ledger: cargpil:us-night, cargpil:us-what
+
+\paragraph{Different from the flight dispatcher.} The dispatcher (\cref{ch:flight-dispatcher}) prepares the route and the fuel on the ground. The pilot reviews that plan, checks weather and load once more, and flies it. % ledger: cargpil:us-what, airlpil:us-task2
+
+\input{parts/book14/people/cargo-pilot} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+A night duty of two flights on a medium-sized freighter, from the duties listed by British, Indian and American sources. % ledger: cargpil:us-what, cargpil:in-duty, cargpil:uk-wa3
+
+\paragraph{20.30.} The two pilots meet in the crew room and read the weather and the flight plan. They order fuel for a detour round a storm. % ledger: cargpil:us-what
+
+\paragraph{21.15.} The co-pilot inspects the outside of the aircraft. Eleven containers are pushed in through the side door, and the captain compares the load sheet with the limits. % ledger: cargpil:us-what
+
+\paragraph{22.05.} Take-off. The co-pilot reads the checklist, reports positions and asks for the weather at the destination. % ledger: cargpil:in-duty
+
+\paragraph{23.50.} Landing at the sorting hub. The containers go to the belts, and the crew rests in a quiet room for three hours. % ledger: cargpil:us-night
+
+\paragraph{3.20.} A new load arrives late. The balance has changed, and the pilots calculate the take-off speeds again. % ledger: cargpil:us-what
+
+\paragraph{5.45.} Approach to the home base in fog, by instruments. The co-pilot calls out the heights. % ledger: cargpil:in-duty
+
+\paragraph{6.20.} The captain writes a report about a door sensor. Both pilots drive home and sleep during the day. % ledger: cargpil:uk-wa3
+
+\section{Routes in}
+The way starts at a flight school, as for every professional pilot. The usual sequence is private licence, instrument rating, commercial licence and rating for several engines. % ledger: cargpil:us-route
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center, text width=2.9cm, minimum height=1.05cm}, >=Stealth]
+\node[box] (a) at (0,0) {Commercial\\ licence};
+\node[box] (b) at (4.2,0) {Instructor or pilot\\ of small aircraft};
+\node[box] (c) at (8.4,0) {Co-pilot of a\\ freight airline};
+\node[box] (d) at (12.6,0) {Captain};
+\draw[->, omCard] (a.east) -- (b.west);
+\draw[->, omCard] (b.east) -- (c.west);
+\draw[->, omCard] (c.east) -- (d.west);
+\end{tikzpicture}% ledger: cargpil:us-route, cargpil:uk-wa, cargpil:in-duty
+\par\smallskip{\small The usual way in. Some freight airlines hire holders of a new licence directly.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{4.6cm}@{}}
+\toprule
+Country & Usual route (local name) & Length & Entry \\
+\midrule
+France & \loc{pilote de ligne, fret} & about two years & airline licence theory, aircraft type course \\% ledger: cargpil:fr-pay, airlpil:fr-course
+Netherlands & \loc{vrachtvlieger} & airline licence at \num{1500} flight hours & commercial licence and type course \\% ledger: cargpil:nl-pay, airlpil:eu-atpl
+Spain & \loc{piloto de carga} & airline licence at \num{1500} flight hours & commercial licence \\% ledger: airlpil:es-level, airlpil:eu-atpl
+Portugal & \loc{piloto de carga} & airline licence at \num{1500} flight hours & commercial licence \\% ledger: cargpil:pt-base, airlpil:eu-atpl
+Brazil & \loc{piloto de avião cargueiro} & -- & approved theory course; first-class medical certificate \\% ledger: airlpil:br-lic
+India & first officer, freighter & 500 flight hours for the senior post & airline licence, 25 years \\% ledger: cargpil:in-bd
+Indonesia & \loc{penerbang kargo} & diploma of 4 years or shorter course & school leavers \\% ledger: airlpil:id-school
+United States & cargo or freight pilot & licences step by step, then hours & school diploma \\% ledger: cargpil:us-route
+United Kingdom & first officer, freighter & 70 hours in command to \num{1500} hours & commercial or airline licence \\% ledger: cargpil:uk-wa, cargpil:uk-one-req
+\bottomrule
+\end{tabularx}}
+\par\smallskip{\small No official page on the way in was found for Saudi Arabia.}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{First hours.} Many American cargo pilots worked first as flight instructors, for regional or charter companies, or in the armed forces. A university degree helps and is not always required. % ledger: cargpil:us-route
+
+\paragraph{Direct entry.} A British freight airline took co-pilots in 2023 without a type rating, with a commercial licence and at least 70 hours in command. The company paid the type course under a credit agreement of 24 months. % ledger: cargpil:uk-wa, cargpil:uk-wa2
+
+\paragraph{Large aircraft.} Another British airline asks for the full airline licence and at least \num{1500} flight hours, preferably on wide-body aircraft. An airline in the Emirates wants \num{2500} hours for its Boeing 777 freighters. % ledger: cargpil:uk-one-req, cargpil:ae-pay
+
+\paragraph{United States.} A flying university lists the licences in this order: private licence, instrument rating, commercial licence, rating for several engines and, for airline freight, the airline transport certificate. Large carriers such as FedEx and UPS stand at the end of this way. % ledger: cargpil:us-route, cargpil:us-what
+
+\paragraph{France.} Freight pilots need the same course as other airline pilots (\cref{ch:airline-pilot}). The national school teaches it in about 24 months. % ledger: cargpil:fr-pay, airlpil:fr-course
+
+\paragraph{India.} A freight airline hires senior first officers from 500 flight hours and 25 years of age, with the airline licence. They are prepared for the post of captain. % ledger: cargpil:in-bd, cargpil:in-duty
+
+\paragraph{Yearly check.} In Europe the rating for a type of aircraft and the instrument rating are valid for one year. A check of skills is needed to renew each of them. % ledger: cargpil:eu-valid
+
+\section{How selective it is, and where to study}
+There is no school for cargo pilots alone. Selection takes place at the flight school and again at the freight airline, which counts flight hours and types of aircraft. % ledger: cargpil:us-route, cargpil:uk-one-req
+
+\paragraph{Hours.} The demands rise with the size of the aircraft: 70 hours in command for a British turboprop or Boeing 737, 500 hours in India, \num{1500} for a long-haul freighter in Britain. % ledger: cargpil:uk-wa, cargpil:in-bd, cargpil:uk-one-req
+
+\paragraph{Limits of age.} An airline in the Emirates hires freight pilots below 50 years of age, and an Indian one sets a minimum of 25 years. The European limits at 60 and 65 are the same for freight as for passengers (\cref{ch:airline-pilot}). % ledger: cargpil:ae-pay2, cargpil:in-bd, cargpil:eu-60
+
+\paragraph{Health and fitness.} A class 1 medical certificate is always required. A British airline also asks its pilots to swim 25 metres and to leave the aircraft by an escape rope. % ledger: cargpil:uk-wa, cargpil:uk-wa2
+
+\paragraph{Qualities.} British freight airlines look for teamwork and strict respect of procedures. The qualities of all airline pilots are in \cref{ch:airline-pilot}. % ledger: cargpil:us-style, cargpil:uk-one-req, cargpil:uk-wa3
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & School or employer & Places and selectivity \\
+\midrule
+India & freight airlines & from 500 hours and 25 years \\% ledger: cargpil:in-bd
+Indonesia & aviation polytechnic, Curug & 24 new diploma students (2025) \\% ledger: airlpil:id-school
+Saudi Arabia & freight airlines of the region & from \num{2500} hours in the Emirates \\% ledger: cargpil:ae-pay
+United States & large parcel airlines and small regional carriers & airline certificate for large carriers \\% ledger: cargpil:us-route
+United Kingdom & freight airlines & from 70 or \num{1500} hours \\% ledger: cargpil:uk-one-req, cargpil:uk-wa
+\bottomrule
+\end{tabularx}}
+\par\smallskip{\small No figure on places or selection was found for France, the Netherlands, Spain, Portugal and Brazil.}
+\end{datedfloat}
+\end{figure}
+
+\needspace{16\baselineskip}
+\section{Pay by experience}
+\begin{measure}
+Pay before tax, counted from the first post as co-pilot of a freight airline. France and the Netherlands show the scale of one airline each, the French one from 2019. Brazil gives the lowest pay of the sector agreement. Allowances for nights away are left out. The British row starts with two vacancies of freight airlines, of 2023 and 2026, and ends with the experienced airline pilot of the careers service. The American row uses the ranges of a flying university, then the median of pilots in courier companies. Spain is the French scale times the ratio of the minimum wages. Portugal, India and Indonesia are the row of the passenger pilots times the French ratio of freight to passenger pay, so India is again uncertain. Saudi Arabia is the basic pay of a freight airline in the Emirates. Where captain is possible within ten years, the last column goes from co-pilot to captain. Rows with the sign $^{+}$ contain bonuses or supplements; the others are basic pay. 23 cells (\textsf{E}) are estimates. % ledger: cargpil:fr-pay, cargpil:fr-payy, cargpil:nl-pay, cargpil:nl-hol, cargpil:nl-payy, cargpil:es-est-0, minw:es-smi, minw:fr-smic, cargpil:es-est-2-3, cargpil:es-est-5, cargpil:es-est-10, cargpil:pt-est-0, cargpil:pt-base, airlpil:fr-payy, cargpil:pt-est-2-3, cargpil:pt-est-5, cargpil:pt-est-10, cargpil:br-pay, cargpil:in-est-0, airlpil:in-est-0, helipil:in-ahp, helipil:in-lev, cargpil:in-est-2-3, cargpil:in-est-5, cargpil:in-est-10, cargpil:id-est-0, finapay:id-grad, airlpil:id-est-0, cargpil:id-est-2-3, cargpil:id-est-5, cargpil:id-est-10, cargpil:sa-est-0, cargpil:ae-pay, scipay:sa-g8, cargpil:sa-est-2-3, cargpil:sa-est-5, cargpil:sa-est-10, cargpil:us-pay, cargpil:us-est-2-3, cargpil:us-est-10, bls:airline-and-commercial-pilots, cargpil:uk-wa, cargpil:uk-est-2-3, cargpil:uk-one, cargpil:uk-cap
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/cargo-pilot_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{cargo-pilot}{Pay of a cargo pilot at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.}
+
+\paragraph{Netherlands.} The freight pilots of KLM have their own scale. A first officer begins at \eur{4109.77} a month and reaches \eur{10580.47} at step ten. A captain at the same step earns \eur{12243.22}, and \eur{15471.25} at step 16. The scale had risen by 14.7~\% in March 2024. % ledger: cargpil:nl-pay, cargpil:nl-top
+
+\paragraph{France.} ASL Airlines paid co-pilots \eur{3695.15} a month in the first half-year and \eur{4948.08} after four years. The highest class of captains received \eur{9442.83} after 21 years. The figures date from 2019. % ledger: cargpil:fr-pay, cargpil:fr-top
+
+\paragraph{United Kingdom.} One airline with medium-sized aircraft offered \gbp{34721} to beginners in 2023. Another pays \gbp{78000} on the Boeing 777 in 2026, and more when a month exceeds 60 flight hours. % ledger: cargpil:uk-wa, cargpil:uk-one, cargpil:uk-one2
+
+\paragraph{United States.} A flying university estimates \usd{60000} to \usd{100000} at the start and \usd{120000} to \usd{200000} later. The official median in courier and express companies was \usd{334930}, more than in passenger airlines. % ledger: cargpil:us-pay, bls:airline-and-commercial-pilots
+
+\paragraph{Gulf.} One airline offers a basic pay of \num{216000} dirhams a year for 175 working days. The Saudi estimate starts from this figure. % ledger: cargpil:ae-pay
+
+\section{Working conditions}
+\begin{itemize}
+\item \textbf{Rosters.} A British airline gives fixed blocks of 20 days of duty and ten free days, or 16 and eight. % ledger: cargpil:uk-one
+\item \textbf{Limits.} American supplemental carriers may plan eight flight hours in 24 without a rest. The month ends at 100 hours, the year at \num{1000}, and one day in seven is free. % ledger: cargpil:us-duty
+\item \textbf{Leave.} Two British freight airlines grant 28 and 33 days a year. % ledger: cargpil:uk-one, cargpil:uk-wa2
+\item \textbf{Away from home.} A British airline adds \gbp{108} for each 24 hours on duty away from the base. Another wants its pilots to live within 90 minutes of theirs. % ledger: cargpil:uk-one, cargpil:uk-wa2
+\end{itemize}
+
+\paragraph{Rules on board.} The crew is responsible for the aircraft, the cargo and everyone who travels in it. Pilots have to report every technical problem and keep to the limits of flight time. % ledger: cargpil:uk-wa3
+
+\section{Where it leads}
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center, text width=2.9cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (t0) at (0,0) {Co-pilot};
+\node[role] (t1) at (4.2,0) {Senior co-pilot};
+\node[role] (t2) at (8.4,0) {Captain};
+\node[role] (t3) at (12.6,0) {Training captain};
+\node[lat] (b0) at (0,-2.5) {Airline pilot};
+\node[lat] (b1) at (4.2,-2.5) {Flight\\ instructor};
+\node[lat] (b2) at (8.4,-2.5) {Flight\\ dispatcher};
+\node[lat] (b3) at (12.6,-2.5) {Safety\\ manager};
+\draw[->, omCard] (t0.east) -- (t1.west);
+\draw[->, omCard] (t1.east) -- (t2.west);
+\draw[->, omCard] (t2.east) -- (t3.west);
+\draw[omCard, dashed] (t1.south) -- (4.2,-1.4); \draw[omCard, dashed] (0,-1.4) -- (12.6,-1.4);
+\foreach \n in {b0,b1,b2,b3} {\draw[->, omCard, dashed] (\n.north |- 0,-1.4) -- (\n.north);}
+\end{tikzpicture}% ledger: cargpil:in-duty, cargpil:us-route, cargpil:us-work
+\par\smallskip{\small Common moves. Dashed: neighbouring jobs.}
+\end{omfigure}
+
+\paragraph{Captain.} In India the senior first officer is trained for command. In other countries the time to captain is that of passenger airlines. % ledger: cargpil:in-duty, cargpil:uk-cap
+
+\paragraph{Larger aircraft.} With enough hours, pilots of small freighters can apply to airlines with wide-body jets. Captains of large American freight airlines earn more than \usd{250000}. % ledger: cargpil:us-work, cargpil:us-pay
+
+\paragraph{Passenger airlines.} Freight airlines hire pilots from regional passenger companies. The licences are the same, so a change in the other direction needs only the type course of the new airline. % ledger: cargpil:us-route, cargpil:uk-one-req, airlpil:in-stip
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Airline pilot} (\cref{ch:airline-pilot}): flies passengers on scheduled routes.
+\item \textbf{Flight instructor} (\cref{ch:flight-instructor}): teaches at a flight school, often the first post of a cargo pilot.
+\item \textbf{Flight dispatcher} (\cref{ch:flight-dispatcher}): plans the route and the fuel on the ground.
+\item \textbf{Airport ground agent} (\cref{ch:airport-ground-agent}): handles passengers, baggage and freight at the airport.
+\item \textbf{Helicopter pilot} (\cref{ch:helicopter-pilot}): carries people and loads without a runway.
+\end{itemize}
+
+\label{ch:cargo-pilot:end}

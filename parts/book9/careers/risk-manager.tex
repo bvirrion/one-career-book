@@ -1,0 +1,232 @@
+% Profile: risk manager (Book 9, half A, written 2026-12-23). Facts: sources/ledger/risk-manager.md and the shared rows named there.
+% Codes (not printed): ISCO-08 2413, 1211; SOC 2020 2431; SOC 13-2054; PCS 376A.
+\chapter{Risk manager}\label{ch:risk-manager}
+\omimg{book9/ai/risk-manager-meeting.jpg}{0.82\linewidth}{A risk manager explains the result of a stress test to colleagues.}
+
+\begin{ataglance}
+\glance{The job}{Measures the losses that a bank or fund could suffer and keeps them within limits.}% ledger: riskman:fr-cm, riskman:us-tasks
+\glance{Route in}{A degree in finance, mathematics, economics or engineering, then a post as risk analyst.}% ledger: riskman:fr-afg, riskman:uk-route
+\glance{Licence}{None; certificates such as FRM or CFA are named as an advantage.}% ledger: riskman:fr-afg, finabr:in-iobrisk
+\glance{Pay}{From \usd{7171} a year (Brazil) to about \usd{64820} (the US, estimate) at the start; after ten years from about \usd{13108} (Indonesia, estimate) to about \usd{158250} (the US, estimate).}% ledger: finapay:br-floor, riskman:us-pct, finagui:id-ca, riskman:id-est
+\glance{Hours}{Usually nine to five on weekdays, more in senior posts.}% ledger: riskman:uk-hours
+\glance{Status}{Employee of a bank, a fund manager, an insurer or a large company.}% ledger: riskman:uk-emp, riskman:fr-ap
+\end{ataglance}
+
+\section{The job}
+A risk manager works out how much money a bank or a fund could lose, and why. The job is to set limits, to check that they are kept and to warn the management in time.% ledger: riskman:fr-cm, riskman:us-tasks
+
+\begin{itemize}[nosep]
+\item \textbf{Identify:} what could go wrong, and where.% ledger: riskman:fr-cic, riskman:uk-duty
+\item \textbf{Measure:} with statistics and models.% ledger: riskman:us-tasks
+\item \textbf{Test:} extreme events on paper.% ledger: riskman:fr-cic
+\item \textbf{Check:} limits, every day in trading.% ledger: riskman:fr-cm
+\item \textbf{Report:} to managers and supervisors.% ledger: riskman:fr-cm
+\item \textbf{Teach:} staff to notice risks.% ledger: riskman:fr-cic, riskman:uk-duty
+\end{itemize}
+
+\paragraph{Four kinds of risk.} Banks separate the risks by their cause. Credit risk means that a borrower does not pay in time. Market risk comes from changes in prices, interest rates and currencies. Liquidity risk arises when money is needed before it comes in, and operational risk from errors, systems, people or events outside.% ledger: riskman:fr-ap4
+
+\paragraph{Credit risk.} The risk team gives a second opinion on large loans, independent of the colleagues who deal with the customer. At State Bank of India specialists build and check the models that estimate how many borrowers will not pay back, and suggest changes of the bank's rules.% ledger: riskman:fr-aptask, finabr:in-sbi27j
+
+\paragraph{Market risk.} In a trading room each trader has limits. The risk manager checks the positions every day, compares them with the limits and explains the result to the management. Wrong entries are found and corrected.% ledger: riskman:fr-cm
+
+\paragraph{Operational risk.} A map shows which processes can fail and how much this would cost. Incidents are recorded and examined. A plan for emergencies says how the bank goes on working after a breakdown.% ledger: riskman:fr-aptask
+
+\paragraph{Stress tests.} The team calculates what would happen in a severe crisis, for example if share prices and house prices fell together. The result shows whether the bank has enough capital of its own.% ledger: riskman:fr-cic, riskman:us-tasks
+
+\paragraph{Models.} Statistical programmes estimate how likely a loss is and how large it could be. The models have to be checked again and again, because markets and customers change. In fund companies the languages Python and R are used for this.% ledger: riskman:us-tasks, riskman:fr-afg
+
+\paragraph{Limits and decisions.} The bank decides how much risk it is ready to accept. In European banks the guidelines allow the risk department to veto a loan in the credit committee. A watch list contains the borrowers whose situation is getting worse.% ledger: riskman:uk-duty, finacre:eu-comm, finacre:eu-early
+
+\paragraph{Newer fields.} Climate change can damage the property of borrowers, and new laws can reduce the value of a company. Banks in the European Union must take such risks into account. Failures of computer systems and attacks on them are another part of the work.% ledger: finacre:eu-esg, riskman:uk-duty
+
+\paragraph{Outside banks.} Insurers, energy firms, builders, transport companies and public offices have risk managers as well. There the subject is more often safety, contracts and insurance than loans and markets.% ledger: riskman:uk-emp, riskman:uk-duty
+
+\paragraph{Neighbouring jobs.} A credit analyst (\cref{ch:credit-analyst}) judges single borrowers, while the risk manager looks at the whole portfolio of loans. A compliance officer checks whether rules are kept, and an auditor examines afterwards whether the controls worked.% ledger: finabr:in-sbi27j, riskman:fr-cic
+
+\input{parts/book9/people/risk-manager} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+\paragraph{8.30.} The risk manager reads the news on markets and politics and opens the daily report. It shows the positions of each trading desk, the results of the day before and the limits.% ledger: riskman:fr-cm
+
+\paragraph{11.00.} One desk is close to its limit. The risk manager telephones the trader, asks for the reason and agrees on how the position will be reduced.% ledger: riskman:fr-cm, riskman:us-tasks
+
+\paragraph{13.30.} The team works on a stress test. New figures on loans are checked for errors, and the model is run with a sharp rise in interest rates.% ledger: riskman:fr-cic, riskman:us-tasks
+
+\paragraph{15.30.} The risk committee meets. The manager presents the charts, names the largest risks and recommends new limits where they are needed.% ledger: riskman:fr-cic, riskman:us-tasks
+
+\paragraph{17.00.} A question from the supervisor is answered in writing, and the documents for the internal auditors are put together.% ledger: riskman:fr-cm, riskman:fr-cic
+
+\section{Routes in}
+Most risk managers begin as risk analysts and specialise in one kind of risk. Others come from audit, trading or the credit department.% ledger: riskman:uk-route, riskman:fr-cic, finamkt:fr-op-move
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b00) at (0.00,0) {Finance, maths,\\  economics,\\  engineering};
+\node[box] (b10) at (3.40,0) {Internship or\\  trainee year};
+\node[box] (b20) at (6.80,0) {Risk analyst};
+\node[box] (b30) at (10.20,0) {Risk\\  manager};
+\draw[->, omCard] (b00) -- (b10);
+\draw[->, omCard] (b10) -- (b20);
+\draw[->, omCard] (b20) -- (b30);
+\end{tikzpicture}% ledger: riskman:fr-afg, riskman:uk-route
+\par\smallskip{\small A fund company asks for three to five years of experience before the specialist post.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.75cm}>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+Country & Usual route (local name) & Length & Rule or requirement \\
+\midrule
+France & master en finance, mathématiques or école d'ingénieurs (master's degree) & 5 years & three to five years of experience in fund companies \\% ledger: riskman:fr-afg, dev:fr-master
+Netherlands & none named; for example an \loc{hbo} or \loc{wo} bachelor in business & 3 to 4 years & grades 10 and 11 at one large bank \\% ledger: finanl:rabo-risk, scideg:nl-ba
+Spain & none named; for example a \loc{grado} in business administration & 4 years & years of experience \\% ledger: finagui:es-lhrisk, scideg:es-ba
+Portugal & none named; for example a \loc{licenciatura} in economics or management & 3 to 4 years & -- \\% ledger: finagui:pt-risk, dev:pt-lic
+Brazil & bacharelado (bachelor's degree) in economics, statistics, engineering or accounting at a pension foundation & 4 years & public examination at the foundation \\% ledger: finainv:br-fun, scideg:br-bio
+India & MBA in finance, master's degree, or degree with a risk certificate & 5 years & five years in risk, credit or treasury; age 25 to 35 \\% ledger: finabr:in-iobrisk, dev:in-ug
+Indonesia & none named; for example an \loc{S1} (bachelor's degree) in economics & 4 years & -- \\% ledger: finagui:id-ca, dev:id-s1
+Saudi Arabia & bachelor's or master's for the exchange's programme & 4 or 6 years & CME-1, two exams, for most regulated posts \\% ledger: finapay:sa-tad, finalic:sa-cme1, dev:sa-bach
+United States & bachelor's degree, for most posts & 4 years & -- \\% ledger: riskman:us-edu, scideg:us-wisc
+United Kingdom & bachelor's degree, any subject; or apprenticeship & 3 years & none; certificates of the Institute of Risk Management are optional \\% ledger: riskman:uk-route, riskman:uk-app, scideg:uk-york
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Trainee programmes.} Large British companies have programmes for graduates in financial, technical and general risk. A placement of a year during the degree helps to get one of these places.% ledger: riskman:uk-route
+
+\paragraph{Apprenticeship.} In the United Kingdom a compliance and risk officer apprenticeship at level 3 leads into the field without a degree. Those who begin as risk assistants need A-levels or an equal qualification.% ledger: riskman:uk-app
+
+\paragraph{From another department.} Trading rooms, audit and financial analysis are usual earlier posts in France. The job sheet of the group CIC asks risk analysts for experience in financial analysis or audit.% ledger: finamkt:fr-op-move, riskman:fr-cic
+
+\paragraph{Certificates.} The FRM is an international certificate for financial risk managers, and the CFA charter covers investments. Fund companies in France name both as an advantage, and State Bank of India prefers holders of the FRM.% ledger: riskman:fr-afg, finabr:in-sbi27
+
+\paragraph{Skills beside numbers.} A risk manager has to explain technical results in plain words and to object to people who earn money with a risk. The French job sheets therefore ask for clear speech and a critical mind.% ledger: riskman:fr-afg, riskman:fr-cic
+
+\section{How selective it is, and where to study}
+\paragraph{France.} In 2025 the commercial banks employed 8,560 people in risk, 4.9\,\% of their staff. They hired 660 in that year. Of those hired on permanent contracts, 73\,\% had five or more years of higher education.% ledger: finafr:omb-risque
+
+\paragraph{Degrees for France.} Fund companies name finance, applied mathematics, economics and engineering schools. The Crédit Mutuel group adds degrees in risk management and statistics.% ledger: riskman:fr-afg, riskman:fr-cic
+
+\paragraph{United Kingdom.} The field is open to graduates of all subjects. Mathematics, statistics, finance, engineering and law raise the chances. Several universities offer a master's degree in risk management, which is useful but not required.% ledger: riskman:uk-route
+
+\paragraph{Brazil.} The pension foundation of the federal courts chose analysts for investments and risk by a public examination in 2026. Statistics, econometrics, portfolio theory, measures of risk and programming were tested. No experience was asked for.% ledger: finainv:br-funex, finainv:br-fun
+
+\paragraph{India.} Public banks also recruit risk officers directly from outside. Indian Overseas Bank asks for five years in risk, credit, foreign exchange or treasury, State Bank of India for two years with models of credit losses.% ledger: finabr:in-iobrisk, finabr:in-sbi27
+
+\paragraph{United States.} Most financial risk specialists have a bachelor's degree of four years. Titles on the job market are risk analyst, risk specialist and risk manager.% ledger: riskman:us-edu
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & School or examination & Places, applicants or marks \\
+\midrule
+France & Université Paris Dauphine-PSL, master MASEF & 35 places \\% ledger: quant:fr-masef
+Netherlands & University of Amsterdam, business administration & 500 places, with a selection \\% ledger: bizbrt:nl-uva
+Spain & Universidad Carlos III, Colmenarejo, business administration & last mark 10.996 of 14 (2026) \\% ledger: bizbsch:es-uc3m
+Portugal & ISEG, Lisbon, mathematics for economics and management & 30 places, 300 candidates (2025) \\% ledger: quant:pt-iseg-maeg
+Brazil & FGV, applied mathematics & 3.17 candidates a place (2025) \\% ledger: quant:br-emap
+India & Indian Overseas Bank, risk officers & 6 posts (2026) \\% ledger: finabr:in-iobrisk
+Indonesia & Universitas Indonesia, actuarial science & 25 admitted of 537 in the national test (2025) \\% ledger: quant:id-ui
+Saudi Arabia & King Fahd University, actuarial and financial mathematics & 10~\% school marks, 90~\% tests \\% ledger: quant:sa-kfupm
+United States & Carnegie Mellon University, computational finance & 102 students, 886 applicants (2026) \\% ledger: quant:us-cmu
+United Kingdom & Imperial College London, mathematics & 14 applications a place (2025) \\% ledger: quant:uk-imp-ug
+\bottomrule
+\end{tabularx}}
+\par\smallskip{\small Examples of exams, posts and selective courses that can lead to the job. None is required.}
+\end{datedfloat}
+\end{figure}
+
+\Needspace*{0.22\textheight}
+\section{Pay by experience}
+\begin{measure}
+Pay before tax of \textbf{employees}, full-time. The French values come from a recruiter's guide for risk analysts in Paris, by years of experience. The British ones are the national ranges of a graduate careers service for risk analysts, managers, experienced managers and senior managers, placed on the years by this book. The American figures are national ones for financial risk specialists: the lowest tenth, the lowest quarter, the median and the foot of the highest quarter stand at the four points. Spain places all specialists in administration, finance and marketing, part-time staff included, in the same way. The Dutch level in the bank agreement is assumed. Portugal places the ranges of a guide for Lisbon, risk analyst and risk manager, on the years. Brazil goes from the pay floor of the banks to the median and the highest quarter of new contracts of risk analysts. India shows the scale of the public banks times 1.72: at State Bank of India the whole pay of a new clerk is 1.72 times the basic pay. From five years on it is the grade in which Indian Overseas Bank hires risk officers. Indonesia spreads the range that a payroll firm gives for one state bank over the ten years. The Saudi row starts from the average pay of the control staff of one bank, chiefs included, and the steps of the civil service: high for a beginner, and shared by other careers. Bonus and commission are in the figures of Spain and Saudi Arabia; the American ones count commissions but not year-end bonuses. The other figures leave bonuses out. 33 cells (\textsf{E}) are estimates.
+% ledger: finagui:fr-risq, finapay:nl-cao, riskman:nl-est, finamkt:es-26, riskman:es-pct, finagui:pt-riska, finagui:pt-risk, riskman:pt-est-b, finapay:br-floor, finabr:riscos, riskman:br-med, riskman:br-est-b, finapay:in-po, finaprg:in-sbi, credana:in-calc, banktel:in-tot, riskman:in-whole, finagui:id-ca, riskman:id-est, finapay:sa-ctrl, riskman:sa-est, riskman:us-pct, finagui:uk-rsk, riskman:uk-est-b, loanoff:us-method, credana:es-method
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/risk-manager_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{risk-manager}{Pay of a risk manager at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{France.} A risk analyst in the Paris region earns \eur{40000} to \eur{45000} in the first two years. After ten years it is \eur{70000} to \eur{80000}.% ledger: finagui:fr-risq
+
+\paragraph{United Kingdom.} Outside London and the financial sector the pay is lower. A careers service gives \gbp{28000} to \gbp{33000} for new risk analysts and \gbp{50000} to \gbp{75000} for experienced managers. In London a recruiter's guide gives risk managers \gbp{65000} to \gbp{80000} in the first three years and \gbp{95000} to \gbp{140000} after five.% ledger: finagui:uk-rsk, riskman:uk-hours, finapay:uk-mmrisk
+
+\paragraph{Netherlands.} One large bank offers a financial risk manager \eur{5994} to \eur{10794} a month for 36 hours. A senior manager for operational risk at another bank has \eur{5946} to \eur{7928}.% ledger: finanl:rabo-risk, finanl:asn-orm
+
+\paragraph{Brazil.} The median of new contracts is \brl{4598} a month for risk analysts and \brl{15901} for risk managers. The step from analyst to manager more than triples the pay.% ledger: finabr:riscos, finamkt:br-risk
+
+\paragraph{United States.} The median of all financial risk specialists is \usd{117330} a year. A tenth earns less than \usd{64820} and a tenth more than \usd{196110}.% ledger: finamkt:us-risk
+
+\paragraph{Saudi Arabia.} One bank reports its 1,200 employees in control functions, to which risk belongs. In 2025 their average pay was \sar{256800} for the year, bonus included.% ledger: finapay:sa-raj, finapay:sa-raj-avg
+
+\paragraph{Portugal.} A recruiter's guide for Lisbon gives risk managers \eur{40000} to \eur{80000} a year. It does not name the years of experience. % ledger: finagui:pt-risk
+
+\Needspace*{0.22\textheight}
+\section{Working conditions}
+\begin{itemize}[nosep]
+\item \textbf{Place.} An office in a bank or company.% ledger: riskman:uk-emp
+\item \textbf{Hours.} Usually nine to five.% ledger: riskman:uk-hours
+\item \textbf{Pressure.} High when markets fall.% ledger: riskman:fr-afg
+\item \textbf{Contacts.} Traders, lenders, auditors, supervisors.% ledger: riskman:fr-cic, riskman:fr-cm
+\end{itemize}
+
+\paragraph{Time.} In the United Kingdom the usual hours are from nine to five, Monday to Friday. Senior posts need more. Part-time work is possible, above all in larger companies.% ledger: riskman:uk-hours
+
+\paragraph{Independence.} The Crédit Mutuel group calls its risk managers the guard rail of the trading activities. They watch how those who take risks behave and help them to improve.% ledger: riskman:fr-cm
+
+\paragraph{Staff in France.} In the risk departments of French commercial banks 48.4\,\% of the employees are women, and 93\,\% have the status of manager. The mean age is 45, and people have been in their company for 16 years on average.% ledger: finafr:omb-risque
+
+\Needspace*{0.22\textheight}
+\section{Where it leads}
+From analyst the way goes to manager of one kind of risk, and then to the head of all risks. Knowledge of models and rules is also useful in consulting and supervision.% ledger: riskman:uk-up, riskman:fr-afg
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0.00,0) {Risk analyst};
+\node[role] (m1) at (4.00,0) {Risk manager};
+\node[role] (m2) at (8.00,0) {Head of\\  one risk area};
+\node[role] (m3) at (12.00,0) {Head of risk};
+\node[lat] (l0) at (0.00,-2.7) {Credit\\  analyst};
+\node[lat] (l1) at (4.00,-2.7) {Compliance\\  officer};
+\node[lat] (l2) at (8.00,-2.7) {Consultant\\  for risk};
+\node[lat] (l3) at (12.00,-2.7) {Supervisor at\\  a central bank};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4.00,-1.5);
+\draw[omCard, dashed] (0,-1.5) -- (12,-1.5);
+\draw[->, omCard, dashed] (0.00,-1.5) -- (l0.north);
+\draw[->, omCard, dashed] (4.00,-1.5) -- (l1.north);
+\draw[->, omCard, dashed] (8.00,-1.5) -- (l2.north);
+\draw[->, omCard, dashed] (12.00,-1.5) -- (l3.north);
+\end{tikzpicture}% ledger: riskman:uk-up, riskman:fr-afg, finanl:dnb-sup
+\par\smallskip{\small Usual moves of a risk manager; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Head of risk.} The chief risk officer answers for all risks of a bank and reports to its board. In the Paris region a head of risk has \eur{90000} to \eur{150000} of fixed pay.% ledger: riskman:uk-up, finafr:mp-drisq
+
+\paragraph{Changing the sector.} Risk managers can move between banks, insurers, energy and transport. In the United Kingdom such moves widen the experience and can raise the pay.% ledger: riskman:uk-up, riskman:uk-emp
+
+\paragraph{Consulting.} Consultants in risk help several companies to build models and controls. The French association of fund companies names this as a usual step after some years.% ledger: riskman:fr-afg
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Credit analyst} (\cref{ch:credit-analyst}): judges whether a company can repay a loan.
+\item \textbf{Trader} (\cref{ch:trader}): works within the limits that the risk department sets.
+\item \textbf{Portfolio manager} (\cref{ch:portfolio-manager}): takes risks for clients and is checked by the risk team.
+\item \textbf{Anti-money-laundering analyst} (\cref{ch:anti-money-laundering-analyst}): looks for transactions with criminal money.
+\item \textbf{Regulatory reporting analyst} (\cref{ch:regulatory-reporting-analyst}): sends the figures on risk to the supervisor.
+\item \textbf{Internal auditor} (\cref{ch:internal-auditor}): checks whether controls work.
+\end{itemize}%
+\label{ch:risk-manager:end}

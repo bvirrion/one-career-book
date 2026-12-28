@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2179.35,2179.35,month,12,2026,S,base,empladv:fr-calc empladv:fr-idx empladv:fr-pt,"Local youth services (_missions locales_), minimum of grade 11; seniority points on top.",
+fr,2-3,2179.35,2179.35,month,12,2026,S,base,empladv:fr-calc empladv:fr-idx empladv:fr-pt,,
+fr,5,2289.57,2289.57,month,12,2026,E,base,empladv:fr-est-5 empladv:fr-calc empladv:fr-dip,,"grade 12 assumed, without the seniority points"
+fr,10,2289.57,2289.57,month,12,2026,E,base,empladv:fr-est-10 empladv:fr-calc empladv:fr-dip,,"grade 12 assumed, without the seniority points"
+nl,0,2934.2,2934.2,month,12,2026,E,base,empladv:nl-est-0 empladv:nl-sal,Public employment service and towns; holiday and year-end pay on top.,first step of scale 6 assumed for the training period
+nl,2-3,3348,3348,month,12,2026,S,base,empladv:nl-ben,,
+nl,5,3914.1,3914.1,month,12,2026,E,base,empladv:nl-est-5 empladv:nl-sal,,step 4 of scale 7 assumed
+nl,10,4629.44,4629.44,month,12,2026,E,base,empladv:nl-est-10 empladv:nl-sal,,step 9 of scale 7 assumed
+es,0,31722.68,31722.68,year,,2026,E,base,empladv:es-est-0 humbpay:es-cat-a2 humbpay:es-cat-tri empladv:es-pos,"Town, post of group A2.","post of group A2, as in Posadas, at level 18 of the Catalan scale, with three-year supplements"
+es,2-3,31722.68,32308.64,year,,2026,E,base,empladv:es-est-2-3 humbpay:es-cat-a2 humbpay:es-cat-tri empladv:es-pos,,"post of group A2, as in Posadas, at level 18 of the Catalan scale, with three-year supplements"
+es,5,32308.64,32308.64,year,,2026,E,base,empladv:es-est-5 humbpay:es-cat-a2 humbpay:es-cat-tri empladv:es-pos,,"post of group A2, as in Posadas, at level 18 of the Catalan scale, with three-year supplements"
+es,10,33480.56,33480.56,year,,2026,E,base,empladv:es-est-10 humbpay:es-cat-a2 humbpay:es-cat-tri empladv:es-pos,,"post of group A2, as in Posadas, at level 18 of the Catalan scale, with three-year supplements"
+pt,0,1499.15,1499.15,month,14,2026,S,base,empladv:pt-iefp scipay:pt-ts occth:pt-14,"Public employment service, degree post.",
+pt,2-3,1499.15,1499.15,month,14,2026,S,base,empladv:pt-iefp scipay:pt-ts occth:pt-14,,
+pt,5,1499.15,1499.15,month,14,2026,E,base,empladv:pt-est-5 empladv:pt-iefp scipay:pt-ts occth:pt-14,,first position assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,empladv:pt-est-10 empladv:pt-iefp scipay:pt-ts occth:pt-14,,second position assumed
+br,0,3181.39,3181.39,month,13,2026,E,base,empladv:br-est-0 scipay:br-pccd empladv:br-for,Job offices of states and towns; basic pay.,upper-secondary post of a federal university assumed; the job offices are paid by states and towns
+br,2-3,3447.61,3588.97,month,13,2026,E,base,empladv:br-est-2-3 scipay:br-pccd empladv:br-for,,upper-secondary post of a federal university assumed; the job offices are paid by states and towns
+br,5,3889.29,3889.29,month,13,2026,E,base,empladv:br-est-5 scipay:br-pccd empladv:br-for,,upper-secondary post of a federal university assumed; the job offices are paid by states and towns
+br,10,4754.71,4754.71,month,13,2026,E,base,empladv:br-est-10 scipay:br-pccd empladv:br-for,,upper-secondary post of a federal university assumed; the job offices are paid by states and towns
+in,0,29200,29200,month,12,2026,E,base,empladv:in-est-0 humbpay:in-l5 empladv:in-mcc,Employment exchange or career centre; basic pay without allowances.,level 5 of the central pay matrix assumed
+in,2-3,31000,31900,month,12,2026,E,base,empladv:in-est-2-3 humbpay:in-l5 empladv:in-mcc,,level 5 of the central pay matrix assumed
+in,5,33900,33900,month,12,2026,E,base,empladv:in-est-5 humbpay:in-l5 empladv:in-mcc,,level 5 of the central pay matrix assumed
+in,10,39200,39200,month,12,2026,E,base,empladv:in-est-10 humbpay:in-l5 empladv:in-mcc,,level 5 of the central pay matrix assumed
+id,0,2785700,2785700,month,12,2026,S,base,scipay:id-pns3 empladv:id-def,"Civil service, grade III; basic pay without allowances.",
+id,2-3,2873500,2873500,month,12,2026,S,base,scipay:id-pns3 empladv:id-def,,
+id,5,2964000,2964000,month,12,2026,S,base,scipay:id-pns3 empladv:id-def,,
+id,10,3390500,3390500,month,12,2026,E,base,empladv:id-est-10 scipay:id-pns3 empladv:id-def,,promotion to grade III/b assumed
+sa,0,7010,7010,month,12,2026,E,base,empladv:sa-est-0 scipay:sa-g7 empladv:sa-jad,"Public service, basic pay.",grade 7 of the civil service assumed for a graduate in an employment office
+sa,2-3,7740,8105,month,12,2026,E,base,empladv:sa-est-2-3 scipay:sa-g7 empladv:sa-jad,,grade 7 of the civil service assumed for a graduate in an employment office
+sa,5,8835,8835,month,12,2026,E,base,empladv:sa-est-5 scipay:sa-g7 empladv:sa-jad,,grade 7 of the civil service assumed for a graduate in an employment office
+sa,10,10660,10660,month,12,2026,E,base,empladv:sa-est-10 scipay:sa-g7 empladv:sa-jad,,grade 7 of the civil service assumed for a graduate in an employment office
+us,0,45020,45020,year,,2025,E,base,empladv:us-est-0 empladv:us-pct,National wages of school and career counselors.,national percentile placed on the years by this book
+us,2-3,51270,51270,year,,2025,E,base,empladv:us-est-2-3 empladv:us-pct,,national percentile placed on the years by this book
+us,5,64330,64330,year,,2025,E,base,empladv:us-est-5 empladv:us-pct,,national percentile placed on the years by this book
+us,10,82870,82870,year,,2025,E,base,empladv:us-est-10 empladv:us-pct,,national percentile placed on the years by this book
+uk,0,31448.92,31448.92,year,,2026,S,base,empladv:uk-gla,Councils in Scotland.,
+uk,2-3,32742.45,32742.45,year,,2026,S,base,empladv:uk-mor,,
+uk,5,35061,35061,year,,2026,S,base,empladv:uk-mor,,
+uk,10,35701.5,35701.5,year,,2026,S,base,empladv:uk-gla,,

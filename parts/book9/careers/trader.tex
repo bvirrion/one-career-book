@@ -1,0 +1,238 @@
+% Profile: trader (Book 9, half A, written 2026-12-23). Facts: sources/ledger/trader.md and the shared rows named there.
+% Codes (not printed): ISCO-08 3311; SOC 2020 3531; SOC 41-3031; PCS 376A.
+\chapter{Trader}\label{ch:trader}
+\omimg{book9/ai/trader-screens.jpg}{0.82\linewidth}{A trader prepares for the opening of the markets.}
+
+\begin{ataglance}
+\glance{The job}{Sets prices, buys and sells shares, bonds or currencies, and answers for the profit and the risk.}% ledger: finamkt:fr-op, finamkt:fr-op-sale
+\glance{Route in}{A master's degree or engineering school with mathematics, and a long internship in a market room.}% ledger: finamkt:fr-op-dip, finamkt:fr-op-exp
+\glance{Licence}{AMF certificate in France; SIE and Series 57 in the US.}% ledger: finamkt:fr-op-cert, trader:us-s57
+\glance{Pay}{From about \usd{5826} a year (Indonesia, estimate) to \usd{73738} (one advertisement in the Netherlands) at the start; after ten years from about \usd{7800} (Indonesia, estimate) to about \usd{158004} (London, the UK, estimate).}% ledger: stockb:id-kisi, stockb:id-est, finapay:fr-376a, instsal:fr-376a, stockb:fr-min, trader:fr-376est, finagui:uk-tra, trader:uk-gui, trader:nl-jun
+\glance{Hours}{40 a week in a Dutch notice; the markets of Europe are open from 9:00 to 17:30.}% ledger: finamkt:nl-trad-pay, finamkt:fr-op-day
+\glance{Status}{Employee of a bank, broker or trading firm.}% ledger: finamkt:fr-op
+\end{ataglance}
+
+\section{The job}
+A trader buys and sells currencies, bonds, shares or other financial products in the market room of a bank. The trader sets prices for the clients of the bank and manages the risk of the positions. % ledger: finamkt:fr-op-desk, finamkt:fr-op-work
+
+\begin{itemize}[nosep]
+\item \textbf{Quote:} one price to buy, one to sell. % ledger: finamkt:fr-op-work
+\item \textbf{Cover:} pass the risk on to others. % ledger: finamkt:fr-op-day, finamkt:nl-trad
+\item \textbf{Watch:} prices, news, limits. % ledger: finamkt:fr-op-work
+\item \textbf{Decide:} buy, sell or wait, within the limits. % ledger: finamkt:fr-op-day
+\item \textbf{Report:} the result of the day and its reasons. % ledger: finamkt:fr-op-day
+\item \textbf{Improve:} the programs that trade along. % ledger: finamkt:nl-trad, finamkt:fr-op-work
+\end{itemize}
+
+\paragraph{Two prices.} A trader who makes a market quotes one price to buy and another, slightly higher, to sell. The difference pays for the service and the risk. The risk is that the price changes before the position has been passed on. % ledger: finamkt:fr-op-work, finamkt:fr-op-desk
+
+\paragraph{The book.} All open positions of a trader together are called the book. The trader watches its value and its risks and covers them in the market. The bank sets limits that must be respected. % ledger: finamkt:fr-op-work
+
+\paragraph{Complex products.} A trader in structured products covers the risk of products that the bank has sold to private banks. The risk is split into parts: interest rates, dividends, volatility, correlation and share prices. Each part is passed on in the market. % ledger: trader:fr-risk
+
+\paragraph{Kinds of traders.} French banks distinguish traders for the treasury, for currencies, for shares and for interest rates. Treasury traders manage the short-term money of the bank itself. A Dutch notice for a senior trader in interest rates adds the development of tools and work with the sales team. % ledger: finamkt:fr-op-desk, finamkt:nl-trad
+
+\paragraph{The clients.} They are large firms, public bodies and institutions. Why they trade is told in \cref{ch:institutional-salesperson}; the trader sees the order and has to carry the risk until it is covered. % ledger: finamkt:fr-op
+
+\paragraph{For whom.} Traders act for the clients of the bank. Some, called proprietary traders, take positions with the money of the bank itself. % ledger: finamkt:fr-op-desk
+
+\paragraph{Primary and secondary market.} New shares and bonds are sold on the primary market. Later purchases and sales take place on the secondary market, where traders quote prices. % ledger: finamkt:fr-op-prim
+
+\paragraph{Work with other banks.} Traders also call other banks and brokers for their prices. Offers have to be compared, and the best price is sought for the bank and its clients. Prices and indices are followed in real time on the screens. % ledger: finamkt:fr-op-work, finamkt:fr-op
+
+\paragraph{Trading by algorithm.} Many orders are sent by programs. In the European Union a firm that uses them needs limits, tests and plans for failures. High-frequency firms keep records of all orders, cancelled ones too. % ledger: trader:eu-algo
+
+\paragraph{Supervision of programs.} The authority may ask for a description of the strategies, their limits and the controls. A firm whose programs make a market must offer prices during a fixed part of the trading hours, by written agreement with the exchange. % ledger: trader:eu-stop, trader:eu-mm
+
+\paragraph{Programming.} A Dutch bank asks its senior trader for Python and SQL and for experience with electronic trading. The trader works on tools and models with programmers and quantitative analysts. % ledger: finamkt:nl-trad-req, finamkt:nl-trad
+
+\paragraph{Information.} Information comes from economists, analysts, brokers and the salespeople of the room. The trader judges it and decides on prices and positions. % ledger: finamkt:fr-op-work, finamkt:fr-op-day
+
+\paragraph{Neighbouring jobs.} A salesperson looks after the client and earns a commission for the bank; the trader sets the price and keeps the risk. A sales trader (\cref{ch:sales-trader}) carries out the orders of clients. A portfolio manager (\cref{ch:portfolio-manager}) invests the money of others over longer periods, and a quantitative analyst writes the models. % ledger: finamkt:fr-op-sale, finamkt:nl-trad
+
+
+\input{parts/book9/people/trader} % Who does this job: best-guess charts (user 2026-12-11)
+
+\section{A working day}
+European markets are open from 9:00 to 17:30. The day of a trader in Paris follows these hours. % ledger: finamkt:fr-op-day
+
+\paragraph{7.30.} The trader reads the press and the notes of brokers on the markets in Asia and the US. The positions of the book are checked against the limits. % ledger: finamkt:fr-op-day, finamkt:fr-op-work
+
+\paragraph{9.00.} The markets of Europe open and orders come in. The trader adjusts the quotes and covers positions that have become too large. % ledger: finamkt:fr-op-day, finamkt:fr-op-work
+
+\paragraph{11.00.} Salespeople ask for prices for their clients. The trader answers at once and enters the operations. % ledger: finamkt:fr-op-work
+
+\paragraph{14.00.} Economic figures from the US are published and prices react. In calmer hours the trader works on tools with the programmers. % ledger: finamkt:fr-op-day, finamkt:nl-trad
+
+\paragraph{17.30.} The result of the day is calculated and explained. Questions from the risk department and the middle office are answered. % ledger: finamkt:fr-op-day
+
+\section{Routes in}
+Banks look for a five-year diploma with much mathematics or finance and for a long internship in a market room. % ledger: finamkt:fr-op-dip, finamkt:fr-op-exp
+
+\begin{omfigure}
+\begin{tikzpicture}[box/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize, align=center,
+    text width=2.35cm, minimum height=1.15cm}, >=Stealth]
+\node[box] (b00) at (0.00,0.95) {Engineering\\ school\\ or mathematics};
+\node[box] (b01) at (0.00,-0.95) {Business\\ school\\ or finance};
+\node[box] (b10) at (3.40,0) {Long\\ internship};
+\node[box] (b20) at (6.80,0) {Junior\\ trader};
+\node[box] (b30) at (10.20,0) {Trader\\ with own\\ book};
+\draw[->, omCard] (b00) -| (b10);
+\draw[->, omCard] (b01) -| (b10);
+\draw[->, omCard] (b10) -- (b20);
+\draw[->, omCard] (b20) -- (b30);
+\end{tikzpicture}% ledger: finamkt:fr-op-dip, finamkt:fr-op-exp
+\par\smallskip{\small From the internship to a book of one's own.}
+\end{omfigure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{1.75cm}>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+Country & Usual route (local name) & Length & Rule or requirement \\
+\midrule
+France & master or diploma of an engineering or business school & 5 years & AMF certificate \\% ledger: finamkt:fr-op-dip, finamkt:fr-op-cert, dev:fr-master
+Netherlands & master in economics, finance, econometrics, mathematics or engineering & 4 to 5 years & none named; ten years for a senior \\% ledger: finamkt:nl-trad-req, scideg:nl-ba
+Spain & none named; for example a \loc{grado} in business administration & 4 years & -- \\% ledger: trader:es-est, scideg:es-ba
+Portugal & none named; for example a \loc{licenciatura} in economics or management & 3 to 4 years & -- \\% ledger: finapay:pt-cat, dev:pt-lic
+Brazil & none named; for example a \loc{bacharelado} in administration or economics & 4 years & -- \\% ledger: trader:br-est, scideg:br-bio
+India & any bachelor's degree for the public banks & 3 to 4 years & exams of the NISM, by product \\% ledger: finapay:in-po-elig, finalic:in-list, dev:in-ug
+Indonesia & bachelor's degree at one bank & 4 years & -- \\% ledger: finaprg:id-ca, dev:id-s1
+Saudi Arabia & bachelor's or master's for the exchange's programme & 4 or 6 years & CME-1, two exams \\% ledger: finapay:sa-tad, finalic:sa-cme1, dev:sa-bach
+United States & bachelor's degree asked by 55\,\% & 4 years & SIE and Series 57, sponsored by a firm \\% ledger: finamkt:us-sec-edu, trader:us-s57, scideg:us-wisc
+United Kingdom & none named; for example a bachelor's degree in economics or finance & 3 years & -- \\% ledger: trader:uk-est, scideg:uk-york
+\bottomrule
+\end{tabularx}}
+\end{datedfloat}
+\end{figure}
+
+\paragraph{Moving between countries.} Market rooms in Paris ask for perfect English, and the Dutch notice was printed in English. The certificates are national and have to be taken again in another country. % ledger: finamkt:fr-op-skill, finamkt:nl-trad, trader:us-s57
+
+\section{How selective it is, and where to study}
+\paragraph{France.} Market activities employ 3,380 people in the commercial banks, and 260 were hired in 2025. Of those with permanent contracts 86\,\% had studied for five years or more, 10\,\% for four and 4\,\% for three. % ledger: finafr:omb-marche
+
+\paragraph{Studies.} Finance, statistics, applied mathematics and modelling are the subjects named. In one example an engineer chose mathematics applied to finance and was hired after the final internship at the bank. % ledger: finamkt:fr-op-dip, trader:fr-path
+
+\paragraph{Diplomas by school.} A master's degree in banking and finance is one way, a degree in statistics or mathematics with modelling another. Business and engineering schools offer a speciality in finance, mathematics or international trade. The Dutch notice names economics, finance, econometrics, mathematics and engineering. % ledger: finamkt:fr-op-dip, finamkt:nl-trad-req
+
+\paragraph{Netherlands.} A post as senior trader in interest-rate derivatives asks for at least ten years in the markets and a master's degree. Decisions under pressure are named as a requirement. The trader works with sales, treasury, research, risk, information technology and quantitative analysts. % ledger: finamkt:nl-trad-req, finamkt:nl-trad
+
+\paragraph{United States.} Series 57 is the exam for traders: 50 questions, an hour and three quarters, \usd{105}. The general SIE exam costs \usd{100}. A firm must sponsor the candidate. % ledger: trader:us-s57, finalic:us-finra
+
+\paragraph{The French certificate.} Since 2010 traders have needed the certificate of the market authority AMF or the employer's own test. It has to be passed within six months; until then the newcomer works under supervision. % ledger: finamkt:fr-op-cert, finalic:fr-amf
+
+\paragraph{Qualities.} The French handbook names a sense of the market, quick reaction and resistance to stress, also of the body. Perfect English and ease with computers are required as well. % ledger: finamkt:fr-op-skill
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Country & School or examination & Places, applicants or marks \\
+\midrule
+France & Université Paris Dauphine-PSL, master MASEF & 35 places \\% ledger: quant:fr-masef
+Netherlands & Erasmus University Rotterdam, economics and business economics & 700 places (2026) \\% ledger: bizbrt:nl-eur
+Spain & Universidad Autónoma de Madrid, economics and finance & last mark 10.905 of 14 (2025) \\% ledger: finbsch:es-mad
+Portugal & Universidade de Lisboa, management & 137 places, last mark 168.6 of 200 (2026) \\% ledger: bizbrt:pt-ul-gest
+Brazil & FGV, applied mathematics & 3.17 candidates a place (2025) \\% ledger: quant:br-emap
+India & Indian Institute of Management Ahmedabad & 414 students (62nd class) \\% ledger: bizbsch:in-iima
+Indonesia & Universitas Indonesia, mathematics & 24 admitted of 416 in the national test (2025) \\% ledger: quant:id-ui
+Saudi Arabia & Stock exchange group, programme for graduates & 30 places (2025) \\% ledger: finapay:sa-tad
+United States & Princeton University, master in finance & about 40 students of 1,000 applicants \\% ledger: quant:us-prin
+United Kingdom & London School of Economics, economics & 217 entered of 2,885 applicants (2025) \\% ledger: bizbsch:uk-lse
+\bottomrule
+\end{tabularx}}
+\par\smallskip{\small Examples of exams, posts and selective courses that can lead to the job. None is required.}
+\end{datedfloat}
+\end{figure}
+
+\Needspace*{0.22\textheight}
+\section{Pay by experience}
+\begin{measure}
+Pay before tax of \textbf{employees}, full-time. No source was found that gives a trader's bonus by years. France shows all managers of the financial markets, a national group in which half earn more than \num{50000} euros from age 23 on: this foot of an open band stands at the start and rises by the steps of the agreement; the true median is higher. The British values come from a graduate careers service for London, without bonus: the band for a few years of experience is kept after five years, and its highest value is given after ten. The American figures are national ones for sales agents for securities, traders among them: the lowest tenth, the lowest quarter, the median and the foot of the highest quarter stand at the four points. Spain places all specialists in administration, finance and marketing, part-time staff included, in the same way. The first Dutch value is one advertisement for a junior dealer, the others follow the bank agreement for 40 hours. Portugal places the ranges of a guide for Lisbon on the years. Brazil uses the career map of a job portal. India shows dealers as officers of a public bank, times 1.72 for the allowances, the ratio that State Bank of India states for its clerks. Indonesia shows one post at a brokerage firm. The Saudi row joins the graduate programme of the stock exchange group to the average pay of the staff who take risks for one bank and the steps of the civil service; other careers of this book share it. Bonus and commission are in the figures of France, Spain and, from the second point on, Saudi Arabia; the American ones count commissions but not year-end bonuses. The other figures leave bonuses out. 34 cells (\textsf{E}) are estimates.
+% ledger: finapay:fr-376a, instsal:fr-376a, stockb:fr-min, trader:fr-376est, trader:nl-jun, finapay:nl-cao, trader:nl-est, finamkt:nl-trad-pay, finamkt:es-26, trader:es-pct, finagui:pt-dcm, finagui:pt-cap, trader:pt-gui, trader:br-vag, trader:br-est, finapay:in-po, finaprg:in-sbi, trader:in-est, banktel:in-tot, trader:in-whole, stockb:id-kisi, stockb:id-est, finapay:sa-tad, finapay:sa-risk, trader:us-pct, finagui:uk-tra, trader:uk-gui, loanoff:us-method, banktel:fr-method, credana:es-method
+\end{measure}
+
+\begin{figure}[!htb]
+\begin{datedfloat}{2026}
+\input{figdata/out/trader_pay.tex}
+\end{datedfloat}
+\end{figure}
+
+\paychart{trader}{Pay of a trader at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.}
+
+\paragraph{France.} The minimum rates of the agreement and an older handbook of the banks are given in \cref{ch:institutional-salesperson}. In the statistics half of all managers of the financial markets, traders among them, earn more than \eur{50000} from age 23 on. % ledger: finapay:fr-376a, instsal:fr-376a
+
+\paragraph{Amsterdam.} A bank placed its senior trader with ten years of experience in grade 12 to 13. Grade 12 runs from \eur{70496} to \eur{95321} a year for 40 hours a week. % ledger: finamkt:nl-trad-pay, trader:nl-est
+
+\paragraph{United States.} Half of the sales agents for securities, the group that includes traders, earn more than \usd{78660}. A tenth has more than \usd{212880}, another tenth less than \usd{48040}. One trading firm in New York offered graduates \usd{80000} to \usd{100000} of base pay for 2027. % ledger: finamkt:us-sec, trader:us-dva
+
+\paragraph{Saudi Arabia.} At one large bank the staff who take risks receive \sar{337000} a year on average, bonus included. % ledger: finapay:sa-raj-avg
+
+\paragraph{United Kingdom.} The graduate careers service names \gbp{30000} to \gbp{50000} for starters in London and \gbp{60000} to \gbp{120000} after a few years. Senior traders can reach \gbp{250000}, before the bonus. The statistics do not show traders on their own: half of all brokers in full-time work earn more than \gbp{58459}. % ledger: finagui:uk-tra, trader:uk-est
+
+\paragraph{India.} An officer in a public bank starts at \inr{48480} a month and reaches \inr{85920} in scale III, before allowances. % ledger: trader:in-est, finapay:in-po
+
+\paragraph{Brazil.} Technicians of bank operations in securities had a median of \brl{5237} a month in new contracts in January 2026. A quarter had less than \brl{3871}, a quarter more than \brl{6720}. % ledger: finamkt:br-rf
+
+\Needspace*{0.22\textheight}
+\section{Working conditions}
+\begin{itemize}[nosep]
+\item \textbf{Place.} An open room with screens and loudspeakers. % ledger: finamkt:fr-op-day
+\item \textbf{Time.} From before the opening to after the close. % ledger: finamkt:fr-op-day
+\item \textbf{Home.} Partly possible at one Dutch bank. % ledger: finamkt:nl-trad-pay
+\item \textbf{Pressure.} Two in three US agents feel it at least weekly. % ledger: finamkt:us-sec-ctx
+\end{itemize}
+
+\paragraph{Stress.} Movements of the market and doubts about one's own decisions cause stress. The French handbook describes the resistance to it as a condition for the job. % ledger: finamkt:fr-op-day, finamkt:fr-op-skill
+
+\paragraph{Control.} Risk departments have gained weight since the financial crisis. Every operation is checked, and compliance asks for explanations. % ledger: finamkt:fr-op-day, finamkt:fr-op-cert
+
+\paragraph{Team.} Salespeople, financial engineers, brokers and the risk department work with the trader. The decision on a price is taken by the trader alone and within a short time. % ledger: finamkt:fr-op-day, finamkt:fr-op-work
+
+\paragraph{Who works here.} In the market activities of the French commercial banks the mean age is 42.7 years, and people have spent 13.6 years with their bank on average. Women hold 27.7\,\% of the posts. % ledger: finafr:omb-marche
+
+\paragraph{Changing methods.} Rules, products and programs change. The Dutch notice looks for a person who challenges existing processes and finds ways to make them better. % ledger: trader:nl-chal
+
+\Needspace*{0.22\textheight}
+\section{Where it leads}
+Traders move to other products, to the head of a desk or to risk and structured finance. % ledger: finamkt:fr-op-move
+
+\begin{omfigure}
+\begin{tikzpicture}[role/.style={draw=omCard, fill=omGlance!10, rounded corners=2pt, font=\footnotesize,
+    align=center, text width=2.6cm, minimum height=1.05cm}, lat/.style={role, fill=white, dashed}, >=Stealth]
+\node[role] (m0) at (0.00,0) {Junior\\ trader};
+\node[role] (m1) at (4.00,0) {Trader};
+\node[role] (m2) at (8.00,0) {Senior\\ trader};
+\node[role] (m3) at (12.00,0) {Head\\ of the\\ desk};
+\node[lat] (l0) at (0.00,-2.7) {Risk\\ expert};
+\node[lat] (l1) at (4.00,-2.7) {Structurer};
+\node[lat] (l2) at (8.00,-2.7) {Middle\\ office};
+\node[lat] (l3) at (12.00,-2.7) {Portfolio\\ manager};
+\draw[->, omCard] (m0) -- (m1);
+\draw[->, omCard] (m1) -- (m2);
+\draw[->, omCard] (m2) -- (m3);
+\draw[omCard, dashed] (m1.south) -- (4.00,-1.5);
+\draw[omCard, dashed] (0,-1.5) -- (12,-1.5);
+\draw[->, omCard, dashed] (0.00,-1.5) -- (l0.north);
+\draw[->, omCard, dashed] (4.00,-1.5) -- (l1.north);
+\draw[->, omCard, dashed] (8.00,-1.5) -- (l2.north);
+\draw[->, omCard, dashed] (12.00,-1.5) -- (l3.north);
+\end{tikzpicture}% ledger: finamkt:fr-op-move, finamkt:nl-trad-req
+\par\smallskip{\small Usual moves of a trader; dashed: neighbouring work.}
+\end{omfigure}
+
+\paragraph{Head of the front office.} The French handbook names head of the front office as a next post. The head answers for the positions and the results of several traders. % ledger: finamkt:fr-op-move, finamkt:fr-op-team
+
+\paragraph{Structured finance.} Financial engineer and expert in structured finance are two further posts. They design products that combine several kinds of risk for clients. % ledger: finamkt:fr-op-move, trader:fr-risk
+
+\section{Related careers}
+\begin{itemize}[nosep]
+\item \textbf{Institutional salesperson} (\cref{ch:institutional-salesperson}): brings the clients to the trader.
+\item \textbf{Sales trader} (\cref{ch:sales-trader}): carries out the orders of clients.
+\item \textbf{Portfolio manager} (\cref{ch:portfolio-manager}): invests for years rather than hours.
+\item \textbf{Risk manager} (\cref{ch:risk-manager}): sets and watches the limits.
+\item \textbf{Product controller} (\cref{ch:product-controller}): checks the daily result of the desk.
+\end{itemize}%
+\label{ch:trader:end}

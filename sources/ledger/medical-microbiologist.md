@@ -25,7 +25,7 @@ used: the JIPMER 2026 MSc prospectus (bad certificate); RCPath ``medical microbi
 | NL-STCRT-2004-MM | Besluit medische microbiologie, 10 May 2004 (Staatscourant 2004, 241) | https://zoek.officielebekendmakingen.nl/stcrt-2004-241-p43-SC67939.pdf |
 | NL-STCRT-2025-44257 | Aanwijzing van de Minister van Volksgezondheid, Welzijn en Sport van 10 december 2025 (beschikbaarheidbijdrage medische vervolgopleidingen 2026 en verder), Staatscourant 2025, 44257, annex A | https://zoek.officielebekendmakingen.nl/stcrt-2025-44257.html |
 | PT-AV24519 | Aviso n.º 24519-A/2026/2, de 6 de outubro (Diário da República, 2.ª série), places of the medical internship 2026 | https://files.diariodarepublica.pt/2s/2026/10/193000001/0000200048.pdf |
-| ID-FKUI-PPDS | Fakultas Kedokteran Universitas Indonesia, specialist programmes (PPDS Sp-1), table of the 31 programmes and their length (table in `sources/notes/book5-research/ID-FKUI-PPDS.md`) | https://fk.ui.ac.id/?p=7737 |
+| ID-UGM-PPDS | Universitas Gadjah Mada, Faculty of Medicine, Public Health and Nursing, admission requirements of the specialist programmes, intake of January 2027 (table ``Lama Pendidikan'') | https://ppds.fkkmk.ugm.ac.id/persyaratan-pendaftaran/ |
 
 ## Rows
 
@@ -42,4 +42,4 @@ used: the JIPMER 2026 MSc prospectus (bad certificate); RCPath ``medical microbi
 | mmic:nl-prog | Netherlands: medical microbiology training 5 years; at least 36 months of laboratory learning (bacteriology at least 12 months, virology 12, parasitology 3, hospital hygiene 3, mycology 3, infection prevention 3) and at least 18 months of diagnostics and consults (at least 9) and scientific research (at least 9) | 5; 36; 12; 12; 18; 9; 9 | years; months | NL-STCRT-2004-MM | 2026-12-18 |
 | mmic:nl-places | Netherlands: 20 medical microbiology trainees funded from 2026 (annex A) | 20 | places | NL-STCRT-2025-44257 | 2026-12-18 |
 | mmic:pt-places | Portugal, medical internship 2026: Patologia Clínica 59 places out of 2,338 | 59; 2338 | places | PT-AV24519 | 2026-12-18 |
-| mmic:id-ppds | Indonesia (Universitas Indonesia): clinical microbiology specialist programme 7 semesters | 7 | semesters | ID-FKUI-PPDS | 2026-12-18 |
+| mmic:id-ppds | Indonesia, Universitas Gadjah Mada (intake of January 2027): the specialist programme in clinical microbiology lasts 7 semesters | 7 | semesters | ID-UGM-PPDS | 2026-12-27 |

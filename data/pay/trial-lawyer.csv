@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,29484.17,31872.37,year,,2026,A,base,lawapay:fr-avo-min,"Minimum of the agreement for salaried lawyers, provinces and Paris region, first and third year, then five years.",
+fr,2-3,35426.41,39960.38,year,,2026,A,base,lawapay:fr-avo-min,,
+fr,5,48353,52131,year,,2026,A,base,lawapay:fr-avo-min,,
+fr,10,52131,90000,year,,2026,E,base,trialaw:fr-est lawapay:fr-avo-min lawapay:fr-mp-firm,,last step of the agreement to the guide's upper end for 6 to 8 years outside Paris
+nl,0,3353,3353,month,12,2026,E,base,trialaw:nl-est lawapay:nl-firm,"Lowest published rate of a first-year trainee lawyer, then national wages of legal professionals, 36 hours a week.",lowest first-year rate of 20 firms
+nl,2-3,4305.60,4305.60,month,12,2025,E,base,trialaw:nl-est lawapay:nl-jur,,lowest quarter of legal professionals
+nl,5,5132.40,5132.40,month,12,2025,E,base,trialaw:nl-est lawapay:nl-jur,,half way to their median
+nl,10,5959.20,5959.20,month,12,2025,E,base,trialaw:nl-est lawapay:nl-jur,,median of legal professionals
+es,0,22000,42000,year,,2026,G,base,lawapay:es-mp-small lawapay:es-mp-large,"Recruiters' guides, civil disputes, small to large and mid-sized firms.",
+es,2-3,35000,40000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,5,40000,55000,year,,2026,G,base,lawapay:es-lhh-mid,,
+es,10,85000,100000,year,,2026,E,base,trialaw:es-est lawapay:es-lhh-mid lawapay:es-mp-small,,from the guide's figure for over ten years to the directors of small firms
+pt,0,14000,30000,year,,2026,G,base,lawapay:pt-ade-porto,"Recruiter's guide, Porto; the first cell is the traineeship.",
+pt,2-3,20000,35000,year,,2026,G,base,lawapay:pt-ade-porto,,
+pt,5,25000,48000,year,,2026,G,base,lawapay:pt-ade-porto,,
+pt,10,31000,100000,year,,2026,G,base,lawapay:pt-ade-porto,,
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,Minimum rates of the agreement for employed lawyers in the State of São Paulo.,
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+in,0,1200000,2500000,year,,2026,G,base,lawapay:in-firm,"Recruiter's guide, firms of the second and third tier.",
+in,2-3,1200000,2500000,year,,2026,G,base,lawapay:in-firm,,
+in,5,2200000,3500000,year,,2026,G,base,lawapay:in-firm,,
+in,10,5000000,6000000,year,,2026,G,base,lawapay:in-firm,,
+id,0,5729876,6500000,month,12,2026,E,base,trialaw:id-est lawapay:id-kk minw:id-ump,"Pay guide for legal staff, not below the minimum wage of Jakarta.",range for the first year above the minimum wage of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,8500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the ratio"
+sa,2-3,9500,9500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the ratio"
+sa,5,13500,13500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the ratio"
+sa,10,21600,21600,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the ratio"
+us,0,84000,115000,year,,2025,G,base,lawapay:us-nalp-firm,"Starting pay in firms of up to 100 lawyers, medians of the class of 2025; afterwards national wages of all lawyers.",
+us,2-3,102990,102990,year,,2025,E,base,trialaw:us-est lawapay:us-231011,,lowest quarter of all lawyers
+us,5,131330,131330,year,,2025,E,base,trialaw:us-est lawapay:us-231011,,half way to the median
+us,10,159670,159670,year,,2025,E,base,trialaw:us-est lawapay:us-231011,,median of all lawyers
+uk,0,40000,85000,year,,2026,G,base,lawapay:uk-hs-reg,"Recruiter's guide, solicitors outside London.",
+uk,2-3,45000,88000,year,,2026,G,base,lawapay:uk-hs-reg,,
+uk,5,50000,98000,year,,2026,G,base,lawapay:uk-hs-reg,,
+uk,10,50000,95000,year,,2026,G,base,lawapay:uk-hs-reg,,

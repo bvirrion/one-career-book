@@ -3,9 +3,9 @@ fr,0,40000,45000,year,,2026,G,base,neteng:fr-g-0,"Recruiter's guide, Paris regio
 fr,2-3,45000,55000,year,,2026,G,base,neteng:fr-g-2,,
 fr,5,55000,70000,year,,2026,G,base,neteng:fr-g-5,,
 fr,10,65000,80000,year,,2026,G,base,neteng:fr-g-10,,
-nl,0,3178,3955,month,12,2026,R,base,neteng:nl-wi,"Self-reported pay of network specialists at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of system administrators and network specialists, all ages (38-hour week, without holiday allowance).",
-nl,2-3,3414,4322,month,12,2026,E,base,neteng:nl-est-2-3,,geometric mean of the entry and 5-year figures
-nl,5,3668,4722,month,12,2026,R,base,neteng:nl-wi,,
+nl,0,3300,4530,month,12,2026,E,base,neteng:nl-est-0 dev:nl-g-0 uscomp:arch,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,2-3,3600,4930,month,12,2026,E,base,neteng:nl-est-2-3 dev:nl-g-2 uscomp:arch,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,5,4490,6110,month,12,2026,E,base,neteng:nl-est-5 dev:nl-g-5 uscomp:arch,,developer pay here $\times$ US ratio of the two occupations' median pay
 nl,10,5747,5747,month,12,2025,O,base,netadm:nl-cbs,,
 es,0,35000,40000,year,,2026,G,base,neteng:es-g-1,"Recruiter's guide: 1--3 (entry and 2--3 years), 4--7, 8+ years in the post.",
 es,2-3,35000,40000,year,,2026,G,base,neteng:es-g-1,,
@@ -15,26 +15,26 @@ pt,0,28750,28750,year,,2025,R,base,neteng:pt-r-0,"Survey averages for systems an
 pt,2-3,28750,28750,year,,2025,R,base,neteng:pt-r-0,,
 pt,5,32500,32500,year,,2025,R,base,neteng:pt-r-5,,
 pt,10,41129,41129,year,,2025,R,base,neteng:pt-r-10,,
-br,0,3960,3960,month,13,2026,E,base,neteng:br-est-0,"Average pay of network and data-communication analysts in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
-br,2-3,4730,4730,month,13,2026,E,base,neteng:br-est-2-3,,official average x US growth of the career from 5 years to this point
-br,5,5720.92,5720.92,month,13,2026,O,base,neteng:br-caged,,
-br,10,6720,7700,month,13,2026,E,base,neteng:br-est-10,,official average x US growth of the career from 5 years to this point
-in,0,438000,965000,year,,2025,E,base,neteng:in-est-0,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio (an estimate built on an estimate)
+br,0,2543,3612,month,13,2026,G,base,neteng:br-est-0 brpay:analista-de-redes dev:br-13th,"Job board's figures from the register of employment for the \loc{analista de redes}: junior, pleno, senior.",
+br,2-3,3612,9431,month,13,2026,G,base,neteng:br-est-2-3 brpay:analista-de-redes dev:br-13th,,
+br,5,3612,9431,month,13,2026,G,base,neteng:br-est-5 brpay:analista-de-redes dev:br-13th,,
+br,10,9431,15022,month,13,2026,G,base,neteng:br-est-10 brpay:analista-de-redes dev:br-13th,,
+in,0,452000,995000,year,,2025,E,base,neteng:in-est-0 dev:in-est-0,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio (an estimate built on an estimate)
 in,2-3,577000,1270000,year,,2025,E,base,neteng:in-est-2-3,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio
 in,5,900000,1800000,year,,2025,E,base,neteng:in-est-5,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio
 in,10,2300000,3100000,year,,2025,E,base,neteng:in-est-10,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio
 sa,0,13800,20800,month,12,2025,E,base,neteng:sa-est-0,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio
 sa,2-3,13800,20800,month,12,2025,E,base,neteng:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio
 sa,5,16200,25200,month,12,2025,E,base,neteng:sa-est-5,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio
-sa,10,21100,32900,month,12,2025,E,base,neteng:sa-est-10,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio (an estimate built on an estimate)
+sa,10,20200,31300,month,12,2025,E,base,neteng:sa-est-10 dev:sa-est-10,,developer pay here $\times$ Spanish recruiter (network engineer to Java developer) ratio (an estimate built on an estimate)
 id,0,3325700,3325700,month,12,2026,S,base,netadm:id-pns netadm:id-tf,Government computer staff (Pranata Komputer) with a degree: basic pay plus the functional allowance; the agency's performance allowance is not included. Private pay is not published by experience.,
 id,2-3,3413500,3413500,month,12,2026,S,base,netadm:id-pns netadm:id-tf,,
 id,5,3504000,3629300,month,12,2026,S,base,netadm:id-pns netadm:id-tf,,
 id,10,3930500,4493900,month,12,2026,S,base,netadm:id-pns netadm:id-tf,,
-us,0,78886,78886,year,,2026,G,base,neteng:us-g-0,"Averages by level of a salary-data firm: 0--2, 2--4, 4--7 years; at 10 years its two top levels (7+ and 7--10 years).",
-us,2-3,94115,94115,year,,2026,G,base,neteng:us-g-2,,
-us,5,113855,113855,year,,2026,G,base,neteng:us-g-5,,
-us,10,133816,153207,year,,2026,G,base,neteng:us-g-10,,
+us,0,79900,79900,year,,2025,E,base,neteng:us-est-0 uscomp:arch,"National wages of May 2025 for computer network architects: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,104620,104620,year,,2025,E,base,neteng:us-est-2-3 uscomp:arch,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,134050,134050,year,,2025,E,base,neteng:us-est-5 uscomp:arch,,"national median, taken as pay after 5 years"
+us,10,168200,168200,year,,2025,E,base,neteng:us-est-10 uscomp:arch,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,30000,30000,year,,2026,G,base,netadm:uk-pay,"Entry: the national careers service's starter salary, whole UK; then a recruiter's London bands for network engineers: 0--3, 3--5, 5+ years.",
 uk,2-3,50000,60000,year,,2026,G,base,neteng:uk-g-3,,
 uk,5,60000,75000,year,,2026,G,base,neteng:uk-g-5,,

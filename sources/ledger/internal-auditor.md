@@ -1,0 +1,90 @@
+# Ledger --- internal auditor (prefix `inteaud`), Book 9, half B, no. 15, written 2026-12-23
+
+Auditors employed by the organisation they examine, or by a firm that does this work for it. Years count from the first post in internal audit. Shared rows: study-9b-onet.md (`finonet`), study-9b-wa.md (`finwa`), study-9b-pay.md (`finbpay`), study-9b-schools.md (`finbsch`), study-science-degrees.md (`scideg`), software developer (`dev`).
+Codes (not printed): O*NET-SOC 13-2011.00; ISCO-08 2411; SOC 2020 2422; ROME M1202; CBO 2522-05.
+Not read or not used: letudiant.fr (closed to agents), onisep.fr (barred), apec.fr (403), candidat.francetravail.fr (empty without scripts), theiia.org pass rates (not in the text of the page), careers-slco.icims.com (no answer), smartjobs.qld.gov.au (post removed). The call of the Controladoria-Geral da União lists no person.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| MP-FR | Michael Page (PageGroup France), Étude de rémunérations 2026 (PDF copy hosted on a business school's alumni site) | https://alumni.monaco.edu/medias/editor/oneshot-images/808599300696f4a8cbfe67.pdf |
+| ES-MP-2026 | Michael Page Spain, Estudio de Remuneración 2026 (PDF copy hosted by a graduate school) | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
+| PT-ADECCO | Adecco Portugal, Guia Salarial 2026 (PDF) | https://www.adecco.com/pt-pt/-/media/project/adecco/adeccopt/pdfs/guia-salarial-2026-pt.pdf |
+| BR-CAGED | Numerando, wages of new formal contracts by occupation, October 2026, from the register Novo CAGED of the Ministry of Labour (page of each occupation: /salarios/<occupation>) | https://numerando.com.br/salarios |
+| IN-MP-2025 | Michael Page India, Salary Guide 2025 (PDF copy hosted by a university's careers service) | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
+| FP-IN-PO | IBPS, Common Recruitment Process for Probationary Officers and Management Trainees XVI, detailed notification, 30 June 2026 | https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf |
+| ID-KK | KantorKu HRIS, pay guides by job for Indonesia, 2026 (page of each job: /blog/gaji-<job>/) | https://kantorku.id/blog/ |
+| SA-ZENHR | ZenHR, Salary Guide KSA 2024--2025 | https://www.zenhr.com/en/salary-guide-ksa |
+| UK-PROS-IA | Prospects (Jisc), job profile, internal auditor | https://www.prospects.ac.uk/job-profiles/internal-auditor |
+| UK-GIAA | GOV.UK, Government Internal Audit Agency, working for GIAA | https://www.gov.uk/government/organisations/government-internal-audit-agency/about/recruitment |
+| UK-GIAA-AR | Government Internal Audit Agency, annual report and accounts 2024-25 (PDF) | https://assets.publishing.service.gov.uk/media/689f340931afb0b64efc44d0/Government_Internal_Audit_Agency__GIAA__Annual_Report_and_Accounts_2024-25_ACCESSIBLE.pdf |
+| IIA-CIA | The Institute of Internal Auditors, Certified Internal Auditor (page read in December 2026) | https://www.theiia.org/en/certifications/cia/cia-2025/ |
+| IIA-HAND | The Institute of Internal Auditors, certification candidate handbook (PDF) | https://www.theiia.org/globalassets/site/certifications/certification-candidate-handbook.pdf |
+| IIA-WHAT | The Institute of Internal Auditors, What is internal auditing? | https://www.theiia.org/en/about-us/about-internal-audit/ |
+| FR-DAUPH-AUD | Université Paris Dauphine-PSL, Comment devenir auditeur interne ou externe ? | https://dauphine.psl.eu/formations/metiers/auditeur-interne-ou-externe |
+| FR-EP-AUD | Emploipublic, auditeur interne, fiche métier | https://infos.emploipublic.fr/article/auditeur-interne-fiche-metier-eea-9202 |
+| BR-CGU26 | Controladoria-Geral da União, call for the public examination of federal auditors of finance and control (AFFC), 2026 (site of Cebraspe) | https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/29582BC62A13FD862BA0FFE2D89813A2BEB0F5DD4495BC075461626A3F363468.html |
+| NL-ADR-FA | Magnet.me, vacancy, (senior) financial auditor, Auditdienst Rijk, Ministry of Finance, June 2026 | https://magnet.me/nl-NL/vacature/1045945 |
+| ZA-KPMG-IA | KPMG, job specification, junior internal auditor, September 2026 (PDF) | https://assets.kpmg.com/content/dam/kpmgsites/za/pdf/2026/09/Job%20_spec_junior-internal-auditor_Sep26.pdf |
+| MM-UK-LEG | Morgan McKinley (recruiter), 2026 UK permanent salaries, legal, risk and compliance, London | https://www.morganmckinley.com/uk/salary-guide/legal-risk-compliance/permanent-salaries |
+| VG-INTEAUD | VAGAS.com.br (Brazil), Mapa VAGAS de Carreiras, auditor interno | https://www.vagas.com.br/mapa-de-carreiras/cargos/auditor-interno |
+| US-ONET-LW | O*NET OnLine, national wages by occupation, wage data of 2025 (pages of 11-9013, 45-2091, 45-1011, 45-3031, 45-4022, 45-4021, 45-4011, 37-3011, 37-3013, 37-1012, 19-1032, 19-1013, 19-1011, 19-4012, 39-2021, 39-2011, 53-5021) (shared key) | https://www.onetonline.org/link/localwages/11-9013.00 |
+| IN-GICRE | General Insurance Corporation of India, detailed advertisement, assistant managers of scale I (December 2024) | https://www.gicre.in/images/2024/Detailed_Advertisement_for_Recruitment_of_AMs_in_GIC_Re_2024_-_v3_-_Final.pdf |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| inteaud:uk-task | United Kingdom, internal auditor: meets the people audited, visits sites, assesses how risk management works, carries out risk assessments of key activities that decide what is audited, tests, makes recommendations and agrees them with staff, writes reports, checks compliance, gives guidance and training | list | text | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-diff | United Kingdom, same page: differs from the external auditor by looking at more than financial and accounting risks: also reputation, growth, environmental impact, treatment of employees and ethics | rule | text | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-pay | United Kingdom, same page: one to four years from 24,000, average about 33,000; several years about 44,000 to 54,000; experienced manager or director over 70,000 | 24000; 33000; 44000--54000; 70000 | GBP a year | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-work | United Kingdom, same page: office hours, Monday to Friday; irregular overtime in large practices; office-based with travel to sites within the working day; part-time and flexible work vary by employer; mainly medium and large organisations | text | text | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-way | United Kingdom, same page: open to all graduates; accountancy, economics, finance, business or IT preferred; entry without a degree possible with experience; apprenticeships of level 4 (internal audit practitioner) and level 7 (internal audit professional); certificate in internal audit of about one year | 4; 7; 1 | level; level; year | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-emp | United Kingdom, same page: no legal requirement for businesses to have internal auditors; employers are accountancy firms working for clients, companies, central government, local authorities, regulators, universities | list | text | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-next | United Kingdom, same page: from junior auditor to senior audit management, sometimes by changing employer; moves to IT, finance, sales or marketing; self-employed consultant after many years | list | text | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-women | United Kingdom, same page: around 35 % of internal auditors in management are women; the institute has over 10,000 members in the United Kingdom and Ireland, the global body 180,000 | 35; 10000; 180000 | %; people; people | UK-PROS-IA | 2026-12-23 |
+| inteaud:uk-giaa | United Kingdom, Government Internal Audit Agency: recruits qualified auditors, trainee auditors, apprentices, counter-fraud specialists, qualified accountants; some work in project management, digital or commercial audit; offices across the country, home working, 25 days of leave rising to 30 after 5 years | 25; 30; 5 | days; days; years | UK-GIAA | 2026-12-23 |
+| inteaud:uk-giaafte | United Kingdom, Government Internal Audit Agency, 2024-25: 471 full-time equivalent staff | 471 | people (FTE) | UK-GIAA-AR | 2026-12-23 |
+| inteaud:iia-exam | Certified Internal Auditor (CIA): three parts, 125 questions in 150 minutes, then twice 100 questions in 120 minutes; all parts passed within three years of applying | 125; 150; 100; 120; 3 | questions; minutes; years | IIA-CIA | 2026-12-23 |
+| inteaud:iia-exp | Certified Internal Auditor: experience in internal audit or equivalent of 1 year with a master's degree, 2 years with a bachelor's degree, 5 years without a degree | 1; 2; 5 | years | IIA-HAND | 2026-12-23 |
+| inteaud:iia-score | Examinations of the institute: a score of 600 or more on a scale from 250 to 750 is needed to pass | 600; 250--750 | points | IIA-HAND | 2026-12-23 |
+| inteaud:iia-what | Definition by the institute: independent, objective insight; evaluation of risk, controls and governance; advice to leadership on how the organisation can operate more effectively | rule | text | IIA-WHAT | 2026-12-23 |
+| inteaud:fr-dau | France: the auditor collects verifiable information in the audited service, checks procedures, analyses causes of differences, maps risks, writes recommendations, presents the report to management; in banks each service is audited every 4 to 5 years | 4--5 | years | FR-DAUPH-AUD | 2026-12-23 |
+| inteaud:fr-dauway | France: five years of study after the baccalauréat are required; the master's degree of the university has a compulsory internship of six months; almost two students in three are recruited before the end of the degree | 5; 6; 2/3 | years; months; share | FR-DAUPH-AUD | 2026-12-23 |
+| inteaud:fr-daupay | France: median pay of a junior auditor leaving this master's degree 40,294 a year | 40294 | EUR a year | FR-DAUPH-AUD | 2026-12-23 |
+| inteaud:fr-daunext | France: within a few years the internal auditor can become head of assignments or take a post in the finance department | text | text | FR-DAUPH-AUD | 2026-12-23 |
+| inteaud:fr-ep | France, public service: internal auditors of regions, departments, towns, ministries and public hospitals; attached to the general management or to a department of audit and evaluation; category A; recruited by examination | rule | text | FR-EP-AUD | 2026-12-23 |
+| inteaud:br-cgu | Brazil, federal auditor of finance and control: supervises and coordinates the internal audit of the government, risk management, prevention of corruption, inquiries; higher education in any subject; 40 hours a week; starting pay 20,000 a month | 20000; 40 | BRL a month; hours | BR-CGU26 | 2026-12-23 |
+| inteaud:br-cgun | Brazil, the same call: 30 posts in the speciality of auditing (20 in Brasília, 2 in each of five states) and 30 in three specialities of information technology; objective papers and an essay in the 27 state capitals | 30; 20; 30; 27 | posts; cities | BR-CGU26 | 2026-12-23 |
+| inteaud:nl-adr | Netherlands, Auditdienst Rijk, internal audit service of the central government, more than 600 staff; about 60 % of the auditors work in financial audit, the others in IT or operational audit; staff with a background in accounting, public administration, psychology or artificial intelligence | 600; 60 | people; % | NL-ADR-FA | 2026-12-23 |
+| inteaud:nl-adrpay | Netherlands, Auditdienst Rijk, (senior) financial auditor, June 2026: 3,404 to 6,110 a month, two to five years of experience, higher professional education; tests financial data, investigates alone, writes a report; training for the title registeraccountant offered | 3404--6110 | EUR a month | NL-ADR-FA | 2026-12-23 |
+| inteaud:za-kpmg | South African site of an audit firm, junior internal auditor for clients in all industries: tests controls and documents the results according to the standards of internal audit, reports to supervisors, joins other assignments such as forensic work and risk management; bachelor of commerce; parts of the CIA an advantage; willing to travel | list | text | ZA-KPMG-IA | 2026-12-23 |
+| inteaud:uk-mm | United Kingdom, London, recruiter guide 2026, internal audit in finance firms: newly qualified 50,000 to 65,000; assistant vice-president 65,000 to 90,000; vice-president 90,000 to 130,000; director 120,000 to 200,000; no years stated | 50000--200000 | GBP a year | MM-UK-LEG | 2026-12-23 |
+| inteaud:fr-dir | France, Paris region, recruiter's guide 2026, director of internal audit: 70,000 to 100,000 after 5--10 years, 90,000 to 120,000 after 10--15, 100,000 to 200,000 after 15 | 70000--200000 | EUR a year | MP-FR | 2026-12-23 |
+| inteaud:fr-guide | France, Paris region, recruiter's guide 2026, internal auditor (auditeur interne), fixed gross pay a year after 0--2 / 2--5 / 5--10 / 10--15 years: 38000--45000 / 45000--70000 / 65000--80000 / 70000--120000; other regions up to 20 % less | 38000--120000 | EUR a year | MP-FR | 2026-12-23 |
+| inteaud:es-guide | Spain, recruiter's guide 2026, internal auditor (auditor interno), gross pay a year with up to 5 / 6--10 / 11 and more years in the post: small and medium firms 35000--38000 / 38000--40000 / 40000--45000; large firms 45000--50000 / 50000--55000 / 55000--70000 | 35000--70000 | EUR a year | ES-MP-2026 | 2026-12-23 |
+| inteaud:pt-guide | Portugal, recruiter's guide 2026, internal auditor, base pay a year, lowest to highest: Lisbon 26000--50000, Porto 23000--50000 | 23000--50000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| inteaud:pt-est-0 | Estimate, Portugal, 0 years: lower end of the band (inteaud:pt-guide) | 23000--26000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| inteaud:pt-est-2-3 | Estimate, Portugal, 2 to 3 years: a quarter of the way up the band (inteaud:pt-guide) | 29750--32000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| inteaud:pt-est-5 | Estimate, Portugal, 5 years: middle of the band (inteaud:pt-guide) | 36500--38000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| inteaud:pt-est-10 | Estimate, Portugal, 10 years: upper end of the band (inteaud:pt-guide) | 50000 | EUR a year | PT-ADECCO | 2026-12-23 |
+| inteaud:in-guide | India, recruiter's guide 2025, internal audit, controls and risk, a year after 3--5 / 5--10 / 10--15 years: 1500000--2500000 / 2000000--4500000 / 4000000--9000000 | 1500000--9000000 | INR a year | IN-MP-2025 | 2026-12-23 |
+| inteaud:in-est-0 | Estimate, India, 0 years: officer of a public bank at the start, with allowances, twelve months (finmeth:in-off-y finapay:in-po finins:in-gic) | 970800 | INR a year | IN-GICRE | 2026-12-24 |
+| inteaud:id-est-0 | Estimate, Indonesia, 0 years: band of the guide raised to the legal minimum of Jakarta (finbpay:id-kk-aud minw:id-ump) | 5729876--7500000 | IDR a month | ID-KK | 2026-12-23 |
+| inteaud:sa-guide | Saudi Arabia, salary guide 2024--2025, internal auditor, middle level (3 to 7 years), gross pay a month: lowest / median / highest | 9000; 14000; 20000 | SAR a month | SA-ZENHR | 2026-12-23 |
+| inteaud:sa-est-0 | Estimate, Saudi Arabia, 0 years: lowest pay of the middle level (inteaud:sa-guide) | 9000 | SAR a month | SA-ZENHR | 2026-12-23 |
+| inteaud:sa-est-2-3 | Estimate, Saudi Arabia, 2 to 3 years: half way from the lowest to the median (inteaud:sa-guide) | 11500 | SAR a month | SA-ZENHR | 2026-12-23 |
+| inteaud:sa-est-10 | Estimate, Saudi Arabia, 10 years: highest pay of the middle level (inteaud:sa-guide) | 20000 | SAR a month | SA-ZENHR | 2026-12-23 |
+| inteaud:uk-est-0 | Estimate, United Kingdom, 0 years: starting pay of the careers service raised to the legal minimum, up to its average for one to four years (inteaud:uk-pay) | 24780--33000 | GBP a year | UK-PROS-IA | 2026-12-23 |
+| inteaud:br-map | Brazil, internal auditors (auditor interno), pay a month that people stated in their CVs on a career portal: beginner, small town or small firm below 3,000; national median 4,600; experienced or large firm above 6,800 | 3000; 4600; 6800 | BRL a month | VG-INTEAUD | 2026-12-23 |
+| inteaud:br-map-est | Estimate, Brazil, from inteaud:br-map: midway between beginner and median after two to three years; the median, which is not given by years, at five | 3800; 4600 | BRL a month | VG-INTEAUD | 2026-12-23 |
+| inteaud:us-onet | United States 2025, accountants and auditors (O*NET page 13-2011.00), yearly wages: lowest tenth; lowest quarter; median; highest quarter | 56020; 67020; 83680; 109810 | USD a year | US-ONET-LW | 2026-12-24 |
+| inteaud:us-est-0 | Estimate, United States, 0 years: lowest tenth of the national wages, placed on the years by this book (inteaud:us-onet) | 56020 | USD a year | US-ONET-LW | 2026-12-24 |
+| inteaud:us-est-2-3 | Estimate, United States, 2 to 3 years: lowest quarter of the national wages, placed on the years by this book (inteaud:us-onet) | 67020 | USD a year | US-ONET-LW | 2026-12-24 |
+| inteaud:us-est-5 | Estimate, United States, 5 years: median of the national wages, placed on the years by this book (inteaud:us-onet) | 83680 | USD a year | US-ONET-LW | 2026-12-24 |
+| inteaud:us-est-10 | Estimate, United States, 10 years: point where the highest quarter begins of the national wages, placed on the years by this book (inteaud:us-onet) | 109810 | USD a year | US-ONET-LW | 2026-12-24 |
+| inteaud:in-est-2-3 | Estimate, India, 2 to 3 years: lowest value of the band for 3 to 5 years of work (inteaud:in-guide) | 1500000 | INR a year | IN-MP-2025 | 2026-12-24 |
+| inteaud:in-est-5 | Estimate, India, 5 years: half way between the lowest values of the bands for 3 to 5 and for 5 to 10 years (inteaud:in-guide) | 1750000 | INR a year | IN-MP-2025 | 2026-12-24 |
+| inteaud:in-est-10 | Estimate, India, 10 years: lowest value of the band for 5 to 10 years of work (inteaud:in-guide) | 2000000 | INR a year | IN-MP-2025 | 2026-12-24 |
+| inteaud:uk-est-10 | Estimate, United Kingdom, 10 years: upper end of the pay after several years; the next figure is that of managers and directors (inteaud:uk-pay) | 54000 | GBP a year | UK-PROS-IA | 2026-12-24 |

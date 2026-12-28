@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2500,2500,month,12,2026,G,base,insopra:fr-pay,"Pay-slip service, assistant of a mandataire judiciaire: beginner, median and senior; at five years one advertisement.",
+fr,2-3,3200,3200,month,12,2026,G,base,insopra:fr-pay,,
+fr,5,45000,50000,year,,2026,G,base,insopra:fr-ad,,
+fr,10,4000,4000,month,12,2026,G,base,insopra:fr-pay,,
+nl,0,3940,3940,month,12,2026,G,base,lawapay:nl-firm,"Rates of 20 law firms, first, fourth and seventh year, middle of the list, without holiday pay.",
+nl,2-3,5985,5985,month,12,2026,G,base,lawapay:nl-firm,,
+nl,5,7075.96,7075.96,month,12,2026,E,base,insopra:nl-est lawapay:nl-firm,,half way between the fourth and the seventh year
+nl,10,8166.91,8166.91,month,12,2026,E,base,insopra:nl-est lawapay:nl-firm,,the same for the seventh year
+es,0,22000,42000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,"Recruiter's guide, lawyers in insolvency, small to large national firms: junior, associate, senior associate, director.",
+es,2-3,30000,60000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,,
+es,5,45000,90000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,,
+es,10,85000,120000,year,,2026,G,base,insopra:es-pay lawapay:es-mp-small lawapay:es-mp-large,,
+pt,0,20000,20000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,Pay of lawyers in firms in Porto and Lisbon from a recruiter's guide.,lowest figure for junior associates
+pt,2-3,27500,34000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,,middle of the bands of junior associates
+pt,5,36500,50000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,,middle of the bands of senior associates
+pt,10,48000,75000,year,,2026,E,base,insopra:pt-est lawapay:pt-ade lawapay:pt-ade-porto,,highest figures for senior associates
+br,0,4100,4100,month,13,2022,A,base,lawapay:br-adv,Lowest rates of the agreement for employed lawyers in law firms of the State of São Paulo.,
+br,2-3,4500,4500,month,13,2022,A,base,lawapay:br-adv,,
+br,5,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+br,10,6500,6500,month,13,2022,A,base,lawapay:br-adv,,
+in,0,1200000,1200000,year,,2026,E,base,insopra:in-est lawapay:in-firm,Recruiter's guide for lawyers in third-tier firms.,low figure for 0--4 years
+in,2-3,1200000,2000000,year,,2026,E,base,insopra:in-est lawapay:in-firm,,range for 0--4 years
+in,5,2200000,2200000,year,,2026,E,base,insopra:in-est lawapay:in-firm,,low figure for 4--7 years
+in,10,3500000,3500000,year,,2026,E,base,insopra:in-est lawapay:in-firm,,low figure for 6--9 years
+id,0,5729876,6500000,month,12,2026,E,base,insopra:id-est lawapay:id-kk minw:id-ump,"Pay guide for legal staff, not below the minimum wage of Jakarta.",range for the first year above the minimum wage of Jakarta
+id,2-3,6000000,9500000,month,12,2026,G,base,lawapay:id-kk,,
+id,5,8500000,15000000,month,12,2026,G,base,lawapay:id-kk,,
+id,10,15000000,30000000,month,12,2026,G,base,lawapay:id-kk,,
+sa,0,8500,8500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,"No open pay figure for lawyers was found: the pay of accountants in a guide of 2025, raised by the ratio of the two professions in three other countries.","pay of accountants less a tenth, times the ratio"
+sa,2-3,9500,9500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"lowest pay of accountants, times the ratio"
+sa,5,13500,13500,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"median pay of accountants, times the ratio"
+sa,10,21600,21600,month,12,2025,E,base,lawapay:sa-est-law lawapay:sa-acc lawapay:sa-ratio,,"highest pay of accountants, times the ratio"
+us,0,90675,90675,year,,2025,E,base,insopra:us-est lawapay:us-231011,"National wages of lawyers, placed on the years by this book.",half way from the lowest tenth to the lowest quarter of all lawyers
+us,2-3,102990,102990,year,,2025,E,base,insopra:us-est lawapay:us-231011,,lowest quarter of all lawyers
+us,5,131330,131330,year,,2025,E,base,insopra:us-est lawapay:us-231011,,half way from the lowest quarter to the median
+us,10,159670,159670,year,,2025,E,base,insopra:us-est lawapay:us-231011,,median of all lawyers
+uk,0,25000,30000,year,,2026,G,base,insopra:uk-pay,"Recruiter's guide for insolvency firms: junior administrator in London; administrator with a certificate, assistant manager and manager with the licensing examination, lowest and highest of eight regions.",
+uk,2-3,30000,40000,year,,2026,G,base,insopra:uk-pay,,
+uk,5,42000,60000,year,,2026,G,base,insopra:uk-pay,,
+uk,10,55000,70000,year,,2026,G,base,insopra:uk-pay,,

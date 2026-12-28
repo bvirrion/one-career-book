@@ -13,14 +13,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | FC-CQPECH | France compétences, RNCP36913, CQP Monteur d'échafaudage (level 3, industry certificate; registered to 29 September 2027) | https://www.francecompetences.fr/recherche/rncp/36913/ |
 | BR-CCT-MA | Convenção coletiva de trabalho 2024/2025 (Ministry of Labour registration MA000147/2025, 11 June 2025) between SINICON (national heavy-construction employers' union) and the construction workers' union of Açailândia e Região, Maranhão; copy attached to a federal procurement file on gov.br | https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/maranhao/inexigibilidade-de-licitacao/pregao-eletronico-90001-2026/cct-edificacaoes-e-of-manute.pdf |
 | CAO-BIT | Cao Bouw & Infra 2025--2027, wage tables for site workers (loontabellen bouwplaatswerknemer), FNV, November 2025 | https://www.fnv.nl/getmedia/500f216c-e65c-474c-98ae-c8254037be43/488-loontabellen-bouwplaatswerknemer-cao-2025-2027-bouw-en-infra-v17102025.pdf |
-| WI-FR-SCAF | WageIndicator Foundation, France, ``Maçons'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-macons/ |
-| WI-ES-SCAF | WageIndicator Foundation, Spain, ``Albañiles'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/albaniles-y-trabajadores-de-la-construccion/ |
-| WI-PT-SCAF | WageIndicator Foundation, Portugal, ``Pedreiros e trabalhadores similares'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/trolhas-e-trabalhadores-relacionados/ |
-| WI-IN-SCAF | WageIndicator Foundation, India, ``Building frame and related trades workers not elsewhere classified'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-building-frame-and-related-trades-workers/ |
-| WI-ID-SCAF | WageIndicator Foundation, Indonesia, ``Tukang Tembok dan YBDI'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-buruh-pemasang-batu/ |
-| WI-US-SCAF | WageIndicator Foundation, United States, ``Building frame and related trades workers not elsewhere classified'', job description and salary (figures labelled 2026) | https://wageindicator.org/en-us/work-in-usa/job-description-and-salary/building-frame-and-related-trades-workers-all/ |
-| WI-UK-SCAF | WageIndicator Foundation, United Kingdom, ``Bricklayers and related workers'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/bricklayers-and-related-workers/ |
-| WI-BR-SCAF | WageIndicator Foundation, Brazil, ``Pedreiros e trabalhadores similares'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-pedreiros-e-similares/ |
 | CIJC-2026 | NASC news, ``New CIJC pay rates confirmed for construction industry from 20 July 2026'' (CIJC Working Rule Agreement rates) | https://nasc.org.uk/resource/new-cijc-pay-rates-confirmed-for-construction-industry-from-20-july-2026.html |
 | CIJC-WRA-2013 | Construction Industry Joint Council, Working Rule Agreement for the construction industry (2013 print, HBF copy): WR.26 Scaffolders and Schedule 1 | https://www.hbf.co.uk/documents/5920/WRA_2013_Print_3.pdf |
 | IDF-1597-2025 | Île-de-France, Accord du 5 novembre 2025 relatif aux salaires minima, ouvriers du bâtiment (IDCC 1597), effect 6 February 2026, extended by arrêté of 27 January 2026; text of Légifrance (KALITEXT000053504239) read through fiche-paie.fr's copy | https://fiche-paie.fr/convention-collective/batiment-ouvriers-plus-de-10-salaries-1597/texte/kalitext000053504239 |
@@ -37,6 +29,10 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | NCS-SCAF | National Careers Service (England), job profile: Scaffolder | https://nationalcareers.service.gov.uk/job-profiles/scaffolder |
 | ONET-SUPV | O*NET OnLine, 47-1011.00 First-Line Supervisors of Construction Trades and Extraction Workers, summary report (median wage 2025) | https://www.onetonline.org/link/summary/47-1011.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| BP-IN-MW | India, central minimum wages for construction (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -50,49 +46,7 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | scaf:fr-cs | France: CS Échafaudeur, a one-level specialisation certificate of the Ministry of Education (level 3): erect, dismantle, alter and check standing and mobile scaffolds under supervision; also by validation of experience | rule | text | FC-CSECH | 2026-12-11 |
 | scaf:fr-cqp | France: CQP Monteur d'échafaudage (level 3), an industry certificate; the fitter erects and dismantles all types of scaffold under a team leader; a scaffold-erection training certificate (R408) is required for validation | rule | text | FC-CQPECH | 2026-12-11 |
 | scaf:br-cct | Açailândia construction agreement, floor from 1 November 2024: Montador de andaime (scaffold fitter), 11.83 an hour; the agreement also covers the erection and dismantling of scaffolds | 2602.60 | BRL a month | BR-CCT-MA | 2026-12-11 |
-| scaf:wi-proxy | Estimate: WageIndicator has no scaffolder page for France, Spain, Portugal, Brazil, Indonesia and the United Kingdom; its bricklayers' figures are taken (its Indian page for building frame trades n.e.c., which includes scaffolders, gives exactly the bricklayers' figures) | rule | text | WI-IN-SCAF | 2026-12-11 |
 | scaf:nl-est | Estimate, Netherlands after entry: one wage per group and no steps; Monteur steigers II (group C, at least one year of experience) assumed at 2--3 years, Monteur steigers I (group D, Certificate B) reached between 5 and 10 years; times 2,080 hours | 21.24--22.68 | EUR an hour | CAO-BIT | 2026-12-11 |
-| scaf:fr-wi-start | WageIndicator, France, Maçons: gross monthly pay at the start | 2,186--2,751 | EUR a month | WI-FR-SCAF | 2026-12-11 |
-| scaf:fr-wi-5y | Same, after 5 years, 35-hour week | 2,292--3,005 | EUR a month | WI-FR-SCAF | 2026-12-11 |
-| scaf:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5056: 2,186 + 0.5056 x 106; 2,751 + 0.5056 x 254, rounded | 2,240--2,880 | EUR a month | WI-FR-SCAF | 2026-12-11 |
-| scaf:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r = 2,292 x 1.0745; 3,005 x 1.0745, rounded | 2,460--3,230 | EUR a month | WI-FR-SCAF | 2026-12-11 |
-| scaf:es-wi-start | WageIndicator, Spain, Albañiles: gross monthly pay at the start | 1,353--1,725 | EUR a month | WI-ES-SCAF | 2026-12-11 |
-| scaf:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,421--1,823 | EUR a month | WI-ES-SCAF | 2026-12-11 |
-| scaf:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5056: 1,353 + 0.5056 x 68; 1,725 + 0.5056 x 98, rounded | 1,390--1,770 | EUR a month | WI-ES-SCAF | 2026-12-11 |
-| scaf:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r = 1,421 x 1.0745; 1,823 x 1.0745, rounded | 1,530--1,960 | EUR a month | WI-ES-SCAF | 2026-12-11 |
-| scaf:pt-wi-start | WageIndicator, Portugal, Pedreiros e trabalhadores similares: gross monthly pay at the start | 1,012--1,683 | EUR a month | WI-PT-SCAF | 2026-12-11 |
-| scaf:pt-wi-5y | Same, after 5 years, 40-hour week | 1,034--1,748 | EUR a month | WI-PT-SCAF | 2026-12-11 |
-| scaf:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5056: 1,012 + 0.5056 x 22; 1,683 + 0.5056 x 65, rounded | 1,020--1,720 | EUR a month | WI-PT-SCAF | 2026-12-11 |
-| scaf:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r = 1,034 x 1.0745; 1,748 x 1.0745, rounded | 1,110--1,880 | EUR a month | WI-PT-SCAF | 2026-12-11 |
-| scaf:in-wi-start | WageIndicator, India, Building frame and related trades workers not elsewhere classified: net monthly pay at the start | 14,348--36,539 | INR a month, net | WI-IN-SCAF | 2026-12-11 |
-| scaf:in-wi-5y | Same, after 5 years, 48-hour week | 20,154--60,429 | INR a month | WI-IN-SCAF | 2026-12-11 |
-| scaf:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 36,539 x 12 is below in-87a (no income tax); provident fund not added; rounded | 14,300--36,500 | INR a month | WI-IN-SCAF | 2026-12-11 |
-| scaf:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 60,429 x 12 below in-87a; rounded | 20,200--60,400 | INR a month | WI-IN-SCAF | 2026-12-11 |
-| scaf:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.5056: 14,348 + 0.5056 x 5,806; 36,539 + 0.5056 x 23,890, rounded | 17,300--48,600 | INR a month | WI-IN-SCAF | 2026-12-11 |
-| scaf:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r = 20,154 x 1.0745; 60,429 x 1.0745, rounded | 21,700--64,900 | INR a month | WI-IN-SCAF | 2026-12-11 |
-| scaf:id-wi-start | WageIndicator, Indonesia, Tukang Tembok dan YBDI: net monthly pay at the start | 3,826,376--8,768,117 | IDR a month, net | WI-ID-SCAF | 2026-12-11 |
-| scaf:id-wi-5y | Same, after 5 years, 40-hour week | 4,064,784--8,729,280 | IDR a month | WI-ID-SCAF | 2026-12-11 |
-| scaf:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,826,376 -> 3,944,718; 8,768,117 -> 9,285,997; rounded | 3,940,000--9,290,000 | IDR a month | WI-ID-SCAF | 2026-12-11 |
-| scaf:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,064,784 -> 4,190,499; 8,729,280 -> 9,243,783; rounded | 4,190,000--9,240,000 | IDR a month | WI-ID-SCAF | 2026-12-11 |
-| scaf:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5056: 3,944,718 + 0.5056 x 245,781; 9,285,997 + 0.5056 x -42,214, rounded | 4,070,000--9,260,000 | IDR a month | WI-ID-SCAF | 2026-12-11 |
-| scaf:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r = 4,190,499 x 1.0745; 9,243,783 x 1.0745, rounded | 4,500,000--9,930,000 | IDR a month | WI-ID-SCAF | 2026-12-11 |
-| scaf:us-wi-start | WageIndicator, United States, Building frame and related trades workers not elsewhere classified: gross monthly pay at the start | 2,582--4,361 | USD a month | WI-US-SCAF | 2026-12-11 |
-| scaf:us-wi-5y | Same, after 5 years, 40-hour week | 2,744--5,033 | USD a month | WI-US-SCAF | 2026-12-11 |
-| scaf:us-est-2-3 | Estimate, United States 2--3 years: us-wi-start + share x (us-wi-5y -- us-wi-start), share = nl-share = 0.5056: 2,582 + 0.5056 x 162; 4,361 + 0.5056 x 672, rounded | 2,660--4,700 | USD a month | WI-US-SCAF | 2026-12-11 |
-| scaf:us-est-10 | Estimate, United States 10 years: us-wi-5y x nl-r = 2,744 x 1.0745; 5,033 x 1.0745, rounded | 2,950--5,410 | USD a month | WI-US-SCAF | 2026-12-11 |
-| scaf:uk-wi-start | WageIndicator, United Kingdom, Bricklayers and related workers: gross monthly pay at the start | 2,358--4,040 | GBP a month | WI-UK-SCAF | 2026-12-11 |
-| scaf:uk-wi-5y | Same, after 5 years, 38-hour week | 2,407--3,972 | GBP a month | WI-UK-SCAF | 2026-12-11 |
-| scaf:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5056: 2,358 + 0.5056 x 49; 4,040 + 0.5056 x -68, rounded | 2,380--4,010 | GBP a month | WI-UK-SCAF | 2026-12-11 |
-| scaf:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r = 2,407 x 1.0745; 3,972 x 1.0745, rounded | 2,590--4,270 | GBP a month | WI-UK-SCAF | 2026-12-11 |
-| scaf:br-wi-start | WageIndicator, Brazil, Pedreiros e trabalhadores similares: net monthly pay at the start | 2,085--5,371 | BRL a month, net | WI-BR-SCAF | 2026-12-11 |
-| scaf:br-wi-5y | Same, after 5 years, 44-hour week | 2,339--6,670 | BRL a month | WI-BR-SCAF | 2026-12-11 |
-| scaf:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 2,602.6 x 2,339/2,085 = 2,919.7; (high ends) 2,602.6 x 6,670/5,371 = 3,232.1; rounded (2024 pay) | 2,920--3,230 | BRL a month | WI-BR-SCAF | 2026-12-11 |
-| scaf:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5056: 2,602.6 + 0.5056 x 317.1; 2,602.6 + 0.5056 x 629.5, rounded | 2,760--2,920 | BRL a month | WI-BR-SCAF | 2026-12-11 |
-| scaf:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r = 2,919.7 x 1.0745; 3,232.1 x 1.0745, rounded | 3,140--3,470 | BRL a month | WI-BR-SCAF | 2026-12-11 |
-| scaf:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-wi-start x 12)/us-allocc-mean = 3933 x 30,984/69770; 3933 x 52,332/69770, rounded | 1,750--2,950 | SAR a month | WI-US-SCAF | 2026-12-11 |
-| scaf:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3 x 12)/us-allocc-mean = 3933 x 31,920/69770; 3933 x 56,400/69770, rounded | 1,800--3,180 | SAR a month | WI-US-SCAF | 2026-12-11 |
-| scaf:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-wi-5y x 12)/us-allocc-mean = 3933 x 32,928/69770; 3933 x 60,396/69770, rounded | 1,860--3,400 | SAR a month | WI-US-SCAF | 2026-12-11 |
-| scaf:sa-est-10 | Estimate, Saudi Arabia 10 years: sa-expat-wage x (us-est-10 x 12)/us-allocc-mean = 3933 x 35,400/69770; 3933 x 64,920/69770, rounded | 2,000--3,660 | SAR a month | WI-US-SCAF | 2026-12-11 |
 | scaf:uk-cijc-rates | UK, CIJC Working Rule Agreement from 20 July 2026, adult rates an hour: general operative 13.18, skill rate 4 13.30, skill rate 3 14.07, skill rate 2 15.04, skill rate 1 15.61, craft rate 16.40; 39-hour week | 13.18--16.40 | GBP an hour | CIJC-2026 | 2026-12-11 |
 | scaf:uk-cijc-week | UK, CIJC Working Rule Agreement: rates based on a 39-hour week | 39 | hours a week | CIJC-2026 | 2026-12-11 |
 | scaf:uk-wra-scaf | UK, CIJC Working Rule Agreement WR.26.4: CISRS BASE and CISRS trainee scaffolders paid skill rate 4; CISRS scaffolder and CISRS advanced scaffolder paid the craft rate | rule | text | CIJC-WRA-2013 | 2026-12-11 |
@@ -142,3 +96,27 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | scaf:next-nl-0722-y | next-nl-0722 x 2,080 hours (40 a week, cao Bouw & Infra) | 65312 | EUR a year | CBS-86355 | 2026-12-11 |
 | scaf:next-nl-0722-usd | next-nl-0722-y / fx:nl-2025 | 73801 | USD a year | CBS-86355 | 2026-12-11 |
 | scaf:next-us-supv | US first-line supervisors of construction trades and extraction workers, 2025: median annual wage (913,300 jobs) | 79920 | USD a year | ONET-SUPV | 2026-12-11 |
+| scaf:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 940 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| scaf:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 949 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| scaf:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| scaf:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-trade) | 983--1,008 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| scaf:in-est-0 | Estimate, India 0 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 17,190--24,260 | INR a month | BP-IN-MW | 2026-12-27 |
+| scaf:in-est-2-3 | Estimate, India 2--3 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| scaf:in-est-5 | Estimate, India 5 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 20,640--26,620 | INR a month | BP-IN-MW | 2026-12-27 |
+| scaf:in-est-10 | Estimate, India 10 years: central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month (buildpay:in-trade) | 24,260--28,890 | INR a month | BP-IN-MW | 2026-12-27 |
+| scaf:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| scaf:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| scaf:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| scaf:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| scaf:br-est-0 | Brazil, 0 years: junior level of the occupation montador de andaimes on the job board (brpay:montador-de-andaimes) | 1,972--2,555 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| scaf:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation montador de andaimes on the job board (brpay:montador-de-andaimes) | 2,555--4,180 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| scaf:br-est-5 | Brazil, 5 years: pleno level of the occupation montador de andaimes on the job board (brpay:montador-de-andaimes) | 2,555--4,180 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| scaf:br-est-10 | Brazil, 10 years: senior level of the occupation montador de andaimes on the job board (brpay:montador-de-andaimes) | 4,180--5,374 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| scaf:us-est-0 | Estimate, United States 0 years: the 10th percentile of annual wages, taken as entry pay (scaf:us-lab-pay) | 34,820 | USD a year | BLS-OOH-LAB | 2026-12-27 |
+| scaf:us-est-2-3 | Estimate, United States 2--3 years: halfway from the 10th percentile to the median (Dutch scale) (scaf:us-lab-pay, ststfi:nl-share) | 40,820 | USD a year | BLS-OOH-LAB | 2026-12-27 |
+| scaf:us-est-5 | Estimate, United States 5 years: the median annual wage (scaf:us-lab-pay) | 46,680 | USD a year | BLS-OOH-LAB | 2026-12-27 |
+| scaf:us-est-10 | Estimate, United States 10 years: the median times the Dutch 5-to-10-year rise (scaf:us-lab-pay, ststfi:nl-r) | 50,160 | USD a year | BLS-OOH-LAB | 2026-12-27 |
+| scaf:sa-est-0 | Estimate, Saudi Arabia 0 years: elec:sa-expat-wage x scaf:us-est-0 / elec:us-allocc-mean = 3933 x 34820 / 69770, three significant figures | 1,960 | SAR a month | BLS-OOH-LAB | 2026-12-27 |
+| scaf:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: elec:sa-expat-wage x scaf:us-est-2-3 / elec:us-allocc-mean = 3933 x 40820 / 69770, three significant figures | 2,300 | SAR a month | BLS-OOH-LAB | 2026-12-27 |
+| scaf:sa-est-5 | Estimate, Saudi Arabia 5 years: elec:sa-expat-wage x scaf:us-est-5 / elec:us-allocc-mean = 3933 x 46680 / 69770, three significant figures | 2,630 | SAR a month | BLS-OOH-LAB | 2026-12-27 |
+| scaf:sa-est-10 | Estimate, Saudi Arabia 10 years: elec:sa-expat-wage x scaf:us-est-10 / elec:us-allocc-mean = 3933 x 50160 / 69770, three significant figures | 2,830 | SAR a month | BLS-OOH-LAB | 2026-12-27 |

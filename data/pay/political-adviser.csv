@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,O,base,poliana:fr-333E,"Managers in State offices by age, bonuses included, statistics of 2023; then the scale of senior civil servants without bonuses.",
+fr,2-3,35000,39999,year,,2023,O,base,poliana:fr-333E,,
+fr,5,35000,39999,year,,2023,O,base,poliana:fr-333E,,
+fr,10,50153,50153,year,,2023,E,base,poliadv:fr-est-10 lawbpay:fr-adm,,"index pay of an administrateur after ten years, 12 months, without bonuses"
+nl,0,4132.76,4132.76,month,12,2026,E,base,poliadv:nl-est-0 poliadv:nl-pay scipay:nl-rijk,"Assistant of a minister on scale 13; scales 11 and 12, a year each, assumed before it.","scale 11, start"
+nl,2-3,4818.39,5171.91,month,12,2026,E,base,poliadv:nl-est-2-3 poliadv:nl-pay scipay:nl-rijk,,"scale 12, start to second step"
+nl,5,5353.68,5769.16,month,12,2026,S,base,poliadv:nl-pay lawbpay:nl-rijkhi,,
+nl,10,6545.34,6545.34,month,12,2026,E,base,poliadv:nl-est-10 poliadv:nl-pay lawbpay:nl-rijkhi,,scale 13 after five years
+es,0,35598.64,35598.64,year,,2025,S,base,poliadv:es-pay,"City of Córdoba, one amount for each post: adviser of a group, adviser of the mayor, head of a small office, head of the mayor's office.",
+es,2-3,38336.2,38336.2,year,,2025,S,base,poliadv:es-pay,,
+es,5,41365.66,41365.66,year,,2025,S,base,poliadv:es-pay,,
+es,10,56510.72,56510.72,year,,2025,S,base,poliadv:es-pay,,
+pt,0,1762.31,1762.31,month,14,2026,E,base,poliadv:pt-est-0 scipay:pt-ts,"No table without names was found; degree staff, then managers of the public service, assumed; 14 payments.",second position assumed
+pt,2-3,2028.62,2028.62,month,14,2026,E,base,poliadv:pt-est-2-3 scipay:pt-ts,,third position assumed
+pt,5,2928.92,2928.92,month,14,2026,E,base,poliadv:pt-est-5 lawbpay:pt-dir,,head of division assumed
+pt,10,3347.34,3347.34,month,14,2026,E,base,poliadv:pt-est-10 lawbpay:pt-dir,,director of services assumed
+br,0,7426.44,7426.44,month,13,2026,E,base,poliadv:br-est-0 lawbpay:br-cce,"Posts of trust in the federal government: adviser of level 13, special adviser of level 15; level 10 assumed before.",level 10 assumed
+br,2-3,7426.44,7426.44,month,13,2026,E,base,poliadv:br-est-2-3 lawbpay:br-cce,,level 10 assumed
+br,5,14419.69,14419.69,month,13,2026,S,base,lawbpay:br-cce poliadv:br-rule,,
+br,10,20327.48,20327.48,month,13,2026,S,base,lawbpay:br-cce poliadv:br-task,,
+in,0,23000,23000,month,12,2026,S,base,parlass:in-fel,"Fellowship with a member of parliament, then central pay levels 8, 11 and 12 with the allowance for prices, assumed.",
+in,2-3,77588,77588,month,12,2026,E,base,poliadv:in-est-2-3 poliadv:in-calc humbpay:in-l8 lawbpay:in-da,,level 8 assumed
+in,5,110351,110351,month,12,2026,E,base,poliadv:in-est-5 poliadv:in-calc scipay:in-l11 lawbpay:in-da,,level 11 assumed
+in,10,128444,128444,month,12,2026,E,base,poliadv:in-est-10 poliadv:in-calc scipay:in-l12 lawbpay:in-da,,level 12 assumed
+id,0,7982800,7982800,month,12,2026,E,base,poliadv:id-est-0 parlass:id-calc,"Expert staff of a member of parliament assumed, at every point.",civil servant with a master and class 9
+id,2-3,8074200,8074200,month,12,2026,E,base,poliadv:id-est-2-3 parlass:id-calc,,the same after two years
+id,5,8168500,8168500,month,12,2026,E,base,poliadv:id-est-5 parlass:id-calc,,the same after four years
+id,10,9369700,9369700,month,12,2026,E,base,poliadv:id-est-10 parlass:id-calc,,the same after ten years
+sa,0,8010,8010,month,12,2026,E,base,poliadv:sa-est-0 scipay:sa-g8,"General scale of the civil service, grades 8, 10 and 12 assumed, basic pay without allowances.","grade 8, start"
+sa,2-3,8840,9255,month,12,2026,E,base,poliadv:sa-est-2-3 scipay:sa-g8,,grade 8 after 2 and 3 years
+sa,5,10275,10275,month,12,2026,E,base,poliadv:sa-est-5 scipay:sa-g10,,"grade 10, start"
+sa,10,13435,13435,month,12,2026,E,base,poliadv:sa-est-10 scipay:sa-g12,,"grade 12, start"
+us,0,45000,60000,year,,2025,G,base,poliadv:us-wi,Notices of the office of a governor in the Middle West; at ten years an office in a large Californian county.,
+us,2-3,45000,60000,year,,2025,G,base,poliadv:us-wi,,
+us,5,60000,80000,year,,2025,G,base,poliadv:us-wi,,
+us,10,100000,115000,year,,2025,E,base,poliadv:us-est-10 poliadv:us-sd,,"one notice, ten years assumed"
+uk,0,42500,42500,year,,2026,E,base,poliadv:uk-est-0 poliadv:uk-wat,"Assistant to a mayor, highest pay offered; then the range of special advisers in the national government.",highest pay offered in one notice
+uk,2-3,42500,42500,year,,2026,E,base,poliadv:uk-est-0 poliadv:uk-wat,,highest pay offered in one notice
+uk,5,47525,47525,year,,2026,S,base,poliadv:uk-n,,
+uk,10,103762,103762,year,,2026,E,base,poliadv:uk-est-10 poliadv:uk-mid,,middle of the range

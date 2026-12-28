@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,49999,year,,2023,O,base,bizbpay:fr-372a bizapay:place-insee,"Official pay by age, managers who carry out economic, financial and commercial studies: ages 23 to 26, 27 to 30 and 31 to 34; the last two bands are 50,000 or more.",
+fr,2-3,40000,49999,year,,2023,O,base,bizbpay:fr-372a bizapay:place-insee,,
+fr,5,50000,50000,year,,2023,E,base,economi:fr-est-5 bizbpay:fr-372a bizapay:place-insee,,"lower limit of the open band of 50,000 euros or more"
+fr,10,50000,50000,year,,2023,E,base,economi:fr-est-10 bizbpay:fr-372a bizapay:place-insee,,"lower limit of the open band of 50,000 euros or more"
+nl,0,4132.76,4132.76,month,12,2026,E,base,economi:nl-est-0 bizapay:nl-rijk-11 bizapay:nl-rijk-12 economi:nl-acm,"Central government: scale 11 assumed for a beginner with a master, then scale 12, in which the authority for markets engages economists with five years of experience.",first step of scale 11 assumed
+nl,2-3,4636.63,4818.39,month,12,2026,E,base,economi:nl-est-2-3 bizapay:nl-rijk-11 bizapay:nl-rijk-12 economi:nl-acm,,"scale 11 assumed, after 2 and 3 years"
+nl,5,4818.39,4818.39,month,12,2026,S,base,bizapay:nl-rijk-11 bizapay:nl-rijk-12 economi:nl-acm,,
+nl,10,5769.16,5769.16,month,12,2026,S,base,bizapay:nl-rijk-11 bizapay:nl-rijk-12 economi:nl-acm,,
+es,0,30841,30841,year,,2022,O,base,bizbpay:es-prof-age bizbpay:es-age-place,"Official averages of science and business professionals by age, 2022: ages 25 to 34, then 35 to 44.",
+es,2-3,30841,30841,year,,2022,O,base,bizbpay:es-prof-age bizbpay:es-age-place,,
+es,5,30841,30841,year,,2022,O,base,bizbpay:es-prof-age bizbpay:es-age-place,,
+es,10,37959,37959,year,,2022,O,base,bizbpay:es-prof-age bizbpay:es-age-place,,
+pt,0,1499.15,1499.15,month,14,2026,S,base,scipay:pt-ts,"Graduate career of the public service, 14 payments; later positions assumed.",
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,economi:pt-est-2-3 scipay:pt-ts,,first position assumed
+pt,5,1762.31,1762.31,month,14,2026,E,base,economi:pt-est-5 scipay:pt-ts,,second position assumed
+pt,10,2028.62,2028.62,month,14,2026,E,base,economi:pt-est-10 scipay:pt-ts,,third position assumed
+br,0,4000,5500,month,13,2026,G,base,bizbpay:br-em-eco bizbpay:place-em,"Job board's guide of 2026, economists.",
+br,2-3,5500,11500,month,13,2026,G,base,bizbpay:br-em-eco bizbpay:place-em,,
+br,5,5500,11500,month,13,2026,G,base,bizbpay:br-em-eco bizbpay:place-em,,
+br,10,11500,16000,month,13,2026,G,base,bizbpay:br-em-eco bizbpay:place-em,,
+in,0,91443,91443,month,12,2026,S,base,economi:in-calc economi:in-ies economi:in-rules scipay:in-l10 scipay:in-l11 scipay:in-l12 lawbpay:in-da,"Economic service of the government, basic pay with the allowance for prices, promotions at the shortest time in the rules.",
+in,2-3,96985,99919,month,12,2026,S,base,economi:in-calc economi:in-ies economi:in-rules scipay:in-l10 scipay:in-l11 scipay:in-l12 lawbpay:in-da,,
+in,5,110351,113611,month,12,2026,S,base,economi:in-calc economi:in-ies economi:in-rules scipay:in-l10 scipay:in-l11 scipay:in-l12 lawbpay:in-da,,
+in,10,128444,132356,month,12,2026,S,base,economi:in-calc economi:in-ies economi:in-rules scipay:in-l10 scipay:in-l11 scipay:in-l12 lawbpay:in-da,,
+id,0,6000000,8500000,month,12,2026,E,base,economi:id-est-0 bizbpay:id-kk-ba minw:id-ump,"Guide of an HR software firm, business analysts, the nearest title.",guide figure of the nearest title
+id,2-3,10000000,16000000,month,12,2026,E,base,economi:id-est-2-3 bizbpay:id-kk-ba minw:id-ump,,guide figure of the nearest title
+id,5,10000000,16000000,month,12,2026,E,base,economi:id-est-5 bizbpay:id-kk-ba minw:id-ump,,guide figure of the nearest title
+id,10,18000000,35000000,month,12,2026,E,base,economi:id-est-10 bizbpay:id-kk-ba minw:id-ump,,guide figure of the nearest title
+sa,0,8010,8010,month,12,2026,E,base,economi:sa-est-0 scipay:sa-g8,"General civil-service scale, grade 8 assumed, basic pay without allowances.","grade 8 assumed, start"
+sa,2-3,8840,9255,month,12,2026,E,base,economi:sa-est-2-3 scipay:sa-g8,,"grade 8 assumed, after 2 and 3 years"
+sa,5,10085,10085,month,12,2026,E,base,economi:sa-est-5 scipay:sa-g8,,"grade 8 assumed, after 5 years"
+sa,10,12160,12160,month,12,2026,E,base,economi:sa-est-10 scipay:sa-g8,,"grade 8 assumed, after 10 years"
+us,0,67360,67360,year,,2025,E,base,economi:us-est-0 bizbpay:us-onw-eco bizbpay:place,Economists.,"national wages, lowest tenth"
+us,2-3,89330,89330,year,,2025,E,base,economi:us-est-2-3 bizbpay:us-onw-eco bizbpay:place,,"national wages, lowest quarter"
+us,5,124720,124720,year,,2025,E,base,economi:us-est-5 bizbpay:us-onw-eco bizbpay:place,,"national wages, median"
+us,10,174720,174720,year,,2025,E,base,economi:us-est-10 bizbpay:us-onw-eco bizbpay:place,,"national wages, highest quarter"
+uk,0,25000,35000,year,,2026,G,base,economi:uk-pay bizbpay:uk-ashe-2433,National guide for graduates; the second figure from the official survey.,
+uk,2-3,41769,41769,year,,2026,E,base,economi:uk-est-2-3 economi:uk-pay bizbpay:uk-ashe-2433,,"lowest quarter of actuaries, economists and statisticians"
+uk,5,40000,75000,year,,2026,G,base,economi:uk-pay bizbpay:uk-ashe-2433,,
+uk,10,65000,100000,year,,2026,G,base,economi:uk-pay bizbpay:uk-ashe-2433,,

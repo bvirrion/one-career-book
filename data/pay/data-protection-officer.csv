@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,45000,55000,year,,2026,G,base,lawbpay:fr-mpg,"Recruiter's guide 2026, company lawyer for compliance and data protection, Paris region: 0--2, 2--5, 5--10, 10--15 years.",
+fr,2-3,55000,65000,year,,2026,G,base,lawbpay:fr-mpg,,
+fr,5,65000,85000,year,,2026,G,base,lawbpay:fr-mpg,,
+fr,10,85000,100000,year,,2026,G,base,lawbpay:fr-mpg,,
+nl,0,3824,3824,month,12,2026,E,base,dataoff:nl-est-0 lawbpay:nl-gem,"Municipal agreement from 1 July 2026, 36 hours, budget of extra pay left out: a privacy post in scale 10 assumed, then an officer in scale 12 as in one town, which asks for three years as an officer.","scale 10 assumed, start"
+nl,2-3,4151,4315,month,12,2026,E,base,dataoff:nl-est-2-3 lawbpay:nl-gem,,"scale 10 assumed, after 2 and 3 years"
+nl,5,5369,5369,month,12,2026,A,base,lawbpay:nl-gem dataoff:nl-zoet,,
+nl,10,6228,6228,month,12,2026,A,base,lawbpay:nl-gem dataoff:nl-zoet,,
+es,0,25000,25000,year,,2026,E,base,dataoff:es-est-0 lawbpay:es-lhhc,"Recruiter's guide 2026, data protection officer, small and medium firms: 1--3, 4--6, over 10 years.",lower end of the band of 1 to 3 years
+es,2-3,25000,35000,year,,2026,G,base,lawbpay:es-lhhc,,
+es,5,35000,55000,year,,2026,G,base,lawbpay:es-lhhc,,
+es,10,75000,75000,year,,2026,G,base,lawbpay:es-lhhc,,
+pt,0,1499.15,1499.15,month,14,2026,E,base,dataoff:pt-est-0 scipay:pt-ts dataoff:pt-epd,"Degree staff of the public service, where every body must have an officer; placing assumed; 14 payments.",first position assumed
+pt,2-3,1499.15,1499.15,month,14,2026,E,base,dataoff:pt-est-2-3 scipay:pt-ts dataoff:pt-epd,,first position assumed
+pt,5,1762.31,1762.31,month,14,2026,E,base,dataoff:pt-est-5 scipay:pt-ts dataoff:pt-epd,,second position assumed
+pt,10,2028.62,2028.62,month,14,2026,E,base,dataoff:pt-est-10 scipay:pt-ts dataoff:pt-epd,,third position assumed
+br,0,5237.17,5237.17,month,13,2026,E,base,dataoff:br-est-0 compoff:br-bank,"A bank's minimum, then an analyst of a pension fund, then the recruiter's guide for the officer in small and medium firms.",agreed minimum of a post of trust in a bank
+br,2-3,7801,7801,month,13,2026,E,base,dataoff:br-est-2-3 dataoff:br-half,,half way to the next point
+br,5,10364.94,10364.94,month,13,2026,E,base,dataoff:br-est-5 compoff:br-funp,,analyst for audit and internal control of a pension fund
+br,10,18000,25000,month,13,2026,G,base,dataoff:br-mp,,
+in,0,700000,700000,year,,2025,E,base,dataoff:in-est-0 lawapay:in-house,"Recruiter's guide 2025, company lawyers in IT services, who look after such duties: 3--5, 5--10, 10--15 years.","lower end of the band of 3 to 5 years, company lawyers in IT services"
+in,2-3,700000,1800000,year,,2025,E,base,dataoff:in-est-2-3 lawapay:in-house,,"band of 3 to 5 years, company lawyers in IT services"
+in,5,1500000,3000000,year,,2025,E,base,dataoff:in-est-5 lawapay:in-house,,"band of 5 to 10 years, company lawyers in IT services"
+in,10,3500000,6000000,year,,2025,E,base,dataoff:in-est-10 lawapay:in-house,,"band of 10 to 15 years, company lawyers in IT services"
+id,0,5729876,5729876,month,12,2026,E,base,dataoff:id-est-0 minw:id-ump,"Minimum wage of Jakarta, then raised like the pay in the worldwide privacy survey.",minimum wage of Jakarta 2026
+id,2-3,6446000,6446000,month,12,2026,E,base,dataoff:id-est-2-3 minw:id-ump dataoff:us-ratio,,first point x 1.125
+id,5,8131000,8131000,month,12,2026,E,base,dataoff:id-est-5 minw:id-ump dataoff:us-ratio,,first point x 1.419
+id,10,8887000,8887000,month,12,2026,E,base,dataoff:id-est-10 minw:id-ump dataoff:us-ratio,,first point x 1.551
+sa,0,12350,12350,month,12,2025,E,base,dataoff:sa-est-0 finapay:sa-tad,"Pay of a graduate programme, then cybersecurity analysts with 3 to 7 years of experience; years assumed.","graduate programme of the stock exchange group, bachelor"
+sa,2-3,15175,15175,month,12,2025,E,base,dataoff:sa-est-2-3 dataoff:sa-half,,half way to the median of a cybersecurity analyst
+sa,5,18000,18000,month,12,2025,E,base,dataoff:sa-est-5 lawbpay:sa-zen-law,,median of a cybersecurity analyst with 3 to 7 years
+sa,10,28000,28000,month,12,2025,E,base,dataoff:sa-est-10 lawbpay:sa-zen-law,,highest figure of a cybersecurity analyst
+us,0,81000,81000,year,,2023,E,base,dataoff:us-est-0 dataoff:us-iapp,"Average base salaries of a worldwide survey of 2023, by years in privacy: privacy analysts, then data protection officers; not an American figure.","worldwide average, privacy analyst, 0--2 years"
+us,2-3,91100,91100,year,,2023,E,base,dataoff:us-est-2-3 dataoff:us-iapp,,"worldwide average, privacy analyst, 3--5 years"
+us,5,106800,106800,year,,2023,E,base,dataoff:us-est-5 dataoff:us-iapp,,"worldwide average, data protection officer, 3--5 years"
+us,10,125600,125600,year,,2023,E,base,dataoff:us-est-10 dataoff:us-iapp,,"worldwide average, data protection officer, 6 and more years"
+uk,0,29000,29000,year,,2026,G,base,dataoff:uk-pay,"Official careers service for the first points, then a recruiter's guide for the privacy manager outside London.",
+uk,2-3,39500,39500,year,,2026,E,base,dataoff:uk-est-2-3 dataoff:uk-half,,half way between starter and experienced
+uk,5,50000,50000,year,,2026,G,base,dataoff:uk-pay,,
+uk,10,60000,85000,year,,2026,G,base,dataoff:uk-bs,,

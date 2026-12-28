@@ -7,7 +7,6 @@ technician's ledger already holds most of the help-desk pay sources.
 
 | key | source | URL |
 |---|---|---|
-| SAL-HELPDESK | Salary.com, Help Desk Analyst salary in the United States (``as of December 01, 2026''; average by years of experience) | https://www.salary.com/research/salary/listing/help-desk-analyst-salary |
 | MWOW-SDA | My World of Work (Skills Development Scotland), job profile Service desk analyst | https://myworldofwork.co.uk/search-job-profiles/job-profiles/service-desk-analyst |
 | PEOPLECERT-ITIL4F | PeopleCert, ITIL 4 Foundation certification page | https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565 |
 | ES-MP-2026 | Michael Page (recruiter), Estudio de Remuneración 2026, Spain, Tecnología (bands 1--3, 4--7, 8+ years); copy hosted by a training provider | https://eiposgrados.com/wp-content/uploads/2026/06/Estudio-de-Remuneracion-2026-Michael-Page-Spain.pdf |
@@ -16,12 +15,6 @@ technician's ledger already holds most of the help-desk pay sources.
 
 | id | quantity | value | unit | source | accessed |
 |---|---|---|---|---|---|
-| helpdesk:us-avg | Average salary, help desk analysts, US, all experience (10th percentile 58,450; 90th 91,276) | 68942 | USD a year | SAL-HELPDESK | 2026-12-12 |
-| helpdesk:us-g-0 | Average salary, help desk analysts with less than 1 year of experience, US | 51788 | USD a year | SAL-HELPDESK | 2026-12-12 |
-| helpdesk:us-g-1 | Same, 1--2 years | 60141 | USD a year | SAL-HELPDESK | 2026-12-12 |
-| helpdesk:us-g-2 | Same, 2--4 years | 68082 | USD a year | SAL-HELPDESK | 2026-12-12 |
-| helpdesk:us-g-5 | Same, 5--8 years | 75041 | USD a year | SAL-HELPDESK | 2026-12-12 |
-| helpdesk:us-g-10 | Same, more than 8 years | 84293 | USD a year | SAL-HELPDESK | 2026-12-12 |
 | helpdesk:uk-names | Other names: helpdesk administrator, IT helpdesk analyst, IT support analyst, software support technician, service desk operator | list | text | MWOW-SDA | 2026-12-12 |
 | helpdesk:uk-tasks | First-line technical support: diagnose users' problems by phone, e-mail or instant messaging; guide them through fixes; update the online knowledge bank; arrange field engineers; log enquiries; report recurring problems; keep up with new hardware and software; stay calm with frustrated users | list | text | MWOW-SDA | 2026-12-12 |
 | helpdesk:uk-routes | Routes, Scotland: school subjects (administration and IT, computing science, English); Foundation Apprenticeship in hardware and systems support (SCQF level 6, as a Higher); college HNC or HND in computing, networking or IT support; Modern Apprenticeships in digital technology; experience in call centres, retail or administration; a degree not required | list | text | MWOW-SDA | 2026-12-12 |

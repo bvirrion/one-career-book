@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,1944.5,1944.5,month,12,2026,S,base,humbpay:fr-psyfph,"Public hospitals, psychologist, index pay without bonuses.",
+fr,2-3,2047.88,2047.88,month,12,2026,S,base,humbpay:fr-psyfph,,
+fr,5,2146.33,2146.33,month,12,2026,S,base,humbpay:fr-psyfph,,
+fr,10,2446.62,2446.62,month,12,2026,S,base,humbpay:fr-psyfph,,
+nl,0,4987,4987,month,12,2026,S,base,healpsy:nl-pay,"University hospital, healthcare psychologist, start of the range of a vacancy.",
+nl,2-3,5290,5450,month,12,2026,E,base,healpsy:nl-est-2-3 healpsy:nl-pay,,"about 3 % a year from the lowest towards the highest amount of the vacancy, 6,825"
+nl,5,5780,5780,month,12,2026,E,base,healpsy:nl-est-5 healpsy:nl-pay,,"about 3 % a year from the lowest towards the highest amount of the vacancy, 6,825"
+nl,10,6700,6700,month,12,2026,E,base,healpsy:nl-est-10 healpsy:nl-pay,,"about 3 % a year from the lowest towards the highest amount of the vacancy, 6,825"
+es,0,26284.42,26284.42,year,,2026,E,base,healpsy:es-est-0 humbpay:es-ais,"Associations and foundations, group of the graduates.",group 1 of the social-intervention agreement assumed for a psychologist outside the hospital residency
+es,2-3,26284.42,26284.42,year,,2026,E,base,healpsy:es-est-2-3 humbpay:es-ais,,group 1 of the social-intervention agreement assumed for a psychologist outside the hospital residency
+es,5,27223.15,27223.15,year,,2026,E,base,healpsy:es-est-5 humbpay:es-ais humbpay:es-ais-1x,,group 1 of the social-intervention agreement assumed for a psychologist outside the hospital residency
+es,10,27223.15,27223.15,year,,2026,E,base,healpsy:es-est-10 humbpay:es-ais humbpay:es-ais-1x,,group 1 of the social-intervention agreement assumed for a psychologist outside the hospital residency
+pt,0,1877.59,1877.59,month,14,2026,S,base,humbpay:pt-tss,"Public health service, assistente of the senior health technicians.",
+pt,2-3,1877.59,1877.59,month,14,2026,S,base,humbpay:pt-tss,,
+pt,5,1947.51,1947.51,month,14,2026,E,base,healpsy:pt-est-5 humbpay:pt-tss,,one step every four years or so assumed
+pt,10,2089.93,2089.93,month,14,2026,E,base,healpsy:pt-est-10 humbpay:pt-tss,,one step every four years or so assumed
+br,0,7391.07,7391.07,month,13,2026,S,base,occupsy:br-grp occth:br-13,"Federal university hospitals, psychologist, 40 hours.",
+br,2-3,7612.26,7612.26,month,13,2026,E,base,healpsy:br-est-2-3 occupsy:br-grp occth:br-13,,one level every two years assumed
+br,5,7840.8,7840.8,month,13,2026,E,base,healpsy:br-est-5 occupsy:br-grp occth:br-13,,one level every two years assumed
+br,10,8568.85,8568.85,month,13,2026,E,base,healpsy:br-est-10 occupsy:br-grp occth:br-13,,one level every two years assumed
+in,0,44900,44900,month,12,2026,E,base,healpsy:in-est-0 humbpay:in-delhi7 scipay:in-l7,"Level 7, without allowances.","level 7 of the central pay matrix, paid to psychologists of the Delhi hospitals, assumed"
+in,2-3,47600,49000,month,12,2026,E,base,healpsy:in-est-2-3 humbpay:in-delhi7 scipay:in-l7,,"level 7 of the central pay matrix, paid to psychologists of the Delhi hospitals, assumed"
+in,5,52000,52000,month,12,2026,E,base,healpsy:in-est-5 humbpay:in-delhi7 scipay:in-l7,,"level 7 of the central pay matrix, paid to psychologists of the Delhi hospitals, assumed"
+in,10,60400,60400,month,12,2026,E,base,healpsy:in-est-10 humbpay:in-delhi7 scipay:in-l7,,"level 7 of the central pay matrix, paid to psychologists of the Delhi hospitals, assumed"
+id,0,3203600,3203600,month,12,2026,S,base,scipay:id-pns3b humbpay:id-psi healpsy:id-slem,"Civil service, clinical psychologist of a public health centre, basic pay with the allowance of the job.",
+id,2-3,3295000,3295000,month,12,2026,S,base,scipay:id-pns3b humbpay:id-psi healpsy:id-slem,,
+id,5,3389300,3820000,month,12,2026,S,base,scipay:id-pns3b humbpay:id-psi healpsy:id-slem,,
+id,10,4133900,4133900,month,12,2026,S,base,scipay:id-pns3b humbpay:id-psi healpsy:id-slem,,
+sa,0,7130,7130,month,12,2026,S,base,medphys:sa-health humbpay:sa-list,"Public health service, psychologist.",
+sa,2-3,7950,8360,month,12,2026,S,base,medphys:sa-health humbpay:sa-list,,
+sa,5,9210,9210,month,12,2026,S,base,medphys:sa-health humbpay:sa-list,,
+sa,10,11480,11480,month,12,2026,S,base,medphys:sa-health humbpay:sa-list,,
+us,0,55170,55170,year,,2025,E,base,healpsy:us-est-0 healpsy:us-pct,National wages of clinical and counseling psychologists.,national percentile placed on the years by this book
+us,2-3,73210,73210,year,,2025,E,base,healpsy:us-est-2-3 healpsy:us-pct,,national percentile placed on the years by this book
+us,5,100580,100580,year,,2025,E,base,healpsy:us-est-5 healpsy:us-pct,,national percentile placed on the years by this book
+us,10,135200,135200,year,,2025,E,base,healpsy:us-est-10 healpsy:us-pct,,national percentile placed on the years by this book
+uk,0,49387,49387,year,,2026,S,base,humbpay:uk-afc healpsy:uk-bands,"NHS, band 7, then 8a; 8b at the earliest after about ten years.",
+uk,2-3,51932,51932,year,,2026,S,base,humbpay:uk-afc healpsy:uk-bands,,
+uk,5,56515,57528,year,,2026,S,base,humbpay:uk-afc healpsy:uk-bands,,
+uk,10,64750,66582,year,,2026,S,base,humbpay:uk-afc healpsy:uk-bands,,

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,35000,39999,year,,2023,O,total,acaapay:fr-531a,"National table of state police constables by age (ages 23 to 26, 27 to 30, 31 to 34), motorcyclists among them; entry at about 23; bonuses included.",
+fr,2-3,35000,39999,year,,2023,O,total,acaapay:fr-531a,,
+fr,5,35000,39999,year,,2023,O,total,acaapay:fr-531a,,
+fr,10,35000,39999,year,,2023,O,total,acaapay:fr-531a,,
+nl,0,2647.73,2647.73,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,"Scale 6 for the first years, then scale 7 of the \loc{generalist}; irregular hours left out.",
+nl,2-3,2941.05,3028.91,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+nl,5,3469.6,3469.6,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+nl,10,4013.73,4013.73,month,12,2026,S,base,acaapay:nl-pol acaapay:nl-lfnp,,
+es,0,25524.68,25524.68,year,,2026,S,total,mounres:es-pay-y acaapay:es-base acaapay:es-pol-lev acaapay:es-pol-gen,Guard of the \loc{Guardia Civil} at the scale of the State; the supplement of the traffic post is not published and left out.,
+es,2-3,25524.68,25977.1,year,,2026,S,total,mounres:es-pay-y acaapay:es-base acaapay:es-pol-lev acaapay:es-pol-gen,,
+es,5,25977.1,25977.1,year,,2026,S,total,mounres:es-pay-y acaapay:es-base acaapay:es-pol-lev acaapay:es-pol-gen,,
+es,10,26881.94,26881.94,year,,2026,S,total,mounres:es-pay-y acaapay:es-base acaapay:es-pol-lev acaapay:es-pol-gen,,
+pt,0,23652.61,23652.61,year,,2026,S,total,trafoff:pt-calc acaapay:pt-gnr,"Guard of the national guard, base pay and the supplement for service and risk.",
+pt,2-3,24596.1,24596.1,year,,2026,E,total,trafoff:pt-est-2-3 trafoff:pt-calc acaapay:pt-gnr,,second pay position assumed
+pt,5,25480.28,25480.28,year,,2026,E,total,trafoff:pt-est-5 trafoff:pt-calc acaapay:pt-gnr,,third pay position assumed
+pt,10,26364.8,26364.8,year,,2026,E,total,trafoff:pt-est-10 trafoff:pt-calc acaapay:pt-gnr,,fourth pay position assumed
+br,0,12253.84,12253.84,month,13,2026,S,total,acaapay:br-prf trafoff:br-step occth:br-13,"Federal highway police, one step a year, the shortest time.",
+br,2-3,12630.98,14764.25,month,13,2026,S,total,acaapay:br-prf trafoff:br-step occth:br-13,,
+br,5,15226.76,15226.76,month,13,2026,S,total,acaapay:br-prf trafoff:br-step occth:br-13,,
+br,10,17814.28,17814.28,month,13,2026,S,total,acaapay:br-prf trafoff:br-step occth:br-13,,
+in,0,35371,35371,month,12,2026,S,base,polioff:in-dp scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,"Constable of the Delhi Police, level 3 of the public pay table; dearness allowance of 63~\% included, other allowances left out.",
+in,2-3,37653,38794,month,12,2026,S,base,polioff:in-dp scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,,
+in,5,41076,41076,month,12,2026,S,base,polioff:in-dp scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,,
+in,10,47759,47759,month,12,2026,S,base,scipay:in-l3 acaapay:in-da-l3 acaapay:in-da,,
+id,0,2272100,2272100,month,12,2024,S,base,acaapay:id-pol,"Basic pay of the national police, entry as Brigadir Dua; allowances left out.",
+id,2-3,2343700,2343700,month,12,2024,S,base,acaapay:id-pol,,
+id,5,2493200,2493200,month,12,2024,E,base,trafoff:id-est-5 acaapay:id-pol,,next rank assumed
+id,10,2822200,2822200,month,12,2024,E,base,trafoff:id-est-10 acaapay:id-pol,,rank of Brigadir assumed
+sa,0,4530,4530,month,12,2025,E,base,trafoff:sa-est-0 scipay:sa-g4,"General civil-service scale, assumed: no police scale could be read; allowances left out.",civil-service grade 4 assumed
+sa,2-3,4990,5220,month,12,2025,E,base,trafoff:sa-est-2-3 scipay:sa-g4,,civil-service grade 4 assumed
+sa,5,5680,5680,month,12,2025,E,base,trafoff:sa-est-5 scipay:sa-g4,,civil-service grade 4 assumed
+sa,10,6830,6830,month,12,2025,E,base,trafoff:sa-est-10 scipay:sa-g4,,civil-service grade 4 assumed
+us,0,68652,68652,year,,2026,S,base,trafoff:us-azpay,"State troopers of Arizona, pay after the academy; one of nine steps a year assumed.",
+us,2-3,72093,75534,year,,2026,E,base,trafoff:us-est-2-3 trafoff:us-azpay,,second to third of nine steps assumed
+us,5,82417,82417,year,,2026,E,base,trafoff:us-est-5 trafoff:us-azpay,,fifth of nine steps assumed
+us,10,96181,96181,year,,2026,E,base,trafoff:us-est-10 trafoff:us-azpay,,top step assumed
+uk,0,31164,31164,year,,2026,S,base,acaapay:uk-pol-f,"Scale of England and Wales in force since September 2025, one pay point a year; the top is reached after six years.",
+uk,2-3,33789,35106,year,,2026,S,base,acaapay:uk-pol-f,,
+uk,5,43038,43038,year,,2026,S,base,acaapay:uk-pol-f,,
+uk,10,50256,50256,year,,2026,S,base,acaapay:uk-pol-f,,

@@ -1,0 +1,91 @@
+H sign-language-interpreter | signint | Sign language interpreter | ISCO-08 2643; O*NET-SOC 27-3091.00; SOC 2020 3412; PCS-ESE 464B | interpreter.md (interp), translator.md (transl), study-sciences-pay.md (scipay), study-12b-pay.md (humbpay), study-12a-teachpay.md (humapay), teacher.md (teach), occupational-therapist.md (occth)
+M lecture | The interpreter signs what the teacher explains.
+G The job | Interprets between deaf and hearing people, from speech into signs and from signs into speech. | signint:uk-ncs
+G Route in | A degree or diploma in sign language interpreting, two to five years. | signint:fr-lil, signint:nl-hub, signint:in-dis, signint:uk-ncs
+G Licence | Registration in India, a licence test in Saudi Arabia, registers in the United Kingdom and the United States. | signint:in-isr, signint:sa-lic, signint:uk-ncs, signint:us-rid
+G Pay | From \usd{2029} a year (Indonesia) to \usd{52614} (the United Kingdom) at the start; after ten years, from \usd{2369} to \usd{72900} (the United States). | teach:id-3a, teach:id-3a-mkg10, humbpay:uk-afc, signint:us-gs
+G Hours | 37 to 39 a week in England; evenings and weekends with some clients. | signint:uk-ncs
+G Status | About half of the French sign language interpreters are employees. | signint:fr-sft
+S The job
+X A sign language interpreter makes it possible for deaf and hearing people to talk with each other. Other interpreters work between two spoken languages and mostly at conferences; this one works mainly in everyday life, at the doctor's, in lessons, at the office. | signint:uk-ncs, signint:fr-isp, signint:br-unb
+P Into signs. | The interpreter hears a sentence and signs its meaning a moment later. Hands, face and body carry the message, and the deaf person has to see all of them well. The interpreter therefore stands near the speaker, in good light, and settles this with the organiser beforehand. | signint:id-skk, signint:uk-ncs
+P Into speech. | When the deaf person signs, the interpreter speaks. Nothing is left out, added or softened, even if the words are harsh. | signint:uk-not, signint:uk-ncs
+P In lessons. | Many work at schools and universities. They interpret the lesson, the questions of the class and the talk in the group. In Andalusia the hours at public schools are bought from companies, and each school certifies what was worked. | signint:es-and, signint:us-wa
+P With public services. | In France 95~\% of the sign language interpreters take orders from public services. This means health, education, offices and advice centres. | signint:fr-isp, signint:uk-ncs
+P In a hospital. | A secure hospital near Retford in England employs interpreters of its own for its deaf patients. They work in meetings of patients and staff, and they show new colleagues how to deal with deaf people. | signint:uk-not
+P With deafblind people. | The University of Brasília asks its interpreters for tactile signing too, in which the other person feels the signs with the hands. They also guide deafblind students across the campus. | signint:br-unb
+P Texts and videos. | Interpreters turn written texts into signed videos, and signed videos into text. The French master's prepares for this, and the Brazilian post asks for it. | signint:br-unb, signint:fr-lil
+P Explaining the role. | Hearing people often do not know how to talk through an interpreter. In Washington State it is part of the job to explain to them what the interpreter does and what not. The interpreter also checks what the client needs, since not every deaf person signs in the same way. | signint:us-wa
+P Behind the scenes. | Special words have to be learned before an order, journeys planned and invoices written. | signint:uk-ncs
+W
+S A working day
+P Eight o'clock. | At a secondary school the interpreter looks through the biology lesson and asks the teacher for the slides. Two of the terms have no common sign, and the interpreter agrees on signs for them with the pupil. | signint:us-wa, signint:uk-ncs
+P Twenty past eight. | The lesson begins. The interpreter stands beside the board and signs for fifty minutes; when the pupil has a question, the interpreter says it aloud. | signint:us-wa
+P Eleven o'clock. | An appointment at the hospital. The doctor explains an operation, and the patient asks three times about the anaesthetic. The interpreter signs each answer in full. | signint:uk-not, signint:nl-uwv
+P One o'clock. | Lunch in the car, then a video call of twenty minutes between a deaf client and an insurance company. | signint:nl-uwv, signint:uk-ncs
+P Half past two. | A staff meeting of two hours in a company. Two interpreters take turns, because there is no break. | signint:nl-uwv
+P Half past five. | At home the interpreter writes two invoices and reads the programme of a funeral on Friday. | signint:uk-ncs, signint:nl-uwv
+S Routes in
+X Sign language comes first. Whoever trains as an interpreter in England already holds a level 6 award in it, the level of a degree. | signint:uk-ncs, signint:nl-hub
+P Master's degree. | In France the training is a master's of two years after a degree. The students sign at a very high level at the end, and in the second year they spend at least 13 weeks with working interpreters. | signint:fr-lil
+P What is taught. | The students in Lille begin with consecutive interpreting and go on to simultaneous work in the second year. They learn to sum up and rephrase a text, to look up an unknown subject quickly and to apply the rules of conduct of the profession. A third language is part of the course. | signint:fr-lil
+P Bachelor's degree. | In the Netherlands there is a single course, in Utrecht. The students choose between interpreter and teacher of sign language during the first year. In Madrid the degree in Spanish Sign Language takes four years. | signint:nl-hub, signint:nl-hu, signint:es-urjc
+P Diploma. | India trains interpreters in two years. England has a diploma at the level of a degree, taken next to a job. | signint:in-dis, signint:uk-ncs
+P From a job with deaf people. | In England some start as an assistant at a school for deaf children and take the sign language examinations at work. A trainee can join the register with full command of one language and a good level in the other. | signint:uk-ncs
+P With a certificate. | In the United States the national register of interpreters tests knowledge, ethical decisions and interpreting. Schools ask for this certificate or for a test of their state. | signint:us-rid, signint:us-va
+D a@0,0 School-leaving\\ certificate ;; b@4.2,0.9 Sign language\\ courses ;; c@4.2,-0.9 Work with\\ deaf people ;; d@8.4,0.9 Degree in\\ interpreting ;; e@8.4,-0.9 Diploma in\\ interpreting ;; f@12.6,0 Register or\\ licence ;; a.east>b.west a.east>c.west b.east>d.west c.east>e.west d.east>f.west e.east>f.west | Through a university (above) or beside a job (below). | signint:uk-ncs, signint:fr-lil
+R France | \loc{master} in LSF interpreting | 5 years | file and hearing | signint:fr-lil
+R Netherlands | \loc{hbo} bachelor's, Utrecht | -- | register | signint:nl-hu, signint:nl-hub
+R Spain | \loc{grado} in Spanish Sign Language | 4 years | application to the company or centre | signint:es-urjc, signint:es-and
+R Portugal | -- | -- | -- | scipay:pt-ts
+R Brazil | degree and course of 120 hours | -- | competition | signint:br-unb
+R India | \loc{DISLI} diploma | 2 years | registration and test | signint:in-dis, signint:in-isr
+R Indonesia | national competence standard | -- | certificate | signint:id-skk
+R Saudi Arabia | diploma or special education | -- | licence test | signint:sa-lic
+R United States | associate's or bachelor's | -- | national or state test | signint:us-va, signint:us-rid
+R United Kingdom | degree or level 6 diploma | -- | registration | signint:uk-ncs, signint:uk-not
+S How selective it is, and where to study
+P France. | In Lille the file is followed by a hearing. The jury looks at both languages, at the knowledge of the deaf world and at the aptitude for interpreting. | signint:fr-lil
+P Netherlands. | Utrecht had 40 first-year students in September 2025, and 162 in all. 69~\% go on to the second year. | signint:nl-hu, signint:nl-hub
+P India. | The national centre in New Delhi has 90 places a year in its diploma. For the regular post it advertised in January 2026 it asked for a degree and three years of interpreting as well. | signint:in-dis, signint:in-isr
+P Brazil. | The University of Brasília looked for four interpreters of Libras in 2026. | signint:br-unb
+P Saudi Arabia. | The licence test is open to holders of the diploma, graduates in special education, teachers of the deaf and working interpreters, from the age of 18. | signint:sa-lic
+T France | Université de Lille, master's | file and hearing | signint:fr-lil
+T Netherlands | Hogeschool Utrecht | 40 first-year students (2025) | signint:nl-hu
+T Spain | Universidad Rey Juan Carlos, Madrid | -- | signint:es-urjc
+T Portugal | -- | -- | scipay:pt-ts
+T Brazil | Universidade de Brasília, competition | 4 posts (2026) | signint:br-unb
+T India | ISLRTC, New Delhi, \loc{DISLI} | 90 places | signint:in-dis
+T Indonesia | certificate by the national standard | 10 units | signint:id-skk
+T Saudi Arabia | licence test of the ministry | from 18 years | signint:sa-lic
+T United States | national certificate (RID) | examinations | signint:us-rid
+T United Kingdom | level 6 diploma | second language at level 4 or more | signint:uk-ncs
+S Pay by experience
+E Pay before tax of employees at full time; the years begin with the first post as a sign language interpreter. Scales that name the job in Brazil, India, the United Kingdom and the United States, a collective agreement in Spain, the pay band of all interpreters and translators in France. The American figures are those of one state, Washington, and the Brazilian ones those of one town, Niterói; the Spanish ones date from 2024. NE cells (\textsf{E}) are estimates. | Pay of a sign language interpreter at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P Freelance work. | English freelance interpreters charge \gbp{18} to \gbp{50} an hour, or a rate for the half or whole day. A Dutch guide for the self-employed names \eur{75} an hour, from which insurance, travel and unpaid hours have to be covered. | signint:uk-fee, signint:nl-fee
+P France. | Sign language interpreters earn about 40~\% less than the average of all interpreters who answered the French survey. 76~\% still say that they live well on interpreting alone. | signint:fr-sat
+P United States. | In Washington State the pay range rises with the class. A beginner starts at \usd{51600}, an interpreter of the second class at \usd{55596}, and senior interpreters have a higher range still. A school for deaf children in Virginia offered \usd{45205} to \usd{62000} for ten months of work. | signint:us-gs, signint:us-wa, signint:us-wa3, signint:us-va
+P Spain. | At a state-supported centre of special education an interpreter earned \eur{1384.22} a month in 2024, 14 times a year, and \eur{50.73} more for every three years of service. | signint:es-ccoo
+P Brazil. | A federal university pays far more than a town. In Brasília the post brought \brl{5215.39} a month for 30 hours a week in 2026. | signint:br-unb
+P United Kingdom. | The secure hospital adds \gbp{4012} a year for the special surroundings and 18~\% to find people at all. | signint:uk-not
+S Working conditions
+I Days. | French sign language interpreters work 176 days a year with clients, far more than their colleagues with spoken languages, and 155 of these days are on the spot. | signint:fr-sft
+I In pairs. | In the Netherlands two interpreters come if a meeting or a lesson lasts longer than an hour without a break. | signint:nl-uwv
+I On call. | Accidents, funerals and police matters do not wait. The Dutch service can be reached day and night, and a pool of interpreters stands by for emergencies. | signint:nl-uwv, signint:nl-tk
+I Shortage. | The Dutch government itself speaks of too few interpreters. | signint:nl-tk
+I Body. | Signing is physical work for hands, arms and shoulders. The Indonesian standard names stamina among the duties. | signint:id-skk
+I Secrecy. | The interpreter hears diagnoses, marks and quarrels, stays impartial and tells nobody. | signint:id-skk, signint:uk-not
+S Where it leads
+L Trainee\\ interpreter ; Registered\\ interpreter ; Senior\\ interpreter ; Head of an\\ interpreting service // 1 // Teacher of\\ sign language ; Special needs\\ teacher ; Interpreter for\\ deafblind people ; Trainer of\\ interpreters | Steps in sign language interpreting (solid) and moves to neighbouring fields (dashed). | signint:us-wa3, signint:uk-ncs, signint:nl-hub
+P Senior interpreter. | In Washington State the third class leads the other interpreters, assigns them, trains them and watches over the quality. | signint:us-wa3
+P Coordinator. | In Andalusia a company with 28\,000 hours of school interpreting a year needs a coordinator. | signint:es-and
+P Mentor. | Experienced interpreters in England guide and assess trainees. | signint:uk-fee
+P Teacher. | The Dutch course trains teachers of sign language as well, and Washington State uses its interpreters now and then as tutors. | signint:nl-hub, signint:us-wa
+P Freelance. | With experience an interpreter can become self-employed and work for several clients or through an agency. In the French survey just under half of the sign language interpreters were not employees. | signint:uk-ncs, signint:fr-sft
+S Related careers
+C Interpreter | interpreter | interprets between spoken languages.
+C Court interpreter | court-interpreter | interprets hearings and police interviews.
+C Special needs teacher | special-needs-teacher | teaches pupils with disabilities.
+C Teaching assistant | teaching-assistant | supports pupils in the classroom.
+C Speech and language therapist | Book 4 | treats disorders of speech, language and swallowing.
+C Translator | translator | carries written texts into another language.

@@ -17,8 +17,7 @@ by''); see `sources/notes/nurse.md`.
 | EC-AUTO | European Commission, DG Employment, Social Affairs and Inclusion, ``Automatic recognition'' (Directive 2005/36/EC, sectoral professions) | https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications/recognition-professional-qualifications/automatic-recognition_en |
 | BLS-OOH | US Bureau of Labor Statistics, Occupational Outlook Handbook, Registered Nurses (pay of May 2025, employment 2025, projections 2025--35) | https://www.bls.gov/ooh/healthcare/registered-nurses.htm |
 | NCSBN-NCLEX | National Council of State Boards of Nursing, NCLEX site (``NCLEX: The Premier Nurse Licensure Exam'') and ``NCLEX and Other Exams'' page | https://www.nclex.com/ |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
-| NHS-HC-ADULT | NHS Health Careers (NHS England), Adult nurse (no page date shown) | https://www.healthcareers.nhs.uk/explore-roles/nursing/roles-nursing/adult-nurse |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 | UK-REGPROF | UK Government, Regulated professions register, Registered Nurse (regulator: Nursing and Midwifery Council) | https://www.regulated-professions.service.gov.uk/professions/registered-nurse |
 | FR-JO-2021-1262 | Décret n° 2021-1262 du 29 septembre 2021 fixant l'échelonnement indiciaire applicable au corps des infirmiers en soins généraux et spécialisés de la fonction publique hospitalière, Journal officiel n° 228 du 30 septembre 2021, texte 31 (JO page, copy hosted by the Fédération hospitalière de France; Légifrance refused automated reading) | https://fhf.fr/sites/default/files/documents/D%C3%A9cret%20n%C2%B02021-1262%20%C3%A9chelonnement%20indiciaire%20ISG.pdf |
 | FR-CDG31-2024 | Centre de gestion de la fonction publique territoriale de la Haute-Garonne, ``Grilles indiciaires applicables à la fonction publique territoriale à compter du 1er janvier 2024'' (IB, IM and gross monthly pay at the point value of 1 July 2023, after décret 2023-519) | https://www.cdg31.fr/sites/default/files/file/file/13_-_grilles_indiciaires_-_1er_janvier_2024.pdf |
@@ -38,9 +37,9 @@ by''); see `sources/notes/nurse.md`.
 | PT-LTFP | Lei n.º 35/2014 (Lei Geral do Trabalho em Funções Públicas), consolidated text published by the Autoridade Tributária, Portal das Finanças | https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Lei_35_2014.pdf |
 | PT-DESP-7090 | Despacho n.º 7090/2019, Diário da República 2.ª série (August 2019): structure of a 1st-cycle degree in Enfermagem (example of the published nursing degrees) | https://files.diariodarepublica.pt/2s/2019/08/151000000/0018400187.pdf |
 | PT-EOE | Estatuto da Ordem dos Enfermeiros, as republished by Lei n.º 156/2015 (annex), art. 6 (copy of the law hosted by a public nursing school; the Diário da República and the Ordem refused automated reading) | https://www.ese.uminho.pt/pt/Quemsomos/Documents/repe_estatuto2016_versao03-05-17.pdf |
-| BR-L14434 | Lei n.º 14.434, de 4 de agosto de 2022 (national pay floor of nursing), Planalto | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14434.htm |
-| BR-L7498 | Lei n.º 7.498, de 25 de junho de 1986 (practice of nursing), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l7498.htm |
-| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm |
+| BR-L14434 | Lei n.º 14.434, de 4 de agosto de 2022 (national pay floor of nursing), Planalto | https://www2.camara.leg.br/legin/fed/lei/2022/lei-14434-4-agosto-2022-793073-publicacaooriginal-165862-pl.html |
+| BR-L7498 | Lei n.º 7.498, de 25 de junho de 1986 (practice of nursing), Planalto | https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7498-25-junho-1986-368005-normaatualizada-pl.html |
+| BR-L4090 | Lei n.º 4.090, de 13 de julho de 1962 (gratificação de Natal, the 13th salary), Planalto | https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4090-13-julho-1962-353863-normaatualizada-pl.html |
 | BR-CNE-RES4 | Conselho Nacional de Educação, Resolução CNE/CES n.º 4, de 6 de abril de 2009 (minimum hours and duration of health bachelor's degrees; copy hosted by a federal professional council, CREF-SC; gov.br refused automated reading) | https://www.crefsc.org.br/wp-content/uploads/2016/04/res6abril2009.pdf |
 | IN-GAZ-RR2018 | Gazette of India, Part II Sec. 3(i), 3 February 2018: Ministry of Health and Family Welfare, Nursing Officer (Group B) Recruitment Rules, 2018 (G.S.R. 47) | https://vmmc-sjh.mohfw.gov.in/sites/default/files/Recruitment%20Rules%20to%20the%20post%20of%20Nursing%20Officer.pdf |
 | IN-INC-BSC | Gazette of India, Extraordinary, Part III Sec. 4, 5 July 2021: Indian Nursing Council (Revised Regulations and Curriculum for B.Sc. (Nursing) Program) Regulations, 2020 (copy hosted on a government nic.in site) | https://thc.nic.in/Central%20Governmental%20Regulations/Indian%20Nursing%20Council%20(Revised%20Regulations%20and%20Curriculum%20For%20B.Sc.(Nursing)%20(Program)%20Regulations,2020..pdf |
@@ -87,6 +86,10 @@ by''); see `sources/notes/nurse.md`.
 | NL-ROA-2025 | ROA (Maastricht University), ``De arbeidsmarkt naar opleiding en beroep tot 2030'', ROA Reports No. 008, published 25 November 2025 | https://cris.maastrichtuniversity.nl/ws/portalfiles/portal/286490364/ROA_R_2025_8_anob_tot_2030.pdf |
 | SA-MOH-2024 | Saudi Ministry of Health, ``Number of nursing staff in the Kingdom's healthcare sector reached over 235,000'', 13 May 2024 | https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2024-05-13-001.aspx |
 | BR-PCCTAE-2026 | Universidade Federal de São Carlos, pay tables in force from 1 April 2026, including the basic pay of the PCCTAE (Lei n.º 15.141, de 2 de junho de 2025) | https://www.progpe.ufscar.br/arquivos/transparencia/tabela-salarial-vigencia-a-partir-de-01_04_2026.pdf |
+| UK-NCS-P-NURSE | National Careers Service (UK Department for Education), job profile ``Nurse'' | https://nationalcareers.service.gov.uk/job-profiles/nurse |
+| UK-NJP-NURSING | NHS Employers, National job profiles: nursing (posts with their Agenda for Change bands) | https://www.nhsemployers.org/system/files/2026-07/national-profiles-nursing.pdf |
+| UK-NHS-TCH | NHS Employers, NHS Terms and Conditions of Service Handbook (hours section 10, leave section 13, unsocial hours section 2) | https://www.nhsemployers.org/publications/tchandbook |
+| UK-NHS-LSF | NHS Business Services Authority, NHS Learning Support Fund: training grant | https://www.nhsbsa.nhs.uk/nhs-learning-support-fund-lsf/training-grant |
 
 ## Rows
 
@@ -122,22 +125,22 @@ by''); see `sources/notes/nurse.md`.
 | nurse:us-week40 | Duration of typical work week: share answering ``40 hours'' | 65 | % | ONET-SUM | 2026-12-10 |
 | nurse:us-disease | Exposed to disease or infections: share answering ``Every day'' | 61 | % | ONET-SUM | 2026-12-10 |
 | nurse:us-contact | Contact with others: share answering ``Constant contact with others'' | 91 | % | ONET-SUM | 2026-12-10 |
-| nurse:uk-b5-1 | NHS Agenda for Change band 5, under 2 years, England, from April 2026 | 32073 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b5-2 | Band 5, 2--4 years | 34592 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b5-3 | Band 5, 4+ years | 39043 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b6-1 | Band 6, under 2 years | 39959 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b6-3 | Band 6, 5+ years | 48117 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b7-1 | Band 7, under 2 years | 49387 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b7-3 | Band 7, 5+ years | 56515 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b8a-1 | Band 8a, under 2 years | 57528 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-b8a-3 | Band 8a, 5+ years | 64750 | GBP a year | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-roles | Example roles: band 5 newly qualified clinical professionals such as nurse; band 6 school nurse; band 8a modern matron (nursing), nurse consultant (mental health nursing) | list | text | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-hca | High cost area supplements paid on top of the pay points, levels from 1 April 2026 | rule | text | NHS-HC-AFC | 2026-12-10 |
-| nurse:uk-start | Adult nurses typically start at band 5 | 5 | band | NHS-HC-ADULT | 2026-12-10 |
-| nurse:uk-hours | Standard working week around 37.5 hours on a shift pattern, which can include nights, early starts, evenings, weekends and bank holidays | 37.5 | hours a week | NHS-HC-ADULT | 2026-12-10 |
-| nurse:uk-route | Main route: a degree course at university; other routes: nurse degree apprenticeships and nursing associate apprenticeships; graduates may take a postgraduate (2-year) course | rule | text | NHS-HC-ADULT | 2026-12-10 |
-| nurse:uk-funding | Eligible students receive at least 5,000 GBP a year towards their studies | 5000 | GBP a year | NHS-HC-ADULT | 2026-12-10 |
-| nurse:uk-specialise | After qualifying: specialise (e.g. operating theatres, intensive care), or move into public health, management, teaching or clinical research | list | text | NHS-HC-ADULT | 2026-12-10 |
+| nurse:uk-b5-1 | NHS Agenda for Change band 5, under 2 years, England, from April 2026 | 32073 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b5-2 | Band 5, 2--4 years | 34592 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b5-3 | Band 5, 4+ years | 39043 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b6-1 | Band 6, under 2 years | 39959 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b6-3 | Band 6, 5+ years | 48117 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b7-1 | Band 7, under 2 years | 49387 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b7-3 | Band 7, 5+ years | 56515 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b8a-1 | Band 8a, under 2 years | 57528 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-b8a-3 | Band 8a, 5+ years | 64750 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-roles | Example roles: band 5 newly qualified clinical professionals such as nurse; band 6 school nurse; band 8a modern matron (nursing), nurse consultant (mental health nursing) | list | text | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-hca | High cost area supplements paid on top of the pay points, levels from 1 April 2026 | rule | text | NHS-HC-AFC | 2026-12-27 |
+| nurse:uk-start | Entry-level registered nurses are on band 5 (job profile Nursing: Band 5) | 5 | band | UK-NJP-NURSING | 2026-12-27 |
+| nurse:uk-hours | Standard NHS working week 37.5 hours, meal breaks excluded; higher rates for nights, evenings, weekends and public holidays where services run round the clock | 37.5 | hours a week | UK-NHS-TCH | 2026-12-27 |
+| nurse:uk-route | Main route: a degree in adult nursing approved by the NMC, full time usually 3 years, 4 or 5 GCSEs and 2 or 3 A levels; Registered Nurse degree apprenticeship of about 4 years; graduates of a related subject may join the second year of the degree; assistant practitioners and nursing associates take a shortened degree | 3; 4 | years; years | UK-NCS-P-NURSE | 2026-12-27 |
+| nurse:uk-funding | Training grant of the NHS Learning Support Fund: 5,000 GBP a year for eligible students, not repaid | 5000 | GBP a year | UK-NHS-LSF | 2026-12-27 |
+| nurse:uk-specialise | After qualifying: specialise (intensive care, infection control, operating theatres), train as midwife, health visitor, district or practice nurse, become ward manager, matron, advanced nurse practitioner or consultant, or move into teaching and research | list | text | UK-NCS-P-NURSE | 2026-12-27 |
 | nurse:uk-nmc | Anyone practising as a nurse in the UK must be registered with the Nursing and Midwifery Council; a criminal offence to practise as a nurse without registration; NMC-approved programme, half of the training in clinical practice | rule | text | UK-REGPROF | 2026-12-10 |
 | nurse:uk-years | Courses usually take a minimum of three years | 3 | years | UK-REGPROF | 2026-12-10 |
 | nurse:fr-de | Diplôme d'État d'infirmier (DEI) required to practise; training lasts 3 years, in institutes of nursing training (IFSI) | 3 | years | FR-SP-F39604 | 2026-12-10 |
@@ -176,10 +179,10 @@ by''); see `sources/notes/nurse.md`.
 | nurse:pt-tru-24 | TRU level 24, 2026 | 1920.20 | EUR a month | PT-DL29A | 2026-12-10 |
 | nurse:pt-tru-38 | TRU level 38, 2026 | 2679.17 | EUR a month | PT-DL29A | 2026-12-10 |
 | nurse:pt-14 | Annual base pay paid in 14 monthly payments (one is the Christmas allowance, one the holiday allowance), LTFP art. 150(2) | 14 | payments a year | PT-LTFP | 2026-12-10 |
-| nurse:br-piso | National pay floor of the enfermeiro (CLT, federal, state and municipal staff), regardless of the contracted working week | 4750 | BRL a month | BR-L14434 | 2026-12-10 |
-| nurse:br-piso-tec | Floor of nursing technicians 70 % and of nursing auxiliaries and midwives (parteiras) 50 % of the nurse's floor | 70; 50 | % | BR-L14434 | 2026-12-10 |
-| nurse:br-13 | Christmas bonus (13th salary): 1/12 of December pay per month of service, paid in December | 13 | payments a year | BR-L4090 | 2026-12-10 |
-| nurse:br-coren | Nursing may only be practised by people legally qualified and registered with the Conselho Regional de Enfermagem of the area (art. 2); enfermeiro = holder of the nurse's diploma (art. 6) | rule | text | BR-L7498 | 2026-12-10 |
+| nurse:br-piso | National pay floor of the enfermeiro (CLT, federal, state and municipal staff), regardless of the contracted working week | 4750 | BRL a month | BR-L14434 | 2026-12-27 |
+| nurse:br-piso-tec | Floor of nursing technicians 70 % and of nursing auxiliaries and midwives (parteiras) 50 % of the nurse's floor | 70; 50 | % | BR-L14434 | 2026-12-27 |
+| nurse:br-13 | Christmas bonus (13th salary): 1/12 of December pay per month of service, paid in December | 13 | payments a year | BR-L4090 | 2026-12-27 |
+| nurse:br-coren | Nursing may only be practised by people legally qualified and registered with the Conselho Regional de Enfermagem of the area (art. 2); enfermeiro = holder of the nurse's diploma (art. 6) | rule | text | BR-L7498 | 2026-12-27 |
 | nurse:br-grad | Bachelor's in Enfermagem: minimum 4,000 hours; group 3,600--4,000 h, minimum 5 years to complete | 4000; 5 | hours; years | BR-CNE-RES4 | 2026-12-10 |
 | nurse:in-level7 | Nursing Officer (Group B), Level 7 of the 7th CPC pay matrix, basic pay range | 44900--142400 | INR a month | IN-GAZ-RR2018 | 2026-12-10 |
 | nurse:in-qual | Nursing Officer direct recruits: B.Sc. (Hons) or B.Sc. Nursing (or post-basic B.Sc.) and registration as nurse (or nurse and midwife) with a State Nursing Council; or diploma in General Nursing and Midwifery, registration, and one year's experience in a hospital of at least 50 beds; age not over 35 | rule | text | IN-GAZ-RR2018 | 2026-12-10 |
@@ -249,7 +252,7 @@ by''); see `sources/notes/nurse.md`.
 | nurse:yr-nl55 | Dutch hospital group 55, step 0 and step 12 a year: nl-fwg55-0 x 12 payments (holiday and year-end payments excluded) | 46836; 66036 | EUR a year | NL-CAO-ZKH | 2026-12-10 |
 | nurse:yr-fr-g2 | France nurse grade 2, step 1 and top a year: fr-g2-1 and fr-g2-top x 12 | 25224; 42946 | EUR a year | FR-CDG31-2024 | 2026-12-10 |
 | nurse:yr-pt | Portugal, a year at 14 payments (pt-14): especialista position 1 (pt-tru-24) and gestor position 1 (pt-tru-38) | 26883; 37508 | EUR a year | PT-DL29A | 2026-12-10 |
-| nurse:yr-br | Brazil, the nurse's floor a year: br-piso x 13 (br-13) | 61750 | BRL a year | BR-L14434 | 2026-12-10 |
+| nurse:yr-br | Brazil, the nurse's floor a year: br-piso x 13 (br-13) | 61750 | BRL a year | BR-L14434 | 2026-12-27 |
 | nurse:yr-sa | Saudi Arabia, the specialist's annual increment a year: sa-incr x 12 | 4920 | SAR a year | SA-HJ-2025 | 2026-12-10 |
 | nurse:sa-promo | Promotion to the next level needs all the increments of the current level, at least one year at its top step, and a rating of at least ``very good'' in the last two appraisals (art. 5) | rule | text | SA-HJ-2025 | 2026-12-10 |
 | nurse:sa-l2-1 | Health-jobs pay scale, specialist, level 2 step 1 | 8770 | SAR a month | SA-HJ-2025 | 2026-12-10 |

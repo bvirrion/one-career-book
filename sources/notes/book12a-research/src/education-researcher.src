@@ -1,0 +1,89 @@
+H education-researcher | educres | Education researcher | ISCO-08 2632, 2359; O*NET-SOC 19-3041.00; SOC 2020 2119; PCS-ESE 342F, 342G | physicist.md (phys), mathematician.md (math), study-sciences-pay.md (scipay), study-science-degrees.md (scideg), study-us-bls-9-14.md (bls)
+M survey | Two education researchers sort completed questionnaires in the project room of an institute.
+G The job | Studies how schools, teaching and tests work, with figures, interviews and trials, and reports to ministries, schools and the public. | educres:us-quant, educres:nl-roa
+G Route in | A master's in education, psychology, sociology, economics or statistics; a doctorate for many posts. | educres:us-ctx, educres:nl-roa, educres:us-quant
+G Licence | None. | educres:nl-slo, educres:us-quant
+G Pay | From \usd{2916} a year (Indonesia) to a range of \usd{87000} to \usd{110000} (the United States) at the start; after ten years, from \usd{3848} to \usd{150000}. | phys:id-pns, phys:id-tf, educres:us-quant, educres:us-senior
+G Hours | 35 to 38 a week by contract in Britain and the Netherlands; longer for most American researchers. | educres:uk-nfer26, educres:nl-roa, educres:us-ctx
+G Status | Employee of a university, an institute or a ministry, often on contracts of a few years. | educres:nl-roa, educres:nl-slo, educres:br-inep
+S The job
+X An education researcher studies schools, teaching, courses and tests with the methods of the social sciences, and writes down what works, for whom and at what cost. The results go to those who pay for the study: ministries, towns, school boards, foundations and publishers of tests. | educres:us-quant, educres:us-learn, educres:nl-roa
+P Large files. | Much of the work is done on data that schools and offices collect anyway. At the institute of research in education in Dijon a research officer links the files of the national admission platform with those of the universities and follows the choices of pupils from private and state schools. American researchers lead analyses of data on pupils, schools, districts and whole states over many years. | educres:fr-iredu, educres:us-quant
+P Trials and comparisons. | To find out whether a programme works, researchers compare pupils who took part with similar ones who did not. The American posts name controlled trials, comparisons before and after a change and other methods for cause and effect. The Education Lab in Maastricht measures the effects of new teaching methods together with schools. | educres:us-quant, educres:nl-roa
+P Interviews and observation. | Other studies rest on conversations, lessons watched and documents read. The interviews are coded with programs such as Atlas or NVivo. The researcher also designs questionnaires and tests them before use. | educres:us-tasks, educres:nl-slo, educres:us-learn
+P Tests. | A special branch builds and checks school tests. At the English institute NFER researchers write mathematics questions for paper and screen, set them in situations from daily life and read the statistics of the trial runs. Psychometricians, who are statisticians of tests, check that results are valid and that two versions of a test are equally hard. | educres:uk-nfer26, educres:uk-nfer21
+P The curriculum. | The Dutch centre SLO studies what should be taught and when. Its researchers clear up what a term such as differentiation means, find ways to measure it and turn the answer into advice for the authors of examination programmes. | educres:nl-slo
+P Schools as partners. | A study needs schools that take part. The researcher writes to districts and heads, explains the study, keeps lists of the participants and stays in touch until the last data are in. | educres:us-learn
+P Reports and talks. | Findings are published as reports, short briefs, articles and presentations, for specialists and for readers without training in statistics. Researchers also advise administrators and legislators on what the findings mean. | educres:us-quant, educres:us-tasks
+P Finding money. | Institutes live from contracts. Researchers help to write proposals and bids, with a method, a timetable and an estimate of the resources. | educres:us-learn, educres:uk-nfer26, educres:us-tasks
+P Neighbouring jobs. | The university lecturer does research beside teaching students. The instructional designer makes courses, and the inspector judges single schools. The education researcher works on questions about many schools at once. | educres:us-quant, instdes:uk-duty, educins:uk-job
+W
+S A working day
+P Nine o'clock. | The researcher answers the messages of schools that take part in a study. One school wants to change the date of a visit, another has questions about the consent of the parents. | educres:us-learn, educres:us-ctx
+P Half past nine. | Work on the data at the screen. The researcher checks a file of test results for missing entries and errors, corrects the code and runs the analysis again. Confidential files can only be read on a secured computer in the institute. | educres:fr-iredu, educres:us-quant
+P Eleven o'clock. | Meeting of the project team, junior and senior researchers together, on site or online. They compare the timetable with the work done and agree who writes which chapter. | educres:nl-roa, educres:us-learn, educres:uk-nfer26
+P One o'clock. | An interview with a teacher about a new reading programme, recorded and later typed out. The researcher follows a list of questions prepared by the team. | educres:us-tasks, educres:nl-slo
+P Half past two. | Writing. The section on methods comes first, then the tables with a short text on each of them. A colleague reads the draft and checks the figures. | educres:us-learn, educres:uk-nfer21
+P Four o'clock. | A talk with the ministry that ordered the study. The researcher presents the first results on a few pages and answers questions on their limits. | educres:nl-roa, educres:us-quant
+S Routes in
+X The post usually asks for a master's or a doctorate, with training in research methods. It is open to several subjects, and to teachers who move into research. | educres:nl-roa, educres:uk-nfer26, educres:us-quant
+P A master's and a junior post. | In Maastricht graduates in economics, sociology, data science or another social science begin as junior researchers, for two years and then two more. The institute in Dijon takes graduates in sociology, education or economics who can handle large files. | educres:nl-roa, educres:fr-iredu
+P The doctorate. | Of the American specialists asked, 50~\% say that a new colleague needs a doctorate and 30~\% a master's. The institute AIR accepts a master's with four years of applied research instead. In Spain and Portugal the years of the doctorate are paid by grants or contracts won in a competition. | educres:us-ctx, educres:us-quant, phys:es-fpu, phys:pt-grant
+P From the classroom. | For tests in school subjects experience as a teacher counts: the English institute asks its researchers in mathematics for a degree in the subject and for experience of teaching it in schools. | educres:uk-nfer26
+P Methods. | Nearly every notice asks for statistics with R, SPSS, Stata or Python, or for the analysis of interviews with special programs. | educres:us-quant, educres:nl-slo, educres:uk-nfer21, educres:fr-iredu
+D a@0,0 Bachelor's: education,\\ social sciences,\\ mathematics ;; b@4.2,0 Master's with\\ research methods ;; c@8.4,0.9 Doctorate,\\ 3 to 6 years ;; d@8.4,-0.9 Junior researcher,\\ 2 to 4 years ;; e@12.6,0 Education\\ researcher ;; a.east>b.west b.east>c.west b.east>d.west c.east>e.west d.east>e.west | By a doctorate (above) or by a junior post in an institute (below). | scideg:in-phd, educres:nl-roa, educres:us-quant
+R France | \loc{master} in education or social sciences, then \loc{doctorat} | 5 years + 3 or more | contract or competition | educres:fr-iredu, phys:fr-crcn
+R Netherlands | \loc{master} or research master, then junior researcher | 5 years | application; contract of 2 + 2 years | educres:nl-roa, educres:nl-slo
+R Spain | \loc{máster}, then \loc{doctorado} with an \loc{FPU} contract | 5 + 4 years | national competition for contracts | phys:es-fpu, math:es-fpu-n
+R Portugal | \loc{mestrado}, then \loc{doutoramento} | doctorate 3--4 years | competition for grants | educres:pt-fct, scideg:pt-phd
+R Brazil | \loc{mestrado} and \loc{doutorado em educação} | -- | selection by the university; competition for INEP | educres:br-ufmg, educres:br-inep
+R India | master's, then \loc{Ph.D.} | doctorate 3--6 years | national or university test | scideg:in-phd
+R Indonesia | \loc{S2}, then researcher (\loc{peneliti}) in the civil service | -- | civil-service selection | phys:id-pns, phys:id-tf
+R Saudi Arabia | bachelor's, then master's, as \loc{muid} and lecturer at a university | -- | appointed by the university | scipay:sa-lect
+R United States | \loc{Ph.D.}, or a master's and years of research | -- | application | educres:us-quant
+R United Kingdom | degree and teaching, or a master's in statistics or psychology | -- | application | educres:uk-nfer26, educres:uk-nfer21
+S How selective it is, and where to study
+P United States. | The doctorate in education policy at Michigan State University takes fewer than ten students a year and admits about 39~\% of those who apply. | educres:us-msu
+P Portugal. | In the competition for doctoral grants of 2026 the foundation FCT gave 1,600 grants to 4,461 candidates, or 36~\%. In the social sciences 26~\% were successful. | educres:pt-fct
+P Spain. | The call of 2025 had 870 doctoral contracts of four years for all subjects together. | math:es-fpu-n
+P Brazil. | The faculty of education of the Federal University of Minas Gerais offers 68 places for the master's and 80 for the doctorate for 2027. Half of them are reserved by quota. | educres:br-ufmg
+P Netherlands. | The institute in Maastricht asks candidates for their master's thesis and its mark, and for Dutch and English at level C1. The curriculum centre SLO wants a doctorate or a research master in education. | educres:nl-roa2, educres:nl-slo
+T France | University of Dijon, institute of research in education | master's; files and statistics with R | educres:fr-iredu
+T Netherlands | Maastricht University, education and labour market | master's thesis and mark; Dutch and English at C1 | educres:nl-roa2
+T Spain | \loc{FPU} contracts, all universities | 870 contracts (2025) | math:es-fpu-n
+T Portugal | FCT grants, all universities | 26~\% successful in the social sciences (2026) | educres:pt-fct
+T Brazil | UFMG, Belo Horizonte | 68 places master's, 80 doctorate (2027) | educres:br-ufmg
+T India | Universities, \loc{Ph.D.} in education | master's and a national or own test | scideg:in-phd
+T Indonesia | Universitas Negeri Yogyakarta, education management | 80 places, 1,018 applicants (2026) | humasel:id-uny-ped
+T Saudi Arabia | King Saud University and others | school marks and two national tests | teach:sa-sel-ksu
+T United States | Michigan State University, education policy | fewer than 10 a year, 39~\% admitted | educres:us-msu
+T United Kingdom | NFER, posts for teachers and statisticians | subject degree and teaching, or a master's | educres:uk-nfer26, educres:uk-nfer21
+S Pay by experience
+E Pay before tax at full time. The years begin with the first paid research post: the doctoral contract or grant in France, Spain and Portugal, a junior post after a master's in the Netherlands and Indonesia, the first post after a doctorate in the United States and Brazil. Official statistics in France, where all subjects are counted together, public scales in seven countries, pay ranges printed by one large institute each in the United States and the United Kingdom. NE cells (\textsf{E}) are estimates. | Pay of an education researcher at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United States. | The institute AIR pays researchers \usd{87000} to \usd{110000} a year, senior researchers with a doctorate and three years or more \usd{120000} to \usd{150000}, and principal researchers \usd{150000} to \usd{170000}. The median of all sociologists is \usd{106030}, and \usd{87290} in education. | educres:us-quant, educres:us-senior, educres:us-princ, bls:sociologists
+P United Kingdom. | The institute NFER offered \gbp{37000} to \gbp{41000} for a researcher in mathematics in 2026. In 2021 a senior psychometrician could earn up to \gbp{48109}. | educres:uk-nfer26, educres:uk-nfer21
+P Netherlands. | Junior researchers in Maastricht receive \eur{3706} to \eur{4925} a month. The curriculum centre pays experienced researchers \eur{4680} to \eur{7289}. | educres:nl-roa, educres:nl-slo
+P Brazil. | A researcher of INEP with a doctorate begins at \brl{12601.34} a month, one without a further degree at \brl{9446.18}. The scale ends at \brl{23200.15}. | educres:br-inep
+P India. | A junior research fellow receives \inr{37000} a month and a senior one \inr{42000}, with an allowance for rent on top. | math:in-jrf-pay
+P Portugal. | The doctoral grant is \eur{1359.64} a month and counts as a grant, not as a salary. A junior researcher earns \eur{2408.11} a month, fourteen times a year. | phys:pt-grant, phys:pt-invjr
+S Working conditions
+I Hours. | Contracts give 35 hours a week at the English institute and 38 in Maastricht. In the United States 65~\% of the sociologists and evaluators asked work more than 40 hours, the others 40. | educres:uk-nfer26, educres:nl-roa, educres:us-ctx
+I Holidays. | In Maastricht 29 days for full-time staff; at NFER 30 days, with four closure days and the public holidays on top. | educres:nl-roa, educres:uk-nfer26
+I Place. | Much can be done at home. NFER asks for one day a month in the office, SLO for two a week, and some American posts can be done from anywhere in the country. | educres:uk-nfer26, educres:nl-slo, educres:us-quant
+I Freedom. | 80~\% of the American specialists have a lot of freedom in their decisions. | educres:us-ctx
+I Pressure. | 35~\% have deadlines once a week or more, 45~\% once a month or more. 37~\% call the competition extremely strong. | educres:us-ctx
+I Security. | Junior posts are contracts of a year or two, often tied to one project. | educres:nl-roa, educres:nl-slo, educres:fr-iredu
+I Sitting. | 40~\% sit almost all the time, 50~\% more than half of it. | educres:us-ctx
+S Where it leads
+L Junior\\ researcher ; Researcher ; Senior researcher ; Principal\\ researcher // 1 // University\\ lecturer ; Statistician of\\ tests ; Policy adviser in a\\ ministry ; Curriculum\\ specialist | Common moves. Dashed: neighbouring fields. | educres:us-senior, educres:us-princ, educres:nl-slo, educres:uk-nfer21
+P Senior researcher. | At AIR the step asks for a doctorate and three years of work, or a master's and seven. The senior researcher leads whole studies. Pay rises to between \usd{120000} and \usd{150000}. | educres:us-senior
+P Principal researcher. | This level asks for eleven years of applied research after a master's; a doctorate is preferred. The range is \usd{150000} to \usd{170000}. | educres:us-princ
+P University. | With a doctorate a researcher can apply for posts that combine research and teaching. In Portugal the assistant researcher and the assistant professor have the same pay. | phys:pt-aux
+P Advice and curriculum. | Some move to centres and ministries that decide on programmes and tests, where research becomes advice. | educres:nl-slo, educres:us-tasks
+S Related careers
+C University lecturer | university-lecturer | teaches students and does research of the same kind.
+C Education inspector | education-inspector | judges the quality of single schools on the spot.
+C Instructional designer | instructional-designer | turns knowledge on learning into courses.
+C Sociologist | 12B | studies society as a whole with similar methods.
+C Educational psychologist | 12B | examines and supports single children.
+C Statistician | Book 7 | works on the methods and the figures in any field.

@@ -1,0 +1,42 @@
+# Ledger --- dancers (prefix `dancer`), Book 13, no. 19 of half B, written 2026-12-23
+
+Pay counts from the first paid post in the job. Shared rows: study-13b-pay.md (`artbpay`), study-13b-schools.md (`artbsch`), study-sciences-pay.md (`scipay`), study-science-degrees.md (`scideg`), study-us-bls-9-14.md (`bls`), study-hospitality-pay.md (`hosp`).
+Codes (not printed): SOC 27-2031; ISCO-08 2653; ROME L1201; CBO 2628-10.
+
+## Sources
+
+| key | source | URL |
+|---|---|---|
+| UK-NCS-DAN | National Careers Service, dancer | https://nationalcareers.service.gov.uk/job-profiles/dancer |
+| UK-PRO-DAN | Prospects (Graduate Futures Institute and Jisc), dancer | https://www.prospects.ac.uk/job-profiles/dancer |
+| US-ONET-DAN | O*NET OnLine, 27-2031.00, dancers | https://www.onetonline.org/link/details/27-2031.00 |
+| B13B-SHARED | rows of other ledgers named in the quantity column | sources/ledger/study-13b-pay.md |
+
+## Rows
+
+| id | quantity | value | unit | source | accessed |
+|---|---|---|---|---|---|
+| dancer:ncs-job | United Kingdom, careers service: dancers perform in styles from choreographed classical ballet to improvised street dance, live and on recorded shows; learn routines with choreographers, take classes, keep fit; theatres, television studios, cruise ships, community | list | text | UK-NCS-DAN | 2026-12-23 |
+| dancer:ncs-route | United Kingdom, same page: diploma, degree or postgraduate award at dance schools, performing arts schools and universities, two to three years, audition; most professional dancers start classes at a young age; no set route; direct application to a company with a high level of training | 2-3 | years | UK-NCS-DAN | 2026-12-23 |
+| dancer:ncs-cond | United Kingdom, same page: physically and emotionally demanding, frequent travel, nights away; from a few sessions a week to over 40 hours; often freelance for a series of shows, a tour or an event, combined with part-time teaching | 40 | hours a week | UK-NCS-DAN | 2026-12-23 |
+| dancer:ncs-leads | United Kingdom, same page: choreographer, own dance school, acting, community arts work, dance movement therapy, arts administration | list | text | UK-NCS-DAN | 2026-12-23 |
+| dancer:pro-job | United Kingdom, Prospects: movement, gesture and body language to portray a character, story, situation or abstract idea, usually to music; interpretation of the work of a choreographer, sometimes improvisation; ballet, contemporary, Latin, ballroom, theatre and street dance, African and South Asian styles | list | text | UK-PRO-DAN | 2026-12-23 |
+| dancer:pro-tasks | United Kingdom, same page: auditions, training and conditioning, performance on stage and for film, study and creation of choreography, singing and acting in musicals, care of costumes, props and equipment, prevention of injury, promotion on social media, workshops | list | text | UK-PRO-DAN | 2026-12-23 |
+| dancer:pro-hours | United Kingdom, same page: training and rehearsals by day, most performances in the evening; some shows six days a week with matinees; daily training is needed even without an engagement; few full-time positions in companies, strong competition; theatres, studios, schools, outdoor spaces; good health is a condition of staying in work | 6 | days a week | UK-PRO-DAN | 2026-12-23 |
+| dancer:pro-career | United Kingdom, same page: the performing career may be relatively short; no fixed path; many combine performance with teaching, choreography, production or arts management; retraining as yoga or Pilates teacher, personal trainer, dance movement psychotherapist (master); assistant choreographer as a first step to choreography; an organisation helps dancers to retrain | rule | text | UK-PRO-DAN | 2026-12-23 |
+| dancer:pro-start | United Kingdom, same page: training begins early in ballet, other styles can be started in the teens or at university; vocational courses usually three years; youth companies, showcases, competitions; portrait photograph, showreel and sometimes an agent; several styles raise the chances | 3 | years | UK-PRO-DAN | 2026-12-23 |
+| dancer:pro-who | United Kingdom, same page: dance companies, musicals in the West End and on tour, cruise ships, cabarets, theme parks, television, film, music videos, advertising, community organisations; Equity minimum rates in theatre between 561 and 981 pounds a week; some employers offer work without pay | 561-981 | GBP a week | UK-PRO-DAN | 2026-12-23 |
+| dancer:onet-tasks | United States, O*NET: practise the moves of a role, move in time with the music, coordinate with partners and ensemble, classes for technique and fitness, know physical limits, work with the choreographer on steps, costume fittings, photographs and make-up calls, prepare pointe shoes by sewing | list | text | US-ONET-DAN | 2026-12-23 |
+| dancer:uk-calc | Calculation from artbpay:uk-eq-com and artbpay:uk-eq-solt, 52 weeks: tour 569.14 = 29,595.28; West End up to 799 seats 745.57 = 38,769.64; the same as swing, 745.57 + 130.41 = 875.98 = 45,550.96; 1,100 seats and more as dance captain, 910.90 + 146.71 = 1,057.61 = 54,995.72 | 29595.28; 38769.64; 45550.96; 54995.72 | GBP a year | B13B-SHARED | 2026-12-23 |
+| dancer:us-calc | Calculation from artbpay:us-milw, 52 weeks: new dancer 1,105.96 = 57,509.92; corps 1,216.85 = 63,276.20; solo 1,321.68 = 68,727.36; principal 1,418.81 = 73,778.12; at 28 weeks a new dancer has 30,966.88 | 57509.92; 63276.20; 68727.36; 73778.12; 30966.88 | USD a year | B13B-SHARED | 2026-12-23 |
+| dancer:pt-est | Estimate, Portugal: general scale of public posts (scipay:pt-ts), positions 1, 1, 2 and 2; no pay of dancers in the national company found | 1499.15; 1499.15; 1762.31; 1762.31 | EUR a month | B13B-SHARED | 2026-12-23 |
+| dancer:id-est-0 | Estimate, Indonesia, 0 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.754, the Dutch ratio of the two occupations (42800 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-td) | 5729876 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dancer:id-est-2-3 | Estimate, Indonesia, 2--3 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.754, the Dutch ratio of the two occupations (42800 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-td) | 5729876; 6410000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dancer:id-est-5 | Estimate, Indonesia, 5 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.754, the Dutch ratio of the two occupations (42800 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-td) | 6030000; 7540000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dancer:id-est-10 | Estimate, Indonesia, 10 years: pay guide of graphic designers, first band raised to the minimum of Jakarta, times 0.754, the Dutch ratio of the two occupations (42800 / 56780) (artapay:id-kk-gd minw:id-ump artapay:nl-0221 artbpay:nl-td) | 7540000 | IDR a month | B13B-SHARED | 2026-12-23 |
+| dancer:sa-est-0 | Estimate, Saudi Arabia 0 years: no published pay found; general civil-service scale, grade 5, step 1 (scipay:sa-g5), assumed for a public dance company | 5240 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dancer:sa-est-2-3 | Estimate, Saudi Arabia 2-3 years: no published pay found; general civil-service scale, grade 5, step 3 and 4 (scipay:sa-g5), assumed for a public dance company | 5770-6035 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dancer:sa-est-5 | Estimate, Saudi Arabia 5 years: no published pay found; general civil-service scale, grade 5, step 6 (scipay:sa-g5), assumed for a public dance company | 6565 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dancer:sa-est-10 | Estimate, Saudi Arabia 10 years: no published pay found; general civil-service scale, grade 5, step 11 (scipay:sa-g5), assumed for a public dance company | 7890 | SAR a month | B13B-SHARED | 2026-12-23 |
+| dancer:in-est | Estimate, India: no salary of dancers found: musician of the national institute of Kathak dance, 30,000 with eight to ten years on stage (musici:in-kk); the earlier points by the steps of the Dutch dancers, 2,817; 3,060 to 3,191; 3,567 over 4,400 (artbpay:nl-td) | 19210; 20860-21760; 24320; 30000 | INR a month | B13B-SHARED | 2026-12-24 |
+| dancer:us-est | Estimate, United States, dancers (artbpay:us-lw-dan): entry the 10th percentile 14.88; 2--3 years the 25th 17.23; 5 years the median 24.8; 10 years the 75th 38.36; placing as in every chapter of the book | 14.88; 17.23; 24.8; 38.36 | USD an hour | B13B-SHARED | 2026-12-24 |

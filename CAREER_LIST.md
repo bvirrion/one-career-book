@@ -6,8 +6,7 @@ O*NET's (about 1,000 occupations): a career gets its own profile when a student 
 route in, selection or pay differs from its neighbours'. Each career lives in **one** book, the study most of its people
 come from; other books mention it in prose only.
 
-- Books 1, 4 and 7 and the first draft of Book 6 are written. Their careers are marked *(written)*. The secondary-school teacher sample, written in
-  `parts/samples/`, belongs to Book 12.
+- All fourteen books are written (Books 9 to 14 on 2026-12-23/27); every career is marked *(written)*.
 - Within a book, groups run roughly from the shortest usual study to the longest.
 - The summary table at the end is generated: `python3 tools/career_list.py` recounts it and rejects a career listed twice.
 - **Merges of 2026-12-12 (user):** help desk analyst and computer repair technician into IT support technician; site
@@ -734,491 +733,491 @@ come from; other books mention it in prose only.
 ## Book 9: Finance
 
 ### Banking
-- bank teller
-- personal banker
-- loan officer
-- mortgage adviser
-- credit analyst
-- relationship manager
-- private banker
-- financial planner
-- financial crime analyst
-- branch manager
-- trade finance specialist
-- anti-money-laundering analyst
-- central banker
+- bank teller *(written)*
+- personal banker *(written)*
+- loan officer *(written)*
+- mortgage adviser *(written)*
+- credit analyst *(written)*
+- relationship manager *(written)*
+- private banker *(written)*
+- financial planner *(written)*
+- financial crime analyst *(written)*
+- branch manager *(written)*
+- trade finance specialist *(written)*
+- anti-money-laundering analyst *(written)*
+- central banker *(written)*
 
 ### Markets and investment
-- investment banker
-- equity research analyst
-- institutional salesperson
-- trader
-- portfolio manager
-- investment analyst
-- private equity associate
-- venture capitalist
-- risk manager
-- ESG analyst
-- stockbroker
-- sales trader
-- fixed income analyst
-- mergers and acquisitions analyst
-- real estate investment analyst
-- credit rating analyst
-- investor relations manager
+- investment banker *(written)*
+- equity research analyst *(written)*
+- institutional salesperson *(written)*
+- trader *(written)*
+- portfolio manager *(written)*
+- investment analyst *(written)*
+- private equity associate *(written)*
+- venture capitalist *(written)*
+- risk manager *(written)*
+- ESG analyst *(written)*
+- stockbroker *(written)*
+- sales trader *(written)*
+- fixed income analyst *(written)*
+- mergers and acquisitions analyst *(written)*
+- real estate investment analyst *(written)*
+- credit rating analyst *(written)*
+- investor relations manager *(written)*
 
 ### Operations
-- fund administrator
-- investment operations analyst
-- product controller
-- pension administrator
-- settlements analyst
-- regulatory reporting analyst
+- fund administrator *(written)*
+- investment operations analyst *(written)*
+- product controller *(written)*
+- pension administrator *(written)*
+- settlements analyst *(written)*
+- regulatory reporting analyst *(written)*
 
 ### Accounting and audit
-- accounts clerk
-- bookkeeper
-- payroll administrator
-- credit controller
-- accounting technician
-- management accountant
-- chartered accountant
-- external auditor
-- internal auditor
-- IT auditor
-- forensic accountant
-- tax adviser
-- financial analyst
-- treasury analyst
-- financial controller
-- chief financial officer
-- accounts payable clerk
-- corporate tax manager
-- financial planning and analysis analyst
-- cost accountant
+- accounts clerk *(written)*
+- bookkeeper *(written)*
+- payroll administrator *(written)*
+- credit controller *(written)*
+- accounting technician *(written)*
+- management accountant *(written)*
+- chartered accountant *(written)*
+- external auditor *(written)*
+- internal auditor *(written)*
+- IT auditor *(written)*
+- forensic accountant *(written)*
+- tax adviser *(written)*
+- financial analyst *(written)*
+- treasury analyst *(written)*
+- financial controller *(written)*
+- chief financial officer *(written)*
+- accounts payable clerk *(written)*
+- corporate tax manager *(written)*
+- financial planning and analysis analyst *(written)*
+- cost accountant *(written)*
 
 ### Insurance and valuation
-- insurance agent
-- insurance broker
-- insurance underwriter
-- claims handler
-- loss adjuster
-- property valuer
-- reinsurance broker
-- mortgage underwriter
-- fraud investigator
+- insurance agent *(written)*
+- insurance broker *(written)*
+- insurance underwriter *(written)*
+- claims handler *(written)*
+- loss adjuster *(written)*
+- property valuer *(written)*
+- reinsurance broker *(written)*
+- mortgage underwriter *(written)*
+- fraud investigator *(written)*
 
 ## Book 10: Business and Management
 
 ### Office and customer service
-- receptionist
-- data entry clerk
-- administrative assistant
-- medical secretary
-- customer service representative
-- executive assistant
-- office manager
-- records manager
+- receptionist *(written)*
+- data entry clerk *(written)*
+- administrative assistant *(written)*
+- medical secretary *(written)*
+- customer service representative *(written)*
+- executive assistant *(written)*
+- office manager *(written)*
+- records manager *(written)*
 
 ### People
-- HR assistant
-- recruiter
-- HR manager
-- training and development officer
-- compensation and benefits analyst
-- HR business partner
-- talent acquisition manager
-- employee relations specialist
-- learning experience designer
-- chief people officer
+- HR assistant *(written)*
+- recruiter *(written)*
+- HR manager *(written)*
+- training and development officer *(written)*
+- compensation and benefits analyst *(written)*
+- HR business partner *(written)*
+- talent acquisition manager *(written)*
+- employee relations specialist *(written)*
+- learning experience designer *(written)*
+- chief people officer *(written)*
 
 ### Marketing and communication
-- marketing executive
-- digital marketing specialist
-- social media manager
-- brand manager
-- market research analyst
-- public relations officer
-- advertising account executive
-- media planner
-- marketing manager
-- content marketer
-- SEO specialist
-- CRM manager
-- product marketing manager
-- internal communications manager
+- marketing executive *(written)*
+- digital marketing specialist *(written)*
+- social media manager *(written)*
+- brand manager *(written)*
+- market research analyst *(written)*
+- public relations officer *(written)*
+- advertising account executive *(written)*
+- media planner *(written)*
+- marketing manager *(written)*
+- content marketer *(written)*
+- SEO specialist *(written)*
+- CRM manager *(written)*
+- product marketing manager *(written)*
+- internal communications manager *(written)*
 
 ### Sales and trade
-- sales representative
-- account manager
-- business development manager
-- sales manager
-- e-commerce manager
-- retail buyer
-- fashion merchandiser
-- franchise owner
-- inside sales representative
-- key account manager
-- pre-sales consultant
-- medical sales representative
-- category manager
-- export manager
+- sales representative *(written)*
+- account manager *(written)*
+- business development manager *(written)*
+- sales manager *(written)*
+- e-commerce manager *(written)*
+- retail buyer *(written)*
+- fashion merchandiser *(written)*
+- franchise owner *(written)*
+- inside sales representative *(written)*
+- key account manager *(written)*
+- pre-sales consultant *(written)*
+- medical sales representative *(written)*
+- category manager *(written)*
+- export manager *(written)*
 
 ### Supply chain
-- import-export clerk
-- freight forwarder
-- customs broker
-- transport planner
-- logistics coordinator
-- purchasing officer
-- warehouse manager
-- production planner
-- supply chain manager
-- operations manager
-- fleet manager
-- demand planner
-- inventory controller
-- procurement manager
+- import-export clerk *(written)*
+- freight forwarder *(written)*
+- customs broker *(written)*
+- transport planner *(written)*
+- logistics coordinator *(written)*
+- purchasing officer *(written)*
+- warehouse manager *(written)*
+- production planner *(written)*
+- supply chain manager *(written)*
+- operations manager *(written)*
+- fleet manager *(written)*
+- demand planner *(written)*
+- inventory controller *(written)*
+- procurement manager *(written)*
 
 ### Property
-- estate agent
-- property manager
-- facilities manager
-- property developer
-- letting agent
-- commercial property surveyor
-- real estate asset manager
+- estate agent *(written)*
+- property manager *(written)*
+- facilities manager *(written)*
+- property developer *(written)*
+- letting agent *(written)*
+- commercial property surveyor *(written)*
+- real estate asset manager *(written)*
 
 ### Management and strategy
-- business analyst
-- project manager
-- product manager
-- management consultant
-- economist
-- entrepreneur
-- general manager
-- strategy analyst
-- change manager
-- programme manager
-- chief operating officer
-- chief executive officer
-- nonprofit manager
+- business analyst *(written)*
+- project manager *(written)*
+- product manager *(written)*
+- management consultant *(written)*
+- economist *(written)*
+- entrepreneur *(written)*
+- general manager *(written)*
+- strategy analyst *(written)*
+- change manager *(written)*
+- programme manager *(written)*
+- chief operating officer *(written)*
+- chief executive officer *(written)*
+- nonprofit manager *(written)*
 
 ## Book 11: Law
 
 ### Legal support
-- legal secretary
-- paralegal
-- court clerk
-- bailiff
-- legal executive
-- conveyancer
+- legal secretary *(written)*
+- paralegal *(written)*
+- court clerk *(written)*
+- bailiff *(written)*
+- legal executive *(written)*
+- conveyancer *(written)*
 
 ### Lawyers
-- business lawyer
-- trial lawyer
-- criminal defence lawyer
-- family lawyer
-- employment lawyer
-- in-house counsel
-- patent attorney
-- notary
-- mediator
-- insolvency practitioner
-- tax lawyer
-- intellectual property lawyer
-- competition lawyer
-- real estate lawyer
-- immigration lawyer
-- human rights lawyer
-- barrister
+- business lawyer *(written)*
+- trial lawyer *(written)*
+- criminal defence lawyer *(written)*
+- family lawyer *(written)*
+- employment lawyer *(written)*
+- in-house counsel *(written)*
+- patent attorney *(written)*
+- notary *(written)*
+- mediator *(written)*
+- insolvency practitioner *(written)*
+- tax lawyer *(written)*
+- intellectual property lawyer *(written)*
+- competition lawyer *(written)*
+- real estate lawyer *(written)*
+- immigration lawyer *(written)*
+- human rights lawyer *(written)*
+- barrister *(written)*
 
 ### Courts
-- prosecutor
-- judge
-- court registrar
-- arbitrator
+- prosecutor *(written)*
+- judge *(written)*
+- court registrar *(written)*
+- arbitrator *(written)*
 
 ### Compliance
-- compliance officer
-- data protection officer
-- contract manager
-- regulatory affairs lawyer
-- company secretary
+- compliance officer *(written)*
+- data protection officer *(written)*
+- contract manager *(written)*
+- regulatory affairs lawyer *(written)*
+- company secretary *(written)*
 
 ### Public administration
-- local government officer
-- tax inspector
-- labour inspector
-- urban planner
-- policy analyst
-- senior civil servant
-- parliamentary assistant
-- public affairs adviser
-- diplomat
-- international organisation officer
-- NGO programme officer
-- administrative civil servant
-- public finance auditor
-- economic development officer
-- intelligence analyst
-- think tank researcher
-- political adviser
-- humanitarian aid worker
+- local government officer *(written)*
+- tax inspector *(written)*
+- labour inspector *(written)*
+- urban planner *(written)*
+- policy analyst *(written)*
+- senior civil servant *(written)*
+- parliamentary assistant *(written)*
+- public affairs adviser *(written)*
+- diplomat *(written)*
+- international organisation officer *(written)*
+- NGO programme officer *(written)*
+- administrative civil servant *(written)*
+- public finance auditor *(written)*
+- economic development officer *(written)*
+- intelligence analyst *(written)*
+- think tank researcher *(written)*
+- political adviser *(written)*
+- humanitarian aid worker *(written)*
 
 ## Book 12: Humanities
 
 ### Education
-- teaching assistant
-- early-years teacher
-- primary-school teacher
-- secondary-school teacher *(written as a sample)*
-- special-needs teacher
-- vocational teacher
-- language teacher
-- school counsellor
-- school head
-- education inspector
-- instructional designer
-- education researcher
-- university lecturer
-- special educational needs coordinator
-- adult education tutor
-- private tutor
-- school librarian
+- teaching assistant *(written)*
+- early-years teacher *(written)*
+- primary-school teacher *(written)*
+- secondary-school teacher *(written)*
+- special-needs teacher *(written)*
+- vocational teacher *(written)*
+- language teacher *(written)*
+- school counsellor *(written)*
+- school head *(written)*
+- education inspector *(written)*
+- instructional designer *(written)*
+- education researcher *(written)*
+- university lecturer *(written)*
+- special educational needs coordinator *(written)*
+- adult education tutor *(written)*
+- private tutor *(written)*
+- school librarian *(written)*
 
 ### Languages and writing
-- proofreader
-- translator
-- interpreter
-- sign language interpreter
-- localisation specialist
-- technical writer
-- copywriter
-- editor
-- journalist
-- broadcast journalist
-- court interpreter
-- speechwriter
-- publisher
-- foreign correspondent
+- proofreader *(written)*
+- translator *(written)*
+- interpreter *(written)*
+- sign language interpreter *(written)*
+- localisation specialist *(written)*
+- technical writer *(written)*
+- copywriter *(written)*
+- editor *(written)*
+- journalist *(written)*
+- broadcast journalist *(written)*
+- court interpreter *(written)*
+- speechwriter *(written)*
+- publisher *(written)*
+- foreign correspondent *(written)*
 
 ### Psychology
-- psychologist
-- counselling psychologist
-- educational psychologist
-- occupational psychologist
-- neuropsychologist
-- psychotherapist
-- counsellor
-- addiction counsellor
-- clinical psychologist
-- forensic psychologist
-- health psychologist
-- sports psychologist
+- psychologist *(written)*
+- counselling psychologist *(written)*
+- educational psychologist *(written)*
+- occupational psychologist *(written)*
+- neuropsychologist *(written)*
+- psychotherapist *(written)*
+- counsellor *(written)*
+- addiction counsellor *(written)*
+- clinical psychologist *(written)*
+- forensic psychologist *(written)*
+- health psychologist *(written)*
+- sports psychologist *(written)*
 
 ### Social work and guidance
-- family support worker
-- youth worker
-- community worker
-- social worker
-- probation officer
-- housing officer
-- employment adviser
-- careers adviser
-- mental health support worker
-- victim support worker
-- refugee caseworker
-- social care manager
+- family support worker *(written)*
+- youth worker *(written)*
+- community worker *(written)*
+- social worker *(written)*
+- probation officer *(written)*
+- housing officer *(written)*
+- employment adviser *(written)*
+- careers adviser *(written)*
+- mental health support worker *(written)*
+- victim support worker *(written)*
+- refugee caseworker *(written)*
+- social care manager *(written)*
 
 ### Social sciences and heritage
-- social researcher
-- UX researcher
-- sociologist
-- anthropologist
-- demographer
-- criminologist
-- historian
-- archaeologist
-- archivist
-- librarian
-- museum curator
-- geographer
-- political scientist
-- linguist
-- philosopher
-- museum educator
-- heritage officer
+- social researcher *(written)*
+- UX researcher *(written)*
+- sociologist *(written)*
+- anthropologist *(written)*
+- demographer *(written)*
+- criminologist *(written)*
+- historian *(written)*
+- archaeologist *(written)*
+- archivist *(written)*
+- librarian *(written)*
+- museum curator *(written)*
+- geographer *(written)*
+- political scientist *(written)*
+- linguist *(written)*
+- philosopher *(written)*
+- museum educator *(written)*
+- heritage officer *(written)*
 
 ### Sport
-- sports coach
-- physical education teacher
-- sports scientist
-- professional athlete
-- sports referee
-- athletic trainer
-- sports development officer
+- sports coach *(written)*
+- physical education teacher *(written)*
+- sports scientist *(written)*
+- professional athlete *(written)*
+- sports referee *(written)*
+- athletic trainer *(written)*
+- sports development officer *(written)*
 
 ## Book 13: Arts and Design
 
 ### Architecture and space
-- interior designer
-- landscape architect
-- architect
-- set designer
-- urban designer
-- exhibition designer
-- lighting designer
+- interior designer *(written)*
+- landscape architect *(written)*
+- architect *(written)*
+- set designer *(written)*
+- urban designer *(written)*
+- exhibition designer *(written)*
+- lighting designer *(written)*
 
 ### Visual design
-- graphic designer
-- web designer
-- UX and UI designer
-- illustrator
-- animator
-- visual effects artist
-- game artist
-- game designer
-- art director
-- product designer
-- fashion designer
-- textile designer
-- costume designer
-- motion graphics designer
-- concept artist
-- 3D modeller
-- packaging designer
-- automotive designer
-- furniture designer
+- graphic designer *(written)*
+- web designer *(written)*
+- UX and UI designer *(written)*
+- illustrator *(written)*
+- animator *(written)*
+- visual effects artist *(written)*
+- game artist *(written)*
+- game designer *(written)*
+- art director *(written)*
+- product designer *(written)*
+- fashion designer *(written)*
+- textile designer *(written)*
+- costume designer *(written)*
+- motion graphics designer *(written)*
+- concept artist *(written)*
+- 3D modeller *(written)*
+- packaging designer *(written)*
+- automotive designer *(written)*
+- furniture designer *(written)*
 
 ### Crafts
-- jeweller
-- ceramicist
-- glassblower
-- luthier
-- piano tuner
-- bookbinder
-- tattoo artist
-- art conservator
+- jeweller *(written)*
+- ceramicist *(written)*
+- glassblower *(written)*
+- luthier *(written)*
+- piano tuner *(written)*
+- bookbinder *(written)*
+- tattoo artist *(written)*
+- art conservator *(written)*
 
 ### Image and screen
-- photographer
-- camera operator
-- cinematographer
-- film and video editor
-- film director
-- film and TV producer
-- screenwriter
-- radio and TV presenter
-- documentary maker
-- production designer
-- sound designer
-- talent agent
-- drone camera operator
+- photographer *(written)*
+- camera operator *(written)*
+- cinematographer *(written)*
+- film and video editor *(written)*
+- film director *(written)*
+- film and TV producer *(written)*
+- screenwriter *(written)*
+- radio and TV presenter *(written)*
+- documentary maker *(written)*
+- production designer *(written)*
+- sound designer *(written)*
+- talent agent *(written)*
+- drone camera operator *(written)*
 
 ### Stage and music
-- lighting technician
-- sound engineer
-- stage manager
-- makeup artist
-- actor
-- dancer
-- choreographer
-- circus artist
-- singer
-- musician
-- orchestral musician
-- instrument teacher
-- composer
-- music producer
-- conductor
-- theatre director
-- playwright
-- opera singer
-- DJ
-- live sound engineer
-- artist manager
-- concert promoter
+- lighting technician *(written)*
+- sound engineer *(written)*
+- stage manager *(written)*
+- makeup artist *(written)*
+- actor *(written)*
+- dancer *(written)*
+- choreographer *(written)*
+- circus artist *(written)*
+- singer *(written)*
+- musician *(written)*
+- orchestral musician *(written)*
+- instrument teacher *(written)*
+- composer *(written)*
+- music producer *(written)*
+- conductor *(written)*
+- theatre director *(written)*
+- playwright *(written)*
+- opera singer *(written)*
+- DJ *(written)*
+- live sound engineer *(written)*
+- artist manager *(written)*
+- concert promoter *(written)*
 
 ### Writing and art
-- writer
-- fashion model
-- poet
-- comic artist
-- sculptor
-- painter and fine artist
-- gallery manager
-- art dealer
+- writer *(written)*
+- fashion model *(written)*
+- poet *(written)*
+- comic artist *(written)*
+- sculptor *(written)*
+- painter and fine artist *(written)*
+- gallery manager *(written)*
+- art dealer *(written)*
 
 ## Book 14: Academies
 
 ### Police and justice
-- police officer
-- detective
-- police commander
-- prison officer
-- customs officer
-- border guard
-- immigration officer
-- intelligence officer
-- traffic police officer
-- forensic police technician
-- cybercrime investigator
-- community support officer
-- gendarme
-- prison governor
+- police officer *(written)*
+- detective *(written)*
+- police commander *(written)*
+- prison officer *(written)*
+- customs officer *(written)*
+- border guard *(written)*
+- immigration officer *(written)*
+- intelligence officer *(written)*
+- traffic police officer *(written)*
+- forensic police technician *(written)*
+- cybercrime investigator *(written)*
+- community support officer *(written)*
+- gendarme *(written)*
+- prison governor *(written)*
 
 ### Fire and rescue
-- firefighter
-- fire officer
-- coastguard
-- airport firefighter
-- mountain rescuer
-- sea rescue crew member
-- civil protection officer
+- firefighter *(written)*
+- fire officer *(written)*
+- coastguard *(written)*
+- airport firefighter *(written)*
+- mountain rescuer *(written)*
+- sea rescue crew member *(written)*
+- civil protection officer *(written)*
 
 ### Armed forces
-- soldier
-- army officer
-- sailor
-- naval officer
-- military pilot
-- air force officer
-- military engineer
-- special forces operator
-- marine
-- military medic
-- military intelligence officer
-- military logistics officer
-- combat engineer
-- fighter pilot
-- drone operator
+- soldier *(written)*
+- army officer *(written)*
+- sailor *(written)*
+- naval officer *(written)*
+- military pilot *(written)*
+- air force officer *(written)*
+- military engineer *(written)*
+- special forces operator *(written)*
+- marine *(written)*
+- military medic *(written)*
+- military intelligence officer *(written)*
+- military logistics officer *(written)*
+- combat engineer *(written)*
+- fighter pilot *(written)*
+- drone operator *(written)*
 
 ### Aviation
-- cabin crew
-- airport ground agent
-- flight dispatcher
-- air traffic controller
-- helicopter pilot
-- airline pilot
-- cargo pilot
-- flight instructor
-- air ambulance pilot
-- airport operations manager
-- aviation security officer
+- cabin crew *(written)*
+- airport ground agent *(written)*
+- flight dispatcher *(written)*
+- air traffic controller *(written)*
+- helicopter pilot *(written)*
+- airline pilot *(written)*
+- cargo pilot *(written)*
+- flight instructor *(written)*
+- air ambulance pilot *(written)*
+- airport operations manager *(written)*
+- aviation security officer *(written)*
 
 ### Sea and rail
-- deckhand
-- deck officer
-- ship's engineer officer
-- harbour pilot
-- train conductor
-- train driver
-- railway signaller
-- ship's captain
-- electro-technical officer
-- tram and metro driver
-- railway traffic controller
+- deckhand *(written)*
+- deck officer *(written)*
+- ship's engineer officer *(written)*
+- harbour pilot *(written)*
+- train conductor *(written)*
+- train driver *(written)*
+- railway signaller *(written)*
+- ship's captain *(written)*
+- electro-technical officer *(written)*
+- tram and metro driver *(written)*
+- railway traffic controller *(written)*
 
 ## Summary
 
@@ -1234,10 +1233,10 @@ come from; other books mention it in prose only.
 | Book 6: Engineering | 78 | 78 |
 | Book 7: Maths and Computing | 54 | 54 |
 | Book 8: Sciences | 86 | 86 |
-| Book 9: Finance | 65 | 0 |
-| Book 10: Business and Management | 80 | 0 |
-| Book 11: Law | 50 | 0 |
-| Book 12: Humanities | 79 | 1 |
-| Book 13: Arts and Design | 77 | 0 |
-| Book 14: Academies | 58 | 0 |
-| **Total** | **1000** | **592** |
+| Book 9: Finance | 65 | 65 |
+| Book 10: Business and Management | 80 | 80 |
+| Book 11: Law | 50 | 50 |
+| Book 12: Humanities | 79 | 79 |
+| Book 13: Arts and Design | 77 | 77 |
+| Book 14: Academies | 58 | 58 |
+| **Total** | **1000** | **1000** |

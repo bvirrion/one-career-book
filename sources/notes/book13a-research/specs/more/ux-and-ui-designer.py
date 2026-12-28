@@ -1,0 +1,10 @@
+[('uk-gdd-r','United Kingdom, government: user researchers plan, design and carry out research with users; the results inform the content and the interaction design of a service','text','text','UK-GDD-R'),
+('uk-gdd-e','United Kingdom, government: designers explain and justify their decisions, use evidence such as web analytics and interviews with users, frame ideas as hypotheses to be tested, work in repeated rounds, and use patterns and components when they design services','text','text','UK-GDD'),
+('uk-gdd-t','United Kingdom, government: the associate designer is a trainee in an entry-level position who works under supervision; the junior works independently after direction from more senior designers','text','text','UK-GDD'),
+('uk-team','United Kingdom: works with other designers, product and development teams, business analysts, engineers and project managers; meetings to review progress; workshops for clients and colleagues; reports on results','text','text','UK-PROSP'),
+('uk-skill','United Kingdom, skills: empathy with the user, a logical step-by-step approach, problem solving, spoken and written communication, interest in code, concentration and resilience until the deadline','text','text','UK-PROSP'),
+('uk-train','United Kingdom: training on the job, by self-study and from more experienced colleagues; some employers pay for courses and conferences','text','text','UK-PROSP'),
+('uk-cons','United Kingdom: consultants with expertise on several platforms generally earn as much as senior employees or more; freelance work has no guaranteed income','text','text','UK-PROSP'),
+('uk-ben','United Kingdom, possible benefits: bonus scheme, private medical insurance, pension, car allowance, childcare vouchers','text','text','UK-PROSP'),
+('uk-field','United Kingdom: typically office-based, remote work possible, field research may be necessary; part-time work possible, above all for contractors','text','text','UK-PROSP'),
+]

@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,O,base,insuage:fr-insee,"Median pay of intermediate staff in insurance, sales staff included; self-employed agents are not counted. INSEE band at the age reached, first post at about 21.",
+fr,2-3,35000,39999,year,,2023,O,base,insuage:fr-insee,,
+fr,5,35000,39999,year,,2023,O,base,insuage:fr-insee,,
+fr,10,35000,39999,year,,2023,O,base,insuage:fr-insee,,
+nl,0,2700,3500,month,13,2026,G,base,insuage:nl-oost insuage:nl-breda insuage:nl-unive,"Pay offered in vacancies for advisers in the office, by the experience they ask for.",
+nl,2-3,3600,4312,month,13,2026,G,base,insuage:nl-oost insuage:nl-breda insuage:nl-unive,,
+nl,5,4024,4644,month,13,2026,E,base,insuage:nl-est-5 insuage:nl-oost insuage:nl-breda insuage:nl-unive,,upper half of the band of the insurer Univé
+nl,10,4644,4644,month,13,2026,E,base,insuage:nl-est-10 insuage:nl-oost insuage:nl-breda insuage:nl-unive,,upper end of the band of the insurer Univé
+es,0,22000,26000,year,,2026,G,base,insuage:es-mur insuage:es-tar insuage:es-vit insuage:es-sev,"Pay offered in vacancies for sales staff, without commission, by the experience they ask for.",
+es,2-3,26000,27000,year,,2026,G,base,insuage:es-mur insuage:es-tar insuage:es-vit insuage:es-sev,,
+es,5,35000,40000,year,,2026,E,base,insuage:es-est-5 insuage:es-mur insuage:es-tar insuage:es-vit insuage:es-sev,,"sales post at an insurer in Vitoria, years of experience not stated"
+es,10,40000,40000,year,,2026,E,base,insuage:es-est-10 insuage:es-vit,,upper end of the offer for a sales post at an insurer
+pt,0,1175,1175,month,14,2026,A,base,finins:pt-pay finins:pt-bands,Lowest pay of an operational specialist in the agreement of agents and brokers; the agreement has no steps for years.,
+pt,2-3,1175,1175,month,14,2026,A,base,finins:pt-pay finins:pt-bands,,
+pt,5,1175,1175,month,14,2026,A,base,finins:pt-pay finins:pt-bands,,
+pt,10,1175,1175,month,14,2026,A,base,finins:pt-pay finins:pt-bands,,
+br,0,1621,1621,month,13,2026,E,base,insuage:br-est-0 insuage:br-vagas finbpay:br-cg-corretor-de-seguros bizapay:num-place,"Pay stated in curricula: beginner, middle value, experienced.","pay of beginners in curricula (1,500), raised to the legal minimum"
+br,2-3,2000,2000,month,13,2026,R,base,insuage:br-vagas finbpay:br-cg-corretor-de-seguros bizapay:num-place,,
+br,5,2800,2800,month,13,2026,R,base,insuage:br-vagas finbpay:br-cg-corretor-de-seguros bizapay:num-place,,
+br,10,2858,2858,month,13,2026,E,base,insuage:br-est-10 insuage:br-vagas finbpay:br-cg-corretor-de-seguros bizapay:num-place,,highest tenth of the new contracts of insurance brokers
+in,0,51500,51500,month,12,2023,E,base,insuage:in-est-0 finmeth:in-ado-y finmeth:in-ado,"Development officers of the public life insurer, who win and lead its agents: a salaried sales post, notice of 2022-23.",stipend of an apprentice development officer of the public life insurer
+in,2-3,59500,62900,month,12,2023,E,base,insuage:in-est-2-3 finmeth:in-ado-y finmeth:in-ado,,"development officer after two and three years, with allowances"
+in,5,71100,71100,month,12,2023,E,base,insuage:in-est-5 finmeth:in-ado-y finmeth:in-ado,,the same after five years
+in,10,91800,91800,month,12,2023,E,base,insuage:in-est-10 finmeth:in-ado-y finmeth:in-ado,,the same after ten years
+id,0,5729876,6000000,month,12,2026,E,base,insuage:id-est-0 insuage:id-guide minw:id-ump,"Pay guide for sales staff of all trades, without commission; agents of life insurers live on commission.",band of the guide raised to the legal minimum of Jakarta
+id,2-3,7000000,12000000,month,12,2026,G,base,insuage:id-guide minw:id-ump,,
+id,5,11000000,18000000,month,12,2026,G,base,insuage:id-guide minw:id-ump,,
+id,10,11000000,18000000,month,12,2026,G,base,insuage:id-guide minw:id-ump,,
+sa,0,5500,7000,month,12,2026,G,base,finins:sa-pay,Approximate market averages of a job board for insurance sales staff.,
+sa,2-3,8000,8000,month,12,2026,E,base,insuage:sa-est-2-3 finins:sa-pay,,half way from the upper end of the entry pay to the average
+sa,5,9000,9000,month,12,2026,E,base,insuage:sa-est-5 finins:sa-pay,,"average of insurance sales staff, placed at five years"
+sa,10,11500,11500,month,12,2026,E,base,insuage:sa-est-10 finins:sa-pay,,half way between the average and the highest pay of the job board
+us,0,37330,37330,year,,2025,E,base,insuage:us-est-0 insuage:us-onet,"National wages of insurance sales agents, brokers among them; the statistics give shares of the group and no years.","lowest tenth of the national wages, placed on the years by this book"
+us,2-3,46870,46870,year,,2025,E,base,insuage:us-est-2-3 insuage:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,62280,62280,year,,2025,E,base,insuage:us-est-5 insuage:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,96950,96950,year,,2025,E,base,insuage:us-est-10 insuage:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,25000,25000,year,,2026,G,base,insuage:uk-ncs,Public careers service: starters and experienced staff.,
+uk,2-3,35000,35000,year,,2026,E,base,insuage:uk-est-2-3 insuage:uk-ncs,,a quarter of the way from starters to experienced staff
+uk,5,45000,45000,year,,2026,E,base,insuage:uk-est-5 insuage:uk-ncs,,half way from starters to experienced staff
+uk,10,65000,65000,year,,2026,G,base,insuage:uk-ncs,,

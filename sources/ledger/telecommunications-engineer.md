@@ -18,7 +18,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | ind2r | IIT Bombay Academic Office, undergraduate courses | https://acad.iitb.ac.in/admissions/bachelors |
 | saudi | KFUPM undergraduate majors, international brochure | https://mediacenter.kfupm.edu.sa/documents/36/International_students_brochure_23_v1_pages_E51QhVi.pdf#page=4 |
 | cam | University of Cambridge, Engineering BA and MEng | https://www.undergraduate.study.cam.ac.uk/courses/engineering-ba-hons-meng |
-| fr2 | Légifrance, Syntec minimum salaries, 26 June 2024 | https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000050228718 |
+| fr2 | PayFit, minimum pay of the Syntec agreement (agreement of 26 June 2024, table for 2026) | https://payfit.com/fr/ccn/syntec/grille-salaire/ |
 | es2 | BOE, engineering sector pay table for 2024 | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | onet | O*NET OnLine, Electronics Engineers, Except Computer | https://www.onetonline.org/link/summary/17-2072.00 |
 | tw | Twente bachelor programmes | https://www.utwente.nl/en/education/student-services/current-students/programme-information/ |
@@ -27,16 +27,10 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | sce | Saudi Council of Engineers, regulating law articles 2 to 4 | https://www.saudieng.sa/Admin/NPSCERules/PracticeSystemNEW-en.pdf#page=3 |
 | mgr | BLS engineering managers | https://www.bls.gov/ooh/management/architectural-and-engineering-managers.htm |
 | prod | BLS industrial production managers | https://www.bls.gov/ooh/management/industrial-production-managers.htm |
-| Guide | Salary.com, US salary by experience, Telecommunications Engineer, 2026 | https://www.salary.com/research/salary/recruiting/telecommunications-engineer-salary |
-| BR | Portal Salário, Engenheiro de Telecomunicações, CLT pay from CAGED records | https://www.salario.com.br/profissao/engenheiro-de-telecomunicacoes-cbo-214340/ |
-| EPFO | EPFO Annual Report 2023/24, contribution and ceiling model | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=34 |
-| NG0 | Naukrigulf, mechanical engineer | https://www.naukrigulf.com/salaries/mechanical-engineer-salary-in-saudi-arabia |
-| NG1 | Naukrigulf, mechanical engineer | https://www.naukrigulf.com/salaries/mechanical-engineer-salary-in-saudi-arabia |
-| NG2 | Naukrigulf, mechanical engineer | https://www.naukrigulf.com/salaries/mechanical-engineer-salary-in-saudi-arabia |
-| NG3 | Naukrigulf, mechanical engineer | https://www.naukrigulf.com/salaries/mechanical-engineer-salary-in-saudi-arabia |
-| WIin | WageIndicator telecommunications engineers, India | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-telecommunications-engineers |
-| WIpt | WageIndicator telecommunications engineers, Portugal | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/engenheiros-de-telecomunicacoes |
-| WIid | WageIndicator electrical engineers, Indonesia | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-ahli-bidang-listrik |
+| EP-PT-ANI | CCT ANIMEE, setor elétrico e eletrónico, from 1 April 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-PT-APCOR | Agreement of the cork industry, BTE 30/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-IN-PG | Power Grid Corporation of India, engineer trainees 2026 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
+| EP-ID-PU33 | Indonesia, Ministry of Public Works, decree 33/KPTS/M/2025 (as read for `engpay`) | sources/ledger/study-engineer-pay.md |
 
 ## Rows
 
@@ -55,7 +49,7 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engby:us-sector4 | Telecommunications, median May 2025 | 109040 | USD a year | BLS | 2026-12-16 |
 | engby:uk-hours | Electronics engineer typical week, evenings occasionally | 40 to 44 | hours | NCS | 2026-12-16 |
 | engby:uk-exp | Electronics engineer, experienced | 60000 | GBP a year | NCS | 2026-12-16 |
-| engby:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-16 |
+| engby:fr-min | Syntec monthly minimum, 1.1 index 95 and 1.2 index 100, June 2024 agreement, x 12 | 2135, 2240 -> 25620, 26880 | EUR | fr2 | 2026-12-27 |
 | engby:es-min | 2024 engineering agreement level 1, salary and supplement | 28664.12 | EUR a year | es2 | 2026-12-16 |
 | engby:nl-ad | Technical bachelors, Twente | VWO Mathematics B | subject | nlr | 2026-12-16 |
 | engby:es-ad | Ingeniería de Sistemas de Telecomunicación, 2025/26 ordinary group 1 | 9.186 | cut-off | esr | 2026-12-16 |
@@ -84,14 +78,6 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engby:us-lo | US May 2025 Electronics engineers, except computer 10th percentile | 81840 | USD a year | BLS | 2026-12-16 |
 | engby:us-med | US May 2025 Electronics engineers, except computer median | 130220 | USD a year | BLS | 2026-12-16 |
 | engby:us-hi | US May 2025 Electronics engineers, except computer 90th percentile | 206960 | USD a year | BLS | 2026-12-16 |
-| engby:us-guide0 | Telecommunications Engineer less than 1 year | 68325 | USD per year | Guide | 2026-12-16 |
-| engby:us-pay-0 | less than 1 year from engby:us-guide0 | 68325.0 | USD per year | Guide | 2026-12-16 |
-| engby:us-guide1 | Telecommunications Engineer 2-4 years | 116461 | USD per year | Guide | 2026-12-16 |
-| engby:us-pay-2-3 | 2-4 years from engby:us-guide1 | 116461.0 | USD per year | Guide | 2026-12-16 |
-| engby:us-guide2 | Telecommunications Engineer 5-8 years | 135210 | USD per year | Guide | 2026-12-16 |
-| engby:us-pay-5 | 5-8 years from engby:us-guide2 | 135210.0 | USD per year | Guide | 2026-12-16 |
-| engby:us-guide3 | Telecommunications Engineer over 8 years | 152100 | USD per year | Guide | 2026-12-16 |
-| engby:us-pay-10 | over 8 years from engby:us-guide3 | 152100.0 | USD per year | Guide | 2026-12-16 |
 | engby:uk-p25 | Electronics engineers full time, p25 | 44770.9 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engby:uk-median | Electronics engineers full time, median | 52750.5 | GBP a year | ONS-ASHE-T14 | 2026-12-16 |
 | engby:uk-start | Electronics engineer starter estimate from the careers service | 28000 | GBP a year | NCS | 2026-12-16 |
@@ -126,38 +112,20 @@ US and UK reference occupations set the scope of the comparisons. The case and d
 | engby:es-est-2-3 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engby:es-sub, engby:es-age2, engby:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engby:es-est-5 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engby:es-sub, engby:es-age2, engby:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
 | engby:es-est-10 | INE 24 mean times 2 age mean / overall mean, starting age 23 from engby:es-sub, engby:es-age2, engby:es-age0 | 32876.0 | EUR per year | INE-EES-OCC;INE-EES-AGE | 2026-12-16 |
-| engby:br-mean | Engenheiro de Telecomunicações, Brazilian monthly mean | 11622.05 | BRL per month | BR | 2026-12-16 |
-| engby:br-pivot | US median benchmark in comparison group, used for ratios | 130220 | USD per year | BLS | 2026-12-16 |
-| engby:br-est-0 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engby:br-mean, elec:br-13, engby:us-lo, engby:us-med, engby:us-hi, engby:br-pivot | 94954.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engby:br-est-2-3 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engby:br-mean, elec:br-13, engby:us-lo, engby:us-med, engby:us-hi, engby:br-pivot | 123020.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engby:br-est-5 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engby:br-mean, elec:br-13, engby:us-lo, engby:us-med, engby:us-hi, engby:br-pivot | 151087.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engby:br-est-10 | Brazilian mean x 13 x model US point (P10, (P10+median)/2, median, (median+P90)/2) / US median from engby:br-mean, elec:br-13, engby:us-lo, engby:us-med, engby:us-hi, engby:br-pivot | 195605.0 | BRL per year | BR;BLS | 2026-12-16 |
-| engby:in-model | Model member contribution, 12 percent of 15000 x 12 | 21600 | INR a year | EPFO | 2026-12-16 |
-| engby:sa-band0 | mechanical engineer, Saudi Arabia, 0-1 years, self-report | 6929 | SAR per month | NG0 | 2026-12-16 |
-| engby:sa-est-0 | Naukrigulf mechanical engineer monthly average for 0-1 years x 12 from engby:sa-band0 | 83148.0 | SAR per year | NG0 | 2026-12-16 |
-| engby:sa-band1 | mechanical engineer, Saudi Arabia, 1-3 years, self-report | 6841 | SAR per month | NG1 | 2026-12-16 |
-| engby:sa-est-2-3 | Naukrigulf mechanical engineer monthly average for 1-3 years x 12 from engby:sa-band1 | 82092.0 | SAR per year | NG1 | 2026-12-16 |
-| engby:sa-band2 | mechanical engineer, Saudi Arabia, 3-6 years, self-report | 7174 | SAR per month | NG2 | 2026-12-16 |
-| engby:sa-est-5 | Naukrigulf mechanical engineer monthly average for 3-6 years x 12 from engby:sa-band2 | 86088.0 | SAR per year | NG2 | 2026-12-16 |
-| engby:sa-band3 | mechanical engineer, Saudi Arabia, 9-12 years, self-report | 9154 | SAR per month | NG3 | 2026-12-16 |
-| engby:sa-est-10 | Naukrigulf mechanical engineer monthly average for 9-12 years x 12 from engby:sa-band3 | 109848.0 | SAR per year | NG3 | 2026-12-16 |
-| engby:in-entry | telecommunications engineers entry, take-home monthly | [31326, 70237] | INR per month | WIin | 2026-12-16 |
-| engby:in-five | telecommunications engineers five, take-home monthly | [62295, 125561] | INR per month | WIin | 2026-12-16 |
-| engby:in-est-0 | telecommunications engineers, entry x 12, plus INR 21600 model member contribution, omitting income tax from engby:in-entry, engby:in-model | 397512.0 to 864444.0 | INR per year | WIin | 2026-12-16 |
-| engby:in-est-2-3 | telecommunications engineers, (entry + five-year) / 2 x 12, plus INR 21600 model member contribution, omitting income tax from engby:in-entry, engby:in-five, engby:in-model | 583326.0 to 1196388.0 | INR per year | WIin | 2026-12-16 |
-| engby:in-est-5 | telecommunications engineers, five-year x 12, plus INR 21600 model member contribution, omitting income tax from engby:in-five, engby:in-model | 769140.0 to 1528332.0 | INR per year | WIin | 2026-12-16 |
-| engby:in-est-10 | telecommunications engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12, plus INR 21600 model member contribution, omitting income tax from engby:in-five, engby:in-model, engby:growth | 1034399.0 to 2055419.0 | INR per year | WIin;ONS-ASHE-T20 | 2026-12-16 |
-| engby:pt-entry | telecommunications engineers entry, gross monthly | [1416, 2177] | EUR per month | WIpt | 2026-12-16 |
-| engby:pt-five | telecommunications engineers five, gross monthly | [1665, 2735] | EUR per month | WIpt | 2026-12-16 |
-| engby:pt-pay-0 | telecommunications engineers, entry x 14 from engby:pt-entry, elec:pt-14 | 19824.0 to 30478.0 | EUR per year | WIpt | 2026-12-16 |
-| engby:pt-est-2-3 | telecommunications engineers, (entry + five-year) / 2 x 14 from engby:pt-entry, engby:pt-five, elec:pt-14 | 21567.0 to 34384.0 | EUR per year | WIpt | 2026-12-16 |
-| engby:pt-pay-5 | telecommunications engineers, five-year x 14 from engby:pt-five, elec:pt-14 | 23310.0 to 38290.0 | EUR per year | WIpt | 2026-12-16 |
-| engby:pt-est-10 | telecommunications engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 14 from engby:pt-five, elec:pt-14, engby:growth | 31349.0 to 51495.0 | EUR per year | WIpt;ONS-ASHE-T20 | 2026-12-16 |
-| engby:id-entry | electrical engineers entry, take-home monthly | [6276233, 13177969] | IDR per month | WIid | 2026-12-16 |
-| engby:id-five | electrical engineers five, take-home monthly | [8422171, 23201310] | IDR per month | WIid | 2026-12-16 |
-| engby:id-est-0 | electrical engineers, entry x 12 / 0.97, allowing only for JHT and JP, lower proxy from engby:id-entry, elec:id-jht, elec:id-jp | 77644120.0 to 163026421.0 | IDR per year | WIid | 2026-12-16 |
-| engby:id-est-2-3 | electrical engineers, (entry + five-year) / 2 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engby:id-entry, engby:id-five, elec:id-jht, elec:id-jp | 90917963.0 to 225026468.0 | IDR per year | WIid | 2026-12-16 |
-| engby:id-est-5 | electrical engineers, five-year x 12 / 0.97, allowing only for JHT and JP, lower proxy from engby:id-five, elec:id-jht, elec:id-jp | 104191806.0 to 287026515.0 | IDR per year | WIid | 2026-12-16 |
-| engby:id-est-10 | electrical engineers, five-year times ASHE 21 age median ratio 30-39 / 22-29 x 12 / 0.97, allowing only for JHT and JP, lower proxy from engby:id-five, elec:id-jht, elec:id-jp, engby:growth | 140125201.0 to 386015462.0 | IDR per year | WIid;ONS-ASHE-T20 | 2026-12-16 |
-| engby:growth | ASHE 21 median, ages 30-39 over 22-29 | 52176.4 / 38796.4 | ratio | ONS-ASHE-T20 | 2026-12-16 |
 | engby:alternative | Training route for Electronics engineer | English degree apprenticeship options include technical support and the development of embedded electronics. Training at Level 6 can last three to five years. | example | NCS | 2026-12-16 |
+| engby:pt-est-0 | Estimate, Portugal 0 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1373--1557 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engby:pt-est-2-3 | Estimate, Portugal 2--3 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1455--1739 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engby:pt-est-5 | Estimate, Portugal 5 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1560--1891 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engby:pt-est-10 | Estimate, Portugal 10 years: least pay of engineers in the agreements of the electrical and the cork industry, lower and higher figure (engpay:pt) | 1764--2261 | EUR a month | EP-PT-ANI;EP-PT-APCOR | 2026-12-27 |
+| engby:in-est-0 | Estimate, India 0 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 763680 | INR a year | EP-IN-PG | 2026-12-27 |
+| engby:in-est-2-3 | Estimate, India 2--3 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 983240--1012740 | INR a year | EP-IN-PG | 2026-12-27 |
+| engby:in-est-5 | Estimate, India 5 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1074410 | INR a year | EP-IN-PG | 2026-12-27 |
+| engby:in-est-10 | Estimate, India 10 years: scale of an engineer in a state company with dearness allowance, 3 % more a year, no promotion (engpay:in) | 1245540 | INR a year | EP-IN-PG | 2026-12-27 |
+| engby:id-est-0 | Estimate, Indonesia 0 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 6540000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engby:id-est-2-3 | Estimate, Indonesia 2--3 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 7080000--7620000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engby:id-est-5 | Estimate, Indonesia 5 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 8700000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engby:id-est-10 | Estimate, Indonesia 10 years: least basic wage of a permanent construction expert in Jakarta, 30 % of the rate set by the ministry (engpay:id) | 11430000 | IDR a month | EP-ID-PU33 | 2026-12-27 |
+| engby:us-est-0 | US distribution proxy, P10 from engby:us-lo, engby:us-med, engby:us-hi | 81840.0 | USD per year | BLS | 2026-12-27 |
+| engby:us-est-2-3 | US distribution proxy, (P10 + median) / 2 from engby:us-lo, engby:us-med, engby:us-hi | 106030.0 | USD per year | BLS | 2026-12-27 |
+| engby:us-est-5 | US distribution proxy, median from engby:us-lo, engby:us-med, engby:us-hi | 130220.0 | USD per year | BLS | 2026-12-27 |
+| engby:us-est-10 | US distribution proxy, (median + P90) / 2 from engby:us-lo, engby:us-med, engby:us-hi | 168590.0 | USD per year | BLS | 2026-12-27 |

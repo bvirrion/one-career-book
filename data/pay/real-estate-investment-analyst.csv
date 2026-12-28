@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40054,40054,year,,2026,G,base,realana:fr-dau,"Median of the first pay of graduates of one university; then investment managers of property firms and funds in the Paris region, a recruiter's page; then all investment analysts with six to ten years.",
+fr,2-3,53500,53500,year,,2027,E,base,realana:fr-mpa realana:fr-est,,the average value for expert analysts on the recruiter's page
+fr,5,75000,75000,year,,2027,E,base,realana:fr-mp realana:fr-est,,the average value for investment managers on the recruiter's page
+fr,10,65000,110000,year,,2026,G,base,realana:fr-dau,,
+nl,0,4327,4327,month,12,2026,A,base,finainv:nl-pggm finainv:nl-pggmp,"Agreement of one pension manager for its investment teams, 36 hours; then the highest pay offered by a bank to property specialists with five to ten years of experience; both without holiday pay.",
+nl,2-3,4670,4670,month,12,2026,E,base,finainv:nl-pggm realana:nl-est,,the lowest value of the second scale of the agreement
+nl,5,5798,5798,month,12,2026,E,base,realana:nl-rab realana:nl-est-b,,midway between the point before and the highest pay of a post for five to ten years
+nl,10,6926,6926,month,12,2025,G,base,realana:nl-rab,,
+es,0,20180.7,20180.7,year,,2022,E,total,finamkt:es-26 realana:es-pct,"National pay of specialists in administration, finance and marketing, 2022, all hours: lowest tenth, lowest quarter, median, highest quarter.",national percentile placed on the years by this book
+es,2-3,27624.21,27624.21,year,,2022,E,total,finamkt:es-26 realana:es-pct,,national percentile placed on the years by this book
+es,5,40187.32,40187.32,year,,2022,E,total,finamkt:es-26 realana:es-pct,,national percentile placed on the years by this book
+es,10,55152.3,55152.3,year,,2022,E,total,finamkt:es-26 realana:es-pct,,national percentile placed on the years by this book
+pt,0,23000,35000,year,,2026,G,base,finagui:pt-ama,"Analysts and managers of assets in Lisbon, a recruiter's guide by rank.",
+pt,2-3,35000,35000,year,,2026,E,base,finagui:pt-ama realana:pt-est,,the highest value of the analyst
+pt,5,55000,55000,year,,2026,E,base,finagui:pt-am realana:pt-est,,the lowest value of the asset manager
+pt,10,67500,67500,year,,2026,E,base,finagui:pt-am realana:pt-est,,the middle of the range for asset managers
+br,0,3000,3000,month,13,2026,R,base,realana:br-vagas,"Analysts in property development who gave their pay in a career portal: beginners, middle value, experienced staff.",
+br,2-3,3500,3500,month,13,2026,E,base,realana:br-vagas realana:br-est,,midway between beginners and the middle value
+br,5,4000,4000,month,13,2026,E,base,realana:br-vagas realana:br-est,,the middle value stands for this number of years
+br,10,5200,5200,month,13,2026,R,base,realana:br-vagas,,
+in,0,100000,100000,month,12,2026,S,base,finainv:in-ana,"Contract post for an analyst at the trust of the national pension system; then contract posts of the public land company, three years of experience with a master's degree.",
+in,2-3,100000,200000,month,12,2026,S,base,realana:in-pay,,
+in,5,100000,200000,month,12,2026,S,base,realana:in-pay,,
+in,10,200000,200000,month,12,2026,E,base,realana:in-pay realana:in-est,,the highest pay of the land company
+id,0,5500000,10000000,month,12,2026,E,base,finainv:id-nac realana:id-est-near,"Advertisements in Jakarta: investment analyst at an advisory firm, open to new graduates; property specialist; investment research at a fund company, three to five years.",pay offered to analysts of other investments
+id,2-3,8000000,9500000,month,12,2026,G,base,realana:id-coord,,
+id,5,13000000,21000000,month,12,2026,E,base,finainv:id-pur realana:id-est-near,,pay offered to analysts of other investments
+id,10,21000000,21000000,month,12,2026,E,base,finainv:id-pur realana:id-est,,the highest value of the last advertisement
+sa,0,12350,14000,month,12,2025,E,base,finapay:sa-tad,"Graduate programme of the stock exchange group, then the average of specialist staff at one bank.",the pay of the exchange group's graduate programme
+sa,2-3,15560,16290,month,12,2025,E,total,finapay:sa-ctrl,,the bank's average times the steps of the civil service
+sa,5,17740,17740,month,12,2025,E,total,finapay:sa-ctrl,,the bank's average times the steps of the civil service
+sa,10,21400,21400,month,12,2025,E,total,finapay:sa-ctrl,,the bank's average times the steps of the civil service
+us,0,63720,63720,year,,2025,E,base,realana:us-pct,"National wages of financial and investment analysts: lowest tenth, lowest quarter, median, highest quarter.",national percentile placed on the years by this book
+us,2-3,79290,79290,year,,2025,E,base,realana:us-pct,,national percentile placed on the years by this book
+us,5,102740,102740,year,,2025,E,base,realana:us-pct,,national percentile placed on the years by this book
+us,10,133340,133340,year,,2025,E,base,realana:us-pct,,national percentile placed on the years by this book
+uk,0,28000,40000,year,,2026,G,base,finagui:uk-inv,"Investment analysts of all kinds, a graduate careers service: trainees in London, with experience, senior level.",
+uk,2-3,52500,52500,year,,2026,E,base,finagui:uk-inv realana:uk-est,,midway between the highest pay of trainees and the lowest pay with experience
+uk,5,65000,100000,year,,2026,G,base,finagui:uk-inv,,
+uk,10,100000,100000,year,,2026,E,base,finagui:uk-inv realana:uk-est-b,,top of the band for analysts with experience

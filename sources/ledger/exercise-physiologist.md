@@ -13,7 +13,7 @@ profession, NHS adverts refuse automated reading (403), and no federal posting a
 | US-BLS-EXPH | US Bureau of Labor Statistics, Occupational Outlook Handbook, ``Exercise Physiologists'' (pay May 2025; jobs 2025; projections 2025--35) | https://www.bls.gov/ooh/healthcare/exercise-physiologists.htm |
 | US-VA-EXPH-AA | USAJOBS, Department of Veterans Affairs, VA Ann Arbor Healthcare System (GRECC), Physiologist (Exercise Physiologist), 0413, GS-11, announcement CBSR-13052449-26-JP (open 3--10 September 2026, then cancelled) | https://www.usajobs.gov/job/883373900 |
 | UK-AHCS-CEP | Academy for Healthcare Science, ``Who can apply and application routes'', Healthcare Science Practitioner register (PSA accredited register) | https://ahcs.ac.uk/registration/psa-accredited-register/healthcare-science-practitioner-register/who-can-apply-and-application-routes/ |
-| NHS-HC-AFC | NHS Health Careers (NHS England), Agenda for Change pay rates, ``pay rates from April 2026'' (England) | https://www.healthcareers.nhs.uk/working-health/working-nhs/nhs-pay-and-benefits/agenda-change-pay-rates |
+| NHS-HC-AFC | NHS Employers, Pay scales for 2026/27 (Agenda for Change, England, from 1 April 2026) | https://www.nhsemployers.org/articles/pay-scales-202627 |
 
 ## Rows
 
@@ -34,7 +34,7 @@ profession, NHS adverts refuse automated reading (403), and no federal posting a
 | exph:us-est-5 | Estimate, US 5 years: GS-9 step 5 (69,954) x 0.9511 | 66530 | USD a year | US-BLS-EXPH | 2026-12-12 |
 | exph:us-est-10 | Estimate, US 10 years: GS-9 step 7 (74,070) x 0.9511 | 70445 | USD a year | US-BLS-EXPH | 2026-12-12 |
 | exph:uk-reg | UK: clinical exercise physiologists register with the Academy for Healthcare Science (Healthcare Science Practitioner register, accredited by the Professional Standards Authority); the portfolio route, opened in 2021, closes on 31 December 2026 and 164 professionals registered through it; from 1 January 2027 only graduates of an accredited MSc in clinical exercise physiology; six universities offer one; a curriculum framework since 2022 | 164; 6; 2027 | registrants; universities; year | UK-AHCS-CEP | 2026-12-12 |
-| exph:uk-est-0 | Estimate, UK entry: NHS band 5 assumed (the band of the NHS exercise-physiologist posts found by search; the adverts refuse automated reading), under 2 years (occth:uk-b5) | 32073 | GBP a year | NHS-HC-AFC | 2026-12-12 |
-| exph:uk-est-2-3 | Estimate, UK 2--3 years: band 5, 2--4 years | 34592 | GBP a year | NHS-HC-AFC | 2026-12-12 |
-| exph:uk-est-5 | Estimate, UK 5 years: band 5, 4+ years | 39043 | GBP a year | NHS-HC-AFC | 2026-12-12 |
-| exph:uk-est-10 | Estimate, UK 10 years: band 5 top, no move to band 6 | 39043 | GBP a year | NHS-HC-AFC | 2026-12-12 |
+| exph:uk-est-0 | Estimate, UK entry: NHS band 5 assumed (the band of the NHS exercise-physiologist posts found by search; the adverts refuse automated reading), under 2 years (occth:uk-b5) | 32073 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| exph:uk-est-2-3 | Estimate, UK 2--3 years: band 5, 2--4 years | 34592 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| exph:uk-est-5 | Estimate, UK 5 years: band 5, 4+ years | 39043 | GBP a year | NHS-HC-AFC | 2026-12-27 |
+| exph:uk-est-10 | Estimate, UK 10 years: band 5 top, no move to band 6 | 39043 | GBP a year | NHS-HC-AFC | 2026-12-27 |

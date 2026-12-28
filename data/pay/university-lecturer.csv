@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,40000,49999,year,,2023,O,total,math:fr-insee-342b,"University professors and maîtres de conférences, all fields, by age: 27 to 34, then 35 and over.",
+fr,2-3,40000,49999,year,,2023,O,total,math:fr-insee-342b,,
+fr,5,40000,49999,year,,2023,O,total,math:fr-insee-342b,,
+fr,10,50000,50000,year,,2023,E,total,univlec:fr-est-10 math:fr-insee-342b,,"the lower edge of the open band above 50,000 at 35 to 38 and over"
+nl,0,4925,4925,month,12,2026,S,base,math:nl-scales,"Assistant professor, scale 11, a step a year.",
+nl,2-3,5425,5425,month,12,2026,S,base,math:nl-scales,,
+nl,5,5760,5760,month,12,2026,S,base,math:nl-scales,,
+nl,10,6437,6437,month,12,2026,S,base,math:nl-scales,,
+es,0,31863.44,31863.44,year,,2025,S,base,math:es-contr,"Assistant with a doctorate, then permanent contract, then civil-service post, without personal supplements.",
+es,2-3,31863.44,31863.44,year,,2025,S,base,math:es-contr,,
+es,5,35316,35316,year,,2025,S,base,math:es-contr,,
+es,10,38735.36,38735.36,year,,2025,S,base,math:es-titular,,
+pt,0,3576.56,3576.56,month,14,2026,S,base,humapay:pt-univ,"Assistant professor, first and second step.",
+pt,2-3,3576.56,3576.56,month,14,2026,S,base,humapay:pt-univ,,
+pt,5,3576.56,3576.56,month,14,2026,S,base,humapay:pt-univ,,
+pt,10,3851.67,3851.67,month,14,2026,S,base,humapay:pt-univ,,
+br,0,13753.96,13753.96,month,13,2026,S,total,math:br-prof,"Federal universities, doctorate and exclusive dedication, a level every two years.",
+br,2-3,13753.96,14579.19,month,13,2026,S,total,math:br-prof,,
+br,5,15308.15,15308.15,month,13,2026,S,total,math:br-prof,,
+br,10,16877.23,16877.23,month,13,2026,S,total,math:br-prof,,
+in,0,57700,57700,month,12,2026,S,base,univlec:in-curaj,"Assistant professor, academic level 10, without allowances.",
+in,2-3,61200,61200,month,12,2026,E,base,univlec:in-est-2-3 univlec:in-curaj,,two yearly increments of 3 % on the first cell
+in,5,66800,66800,month,12,2026,E,base,univlec:in-est-5 univlec:in-curaj,,"five yearly increments of 3 % on the first cell, no promotion counted"
+in,10,77500,77500,month,12,2026,E,base,univlec:in-est-10 univlec:in-curaj,,"ten yearly increments of 3 % on the first cell, no promotion counted"
+id,0,3351020,6878384,month,12,2024,S,total,univlec:id-cpns,"Income announced by the ministry for new civil-service lecturers: \loc{asisten ahli}, then \loc{lektor}.",
+id,2-3,3351020,6878384,month,12,2024,S,total,univlec:id-cpns,,
+id,5,3798820,7466176,month,12,2024,S,total,univlec:id-cpns,,
+id,10,3798820,7466176,month,12,2024,S,total,univlec:id-cpns,,
+sa,0,11100,11100,month,12,2026,S,base,math:sa-fac,"Assistant professor, latest scale found, without allowances.",
+sa,2-3,12090,12585,month,12,2026,S,base,math:sa-fac,,
+sa,5,13575,14555,month,12,2026,S,base,math:sa-fac,,
+sa,10,16050,17920,month,12,2026,S,base,math:sa-fac,,
+us,0,48410,48410,year,,2025,E,base,univlec:us-est-0 univlec:us-nat,"National wages of history teachers in higher education, professors included.",national percentile placed on the years by this book: lowest tenth
+us,2-3,63920,63920,year,,2025,E,base,univlec:us-est-2-3 univlec:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,83820,83820,year,,2025,E,base,univlec:us-est-5 univlec:us-nat,,national percentile placed on the years by this book: median
+us,10,112090,112090,year,,2025,E,base,univlec:us-est-10 univlec:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,37000,37000,year,,2026,G,base,univlec:uk-ncs,"Careers service, lecturers in all subjects, from starter to experienced.",
+uk,2-3,46500,46500,year,,2026,E,base,univlec:uk-est-2-3 univlec:uk-ncs,,a quarter of the way from starter to experienced
+uk,5,56000,56000,year,,2026,E,base,univlec:uk-est-5 univlec:uk-ncs,,half of the way from starter to experienced
+uk,10,75000,75000,year,,2026,G,base,univlec:uk-ncs,,

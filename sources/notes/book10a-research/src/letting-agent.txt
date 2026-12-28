@@ -1,0 +1,170 @@
+@@meta
+prefix=lettage
+group=property
+title=Letting agent
+plural=letting agents
+codes=ISCO-08 3334; O*NET-SOC 41-2021.00, 41-9022.00; SOC 2020 3555; ROME C1504.
+img=letting-agent-doorstep
+caption=A letting agent hands two students the keys of their flat.
+paycap=Pay of a letting agent at entry and after 2--3, 5 and 10 years, thousands of international dollars a year at purchasing-power parity.
+@@ledger
+S | UK-GOV-RTR | GOV.UK, Checking your tenant's right to rent | https://www.gov.uk/check-tenant-right-to-rent-documents
+S | UK-GOV-CMP | GOV.UK, Protecting clients' money if you're a property agent | https://www.gov.uk/client-money-protection-scheme-property-agents
+S | UK-GOV-TFA | GOV.UK, Tenant Fees Act, collection | https://www.gov.uk/government/collections/tenant-fees-act
+S | UK-GOV-LSR | GOV.UK, Private renting: your landlord's safety responsibilities | https://www.gov.uk/private-renting/your-landlords-safety-responsibilities
+S | UK-NCS-EA2 | National Careers Service (England), Estate agent | https://nationalcareers.service.gov.uk/job-profiles/estate-agent
+S | FR-SP-FEES | Service Public, Frais d'agence immobilière à la location (F375), 12 January 2026 | https://www.service-public.gouv.fr/particuliers/vosdroits/F375
+S | NL-YC-AMS | YoungCapital, Fulltime verhuurmakelaar in Amsterdam, 2026 | https://www.youngcapital.nl/vacatures/8144385-fulltime-verhuurmakelaar-in-amsterdam
+S | NL-YC-ZEI | YoungCapital, Verhuurmedewerker in Zeist, 30 November 2026 | https://www.youngcapital.nl/vacatures/8637557-verhuurmedewerker-in-zeist
+S | US-SPANOS | The Spanos Corporation, Leasing Agent, Henderson, Nevada, 2026 | https://recruiting.paylocity.com/Recruiting/Jobs/Details/3897446
+S | US-ONET-412021 | O*NET OnLine, 41-2021.00 Counter and Rental Clerks (updated 2026) | https://www.onetonline.org/link/details/41-2021.00
+R | uk-rtr | England: before a new tenancy the documents of every tenant of 18 or over are checked for the right to rent; for people with a limited stay within 28 days before the start; checking only those who are thought to be foreign is against the law; no discrimination because of origin | 18; 28 | years of age; days | UK-GOV-RTR
+R | uk-cmp | England: an agent for letting or management who holds money of clients must join a protection scheme, of which six are approved, keep the money in an account of a bank or building society, and show the certificate in the office and on the website; fine up to; Wales: licence for agents | 6; 30000 | schemes; GBP | UK-GOV-CMP
+R | uk-tfa | England, law on fees, for agreements from 1 June 2019: most letting fees for tenants are banned and deposits limited; the landlord, who orders the service, pays for it | 2019 | year | UK-GOV-TFA
+R | uk-safe | England, papers and safety of a rented home: yearly gas check; report on the electrical installation; energy certificate; smoke alarm on each floor; carbon monoxide alarm near a stove for solid fuel; escape routes | 1 | year | UK-GOV-LSR
+R | uk-ncs | England, estate agent, letting included: advises on rents; viewings; repairs and cleaning; junior agent apprenticeship of level 2, housing and property management level 3, of 12 to 18 months; hours a week, weekends in turn; later lettings manager, homes for students, holiday homes | 2; 3; 12--18; 35--40 | level; level; months; hours | UK-NCS-EA2
+R | fr-fee | France, 2026: file of the tenant, viewing and drafting of the lease are paid half and half, the tenant at most 12.10, 10.09 or 8.07 euros for each square metre, by tension of the market; report on the state of the home at the start 3.03; advertisement and all other fees by the owner; prices shown at the door, in the window and online | 12.10; 10.09; 8.07; 3.03 | EUR for a square metre | FR-SP-FEES
+R | fr-ex | France, the same page, example: home of 25 square metres in the most sought zone, bill of the agency; share of the tenant; of the owner | 25; 700; 302.50; 397.50 | square metres; EUR; EUR; EUR | FR-SP-FEES
+R | fr-edl | France, the same page: if a common report on the state of the home is not possible, a judicial officer (commissaire de justice) draws it up and tenant and owner pay half each; for the renewal of the lease with a new document the cost is shared as at the start | text | text | FR-SP-FEES
+R | fr-man | France, the same page: the owner may give the letting to an agency by a management mandate, for example the search for a tenant and the receipts for the rent; the owner pays | text | text | FR-SP-FEES
+R | us-ad-m | United States, the apartment owner in Nevada: speaks regularly with the area property manager, the community manager and the accountants about rents, bills and late payments | text | text | US-SPANOS
+R | nl-ams | Netherlands, letting agent in Amsterdam, 2026: pay a month from; to; 32 to 40 hours a week; a year of experience in letting; quick answers to inquiries, viewings, contracts, checks of files, customer database; Dutch and English; team of six | 2700; 3200; 32--40; 1; 6 | EUR; EUR; hours; year; persons | NL-YC-AMS
+R | nl-zei | Netherlands, letting assistant in a family firm in Zeist, November 2026: pay a month from; to, for 40 hours; vocational education of level 4 or that level; no experience in property needed; answers residents and people who look for a home, viewings, leases, register of the keys, handing over of homes | 2750; 3500; 4 | EUR; EUR; level | NL-YC-ZEI
+R | us-ad | United States, leasing agent for apartments in Nevada, 2026: first contact for prospective and current residents; watches prices and empty homes of competing houses; knows leases and rules; explains application and selection; files; reminders for late payments; passes on requests for repairs; meetings for residents; walks outdoors often | text | text | US-SPANOS
+R | us-ad-q | United States, the same, asked: secondary school; experience with customers and in property management; knowledge of the laws on fair housing and tenancy; driving licence and car insurance; equal treatment and confidentiality; lifts up to 50 pounds | 50 | pounds | US-SPANOS
+R | us-ctx | United States, rental clerks, leasing consultants among them: telephone every day; face to face every day; unpleasant or angry people every day; every week; conflicts every day; every week; time pressure every day | 100; 100; 34; 42; 33; 25; 43 | % of workers | US-ONET-412021
+R | us-week | United States, the same: more than 40 hours a week; 40 hours; less; outdoors every day; in a vehicle every day; education asked, secondary school; bachelor's degree | 31; 29; 40; 25; 36; 56; 20 | % | US-ONET-412021
+R | fr-sal | France, agreement for property firms (bizapay:fr-immo), least pay of the grades E1, E2, E3 and AM1, given to the four points | 23700; 24428; 25080; 25569 | EUR a year | B10-SHARED
+R | nl-est | Estimate, Netherlands: lower end in Amsterdam (lettage:nl-ams); upper end there; upper end in Zeist (lettage:nl-zei); scale 8 of the central government after five years (bizapay:nl-rijk-8) | 2700; 3200; 3500; 3741.48 | EUR a month | B10-SHARED
+R | es-sal | Spain, agreement for property firms (bizapay:es-inmo; bizapay:es-inmo-tri), clerk: base pay; with the extra for three years of service; for nine years | 17718.60; 18144.25; 18979.21 | EUR a year | B10-SHARED
+R | pt-est | Estimate, Portugal, guide without years for estate agents in Porto (bizapay:pt-ad-rea): least; first quarter of the range; middle; third quarter | 20000; 25000; 30000; 35000 | EUR a year | B10-SHARED
+R | in-est | Estimate, India: legal minimum for sales staff in Tamil Nadu (bizapay:in-tn-man), for clerks with class 10 and for graduates in Delhi (bizapay:in-dl), twelve months; basic pay in a public company for the letting of land and shops (markexe:in-kmrl) | 168528; 268932; 292272; 360000 | INR a year | B10-SHARED
+R | id-est | Estimate, Indonesia, guide for customer service (bizapay:id-kk-cs), no years: fresh; junior; middle; senior | 3000000--4500000; 4000000--6000000; 5500000--8000000; 7000000--10000000 | IDR a month | B10-SHARED
+R | sa-est | Estimate, Saudi Arabia, guide for sales representatives (bizapay:sa-zen-sal): least; first third of the way to the median; two thirds; median | 6000; 7000; 8000; 9000 | SAR a month | B10-SHARED
+R | us-est | Estimate, United States: percentiles of counter and rental clerks, placed by bizapay:place (bizapay:us-412021) | 29800; 35630; 41300; 50190 | USD a year | B10-SHARED
+R | uk-est | Estimate, United Kingdom, estate agents and auctioneers (bizapay:uk-3555): lowest tenth; lowest quarter; halfway to the median; median | 23678; 26132.10; 28527; 30921.90 | GBP a year | B10-SHARED
+@@pay
+fr ;; year ;;  ;; 2026 ;; base ;; A ;; 23700|24428|25080|25569 ;; :fr-sal bizapay:fr-immo ;; Agreement for property firms from April 2026, least pay of the grades E1, E2, E3 and AM1, without the extra for years of service.
+nl ;; month ;; 12 ;; 2026 ;; base ;; E ;; 2700|3200|3500|3741.48 ;; :nl-est :nl-ams :nl-zei bizapay:nl-rijk-8 ;; Two advertisements of 2026, then a scale of the central government, without the 8\,\% holiday allowance. ;; advertisement in Amsterdam, lower end|advertisement in Amsterdam, upper end|advertisement in Zeist, upper end|government scale 8, after five years
+es ;; year ;;  ;; 2026 ;; base ;; A ;; 17718.60|18144.25|18144.25|18979.21 ;; :es-sal bizapay:es-inmo bizapay:es-inmo-tri ;; Agreement for property firms, least pay of a clerk with the extra for years of service.
+pt ;; year ;;  ;; 2026 ;; base ;; E ;; 20000|25000|30000|35000 ;; :pt-est bizapay:pt-ad-rea ;; Recruiter's guide for estate agents in Porto, which gives no years. ;; Adecco guide, Porto, least|Adecco guide, Porto, first quarter of the range|Adecco guide, Porto, middle of the range|Adecco guide, Porto, third quarter of the range
+br ;; month ;; 13 ;; 2026 ;; base ;; G ;; 1800-1950|1950-2250|2250-2400|2250-2400 ;; bizapay:br-emp-assistente-de-locacao ;; Job board's guide of 2026 for the \loc{assistente de locação}: junior, pleno, senior.
+in ;; year ;;  ;; 2026 ;; base ;; E ;; 168528|268932|292272|360000 ;; :in-est bizapay:in-tn-man bizapay:in-dl markexe:in-kmrl ;; Legal minimum pay in two states, then a public company's post for the letting of land and shops. ;; legal minimum for sales staff in Tamil Nadu|legal minimum for clerks with class 10 in Delhi|legal minimum for graduates in Delhi|pay of a letting and marketing post in a public company
+id ;; month ;; 12 ;; 2026 ;; base ;; E ;; 3000000-4500000|4000000-6000000|5500000-8000000|7000000-10000000 ;; :id-est bizapay:id-kk-cs ;; Pay guide of an HR software firm for customer service, 2026. ;; guide, customer service, fresh graduate|guide, customer service, junior|guide, customer service, middle|guide, customer service, senior
+sa ;; month ;; 12 ;; 2025 ;; base ;; E ;; 6000|7000|8000|9000 ;; :sa-est bizapay:sa-zen-sal ;; Payroll firm's guide of 2025 for sales representatives. ;; guide, sales representative, least|guide, first third of the way to the median|guide, two thirds of the way to the median|guide, sales representative, median
+us ;; year ;;  ;; 2025 ;; total ;; E ;; 29800|35630|41300|50190 ;; :us-est bizapay:us-412021 bizapay:place ;; National wages of counter and rental clerks, leasing consultants among them, 2025. ;; lowest tenth|lowest quarter|median|highest quarter
+uk ;; year ;;  ;; 2025 ;; total ;; E ;; 23678|26132.1|28527|30921.9 ;; :uk-est bizapay:uk-3555 bizapay:place ;; National earnings of estate agents and auctioneers in full-time jobs, 2025. ;; lowest tenth|lowest quarter|halfway to the median|median
+@@people
+friendly, quick, orderly with papers; both reasoning scores near the average adult.
+31/71/51, 42/81/62, 53/89/73, 33/74/54, 19/57/37
+101 12 103 12
+@@prompt
+The stone doorstep of a narrow brick terraced house with a yellow door, wet street after rain, bicycles against the railings: a letting agent, a man of about thirty with East Asian features, short black hair, a light-blue shirt and a navy raincoat, holds out a ring with two keys and a small wooden tag;
+two students with rucksacks and a pot plant reach for it, one a tall young woman with curly red hair and a denim jacket, the other a young Black man with glasses and a green jumper, both laughing.
+Realistic; ordinary natural faces, not any real people, no readable text, no screens, no logo.
+@@glance
+The job::Finds tenants for flats, houses and rooms, checks them, draws up the lease and hands over the keys. ## :nl-ams :nl-zei :us-ad
+Route in::Secondary school or a vocational diploma and experience with customers; training on the job. ## :us-ad-q :nl-zei :uk-ncs
+Licence::Needed in Brazil, Saudi Arabia and the United States where the agent works for owners; for the firm in France, Portugal and Wales. ## bizart:br-cor bizart:sa-fal bizart:us-ca bizart:fr-immo bizart:pt-med :uk-cmp
+Pay::From {{in,0,low}} a year (India) to {{nl,0,high}} (Netherlands) at entry; from {{in,10,low}} (India) to {{nl,10,high}} (Netherlands) after ten years. ## :in-est :nl-est
+Hours::35 to 40 a week in England, weekends in turn; 40\,\% of American rental clerks work less than 40. ## :uk-ncs :us-week
+Status::Employee of an agency or of a firm that owns many homes. ## :nl-ams :nl-zei :us-ad
+@@job
+A letting agent brings owners and tenants together. The owner wants the home let without a gap and to somebody who pays; the tenant wants an answer, a key and a clear contract. The agent accompanies both from the first inquiry to the signature. ## :us-ad :nl-ams
+* The home:: a visit, a rent that the market will pay, photographs. ## :uk-ncs :us-ad
+* Inquiries:: calls and messages, answered within hours. ## :nl-ams :us-ctx
+* Viewings:: one after another, on evenings and Saturdays too. ## :nl-ams :uk-ncs
+* Checks:: income, earlier landlord, papers of identity. ## :uk-rtr :nl-ams :us-ad
+* The lease:: drawn up, explained, signed. ## :nl-zei :us-ad
+* Keys:: meter readings and a report on every room. ## :nl-zei :fr-fee
+P What separates it from its neighbours:: The estate agent (\cref{ch:estate-agent}) sells homes, and many agencies do both. The property manager (\cref{ch:property-manager}) takes over when the tenant has moved in: rent, repairs and the end of the lease. ## :uk-ncs :fr-man
+P Who pays:: In England the owner orders the service and pays for it; most fees for tenants have been banned since 2019. In France the two share the cost of the tenant's file, the viewing and the lease, and the tenant's part has a limit for each square metre, from 8.07 to 12.10 euros. The advertisement is always for the owner. ## :uk-tfa :fr-fee
+P An example from France:: For a flat of 25 square metres in the most sought zone the agency asks 700 euros. The tenant pays 302.50 and the owner 397.50. The prices have to be shown at the door, in the window and on the internet. ## :fr-ex :fr-fee
+P Fair choice:: Several people want the same flat, and the agent helps to choose. In England the papers of every adult are checked for the right to rent. Checking only those who look or sound foreign is against the law. American agents need to know the rules on fair housing, which forbid discrimination. ## :uk-rtr :us-ad-q
+P The report at the start:: In France tenant and agent go through the home together and write down its state. The tenant pays part of that work, at most 3.03 euros for each square metre. If they cannot agree on a common report, a judicial officer draws it up and the two sides share the cost. ## :fr-fee :fr-edl
+P A safe home:: Before the tenant moves in, the papers have to be there: a yearly gas check, a report on the electrical installation, the energy certificate. Each floor needs a smoke alarm. ## :uk-safe
+P Checks before the lease:: The housing office of New Orleans, which lets public homes, shows how far they can go: work and income are verified, the size of the household, credit and criminal records, and each year the certificate of the tenant is renewed. ## propman:us-hano-f
+P In the big houses:: American owners with hundreds of flats employ their own agents, who sit in an office in the building. They compare the rents of the neighbouring houses, explain the rules, remind residents of late payments and pass on requests for repairs. ## :us-ad
+@@day
+P Nine o'clock:: The letting agent opens the messages. Thirty-one people have asked for the attic flat since last night. ## :nl-ams
+P Ten o'clock:: Telephone. Can they pay the rent, when do they want to move in, do they have a dog. Eight names remain. ## :nl-ams :us-ad
+P Noon:: An empty house. Photographs of six rooms, the meters, a cracked window pane for the owner's list. ## :uk-ncs :nl-zei
+P Two o'clock:: Viewings, one every quarter of an hour. A nurse, a couple with a cello, two students and a father who measures the kitchen. ## :nl-ams
+P Five o'clock:: The owner chooses the nurse. The other seven get a call, too. ## :nl-ams :us-ad
+P Half past five:: At another door the keys change hands. Every scratch on the floor is on the list, and both sides sign it. ## :nl-zei :fr-fee
+@@routes
+The family firm in Zeist asked for no experience in property, only some office work or contact with customers. The American owner wanted experience with customers and in property management; earlier work in letting was preferred, not required. ## :nl-zei :us-ad-q
+@@routemap
+\node[box] (sch) at (0,1.4) {Secondary\\ school};
+\node[box] (voc) at (3.7,2.6) {Vocational\\ diploma};
+\node[box] (app) at (3.7,1.2) {Apprenticeship,\\ 12--18 months};
+\node[box] (cus) at (3.7,-0.2) {Work with\\ customers};
+\node[box] (ass) at (7.6,1.4) {Letting\\ assistant};
+\node[box] (age) at (11.3,1.4) {Letting\\ agent};
+\draw[->, omCard] (sch) -- (voc); \draw[->, omCard] (sch) -- (app); \draw[->, omCard] (sch) -- (cus); \draw[->, omCard] (voc) -- (ass); \draw[->, omCard] (app) -- (ass); \draw[->, omCard] (cus) -- (ass); \draw[->, omCard] (ass) -- (age);
+CAP The usual ways to the post.
+IDS :nl-zei :uk-ncs :us-ad-q
+@@table
+fr ;; \loc{BTS Professions immobilières} (property), for the owner of an agency ;; 2 ;; professional card; employees need its holder's attestation ;; bizart:fr-immo bizart:fr-immo-emp
+nl ;; vocational diploma, \loc{mbo} level 4, or \loc{hbo} ;; 3--4 ;; none; private registers show the training ;; :nl-zei :nl-ams bizart:nl-reg
+es ;; none named for clerks ;; -- ;; no national rule found ;; bizapay:es-inmo
+pt ;; none named ;; -- ;; licence of the firm and insurance ;; bizart:pt-med
+br ;; \loc{Técnico em Transações Imobiliárias} (technician in property transactions) for brokers ;; -- ;; entry with the regional council for letting ;; bizart:br-cor
+in ;; none found ;; -- ;; the registration of agents concerns sales ;; bizart:in-rera
+id ;; none named by the guide ;; -- ;; none found ;; bizapay:id-kk-cs
+sa ;; qualification programme of the authority ;; -- ;; licence \loc{FAL}; only Saudis ;; bizart:sa-fal bizart:sa-re
+us ;; secondary school ;; -- ;; state licence as a salesperson, for work on behalf of others ;; :us-ad-q bizart:us-ca
+uk ;; none compulsory; apprenticeship of level 2 or 3 ;; 1--2 ;; the agency joins a complaints and a money scheme ;; :uk-ncs bizart:uk-red :uk-cmp
+@@moving
+P Moving between countries:: The law of tenancy, the limits on fees and the checks of tenants are national. Languages are an advantage: the Amsterdam agency asks for fluent Dutch and English. In Saudi Arabia the post of letting agent is reserved for Saudis. ## :fr-fee :uk-rtr :nl-ams bizart:sa-re
+@@study
+Among American rental clerks 56\,\% name secondary school as the education of a new hire and 20\,\% a bachelor's degree. ## :us-week
+P Netherlands:: A family firm in Zeist asked for vocational education or that level, accuracy and good Dutch, and no experience in property. The Amsterdam agency wanted a year of experience with letting and much skill with office software. ## :nl-zei :nl-ams
+P United Kingdom:: The apprenticeship for junior estate agents is at level 2, the one in housing and property management at level 3; both take 12 to 18 months. ## :uk-ncs
+P United States:: The owner in Nevada wanted a secondary-school diploma, experience with customers and in property management, a driving licence and knowledge of the laws on fair housing. ## :us-ad-q
+P France:: Employees need an attestation from the holder of the professional card. It is renewed when they have followed 42 hours of courses in three years. ## bizart:fr-immo-emp
+P Netherlands, the registers:: A private register knows three steps: the assistant agent plans viewings and keeps files, the candidate agent guides deals alone, and the register agent has the final responsibility. The first step needs six points of courses a year. ## bizart:nl-reg bizart:nl-reg-pe
+P United States, the licence:: In California a salesperson is at least 18 years old, passes three courses of college level of 45 hours each and then the state examination. ## bizart:us-ca
+P Brazil:: The law counts letting among the acts of a registered broker. On a job board 62\,\% of the letting consultants are women, and business administration is the most frequent degree. ## bizart:br-cor bizapay:br-vag-consultor-de-locacao
+@@measure
+Years are counted from the first post in letting. France and Spain show the least pay of agreements for property firms, to which commission may be added; Brazil has a guide with years for letting assistants. The British figures are earnings of all estate agents, of which the lower half was taken, and the American ones those of rental clerks, a group with leasing consultants. The Dutch figures come from two advertisements and a government scale, the Portuguese from a guide for estate agents. In India, Indonesia and Saudi Arabia the pay of sales and service staff was assumed. Figures marked \textsf{E} are estimates; all are for full-time work, before tax. ## :fr-sal :es-sal bizapay:br-emp-assistente-de-locacao :uk-est :us-est :nl-est :pt-est :in-est :id-est :sa-est
+@@payx
+P Netherlands:: The agency in Amsterdam offered \eur{2700} to \eur{3200} a month, the family firm in Zeist \eur{2750} to \eur{3500} for 40 hours. ## :nl-ams :nl-zei
+P France:: The grades of the agreement lie close together: \eur{23700} a year for the lowest and \eur{25569} for the first grade of supervisors. ## bizapay:fr-immo
+P United States:: Half of the counter and rental clerks earned more than \usd{41300} in 2025 and a tenth more than \usd{65370}. ## bizapay:us-412021
+P Brazil:: The guide begins at \brl{1800} a month and reaches \brl{2400} after five years. Consultants on another job board state a median of \brl{2000}, with \brl{3100} for the experienced. ## bizapay:br-emp-assistente-de-locacao bizapay:br-vag-consultor-de-locacao
+P Spain:: A clerk receives at least \eur{17718.60} a year in 14 payments. Three years of service add \eur{425.65} a year. ## bizapay:es-inmo bizapay:es-inmo-tri
+@@cond
+* Hours::: 35 to 40 a week in England, 32 to 40 in the Dutch offers. ## :uk-ncs :nl-ams
+* Out and about::: 36\,\% of American rental clerks are in a car every day and 25\,\% outdoors every day. ## :us-week
+* Weekends::: viewings on Saturdays, in turn with colleagues. ## :uk-ncs
+P Saying no:: For one flat there is one yes and many refusals. Unpleasant or angry people come every day for 34\,\% of American rental clerks and every week for another 42\,\%; conflicts arise every day for 33\,\%. ## :us-ctx
+P Speed:: The Amsterdam agency wants inquiries answered fast. Time is short every day for 43\,\% of American rental clerks, and all of them are on the telephone daily. ## :nl-ams :us-ctx
+P Deposits and rents:: The money belongs to others. English agents must keep it in an account of an authorised bank and join a protection scheme. The fine for a missing membership can reach \gbp{30000}. ## :uk-cmp
+P Papers:: Files, keys and leases have to be in order, also years later when tenant and owner disagree about a stain. The report at the start is drawn up with the tenant present. ## :nl-zei :fr-fee :us-ad
+P Equipment and freedom:: The Dutch offers include a laptop, a telephone and a pension, and Amsterdam allows part of the week at home and free planning of the hours. The team there has six people. ## :nl-ams :nl-zei
+P Commission:: The Spanish agreement gives sales staff at least 5\,\% of the net fee of the firm for a contract in which they took part, and never less than the pay of the table. The French one sets \eur{1540} a month, thirteen times a year, as the least pay of negotiators who travel. ## bizapay:fr-immo-neg bizapay:es-inmo-com
+@@leads0
+After some years the ways divide: more homes, more staff, or the sale of homes. ## :uk-ncs
+@@leadmap
+\node[role] (ass) at (0,0) {Letting\\ assistant};
+\node[role] (age) at (3.7,0) {Letting\\ agent};
+\node[role] (sen) at (7.4,0) {Senior\\ negotiator};
+\node[role] (man) at (11.1,0) {Lettings\\ manager};
+\node[lat] (pro) at (1.8,-2.6) {Property\\ management};
+\node[lat] (est) at (5.5,-2.6) {Sale of\\ homes};
+\node[lat] (own) at (9.2,-2.6) {Own agency};
+\draw[->, omCard] (ass) -- (age); \draw[->, omCard] (age) -- (sen); \draw[->, omCard] (sen) -- (man);
+\draw[->, omCard, dashed] (age.south) -- (3.7,-1.6) -| (pro.north); \draw[->, omCard, dashed] (3.7,-1.6) -| (est.north); \draw[->, omCard, dashed] (sen.south) -- (7.4,-1.6) -| (own.north);
+CAP Solid: the ladder in an agency; dashed: other fields.
+IDS :uk-ncs :us-ad bizart:fr-immo
+@@leads
+P Lettings manager:: The careers service names the lettings manager and the branch manager as later posts, and homes for students and holiday homes as special fields. ## :uk-ncs
+P Letting of business space:: A public company in Kerala has a post for the letting of shops and land beside its railway, with tenders, contracts and the income from rents. It asks for two years of experience and a master's degree in business. ## markexe:in-kmrl
+P Property management:: In the American firm the leasing agent speaks regularly with the community manager and the area property manager about rents, bills and late payments. Those two posts are the next ones in the same house. ## :us-ad-m
+P Sale of homes:: Agencies for homes usually sell as well as let, and the steps of the profession are the same. In France the post counts towards the card: three years as an employee under a holder with a baccalauréat in law, economics or trade, ten years without it. ## bizart:fr-immo-exp :uk-ncs
+P Own agency:: In France the professional card, a financial guarantee and insurance are needed; in England membership of a complaints scheme and, where money of clients is held, of a protection scheme. ## bizart:fr-immo bizart:uk-red :uk-cmp
+@@related
+* Estate agent:: (\cref{ch:estate-agent}), who sells homes. ## :uk-ncs
+* Property manager:: (\cref{ch:property-manager}), who looks after the home once it is let. ## :fr-man
+* Customer service representative:: (\cref{ch:customer-service-representative}), who also answers people all day. ## bizapay:id-kk-cs

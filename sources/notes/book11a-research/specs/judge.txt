@@ -1,0 +1,185 @@
+META judge|Judge|25|judge
+SHARED lawapay, lawasch, scipay, lawbpay, scideg, dev, barris, prosec
+CODES O*NET-SOC 23-1023.00; ISCO-08 2612; SOC 2020 2411; ROME K1904; CNO-11 2513; CBO 1113
+IMG judge-reading-file|A judge reads the file before a hearing.
+PROMPT In a quiet courthouse office in India, a woman judge of about fifty of South Asian origin, in a black robe with a white neck band over a plain sari, sits at a dark wooden desk and reads a thick tied case file, a fountain pen in one hand and reading glasses low on her nose; shelves of plain bound law books behind her, a ceiling fan, warm morning light through slatted shutters, composed thoughtful face, no readable text, no emblem, no screens, nobody else in the picture.
+ART a judge
+PEOPLE judges|50/86/69, 60/92/80, 28/70/50, 34/74/55, 14/50/30|115 10 125 9
+GL The job|Hears both sides of a case, decides it according to the law and gives the reasons in writing.|judge:fr-siege, judge:uk-ncs, judge:us-ooh
+GL Route in|Two systems: a competition and a school for young graduates, as in France, Spain, Portugal and Indonesia, or appointment after years as a lawyer, as in the United Kingdom and the United States.|lawasch:fr-enmc, judge:es-school, prosec:pt-cej, judge:id-law, judge:uk-elig, judge:us-ooh
+GL Licence|Appointment by the state or, in some American states, election.|judge:uk-ncs, judge:us-ooh
+GL Pay|On appointment from about \usd{10700} a year in Indonesia and \usd{17500} in India to \usd{249900} for a federal judge in the United States; ten years on, from \usd{12500} in Indonesia to the same \usd{249900}.|lawapay:in-judge, judge:in-scale, judge:id-pay, judge:us-fed
+GL Hours|37 to 42 a week in the United Kingdom, 36 on paper in the Netherlands; the files are read and the judgments written outside the hearings.|judge:uk-ncs, judge:nl-facts
+GL Status|Independent official of the state. In France a judge cannot be moved without consent.|judge:fr-siege
+SEC job
+I A judge decides disputes between people and says whether an accused person is guilty. The decision follows the law and the evidence, not the judge's own opinion.|judge:fr-siege, judge:nl-facts
+P Before the hearing|The judge reads the claims, the statements and the reports of experts and checks that the file is complete. Part of the work is to set the timetable and to make sure that each side has seen the papers of the other.|judge:fr-siege, judge:us-ooh
+P The hearing|The judge leads the hearing, listens to the parties and the witnesses and rules on objections. In trials with a jury the judge explains the law to the jurors.|judge:us-ooh, judge:uk-ncs
+P The judgment|Alone, or with two colleagues in more serious cases, the judge weighs the evidence, decides and writes the reasons. In criminal cases the sentence follows.|judge:fr-siege, judge:uk-ncs
+P Civil cases|A district judge in England deals with claims for damages, possession of homes, divorces, arrangements for children and insolvency. Those who appear range from leading counsel to people who cannot read.|judge:uk-dj
+P Families and children|The French family judge rules on separation and on where the children live. The children's judge orders help for a family or a placement, and also judges young offenders.|judge:fr-siege
+P Decisions on liberty|A judge decides on detention before a trial, on searches and on phone tapping. Another follows convicted people and may allow part of a sentence to be served at home.|judge:fr-siege
+P The investigating judge|In the most serious and complex French cases the \loc{juge d'instruction} leads the inquiry before the trial. The judge can place a person under formal investigation and decides at the end whether there is enough evidence for a trial.|judge:fr-siege
+P Settlements|Judges also help the parties to agree. An agreement reached in this way can be confirmed by the court.|judge:us-ooh, judge:fr-siege
+P Independence|The government may not interfere in a case. A Dutch judge can be dismissed only by the supreme court. A Saudi judge must report at once to the judicial council any attempt to influence a decision.|judge:nl-facts, judge:sa-reg
+P Not the same as|A prosecutor (\cref{ch:prosecutor}) brings the criminal case to court. An arbitrator decides a dispute that the parties themselves have taken out of the courts. A mediator (\cref{ch:mediator}) helps them to agree and decides nothing.|prosec:fr-parq, judge:fr-siege
+SEC day
+P 8.15, the list|Seven cases are down for today. In the second, one party has sent a new document in the night; the judge must decide whether it may still be used.|judge:fr-siege, judge:us-ooh
+P 9.30, a tenant and a landlord|The tenant has no lawyer. The judge explains the procedure in plain words and asks for the rent receipts.|judge:uk-dj
+P 11.00, children|Two parents disagree about the school of their son. The judge hears both, reads the report of the social worker and proposes a trial period.|judge:uk-dj, judge:fr-siege
+P 14.00, urgent|A lawyer asks for an order to stop building work this afternoon. The judge grants a provisional order until a full hearing.|judge:fr-siege
+P 15.30, writing|The judgment from last week needs its reasons. Each argument of the losing side gets an answer.|judge:fr-siege, judge:us-ooh
+P 18.30, one more file|Tomorrow's case has four binders. Two of them go home in the judge's bag.|judge:uk-ncs
+SEC routes
+I Two paths exist. In one the judge is trained young, in a school of the state. In the other the bench is a second career.|lawasch:fr-enmc, judge:es-school, judge:uk-elig, judge:us-ooh
+P France|After four years of study, the competition of the \loc{École nationale de la magistrature} and a paid course of 31 months, with placements in courts. Other competitions are open to public servants with four years of service and to people with professional experience.|lawasch:fr-enmc, prosec:fr-enm
+P Netherlands|A master's in law, at least two years of legal work outside the courts, a national selection and a training of 15 months to four years in the courts. At most 130 trainees start each year.|judge:nl-train
+P Spain|The common examination for judges and prosecutors, then two years of training: the first in the judicial school in Barcelona, the second beside experienced judges. Lawyers with ten years of practice can enter by another way.|prosec:es-conv, judge:es-school
+P Portugal|The competition of the \loc{Centro de Estudos Judiciários}, two cycles of about ten months and a year of supervised practice.|prosec:pt-cej
+P Brazil|A law degree, three years of legal work, the national examination for the judiciary (\loc{Enam}) and then the competition of a court. That of Rio Grande do Sul in 2026 had five stages, with an oral and a test of psychological balance.|judge:br-enam, judge:br-rs
+P India|Junior civil judges are recruited by the High Court of the state; Andhra Pradesh uses a screening test on a computer and a written examination. Advocates with seven years of continuous practice, aged 35 to 45, can apply directly for posts as district judge in Delhi.|judge:in-ap, judge:in-del
+P Indonesia|A law degree and the training course for judges. The law sets an age between 25 and 40.|judge:id-law
+P Saudi Arabia|The judicial council chooses students of sharia and people with similar legal work and prepares them in its own programme.|judge:sa-reg
+P United States|Law school and work as a lawyer come first. Federal judges are named by the president and confirmed by the Senate. State judges are appointed or elected, often for a fixed term.|judge:us-ooh, judge:us-types
+P United Kingdom|A solicitor, barrister or legal executive with five years of experience after qualification can apply for most posts, and with seven years for the higher ones. Many begin with paid days beside their own practice.|judge:uk-elig, judge:uk-ncs
+D1 Studies,/ 4 years;Competition;National/ school;Judge|Public/ servants@1;Prosecutor@2|a>b,b>c,c>d,e~>b,c~>f|France. The school lasts 31 months and trains judges and prosecutors together. Dashed: the competition for public servants, and the other career.|lawasch:fr-enmc, prosec:fr-enm
+ROUTE France|any degree of four years, \loc{ENM}|4 years + 31 months|public competition|lawasch:fr-enmc
+ROUTE Netherlands|law, work, \loc{rechter in opleiding}|4 to 5 years + 2, + 1 to 4|national selection|judge:nl-train, lawasch:nl-lei
+ROUTE Spain|law, \loc{juez}|4 years + preparation + 2|public competition, 375 places|prosec:es-conv, judge:es-school
+ROUTE Portugal|law, \loc{juiz de direito}|5 years + about 2, + 1|public competition, 79 places|prosec:pt-cej, prosec:pt-places
+ROUTE Brazil|law, \loc{juiz substituto}|5 years + 3|\loc{Enam}, then competition of a court|lawasch:br-dir, judge:br-enam, judge:br-rs
+ROUTE India|law, civil judge|5 years|examination of the High Court|lawasch:in-aibe, judge:in-ap
+ROUTE Indonesia|law, \loc{hakim}|4 years + course|state selection, age 25 to 40|judge:id-law
+ROUTE Saudi Arabia|sharia, \loc{qadi}|4 years + programme|choice of the judicial council|judge:sa-reg, dev:sa-bach
+ROUTE United States|J.D., bar, years as a lawyer|7 years + practice|appointment or election|lawasch:us-jd, judge:us-ooh
+ROUTE United Kingdom|solicitor or barrister|3 years + 2, + 5|open selection|lawasch:uk-qual, judge:uk-elig
+SEC moving
+P Moving between countries|Judges are almost always citizens. Spain and Indonesia ask for their own nationality; Brazil also admits Portuguese citizens under a treaty. The courts of the United Kingdom are open to citizens of Ireland and of the Commonwealth.|prosec:es-conv, judge:id-law, judge:br-rs, judge:uk-elig
+SEC select
+P France|In 2025 the first competition admitted 321 people out of 2,209 who sat it. The second, for public servants, admitted 18 of 227.|lawasch:fr-enm, lawasch:fr-enm2
+P Brazil|The sixth national examination had 28,465 candidates in November 2026, and 57~\% of them were women. It has 80 questions, and 70~\% must be right. The court of Rio Grande do Sul then offered 30 posts.|judge:br-enam, judge:br-rs
+P United Kingdom|In the year 2025/26 the selection for district judges had 80 vacancies, 161 applicants and 39 recommendations. For the part-time post of deputy district judge 2,267 people applied and 125 were chosen.|judge:uk-jac
+P India and Portugal|Andhra Pradesh announced 119 posts for junior civil judges in September 2026. The Portuguese call of 2026 had 79 places for judges of the general courts and 47 for the administrative and tax courts.|judge:in-ap, prosec:pt-places
+P What is looked for|Clear thinking, patience, fairness and the courage to decide. The Dutch selection has analytical tests, an interview with a psychologist and a role play.|judge:nl-train, judge:uk-ncs
+SCH France|\loc{École nationale de la magistrature}|321 admitted of 2,209 who sat (2025)|lawasch:fr-enm
+SCH Netherlands|Training in the courts with the school \loc{SSR}|at most 130 trainees a year|judge:nl-train
+SCH Spain|Judicial school, Barcelona|375 places (2026)|prosec:es-conv, judge:es-school
+SCH Portugal|\loc{Centro de Estudos Judiciários}|79 places for judges (2026)|prosec:pt-places
+SCH Brazil|Court of justice of Rio Grande do Sul|30 posts (2026)|judge:br-rs
+SCH India|High Court of Andhra Pradesh|119 posts (2026)|judge:in-ap
+SCH Indonesia|Universitas Gadjah Mada, law|320 places|lawasch:id-ugm
+SCH Saudi Arabia|Public universities, sharia and law|school marks and two national tests|dev:sa-bach, scideg:sa-ksu
+SCH United States|Stanford Law School|5,832 applications, 315 offers (2026)|lawasch:us-stan
+SCH United Kingdom|District judge selection|161 applicants, 39 recommended (2025/26)|judge:uk-jac
+SEC pay
+MEASURE Pay before tax, counted from the appointment as judge. American and British judges are appointed after years as a lawyer, and their pay does not rise with time. Bonuses and housing are left out; India includes the dearness allowance.|judge:us-fed, judge:uk-sal, judge:in-scale, judge:sa-est, lawapay:fr-mag-2, lawapay:nl-judge
+P France|The index pay is that of a prosecutor: \eur{2402} a month on the first step, \eur{4179} after nine years, and bonuses on top.|lawapay:fr-mag-2
+P Netherlands|A judge in training receives \eur{5523} to \eur{7113} a month and a district judge \eur{7303} to \eur{9380}. The scale of a senior judge or an appeal judge ends at \eur{10327}.|lawapay:nl-judge
+P Brazil|The first pay is \brl{30505} a month at the court of Rio Grande do Sul and \brl{37761} for a federal judge. A judge of a court of appeal has \brl{41845}.|judge:br-rs, lawapay:br-judge
+P India|The scale begins at \inr{77840} a month, plus a dearness allowance, and rises every year. A civil judge of the senior division starts at \inr{111000} and a district judge at \inr{144840}.|judge:in-scale
+P Indonesia|To the basic pay comes an allowance that depends on the rank and on the class of the court, from \idr{11900000} a month in the smallest courts by the rules of 2024. A regulation of 2025 raised these allowances. Its official text could not be opened for this book, so the table shows the older amounts.|judge:id-pay, judge:id-new
+P United States and United Kingdom|A federal district judge earns \usd{249900} in 2026, an appeal judge \usd{264900}. The median of all American judges and magistrates was \usd{153990} in 2025. In England a district judge has \gbp{144350}, a circuit judge \gbp{179939} and a High Court judge \gbp{242289}.|judge:us-fed, lawapay:us-231023, judge:uk-sal
+SEC conditions
+COND Workload.|In a survey of 2024 nearly all salaried judges in England and Wales reported stress from their work, and 61~\% said that conditions were worse than two years before.|judge:uk-att
+COND Safety.|In the same survey 39~\% were worried about their safety in court. Among district judges 69~\% reported such worries in the last two years.|judge:uk-att
+COND Hours.|Some American courts sit in the evening and at weekends, and judges take turns on call for urgent orders. A Saudi judge may be asked for up to three and a half extra hours a day.|judge:us-ooh, judge:sa-reg
+COND Limits on private life.|A full-time judge in England cannot go back to legal practice. Saudi judges declare their property before they start and need permission to act as an arbitrator.|judge:uk-ncs, judge:sa-reg
+COND A long career.|Of 94 salaried judges who left the bench in England and Wales in 2023/24, 95~\% retired, at 66 on average. American federal judges are appointed for life.|judge:uk-att, judge:us-types
+SEC leads
+D2 Part-time/ judge;District/ judge;Circuit/ judge;High Court/ judge|Tribunal/ judge;Recorder|a|Posts of judges in England and Wales, in the order of pay. Dashed: other part-time posts to begin with.|judge:uk-sal, judge:uk-ncs
+P Higher courts|An Indonesian judge can be appointed to an appeal court at 40, after 15 years as a judge or five as head of a court. In Delhi half of the posts of district judge are filled by seniority among the civil judges, a quarter by an examination of them and a quarter by direct recruitment.|judge:id-law, judge:in-del
+P Specialisation|Dutch judges often change field after a few years, for example from civil to criminal cases. Others specialise in tax, immigration or business disputes.|judge:nl-facts
+P Head of a court|In Indonesia a judge can become president or vice-president of a district court after seven years as a judge.|judge:id-law
+REL Prosecutor|(\cref{ch:prosecutor})|the case of the state against an accused person.
+REL Court registrar|(\cref{ch:court-registrar})|the procedure and the records of the court.
+REL Arbitrator|(\cref{ch:arbitrator})|disputes decided outside the courts.
+REL Mediator|(\cref{ch:mediator})|help towards an agreement.
+REL Barrister|(\cref{ch:barrister})|the pleading before the judge.
+S JUDG-FR-SIEGE|Ministère de la justice, Les magistrats du siège|https://www.justice.gouv.fr/justice-france/acteurs-justice/magistrats/magistrats-du-siege
+S JUDG-NL-EJ|European e-Justice Portal, Basisopleiding van rechters en openbare aanklagers, Netherlands|https://e-justice.europa.eu/topics/training-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-judges-and-prosecutors-european-union/nl_nl
+S JUDG-NL-RS|De Rechtspraak, Rechters|https://www.rechtspraak.nl/organisatie-en-contact/rechtspraak-in-nederland/rechters
+S JUDG-ES-EJ|European e-Justice Portal, Initial training of judges and prosecutors, Spain|https://e-justice.europa.eu/topics/training-judicial-networks-and-agencies/training-justice-professionals/national-training-systems/initial-training-judges-and-prosecutors-european-union/es_en
+S JUDG-BR-RS|Tribunal de Justiça do Rio Grande do Sul, edital 0031/2026, juiz de direito substituto|https://conhecimento.fgv.br/sites/default/files/concursos/edital-de-abertura-0031-2026-dmag.pdf
+S JUDG-BR-ENAM|Enfam, Sexta edição do Enam tem mais de 28 mil candidatos inscritos (November 2026)|https://www.enfam.jus.br/sexta-edicao-do-enam-tem-mais-de-28-mil-candidatos-inscritos/
+S JUDG-IN-AP|High Court of Andhra Pradesh, recruitment notices of 2026|https://aphc.gov.in/recruitments.php?year=2026
+S JUDG-IN-DEL|Government of Delhi, amended rules of the Delhi Higher Judicial Service, 19 February 2026|https://delhihighcourt.nic.in/files/2026-03/notifications-and-practice-directions/notification_dated_19.02.2026_along_with_corrigendum.pdf
+S JUDG-IN-GO|Government of Andhra Pradesh, G.O. 58 of 2022, pay of the state judicial service (copy of the Comptroller and Auditor General)|https://cag.gov.in/uploads/media/Andhra-Pradesh-State-Judicial-Service-Recommendations-of-2nd-NJPC-Orders-of-the-Hon-ble-Supreme-Court-of-India-Dated-27-07-2022-GO-No-58-dated-22-10-2022-0681200c959edd0-08734415.pdf
+S JUDG-ID-UU|Undang-Undang 49/2009, general courts|https://peraturan.bpk.go.id/Download/28123/UU%20Nomor%2049%20Tahun%202009.pdf
+S JUDG-ID-PP44|Peraturan Pemerintah 44/2024, pay and allowances of judges|https://peraturan.bpk.go.id/Download/365214/PP%20Nomor%2044%20Tahun%202024.pdf
+S JUDG-ID-DPR|Library of the House of Representatives of Indonesia, press file on Peraturan Pemerintah 42/2025 (5 January 2026)|https://perpustakaan.dpr.go.id/epaper/index/detail-export/id/20357
+S JUDG-SA-REG|Umm al-Qura (official gazette), regulation on the posts of judges, 27 November 2026|https://www.uqn.gov.sa/decisions-and-regulations/4002507
+S JUDG-US-OOH|United States Bureau of Labor Statistics, Occupational Outlook Handbook, Judges and hearing officers|https://www.bls.gov/ooh/legal/judges-and-hearing-officers.htm
+S JUDG-US-TYPES|United States Courts, Types of federal judges|https://www.uscourts.gov/about-federal-courts/types-federal-judges
+S JUDG-US-PAY|United States Courts, Judicial compensation|https://www.uscourts.gov/about-federal-courts/about-federal-judges/judicial-compensation
+S JUDG-UK-SAL|Ministry of Justice, Judicial salaries from 1 April 2026|https://assets.publishing.service.gov.uk/media/6a748cf8bde92a23046b248c/judicial-salaries-2026-2027.pdf
+S JUDG-UK-JAC|Judicial Appointments Commission, Completed selection exercises 2025--26|https://judicialappointments.gov.uk/corp-publication/completed-selection-exercises-for-the-2025-26-financial-year/
+S JUDG-UK-ELIG|Judicial Appointments Commission, Check you're eligible|https://judicialappointments.gov.uk/legal-roles/check-youre-eligible/
+S JUDG-UK-NCS|National Careers Service, Judge|https://nationalcareers.service.gov.uk/job-profiles/judge
+S JUDG-UK-DJ|Courts and Tribunals Judiciary, District judges: pre-application seminar 2026|https://www.judiciary.uk/district-judges-pre-application-seminar-2026/
+S JUDG-UK-MOJ|Ministry of Justice, evidence to the major review of the judicial pay structure (June 2026)|https://assets.publishing.service.gov.uk/media/6a43c895167a99cf0018d96b/UPDATED_June_SSRB_Major_Review_Evidence_2026-27.pdf
+R fr-siege|France, judges: apply the law in full impartiality, civil disputes and criminal cases, alone or three together; independent, not moved without consent; judges for urgent orders, family, children, enforcement, sentences, liberty and detention, preparation of civil cases, protection of adults and small claims; juge d'instruction in the most serious or complex criminal cases|rule|text|JUDG-FR-SIEGE
+R nl-train|Netherlands, trainee judge: master's in law with the subjects for the legal professions, at least two years of legal work outside the courts; selection in six steps with letters, analytical test, assessment by a psychologist, role play and interviews; training 15 months to four years, one day a week with the school SSR; at most 130 trainees a year|2; 15--48; 130|years; months; people a year|JUDG-NL-EJ
+R nl-facts|Netherlands: about 2,700 judges, 62 % women; personal opinion plays no part; most are generalists who change field after some years, others specialise; dismissal only by the supreme court; paid on a 36-hour week|2700; 62; 36|people; %; hours a week|JUDG-NL-RS
+R es-school|Spain, judicial school in Barcelona: compulsory initial training of two years, the first at the school, the second with experienced judges; second way for jurists with at least ten years of practice, course of about 12 weeks|2; 10; 12|years; years; weeks|JUDG-ES-EJ
+R br-rs|Brazil, Rio Grande do Sul, call of September 2026: posts of substitute judge; first pay; legal work after the degree; five stages with written papers, health and psychological tests, oral, diplomas; Brazilians, or Portuguese citizens under the treaty|30; 30505.36; 3; 5|posts; BRL a month; years; stages|JUDG-BR-RS
+R br-enam|Brazil, sixth national examination for the judiciary, 29 November 2026: registered; women; questions; pass mark|28465; 57; 80; 70|people; %; questions; %|JUDG-BR-ENAM
+R in-ap|India, Andhra Pradesh, civil judge (junior division), notification of 25 September 2026: posts; screening test by computer, written examination|119|posts|JUDG-IN-AP
+R in-del|India, Delhi Higher Judicial Service, rules of 2026: posts by promotion on merit and seniority; by an examination among civil judges; by direct recruitment; practice as an advocate without a break; age|50; 25; 25; 7; 35--45|%; %; %; years; years|JUDG-IN-DEL
+R in-scale|India, judicial officers, basic pay a month by year in the scale, from 2016: junior division entry, years 1; 3; 4; 6; 11 77,840; 82,590; 85,070; 90,250; 104,630; second stage, year 1 92,960; senior division entry 111,000; district judge entry 144,840; dearness allowance as for central government staff|77840; 82590--85070; 90250--92960; 104630--111000; 144840|INR a month|JUDG-IN-GO
+R in-pay|India, computed (from judge:in-scale, lawbpay:in-da), with a dearness allowance of 63 %|126879; 134622--138664; 147108--151525; 170547--180930|INR a month|JUDG-IN-GO
+R id-law|Indonesia, judge of a general court: Indonesian citizen, law degree, training course for judges, age 25 to 40; president of a district court after seven years as a judge; appeal court from 40, after 15 years as a judge or five as president or vice-president of a court|25--40; 7; 40; 15; 5|years|JUDG-ID-UU
+R id-pay|Indonesia, judges, allowance a month in courts of class II by rank, 2024: Hakim Pratama 11,900,000; Pratama Muda 12,700,000; Pratama Madya 13,600,000; Pratama Utama 14,600,000; in the largest courts Hakim Pratama 19,600,000|11900000--19600000|IDR a month|JUDG-ID-PP44
+R id-sum|Indonesia, computed (from judge:id-pay, scipay:id-pns3), basic pay and allowance in a court of class II: III/a 14,685,700; after two years 14,773,500; III/b 15,789,300; III/c 17,133,900|14685700--17133900|IDR a month|JUDG-ID-PP44
+R id-new|Indonesia: a government regulation of 2025 (42/2025) raised the allowances of judges from 2026; official text not opened|rule|text|JUDG-ID-DPR
+R sa-reg|Saudi Arabia, regulation of November 2026: the judicial council chooses students of sharia faculties, school leavers and people with similar legal work for its training programme; hours of government offices, at most 3.5 extra hours a day; attend all hearings; report interference at once; declare property; no arbitration without permission|3.5|hours a day|JUDG-SA-REG
+R sa-est|Saudi Arabia, estimate: the scale of judges was not found in an official text; grades 8 to 10 of the general civil service at the same year (scipay:sa-g8, scipay:sa-g10)|8010--10275; 8840--11805; 10085--12825; 12160--15375|SAR a month|SA-PSAU-GEN
+R us-ooh|United States: judges read motions and briefs, preside over hearings, rule on procedure and evidence, instruct juries, decide, write opinions, help parties to settle; law degree and work as a lawyer; appointed or elected, many state judges for fixed terms; evening and weekend sessions in some courts, on call for urgent orders|40|hours a week (some more)|JUDG-US-OOH
+R us-types|United States, federal judges: named by the president, confirmed by the Senate, appointed for life; pay does not depend on place or length of service|rule|text|JUDG-US-TYPES
+R us-fed|United States, 2026: district judge; circuit judge; associate justice; chief justice|249900; 264900; 306600; 320700|USD a year|JUDG-US-PAY
+R uk-sal|United Kingdom, from 1 April 2026: district judge (group 7); circuit judge (5.2); senior circuit judge (5); High Court judge (4); Court of Appeal (3)|144350; 179939; 194314; 242289; 275885|GBP a year|JUDG-UK-SAL
+R uk-jac|England and Wales, selections completed in 2025--26, vacancies; applications; recommendations: district judge 80; 161; 39; deputy district judge 125; 2,267; 125; circuit judge 38; 175; 37|80; 161; 39; 2267; 125|posts; people; people; people; people|JUDG-UK-JAC
+R uk-elig|United Kingdom: experience after qualification for most posts; for circuit judge and higher; citizens of the United Kingdom, Ireland or the Commonwealth|5; 7|years|JUDG-UK-ELIG
+R uk-ncs|United Kingdom: judges hear evidence, rule, pass sentence; solicitor, barrister or legal executive with 5 to 7 years of legal work; first posts as district, recorder or tribunal judge; part-time judges sit at least 15 sessions a year and may go on practising; full-time judges may not return to practice; emotionally demanding|37--42; 15|hours a week; sessions a year|JUDG-UK-NCS
+R uk-dj|England and Wales, district judges: damages, possession, divorce, children, urgent orders, insolvency; people before them range from King's Counsel to those unable to read or write|rule|text|JUDG-UK-DJ
+R uk-att|England and Wales, survey of judges 2024: work-related stress; conditions worse than two years ago; worried about safety in court; district judges with such worries in the last two years; salaried judges who left in 2023/24; share of retirements; average age|99; 61; 39; 69; 94; 95; 66|%; %; %; %; people; %; years|JUDG-UK-MOJ
+CSV
+fr,0,2402.32,2402.32,month,12,2024,S,base,lawapay:fr-mag-2,"Index pay without bonuses, from the first step of the published grid.",
+fr,2-3,2865.06,3081.66,month,12,2024,S,base,lawapay:fr-mag-2,,
+fr,5,3485.33,3485.33,month,12,2024,S,base,lawapay:fr-mag-2,,
+fr,10,4179.44,4179.44,month,12,2024,S,base,lawapay:fr-mag-2,,
+nl,0,7302.91,7302.91,month,12,2024,S,base,lawapay:nl-judge,"Category 9 of the scale of judges, without holiday and year-end pay.",
+nl,2-3,7764.51,7995.31,month,12,2024,E,base,lawapay:nl-judge,,"equal yearly steps between the first and the last amount"
+nl,5,8456.91,8456.91,month,12,2024,E,base,lawapay:nl-judge,,the same
+nl,10,9380.31,9380.31,month,12,2024,S,base,lawapay:nl-judge,,
+es,0,59134.21,59134.21,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,"Judge in a small group of towns; magistrate after promotion.",
+es,2-3,59134.21,60445.64,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,,
+es,5,60445.64,74940.71,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,,
+es,10,77563.57,81363.24,year,,2026,S,base,prosec:es-pay lawapay:es-judge-dest,,
+pt,0,3857.33,3857.33,month,14,2026,S,base,lawapay:pt-judge,"Scale of the statute, without the housing allowance.",
+pt,2-3,3857.33,3857.33,month,14,2026,S,base,lawapay:pt-judge,,
+pt,5,3857.33,5000.24,month,14,2026,S,base,lawapay:pt-judge,,
+pt,10,4428.78,5000.24,month,14,2026,S,base,lawapay:pt-judge,,
+br,0,30505.36,37761.11,month,13,2026,S,base,judge:br-rs lawapay:br-judge,"Substitute judge of a state court and federal substitute judge, then full federal judge.",
+br,2-3,37761.11,39753.21,month,13,2026,S,base,lawapay:br-judge,,
+br,5,39753.21,39753.21,month,13,2026,S,base,lawapay:br-judge,,
+br,10,39753.21,41845.49,month,13,2026,S,base,lawapay:br-judge,,
+in,0,126879,126879,month,12,2026,S,base,judge:in-pay judge:in-scale lawbpay:in-da,"Junior civil judge with dearness allowance; the higher amounts for the next stage of the scale.",
+in,2-3,134622,138664,month,12,2026,S,base,judge:in-pay judge:in-scale lawbpay:in-da,,
+in,5,147108,151525,month,12,2026,S,base,judge:in-pay judge:in-scale lawbpay:in-da,,
+in,10,170547,180930,month,12,2026,S,base,judge:in-pay judge:in-scale lawbpay:in-da,,
+id,0,14685700,14685700,month,12,2024,S,base,judge:id-sum judge:id-pay scipay:id-pns3,"Basic pay and allowance in a small court by the rules of 2024; the allowance was raised for 2026.",
+id,2-3,14773500,14773500,month,12,2024,S,base,judge:id-sum judge:id-pay scipay:id-pns3,,
+id,5,15789300,15789300,month,12,2024,S,base,judge:id-sum judge:id-pay scipay:id-pns3,,
+id,10,17133900,17133900,month,12,2024,S,base,judge:id-sum judge:id-pay scipay:id-pns3,,
+sa,0,8010,10275,month,12,2026,E,base,judge:sa-est scipay:sa-g8 scipay:sa-g10,"The own scale of judges was not found: grades 8 to 10 of the general civil service.",grades 8 and 10 of the general scale
+sa,2-3,8840,11805,month,12,2026,E,base,judge:sa-est scipay:sa-g8 scipay:sa-g10,,the same
+sa,5,10085,12825,month,12,2026,E,base,judge:sa-est scipay:sa-g8 scipay:sa-g10,,the same
+sa,10,12160,15375,month,12,2026,E,base,judge:sa-est scipay:sa-g8 scipay:sa-g10,,the same
+us,0,249900,249900,year,,2026,S,base,judge:us-fed judge:us-types,"Federal district judge; the pay does not depend on years of service.",
+us,2-3,249900,249900,year,,2026,S,base,judge:us-fed judge:us-types,,
+us,5,249900,249900,year,,2026,S,base,judge:us-fed judge:us-types,,
+us,10,249900,249900,year,,2026,S,base,judge:us-fed judge:us-types,,
+uk,0,144350,144350,year,,2026,S,base,judge:uk-sal,"District judge, one fixed salary.",
+uk,2-3,144350,144350,year,,2026,S,base,judge:uk-sal,,
+uk,5,144350,144350,year,,2026,S,base,judge:uk-sal,,
+uk,10,144350,144350,year,,2026,S,base,judge:uk-sal,,

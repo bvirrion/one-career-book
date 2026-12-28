@@ -1,5 +1,5 @@
 cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
-fr,0,2146,2829,month,12,2026,R,base,crane:fr-wi-start,"WageIndicator survey, month times 12.",
+fr,0,30000,34999,year,,2023,E,base,crane:fr-est-bts crane:fr-bts,,"BTS 2023 PCS 651A, ages 23-26, the youngest band read, taken as entry pay"
 fr,2-3,30000,34999,year,,2023,E,base,crane:fr-est-bts crane:fr-bts,,"BTS 2023 PCS 651A, ages 23-26"
 fr,5,30000,34999,year,,2023,E,base,crane:fr-est-bts crane:fr-bts,,"BTS 2023 PCS 651A, ages 23-26"
 fr,10,35000,39999,year,,2023,E,base,crane:fr-est-bts crane:fr-bts,,"BTS 2023 PCS 651A, ages 27-30"
@@ -11,30 +11,30 @@ es,0,16200,16200,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-ag
 es,2-3,16550,16550,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 22.5"
 es,5,18320,18320,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 25"
 es,10,21860,21860,year,,2022,E,base,crane:es-est-ees crane:es-ees crane:es-ees-age,,"EES 2022 subgroup 83 median x major group 8 age profile, age 30"
-pt,0,1066,1838,month,14,2026,R,base,crane:pt-wi-start elec:pt-14,"WageIndicator survey, month times 14.",
-pt,2-3,1070,1870,month,14,2026,E,base,crane:pt-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-pt,5,1076,1905,month,14,2026,R,base,crane:pt-wi-5y elec:pt-14,,
-pt,10,1160,2050,month,14,2026,E,base,crane:pt-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-br,0,2677.4,3302.2,month,13,2024,A,base,elec:br-cct-q1 ststfi:br-cct-q2 ststfi:br-cct-q1-list ststfi:br-cct-q2-list elec:br-13,"Minimum of one regional construction agreement (Maranhão, 2024), Qualificado I (tower-crane operator) to Qualificado II (mobile-crane operator); 13 payments.",
-br,2-3,2820,3560,month,13,2024,E,base,crane:br-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-br,5,2960,3820,month,13,2024,E,base,crane:br-est-5 crane:br-wi-start crane:br-wi-5y,,entry times the start-to-5-year rise in WageIndicator take-home pay
-br,10,3180,4100,month,13,2024,E,base,crane:br-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-in,0,19500,59700,month,12,2026,E,base,crane:in-est-0 crane:in-wi-start elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,2-3,20400,64700,month,12,2026,E,base,crane:in-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-in,5,21200,69500,month,12,2026,E,base,crane:in-est-5 crane:in-wi-5y elec:in-87a,,"WageIndicator take-home pay, equal to gross (no income tax below INR 12 lakh)"
-in,10,22800,74600,month,12,2026,E,base,crane:in-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-id,0,3920000,8550000,month,12,2026,E,base,crane:id-est-0 crane:id-wi-start elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,2-3,4140000,8570000,month,12,2026,E,base,crane:id-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-id,5,4360000,8590000,month,12,2026,E,base,crane:id-est-5 crane:id-wi-5y elec:id-jht elec:id-jp elec:id-ptkp elec:id-pph5 stappr:id-pph15,,"WageIndicator take-home pay grossed up (3\,\% social insurance, income tax)"
-id,10,4690000,9230000,month,12,2026,E,base,crane:id-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
-sa,0,1700,3580,month,12,2025,E,base,crane:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean crane:us-wi-start,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,2-3,1600,3550,month,12,2025,E,base,crane:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,5,1500,3530,month,12,2025,E,base,crane:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean crane:us-wi-5y,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-sa,10,1610,3790,month,12,2025,E,base,crane:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
-us,0,2510,5289,month,12,2026,R,base,crane:us-wi-start,"WageIndicator survey, month times 12.",
-us,2-3,2360,5250,month,12,2026,E,base,crane:us-est-2-3 ststfi:nl-share,,halfway to 5 years (Dutch scale)
-us,5,2217,5217,month,12,2026,R,base,crane:us-wi-5y,,
-us,10,2380,5610,month,12,2026,E,base,crane:us-est-10 ststfi:nl-r,,5 years times the Dutch 5-to-10-year rise
+pt,0,949,949,month,14,2026,E,base,crane:pt-est-0 buildpay:pt-plant elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,2-3,983,983,month,14,2026,E,base,crane:pt-est-2-3 buildpay:pt-plant elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,5,983,983,month,14,2026,E,base,crane:pt-est-5 buildpay:pt-plant elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+pt,10,983,1008,month,14,2026,E,base,crane:pt-est-10 buildpay:pt-plant elec:pt-14,,"minimum pay of the construction agreement, class by class, the years assumed"
+br,0,2502,3350,month,13,2026,G,base,crane:br-est-0 brpay:operador-de-guindaste elec:br-13,"Job board's figures from the register of employment for the \loc{operador de guindaste}: junior, pleno, senior.",
+br,2-3,3350,7624,month,13,2026,G,base,crane:br-est-2-3 brpay:operador-de-guindaste elec:br-13,,
+br,5,3350,7624,month,13,2026,G,base,crane:br-est-5 brpay:operador-de-guindaste elec:br-13,,
+br,10,7624,12238,month,13,2026,G,base,crane:br-est-10 brpay:operador-de-guindaste elec:br-13,,
+in,0,17190,24260,month,12,2026,E,base,crane:in-est-0 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,2-3,20640,26620,month,12,2026,E,base,crane:in-est-2-3 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,5,20640,26620,month,12,2026,E,base,crane:in-est-5 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+in,10,24260,28890,month,12,2026,E,base,crane:in-est-10 buildpay:in-trade minw:in-constr,,"central minimum wage for building work, semi-skilled at entry, skilled after two years, highly skilled after ten, small towns to large cities, 26 days a month"
+id,0,5730000,5730000,month,12,2026,E,base,crane:id-est-0 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,2-3,5910000,5910000,month,12,2026,E,base,crane:id-est-2-3 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,5,6100000,6100000,month,12,2026,E,base,crane:id-est-5 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+id,10,6690000,6690000,month,12,2026,E,base,crane:id-est-10 indpay:id-sen minw:id-ump,,the Jakarta minimum wage times the seniority steps of the civil service
+sa,0,2680,2680,month,12,2025,E,base,crane:sa-est-0 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-0,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,2-3,3260,3260,month,12,2025,E,base,crane:sa-est-2-3 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-2-3,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,5,3840,3840,month,12,2025,E,base,crane:sa-est-5 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-5,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+sa,10,4120,4120,month,12,2025,E,base,crane:sa-est-10 elec:sa-expat-wage elec:us-allocc-mean crane:us-est-10,,average expatriate wage times the US ratio of the occupation's pay to the mean wage
+us,0,47460,47460,year,,2025,E,base,crane:us-est-0 crane:us-pay-p50 plant:us-pay-p10 plant:us-pay-p50,,"the 10th percentile of annual wages, taken as entry pay (no percentile is published for crane operators: the ratio of construction equipment operators is used)"
+us,2-3,57890,57890,year,,2025,E,base,crane:us-est-2-3 crane:us-pay-p50 plant:us-pay-p10 plant:us-pay-p50 ststfi:nl-share,,halfway from the 10th percentile to the median (Dutch scale)
+us,5,68080,68080,year,,2025,E,base,crane:us-est-5 crane:us-pay-p50 plant:us-pay-p10 plant:us-pay-p50,,the median annual wage
+us,10,73150,73150,year,,2025,E,base,crane:us-est-10 crane:us-pay-p50 plant:us-pay-p10 plant:us-pay-p50 ststfi:nl-r,,the median times the Dutch 5-to-10-year rise
 uk,0,41710,41710,year,,2025,E,base,crane:uk-est-ashe crane:uk-ashe crane:uk-ashe-age,,"ASHE 2025 SOC 8221 median x group 82 age profile, age 22"
 uk,2-3,41710,41710,year,,2025,E,base,crane:uk-est-ashe crane:uk-ashe crane:uk-ashe-age,,"ASHE 2025 SOC 8221 median x group 82 age profile, age 24.5"
 uk,5,42360,42360,year,,2025,E,base,crane:uk-est-ashe crane:uk-ashe crane:uk-ashe-age,,"ASHE 2025 SOC 8221 median x group 82 age profile, age 27"

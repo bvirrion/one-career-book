@@ -14,9 +14,7 @@ and set capital: tests them, tries to break them, and writes the report that dec
 is an option.}% ledger: quant:us-onet-edu, quant:fr-rome-access
 \glance{Licence}{None for the analyst; banks with approved internal models must have them validated independently
 under their regulators' rules.}% ledger: modval:uk-ss123, modval:us-sr2602
-\glance{Pay}{In US dollars, entry from \usd{4122}--\usd{6591} (Indonesia, estimate) to \usd{92443} (United States);
-after 10 years from \usd{16531}--\usd{32116} (Indonesia, estimate) to \usd{130250} (United States). Cells marked E
-are estimates.}% ledger: modval:id-est-0, modval:us-g-0, modval:id-est-10, modval:us-g-10
+\glance{Pay}{In US dollars a year, at entry from \usd{3139}--\usd{5025} (Indonesia, estimate) to \usd{64820} (United States, estimate); after 10 years from \usd{11288}--\usd{21993} (Indonesia, estimate) to \usd{158250} (United States, estimate).}% ledger: modval:id-est-0, modval:us-est-0, modval:id-est-10, modval:us-est-10
 \glance{Hours}{Full time, office hours, longer near regulatory deadlines.}% ledger: quant:us-onet-week
 \glance{Status}{Employees of banks, insurers and asset managers, and of consultancies that validate models for them.}% ledger: modval:uk-ss123, quant:all-rome-settings
 \end{ataglance}
@@ -128,20 +126,16 @@ States the median of financial risk specialists was \usd{117330} in 2025; in the
 and investment analysts and advisers in full-time jobs was \gbp{50578} in 2025.% ledger: modval:us-frs-pay, modval:uk-ashe
 
 \begin{measure}[What the pay figures measure]
-\textbf{G}, salary guides: a US salary-data firm's pay of quantitative model validation by years of experience (less
-than 1, 2--4, 5--8 and over 8 years), and, in France, a recruiter's row for quantitative analysts in markets and
+\textbf{G}, salary guides: in France, a recruiter's row for quantitative analysts in markets and
 financing (0--2, 2--5, 5--10, 10--15 or more years), which has no validation row of its own. \textbf{E}, estimates. In
 the United Kingdom, the official median of finance and investment analysts along the age profile of their professional
-group; elsewhere, the software developer's pay (\cref{ch:software-developer}) times the US firm's
-validation/developer ratio (1.13 at entry, 1.30 at 2--3 years, 1.26 at 5 years, and the 5-year ratio at 10 years,
-the source's figure for over 8 years being below its 5--8-year figure). All figures are gross base pay.% ledger: modval:us-g-0, modval:us-g-10, quant:fr-g0, modval:uk-est-ashe, modval:nl-est-0, modval:nl-est-10
+group; elsewhere, the software developer's pay (\cref{ch:software-developer}) times the ratio of the financial risk specialists' to the developers' median pay in the United States (0.86). All figures are gross base pay.
+In the United States the four points are read from the official national wages of financial risk specialists in May 2025 (\textbf{E}): lowest tenth at entry, lowest quarter at 2--3 years, median at 5 and highest quarter at 10.
+% ledger: quant:fr-g0, modval:uk-est-ashe, modval:nl-est-0, modval:nl-est-10, uscomp:risk
 \end{measure}
 
-\paragraph{What makes pay grow.} Experience, the move to senior validator and team lead, and the kind of models: the
-US firm's related titles run from \usd{75836} for a model validation analyst to \usd{123162} for a senior analyst and
-\usd{132466} for a quantitative modeler. In the US figures, the average over 8 years, \usd{130250}, is below the
-5--8-year figure, \usd{162164}: a quirk of the source, kept as published. The French guide's quantitative analyst
-goes from \eur{45000}--\eur{52000} to \eur{90000}--\eur{100000} after 10 years.% ledger: modval:us-titles, modval:us-g-5, modval:us-g-10, quant:fr-g0, quant:fr-g10
+\paragraph{What makes pay grow.} Experience, the move to senior validator and team lead, and the kind of models. In the official US wages of May 2025, financial risk specialists earned under \usd{64820} in the lowest tenth, \usd{117330} at the median and over \usd{196110} in the highest tenth. The French guide's quantitative analyst
+goes from \eur{45000}--\eur{52000} to \eur{90000}--\eur{100000} after 10 years.% ledger: quant:fr-g0, quant:fr-g10, uscomp:risk
 
 \begin{dated}{2026}\interlinepenalty=10000 % keeps the legend in one piece
 \input{figdata/out/model-validation-analyst_pay.tex}
@@ -163,10 +157,10 @@ analysts face time pressure every day.% ledger: quant:us-onet-pressure
 \section{Where it leads}
 \paragraph{Senior validator and head of model risk.} The path runs from analyst to senior analyst, team lead and head
 of model validation or model risk management, a post the UK rules tie to a senior manager's responsibility at the
-top; the US firm's model validation manager averages \usd{99605}. No source gives the years of each step.% ledger: modval:uk-ss123, modval:us-titles
+top. No source gives the years of each step.% ledger: modval:uk-ss123
 
 \paragraph{To the front office.} Validators who know a family of models well move to building them: quantitative
-analyst (\cref{ch:quant}), quantitative modeler, or risk modelling.% ledger: modval:us-titles, quant:all-rome-mobility
+analyst (\cref{ch:quant}), quantitative modeler, or risk modelling.% ledger: quant:all-rome-mobility
 
 \paragraph{Lateral moves.} To actuarial work (\cref{ch:actuary}) in insurance, to statistics (\cref{ch:statistician}),
 or to data science (\cref{ch:data-scientist}).% ledger: quant:all-rome-mobility, modval:us-frs
@@ -191,11 +185,11 @@ or to data science (\cref{ch:data-scientist}).% ledger: quant:all-rome-mobility,
 \end{tikzpicture}
 \par\smallskip{\small Where the job leads. Solid arrows: steps up in validation; dashed: moves to model building,
 insurance or data science. No source gives the years of each step.}
-\end{omfigure}% ledger: modval:us-titles, quant:all-rome-mobility
+\end{omfigure}% ledger: quant:all-rome-mobility
 
 \section{Related careers}
 Next to the model validation analyst in this book are the quantitative analyst (\cref{ch:quant}), who builds the
 models the validator checks, the actuary (\cref{ch:actuary}), the statistician (\cref{ch:statistician}) and the data
-scientist (\cref{ch:data-scientist}).% ledger: modval:us-titles, quant:all-rome-mobility
+scientist (\cref{ch:data-scientist}).% ledger: quant:all-rome-mobility
 
 \label{ch:model-validation-analyst:end}

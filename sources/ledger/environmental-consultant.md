@@ -18,7 +18,6 @@ Not read or not used: npcindia.gov.in, cpcb.nic.in, careers-nv5.icims.com, cdc.i
 | IN-NATCOM | Ministry of Environment, Forest and Climate Change, scientific consultant grade I, September 2026 | https://moef.gov.in/storage/tender/1787553428.pdf |
 | US-WESTON | Weston \& Sampson, vacancy, senior project environmental scientist, July 2026 (Public Affairs Council job board) | https://pac.org/job/senior-project-environmental-scientist |
 | SA-MOTT | Mott MacDonald, registration as class A environmental consultancy in Saudi Arabia | https://www.mottmac.com/en/news/commitment-reaffirmed-to-saudi-arabias-sustainable-development-with-ncec-class-a-environmental-consultancy-registration/ |
-| BR-UNESP-MAN2026 | Universidade Estadual Paulista (Unesp), ``Vestibular Unesp 2026: Manual do Candidato'' | https://vestibular.unesp.br/Home/manualdocandidato/vestibular-unesp-2026----manual-do-candidato.pdf |
 | ES-UPM-CORTE26 | Universidad Politécnica de Madrid, cut-off marks 2026--2027 | https://admision.upm.es/gsfs/SFS34945 |
 | ES-ING-24 | BOE-A-2024-5873, pay tables 2024 of the same agreement | https://www.boe.es/buscar/doc.php?id=BOE-A-2024-5873 |
 | DGAEP-SRAP | Direção-Geral da Administração e do Emprego Público, SRAP 2026, tabelas remuneratórias (10 April 2026) | https://www.dgaep.gov.pt/upload/catalogo/SRAP_2026.pdf |
@@ -26,6 +25,8 @@ Not read or not used: npcindia.gov.in, cpcb.nic.in, careers-nv5.icims.com, cdc.i
 | ID-BKN-PP5 | Badan Kepegawaian Negara, Peraturan BKN Nomor 1 Tahun 2024, lampiran: civil-service basic pay under PP Nomor 5 Tahun 2024 | https://jdih.bkn.go.id/common/dokumen/2024peraturanlembagapemerintahnonkementerian1-2577.pdf |
 | SA-PSAU-GEN | Prince Sattam bin Abdulaziz University, Human Resources, general civil-service pay scale (سلم رواتب الموظفين), grades 1 to 15, document of December 2023 | https://dhr.psau.edu.sa/sitesuploads/dhr/2024-12/%D9%88%D8%B8%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86.pdf |
 | US-MNM | My Next Move (US Department of Labor sponsored, National Center for O*NET Development), occupation pages, ``Salary'' panel (US Bureau of Labor Statistics wage data of 2025): one page per SOC code | https://www.mynextmove.org/profile/summary/19-4021.00 |
+| BR-ESTR-UNESP26 | Estratégia Vestibulares, applicants and applicants a place of the first round of Unesp 2026, by course and campus (figures of Vunesp) | https://vestibulares.estrategia.com/portal/noticias/relacao-candidato-vaga-unesp-2026-concorrencia-da-1a-fase-do-vestibular/ |
+| BR-UNESP-GUIA20 | Universidade Estadual Paulista (Unesp), Guia de Profissões, tables of courses (campus, places, minimum length), 2020 | https://www.ia.unesp.br/Home/ensino/graduacao/guia_de_profissoes_encarte_unesp_set-2020.pdf |
 
 ## Rows
 
@@ -45,7 +46,7 @@ Not read or not used: npcindia.gov.in, cpcb.nic.in, careers-nv5.icims.com, cdc.i
 | envc:in-natcom | India, environment ministry, September 2026: scientific consultant grade I for the national climate reports, 90,000 a month all in; master's degree and more than 5 up to 10 years of experience; two years, at most four | 90000; 5-10; 2; 4 | INR a month; years | IN-NATCOM | 2026-12-22 |
 | envc:us-weston | United States, engineering firm in Massachusetts and New Hampshire, July 2026: senior project environmental scientist 90,000 to 120,000 a year according to experience; 5 to more than 10 years in consulting; leads permits for wetlands, waterways and rivers, marks the limits of wetlands in the field, speaks at public hearings; hybrid | 90000-120000; 5-10 | USD a year; years | US-WESTON | 2026-12-22 |
 | envc:sa-mott | Saudi Arabia: consultancies register with the national centre for environmental compliance; class A allows impact assessments, audits, management plans and reports | A | class | SA-MOTT | 2026-12-22 |
-| envc:br-unesp | Brazil, Unesp 2026: Engenharia Ambiental 26 places in Presidente Prudente, 24 in Rio Claro, 32 in São José dos Campos, 32 in Sorocaba; 5 to 8 years | 26; 24; 32; 32; 5-8 | places; years | BR-UNESP-MAN2026 | 2026-12-22 |
+| envc:br-unesp | Brazil, Unesp: environmental engineering lasts at least 5 years; applicants a place in 2026: São José dos Campos 4.1, Sorocaba 3.3, Rio Claro 2.7, Presidente Prudente 1.7 | 5; 4.1; 3.3; 2.7; 1.7 | years; applicants a place | BR-ESTR-UNESP26; BR-UNESP-GUIA20 | 2026-12-27 |
 | envc:es-upm | Spain, Universidad Politécnica de Madrid, cut-off mark 2026--2027: Ingeniería en Tecnologías Ambientales 6.524 out of 14 | 6.524 | mark | ES-UPM-CORTE26 | 2026-12-22 |
 | envc:fr-est-5 | Estimate, France 5 years: minimum of position 2.2 of the Syntec agreement (envc:fr-syntec), assumed after five years | 2850 | EUR a month | FR-PAYFIT | 2026-12-22 |
 | envc:fr-est-10 | Estimate, France 10 years: minimum of position 2.3 of the same agreement, assumed after ten years | 3275 | EUR a month | FR-PAYFIT | 2026-12-22 |

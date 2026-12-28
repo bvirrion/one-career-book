@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,33427,34668,year,,2026,E,base,foretec:fr-est-0 csi:fr-cidj foretec:fr-net frpub:fr-net-gross csi:fr-pts,Technician (low) and principal technician (high) outside the Paris region: published net starting pay turned into gross pay.,published net starting pay x 1.232
+fr,2-3,33427,34668,year,,2026,E,base,foretec:fr-est-2-3 csi:fr-cidj foretec:fr-net frpub:fr-net-gross csi:fr-pts,,"published net starting pay x 1.232, no rise in the first steps"
+fr,5,33427,34668,year,,2026,E,base,foretec:fr-est-5 csi:fr-cidj foretec:fr-net frpub:fr-net-gross csi:fr-pts,,"published net starting pay x 1.232, no rise in the first steps"
+fr,10,35470,36711,year,,2026,E,base,foretec:fr-est-10 csi:fr-cidj foretec:fr-net frpub:fr-net-gross csi:fr-pts,,"published net starting pay x 1.232, plus the rise to step 8"
+nl,0,2647.73,2647.73,month,12,2026,S,base,acaapay:nl-pol csi:nl-lfnp,"National police, scale 6 of the \loc{medewerker} in forensic investigation for the first years, then scale 7 of the \loc{generalist}; irregular hours left out.",
+nl,2-3,2941.05,3028.91,month,12,2026,S,base,acaapay:nl-pol csi:nl-lfnp,,
+nl,5,3469.6,3469.6,month,12,2026,S,base,acaapay:nl-pol csi:nl-lfnp,,
+nl,10,4013.73,4013.73,month,12,2026,S,base,acaapay:nl-pol csi:nl-lfnp,,
+es,0,29700,29700,year,,2022,E,total,polioff:es-est-0 acaapay:es-ine59,"From the pay of all workers in protection and security, as for the police officer: no official total for the national police was found.",median of the group
+es,2-3,31286,31286,year,,2022,E,total,polioff:es-est-2-3 acaapay:es-ine59,,an eighth of the way to the highest quarter
+es,5,32872,32872,year,,2022,E,total,polioff:es-est-5 acaapay:es-ine59,,a quarter of the way
+es,10,36044,36044,year,,2022,E,total,polioff:es-est-10 acaapay:es-ine59,,half way
+pt,0,1867.57,1867.57,month,14,2026,S,base,scipay:pt-pjcient occth:pt-14,"Criminal police, scientific police specialist, base pay; the mission supplement is left out.",
+pt,2-3,1867.57,1867.57,month,14,2026,S,base,scipay:pt-pjcient occth:pt-14,,
+pt,5,2082.84,2082.84,month,14,2026,E,base,foretec:pt-est-5 scipay:pt-pjcient occth:pt-14,,second pay position assumed
+pt,10,2245.48,2245.48,month,14,2026,E,base,foretec:pt-est-10 scipay:pt-pjcient occth:pt-14,,third pay position assumed
+br,0,14710.1,14710.1,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,"Fingerprint expert (\loc{papiloscopista}) of the federal police, by class; promotion after three and five years.",
+br,2-3,14710.1,14710.1,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,,
+br,5,16761.16,16761.16,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,,
+br,10,19617.37,19617.37,month,13,2026,S,total,acaapay:br-pf acaapay:br-prom occth:br-13,,
+in,0,47596,47596,month,12,2026,S,base,foretec:in-ssa humbpay:in-l5 acaapay:in-da-l5 acaapay:in-da,"Junior scientific assistant for fingerprints in Delhi, level 5 of the public pay table; dearness allowance of 63~\% included, other allowances left out.",
+in,2-3,50530,51997,month,12,2026,S,base,foretec:in-ssa humbpay:in-l5 acaapay:in-da-l5 acaapay:in-da,,
+in,5,55257,55257,month,12,2026,S,base,foretec:in-ssa humbpay:in-l5 acaapay:in-da-l5 acaapay:in-da,,
+in,10,63896,63896,month,12,2026,S,base,foretec:in-ssa humbpay:in-l5 acaapay:in-da-l5 acaapay:in-da,,
+id,0,2272100,2272100,month,12,2024,S,base,acaapay:id-pol,"Basic pay of the national police, entry as Brigadir Dua; allowances left out.",
+id,2-3,2343700,2343700,month,12,2024,S,base,acaapay:id-pol,,
+id,5,2493200,2493200,month,12,2024,E,base,foretec:id-est-5 acaapay:id-pol,,next rank assumed
+id,10,2822200,2822200,month,12,2024,E,base,foretec:id-est-10 acaapay:id-pol,,rank of Brigadir assumed
+sa,0,5240,5240,month,12,2025,E,base,foretec:sa-est-0 scipay:sa-g5,"General civil-service scale, assumed: no pay of the occupation found; allowances left out.",civil-service grade 5 assumed
+sa,2-3,5770,6035,month,12,2025,E,base,foretec:sa-est-2-3 scipay:sa-g5,,civil-service grade 5 assumed
+sa,5,6565,6565,month,12,2025,E,base,foretec:sa-est-5 scipay:sa-g5,,civil-service grade 5 assumed
+sa,10,7890,7890,month,12,2025,E,base,foretec:sa-est-10 scipay:sa-g5,,civil-service grade 5 assumed
+us,0,48250,48250,year,,2025,E,base,foretec:us-est-0 scipay:us-194092,"All forensic science technicians of the country, national percentiles read as years of experience.",10th percentile
+us,2-3,54203,54203,year,,2025,E,base,foretec:us-est-2-3 scipay:us-194092,,between the 10th percentile and the median
+us,5,60155,60155,year,,2025,E,base,foretec:us-est-5 scipay:us-194092,,between the 10th percentile and the median
+us,10,72060,72060,year,,2025,E,base,foretec:us-est-10 scipay:us-194092,,median
+uk,0,24780,24780,year,,2026,E,base,foretec:uk-est-0 foretec:uk-ncs indpay:uk-floor,"National careers service, fingerprint officer: pay at the start and with experience.",starting pay raised to the legal minimum
+uk,2-3,28750,28750,year,,2026,E,base,foretec:uk-est-2-3 foretec:uk-ncs,,between starting and experienced pay
+uk,5,33500,33500,year,,2026,E,base,foretec:uk-est-5 foretec:uk-ncs,,between starting and experienced pay
+uk,10,43000,43000,year,,2026,G,base,foretec:uk-ncs,,

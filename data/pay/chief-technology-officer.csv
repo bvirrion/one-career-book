@@ -1,11 +1,11 @@
 cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
-fr,0,60000,80000,year,,2026,G,base,cto:fr-g-0,"Entry: a start-up recruiter, first CTO post; 10 years: a recruiter's guide, Paris region, director of infrastructure and production/CTO, 10--15 years and more. Between: estimates, the IT manager's pay times the Spanish guide's CTO/IT manager ratio.",
-fr,2-3,68100,83300,year,,2026,E,base,cto:fr-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-fr,5,90800,113000,year,,2026,E,base,cto:fr-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+fr,0,60000,80000,year,,2026,G,base,cto:fr-g-0,"Entry: a start-up recruiter, first CTO post; 10 years: a recruiter's guide, Paris region, director of infrastructure and production/CTO, 10--15 years and more. Between: estimates, the first post, then halfway to the guide.",
+fr,2-3,60000,80000,year,,2026,E,base,cto:fr-est-2-3 cto:fr-g-0,,"pay of the first post, unchanged"
+fr,5,70000,115000,year,,2026,E,base,cto:fr-est-5 cto:fr-g-0 cto:fr-g-10,,halfway between the first post and the guide after 10 years
 fr,10,80000,150000,year,,2026,G,base,cto:fr-g-10,,
-nl,0,4090,5620,month,12,2026,E,base,cto:nl-est-0,"Estimates: the IT manager's pay (itself mostly estimated, and at 10 years the official median of ICT managers) times the Spanish guide's CTO/IT manager ratio.",IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-nl,2-3,5530,7570,month,12,2026,E,base,cto:nl-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-nl,5,6880,9370,month,12,2026,E,base,cto:nl-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+nl,0,4650,6390,month,12,2026,E,base,cto:nl-est-0 itmgr:nl-est-0,"Estimates: the IT manager's pay (itself mostly estimated, and at 10 years the official median of ICT managers) times the Spanish guide's CTO/IT manager ratio.",IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+nl,2-3,5080,6960,month,12,2026,E,base,cto:nl-est-2-3 itmgr:nl-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+nl,5,6840,9320,month,12,2026,E,base,cto:nl-est-5 itmgr:nl-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
 nl,10,60.5,60.5,hour,2080,2025,E,base,cto:nl-est-10,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
 es,0,41600,62300,year,,2026,E,base,cto:es-est-0,"A recruiter's guide, CTO, 1--3 and 4--7 years in the post; entry and 10 years estimated from the IT manager's pay times the same guide's CTO/IT manager ratio.",IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
 es,2-3,60000,75000,year,,2026,G,base,cto:es-g-1,,
@@ -15,26 +15,26 @@ pt,0,28800,28800,year,,2025,E,base,cto:pt-est-0,"Self-reported survey, CTO or he
 pt,2-3,28800,28800,year,,2025,E,base,cto:pt-est-2-3,,back-end developer pay here $\times$ the same survey's CTO/back-end developer ratio at 3--6 years
 pt,5,37500,37500,year,,2025,R,base,cto:pt-r-3,,
 pt,10,88968,88968,year,,2025,R,base,cto:pt-r-6,,
-br,0,5380,5380,month,13,2023,E,base,cto:br-est-0,Estimates: the IT manager's pay (itself estimated) times the Spanish guide's CTO/IT manager ratio.,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-br,2-3,10600,10600,month,13,2023,E,base,cto:br-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-br,5,14400,14400,month,13,2023,E,base,cto:br-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-br,10,18100,18100,month,13,2023,E,base,cto:br-est-10,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-in,0,464000,1020000,year,,2025,E,base,cto:in-est-0,"A recruiter's guide, CTO or head of engineering in product, e-commerce, internet and fintech firms: 4--10 and 10--15 years of experience; entry and 2--3 years estimated from the IT manager's pay times the Spanish guide's CTO/IT manager ratio.",IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-in,2-3,757000,1660000,year,,2025,E,base,cto:in-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+br,0,4870,7860,month,13,2026,E,base,cto:br-est-0 itmgr:br-est-0,Estimates: the IT manager's pay (itself estimated) times the Spanish guide's CTO/IT manager ratio.,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+br,2-3,7860,19700,month,13,2026,E,base,cto:br-est-2-3 itmgr:br-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+br,5,8490,21200,month,13,2026,E,base,cto:br-est-5 itmgr:br-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+br,10,22800,31200,month,13,2026,E,base,cto:br-est-10 itmgr:br-est-10,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+in,0,545000,1200000,year,,2025,E,base,cto:in-est-0 itmgr:in-est-0,"A recruiter's guide, CTO or head of engineering in product, e-commerce, internet and fintech firms: 4--10 and 10--15 years of experience; entry and 2--3 years estimated from the IT manager's pay times the Spanish guide's CTO/IT manager ratio.",IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+in,2-3,696000,1530000,year,,2025,E,base,cto:in-est-2-3 itmgr:in-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
 in,5,3000000,9000000,year,,2025,G,base,cto:in-g-4,,
 in,10,6000000,15000000,year,,2025,G,base,cto:in-g-10,,
-id,0,6110000,9770000,month,12,2026,E,base,cto:id-est-0,Estimates: the IT manager's pay (mostly estimated) times the Spanish guide's CTO/IT manager ratio.,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-id,2-3,7570000,12100000,month,12,2026,E,base,cto:id-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-id,5,15200000,27200000,month,12,2026,E,base,cto:id-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+id,0,6960000,11100000,month,12,2026,E,base,cto:id-est-0 itmgr:id-est-0,Estimates: the IT manager's pay (mostly estimated) times the Spanish guide's CTO/IT manager ratio.,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+id,2-3,6960000,11100000,month,12,2026,E,base,cto:id-est-2-3 itmgr:id-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+id,5,1.51e+07,2.71e+07,month,12,2026,E,base,cto:id-est-5 itmgr:id-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
 id,10,31200000,50000000,month,12,2026,E,base,cto:id-est-10,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio
-sa,0,14700,22000,month,12,2025,E,base,cto:sa-est-0,Estimates: the IT manager's pay (itself estimated) times the Spanish guide's CTO/IT manager ratio.,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-sa,2-3,18100,27200,month,12,2025,E,base,cto:sa-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-sa,5,27200,42400,month,12,2025,E,base,cto:sa-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-sa,10,36000,56000,month,12,2025,E,base,cto:sa-est-10,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
-us,0,140045,140045,year,,2026,R,base,cto:us-r-0,"Self-reported: a tech-jobs site's CTO averages, under 1 year and 7 years or more; 2--3 and 5 years estimated from the IT manager's pay (a salary-data firm) times the Spanish guide's CTO/IT manager ratio.",
-us,2-3,163000,163000,year,,2026,E,base,cto:us-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio
-us,5,195000,195000,year,,2026,E,base,cto:us-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio
-us,10,244361,244361,year,,2026,R,base,cto:us-r-7,,
+sa,0,16700,25100,month,12,2025,E,base,cto:sa-est-0 itmgr:sa-est-0,Estimates: the IT manager's pay (itself estimated) times the Spanish guide's CTO/IT manager ratio.,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+sa,2-3,16700,25100,month,12,2025,E,base,cto:sa-est-2-3 itmgr:sa-est-2-3,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+sa,5,27100,42100,month,12,2025,E,base,cto:sa-est-5 itmgr:sa-est-5,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+sa,10,36800,57000,month,12,2025,E,base,cto:sa-est-10 itmgr:sa-est-10,,IT manager pay here $\times$ Spanish recruiter's CTO/IT manager ratio (an estimate built on an estimate)
+us,0,75700,75700,year,,2025,E,base,cto:us-est-0 uscomp:ce,"National wages of May 2025 for chief executives: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,129540,129540,year,,2025,E,base,cto:us-est-2-3 uscomp:ce,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,213990,213990,year,,2025,E,base,cto:us-est-5 uscomp:ce,,"national median, taken as pay after 5 years"
+us,10,356200,356200,year,,2025,E,base,cto:us-est-10 uscomp:ce,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,60100,60100,year,,2025,E,base,cto:uk-est-ashe cto:uk-ashe cto:uk-ashe-age,,"ASHE 2025 SOC 1137 median x group 11 age profile, age 22"
 uk,2-3,60100,60100,year,,2025,E,base,cto:uk-est-ashe cto:uk-ashe cto:uk-ashe-age,,"ASHE 2025 SOC 1137 median x group 11 age profile, age 24.5"
 uk,5,63430,63430,year,,2025,E,base,cto:uk-est-ashe cto:uk-ashe cto:uk-ashe-age,,"ASHE 2025 SOC 1137 median x group 11 age profile, age 27"

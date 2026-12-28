@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,30000,34999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,"Official pay by age of the group of salaried architects, private employees; the official list of titles names the town planner (\loc{urbaniste}). Ages 23 to 26 stand for entry and two to three years, 27 to 30 for five and 31 to 34 for ten years.",
+fr,2-3,30000,34999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,,
+fr,5,35000,39999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,,
+fr,10,40000,49999,year,,2023,O,base,artapay:fr-382B artapay:fr-382B-list,,
+nl,0,3189,3189,month,12,2026,A,base,artapay:nl-cao-start,"Agreement of the architects' offices, which covers urban design, scales 4 to 7; holiday pay of 8~\% left out.",
+nl,2-3,3594,3594,month,12,2026,A,base,artapay:nl-cao-bep artapay:nl-cao-5,,
+nl,5,4182,4182,month,12,2026,A,base,artapay:nl-cao-6 artapay:nl-cao-7,,
+nl,10,4856,4856,month,12,2026,A,base,artapay:nl-cao-7,,
+es,0,28664.12,28664.12,year,,2024,A,base,artapay:es-ing,"Agreement of the engineering and architecture offices, which covers town planning, level of a master's degree, with seniority.",
+es,2-3,28664.12,28664.12,year,,2024,A,base,artapay:es-ing,,
+es,5,29972.65,29972.65,year,,2024,A,base,artapay:es-ing-5 artapay:es-ing-tri,,
+es,10,32589.71,32589.71,year,,2024,A,base,artapay:es-ing-10 artapay:es-ing-tri,,
+pt,0,1499.15,1499.15,month,14,2026,S,base,scipay:pt-ts occth:pt-14,"Degree career of the public service, in which town halls employ urban designers.",
+pt,2-3,1499.15,1499.15,month,14,2026,S,base,scipay:pt-ts occth:pt-pos1 occth:pt-14,,
+pt,5,1499.15,1499.15,month,14,2026,E,base,urbades:pt-est-5 scipay:pt-ts occth:pt-14,,first position of the career assumed
+pt,10,1762.31,1762.31,month,14,2026,E,base,urbades:pt-est-10 scipay:pt-ts occth:pt-14,,second position of the career assumed
+br,0,2009,2009,month,13,2026,E,base,urbades:br-est-0 artapay:br-cg-urb,"Wages at hiring in the official job register, architects and town planners, 42 contracts.",lowest tenth at hiring
+br,2-3,3000,3000,month,13,2026,E,base,urbades:br-est-2-3 artapay:br-cg-urb,,lowest quarter at hiring
+br,5,4210,4210,month,13,2026,E,base,urbades:br-est-5 artapay:br-cg-urb,,median at hiring
+br,10,9032,9032,month,13,2026,E,base,urbades:br-est-10 artapay:br-cg-urb,,highest quarter at hiring
+in,0,53000,53000,month,12,2026,S,base,artapay:in-spa,"Centre for urban planning and design in Delhi, posts for a master's in urban design: without experience, with two or three years, with four.",
+in,2-3,60000,70000,month,12,2026,S,base,artapay:in-spa,,
+in,5,80000,80000,month,12,2026,S,base,artapay:in-spa,,
+in,10,95500,95500,month,12,2026,E,base,urbades:in-est-10 artapay:in-spa,,the last figure raised by 3 \% a year for six years
+id,0,8130000,8510000,month,12,2026,E,base,urbades:id-est-0 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-urb,"Pay guide for graphic designers in Indonesia, times the ratio of the two jobs in the US; never below the legal minimum of Jakarta.","graphic designers of the guide, times 1.42"
+id,2-3,8510000,12060000,month,12,2026,E,base,urbades:id-est-2-3 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-urb,,"graphic designers of the guide, times 1.42"
+id,5,11350000,14190000,month,12,2026,E,base,urbades:id-est-5 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-urb,,"graphic designers of the guide, times 1.42"
+id,10,14190000,14190000,month,12,2026,E,base,urbades:id-est-10 artapay:id-kk-gd minw:id-ump artapay:us-lw-graph artapay:us-lw-urb,,"graphic designers of the guide, times 1.42"
+sa,0,23250,23250,month,12,2026,E,base,urbades:sa-est-0 artapay:sa-besp-arch artapay:uk-besp-urb,"Guide for international practices in Riyadh, housing and transport included.","pay with some experience times 0.78, the ratio of a beginner in London"
+sa,2-3,25000,25000,month,12,2026,G,base,artapay:sa-besp-arch,,
+sa,5,30000,30000,month,12,2026,G,base,artapay:sa-besp-arch,,
+sa,10,38000,38000,month,12,2026,G,base,artapay:sa-besp-arch,,
+us,0,60010,60010,year,,2025,E,base,urbades:us-est-0 artapay:us-lw-urb,"Official survey of urban and regional planners on a payroll, all ages: lowest tenth, lowest quarter, median, highest quarter.",lowest tenth of all ages
+us,2-3,72020,72020,year,,2025,E,base,urbades:us-est-2-3 artapay:us-lw-urb,,lowest quarter of all ages
+us,5,89320,89320,year,,2025,E,base,urbades:us-est-5 artapay:us-lw-urb,,median of all ages
+us,10,110030,110030,year,,2025,E,base,urbades:us-est-10 artapay:us-lw-urb,,highest quarter of all ages
+uk,0,28000,34000,year,,2026,G,base,urbades:uk-pay,"Guide of the careers service of the universities: junior, experienced, senior.",
+uk,2-3,32000,34000,year,,2026,E,base,urbades:uk-est-2-3 urbades:uk-pay,,where the junior and the experienced range overlap
+uk,5,32000,45000,year,,2026,G,base,urbades:uk-pay,,
+uk,10,47000,70000,year,,2026,G,base,urbades:uk-pay,,

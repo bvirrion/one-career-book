@@ -8,10 +8,8 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 |---|---|---|
 | NCS-GD | National Careers Service (Department for Education), job profile Computer games developer | https://nationalcareers.service.gov.uk/job-profiles/computer-games-developer |
 | NCS-SD | National Careers Service (Department for Education), job profile Software developer (pay figures) | https://nationalcareers.service.gov.uk/job-profiles/software-developer |
-| SAL-GP | Salary.com, Game Programmer salary in the United States (``as of December 01, 2026''; salary by experience level) | https://www.salary.com/research/salary/recruiting/game-programmer-salary |
 | GDC-2025 | Game Developers Conference, GDC 2025 Salary Report (survey of 562 US-based game industry professionals, July 2025) | https://images.reg.techweb.com/Web/UBMTechweb/%7B4035aceb-a7d8-4c07-ac70-57e54f473744%7D_541450_GDC25_PDF_Game_Dev_Salary_Report.pdf |
 | NBG-GAME | Nationale Beroepengids, Salaris game developer (updated 26 November 2024) | https://www.nationaleberoepengids.nl/salaris/game-developer |
-| SAL-BR-GAMES | Portal Salário, Designer de games, CBO 3171-20, the occupation that holds game developers (Novo CAGED averages, updated 3 December 2026) | https://www.salario.com.br/profissao/designer-de-games-cbo-317120/ |
 | GAMEP-US-ESA-JOBS | Entertainment Software Association (prepared by TEConomy Partners), Video Games in the 21st Century: The 2026 Economic Impact Report (April 2026 (file EIR_2026_FINAL)) | https://www.theesa.com/wp-content/uploads/2026/04/EIR_2026_FINAL.pdf |
 | GAMEP-US-GDC-LAYOFF | Game Developers Conference (Informa), GDC 2026 State of the Game Industry reveals impact of layoffs, generative AI and more (event March 2026; report released January 2026) | https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/ |
 | GAMEP-US-CPS-SD | BLS, CPS tables 11, 11b, 39 (2025) | https://www.bls.gov/cps/cpsaat11.htm |
@@ -21,11 +19,12 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | GAMEP-UK-CENSUS-ROLE | Ukie, UK Games Industry Census: Understanding diversity in the UK games industry workforce ("March 2022") | https://cms.ukie.org.uk/wp-content/uploads/2025/05/Ukie-Diversity-Census-Report-2022-6_compressed.pdf |
 | GAMEP-UK-SURVEY25 | Ukie, UK Games Industry Workforce Demographic Survey, Executive Summary ("15th July" 2026) | https://cms.ukie.org.uk/wp-content/uploads/2026/07/UK-Games-Industry-Workforce-Demographic-Survey-Exec-Summary-Nick-Poole.pdf |
 | GAMEP-UK-APPR | Skills England, Game programmer, ST0953 v1.2 (v1.2 earliest start 13/02/2023) | https://skillsengland.education.gov.uk/apprenticeships/st0953-v1-2 |
-| GAMEP-FR-ETP | CNC and SNJV (EY study of CNC impact), Le baromètre annuel du jeu vidéo en France -- édition 2025 (published with the CNC, October 2026) ("15/10/2026" (survey 16 April--26 June 2026)) | https://www.cnc.fr/documents/36995/2526340/Barom%C3%A8tre+de+l%27industrie+du+jeu+vid%C3%A9o+-+octobre+2026.pdf/0f981996-9675-bed8-4f0a-58d8a9a5845d?t=1792059180260 |
 | GAMEP-FR-FT-WOMEN | France Travail (citing the SNJV barometer), Mixité dans le jeu vidéo : état des lieux et enjeux d'employabilité ("24/09/2026") | https://www.francetravail.org/accueil/actualites/2026/mixite-dans-le-jeu-video-etat-des-lieux-et-enjeux-d-employabilite.html?type=article |
 | GAMEP-NL-SIZE | Dutch Games Association / Dutch Game Garden (copy in Boekman catalogue), Games Monitor 2024 The Netherlands -- Factsheet (2025 (covers 2022--2024)) | https://catalogus.boekman.nl/pub/gamesmonitorfactsheet2024.pdf |
 | GAMEP-ES-JOBS | DEV (Asociación Española de Empresas Productoras y Desarrolladoras de Videojuegos), Libro Blanco del Desarrollo Español de Videojuegos 2025 -- Resumen ejecutivo (July 2026 upload) | https://dev.org.es/wp-content/uploads/2026/07/2025_LIBRO_BLANCO_DEV_RESUMEN_EJECUTIVO.pdf |
 | GAMEP-ID-SHARE | Kementerian Komunikasi dan Digital (InfoPublik), Siaran Pers: Industri Gim Nasional Dibidik Jadi Andalan Pertumbuhan Ekonomi ("Sabtu, 17 Mei 2025") | https://infopublik.id/kategori/siaran-pers/919813/siaran-pers-industri-gim-nasional-dibidik-jadi-andalan-pertumbuhan-ekonomi |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| FR-SENAT-854 | Sénat, rapport d’information 854 (2025-2026), women in video games, summary | https://www.senat.fr/rap/r25-854-1/r25-854-1-syn.pdf |
 
 ## Rows
 
@@ -41,10 +40,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | gamep:uk-tasks | Duties: work with level designers and graphic artists; plan how a game looks and plays; concept art and storyboards; modelling and animation software; audio and sound effects; write game code; fix bugs found by testers; specialisms from gameplay programming to virtual reality | list | text | NCS-GD | 2026-12-11 |
 | gamep:uk-env | Workplace: a creative studio or an office | list | text | NCS-GD | 2026-12-11 |
 | gamep:uk-prog | Career path: senior developer, producer, technical director; freelance work for several companies | list | text | NCS-GD | 2026-12-11 |
-| gamep:us-g-0 | Game programmer, US, entry level (less than 1 year), December 2026 | 79292 | USD a year | SAL-GP | 2026-12-11 |
-| gamep:us-g-2 | Game programmer, US, mid level (2--4 years), December 2026 (early career, 1--2 years: 104,376) | 124963 | USD a year | SAL-GP | 2026-12-11 |
-| gamep:us-g-5 | Game programmer, US, senior level (5--8 years), December 2026 | 144570 | USD a year | SAL-GP | 2026-12-11 |
-| gamep:us-g-10 | Game programmer, US, expert (over 8 years), December 2026 | 166208 | USD a year | SAL-GP | 2026-12-11 |
 | gamep:us-gdc | US game industry, July 2025 survey: average salary about 142,000, median about 129,000 (all roles); game programming (game programmers, software engineers, QA analysts, testers, tools, AI and UI programmers) average 150,000; 24 % of all respondents laid off at some point, 21 % in game programming | 142000; 129000; 150000 | USD a year | GDC-2025 | 2026-12-11 |
 | gamep:fr-est-0 | Estimate (E): dev:fr-g-0 (35000--45000 a year) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 31500--40500 | EUR a year | NCS-GD | 2026-12-11 |
 | gamep:fr-est-2-3 | Estimate (E): dev:fr-g-2 (45000--55000 a year) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 40500--49500 | EUR a year | NCS-GD | 2026-12-11 |
@@ -54,7 +49,6 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | gamep:pt-est-2-3 | Estimate (E): dev:pt-r-0 (30714--30714 a year) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 27600--27600 | EUR a year | NCS-GD | 2026-12-11 |
 | gamep:pt-est-5 | Estimate (E): dev:pt-r-5 (40035--40035 a year) $\times$ (gamep:uk-pay-ex mid 71000 / gamep:uk-dev-ex mid 75000 = 0.9467), rounded to three significant figures | 37900--37900 | EUR a year | NCS-GD | 2026-12-11 |
 | gamep:pt-est-10 | Estimate (E): dev:pt-r-10 (56771--56771 a year) $\times$ (gamep:uk-pay-ex mid 71000 / gamep:uk-dev-ex mid 75000 = 0.9467), rounded to three significant figures | 53700--53700 | EUR a year | NCS-GD | 2026-12-11 |
-| gamep:in-est-0 | Estimate (E): dev:in-est-0 (380000--836000 a year) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 342000--752000 | INR a year | NCS-GD | 2026-12-11 |
 | gamep:in-est-2-3 | Estimate (E): dev:in-g-2 (500000--1100000 a year) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 450000--990000 | INR a year | NCS-GD | 2026-12-11 |
 | gamep:in-est-5 | Estimate (E): dev:in-g-5 (1000000--2000000 a year) $\times$ (gamep:uk-pay-ex mid 71000 / gamep:uk-dev-ex mid 75000 = 0.9467), rounded to three significant figures | 947000--1890000 | INR a year | NCS-GD | 2026-12-11 |
 | gamep:in-est-10 | Estimate (E): dev:in-g-10 (2600000--3500000 a year) $\times$ (gamep:uk-pay-ex mid 71000 / gamep:uk-dev-ex mid 75000 = 0.9467), rounded to three significant figures | 2460000--3310000 | INR a year | NCS-GD | 2026-12-11 |
@@ -65,12 +59,7 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | gamep:sa-est-0 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 10800--16200 | SAR a month | NCS-GD | 2026-12-11 |
 | gamep:sa-est-2-3 | Estimate (E): dev:sa-g-0 (12000--18000 a month) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 10800--16200 | SAR a month | NCS-GD | 2026-12-11 |
 | gamep:sa-est-5 | Estimate (E): dev:sa-g-5 (18000--28000 a month) $\times$ (gamep:uk-pay-ex mid 71000 / gamep:uk-dev-ex mid 75000 = 0.9467), rounded to three significant figures | 17000--26500 | SAR a month | NCS-GD | 2026-12-11 |
-| gamep:sa-est-10 | Estimate (E): dev:sa-est-10 (23900--37200 a month) $\times$ (gamep:uk-pay-ex mid 71000 / gamep:uk-dev-ex mid 75000 = 0.9467), rounded to three significant figures | 22600--35200 | SAR a month | NCS-GD | 2026-12-11 |
 | gamep:nl-nbg | Nationale Beroepengids, Salaris game developer (updated 26 November 2024), careers guide (editorial salary ranges): junior (0-2 years) 2800-3340 a month; medior (3-5 years) 3340-4960; senior (over 5 years) 4960-5500 | 2800-3340; 3340-4960; 4960-5500 | EUR a month | NBG-GAME | 2026-12-11 |
-| gamep:br-caged | Designer de games, CBO 3171-20, the occupation that holds game developers, average monthly pay in the official hiring records (Novo CAGED), 12 months to November 2026: 5,777.33 (1,268 workers; 42 hours a week) | 5777.33 | BRL a month | SAL-BR-GAMES | 2026-12-11 |
-| gamep:br-est-0 | Estimate (E): gamep:br-caged (5777.33, taken as 5 years) x US growth of the career from 5 years to 0 (gamep:us-g-0 79292 / gamep:us-g-5 144570 = 0.5485), rounded | 3170 | BRL a month | SAL-BR-GAMES | 2026-12-11 |
-| gamep:br-est-2-3 | Estimate (E): gamep:br-caged (5777.33, taken as 5 years) x US growth of the career from 5 years to 2-3 (gamep:us-g-2 124963 / gamep:us-g-5 144570 = 0.8644), rounded | 4990 | BRL a month | SAL-BR-GAMES | 2026-12-11 |
-| gamep:br-est-10 | Estimate (E): gamep:br-caged (5777.33, taken as 5 years) x US growth of the career from 5 years to 10 (gamep:us-g-10 166208 / gamep:us-g-5 144570 = 1.1497), rounded | 6640 | BRL a month | SAL-BR-GAMES | 2026-12-11 |
 | gamep:es-ine | Mean gross annual pay 2022, CNO-11 subgroup 27 Profesionales de las tecnologías de la información: 45093.97 | 45093.97 | EUR a year | INE-EES-OCC | 2026-12-11 |
 | gamep:es-ine-age | Mean gross annual pay 2022 by age, major group 2: all ages 39356.06; under 25 19004.69; 25-34 30841.30; 35-44 37959.02 | 39356.06; 19004.69; 30841.30; 37959.02 | EUR a year | INE-EES-AGE | 2026-12-11 |
 | gamep:es-est | Estimate (E): gamep:es-ine mean x (major group 2 mean at the age / all ages): under 25 21800; 25-34 35300; 35-44 43500 (entry at about 23) | 21800; 35300; 43500 | EUR a year | INE-EES-AGE | 2026-12-11 |
@@ -106,12 +95,7 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | gamep:uk-survey25-intl | Non-British nationality: EEA; rest of world | 16; 8 | % | GAMEP-UK-SURVEY25 | 2026-12-11 |
 | gamep:uk-survey25-view | Agree UK games industry is a great place to work; agree own employer is | 38; 70 | % | GAMEP-UK-SURVEY25 | 2026-12-11 |
 | gamep:uk-appr | Apprenticeship ST0953 Game programmer: level 7, options game software programmer / game technology programmer; since 1 Jan 2026 level-7 funding limited to apprentices aged 16--21 (or under 25 with EHC plan or care experience) | 7 | level | GAMEP-UK-APPR | 2026-12-11 |
-| gamep:fr-etp | Direct FTE jobs in French video games, 2023; share in Île-de-France; Auvergne-Rhône-Alpes | 10700; 56; 13 | FTE; %; % | GAMEP-FR-ETP | 2026-12-11 |
-| gamep:fr-tech | Technology jobs (programming) share of studio staff 2025 (34.9 % 2024; 35.0 % 2019) | 32.3 | % | GAMEP-FR-ETP | 2026-12-11 |
-| gamep:fr-cdi | Studio staff on CDI, 2025 (74.5 % in 2024) | 93.2 | % | GAMEP-FR-ETP | 2026-12-11 |
-| gamep:fr-women | Women in development studios 2025 (+2.3 pts on 2024, +7.4 pts on 2019); women in technology jobs; women among technology directors | 21.4; 10.4; 7.0 | % | GAMEP-FR-ETP | 2026-12-11 |
-| gamep:fr-tpe | Studios with fewer than 10 employees; more than 50 | 62.5; 10.4 | % | GAMEP-FR-ETP | 2026-12-11 |
-| gamep:fr-tension | Studios saying technology jobs are the hardest to recruit | 62.7 | % | GAMEP-FR-ETP | 2026-12-11 |
+| gamep:fr-women | French game studios: women are 20 % of the staff, 7.7 % in technical jobs, 14.2 % in management in 2024, and 26 % of the students in game courses | 20; 7.7; 14.2; 26 | % | FR-SENAT-854 | 2026-12-27 |
 | gamep:fr-ft-women | Women in French production studios 2024 (24 % in 2022); in management; in video game schools | 20; 14; 25 | % | GAMEP-FR-FT-WOMEN | 2026-12-11 |
 | gamep:nl-size | Dutch games industry end 2023: companies; jobs (269 fewer than 2021); average company size | 614; 4291; 7 | companies; jobs; employees | GAMEP-NL-SIZE | 2026-12-11 |
 | gamep:nl-women | Female workers 2024 (13.5 % in 2013); transgender/non-binary/gender-fluid | 23.2; 3.6 | % | GAMEP-NL-SIZE | 2026-12-11 |
@@ -128,3 +112,13 @@ Ids of other ledgers (dev:, stitdip:, stcomp:, fx:, ppp:) are cited directly in 
 | gamep:es-why | Reasons: lack of experienced professionals; salary competition | 83; 39 | % | GAMEP-ES-JOBS | 2026-12-11 |
 | gamep:id-share | Local developers' share of Indonesia's game market (97.5 % to foreign games); local development revenue | 2.5; 750 | %; IDR billion a year | GAMEP-ID-SHARE | 2026-12-11 |
 | gamep:fr-insee | Median band of gross annual pay of full-time jobs held all year, 2023, PCS 388A IT study and development engineers and managers (the group that holds game programmers): ages 19-22; 23-26; 27-30; 31-34 and every older band | 30000-34999; 40000-49999; 40000-49999; 50000 or more | EUR a year | INSEE-BTS2023 | 2026-12-11 |
+| gamep:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of software developers (uscomp:sd) | 82460 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| gamep:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of software developers (uscomp:sd) | 105210 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| gamep:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of software developers (uscomp:sd) | 135980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| gamep:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of software developers (uscomp:sd) | 171980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| gamep:in-est-0 | Estimate (E): dev:in-est-0 (392000--862000) $\times$ (gamep:uk-pay-st mid 27000 / gamep:uk-dev-st mid 30000 = 0.9000), rounded to three significant figures | 353000--776000 | INR a year | NCS-GD | 2026-12-27 |
+| gamep:sa-est-10 | Estimate (E): dev:sa-est-10 (22800--35400) $\times$ (gamep:uk-pay-ex mid 71000 / gamep:uk-dev-ex mid 75000 = 0.9467), rounded to three significant figures | 21600--33500 | SAR a month | NCS-GD | 2026-12-27 |
+| gamep:br-est-0 | Estimate (E): dev:br-est-0 (3501--5650) $\times$ (gamep:uk-pay-st 27000 / gamep:uk-dev-st 30000 = 0.9000), rounded to three significant figures | 3150--5080 | BRL a month | NCS-GD | 2026-12-27 |
+| gamep:br-est-2-3 | Estimate (E): dev:br-est-2-3 (5650--14159) $\times$ (gamep:uk-pay-st 27000 / gamep:uk-dev-st 30000 = 0.9000), rounded to three significant figures | 5080--12700 | BRL a month | NCS-GD | 2026-12-27 |
+| gamep:br-est-5 | Estimate (E): dev:br-est-5 (5650--14159) $\times$ (gamep:uk-pay-ex 71000 / gamep:uk-dev-ex 75000 = 0.9467), rounded to three significant figures | 5350--13400 | BRL a month | NCS-GD | 2026-12-27 |
+| gamep:br-est-10 | Estimate (E): dev:br-est-10 (14159--19438) $\times$ (gamep:uk-pay-ex 71000 / gamep:uk-dev-ex 75000 = 0.9467), rounded to three significant figures | 13400--18400 | BRL a month | NCS-GD | 2026-12-27 |

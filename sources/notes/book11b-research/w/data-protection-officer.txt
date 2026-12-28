@@ -1,0 +1,160 @@
+!title Data protection officer
+!cap A data protection officer explains a diagram of how personal data move through an organisation.
+!job Advises an organisation on the use of personal data, checks that the law is kept, and is the contact for the authority and the people concerned. §fr-task
+!route Degree, often in law or computing, some years in a neighbouring job, then the appointment. §fr-sur,fr-prof,uk-route
+!lic No licence in any of the ten countries' rules read for this page; certificates are voluntary. §fr-cert,pt-epd,br-anpd
+!pay From {{id0}} a year (Indonesia) to {{us0}} (United States) at the start; ten years on, from {{id10}} (Indonesia) to {{us10}} (United States). §minw:id-ump,us-iapp,dataoff:us-ratio,us-usaj2
+!hours 32 to 40 a week, office hours. A breach has to be reported within 72 hours. §uk-pay,nl-zoet,fr-breach
+!status Employee of a public body or a firm, or outside adviser to several. In France 79 % are internal. §fr-sur
+# The job
+A data protection officer advises an organisation and its staff on the use of personal data and checks that the rules are kept. In the European Union the post is compulsory for public bodies except courts, and for organisations that process sensitive data or monitor people on a large scale. §fr-task,fr-when
+
+**Records of processing.** The first step is a list of all processing of personal data in the organisation. The officer then evaluates the practices, identifies the risks and sets up procedures for audits, complaints and breaches. §fr-start,uk-task
+
+**Advice.** Departments ask about their legal duties when they plan a new system or project. For risky processing the officer advises on an impact assessment. The decision stays with the management, and the officer is not responsible when the organisation breaks the rules. §fr-task,uk-task,fr-resp
+
+**Audits.** Officers audit the processes and assess their risks. The Dutch town of Zoetermeer asks its officer for a supervision plan for the whole organisation and a yearly report. §uk-task,nl-zoet
+
+**Requests and breaches.** People may ask what data an organisation holds about them; the answer is due within one month. A breach that brings a risk for people is reported to the authority within 72 hours, and when the risk is high the people are told too. §fr-acc,fr-breach
+
+**Training.** Staff and managers are made aware of the rules in courses, face to face and online. The officer also writes the organisation's texts on data protection. §uk-task,fr-start
+
+**Contact point.** The officer cooperates with the authority and is its contact. In Brazil the \loc{encarregado} is the channel between the organisation, the people and the agency, and the contact details are public. §fr-task,br-anpd
+
+**Independence.** Under the European rules the officer reports directly to the highest level and may not be dismissed or penalised for doing the task. A person who decides why and how data are used, such as a head of finance or marketing, cannot be appointed. §fr-indep,fr-conf
+
+**Neighbouring jobs.** The chief information security officer protects the systems, while the data protection officer checks the use of personal data. In Zoetermeer the two work together with the controller, the privacy lawyers and the town archivist. §nl-zoet2,fr-task
+
+@people
+
+# A working day
+**9.00.** A school of the organisation reports that a class list with health remarks went to the wrong parents. The officer notes the time, because the authority must be told within 72 hours, and asks who received the list. §fr-breach,uk-task
+
+**10.00.** Meeting on cameras at the swimming pool. The officer advises the department on the purpose, the storage time and the need for an impact assessment. §fr-task,nl-zoet
+
+**11.30.** A former employee has asked for access to all her data. The officer checks the files collected by personnel and computing before the answer is sent. §fr-acc,uk-task
+
+**13.30.** Training for new staff on passwords, letters and memory sticks, with examples of breaches. §uk-task
+
+**14.30.** Impact assessment for a new health programme with the information security officer and a privacy lawyer. Two fields that serve no purpose are removed from the form. §nl-zoet,nl-zoet2
+
+**16.00.** The report on the breach is completed and sent to the authority. The officer then writes a note to the board with the findings of the last audit and proposals for improvement. §fr-breach,nl-zoet2
+
+# Routes in
+Most people come to this work after some years in another field. In a worldwide survey almost nine in ten respondents had other professional experience before their first post in privacy. §us-first
+
+**From law.** The master in law and digital activities at Lyon covers data protection, cybersecurity, electronic commerce and artificial intelligence. Half of the full-time officers in France are lawyers. §fr-lyon,fr-type
+
+**From computing and administration.** In a French study of 2020 about 28 \% of the officers came from computing and 28 \% from law. The other 43 \% came from administration, finance, compliance, audit and other fields. §fr-prof
+
+**From information management.** British officers normally move into the role after work in information management, media, legal advice or digital security. Most degree subjects are accepted, and an apprenticeship or a postgraduate course is possible. §uk-route
+
+**Certificates.** A certificate is voluntary in France, where bodies approved by the authority test 17 skills in writing. In the worldwide survey of 2025 at least 77 \% held a certificate of the professional association. §fr-cert,us-25
+
+**Part-time appointments.** In France 85 \% of the internal and shared officers have the role beside another post, and 60 \% give it a quarter of their time or less. §fr-sur
+
+@flow The usual ways in. The appointment tends to come after some years, and often covers only part of the working week. §us-first,uk-route,fr-sur
+a 0 0 Upper secondary
+b 1 1.2 Degree in law
+c 1 -1.2 Degree in\\ computing, other
+d 2 0 Post in law, audit,\\ information
+e 3 1.2 Certificate\\ (voluntary)
+f 3 -1.2 Data protection\\ officer
+a>b
+a>c
+b>d
+c>d
+d>e
+d>f
+e>f
+
+@routes
+France | \loc{licence} and \loc{master}, for example in digital law | 5 years | \loc{Parcoursup}; file for the master | scideg:fr-lic, quant:fr-master, fr-lyon
+Netherlands | bachelor and master, then a course for officers | 4 to 5 years + course | \loc{vwo}, or \loc{havo} for applied degrees | scideg:nl-ba, quant:nl-master, nl-um
+Spain | \loc{grado}, then experience or 180 hours of training for the certificate | 4 years + course | \loc{Bachillerato} and entrance exam | scideg:es-ba, es-esq
+Portugal | \loc{licenciatura}, then a postgraduate course | 3 to 4 years + course | national access contest | dev:pt-lic, pt-nova, pt-epd
+Brazil | degree in law, computing or another subject | 4 to 5 years | \loc{Enem} or \loc{vestibular} | br-comp, br-anpd, scideg:br-enem, scideg:br-bio
+India | five-year law degree, or a first degree in another subject | 3 to 5 years | class 12; national law test for some schools | lawasch:in-nls, scideg:in-12
+Indonesia | \loc{sarjana}; national competence standard of 2023 | 4 years | school record, national test or own test | dev:id-s1, id-103
+Saudi Arabia | suitable degree and experience in data protection | 4 years + experience | school marks and national tests | sa-qual, dev:sa-bach, scideg:sa-ksu
+United States | bachelor, often a law degree on top, certificates | 4 to 7 years | own selection by each university | dev:us-bach-years, us-usc, us-exam
+United Kingdom | degree in most subjects, or an apprenticeship | 3 years | A levels, or a contract with an employer | uk-route, scideg:uk-york
+
+**Moving between countries.** The same regulation applies in the whole European Union, and officers are advised to be based there. India requires the officer of a large data user to be based in India. The professional association has separate certificates for Europe, the US and Brazil. §fr-eu,in-act,us-exam
+
+# How selective it is, and where to study
+**Lyon.** The master in law and digital activities selects students from the first year on their file. Very few places are open for direct entry to the second year, which alternates with work. §fr-lyon
+
+**Madrid.** The diploma of the Universidad Autónoma has 35 places for law graduates and 30 credits. Teaching takes place in person on Friday afternoons from September to June. §es-uam
+
+**The Spanish certificate.** Candidates need five years of experience, less with training, or 180 hours of training without experience. The examination has 150 questions in four hours; 113 points are needed and at least half of each part. §es-esq
+
+**Maastricht.** The certificate course lasts four days and costs \eur{2590}. It ends with a multiple-choice test, a group assignment and a final examination, and is valid for two years. §nl-um,nl-umf
+
+**Certificates of the association.** The European and American examinations have 90 questions in two and a half hours. At least 30 hours of study are advised. §us-exam
+
+**Brazil.** The data protection agency announced its first competition in December 2026, with 50 posts of specialist. Of these, 25 are for law graduates and 5 for computing. §br-comp
+
+@schools
+France | Université Lyon 3, master in law and digital activities | law degree, file, selection from year 1 | fr-lyon
+Netherlands | Maastricht University, certificate for officers | 4 days, \eur{2590}, valid 2 years | nl-um, nl-umf
+Spain | Universidad Autónoma de Madrid, diploma in data protection | 35 places, law graduates | es-uam
+Portugal | NOVA School of Law, Lisbon, course in data protection law | 20 to 70 students, 12 credits | pt-nova
+Brazil | Data protection agency, first competition | 50 posts, \brl{17726.42} a month | br-comp
+India | National Law School of India, Bengaluru, five-year law | 310 places | lawasch:in-nls
+Indonesia | Universitas Indonesia, law | 125 of 4,127 in the university's own test (2026) | lawasch:id-ui
+Saudi Arabia | King Saud University, bachelor's programmes | ranked on school marks and two national tests | scideg:sa-ksu
+United States | USC Gould School of Law, certificate in privacy law | any degree, 3 semesters, no law test | us-usc
+United Kingdom | London School of Economics, law | 193 of 3,102 applicants (2025) | lawasch:uk-lse
+
+# Pay by experience
+@measure Pay before tax, without bonus, counted from the first full post in data protection. The first points are those of analysts and lawyers; the appointment as officer comes later. The French figures are for Paris, the American ones are first the averages of a worldwide survey, then federal notices, the Portuguese ones the scale of the public service. {{E}} (\textsf{E}) are estimates.
+
+@chart Pay in data protection at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity.
+
+**France.** Company lawyers for compliance and data protection in Paris start at \eur{45000} to \eur{55000} and earn \eur{85000} to \eur{100000} after more than ten years. Most internal and shared officers do the task part-time and are paid for their main post. §lawbpay:fr-mpg,fr-sur
+
+**Netherlands.** Zoetermeer offered \eur{5000} to \eur{7253} a month in 2026 and asked for at least three years as an officer in a public body. §nl-zoet
+
+**Spain.** The recruiter's guide gives one line for compliance, data protection and contracts. Large firms pay \eur{30000} to \eur{40000} in the first years and \eur{70000} to \eur{90000} after seven. §lawbpay:es-lhhc
+
+**Brazil.** Officers earn \brl{18000} to \brl{25000} a month in small and medium firms and \brl{22000} to \brl{32000} in large ones. This was 7 and 4 \% less than a year before. §br-mp
+
+**United Kingdom.** The official careers service gives \gbp{29000} for a starter and \gbp{50000} for an experienced officer. A recruiter's guide gives \gbp{45000} to \gbp{65000} for a privacy analyst and \gbp{60000} to \gbp{85000} for a manager outside London. §uk-pay,uk-bs
+
+**United States.** In 2026 the border agency offered \usd{102415} to \usd{158322} to a privacy analyst who reviews programs and systems and prepares impact assessments. A chief privacy officer of another federal agency was offered \usd{121785} or more. §us-usaj,us-usaj2
+
+**Saudi Arabia.** No open figure for the post was found. Cybersecurity analysts with three to seven years of experience earn \sar{12000} to \sar{28000} a month in a guide of 2025, with a median of \sar{18000}. §lawbpay:sa-zen-law
+
+**Worldwide survey.** In 2023 data protection officers with up to two years in privacy had an average base salary of \usd{47000}, with three to five years \usd{106800} and with six or more \usd{125600}. §us-iapp
+
+# Working conditions
+- Place: Offices and home. In the worldwide survey of 2025, 61 \% worked from home more than from the office. §us-25
+- Hours: 35 to 40 a week in Britain, between 8 and 18 hours and often flexible; 32 to 36 in the Dutch town. §uk-pay,nl-zoet
+- Team: In France 77 \% of the officers work alone and 66 \% have no budget. §fr-sur
+- Influence: 72 \% of the internal and shared officers in France think that their recommendations are listened to and regularly followed. §fr-24
+- Satisfaction: 91 \% are convinced of the social use of the job, and 54 \% are satisfied with how they can do it. §fr-24
+- Independence: The Dutch notice asks for somebody who dares to state critical findings to the board and stays in touch with it. §nl-zoet2
+
+# Where it leads
+@map Common moves. Dashed: neighbouring fields. §uk-bs,nl-zoet2,uk-route
+Privacy\\ analyst | Data protection\\ officer | Privacy lead,\\ counsel | Chief privacy\\ officer
+Compliance | Information security | Archives, records | AI governance
+
+**A full post.** In France 16 \% of the officers spend most of their time on the task. They mostly work in organisations with 1,000 staff or more in the Paris region; 53 \% have a team and 93 \% a budget. §fr-type
+
+**External officer.** One officer may serve several organisations. In France 10 \% of the officers are shared and 11 \% come from outside. §fr-when,fr-sur
+
+**Management.** Outside London a privacy lead earns \gbp{75000} to \gbp{100000} and a chief privacy officer \gbp{120000} to \gbp{160000}. §uk-bs
+
+**Artificial intelligence.** In France 71 \% would like the role to include checks under the European regulation on artificial intelligence. For 58 \% artificial intelligence makes the role more complex. §fr-ai
+
+**The authority.** The Brazilian agency recruits its own specialists in data protection by competition and pays \brl{17726.42} a month for 40 hours. §br-comp
+
+# Related careers
+- > \cref{ch:compliance-officer} :: checks that all laws and internal rules are kept.
+- > \cref{ch:regulatory-affairs-lawyer} :: represents a firm before regulators.
+- > \cref{ch:contract-manager} :: agrees and follows the contracts with suppliers who process data.
+- > Database administrator (Book 7) :: runs the systems in which the data are stored.
+- > Archivist (Book 12) :: decides which records are kept.
+- > Internal auditor (Book 9) :: examines the controls of an organisation.

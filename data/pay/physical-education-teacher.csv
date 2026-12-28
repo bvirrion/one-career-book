@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,2910,2910,month,12,2025,S,total,teach:fr-pay-start,"Same scale as the other secondary teachers, with the allowances every teacher has; then the usual pay band of the profession by age (27 to 34, then 35 to 38, for a first post at about 25).",
+fr,2-3,35000,39999,year,,2023,O,total,teach:fr-insee,,
+fr,5,35000,39999,year,,2023,O,total,teach:fr-insee,,
+fr,10,35000,39999,year,,2023,O,total,teach:fr-insee,,
+nl,0,3665,3665,month,12,2026,A,base,humapay:nl-po-l,"Specialist teacher in a primary school, scale LB, one step a year; holiday and year-end payments left out.",
+nl,2-3,3867,3980,month,12,2026,A,base,humapay:nl-po-l,,
+nl,5,4235,4235,month,12,2026,A,base,humapay:nl-po-l,,
+nl,10,5296,5296,month,12,2026,A,base,humapay:nl-po-l,,
+es,0,34783.78,34783.78,year,,2026,S,base,humapay:es-m,"Specialist for physical education in a state primary school, Castile and León; secondary schools pay \eur{38957}.",
+es,2-3,34783.78,35369.74,year,,2026,S,base,humapay:es-m humapay:es-m-yr,,
+es,5,35369.74,35369.74,year,,2026,S,base,humapay:es-m-yr,,
+es,10,37524.60,37524.60,year,,2026,S,base,humapay:es-m-yr,,
+pt,0,1770.69,1770.69,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,The one scale of all state teachers.,
+pt,2-3,1770.69,1770.69,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,5,1967.25,1967.25,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+pt,10,2130.01,2130.01,month,14,2026,S,base,humapay:pt-doc teach:pt-steps,,
+br,0,5362.53,5362.53,month,13,2026,S,base,phystea:br-gua,"Post for a teacher of physical education in the city of Guarulhos, 40 hours; later points with the steps of Niterói.",
+br,2-3,5362.53,5362.53,month,13,2026,E,base,phystea:br-est-2-3 phystea:br-gua humapay:br-nit-step,,no step yet
+br,5,5898.78,5898.78,month,13,2026,E,base,phystea:br-est-5 phystea:br-gua humapay:br-nit-step,,starting pay plus one step of a tenth
+br,10,6488.66,6488.66,month,13,2026,E,base,phystea:br-est-10 phystea:br-gua humapay:br-nit-step,,starting pay plus two steps of a tenth
+in,0,44900,44900,month,12,2026,S,base,phystea:in-kvs humapay:in-kvs-pay scipay:in-l7,"Trained graduate teacher of the central schools, level 7, without allowances.",
+in,2-3,47600,49000,month,12,2026,S,base,scipay:in-l7,,
+in,5,52000,52000,month,12,2026,S,base,scipay:in-l7,,
+in,10,60400,60400,month,12,2026,S,base,scipay:in-l7,,
+id,0,2785700,2785700,month,12,2024,S,base,teach:id-3a,Civil-service teacher with a degree; certified teachers add an allowance equal to the basic pay.,
+id,2-3,2873500,2873500,month,12,2024,S,base,teach:id-3a-mkg2,,
+id,5,2964000,2964000,month,12,2024,S,base,teach:id-3a-mkg5,,
+id,10,3252900,3252900,month,12,2024,S,base,teach:id-3a-mkg10 teach:id-allow,,
+sa,0,8070,8070,month,12,2026,S,base,humapay:sa-prac teach:sa-entry,"Practitioner with a degree in education (from step 2), one step a year.",
+sa,2-3,9070,9570,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+sa,5,10570,10570,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+sa,10,13170,13170,month,12,2026,S,base,humapay:sa-prac humasel:sa-move,,
+us,0,48080,48080,year,,2025,E,base,phystea:us-est-0 phystea:us-nat,National wages of all middle school teachers.,national percentile placed on the years by this book: lowest tenth
+us,2-3,58530,58530,year,,2025,E,base,phystea:us-est-2-3 phystea:us-nat,,national percentile placed on the years by this book: lowest quarter
+us,5,64370,64370,year,,2025,E,base,phystea:us-est-5 phystea:us-nat,,national percentile placed on the years by this book: median
+us,10,80490,80490,year,,2025,E,base,phystea:us-est-10 phystea:us-nat,,national percentile placed on the years by this book: start of the highest quarter
+uk,0,34069,34069,year,,2026,S,base,teach:uk-m1-26 teach:uk-progress,"England outside London, a point a year on the main range, then the upper range.",
+uk,2-3,38400,38400,year,,2026,S,base,teach:uk-m3-26 teach:uk-progress,,
+uk,5,46940,46940,year,,2026,S,base,teach:uk-m6-26 teach:uk-progress,,
+uk,10,49134,52835,year,,2026,S,base,teach:uk-upr-26 teach:uk-upr-apply,,

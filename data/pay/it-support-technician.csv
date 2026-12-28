@@ -3,9 +3,9 @@ fr,0,25000,28000,year,,2026,G,base,itsup:fr-g-0,"Recruiter's guide, Paris region
 fr,2-3,28000,35000,year,,2026,G,base,itsup:fr-g-2,,
 fr,5,35000,40000,year,,2026,G,base,itsup:fr-g-5,,
 fr,10,40000,45000,year,,2026,G,base,itsup:fr-g-10,,
-nl,0,2680,3217,month,12,2026,R,base,itsup:nl-wi,"Self-reported pay at entry and 5 years (WageIndicator); at 10 years the official median hourly pay of the occupation, all ages (38-hour week, without holiday allowance).",
-nl,2-3,2810,3400,month,12,2026,E,base,itsup:nl-est-2-3,,geometric mean of the entry and 5-year figures
-nl,5,2937,3595,month,12,2026,R,base,itsup:nl-wi,,
+nl,0,1520,2090,month,12,2026,E,base,itsup:nl-est-0 dev:nl-g-0 uscomp:sup,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,2-3,1660,2270,month,12,2026,E,base,itsup:nl-est-2-3 dev:nl-g-2 uscomp:sup,,developer pay here $\times$ US ratio of the two occupations' median pay
+nl,5,2070,2820,month,12,2026,E,base,itsup:nl-est-5 dev:nl-g-5 uscomp:sup,,developer pay here $\times$ US ratio of the two occupations' median pay
 nl,10,4232,4232,month,12,2025,O,base,itsup:nl-cbs,,
 es,0,22000,28000,year,,2026,G,base,itsup:es-g-1,"Helpdesk, recruiter's guide: 1--3 (entry and 2--3 years), 4--7, 8+ years in the post.",
 es,2-3,22000,28000,year,,2026,G,base,itsup:es-g-1,,
@@ -15,11 +15,11 @@ pt,0,17857,17857,year,,2025,R,base,itsup:pt-r-0,"Survey averages, maintenance an
 pt,2-3,17857,17857,year,,2025,R,base,itsup:pt-r-0,,
 pt,5,23750,23750,year,,2025,R,base,itsup:pt-r-5,,
 pt,10,39808,39808,year,,2025,R,base,itsup:pt-r-10,,
-br,0,1930,1930,month,13,2026,E,base,itsup:br-est-0,"Average pay in the official hiring records (all experience, taken as 5 years); other points moved by the US growth of the career.",official average x US growth of the career from 5 years to this point
-br,2-3,2240,2240,month,13,2026,E,base,itsup:br-est-2-3,,official average x US growth of the career from 5 years to this point
-br,5,2530.76,2530.76,month,13,2026,O,base,itsup:br-caged,,
-br,10,3130,3130,month,13,2026,E,base,itsup:br-est-10,,official average x US growth of the career from 5 years to this point
-in,0,292000,643000,year,,2025,E,base,itsup:in-est-0,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio (an estimate built on an estimate)
+br,0,1660,2023,month,13,2026,G,base,itsup:br-est-0 brpay:tecnico-de-suporte dev:br-13th,"Job board's figures from the register of employment for the \loc{técnico de suporte}: junior, pleno, senior.",
+br,2-3,2023,3583,month,13,2026,G,base,itsup:br-est-2-3 brpay:tecnico-de-suporte dev:br-13th,,
+br,5,2023,3583,month,13,2026,G,base,itsup:br-est-5 brpay:tecnico-de-suporte dev:br-13th,,
+br,10,3583,5663,month,13,2026,G,base,itsup:br-est-10 brpay:tecnico-de-suporte dev:br-13th,,
+in,0,302000,663000,year,,2025,E,base,itsup:in-est-0 dev:in-est-0,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio (an estimate built on an estimate)
 in,2-3,385000,846000,year,,2025,E,base,itsup:in-est-2-3,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
 in,5,500000,1500000,year,,2025,G,base,itsup:in-g-5,Service desk in shared-service centres: 3--5 and 5--10 years.,
 in,10,1000000,2500000,year,,2025,G,base,itsup:in-g-10,,
@@ -30,12 +30,12 @@ id,10,3930500,4493900,month,12,2026,S,base,itsup:id-pns itsup:id-tf,,
 sa,0,9230,13800,month,12,2025,E,base,itsup:sa-est-0,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
 sa,2-3,9230,13800,month,12,2025,E,base,itsup:sa-est-2-3,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
 sa,5,11900,18500,month,12,2025,E,base,itsup:sa-est-5,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio
-sa,10,15300,23800,month,12,2025,E,base,itsup:sa-est-10,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio (an estimate built on an estimate)
-us,0,50773,50773,year,,2026,G,base,itsup:us-g-0,"Averages by level of a salary-data firm: 0--1, 1--3, 3--5 years, then a help-desk supervisor (7+ years).",
-us,2-3,58962,58962,year,,2026,G,base,itsup:us-g-2,,
-us,5,66747,66747,year,,2026,G,base,itsup:us-g-5,,
-us,10,82640,82640,year,,2026,G,base,itsup:us-g-10,,
-uk,0,24000,24000,year,,2026,G,base,itsup:uk-pay,"Entry: the national careers service's starter salary, whole UK; then a recruiter's London bands for service-desk analysts: 0--3, 3--5, 5+ years.",
+sa,10,14600,22600,month,12,2025,E,base,itsup:sa-est-10 dev:sa-est-10,,developer pay here $\times$ Spanish recruiter (helpdesk to Java developer) ratio (an estimate built on an estimate)
+us,0,40980,40980,year,,2025,E,base,itsup:us-est-0 uscomp:sup,"National wages of May 2025 for computer user support specialists: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,49000,49000,year,,2025,E,base,itsup:us-est-2-3 uscomp:sup,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,61860,61860,year,,2025,E,base,itsup:us-est-5 uscomp:sup,,"national median, taken as pay after 5 years"
+us,10,79040,79040,year,,2025,E,base,itsup:us-est-10 uscomp:sup,,"highest quarter of the national wages, taken as pay after 10 years"
+uk,0,24780,24780,year,,2026,E,base,itsup:uk-est-0 itsup:uk-pay indpay:uk-floor,"Entry: the national careers service's starter salary (24,000 pounds), raised to the legal minimum for a full-time year; then a recruiter's London bands for service-desk analysts: 0--3, 3--5, 5+ years.","starting figure of the careers service, raised to the legal minimum of 2026"
 uk,2-3,30000,35000,year,,2026,G,base,itsup:uk-g-3,,
 uk,5,35000,45000,year,,2026,G,base,itsup:uk-g-5,,
 uk,10,45000,50000,year,,2026,G,base,itsup:uk-g-10,,

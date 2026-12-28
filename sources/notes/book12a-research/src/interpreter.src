@@ -1,0 +1,88 @@
+H interpreter | interp | Interpreter | ISCO-08 2643; O*NET-SOC 27-3091.00; SOC 2020 3412; PCS-ESE 464B | translator.md (transl), occupational-therapist.md (occth), study-sciences-pay.md (scipay), study-12b-pay.md (humbpay), teacher.md (teach), agronomist.md (agron)
+M booth | Two interpreters share a booth and take turns.
+G The job | Says in one language what a person has just said in another, at conferences, in companies, hospitals and offices. | interp:uk-ncs, interp:un-lang
+G Route in | A master's in interpreting for conferences; a diploma in public service interpreting for courts and hospitals. | interp:fr-who, interp:uk-moj, interp:eu-test
+G Licence | None in general; courts and the EU institutions ask for a diploma or a test. | interp:uk-moj, interp:eu-test, transl:nl-reg
+G Pay | From \usd{2029} a year (Indonesia) to \usd{48531} (the Netherlands) at the start; after ten years, from \usd{2369} to \usd{80830} (the United States). | teach:id-3a, teach:id-3a-mkg10, scipay:nl-rijk, transl:us-pay
+G Hours | 107 days of interpreting a year on average in France, and preparation. | interp:fr-days
+G Status | Nearly nine in ten French interpreters are self-employed. | interp:fr-who
+S The job
+X An interpreter makes a conversation possible between people who have no common language. The work is spoken and passes at once; a translator works on written texts and has time to look things up. Interpreters who work mainly in court and those who work with a signed language have chapters of their own. | interp:uk-ncs, interp:un-lang
+P Simultaneous interpreting. | At conferences the interpreter sits in a soundproof booth, hears the speaker through headphones and speaks at the same time. In France 89~\% of the interpreters work in this way, most often from a booth. | interp:uk-ncs, interp:fr-modes
+P Consecutive interpreting. | In smaller meetings the interpreter listens to a passage, takes notes and then repeats it in the other language. The notes consist of signs, names and numbers, and the memory does the rest. 65~\% of the French interpreters work like this. | interp:uk-ncs, interp:fr-modes
+P Whispering. | One person in a meeting needs help, and the interpreter sits behind and speaks softly. 48~\% do this as well. | interp:fr-modes
+P Both directions. | At a business visit or in a hospital one interpreter works for both sides. In a large organisation interpreters mostly work into their first language only. At the United Nations a speech in one of six languages is heard at once in the other five. | interp:un-lang, interp:uk-ncs
+P Listening. | A conference interpreter has to follow every accent, because many delegates speak in a language that is not their own. Speed, jokes and proverbs come on top. The interpreter looks for the meaning behind the words and for something that fits in the other culture. | interp:un-lang
+P Preparation. | An interpreter reads the agenda, the speeches and the subject before each order, and makes a list of the special words. The next order may be about fishing quotas, the one after it about heart valves. | interp:un-lang, interp:uk-ncs
+P In a hospital. | In Birmingham interpreters for Arabic and Urdu accompany patients and families through the whole treatment. They pass on hard news, tell the staff about customs that matter and see to it that people without English get the same care. | interp:uk-bwc
+P At a distance. | Of the 107 days in the year, 29 are worked through a screen or a telephone. A third of the French interpreters are not content with the platforms, nearly always because the sound is bad. | interp:fr-days, interp:fr-dist
+P Other services. | Fewer than half live on interpreting alone. The others translate as well, teach or organise teams of interpreters for clients. | interp:fr-days
+W
+S A working day
+P Half past seven. | A conference interpreter reads the speeches of the day on the train and adds twelve words to the list. | interp:un-lang, interp:fr-days
+P A quarter to nine. | In the booth the interpreter tests the microphone and the sound with the technician. The partner puts the list of speakers between the two seats. | interp:uk-ncs, interp:fr-modes
+P Half past nine. | The first speaker reads very fast. The two take turns, and the one who listens writes down figures for the other. | interp:un-lang, interp:fr-modes
+P Half past twelve. | The lunch of the organisers is a working lunch. One interpreter sits behind a guest and whispers. | interp:fr-modes
+P Three o'clock. | A delegate makes a joke that does not work in the other language. The interpreter gives the sense of it in a short sentence and goes on. | interp:un-lang
+P Half past five. | The conference is over. The interpreter thanks the technician, notes three new terms and answers a request for a factory visit in May. | interp:fr-clients, interp:fr-days
+S Routes in
+X The routes lead to two different fields: conferences, and public services such as courts, hospitals and town offices. | interp:uk-ncs
+P To conferences. | A master's in conference interpreting after a degree is the rule. In France 87~\% of the interpreters asked hold a master's, and 83~\% have a university diploma in interpreting from France or from abroad. | interp:fr-who, interp:eu-test
+P To public services. | English colleges teach community interpreting to people who speak English and another language well. The diploma in public service interpreting, with its branches for law, health and local government, is a qualification of the Chartered Institute of Linguists for this work. | interp:uk-ncs, interp:uk-moj
+P By experience. | Courts in England count the hours. A newly qualified interpreter needs 200 hours of work, 100 of them with the law, before the full professional level is reached. With a degree in languages alone it takes 400. | interp:uk-moj
+P As a volunteer. | Councils, legal advice centres and health services take volunteers, and the college courses for the advanced ask for such experience. | interp:uk-ncs
+P Without a diploma. | 19~\% of the French interpreters have none in interpreting. | interp:fr-who
+D a@0,0 School-leaving\\ certificate ;; b@4.2,0.9 Bachelor's degree ;; c@4.2,-0.9 Volunteer or\\ college course ;; d@8.4,0.9 Master's in\\ interpreting ;; e@8.4,-0.9 Diploma in public\\ service interpreting ;; f@12.6,0 Interpreter ;; a.east>b.west a.east>c.west b.east>d.west c.east>e.west d.east>f.west e.east>f.west | To conferences (above) and to courts, hospitals and offices (below). | interp:eu-test, interp:uk-ncs
+R France | master's in interpreting | 5 years | own clients, accreditation tests | interp:fr-who, interp:eu-test
+R Netherlands | free; register for sworn work | -- | language level C1 or B2, oath | transl:nl-reg
+R Spain | \loc{grado}; state corps of interpreters | -- | national competition | transl:es-comp
+R Portugal | degree or master's in conference interpreting | 4--5 years | EU accreditation test | interp:eu-test
+R Brazil | \loc{Letras}; \loc{tradutor e intérprete} | -- | competition of a university | transl:br-post
+R India | -- | -- | selection by the parliament | interp:in-rs
+R Indonesia | \loc{S1} in the language; \loc{penerjemah} | -- | civil-service selection | transl:id-post
+R Saudi Arabia | bachelor's in translation, with interpreting | 8 terms | -- | transl:sa-ksu
+R United States | bachelor's, for some posts a master's | -- | application | transl:us-ctx
+R United Kingdom | degree, or \loc{DPSI} diploma | -- | 200 hours of work for courts | interp:uk-moj, interp:uk-ncs
+S How selective it is, and where to study
+P European Union. | The three interpreting services of the EU choose their freelance interpreters together. A candidate interprets a speech of 10 to 12 minutes at the same time and one of about six minutes afterwards, from each language offered. Whoever has failed three times normally waits five years for a fourth attempt. | interp:eu-test
+P Spain. | The state corps of translators and interpreters offered 29 places at the end of 2025. The later exercises depend on the post and are interpreting tests for the interpreters. | transl:es-comp
+P India. | The upper house of the parliament had 36 posts for interpreters in 2018 and could fill only 24. Nine of the free posts were for Hindi and English, the others for Marathi, Odia and Urdu. | interp:in-rs
+P France. | At the Inalco the master's for interpreters in public services offered 12 places in 2026. | interp:fr-inalisp
+T France | Inalco, interpreting in public services | 12 places (2026) | interp:fr-inalisp
+T Netherlands | Register of sworn interpreters | level C1 or B2 | transl:nl-reg
+T Spain | State corps of translators and interpreters | 29 places (2025) | transl:es-comp
+T Portugal | EU accreditation test, Portuguese booth | two speeches from each language | interp:eu-test
+T Brazil | Federal universities, degree in \loc{Letras} | -- | transl:br-post
+T India | Upper house of the parliament | 12 of 36 posts free (2018) | interp:in-rs
+T Indonesia | State secretariat | 4 posts (2024) | transl:id-post
+T Saudi Arabia | King Saud University, bachelor's | 137 credit hours | transl:sa-ksu
+T United States | United Nations, New York, language examination | six official languages | interp:un-lang
+T United Kingdom | \loc{DPSI} diploma, law | 200 hours of work to follow | interp:uk-moj
+S Pay by experience
+E Pay before tax of employees at full time; the years begin with the first post as an interpreter. Public scales in Spain, Brazil, India, Indonesia and the United Kingdom, the pay band of all employed interpreters and translators in France, national wages read as steps of experience in the United States. The British figures are those of a hospital interpreter; the Spanish ones leave out the supplement of the single post. Most interpreters are self-employed and not in the table. NE cells (\textsf{E}) are estimates. | Pay of an interpreter at entry and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P Fees in France. | A day brought \eur{687} for simultaneous and \eur{751} for consecutive interpreting on average, without value-added tax. Through an agency it was 15~\% less, in court about 10~\% less. | interp:fr-fee
+P Income in France. | About half of the interpreters had less than \eur{50000} in 2022, all services together. Interpreting alone left \eur{2900} a month after costs and charges on average. | interp:fr-inc
+P Netherlands. | The state pays its freelance interpreters at least \eur{64.66} an hour in 2026, two euros more than the year before. At six paid hours on 107 days this would be about \eur{41512} a year, before costs. | interp:nl-min, interp:nl-est
+P United Kingdom. | An interpreter for witnesses of the prosecution gets \gbp{85} for up to three hours and \gbp{7.50} for each further quarter of an hour. Travelling time is paid at half of this. | interp:uk-cps
+P United States. | Half of all interpreters and translators earn less than \usd{60170} a year. The upper quarter earns more than \usd{80830}, the lowest tenth less than \usd{37070}. | transl:us-pay
+P India. | Interpreters of the parliament start on level 10, at \inr{56100} a month, and move to level 11 as senior interpreters. | scipay:in-l10, interp:in-lev
+S Working conditions
+I Days. | French interpreters work 107 days a year with clients on average, 72 of them at conferences. The rest of the time goes into preparation, travel and other services. | interp:fr-days
+I Clients. | 63~\% work for large companies, 50~\% for public bodies and 14~\% for the institutions of the EU. | interp:fr-clients
+I Concentration. | Interpreters in a booth work in pairs. 27~\% of those who are not content with work at a distance miss the partner in the same room. | interp:fr-dist, interp:fr-modes
+I Sound. | Bad sound is the first complaint about work at a distance. | interp:fr-dist
+I Hard moments. | In hospitals and police stations the interpreter speaks for people in fear, illness or grief, and keeps what was said to themselves. | interp:uk-bwc, transl:us-tasks
+I Contentment. | 78~\% are content with their work. 39~\% are pessimistic about the future of the profession, and 46~\% name artificial intelligence as a worry. | interp:fr-inc, interp:fr-ia
+S Where it leads
+L Community or\\ junior interpreter ; Interpreter ; Senior\\ interpreter ; Head of an\\ interpreting service // 1 // Translator ; Court\\ interpreter ; Language\\ teacher ; Conference\\ organiser | Steps in interpreting (solid) and moves to neighbouring fields (dashed). | interp:uk-ncs, interp:in-lev, interp:in-rs
+P International organisations. | The European Parliament, the Commission and the Court of Justice have interpreters of their own, and freelance interpreters work next to them. Whoever has passed the test is put on a common list and can be called by any of the three. The United Nations hold their own examinations. | interp:eu-test, interp:un-lang
+P A service. | In the Indian parliament the grades run from interpreter to senior interpreter, additional director, director and joint secretary. | interp:in-rs
+P Team leader. | Some interpreters put together teams for conferences and advise the clients. | interp:fr-days
+P More languages. | A further working language opens more meetings. French interpreters have 2.9 on average. | interp:fr-who
+S Related careers
+C Translator | translator | carries written texts into another language.
+C Sign language interpreter | sign-language-interpreter | interprets between a spoken and a signed language.
+C Court interpreter | court-interpreter | interprets hearings and police interviews.
+C Language teacher | language-teacher | teaches a foreign language to classes.
+C Localisation specialist | localisation-specialist | adapts software and web sites to another country.
+C Speechwriter | speechwriter | writes speeches for others.

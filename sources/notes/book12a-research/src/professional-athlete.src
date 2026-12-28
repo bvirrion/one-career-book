@@ -1,0 +1,90 @@
+H professional-athlete | profath | Professional athlete | O*NET-SOC 27-2021.00; SOC 2020 3431 | study-us-bls.md (bls), study-minimum-wage.md (minw)
+M hurdles | A professional athlete trains over the hurdles in the morning.
+G The job | Trains every day and competes for a club, a national team or prize money. | profath:us-onet, profath:uk-ncs
+G Route in | A club in childhood, a youth team or academy, then a contract or a state grant. | profath:br-cbf, profath:uk-ncs
+G Licence | None; clubs, federations and leagues decide who may compete. | profath:us-onet, profath:sa-age
+G Pay | From \usd{2201} a year (Brazil) to \usd{29425} (France) at the start; after ten years, from \usd{4173} (Indonesia) to \usd{66710}. | profath:br-bol, profath:fr-lfp, minw:id-ump, bls:athletes-and-sports-competitors
+G Hours | 35 a week at most in the Spanish women's league, without travel. | profath:es-hrs
+G Status | Employee of a club, or self-employed with grants, sponsors and prizes. | profath:fr-aid, bls:athletes-and-sports-competitors
+S The job
+X A professional athlete is paid to compete in a sport. Most of the working time goes into training; the matches or races are a small part of it. In team sports the club pays a salary. In many Olympic sports the income is put together from a grant, sponsors, prizes and often a second job. | profath:us-onet, profath:uk-ncs, profath:fr-aid
+P Training. | Athletes practise under a coach to develop their skill and to prepare for competitions. They keep fit with a plan for training and nutrition, and they look after their own equipment. In team sports attendance is a duty under the contract. | profath:us-onet, profath:es-inj
+P Competition. | Before the event athletes receive instructions from the coach; afterwards they discuss their performance, with its strengths and weaknesses. They compete by the rules of their sport. One player leads the team as captain. | profath:us-onet
+P A team of specialists. | Coaches, sports scientists, psychologists, dietitians, physiotherapists and doctors look after the athletes of a large club or a national programme. In the Indian Olympic scheme such support is paid by the state, together with equipment and training abroad. | profath:uk-ncs, profath:in-top
+P Public work. | Athletes meet journalists, make speeches and take part in charity events for the club. They also work with sponsors. In the Spanish women's league publicity for the club counts as working time. | profath:us-onet, profath:uk-ncs, profath:es-hrs
+P Contracts and transfers. | A footballer signs for one or more seasons. The club may lend her to another club or sell her contract, but only with her consent. The Spanish agreement gives the player at least 15~\% of the price. | profath:es-inj, profath:sa-age
+P Doping tests. | The best athletes name a place and a slot of 60 minutes for every day of the year, so that they can be tested without warning. Three missed tests or missing reports within 12 months can lead to a ban of up to two years. | profath:all-dop
+P Sport beside a second job. | In France companies and public employers hire top athletes and adapt their hours to training. 246 athletes had such an agreement with a private firm in 2023. In the United States 29~\% of athletes are self-employed. | profath:fr-aid, bls:athletes-and-sports-competitors
+W
+S A working day
+P Eight o'clock. | A footballer of the second division has breakfast at the training ground and is weighed. | profath:uk-ncs
+P Half past nine. | Muscle work with rubber bands, then ninety minutes on the pitch: short passes, corners, a game of eight against eight. | profath:us-onet
+P Noon. | The physiotherapist treats a stiff thigh. Lunch follows with the team. | profath:uk-ncs
+P Two o'clock. | The coach shows scenes from the last match. The defence stood too deep twice. | profath:us-onet
+P Four o'clock. | Two players visit a primary school for the club. | profath:us-onet
+P Evening. | Bag packed for the away match: the bus leaves on Friday at noon, and the night is spent in a hotel. | profath:uk-ncs, profath:es-hrs
+S Routes in
+X Most professionals join a club, academy or amateur organisation as children. Coaches and talent scouts notice them there, and an apprenticeship, a scholarship or a contract follows. | profath:uk-ncs, profath:br-cbf
+P Brazil. | In football children join a club at about twelve, usually after a test. The youth teams end in the year of the twenty-first birthday at the latest. | profath:br-cbf
+P France. | Football clubs train players under contract from about 15 and provide meals and a room. The agreement of the league sets their pay by age: in the second division from \eur{354} a month under 17. | profath:fr-for
+P United Kingdom. | An apprenticeship in sporting excellence joins training and education in football, cricket, rugby and riding. Other athletes are seen by a talent scout or supported by a scholarship. | profath:uk-ncs
+P United States. | The way leads through the teams of high school and college. Of the boys who play basketball at high school, 3.6~\% go on to play at college. | profath:us-nca
+P Netherlands. | In Olympic sports a national status decides. Athletes with the highest status can receive a monthly grant from the age of 18, unless their other income is too high. | profath:nl-rul, profath:nl-sti
+P Saudi Arabia. | A footballer can sign a professional contract at 18, for at most five years. From 16 a contract is possible with limits. | profath:sa-age
+D a@0,0 Club in\\ childhood ;; b@4.2,0.9 Academy or\\ youth team ;; c@4.2,-0.9 School and\\ college sport ;; d@8.4,0.9 First contract ;; e@8.4,-0.9 National team,\\ state grant ;; f@12.6,0 Professional\\ athlete ;; a.east>b.west a.east>c.west b.east>d.west c.east>d.west c.east>e.west d.east>f.west e.east>f.west | From a club in childhood to a contract or a grant. | profath:uk-ncs, profath:br-cbf, profath:us-nca
+R France | \loc{centre de formation} of a club | to about age 20 | choice by the club | profath:fr-for
+R Netherlands | national status, \loc{stipendium} | from age 18 | results | profath:nl-rul
+R Spain | contract with a club | not fixed | choice by the club | profath:es-fem
+R Portugal | youth team, contract from 18 | not fixed | choice by the club | profath:pt-cct
+R Brazil | \loc{categoria de base}, contract | to age 21 | test at a club | profath:br-cbf
+R India | national camps, Olympic scheme | not fixed | results | profath:in-top, profath:in-num
+R Indonesia | national training centre | not fixed | results | profath:id-bon
+R Saudi Arabia | professional contract with a club | from age 18 | choice by the club | profath:sa-age
+R United States | high school and college teams | 4 years | draft or trial | profath:us-nca
+R United Kingdom | \loc{apprenticeship}, talent programme | 1--2 years | scout, results | profath:uk-ncs, profath:uk-lev
+S How selective it is, and where to train
+P American college sport. | 4,359 college basketball players could enter the draft of the top league, and 43 were chosen, or 1.0~\%. With leagues abroad 21.8~\% played professionally. For women the shares were 0.8 and 9.1~\%, in baseball 4.9~\% and in American football 1.4~\%. | profath:us-nca, profath:us-dra
+P From school to college. | Among the boys who play American football at an American high school, 8.1~\% go on to play at college. In baseball the share is 8.8~\%. | profath:us-nca
+P State programmes. | They are small. In April 2026 the Indian Olympic scheme supported 51 athletes in its core group, 52 Paralympic athletes and 130 younger ones. The French ministry had more than 16,000 names on its lists at the start of 2023, from hopeful juniors to the elite. | profath:in-num, profath:fr-num
+P Study. | 2,600 of the French athletes on the lists were students, most often in the degree in sport. Universities give them adapted timetables, and more of them pass in the normal time than other students. | profath:fr-num, profath:fr-stu
+T France | Lists of the ministry of sport | 16,000 athletes | profath:fr-num
+T Netherlands | Grants for athletes with top status | \eur{1239} a month at 18 | profath:nl-sti
+T Spain | First division of women's football | \eur{23500} a season at least | profath:es-fem
+T Portugal | First division of football | three times the minimum wage | profath:pt-cct
+T Brazil | \loc{Bolsa Atleta} | 11,182 athletes | profath:br-num
+T India | Olympic scheme | 51 core, 130 development | profath:in-num
+T Indonesia | Southeast Asian Games | bonus for medals | profath:id-bon
+T Saudi Arabia | Professional football | four divisions with minimum pay | profath:sa-min
+T United States | College basketball, men | 1.0~\% reach the top league | profath:us-nca
+T United Kingdom | National programme, swimming | five classes of award | profath:uk-apa
+S Pay by experience
+E The incomes of athletes have no normal course. The table therefore does not show what a typical athlete earns, but what is guaranteed. For France, Spain, Portugal and Saudi Arabia this is the lowest pay allowed for footballers in one division. For the Netherlands, Brazil, India and the United Kingdom it is the state grant or award for athletes in Olympic sports. Only the American figures are earnings of athletes in all sports. Prizes, sponsors and the high salaries of famous players are left out. For Indonesia nothing was found, so the legal minimum wage is used. NE cells (\textsf{E}) are estimates, mostly because we chose the years after which an athlete reaches a class. | Guaranteed pay or grant of a professional athlete at the start and after 2--3, 5 and 10 years, in thousands of international dollars a year, converted at purchasing-power parity. | -
+P United States. | Half of all athletes earn less than \usd{66710} a year and one in ten less than \usd{26500}. One in ten earns more than \usd{742310}. | bls:athletes-and-sports-competitors
+P Football. | In the first division the lowest first contract in France was \eur{2800} a month in 2024/25. In Portugal the lowest pay is \eur{2760}, and in the Saudi top division \sar{10800}. | profath:fr-lfp, profath:pt-calc, profath:sa-min
+P Brazil. | The state grant reaches from \brl{410} a month for pupils to \brl{16629} for the best in the world. In April 2026 it went to 11,182 athletes. | profath:br-bol, profath:br-num
+P France. | Outside football the state paid 2,132 top athletes in 2023. The 292 in the best groups received \eur{8766} on average, the others \eur{2780} for the whole year. | profath:fr-aid
+P Indonesia. | A gold medal at the Southeast Asian Games brought a bonus of \idr{1000000000} for a single athlete and \idr{500000000} for each member of a team. | profath:id-bon
+S Working conditions
+I Hours. | In the United States 65~\% of the athletes asked work more than 40 hours a week. | profath:us-onet
+I Rest. | The Spanish women's agreement gives a day and a half a week and 30 days a year. Before an away match the team may be together for up to 72 hours. | profath:es-hrs
+I Season. | 62~\% have seasonal work; 59~\% are outdoors every day. | profath:us-onet
+I Load. | Experts advise 28 days of rest after a football season. Of the players at the European championship of 2024, 14~\% had them. | profath:all-rest
+I Injury. | In the Spanish women's league the club pays the full salary until recovery or the end of the contract. If an accident on the pitch ends the career, it pays \eur{90000}. | profath:es-inj
+I Pregnancy. | A Spanish player who becomes pregnant in the last season of her contract may extend it by a season on the same terms. | profath:es-preg
+I Discipline. | The same agreement allows fines of up to a quarter of a month's pay. | profath:es-inj
+I End of contract. | British awards run on for one to three months after an athlete leaves the programme. After relegation French clubs may cut pay by up to 20~\%. | profath:uk-apa, profath:fr-for
+I Pension. | The Dutch grant builds up no pension. The French state can add up to eight years of pension insurance for top athletes with a low income. | profath:nl-rul, profath:fr-pen
+S Where it leads
+L Youth player ; Professional\\ athlete ; National team ; Captain // 1 // Coach ; Referee ; Sports\\ journalist ; Sports\\ development officer | From the youth team to captain (solid) and second careers (dashed). | profath:uk-ncs, profath:us-onet
+P A short career. | Many athletes stop in their thirties. A career in football lasts 15 to 20 years at the longest, with the best years at about 24. The second career therefore begins at an age when others are in the middle of their first. | profath:uk-ncs, profath:br-cbf
+P Coaching and refereeing. | Experience as a player helps, but coaches and referees need certificates of their own. | profath:uk-ncs, sporcoa:fr-dej
+P Media and management. | Team management, sports journalism and broadcasting are other usual second careers of professionals who retire. | profath:uk-ncs
+P Health and community. | Some become sports physiotherapists, which needs a degree, or work in community sports development. | profath:uk-ncs
+P A post in a firm. | In France the agreements between athletes and employers also set out training for a later profession. The state pays the employer a part of the cost of the adapted hours. | profath:fr-aid
+S Related careers
+C Sports coach | sports-coach | plans the training and leads the team.
+C Sports referee | sports-referee | applies the rules of the match.
+C Athletic trainer | athletic-trainer | treats injuries at the side of the pitch.
+C Physical education teacher | physical-education-teacher | teaches sport to all pupils.
+C Dive instructor | Book 3 | teaches a sport to tourists.
+C Dancer | Book 13 | also lives from the body, on a stage.

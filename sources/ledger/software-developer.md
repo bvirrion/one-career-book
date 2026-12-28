@@ -42,12 +42,6 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | ID-PM53-2023 | Indonesia, Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (ditetapkan 16 Agustus 2023), art. 18(1); official text annexed to a 10 June 2024 circular hosted by a state university (the ministry's hosts did not resolve) | https://senat.unmul.ac.id/dokumen/file/ApgfYjvSS6FwtfWrKhsW1U6vaqfUZRsMM69DSgLnOiigtUzl/lihat |
 | SA-NQF-2023 | Saudi Arabia, Education and Training Evaluation Commission, National Qualifications Framework (NQF-KSA), second edition, approved 28 March 2023; copy hosted by a state university | https://www.kfu.edu.sa/ar/Deans/QA/Documents/qms/NQF-2023%20English.pdf |
 | ESTAT-ISCED | Eurostat, Statistics Explained, International Standard Classification of Education (ISCED): the ISCED 2011 levels | https://ec.europa.eu/eurostat/statistics-explained/index.php?title=International_Standard_Classification_of_Education_(ISCED) |
-| SAL-US-I | Salary.com, Software Developer I salary in the United States (``as of December 01, 2026''; employer-reported data and job postings; level shown as 0--2 years) | https://www.salary.com/research/salary/alternate/software-developer-i-salary |
-| SAL-US-II | Salary.com, Software Developer II salary in the United States (``as of December 01, 2026''; level shown as 2--4 years) | https://www.salary.com/research/salary/alternate/software-developer-ii-salary |
-| SAL-US-III | Salary.com, Software Developer III salary in the United States (``as of December 01, 2026''; level shown as 4--7 years) | https://www.salary.com/research/salary/alternate/software-developer-iii-salary |
-| SAL-US-V | Salary.com, Software Developer V salary in the United States (``as of December 01, 2026''; level shown as 7--10 years) | https://www.salary.com/research/salary/alternate/software-developer-v-salary |
-| BUILTIN-US | Built In, Software Developer salary in US (2026 page; ``based on responses gathered by Built In from anonymous Software Developer employees'') | https://builtin.com/salaries/us/software-developer |
-| BLS-MATRIX | US Bureau of Labor Statistics, Employment Projections, National Employment Matrix, occupation 15-1252 Software developers, 2025--2035 | https://data.bls.gov/projections/nationalMatrix?queryParams=15-1252&ioType=o |
 | BLS-OOH-ISA | US Bureau of Labor Statistics, Occupational Outlook Handbook, Information Security Analysts (pay of May 2025) | https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm |
 | BLS-OOH-DS | US Bureau of Labor Statistics, Occupational Outlook Handbook, Data Scientists (pay of May 2025) | https://www.bls.gov/ooh/math/data-scientists.htm |
 | BLS-OOH-PM | US Bureau of Labor Statistics, Occupational Outlook Handbook, Project Management Specialists (pay of May 2025) | https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm |
@@ -56,13 +50,10 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | PROSPECTS-SE | Prospects (Graduate Futures Institute editors), job profile Software engineer (November 2025) | https://www.prospects.ac.uk/job-profiles/software-engineer |
 | UK-GOV-WTR | GOV.UK, Maximum weekly working hours: overview | https://www.gov.uk/maximum-weekly-working-hours |
 | UK-GOV-BREAKS | GOV.UK, Rest breaks at work: overview | https://www.gov.uk/rest-breaks-work |
-| LEVELS-US | Levels.fyi, Software Engineer salary in United States (self-reported; updated 9 December 2026; 45,113 salaries) | https://www.levels.fyi/t/software-engineer/locations/united-states.md |
-| LEVELS-US-SR | Levels.fyi, Software Engineer salary in United States, Senior level (self-reported; updated 9 December 2026; 21,206 salaries) | https://www.levels.fyi/t/software-engineer/levels/senior/locations/united-states.md |
 | MM-UK-CONTR | Morgan McKinley (recruiter), Technology Contract Salaries for 2026 in the UK, London, daily rates, bands 0--3, 3--5 and 5+ years | https://www.morganmckinley.com/uk/salary-guide/technology/contract-salaries |
 | BR-CCT-RS | Convenção coletiva de trabalho 2024/2025, SINDPPD-RS (IT workers) and SEPRORGS (data-processing firms), Rio Grande do Sul, registered with the Ministry of Labour as RS000433/2025 on 13/02/2025, clause 3 (pisos from 1 November 2024); copy hosted by a federal university research group | https://www.ufrgs.br/gerte/wp-content/uploads/2025/06/CCT_2024.2025___SINDPPD.RS_.pdf |
-| BR-GEEKHUNTER | GeekHunter (tech recruitment platform), Salários e Tendências do Mercado de Tecnologia 2024, first edition (average salaries offered in its technology vacancies, 2019--2023) | https://www.geekhunter.com.br/downloads/Pesquisa_Salarial.pdf |
-| BR-L4090 | Brazil, Lei nº 4.090, de 13 de julho de 1962 (gratificação de Natal: the thirteenth salary) | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm |
-| BR-EC141 | Brazil, Emenda Constitucional nº 141, de 16 de outubro de 2026 (art. 7 XIII: 8 hours a day and 40 a week; art. 6: 42 hours two months after publication, 40 hours one year later) | https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm |
+| BR-L4090 | Brazil, Lei nº 4.090, de 13 de julho de 1962 (gratificação de Natal: the thirteenth salary) | https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4090-13-julho-1962-353863-normaatualizada-pl.html |
+| BR-EC141 | Brazil, Emenda Constitucional nº 141, de 16 de outubro de 2026 (art. 7 XIII: 8 hours a day and 40 a week; art. 6: 42 hours two months after publication, 40 hours one year later) | https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-141-16-outubro-2026-800062-publicacaooriginal-181622-pl.html |
 | IN-MP-2025 | Michael Page (recruiter), India Salary Guide 2025, Contracting, Corporate IT Centres, base salary range for 12 months (INR lakh); copy hosted by a university careers service (PDF created 3 March 2025) | https://static.ie.edu/CMC/Career%20Education/Career%20Website/MARKET%20OVERVIEW/India%20Salary%20guide%202025%20(Michael%20Page).pdf |
 | ID-ANIDAY | Aniday (recruitment platform), 印尼薪资水平2026 (Indonesia salary benchmarks 2026), Kim Nguyen, 9 October 2026, updated 12 October 2026 (no data source stated for the role table) | https://aniday.com/zh/blog/indonesia-salary-benchmarks-3366 |
 | ID-PP35-2021 | Indonesia, Peraturan Pemerintah Nomor 35 Tahun 2021, Pasal 21(2): working time (JDIH, Ministry of Manpower) | https://jdih.kemnaker.go.id/asset/data_puu/PP352021.pdf |
@@ -109,11 +100,9 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | PT-DGES-FEUP | DGES, Guia da Candidatura: Faculdade de Engenharia da Universidade do Porto, Engenharia Informática e Computação | https://www.dges.gov.pt/guias/detcursopi.asp?codc=L224&code=1105 |
 | PT-DGES-UM | DGES, Guia da Candidatura: Universidade do Minho, Engenharia Informática | https://www.dges.gov.pt/guias/detcursopi.asp?codc=9119&code=1000 |
 | PT-DGES-UC | DGES, Guia da Candidatura: Universidade de Coimbra, Engenharia Informática | https://www.dges.gov.pt/guias/detcursopi.asp?codc=9119&code=0501 |
-| BR-UNICAMP | COMVEST, Vestibular Unicamp 2027, ``Relação candidatos/vaga, 1ª fase'' | https://www.comvest.unicamp.br/ingresso-2027/vestibular-2027/relacao-candidatos-vaga-1a-fase/ |
 | BR-ITA | ITA, ``Concurso de Admissão ao ITA 2027, Estatísticas das Inscrições'' (file of 2026-09-21) | https://vestibular.ita.br/inscritos/2027_estatisticas.pdf |
 | BR-UFMG-SISU | UFMG, Departamento de Registro e Controle Acadêmico, ``SISU/UFMG 1ª Edição de 2026, Máximos e Mínimos por Curso/Modalidade'', 19/02/2026 | https://www.ufmg.br/sisu/wp-content/uploads/2026/02/Notas-maximas-e-minimas-1.pdf |
 | BR-BRASSCOM | Brasscom, ``Relatório Perspectivas do Mercado de Trabalho do Macrossetor TIC'', May 2026 | https://brasscom.org.br/wp-content/uploads/2026/07/Relatorio-Pespectivas-do-Mercado-de-Trabalho-Apresentacao-v9.pdf |
-| IN-JEEM-2026 | National Testing Agency, press release of 20 April 2026, result of JEE (Main) 2026 Paper 1 (reproduced in full at the URL; jeemain.nta.nic.in refused the fetch) | https://organiser.org/wp-content/uploads/2026/04/jee-परिणाम-1-1-1.pdf |
 | IN-JEEA-2026 | Joint Admission Board (IIT Roorkee), ``JEE (Advanced) 2026 Results, Press Release'', 1 June 2026 | https://jeeadv.ac.in/documents/Result2026PressRelease.pdf |
 | IN-JEEA-ELIG | JEE (Advanced), eligibility criteria | https://jeeadv.ac.in/eligibility.html |
 | IN-JOSAA | Joint Seat Allocation Authority (JoSAA) 2026, home page (participating institutes) | https://josaa.nic.in/ |
@@ -159,6 +148,10 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | ILO-GENAI-WP140 | ILO Working Paper 140, ``Generative AI and Jobs: A Refined Global Index of Occupational Exposure'', 2025 (table A1, table 5) | https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf |
 | ILO-GENAI-2025 | ILO, ``Generative AI and jobs: A 2025 update'', research brief, May 2025 | https://www.ilo.org/sites/default/files/2025-05/Research%20brief_FINAL_15May2025_21.05.25_1.pdf |
 | WEF-FOJ-2025 | World Economic Forum, ``Future of Jobs Report 2025'', January 2025 (figure 2.2, fastest-growing jobs 2025--2030) | https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf |
+| US-ONET-WAGES | O*NET OnLine, National Wages of May 2025 (as read for `uscomp`) | sources/ledger/study-us-computing.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
+| IN-SARV-JEEM | Sarvgyan, JEE Main 2026: how many students appeared (figures of the National Testing Agency) | https://www.sarvgyan.com/articles/jee-main-2026-how-many-students-appeared-get-analysis |
+| BR-ESTR-UNICAMP27 | Estratégia Vestibulares, applicants a place of the first stage of Unicamp 2027 (figures of Comvest) | https://vestibulares.estrategia.com/portal/noticias/relacao-candidato-vaga-unicamp-2027-concorrencia-da-1a-fase-do-vestibular/ |
 
 ## Rows
 
@@ -239,14 +232,6 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | dev:nl-eu-dir | The MBO 4 Software developer education is regulated under EU directive 2005/36/EC (amended by 2013/55/EU) at diploma level (article 11), for recognition | rule | statement | SBB-25998 | 2026-12-10 |
 | dev:nl-mbo-tasks | MBO Software developer core tasks: creates software (plans tasks, technical design, builds, tests, proposes improvements); carries out IT projects (works in a project team, presents work, evaluates the collaboration) | list | tasks | SBB-25998 | 2026-12-10 |
 | dev:uk-sector | Software developer standard: the occupation is found across every sector; core purpose to interpret a client's design specification and build and test high-quality code | statement | rule | UK-SE-ST0116 | 2026-12-10 |
-| dev:us-g-0 | Median base salary, Software Developer I (0--2 years), US, December 2026 (25th--75th percentile USD 74,790--87,790; total cash USD 91,290) | 81690 | USD a year | SAL-US-I | 2026-12-10 |
-| dev:us-g-2 | Median base salary, Software Developer II (2--4 years), US, December 2026 (25th--75th percentile USD 100,990--119,990; total cash USD 115,490) | 107490 | USD a year | SAL-US-II | 2026-12-10 |
-| dev:us-g-5 | Median base salary, Software Developer III (4--7 years), US, December 2026 (25th--75th percentile USD 118,390--139,690; total cash USD 146,190) | 128690 | USD a year | SAL-US-III | 2026-12-10 |
-| dev:us-g-10 | Median base salary, Software Developer V (7--10 years), US, December 2026 (25th--75th percentile USD 162,750--181,470; total cash USD 210,780) | 171160 | USD a year | SAL-US-V | 2026-12-10 |
-| dev:us-r-0 | Average salary, software developers with less than 1 year of experience, US (self-reported; base or total not stated) | 102500 | USD a year | BUILTIN-US | 2026-12-10 |
-| dev:us-r-7 | Average salary, software developers with 7+ years of experience, US (self-reported; base or total not stated) | 178331 | USD a year | BUILTIN-US | 2026-12-10 |
-| dev:us-levels | Median total compensation (base, stock and bonus), software engineers, US, self-reported (25th 140,000; 75th 290,000; 90th 400,000) | 200000 | USD a year | LEVELS-US | 2026-12-10 |
-| dev:us-selfemp | Self-employed workers among software developers, US, 2025 (26,000 of 1,717,800) | 1.5 | % | BLS-MATRIX | 2026-12-10 |
 | dev:us-overtime | Computer employees whose primary duty is the design, development, testing or modification of programs, paid at least the standard salary level or USD 27.63 an hour, are exempt from overtime pay | 27.63 | USD an hour | US-DOL-17E | 2026-12-10 |
 | dev:us-isa-pay | Median annual pay, information security analysts, US, May 2025 | 129180 | USD a year | BLS-OOH-ISA | 2026-12-10 |
 | dev:us-isa-exp | Work experience in a related occupation, information security analysts | less than 5 years | years | BLS-OOH-ISA | 2026-12-10 |
@@ -265,15 +250,10 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | dev:uk-48h | Limit of 48 hours a week on average, normally over 17 weeks; workers can opt out | 48 | hours a week | UK-GOV-WTR | 2026-12-10 |
 | dev:uk-break | Right to one uninterrupted 20-minute rest break when working more than six hours a day | 20 | minutes | UK-GOV-BREAKS | 2026-12-10 |
 | dev:fr-mobility | ROME M1805 mobility: close jobs M1804 (telecom network development), M1806 (information-systems consulting); jobs possible with progression K2101 (training consultancy), M1402 (organisation consulting), M1802 (information-systems expertise and support), M1803 (management of information systems), M1810 (production and operation of information systems) | list | statement | ROME-M1805 | 2026-12-10 |
-| dev:us-levels-senior | Median total compensation (base, stock and bonus), senior software engineers, US, self-reported (25th 183,000; 75th 367,000) | 258000 | USD a year | LEVELS-US-SR | 2026-12-10 |
 | dev:uk-contract | Java Developer, London, contract daily rate: 0--3 years GBP 375--525; 3--5 years 525--675; 5+ years 675--900 (2026) | 675--900 | GBP a day | MM-UK-CONTR | 2026-12-10 |
 | dev:br-a-0 | Minimum monthly salary (piso), Programador de Computador, 44 hours a week, Rio Grande do Sul, from 1 November 2024 (Analistas de Sistemas BRL 4,129.63; with more than one year in the same firm BRL 4,751.27) | 2747.60 | BRL a month | BR-CCT-RS | 2026-12-10 |
-| dev:br-g-0 | Average salary offered, technology vacancies, 0--2 years of experience, CLT employment, 2023 (PJ contractors BRL 5,000) | 4400 | BRL a month | BR-GEEKHUNTER | 2026-12-10 |
-| dev:br-g-2 | Average salary offered, technology vacancies, 2--4 years of experience, CLT, 2023 | 7000 | BRL a month | BR-GEEKHUNTER | 2026-12-10 |
-| dev:br-g-5 | Average salary offered, technology vacancies, 4--6 years of experience, CLT, 2023 (PJ BRL 11,000) | 9500 | BRL a month | BR-GEEKHUNTER | 2026-12-10 |
-| dev:br-g-10 | Average salary offered, technology vacancies, 6 or more years of experience, CLT, 2023 (PJ BRL 14,000) | 12000 | BRL a month | BR-GEEKHUNTER | 2026-12-10 |
-| dev:br-13th | Thirteenth salary: every employee receives a bonus in December of one twelfth of the December pay for each month worked | 13 | payments a year | BR-L4090 | 2026-12-10 |
-| dev:br-week | Normal working time not over 8 hours a day and 40 a week (amendment of 16 October 2026): 42 hours a week two months after publication, 40 hours one year after that; 44 hours before | 40 | hours a week | BR-EC141 | 2026-12-10 |
+| dev:br-13th | Thirteenth salary: every employee receives a bonus in December of one twelfth of the December pay for each month worked | 13 | payments a year | BR-L4090 | 2026-12-27 |
+| dev:br-week | Normal working time not over 8 hours a day and 40 a week (amendment of 16 October 2026): 42 hours a week two months after publication, 40 hours one year after that; 44 hours before | 40 | hours a week | BR-EC141 | 2026-12-27 |
 | dev:in-g-2 | Application Developer, Corporate IT Centres, contracting, 1--3 years, base salary for 12 months (2025) | 5--11 | INR lakh a year | IN-MP-2025 | 2026-12-10 |
 | dev:in-g-5 | Application Developer, Corporate IT Centres, contracting, 3--5 years, base salary for 12 months (2025) | 10--20 | INR lakh a year | IN-MP-2025 | 2026-12-10 |
 | dev:in-g-10 | Application Developer, Corporate IT Centres, contracting, 7+ years, base salary for 12 months (2025); Solution Architect 7+ years 37--52 | 26--35 | INR lakh a year | IN-MP-2025 | 2026-12-10 |
@@ -317,9 +297,6 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | dev:fr-r-5 | Median gross annual pay, fixed plus variable, full-stack developers, 3--5 years, 2026: Paris EUR 50,000; regions EUR 42,000 | 50000 | EUR a year | FR-TPC-FS | 2026-12-10 |
 | dev:fr-est-10 | dev:fr-g-5 (EUR 60,000--75,000) x (dev:fr-r-10 Paris EUR 63,000 / dev:fr-r-5 Paris EUR 50,000 = 1.26), three significant figures | 75600--94500 | EUR a year | FR-LICORNE | 2026-12-10 |
 | dev:fr-a-year | Syntec minima as yearly amounts at 12 payments: position 1.1 EUR 2,135 x 12 = 25,620; 2.1 EUR 2,315--2,530 x 12 = 27,780--30,360; 2.2 EUR 2,850 x 12 = 34,200; 2.3 EUR 3,275 x 12 = 39,300 | 25620--39300 | EUR a year | FR-SYNTEC-SAL | 2026-12-10 |
-| dev:in-est-0 | dev:in-g-2 (INR 500,000--1,100,000) x (dev:us-g-0 USD 81,690 / dev:us-g-2 USD 107,490 = 0.760), three significant figures | 380000--836000 | INR a year | IN-MP-2025 | 2026-12-10 |
-| dev:sa-est-10 | dev:sa-g-5 (SAR 18,000--28,000 a month) x (dev:us-g-10 USD 171,160 / dev:us-g-5 USD 128,690 = 1.330), three significant figures; the source's own 8+ years band is the Lead Developer role (dev:sa-g-10) | 23900--37200 | SAR a month | SA-NEXTWO | 2026-12-10 |
-| dev:br-g-0-year | dev:br-g-0 as yearly amounts: employees (CLT) BRL 4,400 x 13 payments (dev:br-13th) = 57,200; contractors (PJ) BRL 5,000 x 12 = 60,000 | 57200; 60000 | BRL a year | BR-GEEKHUNTER | 2026-12-10 |
 | dev:br-a-0-year | dev:br-a-0 as a yearly amount: BRL 2,747.60 x 13 payments (dev:br-13th) | 35718.80 | BRL a year | BR-CCT-RS | 2026-12-10 |
 | dev:us-salary-level | Standard salary level for the exemptions: USD 684 a week x 52 weeks = USD 35,568 a year | 35568 | USD a year | US-DOL-17A | 2026-12-10 |
 | dev:us-ot-hourly-year | dev:us-overtime hourly alternative USD 27.63 x 40 hours (dev:us-week40) x 52 weeks = USD 57,470 a year | 57470 | USD a year | US-DOL-17E | 2026-12-10 |
@@ -353,11 +330,11 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | dev:pt-sel-feup | FEUP, Engenharia Informática e Computação: 284 places; last admitted, 1st phase, 167.3 in 2025, 170.8 in 2024 | 284; 167.3 | places; points out of 200 | PT-DGES-FEUP | 2026-12-10 |
 | dev:pt-sel-um | Universidade do Minho, Engenharia Informática: 170 places; last admitted, 1st phase, 135.5 in 2025, 170.6 in 2024 | 170; 135.5 | places; points out of 200 | PT-DGES-UM | 2026-12-10 |
 | dev:pt-sel-uc | Universidade de Coimbra, Engenharia Informática: 156 places in 2025; last admitted, 1st phase, 145.3 in 2025, 153.0 in 2024 | 156; 145.3 | places; points out of 200 | PT-DGES-UC | 2026-12-10 |
-| dev:br-sel-unicamp | Unicamp Vestibular 2027, 1st phase, Ciência da Computação (evening), open competition: 40 places, 2,296 applicants, 57.4 per place (65.0 in 2026); Engenharia de Computação 63 places, 33.2 per place; whole exam 21.0 per place | 40; 2296; 57.4 | places; applicants; per place | BR-UNICAMP | 2026-12-10 |
+| dev:br-sel-unicamp | Unicamp Vestibular 2027, 1st phase, Ciência da Computação (evening), open competition: 40 places, 2,296 applicants, 57.4 per place | 40; 2296; 57.4 | places; applicants; per place | BR-ESTR-UNICAMP27 | 2026-12-27 |
 | dev:br-sel-ita | ITA 2027: 200 places for civilians, 9,531 registered (47.7 per place, calculated); Engenharia de Computação first choice of 26.3 %; 70 % from private schools, 35 % took a preparatory course; exam in mathematics, physics, chemistry, English and Portuguese | 200; 9531; 26.3 | places; candidates; % | BR-ITA | 2026-12-10 |
 | dev:br-sel-ufmg | UFMG, SISU 2026 1st edition, open competition: Ciência da Computação e Sistemas de Informação lowest admitted 770.68, highest 821.46; Engenharia de Computação 775.44; Medicina 811.88 (ENEM average, out of about 1,000) | 770.68; 775.44; 811.88 | ENEM points | BR-UFMG-SISU | 2026-12-10 |
 | dev:br-sel-brasscom | Graduates of higher ICT courses: 200,700 over 2022--2024, 111,000 in 2024; the bottleneck is the transition to formal (CLT) employment''; employers prioritise previous experience | 111000 | graduates | BR-BRASSCOM | 2026-12-10 |
-| dev:in-sel-jeem | JEE (Main) 2026 Paper 1: 15,38,468 unique candidates sat (1,538,468); general cut-off for JEE (Advanced) 93.4123549 percentile | 1538468 | candidates | IN-JEEM-2026 | 2026-12-10 |
+| dev:in-sel-jeem | JEE (Main) 2026 Paper 1: 15,38,468 unique candidates sat (1,538,468) | 1538468 | candidates | IN-SARV-JEEM | 2026-12-27 |
 | dev:in-sel-jeea | JEE (Advanced) 2026: 179,694 sat both papers, 56,880 qualified (31.7 %, calculated) | 179694; 56880 | candidates | IN-JEEA-2026 | 2026-12-10 |
 | dev:in-sel-elig | JEE (Advanced) eligibility: physics, chemistry and mathematics compulsory in class 12; top 2,50,000 of JEE (Main); two attempts in consecutive years | 250000 | candidates | IN-JEEA-ELIG | 2026-12-10 |
 | dev:in-sel-josaa | JoSAA 2026: 138 institutes (23 IITs, IISc, 31 NITs, IIEST, 26 IIITs, 56 other government-funded) | 138; 23; 31; 26 | institutes | IN-JOSAA | 2026-12-10 |
@@ -421,3 +398,13 @@ the government host refused automated reading (marked ``copy hosted by''); see `
 | dev:all-ilo-genai | ILO 2025 index of exposure to generative AI: 2512 software developers mean score 0.53, gradient 3 (above-moderate exposure); 2513 web and multimedia developers 0.60, gradient 4 | 0.53; 0.60 | index 0--1 | ILO-GENAI-WP140 | 2026-12-10 |
 | dev:all-ilo-transform | ILO 2025: most jobs will be transformed rather than made redundant'' | statement | statement | ILO-GENAI-2025 | 2026-12-10 |
 | dev:all-wef | WEF Future of Jobs 2025: software and applications developers among the fastest-growing jobs, 2025--2030, and among the categories driving the most net job growth (employers' survey) | statement | statement | WEF-FOJ-2025 | 2026-12-10 |
+| dev:us-est-0 | Estimate (E): United States, 0 years: lowest tenth of the national wages of software developers (uscomp:sd) | 82460 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dev:us-est-2-3 | Estimate (E): United States, 2--3 years: lowest quarter of the national wages of software developers (uscomp:sd) | 105210 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dev:us-est-5 | Estimate (E): United States, 5 years: median of the national wages of software developers (uscomp:sd) | 135980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dev:us-est-10 | Estimate (E): United States, 10 years: highest quarter of the national wages of software developers (uscomp:sd) | 171980 | USD a year | US-ONET-WAGES | 2026-12-27 |
+| dev:br-est-0 | Brazil, 0 years: junior level of the occupation desenvolvedor de sistemas on the job board (brpay:desenvolvedor-de-sistemas) | 3501--5650 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dev:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation desenvolvedor de sistemas on the job board (brpay:desenvolvedor-de-sistemas) | 5650--14159 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dev:br-est-5 | Brazil, 5 years: pleno level of the occupation desenvolvedor de sistemas on the job board (brpay:desenvolvedor-de-sistemas) | 5650--14159 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dev:br-est-10 | Brazil, 10 years: senior level of the occupation desenvolvedor de sistemas on the job board (brpay:desenvolvedor-de-sistemas) | 14159--19438 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| dev:in-est-0 | Estimate (E): dev:in-g-2 (500000--1100000) $\times$ the step from the lowest quarter to the lowest tenth of the national wages in the United States (uscomp:sd 82460 / 105210 = 0.7838), rounded to three significant figures | 392000--862000 | INR a year | US-ONET-WAGES | 2026-12-27 |
+| dev:sa-est-10 | Estimate (E): dev:sa-g-5 (18000--28000) $\times$ the step from the median to the highest quarter of the national wages in the United States (uscomp:sd 171980 / 135980 = 1.2647), rounded to three significant figures | 22800--35400 | SAR a month | US-ONET-WAGES | 2026-12-27 |

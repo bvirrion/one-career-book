@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,26000,27999,year,,2023,O,base,frauinv:fr-insee,"Median pay of intermediate staff in insurance by age. INSEE band at the age reached, first post at about 21.",
+fr,2-3,35000,39999,year,,2023,O,base,frauinv:fr-insee,,
+fr,5,35000,39999,year,,2023,O,base,frauinv:fr-insee,,
+fr,10,35000,39999,year,,2023,O,base,frauinv:fr-insee,,
+nl,0,2763.59,2763.59,month,12,2026,G,base,frauinv:nl-tp finacrim:nl-resp finacrim:nl-them,"Vacancies: a trainee, the fraud team of a bank, then investigators with five years of experience.",
+nl,2-3,2932,4188,month,12,2026,E,base,frauinv:nl-est-2-3 frauinv:nl-tp finacrim:nl-resp finacrim:nl-them,,range of an analyst in the fraud team of a bank
+nl,5,4516,6449,month,12,2026,G,base,frauinv:nl-tp finacrim:nl-resp finacrim:nl-them,,
+nl,10,6449,6449,month,12,2026,E,base,frauinv:nl-est-10 frauinv:nl-tp finacrim:nl-resp finacrim:nl-them,,upper end of the same range
+es,0,21745.95,21745.95,year,,2025,A,base,frauinv:es-calc finins:es-seg finins:es-segjob,"Insurers’ agreement: levels 5 and 4 for inspection and claims, with a supplement for each year.",
+es,2-3,22386.55,22706.85,year,,2025,A,base,frauinv:es-calc finins:es-seg finins:es-segjob,,
+es,5,23347.45,23347.45,year,,2025,A,base,frauinv:es-calc finins:es-seg finins:es-segjob,,
+es,10,29164.40,29164.40,year,,2025,A,base,frauinv:es-calc finins:es-seg finins:es-segjob,,
+pt,0,1350,1350,month,14,2026,E,base,finins:pt-pay finins:pt-bands frauinv:pt-est-near,"Lowest pay in the agreement of agents and brokers: technician, then manager.","grades of technician and manager in the agreement of agents and brokers, assumed for this work"
+pt,2-3,1350,1350,month,14,2026,E,base,finins:pt-pay finins:pt-bands frauinv:pt-est-near,,"grades of technician and manager in the agreement of agents and brokers, assumed for this work"
+pt,5,1350,1350,month,14,2026,E,base,finins:pt-pay finins:pt-bands frauinv:pt-est-near,,"grades of technician and manager in the agreement of agents and brokers, assumed for this work"
+pt,10,1765,1765,month,14,2026,E,base,finins:pt-pay finins:pt-bands frauinv:pt-est-near,,"grades of technician and manager in the agreement of agents and brokers, assumed for this work"
+br,0,1621,1621,month,13,2026,E,base,frauinv:br-est-0 frauinv:br-vagas,Pay of analysts for the prevention of fraud stated in curricula.,"beginners’ pay in curricula, raised to the legal minimum"
+br,2-3,2100,2100,month,13,2026,R,base,frauinv:br-vagas,,
+br,5,2800,2800,month,13,2026,E,base,frauinv:br-est-5 frauinv:br-vagas,,half way from the median to experienced staff
+br,10,3500,3500,month,13,2026,R,base,frauinv:br-vagas,,
+in,0,80900,80900,month,12,2026,E,base,frauinv:in-est-0 finmeth:in-off-y finapay:in-po finins:in-gic,"Officers and investigators of public banks, with allowances estimated from another public scale.","officer of a public bank at the start, with allowances at the rate of the state reinsurer"
+in,2-3,87600,108200,month,12,2026,E,base,frauinv:in-est-2-3 finmeth:in-spec-y finmeth:in-off-y finabr:in-ubscale finapay:in-po finins:in-gic,,"officer after two years, then investigator of financial crimes on scale II, with allowances"
+in,5,143400,143400,month,12,2026,E,base,frauinv:in-est-5 finmeth:in-spec-y finmeth:in-off-y finabr:in-ubscale finapay:in-po finins:in-gic,,"certified fraud examiner on scale III, with allowances"
+in,10,165800,165800,month,12,2026,E,base,frauinv:in-est-10 finmeth:in-spec-y finmeth:in-off-y finabr:in-ubscale finapay:in-po finins:in-gic,,"the same scale after five more steps, with allowances"
+id,0,6000000,8500000,month,12,2026,E,base,frauinv:id-est-0 finagui:id-comp,"Pay guide for compliance officers, a neighbouring control post in finance.","guide for compliance officers, 0 to 2 years"
+id,2-3,11000000,18000000,month,12,2026,E,base,frauinv:id-est-2-3 finagui:id-comp,,"the same guide, 3 to 5 years"
+id,5,11000000,18000000,month,12,2026,E,base,frauinv:id-est-5 finagui:id-comp,,"the same guide, 3 to 5 years"
+id,10,20000000,35000000,month,12,2026,E,base,frauinv:id-est-10 finagui:id-comp,,"the same guide, more than 5 years"
+sa,0,14100,14100,month,12,2025,E,total,frauinv:sa-est-0 finapay:sa-ctrl,"Average pay of the control staff of one bank, spread over the years with the steps of the civil service.",civil-service steps applied to the average of control staff: start
+sa,2-3,15560,16290,month,12,2025,E,total,frauinv:sa-est-2-3 finapay:sa-ctrl,,"the same, two to three years"
+sa,5,17740,17740,month,12,2025,E,total,frauinv:sa-est-5 finapay:sa-ctrl,,"the same, five years"
+sa,10,21400,21400,month,12,2025,E,total,frauinv:sa-est-10 finapay:sa-ctrl,,average pay of staff in control functions of one bank
+us,0,48460,48460,year,,2025,E,base,frauinv:us-est-0 frauinv:us-onet,"National wages of financial specialists not listed elsewhere, the group of fraud examiners and investigators; the statistics give shares of the group and no years.","lowest tenth of the national wages, placed on the years by this book"
+us,2-3,61290,61290,year,,2025,E,base,frauinv:us-est-2-3 frauinv:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,81100,81100,year,,2025,E,base,frauinv:us-est-5 frauinv:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,110410,110410,year,,2025,E,base,frauinv:us-est-10 frauinv:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,27485,30162,year,,2026,S,base,frauinv:uk-dor frauinv:uk-glo frauinv:uk-hum,"Scale of the health service: technician, local specialist, senior specialist.",
+uk,2-3,39959,48117,year,,2026,S,base,frauinv:uk-dor frauinv:uk-glo frauinv:uk-hum,,
+uk,5,39959,48117,year,,2026,S,base,frauinv:uk-dor frauinv:uk-glo frauinv:uk-hum,,
+uk,10,49387,56515,year,,2026,S,base,frauinv:uk-dor frauinv:uk-glo frauinv:uk-hum,,

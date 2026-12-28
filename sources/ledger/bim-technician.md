@@ -14,19 +14,16 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | DGT-DCIV | Directorate General of Training, India, Draughtsman (Civil) trade, competency-based curriculum, Craftsmen Training Scheme, NSQF level 4 (CTS 2.0) | https://dgt.gov.in/sites/default/files/Draughtsman%20Civil_CTS2.0_NSQF-4.pdf |
 | SE-ST0043 | Skills England, apprenticeship standard ST0043 Construction design and build technician, level 4 (version 1.0 retired; version 1.1 approved, starts 15/03/2024 to 24/03/2027) | https://skillsengland.education.gov.uk/apprenticeship-standards/st0043-v1-0 |
 | CAO-BI | Cao Bouw & Infra 2025--2027, consolidated text of 17 November 2026 (final), FNV; appendix 1, function lists | https://www.fnv.nl/getmedia/0477f2bb-04f6-4a98-b3cb-6e5f85d736fe/488-bouw-en-infra-cao-01-01-2025-tm-31-03-2027-v18112026.pdf |
-| WI-FR-BIM | WageIndicator Foundation, France, ``Dessinateurs industriels'', emplois et salaires (figures labelled 2026) | https://wageindicator.org/fr-fr/travail-en-france/emplois-et-salaires/france-dessinateurs-industriels/ |
-| WI-ES-BIM | WageIndicator Foundation, Spain, ``Delineantes y dibujantes técnicos'', función y sueldo (figures labelled 2026) | https://wageindicator.org/es-es/trabajo-en-espana/funcion-y-sueldo/dibujantes/ |
-| WI-PT-BIM | WageIndicator Foundation, Portugal, ``Desenhadores'', emprego e salário (figures labelled 2026) | https://wageindicator.org/pt-pt/trabalho-em-portugal/emprego-e-salario/autores-de-projectos/ |
-| WI-IN-BIM | WageIndicator Foundation, India, ``Draughtspersons'', role and pay (figures labelled 2026) | https://wageindicator.org/en-in/work-in-india/role-and-pay/india-draughtspersons/ |
-| WI-ID-BIM | WageIndicator Foundation, Indonesia, ``Juru Gambar Teknik'', pekerjaan dan gaji (figures labelled 2026) | https://wageindicator.org/id-id/bekerja-di-indonesia/pekerjaan-dan-gaji/indonesia-pembuat-sketsa/ |
-| WI-UK-BIM | WageIndicator Foundation, United Kingdom, ``Draughtspersons'', role and pay (figures labelled 2026) | https://wageindicator.org/en-gb/work-in-uk/role-and-pay/draughtspersons/ |
-| WI-BR-BIM | WageIndicator Foundation, Brazil, ``Desenhistas'', trabalho e salário (figures labelled 2026) | https://wageindicator.org/pt-br/trabalho-em-brasil/trabalho-e-salario/brasil-projetista/ |
 | BR-FIC13 | Ministério da Educação, Guia Pronatec de Cursos FIC, 3rd edition (Portaria MEC nº 899, 20 September 2013), copy hosted by the Instituto Federal Fluminense | https://portal2015.iff.edu.br/reitoria/arquivo/arquivos-2016/guia-pronatec-de-cursos-fic-3a-edicao-portaria-mec-899-2013.pdf |
 | FT-ES79 | France Travail (Pôle emploi), Éclairages et synthèses n°79, Les métiers du bâtiment et des travaux publics (October 2023; INSEE Enquête Emploi 2016--2020, Pôle emploi data 2022--2023) | https://www.francetravail.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/E%26S/es_79_Les%20metiers%20du%20batiment%20et%20des%20travaux%20publics.pdf |
 | HO-ASO | UK Home Office, Immigration Rules, Appendix Skilled Occupations, Table 1a, going rates based on median ASHE pay for 37.5 hours a week (additional codes, for applicants granted before 22 July 2025) | https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations |
 | NCS-CAD | National Careers Service (England), job profile: CAD technician | https://nationalcareers.service.gov.uk/job-profiles/cad-technician |
 | ONET-ACD-D | O*NET OnLine, 17-3011.00 Architectural and Civil Drafters, details report (work context) | https://www.onetonline.org/link/details/17-3011.00 |
 | SA-LABOR | Ministry of Human Resources and Social Development, Labor Law (Royal Decree M/51 of 23/8/1426H), English translation | https://www.hrsd.gov.sa/sites/default/files/2017-05/LABOR%20LAW.pdf |
+| BP-PT-CCT37 | Portugal, construction agreement, BTE 37/2026 (as read for `buildpay`) | sources/ledger/study-building-pay.md |
+| BP-IN-7CPC | India, 7th CPC pay matrix (as read for `indpay`) | sources/ledger/study-industrial-pay.md |
+| MW-ID-UMP | Jakarta minimum wage 2026 (as read for `minw`) | sources/ledger/study-minimum-wage.md |
+| BR-EMPREGOS | Empregos.com.br (as read for `brpay`) | sources/ledger/study-brazil-pay.md |
 
 ## Rows
 
@@ -57,40 +54,6 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | bim:us-est-2-3 | Estimate, United States 2--3 years: 46,700 + 0.5056 x (66,150 -- 46,700) = 56,534, rounded | 56,500 | USD a year | BLS-OOH-DRAFT | 2026-12-11 |
 | bim:us-est-5 | Estimate, United States 5 years: bim:us-pay-p50 = 66,150 | 66,150 | USD a year | BLS-OOH-DRAFT | 2026-12-11 |
 | bim:us-est-10 | Estimate, United States 10 years: 66,150 x 1.0745 (ststfi:nl-r) = 71,078, rounded | 71,100 | USD a year | BLS-OOH-DRAFT | 2026-12-11 |
-| bim:br-est-0 | Estimate, Brazil entry: the construction agreement's floors for meio oficial and oficial (1,749.00--2,422.20) times the ratio of WageIndicator take-home pay at the start, drafters to building electricians, midpoints (4,243/4,144 = 1.0239) | 1790--2480 | BRL a month | WI-BR-BIM | 2026-12-11 |
-| bim:fr-wi-start | WageIndicator, France, Dessinateurs industriels: gross monthly pay at the start | 2,365--2,932 | EUR a month | WI-FR-BIM | 2026-12-11 |
-| bim:fr-wi-5y | Same, after 5 years, 35-hour week | 2,483--3,118 | EUR a month | WI-FR-BIM | 2026-12-11 |
-| bim:fr-est-2-3 | Estimate, France 2--3 years: fr-wi-start + share x (fr-wi-5y -- fr-wi-start), share = nl-share = 0.5056: 2,365 + 0.5056 x 118; 2,932 + 0.5056 x 186, rounded | 2,420--3,030 | EUR a month | WI-FR-BIM | 2026-12-11 |
-| bim:fr-est-10 | Estimate, France 10 years: fr-wi-5y x nl-r = 2,483 x 1.0745; 3,118 x 1.0745, rounded | 2,670--3,350 | EUR a month | WI-FR-BIM | 2026-12-11 |
-| bim:es-wi-start | WageIndicator, Spain, Delineantes y dibujantes técnicos: gross monthly pay at the start | 1,484--2,086 | EUR a month | WI-ES-BIM | 2026-12-11 |
-| bim:es-wi-5y | Same, after 5 years, 37.5-hour week | 1,634--2,388 | EUR a month | WI-ES-BIM | 2026-12-11 |
-| bim:es-est-2-3 | Estimate, Spain 2--3 years: es-wi-start + share x (es-wi-5y -- es-wi-start), share = nl-share = 0.5056: 1,484 + 0.5056 x 150; 2,086 + 0.5056 x 302, rounded | 1,560--2,240 | EUR a month | WI-ES-BIM | 2026-12-11 |
-| bim:es-est-10 | Estimate, Spain 10 years: es-wi-5y x nl-r = 1,634 x 1.0745; 2,388 x 1.0745, rounded | 1,760--2,570 | EUR a month | WI-ES-BIM | 2026-12-11 |
-| bim:pt-wi-start | WageIndicator, Portugal, Desenhadores: gross monthly pay at the start | 985--1,351 | EUR a month | WI-PT-BIM | 2026-12-11 |
-| bim:pt-wi-5y | Same, after 5 years, 40-hour week | 1,012--1,449 | EUR a month | WI-PT-BIM | 2026-12-11 |
-| bim:pt-est-2-3 | Estimate, Portugal 2--3 years: pt-wi-start + share x (pt-wi-5y -- pt-wi-start), share = nl-share = 0.5056: 985 + 0.5056 x 27; 1,351 + 0.5056 x 98, rounded | 999--1,400 | EUR a month | WI-PT-BIM | 2026-12-11 |
-| bim:pt-est-10 | Estimate, Portugal 10 years: pt-wi-5y x nl-r = 1,012 x 1.0745; 1,449 x 1.0745, rounded | 1,090--1,560 | EUR a month | WI-PT-BIM | 2026-12-11 |
-| bim:in-wi-start | WageIndicator, India, Draughtspersons: net monthly pay at the start | 19,856--42,727 | INR a month, net | WI-IN-BIM | 2026-12-11 |
-| bim:in-wi-5y | Same, after 5 years, 48-hour week | 28,882--68,009 | INR a month | WI-IN-BIM | 2026-12-11 |
-| bim:in-est-0 | Estimate, India entry: gross = in-wi-start (take-home), since 42,727 x 12 is below in-87a (no income tax); provident fund not added; rounded | 19,900--42,700 | INR a month | WI-IN-BIM | 2026-12-11 |
-| bim:in-est-5 | Estimate, India 5 years: gross = in-wi-5y (take-home), 68,009 x 12 below in-87a; rounded | 28,900--68,000 | INR a month | WI-IN-BIM | 2026-12-11 |
-| bim:in-est-2-3 | Estimate, India 2--3 years: in-wi-start + share x (in-wi-5y -- in-wi-start), share = 0.5056: 19,856 + 0.5056 x 9,026; 42,727 + 0.5056 x 25,282, rounded | 24,400--55,500 | INR a month | WI-IN-BIM | 2026-12-11 |
-| bim:in-est-10 | Estimate, India 10 years: in-wi-5y x nl-r = 28,882 x 1.0745; 68,009 x 1.0745, rounded | 31,000--73,100 | INR a month | WI-IN-BIM | 2026-12-11 |
-| bim:id-wi-start | WageIndicator, Indonesia, Juru Gambar Teknik: net monthly pay at the start | 3,585,117--6,101,453 | IDR a month, net | WI-ID-BIM | 2026-12-11 |
-| bim:id-wi-5y | Same, after 5 years, 40-hour week | 4,539,032--9,032,236 | IDR a month | WI-ID-BIM | 2026-12-11 |
-| bim:id-est-0 | Estimate, Indonesia entry: gross G solving id-wi = G -- (id-jht + id-jp) x G -- tax(12G -- id-ptkp)/12, tax id-pph5 to Rp 60 million and id-pph15 above: 3,585,117 -> 3,695,997; 6,101,453 -> 6,387,449; rounded | 3,700,000--6,390,000 | IDR a month | WI-ID-BIM | 2026-12-11 |
-| bim:id-est-5 | Estimate, Indonesia 5 years: same gross-up of id-wi-5y: 4,539,032 -> 4,689,165; 9,032,236 -> 9,581,995; rounded | 4,690,000--9,580,000 | IDR a month | WI-ID-BIM | 2026-12-11 |
-| bim:id-est-2-3 | Estimate, Indonesia 2--3 years: id-est-0 + share x (id-est-5 -- id-est-0), unrounded, share = 0.5056: 3,695,997 + 0.5056 x 993,168; 6,387,449 + 0.5056 x 3,194,546, rounded | 4,200,000--8,000,000 | IDR a month | WI-ID-BIM | 2026-12-11 |
-| bim:id-est-10 | Estimate, Indonesia 10 years: id-est-5 (unrounded) x nl-r = 4,689,165 x 1.0745; 9,581,995 x 1.0745, rounded | 5,040,000--10,300,000 | IDR a month | WI-ID-BIM | 2026-12-11 |
-| bim:uk-wi-start | WageIndicator, United Kingdom, Draughtspersons: gross monthly pay at the start | 2,440--3,546 | GBP a month | WI-UK-BIM | 2026-12-11 |
-| bim:uk-wi-5y | Same, after 5 years, 38-hour week | 2,535--3,654 | GBP a month | WI-UK-BIM | 2026-12-11 |
-| bim:uk-est-2-3 | Estimate, United Kingdom 2--3 years: uk-wi-start + share x (uk-wi-5y -- uk-wi-start), share = nl-share = 0.5056: 2,440 + 0.5056 x 95; 3,546 + 0.5056 x 108, rounded | 2,490--3,600 | GBP a month | WI-UK-BIM | 2026-12-11 |
-| bim:uk-est-10 | Estimate, United Kingdom 10 years: uk-wi-5y x nl-r = 2,535 x 1.0745; 3,654 x 1.0745, rounded | 2,720--3,930 | GBP a month | WI-UK-BIM | 2026-12-11 |
-| bim:br-wi-start | WageIndicator, Brazil, Desenhistas: net monthly pay at the start | 2,940--5,546 | BRL a month, net | WI-BR-BIM | 2026-12-11 |
-| bim:br-wi-5y | Same, after 5 years, 44-hour week | 3,547--7,128 | BRL a month | WI-BR-BIM | 2026-12-11 |
-| bim:br-est-5 | Estimate, Brazil 5 years: entry x br-wi-5y/br-wi-start (low ends) = 1,790 x 3,547/2,940 = 2,159.6; (high ends) 2,480 x 7,128/5,546 = 3,187.4; rounded (2024 pay) | 2,160--3,190 | BRL a month | WI-BR-BIM | 2026-12-11 |
-| bim:br-est-2-3 | Estimate, Brazil 2--3 years: entry + share x (br-est-5 -- entry), share = 0.5056: 1,790 + 0.5056 x 369.6; 2,480 + 0.5056 x 707.4, rounded | 1,980--2,840 | BRL a month | WI-BR-BIM | 2026-12-11 |
-| bim:br-est-10 | Estimate, Brazil 10 years: br-est-5 (unrounded) x nl-r = 2,159.6 x 1.0745; 3,187.4 x 1.0745, rounded | 2,320--3,420 | BRL a month | WI-BR-BIM | 2026-12-11 |
 | bim:sa-est-0 | Estimate, Saudi Arabia entry: sa-expat-wage x (us-est-0, a year)/us-allocc-mean = 3933 x 46,700/69770; 3933 x 46,700/69770, rounded | 2,630 | SAR a month | BLS-OOH-DRAFT | 2026-12-11 |
 | bim:sa-est-2-3 | Estimate, Saudi Arabia 2--3 years: sa-expat-wage x (us-est-2-3, a year)/us-allocc-mean = 3933 x 56,500/69770; 3933 x 56,500/69770, rounded | 3,180 | SAR a month | BLS-OOH-DRAFT | 2026-12-11 |
 | bim:sa-est-5 | Estimate, Saudi Arabia 5 years: sa-expat-wage x (us-est-5, a year)/us-allocc-mean = 3933 x 66,150/69770; 3933 x 66,150/69770, rounded | 3,730 | SAR a month | BLS-OOH-DRAFT | 2026-12-11 |
@@ -134,3 +97,19 @@ Pages and documents read on 2026-12-11 (WebFetch; PDF documents read as text wit
 | bim:uk-ncs-prog | England, National Careers Service, CAD technician: CAD project co-ordinator, Revit technician, design team manager, freelance CAD designer; knowledge of BIM helps in construction design | rule | text | NCS-CAD | 2026-12-11 |
 | bim:uk-going-2452 | UK going rate for a skilled-worker visa, SOC 2452 chartered architectural technologists (Home Office Appendix Skilled Occupations, Table 1) | 35800 | GBP a year | HO-ASO | 2026-12-11 |
 | bim:fr-women-btp | France, all building and public-works occupations: women among those recruited in the last seven years (all occupations 48 %) | 7 | % | FT-ES79 | 2026-12-11 |
+| bim:pt-est-0 | Estimate, Portugal 0 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-draw) | 1,039 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bim:pt-est-2-3 | Estimate, Portugal 2--3 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-draw) | 1,039--1,056 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bim:pt-est-5 | Estimate, Portugal 5 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-draw) | 1,298 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bim:pt-est-10 | Estimate, Portugal 10 years: minimum pay of the construction agreement at the grade assumed for these years (buildpay:pt-draw) | 1,405 | EUR a month | BP-PT-CCT37 | 2026-12-27 |
+| bim:in-est-0 | Estimate, India 0 years: pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance (buildpay:in-draw) | 41,570 | INR a month | BP-IN-7CPC | 2026-12-27 |
+| bim:in-est-2-3 | Estimate, India 2--3 years: pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance (buildpay:in-draw) | 44,170--45,480 | INR a month | BP-IN-7CPC | 2026-12-27 |
+| bim:in-est-5 | Estimate, India 5 years: pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance (buildpay:in-draw) | 48,250 | INR a month | BP-IN-7CPC | 2026-12-27 |
+| bim:in-est-10 | Estimate, India 10 years: pay level 4 of central government, taken as the level of a draughtsperson, with dearness allowance (buildpay:in-draw) | 55,910 | INR a month | BP-IN-7CPC | 2026-12-27 |
+| bim:id-est-0 | Estimate, Indonesia 0 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,730,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| bim:id-est-2-3 | Estimate, Indonesia 2--3 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 5,910,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| bim:id-est-5 | Estimate, Indonesia 5 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,100,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| bim:id-est-10 | Estimate, Indonesia 10 years: the Jakarta minimum wage times the seniority steps of the civil service (indpay:id-sen) | 6,690,000 | IDR a month | MW-ID-UMP | 2026-12-27 |
+| bim:br-est-0 | Brazil, 0 years: junior level of the occupation desenhista técnico on the job board (brpay:desenhista-tecnico) | 1,854--2,388 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bim:br-est-2-3 | Brazil, 2--3 years: pleno level of the occupation desenhista técnico on the job board (brpay:desenhista-tecnico) | 2,388--5,271 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bim:br-est-5 | Brazil, 5 years: pleno level of the occupation desenhista técnico on the job board (brpay:desenhista-tecnico) | 2,388--5,271 | BRL a month | BR-EMPREGOS | 2026-12-27 |
+| bim:br-est-10 | Brazil, 10 years: senior level of the occupation desenhista técnico on the job board (brpay:desenhista-tecnico) | 5,271--8,429 | BRL a month | BR-EMPREGOS | 2026-12-27 |

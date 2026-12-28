@@ -15,11 +15,11 @@ pt,0,27500,27500,year,,2025,R,base,mobdev:pt-r-0,"Survey averages, mobile app de
 pt,2-3,27500,27500,year,,2025,R,base,mobdev:pt-r-0,,
 pt,5,42500,42500,year,,2025,R,base,mobdev:pt-r-5,,
 pt,10,60909,60909,year,,2025,R,base,mobdev:pt-r-10,,
-br,0,3940,3940,month,13,2023,E,base,mobdev:br-est-0,"Same estimate, from a salary guide's developer pay (2023).",developer pay here $\times$ Portuguese survey's mobile/back-end ratio
-br,2-3,6270,6270,month,13,2023,E,base,mobdev:br-est-2-3,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
-br,5,10100,10100,month,13,2023,E,base,mobdev:br-est-5,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
-br,10,12900,12900,month,13,2023,E,base,mobdev:br-est-10,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
-in,0,340000,749000,year,,2025,E,base,mobdev:in-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ Portuguese survey's mobile/back-end ratio (an estimate built on an estimate)
+br,0,3130,5060,month,13,2026,E,base,mobdev:br-est-0 dev:br-est-0,"Same estimate, from a job board's developer pay.",developer pay here $\times$ Portuguese survey's mobile/back-end ratio
+br,2-3,5060,12700,month,13,2026,E,base,mobdev:br-est-2-3 dev:br-est-2-3,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
+br,5,6000,15000,month,13,2026,E,base,mobdev:br-est-5 dev:br-est-5,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
+br,10,15200,20900,month,13,2026,E,base,mobdev:br-est-10 dev:br-est-10,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
+in,0,351000,772000,year,,2025,E,base,mobdev:in-est-0 dev:in-est-0,"Same estimate, from a recruiter's developer bands.",developer pay here $\times$ Portuguese survey's mobile/back-end ratio (an estimate built on an estimate)
 in,2-3,448000,985000,year,,2025,E,base,mobdev:in-est-2-3,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
 in,5,1060000,2120000,year,,2025,E,base,mobdev:in-est-5,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
 in,10,2790000,3760000,year,,2025,E,base,mobdev:in-est-10,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
@@ -30,11 +30,11 @@ id,10,3930500,4493900,month,12,2026,S,base,devops:id-pns devops:id-tf,,
 sa,0,10700,16100,month,12,2025,E,base,mobdev:sa-est-0,"Same estimate, from a staffing firm's developer bands.",developer pay here $\times$ Portuguese survey's mobile/back-end ratio
 sa,2-3,10700,16100,month,12,2025,E,base,mobdev:sa-est-2-3,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
 sa,5,19100,29700,month,12,2025,E,base,mobdev:sa-est-5,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio
-sa,10,25600,39900,month,12,2025,E,base,mobdev:sa-est-10,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio (an estimate built on an estimate)
-us,0,80600,80600,year,,2026,E,base,mobdev:us-est-0,"A salary-data firm's averages for mobile applications developers: 2--4 years (2--3 years) and senior, 4--7 years (5 years); entry and 10 years estimated from them with the developer's growth in the same source.",mobile 2--4-year average x developer growth from entry to 2--4 years
-us,2-3,105999,105999,year,,2026,G,base,mobdev:us-g-2,,
-us,5,128690,128690,year,,2026,G,base,mobdev:us-g-5,,
-us,10,171200,171200,year,,2026,E,base,mobdev:us-est-10,,mobile senior average x developer growth from 4--7 to 7--10 years
+sa,10,24500,38000,month,12,2025,E,base,mobdev:sa-est-10 dev:sa-est-10,,developer pay here $\times$ Portuguese survey's mobile/back-end ratio (an estimate built on an estimate)
+us,0,82460,82460,year,,2025,E,base,mobdev:us-est-0 uscomp:sd,"National wages of May 2025 for software developers: lowest tenth, lowest quarter, median and highest quarter.","lowest tenth of the occupation's national wages, taken as entry pay"
+us,2-3,105210,105210,year,,2025,E,base,mobdev:us-est-2-3 uscomp:sd,,"lowest quarter of the national wages, taken as pay after 2--3 years"
+us,5,135980,135980,year,,2025,E,base,mobdev:us-est-5 uscomp:sd,,"national median, taken as pay after 5 years"
+us,10,171980,171980,year,,2025,E,base,mobdev:us-est-10 uscomp:sd,,"highest quarter of the national wages, taken as pay after 10 years"
 uk,0,55000,65000,year,,2026,G,base,mobdev:uk-g-3,"A recruiter's London bands for Android and iOS developers (the same): 0--3 (entry and 2--3 years), 3--5, 5+ years.",
 uk,2-3,55000,65000,year,,2026,G,base,mobdev:uk-g-3,,
 uk,5,65000,75000,year,,2026,G,base,mobdev:uk-g-5,,

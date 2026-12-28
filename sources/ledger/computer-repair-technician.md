@@ -9,8 +9,6 @@ sources/data_ledger.md).
 | key | source | URL |
 |---|---|---|
 | ONET-2011 | O*NET OnLine, Details report 49-2011.00 Computer, Automated Teller, and Office Machine Repairers (US Department of Labor; updated 2026; wages and employment from BLS, 2025) | https://www.onetonline.org/link/details/49-2011.00 |
-| SAL-PCMT | Salary.com, PC Maintenance Technician I salary in the United States (``as of December 01, 2026''; related levels by years of experience) | https://www.salary.com/research/salary/benchmark/pc-maintenance-technician-i-salary |
-| SAL-BR-MANUT | Portal Salário, Técnico em manutenção de equipamentos de informática, CBO 3132-20 (Novo CAGED records of the last 12 months; updated 3 December 2026) | https://www.salario.com.br/profissao/tecnico-em-manutencao-de-equipamentos-de-informatica-cbo-313220/ |
 | BOE-RD1691 | Real Decreto 1691/2007, de 14 de diciembre, título de Técnico en Sistemas Microinformáticos y Redes (BOE 17 January 2008) | https://www.boe.es/buscar/act.php?id=BOE-A-2008-819 |
 | JO-CIEL | Arrêté du 13 février 2023 portant création de la spécialité « cybersécurité, informatique et réseaux, électronique » de baccalauréat professionnel, Journal officiel 12 March 2023 (copy on Éduscol) | https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/joe_20230312_0061_0016_bp_cyber.pdf |
 | IFCE-MSI | Instituto Federal do Ceará, Proposta de curso Técnico em Manutenção e Suporte em Informática (SEI 23255.008433/2024-01, December 2024) | https://portal.ifce.edu.br/documents/12233/Anexo_Resolu%C3%A7%C3%A3o_333.pdf |
@@ -39,30 +37,6 @@ sources/data_ledger.md).
 | comprep:us-pay-med | Median wage 2025, computer, automated teller and office machine repairers: 22.99 an hour, 47,810 a year | 47810 | USD a year | ONET-2011 | 2026-12-12 |
 | comprep:us-emp | Employment 2025, computer, automated teller and office machine repairers; projected openings 2025-2035 | 72100; 6100 | jobs; openings | ONET-2011 | 2026-12-12 |
 | comprep:us-riasec | Interest profile: realistic 81, conventional 75, investigative 28, enterprising 13, social 13, artistic 0 | 81; 75; 28 | score | ONET-2011 | 2026-12-12 |
-| comprep:us-g-0 | PC Maintenance Technician I (0-1 years), national average base salary | 50775 | USD a year | SAL-PCMT | 2026-12-12 |
-| comprep:us-g-2 | PC Maintenance Technician II (1-3 years), average | 60950 | USD a year | SAL-PCMT | 2026-12-12 |
-| comprep:us-g-5 | PC Maintenance Technician III (3-5 years), average | 71604 | USD a year | SAL-PCMT | 2026-12-12 |
-| comprep:us-mgr | PC Support Manager (5+ years), average | 118224 | USD a year | SAL-PCMT | 2026-12-12 |
-| comprep:us-g-pct | PC Maintenance Technician I: 10th percentile 41,947, 25th 46,154, 75th 55,821, 90th 60,415 | 41947--60415 | USD a year | SAL-PCMT | 2026-12-12 |
-| comprep:us-desc | PC Maintenance Technician I: installs, troubleshoots and repairs computer systems, hardware and peripherals, resolves internal users' problems, keeps the parts inventory and logs service; an associate degree or equivalent may be required; 0-1 year of experience | 0-1 | years | SAL-PCMT | 2026-12-12 |
-| comprep:us-est-10 | Estimate (E): comprep:us-g-5 (71,604) x UK trade-group growth from ages 22-29 to 30-39 (comprep:uk-ashe-age: 42,046 / 36,630 = 1.1479), rounded to the nearest hundred | 82200 | USD a year | SAL-PCMT | 2026-12-12 |
-| comprep:br-caged | Average monthly pay of computer-equipment maintenance technicians hired under CLT contracts, last 12 months (median 2,200; low 1,976, high 3,242) | 2395.44 | BRL a month | SAL-BR-MANUT | 2026-12-12 |
-| comprep:br-flow | Hires and departures in the last 12 months; average contracted week | 13567; 15262; 43 | hires; departures; hours a week | SAL-BR-MANUT | 2026-12-12 |
-| comprep:br-people | New hires: average age 29.0, most common age 21; women 7.7 % of hires | 29.0; 21; 7.7 | years; years; % | SAL-BR-MANUT | 2026-12-12 |
-| comprep:br-est-0 | Estimate (E): comprep:br-caged (2,395.44) x (comprep:us-g-0 / comprep:us-g-5 = 50,775 / 71,604 = 0.7091), rounded | 1700 | BRL a month | SAL-BR-MANUT | 2026-12-12 |
-| comprep:br-est-2-3 | Estimate (E): comprep:br-caged x (comprep:us-g-2 / comprep:us-g-5 = 60,950 / 71,604 = 0.8512), rounded | 2040 | BRL a month | SAL-BR-MANUT | 2026-12-12 |
-| comprep:br-est-10 | Estimate (E): comprep:br-caged x (comprep:us-est-10 / comprep:us-g-5 = 82,200 / 71,604 = 1.1480), rounded | 2750 | BRL a month | SAL-BR-MANUT | 2026-12-12 |
-| comprep:nl-est-0 | Estimate (E): itsup:nl-wi entry (2,680--3,217 a month) x (comprep:us-g-0 / itsup:us-g-0 = 50,775 / 50,773 = 1.0000), three significant figures | 2680--3220 | EUR a month | SAL-PCMT | 2026-12-12 |
-| comprep:nl-est-2-3 | Estimate (E): itsup:nl-est-2-3 (2,810--3,400) x (comprep:us-g-2 / itsup:us-g-2 = 60,950 / 58,962 = 1.0337) | 2900--3510 | EUR a month | SAL-PCMT | 2026-12-12 |
-| comprep:nl-est-5 | Estimate (E): itsup:nl-wi 5 years (2,937--3,595) x (comprep:us-g-5 / itsup:us-g-5 = 71,604 / 66,747 = 1.0728) | 3150--3860 | EUR a month | SAL-PCMT | 2026-12-12 |
-| comprep:in-est-0 | Estimate (E): itsup:in-est-0 (292,000--643,000) x 1.0000 (as comprep:nl-est-0) | 292000--643000 | INR a year | SAL-PCMT | 2026-12-12 |
-| comprep:in-est-2-3 | Estimate (E): itsup:in-est-2-3 (385,000--846,000) x 1.0337 (as comprep:nl-est-2-3) | 398000--875000 | INR a year | SAL-PCMT | 2026-12-12 |
-| comprep:in-est-5 | Estimate (E): itsup:in-g-5 (500,000--1,500,000) x 1.0728 (as comprep:nl-est-5) | 536000--1610000 | INR a year | SAL-PCMT | 2026-12-12 |
-| comprep:in-est-10 | Estimate (E): itsup:in-g-10 (1,000,000--2,500,000) x (comprep:us-est-10 / itsup:us-g-10 = 82,200 / 82,640 = 0.9947) | 995000--2490000 | INR a year | SAL-PCMT | 2026-12-12 |
-| comprep:sa-est-0 | Estimate (E): itsup:sa-est-0 (9,230--13,800 a month) x 1.0000 | 9230--13800 | SAR a month | SAL-PCMT | 2026-12-12 |
-| comprep:sa-est-2-3 | Estimate (E): itsup:sa-est-2-3 (9,230--13,800) x 1.0337 | 9540--14300 | SAR a month | SAL-PCMT | 2026-12-12 |
-| comprep:sa-est-5 | Estimate (E): itsup:sa-est-5 (11,900--18,500) x 1.0728 | 12800--19800 | SAR a month | SAL-PCMT | 2026-12-12 |
-| comprep:sa-est-10 | Estimate (E): itsup:sa-est-10 (15,300--23,800) x 0.9947 | 15200--23700 | SAR a month | SAL-PCMT | 2026-12-12 |
 | comprep:es-smr | Técnico en Sistemas Microinformáticos y Redes: intermediate vocational diploma (grado medio), 2,000 hours; installs, configures and maintains microcomputer systems, standalone or networked, and small local networks | 2000 | hours | BOE-RD1691 | 2026-12-12 |
 | comprep:es-smr-jobs | Jobs named for the diploma: installer-repairer of computer equipment, IT support technician, data-network technician, repairer of microcomputer peripherals, microcomputer sales, remote-assistance operator, systems operator | list | text | BOE-RD1691 | 2026-12-12 |
 | comprep:fr-ciel | Baccalauréat professionnel ``cybersécurité, informatique et réseaux, électronique'' (CIEL), created by the arrêté of 13 February 2023 (JO 12 March 2023); 22 weeks of training in the workplace | 22 | weeks | JO-CIEL | 2026-12-12 |

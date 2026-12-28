@@ -1,0 +1,41 @@
+cc,point,low,high,period,per_year,year,kind,basis,ledger,note,method
+fr,0,28000,32000,year,,2026,G,base,payradm:fr-guide,"Recruiter's guide, Paris region, fixed pay of the payroll administrator in a firm.",
+fr,2-3,32000,36000,year,,2026,G,base,payradm:fr-guide,,
+fr,5,36000,45000,year,,2026,G,base,payradm:fr-guide,,
+fr,10,45000,50000,year,,2026,G,base,payradm:fr-guide,,
+nl,0,3246,3246,month,12,2026,S,base,lawbpay:nl-gem payradm:nl-alk,"Agreement of the municipalities, scale 8, the scale of a payroll clerk hired in Alkmaar; without the choice budget of 17.05 %.",
+nl,2-3,3484,3603,month,12,2026,S,base,lawbpay:nl-gem payradm:nl-alk,,
+nl,5,3841,3841,month,12,2026,S,base,lawbpay:nl-gem payradm:nl-alk,,
+nl,10,4437,4437,month,12,2026,S,base,lawbpay:nl-gem payradm:nl-alk,,
+es,0,19063,19063,year,,2022,E,base,payradm:es-est-0 payradm:es-ine,"Earnings survey 2022, clerks in accounting, finance, stock and transport offices; quartiles stand for years.",lower quartile
+es,2-3,22261,22261,year,,2022,E,base,payradm:es-est-2-3 payradm:es-ine,,half way from the lower quartile to the median
+es,5,25458,25458,year,,2022,E,base,payradm:es-est-5 payradm:es-ine,,median
+es,10,30526,30526,year,,2022,E,base,payradm:es-est-10 payradm:es-ine,,half way from the median to the upper quartile
+pt,0,23000,25000,year,,2026,E,base,payradm:pt-est-0 payradm:pt-guide,"Recruiter's guide: payroll specialists, Porto and Lisbon.",lower end of the band
+pt,2-3,25250,27500,year,,2026,E,base,payradm:pt-est-2-3 payradm:pt-guide,,a quarter of the way up the band
+pt,5,27500,30000,year,,2026,E,base,payradm:pt-est-5 payradm:pt-guide,,middle of the band
+pt,10,32000,35000,year,,2026,E,base,payradm:pt-est-10 payradm:pt-guide,,upper end of the band
+br,0,2600,2600,month,13,2026,R,base,payradm:br-map,"Pay that payroll analysts stated in their CVs on a job portal: beginner, national median, experienced; 13 payments.",
+br,2-3,2900,2900,month,13,2026,E,base,payradm:br-map payradm:br-map-est,,midway between the beginners and the median of the career map
+br,5,3200,3200,month,13,2026,E,base,payradm:br-map payradm:br-map-est,,"national median of the career map, which is not given by years"
+br,10,4300,4300,month,13,2026,R,base,payradm:br-map,,
+in,0,41565,41565,month,12,2026,E,base,payradm:in-est-0 indpay:in-l4 lawbpay:in-da,"Level 4 of the central pay matrix with dearness allowance, assumed here for a payroll clerk in public service; private firms publish only the pay of managers.",first cell of level 4 with the dearness allowance of 63 %
+in,2-3,44173,45477,month,12,2026,E,base,payradm:in-est-2-3 indpay:in-l4 lawbpay:in-da,,third and fourth cell
+in,5,48248,48248,month,12,2026,E,base,payradm:in-est-5 indpay:in-l4 lawbpay:in-da,,sixth cell
+in,10,55908,55908,month,12,2026,E,base,payradm:in-est-10 indpay:in-l4 lawbpay:in-da,,eleventh cell
+id,0,5729876,6500000,month,12,2026,E,base,payradm:id-est-0 finbpay:id-kk-acc minw:id-ump,"Pay guide of 2026 for accounting staff by years of work, the nearest job in it.",band of the guide raised to the legal minimum of Jakarta
+id,2-3,7000000,12000000,month,12,2026,E,base,finbpay:id-kk-acc payradm:id-est-near,,"pay of accounting staff, the nearest job in the guide"
+id,5,7000000,12000000,month,12,2026,E,base,finbpay:id-kk-acc payradm:id-est-near,,"pay of accounting staff, the nearest job in the guide"
+id,10,13000000,22000000,month,12,2026,E,base,finbpay:id-kk-acc payradm:id-est-near,,"pay of accounting staff, the nearest job in the guide"
+sa,0,7000,7000,month,12,2025,E,base,payradm:sa-est-0 payradm:sa-guide,Salary guide: payroll specialist with 3 to 7 years.,lowest pay of the middle level
+sa,2-3,8500,8500,month,12,2025,E,base,payradm:sa-est-2-3 payradm:sa-guide,,half way from the lowest to the median
+sa,5,10000,10000,month,12,2025,G,base,payradm:sa-guide,,
+sa,10,15000,15000,month,12,2025,E,base,payradm:sa-est-10 payradm:sa-guide,,highest pay of the middle level
+us,0,39500,39500,year,,2025,E,base,payradm:us-est-0 payradm:us-onet,National wages of payroll and timekeeping clerks; the statistics give shares of the group and no years.,"lowest tenth of the national wages, placed on the years by this book"
+us,2-3,47990,47990,year,,2025,E,base,payradm:us-est-2-3 payradm:us-onet,,"lowest quarter of the national wages, placed on the years by this book"
+us,5,58260,58260,year,,2025,E,base,payradm:us-est-5 payradm:us-onet,,"median of the national wages, placed on the years by this book"
+us,10,69600,69600,year,,2025,E,base,payradm:us-est-10 payradm:us-onet,,"point where the highest quarter begins of the national wages, placed on the years by this book"
+uk,0,30000,35000,year,,2026,G,base,payradm:uk-mm,"Recruiter's guide, London, payroll specialists in large corporations; the band after more than five years stands at five and at ten years.",
+uk,2-3,30000,35000,year,,2026,G,base,payradm:uk-mm,,
+uk,5,40000,45000,year,,2026,G,base,payradm:uk-mm,,
+uk,10,40000,45000,year,,2026,G,base,payradm:uk-mm,,
