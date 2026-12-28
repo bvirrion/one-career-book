@@ -1,0 +1,11 @@
+name: Question or suggestion
+description: Ask a question about the books or suggest an improvement (a career, a country detail, a better source).
+title: "[Question] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or suggestion
+      description: If it concerns a specific passage, please mention the book, the career and the page.
+    validations:
+      required: true

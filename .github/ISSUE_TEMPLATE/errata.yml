@@ -1,0 +1,56 @@
+name: Erratum
+description: Report a mistake in one of the books — a wrong pay figure, qualification, admission figure, source or typo.
+title: "[Erratum] "
+labels: ["erratum"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Errata are the most valuable contribution the books receive —
+        fixes usually ship in the next release, within days.
+  - type: dropdown
+    id: book
+    attributes:
+      label: Book
+      options:
+        - "1 — Building Trades"
+        - "2 — Industrial Trades"
+        - "3 — Service Trades"
+        - "4 — Nursing and Therapy"
+        - "5 — Medicine"
+        - "6 — Engineering"
+        - "7 — Maths and Computing"
+        - "8 — Sciences"
+        - "9 — Finance"
+        - "10 — Business and Management"
+        - "11 — Law"
+        - "12 — Humanities"
+        - "13 — Arts and Design"
+        - "14 — Academies"
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Edition
+      options:
+        - English
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where
+      description: >
+        Chapter and page, plus the version from the title page (e.g. v0.0.7).
+      placeholder: "Chapter 12, page 143, v0.0.7"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: Quote the current text or formula, and say what you believe it should be.
+    validations:
+      required: true
